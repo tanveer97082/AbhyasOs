@@ -50,20 +50,60 @@ object AdminPanelManager {
         return "https://firestore.googleapis.com/v1/projects/$projectId/databases/(default)/documents"
     }
 
-    private suspend fun requireAdminToken(context: Context): Pair<String, String> {
-        if (!GoogleSignInManager.isAdmin(context)) {
-            throw SecurityException("Admin access denied.")
+    private val SAFE_UID_REGEX = Regex("^[a-zA-Z0-9_-]{1,128}$")
+
+    private fun anonymizedStudentTag(uid: String): String {
+        val digest = java.security.MessageDigest.getInstance("SHA-256")
+            .digest(uid.toByteArray(Charsets.UTF_8))
+        val hex = digest.joinToString("") { "%02X".format(it) }.take(6)
+        return "STU-$hex"
+    }
+
+    private fun redactUserRecordSecrets(userObj: JSONObject): JSONObject {
+        val copy = JSONObject(userObj.toString())
+        val rawCfg = copy.optJSONObject("personalFirebaseConfig")
+        if (rawCfg != null) {
+            val proj = rawCfg.optString("projectId").trim()
+            if (proj.isNotBlank()) {
+                copy.put("vaultProjectId", proj)
+            }
         }
-        val uid = GoogleSignInManager.currentUser(context)?.uid.orEmpty()
+        copy.remove("personalFirebaseConfig")
+        return copy
+    }
+
+    private suspend fun requireAdminToken(context: Context): Pair<String, String> {
+        val user = GoogleSignInManager.currentUser(context)
+            ?: throw SecurityException("Admin sign-in required.")
+        val uid = user.uid.trim()
+        if (!SAFE_UID_REGEX.matches(uid)) {
+            throw SecurityException("Invalid admin UID.")
+        }
         val token = GoogleSignInManager.ensureFreshIdToken(context)
             ?: throw IllegalStateException("Auth token missing — please sign in again.")
+        if (!GoogleSignInManager.isIdTokenEmailVerified(token)) {
+            throw SecurityException("Verified admin ID token required.")
+        }
+        val payload = GoogleSignInManager.decodeIdTokenPayload(token)
+        val tokenEmail = payload?.optString("email", "").orEmpty().trim().lowercase()
+        val isAllowlisted = tokenEmail.isNotBlank() && GoogleSignInManager.adminEmails().contains(tokenEmail)
+        val liveUserDoc = runCatching { fetchDoc("${baseUrl()}/users/$uid", token) }.getOrNull()
+        val liveRole = liveUserDoc?.optString("role", "")?.trim()?.lowercase().orEmpty()
+        if (liveRole.isNotBlank()) {
+            GoogleSignInManager.setCachedUserRole(context, uid, liveRole)
+        }
+        val confirmedAdmin = (liveRole == "admin" || liveRole == "owner") ||
+            (liveRole.isBlank() && isAllowlisted && GoogleSignInManager.isAdmin(context))
+        if (!confirmedAdmin) {
+            throw SecurityException("Admin access denied.")
+        }
         return uid to token
     }
 
     suspend fun fetchDashboardData(context: Context): Result<String> = withContext(Dispatchers.IO) {
         try {
             val (_, token) = requireAdminToken(context)
-            val users = fetchCollection("${baseUrl()}/users", token, 50)
+            val users = fetchCollection("${baseUrl()}/users", token, 50).map { redactUserRecordSecrets(it) }
             val crashes = fetchCollection("${baseUrl()}/crash_reports", token, 30)
             val activeLiveEvent = fetchDoc("${baseUrl()}/community_config/active_live_event", token)
             val broadcastNotice = fetchDoc("${baseUrl()}/community_config/broadcast_notice", token)
@@ -121,9 +161,52 @@ object AdminPanelManager {
         try {
             val (_, token) = requireAdminToken(context)
             val cleanUid = targetUid.trim()
-            if (cleanUid.isBlank()) throw IllegalArgumentException("Invalid student UID")
+            if (!SAFE_UID_REGEX.matches(cleanUid)) {
+                throw IllegalArgumentException("Invalid student UID")
+            }
 
-            val profile = fetchDoc("${baseUrl()}/users/$cleanUid", token) ?: JSONObject()
+            val rawProfile = fetchDoc("${baseUrl()}/users/$cleanUid", token) ?: JSONObject()
+            val privacyDoc = runCatching {
+                fetchDoc("${baseUrl()}/users/$cleanUid/vault_state/privacy", token)
+            }.getOrNull()
+            val consentGranted = rawProfile.optBoolean("diagnosticConsent", false) ||
+                (privacyDoc?.optBoolean("diagnosticConsent", false) == true)
+            val anonTag = anonymizedStudentTag(cleanUid)
+            val cleanProfile = redactUserRecordSecrets(rawProfile)
+
+            if (!consentGranted) {
+                val anonProfile = JSONObject().apply {
+                    put("name", "Student ($anonTag)")
+                    put("email", "Hidden (student consent not active)")
+                    put("district", "Redacted")
+                    put("role", cleanProfile.optString("role", "student"))
+                    put("storageMode", cleanProfile.optString("storageMode", "local_fallback"))
+                    put("diagnosticConsent", false)
+                }
+                val summaryDoc = runCatching {
+                    fetchDoc("${baseUrl()}/users/$cleanUid/vault_state/summary", token)
+                }.getOrNull() ?: JSONObject()
+                val anonSummary = JSONObject().apply {
+                    put("xp", summaryDoc.optInt("xp", 0))
+                    put("streak", summaryDoc.optInt("streak", 0))
+                    put("completedCount", summaryDoc.optInt("completedCount", 0))
+                    put("testCount", summaryDoc.optInt("testCount", 0))
+                    put("bookmarkCount", summaryDoc.optInt("bookmarkCount", 0))
+                }
+                val out = JSONObject().apply {
+                    put("uid", anonTag)
+                    put("anonymizedId", anonTag)
+                    put("anonymized", true)
+                    put("consentGranted", false)
+                    put("profile", anonProfile)
+                    put("summary", anonSummary)
+                    put("testHistory", JSONArray())
+                    put("completedChaptersCount", summaryDoc.optInt("completedCount", 0))
+                    put("bookmarksCount", summaryDoc.optInt("bookmarkCount", 0))
+                }.toString()
+                return@withContext Result.success(out)
+            }
+
             val summary = fetchDoc("${baseUrl()}/users/$cleanUid/vault_state/summary", token) ?: JSONObject()
             val tests = fetchCollection("${baseUrl()}/users/$cleanUid/test_history", token, 20)
             val chapters = fetchCollection("${baseUrl()}/users/$cleanUid/chapter_progress", token, 100)
@@ -131,7 +214,10 @@ object AdminPanelManager {
 
             val out = JSONObject().apply {
                 put("uid", cleanUid)
-                put("profile", profile)
+                put("anonymizedId", anonTag)
+                put("anonymized", false)
+                put("consentGranted", true)
+                put("profile", cleanProfile)
                 put("summary", summary)
                 put("testHistory", JSONArray(tests))
                 put("completedChaptersCount", chapters.size)

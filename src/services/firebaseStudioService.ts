@@ -16,7 +16,7 @@ import {
   setDoc,
   writeBatch,
 } from 'firebase/firestore';
-import { masterDb, type MasterUserProfile } from './masterFirebase';
+import { masterDb, verifyMasterAdminAuth, type MasterUserProfile } from './masterFirebase';
 import appletConfig from '../../firebase-applet-config.json';
 
 export const FIREBASE_PROJECT_ID =
@@ -74,6 +74,7 @@ export async function listStudioDocuments(
   collectionName: string,
   maxDocs = 25
 ): Promise<StudioDocumentRow[]> {
+  await verifyMasterAdminAuth();
   const name = assertStudioCollection(collectionName);
   const snap = await getDocs(query(collection(requireDb(), name), limit(maxDocs)));
   return snap.docs.map((d) => ({
@@ -83,6 +84,7 @@ export async function listStudioDocuments(
 }
 
 export async function exportStudioCollection(collectionName: string): Promise<string> {
+  await verifyMasterAdminAuth();
   const rows = await listStudioDocuments(collectionName, 200);
   return JSON.stringify(
     rows.map((r) => ({ id: r.id, ...r.data })),
@@ -96,6 +98,7 @@ export async function saveStudioDocument(
   docId: string,
   data: Record<string, unknown>
 ): Promise<void> {
+  await verifyMasterAdminAuth();
   const name = assertStudioCollection(collectionName);
   const id = String(docId || '').trim();
   if (!id) throw new Error('Document ID is required.');
@@ -106,6 +109,7 @@ export async function deleteStudioDocument(
   collectionName: string,
   docId: string
 ): Promise<void> {
+  await verifyMasterAdminAuth();
   const name = assertStudioCollection(collectionName);
   await deleteDoc(doc(requireDb(), name, String(docId || '').trim()));
 }
@@ -118,6 +122,7 @@ export async function seedStudioCollection(
   collectionName: string,
   jsonText: string
 ): Promise<number> {
+  await verifyMasterAdminAuth();
   const name = assertStudioCollection(collectionName);
   const parsed = JSON.parse(jsonText) as unknown;
   const entries: Array<[string, Record<string, unknown>]> = [];
@@ -220,14 +225,12 @@ export async function updateFirebaseDeployStatus(
   caller: MasterUserProfile | null,
   patch: FirebaseDeployStatusPatch
 ): Promise<void> {
-  if (!caller || caller.role !== 'admin') {
-    throw new Error('Firebase deploy status is admin-only.');
-  }
+  const verified = await verifyMasterAdminAuth(caller);
   await setDoc(
     doc(requireDb(), 'system_config', 'firebase_status'),
     {
       ...patch,
-      updatedBy: caller.uid,
+      updatedBy: verified.uid,
       updatedAt: serverTimestamp(),
     },
     { merge: true }

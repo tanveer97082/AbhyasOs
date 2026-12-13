@@ -107,7 +107,8 @@ service cloud.firestore {
       return data.keys().hasAll(['uid', 'email', 'name', 'role', 'storageMode', 'topperStats', 'createdAt', 'updatedAt']) &&
         data.keys().hasOnly([
           'uid', 'email', 'name', 'district', 'state', 'role',
-          'personalFirebaseConfig', 'storageMode', 'topperStats', 'createdAt', 'updatedAt'
+          'personalFirebaseConfig', 'storageMode', 'diagnosticConsent',
+          'diagnosticConsentUpdatedAt', 'topperStats', 'createdAt', 'updatedAt'
         ]) &&
         isValidId(data.uid) &&
         data.email is string && data.email.size() >= 3 && data.email.size() <= 140 &&
@@ -116,10 +117,22 @@ service cloud.firestore {
         (!('state' in data) || (data.state is string && data.state.size() <= 48)) &&
         isValidRole(data.role) &&
         isValidStorageMode(data.storageMode) &&
+        (!('diagnosticConsent' in data) || data.diagnosticConsent is bool) &&
+        (!('diagnosticConsentUpdatedAt' in data) || data.diagnosticConsentUpdatedAt == null || (data.diagnosticConsentUpdatedAt is string && data.diagnosticConsentUpdatedAt.size() <= 64)) &&
         (!('personalFirebaseConfig' in data) || isValidPersonalConfig(data.personalFirebaseConfig)) &&
         isValidTopperStats(data.topperStats) &&
         data.createdAt is timestamp &&
         data.updatedAt is timestamp;
+    }
+
+    function studentConsentsDiagnostic(uid) {
+      return (
+        exists(/databases/$(database)/documents/users/$(uid)) &&
+        get(/databases/$(database)/documents/users/$(uid)).data.get('diagnosticConsent', false) == true
+      ) || (
+        exists(/databases/$(database)/documents/users/$(uid)/vault_state/privacy) &&
+        get(/databases/$(database)/documents/users/$(uid)/vault_state/privacy).data.get('diagnosticConsent', false) == true
+      );
     }
 
     function isValidTopperShowcase(data) {
@@ -245,13 +258,14 @@ service cloud.firestore {
             isAdmin() &&
             incoming().diff(existing()).affectedKeys().hasOnly(['role', 'district', 'state', 'topperStats', 'updatedAt'])
           ) ||
-          // Tier 2: Owner updates profile, personal BYOB vault config, or milestone summary (role strictly immutable)
+          // Tier 2: Owner updates profile, personal BYOB vault config, diagnostic consent, or milestone summary (role strictly immutable)
           (
             isOwner(uid) &&
             incoming().role == existing().role &&
             (!('district' in existing()) || incoming().district == existing().district) &&
             incoming().diff(existing()).affectedKeys().hasOnly([
-              'name', 'district', 'state', 'personalFirebaseConfig', 'storageMode', 'topperStats', 'updatedAt'
+              'name', 'district', 'state', 'personalFirebaseConfig', 'storageMode',
+              'diagnosticConsent', 'diagnosticConsentUpdatedAt', 'topperStats', 'updatedAt'
             ])
           ) ||
           // Bootstrap Owner self-sync to admin role if previously created as student (verified email required via isBootstrapAdmin())
@@ -296,6 +310,48 @@ service cloud.firestore {
           request.resource.data.status != 'admin_released')
       );
       allow delete: if isValidId(uid) && isValidId(docId) && isAdmin();
+    }
+
+    // Per-student cloud vault privacy & diagnostic subcollections (strict consent gate for admin reads).
+    match /users/{uid}/vault_state/{docId} {
+      allow read: if isSignedIn() && isValidId(uid) && isValidId(docId) && (
+        isOwner(uid) ||
+        (isAdmin() && (docId == 'privacy' || studentConsentsDiagnostic(uid)))
+      );
+      allow create, update: if isSignedIn() && isValidId(uid) && isValidId(docId) && isOwner(uid);
+      allow delete: if false;
+    }
+
+    match /users/{uid}/test_history/{entryId} {
+      allow read: if isSignedIn() && isValidId(uid) && isValidId(entryId) && (
+        isOwner(uid) ||
+        (isAdmin() && studentConsentsDiagnostic(uid))
+      );
+      allow create, update, delete: if isSignedIn() && isValidId(uid) && isValidId(entryId) && isOwner(uid);
+    }
+
+    match /users/{uid}/chapter_progress/{chapterKey} {
+      allow read: if isSignedIn() && isValidId(uid) && isValidId(chapterKey) && (
+        isOwner(uid) ||
+        (isAdmin() && studentConsentsDiagnostic(uid))
+      );
+      allow create, update, delete: if isSignedIn() && isValidId(uid) && isValidId(chapterKey) && isOwner(uid);
+    }
+
+    match /users/{uid}/bookmarks/{bookmarkId} {
+      allow read: if isSignedIn() && isValidId(uid) && isValidId(bookmarkId) && (
+        isOwner(uid) ||
+        (isAdmin() && studentConsentsDiagnostic(uid))
+      );
+      allow create, update, delete: if isSignedIn() && isValidId(uid) && isValidId(bookmarkId) && isOwner(uid);
+    }
+
+    match /users/{uid}/focus_logs/{logId} {
+      allow read: if isSignedIn() && isValidId(uid) && isValidId(logId) && (
+        isOwner(uid) ||
+        (isAdmin() && studentConsentsDiagnostic(uid))
+      );
+      allow create, update, delete: if isSignedIn() && isValidId(uid) && isValidId(logId) && isOwner(uid);
     }
 
     // Dynamic custom roles (Role & Permission Architect).

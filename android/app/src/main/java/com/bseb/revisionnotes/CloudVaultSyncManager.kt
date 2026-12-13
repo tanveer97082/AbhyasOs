@@ -21,7 +21,7 @@ import java.net.URLEncoder
 object CloudVaultSyncManager {
 
     private const val TAG = "CloudVaultSync"
-    private const val PREF_KEY_CLOUD_SNAPSHOT = "cloud_vault_snapshot_v1"
+    private val SAFE_UID_REGEX = Regex("^[a-zA-Z0-9_-]{1,128}$")
 
     private fun baseUrl(): String {
         val projectId = BuildConfig.FIREBASE_PROJECT_ID.trim()
@@ -29,12 +29,18 @@ object CloudVaultSyncManager {
     }
 
     fun getCachedSnapshotJson(context: Context): String {
-        return AppPreferences.prefs(context).getString(PREF_KEY_CLOUD_SNAPSHOT, "{}").orEmpty().ifBlank { "{}" }
+        val uid = GoogleSignInManager.currentUser(context)?.uid?.trim().orEmpty()
+        if (uid.isBlank()) return "{}"
+        return EncryptedAuthPrefs.getCloudVaultSnapshot(context, uid)
     }
 
     suspend fun syncProgress(context: Context, localPayloadJson: String): Result<String> = withContext(Dispatchers.IO) {
         val user = GoogleSignInManager.currentUser(context)
             ?: return@withContext Result.failure(IllegalStateException("Not signed in"))
+        val uid = user.uid.trim()
+        if (!SAFE_UID_REGEX.matches(uid)) {
+            return@withContext Result.failure(IllegalArgumentException("Invalid signed-in user id"))
+        }
         val idToken = GoogleSignInManager.ensureFreshIdToken(context)
             ?: return@withContext Result.failure(IllegalStateException("Missing auth token"))
         val projectId = BuildConfig.FIREBASE_PROJECT_ID.trim()
@@ -44,7 +50,6 @@ object CloudVaultSyncManager {
 
         try {
             val local = runCatching { JSONObject(localPayloadJson) }.getOrDefault(JSONObject())
-            val uid = user.uid
 
             // 1. Pull cloud summary
             val cloudSummary = fetchDoc("${baseUrl()}/users/$uid/vault_state/summary", idToken)
@@ -157,9 +162,7 @@ object CloudVaultSyncManager {
                 put("syncedAt", System.currentTimeMillis())
             }.toString()
 
-            AppPreferences.prefs(context).edit()
-                .putString(PREF_KEY_CLOUD_SNAPSHOT, mergedSnapshot)
-                .apply()
+            EncryptedAuthPrefs.saveCloudVaultSnapshot(context, uid, mergedSnapshot)
 
             Result.success(mergedSnapshot)
         } catch (ex: Exception) {

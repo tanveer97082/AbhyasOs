@@ -21,7 +21,7 @@ import {
   setDoc,
   updateDoc,
 } from 'firebase/firestore';
-import { masterAuth, masterDb, type MasterUserProfile } from './masterFirebase';
+import { masterAuth, masterDb, verifyMasterAdminAuth, type MasterUserProfile } from './masterFirebase';
 
 export const PERMISSION_KEYS = [
   'canManageUsers',
@@ -224,9 +224,7 @@ export async function createCustomRole(
   caller: MasterUserProfile | null,
   input: CreateCustomRoleInput
 ): Promise<string> {
-  if (!caller || caller.role !== 'admin') {
-    throw new Error('Custom roles can only be created by Owner/Admin.');
-  }
+  const verified = await verifyMasterAdminAuth(caller);
   const name = String(input.name || '').trim();
   if (!name) throw new Error('Role name is required.');
   const roleId = sanitizeRoleId(name);
@@ -238,7 +236,7 @@ export async function createCustomRole(
       color: String(input.color || '#7C3AED'),
       trackScope: String(input.trackScope || 'All'),
       permissions: input.permissions,
-      createdBy: caller.uid,
+      createdBy: verified.uid,
       updatedAt: serverTimestamp(),
     },
     { merge: true }
@@ -250,9 +248,7 @@ export async function deleteCustomRole(
   caller: MasterUserProfile | null,
   roleId: string
 ): Promise<void> {
-  if (!caller || caller.role !== 'admin') {
-    throw new Error('Custom roles can only be deleted by Owner/Admin.');
-  }
+  await verifyMasterAdminAuth(caller);
   await deleteDoc(doc(requireDb(), 'custom_roles', roleId));
 }
 
@@ -266,9 +262,7 @@ export async function assignRoleToUser(
   uid: string,
   roleId: string
 ): Promise<void> {
-  if (!caller || caller.role !== 'admin') {
-    throw new Error('Role assignment is admin-only.');
-  }
+  await verifyMasterAdminAuth(caller);
   const targetUid = String(uid || '').trim();
   const role = String(roleId || '').trim();
   if (!targetUid || !role) throw new Error('UID and role are required.');
@@ -346,14 +340,15 @@ export async function saveViewAsPolicy(
   caller: MasterUserProfile | null,
   policy: ViewAsPolicy
 ): Promise<void> {
-  if (!caller || !isOwnerEmail(caller.email)) {
+  const verified = await verifyMasterAdminAuth(caller);
+  if (!isOwnerEmail(verified.email)) {
     throw new Error('View-As delegation can only be changed by the Owner.');
   }
   await setDoc(
     doc(requireDb(), 'app_config', 'view_as_policy'),
     {
       ...policy,
-      updatedBy: caller.uid,
+      updatedBy: verified.uid,
       updatedAt: serverTimestamp(),
     },
     { merge: true }

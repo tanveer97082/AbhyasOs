@@ -6,6 +6,10 @@ import {
   type PersonalFirebaseConfig,
   type StorageMode,
 } from './masterFirebase';
+import {
+  clearEncryptedByobConfigLocally,
+  saveEncryptedByobConfigLocally,
+} from './studentVaultService';
 
 export type ProvisioningStageId =
   | 'checking_token'
@@ -121,7 +125,12 @@ service cloud.firestore {
     // Spec invariant #6 — Size & schema bounds: keys().hasAll/hasOnly on every write,
     // per-field .size() / range / type bounds, and isValidId() on every doc path.
 
-    // vault_state/{docId} — single study-summary doc (client writes docId "summary")
+    // vault_state/{docId} — "summary" (study stats) and "privacy" (explicit diagnostic consent)
+    function hasDiagnosticConsent() {
+      return exists(/databases/$(database)/documents/vault_state/privacy) &&
+        get(/databases/$(database)/documents/vault_state/privacy).data.get('diagnosticConsent', false) == true;
+    }
+
     function isValidVaultState(data) {
       return data.keys().hasAll(['streakDays', 'avgScorePct', 'testsCompleted', 'dailyGoalQ', 'completedChaptersCount', 'createdAt', 'updatedAt']) &&
         data.keys().hasOnly(['streakDays', 'avgScorePct', 'testsCompleted', 'dailyGoalQ', 'completedChaptersCount', 'createdAt', 'updatedAt']) &&
@@ -133,10 +142,24 @@ service cloud.firestore {
         data.createdAt is timestamp && data.updatedAt is timestamp;
     }
 
+    function isValidVaultPrivacy(data) {
+      return data.keys().hasAll(['diagnosticConsent', 'updatedAtIso', 'createdAt', 'updatedAt']) &&
+        data.keys().hasOnly(['diagnosticConsent', 'updatedAtIso', 'createdAt', 'updatedAt']) &&
+        data.diagnosticConsent is bool &&
+        data.updatedAtIso is string && data.updatedAtIso.size() >= 1 && data.updatedAtIso.size() <= 64 &&
+        data.createdAt is timestamp && data.updatedAt is timestamp;
+    }
+
     match /vault_state/{docId} {
-      allow read: if isVaultOwner() || isMasterAdmin();
-      allow create: if isVaultOwner() && isValidId(docId) && isValidVaultState(incoming()) && temporalCreateOk(incoming());
-      allow update: if isVaultOwner() && isValidId(docId) && isValidVaultState(incoming()) && temporalUpdateOk(incoming());
+      allow read: if isVaultOwner() || (isMasterAdmin() && (docId == 'privacy' || hasDiagnosticConsent()));
+      allow create: if isVaultOwner() && isValidId(docId) && temporalCreateOk(incoming()) && (
+        (docId == 'privacy' && isValidVaultPrivacy(incoming())) ||
+        (docId != 'privacy' && isValidVaultState(incoming()))
+      );
+      allow update: if isVaultOwner() && isValidId(docId) && temporalUpdateOk(incoming()) && (
+        (docId == 'privacy' && isValidVaultPrivacy(incoming())) ||
+        (docId != 'privacy' && isValidVaultState(incoming()))
+      );
     }
 
     // test_history/{entryId}
@@ -159,7 +182,7 @@ service cloud.firestore {
     }
 
     match /test_history/{entryId} {
-      allow read: if isVaultOwner() || isMasterAdmin();
+      allow read: if isVaultOwner() || (isMasterAdmin() && hasDiagnosticConsent());
       allow create: if isVaultOwner() && isValidId(entryId) && isValidTestHistory(incoming()) && temporalCreateOk(incoming());
       allow update: if isVaultOwner() && isValidId(entryId) && isValidTestHistory(incoming()) && temporalUpdateOk(incoming());
     }
@@ -175,7 +198,7 @@ service cloud.firestore {
     }
 
     match /chapter_progress/{chapterKey} {
-      allow read: if isVaultOwner() || isMasterAdmin();
+      allow read: if isVaultOwner() || (isMasterAdmin() && hasDiagnosticConsent());
       allow create: if isVaultOwner() && isValidId(chapterKey) && isValidChapterProgress(incoming()) && temporalCreateOk(incoming());
       allow update: if isVaultOwner() && isValidId(chapterKey) && isValidChapterProgress(incoming()) && temporalUpdateOk(incoming());
     }
@@ -192,7 +215,7 @@ service cloud.firestore {
     }
 
     match /focus_logs/{logId} {
-      allow read: if isVaultOwner() || isMasterAdmin();
+      allow read: if isVaultOwner() || (isMasterAdmin() && hasDiagnosticConsent());
       allow create: if isVaultOwner() && isValidId(logId) && isValidFocusLog(incoming()) && temporalCreateOk(incoming());
       allow update: if isVaultOwner() && isValidId(logId) && isValidFocusLog(incoming()) && temporalUpdateOk(incoming());
     }
@@ -209,7 +232,7 @@ service cloud.firestore {
     }
 
     match /bookmarks/{bookmarkId} {
-      allow read: if isVaultOwner() || isMasterAdmin();
+      allow read: if isVaultOwner() || (isMasterAdmin() && hasDiagnosticConsent());
       allow create: if isVaultOwner() && isValidId(bookmarkId) && isValidBookmark(incoming()) && temporalCreateOk(incoming());
       allow update: if isVaultOwner() && isValidId(bookmarkId) && isValidBookmark(incoming()) && temporalUpdateOk(incoming());
     }
@@ -366,6 +389,7 @@ export async function provisionStudentPersonalVault(params: {
   ): Promise<ProvisioningOutcome> => {
     report('fallback', 100, userMessageEn, userMessageHi, reason);
     try {
+      clearEncryptedByobConfigLocally(uid);
       await savePersonalVaultConfigToMaster(uid, null, 'local_fallback');
     } catch {
       // non-fatal — allow student to study seamlessly
@@ -601,6 +625,7 @@ export async function provisionStudentPersonalVault(params: {
     'आपका क्लाउड वॉल्ट खाते से जोड़ा जा रहा है...',
   );
 
+  await saveEncryptedByobConfigLocally(uid, personalConfig);
   await savePersonalVaultConfigToMaster(uid, personalConfig, 'personal_firebase');
 
   report(
@@ -644,6 +669,7 @@ export async function connectManualPersonalVault(
     messagingSenderId: (rawConfig.messagingSenderId || '').trim(),
     appId: rawConfig.appId.trim(),
   };
+  await saveEncryptedByobConfigLocally(uid, clean);
   await savePersonalVaultConfigToMaster(uid, clean, 'personal_firebase');
   return { ok: true, config: clean };
 }

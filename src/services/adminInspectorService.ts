@@ -18,6 +18,10 @@ import {
   type DocumentData,
 } from 'firebase/firestore';
 import {
+  doc as masterDoc,
+  getDoc as masterGetDoc,
+} from 'firebase/firestore';
+import {
   initResilientFirestore,
   masterDb,
   masterAuth,
@@ -25,6 +29,8 @@ import {
   handleFirestoreError,
   isMasterAdminEmail,
   isValidPersonalConfig,
+  verifyMasterAdminAuth,
+  loadRawPersonalVaultConfigFromMaster,
   syncTopperShowcaseEntry,
   type MasterUserProfile,
   type UserRole,
@@ -54,10 +60,15 @@ export interface AdminUsersPageResult {
 export interface InspectedStudentVaultData {
   student: MasterUserProfile;
   source: 'personal_firebase' | 'local_fallback';
+  consentGranted: boolean;
+  anonymized: boolean;
+  anonymizedLabel: string;
   projectId: string | null;
   streakDays: number;
   avgScorePct: number;
   completedChaptersCount: number;
+  testsCompletedCount: number;
+  bookmarksCount: number;
   completedChapterKeys: string[];
   testHistory: VaultTestHistoryEntry[];
   focusLogs: VaultFocusLogEntry[];
@@ -67,15 +78,14 @@ export interface InspectedStudentVaultData {
 
 let activeInspectorApp: FirebaseApp | null = null;
 
-function assertAdmin(caller: MasterUserProfile | null): void {
-  if (!caller || caller.role !== 'admin') {
-    throw new Error('Admin Dashboard access is restricted strictly to role === "admin".');
-  }
+async function assertVerifiedAdmin(caller: MasterUserProfile | null): Promise<{ uid: string; email: string; idToken: string }> {
+  return verifyMasterAdminAuth(caller);
 }
 
 function mapDocToMasterProfile(d: QueryDocumentSnapshot<DocumentData>): MasterUserProfile {
   const x = d.data() as Record<string, unknown>;
   const rawStats = (x.topperStats || {}) as Record<string, unknown>;
+  const hasVaultCfg = isValidPersonalConfig(x.personalFirebaseConfig);
   return {
     uid: d.id,
     email: String(x.email || ''),
@@ -85,13 +95,16 @@ function mapDocToMasterProfile(d: QueryDocumentSnapshot<DocumentData>): MasterUs
     role: (['admin', 'mentor', 'topper', 'student', 'tester', 'tutor'].includes(String(x.role))
       ? String(x.role)
       : 'student') as UserRole,
-    personalFirebaseConfig: isValidPersonalConfig(x.personalFirebaseConfig)
-      ? x.personalFirebaseConfig
-      : null,
+    // Redact raw BYOB Firebase keys from admin list state; keep only non-secret projectId indicator.
+    personalFirebaseConfig: null,
+    vaultProjectId: hasVaultCfg ? String((x.personalFirebaseConfig as { projectId?: string }).projectId || '') : null,
     storageMode:
-      x.storageMode === 'personal_firebase' && isValidPersonalConfig(x.personalFirebaseConfig)
+      x.storageMode === 'personal_firebase' && hasVaultCfg
         ? 'personal_firebase'
         : 'local_fallback',
+    diagnosticConsent: x.diagnosticConsent === true,
+    diagnosticConsentUpdatedAt:
+      typeof x.diagnosticConsentUpdatedAt === 'string' ? x.diagnosticConsentUpdatedAt : null,
     topperStats: {
       avgScore: Math.max(0, Math.min(100, Number(rawStats.avgScore || 0))),
       streakDays: Math.max(1, Number(rawStats.streakDays || 1)),
@@ -111,7 +124,7 @@ export async function fetchAdminUsersPage(params: {
   filter: AdminUserFilter;
   cursor?: QueryDocumentSnapshot<DocumentData> | null;
 }): Promise<AdminUsersPageResult> {
-  assertAdmin(params.callerProfile);
+  await assertVerifiedAdmin(params.callerProfile);
   if (!masterDb || !masterAuth?.currentUser) {
     return { users: [], lastCursor: null, hasMore: false };
   }
@@ -179,7 +192,7 @@ export async function updateUserRoleAsAdmin(params: {
   targetUser: MasterUserProfile;
   nextRole: Exclude<UserRole, 'admin'>;
 }): Promise<void> {
-  assertAdmin(params.callerProfile);
+  await assertVerifiedAdmin(params.callerProfile);
   if (!masterDb) throw new Error('Master Firestore unavailable.');
   if (isMasterAdminEmail(params.targetUser.email)) {
     throw new Error('Root admin role cannot be demoted.');
@@ -249,38 +262,141 @@ export async function closeActiveStudentVaultInspector(): Promise<void> {
  * directly from the student's personal Firestore, and returns a cleanup handle that
  * calls `deleteApp()` when closing the modal.
  */
+function buildAnonymizedVaultResult(params: {
+  student: MasterUserProfile;
+  source: 'personal_firebase' | 'local_fallback';
+  streakDays: number;
+  avgScorePct: number;
+  completedChaptersCount: number;
+  testsCompletedCount: number;
+  bookmarksCount: number;
+  nowIso: string;
+  notice?: string;
+}): InspectedStudentVaultData {
+  const cleanTag = params.student.uid.replace(/[^a-zA-Z0-9]/g, '').slice(-6).toUpperCase() || 'ANON';
+  const anonymizedLabel = `STU-${cleanTag}`;
+  return {
+    student: {
+      ...params.student,
+      name: `Anonymized Student (${anonymizedLabel})`,
+      email: 'Hidden until student enables diagnostic sharing',
+      district: 'Redacted',
+      state: 'Redacted',
+      personalFirebaseConfig: null,
+      vaultProjectId: null,
+    },
+    source: params.source,
+    consentGranted: false,
+    anonymized: true,
+    anonymizedLabel,
+    projectId: null,
+    streakDays: Math.max(1, Math.round(params.streakDays || 1)),
+    avgScorePct: Math.max(0, Math.min(100, Math.round(params.avgScorePct || 0))),
+    completedChaptersCount: Math.max(0, Math.round(params.completedChaptersCount || 0)),
+    testsCompletedCount: Math.max(0, Math.round(params.testsCompletedCount || 0)),
+    bookmarksCount: Math.max(0, Math.round(params.bookmarksCount || 0)),
+    completedChapterKeys: [],
+    testHistory: [],
+    focusLogs: [],
+    inspectedAtIso: params.nowIso,
+    notice:
+      params.notice ||
+      'Privacy mode active: Student has not granted Diagnostic Support Consent in Settings. Showing anonymized aggregate metrics only.',
+  };
+}
+
+/**
+ * Live Student Vault Inspector (Consent-Gated & Token-Verified):
+ * 1) Verifies a fresh Admin ID token via verifyMasterAdminAuth().
+ * 2) Checks explicit student diagnosticConsent before revealing PII, project IDs,
+ *    test history, chapters, or focus logs. Without consent, returns strictly anonymized
+ *    aggregate diagnostic metrics.
+ */
 export async function inspectStudentPersonalVault(params: {
   callerProfile: MasterUserProfile | null;
   student: MasterUserProfile;
 }): Promise<{ data: InspectedStudentVaultData; cleanup: () => Promise<void> }> {
-  assertAdmin(params.callerProfile);
+  await assertVerifiedAdmin(params.callerProfile);
   await closeActiveStudentVaultInspector();
 
   const { student } = params;
   const nowIso = new Date().toISOString();
 
-  if (student.storageMode !== 'personal_firebase' || !isValidPersonalConfig(student.personalFirebaseConfig)) {
+  // Fetch live consent + optional district roster aggregate counts without retaining raw credentials in UI state.
+  const [liveUser, masterPrivacySnap, rosterSnap] = await Promise.all([
+    loadRawPersonalVaultConfigFromMaster(student.uid),
+    masterDb ? masterGetDoc(masterDoc(masterDb, 'users', student.uid, 'vault_state', 'privacy')).catch(() => null) : Promise.resolve(null),
+    masterDb ? masterGetDoc(masterDoc(masterDb, 'district_roster', student.uid)).catch(() => null) : Promise.resolve(null),
+  ]);
+
+  const rosterData = rosterSnap?.exists() ? (rosterSnap.data() as Record<string, unknown>) : null;
+  const masterPrivacyData = masterPrivacySnap?.exists() ? (masterPrivacySnap.data() as Record<string, unknown>) : null;
+  const consentOnMaster =
+    liveUser.diagnosticConsent === true || masterPrivacyData?.diagnosticConsent === true;
+
+  if (liveUser.storageMode !== 'personal_firebase' || !isValidPersonalConfig(liveUser.config)) {
+    if (!consentOnMaster) {
+      return {
+        data: buildAnonymizedVaultResult({
+          student,
+          source: 'local_fallback',
+          streakDays: Number(rosterData?.streakDays ?? student.topperStats.streakDays ?? 1),
+          avgScorePct: Number(rosterData?.avgScore ?? student.topperStats.avgScore ?? 0),
+          completedChaptersCount: Number(rosterData?.completedChapters ?? 0),
+          testsCompletedCount: Number(rosterData?.testsCount ?? 0),
+          bookmarksCount: 0,
+          nowIso,
+          notice:
+            'Privacy mode active: Student has not enabled diagnostic support sharing (Encrypted Local Vault). Showing anonymized aggregate metrics only.',
+        }),
+        cleanup: async () => {},
+      };
+    }
+
     return {
       data: {
-        student,
+        student: { ...student, personalFirebaseConfig: null },
         source: 'local_fallback',
+        consentGranted: true,
+        anonymized: false,
+        anonymizedLabel: `STU-${student.uid.replace(/[^a-zA-Z0-9]/g, '').slice(-6).toUpperCase() || 'USER'}`,
         projectId: null,
-        streakDays: student.topperStats.streakDays,
-        avgScorePct: student.topperStats.avgScore,
-        completedChaptersCount: 0,
+        streakDays: Number(rosterData?.streakDays ?? student.topperStats.streakDays ?? 1),
+        avgScorePct: Number(rosterData?.avgScore ?? student.topperStats.avgScore ?? 0),
+        completedChaptersCount: Number(rosterData?.completedChapters ?? 0),
+        testsCompletedCount: Number(rosterData?.testsCount ?? 0),
+        bookmarksCount: 0,
         completedChapterKeys: [],
         testHistory: [],
         focusLogs: [],
         inspectedAtIso: nowIso,
         notice:
-          'This student is currently using Encrypted Local Vault mode (no personal Firebase project linked yet). Showing Master directory milestone stats.',
+          'Student consented to support diagnostics, and is currently using Encrypted Local Vault mode (no personal Firebase project linked yet).',
       },
       cleanup: async () => {},
     };
   }
 
+  // Never mount BYOB diagnostic collections when Master consent is false.
+  if (!consentOnMaster) {
+    return {
+      data: buildAnonymizedVaultResult({
+        student,
+        source: 'personal_firebase',
+        streakDays: Number(rosterData?.streakDays ?? student.topperStats.streakDays ?? 1),
+        avgScorePct: Number(rosterData?.avgScore ?? student.topperStats.avgScore ?? 0),
+        completedChaptersCount: Number(rosterData?.completedChapters ?? 0),
+        testsCompletedCount: Number(rosterData?.testsCount ?? 0),
+        bookmarksCount: 0,
+        nowIso,
+      }),
+      cleanup: async () => {},
+    };
+  }
+
+  const byobConfig = liveUser.config;
   const appName = `adminInspector_${student.uid.slice(0, 10)}_${Date.now()}`;
-  const tempApp = initializeApp(student.personalFirebaseConfig, appName);
+  const tempApp = initializeApp(byobConfig, appName);
   activeInspectorApp = tempApp;
 
   const cleanup = async () => {
@@ -297,11 +413,31 @@ export async function inspectStudentPersonalVault(params: {
   try {
     const tempDb = initResilientFirestore(tempApp);
 
-    const [summarySnap, historySnap, chaptersSnap, focusSnap] = await Promise.all([
+    // Double-check BYOB-level privacy doc if present before reading granular collections.
+    const byobPrivacySnap = await getDoc(doc(tempDb, 'vault_state', 'privacy')).catch(() => null);
+    if (byobPrivacySnap?.exists() && (byobPrivacySnap.data() as Record<string, unknown>).diagnosticConsent === false) {
+      await cleanup();
+      return {
+        data: buildAnonymizedVaultResult({
+          student,
+          source: 'personal_firebase',
+          streakDays: Number(rosterData?.streakDays ?? student.topperStats.streakDays ?? 1),
+          avgScorePct: Number(rosterData?.avgScore ?? student.topperStats.avgScore ?? 0),
+          completedChaptersCount: Number(rosterData?.completedChapters ?? 0),
+          testsCompletedCount: Number(rosterData?.testsCount ?? 0),
+          bookmarksCount: 0,
+          nowIso,
+        }),
+        cleanup: async () => {},
+      };
+    }
+
+    const [summarySnap, historySnap, chaptersSnap, focusSnap, bookmarksSnap] = await Promise.all([
       getDoc(doc(tempDb, 'vault_state', 'summary')).catch(() => null),
       getDocs(query(collection(tempDb, 'test_history'), orderBy('timestampIso', 'desc'), limit(30))).catch(() => null),
       getDocs(query(collection(tempDb, 'chapter_progress'), limit(150))).catch(() => null),
       getDocs(query(collection(tempDb, 'focus_logs'), orderBy('updatedAt', 'desc'), limit(30))).catch(() => null),
+      getDocs(query(collection(tempDb, 'bookmarks'), limit(50))).catch(() => null),
     ]);
 
     const summary = summarySnap?.exists() ? (summarySnap.data() as Record<string, unknown>) : null;
@@ -359,38 +495,41 @@ export async function inspectStudentPersonalVault(params: {
 
     return {
       data: {
-        student,
+        student: { ...student, personalFirebaseConfig: null },
         source: 'personal_firebase',
-        projectId: student.personalFirebaseConfig.projectId,
+        consentGranted: true,
+        anonymized: false,
+        anonymizedLabel: `STU-${student.uid.replace(/[^a-zA-Z0-9]/g, '').slice(-6).toUpperCase() || 'USER'}`,
+        projectId: byobConfig.projectId,
         streakDays: Math.max(1, Number(summary?.streakDays ?? student.topperStats.streakDays ?? 1)),
         avgScorePct: Math.max(0, Math.min(100, computedAvg)),
         completedChaptersCount: completedChapterKeys.length,
+        testsCompletedCount: Math.max(testHistory.length, Number(summary?.testsCompleted ?? 0)),
+        bookmarksCount: bookmarksSnap?.size ?? 0,
         completedChapterKeys,
         testHistory,
         focusLogs,
         inspectedAtIso: nowIso,
         notice: anyReadOk
           ? undefined
-          : 'Connected to student project, but personal vault rules require Admin sign-in matching VITE_ADMIN_EMAIL or student has not synced records yet.',
+          : 'Connected to student project, but personal vault rules require Admin sign-in matching VITE_ADMIN_EMAIL or student has not synced diagnostic consent yet.',
       },
       cleanup,
     };
   } catch (err) {
     await cleanup();
     return {
-      data: {
+      data: buildAnonymizedVaultResult({
         student,
         source: 'personal_firebase',
-        projectId: student.personalFirebaseConfig.projectId,
-        streakDays: student.topperStats.streakDays,
-        avgScorePct: student.topperStats.avgScore,
-        completedChaptersCount: 0,
-        completedChapterKeys: [],
-        testHistory: [],
-        focusLogs: [],
-        inspectedAtIso: nowIso,
-        notice: `Could not read student personal Firestore (${err instanceof Error ? err.message : String(err)}).`,
-      },
+        streakDays: Number(rosterData?.streakDays ?? student.topperStats.streakDays ?? 1),
+        avgScorePct: Number(rosterData?.avgScore ?? student.topperStats.avgScore ?? 0),
+        completedChaptersCount: Number(rosterData?.completedChapters ?? 0),
+        testsCompletedCount: Number(rosterData?.testsCount ?? 0),
+        bookmarksCount: 0,
+        nowIso,
+        notice: `Could not read student personal Firestore (${err instanceof Error ? err.message : String(err)}). Showing anonymized milestone summary.`,
+      }),
       cleanup: async () => {},
     };
   }
@@ -400,7 +539,7 @@ export async function fetchCrashReportsAsAdmin(
   callerProfile: MasterUserProfile | null,
   maxItems = 50
 ): Promise<CrashReportRecord[]> {
-  assertAdmin(callerProfile);
+  await assertVerifiedAdmin(callerProfile);
   if (!masterDb || !masterAuth?.currentUser) return [];
 
   const colPath = 'crash_reports';
@@ -445,7 +584,7 @@ export async function markCrashReportResolvedAsAdmin(params: {
   reportId: string;
   resolved: boolean;
 }): Promise<void> {
-  assertAdmin(params.callerProfile);
+  await assertVerifiedAdmin(params.callerProfile);
   if (!masterDb) throw new Error('Master Firestore unavailable.');
   const docPath = `crash_reports/${params.reportId}`;
   try {
@@ -462,7 +601,7 @@ export async function deleteCrashReportAsAdmin(params: {
   callerProfile: MasterUserProfile | null;
   reportId: string;
 }): Promise<void> {
-  assertAdmin(params.callerProfile);
+  await assertVerifiedAdmin(params.callerProfile);
   if (!masterDb) throw new Error('Master Firestore unavailable.');
   const docPath = `crash_reports/${params.reportId}`;
   try {

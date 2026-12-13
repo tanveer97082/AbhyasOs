@@ -349,7 +349,7 @@ export function renderFirebaseVaultSettingsCardHtml(ctx: FirebaseUiContext): str
             <div class="fb-cell-sub">
               ${
                 isCloud
-                  ? `☁️ Project: ${escHtml(p.personalFirebaseConfig?.projectId || '')} · ${ctx.vaultSnapshot.lastSyncedAt ? `Synced ${escHtml(ctx.vaultSnapshot.lastSyncedAt.slice(11, 19))}` : 'Listening live'}`
+                  ? `☁️ Project: ${escHtml(p.personalFirebaseConfig?.projectId || p.vaultProjectId || '')} · ${ctx.vaultSnapshot.lastSyncedAt ? `Synced ${escHtml(ctx.vaultSnapshot.lastSyncedAt.slice(11, 19))}` : 'Listening live'}`
                   : `🔒 ${escHtml(t(ctx.isEn, 'Encrypted Local Vault active (AES-GCM)', 'एन्क्रिप्टेड लोकल वॉल्ट सक्रिय (AES-GCM)'))}`
               }
             </div>
@@ -363,6 +363,16 @@ export function renderFirebaseVaultSettingsCardHtml(ctx: FirebaseUiContext): str
           <button type="button" class="btn btn-sm" id="btnSettingsImportVaultJson">📥 ${escHtml(t(ctx.isEn, 'Import Vault JSON', 'वॉल्ट रिस्टोर करें'))}</button>
         </div>
         <input type="file" id="hiddenVaultBackupImportInput" accept=".json,application/json" style="display:none;" />
+
+        <label class="settings-toggle-row" style="margin-top:8px;display:flex;align-items:flex-start;gap:10px;padding:10px;border-radius:10px;border:1px solid var(--border);background:var(--bg-elevated,var(--surface-subtle));cursor:pointer;">
+          <input type="checkbox" id="switchVaultDiagnosticConsent" ${p.diagnosticConsent === true ? 'checked' : ''} style="margin-top:3px;" />
+          <div style="min-width:0;flex:1;">
+            <div style="font-size:12px;font-weight:800;">🔒 ${escHtml(t(ctx.isEn, 'Allow Admin Support Diagnostic View', 'सपोर्ट हेतु एडमिन डायग्नोस्टिक अनुमति'))}</div>
+            <div style="font-size:11px;color:var(--muted);line-height:1.4;">
+              ${escHtml(t(ctx.isEn, 'Off by default: Admin Vault Inspector only sees anonymized aggregate metrics unless you opt in here.', 'डिफ़ॉल्ट रूप से बंद: अनुमति देने पर ही एडमिन आपका विस्तृत टेस्ट व फ़ोकस इतिहास देख पाएगा।'))}
+            </div>
+          </div>
+        </label>
 
         ${
           ctx.manualConfigOpen

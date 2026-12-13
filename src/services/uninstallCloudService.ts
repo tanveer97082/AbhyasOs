@@ -21,7 +21,7 @@ import {
   serverTimestamp,
   setDoc,
 } from 'firebase/firestore';
-import { masterAuth, masterDb, type MasterUserProfile } from './masterFirebase';
+import { masterAuth, masterDb, verifyMasterAdminAuth, type MasterUserProfile } from './masterFirebase';
 
 export type UninstallLockStatus =
   | 'none'
@@ -187,13 +187,11 @@ export async function setUninstallLockStatusAsAdmin(
   status: Exclude<UninstallLockStatus, 'requested' | 'none'>,
   adminMessage = ''
 ): Promise<void> {
-  if (!caller || caller.role !== 'admin') {
-    throw new Error('Uninstall lock decisions are admin-only.');
-  }
+  const verified = await verifyMasterAdminAuth(caller);
   const data = {
     status,
     adminMessage: adminMessage || '',
-    updatedBy: caller.uid,
+    updatedBy: verified.uid,
     updatedAt: serverTimestamp(),
   };
   await setDoc(lockRef(uid), data, { merge: true });
@@ -205,6 +203,7 @@ export async function bulkReleaseUninstallLocksAsAdmin(
   caller: MasterUserProfile | null,
   uids: string[]
 ): Promise<number> {
+  await verifyMasterAdminAuth(caller);
   let released = 0;
   for (const uid of uids) {
     try {

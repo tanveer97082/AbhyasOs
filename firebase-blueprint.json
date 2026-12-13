@@ -41,6 +41,14 @@
           "type": "string",
           "enum": ["personal_firebase", "local_fallback"]
         },
+        "diagnosticConsent": {
+          "type": "boolean",
+          "description": "Explicit opt-in flag authorizing verified Admin support to view detailed study diagnostics instead of anonymized counts."
+        },
+        "diagnosticConsentUpdatedAt": {
+          "type": ["string", "null"],
+          "maxLength": 64
+        },
         "topperStats": {
           "type": "object",
           "description": "Lightweight milestone summary { avgScore, streakDays, badgeUnlocked }."

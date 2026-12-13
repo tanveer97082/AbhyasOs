@@ -54,7 +54,10 @@ export interface MasterUserProfile {
   state: string;
   role: UserRole;
   personalFirebaseConfig: PersonalFirebaseConfig | null;
+  vaultProjectId?: string | null;
   storageMode: StorageMode;
+  diagnosticConsent?: boolean;
+  diagnosticConsentUpdatedAt?: string | null;
   topperStats: TopperStats;
   createdAt?: Timestamp | string | null;
   updatedAt?: Timestamp | string | null;
@@ -284,6 +287,65 @@ if (typeof window !== 'undefined' && masterDb) {
 export function isMasterAdminEmail(email: string | null | undefined): boolean {
   if (!email) return false;
   return MASTER_ADMIN_EMAILS.includes(email.trim().toLowerCase());
+}
+
+/**
+ * Retrieves the active Firebase ID token from the signed-in Auth user.
+ * When `forceRefresh` is true, refreshes claims from Firebase Auth before returning.
+ */
+export async function getFirebaseIdToken(forceRefresh = false): Promise<string | null> {
+  const user = masterAuth?.currentUser;
+  if (!user) return null;
+  try {
+    const token = await user.getIdToken(forceRefresh);
+    return typeof token === 'string' && token.length > 0 ? token : null;
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * Verifies that the current authenticated Firebase user holds a live, non-expired,
+ * email-verified ID token AND is either a verified allowlisted Owner email or holds
+ * `role === 'admin'` in Master Firestore `users/{uid}` before any admin mutation/inspection.
+ */
+export async function verifyMasterAdminAuth(
+  caller?: MasterUserProfile | null,
+): Promise<{ uid: string; email: string; idToken: string }> {
+  if (!masterAuth || !masterDb) {
+    throw new Error('Master Firebase is unavailable.');
+  }
+  const user = masterAuth.currentUser;
+  if (!user) {
+    throw new Error('Sign in required before running admin actions.');
+  }
+  if (caller && caller.uid && caller.uid !== user.uid) {
+    throw new Error('Active session mismatch — please sign in again.');
+  }
+  if (!user.emailVerified) {
+    try {
+      await user.reload();
+    } catch {
+      // ignore offline reload failure; check below will still reject unverified session
+    }
+  }
+  if (!user.emailVerified) {
+    throw new Error('Verified email required before running admin actions.');
+  }
+  const idToken = await getFirebaseIdToken(true);
+  if (!idToken) {
+    throw new Error('Could not verify Firebase ID token. Please sign in again.');
+  }
+  const email = (user.email || '').trim().toLowerCase();
+  if (isMasterAdminEmail(email)) {
+    return { uid: user.uid, email, idToken };
+  }
+  const snap = await getDoc(doc(masterDb, 'users', user.uid));
+  const liveRole = snap.exists() ? String((snap.data() as Record<string, unknown>).role || '') : '';
+  if (liveRole !== 'admin') {
+    throw new Error('Admin Dashboard access is restricted strictly to verified role === "admin".');
+  }
+  return { uid: user.uid, email, idToken };
 }
 
 export function isValidPersonalConfig(raw: unknown): raw is PersonalFirebaseConfig {
@@ -588,9 +650,15 @@ export async function ensureMasterUserProfile(
       personalFirebaseConfig: isValidPersonalConfig(d.personalFirebaseConfig)
         ? sanitizePersonalConfig(d.personalFirebaseConfig)
         : null,
+      vaultProjectId: isValidPersonalConfig(d.personalFirebaseConfig)
+        ? d.personalFirebaseConfig.projectId
+        : null,
       storageMode: d.storageMode === 'personal_firebase' && isValidPersonalConfig(d.personalFirebaseConfig)
         ? 'personal_firebase'
         : 'local_fallback',
+      diagnosticConsent: d.diagnosticConsent === true,
+      diagnosticConsentUpdatedAt:
+        typeof d.diagnosticConsentUpdatedAt === 'string' ? d.diagnosticConsentUpdatedAt : null,
       topperStats: {
         avgScore: Math.max(0, Math.min(100, Math.round(Number(rawStats.avgScore || 0)))),
         streakDays: Math.max(1, Math.min(3650, Math.round(Number(rawStats.streakDays || 1)))),
@@ -619,6 +687,8 @@ export async function ensureMasterUserProfile(
     role: initialRole,
     personalFirebaseConfig: null,
     storageMode: 'local_fallback' as StorageMode,
+    diagnosticConsent: false,
+    diagnosticConsentUpdatedAt: null,
     topperStats: {
       avgScore: 0,
       streakDays: 1,
@@ -684,6 +754,61 @@ export async function savePersonalVaultConfigToMaster(
   } catch {
     // non-fatal if roster doc not created yet
   }
+}
+
+export async function saveDiagnosticConsentToMaster(
+  uid: string,
+  granted: boolean,
+): Promise<string> {
+  const iso = new Date().toISOString();
+  if (!masterDb || !masterAuth?.currentUser || masterAuth.currentUser.uid !== uid) {
+    return iso;
+  }
+  const userPath = `users/${uid}`;
+  try {
+    await updateDoc(doc(masterDb, 'users', uid), {
+      diagnosticConsent: Boolean(granted),
+      diagnosticConsentUpdatedAt: iso,
+      updatedAt: serverTimestamp(),
+    });
+  } catch (err) {
+    if (!masterAuth.currentUser.emailVerified && isPermissionDeniedError(err)) {
+      return iso;
+    }
+    handleFirestoreError(err, OperationType.UPDATE, userPath);
+  }
+  return iso;
+}
+
+export async function loadRawPersonalVaultConfigFromMaster(
+  uid: string,
+): Promise<{
+  config: PersonalFirebaseConfig | null;
+  diagnosticConsent: boolean;
+  email: string;
+  name: string;
+  district: string;
+  storageMode: StorageMode;
+}> {
+  if (!masterDb) {
+    return { config: null, diagnosticConsent: false, email: '', name: 'Student', district: 'Patna', storageMode: 'local_fallback' };
+  }
+  const snap = await getDoc(doc(masterDb, 'users', uid));
+  if (!snap.exists()) {
+    return { config: null, diagnosticConsent: false, email: '', name: 'Student', district: 'Patna', storageMode: 'local_fallback' };
+  }
+  const d = snap.data() as Record<string, unknown>;
+  const cfg = isValidPersonalConfig(d.personalFirebaseConfig)
+    ? sanitizePersonalConfig(d.personalFirebaseConfig)
+    : null;
+  return {
+    config: cfg,
+    diagnosticConsent: d.diagnosticConsent === true,
+    email: String(d.email || ''),
+    name: String(d.name || 'Student'),
+    district: String(d.district || 'Patna'),
+    storageMode: d.storageMode === 'personal_firebase' && cfg ? 'personal_firebase' : 'local_fallback',
+  };
 }
 
 export async function updateMasterUserLocation(

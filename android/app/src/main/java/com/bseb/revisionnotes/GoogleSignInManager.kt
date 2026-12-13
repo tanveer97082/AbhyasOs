@@ -75,7 +75,6 @@ object GoogleSignInManager {
     )
 
     private const val PREF_GOOGLE_PHONE = "google_auth_phone"
-    private const val ROLE_PREFS_NAME = "abhyasos_user_roles_v1"
     private const val ROLE_SYNC_TTL_MS = 60_000L
     private val STANDARD_ROLES = setOf("owner", "admin", "tutor", "mentor", "tester", "topper", "student")
 
@@ -87,9 +86,6 @@ object GoogleSignInManager {
 
     @Volatile
     private var roleSyncInFlight: Boolean = false
-
-    private fun rolePrefs(context: Context) =
-        context.applicationContext.getSharedPreferences(ROLE_PREFS_NAME, Context.MODE_PRIVATE)
 
     fun sanitizeUserRole(rawRole: String?): String {
         val clean = rawRole?.trim()?.lowercase().orEmpty()
@@ -103,25 +99,46 @@ object GoogleSignInManager {
     fun setCachedUserRole(context: Context, uid: String, role: String?) {
         val cleanUid = uid.trim()
         if (cleanUid.isBlank()) return
-        val normalized = sanitizeUserRole(role)
-        rolePrefs(context).edit().putString("role_$cleanUid", normalized).apply()
+        EncryptedAuthPrefs.saveCachedUserRole(context, cleanUid, sanitizeUserRole(role))
     }
 
     private fun getCachedUserRole(context: Context, uid: String): String {
-        val cleanUid = uid.trim()
-        if (cleanUid.isBlank()) return ""
-        val raw = rolePrefs(context).getString("role_$cleanUid", "").orEmpty().trim()
+        val raw = EncryptedAuthPrefs.getCachedUserRole(context, uid)
         return if (raw.isBlank()) "" else sanitizeUserRole(raw)
+    }
+
+    internal fun decodeIdTokenPayload(idToken: String): JSONObject? {
+        val parts = idToken.trim().split(".")
+        if (parts.size != 3) return null
+        return runCatching {
+            val decoded = android.util.Base64.decode(
+                parts[1],
+                android.util.Base64.URL_SAFE or android.util.Base64.NO_WRAP or android.util.Base64.NO_PADDING
+            )
+            JSONObject(String(decoded, Charsets.UTF_8))
+        }.getOrNull()
+    }
+
+    internal fun isIdTokenEmailVerified(idToken: String?): Boolean {
+        val raw = idToken?.trim().orEmpty()
+        if (raw.isBlank()) return false
+        val payload = decodeIdTokenPayload(raw) ?: return false
+        val expSec = payload.optLong("exp", 0L)
+        if (expSec > 0L && expSec * 1000L <= System.currentTimeMillis()) return false
+        return payload.optBoolean("email_verified", false)
     }
 
     fun getResolvedUserRole(context: Context): String {
         val user = currentUser(context) ?: return "student"
         val cached = getCachedUserRole(context, user.uid)
         val email = user.email.trim().lowercase()
-        val isAllowlistedAdmin = email.isNotBlank() && adminEmails().contains(email)
+        val storedToken = EncryptedAuthPrefs.getString(context, AppPreferences.KEY_GOOGLE_ID_TOKEN)
+        val verified = isIdTokenEmailVerified(storedToken)
+        val isAllowlistedAdmin = verified && email.isNotBlank() && adminEmails().contains(email)
         return when {
-            cached == "owner" -> "owner"
+            verified && cached == "owner" -> "owner"
             isAllowlistedAdmin -> "admin"
+            cached == "admin" && !verified -> "student"
             cached.isNotBlank() -> cached
             else -> "student"
         }
@@ -167,7 +184,7 @@ object GoogleSignInManager {
             email = EncryptedAuthPrefs.getString(context, AppPreferences.KEY_GOOGLE_EMAIL),
             displayName = EncryptedAuthPrefs.getString(context, AppPreferences.KEY_GOOGLE_DISPLAY_NAME),
             photoUrl = EncryptedAuthPrefs.getString(context, AppPreferences.KEY_GOOGLE_PHOTO_URL),
-            phoneNumber = AppPreferences.prefs(context).getString(PREF_GOOGLE_PHONE, "").orEmpty()
+            phoneNumber = EncryptedAuthPrefs.getString(context, PREF_GOOGLE_PHONE)
         )
     }
 
@@ -227,7 +244,10 @@ object GoogleSignInManager {
 
     fun isAdmin(context: Context): Boolean {
         val user = currentUser(context) ?: return false
-        val email = user.email.trim().lowercase()
+        val idToken = EncryptedAuthPrefs.getString(context, AppPreferences.KEY_GOOGLE_ID_TOKEN)
+        if (!isIdTokenEmailVerified(idToken)) return false
+        val tokenEmail = decodeIdTokenPayload(idToken)?.optString("email", "").orEmpty().trim().lowercase()
+        val email = tokenEmail.ifBlank { user.email.trim().lowercase() }
         if (email.isNotBlank() && adminEmails().contains(email)) return true
         val cachedRole = getCachedUserRole(context, user.uid)
         return cachedRole == "admin" || cachedRole == "owner"
@@ -465,30 +485,29 @@ object GoogleSignInManager {
         val resolvedPhone = fu.phoneNumber?.trim().orEmpty().ifBlank {
             fu.providerData.firstOrNull { it.providerId == "phone" }?.phoneNumber?.trim().orEmpty()
         }.ifBlank {
-            AppPreferences.prefs(context).getString(PREF_GOOGLE_PHONE, "").orEmpty()
+            EncryptedAuthPrefs.getString(context, PREF_GOOGLE_PHONE)
         }
         val photoUrl = fu.photoUrl?.toString().orEmpty()
-        // Auth tokens + profile go into EncryptedSharedPreferences (Keystore-backed).
+        // Auth tokens + profile + phone number go into EncryptedSharedPreferences (Keystore-backed).
         EncryptedAuthPrefs.edit(context)
             .putString(AppPreferences.KEY_GOOGLE_UID, fu.uid)
             .putString(AppPreferences.KEY_GOOGLE_EMAIL, resolvedEmail)
             .putString(AppPreferences.KEY_GOOGLE_DISPLAY_NAME, resolvedName)
             .putString(AppPreferences.KEY_GOOGLE_PHOTO_URL, photoUrl)
             .putString(AppPreferences.KEY_GOOGLE_ID_TOKEN, tokenResult.token.orEmpty())
+            .putString(PREF_GOOGLE_PHONE, resolvedPhone)
             .putLong(
                 AppPreferences.KEY_GOOGLE_EXPIRY_MS,
                 tokenResult.expirationTimestamp
                     ?: (System.currentTimeMillis() + 3600_000L)
             )
             .apply()
-        // Phone number + student name stay in legacy plaintext prefs (non-token fields).
-        val plainEditor = AppPreferences.prefs(context).edit()
-            .putString(PREF_GOOGLE_PHONE, resolvedPhone)
         val curStudentName = AppPreferences.prefs(context).getString(AppPreferences.KEY_STUDENT_NAME, "").orEmpty().trim()
         if (resolvedName.isNotBlank() && (curStudentName.isBlank() || curStudentName.equals("Student", ignoreCase = true) || curStudentName.equals("Tanveer", ignoreCase = true))) {
-            plainEditor.putString(AppPreferences.KEY_STUDENT_NAME, resolvedName.take(48))
+            AppPreferences.prefs(context).edit()
+                .putString(AppPreferences.KEY_STUDENT_NAME, resolvedName.take(48))
+                .apply()
         }
-        plainEditor.apply()
         val idToken = tokenResult.token.orEmpty()
         if (idToken.isNotBlank()) {
             val appCtx = context.applicationContext
@@ -947,7 +966,6 @@ object GoogleSignInManager {
         // plaintext prefs (completes migration cleanup on sign-out).
         lastRoleSyncUid = ""
         lastRoleSyncMs = 0L
-        rolePrefs(context).edit().clear().apply()
         EncryptedAuthPrefs.clearAuthKeys(context)
         AppPreferences.prefs(context).edit()
             .remove(PREF_GOOGLE_PHONE)

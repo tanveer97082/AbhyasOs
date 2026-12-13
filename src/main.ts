@@ -56,6 +56,7 @@ import {
   signOutMaster,
   ensureMasterUserProfile,
   savePersonalVaultConfigToMaster,
+  saveDiagnosticConsentToMaster,
   updateMasterTopperMilestone,
   type MasterUserProfile,
   type UserRole,
@@ -74,6 +75,10 @@ import {
   resetStudentVaultSnapshot,
   exportVaultBackupJson,
   parseVaultBackupJson,
+  saveEncryptedByobConfigLocally,
+  loadEncryptedByobConfigLocally,
+  clearEncryptedByobConfigLocally,
+  syncVaultDiagnosticConsent,
   type StudentVaultSnapshot,
   type VaultBookmarkEntry,
   type VaultFocusLogEntry,
@@ -13718,6 +13723,11 @@ interface NativeAndroidBridge {
   requestAdminUninstallApproval?: (enteredPinOrToken: string) => boolean;
   releaseUninstallProtectionNatively?: () => void;
   getCachedCloudVaultJson?: () => string;
+  saveByobVaultConfig?: (configJson?: string) => boolean;
+  getByobVaultStatusJson?: () => string;
+  getByobVaultConfigJson?: () => string;
+  clearByobVaultConfig?: () => boolean;
+  getLocalVaultKeyB64?: () => string;
   getBookmarksJson?: () => string;
   getCompletedChaptersJson?: () => string;
   evaluateSubjectiveAnswer?: (
@@ -19439,10 +19449,24 @@ async function mountStudentVaultForProfile(
   profile: MasterUserProfile,
   options?: { interactive?: boolean; allowRedirect?: boolean },
 ): Promise<StudentVaultSnapshot> {
+  let personalCfg = profile.personalFirebaseConfig;
+  if (profile.storageMode === 'personal_firebase') {
+    if (personalCfg) {
+      await saveEncryptedByobConfigLocally(profile.uid, personalCfg).catch(() => {});
+      profile.vaultProjectId = personalCfg.projectId;
+    } else {
+      const recovered = await loadEncryptedByobConfigLocally(profile.uid).catch(() => null);
+      if (recovered) {
+        personalCfg = recovered;
+        profile.personalFirebaseConfig = recovered;
+        profile.vaultProjectId = recovered.projectId;
+      }
+    }
+  }
   const snap = await connectStudentVault({
     uid: profile.uid,
     storageMode: profile.storageMode,
-    personalFirebaseConfig: profile.personalFirebaseConfig,
+    personalFirebaseConfig: personalCfg,
     interactive: options?.interactive,
     allowRedirect: options?.allowRedirect,
     callbacks: {
@@ -19677,8 +19701,9 @@ function clearUserLocalDataOnSignOut(): void {
   }
   state.topicRecallGate = null;
 
-  // 1) Remove user-scoped localStorage keys, including every encrypted vault snapshot.
+  // 1) Remove user-scoped localStorage keys, including every encrypted vault & BYOB snapshot.
   try {
+    clearEncryptedByobConfigLocally();
     USER_SCOPED_LOCAL_STORAGE_KEYS.forEach((key) => localStorage.removeItem(key));
     for (let i = localStorage.length - 1; i >= 0; i--) {
       const key = localStorage.key(i);
@@ -19695,6 +19720,7 @@ function clearUserLocalDataOnSignOut(): void {
       | undefined;
     bridge?.saveCustomFlashcardsJson?.('[]');
     bridge?.saveSavedQuestionsJson?.('[]');
+    bridge?.clearByobVaultConfig?.();
     bridge?.setStudentIdentity?.('Student', 'Patna');
   } catch {
     // ignore bridge errors on web preview
@@ -21569,9 +21595,12 @@ function bindFirebaseCloudEvents(): void {
   document.getElementById('btnSwitchToLocalFallback')?.addEventListener('click', async () => {
     if (!state.fb.profile) return;
     await savePersonalVaultConfigToMaster(state.fb.profile.uid, null, 'local_fallback');
+    clearEncryptedByobConfigLocally(state.fb.profile.uid);
+    getNativeBridge()?.clearByobVaultConfig?.();
     state.fb.profile = {
       ...state.fb.profile,
       personalFirebaseConfig: null,
+      vaultProjectId: null,
       storageMode: 'local_fallback',
     };
     state.fb.manualConfigOpen = false;
@@ -21579,12 +21608,38 @@ function bindFirebaseCloudEvents(): void {
     state.fb.vaultSyncToast = ui('Switched to Encrypted Local Vault mode.', 'एन्क्रिप्टेड लोकल वॉल्ट मोड चालू किया गया।');
     renderApp();
   });
+  document.getElementById('switchVaultDiagnosticConsent')?.addEventListener('change', async (ev) => {
+    const profile = state.fb.profile;
+    if (!profile) return;
+    const checkbox = ev.currentTarget as HTMLInputElement;
+    const granted = Boolean(checkbox.checked);
+    checkbox.disabled = true;
+    try {
+      await saveDiagnosticConsentToMaster(profile.uid, granted);
+      await syncVaultDiagnosticConsent(profile.uid, granted).catch(() => false);
+      if (state.fb.profile && state.fb.profile.uid === profile.uid) {
+        state.fb.profile = {
+          ...state.fb.profile,
+          diagnosticConsent: granted,
+          diagnosticConsentUpdatedAt: new Date().toISOString(),
+        };
+      }
+      state.fb.vaultSyncToast = granted
+        ? ui('Diagnostic support consent enabled for verified admins.', 'एडमिन सपोर्ट डायग्नोस्टिक अनुमति सक्रिय हो गई।')
+        : ui('Diagnostic support consent turned off — vault data is anonymized.', 'डायग्नोस्टिक अनुमति बंद — वॉल्ट डेटा अब गुमनाम है।');
+    } catch (err) {
+      checkbox.checked = !granted;
+      state.fb.vaultSyncToast = err instanceof Error ? err.message : String(err);
+    } finally {
+      renderApp();
+    }
+  });
   document.getElementById('btnSettingsExportVaultJson')?.addEventListener('click', () => {
     const payload = buildCurrentVaultPushPayload();
     const snap: StudentVaultSnapshot = payload
       ? {
           storageMode: payload.storageMode,
-          projectId: state.fb.profile?.personalFirebaseConfig?.projectId || null,
+          projectId: state.fb.profile?.personalFirebaseConfig?.projectId || state.fb.profile?.vaultProjectId || null,
           connected: true,
           lastSyncedAt: new Date().toISOString(),
           streakDays: payload.streakDays,

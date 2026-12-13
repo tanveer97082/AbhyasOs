@@ -282,6 +282,7 @@ internal fun MainActivity.renderNotesDocument() {
                 )
             }
             if (requestId != renderRequestId || isFinishing || isDestroyed) return@launch
+            recordTrustedWebViewUrl(binding.notesReaderStage.notesWebView, expectedNotesUrl)
             binding.notesReaderStage.notesWebView.stopLoading()
             binding.notesReaderStage.notesWebView.loadDataWithBaseURL(
                 expectedNotesUrl,
@@ -315,6 +316,7 @@ internal fun MainActivity.showNotesUnavailableMessage() {
         notesRenderedOnce = false
         binding.notesReaderStage.notesLoadingIndicator.visibility = View.GONE
         expectedNotesUrl = "file:///android_asset/?fallback=${System.currentTimeMillis()}"
+        recordTrustedWebViewUrl(binding.notesReaderStage.notesWebView, expectedNotesUrl)
         binding.notesReaderStage.notesWebView.loadDataWithBaseURL(expectedNotesUrl, html, "text/html", "UTF-8", null)
     }.onFailure { Log.e("MainActivity", "Unable to show notes fallback", it) }
 }

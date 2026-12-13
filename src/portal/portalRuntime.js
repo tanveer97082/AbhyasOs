@@ -6019,12 +6019,14 @@ export function bootPortalRuntime(shared) {
     if (portalAdminLoading) {
       tabBody = `<div style="padding:24px;text-align:center;color:var(--muted);font-size:13px;">⏳ ${t('Loading Firebase Admin data...', 'Firebase डेटा लोड हो रहा है...')}</div>`;
     } else if (portalAdminTab === 'users') {
+      const vaultIsAnonymized = Boolean(portalAdminVault && (portalAdminVault.anonymized || portalAdminVault.consentGranted === false));
       const vaultBox = portalAdminVault
         ? portalAdminVault.loading
           ? `<div style="padding:10px;border-radius:10px;background:var(--bg-elevated, var(--surface-subtle));margin-bottom:10px;font-size:12px;">⏳ Loading student vault...</div>`
-          : `<div style="padding:12px;border-radius:12px;border:1.5px solid #2563EB;background:rgba(37,99,235,0.06);margin-bottom:10px;">
-               <div style="font-weight:900;font-size:12.5px;color:var(--ink);margin-bottom:4px;">📊 Student Vault: ${esc(portalAdminVault.uid || '')}</div>
-               <div style="font-size:12px;color:var(--muted);">XP: <b>${esc(String((portalAdminVault.summary && portalAdminVault.summary.xp) || 0))}</b> · Streak: <b>${esc(String((portalAdminVault.summary && portalAdminVault.summary.streak) || 0))}</b> · Chapters: <b>${esc(String(portalAdminVault.completedChaptersCount || 0))}</b> · Bookmarks: <b>${esc(String(portalAdminVault.bookmarksCount || 0))}</b> · Tests: <b>${esc(String((portalAdminVault.testHistory || []).length))}</b></div>
+          : `<div style="padding:12px;border-radius:12px;border:1.5px solid ${vaultIsAnonymized ? '#64748B' : '#2563EB'};background:${vaultIsAnonymized ? 'rgba(100,116,139,0.08)' : 'rgba(37,99,235,0.06)'};margin-bottom:10px;">
+               <div style="font-weight:900;font-size:12.5px;color:var(--ink);margin-bottom:4px;">${vaultIsAnonymized ? `🔒 Anonymized Diagnostics: ${esc(portalAdminVault.anonymizedLabel || 'STU-ANON')}` : `📊 Student Vault: ${esc(portalAdminVault.uid || '')}`}</div>
+               <div style="font-size:12px;color:var(--muted);">XP: <b>${esc(String((portalAdminVault.summary && portalAdminVault.summary.xp) || 0))}</b> · Streak: <b>${esc(String((portalAdminVault.summary && portalAdminVault.summary.streak) || 0))}</b> · Chapters: <b>${esc(String(portalAdminVault.completedChaptersCount || 0))}</b> · Bookmarks: <b>${esc(String(portalAdminVault.bookmarksCount || 0))}</b> · Tests: <b>${esc(String(portalAdminVault.testsCompletedCount != null ? portalAdminVault.testsCompletedCount : (portalAdminVault.testHistory || []).length))}</b></div>
+               ${portalAdminVault.notice ? `<div style="font-size:11px;color:var(--muted);margin-top:4px;">${esc(portalAdminVault.notice)}</div>` : ''}
              </div>`
         : '';
       tabBody = `

@@ -15,7 +15,7 @@
 // admin-only `system_config/whatsapp_cloud` document (otpService).
 
 import { doc, getDoc, onSnapshot, serverTimestamp, setDoc } from 'firebase/firestore';
-import { masterAuth, masterDb, type MasterUserProfile } from './masterFirebase';
+import { masterAuth, masterDb, verifyMasterAdminAuth, type MasterUserProfile } from './masterFirebase';
 
 export type WhatsAppProvider = 'meta_cloud_api' | 'webhook';
 
@@ -162,14 +162,12 @@ export async function saveAuthSettings(
   caller: MasterUserProfile | null,
   settings: AuthSettings
 ): Promise<void> {
-  if (!caller || caller.role !== 'admin') {
-    throw new Error('Auth settings can only be changed by an admin.');
-  }
+  const verified = await verifyMasterAdminAuth(caller);
   await setDoc(
     authSettingsRef(),
     {
       ...settings,
-      updatedBy: caller.uid,
+      updatedBy: verified.uid,
       updatedAt: serverTimestamp(),
     },
     { merge: true }

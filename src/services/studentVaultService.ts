@@ -26,6 +26,7 @@ import {
 import {
   initResilientFirestore,
   masterAuth,
+  masterDb,
   OperationType,
   handleFirestoreError,
   isValidPersonalConfig,
@@ -35,6 +36,9 @@ import {
 
 const STUDENT_VAULT_APP_NAME = 'studentVault';
 const ENCRYPTED_VAULT_KEY_PREFIX = 'bseb_encrypted_local_vault_v1_';
+const ENCRYPTED_BYOB_CONFIG_PREFIX = 'abhyasos_enc_byob_cfg_v2_';
+const IDB_KEYSTORE_DB = 'abhyasos_vault_keystore_v2';
+const IDB_KEYSTORE_STORE = 'keys';
 
 export interface VaultTestHistoryEntry {
   id: string;
@@ -957,9 +961,110 @@ async function executeVaultProgressPush(payload: {
   }
 }
 
-// ==================== ENCRYPTED LOCAL FALLBACK VAULT (WEBCRYPTO AES-GCM) ====================
+// ==================== ENCRYPTED LOCAL FALLBACK & BYOB CREDENTIAL VAULT (AES-GCM v2) ====================
 
-async function deriveLocalCryptoKey(uid: string): Promise<CryptoKey | null> {
+function readNativeKeystoreSecretB64(): string | null {
+  if (typeof window === 'undefined') return null;
+  try {
+    const bridge = (window as unknown as { AndroidBridge?: { getLocalVaultKeyB64?: () => string } }).AndroidBridge;
+    const raw = bridge?.getLocalVaultKeyB64?.();
+    return typeof raw === 'string' && raw.trim().length >= 16 ? raw.trim() : null;
+  } catch {
+    return null;
+  }
+}
+
+async function getOrCreateIndexedDbVaultKey(uid: string): Promise<CryptoKey | null> {
+  if (typeof window === 'undefined' || typeof indexedDB === 'undefined' || !crypto?.subtle) {
+    return null;
+  }
+  const keyId = `aes_vault_${uid}`;
+  return new Promise((resolve) => {
+    try {
+      const req = indexedDB.open(IDB_KEYSTORE_DB, 1);
+      req.onupgradeneeded = () => {
+        const db = req.result;
+        if (!db.objectStoreNames.contains(IDB_KEYSTORE_STORE)) {
+          db.createObjectStore(IDB_KEYSTORE_STORE);
+        }
+      };
+      req.onerror = () => resolve(null);
+      req.onsuccess = async () => {
+        const db = req.result;
+        try {
+          const readTx = db.transaction(IDB_KEYSTORE_STORE, 'readonly');
+          const getReq = readTx.objectStore(IDB_KEYSTORE_STORE).get(keyId);
+          getReq.onerror = () => {
+            db.close();
+            resolve(null);
+          };
+          getReq.onsuccess = async () => {
+            if (getReq.result) {
+              db.close();
+              resolve(getReq.result as CryptoKey);
+              return;
+            }
+            try {
+              const generated = await crypto.subtle.generateKey(
+                { name: 'AES-GCM', length: 256 },
+                false,
+                ['encrypt', 'decrypt'],
+              );
+              const writeTx = db.transaction(IDB_KEYSTORE_STORE, 'readwrite');
+              writeTx.objectStore(IDB_KEYSTORE_STORE).put(generated, keyId);
+              writeTx.oncomplete = () => {
+                db.close();
+                resolve(generated);
+              };
+              writeTx.onerror = () => {
+                db.close();
+                resolve(generated);
+              };
+            } catch {
+              db.close();
+              resolve(null);
+            }
+          };
+        } catch {
+          db.close();
+          resolve(null);
+        }
+      };
+    } catch {
+      resolve(null);
+    }
+  });
+}
+
+async function deriveLocalCryptoKeyV2(uid: string, saltBytes: Uint8Array): Promise<CryptoKey | null> {
+  if (typeof crypto === 'undefined' || !crypto.subtle) return null;
+  const nativeSecret = readNativeKeystoreSecretB64();
+  if (nativeSecret) {
+    const enc = new TextEncoder();
+    const baseKey = await crypto.subtle.importKey(
+      'raw',
+      enc.encode(`${nativeSecret}::${uid}::${window.location.origin}`),
+      { name: 'PBKDF2' },
+      false,
+      ['deriveKey'],
+    );
+    return crypto.subtle.deriveKey(
+      {
+        name: 'PBKDF2',
+        salt: saltBytes.buffer as ArrayBuffer,
+        iterations: 100000,
+        hash: 'SHA-256',
+      },
+      baseKey,
+      { name: 'AES-GCM', length: 256 },
+      false,
+      ['encrypt', 'decrypt'],
+    );
+  }
+  return getOrCreateIndexedDbVaultKey(uid);
+}
+
+async function deriveLegacyLocalCryptoKeyV1(uid: string): Promise<CryptoKey | null> {
   if (typeof crypto === 'undefined' || !crypto.subtle) return null;
   const enc = new TextEncoder();
   const baseKey = await crypto.subtle.importKey(
@@ -996,6 +1101,192 @@ function base64ToBytes(b64: string): Uint8Array {
   return out;
 }
 
+async function encryptVaultJsonV2(uid: string, json: string): Promise<string | null> {
+  if (typeof crypto === 'undefined' || !crypto.subtle) return null;
+  const salt = crypto.getRandomValues(new Uint8Array(16));
+  const cryptoKey = await deriveLocalCryptoKeyV2(uid, salt);
+  if (!cryptoKey) return null;
+  const iv = crypto.getRandomValues(new Uint8Array(12));
+  const cipher = await crypto.subtle.encrypt(
+    { name: 'AES-GCM', iv },
+    cryptoKey,
+    new TextEncoder().encode(json),
+  );
+  return JSON.stringify({
+    enc: 'aes-gcm-v2',
+    salt: bytesToBase64(salt),
+    iv: bytesToBase64(iv),
+    ct: bytesToBase64(new Uint8Array(cipher)),
+  });
+}
+
+async function decryptVaultEnvelope(uid: string, parsed: Record<string, unknown>): Promise<string | null> {
+  if (parsed.enc === 'aes-gcm-v2' && typeof parsed.iv === 'string' && typeof parsed.ct === 'string') {
+    const saltBytes = typeof parsed.salt === 'string' ? base64ToBytes(parsed.salt) : new Uint8Array(16);
+    const cryptoKey = await deriveLocalCryptoKeyV2(uid, saltBytes);
+    if (!cryptoKey) return null;
+    const ivBytes = base64ToBytes(parsed.iv);
+    const ctBytes = base64ToBytes(parsed.ct);
+    const plainBuf = await crypto.subtle.decrypt(
+      { name: 'AES-GCM', iv: ivBytes.buffer as ArrayBuffer },
+      cryptoKey,
+      ctBytes.buffer as ArrayBuffer,
+    );
+    return new TextDecoder().decode(plainBuf);
+  }
+  if (parsed.enc === 'aes-gcm-v1' && typeof parsed.iv === 'string' && typeof parsed.ct === 'string') {
+    const cryptoKey = await deriveLegacyLocalCryptoKeyV1(uid);
+    if (!cryptoKey) return null;
+    const ivBytes = base64ToBytes(parsed.iv);
+    const ctBytes = base64ToBytes(parsed.ct);
+    const plainBuf = await crypto.subtle.decrypt(
+      { name: 'AES-GCM', iv: ivBytes.buffer as ArrayBuffer },
+      cryptoKey,
+      ctBytes.buffer as ArrayBuffer,
+    );
+    return new TextDecoder().decode(plainBuf);
+  }
+  return null;
+}
+
+export async function saveEncryptedByobConfigLocally(
+  uid: string,
+  config: PersonalFirebaseConfig | null,
+): Promise<void> {
+  const cleanUid = (uid || '').trim();
+  if (!cleanUid) return;
+  try {
+    const bridge = (window as unknown as {
+      AndroidBridge?: { saveByobVaultConfig?: (u: string, json: string) => void; clearByobVaultConfig?: () => void };
+    }).AndroidBridge;
+    if (config && isValidPersonalConfig(config)) {
+      bridge?.saveByobVaultConfig?.(cleanUid, JSON.stringify(config));
+    } else {
+      bridge?.clearByobVaultConfig?.();
+    }
+  } catch {
+    // non-fatal on Web
+  }
+
+  const keyName = `${ENCRYPTED_BYOB_CONFIG_PREFIX}${cleanUid}`;
+  try {
+    if (!config || !isValidPersonalConfig(config)) {
+      window.localStorage.removeItem(keyName);
+      return;
+    }
+    const sealed = await encryptVaultJsonV2(cleanUid, JSON.stringify(config));
+    if (sealed) {
+      window.localStorage.setItem(keyName, sealed);
+    }
+  } catch {
+    // ignore storage errors
+  }
+}
+
+export async function loadEncryptedByobConfigLocally(uid: string): Promise<PersonalFirebaseConfig | null> {
+  const cleanUid = (uid || '').trim();
+  if (!cleanUid) return null;
+  try {
+    const bridge = (window as unknown as {
+      AndroidBridge?: { getByobVaultConfigJson?: (u: string) => string };
+    }).AndroidBridge;
+    const nativeRaw = bridge?.getByobVaultConfigJson?.(cleanUid);
+    if (nativeRaw && nativeRaw.trim().startsWith('{')) {
+      const parsed = JSON.parse(nativeRaw) as unknown;
+      if (isValidPersonalConfig(parsed)) return parsed;
+    }
+  } catch {
+    // fall through to WebCrypto vault
+  }
+  try {
+    const raw = window.localStorage.getItem(`${ENCRYPTED_BYOB_CONFIG_PREFIX}${cleanUid}`);
+    if (!raw) return null;
+    const envelope = JSON.parse(raw) as Record<string, unknown>;
+    const plain = await decryptVaultEnvelope(cleanUid, envelope);
+    if (!plain) return null;
+    const parsed = JSON.parse(plain) as unknown;
+    return isValidPersonalConfig(parsed) ? parsed : null;
+  } catch {
+    return null;
+  }
+}
+
+export function clearEncryptedByobConfigLocally(uid?: string): void {
+  try {
+    const bridge = (window as unknown as {
+      AndroidBridge?: { clearByobVaultConfig?: () => void };
+    }).AndroidBridge;
+    bridge?.clearByobVaultConfig?.();
+  } catch {
+    // ignore
+  }
+  try {
+    if (uid) {
+      window.localStorage.removeItem(`${ENCRYPTED_BYOB_CONFIG_PREFIX}${uid}`);
+    }
+    for (let i = window.localStorage.length - 1; i >= 0; i--) {
+      const k = window.localStorage.key(i);
+      if (k && (k.startsWith(ENCRYPTED_BYOB_CONFIG_PREFIX) || k.startsWith(ENCRYPTED_VAULT_KEY_PREFIX))) {
+        window.localStorage.removeItem(k);
+      }
+    }
+  } catch {
+    // ignore
+  }
+}
+
+/**
+ * Persists explicit student consent into Master `users/{uid}/vault_state/privacy`
+ * and personal BYOB `vault_state/privacy` so Firestore security rules and
+ * Admin Inspector independently verify opt-in before detailed diagnostic reads.
+ */
+export async function syncVaultDiagnosticConsent(
+  uid: string,
+  granted: boolean,
+): Promise<void> {
+  const cleanUid = (uid || '').trim();
+  if (!cleanUid) return;
+  const updatedAtIso = new Date().toISOString();
+
+  if (masterDb && masterAuth?.currentUser?.uid === cleanUid) {
+    try {
+      const ref = doc(masterDb, 'users', cleanUid, 'vault_state', 'privacy');
+      const existing = await getDoc(ref).catch(() => null);
+      await setDoc(
+        ref,
+        {
+          diagnosticConsent: Boolean(granted),
+          updatedAtIso,
+          ...(existing?.exists() ? {} : { createdAt: serverTimestamp() }),
+          updatedAt: serverTimestamp(),
+        },
+        { merge: true },
+      );
+    } catch {
+      // ignore offline sync deferral
+    }
+  }
+
+  if (vaultDb) {
+    try {
+      const ref = doc(vaultDb, 'vault_state', 'privacy');
+      const existing = await getDoc(ref).catch(() => null);
+      await setDoc(
+        ref,
+        {
+          diagnosticConsent: Boolean(granted),
+          updatedAtIso,
+          ...(existing?.exists() ? {} : { createdAt: serverTimestamp() }),
+          updatedAt: serverTimestamp(),
+        },
+        { merge: true },
+      );
+    } catch {
+      // ignore if BYOB auth not yet mounted
+    }
+  }
+}
+
 export async function saveEncryptedLocalVault(
   uid: string,
   snapshot: StudentVaultSnapshot,
@@ -1003,12 +1294,17 @@ export async function saveEncryptedLocalVault(
   const keyName = `${ENCRYPTED_VAULT_KEY_PREFIX}${uid}`;
   const json = JSON.stringify(snapshot);
   try {
-    const cryptoKey = await deriveLocalCryptoKey(uid);
-    if (cryptoKey) {
+    const sealed = await encryptVaultJsonV2(uid, json);
+    if (sealed) {
+      window.localStorage.setItem(keyName, sealed);
+      return;
+    }
+    const legacyKey = await deriveLegacyLocalCryptoKeyV1(uid);
+    if (legacyKey) {
       const iv = crypto.getRandomValues(new Uint8Array(12));
       const cipher = await crypto.subtle.encrypt(
         { name: 'AES-GCM', iv },
-        cryptoKey,
+        legacyKey,
         new TextEncoder().encode(json),
       );
       window.localStorage.setItem(
@@ -1019,9 +1315,7 @@ export async function saveEncryptedLocalVault(
           ct: bytesToBase64(new Uint8Array(cipher)),
         }),
       );
-      return;
     }
-    window.localStorage.setItem(keyName, json);
   } catch {
     // ignore storage quota errors
   }
@@ -1046,20 +1340,17 @@ export async function loadEncryptedLocalVault(uid: string): Promise<StudentVault
     const raw = window.localStorage.getItem(`${ENCRYPTED_VAULT_KEY_PREFIX}${uid}`);
     if (!raw) return empty;
     const parsed = JSON.parse(raw) as Record<string, unknown>;
-    if (parsed.enc === 'aes-gcm-v1' && typeof parsed.iv === 'string' && typeof parsed.ct === 'string') {
-      const cryptoKey = await deriveLocalCryptoKey(uid);
-      if (!cryptoKey) return empty;
-      const ivBytes = base64ToBytes(parsed.iv);
-      const ctBytes = base64ToBytes(parsed.ct);
-      const plainBuf = await crypto.subtle.decrypt(
-        { name: 'AES-GCM', iv: ivBytes.buffer as ArrayBuffer },
-        cryptoKey,
-        ctBytes.buffer as ArrayBuffer,
-      );
-      const decoded = JSON.parse(new TextDecoder().decode(plainBuf)) as Partial<StudentVaultSnapshot>;
-      return { ...empty, ...decoded, storageMode: 'local_fallback' };
+    if (parsed.enc === 'aes-gcm-v2' || parsed.enc === 'aes-gcm-v1') {
+      const plain = await decryptVaultEnvelope(uid, parsed);
+      if (!plain) return empty;
+      const decoded = JSON.parse(plain) as Partial<StudentVaultSnapshot>;
+      const resolved = { ...empty, ...decoded, storageMode: 'local_fallback' as const };
+      if (parsed.enc === 'aes-gcm-v1') {
+        void saveEncryptedLocalVault(uid, resolved);
+      }
+      return resolved;
     }
-    return { ...empty, ...(parsed as Partial<StudentVaultSnapshot>), storageMode: 'local_fallback' };
+    return empty;
   } catch {
     return empty;
   }

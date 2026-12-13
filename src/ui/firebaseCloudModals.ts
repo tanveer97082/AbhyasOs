@@ -557,12 +557,12 @@ export function renderAdminDashboardModalHtml(ctx: FirebaseUiContext): string {
                             <td>
                               <strong>${escHtml(u.name)}</strong>
                               <div class="fb-cell-sub">${escHtml(u.email)}</div>
-                              <div class="fb-cell-sub">${u.storageMode === 'personal_firebase' ? '✓ Verified · cloud vault' : '🔒 Local only · not verified'}</div>
+                              <div class="fb-cell-sub">${u.storageMode === 'personal_firebase' ? '✓ Cloud vault' : '🔒 Local only'} · ${u.diagnosticConsent ? '🔓 Support consent ON' : '🕵️ Anonymized'}</div>
                               <div class="fb-cell-sub">📍 ${escHtml(u.district)}, ${escHtml(u.state)}</div>
                             </td>
                             <td>
                               <span class="fb-vault-tag ${u.storageMode === 'personal_firebase' ? 'cloud' : 'local'}">
-                                ${u.storageMode === 'personal_firebase' ? `☁️ ${escHtml(u.personalFirebaseConfig?.projectId || 'BYOB')}` : '🔒 Local'}
+                                ${u.storageMode === 'personal_firebase' ? `☁️ ${escHtml(u.vaultProjectId || u.personalFirebaseConfig?.projectId || 'BYOB')}` : '🔒 Local'}
                               </span>
                             </td>
                             <td>
@@ -1168,15 +1168,34 @@ function renderStudentVaultInspectorPanelHtml(ctx: FirebaseUiContext): string {
           : !d
             ? `<div class="fb-empty-box">${escHtml(t(ctx.isEn, 'No inspector data loaded.', 'कोई डेटा उपलब्ध नहीं।'))}</div>`
             : `
+          <div class="fb-byob-fallback-note" style="margin:0 0 10px 0;${d.consentGranted && !d.anonymized ? 'border-color:#10B981;background:rgba(16,185,129,0.08);' : ''}">
+            ${
+              d.consentGranted && !d.anonymized
+                ? `✅ <strong>${escHtml(t(ctx.isEn, 'Student Diagnostic Consent Active', 'छात्र डायग्नोस्टिक अनुमति सक्रिय'))}</strong> — ${escHtml(t(ctx.isEn, 'Verified admin support inspection authorized by the student.', 'छात्र द्वारा सत्यापित एडमिन सपोर्ट जांच अधिकृत।'))}`
+                : `🔒 <strong>${escHtml(t(ctx.isEn, `Anonymized Diagnostics Mode (${d.anonymizedLabel})`, `गुमनाम डायग्नोस्टिक मोड (${d.anonymizedLabel})`))}</strong> — ${escHtml(t(ctx.isEn, 'Student identity, project ID, test attempts, chapter list, and focus logs are redacted until the student opts in.', 'जब तक छात्र अनुमति न दे, पहचान, प्रोजेक्ट ID, टेस्ट प्रयास व फ़ोकस लॉग छिपे रहते हैं।'))}`
+            }
+          </div>
+
           <div class="fb-inspector-summary">
-            <div class="fb-inspector-kpi"><span>${escHtml(t(ctx.isEn, 'Student', 'छात्र'))}</span><strong>${escHtml(d.student.name)}</strong><small>${escHtml(d.student.email)}</small></div>
-            <div class="fb-inspector-kpi"><span>${escHtml(t(ctx.isEn, 'Vault Source', 'वॉल्ट स्रोत'))}</span><strong>${d.source === 'personal_firebase' ? `☁️ ${escHtml(d.projectId || '')}` : '🔒 Local Fallback'}</strong><small>📍 ${escHtml(d.student.district)}</small></div>
+            <div class="fb-inspector-kpi"><span>${escHtml(t(ctx.isEn, 'Student', 'छात्र'))}</span><strong>${escHtml(d.anonymized ? d.anonymizedLabel : d.student.name)}</strong><small>${escHtml(d.anonymized ? d.student.email : d.student.email)}</small></div>
+            <div class="fb-inspector-kpi"><span>${escHtml(t(ctx.isEn, 'Vault Source', 'वॉल्ट स्रोत'))}</span><strong>${d.source === 'personal_firebase' ? (d.anonymized ? '☁️ Redacted BYOB' : `☁️ ${escHtml(d.projectId || 'BYOB')}`) : '🔒 Local Fallback'}</strong><small>📍 ${escHtml(d.student.district)}</small></div>
             <div class="fb-inspector-kpi"><span>${escHtml(t(ctx.isEn, 'Avg Score', 'औसत स्कोर'))}</span><strong>${d.avgScorePct}%</strong><small>🔥 ${d.streakDays}d streak</small></div>
-            <div class="fb-inspector-kpi"><span>${escHtml(t(ctx.isEn, 'Chapters Done', 'पूर्ण अध्याय'))}</span><strong>${d.completedChaptersCount}</strong><small>${d.testHistory.length} ${escHtml(t(ctx.isEn, 'Tests synced', 'टेस्ट सिंक'))}</small></div>
+            <div class="fb-inspector-kpi"><span>${escHtml(t(ctx.isEn, 'Chapters Done', 'पूर्ण अध्याय'))}</span><strong>${d.completedChaptersCount}</strong><small>${d.testsCompletedCount} ${escHtml(t(ctx.isEn, 'Tests synced', 'टेस्ट सिंक'))} · 🔖 ${d.bookmarksCount}</small></div>
           </div>
 
           ${d.notice ? `<div class="fb-byob-fallback-note" style="margin:8px 0;">ℹ️ ${escHtml(d.notice)}</div>` : ''}
 
+          ${
+            !d.consentGranted || d.anonymized
+              ? `
+            <div class="fb-inspector-box" style="margin-top:8px;">
+              <h4>🛡️ ${escHtml(t(ctx.isEn, 'Detailed Activity Hidden by Privacy Default', 'गोपनीयता सेटिंग के कारण विस्तृत गतिविधि छिपी है'))}</h4>
+              <div class="fb-cell-sub" style="line-height:1.5;">
+                ${escHtml(t(ctx.isEn, 'Ask the student to enable "Allow Admin Support Diagnostic View" in Settings → Personal Study Vault if live troubleshooting is needed.', 'लाइव ट्रबलशूटिंग के लिए छात्र से सेटिंग्स → पर्सनल स्टडी वॉल्ट में एडमिन डायग्नोस्टिक अनुमति चालू करने को कहें।'))}
+              </div>
+            </div>
+          `
+              : `
           <div class="fb-inspector-cols">
             <div class="fb-inspector-box">
               <h4>📝 ${escHtml(t(ctx.isEn, 'Recent Test History', 'हालिया टेस्ट इतिहास'))} (${d.testHistory.length})</h4>
@@ -1218,6 +1237,8 @@ function renderStudentVaultInspectorPanelHtml(ctx: FirebaseUiContext): string {
               }
             </div>
           </div>
+          `
+          }
         `
       }
     </div>

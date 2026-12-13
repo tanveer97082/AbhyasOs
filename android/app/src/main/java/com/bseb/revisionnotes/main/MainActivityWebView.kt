@@ -134,16 +134,45 @@ internal fun MainActivity.isAllowedLocalWebViewUrl(rawUrl: String): Boolean {
 }
 
 
-internal fun MainActivity.isTrustedBridgeWebView(
+internal fun MainActivity.recordTrustedWebViewUrl(webView: WebView?, rawUrl: String?) {
+    if (webView == null) return
+    val key = System.identityHashCode(webView)
+    val url = rawUrl?.trim().orEmpty()
+    if (url.isNotEmpty() && url != "about:blank" && isAllowedLocalWebViewUrl(url)) {
+        trustedWebViewUrls[key] = url
+    } else {
+        trustedWebViewUrls.remove(key)
+    }
+}
+
+
+internal fun MainActivity.isTrustedBridgeWebViewSync(
     webView: WebView,
     requiredTabId: Int? = null
 ): Boolean {
     if (isFinishing || isDestroyed) return false
     if (requiredTabId != null && activeTabId != requiredTabId) return false
-    val currentUrl = webView.url?.trim().orEmpty()
-    if (currentUrl.isEmpty() || currentUrl == "about:blank") return false
-    return isAllowedLocalWebViewUrl(currentUrl)
+    val key = System.identityHashCode(webView)
+    val trackedUrl = trustedWebViewUrls[key]?.trim().orEmpty()
+    val candidateUrl = if (android.os.Looper.myLooper() == android.os.Looper.getMainLooper()) {
+        val liveUrl = webView.url?.trim().orEmpty()
+        if (liveUrl.isNotEmpty() && liveUrl != "about:blank" && !isAllowedLocalWebViewUrl(liveUrl)) {
+            trustedWebViewUrls.remove(key)
+            return false
+        }
+        liveUrl.ifBlank { trackedUrl }
+    } else {
+        trackedUrl
+    }
+    if (candidateUrl.isEmpty() || candidateUrl == "about:blank") return false
+    return isAllowedLocalWebViewUrl(candidateUrl)
 }
+
+
+internal fun MainActivity.isTrustedBridgeWebView(
+    webView: WebView,
+    requiredTabId: Int? = null
+): Boolean = isTrustedBridgeWebViewSync(webView, requiredTabId = requiredTabId)
 
 
 internal fun MainActivity.confirmSensitiveBridgeAction(
@@ -155,8 +184,12 @@ internal fun MainActivity.confirmSensitiveBridgeAction(
     onCancelled: (() -> Unit)? = null,
     onConfirmed: () -> Unit
 ) {
+    if (!isTrustedBridgeWebViewSync(webView, requiredTabId = requiredTabId)) {
+        onCancelled?.invoke()
+        return
+    }
     runOnUiThread {
-        if (!isTrustedBridgeWebView(webView, requiredTabId = requiredTabId)) {
+        if (!isTrustedBridgeWebViewSync(webView, requiredTabId = requiredTabId)) {
             onCancelled?.invoke()
             return@runOnUiThread
         }
@@ -166,7 +199,7 @@ internal fun MainActivity.confirmSensitiveBridgeAction(
             .setMessage(message)
             .setPositiveButton(positiveLabel) { _, _ ->
                 handled = true
-                if (!isFinishing && !isDestroyed && isTrustedBridgeWebView(webView, requiredTabId = requiredTabId)) {
+                if (!isFinishing && !isDestroyed && isTrustedBridgeWebViewSync(webView, requiredTabId = requiredTabId)) {
                     onConfirmed()
                 } else {
                     onCancelled?.invoke()
@@ -311,12 +344,18 @@ internal fun MainActivity.configureWebViews() {
         override fun shouldInterceptRequest(view: WebView?, request: WebResourceRequest?): WebResourceResponse? =
             shouldInterceptSafeWebViewRequest(request)
 
+        override fun onPageStarted(view: WebView?, url: String?, favicon: Bitmap?) {
+            super.onPageStarted(view, url, favicon)
+            recordTrustedWebViewUrl(view, url)
+        }
+
         override fun onRenderProcessGone(view: WebView?, detail: android.webkit.RenderProcessGoneDetail?): Boolean =
             handleWebViewRendererGone(view, "Dashboard")
 
         override fun onPageFinished(view: WebView?, url: String?) {
             super.onPageFinished(view, url)
             if (isFinishing || isDestroyed) return
+            recordTrustedWebViewUrl(view, url)
             dashboardWebViewReady = true
             pushNativeStateToWebView(view)
         }
@@ -338,12 +377,18 @@ internal fun MainActivity.configureWebViews() {
         override fun shouldInterceptRequest(view: WebView?, request: WebResourceRequest?): WebResourceResponse? =
             shouldInterceptSafeWebViewRequest(request)
 
+        override fun onPageStarted(view: WebView?, url: String?, favicon: Bitmap?) {
+            super.onPageStarted(view, url, favicon)
+            recordTrustedWebViewUrl(view, url)
+        }
+
         override fun onRenderProcessGone(view: WebView?, detail: android.webkit.RenderProcessGoneDetail?): Boolean =
             handleWebViewRendererGone(view, "Notes")
 
         override fun onPageFinished(view: WebView?, url: String?) {
             super.onPageFinished(view, url)
             if (isFinishing || isDestroyed) return
+            recordTrustedWebViewUrl(view, url)
             if (url != expectedNotesUrl) return
             notesDocumentReady = true
             notesRenderedOnce = true
@@ -375,12 +420,18 @@ internal fun MainActivity.configureWebViews() {
         override fun shouldInterceptRequest(view: WebView?, request: WebResourceRequest?): WebResourceResponse? =
             shouldInterceptSafeWebViewRequest(request)
 
+        override fun onPageStarted(view: WebView?, url: String?, favicon: Bitmap?) {
+            super.onPageStarted(view, url, favicon)
+            recordTrustedWebViewUrl(view, url)
+        }
+
         override fun onRenderProcessGone(view: WebView?, detail: android.webkit.RenderProcessGoneDetail?): Boolean =
             handleWebViewRendererGone(view, "Revision")
 
         override fun onPageFinished(view: WebView?, url: String?) {
             super.onPageFinished(view, url)
             if (isFinishing || isDestroyed) return
+            recordTrustedWebViewUrl(view, url)
             revisionWebViewReady = true
             binding.revisionLoadingIndicator.visibility = View.GONE
             pushNativeStateToWebView(view)
@@ -419,12 +470,18 @@ internal fun MainActivity.configureWebViews() {
         override fun shouldInterceptRequest(view: WebView?, request: WebResourceRequest?): WebResourceResponse? =
             shouldInterceptSafeWebViewRequest(request)
 
+        override fun onPageStarted(view: WebView?, url: String?, favicon: Bitmap?) {
+            super.onPageStarted(view, url, favicon)
+            recordTrustedWebViewUrl(view, url)
+        }
+
         override fun onRenderProcessGone(view: WebView?, detail: android.webkit.RenderProcessGoneDetail?): Boolean =
             handleWebViewRendererGone(view, "Practice sets")
 
         override fun onPageFinished(view: WebView?, url: String?) {
             super.onPageFinished(view, url)
             if (isFinishing || isDestroyed) return
+            recordTrustedWebViewUrl(view, url)
             testsWebViewReady = true
             binding.testsLoadingIndicator.visibility = View.GONE
             pushNativeStateToWebView(view)
@@ -463,7 +520,9 @@ internal fun MainActivity.loadDashboardPortal() {
     if (dashboardPortalLoaded || isFinishing || isDestroyed) return
     try {
         dashboardPortalLoaded = true
-        binding.dashboardWebView.loadUrl(OtaBundleManager.resolveExamPortalUrl(this, "dashboard"))
+        val url = OtaBundleManager.resolveExamPortalUrl(this, "dashboard")
+        recordTrustedWebViewUrl(binding.dashboardWebView, url)
+        binding.dashboardWebView.loadUrl(url)
     } catch (ex: Exception) {
         dashboardPortalLoaded = false
         Log.e("MainActivity", "Unable to load the dashboard portal", ex)
@@ -483,7 +542,9 @@ internal fun MainActivity.loadRevisionPortal() {
             }
             if (isFinishing || isDestroyed) return@launch
             revisionPortalLoaded = true
-            binding.revisionWebView.loadUrl(OtaBundleManager.resolveExamPortalUrl(hostActivity, "revision"))
+            val url = OtaBundleManager.resolveExamPortalUrl(hostActivity, "revision")
+            recordTrustedWebViewUrl(binding.revisionWebView, url)
+            binding.revisionWebView.loadUrl(url)
         } catch (ex: kotlinx.coroutines.CancellationException) {
             throw ex
         } catch (ex: Exception) {
@@ -507,7 +568,9 @@ internal fun MainActivity.loadTestsPortal() {
             }
             if (isFinishing || isDestroyed) return@launch
             testsPortalLoaded = true
-            binding.testsWebView.loadUrl(OtaBundleManager.resolveExamPortalUrl(hostActivity, "tests"))
+            val url = OtaBundleManager.resolveExamPortalUrl(hostActivity, "tests")
+            recordTrustedWebViewUrl(binding.testsWebView, url)
+            binding.testsWebView.loadUrl(url)
         } catch (ex: kotlinx.coroutines.CancellationException) {
             throw ex
         } catch (ex: Exception) {
@@ -523,6 +586,7 @@ internal fun MainActivity.loadTestsPortal() {
 @SuppressLint("SetTextI18n")
 internal fun MainActivity.handleWebViewRendererGone(view: WebView?, section: String): Boolean {
     Log.e("MainActivity", "$section WebView renderer exited")
+    if (view != null) trustedWebViewUrls.remove(System.identityHashCode(view))
     when (section) {
         "Dashboard" -> dashboardWebViewReady = false
         "Revision" -> {
@@ -569,6 +633,7 @@ internal fun MainActivity.handleWebViewRendererGone(view: WebView?, section: Str
 internal fun MainActivity.showWebViewError(view: WebView?, section: String) {
     Log.e("MainActivity", "$section page failed to load")
     val safeView = view ?: return
+    trustedWebViewUrls.remove(System.identityHashCode(safeView))
     val html = "<!doctype html><meta charset=\"utf-8\"><body style=\"font:16px sans-serif;padding:24px;color:#334155\">$section could not be loaded. Please close and reopen this section.</body>"
     runCatching {
         safeView.loadDataWithBaseURL("file:///android_asset/", html, "text/html", "UTF-8", null)

@@ -13,7 +13,7 @@
 // interface and make the token server-only.
 
 import { doc, getDoc, serverTimestamp, setDoc } from 'firebase/firestore';
-import { masterDb, type MasterUserProfile } from './masterFirebase';
+import { masterDb, verifyMasterAdminAuth, type MasterUserProfile } from './masterFirebase';
 
 export interface WhatsAppCloudConfig {
   enabled: boolean;
@@ -63,14 +63,12 @@ export async function saveWhatsAppCloudConfig(
   caller: MasterUserProfile | null,
   config: WhatsAppCloudConfig
 ): Promise<void> {
-  if (!caller || caller.role !== 'admin') {
-    throw new Error('WhatsApp Cloud config can only be changed by an admin.');
-  }
+  const verified = await verifyMasterAdminAuth(caller);
   await setDoc(
     cloudDocRef(),
     {
       ...config,
-      updatedBy: caller.uid,
+      updatedBy: verified.uid,
       updatedAt: serverTimestamp(),
     },
     { merge: true }

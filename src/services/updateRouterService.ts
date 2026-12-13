@@ -9,7 +9,7 @@
 // and replayed synchronously on offline launches.
 
 import { doc, getDoc, onSnapshot, serverTimestamp, setDoc } from 'firebase/firestore';
-import { masterAuth, masterDb, type MasterUserProfile } from './masterFirebase';
+import { masterAuth, masterDb, verifyMasterAdminAuth, type MasterUserProfile } from './masterFirebase';
 
 export type OemStoreKey = 'vivo' | 'xiaomi' | 'samsung' | 'oppo_realme_oneplus' | 'indus';
 
@@ -188,15 +188,13 @@ export async function saveUpdateRouterConfig(
   caller: MasterUserProfile | null,
   config: UpdateRouterConfig
 ): Promise<void> {
-  if (!caller || caller.role !== 'admin') {
-    throw new Error('OEM update router can only be changed by an admin.');
-  }
+  const verified = await verifyMasterAdminAuth(caller);
   const normalized = normalizeUpdateRouterConfig(config as unknown as Record<string, unknown>);
   await setDoc(
     routerDocRef(),
     {
       ...normalized,
-      updatedBy: caller.uid,
+      updatedBy: verified.uid,
       updatedAt: serverTimestamp(),
     },
     { merge: true }

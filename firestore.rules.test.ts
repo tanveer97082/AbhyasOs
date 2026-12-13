@@ -119,6 +119,14 @@ export const DIRTY_DOZEN_CASES: DirtyDozenCase[] = [
     expected: 'PERMISSION_DENIED',
     ruleGuardPattern: /match \/community_config\/\{configId\}[\s\S]*?isAdmin\(\)/,
   },
+  {
+    id: 13,
+    name: 'Admin read of student vault diagnostics gated behind explicit studentConsentsDiagnostic',
+    collection: '/users/{uid}/test_history/{entryId}',
+    operation: 'get',
+    expected: 'PERMISSION_DENIED',
+    ruleGuardPattern: /match \/users\/\{uid\}\/test_history\/\{entryId\}[\s\S]*?studentConsentsDiagnostic\(uid\)/,
+  },
 ];
 
 export function verifyRulesStaticAudit(rulesFilePath = path.resolve(process.cwd(), 'firestore.rules')): {

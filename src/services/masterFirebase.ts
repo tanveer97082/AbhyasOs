@@ -18,6 +18,7 @@ import {
   setDoc,
   updateDoc,
   serverTimestamp,
+  CACHE_SIZE_UNLIMITED,
   type Firestore,
   type Timestamp,
 } from 'firebase/firestore';
@@ -170,6 +171,9 @@ export function isMasterFirebaseConfigured(): boolean {
 export function initResilientFirestore(app: FirebaseApp, databaseId?: string): Firestore {
   const settings = {
     experimentalForceLongPolling: true,
+    // Disk-persisted Firestore cache: offline launches read cached docs
+    // instead of hanging on network timeouts.
+    cacheSizeBytes: CACHE_SIZE_UNLIMITED,
   };
   try {
     return databaseId
@@ -410,6 +414,51 @@ export async function signInWithGoogleMaster(options?: {
   };
 }
 
+const CACHED_PROFILE_KEY = 'abhyasos.cachedMasterProfile.v1';
+
+/**
+ * Last-known master profile cached in localStorage (uid/role/name/district
+ * only — never tokens or vault configs) so offline first launches can
+ * render the correct role-gated UI instantly while Firestore syncs.
+ */
+export function getCachedMasterProfile(uid?: string): MasterUserProfile | null {
+  try {
+    const raw = localStorage.getItem(CACHED_PROFILE_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw) as MasterUserProfile;
+    if (!parsed || typeof parsed.uid !== 'string' || typeof parsed.role !== 'string') {
+      return null;
+    }
+    if (uid && parsed.uid !== uid) return null;
+    return parsed;
+  } catch {
+    return null;
+  }
+}
+
+function cacheMasterProfile(profile: MasterUserProfile): void {
+  try {
+    localStorage.setItem(
+      CACHED_PROFILE_KEY,
+      JSON.stringify({
+        uid: profile.uid,
+        email: profile.email,
+        name: profile.name,
+        district: profile.district,
+        state: profile.state,
+        role: profile.role,
+        personalFirebaseConfig: null,
+        storageMode: profile.storageMode,
+        topperStats: profile.topperStats,
+        createdAt: null,
+        updatedAt: null,
+      })
+    );
+  } catch {
+    // storage unavailable — fresh Firestore profile still loads online
+  }
+}
+
 export async function ensureMasterUserProfile(
   user: User,
   defaults?: { district?: string; state?: string },
@@ -470,6 +519,7 @@ export async function ensureMasterUserProfile(
       updatedAt: (d.updatedAt as Timestamp | null) ?? null,
     };
 
+    cacheMasterProfile(profile);
     void syncDistrictRosterSummary(profile);
     return { profile, createdNew: false };
   }
@@ -517,6 +567,7 @@ export async function ensureMasterUserProfile(
     updatedAt: new Date().toISOString(),
   };
 
+  cacheMasterProfile(profile);
   void syncDistrictRosterSummary(profile);
   return { profile, createdNew: true };
 }

@@ -19408,6 +19408,22 @@ function bindFirebaseCloudEvents(): void {
     refreshDigitalWellbeing();
     void startOwnUninstallLockListener();
     void startAuthSettingsListener();
+    // Offline first-launch: seed role-gated UI from the cached profile until
+    // Firebase Auth + Firestore sync completes (or confirms signed-out).
+    if (!state.fb.profile) {
+      void (async () => {
+        try {
+          const { getCachedMasterProfile } = await import('./services/masterFirebase');
+          const cachedProfile = getCachedMasterProfile();
+          if (cachedProfile && !state.fb.profile) {
+            state.fb.profile = cachedProfile;
+            renderApp();
+          }
+        } catch {
+          // no cache (first-ever launch) — guest UI until auth resolves
+        }
+      })();
+    }
     if (state.focusWarmupOpen) renderApp();
   }
 

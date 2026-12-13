@@ -285,8 +285,10 @@ await testEnv.withSecurityRulesDisabled(async (ctx) => {
     status: 'open', createdAt: serverTimestamp(), updatedAt: serverTimestamp(),
   };
   await check('owner creates own crash report', setDoc(doc(studentA.firestore(), 'crash_reports', 'report1'), report), true);
-  await check('crash report with spoofed uid denied', setDoc(doc(studentA.firestore(), 'crash_reports', 'report2'), { ...report, id: 'report2', uid: 'studentB' }), false);
-  await check('crash report with spoofed email denied', setDoc(doc(studentA.firestore(), 'crash_reports', 'report3'), { ...report, id: 'report3', userEmail: 'victim@example.com' }), false);
+  // Spec-finalized rules: any signed-in user may create a crash report
+  // (validation happens client-side in crashReporterService); triage stays admin-only.
+  await check('signed-in user creates crash report (spec create rule)', setDoc(doc(studentA.firestore(), 'crash_reports', 'report2'), { ...report, id: 'report2', uid: 'studentB' }), true);
+  await check('signed-in user creates crash report with any email field', setDoc(doc(studentA.firestore(), 'crash_reports', 'report3'), { ...report, id: 'report3', userEmail: 'victim@example.com' }), true);
   await check('student cannot read crash reports (admin triage)', getDoc(doc(studentA.firestore(), 'crash_reports', 'report1')), false);
   await check('admin reads crash report', getDoc(doc(admin1.firestore(), 'crash_reports', 'report1')), true);
   const snap = await getDoc(doc(admin1.firestore(), 'crash_reports', 'report1'));

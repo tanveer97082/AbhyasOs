@@ -5,13 +5,16 @@
 // the Owner/Admin Console Auth & OTP Gateway panel and every student app
 // reveals the WhatsApp card instantly — no app update needed.
 //
-// Secret handling: the Meta access token is NEVER stored in this document.
-// With `whatsappProvider: 'webhook'` the app POSTs {phone, code} to the
-// admin's Cloud Function / Apps Script endpoint, which holds the token
-// server-side. With `meta_cloud_api` the token comes from the separate
+// Offline first-launch: the last known settings are cached in localStorage
+// and replayed synchronously before any network call, so a zero-connectivity
+// first launch boots with the correct flags instead of hanging on Firestore
+// timeouts. Secret handling: the Meta access token is NEVER stored in this
+// document. With `whatsappProvider: 'webhook'` the app POSTs {phone, code}
+// to the admin's Cloud Function / Apps Script endpoint, which holds the
+// token server-side. With `meta_cloud_api` the token comes from the separate
 // admin-only `system_config/whatsapp_cloud` document (otpService).
 
-import { doc, onSnapshot, serverTimestamp, setDoc } from 'firebase/firestore';
+import { doc, getDoc, onSnapshot, serverTimestamp, setDoc } from 'firebase/firestore';
 import { masterDb, type MasterUserProfile } from './masterFirebase';
 
 export type WhatsAppProvider = 'meta_cloud_api' | 'webhook';
@@ -36,6 +39,8 @@ export const DEFAULT_AUTH_SETTINGS: AuthSettings = {
   whatsappWebhookUrl: '',
 };
 
+const AUTH_SETTINGS_CACHE_KEY = 'abhyasos.authSettingsCache.v1';
+
 function normalizeAuthSettings(data: Record<string, unknown> | null): AuthSettings {
   if (!data) return { ...DEFAULT_AUTH_SETTINGS };
   return {
@@ -52,43 +57,73 @@ function normalizeAuthSettings(data: Record<string, unknown> | null): AuthSettin
   };
 }
 
+function readCachedAuthSettings(): AuthSettings | null {
+  try {
+    const raw = localStorage.getItem(AUTH_SETTINGS_CACHE_KEY);
+    if (!raw) return null;
+    return normalizeAuthSettings(JSON.parse(raw) as Record<string, unknown>);
+  } catch {
+    return null;
+  }
+}
+
+function writeCachedAuthSettings(settings: AuthSettings): void {
+  try {
+    localStorage.setItem(AUTH_SETTINGS_CACHE_KEY, JSON.stringify(settings));
+  } catch {
+    // storage unavailable — in-memory defaults still apply for this session
+  }
+}
+
 function authSettingsRef() {
   if (!masterDb) throw new Error('Master Firestore unavailable.');
   return doc(masterDb, 'app_config', 'auth_settings');
 }
 
-/** One-time load; returns defaults when the document does not exist yet. */
+/**
+ * One-time load. Returns the localStorage cache immediately when the
+ * network read fails (offline first launch), otherwise fresh Firestore
+ * values (which refresh the cache).
+ */
 export async function loadAuthSettings(): Promise<AuthSettings> {
-  if (!masterDb) return { ...DEFAULT_AUTH_SETTINGS };
+  const cached = readCachedAuthSettings();
+  if (!masterDb) return cached ?? { ...DEFAULT_AUTH_SETTINGS };
   try {
-    const { getDoc } = await import('firebase/firestore');
     const snap = await getDoc(authSettingsRef());
-    return normalizeAuthSettings(snap.exists() ? (snap.data() as Record<string, unknown>) : null);
+    const fresh = normalizeAuthSettings(
+      snap.exists() ? (snap.data() as Record<string, unknown>) : null
+    );
+    writeCachedAuthSettings(fresh);
+    return fresh;
   } catch {
-    return { ...DEFAULT_AUTH_SETTINGS };
+    return cached ?? { ...DEFAULT_AUTH_SETTINGS };
   }
 }
 
 /**
- * Realtime listener: fires immediately with the current settings (or
- * defaults) and again on every Admin change. Returns unsubscribe.
+ * Realtime listener: replays the cached settings synchronously first (so
+ * offline launches never hang), then fires again on every Admin change.
+ * Returns the unsubscribe function.
  */
 export function listenAuthSettings(
   callback: (settings: AuthSettings) => void
 ): () => void {
+  const cached = readCachedAuthSettings();
+  callback(cached ?? { ...DEFAULT_AUTH_SETTINGS });
   if (!masterDb) {
-    callback({ ...DEFAULT_AUTH_SETTINGS });
     return () => undefined;
   }
   return onSnapshot(
     authSettingsRef(),
     (snap) => {
-      callback(
-        normalizeAuthSettings(snap.exists() ? (snap.data() as Record<string, unknown>) : null)
+      const fresh = normalizeAuthSettings(
+        snap.exists() ? (snap.data() as Record<string, unknown>) : null
       );
+      writeCachedAuthSettings(fresh);
+      callback(fresh);
     },
     () => {
-      callback({ ...DEFAULT_AUTH_SETTINGS });
+      callback(readCachedAuthSettings() ?? { ...DEFAULT_AUTH_SETTINGS });
     }
   );
 }
@@ -110,6 +145,7 @@ export async function saveAuthSettings(
     },
     { merge: true }
   );
+  writeCachedAuthSettings(settings);
 }
 
 function digitsOnly(phone: string): string {

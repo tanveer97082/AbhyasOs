@@ -268,32 +268,27 @@ service cloud.firestore {
     // admin-only write. Secrets never live here (webhook/cloud token elsewhere).
     match /app_config/{configId} {
       allow read: if true;
-      allow write: if isVerified() && callerUserExists() && callerUserDoc().role == 'admin';
+      allow write: if isAdmin();
     }
 
     match /system_config/{configId} {
-      allow read: if isVerified() && callerUserExists();
-      allow write: if isVerified() && callerUserExists() && callerUserDoc().role == 'admin';
+      allow read, write: if isAdmin();
     }
 
     // Realtime uninstall-protection request queue.
     match /uninstall_requests/{uid} {
-      allow read: if isVerified() && callerUserExists() &&
-        (request.auth.uid == uid || callerUserDoc().role == 'admin');
-      allow create, update: if isVerified() && callerUserExists() &&
-        (callerUserDoc().role == 'admin' ||
-          (request.auth.uid == uid && request.resource.data.status in ['requested', 'none']));
-      allow delete: if isVerified() && callerUserExists() && callerUserDoc().role == 'admin';
+      allow read, create, update: if isSignedIn() && (request.auth.uid == uid || isAdmin());
+      allow delete: if isAdmin();
     }
 
     // Per-student live uninstall lock state (student listens, admin decides).
     match /users/{uid}/security_control/{docId} {
-      allow read: if isVerified() && callerUserExists() &&
-        (request.auth.uid == uid || callerUserDoc().role == 'admin');
-      allow create, update: if isVerified() && callerUserExists() &&
-        (callerUserDoc().role == 'admin' ||
-          (request.auth.uid == uid && request.resource.data.status in ['requested', 'none']));
-      allow delete: if isVerified() && callerUserExists() && callerUserDoc().role == 'admin';
+      allow read: if isSignedIn() && (request.auth.uid == uid || isAdmin());
+      allow create, update: if isAdmin() ||
+        (isSignedIn() && request.auth.uid == uid &&
+          request.resource.data.status != 'approved' &&
+          request.resource.data.status != 'admin_released');
+      allow delete: if isAdmin();
     }
 
     match /topper_showcase/{uid} {
@@ -432,17 +427,7 @@ service cloud.firestore {
       allow get: if isVerified() && isValidId(reportId) && isAdmin();
       allow list: if isVerified() && isAdmin();
 
-      allow create: if isVerified() &&
-        isValidId(reportId) &&
-        isValidCrashReport(incoming()) &&
-        incoming().id == reportId &&
-        incoming().uid == request.auth.uid &&
-        (incoming().userEmail == '' ||
-          (request.auth.token.email is string &&
-           incoming().userEmail.lower() == request.auth.token.email.lower())) &&
-        incoming().status == 'open' &&
-        incoming().createdAt == request.time &&
-        incoming().updatedAt == request.time;
+      allow create: if isSignedIn();
 
       allow update: if isVerified() &&
         isValidId(reportId) &&

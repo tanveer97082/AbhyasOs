@@ -159,7 +159,10 @@ fun AppPreferences.incrementFocusShieldBlockedCount(context: Context): Int {
 
 fun AppPreferences.getFocusShieldConfigJson(context: Context): String {
     val autoTimer = isFocusShieldAutoTimerEnabled(context)
-    val a11yEnabled = ReelBlockerAccessibilityService.isServiceEnabled(context)
+    // Native-first Focus Shield: the custom Accessibility blocker was removed.
+    // accessibilityActive is kept in the JSON for backward compatibility and
+    // is always false now; the WebView reads native focus state instead.
+    val a11yEnabled = false
     return JSONObject().apply {
         put("enabled", isFocusShieldEnabled(context))
         put("effectiveActive", isFocusShieldEffectivelyActive(context))

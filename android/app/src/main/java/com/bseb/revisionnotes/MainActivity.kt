@@ -1182,6 +1182,9 @@ class MainActivity : AppCompatActivity() {
         }
 
         @JavascriptInterface
+        fun getNativeFocusReport(): String = getDigitalWellbeingReport()
+
+        @JavascriptInterface
         fun getPhoneFocusState(): String =
             DigitalWellbeingAnalyzer.buildPhoneFocusStateJson(this@MainActivity)
 
@@ -1338,13 +1341,9 @@ class MainActivity : AppCompatActivity() {
 
         @JavascriptInterface
         fun openFocusShieldAccessibilitySettings() {
-            runOnUiThread {
-                if (isTrustedBridgeWebView(hostWebView)) {
-                    runUiSafely("Open Accessibility Settings") {
-                        ReelBlockerAccessibilityService.openAccessibilitySettings(this@MainActivity)
-                    }
-                }
-            }
+            // Native-first Focus Shield: legacy name kept for JS compatibility,
+            // but it now opens Android's built-in Focus Mode / DND settings.
+            openPhoneFocusSettings()
         }
 
         @JavascriptInterface

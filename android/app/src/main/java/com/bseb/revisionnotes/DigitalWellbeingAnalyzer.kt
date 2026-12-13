@@ -243,6 +243,26 @@ object DigitalWellbeingAnalyzer {
         val index24h = focusIndex(totals24h.studyMs, totals24h.distractionMs)
         val index7d = focusIndex(totals7d.studyMs, totals7d.distractionMs)
 
+        val pausedApps = fetchPausedApps(context, pm, usage24h, shieldBlockedPackages)
+        val notificationManager =
+            context.getSystemService(Context.NOTIFICATION_SERVICE) as? NotificationManager
+        val dndFilter = try {
+            notificationManager?.currentInterruptionFilter
+                ?: NotificationManager.INTERRUPTION_FILTER_UNKNOWN
+        } catch (_: Exception) {
+            NotificationManager.INTERRUPTION_FILTER_UNKNOWN
+        }
+        var anySuspended = false
+        for (i in 0 until pausedApps.length()) {
+            if (pausedApps.optJSONObject(i)?.optBoolean("suspended") == true) {
+                anySuspended = true
+                break
+            }
+        }
+        val nativeFocusActive =
+            (dndFilter != NotificationManager.INTERRUPTION_FILTER_ALL &&
+                dndFilter != NotificationManager.INTERRUPTION_FILTER_UNKNOWN) || anySuspended
+
         return JSONObject().apply {
             put("focusIndex24h", index24h)
             put("focusIndex7d", index7d)
@@ -252,7 +272,9 @@ object DigitalWellbeingAnalyzer {
             put("distractionMs7d", totals7d.distractionMs)
             put("verdict", verdictFor(index24h, totals24h.studyMs, totals24h.distractionMs))
             put("hasUsageAccess", usageAccess)
-            put("suspendedApps", fetchPausedApps(context, pm, usage24h, shieldBlockedPackages))
+            put("dndFilter", dndFilter)
+            put("nativeFocusActive", nativeFocusActive)
+            put("suspendedApps", pausedApps)
         }.toString()
     }
 
@@ -279,6 +301,16 @@ object DigitalWellbeingAnalyzer {
         return JSONObject().apply {
             put("dndFilter", filter)
             put("focusOff", filter == NotificationManager.INTERRUPTION_FILTER_ALL)
+            put("anySuspended", Build.VERSION.SDK_INT >= Build.VERSION_CODES.P &&
+                DISTRACTION_EXACT.any { pkg ->
+                    runCatching { context.packageManager.isPackageSuspended(pkg) }.getOrDefault(false)
+                })
+            put("nativeFocusActive", (filter != NotificationManager.INTERRUPTION_FILTER_ALL &&
+                filter != NotificationManager.INTERRUPTION_FILTER_UNKNOWN) ||
+                (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P &&
+                    DISTRACTION_EXACT.any { pkg ->
+                        runCatching { context.packageManager.isPackageSuspended(pkg) }.getOrDefault(false)
+                    }))
             put("wellbeingInstalled", wellbeingInstalled)
         }.toString()
     }

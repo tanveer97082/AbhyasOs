@@ -37,14 +37,15 @@ class FocusShieldTileService : TileService() {
         refreshTileState()
 
         val isEn = AppPreferences.getStudyMedium(this) == StudyMedium.ENGLISH
-        if (nextEnabled && !ReelBlockerAccessibilityService.isServiceEnabled(this)) {
+        if (nextEnabled) {
             Toast.makeText(
                 applicationContext,
-                if (isEn) "Enable 'BSEB Focus Shield' in Accessibility to start blocking Reels & Shorts."
-                else "Reels व Shorts ब्लॉक करने के लिए Accessibility में 'BSEB Focus Shield' चालू करें।",
+                if (isEn) "Now turn ON your phone's native Focus Mode / DND to pause distracting apps."
+                else "अब फोन का native Focus Mode / DND चालू करें ताकि भटकाव ऐप्स रुके रहें।",
                 Toast.LENGTH_LONG
             ).show()
-            val intent = Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS).apply {
+            val intent = (packageManager.getLaunchIntentForPackage("com.google.android.apps.wellbeing")
+                ?: Intent(Settings.ACTION_SOUND_SETTINGS)).apply {
                 addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
             }
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
@@ -76,13 +77,13 @@ class FocusShieldTileService : TileService() {
     private fun refreshTileState() {
         val tile = qsTile ?: return
         val active = AppPreferences.isFocusShieldEffectivelyActive(this)
-        val serviceReady = ReelBlockerAccessibilityService.isServiceEnabled(this)
+        val serviceReady = true // Native-first Focus Shield: no Accessibility service required.
         tile.label = getString(R.string.focus_shield_tile_label)
         tile.state = if (active) Tile.STATE_ACTIVE else Tile.STATE_INACTIVE
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
             tile.subtitle = when {
-                active && serviceReady -> "Reels & Shorts ON"
-                active && !serviceReady -> "Setup Accessibility"
+                active && serviceReady -> "Native Focus Shield ON"
+                active && !serviceReady -> "Open Phone Focus Mode"
                 else -> "Tap to Block"
             }
         }

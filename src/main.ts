@@ -1637,7 +1637,7 @@ const state = {
   aiModelTier: initialSettings.aiModelTier as 'lite' | 'standard',
   focusShieldAccessibilityActive: false,
   focusShieldBlockedCount: 0,
-  phoneFocusState: null as { dndFilter: number; focusOff: boolean } | null,
+  phoneFocusState: null as { dndFilter: number; focusOff: boolean; nativeFocusActive?: boolean } | null,
   digitalWellbeingReport: null as DigitalWellbeingReportView | null,
   focusWarmupOpen: false,
   focusWarmupSelections: [] as number[],
@@ -11172,8 +11172,8 @@ function renderSettingsModalHtml(): string {
               <span class="focus-shield-pill ${shieldActiveNow ? 'is-on' : 'is-off'}">
                 ${shieldActiveNow ? ui('Active', 'सक्रिय') : ui('Off', 'बंद')}
               </span>
-              <span class="focus-shield-pill ${state.focusShieldAccessibilityActive ? 'is-ok' : 'is-warn'}">
-                ${state.focusShieldAccessibilityActive ? ui('Service Ready', 'सेवा तैयार') : ui('Setup Needed', 'सेटअप ज़रूरी')}
+              <span class="focus-shield-pill ${state.phoneFocusState ? (state.phoneFocusState.focusOff ? 'is-warn' : 'is-ok') : 'is-warn'}">
+                ${state.phoneFocusState ? (state.phoneFocusState.focusOff ? ui('📱 Phone Focus OFF', '📱 फ़ोन फ़ोकस बंद') : ui('📱 Phone Focus ON', '📱 फ़ोन फ़ोकस चालू')) : ui('📱 Phone Focus: Refresh', '📱 फ़ोन फ़ोकस: Refresh')}
               </span>
             </div>
           </div>
@@ -11315,7 +11315,7 @@ function renderSettingsModalHtml(): string {
           </div>
 
           <div class="settings-grid-2" style="margin-top:8px;">
-            <button type="button" class="btn btn-primary btn-sm" id="btnSettingsEnableFocusShieldPerm">🔐 ${ui('Enable Accessibility', 'एक्सेसिबिलिटी सेटअप')}</button>
+            <button type="button" class="btn btn-primary btn-sm" id="btnSettingsOpenPhoneFocusSettings">⚙️ ${ui('Open Phone Focus Mode', 'Phone Focus Mode खोलें')}</button>
             <button type="button" class="btn btn-sm" id="btnSettingsPinWidget">📌 ${ui('Add Home Widget', 'होम विजेट जोड़ें')}</button>
           </div>
         </div>
@@ -11391,6 +11391,8 @@ interface DigitalWellbeingReportView {
   verdict: string;
   hasUsageAccess: boolean;
   suspendedApps: SuspendedAppView[];
+  nativeFocusActive?: boolean;
+  dndFilter?: number;
 }
 
 /** Top-bar sheets governed by the single-active-modal manager. */
@@ -11523,10 +11525,11 @@ function renderViewAsPillHtml(): string {
 function refreshDigitalWellbeing(): void {
   const bridge = getNativeBridge() as unknown as {
     getDigitalWellbeingReport?: () => string;
+    getNativeFocusReport?: () => string;
     getPhoneFocusState?: () => string;
   } | null;
   try {
-    const raw = bridge?.getDigitalWellbeingReport?.();
+    const raw = bridge?.getNativeFocusReport?.() || bridge?.getDigitalWellbeingReport?.();
     if (raw) {
       const parsed = JSON.parse(raw) as DigitalWellbeingReportView;
       state.digitalWellbeingReport = parsed;
@@ -11538,10 +11541,18 @@ function refreshDigitalWellbeing(): void {
   try {
     const rawFocus = bridge?.getPhoneFocusState?.();
     if (rawFocus) {
-      const parsed = JSON.parse(rawFocus) as { dndFilter?: number; focusOff?: boolean };
+      const parsed = JSON.parse(rawFocus) as {
+        dndFilter?: number;
+        focusOff?: boolean;
+        nativeFocusActive?: boolean;
+      };
       state.phoneFocusState = {
         dndFilter: Number(parsed.dndFilter ?? 0),
-        focusOff: Boolean(parsed.focusOff),
+        focusOff:
+          parsed.nativeFocusActive !== undefined
+            ? !parsed.nativeFocusActive
+            : Boolean(parsed.focusOff),
+        nativeFocusActive: parsed.nativeFocusActive,
       };
     }
   } catch {
@@ -11565,6 +11576,8 @@ function applyAutoStrictnessFromWellbeing(report: DigitalWellbeingReportView): v
   if (distractionMs > studyMs && distractionMs >= 5 * 60 * 1000 && focusIndex < 35) {
     if (!state.settings.focusShieldStrictMode) {
       state.settings.focusShieldStrictMode = true;
+      // Mandatory native gate until phone Focus Mode is ON or warm-up is passed.
+      state.settings.focusShieldRequirePhoneFocus = true;
       saveSettings(state.settings);
     }
     if (!focusWarmupPassedToday()) state.focusWarmupOpen = true;
@@ -11615,14 +11628,14 @@ function renderPhoneFocusGateHtml(): string {
   if (!state.settings.focusShieldRequirePhoneFocus) return '';
   if (state.activeTest) return '';
   if (!state.phoneFocusState?.focusOff) return '';
+  if (focusWarmupPassedToday()) return '';
   return `
     <div class="focus-gate-overlay no-print" id="phoneFocusGate" role="alertdialog" aria-label="${ui('Focus Mode Required', 'फ़ोकस मोड आवश्यक')}">
       <div class="focus-gate-card">
         <h3>🔒 ${ui('Focus Mode Required', 'फ़ोकस मोड आवश्यक')}</h3>
         <p>${ui('AbhyasOS kholne se pehle phone ka Focus / Do-Not-Disturb mode ON karo, taaki distraction-free study ho.', 'AbhyasOS खोलने से पहले फोन का Focus / DND मोड चालू करें।')}</p>
         <div class="focus-gate-actions">
-          <button type="button" class="btn btn-primary btn-sm" id="btnOpenPhoneFocusSettings">⚙ ${ui('Open Phone Focus Settings', 'फ़ोन फ़ोकस सेटिंग्स खोलें')}</button>
-          <button type="button" class="btn btn-sm" id="btnEnableAbhyasFocusLock">🛡️ ${ui('Enable AbhyasOS Focus Lock', 'AbhyasOS फ़ोकस लॉक चालू करें')}</button>
+          <button type="button" class="btn btn-primary btn-sm" id="btnOpenPhoneFocusSettings">⚙️ ${ui('Open Phone Focus Mode', 'Phone Focus Mode खोलें')}</button>
         </div>
       </div>
     </div>
@@ -19204,6 +19217,18 @@ function bindFirebaseCloudEvents(): void {
   document.getElementById('btnRefreshWellbeing')?.addEventListener('click', () => {
     refreshDigitalWellbeing();
     renderApp();
+  });
+  document.getElementById('btnSettingsOpenPhoneFocusSettings')?.addEventListener('click', () => {
+    const bridge = getNativeBridge() as unknown as { openPhoneFocusSettings?: () => void } | null;
+    try {
+      bridge?.openPhoneFocusSettings?.();
+    } catch {
+      // re-check below anyway
+    }
+    window.setTimeout(() => {
+      refreshDigitalWellbeing();
+      renderApp();
+    }, 1500);
   });
   document.querySelectorAll<HTMLButtonElement>('[data-warmup-option]').forEach((btn) => {
     btn.addEventListener('click', () => {

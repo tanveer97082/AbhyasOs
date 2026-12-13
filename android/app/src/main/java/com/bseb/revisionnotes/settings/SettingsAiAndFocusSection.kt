@@ -161,10 +161,10 @@ internal fun SettingsActivity.setupFocusShieldAndWidgetCard() {
         if (isUpdatingToggleUi) return@setOnCheckedChangeListener
         AppPreferences.setFocusShieldEnabled(this, checked)
         refreshFocusShieldUi()
-        if (checked && !ReelBlockerAccessibilityService.isServiceEnabled(this)) {
+        if (checked) {
             Toast.makeText(
                 this,
-                "Now tap 'Enable Focus Shield Accessibility Permission' below to activate blocking.",
+                "Now turn ON your phone's native Focus Mode / DND to pause distracting apps.",
                 Toast.LENGTH_LONG
             ).show()
         }
@@ -182,15 +182,21 @@ internal fun SettingsActivity.setupFocusShieldAndWidgetCard() {
         AppPreferences.setFocusShieldAutoTimerEnabled(this, checked)
     }
     binding.cardFocusShield.btnEnableFocusShieldAccessibility.setOnClickListener {
-        runUiSafely("Open Accessibility Settings") {
+        runUiSafely("Open Phone Focus Settings") {
             val isEn = AppPreferences.getStudyMedium(this) == StudyMedium.ENGLISH
             Toast.makeText(
                 this,
-                if (isEn) "Find 'BSEB Focus Shield' under Downloaded Apps and turn it ON."
-                else "Downloaded Apps में 'BSEB Focus Shield' चुनें और चालू करें।",
+                if (isEn) "Turn ON Focus Mode / Do-Not-Disturb to pause distracting apps natively."
+                else "भटकाव ऐप्स रोकने के लिए Focus Mode / DND चालू करें।",
                 Toast.LENGTH_LONG
             ).show()
-            ReelBlockerAccessibilityService.openAccessibilitySettings(this)
+            val wellbeingIntent =
+                packageManager.getLaunchIntentForPackage("com.google.android.apps.wellbeing")
+            if (wellbeingIntent != null) {
+                startActivity(wellbeingIntent)
+            } else {
+                startActivity(android.content.Intent(android.provider.Settings.ACTION_SOUND_SETTINGS))
+            }
         }
     }
     binding.cardFocusShield.btnPinCountdownWidgetSettings.setOnClickListener {
@@ -221,7 +227,7 @@ internal fun SettingsActivity.setupFocusShieldAndWidgetCard() {
 
 internal fun SettingsActivity.refreshFocusShieldUi() {
     val isEn = AppPreferences.getStudyMedium(this) == StudyMedium.ENGLISH
-    val serviceOn = ReelBlockerAccessibilityService.isServiceEnabled(this)
+    val serviceOn = true // Native-first Focus Shield: no Accessibility service required.
     val shieldOn = AppPreferences.isFocusShieldEnabled(this)
     val blockedCount = AppPreferences.getFocusShieldBlockedCount(this)
     isUpdatingToggleUi = true
@@ -236,9 +242,9 @@ internal fun SettingsActivity.refreshFocusShieldUi() {
         else -> if (isEn) "SETUP NEEDED" else "अनुमति ज़रूरी"
     }
     binding.cardFocusShield.btnEnableFocusShieldAccessibility.text = if (serviceOn) {
-        if (isEn) "✓ Accessibility Active · Open Settings" else "✓ Accessibility सक्रिय · सेटिंग्स खोलें"
+        if (isEn) "⚙️ Open Phone Focus Mode Settings" else "⚙️ Phone Focus Mode सेटिंग्स खोलें"
     } else {
-        if (isEn) "🔐 Enable Focus Shield Accessibility Permission" else "🔐 फोकस शील्ड Accessibility अनुमति दें"
+        if (isEn) "⚙️ Open Phone Focus Mode Settings" else "⚙️ Phone Focus Mode सेटिंग्स खोलें"
     }
 }
 

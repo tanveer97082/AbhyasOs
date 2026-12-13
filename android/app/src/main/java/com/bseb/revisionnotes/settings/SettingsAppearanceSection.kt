@@ -33,6 +33,7 @@ internal fun SettingsActivity.themeLabel(mode: AppThemeMode, isEn: Boolean): Str
         AppThemeMode.MIDNIGHT -> if (isEn) "Midnight Slate" else "मिडनाइट स्लेट"
         AppThemeMode.AMOLED_DARK -> if (isEn) "Pitch-Black AMOLED" else "पिच-ब्लैक AMOLED"
         AppThemeMode.CYBER -> if (isEn) "Cyber High-Contrast" else "साइबर हाई-कंट्रास्ट"
+        AppThemeMode.EYE_SHIELD -> if (isEn) "Amber Eye-Shield" else "एम्बर आई-शील्ड"
         AppThemeMode.SYSTEM -> if (isEn) "System Auto" else "सिस्टम ऑटो"
     }
 }
@@ -94,6 +95,7 @@ internal fun SettingsActivity.showThemePickerDialog() {
         AppThemeMode.MIDNIGHT,
         AppThemeMode.AMOLED_DARK,
         AppThemeMode.CYBER,
+        AppThemeMode.EYE_SHIELD,
         AppThemeMode.SYSTEM
     )
     val labels = modes.map { themeLabel(it, isEn) }.toTypedArray()

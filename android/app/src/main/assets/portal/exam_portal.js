@@ -3068,12 +3068,260 @@
     const a = portalGoogleAuth || {};
     return a.configured === true && !a.signedIn;
   }
+  let portalUninstallModalOpen = false;
+  let portalUninstallStatus = '';
+  let portalPendingSetupExpanded = false;
+  let portalRoleViewAs = '';
+
+  function getPortalDeviceOemInfo() {
+    try {
+      const bridge = window.AndroidBridge || window.NativeBridge;
+      if (bridge && typeof bridge.getDeviceOemInfo === 'function') {
+        return JSON.parse(bridge.getDeviceOemInfo() || '{}');
+      }
+    } catch (_e) {}
+    return {};
+  }
+
+  function getPortalUpdateRouterConfig() {
+    try {
+      const bridge = window.AndroidBridge || window.NativeBridge;
+      if (bridge && typeof bridge.getUpdateRouterConfigJson === 'function') {
+        const parsed = JSON.parse(bridge.getUpdateRouterConfigJson() || '{}');
+        if (parsed && typeof parsed === 'object') return parsed;
+      }
+    } catch (_e) {}
+    return { globalOemRouterEnabled: false, stores: {} };
+  }
+
+  function resolveVisiblePortalOemStore() {
+    const cfg = getPortalUpdateRouterConfig();
+    if (!cfg || !cfg.globalOemRouterEnabled) return null;
+    const oem = getPortalDeviceOemInfo();
+    const key = String(oem.oemKey || 'indus');
+    const stores = cfg.stores || {};
+    const store = stores[key] || stores.indus;
+    if (!store || !store.published) return null;
+    const labels = {
+      vivo: 'Vivo V-Appstore',
+      xiaomi: 'Xiaomi GetApps',
+      samsung: 'Samsung Galaxy Store',
+      oppo_realme_oneplus: 'Oppo / Realme App Market',
+      indus: 'Indus Appstore'
+    };
+    return {
+      key: key,
+      label: labels[key] || oem.storeName || 'App Store',
+      url: String(store.url || oem.deepLink || 'market://details?id=com.abhyasos.app'),
+      packageName: String(store.packageName || oem.storePackage || '')
+    };
+  }
+
+  function renderPortalOemStoreBannerHtml() {
+    const visible = resolveVisiblePortalOemStore();
+    if (!visible) return '';
+    return `<section class="countdown-card" style="margin-bottom:10px;">
+      <div class="countdown-head">
+        <div style="min-width:0;">
+          <div class="countdown-kicker">🏪 ${esc(visible.label)}</div>
+          <div class="countdown-sub">${t('App Store update channel is live for your device.', 'आपके डिवाइस के लिए ऐप स्टोर अपडेट उपलब्ध है।')}</div>
+        </div>
+        <button type="button" class="btn btn-primary btn-sm" id="btnPortalOemStoreUpdate" data-oem-pkg="${esc(visible.packageName)}" data-oem-url="${esc(visible.url)}">📲 ${t('Update', 'अपडेट')}</button>
+      </div>
+    </section>`;
+  }
+
+  function getPortalPhoneFocusState() {
+    try {
+      const bridge = window.AndroidBridge || window.NativeBridge;
+      if (bridge && typeof bridge.getPhoneFocusState === 'function') {
+        return JSON.parse(bridge.getPhoneFocusState() || '{}');
+      }
+    } catch (_e) {}
+    return { focusOff: true };
+  }
+
+  function isPortalUninstallActive() {
+    try {
+      const bridge = window.AndroidBridge || window.NativeBridge;
+      if (bridge && typeof bridge.isUninstallProtectionActive === 'function') {
+        return !!bridge.isUninstallProtectionActive();
+      }
+    } catch (_e) {}
+    return false;
+  }
+
+  function sha256HexPortal(str) {
+    if (window.crypto && window.crypto.subtle && typeof TextEncoder !== 'undefined') {
+      return window.crypto.subtle.digest('SHA-256', new TextEncoder().encode(str)).then(function (buf) {
+        return Array.from(new Uint8Array(buf)).map(function (b) {
+          return b.toString(16).padStart(2, '0');
+        }).join('');
+      }).catch(function () { return sha256FallbackPortal(str); });
+    }
+    return Promise.resolve(sha256FallbackPortal(str));
+  }
+
+  function sha256FallbackPortal(ascii) {
+    function rightRotate(v, amount) { return (v >>> amount) | (v << (32 - amount)); }
+    const mathPow = Math.pow;
+    const maxWord = mathPow(2, 32);
+    let result = '';
+    const words = [];
+    const asciiBitLength = ascii.length * 8;
+    const hash = [];
+    const k = [];
+    let primeCounter = 0;
+    const isComposite = {};
+    for (let candidate = 2; primeCounter < 64; candidate++) {
+      if (!isComposite[candidate]) {
+        for (let i = 0; i < 313; i += candidate) isComposite[i] = candidate;
+        hash[primeCounter] = (mathPow(candidate, 0.5) * maxWord) | 0;
+        k[primeCounter++] = (mathPow(candidate, 1 / 3) * maxWord) | 0;
+      }
+    }
+    ascii += '\x80';
+    while ((ascii.length % 64) - 56) ascii += '\x00';
+    for (let i = 0; i < ascii.length; i++) {
+      const j = ascii.charCodeAt(i);
+      words[i >> 2] |= j << (((3 - i) % 4) * 8);
+    }
+    words[words.length] = (asciiBitLength / maxWord) | 0;
+    words[words.length] = asciiBitLength;
+    for (let j = 0; j < words.length;) {
+      const w = words.slice(j, (j += 16));
+      const oldHash = hash.slice(0);
+      for (let i = 0; i < 64; i++) {
+        const w15 = w[i - 15], w2 = w[i - 2];
+        const a = hash[0], e = hash[4];
+        const temp1 = hash[7] + (rightRotate(e, 6) ^ rightRotate(e, 11) ^ rightRotate(e, 25)) + ((e & hash[5]) ^ ((~e) & hash[6])) + k[i] + (w[i] = i < 16 ? w[i] : (w[i - 16] + (rightRotate(w15, 7) ^ rightRotate(w15, 18) ^ (w15 >>> 3)) + w[i - 7] + (rightRotate(w2, 17) ^ rightRotate(w2, 19) ^ (w2 >>> 10))) | 0);
+        const temp2 = (rightRotate(a, 2) ^ rightRotate(a, 13) ^ rightRotate(a, 22)) + ((a & hash[1]) ^ (a & hash[2]) ^ (hash[1] & hash[2]));
+        hash.unshift((temp1 + temp2) | 0);
+        hash[4] = (hash[4] + temp1) | 0;
+        hash.pop();
+      }
+      for (let i = 0; i < 8; i++) hash[i] = (hash[i] + oldHash[i]) | 0;
+    }
+    for (let i = 0; i < 8; i++) {
+      for (let j = 3; j + 1; j--) {
+        const b = (hash[i] >> (j * 8)) & 255;
+        result += (b < 16 ? '0' : '') + b.toString(16);
+      }
+    }
+    return result;
+  }
+
+  function renderPortalPendingSetupCardHtml() {
+    refreshPortalGoogleAuthSync();
+    const a = portalGoogleAuth || {};
+    let dist = '';
+    try {
+      if (window.AndroidBridge && window.AndroidBridge.getStudentIdentityJson) {
+        dist = String(JSON.parse(window.AndroidBridge.getStudentIdentityJson() || '{}').district || '').trim();
+      }
+    } catch (_e) {}
+    if (!dist) dist = String((portalOnboardingDraft && portalOnboardingDraft.studentDistrict) || '').trim();
+    const focusSt = getPortalPhoneFocusState();
+    const guardOn = isPortalUninstallActive();
+    const items = [
+      {
+        icon: '📍',
+        label: t('Add District for Rank List', 'रैंक सूची के लिए ज़िला जोड़ें'),
+        done: !!dist,
+        action: 'open-settings',
+        actionLabel: t('Settings', 'सेटिंग्स')
+      },
+      {
+        icon: '🔐',
+        label: t('Link Cloud Account / Phone', 'क्लाउड अकाउंट / फ़ोन लिंक करें'),
+        done: !!(a.signedIn && (a.email || a.hasPhone)),
+        action: 'open-auth',
+        actionLabel: t('Account', 'खाता')
+      },
+      {
+        icon: '🎯',
+        label: t('Link Phone Focus Mode', 'Phone Focus Mode लिंक करें'),
+        done: !!(focusSt && focusSt.focusOff === false),
+        action: 'open-focus',
+        actionLabel: t('Focus Panel', 'Focus Panel')
+      },
+      {
+        icon: '🔒',
+        label: t('Enable Uninstall Guard', 'Uninstall Guard चालू करें'),
+        done: guardOn,
+        action: 'open-guard',
+        actionLabel: t('Set Up Guard', 'Guard सेट करें')
+      }
+    ];
+    const remaining = items.filter(function (it) { return !it.done; }).length;
+    if (remaining === 0 && !guardOn) return '';
+    return `<section class="countdown-card" style="margin-bottom:10px;">
+      <div class="countdown-head" style="cursor:pointer;" id="btnPortalTogglePendingSetup">
+        <div style="min-width:0;">
+          <div class="countdown-kicker">⏳ ${t('Setup & Protection Checklist', 'सेटअप और सुरक्षा चेकलिस्ट')}</div>
+          <div class="countdown-sub">${remaining > 0 ? `${remaining} ${t('step(s) left', 'चरण शेष')}` : t('All setup steps done · Uninstall Guard active', 'सभी सेटअप पूर्ण · Uninstall Guard चालू')}</div>
+        </div>
+        <button type="button" class="btn btn-sm" id="btnPortalPendingExpandBtn">${portalPendingSetupExpanded ? '▴' : (remaining > 0 ? `${remaining} ▾` : '🛡️ ▾')}</button>
+      </div>
+      ${portalPendingSetupExpanded ? `<div style="margin-top:8px;display:flex;flex-direction:column;gap:6px;">
+        ${items.map(function (it) {
+          return `<div style="display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 9px;border-radius:10px;border:1px solid var(--border);background:var(--bg);">
+            <span style="font-size:12px;font-weight:700;color:var(--ink);">${it.done ? '✅' : it.icon} ${esc(it.label)}</span>
+            ${it.done && it.action !== 'open-guard'
+              ? `<span style="font-size:11px;font-weight:800;color:var(--ok);">Done</span>`
+              : `<button type="button" class="btn btn-sm" data-portal-pending-action="${esc(it.action)}">${esc(it.done ? t('Manage', 'प्रबंधित करें') : it.actionLabel)}</button>`}
+          </div>`;
+        }).join('')}
+      </div>` : ''}
+    </section>`;
+  }
+
+  function renderPortalUninstallModalHtml() {
+    if (!portalUninstallModalOpen) return '';
+    const active = isPortalUninstallActive();
+    const inputSm = 'width:100%;padding:9px 11px;border-radius:10px;border:1.5px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:13px;';
+    return `<div class="onboarding-backdrop" id="portalUninstallBackdrop" style="z-index:1760;">
+      <div class="onboarding-modal" style="max-width:420px;width:100%;">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;">
+          <div style="font-weight:900;font-size:15px;color:var(--ink);">🔒 ${t('Uninstall Protection (Device Admin)', 'Uninstall सुरक्षा (Device Admin)')}</div>
+          <button type="button" class="btn btn-sm" id="btnClosePortalUninstall">✕</button>
+        </div>
+        <div style="padding:8px 10px;border-radius:10px;border:1px solid var(--border);background:var(--bg);font-size:12px;font-weight:800;margin-bottom:10px;color:${active ? 'var(--ok)' : 'var(--warn)'};">
+          ${active ? '🛡️ ' + t('Status: Protected (Admin Approval required to uninstall)', 'स्थिति: सुरक्षित (Uninstall के लिए Admin Approval जरूरी)') : '⚠️ ' + t('Status: Unprotected', 'स्थिति: असुरक्षित')}
+        </div>
+        <p style="font-size:12px;color:var(--muted);margin:0 0 10px;">${t('Device Admin ON hone par normal uninstall block hoga. Hatane ke liye Parent/Admin PIN ya Owner ka 6-digit approval code lagega.', 'Device Admin चालू होने पर सामान्य uninstall रुकेगा। हटाने के लिए PIN या Owner approval code लगेगा।')}</p>
+        ${!active ? `
+          <label style="display:block;font-size:11.5px;font-weight:800;color:var(--muted);margin-bottom:4px;">${t('Set Admin/Parent PIN (4+ digits)', 'Admin/Parent PIN सेट करें (4+ अंक)')}</label>
+          <input type="password" inputmode="numeric" id="inpPortalUninstallPin" placeholder="1234" style="${inputSm}margin-bottom:8px;" />
+          <button type="button" class="btn btn-primary btn-sm" id="btnPortalEnableUninstallGuard" style="width:100%;">🛡️ ${t('Enable Uninstall Protection', 'Uninstall सुरक्षा चालू करें')}</button>
+        ` : `
+          <label style="display:block;font-size:11.5px;font-weight:800;color:var(--muted);margin-bottom:4px;">${t('Enter Admin PIN or 6-digit Owner Code', 'Admin PIN या 6-अंक का Owner कोड डालें')}</label>
+          <input type="text" id="inpPortalUninstallCode" placeholder="${t('PIN or Approval Code', 'PIN या Approval कोड')}" style="${inputSm}margin-bottom:8px;" />
+          <button type="button" class="btn btn-primary btn-sm" id="btnPortalUnlockUninstallGuard" style="width:100%;">🔑 ${t('Verify & Remove Protection', 'सत्यापित करें और सुरक्षा हटाएँ')}</button>
+        `}
+        ${portalUninstallStatus ? `<div style="margin-top:8px;font-size:12px;font-weight:700;color:var(--brand);">${esc(portalUninstallStatus)}</div>` : ''}
+      </div>
+    </div>`;
+  }
+
   function renderPortalRoleFrontPageHtml() {
     refreshPortalGoogleAuthSync();
     const a = portalGoogleAuth || {};
     if (!a.signedIn) return '';
-    const role = a.isAdmin ? 'admin' : String(a.role || 'student');
-    if (role === 'student' || role === 'topper') return '';
+    const baseRole = a.isAdmin ? 'admin' : String(a.role || 'student');
+    if (baseRole === 'student' || baseRole === 'topper') return '';
+    const activeRole = portalRoleViewAs || baseRole;
+    if (activeRole === 'student') {
+      return `<section class="countdown-card" style="margin-bottom:10px;">
+        <div class="countdown-head">
+          <div style="min-width:0;">
+            <div class="countdown-kicker">👁️ ${t('Viewing as Student', 'छात्र व्यू में देख रहे हैं')}</div>
+            <div class="countdown-sub">${esc(a.displayName || a.email || '')} · ${esc(baseRole)}</div>
+          </div>
+          <button type="button" class="btn btn-sm" data-portal-view-as="">↩ ${t('Back to Role', 'Role पर लौटें')}</button>
+        </div>
+      </section>`;
+    }
     const titles = {
       admin: '🛡️ Admin Command Dashboard',
       owner: '👑 Owner Dashboard',
@@ -3081,16 +3329,39 @@
       mentor: '🧭 Mentor Dashboard',
       tester: '🧪 QA Tester Dashboard'
     };
-    const title = titles[role] || (role.indexOf('custom:') === 0 ? '🧩 Custom Role Dashboard' : '📊 Role Dashboard');
+    const title = titles[activeRole] || (activeRole.indexOf('custom:') === 0 ? '🧩 Custom Role Dashboard' : '📊 Role Dashboard');
     const name = a.displayName || a.email || t('Student', 'छात्र');
+    let extraControls = '';
+    if (activeRole === 'tutor') {
+      extraControls = `<div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:8px;">
+        <button type="button" class="btn btn-sm" data-portal-tutor-quiz="physics">⚡ Physics Quiz</button>
+        <button type="button" class="btn btn-sm" data-portal-tutor-quiz="chemistry">🧪 Chemistry Quiz</button>
+        <button type="button" class="btn btn-sm" data-portal-tutor-quiz="biology">🧬 Biology Quiz</button>
+        <button type="button" class="btn btn-sm" data-portal-tutor-quiz="mathematics">📐 Maths Quiz</button>
+      </div>`;
+    } else if (activeRole === 'tester') {
+      extraControls = `<div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:8px;">
+        <button type="button" class="btn btn-sm" id="btnPortalSimulateCrash">🧪 ${t('Simulate Test Crash', 'Test Crash Simulate करें')}</button>
+        <button type="button" class="btn btn-sm" data-portal-view-as="student">🎓 ${t('View as Student', 'Student व्यू')}</button>
+      </div>`;
+    } else if (a.isAdmin || activeRole === 'admin' || activeRole === 'owner') {
+      extraControls = `<div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:8px;">
+        <button type="button" class="btn btn-sm" data-portal-role-admin-tab="users">👥 ${t('Users & Roles', 'यूज़र्स')}</button>
+        <button type="button" class="btn btn-sm" data-portal-role-admin-tab="questions">📚 ${t('Questions', 'प्रश्न')}</button>
+        <button type="button" class="btn btn-sm" data-portal-role-admin-tab="tests">🔴 ${t('Live Tests', 'लाइव टेस्ट')}</button>
+        <button type="button" class="btn btn-sm" data-portal-role-admin-tab="crashes">🔔 ${t('Alerts', 'अलर्ट')}</button>
+        <button type="button" class="btn btn-sm" data-portal-view-as="student">🎓 ${t('View as Student', 'Student व्यू')}</button>
+      </div>`;
+    }
     return `<section class="countdown-card" style="margin-bottom:10px;">
       <div class="countdown-head">
         <div style="min-width:0;">
           <div class="countdown-kicker">${esc(title)}</div>
-          <div class="countdown-sub">${esc(name)} · ${esc(role)}</div>
+          <div class="countdown-sub">${esc(name)} · ${esc(activeRole)}</div>
         </div>
         ${a.isAdmin ? `<button type="button" class="btn btn-primary btn-sm" id="btnPortalOpenAdmin">👑 ${t('Admin Panel', 'एडमिन पैनल')}</button>` : ''}
       </div>
+      ${extraControls}
     </section>`;
   }
   let portalAdminModalOpen = false;
@@ -4219,6 +4490,125 @@
     };
     const btnPortalOpenAdmin = document.getElementById('btnPortalOpenAdmin');
     if (btnPortalOpenAdmin) btnPortalOpenAdmin.onclick = openPortalAdminPanel;
+    document.querySelectorAll('[data-portal-role-admin-tab]').forEach(function (b) {
+      b.onclick = function () {
+        portalAdminTab = this.getAttribute('data-portal-role-admin-tab') || 'users';
+        openPortalAdminPanel();
+      };
+    });
+    document.querySelectorAll('[data-portal-view-as]').forEach(function (b) {
+      b.onclick = function () {
+        portalRoleViewAs = this.getAttribute('data-portal-view-as') || '';
+        if (MODE === 'dashboard') renderDashboard();
+      };
+    });
+    document.querySelectorAll('[data-portal-tutor-quiz]').forEach(function (b) {
+      b.onclick = function () {
+        const sid = this.getAttribute('data-portal-tutor-quiz') || 'biology';
+        launchInTestsTab({ type: 'custom', subjectId: sid, chapterIds: [], mcqCount: 25, shortCount: 0, longCount: 0, durationMin: 25, difficulty: 'board', practiceMode: 'instant' });
+      };
+    });
+    const btnPortalSimulateCrash = document.getElementById('btnPortalSimulateCrash');
+    if (btnPortalSimulateCrash) btnPortalSimulateCrash.onclick = function () {
+      try {
+        if (window.AndroidBridge && window.AndroidBridge.reportWebError) {
+          window.AndroidBridge.reportWebError('QA_SIMULATED_CRASH', 'Simulated tester crash log for admin triage verification');
+        }
+        showActionError(t('Simulated test crash logged.', 'टेस्ट क्रैश लॉग भेजा गया।'));
+      } catch (_e) {}
+    };
+    const btnPortalOemStoreUpdate = document.getElementById('btnPortalOemStoreUpdate');
+    if (btnPortalOemStoreUpdate) btnPortalOemStoreUpdate.onclick = function () {
+      try {
+        const pkg = this.getAttribute('data-oem-pkg') || '';
+        const url = this.getAttribute('data-oem-url') || '';
+        const bridge = window.AndroidBridge || window.NativeBridge;
+        if (bridge && bridge.openOemStoreUpdate) bridge.openOemStoreUpdate(pkg, url);
+      } catch (_e) {}
+    };
+    const btnPortalTogglePendingSetup = document.getElementById('btnPortalTogglePendingSetup');
+    if (btnPortalTogglePendingSetup) btnPortalTogglePendingSetup.onclick = function () {
+      portalPendingSetupExpanded = !portalPendingSetupExpanded;
+      if (MODE === 'dashboard') renderDashboard();
+    };
+    document.querySelectorAll('[data-portal-pending-action]').forEach(function (b) {
+      b.onclick = function () {
+        const act = this.getAttribute('data-portal-pending-action');
+        if (act === 'open-settings' && window.AndroidBridge && window.AndroidBridge.openSettings) {
+          window.AndroidBridge.openSettings();
+        } else if (act === 'open-auth') {
+          portalAuthModalOpen = true;
+          if (MODE === 'dashboard') renderDashboard();
+        } else if (act === 'open-focus' && window.AndroidBridge && window.AndroidBridge.openPhoneFocusSettings) {
+          window.AndroidBridge.openPhoneFocusSettings();
+        } else if (act === 'open-guard') {
+          portalUninstallStatus = '';
+          portalUninstallModalOpen = true;
+          if (MODE === 'dashboard') renderDashboard();
+        }
+      };
+    });
+    const btnPortalOpenUninstallGuard = document.getElementById('btnPortalOpenUninstallGuard');
+    if (btnPortalOpenUninstallGuard) btnPortalOpenUninstallGuard.onclick = function () {
+      portalUninstallStatus = '';
+      portalUninstallModalOpen = true;
+      if (MODE === 'dashboard') renderDashboard();
+    };
+    const btnClosePortalUninstall = document.getElementById('btnClosePortalUninstall');
+    if (btnClosePortalUninstall) btnClosePortalUninstall.onclick = function () {
+      portalUninstallModalOpen = false;
+      if (MODE === 'dashboard') renderDashboard();
+    };
+    const portalUninstallBackdrop = document.getElementById('portalUninstallBackdrop');
+    if (portalUninstallBackdrop) portalUninstallBackdrop.onclick = function (e) {
+      if (e.target === portalUninstallBackdrop) {
+        portalUninstallModalOpen = false;
+        if (MODE === 'dashboard') renderDashboard();
+      }
+    };
+    const btnPortalEnableUninstallGuard = document.getElementById('btnPortalEnableUninstallGuard');
+    if (btnPortalEnableUninstallGuard) btnPortalEnableUninstallGuard.onclick = function () {
+      const pinEl = document.getElementById('inpPortalUninstallPin');
+      const pin = pinEl ? String(pinEl.value || '').trim() : '';
+      if (!/^\d{4,}$/.test(pin)) {
+        portalUninstallStatus = t('Enter a 4+ digit numeric PIN.', 'कम से कम 4 अंक का PIN डालें।');
+        if (MODE === 'dashboard') renderDashboard();
+        return;
+      }
+      const bridge = window.AndroidBridge || window.NativeBridge;
+      if (!bridge || typeof bridge.enableUninstallProtection !== 'function') {
+        portalUninstallStatus = t('Available only in Android app.', 'यह केवल Android ऐप में चलता है।');
+        if (MODE === 'dashboard') renderDashboard();
+        return;
+      }
+      sha256HexPortal('pin:abhyasos-deviceadmin-v1:' + pin).then(function (hash) {
+        const uid = (portalGoogleAuth && portalGoogleAuth.uid) ? String(portalGoogleAuth.uid) : '';
+        bridge.enableUninstallProtection(hash, uid);
+        portalUninstallStatus = t('Opening Device Admin consent screen…', 'Device Admin अनुमति स्क्रीन खुल रही है…');
+        if (MODE === 'dashboard') renderDashboard();
+        window.setTimeout(function () { if (MODE === 'dashboard') renderDashboard(); }, 2500);
+      });
+    };
+    const btnPortalUnlockUninstallGuard = document.getElementById('btnPortalUnlockUninstallGuard');
+    if (btnPortalUnlockUninstallGuard) btnPortalUnlockUninstallGuard.onclick = function () {
+      const codeEl = document.getElementById('inpPortalUninstallCode');
+      const code = codeEl ? String(codeEl.value || '').trim() : '';
+      const bridge = window.AndroidBridge || window.NativeBridge;
+      let ok = false;
+      try {
+        if (bridge && typeof bridge.requestAdminUninstallApproval === 'function') {
+          ok = !!bridge.requestAdminUninstallApproval(code);
+        }
+      } catch (_e) { ok = false; }
+      if (ok) {
+        portalUninstallModalOpen = false;
+        portalUninstallStatus = '';
+        showActionError(t('Uninstall protection removed.', 'Uninstall सुरक्षा हटा दी गई।'));
+      } else {
+        portalUninstallStatus = t('Incorrect PIN or approval code.', 'गलत PIN या approval कोड।');
+      }
+      if (MODE === 'dashboard') renderDashboard();
+    };
     const btnPortalOpenPhoneFocusPanel = document.getElementById('btnPortalOpenPhoneFocusPanel');
     if (btnPortalOpenPhoneFocusPanel) btnPortalOpenPhoneFocusPanel.onclick = function () {
       try {
@@ -4753,9 +5143,12 @@
     studyMedium: studyMedium === 'en' ? 'en' : 'hi',
     enabledSubjects: ['biology', 'physics', 'chemistry', 'mathematics', 'english', 'hindi'],
     themeMode: document.documentElement.getAttribute('data-theme') || 'light',
-    dailyTargetGoal: targetDailyGoal,
-    cardsGoal: portalTargetPlan.cardsGoal || 20,
+    dailyTargetGoal: targetDailyGoal || 10,
+    cardsGoal: portalTargetPlan.cardsGoal || 5,
     chaptersGoal: portalTargetPlan.chaptersGoal || 1,
+    goalCategory: 'board',
+    board: 'BSEB',
+    classLevel: '12',
     aiModelTier: portalAiModelStatus.modelTier
   };
   refreshPortalAiModelStatusFromBridge();
@@ -7639,7 +8032,7 @@
       if (saved === 'light' || saved === 'dark') return saved;
     } catch (_e) {}
     const dt = document.documentElement.getAttribute('data-theme') || '';
-    return ['amoled', 'dark', 'midnight', 'navy', 'forest', 'cyber', 'high-contrast'].includes(dt) ? 'dark' : 'light';
+    return ['amoled', 'dark', 'midnight', 'navy', 'forest', 'cyber', 'eye-shield', 'high-contrast'].includes(dt) ? 'dark' : 'light';
   }
   let cbtExamThemePortal = loadCbtExamThemePortal();
   function saveCbtExamThemePortal(mode) {
@@ -9232,7 +9625,9 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
 
     let html = '<div class="dash-ambient-canvas">';
     html += renderPortalRoleFrontPageHtml();
+    html += renderPortalOemStoreBannerHtml();
     html += renderPortalCommunityBannersHtml();
+    html += renderPortalPendingSetupCardHtml();
 
     // 1. Live Subject-Wise BSEB Class 12 Board Exam 2027 Countdown Card
     html += `
@@ -9269,14 +9664,22 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
     // Native Android Focus Panel launch (Digital Wellbeing Focus Mode).
     // Custom Reels/Shorts accessibility blocker removed — blocking is
     // handled by Android's built-in Focus, opened via the native bridge.
+    const focusStateNow = getPortalPhoneFocusState();
+    const uninstallActiveNow = isPortalUninstallActive();
+    const focusStatusPill = focusStateNow && focusStateNow.focusOff === false
+      ? `<span style="font-size:10.5px;font-weight:800;color:var(--ok);">● ${t('Focus ON', 'Focus चालू')}</span>`
+      : `<span style="font-size:10.5px;font-weight:800;color:var(--muted);">○ ${t('Focus OFF', 'Focus बंद')}</span>`;
     html += `
       <section class="countdown-card" style="margin-bottom:10px;">
         <div class="countdown-head">
           <div style="min-width:0;">
-            <div class="countdown-kicker">📱 ${t('Phone Focus Mode Sync', 'फ़ोन फ़ोकस मोड सिंक')}</div>
+            <div class="countdown-kicker">📱 ${t('Phone Focus Mode Sync', 'फ़ोन फ़ोकस मोड सिंक')} · ${focusStatusPill}</div>
             <div class="countdown-sub">${t('Distracting apps block karne ke liye phone ke native Focus panel me Focus ON karo.', 'फ़ोन के नेटिव Focus पैनल में Focus ON करें।')}</div>
           </div>
-          <button type="button" class="btn btn-primary btn-sm" id="btnPortalOpenPhoneFocusPanel">⚙️ ${t('Open Phone Focus Panel', 'Phone Focus Panel खोलें')}</button>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            <button type="button" class="btn btn-primary btn-sm" id="btnPortalOpenPhoneFocusPanel">⚙️ ${t('Focus Panel', 'Focus Panel')}</button>
+            <button type="button" class="btn btn-sm" id="btnPortalOpenUninstallGuard">${uninstallActiveNow ? '🛡️ Guard ON' : '🔒 Guard'}</button>
+          </div>
         </div>
       </section>
     `;
@@ -9606,6 +10009,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
     html += renderPortalLiveSyllabusModalHtml();
     html += renderPortalAuthModalHtml();
     html += renderPortalAdminModalHtml();
+    html += renderPortalUninstallModalHtml();
     html += renderPortalOnboardingWizardHtml();
     document.getElementById('app').innerHTML = html;
     bindDashboardEvents();
@@ -9867,11 +10271,14 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
     if (!chHost && !trendHost) return;
     const activeThemeAttr = normalizePortalThemeId(document.documentElement.getAttribute('data-theme') || 'light');
     const isCyber = activeThemeAttr === 'cyber';
+    const isEyeShield = activeThemeAttr === 'eye-shield';
     const isAmoled = activeThemeAttr === 'amoled';
     const isMidnight = activeThemeAttr === 'midnight';
     const pal = isCyber
-      ? { ink: '#FFFFFF', muted: '#E5E7EB', grid: '#3F3F46', track: '#141419', trackStroke: '#FACC15', brand: '#FACC15', ok: '#4ADE80', warn: '#FACC15', danger: '#EF4444', dotStroke: '#050505' }
-      : isAmoled
+      ? { ink: '#FFFFFF', muted: '#D4D4D8', grid: '#27272A', track: '#141419', trackStroke: '#FACC15', brand: '#FACC15', ok: '#22D3EE', warn: '#FACC15', danger: '#F43F5E', dotStroke: '#050505' }
+      : isEyeShield
+        ? { ink: '#F5EFE6', muted: '#C9BDA6', grid: '#262118', track: '#1A1712', trackStroke: '#262118', brand: '#D97706', ok: '#F59E0B', warn: '#F59E0B', danger: '#B91C1C', dotStroke: '#080705' }
+        : isAmoled
         ? { ink: '#FFFFFF', muted: '#A1A1AA', grid: '#1F1F23', track: '#14161A', trackStroke: '#1F1F23', brand: '#10B981', ok: '#10B981', warn: '#F59E0B', danger: '#EF4444', dotStroke: '#000000' }
         : isMidnight
           ? { ink: '#F8FAFC', muted: '#94A3B8', grid: '#1E293B', track: '#1B2742', trackStroke: '#1E293B', brand: '#38BDF8', ok: '#34D399', warn: '#FBBF24', danger: '#F87171', dotStroke: '#0B1120' }
@@ -14077,14 +14484,18 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
     'abhyas-light': { statusBarHex: '#FFFFFF', isLight: true },
     editorial: { statusBarHex: '#FAF8F5', isLight: true },
     sepia: { statusBarHex: '#F4ECD8', isLight: true },
-    midnight: { statusBarHex: '#0B1120', isLight: false }
+    midnight: { statusBarHex: '#0B1120', isLight: false },
+    cyber: { statusBarHex: '#050505', isLight: false },
+    'eye-shield': { statusBarHex: '#080705', isLight: false }
   };
 
   function normalizePortalThemeId(raw) {
     const clean = String(raw || '').trim().toLowerCase();
-    if (clean === 'abhyas-dark' || clean === 'amoled' || clean === 'cyber' || clean === 'forest' || clean === 'dark' || clean === 'high-contrast') {
+    if (clean === 'abhyas-dark' || clean === 'amoled' || clean === 'forest' || clean === 'dark' || clean === 'high-contrast') {
       return 'abhyas-dark';
     }
+    if (clean === 'cyber') return 'cyber';
+    if (clean === 'eye-shield' || clean === 'eye_shield' || clean === 'eyeshield') return 'eye-shield';
     if (clean === 'abhyas-light' || clean === 'light') {
       return 'abhyas-light';
     }
@@ -14104,7 +14515,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
     root.style.colorScheme = meta.isLight ? 'light' : 'dark';
     if (body) {
       body.setAttribute('data-theme', resolved);
-      ['theme-abhyas-dark', 'theme-abhyas-light', 'theme-editorial', 'theme-light', 'theme-sepia', 'theme-midnight', 'theme-amoled', 'theme-cyber', 'dark', 'light'].forEach((cls) => {
+      ['theme-abhyas-dark', 'theme-abhyas-light', 'theme-editorial', 'theme-light', 'theme-sepia', 'theme-midnight', 'theme-amoled', 'theme-cyber', 'theme-eye-shield', 'dark', 'light'].forEach((cls) => {
         body.classList.remove(cls);
       });
       body.classList.add('theme-' + resolved);

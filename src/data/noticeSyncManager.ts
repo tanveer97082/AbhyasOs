@@ -17,7 +17,7 @@ export interface NoticeSyncResult {
 const MIN_OFFICIAL_DATE = '2026-09-01';
 const CACHED_NOTICES_STORAGE_KEY = 'bseb_2027_official_notices_cache_v2';
 const REMOTE_OFFICIAL_FEED_URL =
-  'https://raw.githubusercontent.com/tanveer97082/Bihar-board-notes-pro/main/public/notes_data/bseb_2027_notices.json';
+  'https://raw.githubusercontent.com/tanveer97082/AbhyasOs/main/public/notes_data/bseb_2027_notices.json';
 
 const OFFICIAL_BSEB_HOSTS = [
   'biharboardonline.bihar.gov.in',

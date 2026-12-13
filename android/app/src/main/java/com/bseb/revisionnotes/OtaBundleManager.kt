@@ -42,7 +42,7 @@ data class OtaSyncResult(
 object OtaBundleManager {
 
     private const val REPO_OWNER = "tanveer97082"
-    private const val REPO_NAME = "Bihar-board-notes-pro"
+    private const val REPO_NAME = "AbhyasOs"
     private const val REPO_BRANCH = "main"
     private const val MANIFEST_URL =
         "https://raw.githubusercontent.com/$REPO_OWNER/$REPO_NAME/$REPO_BRANCH/ota_manifest.json"
@@ -187,6 +187,9 @@ object OtaBundleManager {
             val manifestText = fetchTextHttps(MANIFEST_URL)
             val manifest = JSONObject(manifestText)
             val remoteVersion = manifest.optString("bundleVersion").trim()
+            manifest.optJSONObject("updateRouter")?.let { routerObj ->
+                AppPreferences.setUpdateRouterJson(context, routerObj.toString())
+            }
             val filesArr = manifest.optJSONArray("files")
                 ?: return OtaSyncResult(
                     status = OtaSyncResult.Status.FAILED,

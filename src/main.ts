@@ -331,8 +331,8 @@ const SEEN_NOTICES_KEY = 'bseb_seen_notices_v1';
 const DL_EBOOKS_KEY = 'bseb_downloaded_ebooks_v1';
 const SEEN_HISTORY_KEY = 'bseb_seen_history_v1';
 const ONBOARDING_DONE_KEY = 'bseb_onboarding_done';
-const GITHUB_LATEST_API = 'https://api.github.com/repos/tanveer97082/Bihar-board-notes-pro/releases/latest';
-const GITHUB_RELEASES_WEB_URL = 'https://github.com/tanveer97082/Bihar-board-notes-pro/releases/latest';
+const GITHUB_LATEST_API = 'https://api.github.com/repos/tanveer97082/AbhyasOs/releases/latest';
+const GITHUB_RELEASES_WEB_URL = 'https://github.com/tanveer97082/AbhyasOs/releases/latest';
 
 // ==================== SMART ANTI-REPETITION HISTORY ENGINE ====================
 type SeenHistoryMap = Record<string, number>;
@@ -25013,7 +25013,7 @@ function bindEvents(): void {
     state.updateChecking = true;
     state.latestRelease = null;
     state.updateStatusText = ui(
-      'Checking github.com/tanveer97082/Bihar-board-notes-pro...',
+      'Checking github.com/tanveer97082/AbhyasOs...',
       'GitHub रिलीज़ जांचा जा रहा है...',
     );
     renderApp();

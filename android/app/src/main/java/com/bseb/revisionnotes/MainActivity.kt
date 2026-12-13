@@ -1658,6 +1658,10 @@ class MainActivity : AppCompatActivity() {
         }.toString()
 
         @JavascriptInterface
+        fun getUpdateRouterConfigJson(): String =
+            AppPreferences.getUpdateRouterJson(this@MainActivity).ifBlank { "{}" }
+
+        @JavascriptInterface
         fun getAppVersionInfo(): String = bridgeGetAppVersionInfo()
 
         @JavascriptInterface

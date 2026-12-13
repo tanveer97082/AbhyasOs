@@ -959,7 +959,7 @@ internal fun MainActivity.fetchOrFallbackBsebNoticesJson(): String {
 
     // 1. Live verified BSEB 2027 official repository feed (CORS-free native HTTPS)
     val remoteFeedUrl =
-        "https://raw.githubusercontent.com/tanveer97082/Bihar-board-notes-pro/main/public/notes_data/bseb_2027_notices.json"
+        "https://raw.githubusercontent.com/tanveer97082/AbhyasOs/main/public/notes_data/bseb_2027_notices.json"
     val fetched = runCatching {
         val conn = openHttpsWithAllowlistRedirects(
             startUrl = remoteFeedUrl,

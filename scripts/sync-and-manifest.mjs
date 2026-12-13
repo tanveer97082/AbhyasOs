@@ -149,6 +149,17 @@ function verifyPortalParity() {
   // 5. Diagram-safe luminance PDF night mode.
   requireIn('portal/exam_portal.css', portalCss, 'hue-rotate(180deg)');
   requireIn('src/styles/*.css', styleFiles, 'hue-rotate(180deg)');
+
+  // 6. Cyber + Amber Eye-Shield themes in both portal and src.
+  requireIn('portal/exam_portal.css', portalCss, 'html[data-theme="eye-shield"]');
+  requireIn('src/styles/*.css', styleFiles, 'html[data-theme="eye-shield"]');
+  requireIn('portal/exam_portal.js', portalJs, "if (clean === 'cyber') return 'cyber'");
+
+  // 7. OEM store router + DeviceAdmin uninstall guard in both portal and src.
+  requireIn('portal/exam_portal.js', portalJs, 'openOemStoreUpdate');
+  requireIn('src/main.ts', srcMain, 'openOemStoreUpdate');
+  requireIn('portal/exam_portal.js', portalJs, 'enableUninstallProtection');
+  requireIn('src/main.ts', srcMain, 'enableUninstallProtection');
 }
 
 function syncOrCheckPublicNotes() {
@@ -270,8 +281,13 @@ function syncOrCheckOtaManifest() {
     return { bundleVersion: existing.bundleVersion, fileCount: freshFiles.length, changed: false };
   }
 
-  // Determine whether file hashes changed relative to existing manifest
-  let changed = !existing || !Array.isArray(existing.files) || existing.files.length !== freshFiles.length;
+  // Determine whether file hashes or updateRouter mirror changed relative to existing manifest
+  const nextRouterMirror = loadUpdateRouterMirror();
+  let changed =
+    !existing ||
+    !Array.isArray(existing.files) ||
+    existing.files.length !== freshFiles.length ||
+    JSON.stringify(existing.updateRouter || null) !== JSON.stringify(nextRouterMirror);
   if (!changed) {
     const prevMap = new Map(existing.files.map((f) => [f.path, f.sha256]));
     for (const f of freshFiles) {
@@ -300,10 +316,10 @@ function syncOrCheckOtaManifest() {
     tagline: 'Science & Entrance Operating System',
     bundleVersion: nextVersion,
     generatedAt: new Date().toISOString().replace(/\.\d{3}Z$/, 'Z'),
-    repo: 'tanveer97082/Bihar-board-notes-pro',
+    repo: 'tanveer97082/AbhyasOs',
     branch: 'main',
     fileCount: freshFiles.length,
-    updateRouter: loadUpdateRouterMirror(),
+    updateRouter: nextRouterMirror,
     files: freshFiles,
   };
 

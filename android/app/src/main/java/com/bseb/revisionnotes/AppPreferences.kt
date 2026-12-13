@@ -110,6 +110,7 @@ object AppPreferences {
     internal const val KEY_READY_APK_TAG = "ready_apk_tag"
     internal const val KEY_OTA_BUNDLE_VERSION = "ota_bundle_version"
     internal const val KEY_OTA_LAST_SYNCED_MS = "ota_last_synced_ms"
+    internal const val KEY_UPDATE_ROUTER_JSON = "ota_update_router_json_v1"
     internal const val KEY_SAVED_APK_VERSION_CODE = "saved_apk_version_code"
     internal const val KEY_STUDY_MEDIUM = "study_medium"
     internal const val KEY_ACTIVE_LANGUAGE_SUBJECT = "active_language_subject"
@@ -426,6 +427,13 @@ object AppPreferences {
 
     fun setOtaLastSyncedMs(context: Context, timestampMs: Long) {
         prefs(context).edit().putLong(KEY_OTA_LAST_SYNCED_MS, timestampMs).apply()
+    }
+
+    fun getUpdateRouterJson(context: Context): String =
+        prefs(context).getString(KEY_UPDATE_ROUTER_JSON, "").orEmpty()
+
+    fun setUpdateRouterJson(context: Context, json: String) {
+        prefs(context).edit().putString(KEY_UPDATE_ROUTER_JSON, json.trim()).apply()
     }
 
     fun getSavedApkVersionCode(context: Context): Int =

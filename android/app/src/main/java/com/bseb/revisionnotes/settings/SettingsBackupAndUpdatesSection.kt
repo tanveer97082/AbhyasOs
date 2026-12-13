@@ -435,7 +435,7 @@ internal fun SettingsActivity.runManualUpdateCheck() {
     binding.cardUpdates.btnCheckUpdates.isEnabled = false
     binding.cardUpdates.btnCheckUpdates.text = "Checking..."
     binding.cardUpdates.tvUpdateStatus.visibility = View.VISIBLE
-    binding.cardUpdates.tvUpdateStatus.text = "Contacting github.com/tanveer97082/Bihar-board-notes-pro..."
+    binding.cardUpdates.tvUpdateStatus.text = "Contacting github.com/tanveer97082/AbhyasOs..."
     binding.cardUpdates.layoutReleaseDetails.visibility = View.GONE
 
     lifecycleScope.launch {

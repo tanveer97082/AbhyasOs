@@ -1460,12 +1460,16 @@ const state = {
     noteStatusToast: '',
     mentorModalOpen: false,
     mentorLoading: false,
+    mentorStudentsLoaded: false,
+    mentorStudentsAttempted: false,
     mentorDistrictFilter: 'all',
     mentorStudents: [] as MentorDistrictStudent[],
     mentorError: '',
     adminModalOpen: false,
     adminTab: 'users' as 'users' | 'questions' | 'megatest' | 'alerts' | 'aigen' | 'uninstall' | 'cloudotp' | 'studio' | 'roles' | 'crashes',
     adminLoading: false,
+    adminUsersLoaded: false,
+    adminUsersAttempted: false,
     adminError: '',
     adminEmailFilter: '',
     adminDistrictFilter: 'all',
@@ -6923,12 +6927,33 @@ function renderRoleFrontPageHtml(role: string): string {
       : 'Offline bundled';
   const kpiCell = (val: string, lbl: string) =>
     `<div class="dash-kpi-cell"><div class="dash-kpi-val">${esc(val)}</div><div class="dash-kpi-lbl">${esc(lbl)}</div></div>`;
+  const kpiSkeletonCell = (lbl: string) =>
+    `<div class="dash-kpi-cell"><div class="dash-kpi-val"><span class="kpi-skeleton" role="status" aria-label="${esc(ui('Loading', 'लोड हो रहा है'))}"></span></div><div class="dash-kpi-lbl">${esc(lbl)}</div></div>`;
   const adminTabBtn = (tab: string, label: string) =>
     `<button type="button" class="btn btn-sm" data-role-admin-tab="${esc(tab)}">${esc(label)}</button>`;
   let body = '';
   if (role === 'owner') {
+    const canFetchAdminUsers = state.fb.profile?.role === 'admin';
+    if (
+      canFetchAdminUsers &&
+      !state.fb.adminLoading &&
+      !state.fb.adminUsersLoaded &&
+      !state.fb.adminUsersAttempted
+    ) {
+      queueMicrotask(() => {
+        if (!state.fb.adminLoading && !state.fb.adminUsersLoaded && !state.fb.adminUsersAttempted) {
+          void loadAdminUsersPageAt(0);
+        }
+      });
+    }
+    const studentsLoading =
+      state.fb.adminLoading ||
+      (canFetchAdminUsers && !state.fb.adminUsersLoaded && !state.fb.adminUsersAttempted);
+    const studentsKpi = studentsLoading
+      ? kpiSkeletonCell('Students (loaded page)')
+      : kpiCell(String(state.fb.adminUsers.length), 'Students (loaded page)');
     body = `
-      <div class="dash-kpi-grid-4">${kpiCell(String(state.fb.adminUsers.length || '—'), 'Students (loaded page)')}${kpiCell(String(pendingUninstall), 'Pending Uninstall Approvals')}${kpiCell(String(openCrashes), 'Open Crash Reports')}${kpiCell(waOn ? 'ON' : 'OFF', 'WhatsApp OTP')}</div>
+      <div class="dash-kpi-grid-4">${studentsKpi}${kpiCell(String(pendingUninstall), 'Pending Uninstall Approvals')}${kpiCell(String(openCrashes), 'Open Crash Reports')}${kpiCell(waOn ? 'ON' : 'OFF', 'WhatsApp OTP')}</div>
       <div class="settings-card"><h3>✅ ${ui('Pending Approvals', 'Pending Approvals')}</h3>
         <p class="fb-cell-sub">🔒 Uninstall Requests: <strong>${pendingUninstall}</strong> · 🐞 Crash Reports: <strong>${openCrashes}</strong></p>
         <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;">${adminTabBtn('uninstall', '🔒 Uninstall Control')}${adminTabBtn('crashes', '🐞 Crash Vault')}${adminTabBtn('users', '👥 Users & Roles')}</div></div>
@@ -6990,8 +7015,27 @@ function renderRoleFrontPageHtml(role: string): string {
       }))
       .filter((t) => t.pct < 60)
       .slice(0, 6);
+    const canFetchMentor = state.fb.profile?.role === 'mentor' || state.fb.profile?.role === 'admin';
+    if (
+      canFetchMentor &&
+      !state.fb.mentorLoading &&
+      !state.fb.mentorStudentsLoaded &&
+      !state.fb.mentorStudentsAttempted
+    ) {
+      queueMicrotask(() => {
+        if (!state.fb.mentorLoading && !state.fb.mentorStudentsLoaded && !state.fb.mentorStudentsAttempted) {
+          void refreshMentorDistrictRoster();
+        }
+      });
+    }
+    const mentorStudentsLoading =
+      state.fb.mentorLoading ||
+      (canFetchMentor && !state.fb.mentorStudentsLoaded && !state.fb.mentorStudentsAttempted);
+    const assignedStudentsKpi = mentorStudentsLoading
+      ? kpiSkeletonCell('Assigned Students')
+      : kpiCell(String(mentors.length), 'Assigned Students');
     body = `
-      <div class="dash-kpi-grid-4">${kpiCell(String(mentors.length || '—'), 'Assigned Students')}${kpiCell(String(lowStreak), 'Low-Streak Alerts')}${kpiCell(String(weakTopics.length), 'Weak Topics Flagged')}${kpiCell(state.digitalWellbeingReport ? `${state.digitalWellbeingReport.focusIndex24h}/100` : '—', 'Batch Focus Index')}</div>
+      <div class="dash-kpi-grid-4">${assignedStudentsKpi}${kpiCell(String(lowStreak), 'Low-Streak Alerts')}${kpiCell(String(weakTopics.length), 'Weak Topics Flagged')}${kpiCell(state.digitalWellbeingReport ? `${state.digitalWellbeingReport.focusIndex24h}/100` : '—', 'Batch Focus Index')}</div>
       <div class="settings-card"><h3>⚠️ ${ui('Low-Streak / High-Distraction Alerts', 'Alerts')}</h3>
         <p class="fb-cell-sub">${mentors.length ? (lowStreak ? `${lowStreak} student(s) kam streak par hain — batch list se check karo.` : 'Sab students consistent hain. ✓') : ui('Batch load karne ke liye mentor roster refresh karo.', 'Batch roster load करें।')}</p>
         <button type="button" class="btn btn-sm" id="btnLoadMentorBatch">🔄 ${ui('Load / Refresh Batch', 'Batch Refresh करें')}</button></div>
@@ -7033,7 +7077,8 @@ function renderRoleFrontPageHtml(role: string): string {
     mentor: '🧭 Mentor Dashboard',
     tester: '🧪 QA Tester Dashboard',
   };
-  return `<div class="portal-wrap dash-ambient-canvas"><section class="countdown-card" style="margin-bottom:12px;"><div class="countdown-head"><div class="countdown-title">${esc(titles[role] || 'Dashboard')}</div><div class="countdown-date-meta">${esc(frontRoleLabel(role))}</div></div></section>${body}</div>`;
+  const acctMeta = state.fb.profile?.email ? `<div class="countdown-sub">${esc(state.fb.profile.email)}</div>` : '';
+  return `<div class="portal-wrap dash-ambient-canvas"><section class="countdown-card" style="margin-bottom:12px;"><div class="countdown-head"><div><div class="countdown-title">${esc(titles[role] || 'Dashboard')}</div>${acctMeta}</div></div></section>${body}</div>`;
 }
 
 function renderDashboardTabHtml(): string {
@@ -8740,8 +8785,8 @@ function printTestSessionAsA4Paper(session: ActiveTestSession): void {
     .join('');
 
   host.innerHTML = `
-    <div class="${isUrdu ? 'rtl-urdu' : ''}" ${isUrdu ? 'dir="rtl" lang="ur"' : ''} style="background:#FFFFFF;color:#0F172A;font-size:${isUrdu ? '14px' : '11.2px'};line-height:${isUrdu ? '1.95' : '1.42'};">
-      <div style="border:1.5px solid #0F172A;padding:8px 12px;text-align:center;margin-bottom:10px;">
+    <div class="${isUrdu ? 'rtl-urdu' : ''}" ${isUrdu ? 'dir="rtl" lang="ur"' : ''} style="background:#FFFFFF;color:#000000;color-scheme:light only;font-size:${isUrdu ? '14px' : '11.2px'};line-height:${isUrdu ? '1.95' : '1.42'};">
+      <div style="border:1.5px solid #000000;padding:8px 12px;text-align:center;margin-bottom:10px;background:#FFFFFF;color:#000000;">
         <div style="font-size:12.5px;font-weight:800;letter-spacing:0.4px;">BIHAR SCHOOL EXAMINATION BOARD (BSEB), PATNA — INTERMEDIATE CLASS 12</div>
         <div style="font-size:14.5px;font-weight:800;margin-top:3px;">${esc(session.title)}</div>
         <div style="display:flex;justify-content:space-between;font-size:10.8px;font-weight:700;border-top:1px solid #94A3B8;margin-top:6px;padding-top:5px;">
@@ -8784,8 +8829,8 @@ function printTestSessionAsA4Paper(session: ActiveTestSession): void {
             }</div>${longHtml}`
           : ''
       }
-      <div style="page-break-before:always;break-before:page;padding-top:4px;">
-        <div style="border:1.5px solid #0F172A;padding:6px 10px;text-align:center;font-weight:800;font-size:12.5px;margin-bottom:8px;">
+      <div style="page-break-before:always;break-before:page;padding-top:4px;background:#FFFFFF;color:#000000;">
+        <div style="border:1.5px solid #000000;padding:6px 10px;text-align:center;font-weight:800;font-size:12.5px;margin-bottom:8px;color:#000000;">
           ${isUrdu ? 'آفیشل جوابی کلید اور ماڈل نکات (Answer Key &amp; Marking Scheme)' : 'OFFICIAL ANSWER KEY &amp; MODEL MARKING SCHEME'} — ${esc(session.title)}
         </div>
         ${
@@ -11737,7 +11782,7 @@ function applyViewAsPerspective(id: string): void {
   renderApp();
 }
 
-function renderViewAsPillHtml(): string {
+function renderViewAsPillHtml(placement: 'inline' | 'floating' = 'floating'): string {
   const realRole = getRealPrivilegedRole();
   if (!realRole) return '';
   const activeId = readViewAsPerspectiveId();
@@ -11750,11 +11795,13 @@ function renderViewAsPillHtml(): string {
     : customActive
       ? `${String(customActive.icon || '🎭')} ${String(customActive.name || customActive.roleId || 'Custom Role')}`
       : realRole === 'admin'
-      ? '👑 Owner/Admin (Real)'
-      : '🧪 QA Tester (Real)';
+        ? isOwnerFrontProfile()
+          ? '👑 Owner'
+          : '🛡️ Admin'
+        : '🧪 QA Tester';
   return `
-    <div class="viewas-pill-wrap no-print" id="viewAsPillWrap">
-      <button type="button" class="viewas-pill" id="btnViewAsPill" aria-expanded="false" aria-haspopup="true" title="${ui('Switch simulated View As role (test only — real profile untouched)', 'सिम्युलेटेड रोल बदलें (टेस्ट मात्र)')}">🧪 ${ui('View As:', 'ऐसे देखें:')} ${esc(activeLabel)}</button>
+    <div class="viewas-pill-wrap ${placement === 'inline' ? 'is-inline' : 'is-floating'} no-print" id="viewAsPillWrap">
+      <button type="button" class="viewas-pill" id="btnViewAsPill" aria-expanded="false" aria-haspopup="true" title="${ui('Switch simulated View As role (test only — real profile untouched)', 'सिम्युलेटेड रोल बदलें (टेस्ट मात्र)')}">👁️ ${ui('View As:', 'देखें:')} ${esc(activeLabel)} <span aria-hidden="true">▾</span></button>
       <div class="viewas-pill-menu" id="viewAsPillMenu" hidden role="menu">
         ${VIEW_AS_PERSPECTIVES.map(
           (p) => `<button type="button" role="menuitem" class="viewas-pill-item ${p.id === activeId ? 'active' : ''}" data-set-view-as-perspective="${esc(p.id)}">${esc(p.labelEn)}</button>`
@@ -16050,13 +16097,13 @@ function renderNavDrawerHtml(): string {
           </button>
 
           <div class="nav-drawer-row-toggle">
-            <button type="button" id="btnNavDrawerOpenTutor" style="display:flex;align-items:center;gap:10px;background:none;border:none;color:inherit;font:inherit;font-size:13.4px;font-weight:700;cursor:pointer;padding:0;text-align:left;flex:1;min-width:0;">
+            <button type="button" id="btnNavDrawerOpenTutor" class="nav-drawer-ai-open-btn">
               <span class="nav-drawer-ico nav-drawer-ai-ico">${renderCleanAiIconSvg(16)}</span>
-              <span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${ui('Floating AI Tutor', 'फ़्लोटिंग AI ट्यूटर')}</span>
+              <span class="nav-drawer-ai-open-label">${ui('Floating AI Tutor', 'फ़्लोटिंग AI ट्यूटर')}</span>
             </button>
             <label class="toggle-switch" title="${ui('Enable Floating AI Tutor Bubble', 'फ़्लोटिंग AI ट्यूटर चालू/बंद करें')}">
-              <input type="checkbox" id="switchNavDrawerFloatingAi" ${state.settings.floatingAiBubbleEnabled || state.floatingAiOpen ? 'checked' : ''} />
-              <span class="toggle-slider"></span>
+              <input type="checkbox" role="switch" id="switchNavDrawerFloatingAi" aria-label="${ui('Enable Floating AI Tutor Bubble', 'फ़्लोटिंग AI ट्यूटर चालू/बंद करें')}" aria-checked="${state.settings.floatingAiBubbleEnabled || state.floatingAiOpen ? 'true' : 'false'}" ${state.settings.floatingAiBubbleEnabled || state.floatingAiOpen ? 'checked' : ''} />
+              <span class="toggle-slider" aria-hidden="true"></span>
             </label>
           </div>
 
@@ -16609,9 +16656,9 @@ function exportHistoryScorecardPdf(entryId: string): void {
       : '';
 
   const scorecardHtml = `
-    <div class="preview-page" style="background:#FFFFFF;color:#0F172A;font-family:system-ui,-apple-system,sans-serif;padding:13mm 14mm;width:210mm;min-height:296.5mm;box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between;line-height:1.42;">
+    <div class="preview-page" style="background:#FFFFFF;color:#000000;color-scheme:light only;font-family:system-ui,-apple-system,sans-serif;padding:13mm 14mm;width:210mm;min-height:296.5mm;box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between;line-height:1.42;">
       <div>
-        <div style="border:2px solid #0F172A;border-radius:10px;padding:12px 14px;margin-bottom:12px;background:#F8FAFC;">
+        <div style="border:2px solid #000000;border-radius:10px;padding:12px 14px;margin-bottom:12px;background:#F8FAFC;color:#000000;">
           <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
             <div style="font-size:10px;font-weight:900;letter-spacing:0.6px;color:#0F4C5C;">BSEB CLASS 12 TOPPER STUDIO — OFFICIAL PERFORMANCE SCORECARD</div>
             <span style="font-size:9.5px;font-weight:800;padding:2px 8px;border-radius:99px;background:#0F4C5C;color:#FFFFFF;">${esc(entry.modeLabel || 'CBT Exam')}</span>
@@ -16714,7 +16761,7 @@ function exportHistoryScorecardPdf(entryId: string): void {
   const bridge = getNativeBridge();
   if (bridge && typeof bridge.saveSilentPdf === 'function') {
     try {
-      bridge.saveSilentPdf(`<!DOCTYPE html><html><head><meta charset="utf-8"><title>${esc(entry.title)}</title><style>@page{size:A4 portrait;margin:0;}*{box-sizing:border-box;}body{font-family:system-ui,-apple-system,sans-serif;background:#fff;color:#0f172a;margin:0;padding:0;line-height:1.42;}.preview-page{width:210mm;min-height:296.5mm;padding:13mm 14mm;background:#fff;display:flex;flex-direction:column;justify-content:space-between;page-break-after:always;}.preview-page:last-child{page-break-after:auto;}</style></head><body>${scorecardHtml}</body></html>`, safeName);
+      bridge.saveSilentPdf(`<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="color-scheme" content="light only"><title>${esc(entry.title)}</title><style>:root{color-scheme:light only;}@page{size:A4 portrait;margin:0;}*{box-sizing:border-box;}html,body{font-family:system-ui,-apple-system,sans-serif;background:#FFFFFF !important;color:#000000 !important;margin:0;padding:0;line-height:1.42;-webkit-print-color-adjust:exact;print-color-adjust:exact;}.preview-page{width:210mm;min-height:296.5mm;padding:13mm 14mm;background:#FFFFFF !important;color:#000000 !important;display:flex;flex-direction:column;justify-content:space-between;page-break-after:always;}.preview-page:last-child{page-break-after:auto;}</style></head><body>${scorecardHtml}</body></html>`, safeName);
       triggerCompletionPop(ui('📥 Saving A4 Scorecard PDF…', '📥 A4 स्कोरकार्ड PDF सहेजा जा रहा है…'));
       return;
     } catch {
@@ -17614,17 +17661,18 @@ function buildFormulaPocketA4PrintHtml(
     )
     .join('');
 
-  return `<!DOCTYPE html><html lang="${isUrdu ? 'ur' : useEn ? 'en' : 'hi'}"><head><meta charset="utf-8" />
+  return `<!DOCTYPE html><html lang="${isUrdu ? 'ur' : useEn ? 'en' : 'hi'}"><head><meta charset="utf-8" /><meta name="color-scheme" content="light only" />
     <title>${esc(subjectTitle)} — 1-Page Exam-Day Formula Pocket Sheet</title>
     <style>
-      @page { size: A4 portrait; margin: 6.5mm; }
+      :root { color-scheme: light only; }
+      @page { size: A4 portrait; margin: 8mm; }
       * { box-sizing: border-box; }
-      body { margin: 0; padding: 5mm; background: #FFFFFF !important; color: #0F172A !important; font-family: ${isUrdu ? "'Noto Nastaliq Urdu', 'Noto Naskh Arabic', serif" : "'Noto Sans Devanagari', 'Segoe UI', Arial, sans-serif"}; font-size: ${isUrdu ? '12.5pt' : '8.6pt'}; line-height: ${isUrdu ? '2.05' : '1.3'}; }
+      html, body { margin: 0; padding: 3mm; background: #FFFFFF !important; color: #000000 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; font-family: ${isUrdu ? "'Noto Nastaliq Urdu', 'Noto Naskh Arabic', serif" : "'Noto Sans Devanagari', 'Segoe UI', Arial, sans-serif"}; font-size: ${isUrdu ? '12.5pt' : '8.6pt'}; line-height: ${isUrdu ? '2.05' : '1.3'}; }
       .fp-banner { border-bottom: 2px solid #0F4C5C; padding-bottom: 4px; margin-bottom: 6px; display: flex; justify-content: space-between; align-items: baseline; direction: ltr; }
       .fp-banner h1 { margin: 0; font-size: 12pt; color: #0F4C5C; }
-      .fp-banner span { font-size: 8pt; color: #334155; font-weight: 700; }
+      .fp-banner span { font-size: 8pt; color: #1E293B; font-weight: 700; }
       .fp-grid { column-count: ${isUrdu ? '1' : '2'}; column-gap: 7px; ${isUrdu ? 'direction: rtl; text-align: right;' : ''} }
-      .fp-card { break-inside: avoid; border: 1px solid #CBD5E1; border-radius: 5px; padding: ${isUrdu ? '10px 12px' : '5px 7px'}; margin-bottom: 6px; background: #FFFFFF; }
+      .fp-card { break-inside: avoid; border: 1px solid #CBD5E1; border-radius: 5px; padding: ${isUrdu ? '10px 12px' : '5px 7px'}; margin-bottom: 6px; background: #FFFFFF; color: #000000; }
       .fp-head { display: flex; justify-content: space-between; align-items: baseline; gap: 4px; font-weight: 800; font-size: ${isUrdu ? '12.5pt' : '8.9pt'}; color: #0F4C5C; border-bottom: 1px solid #E2E8F0; padding-bottom: 2px; margin-bottom: 3px; }
       .fp-tag { font-size: 7.4pt; color: #475569; background: #F1F5F9; padding: 1px 4px; border-radius: 4px; }
       .fp-eq { background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 4px; padding: 3px 5px; margin-bottom: 3px; font-size: 9pt; line-height: 1.4; }
@@ -19659,7 +19707,11 @@ function clearUserLocalDataOnSignOut(): void {
   state.fb.topperLeaderboard = [];
   state.fb.selectedTopperAuthor = null;
   state.fb.mentorStudents = [];
+  state.fb.mentorStudentsLoaded = false;
+  state.fb.mentorStudentsAttempted = false;
   state.fb.adminUsers = [];
+  state.fb.adminUsersLoaded = false;
+  state.fb.adminUsersAttempted = false;
   state.fb.adminCrashReports = [];
   state.fb.noteTitleDraft = '';
   state.fb.noteBodyDraft = '';
@@ -19780,9 +19832,11 @@ async function refreshMentorDistrictRoster(): Promise<void> {
       callerProfile: state.fb.profile,
       districtFilter: state.fb.mentorDistrictFilter,
     });
+    state.fb.mentorStudentsLoaded = true;
   } catch (err) {
     state.fb.mentorError = err instanceof Error ? err.message : String(err);
   } finally {
+    state.fb.mentorStudentsAttempted = true;
     state.fb.mentorLoading = false;
     renderApp();
   }
@@ -19850,6 +19904,7 @@ async function loadAdminUsersPageAt(pageIdx: number): Promise<void> {
       cursor,
     });
     state.fb.adminUsers = res.users;
+    state.fb.adminUsersLoaded = true;
     state.fb.adminPageIndex = pageIdx;
     state.fb.adminNextCursor = res.lastCursor;
     state.fb.adminHasMore = res.hasMore;
@@ -19859,6 +19914,7 @@ async function loadAdminUsersPageAt(pageIdx: number): Promise<void> {
   } catch (err) {
     state.fb.adminError = err instanceof Error ? err.message : String(err);
   } finally {
+    state.fb.adminUsersAttempted = true;
     state.fb.adminLoading = false;
     renderApp();
   }
@@ -19947,8 +20003,9 @@ function bindFirebaseCloudEvents(): void {
     }
     renderApp();
   });
-  // Floating View As pill (owner/admin/tester only; simulation stays local).
-  document.getElementById('btnViewAsPill')?.addEventListener('click', () => {
+  // View As switcher (owner/admin/tester only; simulation stays local).
+  document.getElementById('btnViewAsPill')?.addEventListener('click', (ev) => {
+    ev.stopPropagation();
     const menu = document.getElementById('viewAsPillMenu');
     const pillBtn = document.getElementById('btnViewAsPill');
     if (menu) {
@@ -22778,6 +22835,12 @@ function renderApp(): void {
 
   // Top Header Rule: Shown ONLY on main Dashboard and NEVER during active CBT Exam or direct post-submit review
   const frontRoleHeader = getFrontPageRole();
+  const showRoleTopBarInlineViewAs =
+    !isLiveExamActive &&
+    state.tab === 'dashboard' &&
+    !(isDirectExam && state.activeTest) &&
+    frontRoleHeader !== 'student' &&
+    frontRoleHeader !== 'topper';
   const topBarHtml =
     !isLiveExamActive && state.tab === 'dashboard' && !(isDirectExam && state.activeTest)
       ? `
@@ -22786,7 +22849,7 @@ function renderApp(): void {
           <button type="button" class="topbar-menu-btn" id="btnOpenNavDrawer" aria-label="${ui('Open Navigation Menu', 'नेविगेशन मेन्यू खोलें')}" title="${ui('Menu, Notices, AI Tutor & Settings', 'मेन्यू, सूचनाएँ, AI ट्यूटर और सेटिंग्स')}">
             ☰${unreadNotices > 0 ? `<span class="topbar-badge">${unreadNotices > 9 ? '9+' : unreadNotices}</span>` : ''}
           </button>
-          ${frontRoleHeader === 'student' || frontRoleHeader === 'topper' ? '' : `<span class="fb-tag-pill">${esc(frontRoleLabel(frontRoleHeader))}</span>`}
+          ${frontRoleHeader === 'student' || frontRoleHeader === 'topper' ? '' : renderAbhyasOsLogoHtml({ size: 28, showWordmark: true, compact: true })}
         </div>
         <div class="topbar-right-actions">
           ${frontRoleHeader === 'student' || frontRoleHeader === 'topper' ? `
@@ -22801,7 +22864,7 @@ function renderApp(): void {
           </button>
           <button type="button" class="topbar-leaderboard-btn" id="btnTopBarLeaderboard" aria-label="${ui('All-India Leaderboard', 'ऑल-इंडिया लीडरबोर्ड')}" title="${ui('AbhyasOS Topper Leaderboard', 'AbhyasOS टॉपर लीडरबोर्ड')}">
             <span>🏆</span>
-          </button>` : ''}
+          </button>` : renderViewAsPillHtml('inline')}
           ${state.fb.profile?.role === 'admin' ? `<button type="button" class="topbar-admin-btn" id="btnTopBarAdminConsole" aria-label="${ui('Admin Console', 'एडमिन कंसोल')}" title="${ui('Admin Console', 'एडमिन कंसोल')}">🛡️</button>` : ''}
         </div>
       </header>
@@ -22817,7 +22880,7 @@ function renderApp(): void {
     <div class="app-shell${fullScreenCls}${printFriendlyCls}${examFullscreenCls}">
       ${topBarHtml}
       ${isLiveExamActive ? '' : renderViewAsRoleBannerHtml(buildFirebaseUiCtx())}
-      ${isLiveExamActive ? '' : renderViewAsPillHtml()}
+      ${isLiveExamActive || showRoleTopBarInlineViewAs ? '' : renderViewAsPillHtml('floating')}
       ${renderPhoneFocusGateHtml()}
       ${renderFocusWarmupHtml()}
       ${renderUninstallReleasePopupHtml()}
@@ -30248,7 +30311,13 @@ async function init(): Promise<void> {
     document.addEventListener(
       'click',
       (ev) => {
-        const el = (ev.target as HTMLElement | null)?.closest?.('button, a[href="#"]') as HTMLElement | null;
+        const targetNode = ev.target as HTMLElement | null;
+        const viewMenu = document.getElementById('viewAsPillMenu');
+        if (viewMenu && !viewMenu.hidden && !targetNode?.closest?.('#viewAsPillWrap')) {
+          viewMenu.hidden = true;
+          document.getElementById('btnViewAsPill')?.setAttribute('aria-expanded', 'false');
+        }
+        const el = targetNode?.closest?.('button, a[href="#"]') as HTMLElement | null;
         if (!el) return;
         if (el.tagName === 'BUTTON') {
           const t = (el.getAttribute('type') || '').toLowerCase();

@@ -512,10 +512,7 @@
   transition: filter 0.16s ease;
 }
 
-.inapp-pdf-page-img.is-inverted,
-.inapp-pdf-iframe.is-inverted {
-  filter: invert(0.94) hue-rotate(180deg) contrast(1.06);
-}
+/* .inapp-pdf-page-img.is-inverted / .inapp-pdf-iframe.is-inverted unified in 00-tokens-and-themes.css */
 
 .inapp-pdf-iframe {
   width: 100%;

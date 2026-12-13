@@ -1258,19 +1258,21 @@ export function buildLastHourA4PrintHtml(
 <html lang="${isUrdu ? 'ur' : isEn ? 'en' : 'hi'}" dir="${isUrdu ? 'rtl' : 'ltr'}">
 <head>
 <meta charset="utf-8"/>
+<meta name="color-scheme" content="light only"/>
 <title>${escHtml(titleText)}</title>
 <style>
-  @page { size: A4 portrait; margin: 7mm; }
+  :root { color-scheme: light only; }
+  @page { size: A4 portrait; margin: 8mm; }
   * { box-sizing: border-box; }
-  body { font-family: 'Noto Sans Devanagari', 'Segoe UI', Arial, sans-serif; color: #0f172a; background: #fff; margin: 0; padding: 0; font-size: 8.6pt; line-height: 1.28; }
+  html, body { font-family: 'Noto Sans Devanagari', 'Segoe UI', Arial, sans-serif; color: #000000 !important; background: #ffffff !important; margin: 0; padding: 0; font-size: 8.6pt; line-height: 1.28; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .sheet-head { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #0f4c5c; padding-bottom: 4px; margin-bottom: 6px; }
   .sheet-head h1 { margin: 0; font-size: 11.5pt; color: #0f4c5c; }
-  .sheet-meta { font-size: 7.8pt; color: #475569; font-weight: 700; }
+  .sheet-meta { font-size: 7.8pt; color: #1e293b; font-weight: 700; }
   .cols { column-count: 2; column-gap: 8px; }
-  .ch-box { break-inside: avoid; border: 1px solid #cbd5e1; border-radius: 5px; padding: 4px 6px; margin-bottom: 5px; background: #f8fafc; }
+  .ch-box { break-inside: avoid; border: 1px solid #cbd5e1; border-radius: 5px; padding: 4px 6px; margin-bottom: 5px; background: #f8fafc; color: #000000; }
   .ch-title { font-size: 8.8pt; font-weight: 800; color: #0f4c5c; border-bottom: 1px dashed #cbd5e1; padding-bottom: 2px; margin-bottom: 3px; }
   ul { margin: 0; padding-left: 13px; }
-  li { margin: 1.5px 0; }
+  li { margin: 1.5px 0; color: #000000; }
 </style>
 </head>
 <body>

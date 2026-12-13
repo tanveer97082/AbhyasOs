@@ -2698,6 +2698,25 @@ html[data-theme="forest"] .ncert-sol-toggle {
   background: var(--bg-elevated, #111827);
 }
 
+html[data-theme] .a4-sheet .notes-quiz-card,
+html[data-theme] .a4-sheet .ncert-example-card,
+html[data-theme] .a4-sheet .ncert-exercise-card,
+html[data-theme] .a4-sheet .ncert-sol-toggle,
+.a4-sheet .notes-quiz-card,
+.a4-sheet .ncert-example-card,
+.a4-sheet .ncert-exercise-card,
+.a4-sheet .ncert-sol-toggle {
+  background: #f8fafc !important;
+  color: #000000 !important;
+  border-color: #cbd5e1 !important;
+}
+
+html[data-theme] .a4-sheet .notes-quiz-opt-status.correct,
+html[data-theme] .a4-sheet .notes-quiz-opt-status.wrong,
+html[data-theme] .a4-sheet .notes-quiz-mistake-note {
+  color: #000000 !important;
+}
+
 @media print {
   .notes-reader-minimal-bar,
   .topic-stepper-card,

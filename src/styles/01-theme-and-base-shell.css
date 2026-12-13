@@ -1,307 +1,4 @@
-/* ==================== AbhyasOS LOGO-MATCHED THEME SYSTEM ==================== */
-/* 1. AbhyasOS Obsidian Dark (Default — Obsidian #09090B + Electric Cobalt #2563EB + Neon Emerald #10B981 + Cyan #06B6D4) */
-:root,
-html[data-theme="abhyas-dark"],
-html[data-theme="amoled"],
-html[data-theme="forest"],
-html[data-theme="high-contrast"],
-body[data-theme="abhyas-dark"],
-body[data-theme="amoled"],
-body.theme-abhyas-dark,
-body.theme-amoled {
-  --bg-app: #09090b;
-  --bg-card: #111318;
-  --bg-elevated: #181b22;
-  --text-primary: #f8fafc;
-  --text-secondary: #94a3b8;
-  --border-subtle: #1e2430;
-  --accent-primary: #2563eb;
-  --accent-secondary: #10b981;
-  --accent-spark: #06b6d4;
-  --badge-bg: rgba(37, 99, 235, 0.16);
-  --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.55);
-
-  --brand: #2563eb;
-  --brand-dark: #3b82f6;
-  --brand-soft: rgba(37, 99, 235, 0.16);
-  --brand-ink: #ffffff;
-  --bg: #09090b;
-  --card: #111318;
-  --surface: #111318;
-  --surface-subtle: #181b22;
-  --surface-2: #181b22;
-  --ink: #f8fafc;
-  --muted: #94a3b8;
-  --border: #1e2430;
-  --topbar-bg: #09090b;
-  --topbar-ink: #f8fafc;
-  --topbar-border: #1e2430;
-  --topbar-chip-bg: #141821;
-  --topbar-chip-border: #262f40;
-  --ok: #10b981;
-  --ok-soft: rgba(16, 185, 129, 0.14);
-  --warn: #f59e0b;
-  --danger: #ef4444;
-  --danger-soft: rgba(239, 68, 68, 0.16);
-}
-
-/* 2. AbhyasOS Studio Light (Crisp White #FFFFFF / #F8FAFC + Electric Cobalt #2563EB + Emerald #059669 + Cyan #0891B2) */
-html[data-theme="abhyas-light"],
-html[data-theme="light"],
-body[data-theme="abhyas-light"],
-body[data-theme="light"],
-body.theme-abhyas-light,
-body.theme-light {
-  --bg-app: #f8fafc;
-  --bg-card: #ffffff;
-  --bg-elevated: #f1f5f9;
-  --text-primary: #0f172a;
-  --text-secondary: #475569;
-  --border-subtle: #e2e8f0;
-  --accent-primary: #2563eb;
-  --accent-secondary: #059669;
-  --accent-spark: #0891b2;
-  --badge-bg: #eff6ff;
-  --shadow-card: 0 2px 12px rgba(15, 23, 42, 0.06);
-
-  --brand: #2563eb;
-  --brand-dark: #1d4ed8;
-  --brand-soft: #eff6ff;
-  --brand-ink: #ffffff;
-  --bg: #f8fafc;
-  --card: #ffffff;
-  --surface: #ffffff;
-  --surface-subtle: #f1f5f9;
-  --surface-2: #f1f5f9;
-  --ink: #0f172a;
-  --muted: #475569;
-  --border: #e2e8f0;
-  --topbar-bg: #ffffff;
-  --topbar-ink: #0f172a;
-  --topbar-border: #e2e8f0;
-  --topbar-chip-bg: #f1f5f9;
-  --topbar-chip-border: #cbd5e1;
-  --ok: #059669;
-  --ok-soft: #ecfdf5;
-  --warn: #b45309;
-  --danger: #b91c1c;
-  --danger-soft: #fee2e2;
-}
-
-/* 2B. Cyber High-Contrast (pitch black #050505, cards #0D0D10, Yellow #FACC15 / Cyan #22D3EE / Crimson #F43F5E) */
-html[data-theme="cyber"],
-body[data-theme="cyber"],
-body.theme-cyber {
-  --bg-app: #050505;
-  --bg-card: #0d0d10;
-  --bg-elevated: #141419;
-  --text-primary: #ffffff;
-  --text-secondary: #d4d4d8;
-  --border-subtle: #27272a;
-  --accent-primary: #facc15;
-  --accent-secondary: #22d3ee;
-  --accent-spark: #f43f5e;
-  --badge-bg: rgba(250, 204, 21, 0.14);
-  --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.7);
-
-  --brand: #facc15;
-  --brand-dark: #22d3ee;
-  --brand-soft: rgba(250, 204, 21, 0.14);
-  --brand-ink: #050505;
-  --bg: #050505;
-  --card: #0d0d10;
-  --surface: #0d0d10;
-  --surface-subtle: #141419;
-  --surface-2: #141419;
-  --ink: #ffffff;
-  --muted: #d4d4d8;
-  --border: #27272a;
-  --topbar-bg: #050505;
-  --topbar-ink: #ffffff;
-  --topbar-border: #27272a;
-  --topbar-chip-bg: #111116;
-  --topbar-chip-border: #3f3f46;
-  --ok: #22d3ee;
-  --ok-soft: rgba(34, 211, 238, 0.14);
-  --warn: #facc15;
-  --danger: #f43f5e;
-  --danger-soft: rgba(244, 63, 94, 0.16);
-}
-
-/* 2C. Amber Eye-Shield — Zero-Blue-Light (warm obsidian #080705, charcoal #12100C, parchment #F5EFE6, amber #D97706/#F59E0B) */
-html[data-theme="eye-shield"],
-body[data-theme="eye-shield"],
-body.theme-eye-shield {
-  --bg-app: #080705;
-  --bg-card: #12100c;
-  --bg-elevated: #1a1712;
-  --text-primary: #f5efe6;
-  --text-secondary: #c9bda6;
-  --border-subtle: #262118;
-  --accent-primary: #d97706;
-  --accent-secondary: #f59e0b;
-  --accent-spark: #f59e0b;
-  --badge-bg: rgba(217, 119, 6, 0.16);
-  --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.55);
-
-  --brand: #d97706;
-  --brand-dark: #f59e0b;
-  --brand-soft: rgba(217, 119, 6, 0.16);
-  --brand-ink: #fff7ed;
-  --bg: #080705;
-  --card: #12100c;
-  --surface: #12100c;
-  --surface-subtle: #1a1712;
-  --surface-2: #1a1712;
-  --ink: #f5efe6;
-  --muted: #c9bda6;
-  --border: #262118;
-  --topbar-bg: #080705;
-  --topbar-ink: #f5efe6;
-  --topbar-border: #262118;
-  --topbar-chip-bg: #171410;
-  --topbar-chip-border: #3a3226;
-  --ok: #f59e0b;
-  --ok-soft: rgba(245, 158, 11, 0.14);
-  --warn: #f59e0b;
-  --danger: #b91c1c;
-  --danger-soft: rgba(185, 28, 28, 0.16);
-}
-
-/* 3. Editorial Paper (Warm ivory paper, charcoal ink, Cobalt/Emerald reading harmony) */
-html[data-theme="editorial"],
-body[data-theme="editorial"],
-body.theme-editorial {
-  --bg-app: #faf8f5;
-  --bg-card: #ffffff;
-  --bg-elevated: #f3efe8;
-  --text-primary: #1c1917;
-  --text-secondary: #57534e;
-  --border-subtle: #e7e5e4;
-  --accent-primary: #2563eb;
-  --accent-secondary: #059669;
-  --accent-spark: #0891b2;
-  --badge-bg: #eff6ff;
-  --shadow-card: 0 2px 12px rgba(28, 25, 23, 0.06);
-
-  --brand: #2563eb;
-  --brand-dark: #1d4ed8;
-  --brand-soft: #eff6ff;
-  --brand-ink: #ffffff;
-  --bg: #faf8f5;
-  --card: #ffffff;
-  --surface: #ffffff;
-  --surface-subtle: #f3efe8;
-  --surface-2: #f3efe8;
-  --ink: #1c1917;
-  --muted: #57534e;
-  --border: #e7e5e4;
-  --topbar-bg: #faf8f5;
-  --topbar-ink: #1c1917;
-  --topbar-border: #e7e5e4;
-  --topbar-chip-bg: #f3efe8;
-  --topbar-chip-border: #d6d3d1;
-  --ok: #059669;
-  --ok-soft: #ecfdf5;
-  --warn: #b45309;
-  --danger: #b91c1c;
-  --danger-soft: #fee2e2;
-}
-
-/* 4. Warm Sepia (Eye-comfort parchment, dark brown ink, Cobalt/Emerald reading harmony) */
-html[data-theme="sepia"],
-body[data-theme="sepia"],
-body.theme-sepia {
-  --bg-app: #f4ecd8;
-  --bg-card: #fbf6ea;
-  --bg-elevated: #ebe0c7;
-  --text-primary: #3b2f2f;
-  --text-secondary: #6b5748;
-  --border-subtle: #dfd1b4;
-  --accent-primary: #1d4ed8;
-  --accent-secondary: #059669;
-  --accent-spark: #0e7490;
-  --badge-bg: rgba(29, 78, 216, 0.1);
-  --shadow-card: 0 2px 10px rgba(59, 47, 47, 0.07);
-
-  --brand: #1d4ed8;
-  --brand-dark: #1e40af;
-  --brand-soft: rgba(29, 78, 216, 0.11);
-  --brand-ink: #ffffff;
-  --bg: #f4ecd8;
-  --card: #fbf6ea;
-  --surface: #fbf6ea;
-  --surface-subtle: #ebe0c7;
-  --surface-2: #ebe0c7;
-  --ink: #3b2f2f;
-  --muted: #6b5748;
-  --border: #dfd1b4;
-  --topbar-bg: #f4ecd8;
-  --topbar-ink: #3b2f2f;
-  --topbar-border: #dfd1b4;
-  --topbar-chip-bg: #ebe0c7;
-  --topbar-chip-border: #d1bfa0;
-  --ok: #059669;
-  --ok-soft: #dcfce7;
-  --warn: #b45309;
-  --danger: #b91c1c;
-  --danger-soft: #fee2e2;
-}
-
-/* 5. Midnight Slate (Deep slate-navy glass cards + Electric Cobalt & Neon Emerald accents) */
-html[data-theme="midnight"],
-html[data-theme="navy"],
-body[data-theme="midnight"],
-body.theme-midnight {
-  --bg-app: #0b1120;
-  --bg-card: #131c31;
-  --bg-elevated: #1b2742;
-  --text-primary: #f8fafc;
-  --text-secondary: #94a3b8;
-  --border-subtle: #1e293b;
-  --accent-primary: #2563eb;
-  --accent-secondary: #10b981;
-  --accent-spark: #06b6d4;
-  --badge-bg: rgba(37, 99, 235, 0.18);
-  --shadow-card: 0 4px 18px rgba(2, 6, 23, 0.45);
-
-  --brand: #3b82f6;
-  --brand-dark: #60a5fa;
-  --brand-soft: rgba(59, 130, 246, 0.18);
-  --brand-ink: #ffffff;
-  --bg: #0b1120;
-  --card: #131c31;
-  --surface: #131c31;
-  --surface-subtle: #1b2742;
-  --surface-2: #1b2742;
-  --ink: #f8fafc;
-  --muted: #94a3b8;
-  --border: #1e293b;
-  --topbar-bg: #0b1120;
-  --topbar-ink: #f8fafc;
-  --topbar-border: #1e293b;
-  --topbar-chip-bg: rgba(255, 255, 255, 0.08);
-  --topbar-chip-border: rgba(148, 163, 184, 0.32);
-  --ok: #10b981;
-  --ok-soft: rgba(16, 185, 129, 0.16);
-  --warn: #fbbf24;
-  --danger: #f87171;
-  --danger-soft: #450a0a;
-}
-
-
-/* Editorial Paper refined serif headings (preserving Nastaliq Urdu) */
-html[data-theme="editorial"] h1:not(.rtl-urdu):not(.urdu-text),
-html[data-theme="editorial"] h2:not(.rtl-urdu):not(.urdu-text),
-html[data-theme="editorial"] h3:not(.rtl-urdu):not(.urdu-text),
-html[data-theme="editorial"] .modal-title:not(.rtl-urdu):not(.urdu-text),
-html[data-theme="editorial"] .panel-title:not(.rtl-urdu):not(.urdu-text),
-html[data-theme="editorial"] .dash-hero-title:not(.rtl-urdu):not(.urdu-text),
-html[data-theme="editorial"] .dash-section-title:not(.rtl-urdu):not(.urdu-text),
-html[data-theme="editorial"] .nav-drawer-name:not(.rtl-urdu):not(.urdu-text) {
-  font-family: 'Georgia', 'Cambria', 'Noto Serif Devanagari', 'Times New Roman', serif;
-  letter-spacing: -0.015em;
-}
+/* Theme color variables & editorial serif rules live in ./00-tokens-and-themes.css */
 
 html[data-theme="midnight"] .top-bar,
 html[data-theme="navy"] .top-bar,
@@ -591,17 +288,41 @@ html[data-theme="high-contrast"] .notes-stage-wrap {
   background: #050505;
 }
 
-/* Exported & previewed A4 paper sheet always stays strictly Pure White (#FFFFFF) */
-html[data-theme="editorial"] .a4-sheet,
-html[data-theme="amoled"] .a4-sheet,
-html[data-theme="cyber"] .a4-sheet,
-html[data-theme="high-contrast"] .a4-sheet,
-html[data-theme="sepia"] .a4-sheet,
-html[data-theme="midnight"] .a4-sheet,
-html[data-theme="navy"] .a4-sheet,
-html[data-theme="forest"] .a4-sheet {
+/* Exported & previewed A4 paper sheet always stays strictly Pure White (#FFFFFF) & Pure Black Ink (#000000) across ALL themes */
+html[data-theme] .a4-sheet,
+body[data-theme] .a4-sheet,
+.a4-sheet {
+  --bg: #ffffff;
+  --bg-app: #ffffff;
+  --card: #ffffff;
+  --bg-card: #ffffff;
+  --bg-elevated: #f8fafc;
+  --surface: #ffffff;
+  --surface-subtle: #f8fafc;
+  --surface-2: #f1f5f9;
+  --ink: #000000;
+  --text-primary: #000000;
+  --muted: #1e293b;
+  --text-secondary: #1e293b;
+  --border: #94a3b8;
+  --border-subtle: #cbd5e1;
+  --brand: #0f4c5c;
+  --brand-dark: #0a3440;
+  --brand-soft: #e6f4f1;
+  --brand-ink: #ffffff;
+  --accent-primary: #0f4c5c;
+  --accent-secondary: #1d4ed8;
+  --accent-spark: #0284c7;
+  --badge-bg: #eff6ff;
+  --ok: #047857;
+  --ok-soft: #ecfdf5;
+  --warn: #b45309;
+  --warn-soft: #fef3c7;
+  --danger: #b91c1c;
+  --danger-soft: #fef2f2;
   background: #ffffff !important;
-  color: #111827 !important;
+  color: #000000 !important;
+  color-scheme: light only !important;
 }
 
 html[data-theme="amoled"] .tree-ch-btn:hover,
@@ -2019,7 +1740,8 @@ mark.notes-search-mark.current {
 
 .a4-sheet {
   background: #FFFFFF;
-  color: #111827;
+  color: #000000;
+  color-scheme: light only;
   font-size: var(--notes-font, 11.5px);
   line-height: var(--notes-lh, 1.38);
   padding: var(--notes-pad, 8mm);
@@ -2212,7 +1934,7 @@ mark.notes-search-mark.current {
 
 .mcq-q-line {
   font-weight: 700;
-  color: #111827;
+  color: #000000;
 }
 
 .yr-tag {
@@ -2223,7 +1945,7 @@ mark.notes-search-mark.current {
 
 .alt-q {
   font-size: 0.9em;
-  color: #4B5563;
+  color: #1e293b;
   padding-left: 8px;
 }
 
@@ -2233,6 +1955,7 @@ mark.notes-search-mark.current {
   gap: 1px 8px;
   margin: 2px 0;
   font-size: 0.94em;
+  color: #000000;
 }
 
 .mcq-ans-line {
@@ -2249,13 +1972,14 @@ mark.notes-search-mark.current {
 
 .subj-q {
   font-weight: 700;
-  color: #111827;
+  color: #000000;
 }
 
 .subj-ans {
   margin: 2px 0 0 14px;
   padding: 0;
   font-size: 0.94em;
+  color: #000000;
 }
 
 .a4-sheet.hide-answers .mcq-ans-line,
@@ -2732,6 +2456,21 @@ html[data-theme="amoled"] .expected-2027-box h3,
 html[data-theme="navy"] .expected-2027-box h3,
 html[data-theme="forest"] .expected-2027-box h3 {
   color: #7DD3FC !important;
+}
+
+html[data-theme] .a4-sheet .expected-2027-box,
+body[data-theme] .a4-sheet .expected-2027-box,
+.a4-sheet .expected-2027-box {
+  background: #F0F9FF !important;
+  border-color: #0284C7 !important;
+  color: #000000 !important;
+}
+
+html[data-theme] .a4-sheet .expected-2027-box h3,
+body[data-theme] .a4-sheet .expected-2027-box h3,
+.a4-sheet .expected-2027-box h3 {
+  color: #0369A1 !important;
+  border-bottom-color: #BAE6FD !important;
 }
 
 .a4-sheet.rtl-urdu .expected-2027-box,

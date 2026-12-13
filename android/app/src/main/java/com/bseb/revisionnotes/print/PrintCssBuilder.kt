@@ -58,11 +58,22 @@ internal object PrintCssBuilder {
               font-display: swap;
             }
             @page { size: $pageSizeCss; margin: 0mm; }
+            :root {
+              color-scheme: light only !important;
+              --bg: #ffffff;
+              --card: #ffffff;
+              --surface: #ffffff;
+              --ink: #000000;
+              --text-primary: #000000;
+              --muted: #1e293b;
+              --border: #94a3b8;
+              --brand: #0f4c5c;
+            }
             * { box-sizing: border-box; }
             html, body {
               margin: 0; padding: 0;
               background: #eef2f6 !important;
-              color: #111111 !important;
+              color: #000000 !important;
               color-scheme: light only !important;
               font-family: $baseFontStack;
               -webkit-print-color-adjust: exact;
@@ -213,7 +224,8 @@ internal object PrintCssBuilder {
               border: 1px solid #cbd5e1;
               border-radius: 2px;
               background: #ffffff !important;
-              color: #111111 !important;
+              color: #000000 !important;
+              color-scheme: light only !important;
               font-size: ${px}px;
               line-height: $lh;
               box-sizing: border-box;
@@ -454,7 +466,8 @@ internal object PrintCssBuilder {
             .a4-sheet {
               width: 100%;
               background: #ffffff !important;
-              color: #111111 !important;
+              color: #000000 !important;
+              color-scheme: light only !important;
               font-size: ${px}px;
               line-height: $lh;
               padding: ${m}mm;
@@ -462,6 +475,9 @@ internal object PrintCssBuilder {
               border: 1px solid #cbd5e1;
               border-radius: 2px;
               overflow-wrap: break-word;
+            }
+            .a4-sheet p, .a4-sheet li, .a4-sheet span, .a4-sheet strong, .a4-sheet b {
+              color: inherit;
             }
 
             /* Clean Academic Typography */
@@ -539,7 +555,7 @@ internal object PrintCssBuilder {
               padding: 3.5px 5px;
               text-align: left;
               vertical-align: top;
-              color: #111111;
+              color: #000000;
               overflow-wrap: break-word;
             }
             .bio-table th { background: #e0f2fe; color: #0c4a6e; font-weight: 700; }
@@ -622,7 +638,7 @@ internal object PrintCssBuilder {
             }
             .pyq-q {
               font-weight: 600;
-              color: #0f172a;
+              color: #000000;
               line-height: 1.36;
             }
             .yr-tag {
@@ -633,7 +649,7 @@ internal object PrintCssBuilder {
             }
             .pyq-variant {
               font-size: 0.87em;
-              color: #334155;
+              color: #1e293b;
               margin: 1px 0 1px 10px;
               line-height: 1.34;
             }
@@ -644,13 +660,14 @@ internal object PrintCssBuilder {
               margin: 2px 0 1.5px 10px;
               font-size: 0.92em;
               line-height: 1.32;
+              color: #000000;
             }
             .pyq-direct-ans {
               margin: 1.5px 0 0 10px;
               padding: 0;
               background: none !important;
               border: none !important;
-              color: #111111;
+              color: #000000;
               font-size: 0.91em;
               line-height: 1.35;
             }
@@ -1030,6 +1047,8 @@ internal object PrintCssBuilder {
             body.pdf-export-capture,
             body.pdf-export-capture html {
               background: #ffffff !important;
+              color: #000000 !important;
+              color-scheme: light only !important;
             }
             body.pdf-export-capture .no-print,
             body.pdf-export-capture .ruler-meta,
@@ -1039,7 +1058,23 @@ internal object PrintCssBuilder {
             body.pdf-export-capture .physical-page-badge,
             body.pdf-export-capture .diagram-controls,
             body.pdf-export-capture .btn-img-load,
-            body.pdf-export-capture .btn-img-reset {
+            body.pdf-export-capture .btn-img-reset,
+            body.pdf-export-capture .tm-recall-backdrop,
+            body.pdf-export-capture .modal-backdrop,
+            body.pdf-export-capture .nav-drawer-backdrop,
+            body.pdf-export-capture .notice-drawer-backdrop,
+            body.pdf-export-capture .omr-drawer-backdrop,
+            body.pdf-export-capture .floating-ai-bubble,
+            body.pdf-export-capture .floating-ai-backdrop,
+            body.pdf-export-capture .floating-ai-drawer,
+            body.pdf-export-capture .fai-bubble,
+            body.pdf-export-capture .fai-backdrop,
+            body.pdf-export-capture .fai-drawer,
+            body.pdf-export-capture .viewas-pill-wrap,
+            body.pdf-export-capture .crash-alert-banner,
+            body.pdf-export-capture .portal-toast-pill,
+            body.pdf-export-capture .completion-pop-toast,
+            body.pdf-export-capture [class*="toast"] {
               display: none !important;
             }
             body.pdf-export-capture .viewport-wrap,
@@ -1059,11 +1094,24 @@ internal object PrintCssBuilder {
               overflow: visible !important;
               transform: none !important;
               background: #ffffff !important;
+              color: #000000 !important;
+            }
+            body.pdf-export-capture .a4-sheet,
+            body.pdf-export-capture .preview-page {
+              background: #ffffff !important;
+              color: #000000 !important;
+              color-scheme: light only !important;
             }
 
             @media print {
               @page { size: $pageSizeCss; margin: 0mm; }
-              html, body { background: #ffffff !important; }
+              :root, html, body {
+                background: #ffffff !important;
+                color: #000000 !important;
+                color-scheme: light only !important;
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+              }
               .no-print,
               .ruler-meta,
               .physical-page-corner,
@@ -1072,7 +1120,23 @@ internal object PrintCssBuilder {
               .physical-page-badge,
               .diagram-controls,
               .btn-img-load,
-              .btn-img-reset {
+              .btn-img-reset,
+              .tm-recall-backdrop,
+              .modal-backdrop,
+              .nav-drawer-backdrop,
+              .notice-drawer-backdrop,
+              .omr-drawer-backdrop,
+              .floating-ai-bubble,
+              .floating-ai-backdrop,
+              .floating-ai-drawer,
+              .fai-bubble,
+              .fai-backdrop,
+              .fai-drawer,
+              .viewas-pill-wrap,
+              .crash-alert-banner,
+              .portal-toast-pill,
+              .completion-pop-toast,
+              [class*="toast"] {
                 display: none !important;
               }
               .viewport-wrap,
@@ -1092,6 +1156,18 @@ internal object PrintCssBuilder {
                 overflow: visible !important;
                 transform: none !important;
                 background: #ffffff !important;
+                color: #000000 !important;
+              }
+              .a4-sheet {
+                background: #ffffff !important;
+                color: #000000 !important;
+                color-scheme: light only !important;
+                box-shadow: none !important;
+              }
+              .a4-sheet:not(.preview-page) {
+                border: none !important;
+                margin: 0 !important;
+                padding: ${m}mm !important;
               }
               .preview-page {
                 display: flex !important;
@@ -1106,10 +1182,11 @@ internal object PrintCssBuilder {
                 padding-bottom: ${m}mm !important;
                 padding-left: ${m}mm !important;
                 padding-right: ${m}mm !important;
+                background: #ffffff !important;
+                color: #000000 !important;
                 border: none !important;
                 box-shadow: none !important;
                 overflow: hidden !important;
-                transform: none !important;
                 break-inside: avoid;
                 page-break-inside: avoid;
                 break-after: page;

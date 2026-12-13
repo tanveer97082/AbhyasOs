@@ -1,4 +1,5 @@
 /* AbhyasOS Modular Stylesheet Entry Point */
+@import './styles/00-tokens-and-themes.css';
 @import './styles/01-theme-and-base-shell.css';
 @import './styles/02-dashboard-notes-and-print.css';
 @import './styles/03-math-settings-ai-and-notices.css';

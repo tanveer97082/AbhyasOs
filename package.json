@@ -5,12 +5,14 @@
   "type": "module",
   "scripts": {
     "dev": "vite --port=3000 --host=0.0.0.0",
-    "build": "vite build",
+    "build": "node scripts/build-portal.mjs && node scripts/sync-and-manifest.mjs && vite build",
+    "build:web": "vite build",
+    "build:portal": "node scripts/build-portal.mjs",
     "sync:android": "node scripts/sync-and-manifest.mjs",
     "security:check": "node scripts/security-check.mjs",
     "test": "node firestore.rules.emulator.test.mjs",
     "deploy:rules": "firebase deploy --only firestore:rules",
-    "build:all": "npm run build && npm run sync:android",
+    "build:all": "npm run build",
     "lint": "tsc --noEmit",
     "preview": "vite preview --port=3000 --host=0.0.0.0"
   },

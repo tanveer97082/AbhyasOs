@@ -64,68 +64,45 @@
   word-break: break-word;
 }
 
-/* --- Floating View As pill (owner/admin/tester simulation switcher) --- */
-.viewas-pill-wrap {
+/* --- View As switcher: inline in role topbar, or bottom-left floating on student/other tabs --- */
+.viewas-pill-wrap.is-inline {
+  position: relative;
+  z-index: 55;
+  display: inline-flex;
+  align-items: center;
+}
+
+.viewas-pill-wrap.is-inline .viewas-pill {
+  min-height: 34px;
+  height: 34px;
+  padding: 0 10px;
+  border-radius: 10px;
+  border: 1px solid var(--topbar-chip-border, var(--border-subtle));
+  background: var(--topbar-chip-bg, var(--bg-elevated));
+  color: var(--topbar-ink, var(--text-primary));
+  font-size: 11.5px;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+.viewas-pill-wrap.is-inline .viewas-pill-menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  z-index: 1100;
+}
+
+.viewas-pill-wrap.is-floating,
+.viewas-pill-wrap:not(.is-inline) {
   position: fixed;
-  top: 64px;
-  right: 12px;
+  bottom: calc(68px + env(safe-area-inset-bottom, 0px));
+  left: 12px;
   z-index: 900;
   display: flex;
-  flex-direction: column;
-  align-items: flex-end;
+  flex-direction: column-reverse;
+  align-items: flex-start;
   gap: 6px;
-}
-
-.viewas-pill {
-  border-radius: 999px;
-  padding: 6px 13px;
-  font-size: 11.5px;
-  font-weight: 800;
-  border: 1.5px solid var(--brand, #2563eb);
-  background: var(--bg-card, var(--card));
-  color: var(--text-primary, var(--ink));
-  cursor: pointer;
-  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.28);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-}
-
-.viewas-pill-menu {
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-  min-width: 240px;
-  padding: 6px;
-  border-radius: 14px;
-  border: 1px solid var(--border-subtle, var(--border));
-  background: var(--bg-card, var(--card));
-  color: var(--text-primary, var(--ink));
-  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.42);
-}
-
-.viewas-pill-menu[hidden] {
-  display: none;
-}
-
-.viewas-pill-item {
-  text-align: left;
-  border: none;
-  background: transparent;
-  color: inherit;
-  font-size: 12px;
-  font-weight: 700;
-  padding: 7px 10px;
-  border-radius: 9px;
-  cursor: pointer;
-}
-
-.viewas-pill-item:hover {
-  background: var(--brand-soft, rgba(37, 99, 235, 0.12));
-}
-
-.viewas-pill-item.active {
-  background: var(--brand, #2563eb);
-  color: var(--brand-ink, #ffffff);
 }
 
 /* --- Phone Focus gate + Warm-Up Sprint overlays --- */

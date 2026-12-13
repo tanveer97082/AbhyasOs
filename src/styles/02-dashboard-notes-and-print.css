@@ -1181,11 +1181,12 @@ html[data-theme="amoled"] .bs-option.selected {
   --surface: #FFFFFF;
   --surface-subtle: #F8FAFC;
   --bg-elevated: #F8FAFC;
-  --ink: #0F172A;
-  --text-primary: #0F172A;
-  --muted: #334155;
-  --text-secondary: #334155;
-  --border: #CBD5E1;
+  --surface-2: #F1F5F9;
+  --ink: #000000;
+  --text-primary: #000000;
+  --muted: #1E293B;
+  --text-secondary: #1E293B;
+  --border: #94A3B8;
   --border-subtle: #CBD5E1;
   --brand: #0F4C5C;
   --brand-dark: #0B3A47;
@@ -1195,8 +1196,8 @@ html[data-theme="amoled"] .bs-option.selected {
   --accent-secondary: #1D4ED8;
   --badge-bg: #EFF6FF;
   background: #FFFFFF !important;
-  color: #0F172A !important;
-  color-scheme: light !important;
+  color: #000000 !important;
+  color-scheme: light only !important;
   box-shadow: 0 4px 20px rgba(15, 23, 42, 0.12);
   border: 1px solid #CBD5E1;
   border-radius: 2px;
@@ -1221,7 +1222,7 @@ html[data-theme="amoled"] .bs-option.selected {
 .print-paper-only .a4-sheet p,
 .print-paper-only .a4-sheet li,
 .print-paper-only .a4-sheet strong {
-  color: #0F172A;
+  color: #000000;
 }
 
 .app-shell.notes-print-friendly .a4-sheet .ch-banner,
@@ -1243,7 +1244,7 @@ html[data-theme="amoled"] .bs-option.selected {
   width: 100%;
   border-collapse: collapse;
   background: #FFFFFF !important;
-  color: #0F172A !important;
+  color: #000000 !important;
   border: 1px solid #94A3B8 !important;
 }
 
@@ -1260,7 +1261,7 @@ html[data-theme="amoled"] .bs-option.selected {
 .a4-print-mode .a4-sheet table td,
 .print-paper-only .a4-sheet table td {
   background: #FFFFFF !important;
-  color: #0F172A !important;
+  color: #000000 !important;
   border: 1px solid #CBD5E1 !important;
 }
 
@@ -1268,7 +1269,7 @@ html[data-theme="amoled"] .bs-option.selected {
 .a4-print-mode .a4-sheet table tbody tr:nth-child(even) td,
 .print-paper-only .a4-sheet table tbody tr:nth-child(even) td {
   background: #F8FAFC !important;
-  color: #0F172A !important;
+  color: #000000 !important;
 }
 
 .app-shell.notes-print-friendly .a4-sheet .box-ncert,
@@ -1276,18 +1277,28 @@ html[data-theme="amoled"] .bs-option.selected {
 .app-shell.notes-print-friendly .a4-sheet .box-vvi,
 .app-shell.notes-print-friendly .a4-sheet .pyq-item,
 .app-shell.notes-print-friendly .a4-sheet .pyq-subj-item,
+.app-shell.notes-print-friendly .a4-sheet .notes-quiz-card,
+.app-shell.notes-print-friendly .a4-sheet .ncert-example-card,
+.app-shell.notes-print-friendly .a4-sheet .ncert-exercise-card,
+.app-shell.notes-print-friendly .a4-sheet .ncert-sol-toggle,
+.app-shell.notes-print-friendly .a4-sheet .ncert-intext-box,
 .print-paper-only .a4-sheet .box-ncert,
 .print-paper-only .a4-sheet .box-flow,
-.print-paper-only .a4-sheet .box-vvi {
+.print-paper-only .a4-sheet .box-vvi,
+.print-paper-only .a4-sheet .notes-quiz-card,
+.print-paper-only .a4-sheet .ncert-example-card,
+.print-paper-only .a4-sheet .ncert-exercise-card,
+.print-paper-only .a4-sheet .ncert-sol-toggle,
+.print-paper-only .a4-sheet .ncert-intext-box {
   background: #F8FAFC !important;
-  color: #0F172A !important;
+  color: #000000 !important;
   border-color: #CBD5E1 !important;
 }
 
 .app-shell.notes-print-friendly .a4-sheet .yr-tag,
 .print-paper-only .a4-sheet .yr-tag {
   background: #E2E8F0 !important;
-  color: #0F172A !important;
+  color: #000000 !important;
 }
 
 .print-friendly-floatbar {
@@ -1349,6 +1360,7 @@ html[data-theme="amoled"] .bs-option.selected {
   .app-shell.notes-print-friendly,
   .app-shell.notes-print-friendly .main-viewport {
     background: #FFFFFF !important;
+    color: #000000 !important;
     padding: 0 !important;
   }
   .a4-sheet,
@@ -1358,13 +1370,17 @@ html[data-theme="amoled"] .bs-option.selected {
     --bg-app: #FFFFFF !important;
     --card: #FFFFFF !important;
     --bg-card: #FFFFFF !important;
-    --ink: #0F172A !important;
-    --text-primary: #0F172A !important;
-    --muted: #334155 !important;
-    --text-secondary: #334155 !important;
+    --bg-elevated: #F8FAFC !important;
+    --surface: #FFFFFF !important;
+    --surface-subtle: #F8FAFC !important;
+    --ink: #000000 !important;
+    --text-primary: #000000 !important;
+    --muted: #1E293B !important;
+    --text-secondary: #1E293B !important;
     --border: #94A3B8 !important;
     background: #FFFFFF !important;
-    color: #0F172A !important;
+    color: #000000 !important;
+    color-scheme: light only !important;
     box-shadow: none !important;
     border: none !important;
     margin: 0 !important;
@@ -1376,7 +1392,7 @@ html[data-theme="amoled"] .bs-option.selected {
   }
   .a4-sheet table td {
     background: #FFFFFF !important;
-    color: #0F172A !important;
+    color: #000000 !important;
     border: 1px solid #94A3B8 !important;
   }
 }
@@ -2497,8 +2513,37 @@ html[data-theme="amoled"] .d3-filter-chip.active {
 /* ==================== PURE WHITE PRINT / PDF MEDIA RULES ==================== */
 @media print {
   @page {
-    margin: 0;
     size: A4;
+    margin: 10mm 9.5mm;
+  }
+  :root,
+  html,
+  html[data-theme],
+  body,
+  body[data-theme] {
+    --bg: #FFFFFF !important;
+    --bg-app: #FFFFFF !important;
+    --card: #FFFFFF !important;
+    --bg-card: #FFFFFF !important;
+    --bg-elevated: #F8FAFC !important;
+    --surface: #FFFFFF !important;
+    --surface-subtle: #F8FAFC !important;
+    --surface-2: #F1F5F9 !important;
+    --ink: #000000 !important;
+    --text-primary: #000000 !important;
+    --muted: #1E293B !important;
+    --text-secondary: #1E293B !important;
+    --border: #94A3B8 !important;
+    --border-subtle: #CBD5E1 !important;
+    --brand: #0F4C5C !important;
+    --brand-dark: #0A3440 !important;
+    background: #FFFFFF !important;
+    color: #000000 !important;
+    color-scheme: light only !important;
+    height: auto !important;
+    overflow: visible !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
   }
   body.printing-test-paper .app-shell {
     display: none !important;
@@ -2506,34 +2551,35 @@ html[data-theme="amoled"] .d3-filter-chip.active {
   body.printing-test-paper .print-paper-only {
     display: block !important;
     background: #FFFFFF !important;
-    color: #0F172A !important;
-    padding: 10mm !important;
-  }
-  body.printing-test-paper .print-paper-only:has(.preview-page) {
+    color: #000000 !important;
+    color-scheme: light only !important;
     padding: 0 !important;
+    margin: 0 !important;
   }
   body.printing-test-paper .print-paper-only .preview-page {
-    width: 210mm !important;
-    min-height: 296.5mm !important;
-    padding: 13mm 14mm !important;
+    width: 100% !important;
+    max-width: none !important;
+    min-height: 274mm !important;
+    padding: 3mm 4mm !important;
     box-sizing: border-box !important;
     display: flex !important;
     flex-direction: column !important;
     justify-content: space-between !important;
     background: #FFFFFF !important;
+    color: #000000 !important;
+    color-scheme: light only !important;
+    break-after: page !important;
     page-break-after: always !important;
   }
   body.printing-test-paper .print-paper-only .preview-page:last-child {
+    break-after: auto !important;
     page-break-after: auto !important;
-  }
-  html, body {
-    background: #FFFFFF !important;
-    height: auto !important;
-    overflow: visible !important;
   }
   .top-bar,
   .bottom-nav,
   .notes-control-strip,
+  .notes-toolbar-4,
+  .notes-tools-drawer,
   .chapter-picker-popover,
   .modal-backdrop,
   .bs-backdrop,
@@ -2543,6 +2589,40 @@ html[data-theme="amoled"] .d3-filter-chip.active {
   .ruler-top-wrap,
   .ruler-left-wrap,
   .diagram-replace-btn,
+  .print-friendly-floatbar,
+  .viewas-pill-wrap,
+  .viewas-pill-menu,
+  .abhyas-viewas-banner,
+  .crash-alert-banner,
+  .abhyas-toast,
+  .completion-pop-toast,
+  .update-ready-banner,
+  .demo-builder-banner,
+  .saved-bm-backdrop,
+  .saved-bm-drawer,
+  .inapp-pdf-backdrop,
+  .exam-precheck-backdrop,
+  .cbt-drawer-backdrop,
+  .cbt-palette-backdrop,
+  .cbt-submit-modal-backdrop,
+  .proctor-warning-banner,
+  .community-broadcast-banner,
+  .live-mega-banner,
+  .phone-focus-gate-backdrop,
+  .notes-reader-minimal-bar,
+  .topic-stepper-card,
+  .topic-fullscroll-bar,
+  .topic-bottom-nav,
+  .recall-gate-backdrop,
+  .omr-drawer-backdrop,
+  .notice-drawer-backdrop,
+  .nav-drawer-backdrop,
+  .floating-ai-bubble,
+  .floating-ai-backdrop,
+  .floating-ai-drawer,
+  .onboarding-backdrop,
+  .screen-crop-overlay,
+  [class*="toast"],
   .no-print {
     display: none !important;
   }
@@ -2563,15 +2643,22 @@ html[data-theme="amoled"] .d3-filter-chip.active {
     padding: 0 !important;
     margin: 0 !important;
     background: #FFFFFF !important;
+    color: #000000 !important;
     border: none !important;
   }
   .a4-sheet {
     box-shadow: none !important;
     border: none !important;
     margin: 0 !important;
+    padding: 0 !important;
     width: 100% !important;
     max-width: none !important;
     min-height: 0 !important;
+    background: #FFFFFF !important;
+    color: #000000 !important;
+    color-scheme: light only !important;
+    orphans: 3;
+    widows: 3;
     page-break-after: always;
     break-after: page;
   }
@@ -2583,20 +2670,46 @@ html[data-theme="amoled"] .d3-filter-chip.active {
   .a4-sheet h2,
   .a4-sheet h3,
   .a4-sheet .pyq-section-title,
-  .a4-sheet .ch-banner {
+  .a4-sheet .ch-banner,
+  .a4-sheet .sec-banner {
     break-after: avoid;
     page-break-after: avoid;
   }
   .a4-sheet .mcq-compact,
   .a4-sheet .subj-card,
+  .a4-sheet .subj-compact,
   .a4-sheet .diagram-slot,
   .a4-sheet .table-wrapper-block,
+  .a4-sheet .table-scroll-wrap,
   .a4-sheet .box-vvi,
+  .a4-sheet .box-ncert,
+  .a4-sheet .box-flow,
+  .a4-sheet .vvi-box,
   .a4-sheet .expected-2027-box,
+  .a4-sheet .ncert-example-card,
+  .a4-sheet .ncert-exercise-card,
+  .a4-sheet .notes-quiz-card,
+  .a4-sheet .q-card,
+  .a4-sheet .omr-bubble-list,
+  .a4-sheet .omr-row,
   .a4-sheet table,
   .a4-sheet tr {
     break-inside: avoid;
     page-break-inside: avoid;
+  }
+  .a4-sheet .omr-bubble-opt,
+  .a4-sheet .omr-bubble-circle,
+  .print-paper-only .omr-bubble-opt,
+  .print-paper-only .omr-bubble-circle {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+    border-color: #000000 !important;
+  }
+  .a4-sheet .omr-bubble-circle.filled,
+  .print-paper-only .omr-bubble-circle.filled {
+    background: #000000 !important;
+    color: #FFFFFF !important;
+    border-color: #000000 !important;
   }
 }
 

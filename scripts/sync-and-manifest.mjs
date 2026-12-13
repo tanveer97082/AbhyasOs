@@ -2,6 +2,7 @@
 import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
+import vm from 'node:vm';
 
 const ROOT = process.cwd();
 const ASSETS_DIR = path.join(ROOT, 'android', 'app', 'src', 'main', 'assets');
@@ -44,13 +45,65 @@ function fail(msg) {
 
 function verifyCoreAssets() {
   const portalPath = path.join(ASSETS_DIR, 'exam_portal.html');
-  if (!fs.existsSync(portalPath) || fs.statSync(portalPath).size < 1024) {
+  if (!fs.existsSync(portalPath) || fs.statSync(portalPath).size < 512) {
     fail('Missing or empty android/app/src/main/assets/exam_portal.html');
+  }
+  const portalCssPath = path.join(ASSETS_DIR, 'portal', 'exam_portal.css');
+  if (!fs.existsSync(portalCssPath) || fs.statSync(portalCssPath).size < 1024) {
+    fail('Missing or empty android/app/src/main/assets/portal/exam_portal.css. Run: npm run build');
+  }
+  const portalJsPath = path.join(ASSETS_DIR, 'portal', 'exam_portal.js');
+  if (!fs.existsSync(portalJsPath) || fs.statSync(portalJsPath).size < 1024) {
+    fail('Missing or empty android/app/src/main/assets/portal/exam_portal.js. Run: npm run build');
   }
   const urduFontPath = path.join(ASSETS_DIR, 'fonts', 'NotoNastaliqUrdu.ttf');
   if (!fs.existsSync(urduFontPath) || fs.statSync(urduFontPath).size < 1024) {
     fail('Missing or empty android/app/src/main/assets/fonts/NotoNastaliqUrdu.ttf');
   }
+
+  // Verify all asset references in exam_portal.html resolve cleanly offline (no module scripts or remote CDNs)
+  const portalHtml = fs.readFileSync(portalPath, 'utf8');
+  if (/<script[^>]+type\s*=\s*["']module["']/i.test(portalHtml)) {
+    fail('exam_portal.html must use classic <script src="..."> rather than type="module" for file:// WebView compatibility');
+  }
+  const htmlRefs = [
+    ...[...portalHtml.matchAll(/<link[^>]+href\s*=\s*["']([^"']+)["']/gi)].map((m) => m[1]),
+    ...[...portalHtml.matchAll(/<script[^>]+src\s*=\s*["']([^"']+)["']/gi)].map((m) => m[1]),
+  ];
+  for (const ref of htmlRefs) {
+    const cleanRef = ref.split(/[?#]/)[0].trim();
+    if (!cleanRef) continue;
+    if (/^(?:https?:)?\/\//i.test(cleanRef)) {
+      fail(`exam_portal.html contains non-local external asset URL: ${cleanRef}`);
+    }
+    const resolved = path.resolve(ASSETS_DIR, cleanRef);
+    if (!resolved.startsWith(ASSETS_DIR + path.sep) || !fs.existsSync(resolved)) {
+      fail(`exam_portal.html references missing local asset: ${cleanRef}`);
+    }
+  }
+
+  // Verify every url(...) inside compiled portal/exam_portal.css resolves to a valid local asset
+  const portalCss = fs.readFileSync(portalCssPath, 'utf8');
+  for (const match of portalCss.matchAll(/url\(\s*(['"]?)([^)'"]+)\1\s*\)/gi)) {
+    const rawUrl = match[2].trim();
+    if (!rawUrl || rawUrl.startsWith('data:') || rawUrl.startsWith('#')) continue;
+    if (/^(?:https?:)?\/\//i.test(rawUrl)) {
+      fail(`portal/exam_portal.css contains external network URL: ${rawUrl}`);
+    }
+    let resolvedAsset = null;
+    if (rawUrl.startsWith('file:///android_asset/')) {
+      const relAsset = rawUrl.slice('file:///android_asset/'.length).split(/[?#]/)[0];
+      resolvedAsset = path.resolve(ASSETS_DIR, relAsset);
+    } else if (!rawUrl.startsWith('/')) {
+      resolvedAsset = path.resolve(path.dirname(portalCssPath), rawUrl.split(/[?#]/)[0]);
+    } else {
+      fail(`portal/exam_portal.css uses root-relative URL "${rawUrl}" which breaks under file:// WebView`);
+    }
+    if (!resolvedAsset.startsWith(ASSETS_DIR + path.sep) || !fs.existsSync(resolvedAsset)) {
+      fail(`portal/exam_portal.css references missing asset: ${rawUrl}`);
+    }
+  }
+
   const subjectsIndexPath = path.join(ANDROID_NOTES_DIR, 'subjects_index.json');
   if (!fs.existsSync(subjectsIndexPath)) {
     fail('Missing notes_data/subjects_index.json');
@@ -91,15 +144,17 @@ function verifyCoreAssets() {
   }
 }
 
-// Portal <-> Vite SPA parity guard.
-// The Android WebView loads android/app/src/main/assets/exam_portal.html +
-// portal/exam_portal.js, NOT dist/index.html (built from src/main.ts). Recent
-// fixes once landed only in src/ and never reached the APK because nothing
-// failed when the portal drifted. These markers pin the agreed feature set
-// in BOTH implementations; --check (CI) fails loudly if either side regresses.
+// Single-source-of-truth parity guard between Web (/src/) and Android Portal build outputs.
 function verifyPortalParity() {
   const portalJsPath = path.join(ASSETS_DIR, 'portal', 'exam_portal.js');
   const portalCssPath = path.join(ASSETS_DIR, 'portal', 'exam_portal.css');
+  const portalSrcEntry = path.join(ROOT, 'src', 'portal', 'index.ts');
+  const portalSrcRuntime = path.join(ROOT, 'src', 'portal', 'portalRuntime.js');
+  const tokensCssPath = path.join(ROOT, 'src', 'styles', '00-tokens-and-themes.css');
+  if (!fs.existsSync(portalSrcEntry) || !fs.existsSync(portalSrcRuntime) || !fs.existsSync(tokensCssPath)) {
+    fail('Missing unified src/portal/ or src/styles/00-tokens-and-themes.css source files.');
+  }
+
   const portalJs = fs.readFileSync(portalJsPath, 'utf8');
   const portalCss = fs.readFileSync(portalCssPath, 'utf8');
   const srcMain = fs.readFileSync(path.join(ROOT, 'src', 'main.ts'), 'utf8');
@@ -108,14 +163,24 @@ function verifyPortalParity() {
     .map((f) => fs.readFileSync(path.join(ROOT, 'src', 'styles', f), 'utf8'))
     .join('\n');
 
+  // Verify compiled portal JS is valid classic JS (no ESM import/export) and parses cleanly
+  if (/^\s*(?:import|export)\s/m.test(portalJs)) {
+    fail('portal/exam_portal.js contains top-level ESM import/export; rebuild via npm run build');
+  }
+  try {
+    new vm.Script(portalJs, { filename: 'portal/exam_portal.js' });
+  } catch (err) {
+    fail(`portal/exam_portal.js failed JS syntax check: ${err && err.message ? err.message : err}`);
+  }
+
   const requireIn = (label, text, needle) => {
     if (!text.includes(needle)) {
-      fail(`Parity: ${label} is missing "${needle}". Port the fix into both src/ and portal/ (see verifyPortalParity).`);
+      fail(`Parity: ${label} is missing "${needle}". Run npm run build and keep Web/Portal sources aligned.`);
     }
   };
   const forbidIn = (label, text, needle) => {
     if (text.includes(needle)) {
-      fail(`Parity: ${label} still contains removed "${needle}". Port the fix into both src/ and portal/ (see verifyPortalParity).`);
+      fail(`Parity: ${label} still contains removed "${needle}".`);
     }
   };
 
@@ -141,19 +206,38 @@ function verifyPortalParity() {
   requireIn('src/main.ts', srcMain, 'renderRoleFrontPageHtml');
   forbidIn('portal/exam_portal.js', portalJs, 'renderPortalGoogleAuthCardHtml');
 
-  // 4. Native Android Focus Panel launch button (no custom Reels/Shorts shield UI in portal).
+  // 4. Native Android Focus Panel launch button.
   requireIn('portal/exam_portal.js', portalJs, 'btnPortalOpenPhoneFocusPanel');
   requireIn('portal/exam_portal.js', portalJs, 'openPhoneFocusSettings');
   requireIn('src/main.ts', srcMain, 'btnOpenPhoneFocusPanelMain');
 
-  // 5. Diagram-safe luminance PDF night mode.
+  // 5. Diagram-safe luminance PDF night mode in unified tokens & compiled CSS.
   requireIn('portal/exam_portal.css', portalCss, 'hue-rotate(180deg)');
   requireIn('src/styles/*.css', styleFiles, 'hue-rotate(180deg)');
 
-  // 6. Cyber + Amber Eye-Shield themes in both portal and src.
-  requireIn('portal/exam_portal.css', portalCss, 'html[data-theme="eye-shield"]');
-  requireIn('src/styles/*.css', styleFiles, 'html[data-theme="eye-shield"]');
-  requireIn('portal/exam_portal.js', portalJs, "if (clean === 'cyber') return 'cyber'");
+  // 6. All 7 AbhyasOS themes present identically in unified tokens, portal CSS, and compiled portal JS.
+  const themePairs = [
+    ['abhyas-dark', '#09090b'],
+    ['abhyas-light', '#f8fafc'],
+    ['cyber', '#050505'],
+    ['eye-shield', '#080705'],
+    ['editorial', '#faf8f5'],
+    ['sepia', '#f4ecd8'],
+    ['midnight', '#0b1120'],
+  ];
+  for (const [themeId, bgHex] of themePairs) {
+    requireIn('portal/exam_portal.css', portalCss, `html[data-theme="${themeId}"]`);
+    requireIn('src/styles/*.css', styleFiles, `html[data-theme="${themeId}"]`);
+    if (!portalCss.toLowerCase().includes(bgHex)) {
+      fail(`Theme parity: portal/exam_portal.css is missing ${themeId} background token ${bgHex}`);
+    }
+    if (!styleFiles.toLowerCase().includes(bgHex)) {
+      fail(`Theme parity: src/styles/ is missing ${themeId} background token ${bgHex}`);
+    }
+    if (!portalJs.includes(`"${themeId}"`) && !portalJs.includes(`'${themeId}'`)) {
+      fail(`Theme parity: portal/exam_portal.js is missing normalized theme preset "${themeId}"`);
+    }
+  }
 
   // 7. OEM store router + DeviceAdmin uninstall guard in both portal and src.
   requireIn('portal/exam_portal.js', portalJs, 'openOemStoreUpdate');
@@ -161,10 +245,25 @@ function verifyPortalParity() {
   requireIn('portal/exam_portal.js', portalJs, 'enableUninstallProtection');
   requireIn('src/main.ts', srcMain, 'enableUninstallProtection');
 
-  // 8. Callbacks, minimalist PDF viewer, podcast, Firebase Studio, roles, and hybrid auth parity.
-  requireIn('portal/exam_portal.js', portalJs, 'openUninstallApprovalDialog');
+  // 8. Required Kotlin WebView global callbacks, minimalist PDF viewer, podcast, roles, and hybrid auth.
+  const requiredCallbacks = [
+    'refreshDashboard',
+    'openRevisionContext',
+    'startConfiguredTest',
+    'setAppTheme',
+    'syncFromNative',
+    'onNativeGoogleAuthResult',
+    'onNativeCloudVaultSynced',
+    'openPortalAccountModal',
+    'openUninstallApprovalDialog',
+    'openTestHistoryHub',
+    'openFormulaPocketSheet',
+    'onNativeBridgeEvent',
+  ];
+  for (const cb of requiredCallbacks) {
+    requireIn('portal/exam_portal.js', portalJs, `window.${cb}`);
+  }
   requireIn('src/main.ts', srcMain, 'openUninstallApprovalDialog');
-  requireIn('portal/exam_portal.js', portalJs, 'openPortalAccountModal');
   requireIn('src/main.ts', srcMain, 'openPortalAccountModal');
   requireIn('portal/exam_portal.js', portalJs, 'inapp-pdf-bottom-pill');
   requireIn('portal/exam_portal.js', portalJs, 'podcast-player-card');

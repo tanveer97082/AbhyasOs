@@ -187,7 +187,7 @@ object DigitalWellbeingAnalyzer {
             val rows = ArrayList<Row>()
             for (info in installed) {
                 val pkg = info.packageName ?: continue
-                val suspended = Build.VERSION.SDK_INT >= Build.VERSION_CODES.P &&
+                val suspended = Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q &&
                     runCatching { pm.isPackageSuspended(pkg) }.getOrDefault(false)
                 val blocked = pkg in shieldBlockedPackages
                 if (!suspended && !blocked) continue
@@ -307,13 +307,13 @@ object DigitalWellbeingAnalyzer {
         return JSONObject().apply {
             put("dndFilter", filter)
             put("focusOff", filter == NotificationManager.INTERRUPTION_FILTER_ALL)
-            put("anySuspended", Build.VERSION.SDK_INT >= Build.VERSION_CODES.P &&
+            put("anySuspended", Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q &&
                 DISTRACTION_EXACT.any { pkg ->
                     runCatching { context.packageManager.isPackageSuspended(pkg) }.getOrDefault(false)
                 })
             put("nativeFocusActive", (filter != NotificationManager.INTERRUPTION_FILTER_ALL &&
                 filter != NotificationManager.INTERRUPTION_FILTER_UNKNOWN) ||
-                (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P &&
+                (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q &&
                     DISTRACTION_EXACT.any { pkg ->
                         runCatching { context.packageManager.isPackageSuspended(pkg) }.getOrDefault(false)
                     }))

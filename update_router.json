@@ -1,0 +1,30 @@
+{
+  "globalOemRouterEnabled": false,
+  "stores": {
+    "vivo": {
+      "published": false,
+      "url": "market://details?id=com.abhyasos.app",
+      "packageName": "com.bbk.appstore"
+    },
+    "xiaomi": {
+      "published": false,
+      "url": "market://details?id=com.abhyasos.app",
+      "packageName": "com.xiaomi.mipicks"
+    },
+    "samsung": {
+      "published": false,
+      "url": "https://galaxystore.samsung.com/detail/com.abhyasos.app",
+      "packageName": "com.sec.android.app.samsungapps"
+    },
+    "oppo_realme_oneplus": {
+      "published": false,
+      "url": "market://details?id=com.abhyasos.app",
+      "packageName": "com.heytap.market"
+    },
+    "indus": {
+      "published": false,
+      "url": "https://www.indusappstore.com/apps/com.abhyasos.app/",
+      "packageName": "com.indus.appstore"
+    }
+  }
+}

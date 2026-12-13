@@ -949,8 +949,34 @@ function renderAdminUninstallPanelHtml(ctx: FirebaseUiContext): string {
 }
 
 function renderAdminCloudOtpPanelHtml(ctx: FirebaseUiContext): string {
+  const oemLabels: Record<string, string> = {
+    vivo: 'Vivo / iQOO V-Appstore',
+    xiaomi: 'Xiaomi / Redmi / POCO GetApps',
+    samsung: 'Samsung Galaxy Store',
+    oppo_realme_oneplus: 'Oppo / Realme / OnePlus App Market',
+    indus: 'Indus Appstore',
+  };
   return `
     <div class="fb-modal-body">
+      <div class="fb-inline-ok" style="margin-bottom:8px;">🏪 ${escHtml(t(ctx.isEn, 'OEM Store & Update Router — stores hidden until Published. Publish karte hi matched-OEM students par badge auto-reveal hoga.', 'OEM Store & Update Router — Published store तक hidden।'))}</div>
+      <label style="font-size:12px;display:block;margin-bottom:8px;"><input type="checkbox" id="chkOemRouterEnabled" /> ${escHtml(t(ctx.isEn, 'Enable OEM Store Update Routing (Live / Hidden)', 'OEM Store Routing चालू करें'))}</label>
+      ${['vivo', 'xiaomi', 'samsung', 'oppo_realme_oneplus', 'indus']
+        .map(
+          (k) => `
+      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:6px;">
+        <label style="font-size:12px;min-width:210px;"><input type="checkbox" data-oem-published="${escHtml(k)}" /> ${escHtml(oemLabels[k] || k)}</label>
+        <input type="text" data-oem-pkg="${escHtml(k)}" class="fb-input" placeholder="Package (com.xxx)" style="width:190px;" />
+        <input type="text" data-oem-url="${escHtml(k)}" class="fb-input" placeholder="market://details?id=com.abhyasos.app" style="flex:1;min-width:220px;" />
+        <span class="fb-tag-pill" data-oem-status="${escHtml(k)}">🔒 Hidden (Draft)</span>
+      </div>`
+        )
+        .join('')}
+      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0 4px;">
+        <button type="button" class="btn btn-primary btn-sm" id="btnPublishOemRouter">🚀 ${escHtml(t(ctx.isEn, 'Publish & Sync to OTA', 'Publish & Sync करें'))}</button>
+        <button type="button" class="btn btn-sm" id="btnDownloadOemRouterJson">📥 ${escHtml(t(ctx.isEn, 'Download update_router.json', 'update_router.json डाउनलोड करें'))}</button>
+        <span id="oemRouterStatus" class="fb-cell-sub" role="status"></span>
+      </div>
+      <hr style="margin:12px 0;opacity:.25;" />
       <div class="fb-inline-ok" style="margin-bottom:8px;">🔐 ${escHtml(t(ctx.isEn, 'Auth & OTP Gateway — app_config/auth_settings live sync hota hai sab devices par, bina app update. WhatsApp OTP OFF = students ko sirf Google + Email dikhega.', 'Auth & OTP Gateway — live sync (app_config/auth_settings)।'))}</div>
       <div class="fb-admin-module-grid">
         <label style="font-size:12px;"><input type="checkbox" id="chkAuthWhatsappEnabled" /> ${escHtml(t(ctx.isEn, 'Enable WhatsApp OTP for Users (ON/OFF)', 'Users के लिए WhatsApp OTP चालू करें'))}</label>

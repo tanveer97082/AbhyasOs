@@ -1470,6 +1470,17 @@ const state = {
     adminUsers: [] as MasterUserProfile[],
     uninstallRequests: [] as Array<Record<string, unknown>>,
     authSettings: null as import('./services/authConfigService').AuthSettings | null,
+    deviceOemInfo: null as {
+      manufacturer?: string;
+      brand?: string;
+      model?: string;
+      oemKey?: string;
+      storeName?: string;
+      storePackage?: string;
+      storeInstalled?: boolean;
+      deepLink?: string;
+    } | null,
+    updateRouterConfig: null as import('./services/updateRouterService').UpdateRouterConfig | null,
     customRoles: [] as Array<Record<string, unknown>>,
     adminPageIndex: 0,
     adminCursorStack: [null] as Array<QueryDocumentSnapshot<DocumentData> | null>,
@@ -11555,6 +11566,7 @@ function renderSettingsModalHtml(): string {
             <div class="settings-version-main">${esc(appVerStr)}</div>
             <div class="settings-version-sub">${esc(bundleStr)}</div>
           </div>
+          ${renderOemStoreUpdateButtonHtml()}
 
           <div class="settings-share-grid">
             <button type="button" class="btn btn-ok btn-sm" style="grid-column:1/-1;" id="btnSettingsShareApk">📤 ${ui('Share App (APK)', 'ऐप शेयर करें (APK)')}</button>
@@ -12009,6 +12021,55 @@ async function startCustomRolesListener(): Promise<void> {
       renderApp();
     }
   });
+}
+
+let updateRouterListenerStarted = false;
+
+async function startUpdateRouterListener(): Promise<void> {
+  if (updateRouterListenerStarted) return;
+  updateRouterListenerStarted = true;
+  try {
+    const bridge = getNativeBridge() as unknown as { getDeviceOemInfo?: () => string } | null;
+    const raw = bridge?.getDeviceOemInfo?.();
+    if (raw) {
+      state.fb.deviceOemInfo = JSON.parse(raw) as typeof state.fb.deviceOemInfo;
+    }
+  } catch {
+    // browser preview — OEM stays unknown, router stays hidden
+  }
+  const svc = await import('./services/updateRouterService');
+  svc.listenUpdateRouterConfig((cfg) => {
+    const prev = state.fb.updateRouterConfig;
+    state.fb.updateRouterConfig = cfg;
+    if (JSON.stringify(prev || {}) !== JSON.stringify(cfg)) renderApp();
+  });
+}
+
+function resolveVisibleOemStoreLocal(): {
+  key: string;
+  label: string;
+  url: string;
+  packageName: string;
+} | null {
+  const cfg = state.fb.updateRouterConfig;
+  if (!cfg?.globalOemRouterEnabled) return null;
+  const key = String(state.fb.deviceOemInfo?.oemKey || 'indus');
+  const store = cfg.stores[key] || cfg.stores.indus;
+  if (!store?.published) return null;
+  const labels: Record<string, string> = {
+    vivo: 'Vivo V-Appstore',
+    xiaomi: 'Xiaomi GetApps',
+    samsung: 'Samsung Galaxy Store',
+    oppo_realme_oneplus: 'Oppo / Realme App Market',
+    indus: 'Indus Appstore',
+  };
+  return { key, label: labels[key] || 'App Store', url: store.url, packageName: store.packageName };
+}
+
+function renderOemStoreUpdateButtonHtml(): string {
+  const visible = resolveVisibleOemStoreLocal();
+  if (!visible) return '';
+  return `<button type="button" class="btn btn-primary btn-sm" style="width:100%;margin-top:8px;" data-oem-store-update data-oem-pkg="${esc(visible.packageName)}" data-oem-url="${esc(visible.url)}">🏪 ${ui(`Update via ${visible.label}`, `${visible.label} से अपडेट करें`)}</button>`;
 }
 
 function openStudentProfileModal(): void {
@@ -13406,6 +13467,7 @@ function renderUnifiedUpdateModalHtml(): string {
           </button>
         </div>
 
+        ${renderOemStoreUpdateButtonHtml()}
         <div class="settings-card" style="margin-bottom:0;">
           <h3 style="margin:0 0 5px;">📲 ${ui('2. App APK Update (GitHub Releases)', '2. ऐप APK अपडेट (GitHub रिलीज़)')}</h3>
           ${
@@ -19600,6 +19662,7 @@ function bindFirebaseCloudEvents(): void {
     void startOwnUninstallLockListener();
     void startAuthSettingsListener();
     void startCustomRolesListener();
+    void startUpdateRouterListener();
     try {
       const demoRaw = localStorage.getItem('abhyasos.demoStudentProfile.v1');
       if (demoRaw) state.demoStudentProfile = JSON.parse(demoRaw);
@@ -19637,6 +19700,108 @@ function bindFirebaseCloudEvents(): void {
     state.trackPickerExpanded = !state.trackPickerExpanded;
     renderApp();
   });
+  // OEM store update routing (visible only when admin published that store).
+  document.querySelectorAll<HTMLButtonElement>('[data-oem-store-update]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const pkg = btn.dataset.oemPkg || '';
+      const url = btn.dataset.oemUrl || '';
+      const bridge = getNativeBridge() as unknown as {
+        openOemStoreUpdate?: (pkg: string, url: string) => void;
+      } | null;
+      try {
+        if (bridge?.openOemStoreUpdate) bridge.openOemStoreUpdate(pkg, url);
+        else if (url) window.open(url, '_blank');
+      } catch {
+        if (url) window.open(url, '_blank');
+      }
+    });
+  });
+  const readOemRouterForm = () => {
+    const stores: Record<string, { published: boolean; url: string; packageName: string }> = {};
+    document.querySelectorAll<HTMLInputElement>('[data-oem-published]').forEach((el) => {
+      const key = el.dataset.oemPublished || '';
+      const urlEl = document.querySelector<HTMLInputElement>(`[data-oem-url="${key}"]`);
+      const pkgEl = document.querySelector<HTMLInputElement>(`[data-oem-pkg="${key}"]`);
+      stores[key] = {
+        published: el.checked,
+        url: urlEl?.value.trim() || '',
+        packageName: pkgEl?.value.trim() || '',
+      };
+    });
+    return {
+      globalOemRouterEnabled:
+        (document.getElementById('chkOemRouterEnabled') as HTMLInputElement | null)?.checked ??
+        false,
+      stores,
+    };
+  };
+  const refreshOemStatusPills = () => {
+    const cfg = readOemRouterForm();
+    document.querySelectorAll<HTMLElement>('[data-oem-status]').forEach((pill) => {
+      const key = pill.dataset.oemStatus || '';
+      const live = cfg.globalOemRouterEnabled && cfg.stores[key]?.published;
+      pill.textContent = live ? '🟢 Live via OTA' : '🔒 Hidden (Draft)';
+    });
+  };
+  document.querySelectorAll<HTMLInputElement>('[data-oem-published]').forEach((el) => {
+    el.addEventListener('change', () => refreshOemStatusPills());
+  });
+  document.getElementById('chkOemRouterEnabled')?.addEventListener('change', () => {
+    refreshOemStatusPills();
+  });
+  document.getElementById('btnPublishOemRouter')?.addEventListener('click', async () => {
+    const st = document.getElementById('oemRouterStatus');
+    try {
+      const svc = await import('./services/updateRouterService');
+      await svc.saveUpdateRouterConfig(state.fb.profile, readOemRouterForm());
+      refreshOemStatusPills();
+      if (st) {
+        st.textContent =
+          '✓ Published: Firestore app_config/update_router saved. Student devices par realtime reveal hoga; OTA manifest mirror ke liye update_router.json commit karke sync chalao.';
+      }
+    } catch {
+      if (st) st.textContent = 'Publish failed — admin sign-in/network check karo.';
+    }
+  });
+  document.getElementById('btnDownloadOemRouterJson')?.addEventListener('click', async () => {
+    const st = document.getElementById('oemRouterStatus');
+    try {
+      const qb = await import('./services/questionBankService');
+      qb.downloadTextFile(
+        'update_router.json',
+        JSON.stringify(readOemRouterForm(), null, 2),
+        'application/json'
+      );
+      if (st) {
+        st.textContent =
+          '✓ update_router.json download — repo root par commit karke sync:android chalao, OTA manifest mirror ho jayega.';
+      }
+    } catch {
+      if (st) st.textContent = 'Download failed.';
+    }
+  });
+  const oemMasterEl = document.getElementById('chkOemRouterEnabled') as HTMLInputElement | null;
+  if (oemMasterEl && !oemMasterEl.dataset.loaded) {
+    oemMasterEl.dataset.loaded = '1';
+    void (async () => {
+      try {
+        const svc = await import('./services/updateRouterService');
+        const cfg = await svc.loadUpdateRouterConfig();
+        oemMasterEl.checked = cfg.globalOemRouterEnabled;
+        for (const [key, store] of Object.entries(cfg.stores)) {
+          const pub = document.querySelector<HTMLInputElement>(`[data-oem-published="${key}"]`);
+          if (pub) pub.checked = store.published;
+          const urlEl = document.querySelector<HTMLInputElement>(`[data-oem-url="${key}"]`);
+          if (urlEl) urlEl.value = store.url;
+          const pkgEl = document.querySelector<HTMLInputElement>(`[data-oem-pkg="${key}"]`);
+          if (pkgEl) pkgEl.value = store.packageName;
+        }
+        refreshOemStatusPills();
+      } catch {
+        // leave router hidden — defaults remain unpublished
+      }
+    })();
+  }
   // Role front-page dashboards: demo builder, admin tabs, tutor/mentor/tester tools.
   document.getElementById('btnToggleDemoBuilder')?.addEventListener('click', () => {
     state.demoBuilderOpen = !state.demoBuilderOpen;

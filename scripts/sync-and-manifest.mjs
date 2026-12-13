@@ -9,6 +9,7 @@ const ANDROID_NOTES_DIR = path.join(ASSETS_DIR, 'notes_data');
 const PUBLIC_NOTES_DIR = path.join(ROOT, 'public', 'notes_data');
 const MANIFEST_PATH = path.join(ROOT, 'ota_manifest.json');
 const PUBLIC_MANIFEST_PATH = path.join(ROOT, 'public', 'ota_manifest.json');
+const UPDATE_ROUTER_PATH = path.join(ROOT, 'update_router.json');
 const CHECK_ONLY = process.argv.includes('--check');
 
 const SUBJECT_IDS = ['biology', 'physics', 'chemistry', 'mathematics', 'hindi', 'english', 'urdu'];
@@ -152,6 +153,29 @@ function buildManifestFiles() {
   return files;
 }
 
+const DEFAULT_UPDATE_ROUTER = {
+  globalOemRouterEnabled: false,
+  stores: {
+    vivo: { published: false, url: 'market://details?id=com.abhyasos.app', packageName: 'com.bbk.appstore' },
+    xiaomi: { published: false, url: 'market://details?id=com.abhyasos.app', packageName: 'com.xiaomi.mipicks' },
+    samsung: { published: false, url: 'https://galaxystore.samsung.com/detail/com.abhyasos.app', packageName: 'com.sec.android.app.samsungapps' },
+    oppo_realme_oneplus: { published: false, url: 'market://details?id=com.abhyasos.app', packageName: 'com.heytap.market' },
+    indus: { published: false, url: 'https://www.indusappstore.com/apps/com.abhyasos.app/', packageName: 'com.indus.appstore' },
+  },
+};
+
+function loadUpdateRouterMirror() {
+  try {
+    if (fs.existsSync(UPDATE_ROUTER_PATH)) {
+      const parsed = JSON.parse(fs.readFileSync(UPDATE_ROUTER_PATH, 'utf8'));
+      if (parsed && typeof parsed === 'object') return parsed;
+    }
+  } catch {
+    // fall through to hidden-by-default router config
+  }
+  return JSON.parse(JSON.stringify(DEFAULT_UPDATE_ROUTER));
+}
+
 function syncOrCheckOtaManifest() {
   const freshFiles = buildManifestFiles();
   let existing = null;
@@ -176,6 +200,9 @@ function syncOrCheckOtaManifest() {
       if (!prev || prev.sha256 !== f.sha256 || prev.size !== f.size) {
         fail(`ota_manifest.json out of date for ${f.path}. Run: npm run sync:android`);
       }
+    }
+    if (JSON.stringify(existing.updateRouter || null) !== JSON.stringify(loadUpdateRouterMirror())) {
+      fail('ota_manifest.json updateRouter mirror out of date. Run: npm run sync:android');
     }
     if (!fs.existsSync(PUBLIC_MANIFEST_PATH) || sha256File(PUBLIC_MANIFEST_PATH).sha256 !== sha256File(MANIFEST_PATH).sha256) {
       fail('public/ota_manifest.json is missing or out of sync with ota_manifest.json. Run: npm run sync:android');
@@ -216,6 +243,7 @@ function syncOrCheckOtaManifest() {
     repo: 'tanveer97082/Bihar-board-notes-pro',
     branch: 'main',
     fileCount: freshFiles.length,
+    updateRouter: loadUpdateRouterMirror(),
     files: freshFiles,
   };
 

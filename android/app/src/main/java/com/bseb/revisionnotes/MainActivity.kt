@@ -1375,6 +1375,86 @@ class MainActivity : AppCompatActivity() {
         fun getNativeFocusReport(): String = getDigitalWellbeingReport()
 
         @JavascriptInterface
+        fun getDeviceOemInfo(): String {
+            val manufacturer = android.os.Build.MANUFACTURER ?: ""
+            val brand = android.os.Build.BRAND ?: ""
+            val model = android.os.Build.MODEL ?: ""
+            val haystack = (manufacturer + " " + brand + " " + model).lowercase()
+            val pm = packageManager
+            fun storeInstalled(pkg: String): Boolean = try {
+                pm.getPackageInfo(pkg, 0); true
+            } catch (_: Exception) {
+                false
+            }
+            val (oemKey, storeName, storePackage) = when {
+                haystack.contains("iqoo") || haystack.contains("vivo") ->
+                    Triple("vivo", "Vivo V-Appstore", "com.bbk.appstore")
+                haystack.contains("xiaomi") || haystack.contains("redmi") || haystack.contains("poco") ->
+                    Triple("xiaomi", "Xiaomi GetApps", "com.xiaomi.mipicks")
+                haystack.contains("samsung") ->
+                    Triple("samsung", "Samsung Galaxy Store", "com.sec.android.app.samsungapps")
+                haystack.contains("oppo") || haystack.contains("realme") ||
+                    haystack.contains("oneplus") || haystack.contains("one plus") ->
+                    Triple(
+                        "oppo_realme_oneplus",
+                        "Oppo / Realme App Market",
+                        if (storeInstalled("com.heytap.market")) "com.heytap.market" else "com.oppo.market"
+                    )
+                else -> Triple("indus", "Indus Appstore", "com.indus.appstore")
+            }
+            return org.json.JSONObject().apply {
+                put("manufacturer", manufacturer)
+                put("brand", brand)
+                put("model", model)
+                put("oemKey", oemKey)
+                put("storeName", storeName)
+                put("storePackage", storePackage)
+                put("storeInstalled", storeInstalled(storePackage))
+                put("deepLink", "market://details?id=com.abhyasos.app")
+            }.toString()
+        }
+
+        @JavascriptInterface
+        fun openOemStoreUpdate(storePackage: String, storeDeepLink: String) {
+            runOnUiThread {
+                if (!isTrustedBridgeWebView(hostWebView)) return@runOnUiThread
+                val pkg = storePackage.trim()
+                val link = storeDeepLink.trim()
+                var opened = false
+                if (pkg.isNotEmpty() && link.isNotEmpty()) {
+                    try {
+                        val intent = Intent(Intent.ACTION_VIEW, android.net.Uri.parse(link))
+                        intent.setPackage(pkg)
+                        intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                        startActivity(intent)
+                        opened = true
+                    } catch (_: Exception) {
+                        opened = false
+                    }
+                }
+                if (!opened && link.isNotEmpty()) {
+                    try {
+                        startActivity(
+                            Intent(Intent.ACTION_VIEW, android.net.Uri.parse(link))
+                                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                        )
+                    } catch (_: Exception) {
+                        try {
+                            startActivity(
+                                Intent(
+                                    Intent.ACTION_VIEW,
+                                    android.net.Uri.parse("https://github.com/tanveer97082/AbhyasOs/releases")
+                                ).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                            )
+                        } catch (_: Exception) {
+                            // No handler available — GitHub OTA in-app remains the path.
+                        }
+                    }
+                }
+            }
+        }
+
+        @JavascriptInterface
         fun getPhoneFocusState(): String =
             DigitalWellbeingAnalyzer.buildPhoneFocusStateJson(this@MainActivity)
 

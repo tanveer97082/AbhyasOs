@@ -172,6 +172,64 @@
   color: var(--text-secondary, var(--muted));
 }
 
+/* ==================== FULL-SCREEN AUTH GATE (signed-out) ==================== */
+.auth-gate {
+  position: fixed;
+  inset: 0;
+  z-index: 3000;
+  background: var(--bg-app, var(--bg));
+  color: var(--text-primary, var(--ink));
+  overflow-y: auto;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: calc(24px + env(safe-area-inset-top)) 16px calc(20px + env(safe-area-inset-bottom));
+}
+
+.auth-gate-card {
+  width: min(420px, 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.auth-gate-card .abhyas-brand-lockup {
+  align-self: center;
+}
+
+.auth-gate-sub {
+  text-align: center;
+  font-size: 12.5px;
+  color: var(--text-secondary, var(--muted));
+  margin: 2px 0 4px;
+}
+
+.auth-gate-divider {
+  text-align: center;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--text-secondary, var(--muted));
+}
+
+.auth-gate-link {
+  background: none;
+  border: none;
+  color: var(--brand, #2563eb);
+  font-weight: 700;
+  font-size: 12.5px;
+  cursor: pointer;
+  align-self: center;
+  padding: 6px;
+}
+
+.auth-gate-wa {
+  border: 1px solid var(--border-subtle, var(--border));
+  border-radius: 14px;
+  padding: 10px;
+  background: var(--bg-card, var(--card));
+}
+
 /* ==================== IN-APP NCERT PDF READER MODAL ==================== */
 .inapp-pdf-backdrop {
   position: fixed;

@@ -734,8 +734,8 @@ export interface CustomSnapFlashcard {
 export interface DailyTargetPlan {
   focusSubjectId: string;
   chaptersGoal: 1 | 2 | 3;
-  cardsGoal: 10 | 20 | 30;
-  questionsGoal: 15 | 25 | 40 | 60;
+  cardsGoal: 5 | 10 | 20 | 30;
+  questionsGoal: 10 | 15 | 25 | 40 | 60;
   practiceLayer: 0 | 1 | 2 | 3 | 4;
   pacePreset: 'sprint' | 'standard' | 'topper';
 }

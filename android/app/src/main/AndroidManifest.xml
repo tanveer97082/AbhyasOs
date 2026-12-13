@@ -46,13 +46,17 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
             <!-- Firebase Email Link sign-in return (user picks AbhyasOS in the browser chooser) -->
-            <intent-filter>
+            <intent-filter android:autoVerify="true">
                 <action android:name="android.intent.action.VIEW" />
                 <category android:name="android.intent.category.DEFAULT" />
                 <category android:name="android.intent.category.BROWSABLE" />
                 <data
                     android:host="gen-lang-client-03527469-7aaf8.firebaseapp.com"
                     android:pathPrefix="/__/auth/links"
+                    android:scheme="https" />
+                <data
+                    android:host="*.firebaseapp.com"
+                    android:pathPrefix="/__/auth/"
                     android:scheme="https" />
             </intent-filter>
         </activity>

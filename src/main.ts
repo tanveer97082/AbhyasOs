@@ -871,7 +871,7 @@ function loadSettings(): StoredSettings {
     ttsSpeechRate: 1.0,
     useHandwrittenFont: false,
     pyqFilterMode: 'all',
-    studentName: 'Student',
+    studentName: '',
     studentAvatar: 'scholar',
     dailyTargetGoal: 25,
     targetBoardScore: 90,
@@ -960,7 +960,7 @@ function loadDailyTargetPlan(fallbackGoal = 25): DailyTargetPlan {
     const p = JSON.parse(raw) as Partial<DailyTargetPlan>;
     const ch = ([1, 2, 3].includes(Number(p.chaptersGoal)) ? Number(p.chaptersGoal) : 1) as 1 | 2 | 3;
     const cd = ([10, 20, 30].includes(Number(p.cardsGoal)) ? Number(p.cardsGoal) : 10) as 10 | 20 | 30;
-    const qs = ([15, 25, 40, 60].includes(Number(p.questionsGoal)) ? Number(p.questionsGoal) : safeQ) as 15 | 25 | 40 | 60;
+    const qs = ([10, 15, 25, 40, 60].includes(Number(p.questionsGoal)) ? Number(p.questionsGoal) : safeQ) as 10 | 15 | 25 | 40 | 60;
     const ly = ([0, 1, 2, 3, 4].includes(Number(p.practiceLayer)) ? Number(p.practiceLayer) : 3) as 0 | 1 | 2 | 3 | 4;
     const pc = p.pacePreset === 'sprint' || p.pacePreset === 'topper' ? p.pacePreset : 'standard';
     return {
@@ -1306,7 +1306,7 @@ const state = {
   forceStudentProfileView: false,
   profileToastText: '',
   profileDraft: {
-    studentName: initialSettings.studentName || 'Student',
+    studentName: initialSettings.studentName || '',
     studentAvatar: initialSettings.studentAvatar || 'scholar',
     targetBoardScore: initialSettings.targetBoardScore || 90,
     studyMedium: initialSettings.studyMedium as StudyMedium,
@@ -1400,16 +1400,19 @@ const state = {
   onboardingStep: 1 as 1 | 2 | 3 | 4 | 5,
   onboardingStepDir: 'next' as 'next' | 'prev',
   onboardingDraft: {
-    studentName: initialSettings.studentName || 'Student',
+    studentName: initialSettings.studentName || '',
     studentDistrict: getLocalStudentDistrict(),
     studentAvatar: initialSettings.studentAvatar || 'scholar',
     studyMedium: initialSettings.studyMedium as StudyMedium,
     targetTrackId: loadSelectedTrackId(),
     enabledSubjects: [...initialSettings.enabledSubjects],
     themeMode: initialSettings.themeMode as ThemeMode,
-    dailyTargetGoal: initialSettings.dailyTargetGoal || 25,
-    cardsGoal: 15,
+    dailyTargetGoal: initialSettings.dailyTargetGoal || 10,
+    cardsGoal: 5,
     chaptersGoal: 1,
+    goalCategory: 'board' as 'board' | 'entrance' | 'competitive',
+    board: 'BSEB',
+    classLevel: '12',
     aiModelTier: initialSettings.aiModelTier as 'lite' | 'standard',
   },
   leaderboardModalOpen: false,
@@ -12083,7 +12086,7 @@ function openStudentProfileModal(): void {
     }
   }
   state.profileDraft = {
-    studentName: state.settings.studentName || 'Student',
+    studentName: state.settings.studentName || '',
     studentAvatar: state.settings.studentAvatar || 'scholar',
     targetBoardScore: state.settings.targetBoardScore || 90,
     studyMedium: state.settings.studyMedium,
@@ -12131,6 +12134,43 @@ function renderStudentProfileModalHtml(): string {
   const chProg = getOverallChapterCompletionProgress();
   const streak = Math.max(1, kpi.streak || 1);
   const testsTaken = (state.analytics.history || []).length;
+  const savedEmailVerifiedFlag = (() => {
+    try {
+      return localStorage.getItem('abhyasos.emailVerified.v1') === '1';
+    } catch {
+      return false;
+    }
+  })();
+  const pendingSetupItems = [
+    {
+      icon: '📍',
+      label: ui('Add District for Rank List', 'रैंक सूची के लिए ज़िला जोड़ें'),
+      done: Boolean(getStudentIdentity(state.settings.studentName || 'Student').district?.trim()),
+      actionId: 'pendingGoSettings',
+      actionLabel: ui('Add in Settings', 'सेटिंग्स में जोड़ें'),
+    },
+    {
+      icon: '✉️',
+      label: ui('Verify Email / WhatsApp', 'Email / WhatsApp सत्यापित करें'),
+      done: savedEmailVerifiedFlag,
+      actionId: 'pendingGoVerify',
+      actionLabel: ui('Verify Now', 'अभी सत्यापित करें'),
+    },
+    {
+      icon: '🎯',
+      label: ui('Link Phone Focus Mode', 'Phone Focus Mode लिंक करें'),
+      done: Boolean(state.phoneFocusState && !state.phoneFocusState.focusOff),
+      actionId: 'pendingOpenFocusPanel',
+      actionLabel: ui('Open Focus Panel', 'Focus Panel खोलें'),
+    },
+    {
+      icon: '🔒',
+      label: ui('Enable Uninstall Guard', 'Uninstall Guard चालू करें'),
+      done: Boolean(state.uninstallProtectionActive),
+      actionId: 'pendingGoGuard',
+      actionLabel: ui('Set Up Guard', 'Guard सेट करें'),
+    },
+  ];
   const avgAccuracy = Math.round(kpi.avgAccuracy || 0);
   const totalFocusMins = Object.values(state.focusStore.byChapter || {}).reduce((acc, v) => acc + (v.totalMinutes || 0), 0);
 
@@ -12189,6 +12229,15 @@ function renderStudentProfileModalHtml(): string {
         ${state.fb.profile?.role === 'admin' ? `<div class="settings-card" style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px;"><span>👁️ ${ui('You are previewing the Student View as Admin/Owner.', 'आप एडमिन/ओनर के रूप में स्टूडेंट व्यू देख रहे हैं।')}</span><button type="button" class="btn btn-sm" id="btnProfileSwitchAdminView">👑 ${ui('Switch to Admin View', 'एडमिन व्यू देखें')}</button></div>` : ''}
 
         ${state.profileToastText ? `<div class="settings-toast">${esc(state.profileToastText)}</div>` : ''}
+
+        <div class="settings-card">
+          <h3 style="margin:0 0 8px;">⏳ ${ui('Pending Setup', 'Pending Setup')} ${pendingSetupItems.some((i) => !i.done) ? `<span class="fb-tag-pill">${pendingSetupItems.filter((i) => !i.done).length} ${ui('left', 'बाकी')}</span>` : ''}</h3>
+          ${pendingSetupItems.map((item) => `
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;padding:7px 0;border-top:1px solid var(--border-subtle,var(--border));">
+            <span style="font-size:12.5px;">${item.done ? '✅' : item.icon} ${esc(item.label)}</span>
+            ${item.done ? `<span class="focus-shield-pill is-ok">${ui('Done', 'हो गया')}</span>` : `<button type="button" class="btn btn-sm" data-pending-action="${esc(item.actionId)}">${esc(item.actionLabel)}</button>`}
+          </div>`).join('')}
+        </div>
 
         <!-- Profile Hero + Lifetime Streak Summary -->
         <div class="profile-hero-card">
@@ -19136,7 +19185,12 @@ async function handleGoogleMasterSignIn(triggerByobRetry = false): Promise<void>
     state.fb.authBusy = false;
     renderApp();
 
-    if (res.isFirstTimeSetup || triggerByobRetry) {
+    if (res.isFirstTimeSetup && !isOnboardingDone()) {
+      state.onboardingDraft.studentName = res.profile.name || '';
+      state.onboardingStep = 1;
+      state.onboardingOpen = true;
+      renderApp();
+    } else if (res.isFirstTimeSetup || triggerByobRetry) {
       await runByobOnboardingFlow(res.profile, res.oauthAccessToken);
     } else {
       const vaultSnap = await mountStudentVaultForProfile(res.profile, {
@@ -19260,8 +19314,11 @@ function clearUserLocalDataOnSignOut(): void {
     enabledSubjects: [...state.settings.enabledSubjects],
     themeMode: state.settings.themeMode,
     dailyTargetGoal: state.settings.dailyTargetGoal,
-    cardsGoal: 15,
+    cardsGoal: 5,
     chaptersGoal: 1,
+    goalCategory: 'board' as 'board' | 'entrance' | 'competitive',
+    board: 'BSEB',
+    classLevel: '12',
     aiModelTier: state.settings.aiModelTier,
   };
 
@@ -19365,16 +19422,32 @@ function startMasterFirebaseAuthListener(): void {
       district: getLocalStudentDistrict(),
       state: 'Bihar',
     })
-      .then(async ({ profile }) => {
+      .then(async ({ profile, createdNew }) => {
         state.fb.authReady = true;
         state.fb.profile = profile;
+        if (createdNew && !isOnboardingDone()) {
+          state.onboardingDraft.studentName = profile.name || '';
+          state.onboardingStep = 1;
+          state.onboardingOpen = true;
+        } else if (!createdNew) {
+          state.onboardingOpen = false;
+        }
         await mountStudentVaultForProfile(profile, { interactive: false });
         requestCommunityStateRefresh(false);
         renderApp();
       })
       .catch((err) => {
         state.fb.authReady = true;
-        state.fb.authError = err instanceof Error ? err.message : String(err);
+        const errCode = (err as { code?: string })?.code || '';
+        state.fb.authError =
+          errCode === 'auth/operation-not-allowed'
+            ? ui(
+                'Email sign-in Firebase Console me disabled hai — Google Sign-In ya Email OTP use karo.',
+                'Email sign-in Firebase Console में बंद है — Google Sign-In या Email OTP उपयोग करें।'
+              )
+            : err instanceof Error
+              ? err.message
+              : String(err);
         renderApp();
       });
   });
@@ -19509,7 +19582,7 @@ async function loadAdminUsersPageAt(pageIdx: number): Promise<void> {
 
 function bindFirebaseCloudEvents(): void {
   // Google Sign-In buttons (Top bar, Nav drawer, Dashboard, Settings)
-  ['btnTopBarGoogleSignIn', 'btnNavGoogleSignIn', 'btnDashGoogleSignIn', 'btnSettingsGoogleSignIn'].forEach((id) => {
+  ['btnTopBarGoogleSignIn', 'btnNavGoogleSignIn', 'btnDashGoogleSignIn', 'btnSettingsGoogleSignIn', 'btnAuthGateGoogle'].forEach((id) => {
     document.getElementById(id)?.addEventListener('click', () => {
       state.navDrawerOpen = false;
       void handleGoogleMasterSignIn(false);
@@ -21780,13 +21853,154 @@ function renderTargetSetupModalHtml(): string {
   `;
 }
 
+function isAuthGateRequired(): boolean {
+  return state.fb.authReady && !state.fb.profile;
+}
+
+function renderAuthGateHtml(): string {
+  const whatsappEnabled = state.fb.authSettings?.whatsappOtpEnabled === true;
+  return `
+    <div class="auth-gate no-print">
+      <div class="auth-gate-card">
+        ${renderAbhyasOsLogoHtml({ size: 48, showWordmark: true, showTagline: true })}
+        <p class="auth-gate-sub">${ui('Sign in to continue your study streak, rank list aur personal cloud vault.', 'अपनी स्टडी स्ट्रीक, रैंक सूची और क्लाउड वॉल्ट के लिए साइन इन करें।')}</p>
+        <button type="button" class="btn btn-primary" id="btnAuthGateGoogle" style="width:100%;min-height:46px;font-weight:800;">☁️ ${ui('Sign in with Google', 'Google से Sign In करें')}</button>
+        <div class="auth-gate-divider">${ui('or with Email', 'या Email से')}</div>
+        <input type="email" id="inpGateEmail" class="fb-input" inputmode="email" placeholder="${ui('Email address', 'ईमेल पता')}" style="width:100%;" autocomplete="email" />
+        <input type="password" id="inpGatePassword" class="fb-input" placeholder="${ui('Password', 'पासवर्ड')}" style="width:100%;" autocomplete="current-password" />
+        <div style="display:flex;gap:8px;">
+          <button type="button" class="btn btn-primary btn-sm" id="btnGateSignIn" style="flex:1;min-height:42px;">${ui('Sign In', 'साइन इन करें')}</button>
+          <button type="button" class="btn btn-sm" id="btnGateSignUp" style="flex:1;min-height:42px;">${ui('Create Account', 'खाता बनाएँ')}</button>
+        </div>
+        <button type="button" class="auth-gate-link" id="btnGateForgot">🔑 ${ui('Forgot Password?', 'पासवर्ड भूल गए?')}</button>
+        ${
+          whatsappEnabled
+            ? `<div class="auth-gate-wa">
+                 <div style="display:flex;gap:8px;align-items:center;">
+                   <span class="fb-input" style="width:54px;text-align:center;font-weight:800;">+91</span>
+                   <input type="tel" id="inpGatePhone" class="fb-input" inputmode="tel" placeholder="${ui('10-digit mobile', '10-अंकों का मोबाइल')}" style="flex:1;" />
+                   <button type="button" class="btn btn-sm" id="btnGateSendWa">💬 ${ui('Send OTP', 'OTP भेजें')}</button>
+                 </div>
+                 <div style="display:flex;gap:8px;align-items:center;margin-top:8px;">
+                   <input type="text" id="inpGateWaCode" class="fb-input" inputmode="numeric" maxlength="10" placeholder="######" style="width:140px;" />
+                   <button type="button" class="btn btn-sm" id="btnGateVerifyWa">✓ ${ui('Verify WhatsApp', 'WhatsApp सत्यापित करें')}</button>
+                 </div>
+               </div>`
+            : ''
+        }
+        <div id="gateAuthStatus" class="fb-cell-sub" role="status" style="text-align:center;"></div>
+      </div>
+    </div>
+  `;
+}
+
+function bindAuthGateEvents(): void {
+  const setGateStatus = (msg: string) => {
+    const el = document.getElementById('gateAuthStatus');
+    if (el) el.textContent = msg;
+  };
+  const gateEmail = () =>
+    (document.getElementById('inpGateEmail') as HTMLInputElement | null)?.value.trim() || '';
+  const gatePassword = () =>
+    (document.getElementById('inpGatePassword') as HTMLInputElement | null)?.value || '';
+  document.getElementById('btnAuthGateGoogle')?.addEventListener('click', () => {
+    void handleGoogleMasterSignIn(false);
+  });
+  const runGateAuth = async (signUp: boolean) => {
+    const email = gateEmail();
+    const password = gatePassword();
+    if (!email || password.length < 6) {
+      setGateStatus('Valid email aur kam-se-kam 6 character password dalo.');
+      return;
+    }
+    try {
+      const { masterAuth } = await import('./services/masterFirebase');
+      if (!masterAuth) throw new Error('auth unavailable');
+      const fbAuth = await import('firebase/auth');
+      const cred = signUp
+        ? await fbAuth.createUserWithEmailAndPassword(masterAuth, email, password)
+        : await fbAuth.signInWithEmailAndPassword(masterAuth, email, password);
+      if (signUp) {
+        try {
+          await fbAuth.sendEmailVerification(cred.user);
+        } catch {
+          // verification email best-effort; OTP path remains available
+        }
+      }
+      setGateStatus(`✓ ${signUp ? 'Account ban gaya' : 'Signed in'}: ${cred.user.email || email}`);
+    } catch (err) {
+      const code = (err as { code?: string })?.code || '';
+      setGateStatus(
+        code === 'auth/operation-not-allowed'
+          ? 'Email sign-in Firebase Console me disabled hai — Google Sign-In use karo.'
+          : code === 'auth/invalid-credential' || code === 'auth/wrong-password'
+            ? 'Email ya password galat hai. Dobara try karo ya Forgot Password use karo.'
+            : 'Sign-in fail ho gaya. Dobara try karo.'
+      );
+    }
+  };
+  document.getElementById('btnGateSignIn')?.addEventListener('click', () => {
+    void runGateAuth(false);
+  });
+  document.getElementById('btnGateSignUp')?.addEventListener('click', () => {
+    void runGateAuth(true);
+  });
+  document.getElementById('btnGateForgot')?.addEventListener('click', async () => {
+    const email = gateEmail();
+    if (!email) {
+      setGateStatus('Pehle email address dalo, phir Forgot Password dabao.');
+      return;
+    }
+    try {
+      const { masterAuth } = await import('./services/masterFirebase');
+      if (!masterAuth) throw new Error('auth unavailable');
+      const { sendPasswordResetEmail } = await import('firebase/auth');
+      await sendPasswordResetEmail(masterAuth, email);
+      setGateStatus(`✓ Password reset email ${email} par bhej diya gaya.`);
+    } catch (err) {
+      const code = (err as { code?: string })?.code || '';
+      setGateStatus(
+        code === 'auth/operation-not-allowed'
+          ? 'Password reset Firebase Console me disabled hai — Google Sign-In use karo.'
+          : 'Password reset nahi ja paya — email check karke dobara try karo.'
+      );
+    }
+  });
+  document.getElementById('btnGateSendWa')?.addEventListener('click', async () => {
+    const phone =
+      (document.getElementById('inpGatePhone') as HTMLInputElement | null)?.value || '';
+    const svc = await import('./services/otpVerificationService');
+    const res = await svc.issueWhatsAppQuickVerifyToken(phone);
+    if (!res.ok) {
+      setGateStatus(res.reason);
+      return;
+    }
+    window.open(res.deepLink, '_blank');
+    setGateStatus(`💬 WhatsApp token ${res.token} bhej kar neeche wahi token enter karo (10 min valid).`);
+  });
+  document.getElementById('btnGateVerifyWa')?.addEventListener('click', async () => {
+    const phone =
+      (document.getElementById('inpGatePhone') as HTMLInputElement | null)?.value || '';
+    const code =
+      (document.getElementById('inpGateWaCode') as HTMLInputElement | null)?.value || '';
+    const svc = await import('./services/otpVerificationService');
+    const vr = await svc.verifyOtp(phone, code);
+    setGateStatus(
+      vr.ok ? `✓ WhatsApp verified: ${vr.phone}` : svc.describeOtpVerifyFailure(vr)
+    );
+  });
+  document.getElementById('btnAuthGateGoogle')?.addEventListener('click', () => {
+    // Google handler above already attached once via first listener.
+  });
+}
+
 function renderOnboardingWizardModalHtml(): string {
   if (!state.onboardingOpen) return '';
   const step = state.onboardingStep;
   const draft = state.onboardingDraft;
   const isEn = draft.studyMedium === 'en';
   const t = (en: string, hi: string) => (isEn ? en : hi);
-  const totalSteps = 5;
+  const totalSteps = 3;
   const progressPct = Math.round((step / totalSteps) * 100);
   const stageDirCls = state.onboardingStepDir === 'prev' ? 'dir-prev' : 'dir-next';
 
@@ -21797,16 +22011,11 @@ function renderOnboardingWizardModalHtml(): string {
     { id: 'biology', label: t('🧬 Biology', '🧬 जीव विज्ञान'), sub: 'PCMB · Boards + NEET / IAT' },
   ];
 
-  const themeOptions: Array<{ id: ThemeMode; label: string; dot: string; acc2: string; bg: string }> = THEME_PRESETS.map((tp) => ({
-    id: tp.id,
-    label: `${tp.icon} ${isEn ? tp.labelEn : tp.labelHi}`,
-    dot: tp.accentPrimary,
-    acc2: tp.accentSecondary,
-    bg: tp.bgHex,
-  }));
+  const showSubjects =
+    draft.goalCategory === 'board' && (draft.classLevel === '11' || draft.classLevel === '12');
 
-  const qGoal = Math.max(10, Math.min(60, draft.dailyTargetGoal || 25));
-  const cGoal = Math.max(10, Math.min(40, draft.cardsGoal || 15));
+  const qGoal = Math.max(10, Math.min(60, draft.dailyTargetGoal || 10));
+  const cGoal = Math.max(5, Math.min(40, draft.cardsGoal || 5));
   const chGoal = Math.max(1, Math.min(3, draft.chaptersGoal || 1));
   const estMins = Math.round(qGoal * 1.1 + cGoal * 0.5 + chGoal * 15);
   const tierLabel =
@@ -21816,10 +22025,7 @@ function renderOnboardingWizardModalHtml(): string {
         ? t('🔥 Topper 90%+', '🔥 टॉपर 90%+')
         : qGoal >= 20
           ? t('🎯 Board 85%+', '🎯 बोर्ड 85%+')
-          : t('⚡ Steady Starter', '⚡ संतुलित शुरुआत');
-
-  const aiTier = draft.aiModelTier || state.aiModelTier || 'lite';
-  const aiTargetMb = aiTier === 'standard' ? 350 : 180;
+          : t('🌱 Gentle Starter', '🌱 हल्की शुरुआत');
 
   let stepContent = '';
   if (step === 1) {
@@ -21828,43 +22034,20 @@ function renderOnboardingWizardModalHtml(): string {
         ${renderStudentAvatarSvg(draft.studentAvatar || 'scholar')}
         <div style="min-width:0;">
           <div class="onboarding-title" style="margin-bottom:2px;">${t('Welcome to AbhyasOS! Set up your profile', 'AbhyasOS में स्वागत है! प्रोफ़ाइल बनाएँ')}</div>
-          <div class="onboarding-sub" style="margin-bottom:0;">${t('Pick your study avatar and enter your name.', 'अपना स्टडी अवतार चुनें और अपना नाम लिखें।')}</div>
+          <div class="onboarding-sub" style="margin-bottom:0;">${t('Enter your name and choose your study medium.', 'अपना नाम लिखें और अध्ययन माध्यम चुनें।')}</div>
         </div>
       </div>
-      <label style="display:block;font-size:11.6px;font-weight:800;color:var(--muted);margin-bottom:5px;">${t('Student Name', 'विद्यार्थी का नाम')}</label>
+      <label style="display:block;font-size:11.6px;font-weight:800;color:var(--muted);margin-bottom:5px;">${t('Full Name', 'पूरा नाम')}</label>
       <input
         type="text"
         id="inputOnboardingName"
         maxlength="48"
         value="${esc(draft.studentName)}"
-        placeholder="${t('e.g., Student', 'जैसे: Student')}"
-        style="width:100%;min-height:42px;padding:9px 12px;border-radius:10px;border:1.5px solid var(--brand);background:var(--bg);color:var(--ink);font:inherit;font-size:14.5px;font-weight:700;margin-bottom:10px;"
+        placeholder="${t('Your full name', 'आपका पूरा नाम')}"
+        style="width:100%;min-height:42px;padding:9px 12px;border-radius:10px;border:1.5px solid var(--brand);background:var(--bg);color:var(--ink);font:inherit;font-size:14.5px;font-weight:700;margin-bottom:12px;"
       />
-      <label style="display:block;font-size:11.6px;font-weight:800;color:var(--muted);margin-bottom:5px;">${t('District / City (Optional · For Rank List)', 'ज़िला / शहर (वैकल्पिक · रैंक सूची के लिए)')}</label>
-      <select
-        id="selectOnboardingDistrict"
-        style="width:100%;min-height:40px;padding:8px 10px;border-radius:10px;border:1.5px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:13.5px;font-weight:700;margin-bottom:12px;"
-      >
-        ${BIHAR_DISTRICTS.map((dist) => `<option value="${esc(dist)}" ${draft.studentDistrict === dist ? 'selected' : ''}>${esc(dist)}</option>`).join('')}
-      </select>
-      <div style="font-size:11.6px;font-weight:800;color:var(--muted);">${t('Choose Your Avatar', 'अपना अवतार चुनें')}</div>
-      <div class="avatar-picker-grid" role="radiogroup" aria-label="${t('Select Student Avatar', 'अवतार चुनें')}">
-        ${STUDENT_AVATARS.map((av) => {
-          const on = (draft.studentAvatar || 'scholar') === av.id;
-          return `
-            <button type="button" class="avatar-picker-btn ${on ? 'active' : ''}" data-ob-avatar="${av.id}" aria-pressed="${on ? 'true' : 'false'}">
-              ${renderStudentAvatarSvg(av.id, 'sm')}
-              <span class="avatar-picker-label">${esc(isEn ? av.labelEn : av.labelHi)}</span>
-            </button>
-          `;
-        }).join('')}
-      </div>
-    `;
-  } else if (step === 2) {
-    stepContent = `
-      <div class="onboarding-title">🎯 ${t('Target Exam Track & Study Medium', 'लक्ष्य परीक्षा ट्रैक व अध्ययन माध्यम')}</div>
-      <div class="onboarding-sub">${t('Select your Science / Entrance track and preferred study language.', 'अपना साइंस / प्रवेश परीक्षा ट्रैक और अध्ययन माध्यम चुनें।')}</div>
-      <div class="onboarding-choice-grid" style="margin-bottom:12px;">
+      <div style="font-size:11.6px;font-weight:800;color:var(--muted);margin-bottom:5px;">${t('Study Medium', 'अध्ययन माध्यम')}</div>
+      <div class="onboarding-choice-grid">
         <button type="button" class="onboarding-choice-btn ${draft.studyMedium === 'en' ? 'active' : ''}" data-ob-medium="en">
           <div style="font-size:14px;font-weight:900;">English Medium</div>
           <div style="font-size:10.8px;color:var(--muted);margin-top:2px;">NCERT Science, PYQs &amp; Entrance Notes</div>
@@ -21874,74 +22057,66 @@ function renderOnboardingWizardModalHtml(): string {
           <div style="font-size:10.8px;color:var(--muted);margin-top:2px;">हिंदी साइंस नोट्स, PYQ व व्याख्या</div>
         </button>
       </div>
-      <div class="abhyas-track-groups" style="margin-top:4px;max-height:210px;overflow-y:auto;padding-right:2px;">
-        ${ABHYAS_TRACK_CATEGORIES.map((cat) => {
-          const tracks = ABHYAS_TRACKS.filter((tr) => tr.category === cat.id);
-          return `
-            <div>
-              <div class="abhyas-track-group-title">${esc(isEn ? cat.labelEn : cat.labelHi)}</div>
-              <div class="abhyas-track-pills">
-                ${tracks
-                  .map(
-                    (tr) => `
-                  <button type="button" class="abhyas-track-pill ${tr.id === draft.targetTrackId ? 'active' : ''}" data-ob-track="${esc(tr.id)}">
-                    <span>${tr.badge}</span>
-                    <span>${esc(tr.name)}</span>
-                  </button>
-                `,
-                  )
-                  .join('')}
-              </div>
-            </div>
-          `;
-        }).join('')}
-      </div>
     `;
-  } else if (step === 3) {
+  } else if (step === 2) {
     stepContent = `
-      <div class="onboarding-title">⚛️ ${t('Select Your Science (PCMB) Subjects', 'अपने साइंस (PCMB) विषय चुनें')}</div>
-      <div class="onboarding-sub">${t('AbhyasOS is built strictly for Pure Science: pick PCB, PCM, or full PCMB.', 'AbhyasOS शुद्ध साइंस के लिए बनाया गया है: PCB, PCM या पूर्ण PCMB चुनें।')}</div>
-      <div class="onboarding-choice-grid">
-        ${subjectOptions
-          .map((so) => {
-            const on = draft.enabledSubjects.includes(so.id);
-            return `
-              <button type="button" class="onboarding-choice-btn ${on ? 'active' : ''}" data-ob-sub="${so.id}">
-                <div style="font-weight:800;font-size:13px;">${on ? '✓ ' : ''}${esc(so.label)}</div>
-                <div style="font-size:10.6px;color:var(--muted);margin-top:2px;">${esc(so.sub)}</div>
-              </button>
-            `;
-          })
-          .join('')}
+      <div class="onboarding-title">🎯 ${t('Goal, Board & Class', 'लक्ष्य, बोर्ड और कक्षा')}</div>
+      <div class="onboarding-sub">${t('First choose your goal category, then board and class.', 'पहले अपना लक्ष्य वर्ग चुनें, फिर बोर्ड और कक्षा।')}</div>
+      <div style="display:flex;flex-direction:column;gap:8px;margin-bottom:12px;">
+        <button type="button" class="onboarding-choice-btn ${draft.goalCategory === 'board' ? 'active' : ''}" data-ob-goal-category="board">
+          <div style="font-size:14px;font-weight:900;">🏫 ${t('School Boards (Class 10–12)', 'स्कूल बोर्ड (कक्षा 10–12)')}</div>
+          <div style="font-size:10.8px;color:var(--muted);margin-top:2px;">CBSE · ICSE · BSEB · State Board</div>
+        </button>
+        <button type="button" class="onboarding-choice-btn ${draft.goalCategory === 'entrance' ? 'active' : ''}" data-ob-goal-category="entrance">
+          <div style="font-size:14px;font-weight:900;">🏛️ ${t('Under-12th School Entrances', '12वीं से पहले प्रवेश परीक्षाएँ')}</div>
+          <div style="font-size:10.8px;color:var(--muted);margin-top:2px;">Navodaya JNVST · Simultala · AMU · JMI · Sainik</div>
+        </button>
+        <button type="button" class="onboarding-choice-btn ${draft.goalCategory === 'competitive' ? 'active' : ''}" data-ob-goal-category="competitive">
+          <div style="font-size:14px;font-weight:900;">🔬 ${t('Competitive: NEET / JEE / IISER IAT / Olympiad', 'प्रतियोगी: NEET / JEE / IISER / Olympiad')}</div>
+          <div style="font-size:10.8px;color:var(--muted);margin-top:2px;">All-India rank pathways</div>
+        </button>
       </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px;">
+        <label style="display:block;">
+          <span style="display:block;font-size:11.6px;font-weight:800;color:var(--muted);margin-bottom:5px;">${t('Board', 'बोर्ड')}</span>
+          <select id="selObBoard" style="width:100%;min-height:42px;padding:8px 10px;border-radius:10px;border:1.5px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:13.5px;font-weight:700;">
+            ${['CBSE', 'ICSE', 'BSEB', 'State Board'].map((b) => `<option value="${esc(b)}" ${draft.board === b ? 'selected' : ''}>${esc(b)}</option>`).join('')}
+          </select>
+        </label>
+        <label style="display:block;">
+          <span style="display:block;font-size:11.6px;font-weight:800;color:var(--muted);margin-bottom:5px;">${t('Class', 'कक्षा')}</span>
+          <select id="selObClass" style="width:100%;min-height:42px;padding:8px 10px;border-radius:10px;border:1.5px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:13.5px;font-weight:700;">
+            ${[6, 7, 8, 9, 10, 11, 12].map((c) => `<option value="${c}" ${draft.classLevel === String(c) ? 'selected' : ''}>Class ${c}</option>`).join('')}
+          </select>
+        </label>
+      </div>
+      ${
+        showSubjects
+          ? `<div style="font-size:11.6px;font-weight:800;color:var(--muted);margin-bottom:5px;">⚛️ ${t('Select Your Science (PCMB) Subjects', 'अपने साइंस (PCMB) विषय चुनें')}</div>
+             <div class="onboarding-choice-grid">
+               ${subjectOptions
+                 .map((so) => {
+                   const on = draft.enabledSubjects.includes(so.id);
+                   return `
+                     <button type="button" class="onboarding-choice-btn ${on ? 'active' : ''}" data-ob-sub="${so.id}">
+                       <div style="font-weight:800;font-size:13px;">${on ? '✓ ' : ''}${esc(so.label)}</div>
+                       <div style="font-size:10.6px;color:var(--muted);margin-top:2px;">${esc(so.sub)}</div>
+                     </button>`;
+                 })
+                 .join('')}
+             </div>`
+          : `<div class="fb-cell-sub">⚛️ ${t('Subject selection Class 11–12 Board ke liye step me dikhega — abhi track ke recommended subjects auto-set hain. Use baad me Settings se badal sakte ho.', 'विषय चयन Class 11–12 Board के लिए दिखेगा — अभी track के subjects auto-set हैं।')}</div>`
+      }
     `;
-  } else if (step === 4) {
+  } else {
     stepContent = `
-      <div class="onboarding-title">🎨 ${t('Theme & Target Intensity', 'थीम और दैनिक अभ्यास तीव्रता')}</div>
-      <div class="onboarding-sub">${t('Choose your study theme and drag sliders to set daily targets.', 'स्टडी थीम चुनें और स्लाइडर से दैनिक अभ्यास लक्ष्य तय करें।')}</div>
-      <div style="font-size:11.4px;font-weight:800;color:var(--muted);margin-bottom:5px;">${t('Study Theme', 'स्टडी थीम')}</div>
-      <div class="onboarding-theme-grid" style="margin-bottom:12px;">
-        ${themeOptions
-          .map(
-            (th) => `
-            <button type="button" class="onboarding-choice-btn ${normalizeThemeMode(draft.themeMode) === th.id ? 'active' : ''}" data-ob-theme="${th.id}" style="display:flex;flex-direction:row;align-items:center;gap:7px;padding:8px 10px;">
-              <span class="theme-swatch-cluster">
-                <span class="sw-bg" style="background:${th.bg};"></span>
-                <span class="sw-acc" style="background:${th.dot};"></span>
-              </span>
-              <span style="font-size:11.6px;font-weight:800;">${esc(th.label)}</span>
-            </button>
-          `,
-          )
-          .join('')}
-      </div>
-
+      <div class="onboarding-title">🌱 ${t('Your Lightweight Starter Goal', 'आपका हल्का स्टार्टर लक्ष्य')}</div>
+      <div class="onboarding-sub">${t('Chhoti shuruaat, roz consistency. Theme abhi System Auto rahega (device dark/light ke hisaab se) — baad me Settings se badal sakte ho.', 'छोटी शुरुआत, रोज़ consistency। Theme अभी System Auto रहेगा — बाद में Settings से बदलें।')}</div>
       <div class="ob-slider-card">
         <div class="ob-tier-banner" id="obTierBanner">
           <span id="obTierLabel">${esc(tierLabel)}</span>
           <span id="obEstTime">⏱ ~${estMins} ${t('min / day', 'मिनट / दिन')}</span>
         </div>
-
         <div class="ob-slider-group">
           <div class="ob-slider-head">
             <span>🎯 ${t('Daily Practice Questions', 'दैनिक अभ्यास प्रश्न')}</span>
@@ -21949,81 +22124,19 @@ function renderOnboardingWizardModalHtml(): string {
           </div>
           <input type="range" class="ob-range-input" id="sliderObQuestions" min="10" max="60" step="5" value="${qGoal}" />
         </div>
-
         <div class="ob-slider-group">
           <div class="ob-slider-head">
             <span>🃏 ${t('Daily Revision Flashcards', 'दैनिक रिवीज़न कार्ड')}</span>
             <span class="ob-slider-val" id="obValCards">${cGoal} ${t('cards', 'कार्ड')}</span>
           </div>
-          <input type="range" class="ob-range-input" id="sliderObCards" min="10" max="40" step="5" value="${cGoal}" />
+          <input type="range" class="ob-range-input" id="sliderObCards" min="5" max="40" step="5" value="${cGoal}" />
         </div>
-
         <div class="ob-slider-group">
           <div class="ob-slider-head">
             <span>📖 ${t('Unread Chapters / Day', 'नए अध्याय / दिन')}</span>
             <span class="ob-slider-val" id="obValChapters">${chGoal} Ch</span>
           </div>
           <input type="range" class="ob-range-input" id="sliderObChapters" min="1" max="3" step="1" value="${chGoal}" />
-        </div>
-      </div>
-    `;
-  } else {
-    stepContent = `
-      <div class="onboarding-title">⚡ ${t('Fast On-Device AI Tutor (Optional)', 'ऑफ़लाइन AI ट्यूटर डाउनलोड करें (वैकल्पिक)')}</div>
-      <div class="onboarding-sub">${t(
-        'Get instant offline NCERT explanations even without internet. You can also skip and download later in Settings.',
-        'बिना इंटरनेट के तुरंत NCERT आसान व्याख्या पाएँ। आप अभी Skip करके बाद में सेटिंग्स से भी डाउनलोड कर सकते हैं।',
-      )}</div>
-
-      <div class="ai-tier-grid" role="radiogroup" aria-label="${t('Choose On-Device AI Model', 'ऑफ़लाइन AI मॉडल चुनें')}">
-        <button type="button" class="ai-tier-card ${aiTier === 'lite' ? 'active' : ''}" data-ob-ai-tier="lite" ${state.aiModelState === 'DOWNLOADING' ? 'disabled' : ''}>
-          <div class="ai-tier-head">
-            <span class="ai-tier-title">⚡ ${t('Ultra-Fast Lite AI', 'अल्ट्रा-फ़ास्ट लाइट AI')}</span>
-            <span class="ai-tier-rec">${t('Recommended', 'अनुशंसित')}</span>
-          </div>
-          <div class="ai-tier-meta">~180 MB · ${t('Quantized fast-inference model for instant explanations', 'त्वरित व्याख्या के लिए हल्का क्वांटाइज़्ड मॉडल')}</div>
-        </button>
-        <button type="button" class="ai-tier-card ${aiTier === 'standard' ? 'active' : ''}" data-ob-ai-tier="standard" ${state.aiModelState === 'DOWNLOADING' ? 'disabled' : ''}>
-          <div class="ai-tier-head">
-            <span class="ai-tier-title">🧠 ${t('Standard AI Model', 'स्टैंडर्ड AI मॉडल')}</span>
-          </div>
-          <div class="ai-tier-meta">~350 MB · ${t('Higher precision for long 5-mark answers & derivations', 'लंबे 5-अंक उत्तरों व व्युत्पत्तियों के लिए उच्च सटीकता')}</div>
-        </button>
-      </div>
-
-      <div class="ob-ai-download-box">
-        <div class="ob-ai-dl-head">
-          <span style="font-size:12px;font-weight:800;color:var(--ink);">${aiTier === 'standard' ? t('Standard AI (~350 MB)', 'स्टैंडर्ड AI (~350 MB)') : t('Ultra-Fast Lite AI (~180 MB)', 'अल्ट्रा-फ़ास्ट लाइट AI (~180 MB)')}</span>
-          <span class="ai-model-status-pill ${state.aiModelState === 'SMALL_MODEL_ACTIVE' ? 'active' : ''}">${esc(state.aiModelStatusLabel)}</span>
-        </div>
-
-        ${
-          state.aiModelState === 'DOWNLOADING' || state.aiModelState === 'PAUSED' || state.aiModelState === 'SMALL_MODEL_ACTIVE'
-            ? `<div class="ai-model-progress-track" style="margin-top:8px;">
-                 <div class="ai-model-progress-fill" style="width:${state.aiModelState === 'SMALL_MODEL_ACTIVE' ? 100 : Math.min(100, Math.max(4, state.aiModelProgress))}%;"></div>
-               </div>
-               <div style="font-size:11.2px;font-weight:700;color:var(--brand);margin-bottom:8px;" class="tabular-nums">
-                 ${
-                   state.aiModelState === 'SMALL_MODEL_ACTIVE'
-                     ? t(`✓ Ready offline (${state.aiModelTotalMb || aiTargetMb} MB)`, `✓ ऑफ़लाइन तैयार (${state.aiModelTotalMb || aiTargetMb} MB)`)
-                     : `${state.aiModelState === 'PAUSED' ? t('Paused', 'रुका हुआ') : t('Downloading', 'डाउनलोड हो रहा है')} · ${state.aiModelProgress}% (${state.aiModelDownloadedMb} / ${state.aiModelTotalMb || aiTargetMb} MB)`
-                 }
-               </div>`
-            : ''
-        }
-
-        <div class="settings-grid-2" style="margin-top:8px;">
-          ${
-            state.aiModelState === 'DOWNLOADING'
-              ? `<button type="button" class="btn btn-sm" id="btnObAiPause">⏸ ${t('Pause', 'रोकें')}</button>
-                 <button type="button" class="btn btn-sm settings-danger-btn" id="btnObAiRemove">✕ ${t('Cancel', 'रद्द करें')}</button>`
-              : state.aiModelState === 'PAUSED'
-                ? `<button type="button" class="btn btn-primary btn-sm" id="btnObAiStart">▶ ${t('Resume Download', 'जारी रखें')}</button>
-                   <button type="button" class="btn btn-sm settings-danger-btn" id="btnObAiRemove">🗑 ${t('Remove', 'हटाएं')}</button>`
-                : state.aiModelState === 'SMALL_MODEL_ACTIVE'
-                  ? `<button type="button" class="btn btn-ok btn-sm" style="grid-column:1/-1;" disabled>✓ ${t('Offline AI Model Installed', 'ऑफ़लाइन AI मॉडल इंस्टॉल हो गया')}</button>`
-                  : `<button type="button" class="btn btn-primary btn-sm" style="grid-column:1/-1;min-height:42px;" id="btnObAiStart">⬇️ ${t(`Download ${aiTier === 'standard' ? 'Standard (~350 MB)' : 'Ultra-Fast Lite (~180 MB)'}`, `${aiTier === 'standard' ? 'स्टैंडर्ड (~350 MB)' : 'अल्ट्रा-फ़ास्ट लाइट (~180 MB)'} डाउनलोड करें`)}</button>`
-          }
         </div>
       </div>
     `;
@@ -22048,11 +22161,6 @@ function renderOnboardingWizardModalHtml(): string {
         <div class="onboarding-footer">
           ${step > 1 ? `<button type="button" class="btn btn-sm" id="btnOnboardingPrev">← ${t('Back', 'पीछे')}</button>` : '<span></span>'}
           <div style="display:flex;gap:8px;align-items:center;">
-            ${
-              step === totalSteps && state.aiModelState !== 'SMALL_MODEL_ACTIVE'
-                ? `<button type="button" class="btn btn-sm" id="btnOnboardingAiSkipFinish">${t('Skip for Now', 'अभी छोड़ें')}</button>`
-                : ''
-            }
             ${
               step < totalSteps
                 ? `<button type="button" class="btn btn-primary btn-sm" id="btnOnboardingNext">${t('Continue →', 'आगे बढ़ें →')}</button>`
@@ -22418,6 +22526,11 @@ function renderApp(): void {
       `
       : '';
 
+  if (isAuthGateRequired()) {
+    root.innerHTML = renderAuthGateHtml();
+    bindAuthGateEvents();
+    return;
+  }
   root.innerHTML = `
     <div class="app-shell${fullScreenCls}${printFriendlyCls}${examFullscreenCls}">
       ${topBarHtml}
@@ -23181,6 +23294,28 @@ function bindEvents(): void {
   document.getElementById('btnProfileOpenAdminWorkspace')?.addEventListener('click', () => {
     openModal('admin');
   });
+  document.querySelectorAll<HTMLButtonElement>('[data-pending-action]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const action = btn.dataset.pendingAction || '';
+      state.profileModalOpen = false;
+      if (action === 'pendingOpenFocusPanel') {
+        const bridge = getNativeBridge() as unknown as {
+          openPhoneFocusSettings?: () => void;
+        } | null;
+        try {
+          bridge?.openPhoneFocusSettings?.();
+        } catch {
+          // re-check below anyway
+        }
+        window.setTimeout(() => {
+          refreshDigitalWellbeing();
+          renderApp();
+        }, 1500);
+        return;
+      }
+      openModal('account');
+    });
+  });
   // Phone OTP verification (WhatsApp primary, SMS/email fallback).
   const otpStatusEl = () => document.getElementById('otpVerifyStatus');
   const otpPhoneValue = () =>
@@ -23300,9 +23435,16 @@ function bindEvents(): void {
       './services/otpVerificationService'
     );
     const vr = await verifyEmailOtp(email, code);
-    st.textContent = vr.ok
-      ? `✓ Email verified: ${vr.phone}`
-      : describeOtpVerifyFailure(vr);
+    if (vr.ok) {
+      try {
+        localStorage.setItem('abhyasos.emailVerified.v1', '1');
+      } catch {
+        // storage unavailable
+      }
+      st.textContent = `✓ Email verified: ${vr.phone}`;
+    } else {
+      st.textContent = describeOtpVerifyFailure(vr);
+    }
   });
   const otpEmailValue = () =>
     (document.getElementById('inpOtpEmail') as HTMLInputElement | null)?.value || '';
@@ -29416,16 +29558,19 @@ function bindEvents(): void {
     state.onboardingStep = 1;
     state.onboardingStepDir = 'next';
     state.onboardingDraft = {
-      studentName: state.settings.studentName || 'Student',
+      studentName: state.settings.studentName || '',
       studentDistrict: getLocalStudentDistrict(),
       studentAvatar: state.settings.studentAvatar || 'scholar',
       studyMedium: state.settings.studyMedium,
       targetTrackId: state.activeTrackId,
       enabledSubjects: [...state.settings.enabledSubjects],
-      themeMode: state.settings.themeMode,
-      dailyTargetGoal: state.settings.dailyTargetGoal || 25,
-      cardsGoal: state.targetPlan.cardsGoal || 15,
+      themeMode: 'system' as ThemeMode,
+      dailyTargetGoal: state.settings.dailyTargetGoal || 10,
+      cardsGoal: state.targetPlan.cardsGoal || 5,
       chaptersGoal: state.targetPlan.chaptersGoal || 1,
+      goalCategory: 'board' as 'board' | 'entrance' | 'competitive',
+      board: 'BSEB',
+      classLevel: '12',
       aiModelTier: state.settings.aiModelTier || 'lite',
     };
     state.onboardingOpen = true;
@@ -29520,7 +29665,7 @@ function bindEvents(): void {
   const syncObSliderPreview = () => {
     const isEnDraft = state.onboardingDraft.studyMedium === 'en';
     const qVal = Math.max(10, Math.min(60, state.onboardingDraft.dailyTargetGoal || 25));
-    const cVal = Math.max(10, Math.min(40, state.onboardingDraft.cardsGoal || 15));
+    const cVal = Math.max(10, Math.min(40, state.onboardingDraft.cardsGoal || 5));
     const chVal = Math.max(1, Math.min(3, state.onboardingDraft.chaptersGoal || 1));
     const estMins = Math.round(qVal * 1.1 + cVal * 0.5 + chVal * 15);
     const tierLbl =
@@ -29552,7 +29697,7 @@ function bindEvents(): void {
   const slC = document.getElementById('sliderObCards') as HTMLInputElement | null;
   if (slC) {
     slC.addEventListener('input', () => {
-      state.onboardingDraft.cardsGoal = Number(slC.value || 15);
+      state.onboardingDraft.cardsGoal = Number(slC.value || 5);
       syncObSliderPreview();
     });
   }
@@ -29572,7 +29717,7 @@ function bindEvents(): void {
     }
   });
   document.getElementById('btnOnboardingNext')?.addEventListener('click', () => {
-    if (state.onboardingStep < 5) {
+    if (state.onboardingStep < 3) {
       state.onboardingStepDir = 'next';
       state.onboardingStep = (state.onboardingStep + 1) as 1 | 2 | 3 | 4 | 5;
       renderApp();
@@ -29593,12 +29738,24 @@ function bindEvents(): void {
     state.settings.studentAvatar = d.studentAvatar || 'scholar';
     state.settings.studyMedium = d.studyMedium;
     state.settings.enabledSubjects = enabled;
-    state.settings.themeMode = d.themeMode;
+    state.settings.themeMode = 'system';
     state.settings.dailyTargetGoal = d.dailyTargetGoal;
     state.settings.aiModelTier = d.aiModelTier || 'lite';
     state.targetDailyGoal = d.dailyTargetGoal;
-    const snappedQ = (d.dailyTargetGoal >= 50 ? 60 : d.dailyTargetGoal >= 33 ? 40 : d.dailyTargetGoal >= 20 ? 25 : 15) as 15 | 25 | 40 | 60;
-    const snappedCards = (d.cardsGoal >= 25 ? 30 : d.cardsGoal >= 15 ? 20 : 10) as 10 | 20 | 30;
+    try {
+      localStorage.setItem(
+        'abhyasos.onboardingBoardClass.v1',
+        JSON.stringify({
+          goalCategory: d.goalCategory,
+          board: d.board,
+          classLevel: d.classLevel,
+        })
+      );
+    } catch {
+      // storage unavailable — track selection still saved above
+    }
+    const snappedQ = (d.dailyTargetGoal >= 50 ? 60 : d.dailyTargetGoal >= 33 ? 40 : d.dailyTargetGoal >= 20 ? 25 : d.dailyTargetGoal >= 12 ? 15 : 10) as 10 | 15 | 25 | 40 | 60;
+    const snappedCards = (d.cardsGoal >= 25 ? 30 : d.cardsGoal >= 12 ? 20 : d.cardsGoal >= 7 ? 10 : 5) as 5 | 10 | 20 | 30;
     const snappedCh = Math.max(1, Math.min(3, d.chaptersGoal || 1)) as 1 | 2 | 3;
     state.targetPlan = {
       ...state.targetPlan,
@@ -29628,6 +29785,32 @@ function bindEvents(): void {
     void runSilentPostSetupOtaSync();
   };
   document.getElementById('btnOnboardingFinish')?.addEventListener('click', finishOnboardingSetup);
+  document.querySelectorAll<HTMLButtonElement>('[data-ob-goal-category]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const category = (btn.dataset.obGoalCategory || 'board') as
+        | 'board'
+        | 'entrance'
+        | 'competitive';
+      state.onboardingDraft.goalCategory = category;
+      const categoryId =
+        category === 'board'
+          ? 'boards_10_12'
+          : category === 'entrance'
+            ? 'foundation_6_10'
+            : 'competitive_entrances';
+      const firstTrack = ABHYAS_TRACKS.find((tr) => tr.category === categoryId);
+      if (firstTrack) state.onboardingDraft.targetTrackId = firstTrack.id;
+      renderApp();
+    });
+  });
+  document.getElementById('selObBoard')?.addEventListener('change', (ev) => {
+    state.onboardingDraft.board = (ev.currentTarget as HTMLSelectElement).value;
+    renderApp();
+  });
+  document.getElementById('selObClass')?.addEventListener('change', (ev) => {
+    state.onboardingDraft.classLevel = (ev.currentTarget as HTMLSelectElement).value;
+    renderApp();
+  });
   document.getElementById('btnOnboardingAiSkipFinish')?.addEventListener('click', finishOnboardingSetup);
 }
 

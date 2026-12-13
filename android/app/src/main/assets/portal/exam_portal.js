@@ -4699,10 +4699,10 @@
     studentName: (function () {
       try {
         if (window.AndroidBridge && window.AndroidBridge.getStudentName) {
-          return window.AndroidBridge.getStudentName() || 'Tanveer';
+          return window.AndroidBridge.getStudentName() || 'Student';
         }
       } catch (_e) {}
-      return 'Tanveer';
+      return 'Student';
     })(),
     studentDistrict: (function () {
       try {
@@ -9174,10 +9174,10 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
     const studentDisplayName = (function () {
       try {
         if (window.AndroidBridge && window.AndroidBridge.getStudentName) {
-          return (window.AndroidBridge.getStudentName() || '').trim() || 'Tanveer';
+          return (window.AndroidBridge.getStudentName() || '').trim() || 'Student';
         }
       } catch (_e) {}
-      return (portalOnboardingDraft.studentName || 'Tanveer').trim() || 'Tanveer';
+      return (portalOnboardingDraft.studentName || 'Student').trim() || 'Student';
     })();
     const streakCount = Math.max(1, kpi.streakDays || 1);
     const portalXp = computePortalStudyXp();
@@ -9631,7 +9631,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
       body = `
         <div class="onboarding-title">👋 ${obT('Welcome! Profile & Avatar', 'स्वागत है! नाम और अवतार')}</div>
         <div class="onboarding-sub">${obT('Pick an avatar and your name for the personalized study dashboard.', 'अपने पर्सनलाइज़्ड डैशबोर्ड के लिए नाम और अवतार चुनें।')}</div>
-        <input type="text" id="inputPortalObName" maxlength="36" value="${esc(d.studentName)}" placeholder="Tanveer" style="width:100%;min-height:42px;padding:9px 11px;border-radius:11px;border:1.5px solid var(--brand);background:var(--bg);color:var(--ink);font:inherit;font-size:15px;font-weight:700;" />
+        <input type="text" id="inputPortalObName" maxlength="36" value="${esc(d.studentName)}" placeholder="Your name" style="width:100%;min-height:42px;padding:9px 11px;border-radius:11px;border:1.5px solid var(--brand);background:var(--bg);color:var(--ink);font:inherit;font-size:15px;font-weight:700;" />
         <div style="font-size:11px;font-weight:800;color:var(--muted);margin-top:8px;">${obT('Bihar District (Optional · For Rank List)', 'बिहार जिला (वैकल्पिक · रैंक सूची के लिए)')}</div>
         <select id="selectPortalObDistrict" style="width:100%;min-height:40px;padding:7px 10px;border-radius:10px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:13.5px;font-weight:700;margin-top:4px;">
           ${BIHAR_DISTRICTS_PORTAL.map(dist => `<option value="${esc(dist)}" ${d.studentDistrict === dist ? 'selected' : ''}>${esc(dist)}</option>`).join('')}

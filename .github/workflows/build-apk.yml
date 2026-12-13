@@ -1,4 +1,4 @@
-name: Build Native Android APK (BSEB Notes Studio)
+name: Build AbhyasOS Android APK
 
 on:
   push:
@@ -173,7 +173,7 @@ jobs:
             fi
           done
 
-          UNIVERSAL_APK_NAME="BSEB-Notes-Studio-universal-arm64-v8a-armeabi-v7a-release.apk"
+          UNIVERSAL_APK_NAME="AbhyasOS-v${ANDROID_VERSION_NAME}-android-universal-release.apk"
           mv "${APK_FILES[0]}" "app/build/outputs/apk/release/$UNIVERSAL_APK_NAME"
           echo "Universal APK ready: $UNIVERSAL_APK_NAME"
 
@@ -189,8 +189,8 @@ jobs:
       - name: Upload Signed Release APK Artifact
         uses: actions/upload-artifact@v4
         with:
-          name: bseb-notes-studio-release-apk
-          path: android/app/build/outputs/apk/release/BSEB-Notes-Studio-universal-arm64-v8a-armeabi-v7a-release.apk
+          name: abhyasos-release-apk
+          path: android/app/build/outputs/apk/release/AbhyasOS-*.apk
           retention-days: 30
 
   publish_release:
@@ -204,19 +204,19 @@ jobs:
       - name: Download Signed Release APK Artifact
         uses: actions/download-artifact@v4
         with:
-          name: bseb-notes-studio-release-apk
+          name: abhyasos-release-apk
           path: release-artifacts
 
       - name: Publish GitHub Release with Downloadable APK
         uses: softprops/action-gh-release@v2
         with:
           tag_name: 'v${{ needs.build_native_android_apk.outputs.version_name }}-${{ github.run_number }}'
-          name: 'BSEB Notes Studio Native APK ${{ needs.build_native_android_apk.outputs.version_name }} IST (Build #${{ github.run_number }})'
+          name: 'AbhyasOS Android Release ${{ needs.build_native_android_apk.outputs.version_name }} IST (Build #${{ github.run_number }})'
           body: |
-            100% Native Android (Kotlin + Java + XML + Gradle) offline APK build for **BSEB Notes Studio**.
+            100% Native Android (Kotlin + Java + XML + Gradle) offline APK build for **AbhyasOS — Science & Entrance Operating System** (`com.abhyasos.app`), shipped as `AbhyasOS-v${{ needs.build_native_android_apk.outputs.version_name }}-android-universal-release.apk`.
             - All 7 Class 12 Bihar Board subjects (Biology, Physics, Chemistry, Mathematics, Hindi, English, and authentic Nastaliq RTL Urdu) with Hindi/English study medium, Hindi/Urdu toggle, 2011–2026 PYQs, and 63 full-length 70M/100M BSEB Model Sets (strict 35/70 & 50/100 choice rules).
             - Compact mobile-first Test Dashboard, Quick Revision Studio, Pure-White Print Optimizer Studio, Direct APK Sharing, and Live OTA Push Updates with instant reload.
             - Single universal APK for real phones only: `arm64-v8a` + `armeabi-v7a` together in one APK (no `x86`/`x86_64` emulator payloads, no per-ABI split APKs).
             - Reading material syncs via OTA on first launch (a few seconds with progress), and manual refresh is available anytime via Settings → OTA Sync / Check & Apply OTA Update.
-          files: 'release-artifacts/BSEB-Notes-Studio-universal-arm64-v8a-armeabi-v7a-release.apk'
+          files: 'release-artifacts/AbhyasOS-v${{ needs.build_native_android_apk.outputs.version_name }}-android-universal-release.apk'
           make_latest: true

@@ -339,9 +339,10 @@ export function setWhatsAppCloudApiConfig(
  */
 export async function deliverViaWhatsAppCloudApi(
   phone: string,
-  codeOrToken: string
+  codeOrToken: string,
+  overrideConfig?: WhatsAppCloudApiConfig
 ): Promise<{ ok: boolean; reason?: string }> {
-  const cfg = getWhatsAppCloudApiConfig();
+  const cfg = overrideConfig ?? getWhatsAppCloudApiConfig();
   if (!cfg.enabled || !cfg.phoneNumberId || !cfg.accessToken) {
     return { ok: false, reason: 'WhatsApp Cloud API not configured (deep-link fallback active).' };
   }

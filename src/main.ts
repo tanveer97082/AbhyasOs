@@ -1460,13 +1460,14 @@ const state = {
     mentorStudents: [] as MentorDistrictStudent[],
     mentorError: '',
     adminModalOpen: false,
-    adminTab: 'users' as 'users' | 'questions' | 'megatest' | 'alerts' | 'aigen' | 'crashes',
+    adminTab: 'users' as 'users' | 'questions' | 'megatest' | 'alerts' | 'aigen' | 'uninstall' | 'cloudotp' | 'crashes',
     adminLoading: false,
     adminError: '',
     adminEmailFilter: '',
     adminDistrictFilter: 'all',
     adminRoleFilter: 'all' as UserRole | 'all',
     adminUsers: [] as MasterUserProfile[],
+    uninstallRequests: [] as Array<Record<string, unknown>>,
     adminPageIndex: 0,
     adminCursorStack: [null] as Array<QueryDocumentSnapshot<DocumentData> | null>,
     adminNextCursor: null as QueryDocumentSnapshot<DocumentData> | null,
@@ -1645,6 +1646,7 @@ const state = {
   uninstallProtectionActive: null as boolean | null,
   uninstallDialogOpen: false,
   uninstallStatus: '',
+  uninstallReleasePopup: null as { title: string; message: string; adminMessage?: string } | null,
   countdownSubjectId: initialSettings.defaultSubjectId || 'biology',
   activeStudyDates: loadActiveStudyDates(),
   streakFreezeInfo: syncStreakFreezeShield(loadActiveStudyDates()) as StreakFreezeSyncResult,
@@ -11340,6 +11342,8 @@ function renderSettingsModalHtml(): string {
           <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
             <input type="password" id="inpUninstallPin" class="fb-input" inputmode="numeric" placeholder="${ui('Admin/Parent PIN (4+ digits)', 'Admin/Parent PIN (4+ अंक)')}" style="width:200px;" />
             <button type="button" class="btn btn-primary btn-sm" id="btnEnableUninstallProtection">🛡️ ${ui('Enable Protection', 'Protection चालू करें')}</button>
+            <input type="text" id="inpUninstallRequestReason" class="fb-input" placeholder="${ui('Reason (optional) — e.g. target complete, device change', 'कारण (वैकल्पिक)')}" style="flex:1;min-width:180px;" />
+            <button type="button" class="btn btn-sm" id="btnSubmitUninstallRequestCloud">☁️ ${ui('Request Admin Approval (Cloud)', 'Admin Approval भेजें (Cloud)')}</button>
             <button type="button" class="btn btn-sm" id="btnOpenUninstallApproval">🔑 ${ui('Request Admin Approval to Unlock', 'Unlock हेतु Admin Approval लें')}</button>
           </div>
           <div id="uninstallStatus" style="font-size:11.5px;color:var(--muted);margin-top:6px;" role="status">${esc(state.uninstallStatus)}</div>
@@ -11702,6 +11706,83 @@ function renderFocusWarmupHtml(): string {
             </div>`).join('')}
         </div>
         ${state.focusWarmupStatus ? `<div class="focus-shield-pin-msg">${esc(state.focusWarmupStatus)}</div>` : ''}
+      </div>
+    </div>
+  `;
+}
+
+let uninstallLockListenerStarted = false;
+let adminUninstallQueueStarted = false;
+let lastHandledUninstallMarker = '';
+
+async function startOwnUninstallLockListener(): Promise<void> {
+  if (uninstallLockListenerStarted) return;
+  const uid = state.fb.profile?.uid || '';
+  if (!uid) return;
+  uninstallLockListenerStarted = true;
+  const svc = await import('./services/uninstallCloudService');
+  svc.listenOwnUninstallLock(uid, (lock) => {
+    if (!lock) return;
+    const status = String(lock.status || '');
+    const adminMessage = String(lock.adminMessage || '');
+    const marker = `${status}|${adminMessage}`;
+    if (marker === lastHandledUninstallMarker) return;
+    if (status === 'approved' || status === 'admin_released') {
+      lastHandledUninstallMarker = marker;
+      const bridge = getNativeBridge() as unknown as {
+        releaseUninstallProtectionNatively?: () => void;
+      } | null;
+      try {
+        bridge?.releaseUninstallProtectionNatively?.();
+      } catch {
+        // popup below still informs the student
+      }
+      state.uninstallProtectionActive = false;
+      state.uninstallStatus =
+        '✓ Admin ne uninstall protection hata diya — app freely uninstall ho sakta hai.';
+      state.uninstallReleasePopup = {
+        title: '🎓 Target Completed / Approved by Admin',
+        message:
+          'Uninstall Protection has been removed. You can now manage or uninstall the app freely.',
+        adminMessage,
+      };
+      renderApp();
+    } else if (status === 'disapproved') {
+      lastHandledUninstallMarker = marker;
+      state.uninstallReleasePopup = {
+        title: '🛡️ Uninstall Request Declined',
+        message:
+          adminMessage || 'Uninstall Request Declined — Stay focused until your exam target!',
+        adminMessage,
+      };
+      renderApp();
+    }
+  });
+}
+
+async function startAdminUninstallQueueListener(): Promise<void> {
+  if (adminUninstallQueueStarted) return;
+  if (state.fb.profile?.role !== 'admin') return;
+  adminUninstallQueueStarted = true;
+  const svc = await import('./services/uninstallCloudService');
+  svc.listenUninstallRequestsQueue((rows) => {
+    state.fb.uninstallRequests = rows as unknown as Array<Record<string, unknown>>;
+    if (state.fb.adminModalOpen) renderApp();
+  });
+}
+
+function renderUninstallReleasePopupHtml(): string {
+  const popup = state.uninstallReleasePopup;
+  if (!popup) return '';
+  return `
+    <div class="focus-gate-overlay no-print" id="uninstallReleasePopup" role="alertdialog" aria-label="${esc(popup.title)}">
+      <div class="focus-gate-card">
+        <h3>${esc(popup.title)}</h3>
+        <p>${esc(popup.message)}</p>
+        ${popup.adminMessage ? `<p class="fb-cell-sub">💬 ${esc(popup.adminMessage)}</p>` : ''}
+        <div class="focus-gate-actions">
+          <button type="button" class="btn btn-primary btn-sm" id="btnCloseUninstallPopup">✓ ${ui('Got it', 'समझ गया')}</button>
+        </div>
       </div>
     </div>
   `;
@@ -18707,6 +18788,7 @@ function buildFirebaseUiCtx(): FirebaseUiContext {
     adminRoleSavingUid: state.fb.adminRoleSavingUid,
     adminToast: state.fb.adminToast,
     adminCrashReports: state.fb.adminCrashReports,
+    uninstallRequests: state.fb.uninstallRequests,
     adminCrashLoading: state.fb.adminCrashLoading,
     adminCrashError: state.fb.adminCrashError,
     adminCrashExpandedId: state.fb.adminCrashExpandedId,
@@ -19115,6 +19197,7 @@ async function openAdminDashboardModal(): Promise<void> {
   await closeVaultInspectorCleanly();
   await ensureFirebaseCloudModals();
   renderApp();
+  void startAdminUninstallQueueListener();
   await Promise.all([loadAdminUsersPageAt(0), loadAdminCrashReports()]);
 }
 
@@ -19264,6 +19347,10 @@ function bindFirebaseCloudEvents(): void {
     refreshDigitalWellbeing();
     renderApp();
   });
+  document.getElementById('btnCloseUninstallPopup')?.addEventListener('click', () => {
+    state.uninstallReleasePopup = null;
+    renderApp();
+  });
   document.getElementById('btnSettingsOpenPhoneFocusSettings')?.addEventListener('click', () => {
     const bridge = getNativeBridge() as unknown as { openPhoneFocusSettings?: () => void } | null;
     try {
@@ -19288,6 +19375,7 @@ function bindFirebaseCloudEvents(): void {
       renderApp();
     };
     refreshDigitalWellbeing();
+    void startOwnUninstallLockListener();
     if (state.focusWarmupOpen) renderApp();
   }
 
@@ -19512,6 +19600,94 @@ function bindFirebaseCloudEvents(): void {
         : 'WhatsApp Cloud API OFF — zero-cost wa.me deep-link active hai.';
     }
   });
+  // --- Uninstall Control queue actions + Cloud OTP config (Firestore) ---
+  const runUninstallAdminAction = async (
+    uid: string,
+    status: 'approved' | 'disapproved' | 'admin_released'
+  ) => {
+    const caller = state.fb.profile;
+    if (!caller || !uid) return;
+    const message =
+      (document.getElementById('inpUninstallAdminMsg') as HTMLInputElement | null)?.value.trim() ||
+      '';
+    const svc = await import('./services/uninstallCloudService');
+    try {
+      await svc.setUninstallLockStatusAsAdmin(caller, uid, status, message);
+      state.fb.adminToast =
+        status === 'disapproved'
+          ? `Uninstall request disapproved for ${uid}.`
+          : `Uninstall lock ${status} for ${uid} — student device par popup jayega.`;
+    } catch {
+      state.fb.adminToast = 'Action failed — network/admin rights check karo.';
+    }
+    renderApp();
+  };
+  document.querySelectorAll<HTMLButtonElement>('[data-uninstall-approve]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      void runUninstallAdminAction(btn.dataset.uninstallApprove || '', 'approved');
+    });
+  });
+  document.querySelectorAll<HTMLButtonElement>('[data-uninstall-disapprove]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      void runUninstallAdminAction(btn.dataset.uninstallDisapprove || '', 'disapproved');
+    });
+  });
+  document.querySelectorAll<HTMLButtonElement>('[data-uninstall-release]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      void runUninstallAdminAction(btn.dataset.uninstallRelease || '', 'admin_released');
+    });
+  });
+  document.getElementById('btnBulkReleaseUninstall')?.addEventListener('click', async () => {
+    const caller = state.fb.profile;
+    if (!caller) return;
+    const svc = await import('./services/uninstallCloudService');
+    const uids = state.fb.adminUsers.map((u) => u.uid);
+    const released = await svc.bulkReleaseUninstallLocksAsAdmin(caller, uids);
+    state.fb.adminToast = `✓ Bulk release: ${released}/${uids.length} student(s) ka lock hata diya.`;
+    renderApp();
+  });
+  document.getElementById('btnSaveCloudOtpConfig')?.addEventListener('click', async () => {
+    const st = document.getElementById('cloudOtpStatus');
+    const val = (id: string) =>
+      (document.getElementById(id) as HTMLInputElement | null)?.value.trim() || '';
+    try {
+      const svc = await import('./services/otpService');
+      await svc.saveWhatsAppCloudConfig(state.fb.profile, {
+        enabled: (document.getElementById('chkCloudEnabled') as HTMLInputElement | null)?.checked ?? false,
+        phoneNumberId: val('inpCloudPhoneNumberId'),
+        whatsappBusinessAccountId: val('inpCloudWabaId'),
+        accessToken: val('inpCloudAccessToken'),
+        templateName: val('inpCloudTemplateName') || 'abhyasos_otp',
+        languageCode: 'en_US',
+      });
+      if (st) st.textContent = '✓ Saved to Firestore system_config/whatsapp_cloud — sab students par lagu.';
+    } catch {
+      if (st) st.textContent = 'Save failed — admin sign-in/network check karo.';
+    }
+  });
+  const cloudPhoneInput = document.getElementById('inpCloudPhoneNumberId') as HTMLInputElement | null;
+  if (cloudPhoneInput && !cloudPhoneInput.dataset.loaded) {
+    cloudPhoneInput.dataset.loaded = '1';
+    void (async () => {
+      try {
+        const svc = await import('./services/otpService');
+        const cfg = await svc.loadWhatsAppCloudConfig();
+        if (!cfg) return;
+        const setVal = (id: string, value: string) => {
+          const el = document.getElementById(id) as HTMLInputElement | null;
+          if (el) el.value = value;
+        };
+        cloudPhoneInput.value = cfg.phoneNumberId;
+        setVal('inpCloudWabaId', cfg.whatsappBusinessAccountId);
+        setVal('inpCloudAccessToken', cfg.accessToken);
+        setVal('inpCloudTemplateName', cfg.templateName);
+        const enabledEl = document.getElementById('chkCloudEnabled') as HTMLInputElement | null;
+        if (enabledEl) enabledEl.checked = cfg.enabled;
+      } catch {
+        // leave form blank — fallback deep-link remains active
+      }
+    })();
+  }
   // --- Admin Workspace panels: Questions / Mega Test / Alerts / AI Generator ---
   type QBValid = Awaited<
     ReturnType<typeof import('./services/questionBankService').validateQuestions>
@@ -19809,7 +19985,7 @@ function bindFirebaseCloudEvents(): void {
   // Admin Console Tab Switcher & Crash Reports Triage Actions
   document.querySelectorAll<HTMLButtonElement>('[data-admin-tab]').forEach((btn) => {
     btn.addEventListener('click', () => {
-      const validTabs = ['users', 'questions', 'megatest', 'alerts', 'aigen', 'crashes'];
+      const validTabs = ['users', 'questions', 'megatest', 'alerts', 'aigen', 'uninstall', 'cloudotp', 'crashes'];
       const nextTab = (
         validTabs.includes(btn.dataset.adminTab || '') ? btn.dataset.adminTab : 'users'
       ) as typeof state.fb.adminTab;
@@ -21297,6 +21473,7 @@ function renderApp(): void {
       ${isLiveExamActive ? '' : renderViewAsPillHtml()}
       ${renderPhoneFocusGateHtml()}
       ${renderFocusWarmupHtml()}
+      ${renderUninstallReleasePopupHtml()}
 
       ${
         !isLiveExamActive && state.updateReadyBannerTag
@@ -22067,9 +22244,22 @@ function bindEvents(): void {
     }
     // Future-ready: if the Admin enabled WhatsApp Cloud API, fire the
     // template message directly; otherwise zero-cost wa.me deep-link.
-    const cfg = svc.getWhatsAppCloudApiConfig();
+    let cfg = svc.getWhatsAppCloudApiConfig();
+    try {
+      const cloudCfg = await (await import('./services/otpService')).loadWhatsAppCloudConfig();
+      if (cloudCfg) {
+        cfg = {
+          enabled: cloudCfg.enabled,
+          phoneNumberId: cloudCfg.phoneNumberId,
+          accessToken: cloudCfg.accessToken,
+          templateName: cloudCfg.templateName,
+        };
+      }
+    } catch {
+      // Firestore config unavailable — local toggle (if any) still applies
+    }
     if (cfg.enabled && cfg.phoneNumberId && cfg.accessToken) {
-      const sent = await svc.deliverViaWhatsAppCloudApi(otpPhoneValue(), res.token);
+      const sent = await svc.deliverViaWhatsAppCloudApi(otpPhoneValue(), res.token, cfg);
       if (sent.ok) {
         st.textContent = `💬 WhatsApp Cloud API se token bhej diya — token ${res.token} enter karein (10 min valid).`;
         return;
@@ -22940,6 +23130,7 @@ function bindEvents(): void {
       isUninstallProtectionActive?: () => boolean;
       enableUninstallProtection?: (hash: string, uid?: string) => void;
       requestAdminUninstallApproval?: (code: string) => boolean;
+      releaseUninstallProtectionNatively?: () => void;
     } | null;
   if (state.uninstallProtectionActive === null) {
     try {
@@ -22984,6 +23175,33 @@ function bindEvents(): void {
   document.getElementById('btnOpenUninstallApproval')?.addEventListener('click', () => {
     state.uninstallDialogOpen = true;
     renderApp();
+  });
+  document.getElementById('btnSubmitUninstallRequestCloud')?.addEventListener('click', async () => {
+    const st = document.getElementById('uninstallStatus');
+    const uid = state.fb.profile?.uid || '';
+    if (!uid) {
+      if (st) st.textContent = 'Pehle sign-in karo (Google) — request tumhare UID se jayegi.';
+      return;
+    }
+    const svc = await import('./services/uninstallCloudService');
+    try {
+      await svc.submitUninstallRequest(uid, {
+        studentName: state.settings.studentName,
+        email: state.fb.profile?.email || '',
+        examTrack: state.activeTrackId || '',
+        progressPercent: getOverallChapterCompletionProgress().pct,
+        targetDate: '',
+        reason:
+          (document.getElementById('inpUninstallRequestReason') as HTMLInputElement | null)
+            ?.value || '',
+      });
+      if (st) {
+        st.textContent =
+          '✓ Request admin queue me bhej di gayi. Admin approve karega to popup + unlock hoga.';
+      }
+    } catch {
+      if (st) st.textContent = 'Request nahi ja payi (network/sign-in check karo).';
+    }
   });
   document.getElementById('btnCloseUninstallApproval')?.addEventListener('click', () => {
     state.uninstallDialogOpen = false;

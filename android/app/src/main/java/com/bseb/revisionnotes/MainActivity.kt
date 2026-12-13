@@ -1294,6 +1294,61 @@ class MainActivity : AppCompatActivity() {
             }
         }
 
+        private fun showUninstallReleasedNotification() {
+            try {
+                val notificationManager = getSystemService(android.content.Context.NOTIFICATION_SERVICE)
+                    as android.app.NotificationManager
+                val channelId = "abhyasos_security"
+                if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.O) {
+                    notificationManager.createNotificationChannel(
+                        android.app.NotificationChannel(
+                            channelId,
+                            "AbhyasOS Security",
+                            android.app.NotificationManager.IMPORTANCE_HIGH
+                        )
+                    )
+                }
+                val notification = androidx.core.app.NotificationCompat.Builder(this@MainActivity, channelId)
+                    .setSmallIcon(android.R.drawable.ic_dialog_info)
+                    .setContentTitle("🎓 Uninstall Protection Removed")
+                    .setContentText("Target completed / approved by Admin — you can now manage or uninstall AbhyasOS freely.")
+                    .setStyle(
+                        androidx.core.app.NotificationCompat.BigTextStyle().bigText(
+                            "Target completed / approved by Admin — uninstall protection has been removed. " +
+                                "You can now manage or uninstall the app freely."
+                        )
+                    )
+                    .setPriority(androidx.core.app.NotificationCompat.PRIORITY_HIGH)
+                    .setAutoCancel(true)
+                    .build()
+                notificationManager.notify(7301, notification)
+            } catch (_: Exception) {
+                // Notification permission may be denied — the in-app popup still shows.
+            }
+        }
+
+        @JavascriptInterface
+        fun releaseUninstallProtectionNatively() {
+            runOnUiThread {
+                if (!isTrustedBridgeWebView(hostWebView)) return@runOnUiThread
+                val dpm = uninstallDevicePolicyManager()
+                val component = uninstallAdminComponent()
+                val wasActive = try {
+                    dpm.isAdminActive(component)
+                } catch (_: Exception) {
+                    false
+                }
+                if (wasActive) {
+                    try {
+                        dpm.removeActiveAdmin(component)
+                    } catch (_: Exception) {
+                        // Admin removal failed — popup still informs the student.
+                    }
+                }
+                showUninstallReleasedNotification()
+            }
+        }
+
         @JavascriptInterface
         fun getDigitalWellbeingReport(): String {
             val shieldBlocked = buildSet {

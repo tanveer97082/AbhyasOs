@@ -262,6 +262,33 @@ service cloud.firestore {
     }
 
     // ==================== 2. ZERO-PII TOPPER SHOWCASE ====================
+    // Cloud-managed WhatsApp OTP config: signed-in users may read (client-side
+    // OTP sending), only admins may write.
+    match /system_config/{configId} {
+      allow read: if isVerified() && callerUserExists();
+      allow write: if isVerified() && callerUserExists() && callerUserDoc().role == 'admin';
+    }
+
+    // Realtime uninstall-protection request queue.
+    match /uninstall_requests/{uid} {
+      allow read: if isVerified() && callerUserExists() &&
+        (request.auth.uid == uid || callerUserDoc().role == 'admin');
+      allow create, update: if isVerified() && callerUserExists() &&
+        (callerUserDoc().role == 'admin' ||
+          (request.auth.uid == uid && request.resource.data.status in ['requested', 'none']));
+      allow delete: if isVerified() && callerUserExists() && callerUserDoc().role == 'admin';
+    }
+
+    // Per-student live uninstall lock state (student listens, admin decides).
+    match /users/{uid}/security_control/{docId} {
+      allow read: if isVerified() && callerUserExists() &&
+        (request.auth.uid == uid || callerUserDoc().role == 'admin');
+      allow create, update: if isVerified() && callerUserExists() &&
+        (callerUserDoc().role == 'admin' ||
+          (request.auth.uid == uid && request.resource.data.status in ['requested', 'none']));
+      allow delete: if isVerified() && callerUserExists() && callerUserDoc().role == 'admin';
+    }
+
     match /topper_showcase/{uid} {
       // SEC-15: publicNotesConfig was REMOVED from this schema — showcase stays PII-free.
       // personalFirebaseConfig is readable ONLY by owner/admin (spec invariant #1).

@@ -468,6 +468,12 @@ export function renderAdminDashboardModalHtml(ctx: FirebaseUiContext): string {
             <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'aigen' ? 'active' : ''}" data-admin-tab="aigen">
               🤖 ${escHtml(t(ctx.isEn, 'AI Batch Generator', 'AI बैच जेनरेटर'))}
             </button>
+            <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'uninstall' ? 'active' : ''}" data-admin-tab="uninstall">
+              🔒 ${escHtml(t(ctx.isEn, 'Uninstall Control', 'अनइंस्टॉल कंट्रोल'))}
+            </button>
+            <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'cloudotp' ? 'active' : ''}" data-admin-tab="cloudotp">
+              ☁️ ${escHtml(t(ctx.isEn, 'Cloud & OTP Config', 'Cloud & OTP Config'))}
+            </button>
             <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'crashes' ? 'active' : ''}" data-admin-tab="crashes">
               🐞 ${escHtml(t(ctx.isEn, 'Crash & Glitch Reports', 'क्रैश व ग्लिच रिपोर्ट्स'))}
               ${openCrashCount > 0 ? `<span class="fb-crash-count-badge">${openCrashCount}</span>` : ''}
@@ -485,7 +491,11 @@ export function renderAdminDashboardModalHtml(ctx: FirebaseUiContext): string {
                     ? renderAdminAlertsPanelHtml(ctx)
                     : ctx.adminTab === 'aigen'
                       ? renderAdminAiGeneratorPanelHtml(ctx)
-                      : `
+                      : ctx.adminTab === 'uninstall'
+                        ? renderAdminUninstallPanelHtml(ctx)
+                        : ctx.adminTab === 'cloudotp'
+                          ? renderAdminCloudOtpPanelHtml(ctx)
+                          : `
           <div class="fb-filter-bar">
             <input type="search" id="inpAdminEmailSearch" class="fb-input" placeholder="${escHtml(t(ctx.isEn, 'Search email prefix...', 'ईमेल से खोजें...'))}" value="${escHtml(ctx.adminEmailFilter)}" />
             <select id="selAdminDistrict" class="fb-input">
@@ -565,6 +575,7 @@ export function renderAdminDashboardModalHtml(ctx: FirebaseUiContext): string {
                             </td>
                             <td>
                               <button type="button" class="btn btn-sm" data-admin-inspect-uid="${escHtml(u.uid)}">🔍 ${escHtml(t(ctx.isEn, 'Inspect', 'जाँचें'))}</button>
+                              ${u.role !== 'admin' ? `<button type="button" class="btn btn-sm" data-uninstall-release="${escHtml(u.uid)}">🔓 ${escHtml(t(ctx.isEn, 'Release Lock', 'लॉक हटाएँ'))}</button>` : ''}
                             </td>
                           </tr>
                         `;
@@ -572,6 +583,10 @@ export function renderAdminDashboardModalHtml(ctx: FirebaseUiContext): string {
                         .join('')}
                     </tbody>
                   </table>
+                </div>
+
+                <div style="display:flex;justify-content:flex-end;margin:6px 0;">
+                  <button type="button" class="btn btn-sm" id="btnBulkReleaseUninstall">🔓 ${escHtml(t(ctx.isEn, 'Bulk Release Uninstall Locks (this page)', 'इस पेज के सब लॉक हटाएँ'))}</button>
                 </div>
 
                 <div class="fb-pagination-bar">
@@ -876,6 +891,65 @@ function renderAdminAiGeneratorPanelHtml(ctx: FirebaseUiContext): string {
         <button type="button" class="btn btn-primary btn-sm" id="btnAiPublish" disabled>🚀 ${escHtml(t(ctx.isEn, 'Publish to Question Bank', 'प्रश्न बैंक में डालें'))}</button>
       </div>
       <div id="aiImportStatus" class="fb-cell-sub" style="margin-top:8px;" role="status"></div>
+    </div>
+  `;
+}
+
+function renderAdminUninstallPanelHtml(ctx: FirebaseUiContext): string {
+  const rows = ctx.uninstallRequests || [];
+  return `
+    <div class="fb-modal-body">
+      <div class="fb-filter-bar" style="align-items:center;">
+        <strong style="font-size:12px;">🔒 ${escHtml(t(ctx.isEn, 'Uninstall Control — Live Requests Queue', 'Uninstall Control — लाइव रिक्वेस्ट'))}</strong>
+        <input type="text" id="inpUninstallAdminMsg" class="fb-input" placeholder="${escHtml(t(ctx.isEn, 'Optional admin message (shown to student)', 'वैकल्पिक admin संदेश'))}" style="flex:1;min-width:200px;" />
+        <button type="button" class="btn btn-primary btn-sm" id="btnBulkReleaseUninstall">🔓 ${escHtml(t(ctx.isEn, 'Bulk Release (This Page Students)', 'सब छात्रों का लॉक हटाएँ'))}</button>
+      </div>
+      ${
+        rows.length === 0
+          ? `<div class="fb-empty-box">${escHtml(t(ctx.isEn, 'No uninstall requests yet. Student device se request aate hi yahan live dikhegi.', 'अभी कोई रिक्वेस्ट नहीं है।'))}</div>`
+          : rows
+              .map((r) => {
+                const uid = String(r.uid || '');
+                const status = String(r.status || 'requested');
+                return `
+              <article class="fb-crash-card ${status === 'requested' ? 'is-open' : 'is-resolved'}" style="margin-bottom:8px;">
+                <div class="fb-crash-badges">
+                  <span class="fb-tag-pill">${escHtml(status)}</span>
+                  <span class="fb-tag-pill">🏫 ${escHtml(String(r.examTrack || '—'))}</span>
+                  <span class="fb-tag-pill">📊 ${escHtml(String(r.progressPercent ?? '—'))}%</span>
+                </div>
+                <h4 class="fb-crash-msg">${escHtml(String(r.studentName || uid))}</h4>
+                <div class="fb-cell-sub">${escHtml(uid)} · ${escHtml(String(r.email || ''))} · 🎯 ${escHtml(String(r.targetDate || '—'))}</div>
+                ${r.reason ? `<p class="fb-crash-note">💬 "${escHtml(String(r.reason))}"</p>` : ''}
+                <div class="fb-crash-actions">
+                  <button type="button" class="btn btn-sm btn-primary" data-uninstall-approve="${escHtml(uid)}">✅ ${escHtml(t(ctx.isEn, 'Approve & Unlock', 'Approve करें'))}</button>
+                  <button type="button" class="btn btn-sm settings-danger-btn" data-uninstall-disapprove="${escHtml(uid)}">❌ ${escHtml(t(ctx.isEn, 'Disapprove', 'अस्वीकार करें'))}</button>
+                  <button type="button" class="btn btn-sm" data-uninstall-release="${escHtml(uid)}">🔓 ${escHtml(t(ctx.isEn, 'Remove Lock (Target Completed)', 'लॉक हटाएँ (Target Complete)'))}</button>
+                </div>
+              </article>`;
+              })
+              .join('')
+      }
+    </div>
+  `;
+}
+
+function renderAdminCloudOtpPanelHtml(ctx: FirebaseUiContext): string {
+  return `
+    <div class="fb-modal-body">
+      <div class="fb-inline-ok" style="margin-bottom:8px;">☁️ ${escHtml(t(ctx.isEn, 'Config Firestore system_config/whatsapp_cloud me save hota hai (admin-only write). OFF/test mode me zero-cost Email OTP + wa.me deep-link fallback active rehta hai — dedicated cloud number par switch karne ke liye sirf yahan credentials bharo, code change nahi lagega.', 'Config Firestore में save होता है।'))}</div>
+      <div class="fb-admin-module-grid">
+        <label style="font-size:12px;"><input type="checkbox" id="chkCloudEnabled" /> ${escHtml(t(ctx.isEn, 'Enable WhatsApp Cloud API', 'WhatsApp Cloud API चालू करें'))}</label>
+        <label>${escHtml(t(ctx.isEn, 'Phone Number ID', 'Phone Number ID'))}<input type="text" id="inpCloudPhoneNumberId" class="fb-input" style="width:100%;" placeholder="Meta Phone Number ID" /></label>
+        <label>${escHtml(t(ctx.isEn, 'WhatsApp Business Account ID', 'Business Account ID'))}<input type="text" id="inpCloudWabaId" class="fb-input" style="width:100%;" placeholder="WABA ID" /></label>
+        <label>${escHtml(t(ctx.isEn, 'Cloud Access Token', 'Access Token'))}<input type="password" id="inpCloudAccessToken" class="fb-input" style="width:100%;" placeholder="EAAB... token" autocomplete="off" /></label>
+        <label>${escHtml(t(ctx.isEn, 'Authentication Template Name', 'Template Name'))}<input type="text" id="inpCloudTemplateName" class="fb-input" style="width:100%;" placeholder="abhyasos_otp" /></label>
+      </div>
+      <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap;align-items:center;">
+        <button type="button" class="btn btn-primary btn-sm" id="btnSaveCloudOtpConfig">💾 ${escHtml(t(ctx.isEn, 'Save to Firestore', 'Firestore में सहेजें'))}</button>
+        <span id="cloudOtpStatus" class="fb-cell-sub" role="status"></span>
+      </div>
+      <p class="fb-cell-sub" style="margin-top:8px;">${escHtml(t(ctx.isEn, 'Note: current client-side flow me token signed-in clients ko readable hai (system_config rules) — production hardening ke liye sending ko Cloud Function proxy par le jana recommended hai, interface same rahega.', 'Note: token अभी signed-in clients को readable है — future में Cloud Function proxy recommended है।'))}</p>
     </div>
   `;
 }

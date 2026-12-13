@@ -13488,7 +13488,7 @@ interface NativeAndroidBridge {
   isEbookDownloaded?: (ebookId: string) => boolean;
   openDownloadedEbook?: (ebookId: string) => boolean;
   openEbookPdfSession?: (ebookId: string) => string;
-  renderEbookPdfPage?: (ebookId: string, pageIndex: number, scale: number) => string;
+  renderEbookPdfPage?: (ebookId: string, pageIndex: number, scale: number, nightMode?: boolean) => string;
   closeEbookPdfSession?: () => boolean;
   fetchOfficialBsebNotices?: () => string;
   applyOtaUpdate?: () => string;
@@ -13898,7 +13898,7 @@ function renderNativePdfPageIntoViewer(pageIndex: number, zoom: number): void {
     const active = state.inAppPdfViewer;
     if (!active || active.ebookId !== viewer.ebookId) return;
     try {
-      const raw = bridge.renderEbookPdfPage!(active.ebookId, safePage, safeZoom);
+      const raw = bridge.renderEbookPdfPage!(active.ebookId, safePage, safeZoom, active.nightMode);
       const res = JSON.parse(raw) as { ok?: boolean; dataUrl?: string; pageCount?: number; error?: string };
       if (res.ok && res.dataUrl) {
         active.pageDataUrl = res.dataUrl;
@@ -14047,7 +14047,7 @@ function renderInAppPdfModalHtml(): string {
                        <img
                          src="${esc(v.pageDataUrl)}"
                          alt="${esc(v.title)} — ${ui('Page', 'पृष्ठ')} ${v.currentPage + 1}"
-                         class="inapp-pdf-page-img ${v.nightMode ? 'is-inverted' : ''}"
+                         class="inapp-pdf-page-img ${v.nightMode && v.mode !== 'native' ? 'is-inverted' : ''}"
                          style="width:${Math.round(v.zoom * 100)}%;"
                        />
                      </div>`

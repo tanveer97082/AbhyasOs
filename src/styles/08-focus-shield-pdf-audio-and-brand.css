@@ -239,11 +239,27 @@
 }
 
 .inapp-pdf-btn {
-  min-height: 36px;
-  min-width: 36px;
+  min-height: 40px;
+  min-width: 44px;
+  padding: 0 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   background: var(--bg-elevated, var(--surface-subtle));
   color: var(--text-primary, var(--ink));
-  border: 1px solid var(--border-subtle, var(--border));
+  border: 1.5px solid var(--border-subtle, var(--border));
+  border-radius: 999px;
+  font-size: 17px;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.inapp-pdf-btn:disabled {
+  opacity: 0.45;
+}
+
+.inapp-pdf-btn:not(:disabled):hover {
+  background: var(--brand-soft, rgba(37, 99, 235, 0.16));
 }
 
 .inapp-pdf-close {
@@ -267,7 +283,7 @@
 }
 
 .inapp-pdf-stage.is-night {
-  background: #0b0b0f;
+  background: #0f0f12;
 }
 
 .inapp-pdf-page-scroll {
@@ -291,7 +307,7 @@
 
 .inapp-pdf-page-img.is-inverted,
 .inapp-pdf-iframe.is-inverted {
-  filter: invert(0.92) hue-rotate(180deg);
+  filter: invert(0.94) hue-rotate(180deg) contrast(1.06);
 }
 
 .inapp-pdf-iframe {

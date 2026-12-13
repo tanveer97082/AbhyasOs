@@ -1942,6 +1942,10 @@ class MainActivity : AppCompatActivity() {
             renderActivePdfPageJson(ebookId?.trim().orEmpty(), pageIndex, scale)
 
         @JavascriptInterface
+        fun renderEbookPdfPage(ebookId: String?, pageIndex: Int, scale: Double, nightMode: Boolean): String =
+            renderActivePdfPageJson(ebookId?.trim().orEmpty(), pageIndex, scale, nightMode)
+
+        @JavascriptInterface
         fun closeEbookPdfSession(): Boolean {
             closeActivePdfRendererSession()
             return true

@@ -734,7 +734,136 @@ internal fun MainActivity.openActivePdfRendererSessionJson(ebookId: String): Str
 }
 
 
-internal fun MainActivity.renderActivePdfPageJson(ebookId: String, pageIndex: Int, scale: Double): String {
+/**
+ * 2-pass PDF night rendering:
+ *  Pass 1 — HSL lightness inversion (L' = 1 - L, blended 0.94) keeping hue
+ *           and saturation untouched, so white paper becomes deep obsidian
+ *           and black text becomes white without color negatives.
+ *  Pass 2 — detect high-variance multi-color photo/diagram blocks in the
+ *           original bitmap and composite those exact regions back
+ *           un-inverted (with a subtle 1px border), so NCERT diagrams,
+ *           photos and charts keep their natural appearance.
+ * Caller owns recycling of [source] after this returns.
+ */
+private fun applyPdfNightLuminanceInversion(source: Bitmap): Bitmap {
+    val width = source.width
+    val height = source.height
+    if (width <= 0 || height <= 0) return source
+    val pixels = IntArray(width * height)
+    source.getPixels(pixels, 0, width, 0, 0, width, height)
+
+    // Detect diagram/photo blocks on the ORIGINAL pixels first.
+    val cell = 64
+    val diagramRects = ArrayList<android.graphics.Rect>()
+    var blockY = 0
+    while (blockY < height) {
+        var blockX = 0
+        while (blockX < width) {
+            val x1 = minOf(blockX + cell, width)
+            val y1 = minOf(blockY + cell, height)
+            var satSum = 0.0
+            var satSqSum = 0.0
+            var sampled = 0
+            var yy = blockY
+            while (yy < y1) {
+                var xx = blockX
+                while (xx < x1) {
+                    val argb = pixels[yy * width + xx]
+                    val r = ((argb shr 16) and 0xFF) / 255.0
+                    val g = ((argb shr 8) and 0xFF) / 255.0
+                    val b = (argb and 0xFF) / 255.0
+                    val maxC = maxOf(r, g, b)
+                    val minC = minOf(r, g, b)
+                    val delta = maxC - minC
+                    val lightness = (maxC + minC) / 2.0
+                    val saturation = when {
+                        delta == 0.0 -> 0.0
+                        lightness < 0.5 -> delta / (maxC + minC)
+                        else -> delta / (2.0 - maxC - minC)
+                    }
+                    satSum += saturation
+                    satSqSum += saturation * saturation
+                    sampled++
+                    xx += 4
+                }
+                yy += 4
+            }
+            if (sampled > 0) {
+                val meanSat = satSum / sampled
+                val variance = (satSqSum / sampled) - (meanSat * meanSat)
+                val stdSat = kotlin.math.sqrt(maxOf(0.0, variance))
+                if (meanSat > 0.32 && stdSat > 0.16) {
+                    diagramRects.add(android.graphics.Rect(blockX, blockY, x1, y1))
+                }
+            }
+            blockX += cell
+        }
+        blockY += cell
+    }
+
+    // Pass 1: HSL lightness inversion in place (hue/saturation preserved).
+    for (i in pixels.indices) {
+        val argb = pixels[i]
+        val alpha = (argb ushr 24) and 0xFF
+        var r = ((argb shr 16) and 0xFF) / 255.0
+        var g = ((argb shr 8) and 0xFF) / 255.0
+        var b = (argb and 0xFF) / 255.0
+        val maxC = maxOf(r, g, b)
+        val minC = minOf(r, g, b)
+        val delta = maxC - minC
+        var hue = 0.0
+        if (delta > 0.0) {
+            hue = when (maxC) {
+                r -> ((g - b) / delta) % 6.0
+                g -> ((b - r) / delta) + 2.0
+                else -> ((r - g) / delta) + 4.0
+            } * 60.0
+            if (hue < 0.0) hue += 360.0
+        }
+        val lightness0 = (maxC + minC) / 2.0
+        val saturation = when {
+            delta == 0.0 -> 0.0
+            lightness0 < 0.5 -> delta / (maxC + minC)
+            else -> delta / (2.0 - maxC - minC)
+        }
+        val lightness = lightness0 + 0.94 * ((1.0 - lightness0) - lightness0)
+        val chroma = (1.0 - kotlin.math.abs(2.0 * lightness - 1.0)) * saturation
+        val xVal = chroma * (1.0 - kotlin.math.abs((hue / 60.0) % 2.0 - 1.0))
+        val mVal = lightness - chroma / 2.0
+        when {
+            hue < 60.0 -> { r = chroma; g = xVal; b = 0.0 }
+            hue < 120.0 -> { r = xVal; g = chroma; b = 0.0 }
+            hue < 180.0 -> { r = 0.0; g = chroma; b = xVal }
+            hue < 240.0 -> { r = 0.0; g = xVal; b = chroma }
+            hue < 300.0 -> { r = xVal; g = 0.0; b = chroma }
+            else -> { r = chroma; g = 0.0; b = xVal }
+        }
+        val outR = Math.round((r + mVal) * 255.0).toInt().coerceIn(0, 255)
+        val outG = Math.round((g + mVal) * 255.0).toInt().coerceIn(0, 255)
+        val outB = Math.round((b + mVal) * 255.0).toInt().coerceIn(0, 255)
+        pixels[i] = (alpha shl 24) or (outR shl 16) or (outG shl 8) or outB
+    }
+
+    val result = Bitmap.createBitmap(pixels, width, height, Bitmap.Config.ARGB_8888)
+    if (diagramRects.isNotEmpty()) {
+        val canvas = Canvas(result)
+        val borderPaint = android.graphics.Paint().apply {
+            style = android.graphics.Paint.Style.STROKE
+            strokeWidth = 1f
+            color = Color.argb(170, 255, 255, 255)
+        }
+        for (rect in diagramRects) {
+            val dst = android.graphics.RectF(
+                rect.left.toFloat(), rect.top.toFloat(), rect.right.toFloat(), rect.bottom.toFloat()
+            )
+            canvas.drawBitmap(source, rect, dst, null)
+            canvas.drawRect(dst.left + 0.5f, dst.top + 0.5f, dst.right - 0.5f, dst.bottom - 0.5f, borderPaint)
+        }
+    }
+    return result
+}
+
+internal fun MainActivity.renderActivePdfPageJson(ebookId: String, pageIndex: Int, scale: Double, nightMode: Boolean = false): String {
     return synchronized(activePdfLock) {
         try {
             if (activePdfEbookId != ebookId || activePdfRenderer == null) {
@@ -763,9 +892,11 @@ internal fun MainActivity.renderActivePdfPageJson(ebookId: String, pageIndex: In
                 val canvas = Canvas(bmp)
                 canvas.drawColor(Color.WHITE)
                 page.render(bmp, null, null, PdfRenderer.Page.RENDER_MODE_FOR_DISPLAY)
+                val outputBmp = if (nightMode) applyPdfNightLuminanceInversion(bmp) else bmp
                 val baos = ByteArrayOutputStream()
-                bmp.compress(Bitmap.CompressFormat.JPEG, 88, baos)
-                bmp.recycle()
+                outputBmp.compress(Bitmap.CompressFormat.JPEG, 88, baos)
+                if (outputBmp !== bmp && !outputBmp.isRecycled) outputBmp.recycle()
+                if (!bmp.isRecycled) bmp.recycle()
                 val b64 = Base64.encodeToString(baos.toByteArray(), Base64.NO_WRAP)
                 JSONObject()
                     .put("ok", true)
@@ -868,7 +999,7 @@ internal fun MainActivity.showInAppNativePdfDialog(ebookId: String, file: File) 
     val scrollV = ScrollView(this).apply {
         isFillViewport = true
         layoutParams = LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1f)
-        setBackgroundColor(if (nightInvert) Color.parseColor("#0B0B0E") else Color.parseColor("#E2E8F0"))
+        setBackgroundColor(if (nightInvert) Color.parseColor("#0F0F12") else Color.parseColor("#E2E8F0"))
     }
     val scrollH = HorizontalScrollView(this).apply {
         isFillViewport = true
@@ -948,16 +1079,9 @@ internal fun MainActivity.showInAppNativePdfDialog(ebookId: String, file: File) 
     root.addView(controls)
 
     var currentBmp: Bitmap? = null
-    val invertFilter = ColorMatrixColorFilter(
-        ColorMatrix(
-            floatArrayOf(
-                -1f, 0f, 0f, 0f, 255f,
-                0f, -1f, 0f, 0f, 255f,
-                0f, 0f, -1f, 0f, 255f,
-                0f, 0f, 0f, 1f, 0f
-            )
-        )
-    )
+    // Night mode is handled by applyPdfNightLuminanceInversion() at render
+    // time (2-pass HSL inversion + diagram composite-back), not by a raw
+    // ColorMatrix invert filter on the ImageView.
 
     fun renderCurrentPage() {
         val safePage = currentPage.coerceIn(0, totalPages - 1)
@@ -966,8 +1090,8 @@ internal fun MainActivity.showInAppNativePdfDialog(ebookId: String, file: File) 
         zoomPctTv.text = "${(zoomFactor * 100).toInt()}%"
         btnPrev.isEnabled = safePage > 0
         btnNext.isEnabled = safePage < totalPages - 1
-        pageImage.colorFilter = if (nightInvert) invertFilter else null
-        scrollV.setBackgroundColor(if (nightInvert) Color.parseColor("#0B0B0E") else Color.parseColor("#E2E8F0"))
+        pageImage.colorFilter = null
+        scrollV.setBackgroundColor(if (nightInvert) Color.parseColor("#0F0F12") else Color.parseColor("#E2E8F0"))
 
         runCatching {
             renderer.openPage(safePage).use { page ->
@@ -979,10 +1103,13 @@ internal fun MainActivity.showInAppNativePdfDialog(ebookId: String, file: File) 
                 val canvas = Canvas(bmp)
                 canvas.drawColor(Color.WHITE)
                 page.render(bmp, null, null, PdfRenderer.Page.RENDER_MODE_FOR_DISPLAY)
+                val displayBmp = if (nightInvert) applyPdfNightLuminanceInversion(bmp) else bmp
                 val old = currentBmp
-                currentBmp = bmp
-                pageImage.setImageBitmap(bmp)
+                currentBmp = displayBmp
+                pageImage.setImageBitmap(displayBmp)
+                pageImage.colorFilter = null
                 pageImage.layoutParams = FrameLayout.LayoutParams(targetW, FrameLayout.LayoutParams.WRAP_CONTENT)
+                if (displayBmp !== bmp && !bmp.isRecycled) bmp.recycle()
                 if (old != null && !old.isRecycled) old.recycle()
             }
         }
@@ -1012,8 +1139,8 @@ internal fun MainActivity.showInAppNativePdfDialog(ebookId: String, file: File) 
     btnNight.setOnClickListener {
         nightInvert = !nightInvert
         btnNight.text = if (nightInvert) "☀️ Day" else "🌙 Night"
-        pageImage.colorFilter = if (nightInvert) invertFilter else null
-        scrollV.setBackgroundColor(if (nightInvert) Color.parseColor("#0B0B0E") else Color.parseColor("#E2E8F0"))
+        pageImage.colorFilter = null
+        renderCurrentPage()
     }
     pageJumpInput.setOnEditorActionListener { _, _, _ ->
         val target = (pageJumpInput.text.toString().toIntOrNull() ?: 1) - 1

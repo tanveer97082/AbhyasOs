@@ -8,6 +8,8 @@ import {
   loadImportedQuestions,
 } from '../services/questionBankService';
 import { getWhatsAppCloudApiConfig } from '../services/otpVerificationService';
+import { STUDIO_COLLECTIONS } from '../services/firebaseStudioService';
+import firestoreRulesText from '../../firestore.rules?raw';
 import { renderAbhyasOsLogoHtml } from './abhyasBrand';
 import {
   roleBadgeMeta,
@@ -474,6 +476,12 @@ export function renderAdminDashboardModalHtml(ctx: FirebaseUiContext): string {
             <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'cloudotp' ? 'active' : ''}" data-admin-tab="cloudotp">
               🔐 ${escHtml(t(ctx.isEn, 'Auth & OTP Gateway', 'Auth & OTP Gateway'))}
             </button>
+            <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'studio' ? 'active' : ''}" data-admin-tab="studio">
+              🔥 ${escHtml(t(ctx.isEn, 'Firebase Studio', 'Firebase Studio'))}
+            </button>
+            <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'roles' ? 'active' : ''}" data-admin-tab="roles">
+              🎭 ${escHtml(t(ctx.isEn, 'Role Architect', 'Role Architect'))}
+            </button>
             <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'crashes' ? 'active' : ''}" data-admin-tab="crashes">
               🐞 ${escHtml(t(ctx.isEn, 'Crash & Glitch Reports', 'क्रैश व ग्लिच रिपोर्ट्स'))}
               ${openCrashCount > 0 ? `<span class="fb-crash-count-badge">${openCrashCount}</span>` : ''}
@@ -491,7 +499,11 @@ export function renderAdminDashboardModalHtml(ctx: FirebaseUiContext): string {
                     ? renderAdminAlertsPanelHtml(ctx)
                     : ctx.adminTab === 'aigen'
                       ? renderAdminAiGeneratorPanelHtml(ctx)
-                      : ctx.adminTab === 'uninstall'
+                      : ctx.adminTab === 'studio'
+                        ? renderAdminFirebaseStudioPanelHtml(ctx)
+                        : ctx.adminTab === 'roles'
+                          ? renderAdminRolesPanelHtml(ctx)
+                          : ctx.adminTab === 'uninstall'
                         ? renderAdminUninstallPanelHtml(ctx)
                         : ctx.adminTab === 'cloudotp'
                           ? renderAdminCloudOtpPanelHtml(ctx)
@@ -969,6 +981,143 @@ function renderAdminCloudOtpPanelHtml(ctx: FirebaseUiContext): string {
         <span id="cloudOtpStatus" class="fb-cell-sub" role="status"></span>
       </div>
       <p class="fb-cell-sub" style="margin-top:8px;">${escHtml(t(ctx.isEn, 'Note: current client-side flow me token signed-in clients ko readable hai (system_config rules) — production hardening ke liye sending ko Cloud Function proxy par le jana recommended hai, interface same rahega.', 'Note: token अभी signed-in clients को readable है — future में Cloud Function proxy recommended है।'))}</p>
+    </div>
+  `;
+}
+
+function renderAdminFirebaseStudioPanelHtml(ctx: FirebaseUiContext): string {
+  return `
+    <div class="fb-modal-body">
+      <div id="studioHealth" class="fb-inline-ok" style="margin-bottom:8px;">🔥 ${escHtml(t(ctx.isEn, 'Firebase connection check ho raha hai…', 'Firebase connection जाँच हो रही है…'))}</div>
+      <h4 style="margin:6px 0;">📝 ${escHtml(t(ctx.isEn, 'Live firestore.rules Editor', 'Live firestore.rules Editor'))}</h4>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:8px;">
+        <select id="selRulesTemplate" class="fb-input">
+          <option value="strict">${escHtml(t(ctx.isEn, 'Strict Production', 'Strict Production'))}</option>
+          <option value="open">${escHtml(t(ctx.isEn, 'Open Read / Admin Write', 'Open Read / Admin Write'))}</option>
+          <option value="maintenance">${escHtml(t(ctx.isEn, 'Maintenance Lock', 'Maintenance Lock'))}</option>
+        </select>
+        <button type="button" class="btn btn-sm" id="btnApplyRulesTemplate">${escHtml(t(ctx.isEn, 'Apply Template', 'Template लगाएँ'))}</button>
+        <button type="button" class="btn btn-primary btn-sm" id="btnSaveDeployRules">🚀 ${escHtml(t(ctx.isEn, 'Save & Deploy Rules via Terminal', 'Save & Deploy Rules via Terminal'))}</button>
+        <button type="button" class="btn btn-sm" id="btnCopyDeployCommand">📋 ${escHtml(t(ctx.isEn, 'Copy deploy command', 'Deploy command कॉपी करें'))}</button>
+        <span id="firebaseDeployStatus" class="fb-cell-sub" role="status"></span>
+      </div>
+      <textarea id="txtFirestoreRules" class="fb-input fb-admin-module-textarea" rows="16" spellcheck="false" style="font-family:monospace;font-size:10.5px;width:100%;">${escHtml(firestoreRulesText)}</textarea>
+      <pre id="firebaseDeployLog" class="fb-crash-stack fb-admin-script" style="margin-top:8px;min-height:72px;">$ AbhyasOS Firebase Studio terminal ready. Deploy ke liye pehle Save & Deploy dabao, phir terminal command repo root par chalao.
+</pre>
+      <h4 style="margin:14px 0 6px;">🗂️ ${escHtml(t(ctx.isEn, 'Real-Time Database Explorer & Sync', 'Database Explorer & Sync'))}</h4>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+        <select id="selStudioCollection" class="fb-input">${STUDIO_COLLECTIONS.map((c) => `<option value="${escHtml(c)}">${escHtml(c)}</option>`).join('')}</select>
+        <input type="search" id="inpStudioSearch" class="fb-input" placeholder="${escHtml(t(ctx.isEn, 'Search loaded docs...', 'Search...'))}" />
+        <button type="button" class="btn btn-sm" id="btnStudioList">${escHtml(t(ctx.isEn, 'Browse', 'Browse करें'))}</button>
+        <button type="button" class="btn btn-sm" id="btnStudioSync">🔄 ${escHtml(t(ctx.isEn, 'Force Cloud ↔ Local Sync', 'Force Sync करें'))}</button>
+        <button type="button" class="btn btn-sm" id="btnStudioExport">📥 ${escHtml(t(ctx.isEn, 'Export Collection JSON', 'Export JSON'))}</button>
+      </div>
+      <div id="studioDocsList" style="margin-top:8px;"></div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px;">
+        <input type="text" id="inpStudioDocId" class="fb-input" placeholder="${escHtml(t(ctx.isEn, 'Document ID', 'Document ID'))}" />
+        <button type="button" class="btn btn-sm btn-primary" id="btnStudioSaveDoc">💾 ${escHtml(t(ctx.isEn, 'Save Document', 'Document सहेजें'))}</button>
+        <button type="button" class="btn btn-sm settings-danger-btn" id="btnStudioDeleteDoc">🗑️ ${escHtml(t(ctx.isEn, 'Delete', 'हटाएँ'))}</button>
+        <input type="file" id="fileStudioSeed" accept=".json,application/json" class="fb-input" />
+        <button type="button" class="btn btn-sm" id="btnStudioSeed">📤 ${escHtml(t(ctx.isEn, 'Batch Seed / Restore JSON', 'Batch Seed / Restore'))}</button>
+      </div>
+      <textarea id="txtStudioJson" class="fb-input fb-admin-module-textarea" rows="7" style="font-family:monospace;font-size:10.5px;width:100%;margin-top:8px;" placeholder='{"field":"value"} — or paste seed JSON array here'></textarea>
+      <div id="studioStatus" class="fb-cell-sub" style="margin-top:6px;" role="status"></div>
+    </div>
+  `;
+}
+
+function renderAdminRolesPanelHtml(ctx: FirebaseUiContext): string {
+  const customs = ctx.customRoles || [];
+  const builtins = [
+    { id: 'owner', label: '👑 Owner' },
+    { id: 'admin', label: '🛡️ Admin' },
+    { id: 'tutor', label: '👨‍🏫 Tutor' },
+    { id: 'mentor', label: '🧭 Mentor' },
+    { id: 'tester', label: '🧪 Tester' },
+    { id: 'student', label: '🎓 Student' },
+    { id: 'topper', label: '⭐ Verified Student' },
+  ];
+  const permLabels: Record<string, string> = {
+    canManageUsers: 'Manage Users',
+    canCreateRoles: 'Create Roles',
+    canEditQuestions: 'Edit Questions',
+    canLaunchLiveTests: 'Launch Live Tests',
+    canApproveUninstall: 'Approve Uninstall',
+    canViewCrashReports: 'View Crash Reports',
+    canEditFirebaseRules: 'Edit Firebase Rules',
+    canUseViewAsSwitcher: 'Use View As Switcher',
+    canAccessPaidContent: 'Paid Content',
+  };
+  const permKeys = Object.keys(permLabels);
+  const allRoles = [
+    ...builtins.map((b) => ({ id: b.id, label: b.label })),
+    ...customs.map((r) => ({
+      id: `custom:${String(r.roleId || '')}`,
+      label: `${String(r.icon || '🎭')} ${String(r.name || r.roleId || '')}`,
+    })),
+  ];
+  return `
+    <div class="fb-modal-body">
+      <div class="fb-inline-ok" style="margin-bottom:8px;">🎭 ${escHtml(t(ctx.isEn, 'Built-in system roles hamesha available hain. Custom roles yahan banao — View As switcher me turant dikhenge.', 'Built-in roles हमेशा available हैं।'))}</div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px;">
+        ${builtins.map((b) => `<span class="fb-tag-pill">${escHtml(b.label)}</span>`).join('')}
+      </div>
+      <h4 style="margin:8px 0 6px;">➕ ${escHtml(t(ctx.isEn, 'Create Custom Role (unlimited)', 'Custom Role बनाएँ'))}</h4>
+      <div class="fb-admin-module-grid">
+        <label>${escHtml(t(ctx.isEn, 'Role Name', 'Role नाम'))}<input type="text" id="inpNewRoleName" class="fb-input" style="width:100%;" placeholder="e.g. NEET/JEE Paper Setter" /></label>
+        <label>${escHtml(t(ctx.isEn, 'Badge Icon (emoji)', 'Badge Icon'))}<input type="text" id="inpNewRoleIcon" class="fb-input" style="width:100%;" value="🎭" /></label>
+        <label>${escHtml(t(ctx.isEn, 'Badge Color', 'Badge Color'))}<select id="selNewRoleColor" class="fb-input" style="width:100%;"><option value="#7C3AED">🟣 Violet</option><option value="#2563EB">🔵 Blue</option><option value="#059669">🟢 Emerald</option><option value="#D97706">🟠 Amber</option><option value="#DC2626">🔴 Red</option></select></label>
+        <label>${escHtml(t(ctx.isEn, 'Target Track Scope', 'Track Scope'))}<select id="selNewRoleTrack" class="fb-input" style="width:100%;"><option>All</option><option>Class 6–10 Entrance</option><option>Class 10–12 PCMB</option><option>NEET/JEE/IISER</option></select></label>
+      </div>
+      <div style="margin-top:10px;">
+        <div style="font-size:12px;font-weight:800;margin-bottom:6px;">${escHtml(t(ctx.isEn, 'Granular Permissions', 'Permissions'))}</div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;font-size:12px;">
+          ${permKeys.map((k) => `<label><input type="checkbox" name="rolePerm" value="${escHtml(k)}" /> ${escHtml(permLabels[k])}</label>`).join('')}
+        </div>
+      </div>
+      <div style="margin-top:10px;display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+        <button type="button" class="btn btn-primary btn-sm" id="btnCreateCustomRole">🎭 ${escHtml(t(ctx.isEn, '+ New Custom Role', '+ New Custom Role'))}</button>
+        <span id="roleBuilderStatus" class="fb-cell-sub" role="status"></span>
+      </div>
+      <h4 style="margin:16px 0 6px;">📋 ${escHtml(t(ctx.isEn, 'Custom Roles (custom_roles)', 'Custom Roles'))}</h4>
+      ${
+        customs.length === 0
+          ? `<div class="fb-empty-box">${escHtml(t(ctx.isEn, 'Abhi koi custom role nahi hai — upar pehla banao.', 'अभी कोई custom role नहीं है।'))}</div>`
+          : customs
+              .map((r) => {
+                const perms = (r.permissions || {}) as Record<string, unknown>;
+                const granted = permKeys.filter((k) => perms[k] === true);
+                return `
+              <div class="fb-crash-card" style="margin-bottom:8px;">
+                <div class="fb-crash-badges"><span class="fb-tag-pill" style="border-color:${escHtml(String(r.color || '#7C3AED'))};">${escHtml(String(r.icon || '🎭'))} ${escHtml(String(r.name || r.roleId || ''))}</span><span class="fb-tag-pill">🏫 ${escHtml(String(r.trackScope || 'All'))}</span><span class="fb-tag-pill">${escHtml(String(r.roleId || ''))}</span></div>
+                <div class="fb-cell-sub" style="margin-top:4px;">${granted.length ? granted.map((k) => `✓ ${escHtml(permLabels[k])}`).join(' · ') : '—'}</div>
+                <div class="fb-crash-actions"><button type="button" class="btn btn-sm settings-danger-btn" data-delete-role="${escHtml(String(r.roleId || ''))}">🗑️ ${escHtml(t(ctx.isEn, 'Delete Role', 'Role हटाएँ'))}</button></div>
+              </div>`;
+              })
+              .join('')
+      }
+      <h4 style="margin:16px 0 6px;">👤 ${escHtml(t(ctx.isEn, 'Assign Role to User (1-Tap)', 'User को Role दें'))}</h4>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+        <select id="selAssignRole" class="fb-input">${allRoles.map((r) => `<option value="${escHtml(r.id)}">${escHtml(r.label)}</option>`).join('')}</select>
+        <input type="text" id="inpAssignUid" class="fb-input" placeholder="${escHtml(t(ctx.isEn, 'Student UID (or email-prefix UID)', 'Student UID'))}" style="flex:1;min-width:180px;" />
+        <button type="button" class="btn btn-primary btn-sm" id="btnAssignRole">✓ ${escHtml(t(ctx.isEn, 'Assign Role', 'Role दें'))}</button>
+      </div>
+      <h4 style="margin:16px 0 6px;">👁️ ${escHtml(t(ctx.isEn, 'Owner View-As Delegation Control', 'Owner View-As Delegation'))}</h4>
+      <p class="fb-cell-sub">${escHtml(t(ctx.isEn, 'Owner-only: choose kaunsa role Admins aur Testers View As kar sakte hain. Owner hamesha owner-only rehta hai.', 'Owner-only: Admin/Testers किन roles को View As कर सकते हैं चुनें।'))}</p>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;margin-top:8px;">
+        <div>
+          <div style="font-size:12px;font-weight:800;margin-bottom:6px;">🛡️ Admin can View As</div>
+          ${allRoles.map((r) => `<label style="display:block;font-size:12px;"><input type="checkbox" data-viewas-admin="${escHtml(r.id)}" value="${escHtml(r.id)}" /> ${escHtml(r.label)}</label>`).join('')}
+        </div>
+        <div>
+          <div style="font-size:12px;font-weight:800;margin-bottom:6px;">🧪 Tester can View As</div>
+          ${allRoles.map((r) => `<label style="display:block;font-size:12px;"><input type="checkbox" data-viewas-tester="${escHtml(r.id)}" value="${escHtml(r.id)}" /> ${escHtml(r.label)}</label>`).join('')}
+        </div>
+      </div>
+      <div style="margin-top:10px;display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+        <button type="button" class="btn btn-sm btn-primary" id="btnSaveViewAsPolicy">💾 ${escHtml(t(ctx.isEn, 'Save View-As Delegation', 'Delegation सहेजें'))}</button>
+        <span id="rolePolicyStatus" class="fb-cell-sub" role="status"></span>
+      </div>
     </div>
   `;
 }

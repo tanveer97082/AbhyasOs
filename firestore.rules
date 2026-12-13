@@ -71,7 +71,9 @@ service cloud.firestore {
 
     // ==================== VALIDATION BLUEPRINTS ====================
     function isValidRole(role) {
-      return role is string && role in ['admin', 'mentor', 'topper', 'student', 'tester', 'tutor'];
+      return role is string && (role in ['admin', 'mentor', 'topper', 'student', 'tester', 'tutor'] ||
+        (role.matches('^[a-zA-Z0-9_-]+$') &&
+          exists(/databases/$(database)/documents/custom_roles/$(role))));
     }
 
     function isValidStorageMode(mode) {
@@ -289,6 +291,12 @@ service cloud.firestore {
           request.resource.data.status != 'approved' &&
           request.resource.data.status != 'admin_released');
       allow delete: if isAdmin();
+    }
+
+    // Dynamic custom roles (Role & Permission Architect).
+    match /custom_roles/{roleId} {
+      allow read: if isVerified() && callerUserExists();
+      allow write: if isAdmin();
     }
 
     match /topper_showcase/{uid} {

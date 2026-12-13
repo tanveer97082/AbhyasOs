@@ -53,7 +53,7 @@ export interface FirebaseUiContext {
 
   // Admin Dashboard & Live Student Vault Inspector
   adminModalOpen: boolean;
-  adminTab: 'users' | 'questions' | 'megatest' | 'alerts' | 'aigen' | 'uninstall' | 'cloudotp' | 'crashes';
+  adminTab: 'users' | 'questions' | 'megatest' | 'alerts' | 'aigen' | 'uninstall' | 'cloudotp' | 'studio' | 'roles' | 'crashes';
   adminLoading: boolean;
   adminError: string;
   adminEmailFilter: string;
@@ -66,6 +66,7 @@ export interface FirebaseUiContext {
   adminToast: string;
   adminCrashReports: CrashReportRecord[];
   uninstallRequests: Array<Record<string, unknown>>;
+  customRoles?: Array<Record<string, unknown>>;
   googleAuthEnabled?: boolean;
   adminCrashLoading: boolean;
   adminCrashError: string;

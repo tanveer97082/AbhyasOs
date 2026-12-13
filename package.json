@@ -9,6 +9,7 @@
     "sync:android": "node scripts/sync-and-manifest.mjs",
     "security:check": "node scripts/security-check.mjs",
     "test": "node firestore.rules.emulator.test.mjs",
+    "deploy:rules": "firebase deploy --only firestore:rules",
     "build:all": "npm run build && npm run sync:android",
     "lint": "tsc --noEmit",
     "preview": "vite preview --port=3000 --host=0.0.0.0"

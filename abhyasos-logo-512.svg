@@ -1,0 +1,10 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AbhyasOS logo">
+      <title>AbhyasOS</title>
+      <rect x="8" y="8" width="496" height="496" rx="128" fill="#09090B" stroke="#1E293B" stroke-width="8" />
+      <path fill-rule="evenodd" d="M256 96 L360 352 H305.6 L286.4 288 H225.6 L206.4 352 H152 Z M256 192 L273.6 244 H238.4 Z" fill="#2563EB" />
+      <path d="M256 96 L360 352 H305.6 L286.4 288 H256 Z" fill="#10B981" />
+      <path d="M214.4 280 H297.6 L308.8 312 H203.2 Z" fill="#06B6D4" />
+      <path d="M72 360 C136 332 200 332 256 364 C312 332 376 332 440 360 V428 C376 400 312 400 256 432 C200 400 136 400 72 428 Z" fill="#2563EB" />
+      <path d="M248 366.4 H264 V425.6 H248 Z" fill="#06B6D4" />
+      <path d="M256 32 L267.2 68.8 L304 80 L267.2 91.2 L256 128 L244.8 91.2 L208 80 L244.8 68.8 Z" fill="#06B6D4" />
+    </svg>

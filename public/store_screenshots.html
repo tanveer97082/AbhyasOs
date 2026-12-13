@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AbhyasOS — Store Screenshot Generator (1080×1920)</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #09090B; color: #F8FAFC; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+  header.top { position: sticky; top: 0; z-index: 10; background: rgba(9,9,11,.92); backdrop-filter: blur(8px); border-bottom: 1px solid #1E293B; padding: 16px 20px; display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between; }
+  header.top h1 { font-size: 19px; margin: 0; }
+  header.top p { margin: 3px 0 0; color: #94A3B8; font-size: 13px; }
+  .wrap { max-width: 1500px; margin: 0 auto; padding: 24px 18px 48px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 28px; }
+  figure.card { margin: 0; background: #111318; border: 1px solid #1E293B; border-radius: 20px; padding: 16px; }
+  figure.card canvas { width: 100%; height: auto; display: block; border-radius: 12px; box-shadow: 0 16px 40px rgba(0,0,0,.5); background: #09090B; }
+  figcaption { display: flex; flex-direction: column; gap: 4px; margin: 14px 2px 12px; }
+  figcaption .t { font-weight: 800; font-size: 15px; }
+  figcaption .s { color: #94A3B8; font-size: 12.5px; }
+  button { min-height: 46px; padding: 11px 20px; border-radius: 12px; border: 1px solid #1E293B; background: #181B22; color: #F8FAFC; font: inherit; font-size: 14px; font-weight: 800; cursor: pointer; width: 100%; }
+  button.primary { background: #2563EB; border-color: #2563EB; color: #fff; }
+  button.all { width: auto; padding: 12px 22px; }
+  button:active { transform: scale(.985); }
+  #status { margin-top: 14px; font-size: 13px; font-weight: 700; color: #10B981; min-height: 18px; }
+  footer.note { color: #64748B; font-size: 12.5px; text-align: center; margin-top: 30px; }
+</style>
+</head>
+<body>
+<header class="top">
+  <div>
+    <h1>AbhyasOS — Store Screenshot Generator</h1>
+    <p>Exact 1080 × 1920 px portrait PNG · PhonePe Appstore / Indus Appstore ready · Science &amp; Entrance Operating System</p>
+  </div>
+  <button type="button" class="primary all" id="btnDownloadAll">📦 Download All 5 Screenshots</button>
+</header>
+<div class="wrap">
+  <div class="grid" id="grid"></div>
+  <div id="status" role="status"></div>
+  <footer class="note">Every PNG exports at exactly 1080 × 1920 px. If your browser blocks multiple downloads, use the individual buttons under each card.</footer>
+</div>
+
+<script>
+(function () {
+  'use strict';
+  var W = 1080, H = 1920;
+  var BG = '#09090B', PANEL = '#111318', ELEV = '#181B22', BORDER = '#232B3A', INK = '#F8FAFC', MUT = '#94A3B8', DIM = '#64748B';
+  var COBALT = '#2563EB', EMERALD = '#10B981', CYAN = '#06B6D4', AMBER = '#F59E0B', ROSE = '#F43F5E';
+
+  var SCREENS = [
+    { file: 'AbhyasOS_1_Dashboard.png', title: '1 · All-India Science & Entrance OS', sub: 'Student Dashboard · Exam Countdown · Syllabus Ring 78% · Daily Goal', headline: 'Master Science & Entrances', subtext: 'Class 6–12 Boards (CBSE, ICSE, State) · JNVST · Simultala · AMU · JMI · NEET · JEE · IISER', glow: COBALT },
+    { file: 'AbhyasOS_2_CBT_OMR.png', title: '2 · Real Exam-Pattern CBT & OMR Simulator', sub: 'Live MCQ Test · Timer · Ⓐ Ⓑ Ⓒ Ⓓ OMR Bubbles · Question Palette', headline: 'Real CBT & OMR Practice', subtext: '+4 / −1 Negative Marking for NEET, JEE & IISER · +1 / 0 for Boards & Entrances', glow: CYAN },
+    { file: 'AbhyasOS_3_Night_Reader.png', title: '3 · Offline E-Books & Diagram-Safe Night Reader', sub: 'NCERT Notes Offline · Diagram Colours Preserved in Night Mode', headline: 'Eye-Safe Night PDF Reader', subtext: '100% Offline NCERT & Revision Notes with Diagram-Preserving Dark Mode', glow: EMERALD },
+    { file: 'AbhyasOS_4_Tracks_Languages.png', title: '4 · Multi-Track & Bilingual Study Engine', sub: 'Track Selector · Hindi & English Medium · PCMB Subjects', headline: 'Switch Tracks in One Tap', subtext: 'Hindi & English Medium · Class 6–10 Entrances, Class 10–12 PCMB & Olympiads', glow: COBALT },
+    { file: 'AbhyasOS_5_Scorecard.png', title: '5 · Instant Scorecard & Focus Sync', sub: '92% Accuracy · Weak-Chapter Analytics · Streak Shield · Focus Mode Sync', headline: 'Track Accuracy & Focus', subtext: 'Weak-Chapter Analytics, Streak Shields & Android Focus Mode Sync', glow: EMERALD }
+  ];
+
+  /* ---------- canvas helpers ---------- */
+  function rr(ctx, x, y, w, h, r) {
+    r = Math.min(r, w / 2, h / 2);
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.lineTo(x + w - r, y); ctx.arcTo(x + w, y, x + w, y + r, r);
+    ctx.lineTo(x + w, y + h - r); ctx.arcTo(x + w, y + h, x + w - r, y + h, r);
+    ctx.lineTo(x + r, y + h); ctx.arcTo(x, y + h, x, y + h - r, r);
+    ctx.lineTo(x, y + r); ctx.arcTo(x, y, x + r, y, r);
+    ctx.closePath();
+  }
+  function fillRR(ctx, x, y, w, h, r, fill) { rr(ctx, x, y, w, h, r); ctx.fillStyle = fill; ctx.fill(); }
+  function strokeRR(ctx, x, y, w, h, r, stroke, lw) { rr(ctx, x, y, w, h, r); ctx.strokeStyle = stroke; ctx.lineWidth = lw || 2; ctx.stroke(); }
+  function circle(ctx, x, y, r, fill) { ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fillStyle = fill; ctx.fill(); }
+  function txt(ctx, s, x, y, font, color, align) {
+    ctx.font = font; ctx.fillStyle = color; ctx.textAlign = align || 'left'; ctx.textBaseline = 'alphabetic';
+    ctx.fillText(s, x, y);
+  }
+  function wrapLines(ctx, text, maxW) {
+    var words = text.split(' '), lines = [], cur = '';
+    for (var i = 0; i < words.length; i++) {
+      var t = cur ? cur + ' ' + words[i] : words[i];
+      if (ctx.measureText(t).width > maxW && cur) { lines.push(cur); cur = words[i]; } else cur = t;
+    }
+    if (cur) lines.push(cur);
+    return lines;
+  }
+  function drawWrapped(ctx, text, x, y, maxW, font, color, lh, align) {
+    ctx.font = font;
+    var lines = wrapLines(ctx, text, maxW);
+    for (var i = 0; i < lines.length; i++) txt(ctx, lines[i], x, y + i * lh, font, color, align);
+    return lines.length;
+  }
+  function bar(ctx, x, y, w, h, pct, fill, track) {
+    fillRR(ctx, x, y, w, h, h / 2, track || '#1E293B');
+    if (pct > 0) fillRR(ctx, x, y, Math.max(h, w * Math.min(1, pct)), h, h / 2, fill);
+  }
+  function ring(ctx, cx, cy, r, pct, color, lw) {
+    ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI * 2); ctx.strokeStyle = '#1E293B'; ctx.lineWidth = lw; ctx.stroke();
+    ctx.beginPath(); ctx.arc(cx, cy, r, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * pct); ctx.strokeStyle = color; ctx.lineWidth = lw; ctx.lineCap = 'round'; ctx.stroke(); ctx.lineCap = 'butt';
+  }
+
+  /* AbhyasOS emblem (same artwork as src/ui/abhyasBrand.ts), drawn in a size×size tile at (x,y) */
+  function drawEmblem(ctx, x, y, size) {
+    var s = size / 64;
+    ctx.save(); ctx.translate(x, y); ctx.scale(s, s);
+    rr(ctx, 1, 1, 62, 62, 15); ctx.fillStyle = '#09090B'; ctx.fill(); ctx.strokeStyle = '#1E293B'; ctx.lineWidth = 2; ctx.stroke();
+    ctx.beginPath();
+    ctx.moveTo(32, 12); ctx.lineTo(45, 44); ctx.lineTo(38.2, 44); ctx.lineTo(35.8, 36); ctx.lineTo(28.2, 36); ctx.lineTo(25.8, 44); ctx.lineTo(19, 44); ctx.closePath();
+    ctx.moveTo(32, 24); ctx.lineTo(34.2, 30.5); ctx.lineTo(29.8, 30.5); ctx.closePath();
+    ctx.fillStyle = COBALT; ctx.fill('evenodd');
+    ctx.beginPath(); ctx.moveTo(32, 12); ctx.lineTo(45, 44); ctx.lineTo(38.2, 44); ctx.lineTo(35.8, 36); ctx.lineTo(32, 36); ctx.closePath(); ctx.fillStyle = EMERALD; ctx.fill();
+    ctx.beginPath(); ctx.moveTo(26.8, 35); ctx.lineTo(37.2, 35); ctx.lineTo(38.6, 39); ctx.lineTo(25.4, 39); ctx.closePath(); ctx.fillStyle = CYAN; ctx.fill();
+    ctx.beginPath();
+    ctx.moveTo(9, 45); ctx.bezierCurveTo(17, 41.5, 25, 41.5, 32, 45.5); ctx.bezierCurveTo(39, 41.5, 47, 41.5, 55, 45);
+    ctx.lineTo(55, 53.5); ctx.bezierCurveTo(47, 50, 39, 50, 32, 54); ctx.bezierCurveTo(25, 50, 17, 50, 9, 53.5); ctx.closePath();
+    ctx.fillStyle = COBALT; ctx.fill();
+    ctx.fillStyle = CYAN; ctx.fillRect(31, 45.8, 2, 7.4);
+    ctx.beginPath();
+    ctx.moveTo(32, 4); ctx.lineTo(33.4, 8.6); ctx.lineTo(38, 10); ctx.lineTo(33.4, 11.4); ctx.lineTo(32, 16); ctx.lineTo(30.6, 11.4); ctx.lineTo(26, 10); ctx.lineTo(30.6, 8.6); ctx.closePath();
+    ctx.fillStyle = CYAN; ctx.fill();
+    ctx.restore();
+  }
+
+  /* ---------- shared poster frame ---------- */
+  var PHONE = { x: 214, y: 492, w: 652, h: 1308 };
+  function posterBase(ctx, scr) {
+    ctx.fillStyle = BG; ctx.fillRect(0, 0, W, H);
+    var g1 = ctx.createRadialGradient(120, -80, 60, 120, -80, 780);
+    g1.addColorStop(0, 'rgba(37,99,235,0.34)'); g1.addColorStop(1, 'rgba(37,99,235,0)');
+    ctx.fillStyle = g1; ctx.fillRect(0, 0, W, H);
+    var g2 = ctx.createRadialGradient(980, 2020, 60, 980, 2020, 820);
+    g2.addColorStop(0, 'rgba(16,185,129,0.22)'); g2.addColorStop(1, 'rgba(16,185,129,0)');
+    ctx.fillStyle = g2; ctx.fillRect(0, 0, W, H);
+    ctx.strokeStyle = 'rgba(148,163,184,0.07)'; ctx.lineWidth = 1;
+    for (var gx = 90; gx < W; gx += 90) { ctx.beginPath(); ctx.moveTo(gx, 0); ctx.lineTo(gx, H); ctx.stroke(); }
+    for (var gy = 90; gy < H; gy += 90) { ctx.beginPath(); ctx.moveTo(0, gy); ctx.lineTo(W, gy); ctx.stroke(); }
+    // glow behind phone
+    var gp = ctx.createRadialGradient(540, 1150, 80, 540, 1150, 760);
+    gp.addColorStop(0, scr.glow + '38'); gp.addColorStop(1, scr.glow + '00');
+    ctx.fillStyle = gp; ctx.fillRect(0, 340, W, H - 280);
+    // logo + wordmark
+    drawEmblem(ctx, 540 - 46, 54, 92);
+    txt(ctx, 'AbhyasOS', 540, 196, '800 34px system-ui, "Segoe UI", Roboto, sans-serif', INK, 'center');
+    // headline + subtext
+    var hy = 288;
+    ctx.font = '800 68px system-ui, "Segoe UI", Roboto, sans-serif';
+    var hLines = wrapLines(ctx, scr.headline, 940);
+    for (var i = 0; i < hLines.length; i++) txt(ctx, hLines[i], 540, hy + i * 80, '800 68px system-ui, "Segoe UI", Roboto, sans-serif', INK, 'center');
+    hy += hLines.length * 80 + 8;
+    ctx.font = '500 30px system-ui, "Segoe UI", Roboto, sans-serif';
+    var sLines = wrapLines(ctx, scr.subtext, 920).slice(0, 3);
+    for (var j = 0; j < sLines.length; j++) txt(ctx, sLines[j], 540, hy + j * 44, '500 30px system-ui, "Segoe UI", Roboto, sans-serif', '#A6B2C4', 'center');
+    // footer
+    txt(ctx, 'AbhyasOS — Science & Entrance Operating System', 540, 1886, '700 27px system-ui, "Segoe UI", Roboto, sans-serif', DIM, 'center');
+  }
+  function phoneFrame(ctx) {
+    var p = PHONE;
+    ctx.save();
+    ctx.shadowColor = 'rgba(0,0,0,0.65)'; ctx.shadowBlur = 60; ctx.shadowOffsetY = 26;
+    fillRR(ctx, p.x, p.y, p.w, p.h, 72, '#05070A');
+    ctx.restore();
+    strokeRR(ctx, p.x + 3, p.y + 3, p.w - 6, p.h - 6, 68, '#2B3648', 5);
+    fillRR(ctx, p.x + 15, p.y + 15, p.w - 30, p.h - 30, 58, '#0B0F17');
+    circle(ctx, 540, p.y + 42, 9, '#1E293B');
+    circle(ctx, 540, p.y + 42, 4, '#0B1220');
+    ctx.beginPath(); rr(ctx, p.x + 15, p.y + 15, p.w - 30, p.h - 30, 58); ctx.clip();
+    return { x: p.x + 15, y: p.y + 15, w: p.w - 30, h: p.h - 30 };
+  }
+  function statusBar(ctx, sx, sy) {
+    txt(ctx, '9:41', sx + 34, sy + 44, '700 24px system-ui, Roboto, sans-serif', '#CBD5E1', 'left');
+    var bx = sx + 522 - 118, by = sy + 24;
+    ctx.fillStyle = '#94A3B8';
+    for (var i = 0; i < 4; i++) ctx.fillRect(bx + i * 11, by + 16 - i * 4, 7, 4 + i * 4);
+    txt(ctx, '5G', bx + 52, sy + 44, '700 22px system-ui, Roboto, sans-serif', '#94A3B8', 'left');
+    strokeRR(ctx, bx + 96, by + 2, 44, 22, 6, '#94A3B8', 2);
+    ctx.fillStyle = '#94A3B8'; ctx.fillRect(bx + 100, by + 6, 30, 14);
+  }
+  function bottomNav(ctx, sx, sy, sw, activeIdx) {
+    fillRR(ctx, sx + 16, sy - 108, sw - 32, 92, 26, '#11161F');
+    strokeRR(ctx, sx + 16, sy - 108, sw - 32, 92, 26, '#1E293B', 2);
+    var labels = ['Home', 'Notes', 'Revise', 'Tests'];
+    var cw = (sw - 32) / 4;
+    for (var i = 0; i < 4; i++) {
+      var cx = sx + 16 + cw * i + cw / 2, cy = sy - 74;
+      var col = i === activeIdx ? COBALT : DIM;
+      ctx.strokeStyle = col; ctx.fillStyle = col; ctx.lineWidth = 4;
+      if (i === 0) { ctx.beginPath(); ctx.moveTo(cx - 17, cy - 2); ctx.lineTo(cx, cy - 17); ctx.lineTo(cx + 17, cy - 2); ctx.stroke(); ctx.strokeRect(cx - 12, cy - 4, 24, 18); }
+      if (i === 1) { strokeRR(ctx, cx - 16, cy - 15, 32, 30, 5, col, 4); ctx.beginPath(); ctx.moveTo(cx, cy - 15); ctx.lineTo(cx, cy + 15); ctx.stroke(); }
+      if (i === 2) { strokeRR(ctx, cx - 15, cy - 17, 30, 34, 6, col, 4); ctx.beginPath(); ctx.moveTo(cx - 8, cy - 4); ctx.lineTo(cx - 2, cy + 3); ctx.lineTo(cx + 9, cy - 10); ctx.stroke(); }
+      if (i === 3) { ctx.beginPath(); ctx.arc(cx, cy, 15, 0, Math.PI * 2); ctx.stroke(); ctx.beginPath(); ctx.arc(cx, cy, 6, 0, Math.PI * 2); ctx.fillStyle = col; ctx.fill(); }
+      txt(ctx, labels[i], cx, sy - 28, '700 20px system-ui, Roboto, sans-serif', i === activeIdx ? INK : DIM, 'center');
+    }
+  }
+  function card(ctx, x, y, w, h) { fillRR(ctx, x, y, w, h, 28, PANEL); strokeRR(ctx, x, y, w, h, 28, BORDER, 2); }
+
+  /* ---------- Screen 1: Dashboard ---------- */
+  function screen1(ctx, scr) {
+    posterBase(ctx, scr);
+    var s = phoneFrame(ctx), ix = s.x, iy = s.y, iw = s.w;
+    statusBar(ctx, ix, iy);
+    var y = iy + 74;
+    drawEmblem(ctx, ix + 28, y, 52);
+    txt(ctx, 'AbhyasOS', ix + 96, y + 38, '800 32px system-ui, Roboto, sans-serif', INK, 'left');
+    fillRR(ctx, ix + iw - 128, y + 4, 100, 44, 22, '#1A1207'); strokeRR(ctx, ix + iw - 128, y + 4, 100, 44, 22, '#57401C', 2);
+    txt(ctx, '🔥 12', ix + iw - 78, y + 34, '800 24px system-ui, Roboto, sans-serif', AMBER, 'center');
+    y += 76;
+    // countdown card
+    var grd = ctx.createLinearGradient(ix + 28, y, ix + iw - 28, y + 236);
+    grd.addColorStop(0, '#12307A'); grd.addColorStop(1, '#0B1B44');
+    fillRR(ctx, ix + 28, y, iw - 56, 236, 28, grd); strokeRR(ctx, ix + 28, y, iw - 56, 236, 28, '#2B4C9B', 2);
+    txt(ctx, 'BSEB CLASS 12 BOARD EXAM 2027', ix + 54, y + 48, '800 23px system-ui, Roboto, sans-serif', CYAN, 'left');
+    txt(ctx, 'Physics · 10 Feb 2027', ix + 54, y + 84, '600 25px system-ui, Roboto, sans-serif', '#B9CBE8', 'left');
+    var boxes = [['42', 'DAYS'], ['07', 'HOURS'], ['23', 'MIN']];
+    for (var i = 0; i < 3; i++) {
+      var bx = ix + 54 + i * 176;
+      fillRR(ctx, bx, y + 112, 152, 96, 18, 'rgba(9,9,11,0.55)');
+      txt(ctx, boxes[i][0], bx + 76, y + 168, '800 44px system-ui, Roboto, sans-serif', INK, 'center');
+      txt(ctx, boxes[i][1], bx + 76, y + 196, '700 19px system-ui, Roboto, sans-serif', DIM, 'center');
+    }
+    y += 268;
+    // ring + KPI grid
+    card(ctx, ix + 28, y, iw - 56, 252);
+    ring(ctx, ix + 150, y + 126, 84, 0.78, EMERALD, 20);
+    txt(ctx, '78%', ix + 150, y + 140, '800 42px system-ui, Roboto, sans-serif', INK, 'center');
+    txt(ctx, 'SYLLABUS', ix + 150, y + 184, '700 17px system-ui, Roboto, sans-serif', DIM, 'center');
+    var kpis = [['84%', 'Accuracy'], ['36', 'Tests Taken'], ['1,240', 'Questions'], ['2/3', "Today's Target"]];
+    for (var k = 0; k < 4; k++) {
+      var kx = ix + 282 + (k % 2) * 158, ky = y + 24 + Math.floor(k / 2) * 116;
+      fillRR(ctx, kx, ky, 144, 100, 18, ELEV);
+      txt(ctx, kpis[k][0], kx + 20, ky + 46, '800 32px system-ui, Roboto, sans-serif', k === 3 ? CYAN : INK, 'left');
+      txt(ctx, kpis[k][1], kx + 20, ky + 78, '600 19px system-ui, Roboto, sans-serif', MUT, 'left');
+    }
+    y += 284;
+    // daily goal
+    card(ctx, ix + 28, y, iw - 56, 300);
+    txt(ctx, "Today's Target", ix + 54, y + 52, '800 29px system-ui, Roboto, sans-serif', INK, 'left');
+    fillRR(ctx, ix + iw - 150, y + 22, 96, 40, 20, '#0B2B20'); strokeRR(ctx, ix + iw - 150, y + 22, 96, 40, 20, '#14532D', 2);
+    txt(ctx, '2 / 3 done', ix + iw - 102, y + 50, '800 21px system-ui, Roboto, sans-serif', EMERALD, 'center');
+    var steps = [
+      { label: 'Read 1 unread chapter', done: true, pct: 1, val: 'Done' },
+      { label: 'Revise 20 flashcards', done: false, pct: 0.7, val: '14/20' },
+      { label: 'Take 1 practice test', done: false, pct: 0, val: '0/1' }
+    ];
+    for (var s2 = 0; s2 < 3; s2++) {
+      var sy2 = y + 92 + s2 * 70;
+      if (steps[s2].done) { circle(ctx, ix + 66, sy2 - 8, 17, EMERALD); txt(ctx, '✓', ix + 66, sy2, '800 22px system-ui, Roboto, sans-serif', '#04150D', 'center'); }
+      else { ctx.beginPath(); ctx.arc(ix + 66, sy2 - 8, 17, 0, Math.PI * 2); ctx.strokeStyle = '#475569'; ctx.lineWidth = 3; ctx.stroke(); }
+      txt(ctx, steps[s2].label, ix + 98, sy2, '600 25px system-ui, Roboto, sans-serif', steps[s2].done ? MUT : INK, 'left');
+      bar(ctx, ix + 98, sy2 + 14, 300, 10, steps[s2].pct, steps[s2].done ? EMERALD : COBALT);
+      txt(ctx, steps[s2].val, ix + iw - 54, sy2, '700 23px system-ui, Roboto, sans-serif', MUT, 'right');
+    }
+    y += 332;
+    // continue studying strip
+    card(ctx, ix + 28, y, iw - 56, 128);
+    txt(ctx, 'Continue Studying', ix + 54, y + 46, '800 26px system-ui, Roboto, sans-serif', INK, 'left');
+    txt(ctx, 'Physics · Rotational Motion', ix + 54, y + 82, '600 23px system-ui, Roboto, sans-serif', MUT, 'left');
+    bar(ctx, ix + 54, y + 96, iw - 160, 12, 0.62, CYAN);
+    txt(ctx, '62%', ix + iw - 54, y + 84, '800 24px system-ui, Roboto, sans-serif', CYAN, 'right');
+    bottomNav(ctx, ix, iy + s.h, iw, 0);
+  }
+
+  /* ---------- Screen 2: CBT / OMR ---------- */
+  function screen2(ctx, scr) {
+    posterBase(ctx, scr);
+    var s = phoneFrame(ctx), ix = s.x, iy = s.y, iw = s.w;
+    statusBar(ctx, ix, iy);
+    var y = iy + 70;
+    circle(ctx, ix + 52, y + 20, 26, ELEV); strokeRR(ctx, ix + 26, y - 6, 52, 52, 26, BORDER, 2);
+    txt(ctx, '‹', ix + 52, y + 30, '800 38px system-ui, Roboto, sans-serif', INK, 'center');
+    txt(ctx, 'Physics · CBT Mock', ix + 96, y + 32, '800 30px system-ui, Roboto, sans-serif', INK, 'left');
+    fillRR(ctx, ix + iw - 196, y - 2, 168, 48, 24, '#2B0B14'); strokeRR(ctx, ix + iw - 196, y - 2, 168, 48, 24, '#881337', 2);
+    txt(ctx, '◷ 01:23:45', ix + iw - 112, y + 32, '800 25px system-ui, Roboto, sans-serif', '#FDA4AF', 'center');
+    y += 74;
+    txt(ctx, 'Question 18 of 70', ix + 28, y + 26, '700 24px system-ui, Roboto, sans-serif', MUT, 'left');
+    txt(ctx, 'Section A · MCQ', ix + iw - 28, y + 26, '700 24px system-ui, Roboto, sans-serif', DIM, 'right');
+    bar(ctx, ix + 28, y + 44, iw - 56, 12, 18 / 70, CYAN);
+    y += 76;
+    // marking chips
+    var marks = [['+4 Correct', EMERALD, '#0B2B20'], ['−1 Wrong', ROSE, '#2B0B14'], ['0 Skipped', MUT, ELEV]];
+    var mx = ix + 28;
+    for (var m = 0; m < 3; m++) {
+      var mw = m === 0 ? 176 : m === 1 ? 156 : 160;
+      fillRR(ctx, mx, y, mw, 46, 23, marks[m][2]); strokeRR(ctx, mx, y, mw, 46, 23, BORDER, 2);
+      txt(ctx, marks[m][0], mx + mw / 2, y + 32, '800 23px system-ui, Roboto, sans-serif', marks[m][1], 'center');
+      mx += mw + 14;
+    }
+    y += 78;
+    // question card
+    card(ctx, ix + 28, y, iw - 56, 548);
+    ctx.font = '600 28px system-ui, Roboto, sans-serif';
+    var ql = wrapLines(ctx, 'Q18. A disc of mass M and radius R rolls without slipping down an incline. Its rotational kinetic energy is:', iw - 108);
+    for (var li = 0; li < ql.length; li++) txt(ctx, ql[li], ix + 54, y + 60 + li * 40, '600 28px system-ui, Roboto, sans-serif', INK, 'left');
+    var oy = y + 60 + ql.length * 40 + 14;
+    var opts = ['(1/2) MgR sin θ', '(1/4) MgR sin θ', '(3/4) MgR sin θ', 'MgR sin θ'];
+    var labels = ['A', 'B', 'C', 'D'];
+    for (var o = 0; o < 4; o++) {
+      var yy = oy + o * 80;
+      var sel = o === 2;
+      fillRR(ctx, ix + 54, yy, iw - 108, 68, 18, sel ? '#0B2B20' : ELEV);
+      strokeRR(ctx, ix + 54, yy, iw - 108, 68, 18, sel ? EMERALD : BORDER, sel ? 3 : 2);
+      if (sel) circle(ctx, ix + 92, yy + 34, 23, EMERALD); else { ctx.beginPath(); ctx.arc(ix + 92, yy + 34, 23, 0, Math.PI * 2); ctx.strokeStyle = '#475569'; ctx.lineWidth = 3; ctx.stroke(); }
+      txt(ctx, labels[o], ix + 92, yy + 44, '800 26px system-ui, Roboto, sans-serif', sel ? '#04150D' : MUT, 'center');
+      txt(ctx, opts[o], ix + 134, yy + 45, '600 27px system-ui, Roboto, sans-serif', sel ? INK : '#CBD5E1', 'left');
+    }
+    y += 580;
+    // palette
+    txt(ctx, 'Question Palette', ix + 28, y + 30, '800 27px system-ui, Roboto, sans-serif', INK, 'left');
+    txt(ctx, 'Answered 17 · Seen 22', ix + iw - 28, y + 30, '700 22px system-ui, Roboto, sans-serif', DIM, 'right');
+    y += 62;
+    for (var n = 1; n <= 30; n++) {
+      var col = (n - 1) % 10, row = Math.floor((n - 1) / 10);
+      var cx = ix + 58 + col * 56, cy = y + row * 54;
+      if (n === 18) { circle(ctx, cx, cy, 25, COBALT); txt(ctx, '' + n, cx, cy + 9, '800 22px system-ui, Roboto, sans-serif', '#fff', 'center'); }
+      else if (n <= 17) { circle(ctx, cx, cy, 25, EMERALD); txt(ctx, '' + n, cx, cy + 9, '800 22px system-ui, Roboto, sans-serif', '#04150D', 'center'); }
+      else if (n <= 22) { circle(ctx, cx, cy, 25, '#3A2E12'); txt(ctx, '' + n, cx, cy + 9, '800 22px system-ui, Roboto, sans-serif', AMBER, 'center'); }
+      else { circle(ctx, cx, cy, 25, '#171C26'); txt(ctx, '' + n, cx, cy + 9, '700 22px system-ui, Roboto, sans-serif', DIM, 'center'); }
+    }
+    y += 160;
+    fillRR(ctx, ix + 28, y, 200, 64, 18, ELEV); strokeRR(ctx, ix + 28, y, 200, 64, 18, BORDER, 2);
+    txt(ctx, '‹ Previous', ix + 128, y + 42, '800 24px system-ui, Roboto, sans-serif', INK, 'center');
+    fillRR(ctx, ix + iw - 228, y, 200, 64, 18, COBALT);
+    txt(ctx, 'Next ›', ix + iw - 128, y + 42, '800 24px system-ui, Roboto, sans-serif', '#fff', 'center');
+    bottomNav(ctx, ix, iy + s.h, iw, 3);
+  }
+
+  /* ---------- Screen 3: Night reader ---------- */
+  function screen3(ctx, scr) {
+    posterBase(ctx, scr);
+    var s = phoneFrame(ctx), ix = s.x, iy = s.y, iw = s.w;
+    statusBar(ctx, ix, iy);
+    var y = iy + 70;
+    circle(ctx, ix + 52, y + 20, 26, ELEV); strokeRR(ctx, ix + 26, y - 6, 52, 52, 26, BORDER, 2);
+    txt(ctx, '‹', ix + 52, y + 30, '800 38px system-ui, Roboto, sans-serif', INK, 'center');
+    txt(ctx, 'Biology · Living World', ix + 96, y + 32, '800 29px system-ui, Roboto, sans-serif', INK, 'left');
+    fillRR(ctx, ix + iw - 164, y - 2, 136, 48, 24, '#0B2B20'); strokeRR(ctx, ix + iw - 164, y - 2, 136, 48, 24, '#14532D', 2);
+    // moon glyph
+    ctx.save(); ctx.translate(ix + iw - 128, y + 22); ctx.fillStyle = EMERALD; ctx.beginPath(); ctx.arc(0, 0, 12, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#0B2B20'; ctx.beginPath(); ctx.arc(6, -3, 10, 0, Math.PI * 2); ctx.fill(); ctx.restore();
+    txt(ctx, 'Night', ix + iw - 72, y + 32, '800 23px system-ui, Roboto, sans-serif', EMERALD, 'center');
+    y += 66;
+    // inverted page
+    var pgx = ix + 28, pgy = y, pgw = iw - 56, pgh = 830;
+    fillRR(ctx, pgx, pgy, pgw, pgh, 26, '#0D1119'); strokeRR(ctx, pgx, pgy, pgw, pgh, 26, '#233044', 2);
+    txt(ctx, '1. Living World', pgx + 40, pgy + 62, '800 34px system-ui, Roboto, sans-serif', CYAN, 'left');
+    txt(ctx, '1.1 Diversity of life', pgx + 40, pgy + 106, '800 27px system-ui, Roboto, sans-serif', INK, 'left');
+    ctx.font = '500 24px system-ui, Roboto, sans-serif';
+    var pl = wrapLines(ctx, 'Biodiversity is the variety of living organisms on Earth — species diversity, genetic diversity and ecosystem diversity put together.', pgw - 80);
+    for (var i = 0; i < pl.length; i++) txt(ctx, pl[i], pgx + 40, pgy + 150 + i * 36, '500 24px system-ui, Roboto, sans-serif', '#B6C2D6', 'left');
+    // diagram: cell with preserved colours
+    var dy = pgy + 150 + pl.length * 36 + 36;
+    fillRR(ctx, pgx + 28, dy, pgw - 56, 330, 20, '#0A0E16'); strokeRR(ctx, pgx + 28, dy, pgw - 56, 330, 20, '#1E293B', 2);
+    var ccx = pgx + pgw / 2 - 40, ccy = dy + 165;
+    ctx.beginPath();
+    ctx.moveTo(ccx - 150, ccy);
+    ctx.bezierCurveTo(ccx - 150, ccy - 110, ccx - 60, ccy - 128, ccx + 30, ccy - 118);
+    ctx.bezierCurveTo(ccx + 130, ccy - 108, ccx + 160, ccy - 40, ccx + 148, ccy + 34);
+    ctx.bezierCurveTo(ccx + 136, ccy + 108, ccx + 40, ccy + 130, ccx - 50, ccy + 116);
+    ctx.bezierCurveTo(ccx - 140, ccy + 102, ccx - 150, ccy + 60, ccx - 150, ccy);
+    ctx.closePath(); ctx.fillStyle = 'rgba(6,182,212,0.20)'; ctx.fill();
+    ctx.strokeStyle = CYAN; ctx.lineWidth = 5; ctx.stroke();
+    circle(ctx, ccx - 10, ccy - 6, 44, '#22C55E'); circle(ctx, ccx - 10, ccy - 6, 20, '#14532D'); circle(ctx, ccx - 17, ccy - 14, 8, '#BBF7D0');
+    ctx.save(); ctx.translate(ccx + 88, ccy + 52); ctx.rotate(-0.5);
+    ctx.beginPath(); ctx.ellipse(0, 0, 34, 17, 0, 0, Math.PI * 2); ctx.fillStyle = '#F59E0B'; ctx.fill();
+    ctx.beginPath(); ctx.ellipse(-8, -2, 16, 7, 0, 0, Math.PI * 2); ctx.fillStyle = '#FDE68A'; ctx.fill(); ctx.restore();
+    ctx.save(); ctx.translate(ccx - 92, ccy + 62); ctx.rotate(0.5);
+    ctx.beginPath(); ctx.ellipse(0, 0, 30, 15, 0, 0, Math.PI * 2); ctx.fillStyle = '#4ADE80'; ctx.fill(); ctx.restore();
+    // labels with leader lines
+    function label(text, lx, ly, tx, ty, col) {
+      ctx.strokeStyle = '#475569'; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(lx, ly); ctx.lineTo(tx, ty); ctx.stroke();
+      circle(ctx, lx, ly, 5, col);
+      txt(ctx, text, tx - 10, ty + 7, '700 21px system-ui, Roboto, sans-serif', '#E2E8F0', 'right');
+    }
+    label('Cell membrane', ccx + 146, ccy - 60, pgx + pgw - 18, dy + 44, CYAN);
+    label('Nucleus', ccx + 16, ccy - 34, pgx + pgw - 18, dy + 120, '#22C55E');
+    label('Mitochondria', ccx + 100, ccy + 58, pgx + pgw - 18, dy + 196, '#F59E0B');
+    txt(ctx, 'Diagram colours preserved in Night mode', pgx + pgw / 2, dy + 362, 'italic 600 22px system-ui, Roboto, sans-serif', DIM, 'center');
+    y = pgy + pgh + 34;
+    // floating toolbar pill
+    var tw = 420, tx0 = ix + (iw - tw) / 2;
+    fillRR(ctx, tx0, y, tw, 84, 42, 'rgba(17,24,39,0.92)'); strokeRR(ctx, tx0, y, tw, 84, 42, '#2B3648', 2);
+    var icons = ['‹', '−', '＋', '›'];
+    for (var t2 = 0; t2 < 4; t2++) {
+      var gx2 = tx0 + 58 + t2 * 102;
+      if (t2 === 1) txt(ctx, 'A−', gx2, y + 54, '800 24px system-ui, Roboto, sans-serif', INK, 'center');
+      else if (t2 === 2) txt(ctx, 'A+', gx2, y + 54, '800 24px system-ui, Roboto, sans-serif', INK, 'center');
+      else txt(ctx, icons[t2], gx2, y + 58, '800 40px system-ui, Roboto, sans-serif', INK, 'center');
+    }
+    txt(ctx, '100% offline · NCERT notes + diagrams', ix + iw / 2, y + 132, '700 23px system-ui, Roboto, sans-serif', MUT, 'center');
+    bottomNav(ctx, ix, iy + s.h, iw, 1);
+  }
+
+  /* ---------- Screen 4: Tracks & languages ---------- */
+  function screen4(ctx, scr) {
+    posterBase(ctx, scr);
+    var s = phoneFrame(ctx), ix = s.x, iy = s.y, iw = s.w;
+    statusBar(ctx, ix, iy);
+    var y = iy + 78;
+    txt(ctx, 'Choose your track', ix + 28, y + 30, '800 36px system-ui, Roboto, sans-serif', INK, 'left');
+    txt(ctx, 'Goal badlo kabhi bhi — progress safe rahega.', ix + 28, y + 68, '600 24px system-ui, Roboto, sans-serif', MUT, 'left');
+    y += 92;
+    var tracks = [
+      { mono: 'JN', col: '#0F4C5C', name: 'Navodaya JNVST', sub: 'Class 6–10 Foundation', sel: false },
+      { mono: 'BS', col: COBALT, name: 'BSEB Science (PCMB)', sub: 'Boards 10–12 · PYQs 2011–2026', sel: true },
+      { mono: 'NE', col: '#7C2D12', name: 'NEET UG', sub: 'Biology-first · NCERT notes', sel: false },
+      { mono: 'JE', col: '#134E4A', name: 'JEE Main + Advanced', sub: 'Physics · Chemistry · Maths sprint', sel: false },
+      { mono: 'OM', col: '#581C87', name: 'Olympiads & IAT', sub: 'IJSO · IOQM · IISER entrance edge', sel: false }
+    ];
+    for (var i = 0; i < tracks.length; i++) {
+      var tr = tracks[i], ty = y + i * 112;
+      card(ctx, ix + 28, ty, iw - 56, 100);
+      if (tr.sel) { strokeRR(ctx, ix + 28, ty, iw - 56, 100, 28, COBALT, 4); }
+      circle(ctx, ix + 92, ty + 50, 32, tr.col);
+      txt(ctx, tr.mono, ix + 92, ty + 59, '800 23px system-ui, Roboto, sans-serif', '#fff', 'center');
+      txt(ctx, tr.name, ix + 146, ty + 46, '800 28px system-ui, Roboto, sans-serif', INK, 'left');
+      txt(ctx, tr.sub, ix + 146, ty + 78, '600 22px system-ui, Roboto, sans-serif', MUT, 'left');
+      if (tr.sel) { circle(ctx, ix + iw - 82, ty + 50, 19, COBALT); txt(ctx, '✓', ix + iw - 82, ty + 59, '800 24px system-ui, Roboto, sans-serif', '#fff', 'center'); }
+      else { ctx.beginPath(); ctx.arc(ix + iw - 82, ty + 50, 19, 0, Math.PI * 2); ctx.strokeStyle = '#475569'; ctx.lineWidth = 3; ctx.stroke(); }
+    }
+    y += tracks.length * 112 + 22;
+    txt(ctx, 'Study medium', ix + 28, y + 26, '800 27px system-ui, Roboto, sans-serif', INK, 'left');
+    y += 44;
+    // segmented toggle
+    fillRR(ctx, ix + 28, y, iw - 56, 64, 32, ELEV); strokeRR(ctx, ix + 28, y, iw - 56, 64, 32, BORDER, 2);
+    fillRR(ctx, ix + 36, y + 7, (iw - 72) / 2, 50, 25, COBALT);
+    txt(ctx, 'English', ix + 36 + (iw - 72) / 4, y + 42, '800 26px system-ui, Roboto, sans-serif', '#fff', 'center');
+    txt(ctx, 'हिंदी माध्यम', ix + 36 + (iw - 72) * 3 / 4, y + 42, '800 26px system-ui, Roboto, sans-serif', MUT, 'center');
+    y += 96;
+    txt(ctx, 'Your subjects', ix + 28, y + 26, '800 27px system-ui, Roboto, sans-serif', INK, 'left');
+    y += 44;
+    var subs = [['Physics', true], ['Chemistry', true], ['Maths', true], ['Biology', true]];
+    for (var s2 = 0; s2 < 4; s2++) {
+      var sx2 = ix + 28 + (s2 % 2) * 286, sy2 = y + Math.floor(s2 / 2) * 72;
+      fillRR(ctx, sx2, sy2, 272, 62, 31, subs[s2][1] ? '#0B2B20' : ELEV);
+      strokeRR(ctx, sx2, sy2, 272, 62, 31, subs[s2][1] ? '#14532D' : BORDER, 2);
+      txt(ctx, subs[s2][0], sx2 + 136, sy2 + 41, '800 25px system-ui, Roboto, sans-serif', subs[s2][1] ? EMERALD : MUT, 'center');
+    }
+    y += 146;
+    fillRR(ctx, ix + 28, y, iw - 56, 72, 24, COBALT);
+    txt(ctx, 'Start Studying  →', ix + iw / 2, y + 48, '800 28px system-ui, Roboto, sans-serif', '#fff', 'center');
+    bottomNav(ctx, ix, iy + s.h, iw, 0);
+  }
+
+  /* ---------- Screen 5: Scorecard ---------- */
+  function screen5(ctx, scr) {
+    posterBase(ctx, scr);
+    var s = phoneFrame(ctx), ix = s.x, iy = s.y, iw = s.w;
+    statusBar(ctx, ix, iy);
+    var y = iy + 74;
+    txt(ctx, 'Test Scorecard', ix + 28, y + 30, '800 34px system-ui, Roboto, sans-serif', INK, 'left');
+    txt(ctx, 'Physics · Full Syllabus Mock', ix + 28, y + 66, '600 24px system-ui, Roboto, sans-serif', MUT, 'left');
+    y += 92;
+    // hero score card
+    var grd = ctx.createLinearGradient(ix + 28, y, ix + iw - 28, y + 260);
+    grd.addColorStop(0, '#0B2B20'); grd.addColorStop(1, '#071A12');
+    fillRR(ctx, ix + 28, y, iw - 56, 260, 28, grd); strokeRR(ctx, ix + 28, y, iw - 56, 260, 28, '#14532D', 2);
+    ring(ctx, ix + 180, y + 130, 92, 0.92, EMERALD, 24);
+    txt(ctx, '92%', ix + 180, y + 156, '800 50px system-ui, Roboto, sans-serif', INK, 'center');
+    txt(ctx, 'ACCURACY', ix + 180, y + 188, '700 19px system-ui, Roboto, sans-serif', DIM, 'center');
+    txt(ctx, '63 / 70', ix + 340, y + 110, '800 50px system-ui, Roboto, sans-serif', INK, 'left');
+    txt(ctx, 'Correct answers', ix + 340, y + 146, '600 24px system-ui, Roboto, sans-serif', MUT, 'left');
+    fillRR(ctx, ix + 340, y + 172, 220, 44, 22, '#0B2B20'); strokeRR(ctx, ix + 340, y + 172, 220, 44, 22, '#14532D', 2);
+    txt(ctx, '🏆 Top 5% today', ix + 450, y + 202, '800 24px system-ui, Roboto, sans-serif', EMERALD, 'center');
+    y += 288;
+    // subject breakdown
+    card(ctx, ix + 28, y, iw - 56, 284);
+    txt(ctx, 'Subject Breakdown', ix + 54, y + 50, '800 29px system-ui, Roboto, sans-serif', INK, 'left');
+    var rows = [['Physics', 96, COBALT], ['Chemistry', 91, CYAN], ['Biology', 94, EMERALD], ['Mathematics', 88, '#818CF8']];
+    for (var i = 0; i < rows.length; i++) {
+      var ry = y + 92 + i * 50;
+      txt(ctx, rows[i][0], ix + 54, ry + 8, '700 25px system-ui, Roboto, sans-serif', '#CBD5E1', 'left');
+      bar(ctx, ix + 240, ry - 8, 240, 16, rows[i][1] / 100, rows[i][2]);
+      txt(ctx, rows[i][1] + '%', ix + iw - 54, ry + 10, '800 25px system-ui, Roboto, sans-serif', INK, 'right');
+    }
+    y += 308;
+    // weak chapter alert
+    fillRR(ctx, ix + 28, y, iw - 56, 84, 22, '#221A08'); strokeRR(ctx, ix + 28, y, iw - 56, 84, 22, '#92600D', 2);
+    txt(ctx, '⚠ Weak chapter: Rotational Motion', ix + 54, y + 38, '800 25px system-ui, Roboto, sans-serif', AMBER, 'left');
+    txt(ctx, 'Revise 20 flashcards to fix it today', ix + 54, y + 68, '600 23px system-ui, Roboto, sans-serif', '#D6B25E', 'left');
+    y += 108;
+    // streak + focus cards
+    card(ctx, ix + 28, y, iw / 2 - 42, 176);
+    txt(ctx, '🔥 12-day', ix + 54, y + 56, '800 32px system-ui, Roboto, sans-serif', INK, 'left');
+    txt(ctx, 'study streak', ix + 54, y + 86, '600 23px system-ui, Roboto, sans-serif', MUT, 'left');
+    txt(ctx, '🛡 Shield ready', ix + 54, y + 132, '800 24px system-ui, Roboto, sans-serif', CYAN, 'left');
+    card(ctx, ix + iw / 2 - 14, y, iw / 2 - 42, 176);
+    circle(ctx, ix + iw / 2 + 16, y + 44, 10, EMERALD);
+    txt(ctx, 'Phone Focus', ix + iw / 2 + 38, y + 54, '800 26px system-ui, Roboto, sans-serif', INK, 'left');
+    txt(ctx, 'ACTIVE', ix + iw / 2 + 38, y + 84, '800 21px system-ui, Roboto, sans-serif', EMERALD, 'left');
+    txt(ctx, 'Focus Index 78/100', ix + iw / 2 + 16, y + 120, '700 23px system-ui, Roboto, sans-serif', MUT, 'left');
+    bar(ctx, ix + iw / 2 + 16, y + 136, iw / 2 - 88, 14, 0.78, EMERALD);
+    y += 198;
+    fillRR(ctx, ix + 28, y, iw - 56, 72, 36, COBALT);
+    txt(ctx, 'Practice Weak Topics  →', ix + iw / 2, y + 48, '800 27px system-ui, Roboto, sans-serif', '#fff', 'center');
+    bottomNav(ctx, ix, iy + s.h, iw, 3);
+  }
+
+  var DRAWERS = [screen1, screen2, screen3, screen4, screen5];
+
+  /* ---------- build cards + downloads ---------- */
+  var grid = document.getElementById('grid');
+  var statusEl = document.getElementById('status');
+  var canvases = [];
+  SCREENS.forEach(function (scr, idx) {
+    var fig = document.createElement('figure'); fig.className = 'card';
+    var cv = document.createElement('canvas');
+    cv.width = W; cv.height = H;
+    cv.setAttribute('role', 'img');
+    cv.setAttribute('aria-label', scr.title);
+    DRAWERS[idx](cv.getContext('2d'), scr);
+    canvases.push(cv);
+    var cap = document.createElement('figcaption');
+    cap.innerHTML = '<span class="t"></span><span class="s"></span>';
+    cap.querySelector('.t').textContent = scr.title;
+    cap.querySelector('.s').textContent = scr.sub;
+    var btn = document.createElement('button');
+    btn.type = 'button'; btn.className = 'primary';
+    btn.textContent = '⬇️ Download PNG (1080×1920)';
+    btn.addEventListener('click', function () { downloadOne(idx); });
+    fig.appendChild(cv); fig.appendChild(cap); fig.appendChild(btn);
+    grid.appendChild(fig);
+  });
+
+  function setStatus(msg) { statusEl.textContent = msg; }
+  function downloadBlob(blob, filename) {
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url; a.download = filename;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 4000);
+  }
+  function downloadOne(idx) {
+    var cv = canvases[idx];
+    if (cv.toBlob) {
+      cv.toBlob(function (blob) {
+        if (blob) { downloadBlob(blob, SCREENS[idx].file); setStatus('✓ Downloaded ' + SCREENS[idx].file + ' (1080×1920)'); }
+        else setStatus('PNG nahi bana — dobara try karo.');
+      }, 'image/png');
+    } else {
+      var parts = cv.toDataURL('image/png').split(',');
+      var bin = atob(parts[1]); var arr = new Uint8Array(bin.length);
+      for (var i = 0; i < bin.length; i++) arr[i] = bin.charCodeAt(i);
+      downloadBlob(new Blob([arr], { type: 'image/png' }), SCREENS[idx].file);
+      setStatus('✓ Downloaded ' + SCREENS[idx].file + ' (1080×1920)');
+    }
+  }
+  document.getElementById('btnDownloadAll').addEventListener('click', function () {
+    setStatus('Downloading all 5 screenshots… browser multiple-download permission maang sakta hai.');
+    SCREENS.forEach(function (_, idx) {
+      setTimeout(function () { downloadOne(idx); }, idx * 650);
+    });
+  });
+})();
+</script>
+</body>
+</html>

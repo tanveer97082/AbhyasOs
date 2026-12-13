@@ -313,13 +313,13 @@ object GitHubUpdater {
 
             val safeFileName = release.apkName
                 .replace(Regex("[^A-Za-z0-9._-]"), "_")
-                .ifBlank { "bseb-notes-update.apk" }
+                .ifBlank { "abhyasos-update.apk" }
             val outFile = File(updatesDir, safeFileName)
 
             conn = openFollowingHttpsRedirects(
                 startUrl = release.apkDownloadUrl,
                 headers = mapOf(
-                    "User-Agent" to "BSEB-Topper-Studio-Android/${context.getInstalledAppVersion().name}"
+                    "User-Agent" to "AbhyasOS-Android/${context.getInstalledAppVersion().name}"
                 ),
                 connectTimeoutMs = 15000,
                 readTimeoutMs = 30000

@@ -1,6 +1,22 @@
 # AbhyasOS — BSEB Notes Studio
 
-**AbhyasOS (BSEB Notes Studio)** (`com.abhyasos.app`) is an offline-first study, practice, and exam-preparation platform for Bihar School Examination Board (BSEB) Class 12 students. It combines structured chapter notes, A4 Print/PDF Studio, 6-mode Quick Revision, timed CBT model exams, on-device OCR & AI Tutor, Focus Shield, and optional Firebase community sync in a native Android app with a Vite/TypeScript web preview.
+<p align="center">
+  <img src="abhyasos-logo-512.png" width="140" alt="AbhyasOS logo" />
+</p>
+
+**AbhyasOS (BSEB Notes Studio)** (`com.abhyasos.app`) is an offline-first study, practice, and exam-preparation platform for **Class 6–12 Boards (CBSE, ICSE, BSEB & State Boards), foundation entrances (JNVST, Simultala, AMU, JMI, Sainik School), and NEET / JEE / IISER / Olympiads** — starting with Bihar Board Class 12 PCMB. It combines structured chapter notes, A4 Print/PDF Studio, 6-mode Quick Revision, timed CBT model exams, on-device OCR & AI Tutor, native Android Focus Mode sync, and optional Firebase community sync in a native Android app with a Vite/TypeScript web preview.
+
+## Screenshots
+
+<p align="center">
+  <img src="docs/store-screenshots/AbhyasOS_1_Dashboard.png" width="200" alt="Master Science & Entrances — student dashboard with exam countdown, syllabus ring and daily goal" />
+  <img src="docs/store-screenshots/AbhyasOS_2_CBT_OMR.png" width="200" alt="Real CBT & OMR Practice — live MCQ test with timer and question palette" />
+  <img src="docs/store-screenshots/AbhyasOS_3_Night_Reader.png" width="200" alt="Eye-Safe Night PDF Reader — offline NCERT notes with diagram-preserving dark mode" />
+  <img src="docs/store-screenshots/AbhyasOS_4_Tracks_Languages.png" width="200" alt="Switch Tracks in One Tap — multi-track and Hindi/English medium selector" />
+  <img src="docs/store-screenshots/AbhyasOS_5_Scorecard.png" width="200" alt="Track Accuracy & Focus — instant scorecard, streak shield and Android Focus Mode sync" />
+</p>
+
+Full-size 1080×1920 store PNGs live in [`docs/store-screenshots/`](docs/store-screenshots/). You can regenerate or re-download them anytime from the standalone [Store Screenshot Generator](public/store_screenshots.html) — open the page and use **Download PNG (1080×1920)** under each card, or **Download All 5 Screenshots**.
 
 
 ## Subjects
@@ -25,7 +41,7 @@ Study content is packaged in modular JSON assets (`notes_data/`) separated by su
 - **6-Mode Quick Revision & Diagram Lab:** Spaced flashcards, due-today queue, weak-topic drills, rapid sprints, match pairs, true/false, and interactive SVG diagram quizzes.
 - **Live CBT Test Engine & OMR Mode:** Fullscreen exam mode with optional screen-pinning & DND lock, 50% BSEB choice-cap enforcement (35/70 & 50/100), subjective rubric/AI grading, and printable A4 scorecards.
 - **On-Device AI Tutor & OCR:** Optional downloadable MediaPipe small AI model, floating AI tutor bubble, ML Kit (Latin + Devanagari) + Tesseract (Urdu) camera/gallery/screen-crop OCR, and offline TTS.
-- **Focus Shield & Home Widget:** Accessibility-based Instagram Reels / YouTube Shorts blocker with quick tile and home-screen countdown widget.
+- **Native Focus Mode Sync & Home Widget:** One-tap launch of Android's built-in Digital Wellbeing Focus panel (the custom Reels/Shorts accessibility blocker was removed), phone-focus gate, quick tile, and home-screen countdown widget.
 - **Zero-Login Leaderboard & Firebase Cloud:** Optional Bihar district/All-Bihar leaderboard, Live Mega Tests, and Bring-Your-Own-Backend (BYOB) personal Firebase vault.
 - **Live OTA & GitHub Releases:** Silent OTA bundle sync (`ota_manifest.json`) and signed GitHub Release APK updates.
 
@@ -57,6 +73,10 @@ Study content is packaged in modular JSON assets (`notes_data/`) separated by su
 │   ├── data/                            # Timetables, community sync, taxonomy & mastery tools
 │   ├── types/                           # Shared TypeScript interfaces
 │   └── utils/                           # Math sanitizer, safe storage, blueprint & theme helpers
+├── public/
+│   └── store_screenshots.html           # 1080×1920 store screenshot generator (5 promo cards)
+├── docs/store-screenshots/              # Pre-rendered 1080×1920 store PNGs (README gallery)
+├── abhyasos-logo-512.svg / .png         # 1:1 AbhyasOS logo (SVG source + PNG exports) + abhyasos-logo-1x1.html viewer
 ├── scripts/
 │   ├── sync-and-manifest.mjs            # Syncs notes_data to public/ and updates ota_manifest.json
 │   └── security-check.mjs               # Manifest, FileProvider, R8, CI & code security checks
@@ -113,7 +133,9 @@ npm run security:check
 
 ## GitHub Actions Releases
 
-Pushing to `main` or manually starting **Build Native Android APK (BSEB Notes Studio)** runs `.github/workflows/build-apk.yml`. The workflow runs web/asset/security gates, builds and verifies the signed release APK (`com.abhyasos.app`), uploads it as an artifact, and publishes a GitHub Release.
+Pushing to `main` or manually starting **Build AbhyasOS Android APK** runs `.github/workflows/build-apk.yml`. The workflow runs web/asset/security gates, builds and verifies the signed release APK (`com.abhyasos.app`), uploads it as an artifact, and publishes a GitHub Release.
+
+The published asset follows the improved naming scheme **`AbhyasOS-v<VERSION_NAME>-android-universal-release.apk`** (e.g. `AbhyasOS-v2026.12.13.190501-android-universal-release.apk`), matching the release tag `v<VERSION_NAME>-<run number>`. It is a single universal APK for real phones (`arm64-v8a` + `armeabi-v7a` together; no x86/emulator payloads, no per-ABI splits).
 
 Configure these repository Actions secrets for signed releases:
 

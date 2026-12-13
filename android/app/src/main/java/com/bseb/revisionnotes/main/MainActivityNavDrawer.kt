@@ -563,7 +563,8 @@ internal fun MainActivity.showNavigationDrawerDialog() {
         DrawerThemeSwatch(AppThemeMode.EDITORIAL, "Editorial", "एडिटोरियल", "#FAF8F5", "#2563EB"),
         DrawerThemeSwatch(AppThemeMode.SEPIA, "Sepia", "सेपिया", "#F4ECD8", "#1D4ED8"),
         DrawerThemeSwatch(AppThemeMode.MIDNIGHT, "Midnight", "मिडनाइट", "#0B1120", "#10B981"),
-        DrawerThemeSwatch(AppThemeMode.CYBER, "Cyber High-Contrast", "साइबर हाई-कंट्रास्ट", "#050505", "#FACC15")
+        DrawerThemeSwatch(AppThemeMode.CYBER, "Cyber High-Contrast", "साइबर हाई-कंट्रास्ट", "#050505", "#FACC15"),
+        DrawerThemeSwatch(AppThemeMode.EYE_SHIELD, "Amber Eye-Shield", "एम्बर आई-शील्ड", "#080705", "#D97706")
     )
     val themeBox = LinearLayout(this).apply {
         orientation = LinearLayout.VERTICAL

@@ -1212,6 +1212,7 @@ function applyDocumentTheme(mode: ThemeMode, accentHex = '', uiScale = 1, notify
       'theme-midnight',
       'theme-amoled',
       'theme-cyber',
+      'theme-eye-shield',
       'dark',
       'light',
     );
@@ -15702,30 +15703,6 @@ function renderNavDrawerHtml(): string {
               : ''
           }
 
-          <div class="nav-drawer-section-label">${ui('Reading Theme & Preferences', 'रीडिंग थीम और प्राथमिकताएँ')}</div>
-
-          <div class="nav-drawer-theme-box">
-            <div class="nav-drawer-theme-head">
-              <span>${themeMeta.icon} ${ui('Reading Theme', 'रीडिंग थीम')}</span>
-              <span class="nav-drawer-theme-active-name">${esc(state.settings.studyMedium === 'en' ? getThemePresetMeta(state.settings.themeMode).shortEn : getThemePresetMeta(state.settings.themeMode).shortHi)}</span>
-            </div>
-            <div class="nav-drawer-theme-grid" role="radiogroup" aria-label="${ui('Select 6-Preset Reading Theme', 'रीडिंग थीम चुनें')}">
-              ${THEME_PRESETS.map((tp) => {
-                const isActive = resolveEffectiveThemeId(state.settings.themeMode) === tp.id;
-                const lbl = state.settings.studyMedium === 'en' ? tp.shortEn : tp.shortHi;
-                return `
-                  <button type="button" class="nav-drawer-theme-pill ${isActive ? 'active' : ''}" data-drawer-theme="${tp.id}" aria-checked="${isActive ? 'true' : 'false'}">
-                    <span class="theme-swatch-cluster">
-                      <span class="sw-bg" style="background:${tp.bgHex};"></span>
-                      <span class="sw-acc" style="background:${tp.accentPrimary};"></span>
-                    </span>
-                    <span class="theme-pill-lbl">${esc(lbl)}</span>
-                  </button>
-                `;
-              }).join('')}
-            </div>
-          </div>
-
           <button type="button" class="nav-drawer-item" id="btnNavDrawerSettings">
             <span class="nav-drawer-item-left">
               <span class="nav-drawer-ico">⚙</span>
@@ -15737,7 +15714,7 @@ function renderNavDrawerHtml(): string {
 
         <div class="nav-drawer-footer">
           ${renderAbhyasOsLogoHtml({ size: 28, showWordmark: true, compact: true })}
-          <span>${esc(state.appVersion.versionName ? `v${state.appVersion.versionName.replace(/^[vV]/, '')}` : 'PCMB OS')}</span>
+          <span>${esc(`AbhyasOS · ${state.appVersion.versionName ? `v${state.appVersion.versionName.replace(/^[vV]/, '')}` : 'v2026.12.x'} · Build ${state.appVersion.versionCode || state.appVersion.otaBundleVersion || '—'}`)}</span>
         </div>
       </aside>
     </div>

@@ -105,6 +105,34 @@ export const THEME_PRESETS: ThemePresetMeta[] = [
     statusBarHex: '#0B1120',
     isLight: false,
   },
+  {
+    id: 'cyber',
+    icon: '⚡',
+    labelEn: 'Cyber High-Contrast',
+    labelHi: 'साइबर हाई-कॉन्ट्रास्ट',
+    shortEn: 'Cyber',
+    shortHi: 'साइबर',
+    bgHex: '#050505',
+    cardHex: '#0D0D10',
+    accentPrimary: '#FACC15',
+    accentSecondary: '#22D3EE',
+    statusBarHex: '#050505',
+    isLight: false,
+  },
+  {
+    id: 'eye-shield',
+    icon: '🛡️',
+    labelEn: 'Amber Eye-Shield (Zero-Blue-Light)',
+    labelHi: 'एम्बर आई-शील्ड (Zero-Blue-Light)',
+    shortEn: 'Eye-Shield',
+    shortHi: 'आई-शील्ड',
+    bgHex: '#080705',
+    cardHex: '#12100C',
+    accentPrimary: '#D97706',
+    accentSecondary: '#F59E0B',
+    statusBarHex: '#080705',
+    isLight: false,
+  },
 ];
 
 export function normalizeThemeMode(raw: unknown): ThemeMode {
@@ -112,13 +140,16 @@ export function normalizeThemeMode(raw: unknown): ThemeMode {
   if (
     clean === 'abhyas-dark' ||
     clean === 'amoled' ||
-    clean === 'cyber' ||
     clean === 'forest' ||
     clean === 'dark' ||
     clean === 'high-contrast' ||
     clean === 'high_contrast_dark'
   ) {
     return 'abhyas-dark';
+  }
+  if (clean === 'cyber') return 'cyber';
+  if (clean === 'eye-shield' || clean === 'eye_shield' || clean === 'eyeshield') {
+    return 'eye-shield';
   }
   if (clean === 'abhyas-light' || clean === 'light') {
     return 'abhyas-light';

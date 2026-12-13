@@ -10,13 +10,12 @@ export function renderAbhyasOsEmblemSvg(size: number = 32): string {
   return `
     <svg class="abhyas-logo-svg" width="${size}" height="${size}" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
       <rect x="1" y="1" width="62" height="62" rx="${Math.max(12, Math.round(rx * 1.9))}" fill="#09090B" stroke="#1E293B" stroke-width="2" />
-      <path d="M15.5 49.5L29.6 17.2H34.9L22.2 49.5H15.5Z" fill="#2563EB" />
-      <path d="M29.6 17.2H32.2L19.6 49.5H17.3L29.6 17.2Z" fill="#3B82F6" fill-opacity="0.82" />
-      <path d="M30.1 17.2H35.4L49.5 49.5H42.7L30.1 17.2Z" fill="#10B981" />
-      <path d="M24.2 37.6L40.3 34.4L42.1 38.6L26.0 41.7L24.2 37.6Z" fill="#10B981" />
-      <path d="M28.4 36.8L37.4 35.0L38.3 37.2L29.3 39.0L28.4 36.8Z" fill="#06B6D4" fill-opacity="0.92" />
-      <path d="M32 6.8L33.5 11.9L38.6 13.4L33.5 14.9L32 20.0L30.5 14.9L25.4 13.4L30.5 11.9L32 6.8Z" fill="#06B6D4" />
-      <path d="M32 10.7L32.7 12.7L34.7 13.4L32.7 14.1L32 16.1L31.3 14.1L29.3 13.4L31.3 12.7L32 10.7Z" fill="#ECFEFF" />
+      <path fill-rule="evenodd" d="M32 12L45 44H38.2L35.8 36H28.2L25.8 44H19L32 12ZM32 24L34.2 30.5H29.8L32 24Z" fill="#2563EB" />
+      <path d="M32 12L45 44H38.2L35.8 36H32V12Z" fill="#10B981" />
+      <path d="M26.8 35H37.2L38.6 39H25.4L26.8 35Z" fill="#06B6D4" />
+      <path d="M9 45C17 41.5 25 41.5 32 45.5C39 41.5 47 41.5 55 45V53.5C47 50 39 50 32 54C25 50 17 50 9 53.5V45Z" fill="#2563EB" />
+      <path d="M31 45.8H33V53.2H31V45.8Z" fill="#06B6D4" />
+      <path d="M32 4L33.4 8.6L38 10L33.4 11.4L32 16L30.6 11.4L26 10L30.6 8.6L32 4Z" fill="#06B6D4" />
     </svg>
   `.trim();
 }

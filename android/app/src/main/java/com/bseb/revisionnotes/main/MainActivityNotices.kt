@@ -355,7 +355,7 @@ internal fun MainActivity.resolveNoticeDrawerPalette(): IntArray {
 
     // Returns [panelBg, cardBg, unreadBg, primaryInk, secondaryInk, accentInk, borderCol]
     return when (effective) {
-        AppThemeMode.AMOLED_DARK, AppThemeMode.CYBER -> intArrayOf(
+        AppThemeMode.AMOLED_DARK -> intArrayOf(
             Color.parseColor("#09090B"),
             Color.parseColor("#111318"),
             Color.parseColor("#181B22"),
@@ -363,6 +363,24 @@ internal fun MainActivity.resolveNoticeDrawerPalette(): IntArray {
             Color.parseColor("#94A3B8"),
             customColor ?: Color.parseColor("#2563EB"),
             Color.parseColor("#1E2430")
+        )
+        AppThemeMode.CYBER -> intArrayOf(
+            Color.parseColor("#050505"),
+            Color.parseColor("#0D0D10"),
+            Color.parseColor("#141419"),
+            Color.parseColor("#FFFFFF"),
+            Color.parseColor("#D4D4D8"),
+            customColor ?: Color.parseColor("#FACC15"),
+            Color.parseColor("#27272A")
+        )
+        AppThemeMode.EYE_SHIELD -> intArrayOf(
+            Color.parseColor("#080705"),
+            Color.parseColor("#12100C"),
+            Color.parseColor("#1A1712"),
+            Color.parseColor("#F5EFE6"),
+            Color.parseColor("#C9BDA6"),
+            customColor ?: Color.parseColor("#D97706"),
+            Color.parseColor("#262118")
         )
         AppThemeMode.MIDNIGHT -> intArrayOf(
             Color.parseColor("#0B1120"),

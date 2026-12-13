@@ -4,33 +4,30 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- Left Ascending Speed-Ribbon in Electric Cobalt (#2563EB) -->
+    <!-- AbhyasOS Academic Emblem: Open Book base rising into an A Mastery Peak -->
+    <!-- A Peak (Electric Cobalt #2563EB) with triangular counter -->
     <path
         android:fillColor="#2563EB"
-        android:pathData="M28.5,79.5 L49.6,31.5 L57.4,31.5 L38.6,79.5 Z" />
-    <!-- Subtle Electric Cobalt Inner Edge Highlight -->
-    <path
-        android:fillColor="#3B82F6"
-        android:fillAlpha="0.85"
-        android:pathData="M49.6,31.5 L53.6,31.5 L34.6,79.5 L31.2,79.5 Z" />
-    <!-- Right Intersecting Ascending Speed-Ribbon in Neon Emerald (#10B981) -->
+        android:fillType="evenOdd"
+        android:pathData="M54,20 L76,74 L64.5,74 L60.3,61 L47.7,61 L43.5,74 L32,74 Z M54,40 L57.6,51 L50.4,51 Z" />
+    <!-- Right A leg overlay (Neon Emerald #10B981) -->
     <path
         android:fillColor="#10B981"
-        android:pathData="M50.6,31.5 L58.4,31.5 L79.5,79.5 L69.4,79.5 Z" />
-    <!-- Intersecting Dynamic Speed-Crossbar Bridge (Emerald -> Cyan) -->
-    <path
-        android:fillColor="#10B981"
-        android:pathData="M41.2,61.2 L65.8,56.2 L68.6,62.8 L44.2,67.6 Z" />
+        android:pathData="M54,20 L76,74 L64.5,74 L60.3,61 L54,61 Z" />
+    <!-- Cyan crossbar (#06B6D4) -->
     <path
         android:fillColor="#06B6D4"
-        android:fillAlpha="0.9"
-        android:pathData="M47.6,60.0 L61.2,57.2 L62.6,60.6 L49.0,63.3 Z" />
-    <!-- Sharp 4-Point North-Star Spark at Apex Vertex in Cyan (#06B6D4) -->
+        android:pathData="M45.2,59 L62.8,59 L65.2,65.8 L43,65.8 Z" />
+    <!-- Open Book base (Electric Cobalt) -->
+    <path
+        android:fillColor="#2563EB"
+        android:pathData="M15,76 C28.5,69.8 42.5,69.8 54,77 C65.5,69.8 79.5,69.8 93,76 L93,90.5 C79.5,84.5 65.5,84.5 54,91.5 C42.5,84.5 28.5,84.5 15,90.5 Z" />
+    <!-- Book spine highlight (Cyan) -->
     <path
         android:fillColor="#06B6D4"
-        android:pathData="M54,15.5 L56.2,23.2 L63.8,25.4 L56.2,27.6 L54,35.3 L51.8,27.6 L44.2,25.4 L51.8,23.2 Z" />
-    <!-- Crisp Star Core Highlight -->
+        android:pathData="M52.3,77.2 L55.7,77.2 L55.7,90.7 L52.3,90.7 Z" />
+    <!-- Cyan apex star (#06B6D4) -->
     <path
-        android:fillColor="#ECFEFF"
-        android:pathData="M54,21.4 L55.1,24.3 L58.0,25.4 L55.1,26.5 L54,29.4 L52.9,26.5 L50.0,25.4 L52.9,24.3 Z" />
+        android:fillColor="#06B6D4"
+        android:pathData="M54,6.8 L56.4,15.4 L65,17.8 L56.4,20.2 L54,28.8 L51.6,20.2 L43,17.8 L51.6,15.4 Z" />
 </vector>

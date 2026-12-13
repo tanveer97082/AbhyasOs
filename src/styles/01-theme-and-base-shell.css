@@ -3,15 +3,12 @@
 :root,
 html[data-theme="abhyas-dark"],
 html[data-theme="amoled"],
-html[data-theme="cyber"],
 html[data-theme="forest"],
 html[data-theme="high-contrast"],
 body[data-theme="abhyas-dark"],
 body[data-theme="amoled"],
-body[data-theme="cyber"],
 body.theme-abhyas-dark,
-body.theme-amoled,
-body.theme-cyber {
+body.theme-amoled {
   --bg-app: #09090b;
   --bg-card: #111318;
   --bg-elevated: #181b22;
@@ -87,6 +84,84 @@ body.theme-light {
   --warn: #b45309;
   --danger: #b91c1c;
   --danger-soft: #fee2e2;
+}
+
+/* 2B. Cyber High-Contrast (pitch black #050505, cards #0D0D10, Yellow #FACC15 / Cyan #22D3EE / Crimson #F43F5E) */
+html[data-theme="cyber"],
+body[data-theme="cyber"],
+body.theme-cyber {
+  --bg-app: #050505;
+  --bg-card: #0d0d10;
+  --bg-elevated: #141419;
+  --text-primary: #ffffff;
+  --text-secondary: #d4d4d8;
+  --border-subtle: #27272a;
+  --accent-primary: #facc15;
+  --accent-secondary: #22d3ee;
+  --accent-spark: #f43f5e;
+  --badge-bg: rgba(250, 204, 21, 0.14);
+  --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.7);
+
+  --brand: #facc15;
+  --brand-dark: #22d3ee;
+  --brand-soft: rgba(250, 204, 21, 0.14);
+  --brand-ink: #050505;
+  --bg: #050505;
+  --card: #0d0d10;
+  --surface: #0d0d10;
+  --surface-subtle: #141419;
+  --ink: #ffffff;
+  --muted: #d4d4d8;
+  --border: #27272a;
+  --topbar-bg: #050505;
+  --topbar-ink: #ffffff;
+  --topbar-border: #27272a;
+  --topbar-chip-bg: #111116;
+  --topbar-chip-border: #3f3f46;
+  --ok: #22d3ee;
+  --ok-soft: rgba(34, 211, 238, 0.14);
+  --warn: #facc15;
+  --danger: #f43f5e;
+  --danger-soft: rgba(244, 63, 94, 0.16);
+}
+
+/* 2C. Amber Eye-Shield — Zero-Blue-Light (warm obsidian #080705, charcoal #12100C, parchment #F5EFE6, amber #D97706/#F59E0B) */
+html[data-theme="eye-shield"],
+body[data-theme="eye-shield"],
+body.theme-eye-shield {
+  --bg-app: #080705;
+  --bg-card: #12100c;
+  --bg-elevated: #1a1712;
+  --text-primary: #f5efe6;
+  --text-secondary: #c9bda6;
+  --border-subtle: #262118;
+  --accent-primary: #d97706;
+  --accent-secondary: #f59e0b;
+  --accent-spark: #f59e0b;
+  --badge-bg: rgba(217, 119, 6, 0.16);
+  --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.55);
+
+  --brand: #d97706;
+  --brand-dark: #f59e0b;
+  --brand-soft: rgba(217, 119, 6, 0.16);
+  --brand-ink: #fff7ed;
+  --bg: #080705;
+  --card: #12100c;
+  --surface: #12100c;
+  --surface-subtle: #1a1712;
+  --ink: #f5efe6;
+  --muted: #c9bda6;
+  --border: #262118;
+  --topbar-bg: #080705;
+  --topbar-ink: #f5efe6;
+  --topbar-border: #262118;
+  --topbar-chip-bg: #171410;
+  --topbar-chip-border: #3a3226;
+  --ok: #f59e0b;
+  --ok-soft: rgba(245, 158, 11, 0.14);
+  --warn: #f59e0b;
+  --danger: #b91c1c;
+  --danger-soft: rgba(185, 28, 28, 0.16);
 }
 
 /* 3. Editorial Paper (Warm ivory paper, charcoal ink, Cobalt/Emerald reading harmony) */

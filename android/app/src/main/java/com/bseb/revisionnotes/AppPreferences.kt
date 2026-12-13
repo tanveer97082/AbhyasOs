@@ -12,13 +12,16 @@ enum class AppThemeMode(val prefValue: String) {
     MIDNIGHT("midnight"),
     AMOLED_DARK("amoled"),
     CYBER("cyber"),
+    EYE_SHIELD("eye-shield"),
     SYSTEM("system");
 
     companion object {
         fun fromPref(raw: String?): AppThemeMode {
             val clean = raw?.trim()?.lowercase().orEmpty()
             return when (clean) {
-                "abhyas-dark", "amoled", "cyber", "forest", "dark", "high-contrast" -> AMOLED_DARK
+                "abhyas-dark", "amoled", "forest", "dark", "high-contrast" -> AMOLED_DARK
+                "cyber" -> CYBER
+                "eye-shield", "eye_shield", "eyeshield" -> EYE_SHIELD
                 "abhyas-light", "light" -> LIGHT
                 "navy", "midnight" -> MIDNIGHT
                 "editorial" -> EDITORIAL
@@ -469,7 +472,7 @@ object AppPreferences {
 
     fun applyNightMode(mode: AppThemeMode) {
         val delegateMode = when (mode) {
-            AppThemeMode.MIDNIGHT, AppThemeMode.AMOLED_DARK, AppThemeMode.CYBER -> AppCompatDelegate.MODE_NIGHT_YES
+            AppThemeMode.MIDNIGHT, AppThemeMode.AMOLED_DARK, AppThemeMode.CYBER, AppThemeMode.EYE_SHIELD -> AppCompatDelegate.MODE_NIGHT_YES
             AppThemeMode.EDITORIAL, AppThemeMode.LIGHT, AppThemeMode.SEPIA -> AppCompatDelegate.MODE_NIGHT_NO
             AppThemeMode.SYSTEM -> AppCompatDelegate.MODE_NIGHT_FOLLOW_SYSTEM
         }
@@ -484,7 +487,9 @@ object AppPreferences {
                 val nightFlags = context.resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK
                 if (nightFlags == Configuration.UI_MODE_NIGHT_YES) "abhyas-dark" else "abhyas-light"
             }
-            AppThemeMode.AMOLED_DARK, AppThemeMode.CYBER -> "abhyas-dark"
+            AppThemeMode.AMOLED_DARK -> "abhyas-dark"
+            AppThemeMode.CYBER -> "cyber"
+            AppThemeMode.EYE_SHIELD -> "eye-shield"
             AppThemeMode.LIGHT -> "abhyas-light"
             else -> m.prefValue
         }
@@ -492,7 +497,7 @@ object AppPreferences {
 
     fun isDarkThemeActive(context: Context): Boolean {
         return when (getThemeMode(context)) {
-            AppThemeMode.MIDNIGHT, AppThemeMode.AMOLED_DARK, AppThemeMode.CYBER -> true
+            AppThemeMode.MIDNIGHT, AppThemeMode.AMOLED_DARK, AppThemeMode.CYBER, AppThemeMode.EYE_SHIELD -> true
             AppThemeMode.EDITORIAL, AppThemeMode.LIGHT, AppThemeMode.SEPIA -> false
             AppThemeMode.SYSTEM -> {
                 val nightFlags = context.resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK
@@ -507,7 +512,9 @@ object AppPreferences {
      */
     fun cycleStudyReadingTheme(context: Context): AppThemeMode {
         val next = when (getResolvedThemeKey(context)) {
-            "abhyas-dark", "amoled", "cyber" -> AppThemeMode.LIGHT
+            "abhyas-dark", "amoled" -> AppThemeMode.LIGHT
+            "cyber" -> AppThemeMode.EYE_SHIELD
+            "eye-shield" -> AppThemeMode.LIGHT
             "abhyas-light", "light" -> AppThemeMode.EDITORIAL
             "editorial" -> AppThemeMode.SEPIA
             "sepia" -> AppThemeMode.MIDNIGHT

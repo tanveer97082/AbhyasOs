@@ -510,7 +510,15 @@ export interface PrintState {
 
 export type ActiveTab = 'dashboard' | 'notes' | 'revision' | 'tests';
 export type ExportScope = 'single' | 'unit' | 'custom' | 'book';
-export type ThemeMode = 'abhyas-dark' | 'abhyas-light' | 'editorial' | 'sepia' | 'midnight' | 'system';
+export type ThemeMode =
+  | 'abhyas-dark'
+  | 'abhyas-light'
+  | 'editorial'
+  | 'sepia'
+  | 'midnight'
+  | 'cyber'
+  | 'eye-shield'
+  | 'system';
 export type PresetPref = 'pocket' | 'exam' | 'large';
 export type QrMode =
   | 'chapter_quiz'

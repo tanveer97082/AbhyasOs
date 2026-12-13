@@ -62,3 +62,212 @@
   white-space: pre-wrap;
   word-break: break-word;
 }
+
+/* --- Floating View As pill (owner/admin/tester simulation switcher) --- */
+.viewas-pill-wrap {
+  position: fixed;
+  top: 64px;
+  right: 12px;
+  z-index: 900;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+}
+
+.viewas-pill {
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 11.5px;
+  font-weight: 800;
+  border: 1px solid var(--border, rgba(255, 255, 255, 0.18));
+  background: var(--surface-2, rgba(20, 20, 24, 0.92));
+  color: var(--text-primary, #f8fafc);
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+.viewas-pill-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 240px;
+  padding: 6px;
+  border-radius: 14px;
+  border: 1px solid var(--border, rgba(255, 255, 255, 0.14));
+  background: var(--surface-2, rgba(20, 20, 24, 0.97));
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+
+.viewas-pill-menu[hidden] {
+  display: none;
+}
+
+.viewas-pill-item {
+  text-align: left;
+  border: none;
+  background: transparent;
+  color: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 7px 10px;
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+.viewas-pill-item.active {
+  background: rgba(255, 255, 255, 0.14);
+}
+
+/* --- Phone Focus gate + Warm-Up Sprint overlays --- */
+.focus-gate-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  background: rgba(5, 5, 8, 0.82);
+  backdrop-filter: blur(6px);
+}
+
+.focus-gate-card {
+  width: min(520px, 100%);
+  max-height: 92dvh;
+  overflow: auto;
+  border-radius: 20px;
+  padding: 20px;
+  background: var(--surface, #141418);
+  border: 1px solid var(--border, rgba(255, 255, 255, 0.14));
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+}
+
+.focus-gate-card h3 {
+  margin: 0 0 8px;
+  font-size: 17px;
+}
+
+.focus-gate-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.focus-warmup-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.focus-warmup-qtext {
+  font-size: 12.5px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.focus-warmup-opts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+/* --- Digital Wellbeing report inside Focus Shield card --- */
+.focus-shield-wellbeing {
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 14px;
+  border: 1px solid var(--border, rgba(255, 255, 255, 0.1));
+  background: var(--surface-2, rgba(255, 255, 255, 0.04));
+}
+
+.focus-shield-wellbeing-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.wb-verdict {
+  display: inline-block;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 11px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.wb-verdict.is-focused {
+  background: rgba(16, 185, 129, 0.16);
+  color: #34d399;
+}
+
+.wb-verdict.is-moderate {
+  background: rgba(245, 158, 11, 0.16);
+  color: #fbbf24;
+}
+
+.wb-verdict.is-alert {
+  background: rgba(244, 63, 94, 0.18);
+  color: #fb7185;
+}
+
+.wb-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.wb-bar-row {
+  display: grid;
+  grid-template-columns: 130px 1fr 44px;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+}
+
+.wb-bar-track {
+  height: 9px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.09);
+  overflow: hidden;
+}
+
+.wb-bar-study {
+  height: 100%;
+  border-radius: 999px;
+  background: #10b981;
+}
+
+.wb-bar-distraction {
+  height: 100%;
+  border-radius: 999px;
+  background: #f43f5e;
+}
+
+.focus-shield-paused {
+  margin-top: 10px;
+}
+
+.focus-shield-paused-title {
+  font-size: 12px;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.focus-shield-paused-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-size: 11.5px;
+  padding: 6px 8px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.045);
+  margin-bottom: 4px;
+}

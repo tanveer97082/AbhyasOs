@@ -28,7 +28,7 @@ function escHtml(v: unknown): string {
 
 function resolveEffectiveRole(ctx: FirebaseUiContext): UserRole | null {
   if (!ctx.profile) return null;
-  if (ctx.profile.role === 'admin' && ctx.viewAsRole) return ctx.viewAsRole;
+  if ((ctx.profile.role === 'admin' || ctx.profile.role === 'tester') && ctx.viewAsRole) return ctx.viewAsRole;
   return ctx.profile.role;
 }
 
@@ -398,7 +398,7 @@ export function renderAdminDashboardModalHtml(ctx: FirebaseUiContext): string {
   const openCrashCount = ctx.adminCrashReports.filter((r) => r.status === 'open').length;
 
   const activePreviewRole = ctx.viewAsRole || 'admin';
-  const viewAsRoles: UserRole[] = ['admin', 'mentor', 'topper', 'student'];
+  const viewAsRoles: UserRole[] = ['admin', 'mentor', 'topper', 'student', 'tester'];
 
   return `
     <div class="modal-backdrop open no-print" id="adminDashBackdrop">
@@ -478,6 +478,7 @@ export function renderAdminDashboardModalHtml(ctx: FirebaseUiContext): string {
               <option value="student" ${ctx.adminRoleFilter === 'student' ? 'selected' : ''}>Student</option>
               <option value="topper" ${ctx.adminRoleFilter === 'topper' ? 'selected' : ''}>Topper</option>
               <option value="mentor" ${ctx.adminRoleFilter === 'mentor' ? 'selected' : ''}>Mentor</option>
+              <option value="tester" ${ctx.adminRoleFilter === 'tester' ? 'selected' : ''}>🧪 Tester</option>
               <option value="admin" ${ctx.adminRoleFilter === 'admin' ? 'selected' : ''}>Admin</option>
             </select>
             <button type="button" class="btn btn-primary btn-sm" id="btnAdminApplyFilters">🔍 ${escHtml(t(ctx.isEn, 'Filter', 'फ़िल्टर'))}</button>
@@ -536,6 +537,7 @@ export function renderAdminDashboardModalHtml(ctx: FirebaseUiContext): string {
                                     <option value="student" ${u.role === 'student' ? 'selected' : ''}>🎓 Student</option>
                                     <option value="topper" ${u.role === 'topper' ? 'selected' : ''}>🏅 Topper / Educator</option>
                                     <option value="mentor" ${u.role === 'mentor' ? 'selected' : ''}>🧭 Mentor</option>
+                                    <option value="tester" ${u.role === 'tester' ? 'selected' : ''}>🧪 QA Tester</option>
                                   </select>
                                   <button type="button" class="btn btn-sm" data-admin-save-role="${escHtml(u.uid)}" ${saving ? 'disabled' : ''}>${saving ? '...' : '✓'}</button>
                                 </div>

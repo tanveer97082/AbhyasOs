@@ -882,6 +882,8 @@ function loadSettings(): StoredSettings {
     focusShieldBlockYtEntertainment: true,
     focusShieldPinSet: false,
     focusShieldAutoTimer: true,
+    focusShieldRequirePhoneFocus: false,
+    focusShieldStrictMode: false,
   };
   try {
     const raw = localStorage.getItem(PREFS_KEY);
@@ -923,6 +925,8 @@ function loadSettings(): StoredSettings {
       focusShieldBlockYtEntertainment: parsed.focusShieldBlockYtEntertainment !== false,
       focusShieldPinSet: Boolean(parsed.focusShieldPinSet),
       focusShieldAutoTimer: parsed.focusShieldAutoTimer !== false,
+      focusShieldRequirePhoneFocus: Boolean(parsed.focusShieldRequirePhoneFocus),
+      focusShieldStrictMode: Boolean(parsed.focusShieldStrictMode),
       enabledSubjects: sanitizeEnabledSubjects(parsed.enabledSubjects, lang),
     };
   } catch {
@@ -1633,6 +1637,11 @@ const state = {
   aiModelTier: initialSettings.aiModelTier as 'lite' | 'standard',
   focusShieldAccessibilityActive: false,
   focusShieldBlockedCount: 0,
+  phoneFocusState: null as { dndFilter: number; focusOff: boolean } | null,
+  digitalWellbeingReport: null as DigitalWellbeingReportView | null,
+  focusWarmupOpen: false,
+  focusWarmupSelections: [] as number[],
+  focusWarmupStatus: '',
   countdownSubjectId: initialSettings.defaultSubjectId || 'biology',
   activeStudyDates: loadActiveStudyDates(),
   streakFreezeInfo: syncStreakFreezeShield(loadActiveStudyDates()) as StreakFreezeSyncResult,
@@ -10854,6 +10863,11 @@ function renderSettingsModalHtml(): string {
   const tierSizeMb = selectedTier === 'standard' ? 350 : 180;
   const tierShortLabel = selectedTier === 'standard' ? ui('Standard (~350 MB)', 'स्टैंडर्ड (~350 MB)') : ui('Ultra-Fast Lite (~180 MB)', 'अल्ट्रा-फ़ास्ट लाइट (~180 MB)');
   const shieldActiveNow = s.focusShieldEnabled || (s.focusShieldAutoTimer && state.focusTimer.running);
+  const wb = state.digitalWellbeingReport;
+  const wbFmt = (ms: number) =>
+    ms >= 3600000 ? `${(ms / 3600000).toFixed(1)}h` : `${Math.max(0, Math.round(ms / 60000))}m`;
+  const wbBarPct = (part: number, total: number) =>
+    total > 0 ? Math.max(2, Math.round((part / total) * 100)) : 0;
 
   return `
     <div class="modal-backdrop ${state.settingsModalOpen ? 'open' : ''}" id="settingsModalBackdrop">
@@ -11221,6 +11235,51 @@ function renderSettingsModalHtml(): string {
             </label>
           </div>
 
+          <div class="focus-shield-wellbeing">
+            <div class="focus-shield-wellbeing-head">
+              <span>📊 ${ui('Digital Wellbeing — Study vs Time-Pass', 'डिजिटल वेलबीइंग — पढ़ाई बनाम टाइम-पास')}</span>
+              <button type="button" class="btn btn-sm" id="btnRefreshWellbeing">🔄 ${ui('Refresh', 'रीफ़्रेश')}</button>
+            </div>
+            ${wb ? `
+              <div class="wb-verdict ${wb.focusIndex24h >= 60 ? 'is-focused' : wb.focusIndex24h >= 35 ? 'is-moderate' : 'is-alert'}">
+                ${wb.focusIndex24h >= 60 ? '🟢 Focused Learner' : wb.focusIndex24h >= 35 ? '🟡 Moderate Distraction' : '🔴 High Time-Pass Alert'} · ${ui('Focus Index', 'Focus Index')} ${wb.focusIndex24h}/100
+              </div>
+              <div class="wb-bars">
+                <div class="wb-bar-row"><span>📚 ${ui('Study (24h)', 'पढ़ाई (24घं)')}</span><div class="wb-bar-track"><div class="wb-bar-study" style="width:${wbBarPct(wb.studyMs24h, wb.studyMs24h + wb.distractionMs24h)}%"></div></div><strong>${wbFmt(wb.studyMs24h)}</strong></div>
+                <div class="wb-bar-row"><span>🎮 Time-Pass (24h)</span><div class="wb-bar-track"><div class="wb-bar-distraction" style="width:${wbBarPct(wb.distractionMs24h, wb.studyMs24h + wb.distractionMs24h)}%"></div></div><strong>${wbFmt(wb.distractionMs24h)}</strong></div>
+                <div class="fb-cell-sub">${ui('7-day Focus Index', '7-दिन Focus Index')}: ${wb.focusIndex7d}/100 · ${wbFmt(wb.studyMs7d)} study · ${wbFmt(wb.distractionMs7d)} time-pass${wb.hasUsageAccess ? '' : ' · ⚠ Usage Access permission nahi mila — Android Settings me Usage Access grant karo'}</div>
+              </div>
+              ${(wb.suspendedApps || []).length ? `
+              <div class="focus-shield-paused">
+                <div class="focus-shield-paused-title">🚫 ${ui('Currently Paused / Disabled in Focus Mode', 'अभी Focus Mode में रुके/बंद ऐप्स')}</div>
+                ${wb.suspendedApps.map((a) => `<div class="focus-shield-paused-row"><span>${esc(a.label)} <span class="fb-cell-sub">${esc(a.packageName)}</span></span><span>${wbFmt(a.dailyMs)} · ${a.suspended ? '🔒 Paused' : ''}${a.blockedByShield ? ' 🛡️ Shield' : ''}</span></div>`).join('')}
+              </div>` : `<div class="fb-cell-sub">🚫 ${ui('No apps currently paused by Focus Mode.', 'अभी कोई ऐप Focus Mode में रुका नहीं है।')}</div>`}
+            ` : `<div class="fb-cell-sub">${ui('Wellbeing report abhi load nahi hui — Refresh dabao (Android app me Usage Access permission chahiye).', 'वेलबीइंग रिपोर्ट लोड नहीं हुई — Refresh दबाएँ।')}</div>`}
+          </div>
+
+          <label class="settings-toggle-row" for="switchFocusShieldRequirePhoneFocus">
+            <div class="settings-toggle-text">
+              <span class="settings-toggle-title">🔒 ${ui('Require Phone Focus Mode to Use AbhyasOS', 'AbhyasOS उपयोग हेतु Phone Focus Mode आवश्यक')}</span>
+              <span class="settings-toggle-sub">${ui('Phone Focus/DND OFF hone par Focus Mode Required lock overlay dikhega.', 'फ़ोन Focus/DND बंद होने पर लॉक ओवरले दिखेगा।')}</span>
+            </div>
+            <span class="toggle-switch">
+              <input type="checkbox" id="switchFocusShieldRequirePhoneFocus" ${s.focusShieldRequirePhoneFocus ? 'checked' : ''} />
+              <span class="toggle-slider"></span>
+            </span>
+          </label>
+
+          <label class="settings-toggle-row" for="switchFocusShieldStrict">
+            <div class="settings-toggle-text">
+              <span class="settings-toggle-title">🧪 ${ui('Strict Mode (auto when time-pass exceeds study)', 'Strict Mode (समय बिगड़ने पर स्वतः)')}</span>
+              <span class="settings-toggle-sub">${ui('High time-pass par launch par 5-Question Warm-Up Sprint lagega.', 'अधिक टाइम-पास पर लॉन्च पर वार्म-अप स्प्रिंट लगेगा।')}</span>
+              ${s.focusShieldStrictMode ? `<span class="focus-shield-pill is-warn">${ui('Strict Active', 'Strict सक्रिय')}</span>` : ''}
+            </div>
+            <span class="toggle-switch">
+              <input type="checkbox" id="switchFocusShieldStrict" ${s.focusShieldStrictMode ? 'checked' : ''} />
+              <span class="toggle-slider"></span>
+            </span>
+          </label>
+
           <div class="focus-shield-pin-box">
             <div class="focus-shield-pin-head">
               <span class="focus-shield-pin-title">🔑 ${ui('Parent / Study Unlock Key (PIN)', 'अभिभावक / स्टडी अनलॉक कुंजी (PIN)')}</span>
@@ -11314,6 +11373,26 @@ function renderSettingsModalHtml(): string {
   `;
 }
 
+interface SuspendedAppView {
+  packageName: string;
+  label: string;
+  dailyMs: number;
+  suspended: boolean;
+  blockedByShield: boolean;
+}
+
+interface DigitalWellbeingReportView {
+  focusIndex24h: number;
+  focusIndex7d: number;
+  studyMs24h: number;
+  distractionMs24h: number;
+  studyMs7d: number;
+  distractionMs7d: number;
+  verdict: string;
+  hasUsageAccess: boolean;
+  suspendedApps: SuspendedAppView[];
+}
+
 /** Top-bar sheets governed by the single-active-modal manager. */
 type TopBarSheetId = 'daily-goal' | 'streak' | 'xp' | 'leaderboard' | 'account' | 'profile' | 'admin';
 
@@ -11358,6 +11437,220 @@ function openModal(id: TopBarSheetId): void {
       break;
   }
   renderApp();
+}
+
+let digitalWellbeingBootstrapped = false;
+
+// --- View As perspectives (simulated only; never written to Firestore) ---
+interface ViewAsPerspective {
+  id: string;
+  labelEn: string;
+  labelHi: string;
+  role: UserRole | null;
+  track?: string;
+}
+
+const VIEW_AS_PERSPECTIVES: ViewAsPerspective[] = [
+  { id: 'owner', labelEn: '👑 Owner', labelHi: 'ओनर', role: null },
+  { id: 'admin', labelEn: '🛡️ Admin', labelHi: 'एडमिन', role: 'admin' },
+  { id: 'tester', labelEn: '🧪 QA Tester', labelHi: 'टेस्टर', role: 'tester' },
+  { id: 'free-student', labelEn: '🎓 Free Student', labelHi: 'मुफ़्त छात्र', role: 'student' },
+  { id: 'verified-student', labelEn: '⭐ Verified Student', labelHi: 'सत्यापित छात्र', role: 'topper' },
+  { id: 'entrance', labelEn: '🏫 Entrance 6–10 (JNV/Simultala/AMU/JMI)', labelHi: 'प्रवेश 6–10', role: 'student', track: 'entrance-jnv-simultala-amu-jmi' },
+  { id: 'neet-jee', labelEn: '🔬 NEET/JEE/IISER Aspirant', labelHi: 'NEET/JEE अभ्यर्थी', role: 'student', track: 'neet-jee-iiser' },
+];
+
+function getRealPrivilegedRole(): UserRole | null {
+  const r = state.fb.profile?.role;
+  return r === 'admin' || r === 'tester' ? r : null;
+}
+
+function readViewAsPerspectiveId(): string {
+  try {
+    const raw = localStorage.getItem('abhyasos.viewAsPerspective.v1');
+    if (!raw) return '';
+    const parsed = JSON.parse(raw) as { id?: string };
+    return typeof parsed?.id === 'string' ? parsed.id : '';
+  } catch {
+    return '';
+  }
+}
+
+function applyViewAsPerspective(id: string): void {
+  if (!getRealPrivilegedRole()) return;
+  const perspective = VIEW_AS_PERSPECTIVES.find((p) => p.id === id);
+  if (!perspective) return;
+  state.fb.viewAsRole = perspective.role;
+  try {
+    localStorage.setItem(
+      'abhyasos.viewAsPerspective.v1',
+      JSON.stringify({ id: perspective.id, role: perspective.role, track: perspective.track ?? null, at: Date.now() })
+    );
+    if (perspective.track) localStorage.setItem('abhyasos.viewAsTrack.v1', perspective.track);
+    else localStorage.removeItem('abhyasos.viewAsTrack.v1');
+  } catch {
+    // storage unavailable — perspective still applies for this session
+  }
+  if (perspective.role && perspective.role !== 'admin') {
+    state.fb.adminModalOpen = false;
+  }
+  renderApp();
+}
+
+function renderViewAsPillHtml(): string {
+  const realRole = getRealPrivilegedRole();
+  if (!realRole) return '';
+  const activeId = readViewAsPerspectiveId();
+  const active = VIEW_AS_PERSPECTIVES.find((p) => p.id === activeId);
+  const activeLabel = active
+    ? active.labelEn
+    : realRole === 'admin'
+      ? '👑 Owner/Admin (Real)'
+      : '🧪 QA Tester (Real)';
+  return `
+    <div class="viewas-pill-wrap no-print" id="viewAsPillWrap">
+      <button type="button" class="viewas-pill" id="btnViewAsPill" aria-expanded="false" aria-haspopup="true" title="${ui('Switch simulated View As role (test only — real profile untouched)', 'सिम्युलेटेड रोल बदलें (टेस्ट मात्र)')}">🧪 ${ui('View As:', 'ऐसे देखें:')} ${esc(activeLabel)}</button>
+      <div class="viewas-pill-menu" id="viewAsPillMenu" hidden role="menu">
+        ${VIEW_AS_PERSPECTIVES.map(
+          (p) => `<button type="button" role="menuitem" class="viewas-pill-item ${p.id === activeId ? 'active' : ''}" data-set-view-as-perspective="${esc(p.id)}">${esc(p.labelEn)}</button>`
+        ).join('')}
+      </div>
+    </div>
+  `;
+}
+
+// --- Digital Wellbeing + phone Focus gate (native bridge, graceful web fallback) ---
+function refreshDigitalWellbeing(): void {
+  const bridge = getNativeBridge() as unknown as {
+    getDigitalWellbeingReport?: () => string;
+    getPhoneFocusState?: () => string;
+  } | null;
+  try {
+    const raw = bridge?.getDigitalWellbeingReport?.();
+    if (raw) {
+      const parsed = JSON.parse(raw) as DigitalWellbeingReportView;
+      state.digitalWellbeingReport = parsed;
+      applyAutoStrictnessFromWellbeing(parsed);
+    }
+  } catch {
+    // no native bridge (browser preview) — report stays null, card shows setup hint
+  }
+  try {
+    const rawFocus = bridge?.getPhoneFocusState?.();
+    if (rawFocus) {
+      const parsed = JSON.parse(rawFocus) as { dndFilter?: number; focusOff?: boolean };
+      state.phoneFocusState = {
+        dndFilter: Number(parsed.dndFilter ?? 0),
+        focusOff: Boolean(parsed.focusOff),
+      };
+    }
+  } catch {
+    // ignore
+  }
+}
+
+function focusWarmupPassedToday(): boolean {
+  try {
+    return localStorage.getItem('abhyasos.focusWarmupPassed.v1') === new Date().toDateString();
+  } catch {
+    return false;
+  }
+}
+
+function applyAutoStrictnessFromWellbeing(report: DigitalWellbeingReportView): void {
+  if (!report.hasUsageAccess) return;
+  const distractionMs = Number(report.distractionMs24h || 0);
+  const studyMs = Number(report.studyMs24h || 0);
+  const focusIndex = Number(report.focusIndex24h ?? 100);
+  if (distractionMs > studyMs && distractionMs >= 5 * 60 * 1000 && focusIndex < 35) {
+    if (!state.settings.focusShieldStrictMode) {
+      state.settings.focusShieldStrictMode = true;
+      saveSettings(state.settings);
+    }
+    if (!focusWarmupPassedToday()) state.focusWarmupOpen = true;
+  }
+}
+
+const FOCUS_WARMUP_QUESTIONS: Array<{ q: string; options: string[]; answer: number }> = [
+  { q: 'Concentration tip: phone ko study table se door rakhna kyun help karta hai?', options: ['Notifications kam hote hain', 'Phone charge hota hai', 'Screen bright hoti hai'], answer: 0 },
+  { q: 'DNA → Protein ka sahi order?', options: ['Translation pehle', 'Transcription → Translation', 'Replication → Transcription → Translation'], answer: 1 },
+  { q: 'Ohm\'s Law kya hai?', options: ['V = I × R', 'V = I/R', 'P = V × I only'], answer: 0 },
+  { q: '30 minute focus session ke baad best reset?', options: ['Reels scroll', '2 min stretch + paani', 'Phone gaming'], answer: 1 },
+  { q: 'NEUTRAL solution ka pH (25°C)?', options: ['0', '7', '14'], answer: 1 },
+];
+
+function answerFocusWarmup(questionIndex: number, optionIndex: number): void {
+  const question = FOCUS_WARMUP_QUESTIONS[questionIndex];
+  if (!question) return;
+  const selections = [...state.focusWarmupSelections];
+  selections[questionIndex] = optionIndex;
+  state.focusWarmupSelections = selections;
+  if (optionIndex !== question.answer) {
+    state.focusWarmupStatus = ui(
+      'Galat jawab — sahi option dobara try karo. Sprint tabhi khulega jab sab sahi honge.',
+      'गलत जवाब — सही विकल्प फिर चुनें।'
+    );
+    renderApp();
+    return;
+  }
+  const allCorrect = FOCUS_WARMUP_QUESTIONS.every((q, i) => selections[i] === q.answer);
+  if (allCorrect) {
+    try {
+      localStorage.setItem('abhyasos.focusWarmupPassed.v1', new Date().toDateString());
+    } catch {
+      // storage unavailable
+    }
+    state.focusWarmupOpen = false;
+    state.focusWarmupSelections = [];
+    state.focusWarmupStatus = '';
+    state.settingsToastText = ui('✓ Focus Warm-Up Sprint complete — dashboard unlocked!', '✓ फ़ोकस वार्म-अप पूर्ण — डैशबोर्ड खुल गया!');
+    renderApp();
+    return;
+  }
+  state.focusWarmupStatus = ui('Sahi jawab! Agla question choose karo.', 'सही जवाब! अगला प्रश्न चुनें।');
+  renderApp();
+}
+
+function renderPhoneFocusGateHtml(): string {
+  if (!state.settings.focusShieldRequirePhoneFocus) return '';
+  if (state.activeTest) return '';
+  if (!state.phoneFocusState?.focusOff) return '';
+  return `
+    <div class="focus-gate-overlay no-print" id="phoneFocusGate" role="alertdialog" aria-label="${ui('Focus Mode Required', 'फ़ोकस मोड आवश्यक')}">
+      <div class="focus-gate-card">
+        <h3>🔒 ${ui('Focus Mode Required', 'फ़ोकस मोड आवश्यक')}</h3>
+        <p>${ui('AbhyasOS kholne se pehle phone ka Focus / Do-Not-Disturb mode ON karo, taaki distraction-free study ho.', 'AbhyasOS खोलने से पहले फोन का Focus / DND मोड चालू करें।')}</p>
+        <div class="focus-gate-actions">
+          <button type="button" class="btn btn-primary btn-sm" id="btnOpenPhoneFocusSettings">⚙ ${ui('Open Phone Focus Settings', 'फ़ोन फ़ोकस सेटिंग्स खोलें')}</button>
+          <button type="button" class="btn btn-sm" id="btnEnableAbhyasFocusLock">🛡️ ${ui('Enable AbhyasOS Focus Lock', 'AbhyasOS फ़ोकस लॉक चालू करें')}</button>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+function renderFocusWarmupHtml(): string {
+  if (!state.focusWarmupOpen || state.activeTest) return '';
+  if (focusWarmupPassedToday()) return '';
+  const answered = FOCUS_WARMUP_QUESTIONS.filter((q, i) => state.focusWarmupSelections[i] === q.answer).length;
+  return `
+    <div class="focus-gate-overlay no-print" id="focusWarmupGate" role="alertdialog" aria-label="${ui('Focus Warm-Up Sprint', 'फ़ोकस वार्म-अप स्प्रिंट')}">
+      <div class="focus-gate-card">
+        <h3>🧪 ${ui('5-Question Focus Warm-Up Sprint', '5-प्रश्न फ़ोकस वार्म-अप स्प्रिंट')}</h3>
+        <p>${ui('Recent time-pass usage study se zyada hai — pehle ye chhota sprint complete karo, phir dashboard khulega.', 'हाल का टाइम-पास उपयोग पढ़ाई से अधिक है — पहले यह स्प्रिंट पूरा करें।')} (${answered}/5)</p>
+        <div class="focus-warmup-list">
+          ${FOCUS_WARMUP_QUESTIONS.map((item, qi) => `
+            <div class="focus-warmup-q">
+              <div class="focus-warmup-qtext">Q${qi + 1}. ${esc(item.q)}</div>
+              <div class="focus-warmup-opts">
+                ${item.options.map((opt, oi) => `<button type="button" class="btn btn-sm ${state.focusWarmupSelections[qi] === oi ? 'btn-primary' : ''}" data-warmup-q="${qi}" data-warmup-opt="${oi}">${esc(opt)}</button>`).join('')}
+              </div>
+            </div>`).join('')}
+        </div>
+        ${state.focusWarmupStatus ? `<div class="focus-shield-pin-msg">${esc(state.focusWarmupStatus)}</div>` : ''}
+      </div>
+    </div>
+  `;
 }
 
 function openStudentProfileModal(): void {
@@ -18850,9 +19143,9 @@ function bindFirebaseCloudEvents(): void {
   // Owner/Admin 1-Tap View As Role Switcher
   document.querySelectorAll<HTMLButtonElement>('[data-set-view-as-role]').forEach((btn) => {
     btn.addEventListener('click', () => {
-      if (state.fb.profile?.role !== 'admin') return;
+      if (state.fb.profile?.role !== 'admin' && state.fb.profile?.role !== 'tester') return;
       const role = btn.dataset.setViewAsRole as UserRole;
-      if (!role || !['admin', 'mentor', 'topper', 'student'].includes(role)) return;
+      if (!role || !['admin', 'mentor', 'topper', 'student', 'tester'].includes(role)) return;
       state.fb.viewAsRole = role === 'admin' ? null : role;
       if (role !== 'admin') {
         state.fb.adminModalOpen = false;
@@ -18861,10 +19154,71 @@ function bindFirebaseCloudEvents(): void {
     });
   });
   document.getElementById('btnExitViewAsRole')?.addEventListener('click', () => {
-    if (state.fb.profile?.role !== 'admin') return;
+    if (state.fb.profile?.role !== 'admin' && state.fb.profile?.role !== 'tester') return;
     state.fb.viewAsRole = null;
+    try {
+      localStorage.removeItem('abhyasos.viewAsPerspective.v1');
+      localStorage.removeItem('abhyasos.viewAsTrack.v1');
+    } catch {
+      // storage unavailable
+    }
     renderApp();
   });
+  // Floating View As pill (owner/admin/tester only; simulation stays local).
+  document.getElementById('btnViewAsPill')?.addEventListener('click', () => {
+    const menu = document.getElementById('viewAsPillMenu');
+    const pillBtn = document.getElementById('btnViewAsPill');
+    if (menu) {
+      const opening = menu.hidden;
+      menu.hidden = !opening;
+      pillBtn?.setAttribute('aria-expanded', String(opening));
+    }
+  });
+  document.querySelectorAll<HTMLButtonElement>('[data-set-view-as-perspective]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      applyViewAsPerspective(btn.dataset.setViewAsPerspective || '');
+    });
+  });
+  // Phone Focus gate + warm-up sprint + wellbeing bootstrap.
+  document.getElementById('btnOpenPhoneFocusSettings')?.addEventListener('click', () => {
+    const bridge = getNativeBridge() as unknown as { openPhoneFocusSettings?: () => void } | null;
+    try {
+      bridge?.openPhoneFocusSettings?.();
+    } catch {
+      // fall through — re-check below anyway
+    }
+    window.setTimeout(() => {
+      refreshDigitalWellbeing();
+      renderApp();
+    }, 1500);
+  });
+  document.getElementById('btnEnableAbhyasFocusLock')?.addEventListener('click', () => {
+    state.settings.focusShieldEnabled = true;
+    state.settings.focusShieldStrictMode = true;
+    state.phoneFocusState = { dndFilter: 1, focusOff: false };
+    saveSettings(state.settings);
+    state.settingsToastText = ui('🛡️ AbhyasOS Focus Lock enabled.', '🛡️ AbhyasOS फ़ोकस लॉक चालू हो गया।');
+    syncFocusShieldConfigWithNative(true);
+    renderApp();
+  });
+  document.getElementById('btnRefreshWellbeing')?.addEventListener('click', () => {
+    refreshDigitalWellbeing();
+    renderApp();
+  });
+  document.querySelectorAll<HTMLButtonElement>('[data-warmup-option]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      answerFocusWarmup(Number(btn.dataset.warmupQ || 0), Number(btn.dataset.warmupOpt || 0));
+    });
+  });
+  if (!digitalWellbeingBootstrapped) {
+    digitalWellbeingBootstrapped = true;
+    (window as unknown as { refreshPhoneFocusGate?: () => void }).refreshPhoneFocusGate = () => {
+      refreshDigitalWellbeing();
+      renderApp();
+    };
+    refreshDigitalWellbeing();
+    if (state.focusWarmupOpen) renderApp();
+  }
 
   // Dashboard Pure Science & Entrance Track Selector
   document.getElementById('btnToggleTrackPicker')?.addEventListener('click', () => {
@@ -20832,6 +21186,9 @@ function renderApp(): void {
     <div class="app-shell${fullScreenCls}${printFriendlyCls}${examFullscreenCls}">
       ${topBarHtml}
       ${isLiveExamActive ? '' : renderViewAsRoleBannerHtml(buildFirebaseUiCtx())}
+      ${isLiveExamActive ? '' : renderViewAsPillHtml()}
+      ${renderPhoneFocusGateHtml()}
+      ${renderFocusWarmupHtml()}
 
       ${
         !isLiveExamActive && state.updateReadyBannerTag
@@ -22416,6 +22773,19 @@ function bindEvents(): void {
   });
   document.getElementById('switchFocusShieldAutoTimer')?.addEventListener('change', (ev) => {
     state.settings.focusShieldAutoTimer = Boolean((ev.currentTarget as HTMLInputElement).checked);
+    applyFocusShieldToggle();
+  });
+  document.getElementById('switchFocusShieldRequirePhoneFocus')?.addEventListener('change', (ev) => {
+    state.settings.focusShieldRequirePhoneFocus = Boolean(
+      (ev.currentTarget as HTMLInputElement).checked
+    );
+    saveSettings(state.settings);
+    refreshDigitalWellbeing();
+    renderApp();
+  });
+  document.getElementById('switchFocusShieldStrict')?.addEventListener('change', (ev) => {
+    state.settings.focusShieldStrictMode = Boolean((ev.currentTarget as HTMLInputElement).checked);
+    saveSettings(state.settings);
     applyFocusShieldToggle();
   });
   document.getElementById('inputFocusShieldPin')?.addEventListener('input', (ev) => {

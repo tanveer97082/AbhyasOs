@@ -709,6 +709,8 @@ export interface StoredSettings {
   focusShieldBlockYtEntertainment: boolean;
   focusShieldPinSet: boolean;
   focusShieldAutoTimer: boolean;
+  focusShieldRequirePhoneFocus: boolean;
+  focusShieldStrictMode: boolean;
 }
 
 export interface CustomSnapFlashcard {

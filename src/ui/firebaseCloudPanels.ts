@@ -91,21 +91,22 @@ export function roleBadgeMeta(role: UserRole): { icon: string; labelEn: string; 
   if (role === 'admin') return { icon: '👑', labelEn: 'ADMIN', labelHi: 'एडमिन', cls: 'role-admin' };
   if (role === 'topper') return { icon: '🏅', labelEn: 'TOPPER', labelHi: 'टॉपर', cls: 'role-topper' };
   if (role === 'mentor') return { icon: '🧭', labelEn: 'MENTOR', labelHi: 'मेंटर', cls: 'role-mentor' };
+  if (role === 'tester') return { icon: '🧪', labelEn: 'TESTER', labelHi: 'टेस्टर', cls: 'role-tester' };
   return { icon: '🎓', labelEn: 'STUDENT', labelHi: 'छात्र', cls: 'role-student' };
 }
 
 function resolveEffectiveRole(ctx: FirebaseUiContext): UserRole | null {
   if (!ctx.profile) return null;
-  if (ctx.profile.role === 'admin' && ctx.viewAsRole) return ctx.viewAsRole;
+  if ((ctx.profile.role === 'admin' || ctx.profile.role === 'tester') && ctx.viewAsRole) return ctx.viewAsRole;
   return ctx.profile.role;
 }
 
 export function renderViewAsRoleBannerHtml(ctx: FirebaseUiContext): string {
-  if (!ctx.profile || ctx.profile.role !== 'admin' || !ctx.viewAsRole || ctx.viewAsRole === 'admin') {
+  if (!ctx.profile || (ctx.profile.role !== 'admin' && ctx.profile.role !== 'tester') || !ctx.viewAsRole || ctx.viewAsRole === 'admin') {
     return '';
   }
   const rb = roleBadgeMeta(ctx.viewAsRole);
-  const roles: UserRole[] = ['admin', 'mentor', 'topper', 'student'];
+  const roles: UserRole[] = ['admin', 'mentor', 'topper', 'student', 'tester'];
   return `
     <div class="abhyas-viewas-banner no-print" id="abhyasViewAsBanner" role="status">
       <span>👁️ ${escHtml(t(ctx.isEn, `Admin Preview Mode · Viewing as ${rb.labelEn}`, `एडमिन प्रीव्यू मोड · ${rb.labelHi} के रूप में देख रहे हैं`))}</span>

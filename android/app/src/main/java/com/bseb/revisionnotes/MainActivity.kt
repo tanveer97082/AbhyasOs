@@ -617,6 +617,9 @@ class MainActivity : AppCompatActivity() {
     override fun onResume() {
         super.onResume()
         suppressExamFocusViolationForPicker = false
+        // Phone Focus / DND may have changed while away — let the WebView
+        // re-evaluate the Focus Mode launch gate immediately.
+        broadcastJsEvent("if (typeof window.refreshPhoneFocusGate === 'function') window.refreshPhoneFocusGate();")
         if (isExamLockActive) {
             applyImmersiveExamSystemBars(true)
         }
@@ -1162,6 +1165,62 @@ class MainActivity : AppCompatActivity() {
         @JavascriptInterface
         fun explainInAasanBhasha(inputText: String?, mediumCode: String?, requestId: String?) =
             bridgeExplainInAasanBhasha(inputText, mediumCode, requestId)
+
+        @JavascriptInterface
+        fun getDigitalWellbeingReport(): String {
+            val shieldBlocked = buildSet {
+                if (AppPreferences.isBlockInstaReelsEnabled(this@MainActivity)) {
+                    add("com.instagram.android")
+                }
+                if (AppPreferences.isBlockYtShortsEnabled(this@MainActivity) ||
+                    AppPreferences.isBlockYtEntertainmentEnabled(this@MainActivity)
+                ) {
+                    add("com.google.android.youtube")
+                }
+            }
+            return DigitalWellbeingAnalyzer.buildReportJson(this@MainActivity, shieldBlocked)
+        }
+
+        @JavascriptInterface
+        fun getPhoneFocusState(): String =
+            DigitalWellbeingAnalyzer.buildPhoneFocusStateJson(this@MainActivity)
+
+        @JavascriptInterface
+        fun openPhoneFocusSettings() {
+            runOnUiThread {
+                if (!isTrustedBridgeWebView(hostWebView)) return@runOnUiThread
+                val openedWellbeing = try {
+                    val wellbeingIntent =
+                        packageManager.getLaunchIntentForPackage("com.google.android.apps.wellbeing")
+                    if (wellbeingIntent != null) {
+                        wellbeingIntent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                        startActivity(wellbeingIntent)
+                        true
+                    } else {
+                        false
+                    }
+                } catch (_: Exception) {
+                    false
+                }
+                if (!openedWellbeing) {
+                    try {
+                        startActivity(
+                            Intent(android.provider.Settings.ACTION_SOUND_SETTINGS)
+                                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                        )
+                    } catch (_: Exception) {
+                        try {
+                            startActivity(
+                                Intent(android.provider.Settings.ACTION_SETTINGS)
+                                    .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                            )
+                        } catch (_: Exception) {
+                            // No settings activity available — user can open manually.
+                        }
+                    }
+                }
+            }
+        }
 
         @JavascriptInterface
         fun speakText(text: String?, langCode: String?) =

@@ -882,7 +882,7 @@ object GoogleSignInManager {
             val settings = ActionCodeSettings.newBuilder()
                 .setUrl("https://${BuildConfig.FIREBASE_PROJECT_ID}.firebaseapp.com/__/auth/links")
                 .setHandleCodeInApp(true)
-                .setAndroidPackageName("com.abhyasos.app", true, null)
+                .setAndroidPackageName("com.abhyasos.prep", true, null)
                 .build()
             AppPreferences.prefs(context).edit()
                 .putString(AppPreferences.KEY_EMAIL_LINK_EMAIL, cleanEmail)

@@ -4,7 +4,7 @@
   <img src="abhyasos-logo-512.png" width="140" alt="AbhyasOS logo" />
 </p>
 
-**AbhyasOS (BSEB Notes Studio)** (`com.abhyasos.app`) is an offline-first study, practice, and exam-preparation platform for **Class 6–12 Boards (CBSE, ICSE, BSEB & State Boards), foundation entrances (JNVST, Simultala, AMU, JMI, Sainik School), and NEET / JEE / IISER / Olympiads** — starting with Bihar Board Class 12 PCMB. It combines structured chapter notes, A4 Print/PDF Studio, 6-mode Quick Revision, timed CBT model exams, on-device OCR & AI Tutor, native Android Focus Mode sync, and optional Firebase community sync in a native Android app with a Vite/TypeScript web preview.
+**AbhyasOS (BSEB Notes Studio)** (`com.abhyasos.prep`) is an offline-first study, practice, and exam-preparation platform for **Class 6–12 Boards (CBSE, ICSE, BSEB & State Boards), foundation entrances (JNVST, Simultala, AMU, JMI, Sainik School), and NEET / JEE / IISER / Olympiads** — starting with Bihar Board Class 12 PCMB. It combines structured chapter notes, A4 Print/PDF Studio, 6-mode Quick Revision, timed CBT model exams, on-device OCR & AI Tutor, native Android Focus Mode sync, and optional Firebase community sync in a native Android app with a Vite/TypeScript web preview.
 
 ## Screenshots
 
@@ -135,7 +135,7 @@ npm run security:check
 
 ## GitHub Actions Releases
 
-Pushing to `main` or manually starting **Build AbhyasOS Android APK** runs `.github/workflows/build-apk.yml`. The workflow runs web/asset/security gates, builds and verifies the signed release APK (`com.abhyasos.app`), uploads it as an artifact, and publishes a GitHub Release.
+Pushing to `main` or manually starting **Build AbhyasOS Android APK** runs `.github/workflows/build-apk.yml`. The workflow runs web/asset/security gates, builds and verifies the signed release APK (`com.abhyasos.prep`), uploads it as an artifact, and publishes a GitHub Release.
 
 The published asset follows the improved naming scheme **`AbhyasOS-v<VERSION_NAME>-android-universal-release.apk`** (e.g. `AbhyasOS-v2026.12.13.190501-android-universal-release.apk`), matching the release tag `v<VERSION_NAME>-<run number>`. It is a single universal APK for real phones (`arm64-v8a` + `armeabi-v7a` together; no x86/emulator payloads, no per-ABI splits).
 

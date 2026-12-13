@@ -75,7 +75,7 @@ Remaining items are hardening/console actions (API key restrictions, CSP, token 
 ### SEC-05 — Firebase API keys in repo rely on console restrictions
 - Locations: `firebase-applet-config.json` (web key), `android/app/google-services.json` (Android key).
 - Impact: Both keys are client keys by design (not server secrets), but if unrestricted, anyone can abuse quota / call Identity Toolkit/Firestore endpoints as the project (Firestore rules still gate data; Auth abuse = SMS/email quota burn).
-- User action (console): Google Cloud → APIs & Services → Credentials → restrict **Web key** to browser referrers (your domains) and **Android key** to application `com.abhyasos.app` + SHA-1 `8D:99:58:44:...`. Verify after restricting that login still works.
+- User action (console): Google Cloud → APIs & Services → Credentials → restrict **Web key** to browser referrers (your domains) and **Android key** to application `com.abhyasos.prep` + SHA-1 `8D:99:58:44:...`. Verify after restricting that login still works.
 
 ## Low
 

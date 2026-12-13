@@ -32,7 +32,7 @@ export const OEM_STORE_LABELS: Record<string, string> = {
   indus: 'Indus Appstore',
 };
 
-const MARKET_LINK = 'market://details?id=com.abhyasos.app';
+const MARKET_LINK = 'market://details?id=com.abhyasos.prep';
 
 export const DEFAULT_UPDATE_ROUTER_CONFIG: UpdateRouterConfig = {
   globalOemRouterEnabled: false,
@@ -41,7 +41,7 @@ export const DEFAULT_UPDATE_ROUTER_CONFIG: UpdateRouterConfig = {
     xiaomi: { published: false, url: MARKET_LINK, packageName: 'com.xiaomi.mipicks' },
     samsung: {
       published: false,
-      url: 'https://galaxystore.samsung.com/detail/com.abhyasos.app',
+      url: 'https://galaxystore.samsung.com/detail/com.abhyasos.prep',
       packageName: 'com.sec.android.app.samsungapps',
     },
     oppo_realme_oneplus: {
@@ -51,7 +51,7 @@ export const DEFAULT_UPDATE_ROUTER_CONFIG: UpdateRouterConfig = {
     },
     indus: {
       published: false,
-      url: 'https://www.indusappstore.com/apps/com.abhyasos.app/',
+      url: 'https://www.indusappstore.com/apps/com.abhyasos.prep/',
       packageName: 'com.indus.appstore',
     },
   },

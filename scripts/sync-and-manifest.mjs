@@ -237,11 +237,11 @@ function buildManifestFiles() {
 const DEFAULT_UPDATE_ROUTER = {
   globalOemRouterEnabled: false,
   stores: {
-    vivo: { published: false, url: 'market://details?id=com.abhyasos.app', packageName: 'com.bbk.appstore' },
-    xiaomi: { published: false, url: 'market://details?id=com.abhyasos.app', packageName: 'com.xiaomi.mipicks' },
-    samsung: { published: false, url: 'https://galaxystore.samsung.com/detail/com.abhyasos.app', packageName: 'com.sec.android.app.samsungapps' },
-    oppo_realme_oneplus: { published: false, url: 'market://details?id=com.abhyasos.app', packageName: 'com.heytap.market' },
-    indus: { published: false, url: 'https://www.indusappstore.com/apps/com.abhyasos.app/', packageName: 'com.indus.appstore' },
+    vivo: { published: false, url: 'market://details?id=com.abhyasos.prep', packageName: 'com.bbk.appstore' },
+    xiaomi: { published: false, url: 'market://details?id=com.abhyasos.prep', packageName: 'com.xiaomi.mipicks' },
+    samsung: { published: false, url: 'https://galaxystore.samsung.com/detail/com.abhyasos.prep', packageName: 'com.sec.android.app.samsungapps' },
+    oppo_realme_oneplus: { published: false, url: 'market://details?id=com.abhyasos.prep', packageName: 'com.heytap.market' },
+    indus: { published: false, url: 'https://www.indusappstore.com/apps/com.abhyasos.prep/', packageName: 'com.indus.appstore' },
   },
 };
 

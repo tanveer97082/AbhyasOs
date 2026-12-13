@@ -966,7 +966,7 @@ function renderAdminCloudOtpPanelHtml(ctx: FirebaseUiContext): string {
       <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:6px;">
         <label style="font-size:12px;min-width:210px;"><input type="checkbox" data-oem-published="${escHtml(k)}" /> ${escHtml(oemLabels[k] || k)}</label>
         <input type="text" data-oem-pkg="${escHtml(k)}" class="fb-input" placeholder="Package (com.xxx)" style="width:190px;" />
-        <input type="text" data-oem-url="${escHtml(k)}" class="fb-input" placeholder="market://details?id=com.abhyasos.app" style="flex:1;min-width:220px;" />
+        <input type="text" data-oem-url="${escHtml(k)}" class="fb-input" placeholder="market://details?id=com.abhyasos.prep" style="flex:1;min-width:220px;" />
         <span class="fb-tag-pill" data-oem-status="${escHtml(k)}">🔒 Hidden (Draft)</span>
       </div>`
         )

@@ -3504,7 +3504,7 @@
     return {
       key: key,
       label: labels[key] || oem.storeName || 'App Store',
-      url: String(store.url || oem.deepLink || 'market://details?id=com.abhyasos.app'),
+      url: String(store.url || oem.deepLink || 'market://details?id=com.abhyasos.prep'),
       packageName: String(store.packageName || oem.storePackage || '')
     };
   }
@@ -6554,7 +6554,7 @@
                   <input type="text" data-admin-oem-pkg="${esc(o.k)}" value="${esc(s.packageName || o.pkg)}" placeholder="Package" style="${inputSm}" />
                   <input type="text" data-admin-oem-ver="${esc(o.k)}" value="${esc(s.latestVersion || '')}" placeholder="Latest Version (e.g. 2.4.0)" style="${inputSm}" />
                 </div>
-                <input type="text" data-admin-oem-url="${esc(o.k)}" value="${esc(s.url || 'market://details?id=com.abhyasos.app')}" placeholder="Store URL" style="${inputSm}width:100%;margin-top:5px;" />
+                <input type="text" data-admin-oem-url="${esc(o.k)}" value="${esc(s.url || 'market://details?id=com.abhyasos.prep')}" placeholder="Store URL" style="${inputSm}width:100%;margin-top:5px;" />
               </div>`;
             }).join('')}
           </div>

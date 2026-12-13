@@ -161,7 +161,7 @@ jobs:
             "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose --print-certs "$APK_FILE"
 
             BADGING="$("$ANDROID_HOME/build-tools/35.0.0/aapt2" dump badging "$APK_FILE")"
-            echo "$BADGING" | grep -q "package: name='com.abhyasos.app'"
+            echo "$BADGING" | grep -q "package: name='com.abhyasos.prep'"
             if echo "$BADGING" | grep -q "application-debuggable"; then
               echo "::error::Refusing to publish a debuggable release APK ($APK_FILE)."
               exit 1
@@ -213,7 +213,7 @@ jobs:
           tag_name: 'v${{ needs.build_native_android_apk.outputs.version_name }}-${{ github.run_number }}'
           name: 'AbhyasOS Android Release ${{ needs.build_native_android_apk.outputs.version_name }} IST (Build #${{ github.run_number }})'
           body: |
-            100% Native Android (Kotlin + Java + XML + Gradle) offline APK build for **AbhyasOS — Science & Entrance Operating System** (`com.abhyasos.app`), shipped as `AbhyasOS-v${{ needs.build_native_android_apk.outputs.version_name }}-android-universal-release.apk`.
+            100% Native Android (Kotlin + Java + XML + Gradle) offline APK build for **AbhyasOS — Science & Entrance Operating System** (`com.abhyasos.prep`), shipped as `AbhyasOS-v${{ needs.build_native_android_apk.outputs.version_name }}-android-universal-release.apk`.
             - All 7 Class 12 Bihar Board subjects (Biology, Physics, Chemistry, Mathematics, Hindi, English, and authentic Nastaliq RTL Urdu) with Hindi/English study medium, Hindi/Urdu toggle, 2011–2026 PYQs, and 63 full-length 70M/100M BSEB Model Sets (strict 35/70 & 50/100 choice rules).
             - Compact mobile-first Test Dashboard, Quick Revision Studio, Pure-White Print Optimizer Studio, Direct APK Sharing, and Live OTA Push Updates with instant reload.
             - Single universal APK for real phones only: `arm64-v8a` + `armeabi-v7a` together in one APK (no `x86`/`x86_64` emulator payloads, no per-ABI split APKs).

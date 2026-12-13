@@ -1426,7 +1426,7 @@ class MainActivity : AppCompatActivity() {
                 put("storeName", storeName)
                 put("storePackage", storePackage)
                 put("storeInstalled", storeInstalled(storePackage))
-                put("deepLink", "market://details?id=com.abhyasos.app")
+                put("deepLink", "market://details?id=com.abhyasos.prep")
             }.toString()
         }
 

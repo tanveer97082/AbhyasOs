@@ -64,7 +64,7 @@ android {
         ?: 1
 
     defaultConfig {
-        applicationId = "com.abhyasos.app"
+        applicationId = "com.abhyasos.prep"
         minSdk = 24
         targetSdk = 35
         versionCode = 100_000 + githubRunNumber

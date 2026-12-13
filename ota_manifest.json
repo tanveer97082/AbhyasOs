@@ -1,8 +1,8 @@
 {
   "appName": "AbhyasOS",
   "tagline": "Science & Entrance Operating System",
-  "bundleVersion": "2026.12.07-88",
-  "generatedAt": "2026-12-13T18:21:59Z",
+  "bundleVersion": "2026.12.07-89",
+  "generatedAt": "2026-12-13T18:33:02Z",
   "repo": "tanveer97082/AbhyasOs",
   "branch": "main",
   "fileCount": 101,
@@ -11,27 +11,27 @@
     "stores": {
       "vivo": {
         "published": false,
-        "url": "market://details?id=com.abhyasos.app",
+        "url": "market://details?id=com.abhyasos.prep",
         "packageName": "com.bbk.appstore"
       },
       "xiaomi": {
         "published": false,
-        "url": "market://details?id=com.abhyasos.app",
+        "url": "market://details?id=com.abhyasos.prep",
         "packageName": "com.xiaomi.mipicks"
       },
       "samsung": {
         "published": false,
-        "url": "https://galaxystore.samsung.com/detail/com.abhyasos.app",
+        "url": "https://galaxystore.samsung.com/detail/com.abhyasos.prep",
         "packageName": "com.sec.android.app.samsungapps"
       },
       "oppo_realme_oneplus": {
         "published": false,
-        "url": "market://details?id=com.abhyasos.app",
+        "url": "market://details?id=com.abhyasos.prep",
         "packageName": "com.heytap.market"
       },
       "indus": {
         "published": false,
-        "url": "https://www.indusappstore.com/apps/com.abhyasos.app/",
+        "url": "https://www.indusappstore.com/apps/com.abhyasos.prep/",
         "packageName": "com.indus.appstore"
       }
     }
@@ -640,8 +640,8 @@
     {
       "path": "portal/exam_portal.js",
       "sourcePath": "android/app/src/main/assets/portal/exam_portal.js",
-      "sha256": "9d08bc6f37d37aa9b189464bed6c8213b6ee6151b9e67c67f59db66649ba862f",
-      "size": 1166469
+      "sha256": "c3e186b8af734e8b5eba08ead4fcb37f886d73544315959bffbe9ec74dcfcc04",
+      "size": 1166471
     }
   ]
 }

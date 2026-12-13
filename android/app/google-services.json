@@ -7,17 +7,17 @@
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:376865469746:android:6698af910fb771c67c132b",
+        "mobilesdk_app_id": "1:376865469746:android:c40e14c6b3126b977c132b",
         "android_client_info": {
-          "package_name": "com.abhyasos.app"
+          "package_name": "com.abhyasos.prep"
         }
       },
       "oauth_client": [
         {
-          "client_id": "376865469746-5k4n8fu52frjphb2tggtcvdratspb9bv.apps.googleusercontent.com",
+          "client_id": "376865469746-3d0prm0ermqqqtur2mktmh28p9q6bnq2.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
-            "package_name": "com.abhyasos.app",
+            "package_name": "com.abhyasos.prep",
             "certificate_hash": "8d995844f42050fd1b7a855daa1391ae27cf5c51"
           }
         },

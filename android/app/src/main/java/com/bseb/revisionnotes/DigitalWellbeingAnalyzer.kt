@@ -95,7 +95,8 @@ object DigitalWellbeingAnalyzer {
         val pkg = packageName.lowercase()
         if (DISTRACTION_HINTS.any { pkg.contains(it) }) return Bucket.DISTRACTION
         if (STUDY_HINTS.any { pkg.contains(it) }) return Bucket.STUDY
-        if (category == ApplicationInfo.CATEGORY_EDUCATION) return Bucket.STUDY
+        // Note: ApplicationInfo has no CATEGORY_EDUCATION constant on Android;
+        // study classification above is package-name based.
         return Bucket.OTHER
     }
 

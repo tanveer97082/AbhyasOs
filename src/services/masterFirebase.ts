@@ -459,6 +459,45 @@ function cacheMasterProfile(profile: MasterUserProfile): void {
   }
 }
 
+function isPermissionDeniedError(err: unknown): boolean {
+  const code = String((err as { code?: string })?.code || '').toLowerCase();
+  const msg = err instanceof Error ? err.message : String(err || '');
+  return (
+    code === 'permission-denied' ||
+    code.endsWith('/permission-denied') ||
+    /missing or insufficient permissions/i.test(msg)
+  );
+}
+
+function buildUnverifiedFallbackProfile(
+  user: User,
+  defaults?: { district?: string; state?: string },
+): MasterUserProfile {
+  const cached = getCachedMasterProfile(user.uid);
+  const emailLower = (user.email || cached?.email || '').trim().toLowerCase().slice(0, 140);
+  const cleanName = (
+    cached?.name ||
+    user.displayName ||
+    emailLower.split('@')[0] ||
+    'Student'
+  )
+    .trim()
+    .slice(0, 64);
+  return {
+    uid: user.uid,
+    email: emailLower,
+    name: cleanName || 'Student',
+    district: (cached?.district || defaults?.district || 'Patna').trim().slice(0, 48),
+    state: (cached?.state || defaults?.state || 'Bihar').trim().slice(0, 48),
+    role: 'student',
+    personalFirebaseConfig: null,
+    storageMode: 'local_fallback',
+    topperStats: cached?.topperStats || { avgScore: 0, streakDays: 1, badgeUnlocked: false },
+    createdAt: cached?.createdAt ?? new Date().toISOString(),
+    updatedAt: new Date().toISOString(),
+  };
+}
+
 export async function ensureMasterUserProfile(
   user: User,
   defaults?: { district?: string; state?: string },
@@ -466,6 +505,20 @@ export async function ensureMasterUserProfile(
   if (!masterDb) {
     throw new Error('Master Firestore is unavailable.');
   }
+
+  // If the account was created via Email/Password or linked with a password provider,
+  // refresh the Auth user & ID token once in case emailVerified has already updated.
+  if (!user.emailVerified && (typeof navigator === 'undefined' || navigator.onLine !== false)) {
+    try {
+      await user.reload();
+      if (user.emailVerified) {
+        await user.getIdToken(true);
+      }
+    } catch {
+      // ignore offline / transient reload errors
+    }
+  }
+
   const userPath = `users/${user.uid}`;
   const ref = doc(masterDb, 'users', user.uid);
 
@@ -473,6 +526,11 @@ export async function ensureMasterUserProfile(
   try {
     existingSnap = await getDoc(ref);
   } catch (err) {
+    if (!user.emailVerified && isPermissionDeniedError(err)) {
+      const fallback = buildUnverifiedFallbackProfile(user, defaults);
+      cacheMasterProfile(fallback);
+      return { profile: fallback, createdNew: false };
+    }
     handleFirestoreError(err, OperationType.GET, userPath);
   }
 
@@ -550,6 +608,11 @@ export async function ensureMasterUserProfile(
   try {
     await setDoc(ref, newDoc);
   } catch (err) {
+    if (!user.emailVerified && isPermissionDeniedError(err)) {
+      const fallback = buildUnverifiedFallbackProfile(user, defaults);
+      cacheMasterProfile(fallback);
+      return { profile: fallback, createdNew: false };
+    }
     handleFirestoreError(err, OperationType.CREATE, userPath);
   }
 
@@ -619,6 +682,9 @@ export async function updateMasterUserLocation(
       updatedAt: serverTimestamp(),
     });
   } catch (err) {
+    if (!masterAuth?.currentUser?.emailVerified && isPermissionDeniedError(err)) {
+      return;
+    }
     handleFirestoreError(err, OperationType.UPDATE, userPath);
   }
   try {
@@ -660,6 +726,9 @@ export async function updateMasterTopperMilestone(
         updatedAt: serverTimestamp(),
       });
     } catch (err) {
+      if (!masterAuth?.currentUser?.emailVerified && isPermissionDeniedError(err)) {
+        return false;
+      }
       handleFirestoreError(err, OperationType.UPDATE, userPath);
     }
   }

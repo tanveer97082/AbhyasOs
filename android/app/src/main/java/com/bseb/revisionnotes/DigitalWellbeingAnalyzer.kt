@@ -30,7 +30,6 @@ object DigitalWellbeingAnalyzer {
 
     private val STUDY_EXACT = setOf(
         "com.abhyasos.prep",
-        "com.abhyasos.app",
         "com.bseb.revisionnotes",
         "com.google.android.calculator",
         "com.android.calculator2",

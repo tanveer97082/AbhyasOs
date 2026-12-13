@@ -29,6 +29,7 @@ body.theme-amoled {
   --card: #111318;
   --surface: #111318;
   --surface-subtle: #181b22;
+  --surface-2: #181b22;
   --ink: #f8fafc;
   --muted: #94a3b8;
   --border: #1e2430;
@@ -71,6 +72,7 @@ body.theme-light {
   --card: #ffffff;
   --surface: #ffffff;
   --surface-subtle: #f1f5f9;
+  --surface-2: #f1f5f9;
   --ink: #0f172a;
   --muted: #475569;
   --border: #e2e8f0;
@@ -110,6 +112,7 @@ body.theme-cyber {
   --card: #0d0d10;
   --surface: #0d0d10;
   --surface-subtle: #141419;
+  --surface-2: #141419;
   --ink: #ffffff;
   --muted: #d4d4d8;
   --border: #27272a;
@@ -149,6 +152,7 @@ body.theme-eye-shield {
   --card: #12100c;
   --surface: #12100c;
   --surface-subtle: #1a1712;
+  --surface-2: #1a1712;
   --ink: #f5efe6;
   --muted: #c9bda6;
   --border: #262118;
@@ -188,6 +192,7 @@ body.theme-editorial {
   --card: #ffffff;
   --surface: #ffffff;
   --surface-subtle: #f3efe8;
+  --surface-2: #f3efe8;
   --ink: #1c1917;
   --muted: #57534e;
   --border: #e7e5e4;
@@ -227,6 +232,7 @@ body.theme-sepia {
   --card: #fbf6ea;
   --surface: #fbf6ea;
   --surface-subtle: #ebe0c7;
+  --surface-2: #ebe0c7;
   --ink: #3b2f2f;
   --muted: #6b5748;
   --border: #dfd1b4;
@@ -267,6 +273,7 @@ body.theme-midnight {
   --card: #131c31;
   --surface: #131c31;
   --surface-subtle: #1b2742;
+  --surface-2: #1b2742;
   --ink: #f8fafc;
   --muted: #94a3b8;
   --border: #1e293b;

@@ -5691,7 +5691,7 @@
         ${portalAuthError ? `<div style="margin-bottom:10px;padding:9px 11px;border-radius:10px;background:rgba(220,38,38,0.10);border:1px solid rgba(220,38,38,0.35);color:#dc2626;font-size:12px;font-weight:700;">${esc(portalAuthError)}</div>` : ''}
         ${portalAuthNotice ? `<div style="margin-bottom:10px;padding:9px 11px;border-radius:10px;background:rgba(22,163,74,0.12);border:1px solid rgba(22,163,74,0.40);color:#16a34a;font-size:12px;font-weight:700;">${esc(portalAuthNotice)}</div>` : ''}
         ${authCfg.emailAuthEnabled !== false ? `
-        <div style="padding:12px;border-radius:12px;border:1px solid var(--border);background:var(--surface-2, rgba(148,163,184,0.06));margin-bottom:10px;">
+        <div style="padding:12px;border-radius:12px;border:1px solid var(--border);background:var(--bg-elevated, var(--surface-subtle));margin-bottom:10px;">
           <div style="font-weight:800;font-size:12.5px;color:var(--ink);margin-bottom:8px;">🔑 ${t('Email + Password Login', 'ईमेल + पासवर्ड लॉगिन')}</div>
           ${hasPwd ? `
             <div style="font-size:12px;color:#16a34a;font-weight:700;margin-bottom:8px;">✓ ${t('Email/Password Linked', 'ईमेल/पासवर्ड लिंक है')}</div>
@@ -5704,7 +5704,7 @@
           `}
         </div>` : ''}
         ${authCfg.phoneSmsEnabled !== false ? `
-        <div style="padding:12px;border-radius:12px;border:1px solid var(--border);background:var(--surface-2, rgba(148,163,184,0.06));margin-bottom:10px;">
+        <div style="padding:12px;border-radius:12px;border:1px solid var(--border);background:var(--bg-elevated, var(--surface-subtle));margin-bottom:10px;">
           <div style="font-weight:800;font-size:12.5px;color:var(--ink);margin-bottom:8px;">📱 ${t('Phone Verification', 'फ़ोन वेरिफ़िकेशन')}</div>
           ${hasPhone ? `
             <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
@@ -6163,7 +6163,7 @@
     } else if (portalAdminTab === 'users') {
       const vaultBox = portalAdminVault
         ? portalAdminVault.loading
-          ? `<div style="padding:10px;border-radius:10px;background:var(--surface-2, rgba(148,163,184,0.08));margin-bottom:10px;font-size:12px;">⏳ Loading student vault...</div>`
+          ? `<div style="padding:10px;border-radius:10px;background:var(--bg-elevated, var(--surface-subtle));margin-bottom:10px;font-size:12px;">⏳ Loading student vault...</div>`
           : `<div style="padding:12px;border-radius:12px;border:1.5px solid #2563EB;background:rgba(37,99,235,0.06);margin-bottom:10px;">
                <div style="font-weight:900;font-size:12.5px;color:var(--ink);margin-bottom:4px;">📊 Student Vault: ${esc(portalAdminVault.uid || '')}</div>
                <div style="font-size:12px;color:var(--muted);">XP: <b>${esc(String((portalAdminVault.summary && portalAdminVault.summary.xp) || 0))}</b> · Streak: <b>${esc(String((portalAdminVault.summary && portalAdminVault.summary.streak) || 0))}</b> · Chapters: <b>${esc(String(portalAdminVault.completedChaptersCount || 0))}</b> · Bookmarks: <b>${esc(String(portalAdminVault.bookmarksCount || 0))}</b> · Tests: <b>${esc(String((portalAdminVault.testHistory || []).length))}</b></div>
@@ -6298,7 +6298,7 @@
     } else if (portalAdminTab === 'tests') {
       const inputSm = 'width:100%;padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12px;';
       tabBody = `
-        <div style="padding:10px;border-radius:12px;border:1px solid var(--border);background:var(--surface-2, rgba(148,163,184,0.06));margin-bottom:10px;">
+        <div style="padding:10px;border-radius:12px;border:1px solid var(--border);background:var(--bg-elevated, var(--surface-subtle));margin-bottom:10px;">
           <div style="font-weight:900;font-size:12px;color:var(--ink);margin-bottom:6px;">🚀 ${t('Launch Live Mega Test', 'लाइव मेगा टेस्ट शुरू करें')}</div>
           <input type="text" id="adminLiveTestTitle" placeholder="${t('Title (e.g. Sunday All-Bihar Mega Test)', 'शीर्षक')}" style="${inputSm}margin-bottom:6px;" />
           <div style="display:flex;gap:6px;margin-bottom:6px;">
@@ -6597,7 +6597,7 @@
     } else {
       const inputSm = 'width:100%;padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12px;';
       tabBody = `
-        <div style="padding:10px;border-radius:12px;border:1px solid var(--border);background:var(--surface-2, rgba(148,163,184,0.06));margin-bottom:10px;">
+        <div style="padding:10px;border-radius:12px;border:1px solid var(--border);background:var(--bg-elevated, var(--surface-subtle));margin-bottom:10px;">
           <div style="font-weight:900;font-size:12px;color:var(--ink);margin-bottom:6px;">📢 ${t('Broadcast Announcement', 'सभी यूज़र्स को सूचना भेजें')}</div>
           <input type="text" id="adminBcTitle" placeholder="${t('Title', 'शीर्षक')}" style="${inputSm}margin-bottom:6px;" />
           <textarea id="adminBcMsg" rows="2" placeholder="${t('Message for all students...', 'संदेश...')}" style="${inputSm}margin-bottom:6px;resize:vertical;"></textarea>
@@ -7866,7 +7866,14 @@
     studentAvatar: portalStudentAvatar,
     studyMedium: studyMedium === 'en' ? 'en' : 'hi',
     enabledSubjects: ['biology', 'physics', 'chemistry', 'mathematics', 'english', 'hindi'],
-    themeMode: 'system',
+    themeMode: (function () {
+      try {
+        if (window.AndroidBridge && typeof window.AndroidBridge.getThemeMode === 'function') {
+          return normalizePortalThemeId(window.AndroidBridge.getThemeMode());
+        }
+      } catch (_e) {}
+      return 'abhyas-dark';
+    })(),
     dailyTargetGoal: targetDailyGoal || 10,
     cardsGoal: portalTargetPlan.cardsGoal || 5,
     chaptersGoal: portalTargetPlan.chaptersGoal || 1,
@@ -12895,7 +12902,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
     } else {
       body = `
         <div class="onboarding-title">🌱 ${obT('Your Lightweight Starter Goal', 'आपका हल्का स्टार्टर लक्ष्य')}</div>
-        <div class="onboarding-sub">${obT('Chhoti shuruaat, roz consistency. Theme abhi System Auto rahega (device dark/light ke hisaab se) — baad me Settings se badal sakte ho.', 'छोटी शुरुआत, रोज़ consistency। Theme अभी System Auto रहेगा — बाद में Settings से बदलें।')}</div>
+        <div class="onboarding-sub">${obT('Chhoti shuruaat, roz consistency. Theme AbhyasOS Obsidian Dark rahega — Settings se Studio Light ya koi bhi theme badal sakte ho.', 'छोटी शुरुआत, रोज़ consistency। Theme AbhyasOS Obsidian Dark रहेगा — Settings से Studio Light या अन्य थीम चुनें।')}</div>
         <div class="ob-slider-card">
           <div class="ob-slider-header">
             <span class="ob-slider-title">🎯 ${obT('Daily Practice Questions', 'दैनिक अभ्यास प्रश्न')}</span>
@@ -13406,8 +13413,13 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
     const finishPortalOnboarding = function () {
       portalOnboardingOpen = false;
       portalStudentAvatar = portalOnboardingDraft.studentAvatar || 'scholar';
-      portalOnboardingDraft.themeMode = 'system';
-      applyAppAppearance('system', '', true);
+      const chosenTheme = normalizePortalThemeId(
+        (portalOnboardingDraft.themeMode && portalOnboardingDraft.themeMode !== 'system')
+          ? portalOnboardingDraft.themeMode
+          : ((window.AndroidBridge && window.AndroidBridge.getThemeMode && window.AndroidBridge.getThemeMode()) || 'abhyas-dark')
+      );
+      portalOnboardingDraft.themeMode = chosenTheme;
+      applyAppAppearance(chosenTheme, '', true);
       targetDailyGoal = portalOnboardingDraft.dailyTargetGoal || 10;
       portalTargetPlan.questionsGoal = targetDailyGoal;
       portalTargetPlan.cardsGoal = portalOnboardingDraft.cardsGoal || 5;

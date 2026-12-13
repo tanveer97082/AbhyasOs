@@ -213,14 +213,17 @@ service cloud.firestore {
 
     // ==================== 1. MASTER USER DIRECTORY (PII ISOLATED) ====================
     match /users/{uid} {
-      allow get: if isVerified() && isValidId(uid) && (isOwner(uid) || isAdmin());
+      // Signed-in owner may read their own profile even before email_verified flips true
+      // (hybrid Email+Password & linked accounts); Admin access strictly requires isVerified().
+      allow get: if isSignedIn() && isValidId(uid) && (isOwner(uid) || isAdmin());
       allow list: if isVerified() && isAdmin();
 
-      allow create: if isVerified() &&
+      allow create: if isSignedIn() &&
         isValidId(uid) &&
         isOwner(uid) &&
         isValidUserDirectory(incoming()) &&
         incoming().uid == request.auth.uid &&
+        request.auth.token.email is string &&
         incoming().email.lower() == request.auth.token.email.lower() &&
         incoming().createdAt == request.time &&
         incoming().updatedAt == request.time &&
@@ -229,7 +232,7 @@ service cloud.firestore {
           (!isBootstrapAdmin() && incoming().role == 'student')
         );
 
-      allow update: if isVerified() &&
+      allow update: if isSignedIn() &&
         isValidId(uid) &&
         isValidUserDirectory(incoming()) &&
         incoming().uid == existing().uid &&
@@ -237,7 +240,7 @@ service cloud.firestore {
         incoming().createdAt == existing().createdAt &&
         incoming().updatedAt == request.time &&
         (
-          // Tier 1: Master Admin promotes/demotes role or milestone badge
+          // Tier 1: Master Admin promotes/demotes role or milestone badge (verified email required via isAdmin())
           (
             isAdmin() &&
             incoming().diff(existing()).affectedKeys().hasOnly(['role', 'district', 'state', 'topperStats', 'updatedAt'])
@@ -251,7 +254,7 @@ service cloud.firestore {
               'name', 'district', 'state', 'personalFirebaseConfig', 'storageMode', 'topperStats', 'updatedAt'
             ])
           ) ||
-          // Bootstrap Owner self-sync to admin role if previously created as student
+          // Bootstrap Owner self-sync to admin role if previously created as student (verified email required via isBootstrapAdmin())
           (
             isOwner(uid) &&
             isBootstrapAdmin() &&
@@ -263,14 +266,14 @@ service cloud.firestore {
       allow delete: if false;
     }
 
-    // ==================== 2. ZERO-PII TOPPER SHOWCASE ====================
-    // Cloud-managed WhatsApp OTP config: signed-in users may read (client-side
-    // OTP sending), only admins may write.
-    // Remote hybrid-auth flags: public read (onboarding before sign-in),
-    // admin-only write. Secrets never live here (webhook/cloud token elsewhere).
+    // ==================== 2. APP & SYSTEM CONFIGS ====================
+    // Remote hybrid-auth flags, update router, and view-as policy: single-doc get
+    // allowed for known public config IDs (onboarding before sign-in), admin-only write.
+    // Secrets never live here (tokens live in admin-only system_config).
     match /app_config/{configId} {
-      allow read: if true;
-      allow write: if isAdmin();
+      allow get: if isValidId(configId) && configId in ['auth_settings', 'update_router', 'view_as_policy'];
+      allow list: if false;
+      allow write: if isValidId(configId) && configId in ['auth_settings', 'update_router', 'view_as_policy'] && isAdmin();
     }
 
     match /system_config/{configId} {
@@ -279,32 +282,35 @@ service cloud.firestore {
 
     // Realtime uninstall-protection request queue.
     match /uninstall_requests/{uid} {
-      allow read, create, update: if isSignedIn() && (request.auth.uid == uid || isAdmin());
-      allow delete: if isAdmin();
+      allow read, create, update: if isSignedIn() && isValidId(uid) && (isOwner(uid) || isAdmin());
+      allow delete: if isValidId(uid) && isAdmin();
     }
 
     // Per-student live uninstall lock state (student listens, admin decides).
     match /users/{uid}/security_control/{docId} {
-      allow read: if isSignedIn() && (request.auth.uid == uid || isAdmin());
-      allow create, update: if isAdmin() ||
-        (isSignedIn() && request.auth.uid == uid &&
+      allow read: if isSignedIn() && isValidId(uid) && isValidId(docId) && (isOwner(uid) || isAdmin());
+      allow create, update: if isValidId(uid) && isValidId(docId) && (
+        isAdmin() ||
+        (isOwner(uid) &&
           request.resource.data.status != 'approved' &&
-          request.resource.data.status != 'admin_released');
-      allow delete: if isAdmin();
+          request.resource.data.status != 'admin_released')
+      );
+      allow delete: if isValidId(uid) && isValidId(docId) && isAdmin();
     }
 
     // Dynamic custom roles (Role & Permission Architect).
     match /custom_roles/{roleId} {
-      allow read: if isVerified() && callerUserExists();
-      allow write: if isAdmin();
+      allow read: if isSignedIn() && callerUserExists();
+      allow write: if isValidId(roleId) && isAdmin();
     }
 
+    // ==================== 3. ZERO-PII TOPPER SHOWCASE ====================
     match /topper_showcase/{uid} {
       // SEC-15: publicNotesConfig was REMOVED from this schema — showcase stays PII-free.
       // personalFirebaseConfig is readable ONLY by owner/admin (spec invariant #1).
       // Legacy docs that still carry publicNotesConfig remain owner/admin-readable only;
       // PII-free docs (new writes) stay publicly readable when badgeUnlocked.
-      allow get: if isVerified() && isValidId(uid) &&
+      allow get: if isSignedIn() && isValidId(uid) &&
         (
           isAdmin() ||
           isOwner(uid) ||
@@ -312,10 +318,7 @@ service cloud.firestore {
         );
       // List must be provable from query constraints (SEC-15): clients must query
       // where('badgeUnlocked','==',true) AND where('publicNotesConfig','==',null).
-      // NOTE: neither '!('publicNotesConfig' in resource.data)' nor
-      // .get('publicNotesConfig', null) == null is query-provable (both leaked
-      // legacy docs in emulator tests) — direct field access is required.
-      allow list: if isVerified() &&
+      allow list: if isSignedIn() &&
         (
           isAdmin() ||
           (resource.data.badgeUnlocked == true && resource.data.publicNotesConfig == null)
@@ -348,9 +351,9 @@ service cloud.firestore {
       allow delete: if isVerified() && isValidId(uid) && isAdmin();
     }
 
-    // ==================== 3. ZERO-PII MENTOR DISTRICT ROSTER ====================
+    // ==================== 4. ZERO-PII MENTOR DISTRICT ROSTER ====================
     match /district_roster/{uid} {
-      allow get: if isVerified() &&
+      allow get: if isSignedIn() &&
         isValidId(uid) &&
         (
           isOwner(uid) ||
@@ -364,7 +367,7 @@ service cloud.firestore {
           (isMentorUser() && resource.data.district == callerDistrict())
         );
 
-      allow create: if isVerified() &&
+      allow create: if isSignedIn() &&
         isValidId(uid) &&
         isValidDistrictRoster(incoming()) &&
         incoming().uid == uid &&
@@ -374,7 +377,7 @@ service cloud.firestore {
           (isOwner(uid) && incoming().role == callerRole() && incoming().district == callerDistrict())
         );
 
-      allow update: if isVerified() &&
+      allow update: if isSignedIn() &&
         isValidId(uid) &&
         isValidDistrictRoster(incoming()) &&
         incoming().uid == existing().uid &&
@@ -402,9 +405,9 @@ service cloud.firestore {
       allow delete: if isVerified() && isValidId(uid) && isAdmin();
     }
 
-    // ==================== 4. COMMUNITY LIVE EVENTS & BROADCASTS ====================
+    // ==================== 5. COMMUNITY LIVE EVENTS & BROADCASTS ====================
     match /community_config/{configId} {
-      allow get: if isVerified() &&
+      allow get: if isSignedIn() &&
         isValidId(configId) &&
         configId in ['active_live_event', 'broadcast_notice'];
 
@@ -430,12 +433,12 @@ service cloud.firestore {
         isAdmin();
     }
 
-    // ==================== 5. USER CRASH & GLITCH REPORTS (ADMIN TRIAGE ONLY) ====================
+    // ==================== 6. USER CRASH & GLITCH REPORTS (ADMIN TRIAGE ONLY) ====================
     match /crash_reports/{reportId} {
       allow get: if isVerified() && isValidId(reportId) && isAdmin();
       allow list: if isVerified() && isAdmin();
 
-      allow create: if isSignedIn();
+      allow create: if isSignedIn() && isValidId(reportId);
 
       allow update: if isVerified() &&
         isValidId(reportId) &&

@@ -59,7 +59,7 @@ export const DIRTY_DOZEN_CASES: DirtyDozenCase[] = [
     collection: '/users/{uid}',
     operation: 'get',
     expected: 'PERMISSION_DENIED',
-    ruleGuardPattern: /allow get:\s*if isVerified\(\) && isValidId\(uid\) && \(isOwner\(uid\) \|\| isAdmin\(\)\);/,
+    ruleGuardPattern: /allow get:\s*if isSignedIn\(\) && isValidId\(uid\) && \(isOwner\(uid\) \|\| isAdmin\(\)\);/,
   },
   {
     id: 6,

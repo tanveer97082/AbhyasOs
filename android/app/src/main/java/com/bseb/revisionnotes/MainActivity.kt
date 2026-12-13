@@ -1678,6 +1678,22 @@ class MainActivity : AppCompatActivity() {
         fun getGoogleAuthStateJson(): String = bridgeGetGoogleAuthState()
 
         @JavascriptInterface
+        fun getFirebaseIdToken(): String {
+            val cached = EncryptedAuthPrefs.getString(this@MainActivity, AppPreferences.KEY_GOOGLE_ID_TOKEN)
+            val expiryMs = EncryptedAuthPrefs.getLong(this@MainActivity, AppPreferences.KEY_GOOGLE_EXPIRY_MS)
+            if (cached.isNotBlank() && expiryMs > System.currentTimeMillis() + 60_000L) {
+                return cached
+            }
+            return runCatching {
+                kotlinx.coroutines.runBlocking(kotlinx.coroutines.Dispatchers.IO) {
+                    kotlinx.coroutines.withTimeoutOrNull(4_000L) {
+                        GoogleSignInManager.ensureFreshIdToken(this@MainActivity)
+                    }.orEmpty()
+                }
+            }.getOrDefault(cached)
+        }
+
+        @JavascriptInterface
         fun getQuestionOverridesJson(): String =
             com.bseb.revisionnotes.AdminPanelManager.getLocalQuestionOverridesJson(this@MainActivity)
 

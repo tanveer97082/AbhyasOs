@@ -125,6 +125,8 @@ console.log('users:');
   await check('#6 student listing all users denied', getDocs(collection(dbA, 'users')), false);
   await check('admin listing users allowed', getDocs(collection(admin1.firestore(), 'users')), true);
   await check('#4 unverified admin-email spoof list denied', getDocs(collection(unverifiedAdmin.firestore(), 'users')), false);
+  await check('unverified admin-email spoof cannot read another user doc', getDoc(doc(unverifiedAdmin.firestore(), 'users', 'studentA')), false);
+  await check('unverified email+password user can read own user doc', getDoc(doc(testEnv.authenticatedContext('studentA', { email: 'a@example.com', email_verified: false }).firestore(), 'users', 'studentA')), true);
   await check('unauthenticated get denied', getDoc(doc(unauth.firestore(), 'users', 'studentA')), false);
 
   const snap = await getDoc(doc(dbA, 'users', 'studentA'));

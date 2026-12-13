@@ -1397,7 +1397,7 @@ const state = {
   trackPickerExpanded: false,
   silentOtaSyncedOnce: false,
   onboardingOpen: !isOnboardingDone(),
-  onboardingStep: 1 as 1 | 2 | 3 | 4 | 5,
+  onboardingStep: 1 as 1 | 2 | 3,
   onboardingStepDir: 'next' as 'next' | 'prev',
   onboardingDraft: {
     studentName: initialSettings.studentName || '',
@@ -22393,7 +22393,7 @@ function renderOnboardingWizardModalHtml(): string {
   } else {
     stepContent = `
       <div class="onboarding-title">🌱 ${t('Your Lightweight Starter Goal', 'आपका हल्का स्टार्टर लक्ष्य')}</div>
-      <div class="onboarding-sub">${t('Chhoti shuruaat, roz consistency. Theme abhi System Auto rahega (device dark/light ke hisaab se) — baad me Settings se badal sakte ho.', 'छोटी शुरुआत, रोज़ consistency। Theme अभी System Auto रहेगा — बाद में Settings से बदलें।')}</div>
+      <div class="onboarding-sub">${t('Chhoti shuruaat, roz consistency. Theme AbhyasOS Obsidian Dark rahega — Settings se Studio Light ya koi bhi theme badal sakte ho.', 'छोटी शुरुआत, रोज़ consistency। Theme AbhyasOS Obsidian Dark रहेगा — Settings से Studio Light या अन्य थीम चुनें।')}</div>
       <div class="ob-slider-card">
         <div class="ob-tier-banner" id="obTierBanner">
           <span id="obTierLabel">${esc(tierLabel)}</span>
@@ -29811,7 +29811,7 @@ function bindEvents(): void {
     });
   });
 
-  // 5-Step First-Time Onboarding Wizard (Avatars + Medium + Subjects + Theme/Targets + Fast Offline AI Downloader)
+  // 3-Step First-Time Onboarding Wizard (Profile & Medium + Goal/Board/Class/Subjects + Daily Starter Target)
   document.getElementById('btnRelaunchOnboardingWizard')?.addEventListener('click', () => {
     state.settingsModalOpen = false;
     state.onboardingStep = 1;
@@ -29823,7 +29823,7 @@ function bindEvents(): void {
       studyMedium: state.settings.studyMedium,
       targetTrackId: state.activeTrackId,
       enabledSubjects: [...state.settings.enabledSubjects],
-      themeMode: 'system' as ThemeMode,
+      themeMode: (state.settings.themeMode || 'abhyas-dark') as ThemeMode,
       dailyTargetGoal: state.settings.dailyTargetGoal || 10,
       cardsGoal: state.targetPlan.cardsGoal || 5,
       chaptersGoal: state.targetPlan.chaptersGoal || 1,
@@ -29973,14 +29973,14 @@ function bindEvents(): void {
   document.getElementById('btnOnboardingPrev')?.addEventListener('click', () => {
     if (state.onboardingStep > 1) {
       state.onboardingStepDir = 'prev';
-      state.onboardingStep = (state.onboardingStep - 1) as 1 | 2 | 3 | 4 | 5;
+      state.onboardingStep = (state.onboardingStep - 1) as 1 | 2 | 3;
       renderApp();
     }
   });
   document.getElementById('btnOnboardingNext')?.addEventListener('click', () => {
     if (state.onboardingStep < 3) {
       state.onboardingStepDir = 'next';
-      state.onboardingStep = (state.onboardingStep + 1) as 1 | 2 | 3 | 4 | 5;
+      state.onboardingStep = (state.onboardingStep + 1) as 1 | 2 | 3;
       renderApp();
     }
   });
@@ -29999,7 +29999,12 @@ function bindEvents(): void {
     state.settings.studentAvatar = d.studentAvatar || 'scholar';
     state.settings.studyMedium = d.studyMedium;
     state.settings.enabledSubjects = enabled;
-    state.settings.themeMode = 'system';
+    state.settings.themeMode =
+      d.themeMode && d.themeMode !== 'system'
+        ? d.themeMode
+        : state.settings.themeMode && state.settings.themeMode !== 'system'
+          ? state.settings.themeMode
+          : 'abhyas-dark';
     state.settings.dailyTargetGoal = d.dailyTargetGoal;
     state.settings.aiModelTier = d.aiModelTier || 'lite';
     state.targetDailyGoal = d.dailyTargetGoal;

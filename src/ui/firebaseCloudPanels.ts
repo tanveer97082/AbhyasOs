@@ -66,6 +66,7 @@ export interface FirebaseUiContext {
   adminToast: string;
   adminCrashReports: CrashReportRecord[];
   uninstallRequests: Array<Record<string, unknown>>;
+  googleAuthEnabled?: boolean;
   adminCrashLoading: boolean;
   adminCrashError: string;
   adminCrashExpandedId: string;
@@ -385,9 +386,10 @@ export function renderFirebaseVaultSettingsCardHtml(ctx: FirebaseUiContext): str
         </div>
       `
           : `
+        ${ctx.googleAuthEnabled !== false ? `
         <button type="button" class="btn btn-primary" id="btnSettingsGoogleSignIn" style="width:100%;" ${ctx.authBusy ? 'disabled' : ''}>
           ☁️ ${ctx.authBusy ? escHtml(t(ctx.isEn, 'Signing in with Google...', 'Google से लॉगिन हो रहा है...')) : escHtml(t(ctx.isEn, 'Sign in with Google to Activate Personal Cloud Vault', 'पर्सनल क्लाउड वॉल्ट के लिए Google से साइन इन करें'))}
-        </button>
+        </button>` : `<p class="fb-cell-sub">☁️ ${escHtml(t(ctx.isEn, 'Google sign-in is currently disabled by admin — use Email sign-in above.', 'Google sign-in अभी admin द्वारा बंद है — Email से sign-in करें।'))}</p>`}
       `
       }
       ${ctx.vaultSyncToast ? `<div style="margin-top:6px;font-size:11.4px;font-weight:700;color:var(--brand);">${escHtml(ctx.vaultSyncToast)}</div>` : ''}

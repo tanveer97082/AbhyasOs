@@ -472,7 +472,7 @@ export function renderAdminDashboardModalHtml(ctx: FirebaseUiContext): string {
               🔒 ${escHtml(t(ctx.isEn, 'Uninstall Control', 'अनइंस्टॉल कंट्रोल'))}
             </button>
             <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'cloudotp' ? 'active' : ''}" data-admin-tab="cloudotp">
-              ☁️ ${escHtml(t(ctx.isEn, 'Cloud & OTP Config', 'Cloud & OTP Config'))}
+              🔐 ${escHtml(t(ctx.isEn, 'Auth & OTP Gateway', 'Auth & OTP Gateway'))}
             </button>
             <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'crashes' ? 'active' : ''}" data-admin-tab="crashes">
               🐞 ${escHtml(t(ctx.isEn, 'Crash & Glitch Reports', 'क्रैश व ग्लिच रिपोर्ट्स'))}
@@ -937,6 +937,23 @@ function renderAdminUninstallPanelHtml(ctx: FirebaseUiContext): string {
 function renderAdminCloudOtpPanelHtml(ctx: FirebaseUiContext): string {
   return `
     <div class="fb-modal-body">
+      <div class="fb-inline-ok" style="margin-bottom:8px;">🔐 ${escHtml(t(ctx.isEn, 'Auth & OTP Gateway — app_config/auth_settings live sync hota hai sab devices par, bina app update. WhatsApp OTP OFF = students ko sirf Google + Email dikhega.', 'Auth & OTP Gateway — live sync (app_config/auth_settings)।'))}</div>
+      <div class="fb-admin-module-grid">
+        <label style="font-size:12px;"><input type="checkbox" id="chkAuthWhatsappEnabled" /> ${escHtml(t(ctx.isEn, 'Enable WhatsApp OTP for Users (ON/OFF)', 'Users के लिए WhatsApp OTP चालू करें'))}</label>
+        <label style="font-size:12px;"><input type="checkbox" id="chkAuthEmailEnabled" checked /> ${escHtml(t(ctx.isEn, 'Email Auth Enabled', 'Email Auth चालू'))}</label>
+        <label style="font-size:12px;"><input type="checkbox" id="chkAuthGoogleEnabled" checked /> ${escHtml(t(ctx.isEn, 'Google Auth Enabled', 'Google Auth चालू'))}</label>
+        <label>${escHtml(t(ctx.isEn, 'WhatsApp Provider', 'WhatsApp Provider'))}<select id="selAuthWaProvider" class="fb-input" style="width:100%;"><option value="meta_cloud_api">Meta Cloud API</option><option value="webhook">Webhook (token server-side)</option></select></label>
+        <label>${escHtml(t(ctx.isEn, 'Phone Number ID', 'Phone Number ID'))}<input type="text" id="inpAuthWaPhoneId" class="fb-input" style="width:100%;" placeholder="WhatsApp Phone Number ID" /></label>
+        <label>${escHtml(t(ctx.isEn, 'OTP Template Name', 'Template Name'))}<input type="text" id="inpAuthWaTemplate" class="fb-input" style="width:100%;" placeholder="abhyasos_otp_verify" /></label>
+        <label>${escHtml(t(ctx.isEn, 'Webhook / Cloud Endpoint URL', 'Webhook URL'))}<input type="text" id="inpAuthWaWebhook" class="fb-input" style="width:100%;" placeholder="https://... Cloud Function / Apps Script" /></label>
+        <label>${escHtml(t(ctx.isEn, 'Test Phone (+91...)', 'Test नंबर'))}<input type="text" id="inpTestWaPhone" class="fb-input" style="width:100%;" placeholder="10-digit test number" /></label>
+      </div>
+      <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap;align-items:center;">
+        <button type="button" class="btn btn-primary btn-sm" id="btnSaveAuthSettings">💾 ${escHtml(t(ctx.isEn, 'Save Auth Settings', 'Auth Settings सहेजें'))}</button>
+        <button type="button" class="btn btn-sm" id="btnTestWhatsAppOtp">🧪 ${escHtml(t(ctx.isEn, 'Send Test WhatsApp OTP', 'Test WhatsApp OTP भेजें'))}</button>
+        <span id="authGatewayStatus" class="fb-cell-sub" role="status"></span>
+      </div>
+      <hr style="margin:14px 0;opacity:.25;" />
       <div class="fb-inline-ok" style="margin-bottom:8px;">☁️ ${escHtml(t(ctx.isEn, 'Config Firestore system_config/whatsapp_cloud me save hota hai (admin-only write). OFF/test mode me zero-cost Email OTP + wa.me deep-link fallback active rehta hai — dedicated cloud number par switch karne ke liye sirf yahan credentials bharo, code change nahi lagega.', 'Config Firestore में save होता है।'))}</div>
       <div class="fb-admin-module-grid">
         <label style="font-size:12px;"><input type="checkbox" id="chkCloudEnabled" /> ${escHtml(t(ctx.isEn, 'Enable WhatsApp Cloud API', 'WhatsApp Cloud API चालू करें'))}</label>

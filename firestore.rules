@@ -264,6 +264,13 @@ service cloud.firestore {
     // ==================== 2. ZERO-PII TOPPER SHOWCASE ====================
     // Cloud-managed WhatsApp OTP config: signed-in users may read (client-side
     // OTP sending), only admins may write.
+    // Remote hybrid-auth flags: public read (onboarding before sign-in),
+    // admin-only write. Secrets never live here (webhook/cloud token elsewhere).
+    match /app_config/{configId} {
+      allow read: if true;
+      allow write: if isVerified() && callerUserExists() && callerUserDoc().role == 'admin';
+    }
+
     match /system_config/{configId} {
       allow read: if isVerified() && callerUserExists();
       allow write: if isVerified() && callerUserExists() && callerUserDoc().role == 'admin';

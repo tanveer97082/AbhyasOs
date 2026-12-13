@@ -1468,6 +1468,7 @@ const state = {
     adminRoleFilter: 'all' as UserRole | 'all',
     adminUsers: [] as MasterUserProfile[],
     uninstallRequests: [] as Array<Record<string, unknown>>,
+    authSettings: null as import('./services/authConfigService').AuthSettings | null,
     adminPageIndex: 0,
     adminCursorStack: [null] as Array<QueryDocumentSnapshot<DocumentData> | null>,
     adminNextCursor: null as QueryDocumentSnapshot<DocumentData> | null,
@@ -10868,6 +10869,8 @@ function renderSettingsModalHtml(): string {
   const tierSizeMb = selectedTier === 'standard' ? 350 : 180;
   const tierShortLabel = selectedTier === 'standard' ? ui('Standard (~350 MB)', 'स्टैंडर्ड (~350 MB)') : ui('Ultra-Fast Lite (~180 MB)', 'अल्ट्रा-फ़ास्ट लाइट (~180 MB)');
   const shieldActiveNow = s.focusShieldEnabled || (s.focusShieldAutoTimer && state.focusTimer.running);
+  const authWhatsappEnabled = state.fb.authSettings?.whatsappOtpEnabled === true;
+  const authEmailEnabled = state.fb.authSettings ? state.fb.authSettings.emailAuthEnabled !== false : true;
   const wb = state.digitalWellbeingReport;
   const wbFmt = (ms: number) =>
     ms >= 3600000 ? `${(ms / 3600000).toFixed(1)}h` : `${Math.max(0, Math.round(ms / 60000))}m`;
@@ -10884,25 +10887,38 @@ function renderSettingsModalHtml(): string {
 
         ${state.settingsToastText ? `<div class="settings-toast">${esc(state.settingsToastText)}</div>` : ''}
 
-        <!-- Phone Verification: WhatsApp OTP (primary) + SMS/Email fallback -->
+        <!-- Account Verification: Email/Google by default; WhatsApp card only when admin enables it -->
         <div class="settings-card">
           <div class="settings-card-head">
-            <h3>📱 ${ui('Phone Verification (WhatsApp OTP)', 'फ़ोन सत्यापन (WhatsApp OTP)')}</h3>
+            <h3>🔐 ${ui('Account Verification', 'खाता सत्यापन')}</h3>
           </div>
-          <p style="font-size:11.5px;color:var(--muted);margin:4px 0 8px;">${ui('Instant 6-digit OTP on WhatsApp, with SMS/Email as fallback. Code expires in 10 minutes; 5 attempts max.', 'WhatsApp पर तुरंत 6-अंकों का OTP, SMS/Email फ़ॉलबैक के साथ। कोड 10 मिनट में समाप्त होगा; अधिकतम 5 प्रयास।')}</p>
-          <input type="tel" id="inpOtpPhone" class="fb-input" inputmode="tel" placeholder="${ui('Mobile number (10 digits)', 'मोबाइल नंबर (10 अंक)')}" style="width:100%;margin-bottom:8px;" />
+          <p style="font-size:11.5px;color:var(--muted);margin:4px 0 8px;">${ui('1-Tap Google (neeche vault card) ya Email OTP se verify karo — koi SIM nahi chahiye. WhatsApp OTP admin enable karega to yahan card dikhega.', 'Google ya Email OTP से सत्यापन करें — SIM नहीं चाहिए। WhatsApp OTP admin चालू करेगा तो यहाँ दिखेगा।')}</p>
+          ${authWhatsappEnabled ? `
+          <div style="display:flex;gap:8px;align-items:center;margin-bottom:8px;">
+            <span class="fb-input" style="width:54px;text-align:center;font-weight:800;">+91</span>
+            <input type="tel" id="inpOtpPhone" class="fb-input" inputmode="tel" placeholder="${ui('10-digit mobile number', '10-अंकों का मोबाइल नंबर')}" style="flex:1;" />
+          </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            <button type="button" class="btn btn-primary btn-sm" id="btnSendWhatsappOtp">💬 ${ui('Send OTP on WhatsApp', 'WhatsApp पर OTP भेजें')}</button>
-            <button type="button" class="btn btn-sm" id="btnSendSmsOtp">📩 ${ui('SMS / Email OTP', 'SMS / Email OTP')}</button>
+            <button type="button" class="btn btn-primary btn-sm" id="btnSendWhatsappOtp">💬 ${ui('Send WhatsApp OTP', 'WhatsApp OTP भेजें')}</button>
+            <button type="button" class="btn btn-sm" id="btnSendSmsOtp">📩 ${ui('SMS OTP (fallback)', 'SMS OTP (फ़ॉलबैक)')}</button>
+          </div>` : `<p class="fb-cell-sub" style="margin:2px 0 8px;">💬 ${ui('WhatsApp OTP abhi admin dwara band hai — Email/Google se verify karo.', 'WhatsApp OTP अभी admin द्वारा बंद है — Email/Google से सत्यापन करें।')}</p>`}
+          ${authEmailEnabled ? `
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;align-items:center;">
+            <input type="email" id="inpOtpEmail" class="fb-input" inputmode="email" placeholder="${ui('Email address', 'ईमेल पता')}" style="flex:1;min-width:180px;" />
+            <button type="button" class="btn btn-sm" id="btnSendEmailOtp">📧 ${ui('Send Email OTP', 'Email OTP भेजें')}</button>
+            <button type="button" class="btn btn-sm" id="btnResendEmailOtp">🔄 ${ui('Resend', 'पुनः भेजें')}</button>
+            <button type="button" class="btn btn-sm" id="btnForgotPassword">❓ ${ui('Forgot Password', 'पासवर्ड भूल गए')}</button>
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;align-items:center;">
-            <input type="text" id="inpOtpCode" class="fb-input" inputmode="numeric" maxlength="6" placeholder="######" style="width:130px;" />
-            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;align-items:center;width:100%;">
-              <input type="email" id="inpOtpEmail" class="fb-input" inputmode="email" placeholder="${ui('Email for OTP', 'OTP हेतु ईमेल')}" style="flex:1;min-width:180px;" />
-              <button type="button" class="btn btn-sm" id="btnSendEmailOtp">📧 ${ui('Send Email OTP', 'Email OTP भेजें')}</button>
-              <button type="button" class="btn btn-sm" id="btnVerifyEmailOtp">✓ ${ui('Verify Email', 'Email सत्यापित करें')}</button>
-            </div>
-            <button type="button" class="btn btn-sm" id="btnVerifyPhoneOtp">✓ ${ui('Verify OTP', 'OTP सत्यापित करें')}</button>
+            <input type="password" id="inpAuthPassword" class="fb-input" placeholder="${ui('Password', 'पासवर्ड')}" style="width:170px;" autocomplete="current-password" />
+            <button type="button" class="btn btn-sm" id="btnEmailPasswordSignIn">${ui('Sign In with Email', 'Email से Sign In')}</button>
+            <button type="button" class="btn btn-sm" id="btnEmailPasswordSignUp">${ui('Create Account', 'खाता बनाएँ')}</button>
+            <button type="button" class="btn btn-sm" id="btnResendVerification">✉️ ${ui('Resend Verification', 'Verification फिर भेजें')}</button>
+          </div>` : ''}
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;align-items:center;">
+            <input type="text" id="inpOtpCode" class="fb-input" inputmode="numeric" maxlength="10" placeholder="######" style="width:140px;" />
+            ${authWhatsappEnabled ? `<button type="button" class="btn btn-sm" id="btnVerifyPhoneOtp">✓ ${ui('Verify WhatsApp Code', 'WhatsApp कोड सत्यापित करें')}</button>` : ''}
+            <button type="button" class="btn btn-sm" id="btnVerifyEmailOtp">✓ ${ui('Verify Email Code', 'Email कोड सत्यापित करें')}</button>
           </div>
           <div id="otpVerifyStatus" style="font-size:11.5px;color:var(--muted);margin-top:6px;" role="status"></div>
         </div>
@@ -11786,6 +11802,20 @@ function renderUninstallReleasePopupHtml(): string {
       </div>
     </div>
   `;
+}
+
+let authSettingsListenerStarted = false;
+
+async function startAuthSettingsListener(): Promise<void> {
+  if (authSettingsListenerStarted) return;
+  authSettingsListenerStarted = true;
+  const svc = await import('./services/authConfigService');
+  svc.listenAuthSettings((settings) => {
+    const prevWhatsOn = state.fb.authSettings?.whatsappOtpEnabled === true;
+    state.fb.authSettings = settings;
+    const nowOn = settings.whatsappOtpEnabled === true;
+    if (prevWhatsOn !== nowOn) renderApp();
+  });
 }
 
 function openStudentProfileModal(): void {
@@ -18789,6 +18819,7 @@ function buildFirebaseUiCtx(): FirebaseUiContext {
     adminToast: state.fb.adminToast,
     adminCrashReports: state.fb.adminCrashReports,
     uninstallRequests: state.fb.uninstallRequests,
+    googleAuthEnabled: state.fb.authSettings ? state.fb.authSettings.googleAuthEnabled !== false : true,
     adminCrashLoading: state.fb.adminCrashLoading,
     adminCrashError: state.fb.adminCrashError,
     adminCrashExpandedId: state.fb.adminCrashExpandedId,
@@ -19376,6 +19407,7 @@ function bindFirebaseCloudEvents(): void {
     };
     refreshDigitalWellbeing();
     void startOwnUninstallLockListener();
+    void startAuthSettingsListener();
     if (state.focusWarmupOpen) renderApp();
   }
 
@@ -19665,6 +19697,110 @@ function bindFirebaseCloudEvents(): void {
       if (st) st.textContent = 'Save failed — admin sign-in/network check karo.';
     }
   });
+  // --- Auth & OTP Gateway (app_config/auth_settings, realtime) ---
+  const readAuthGatewayForm = () => ({
+    whatsappOtpEnabled:
+      (document.getElementById('chkAuthWhatsappEnabled') as HTMLInputElement | null)?.checked ??
+      false,
+    emailAuthEnabled:
+      (document.getElementById('chkAuthEmailEnabled') as HTMLInputElement | null)?.checked ??
+      true,
+    googleAuthEnabled:
+      (document.getElementById('chkAuthGoogleEnabled') as HTMLInputElement | null)?.checked ??
+      true,
+    whatsappProvider: (
+      (document.getElementById('selAuthWaProvider') as HTMLSelectElement | null)?.value ===
+      'webhook'
+        ? 'webhook'
+        : 'meta_cloud_api'
+    ) as 'meta_cloud_api' | 'webhook',
+    whatsappPhoneNumberId:
+      (document.getElementById('inpAuthWaPhoneId') as HTMLInputElement | null)?.value.trim() ||
+      '',
+    whatsappTemplateName:
+      (document.getElementById('inpAuthWaTemplate') as HTMLInputElement | null)?.value.trim() ||
+      'abhyasos_otp_verify',
+    whatsappWebhookUrl:
+      (document.getElementById('inpAuthWaWebhook') as HTMLInputElement | null)?.value.trim() ||
+      '',
+  });
+  document.getElementById('btnSaveAuthSettings')?.addEventListener('click', async () => {
+    const st = document.getElementById('authGatewayStatus');
+    try {
+      const svc = await import('./services/authConfigService');
+      await svc.saveAuthSettings(state.fb.profile, readAuthGatewayForm());
+      if (st) {
+        st.textContent =
+          '✓ Saved to app_config/auth_settings — sab student devices par live sync hoga (WhatsApp card auto show/hide).';
+      }
+    } catch {
+      if (st) st.textContent = 'Save failed — admin sign-in/network check karo.';
+    }
+  });
+  document.getElementById('btnTestWhatsAppOtp')?.addEventListener('click', async () => {
+    const st = document.getElementById('authGatewayStatus');
+    const phone =
+      (document.getElementById('inpTestWaPhone') as HTMLInputElement | null)?.value.trim() || '';
+    if (!st) return;
+    if (!phone) {
+      st.textContent = 'Test phone number dalo pehle.';
+      return;
+    }
+    const testCode = String(Math.floor(100000 + Math.random() * 900000));
+    const form = readAuthGatewayForm();
+    const authSvc = await import('./services/authConfigService');
+    const gateway = await authSvc.deliverWhatsAppOtpViaGateway(
+      { ...form, whatsappOtpEnabled: true },
+      phone,
+      testCode
+    );
+    if (gateway.ok) {
+      st.textContent = `✓ Test WhatsApp OTP bhej diya — code ${testCode}`;
+      return;
+    }
+    const otpSvc = await import('./services/otpVerificationService');
+    const cloud = await (await import('./services/otpService')).loadWhatsAppCloudConfig();
+    const cfg = cloud
+      ? {
+          enabled: true,
+          phoneNumberId: cloud.phoneNumberId,
+          accessToken: cloud.accessToken,
+          templateName: form.whatsappTemplateName || cloud.templateName,
+        }
+      : otpSvc.getWhatsAppCloudApiConfig();
+    const sent = await otpSvc.deliverViaWhatsAppCloudApi(phone, testCode, cfg);
+    st.textContent = sent.ok
+      ? `✓ Test OTP Cloud API se bhej diya — code ${testCode}`
+      : `✖ Test bhej nahi paye: ${gateway.reason || ''} ${sent.reason || ''} — wa.me fallback student UI me active rahega.`;
+  });
+  const authPhoneInput = document.getElementById('inpAuthWaPhoneId') as HTMLInputElement | null;
+  if (authPhoneInput && !authPhoneInput.dataset.loaded) {
+    authPhoneInput.dataset.loaded = '1';
+    void (async () => {
+      try {
+        const svc = await import('./services/authConfigService');
+        const cfg = await svc.loadAuthSettings();
+        const setChecked = (id: string, value: boolean) => {
+          const el = document.getElementById(id) as HTMLInputElement | null;
+          if (el) el.checked = value;
+        };
+        const setVal = (id: string, value: string) => {
+          const el = document.getElementById(id) as HTMLInputElement | null;
+          if (el) el.value = value;
+        };
+        setChecked('chkAuthWhatsappEnabled', cfg.whatsappOtpEnabled);
+        setChecked('chkAuthEmailEnabled', cfg.emailAuthEnabled);
+        setChecked('chkAuthGoogleEnabled', cfg.googleAuthEnabled);
+        setVal('inpAuthWaPhoneId', cfg.whatsappPhoneNumberId);
+        setVal('inpAuthWaTemplate', cfg.whatsappTemplateName);
+        setVal('inpAuthWaWebhook', cfg.whatsappWebhookUrl);
+        const providerEl = document.getElementById('selAuthWaProvider') as HTMLSelectElement | null;
+        if (providerEl) providerEl.value = cfg.whatsappProvider;
+      } catch {
+        // leave form at defaults — Email/Google defaults remain active
+      }
+    })();
+  }
   const cloudPhoneInput = document.getElementById('inpCloudPhoneNumberId') as HTMLInputElement | null;
   if (cloudPhoneInput && !cloudPhoneInput.dataset.loaded) {
     cloudPhoneInput.dataset.loaded = '1';
@@ -22242,6 +22378,38 @@ function bindEvents(): void {
       st.textContent = res.reason;
       return;
     }
+    // 60-second resend timer on the send button itself.
+    const waSendBtn = document.getElementById('btnSendWhatsappOtp') as HTMLButtonElement | null;
+    if (waSendBtn) {
+      let remaining = 60;
+      const originalLabel = waSendBtn.textContent;
+      waSendBtn.disabled = true;
+      waSendBtn.textContent = `⏳ Resend in ${remaining}s`;
+      const waTimer = window.setInterval(() => {
+        remaining -= 1;
+        if (remaining <= 0) {
+          window.clearInterval(waTimer);
+          waSendBtn.disabled = false;
+          waSendBtn.textContent = originalLabel;
+        } else {
+          waSendBtn.textContent = `⏳ Resend in ${remaining}s`;
+        }
+      }, 1000);
+    }
+    // Remote gateway first (webhook holds the Meta token server-side).
+    const authSvc = await import('./services/authConfigService');
+    const authSettingsNow = state.fb.authSettings ?? (await authSvc.loadAuthSettings());
+    if (authSettingsNow.whatsappOtpEnabled && authSettingsNow.whatsappProvider === 'webhook') {
+      const gatewaySent = await authSvc.deliverWhatsAppOtpViaGateway(
+        authSettingsNow,
+        otpPhoneValue(),
+        res.token
+      );
+      if (gatewaySent.ok) {
+        st.textContent = `💬 WhatsApp OTP bhej diya gaya — token ${res.token} enter karein (10 min valid).`;
+        return;
+      }
+    }
     // Future-ready: if the Admin enabled WhatsApp Cloud API, fire the
     // template message directly; otherwise zero-cost wa.me deep-link.
     let cfg = svc.getWhatsAppCloudApiConfig();
@@ -22319,6 +22487,88 @@ function bindEvents(): void {
     st.textContent = vr.ok
       ? `✓ Email verified: ${vr.phone}`
       : describeOtpVerifyFailure(vr);
+  });
+  const otpEmailValue = () =>
+    (document.getElementById('inpOtpEmail') as HTMLInputElement | null)?.value || '';
+  const issueEmailOtpToStatus = async () => {
+    const st = otpStatusEl();
+    if (!st) return;
+    const svc = await import('./services/otpVerificationService');
+    const res = await svc.issueEmailOtp(otpEmailValue());
+    if (!res.ok) {
+      st.textContent = res.reason;
+      return;
+    }
+    window.location.href = svc.buildEmailOtpLink(otpEmailValue(), res.code);
+    st.textContent = `📧 Email OTP ready — code ${res.code} enter karein (10 min valid).`;
+  };
+  document.getElementById('btnResendEmailOtp')?.addEventListener('click', () => {
+    void issueEmailOtpToStatus();
+  });
+  document.getElementById('btnForgotPassword')?.addEventListener('click', async () => {
+    const st = otpStatusEl();
+    if (!st) return;
+    const email = otpEmailValue().trim();
+    if (!email) {
+      st.textContent = 'Pehle email address dalo.';
+      return;
+    }
+    try {
+      const { masterAuth } = await import('./services/masterFirebase');
+      if (!masterAuth) throw new Error('auth unavailable');
+      const { sendPasswordResetEmail } = await import('firebase/auth');
+      await sendPasswordResetEmail(masterAuth, email);
+      st.textContent = `✓ Password reset email ${email} par bhej diya gaya.`;
+    } catch {
+      st.textContent = 'Password reset nahi ja paya — email check karke dobara try karo.';
+    }
+  });
+  const runEmailPasswordAuth = async (signUp: boolean) => {
+    const st = otpStatusEl();
+    if (!st) return;
+    const email = otpEmailValue().trim();
+    const password =
+      (document.getElementById('inpAuthPassword') as HTMLInputElement | null)?.value || '';
+    if (!email || password.length < 6) {
+      st.textContent = 'Valid email aur kam-se-kam 6 character ka password dalo.';
+      return;
+    }
+    try {
+      const { masterAuth } = await import('./services/masterFirebase');
+      if (!masterAuth) throw new Error('auth unavailable');
+      const fbAuth = await import('firebase/auth');
+      const cred = signUp
+        ? await fbAuth.createUserWithEmailAndPassword(masterAuth, email, password)
+        : await fbAuth.signInWithEmailAndPassword(masterAuth, email, password);
+      st.textContent = `✓ ${signUp ? 'Account ban gaya' : 'Signed in'}: ${cred.user.email || email}`;
+    } catch {
+      st.textContent = signUp
+        ? 'Sign-up fail — email/password check karo.'
+        : 'Sign-in fail — credentials ya network check karo.';
+    }
+  };
+  document.getElementById('btnEmailPasswordSignIn')?.addEventListener('click', () => {
+    void runEmailPasswordAuth(false);
+  });
+  document.getElementById('btnEmailPasswordSignUp')?.addEventListener('click', () => {
+    void runEmailPasswordAuth(true);
+  });
+  document.getElementById('btnResendVerification')?.addEventListener('click', async () => {
+    const st = otpStatusEl();
+    if (!st) return;
+    try {
+      const { masterAuth } = await import('./services/masterFirebase');
+      const currentUser = masterAuth?.currentUser;
+      if (currentUser) {
+        const { sendEmailVerification } = await import('firebase/auth');
+        await sendEmailVerification(currentUser);
+        st.textContent = `✓ Verification email ${currentUser.email || ''} par dobara bhej diya.`;
+        return;
+      }
+    } catch {
+      // fall through to email OTP resend below
+    }
+    void issueEmailOtpToStatus();
   });
   const profNameInput = document.getElementById('inputProfileStudentName') as HTMLInputElement | null;
   if (profNameInput) {

@@ -1507,6 +1507,8 @@ const state = {
     currentPage: number;
     zoom: number;
     nightMode: boolean;
+    fitWidth: boolean;
+    chromeVisible: boolean;
     loading: boolean;
     pageDataUrl: string;
     blobUrl: string;
@@ -13888,7 +13890,7 @@ function renderNativePdfPageIntoViewer(pageIndex: number, zoom: number): void {
   const bridge = getNativeBridge();
   if (!bridge || typeof bridge.renderEbookPdfPage !== 'function') return;
   const safePage = Math.max(0, Math.min(Math.max(0, viewer.pageCount - 1), pageIndex));
-  const safeZoom = Math.max(0.75, Math.min(2.25, Math.round(zoom * 100) / 100));
+  const safeZoom = Math.max(1, Math.min(3, Math.round(zoom * 100) / 100));
   viewer.currentPage = safePage;
   viewer.zoom = safeZoom;
   viewer.loading = true;
@@ -13944,6 +13946,8 @@ async function openInAppPdfViewer(ebookId: string, title: string, url: string): 
           currentPage: 0,
           zoom: 1,
           nightMode: isCurrentlyDark,
+          fitWidth: true,
+          chromeVisible: true,
           loading: true,
           pageDataUrl: '',
           blobUrl: '',
@@ -13975,6 +13979,8 @@ async function openInAppPdfViewer(ebookId: string, title: string, url: string): 
     currentPage: 0,
     zoom: 1,
     nightMode: isCurrentlyDark,
+          fitWidth: true,
+          chromeVisible: true,
     loading: Boolean(cleanUrl),
     pageDataUrl: '',
     blobUrl: '',
@@ -14019,21 +14025,22 @@ function renderInAppPdfModalHtml(): string {
 
   return `
     <div class="modal-backdrop inapp-pdf-backdrop" id="inAppPdfBackdrop" role="dialog" aria-modal="true" aria-label="${esc(v.title)}">
-      <div class="inapp-pdf-shell ${v.nightMode ? 'is-night' : ''}">
+      <div class="inapp-pdf-shell ${v.nightMode ? 'is-night' : ''} ${!v.chromeVisible ? 'pdf-chrome-hidden-shell' : ''}">
         <div class="inapp-pdf-topbar">
-          <div class="inapp-pdf-title-wrap">
-            <span class="inapp-pdf-ico">📘</span>
-            <span class="inapp-pdf-title">${esc(v.title)}</span>
-          </div>
+          <button type="button" class="inapp-pdf-back-btn" id="btnCloseInAppPdf" aria-label="${ui('Back', 'वापस')}">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 5L8 12L15 19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="inapp-pdf-title">${esc(v.title)}</div>
           <div class="inapp-pdf-top-actions">
-            <button type="button" class="btn btn-sm inapp-pdf-btn" id="btnPdfToggleNight" title="${ui('Toggle Night Reading Mode', 'नाइट रीडिंग मोड बदलें')}">
-              ${v.nightMode ? `☀️ ${ui('Day', 'डे')}` : `🌙 ${ui('Night', 'नाइट')}`}
-            </button>
-            <button type="button" class="btn btn-sm inapp-pdf-close" id="btnCloseInAppPdf" aria-label="${ui('Close PDF Viewer', 'PDF व्यूअर बंद करें')}">✕</button>
+            <div class="inapp-pdf-seg" role="group" aria-label="${ui('Day / Night', 'डे / नाइट')}">
+              <button type="button" class="inapp-pdf-seg-btn ${!v.nightMode ? 'active' : ''}" id="btnPdfDay">☀️ ${ui('Day', 'डे')}</button>
+              <button type="button" class="inapp-pdf-seg-btn ${v.nightMode ? 'active' : ''}" id="btnPdfNight">🌙 ${ui('Night', 'नाइट')}</button>
+            </div>
+            <button type="button" class="inapp-pdf-fit-btn ${v.fitWidth ? 'active' : ''}" id="btnPdfFitWidth" title="${ui('Fit Width', 'Fit Width')}">↔ ${ui('Fit Width', 'Fit Width')}</button>
           </div>
         </div>
 
-        <div class="inapp-pdf-stage ${v.nightMode ? 'is-night' : ''}">
+        <div class="inapp-pdf-stage ${v.nightMode ? 'is-night' : ''}" id="inAppPdfStage">
           ${
             v.error
               ? `<div class="inapp-pdf-state-card">
@@ -14048,7 +14055,7 @@ function renderInAppPdfModalHtml(): string {
                          src="${esc(v.pageDataUrl)}"
                          alt="${esc(v.title)} — ${ui('Page', 'पृष्ठ')} ${v.currentPage + 1}"
                          class="inapp-pdf-page-img ${v.nightMode && v.mode !== 'native' ? 'is-inverted' : ''}"
-                         style="width:${Math.round(v.zoom * 100)}%;"
+                         style="width:${v.fitWidth ? 100 : Math.round(v.zoom * 100)}%;"
                        />
                      </div>`
                 : v.loading
@@ -14057,32 +14064,38 @@ function renderInAppPdfModalHtml(): string {
                        src="${esc(iframeSrc)}"
                        title="${esc(v.title)}"
                        class="inapp-pdf-iframe ${v.nightMode ? 'is-inverted' : ''}"
-                       style="transform:scale(${v.zoom.toFixed(2)});transform-origin:top center;"
+                       style="${v.fitWidth ? '' : `transform:scale(${v.zoom.toFixed(2)});transform-origin:top center;`}"
                        sandbox="allow-scripts allow-same-origin allow-forms"
                      ></iframe>`
           }
         </div>
 
-        <div class="inapp-pdf-toolbar">
-          <div class="inapp-pdf-pager">
-            <button type="button" class="btn btn-sm inapp-pdf-btn" id="btnPdfPrevPage" ${v.mode === 'native' && v.currentPage <= 0 ? 'disabled' : ''}>◀</button>
-            <input
-              type="number"
-              id="inputPdfPageJump"
-              class="inapp-pdf-page-input"
-              min="1"
-              max="${Math.max(1, v.pageCount)}"
-              value="${v.currentPage + 1}"
-              aria-label="${ui('Jump to page', 'पेज नंबर')}"
-            />
-            <span class="inapp-pdf-page-total">/ ${v.mode === 'native' ? v.pageCount : 'PDF'}</span>
-            <button type="button" class="btn btn-sm inapp-pdf-btn" id="btnPdfNextPage" ${v.mode === 'native' && v.currentPage >= v.pageCount - 1 ? 'disabled' : ''}>▶</button>
-          </div>
-          <div class="inapp-pdf-zoom">
-            <button type="button" class="btn btn-sm inapp-pdf-btn" id="btnPdfZoomOut" aria-label="${ui('Zoom Out', 'ज़ूम कम करें')}">−</button>
-            <span class="inapp-pdf-zoom-val tabular-nums">${zoomPct}%</span>
-            <button type="button" class="btn btn-sm inapp-pdf-btn" id="btnPdfZoomIn" aria-label="${ui('Zoom In', 'ज़ूम बढ़ाएँ')}">+</button>
-          </div>
+        <div class="inapp-pdf-bottom-pill">
+          <button type="button" class="pdf-pill-btn" id="btnPdfPrevPage" ${v.mode === 'native' && v.currentPage <= 0 ? 'disabled' : ''} aria-label="${ui('Previous Page', 'पिछला पेज')}">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 5L8 12L15 19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button type="button" class="pdf-pill-page" id="btnPdfPageJumpBtn" title="${ui('Tap to jump to page', 'पेज पर जाएँ')}"><span class="tabular-nums">${ui('Page', 'पेज')} ${v.currentPage + 1} / ${v.mode === 'native' ? v.pageCount : 'PDF'}</span></button>
+          <input
+            type="number"
+            id="inputPdfPageJump"
+            class="inapp-pdf-page-input"
+            min="1"
+            max="${Math.max(1, v.pageCount)}"
+            value="${v.currentPage + 1}"
+            aria-label="${ui('Jump to page', 'पेज नंबर')}"
+          />
+          <input type="range" id="inputPdfPageScrub" class="pdf-scrub" min="1" max="${Math.max(1, v.pageCount)}" value="${v.currentPage + 1}" aria-label="${ui('Scrub pages', 'पेज स्क्रब करें')}" ${v.mode !== 'native' ? 'disabled' : ''} />
+          <button type="button" class="pdf-pill-btn" id="btnPdfNextPage" ${v.mode === 'native' && v.currentPage >= v.pageCount - 1 ? 'disabled' : ''} aria-label="${ui('Next Page', 'अगला पेज')}">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 5L16 12L9 19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <span class="pdf-pill-divider"></span>
+          <button type="button" class="pdf-pill-btn" id="btnPdfZoomOut" aria-label="${ui('Zoom Out', 'ज़ूम कम करें')}">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12H19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+          </button>
+          <button type="button" class="pdf-pill-zoomval tabular-nums" id="btnPdfZoomReset" title="${ui('Reset zoom to 100%', 'ज़ूम 100% रीसेट करें')}">${zoomPct}%</button>
+          <button type="button" class="pdf-pill-btn" id="btnPdfZoomIn" aria-label="${ui('Zoom In', 'ज़ूम बढ़ाएँ')}">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+          </button>
         </div>
       </div>
     </div>
@@ -23846,9 +23859,20 @@ function bindEvents(): void {
   document.getElementById('inAppPdfBackdrop')?.addEventListener('click', (ev) => {
     if (ev.target === ev.currentTarget) closeInAppPdfViewer();
   });
-  document.getElementById('btnPdfToggleNight')?.addEventListener('click', () => {
-    if (!state.inAppPdfViewer) return;
-    state.inAppPdfViewer.nightMode = !state.inAppPdfViewer.nightMode;
+  const setPdfNightMode = (night: boolean) => {
+    const v = state.inAppPdfViewer;
+    if (!v || v.nightMode === night) return;
+    v.nightMode = night;
+    if (v.mode === 'native') renderNativePdfPageIntoViewer(v.currentPage, v.zoom);
+    else renderApp();
+  };
+  document.getElementById('btnPdfDay')?.addEventListener('click', () => setPdfNightMode(false));
+  document.getElementById('btnPdfNight')?.addEventListener('click', () => setPdfNightMode(true));
+  document.getElementById('btnPdfFitWidth')?.addEventListener('click', () => {
+    const v = state.inAppPdfViewer;
+    if (!v) return;
+    v.fitWidth = !v.fitWidth;
+    if (v.fitWidth) v.zoom = 1;
     renderApp();
   });
   document.getElementById('btnPdfPrevPage')?.addEventListener('click', () => {
@@ -23885,7 +23909,8 @@ function bindEvents(): void {
   document.getElementById('btnPdfZoomOut')?.addEventListener('click', () => {
     const v = state.inAppPdfViewer;
     if (!v) return;
-    const nextZoom = Math.max(0.75, Math.round((v.zoom - 0.2) * 100) / 100);
+    const nextZoom = Math.max(1, Math.round((v.zoom - 0.25) * 100) / 100);
+    v.fitWidth = false;
     if (v.mode === 'native') {
       renderNativePdfPageIntoViewer(v.currentPage, nextZoom);
     } else {
@@ -23896,7 +23921,8 @@ function bindEvents(): void {
   document.getElementById('btnPdfZoomIn')?.addEventListener('click', () => {
     const v = state.inAppPdfViewer;
     if (!v) return;
-    const nextZoom = Math.min(2.25, Math.round((v.zoom + 0.2) * 100) / 100);
+    const nextZoom = Math.min(3, Math.round((v.zoom + 0.25) * 100) / 100);
+    v.fitWidth = false;
     if (v.mode === 'native') {
       renderNativePdfPageIntoViewer(v.currentPage, nextZoom);
     } else {
@@ -23904,6 +23930,84 @@ function bindEvents(): void {
       renderApp();
     }
   });
+  document.getElementById('btnPdfZoomReset')?.addEventListener('click', () => {
+    const v = state.inAppPdfViewer;
+    if (!v) return;
+    v.fitWidth = true;
+    if (v.mode === 'native') {
+      renderNativePdfPageIntoViewer(v.currentPage, 1);
+    } else {
+      v.zoom = 1;
+      renderApp();
+    }
+  });
+  document.getElementById('btnPdfPageJumpBtn')?.addEventListener('click', () => {
+    document.getElementById('inputPdfPageJump')?.focus();
+  });
+  document.getElementById('inputPdfPageScrub')?.addEventListener('change', (ev) => {
+    const v = state.inAppPdfViewer;
+    if (!v || v.mode !== 'native') return;
+    const target = Math.max(1, Number((ev.currentTarget as HTMLInputElement).value || 1)) - 1;
+    renderNativePdfPageIntoViewer(target, v.zoom);
+  });
+  // Immersive tap-to-hide + native 2-finger pinch zoom (100%-300%) on the stage.
+  const pdfStageEl = document.getElementById('inAppPdfStage');
+  if (pdfStageEl) {
+    let pinchStartDist = 0;
+    let pinchStartZoom = 1;
+    let touchStartTime = 0;
+    let touchMoved = false;
+    let lastTouchEndAt = 0;
+    const twoFingerDist = (touches: TouchList) =>
+      Math.hypot(touches[0].clientX - touches[1].clientX, touches[0].clientY - touches[1].clientY);
+    pdfStageEl.addEventListener(
+      'touchstart',
+      (ev) => {
+        touchMoved = false;
+        touchStartTime = Date.now();
+        const v = state.inAppPdfViewer;
+        if (v && ev.touches.length === 2) {
+          pinchStartDist = twoFingerDist(ev.touches);
+          pinchStartZoom = v.zoom;
+        }
+      },
+      { passive: true }
+    );
+    pdfStageEl.addEventListener(
+      'touchmove',
+      (ev) => {
+        touchMoved = true;
+        const v = state.inAppPdfViewer;
+        if (!v || ev.touches.length !== 2 || pinchStartDist <= 0) return;
+        const next = Math.max(1, Math.min(3, pinchStartZoom * (twoFingerDist(ev.touches) / pinchStartDist)));
+        if (Math.abs(next - v.zoom) > 0.01) {
+          v.zoom = Math.round(next * 100) / 100;
+          v.fitWidth = false;
+          const img = pdfStageEl.querySelector<HTMLImageElement>('.inapp-pdf-page-img');
+          if (img) img.style.width = `${Math.round(v.zoom * 100)}%`;
+          const zoomVal = document.querySelector('.pdf-pill-zoomval');
+          if (zoomVal) zoomVal.textContent = `${Math.round(v.zoom * 100)}%`;
+        }
+      },
+      { passive: true }
+    );
+    pdfStageEl.addEventListener('touchend', (ev) => {
+      lastTouchEndAt = Date.now();
+      const quickTap = Date.now() - touchStartTime < 300;
+      pinchStartDist = 0;
+      if (quickTap && !touchMoved && ev.touches.length === 0 && state.inAppPdfViewer) {
+        state.inAppPdfViewer.chromeVisible = !state.inAppPdfViewer.chromeVisible;
+        renderApp();
+      }
+    });
+    pdfStageEl.addEventListener('click', () => {
+      if (Date.now() - lastTouchEndAt < 500) return; // touchend already handled it
+      const v = state.inAppPdfViewer;
+      if (!v) return;
+      v.chromeVisible = !v.chromeVisible;
+      renderApp();
+    });
+  }
 
   document.getElementById('btnToggleFloatingAi')?.addEventListener('click', () => {
     openOrToggleFloatingAi(false);

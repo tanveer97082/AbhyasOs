@@ -12,6 +12,9 @@ import {
 import {
   getFirestore,
   initializeFirestore,
+  persistentLocalCache,
+  persistentMultipleTabManager,
+  memoryLocalCache,
   doc,
   getDoc,
   getDocFromServer,
@@ -20,6 +23,7 @@ import {
   serverTimestamp,
   CACHE_SIZE_UNLIMITED,
   type Firestore,
+  type FirestoreSettings,
   type Timestamp,
 } from 'firebase/firestore';
 import provisionedAppletConfig from '../../firebase-applet-config.json';
@@ -169,18 +173,37 @@ export function isMasterFirebaseConfigured(): boolean {
 }
 
 export function initResilientFirestore(app: FirebaseApp, databaseId?: string): Firestore {
-  const settings = {
-    experimentalForceLongPolling: true,
-    // Disk-persisted Firestore cache: offline launches read cached docs
-    // instead of hanging on network timeouts.
-    cacheSizeBytes: CACHE_SIZE_UNLIMITED,
+  const buildLocalCache = () => {
+    if (typeof window !== 'undefined' && typeof indexedDB !== 'undefined') {
+      try {
+        return persistentLocalCache({
+          tabManager: persistentMultipleTabManager(),
+          cacheSizeBytes: CACHE_SIZE_UNLIMITED,
+        });
+      } catch {
+        // Fallback when persistent cache is unsupported (e.g. private browsing)
+      }
+    }
+    return memoryLocalCache();
+  };
+
+  const settings: FirestoreSettings = {
+    experimentalAutoDetectLongPolling: true,
+    localCache: buildLocalCache(),
   };
   try {
     return databaseId
       ? initializeFirestore(app, settings, databaseId)
       : initializeFirestore(app, settings);
   } catch {
-    return databaseId ? getFirestore(app, databaseId) : getFirestore(app);
+    try {
+      const fallbackSettings: FirestoreSettings = { experimentalAutoDetectLongPolling: true };
+      return databaseId
+        ? initializeFirestore(app, fallbackSettings, databaseId)
+        : initializeFirestore(app, fallbackSettings);
+    } catch {
+      return databaseId ? getFirestore(app, databaseId) : getFirestore(app);
+    }
   }
 }
 

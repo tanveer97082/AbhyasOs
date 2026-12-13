@@ -1249,10 +1249,10 @@ export function buildLastHourA4PrintHtml(
       .replace(/</g, '&lt;')
       .replace(/>/g, '&gt;');
   const titleText = isUrdu
-    ? `${subjectLabel} — امتحان سے پہلے 1-صفحہ فوری فارمولا شیٹ (BSEB 2027)`
+    ? `${subjectLabel} — امتحان سے پہلے 1-صفحہ فوری فارمولا شیٹ (AbhyasOS)`
     : isEn
-      ? `${subjectLabel} — 1-Page Exam-Morning Last-Hour Formula & Key-Rules Sheet (BSEB 2027)`
-      : `${subjectLabel} — परीक्षा से 10 मिनट पहले 1-पेज फॉर्मूला व मुख्य नियम शीट (BSEB 2027)`;
+      ? `${subjectLabel} — 1-Page Exam-Morning Last-Hour Formula & Key-Rules Sheet (AbhyasOS)`
+      : `${subjectLabel} — परीक्षा से 10 मिनट पहले 1-पेज फॉर्मूला व मुख्य नियम शीट (AbhyasOS)`;
 
   return `<!DOCTYPE html>
 <html lang="${isUrdu ? 'ur' : isEn ? 'en' : 'hi'}" dir="${isUrdu ? 'rtl' : 'ltr'}">

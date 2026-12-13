@@ -175,7 +175,8 @@ internal fun MainActivity.filterSep2026OnwardNotices(rawJson: String): JSONArray
     }.getOrNull() ?: return out
 
     val relevanceTokens = listOf(
-        "2027", "2025–27", "2025-27", "inter", "intermediate", "class 12", "इंटर", "कक्षा 12",
+        "2026", "2027", "2028", "2025–27", "2025-27", "2026–28", "2026-28",
+        "inter", "intermediate", "class 12", "इंटर", "कक्षा 12",
         "sent-up", "सेंट-अप", "admit", "एडमिट", "model", "मॉडल", "practical", "प्रैक्टिकल",
         "registration", "पंजीयन", "परीक्षा फॉर्म", "timetable", "date sheet"
     )
@@ -268,10 +269,10 @@ internal fun MainActivity.maybePostNewNoticeNotification(notices: JSONArray) {
             val nm = getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
             val channel = NotificationChannel(
                 channelId,
-                "Official BSEB 2027 Notices",
+                "Official Board Notices",
                 NotificationManager.IMPORTANCE_DEFAULT
             ).apply {
-                description = "Verified Bihar Board Class 12 (2027 Exam) official circulars"
+                description = "Verified Bihar Board Class 12 official circulars"
             }
             nm.createNotificationChannel(channel)
         }
@@ -284,9 +285,9 @@ internal fun MainActivity.maybePostNewNoticeNotification(notices: JSONArray) {
 
         val isEn = AppPreferences.getStudyMedium(this) == StudyMedium.ENGLISH
         val title = if (isEn) {
-            "BSEB 2027 Official Notice (${newestUnnotified.optString("circularNo")})"
+            "AbhyasOS Official Notice (${newestUnnotified.optString("circularNo")})"
         } else {
-            "आधिकारिक BSEB 2027 सूचना (${newestUnnotified.optString("circularNo")})"
+            "आधिकारिक बोर्ड सूचना (${newestUnnotified.optString("circularNo")})"
         }
         val bodyText = if (isEn) {
             newestUnnotified.optString("titleEn").ifBlank { newestUnnotified.optString("titleHi") }
@@ -463,7 +464,7 @@ internal fun MainActivity.showOfficialBsebNoticesDrawer() {
         setTypeface(null, Typeface.BOLD)
     }
     val tvDrawerSub = TextView(this).apply {
-        text = if (isEn) "BSEB 2027 Official Circulars & System Releases" else "BSEB 2027 आधिकारिक परिपत्र व सिस्टम अपडेट्स"
+        text = if (isEn) "AbhyasOS · Official Circulars & System Releases" else "AbhyasOS · आधिकारिक परिपत्र व सिस्टम अपडेट्स"
         setTextColor(secondaryInk)
         setTextSize(TypedValue.COMPLEX_UNIT_SP, 11f)
     }
@@ -690,7 +691,7 @@ internal fun MainActivity.showOfficialBsebNoticesDrawer() {
                 listOf(
                     if (isEn) "👤 Dedicated Student Profile section with Target Board Score, Avatar, Lifetime Badges & Streak summary" else "👤 अलग विद्यार्थी प्रोफ़ाइल सेक्शन: लक्ष्य बोर्ड स्कोर, अवतार, बैज व स्ट्रीक",
                     if (isEn) "⚡ Ultra-Fast Lite On-Device AI Model (~180 MB) + Standard (~350 MB) downloader right inside Setup Wizard" else "⚡ सेटअप विज़ार्ड में अल्ट्रा-फ़ास्ट लाइट AI मॉडल (~180 MB) और स्टैंडर्ड (~350 MB) डाउनलोडर",
-                    if (isEn) "📌 Native Android Home Screen BSEB 2027 Exam Countdown Widget with live Days/Hours/Mins & 3-Step Target" else "📌 Android होम स्क्रीन BSEB 2027 काउंटडाउन विजेट (दिन/घंटे/मिनट व 3-स्टेप लक्ष्य)",
+                    if (isEn) "📌 Native Android Home Screen AbhyasOS Exam Countdown Widget with live Days/Hours/Mins & 3-Step Target" else "📌 Android होम स्क्रीन AbhyasOS काउंटडाउन विजेट (दिन/घंटे/मिनट व 3-स्टेप लक्ष्य)",
                     if (isEn) "🛡️ Focus Shield: Instagram Reels & YouTube Shorts Blocker + 1-Tap Quick Settings Control Panel Tile" else "🛡️ फोकस शील्ड: Instagram Reels व YouTube Shorts ब्लॉकर + क्विक सेटिंग्स टाइल"
                 )
             ),
@@ -891,7 +892,7 @@ internal fun MainActivity.showOfficialBsebNoticesDrawer() {
         }
         if (shown == 0) {
             listLayout.addView(TextView(hostActivity).apply {
-                text = if (isEn) "No official BSEB 2027 circulars in this category yet." else "इस श्रेणी में अभी कोई आधिकारिक BSEB 2027 परिपत्र नहीं है।"
+                text = if (isEn) "No official board circulars in this category yet." else "इस श्रेणी में अभी कोई आधिकारिक बोर्ड परिपत्र नहीं है।"
                 setTextColor(secondaryInk)
                 setTextSize(TypedValue.COMPLEX_UNIT_SP, 12.5f)
                 setPadding((8 * dp).roundToInt(), (16 * dp).roundToInt(), (8 * dp).roundToInt(), (16 * dp).roundToInt())

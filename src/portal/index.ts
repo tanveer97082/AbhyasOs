@@ -23,10 +23,13 @@ import {
 } from '../utils/bsebBlueprint';
 import { BIHAR_DISTRICTS } from '../utils/biharDistricts';
 import {
-  BSEB_2027_TIMETABLE,
+  getAvailableExamYears,
+  resolveActiveExamYear,
+  getExamTimetableForSession,
+  getActiveExamCalendar,
   computeExamCountdown,
   autoGradeSubjectiveAnswer,
-} from '../data/bseb2027Data';
+} from '../data/examCalendarData';
 import {
   evaluateBsebChoiceRule,
   scheduleSpacedCard,
@@ -58,7 +61,10 @@ export interface PortalSharedDeps {
   seededShuffle: typeof seededShuffle;
   hashStr: typeof hashStr;
   BIHAR_DISTRICTS: typeof BIHAR_DISTRICTS;
-  BSEB_2027_TIMETABLE: typeof BSEB_2027_TIMETABLE;
+  getAvailableExamYears: typeof getAvailableExamYears;
+  resolveActiveExamYear: typeof resolveActiveExamYear;
+  getExamTimetableForSession: typeof getExamTimetableForSession;
+  getActiveExamCalendar: typeof getActiveExamCalendar;
   computeExamCountdown: typeof computeExamCountdown;
   autoGradeSubjectiveAnswer: typeof autoGradeSubjectiveAnswer;
   evaluateBsebChoiceRule: typeof evaluateBsebChoiceRule;
@@ -88,7 +94,10 @@ const sharedDeps: PortalSharedDeps = {
   seededShuffle,
   hashStr,
   BIHAR_DISTRICTS,
-  BSEB_2027_TIMETABLE,
+  getAvailableExamYears,
+  resolveActiveExamYear,
+  getExamTimetableForSession,
+  getActiveExamCalendar,
   computeExamCountdown,
   autoGradeSubjectiveAnswer,
   evaluateBsebChoiceRule,

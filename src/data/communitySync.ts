@@ -513,7 +513,7 @@ export async function fetchLeaderboardRemote(
         id: `top_${d.id}`,
         rank: 0,
         device_uuid: d.id,
-        student_name: String(x.name || 'BSEB Topper'),
+        student_name: String(x.name || 'AbhyasOS Topper'),
         district: String(x.district || 'Patna'),
         subject_id: 'all',
         mode_tag: `xp:0:0:0:${streak}`,

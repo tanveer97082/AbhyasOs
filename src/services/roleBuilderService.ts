@@ -21,7 +21,7 @@ import {
   setDoc,
   updateDoc,
 } from 'firebase/firestore';
-import { masterDb, type MasterUserProfile } from './masterFirebase';
+import { masterAuth, masterDb, type MasterUserProfile } from './masterFirebase';
 
 export const PERMISSION_KEYS = [
   'canManageUsers',
@@ -167,23 +167,49 @@ export async function listCustomRoles(): Promise<CustomRoleDoc[]> {
 export function listenCustomRoles(
   callback: (roles: CustomRoleDoc[]) => void
 ): () => void {
-  if (!masterDb) {
+  if (!masterDb || !masterAuth?.currentUser) {
     callback([]);
     return () => undefined;
   }
-  return onSnapshot(
-    collection(masterDb, 'custom_roles'),
-    (snap) => {
-      callback(
-        snap.docs.map((d) =>
-          normalizeCustomRole(d.id, d.data() as Record<string, unknown>)
-        )
-      );
-    },
-    () => {
-      callback([]);
+
+  let unsubSnap: (() => void) | null = null;
+  let onlineHandler: (() => void) | null = null;
+  let disposed = false;
+
+  const attach = () => {
+    if (disposed || !masterDb || !masterAuth?.currentUser) return;
+    unsubSnap = onSnapshot(
+      collection(masterDb, 'custom_roles'),
+      (snap) => {
+        callback(
+          snap.docs.map((d) =>
+            normalizeCustomRole(d.id, d.data() as Record<string, unknown>)
+          )
+        );
+      },
+      () => {
+        callback([]);
+      }
+    );
+  };
+
+  if (typeof window !== 'undefined' && typeof navigator !== 'undefined' && navigator.onLine === false) {
+    onlineHandler = () => {
+      onlineHandler = null;
+      attach();
+    };
+    window.addEventListener('online', onlineHandler, { once: true });
+  } else {
+    attach();
+  }
+
+  return () => {
+    disposed = true;
+    if (onlineHandler && typeof window !== 'undefined') {
+      window.removeEventListener('online', onlineHandler);
     }
-  );
+    if (unsubSnap) unsubSnap();
+  };
 }
 
 export interface CreateCustomRoleInput {

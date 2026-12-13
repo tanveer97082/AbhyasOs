@@ -9,7 +9,7 @@
 // and replayed synchronously on offline launches.
 
 import { doc, getDoc, onSnapshot, serverTimestamp, setDoc } from 'firebase/firestore';
-import { masterDb, type MasterUserProfile } from './masterFirebase';
+import { masterAuth, masterDb, type MasterUserProfile } from './masterFirebase';
 
 export type OemStoreKey = 'vivo' | 'xiaomi' | 'samsung' | 'oppo_realme_oneplus' | 'indus';
 
@@ -117,7 +117,7 @@ function routerDocRef() {
 
 export async function loadUpdateRouterConfig(): Promise<UpdateRouterConfig> {
   const cached = readCachedUpdateRouter();
-  if (!masterDb) {
+  if (!masterDb || (typeof navigator !== 'undefined' && navigator.onLine === false)) {
     return cached ?? normalizeUpdateRouterConfig(null);
   }
   try {
@@ -137,24 +137,50 @@ export function listenUpdateRouterConfig(
 ): () => void {
   const cached = readCachedUpdateRouter();
   if (cached) callback(cached);
-  if (!masterDb) {
+  if (!masterDb || !masterAuth?.currentUser) {
     if (!cached) callback(normalizeUpdateRouterConfig(null));
     return () => undefined;
   }
-  return onSnapshot(
-    routerDocRef(),
-    (snap) => {
-      const fresh = normalizeUpdateRouterConfig(
-        snap.exists() ? (snap.data() as Record<string, unknown>) : null
-      );
-      writeCachedUpdateRouter(fresh);
-      callback(fresh);
-    },
-    () => {
-      const offline = readCachedUpdateRouter();
-      if (offline) callback(offline);
+
+  let unsubSnap: (() => void) | null = null;
+  let onlineHandler: (() => void) | null = null;
+  let disposed = false;
+
+  const attach = () => {
+    if (disposed || !masterDb || !masterAuth?.currentUser) return;
+    unsubSnap = onSnapshot(
+      routerDocRef(),
+      (snap) => {
+        const fresh = normalizeUpdateRouterConfig(
+          snap.exists() ? (snap.data() as Record<string, unknown>) : null
+        );
+        writeCachedUpdateRouter(fresh);
+        callback(fresh);
+      },
+      () => {
+        const offline = readCachedUpdateRouter();
+        if (offline) callback(offline);
+      }
+    );
+  };
+
+  if (typeof window !== 'undefined' && typeof navigator !== 'undefined' && navigator.onLine === false) {
+    onlineHandler = () => {
+      onlineHandler = null;
+      attach();
+    };
+    window.addEventListener('online', onlineHandler, { once: true });
+  } else {
+    attach();
+  }
+
+  return () => {
+    disposed = true;
+    if (onlineHandler && typeof window !== 'undefined') {
+      window.removeEventListener('online', onlineHandler);
     }
-  );
+    if (unsubSnap) unsubSnap();
+  };
 }
 
 /** Admin-only save (mirrored by firestore.rules `app_config` admin write). */

@@ -46,7 +46,7 @@ export interface CrashReportRecord {
 }
 
 const LOCAL_QUEUE_KEY = 'bseb_saarthi_pending_crash_queue_v1';
-const APP_VERSION_FALLBACK = 'v4.5-saarthi';
+const APP_VERSION_FALLBACK = 'v4.5-abhyasos';
 
 /**
  * Pending crash queue is encrypted at rest (SEC-21).
@@ -431,7 +431,7 @@ export async function submitCrashReportToMasterVault(params: {
     return {
       ok: true,
       reportId,
-      message: 'Crash & glitch report sent to Admin Dashboard. Thank you for helping improve BSEB Saarthi!',
+      message: 'Crash & glitch report sent to Admin Dashboard. Thank you for helping improve AbhyasOS!',
     };
   } catch (err) {
     try {

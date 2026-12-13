@@ -42,15 +42,15 @@ import java.util.function.Consumer;
 import java.util.function.IntConsumer;
 
 /**
- * Handles three A4 PDF pipelines for BSEB Saarthi:
- * 1. Silent direct A4 PDF download into Downloads/BSEB_Topper_Studio/ (NO system print dialog)
+ * Handles three A4 PDF pipelines for AbhyasOS:
+ * 1. Silent direct A4 PDF download into Downloads/AbhyasOS/ (NO system print dialog)
  * 2. Silent A4 PDF generation + direct FileProvider share sheet (application/pdf)
  * 3. Optional Android System Print dialog via PrintManager
  */
 public final class PdfExportHelper {
 
     private static final String TAG = "PdfExportHelper";
-    private static final String DOWNLOADS_SUBFOLDER = "BSEB_Topper_Studio";
+    private static final String DOWNLOADS_SUBFOLDER = "AbhyasOS";
     private static final long PRINT_JOB_POLL_INTERVAL_MS = 1000L;
     private static final int A4_PORTRAIT_W_PT = 595;
     private static final int A4_PORTRAIT_H_PT = 842;
@@ -136,8 +136,8 @@ public final class PdfExportHelper {
                             Intent shareIntent = new Intent(Intent.ACTION_SEND);
                             shareIntent.setType("application/pdf");
                             shareIntent.putExtra(Intent.EXTRA_STREAM, uri);
-                            shareIntent.putExtra(Intent.EXTRA_SUBJECT, safeFile.replace(".pdf", "") + " — BSEB Saarthi");
-                            shareIntent.putExtra(Intent.EXTRA_TEXT, "Bihar Board Class 12 A4 Study Notes PDF — generated with BSEB Saarthi.");
+                            shareIntent.putExtra(Intent.EXTRA_SUBJECT, safeFile.replace(".pdf", "") + " — AbhyasOS");
+                            shareIntent.putExtra(Intent.EXTRA_TEXT, "Science & Entrance A4 Study Notes PDF — generated with AbhyasOS.");
                             shareIntent.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
                             activity.startActivity(Intent.createChooser(shareIntent, "Share Notes PDF"));
                         } catch (Exception ex) {
@@ -442,7 +442,7 @@ public final class PdfExportHelper {
     }
 
     private static String sanitizePdfFileName(String raw) {
-        String name = (raw == null || raw.trim().isEmpty()) ? "BSEB_Topper_Studio_Notes_A4.pdf" : raw.trim();
+        String name = (raw == null || raw.trim().isEmpty()) ? "AbhyasOS_Notes_A4.pdf" : raw.trim();
         name = name.replace("\u0000", "").replaceAll("[/\\\\]+", "_");
         // Keep Unicode letters/digits (Devanagari + Urdu-Arabic chapter titles survive),
         // only strip path separators, control chars and shell-hostile punctuation.
@@ -455,7 +455,7 @@ public final class PdfExportHelper {
             name = name.substring(0, 96);
         }
         if (name.isEmpty() || name.equalsIgnoreCase(".pdf")) {
-            name = "BSEB_Topper_Studio_Notes_A4";
+            name = "AbhyasOS_Notes_A4";
         }
         if (!name.toLowerCase(java.util.Locale.US).endsWith(".pdf")) {
             name = name + ".pdf";
@@ -514,7 +514,7 @@ public final class PdfExportHelper {
             ACTIVE_PRINTS.put(webView, request);
         }
 
-        String safeJob = jobName == null || jobName.trim().isEmpty() ? "BSEB_Topper_Studio_A4" : jobName;
+        String safeJob = jobName == null || jobName.trim().isEmpty() ? "AbhyasOS_A4" : jobName;
         if (!webView.getSettings().getJavaScriptEnabled()) {
             launchAndroidPrintJob(activity, webView, safeJob, isLandscape, request, 1);
             return;

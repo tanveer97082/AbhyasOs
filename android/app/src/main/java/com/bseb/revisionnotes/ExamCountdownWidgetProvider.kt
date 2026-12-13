@@ -16,10 +16,10 @@ import java.util.TimeZone
 
 /**
  * Native Android Home Screen Widget displaying:
- * - Live BSEB Class 12 Exam 2027 Countdown (Days · Hours · Mins)
- * - Next upcoming subject exam date from the 2027 Board schedule
+ * - Live AbhyasOS Exam Countdown (Days · Hours · Mins) with dynamic multi-year schedule (2026, 2027, 2028+)
+ * - Next upcoming subject exam date from the active Board schedule
  * - Today's 3-Step Target progress (X/3) and Target Board Score
- * Tapping anywhere on the widget launches BSEB Topper Studio immediately.
+ * Tapping anywhere on the widget launches AbhyasOS immediately.
  */
 class ExamCountdownWidgetProvider : AppWidgetProvider() {
 
@@ -41,6 +41,12 @@ class ExamCountdownWidgetProvider : AppWidgetProvider() {
     companion object {
         private val IST_TZ: TimeZone = TimeZone.getTimeZone("Asia/Kolkata")
 
+        private data class SubjectMeta(
+            val subjectId: String,
+            val labelEn: String,
+            val labelHi: String
+        )
+
         private data class ExamDateSlot(
             val subjectId: String,
             val labelEn: String,
@@ -51,15 +57,62 @@ class ExamCountdownWidgetProvider : AppWidgetProvider() {
             val dateText: String
         )
 
-        private val EXAM_2027_SCHEDULE = listOf(
-            ExamDateSlot("biology", "Biology", "जीव विज्ञान", 2027, Calendar.FEBRUARY, 1, "1 Feb 2027"),
-            ExamDateSlot("mathematics", "Mathematics", "गणित", 2027, Calendar.FEBRUARY, 2, "2 Feb 2027"),
-            ExamDateSlot("physics", "Physics", "भौतिकी", 2027, Calendar.FEBRUARY, 3, "3 Feb 2027"),
-            ExamDateSlot("english", "English", "अंग्रेज़ी", 2027, Calendar.FEBRUARY, 4, "4 Feb 2027"),
-            ExamDateSlot("chemistry", "Chemistry", "रसायन विज्ञान", 2027, Calendar.FEBRUARY, 5, "5 Feb 2027"),
-            ExamDateSlot("hindi", "Hindi", "हिंदी", 2027, Calendar.FEBRUARY, 6, "6 Feb 2027"),
-            ExamDateSlot("urdu", "Urdu", "उर्दू", 2027, Calendar.FEBRUARY, 6, "6 Feb 2027")
+        private val SUBJECT_ORDER = listOf(
+            SubjectMeta("biology", "Biology", "जीव विज्ञान"),
+            SubjectMeta("mathematics", "Mathematics", "गणित"),
+            SubjectMeta("physics", "Physics", "भौतिकी"),
+            SubjectMeta("english", "English", "अंग्रेज़ी"),
+            SubjectMeta("chemistry", "Chemistry", "रसायन विज्ञान"),
+            SubjectMeta("hindi", "Hindi", "हिंदी"),
+            SubjectMeta("urdu", "Urdu", "उर्दू")
         )
+
+        private val VERIFIED_FEB_DAYS = mapOf(
+            2026 to listOf(2, 3, 4, 5, 6, 9, 10),
+            2027 to listOf(2, 3, 4, 5, 6, 8, 9)
+        )
+
+        private fun computeFebExamDays(year: Int): List<Int> {
+            VERIFIED_FEB_DAYS[year]?.let { return it }
+            val days = mutableListOf<Int>()
+            val cal = Calendar.getInstance(IST_TZ)
+            var d = 2
+            while (days.size < SUBJECT_ORDER.size && d <= 28) {
+                cal.set(year, Calendar.FEBRUARY, d, 9, 30, 0)
+                if (cal.get(Calendar.DAY_OF_WEEK) != Calendar.SUNDAY) {
+                    days.add(d)
+                }
+                d++
+            }
+            return days
+        }
+
+        private fun buildScheduleForYear(year: Int): List<ExamDateSlot> {
+            val days = computeFebExamDays(year)
+            return SUBJECT_ORDER.mapIndexed { idx, meta ->
+                val day = days.getOrElse(idx) { 2 + idx }
+                ExamDateSlot(
+                    subjectId = meta.subjectId,
+                    labelEn = meta.labelEn,
+                    labelHi = meta.labelHi,
+                    year = year,
+                    monthZeroBased = Calendar.FEBRUARY,
+                    day = day,
+                    dateText = "$day Feb $year"
+                )
+            }
+        }
+
+        private fun resolveActiveExamYear(nowMs: Long): Int {
+            val cal = Calendar.getInstance(IST_TZ).apply { timeInMillis = nowMs }
+            var candidate = cal.get(Calendar.YEAR).coerceAtLeast(2026)
+            val schedule = buildScheduleForYear(candidate)
+            val hasUpcoming = schedule.any { examStartMillis(it) > nowMs }
+            if (!hasUpcoming) {
+                candidate += 1
+            }
+            return candidate
+        }
 
         private fun examStartMillis(slot: ExamDateSlot): Long {
             return Calendar.getInstance(IST_TZ).apply {
@@ -97,13 +150,15 @@ class ExamCountdownWidgetProvider : AppWidgetProvider() {
             val isEn = AppPreferences.getStudyMedium(context) == StudyMedium.ENGLISH
             val enabledSubs = AppPreferences.getEnabledSubjects(context)
             val nowMs = System.currentTimeMillis()
+            val activeYear = resolveActiveExamYear(nowMs)
+            val yearSchedule = buildScheduleForYear(activeYear)
 
             val savedSubId = AppPreferences.getWidgetSubjectId(context).lowercase(Locale.US)
             val savedExamDate = AppPreferences.getWidgetExamDate(context)
-            val activeSlots = EXAM_2027_SCHEDULE.filter { it.subjectId in enabledSubs }
-                .ifEmpty { EXAM_2027_SCHEDULE }
+            val activeSlots = yearSchedule.filter { it.subjectId in enabledSubs }
+                .ifEmpty { yearSchedule }
             val overriddenSlot = if (savedSubId.isNotBlank()) {
-                EXAM_2027_SCHEDULE.firstOrNull { it.subjectId == savedSubId }
+                yearSchedule.firstOrNull { it.subjectId == savedSubId }
             } else {
                 null
             }
@@ -128,7 +183,7 @@ class ExamCountdownWidgetProvider : AppWidgetProvider() {
             val views = RemoteViews(context.packageName, R.layout.widget_exam_countdown)
             views.setTextViewText(
                 R.id.tvWidgetTitle,
-                if (isEn) "BSEB Class 12 · Exam 2027" else "बिहार बोर्ड कक्षा 12 · परीक्षा 2027"
+                if (isEn) "AbhyasOS · Exam $activeYear" else "AbhyasOS · परीक्षा $activeYear"
             )
             views.setTextViewText(
                 R.id.tvWidgetTargetBadge,
@@ -145,7 +200,7 @@ class ExamCountdownWidgetProvider : AppWidgetProvider() {
                     val dateShown = savedExamDate.ifBlank { nextSlot.dateText }
                     if (isEn) "Next: $subLabel · $dateShown" else "अगला: $subLabel · $dateShown"
                 } else {
-                    if (isEn) "All 2027 Board Exams Completed 🎉" else "सभी 2027 बोर्ड परीक्षाएँ पूर्ण 🎉"
+                    if (isEn) "All $activeYear Board Exams Completed 🎉" else "सभी $activeYear बोर्ड परीक्षाएँ पूर्ण 🎉"
                 }
             )
             views.setTextViewText(

@@ -815,7 +815,7 @@ internal fun MainActivity.setupNotesNavigationAndUtilities() {
         binding.notesUnitsBrowser.btnUnitsQuickNotices,
         binding.ebooksSubpageView.btnEbooksQuickNotices
     ).forEach { btn ->
-        setSafeClickListener(btn, "Open Official BSEB 2027 Notices") {
+        setSafeClickListener(btn, "Open Official Board Notices") {
             showOfficialBsebNoticesDrawer()
         }
     }

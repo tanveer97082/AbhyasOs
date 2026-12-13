@@ -236,7 +236,7 @@ internal fun SettingsActivity.setupFocusShieldAndWidgetCard() {
             if (pinned) {
                 Toast.makeText(
                     this,
-                    if (isEn) "📌 Confirm on your Home Screen to place the BSEB 2027 Widget!"
+                    if (isEn) "📌 Confirm on your Home Screen to place the AbhyasOS Widget!"
                     else "📌 विजेट जोड़ने के लिए होम स्क्रीन पर पुष्टि करें!",
                     Toast.LENGTH_LONG
                 ).show()
@@ -244,8 +244,8 @@ internal fun SettingsActivity.setupFocusShieldAndWidgetCard() {
                 MaterialAlertDialogBuilder(this)
                     .setTitle(if (isEn) "Add Countdown Widget" else "काउंटडाउन विजेट जोड़ें")
                     .setMessage(
-                        if (isEn) "Long-press an empty space on your Home Screen → tap 'Widgets' → select 'BSEB Saarthi' → drag 'BSEB 2027 Exam Countdown' onto your screen."
-                        else "होम स्क्रीन पर खाली जगह को देर तक दबाएँ → 'Widgets' चुनें → 'BSEB Saarthi' से 'BSEB 2027 Exam Countdown' रखें।"
+                        if (isEn) "Long-press an empty space on your Home Screen → tap 'Widgets' → select 'AbhyasOS' → drag 'AbhyasOS Exam Countdown' onto your screen."
+                        else "होम स्क्रीन पर खाली जगह को देर तक दबाएँ → 'Widgets' चुनें → 'AbhyasOS' से 'AbhyasOS Exam Countdown' रखें।"
                     )
                     .setPositiveButton("OK", null)
                     .show()

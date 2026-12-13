@@ -231,7 +231,7 @@ internal fun SettingsActivity.showMasterOwnerControlPanel() {
             val m = etBcMsg.text?.toString()?.trim().orEmpty()
             if (t.isBlank() && m.isBlank()) return@setOnClickListener
             lifecycleScope.launch {
-                val res = FirebaseCommunityStore.publishBroadcastNotice(hostActivity, t.ifBlank { "BSEB Saarthi Notice" }, m, true)
+                val res = FirebaseCommunityStore.publishBroadcastNotice(hostActivity, t.ifBlank { "AbhyasOS Notice" }, m, true)
                 Toast.makeText(
                     hostActivity,
                     if (res.isSuccess) "📢 Broadcast sent to all dashboards!" else "Failed: ${res.exceptionOrNull()?.message}",

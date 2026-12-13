@@ -15,7 +15,7 @@
 // admin-only `system_config/whatsapp_cloud` document (otpService).
 
 import { doc, getDoc, onSnapshot, serverTimestamp, setDoc } from 'firebase/firestore';
-import { masterDb, type MasterUserProfile } from './masterFirebase';
+import { masterAuth, masterDb, type MasterUserProfile } from './masterFirebase';
 
 export type WhatsAppProvider = 'meta_cloud_api' | 'webhook';
 
@@ -87,7 +87,9 @@ function authSettingsRef() {
  */
 export async function loadAuthSettings(): Promise<AuthSettings> {
   const cached = readCachedAuthSettings();
-  if (!masterDb) return cached ?? { ...DEFAULT_AUTH_SETTINGS };
+  if (!masterDb || (typeof navigator !== 'undefined' && navigator.onLine === false)) {
+    return cached ?? { ...DEFAULT_AUTH_SETTINGS };
+  }
   try {
     const snap = await getDoc(authSettingsRef());
     const fresh = normalizeAuthSettings(
@@ -103,6 +105,7 @@ export async function loadAuthSettings(): Promise<AuthSettings> {
 /**
  * Realtime listener: replays the cached settings synchronously first (so
  * offline launches never hang), then fires again on every Admin change.
+ * Only opens a live Watch stream once authenticated and online.
  * Returns the unsubscribe function.
  */
 export function listenAuthSettings(
@@ -110,22 +113,48 @@ export function listenAuthSettings(
 ): () => void {
   const cached = readCachedAuthSettings();
   callback(cached ?? { ...DEFAULT_AUTH_SETTINGS });
-  if (!masterDb) {
+  if (!masterDb || !masterAuth?.currentUser) {
     return () => undefined;
   }
-  return onSnapshot(
-    authSettingsRef(),
-    (snap) => {
-      const fresh = normalizeAuthSettings(
-        snap.exists() ? (snap.data() as Record<string, unknown>) : null
-      );
-      writeCachedAuthSettings(fresh);
-      callback(fresh);
-    },
-    () => {
-      callback(readCachedAuthSettings() ?? { ...DEFAULT_AUTH_SETTINGS });
+
+  let unsubSnap: (() => void) | null = null;
+  let onlineHandler: (() => void) | null = null;
+  let disposed = false;
+
+  const attach = () => {
+    if (disposed || !masterDb || !masterAuth?.currentUser) return;
+    unsubSnap = onSnapshot(
+      authSettingsRef(),
+      (snap) => {
+        const fresh = normalizeAuthSettings(
+          snap.exists() ? (snap.data() as Record<string, unknown>) : null
+        );
+        writeCachedAuthSettings(fresh);
+        callback(fresh);
+      },
+      () => {
+        callback(readCachedAuthSettings() ?? { ...DEFAULT_AUTH_SETTINGS });
+      }
+    );
+  };
+
+  if (typeof window !== 'undefined' && typeof navigator !== 'undefined' && navigator.onLine === false) {
+    onlineHandler = () => {
+      onlineHandler = null;
+      attach();
+    };
+    window.addEventListener('online', onlineHandler, { once: true });
+  } else {
+    attach();
+  }
+
+  return () => {
+    disposed = true;
+    if (onlineHandler && typeof window !== 'undefined') {
+      window.removeEventListener('online', onlineHandler);
     }
-  );
+    if (unsubSnap) unsubSnap();
+  };
 }
 
 /** Save hybrid-auth settings (admin-only; mirrored by Firestore rules). */

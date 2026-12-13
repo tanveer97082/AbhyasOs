@@ -442,14 +442,11 @@
     "Khagaria",
     "Arwal"
   ];
-  const BSEB_2027_TIMETABLE = [
+  const SUBJECT_CALENDAR_ORDER = [
     {
       subjectId: "biology",
       labelHi: "जीव विज्ञान",
       labelEn: "Biology",
-      examIso: "2027-02-02T09:30:00+05:30",
-      dateLabelHi: "2 फरवरी 2027 · 09:30 AM",
-      dateLabelEn: "Feb 2, 2027 · 09:30 AM",
       shiftHi: "प्रथम पाली (70M + 30M)",
       shiftEn: "1st Sitting (70M + 30M)",
       code: "119"
@@ -458,9 +455,6 @@
       subjectId: "mathematics",
       labelHi: "गणित",
       labelEn: "Mathematics",
-      examIso: "2027-02-03T09:30:00+05:30",
-      dateLabelHi: "3 फरवरी 2027 · 09:30 AM",
-      dateLabelEn: "Feb 3, 2027 · 09:30 AM",
       shiftHi: "प्रथम पाली (100M)",
       shiftEn: "1st Sitting (100M)",
       code: "121"
@@ -469,9 +463,6 @@
       subjectId: "physics",
       labelHi: "भौतिकी",
       labelEn: "Physics",
-      examIso: "2027-02-04T09:30:00+05:30",
-      dateLabelHi: "4 फरवरी 2027 · 09:30 AM",
-      dateLabelEn: "Feb 4, 2027 · 09:30 AM",
       shiftHi: "प्रथम पाली (70M + 30M)",
       shiftEn: "1st Sitting (70M + 30M)",
       code: "117"
@@ -480,9 +471,6 @@
       subjectId: "english",
       labelHi: "अंग्रेजी",
       labelEn: "English",
-      examIso: "2027-02-05T09:30:00+05:30",
-      dateLabelHi: "5 फरवरी 2027 · 09:30 AM",
-      dateLabelEn: "Feb 5, 2027 · 09:30 AM",
       shiftHi: "प्रथम पाली (100M)",
       shiftEn: "1st Sitting (100M)",
       code: "105"
@@ -491,9 +479,6 @@
       subjectId: "chemistry",
       labelHi: "रसायन विज्ञान",
       labelEn: "Chemistry",
-      examIso: "2027-02-06T09:30:00+05:30",
-      dateLabelHi: "6 फरवरी 2027 · 09:30 AM",
-      dateLabelEn: "Feb 6, 2027 · 09:30 AM",
       shiftHi: "प्रथम पाली (70M + 30M)",
       shiftEn: "1st Sitting (70M + 30M)",
       code: "118"
@@ -502,9 +487,6 @@
       subjectId: "hindi",
       labelHi: "हिंदी",
       labelEn: "Hindi",
-      examIso: "2027-02-08T09:30:00+05:30",
-      dateLabelHi: "8 फरवरी 2027 · 09:30 AM",
-      dateLabelEn: "Feb 8, 2027 · 09:30 AM",
       shiftHi: "प्रथम पाली (100M)",
       shiftEn: "1st Sitting (100M)",
       code: "106"
@@ -513,17 +495,106 @@
       subjectId: "urdu",
       labelHi: "उर्दू",
       labelEn: "Urdu",
-      examIso: "2027-02-09T09:30:00+05:30",
-      dateLabelHi: "9 फरवरी 2027 · 09:30 AM",
-      dateLabelEn: "Feb 9, 2027 · 09:30 AM",
       shiftHi: "प्रथम पाली (100M)",
       shiftEn: "1st Sitting (100M)",
       code: "107"
     }
   ];
-  function computeExamCountdown(examIso) {
+  const VERIFIED_FEB_DAYS_BY_YEAR = {
+    2026: [2, 3, 4, 5, 6, 9, 10],
+    // Feb 8, 2026 was Sunday
+    2027: [2, 3, 4, 5, 6, 8, 9]
+    // Feb 7, 2027 is Sunday
+  };
+  const MIN_SUPPORTED_EXAM_YEAR = 2026;
+  const MAX_SUPPORTED_EXAM_YEAR = 2099;
+  function normalizeSessionYear(year) {
+    const n = Math.trunc(Number(year));
+    if (!Number.isFinite(n)) return MIN_SUPPORTED_EXAM_YEAR;
+    return Math.max(MIN_SUPPORTED_EXAM_YEAR, Math.min(MAX_SUPPORTED_EXAM_YEAR, n));
+  }
+  function computeFebExamDays(year) {
+    const verified = VERIFIED_FEB_DAYS_BY_YEAR[year];
+    if (verified && verified.length === SUBJECT_CALENDAR_ORDER.length) {
+      return verified;
+    }
+    const days = [];
+    let day = 2;
+    while (days.length < SUBJECT_CALENDAR_ORDER.length && day <= 28) {
+      const weekday = new Date(Date.UTC(year, 1, day)).getUTCDay();
+      if (weekday !== 0) {
+        days.push(day);
+      }
+      day += 1;
+    }
+    return days;
+  }
+  function buildExamTimetableForYear(year) {
+    const safeYear = normalizeSessionYear(year);
+    const febDays = computeFebExamDays(safeYear);
+    return SUBJECT_CALENDAR_ORDER.map((tpl, idx) => {
+      const dayNum = febDays[idx] ?? idx + 2;
+      const dayPadded = String(dayNum).padStart(2, "0");
+      return {
+        year: safeYear,
+        subjectId: tpl.subjectId,
+        labelHi: tpl.labelHi,
+        labelEn: tpl.labelEn,
+        examIso: `${safeYear}-02-${dayPadded}T09:30:00+05:30`,
+        dateLabelHi: `${dayNum} फरवरी ${safeYear} · 09:30 AM`,
+        dateLabelEn: `Feb ${dayNum}, ${safeYear} · 09:30 AM`,
+        shiftHi: tpl.shiftHi,
+        shiftEn: tpl.shiftEn,
+        code: tpl.code
+      };
+    });
+  }
+  function resolveActiveExamYear(referenceDate = /* @__PURE__ */ new Date(), preferredYear) {
+    if (typeof preferredYear === "number" && Number.isFinite(preferredYear)) {
+      const n = Math.trunc(preferredYear);
+      if (n >= MIN_SUPPORTED_EXAM_YEAR && n <= MAX_SUPPORTED_EXAM_YEAR) {
+        return n;
+      }
+    }
+    const nowMs = referenceDate.getTime();
+    const baseYear = Math.max(MIN_SUPPORTED_EXAM_YEAR, referenceDate.getFullYear());
+    for (let yr = baseYear; yr <= baseYear + 2; yr += 1) {
+      const slots = buildExamTimetableForYear(yr);
+      const hasUpcoming = slots.some((slot) => Date.parse(slot.examIso) > nowMs);
+      if (hasUpcoming) return yr;
+    }
+    return Math.min(MAX_SUPPORTED_EXAM_YEAR, baseYear + 1);
+  }
+  function getAvailableExamYears(referenceDate = /* @__PURE__ */ new Date()) {
+    const active = resolveActiveExamYear(referenceDate);
+    const years = /* @__PURE__ */ new Set([
+      MIN_SUPPORTED_EXAM_YEAR,
+      Math.max(MIN_SUPPORTED_EXAM_YEAR, active - 1),
+      active,
+      Math.min(MAX_SUPPORTED_EXAM_YEAR, active + 1)
+    ]);
+    return Array.from(years).sort((a, b) => a - b);
+  }
+  function getExamTimetableForSession(year, referenceDate = /* @__PURE__ */ new Date()) {
+    const resolvedYear = resolveActiveExamYear(referenceDate, year);
+    return buildExamTimetableForYear(resolvedYear);
+  }
+  function getActiveExamCalendar(year, referenceDate = /* @__PURE__ */ new Date()) {
+    const resolvedYear = resolveActiveExamYear(referenceDate, year);
+    return {
+      year: resolvedYear,
+      boardId: "bseb",
+      titleEn: `AbhyasOS · Board Exam ${resolvedYear}`,
+      titleHi: `AbhyasOS · बोर्ड परीक्षा ${resolvedYear}`,
+      sessionBadgeEn: `Feb ${resolvedYear}`,
+      sessionBadgeHi: `फ़रवरी ${resolvedYear}`,
+      slots: buildExamTimetableForYear(resolvedYear)
+    };
+  }
+  getExamTimetableForSession();
+  function computeExamCountdown(examIso, nowMs = Date.now()) {
     const targetMs = Date.parse(examIso);
-    const diff = targetMs - Date.now();
+    const diff = targetMs - nowMs;
     if (!Number.isFinite(diff) || diff <= 0) {
       return { days: 0, hours: 0, mins: 0, passed: true };
     }
@@ -626,7 +697,7 @@
         feedback: "Answer is too short to evaluate."
       };
     }
-    const eqRegex = /[=→⟶∝∫∑√ΔλμΩπ°]|(\b(si|unit|volt|ampere|ohm|joule|watt|newton|tesla|weber|farad|henry|mol|hz|nm|ev|kg|m\/s|মাত্রक|मात्रक|सूत्र|समीकरण)\b)/i;
+    const eqRegex = /[=→⟶∝∫∑√ΔλμΩπ°]|(\b(si|unit|volt|ampere|ohm|joule|watt|newton|tesla|weber|farad|henry|mol|hz|nm|ev|kg|m\/s|मात्रक|सूत्र|समीकरण)\b)/i;
     const diagExRegex = /\b(diagram|figure|fig|graph|chart|example|e\.g\.|ex:|such as|like|for instance|चित्र|आरेख|ग्राफ|उदाहरण|जैसे)\b/i;
     const defRegex = /\b(is defined as|refers to|means|law states|principle|process of|phenomenon|परिभाषा|नियम|सिद्धांत|प्रक्रिया|कहते हैं|कहलाता)\b/i;
     const modelAll = `${questionText} ${pts.join(" ")}`;
@@ -1919,7 +1990,10 @@
       seededShuffle: _sharedSeededShuffle,
       hashStr: _sharedHashStr,
       BIHAR_DISTRICTS: _SHARED_BIHAR_DISTRICTS,
-      BSEB_2027_TIMETABLE: _SHARED_BSEB_2027_TIMETABLE,
+      getAvailableExamYears: _sharedGetAvailableExamYears,
+      resolveActiveExamYear: _sharedResolveActiveExamYear,
+      getExamTimetableForSession: _sharedGetExamTimetableForSession,
+      getActiveExamCalendar: _sharedGetActiveExamCalendar,
       computeExamCountdown: _sharedComputeExamCountdown,
       autoGradeSubjectiveAnswer: _sharedAutoGradeSubjectiveAnswer,
       evaluateBsebChoiceRule: _sharedEvaluateBsebChoiceRule,
@@ -1981,14 +2055,18 @@
       if (s.id === "urdu") return studyMedium === "en" ? "Urdu" : "उर्दू";
       return studyMedium === "en" ? s.nameEnglish : s.nameHindi;
     }
-    const BSEB_2027_TIMETABLE2 = _SHARED_BSEB_2027_TIMETABLE.map((slot) => ({
-      subjectId: slot.subjectId,
-      labelHi: slot.labelHi,
-      labelEn: slot.labelEn,
-      examIso: slot.examIso,
-      dateHi: slot.dateLabelHi,
-      dateEn: slot.dateLabelEn
-    }));
+    let countdownExamYear = _sharedResolveActiveExamYear();
+    function getPortalCountdownSlots(year) {
+      return _sharedGetExamTimetableForSession(year).map((slot) => ({
+        year: slot.year,
+        subjectId: slot.subjectId,
+        labelHi: slot.labelHi,
+        labelEn: slot.labelEn,
+        examIso: slot.examIso,
+        dateHi: slot.dateLabelHi,
+        dateEn: slot.dateLabelEn
+      }));
+    }
     let countdownSubjectId = "biology";
     let qrDiagramIdx = 0;
     let qrDiagramMode = "explore";
@@ -3599,13 +3677,14 @@ ${found}` : found;
           </div>`).join("");
           const extraHtml = (formulaSheetUnitKey === "ALL" ? data.cards.slice(0, 6) : []).map((c) => `
           <div class="b"><div class="t">Ch ${c.chapterId}. ${esc2(c.title)}</div><ul>${c.items.slice(0, 3).map((it) => `<li>${escMath2(it)}</li>`).join("")}</ul></div>`).join("");
-          const docHtml = `<!DOCTYPE html><html lang="${data.useEn ? "en" : "hi"}"><head><meta charset="utf-8"/><meta name="color-scheme" content="light only"/><style>:root{color-scheme:light only;}@page{size:A4 portrait;margin:8mm;}*{box-sizing:border-box;}html,body{background:#FFFFFF !important;color:#000000 !important;font-family:'Noto Sans Devanagari',sans-serif;font-size:8.5pt;line-height:1.28;margin:0;padding:2mm;-webkit-print-color-adjust:exact;print-color-adjust:exact;}.h{border-bottom:2px solid #0f4c5c;padding-bottom:4px;margin-bottom:6px;font-weight:800;font-size:11.2pt;color:#0f4c5c;display:flex;justify-content:space-between;}.c{column-count:2;column-gap:7px;}.b{break-inside:avoid;border:1px solid #cbd5e1;border-radius:5px;padding:5px 6px;margin-bottom:6px;background:#FFFFFF;color:#000000;}.t{display:flex;justify-content:space-between;font-weight:800;color:#0f4c5c;border-bottom:1px solid #e2e8f0;padding-bottom:2px;margin-bottom:3px;}.tg{font-size:7.3pt;color:#1e293b;background:#f1f5f9;padding:1px 4px;border-radius:3px;}.eq{background:#f8fafc;border:1px solid #e2e8f0;border-radius:4px;padding:3px 5px;margin-bottom:3px;font-size:8.9pt;color:#000000;}.op{color:#0f4c5c;font-weight:900;}.si{font-size:7.8pt;color:#1e293b;margin-bottom:2px;}.tp{font-size:7.8pt;color:#92400e;background:#fffbeb;border-left:2.5px solid #f59e0b;padding:2px 5px;border-radius:3px;}.math-vec{display:inline-flex;flex-direction:column;align-items:center;justify-content:flex-end;font-style:italic;font-weight:700;padding:0 0.08em;line-height:1;}.math-vec::before{content:"→";display:block;font-style:normal;font-size:0.62em;line-height:0.55;margin-bottom:0.05em;}.math-frac{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 0.14em;line-height:1.05;font-size:0.86em;}.math-frac .math-num{border-bottom:1px solid currentColor;padding:0 0.18em 0.05em;}.math-frac .math-den{padding:0.05em 0.18em 0;}ul{margin:0;padding-left:13px;}li{margin:1.5px 0;}</style></head><body><div class="h"><span>📐 ${esc2(subName)}${esc2(scopeTitle)} — 1-Page Formula Pocket Sheet</span><span>BSEB Class 12 (2027)</span></div><div class="c">${curatedHtml}${extraHtml}</div></body></html>`;
+          const activeYr = _sharedResolveActiveExamYear();
+          const docHtml = `<!DOCTYPE html><html lang="${data.useEn ? "en" : "hi"}"><head><meta charset="utf-8"/><meta name="color-scheme" content="light only"/><style>:root{color-scheme:light only;}@page{size:A4 portrait;margin:8mm;}*{box-sizing:border-box;}html,body{background:#FFFFFF !important;color:#000000 !important;font-family:'Noto Sans Devanagari',sans-serif;font-size:8.5pt;line-height:1.28;margin:0;padding:2mm;-webkit-print-color-adjust:exact;print-color-adjust:exact;}.h{border-bottom:2px solid #0f4c5c;padding-bottom:4px;margin-bottom:6px;font-weight:800;font-size:11.2pt;color:#0f4c5c;display:flex;justify-content:space-between;}.c{column-count:2;column-gap:7px;}.b{break-inside:avoid;border:1px solid #cbd5e1;border-radius:5px;padding:5px 6px;margin-bottom:6px;background:#FFFFFF;color:#000000;}.t{display:flex;justify-content:space-between;font-weight:800;color:#0f4c5c;border-bottom:1px solid #e2e8f0;padding-bottom:2px;margin-bottom:3px;}.tg{font-size:7.3pt;color:#1e293b;background:#f1f5f9;padding:1px 4px;border-radius:3px;}.eq{background:#f8fafc;border:1px solid #e2e8f0;border-radius:4px;padding:3px 5px;margin-bottom:3px;font-size:8.9pt;color:#000000;}.op{color:#0f4c5c;font-weight:900;}.si{font-size:7.8pt;color:#1e293b;margin-bottom:2px;}.tp{font-size:7.8pt;color:#92400e;background:#fffbeb;border-left:2.5px solid #f59e0b;padding:2px 5px;border-radius:3px;}.math-vec{display:inline-flex;flex-direction:column;align-items:center;justify-content:flex-end;font-style:italic;font-weight:700;padding:0 0.08em;line-height:1;}.math-vec::before{content:"→";display:block;font-style:normal;font-size:0.62em;line-height:0.55;margin-bottom:0.05em;}.math-frac{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 0.14em;line-height:1.05;font-size:0.86em;}.math-frac .math-num{border-bottom:1px solid currentColor;padding:0 0.18em 0.05em;}.math-frac .math-den{padding:0.05em 0.18em 0;}ul{margin:0;padding-left:13px;}li{margin:1.5px 0;}</style></head><body><div class="h"><span>📐 ${esc2(subName)}${esc2(scopeTitle)} — 1-Page Formula Pocket Sheet</span><span>AbhyasOS · Exam ${activeYr}</span></div><div class="c">${curatedHtml}${extraHtml}</div></body></html>`;
           if (window.AndroidBridge && typeof window.AndroidBridge.saveSilentPdf === "function") {
-            window.AndroidBridge.saveSilentPdf(docHtml, `BSEB_Formula_Sheet_${data.subjectId}.pdf`);
+            window.AndroidBridge.saveSilentPdf(docHtml, `AbhyasOS_Formula_Sheet_${data.subjectId}.pdf`);
           } else if (window.AndroidBridge && typeof window.AndroidBridge.printCustomHtmlDocument === "function") {
-            window.AndroidBridge.printCustomHtmlDocument(docHtml, `BSEB_Formula_Pocket_${data.subjectId}`);
+            window.AndroidBridge.printCustomHtmlDocument(docHtml, `AbhyasOS_Formula_Pocket_${data.subjectId}`);
           } else if (window.AndroidBridge && typeof window.AndroidBridge.exportPdfReport === "function") {
-            window.AndroidBridge.exportPdfReport(`BSEB_Saarthi_Formula_Sheet_${data.subjectId}`);
+            window.AndroidBridge.exportPdfReport(`AbhyasOS_Formula_Sheet_${data.subjectId}`);
           } else {
             window.print();
           }
@@ -8613,7 +8692,7 @@ ${found}` : found;
           <div class="live-test-dash-top">
             <div style="min-width:0;flex:1 1 200px;">
               <div style="font-size:10.5px;font-weight:900;color:#dc2626;letter-spacing:0.35px;">🔴 ${t("LIVE TEST CENTER", "लाइव टेस्ट सेंटर")}</div>
-              <div style="font-weight:900;font-size:13.4px;margin-top:2px;">${esc2(subLbl)} · ${t("BSEB 2027 Pattern Live Test", "BSEB 2027 पैटर्न लाइव टेस्ट")}</div>
+              <div style="font-weight:900;font-size:13.4px;margin-top:2px;">${esc2(subLbl)} · ${t("AbhyasOS Board Pattern Live Test", "AbhyasOS बोर्ड पैटर्न लाइव टेस्ट")}</div>
               <div style="font-size:11.2px;color:var(--muted);margin-top:2px;">${t("Start an instant timed live mock test or check the complete syllabus included in this test.", "तुरंत लाइव मॉक टेस्ट शुरू करें या इस टेस्ट का पूरा सिलेबस देखें।")}</div>
             </div>
             <div style="display:flex;gap:7px;flex-wrap:wrap;flex-shrink:0;">
@@ -8649,7 +8728,7 @@ ${found}` : found;
       const patMatch = pat.match(/^custom_(\d+)$/);
       const qCount = patMatch ? Number(patMatch[1]) : pat === "100m" ? 100 : pat === "chapter_sprint" ? 25 : 70;
       const durMin = Number(isLive && ev.duration_minutes || 195);
-      const testTitle = isLive && ev.title ? ev.title : `${subLbl} · ${t("BSEB 2027 Live Mock Test", "BSEB 2027 लाइव मॉक टेस्ट")}`;
+      const testTitle = isLive && ev.title ? ev.title : `${subLbl} · ${t("AbhyasOS Live Mock Test", "AbhyasOS लाइव मॉक टेस्ट")}`;
       const units = (subObj && subObj.units || []).filter((u) => (u.chapterIds || []).some((cid) => includedSet.has(cid)));
       const chById = new Map(allChSums.map((c) => [c.id, c]));
       return `
@@ -8817,7 +8896,7 @@ ${found}` : found;
       <div class="onboarding-backdrop" id="portalLbBackdrop">
         <div class="onboarding-modal" style="max-width:540px;max-height:86vh;display:flex;flex-direction:column;">
           <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;">
-            <div style="font-size:15.5px;font-weight:900;">🏆 ${t("Bihar Topper Leaderboard", "बिहार टॉपर लीडरबोर्ड")}</div>
+            <div style="font-size:15.5px;font-weight:900;">🏆 ${t("AbhyasOS Topper Leaderboard", "AbhyasOS टॉपर लीडरबोर्ड")}</div>
             <button type="button" class="btn btn-sm" id="btnClosePortalLb">✕</button>
           </div>
           <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-bottom:8px;">
@@ -12448,11 +12527,12 @@ ${found}` : found;
             const digests = buildLastHourDigestPortal(fullSub.chapters || actChs, useEn);
             const subObj = subjectSummaryById(qrSubjectId);
             const subName = subObj ? formatSubjectName(subObj) : qrSubjectId;
-            const docHtml = `<!DOCTYPE html><html lang="${isUr ? "ur" : "hi"}" dir="${isUr ? "rtl" : "ltr"}"><head><meta charset="utf-8"/><meta name="color-scheme" content="light only"/><style>:root{color-scheme:light only;}@page{size:A4 portrait;margin:8mm;}*{box-sizing:border-box;}html,body{background:#FFFFFF !important;color:#000000 !important;font-family:sans-serif;font-size:8.6pt;line-height:1.28;margin:0;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact;}.h{border-bottom:2px solid #0f4c5c;padding-bottom:4px;margin-bottom:6px;font-weight:800;font-size:11pt;color:#0f4c5c;}.c{column-count:2;column-gap:8px;}.b{break-inside:avoid;border:1px solid #cbd5e1;border-radius:5px;padding:4px 6px;margin-bottom:5px;background:#f8fafc;color:#000000;}.t{font-weight:800;color:#0f4c5c;border-bottom:1px dashed #cbd5e1;padding-bottom:2px;margin-bottom:3px;}ul{margin:0;padding-left:13px;}li{margin:1.5px 0;color:#000000;}</style></head><body><div class="h">⚡ ${esc2(subName)} — 1-Page Exam-Morning Last-Hour Sheet (BSEB 2027)</div><div class="c">${digests.map((d) => `<div class="b"><div class="t">Ch ${d.chapterId}. ${esc2(d.title)}</div><ul>${d.items.map((it) => `<li>${esc2(it)}</li>`).join("")}</ul></div>`).join("")}</div></body></html>`;
+            const activeYr = _sharedResolveActiveExamYear();
+            const docHtml = `<!DOCTYPE html><html lang="${isUr ? "ur" : "hi"}" dir="${isUr ? "rtl" : "ltr"}"><head><meta charset="utf-8"/><meta name="color-scheme" content="light only"/><style>:root{color-scheme:light only;}@page{size:A4 portrait;margin:8mm;}*{box-sizing:border-box;}html,body{background:#FFFFFF !important;color:#000000 !important;font-family:sans-serif;font-size:8.6pt;line-height:1.28;margin:0;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact;}.h{border-bottom:2px solid #0f4c5c;padding-bottom:4px;margin-bottom:6px;font-weight:800;font-size:11pt;color:#0f4c5c;}.c{column-count:2;column-gap:8px;}.b{break-inside:avoid;border:1px solid #cbd5e1;border-radius:5px;padding:4px 6px;margin-bottom:5px;background:#f8fafc;color:#000000;}.t{font-weight:800;color:#0f4c5c;border-bottom:1px dashed #cbd5e1;padding-bottom:2px;margin-bottom:3px;}ul{margin:0;padding-left:13px;}li{margin:1.5px 0;color:#000000;}</style></head><body><div class="h">⚡ ${esc2(subName)} — 1-Page Exam-Morning Last-Hour Sheet (AbhyasOS · ${activeYr})</div><div class="c">${digests.map((d) => `<div class="b"><div class="t">Ch ${d.chapterId}. ${esc2(d.title)}</div><ul>${d.items.map((it) => `<li>${esc2(it)}</li>`).join("")}</ul></div>`).join("")}</div></body></html>`;
             if (window.AndroidBridge && window.AndroidBridge.printCustomHtmlDocument) {
-              window.AndroidBridge.printCustomHtmlDocument(docHtml, `BSEB_2027_LastHour_${qrSubjectId}`);
+              window.AndroidBridge.printCustomHtmlDocument(docHtml, `AbhyasOS_LastHour_${qrSubjectId}`);
             } else if (window.AndroidBridge && typeof window.AndroidBridge.exportPdfReport === "function") {
-              window.AndroidBridge.exportPdfReport(`BSEB_Saarthi_LastHour_${qrSubjectId}`);
+              window.AndroidBridge.exportPdfReport(`AbhyasOS_LastHour_${qrSubjectId}`);
             } else {
               window.print();
             }
@@ -13705,7 +13785,7 @@ ${found}` : found;
 <head>
 <meta charset="UTF-8" />
 <meta name="color-scheme" content="light only" />
-<title>${esc2(session.title)} — BSEB Saarthi</title>
+<title>${esc2(session.title)} — AbhyasOS</title>
 <style>
   @font-face {
 font-family: 'Noto Nastaliq Urdu';
@@ -13764,10 +13844,10 @@ direction: ${isUrdu ? "rtl" : "ltr"};
   ${session.shortQuestions.length ? `<div class="qp-sec">${isUrdu ? `حصہ ب — مختصر سوالات (۲ نمبر — ${session.shortChoiceCap} حل کریں)` : `Section B — Short Answer Questions (Attempt any ${session.shortChoiceCap} out of ${session.shortQuestions.length} · 2 Marks each)`}</div>${shortHtml}` : ""}
   ${session.longQuestions.length ? `<div class="qp-sec">${isUrdu ? `حصہ ج — طویل سوالات (۵ نمبر — ${session.longChoiceCap} حل کریں)` : `Section C — Long Answer Questions (Attempt any ${session.longChoiceCap} out of ${session.longQuestions.length} · 5 Marks each)`}</div>${longHtml}` : ""}
   <div class="ans-key-page">
-<div class="qp-sec">${isUrdu ? "آفیشل جوابی کلید اور اہم نکات (Answer Key)" : "Official Answer Key & Marking Points — BSEB Saarthi"}</div>
+<div class="qp-sec">${isUrdu ? "آفیشل جوابی کلید اور اہم نکات (Answer Key)" : "Official Answer Key & Marking Points — AbhyasOS"}</div>
 ${session.mcqs.length ? `<div class="ans-key"><strong>${isUrdu ? "معروضی جوابی کلید:" : "Section A (Objective MCQs):"}</strong> ${ansKeyHtml}</div>` : ""}
 ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طویل سوالات کے اہم نکات:" : "Section B & C Key Marking Points:"}</strong>${subjKeyHtml}</div>` : ""}
-<div class="qp-footer"><span>BSEB Saarthi · Class 12 Board Exam Prep</span><span>Pure-White A4 Print Ready</span></div>
+<div class="qp-footer"><span>AbhyasOS · Science &amp; Entrance Operating System</span><span>Pure-White A4 Print Ready</span></div>
   </div>
 </body>
 </html>`;
@@ -13853,14 +13933,15 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         const isUr = sub.id === "urdu";
         const marks = bp.totalMarks;
         const chCount = (sub.chapterSummaries || []).length;
+        const activeYr = _sharedResolveActiveExamYear();
         catalog.push({
           id: `expected-2027-${sub.id}`,
           category: "models",
-          categoryLabel: "2027 Expected Full Board Set",
+          categoryLabel: `${activeYr} Expected Full Board Set`,
           subjectId: sub.id,
           subjectHindi: sub.nameHindi,
-          year: 2027,
-          title: isUr ? `بہار بورڈ 2027 متوقع مکمل پیپر — ${sub.nameHindi}` : `BSEB 2027 Expected Full Board Paper — ${sub.nameHindi}`,
+          year: activeYr,
+          title: isUr ? `متوقع مکمل بورڈ پیپر ${activeYr} — ${sub.nameHindi}` : `Expected Full Board Paper ${activeYr} — ${sub.nameHindi}`,
           patternLabel: isUr ? `بہار بورڈ پیٹرن (۳ گھنٹے ۱۵ منٹ): ${bp.mcqTotal} معروضی (${bp.mcqCap} حل کریں) · ${bp.shortTotal} مختصر (${bp.shortCap}) · ${bp.longTotal} طویل (${bp.longCap})` : `Exact ${marks}-Mark Pattern (3h 15m): ${bp.mcqTotal} MCQs (Attempt ${bp.mcqCap}) · ${bp.shortTotal} Short (${bp.shortCap}) · ${bp.longTotal} Long (${bp.longCap})`,
           totalMarks: marks,
           durationMinutes: 195,
@@ -14107,13 +14188,17 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       if ((!qrSubjectId || !isSubjectEnabled(qrSubjectId)) && subs[0]) {
         qrSubjectId = subs[0].id;
       }
-      if (!BSEB_2027_TIMETABLE2.some((x) => x.subjectId === countdownSubjectId && isSubjectEnabled(x.subjectId))) {
-        const firstCd = BSEB_2027_TIMETABLE2.find((x) => isSubjectEnabled(x.subjectId)) || BSEB_2027_TIMETABLE2[0];
+      const activeCal = _sharedGetActiveExamCalendar(countdownExamYear);
+      countdownExamYear = activeCal.year;
+      const availYears = _sharedGetAvailableExamYears();
+      const sessionSlots = getPortalCountdownSlots(countdownExamYear);
+      if (!sessionSlots.some((x) => x.subjectId === countdownSubjectId && isSubjectEnabled(x.subjectId))) {
+        const firstCd = sessionSlots.find((x) => isSubjectEnabled(x.subjectId)) || sessionSlots[0];
         countdownSubjectId = firstCd ? firstCd.subjectId : "biology";
       }
-      const activeCd = BSEB_2027_TIMETABLE2.find((x) => x.subjectId === countdownSubjectId) || BSEB_2027_TIMETABLE2[0];
+      const activeCd = sessionSlots.find((x) => x.subjectId === countdownSubjectId) || sessionSlots[0];
       const cdParts = computeCountdownPortal(activeCd.examIso);
-      const cdPills = BSEB_2027_TIMETABLE2.filter((x) => isSubjectEnabled(x.subjectId));
+      const cdPills = sessionSlots.filter((x) => isSubjectEnabled(x.subjectId));
       const streakDays7 = getSevenDayStreakPortal();
       const kpi = computeOverallStats();
       const resumable = analytics.resumableTest;
@@ -14179,10 +14264,12 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       <section class="countdown-card">
         <div class="countdown-head">
           <div style="min-width:0;">
-            <div class="countdown-kicker">🎯 ${t("BSEB Class 12 Board Exam 2027", "BSEB कक्षा 12 बोर्ड परीक्षा 2027")}</div>
+            <div class="countdown-kicker">🎯 ${t(`AbhyasOS · Board Exam ${activeCal.year}`, `AbhyasOS · बोर्ड परीक्षा ${activeCal.year}`)}</div>
             <div class="countdown-sub">${esc2(studyMedium === "en" ? activeCd.labelEn : activeCd.labelHi)} · ${esc2(studyMedium === "en" ? activeCd.dateEn : activeCd.dateHi)}</div>
           </div>
-          <span style="font-size:10.5px;font-weight:800;padding:3px 7px;border-radius:6px;background:rgba(255,255,255,0.16);white-space:nowrap;">${t("Feb 2027", "फ़रवरी 2027")}</span>
+          <div class="countdown-year-pills" role="group" aria-label="${t("Exam Session Year", "परीक्षा सत्र वर्ष")}">
+            ${availYears.map((yr) => `<button type="button" class="countdown-year-btn ${yr === activeCal.year ? "active" : ""}" data-cd-year="${yr}">${yr}</button>`).join("")}
+          </div>
         </div>
         <div class="countdown-grid">
           <div class="countdown-box">
@@ -14786,6 +14873,15 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       if (MODE === "dashboard") renderDashboard();
     };
     function bindDashboardEvents() {
+      document.querySelectorAll("[data-cd-year]").forEach((btn) => {
+        btn.onclick = function() {
+          const yr = Number(this.getAttribute("data-cd-year"));
+          if (Number.isFinite(yr) && yr >= 2026) {
+            countdownExamYear = yr;
+            renderDashboard();
+          }
+        };
+      });
       document.querySelectorAll("[data-cd-sub]").forEach((btn) => {
         btn.onclick = function() {
           const sid = this.getAttribute("data-cd-sub");
@@ -16017,7 +16113,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         window.addEventListener("afterprint", cleanupPrint);
         setTimeout(() => {
           if (window.AndroidBridge && typeof window.AndroidBridge.exportPdfReport === "function") {
-            window.AndroidBridge.exportPdfReport(`BSEB_Saarthi_Scorecard_${entry.subjectId}`);
+            window.AndroidBridge.exportPdfReport(`AbhyasOS_Scorecard_${entry.subjectId}`);
           } else {
             window.print();
           }
@@ -17662,9 +17758,10 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
           const subTopicIds = Array.from(testHubSelectedSubTopicIds);
           const isFull = chIds.length === 0 && topicIds.length === 0 && subTopicIds.length === 0;
           const topicSuffix = topicIds.length + subTopicIds.length > 0 ? ` · ${topicIds.length + subTopicIds.length} Topics` : "";
-          const title = (isFull ? "BSEB 2027 Live Board Exam — " : "Selected Scope Board Test — ") + sub.nameHindi + (isFull ? "" : ` (${chIds.length || "All"} Ch${topicSuffix})`);
+          const activeYr = _sharedResolveActiveExamYear();
+          const title = (isFull ? `AbhyasOS ${activeYr} Live Board Exam — ` : "Selected Scope Board Test — ") + sub.nameHindi + (isFull ? "" : ` (${chIds.length || "All"} Ch${topicSuffix})`);
           const sess = buildQuestionPool(sub.id, chIds, isFull ? bp.mcqTotal : Math.min(bp.mcqTotal, Math.max(20, (chIds.length || 2) * 12)), isFull ? bp.shortTotal : Math.min(bp.shortTotal, Math.max(6, (chIds.length || 2) * 4)), isFull ? bp.longTotal : Math.min(bp.longTotal, Math.max(2, (chIds.length || 1) * 2)), title, isFull ? bp.durationMin : Math.min(180, Math.max(30, (chIds.length || 2) * 25)), isFull, "board", "timed", null, topicIds, subTopicIds);
-          sess.modeLabel = isFull ? "2027 Live Board Exam" : "Selected Scope Board Test";
+          sess.modeLabel = isFull ? `${activeYr} Live Board Exam` : "Selected Scope Board Test";
           requestLaunchExamPortal(sess);
         };
       }
@@ -17906,7 +18003,8 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
           const topicIds = Array.from(testHubSelectedTopicIds);
           const subTopicIds = Array.from(testHubSelectedSubTopicIds);
           const isFull = chIds.length === 0 && topicIds.length === 0 && subTopicIds.length === 0;
-          const title = `BSEB 2027 Question Paper — ${sub.nameHindi}` + (isFull ? " (Full Board)" : ` (Ch ${chIds.join(", ") || "Scoped"})`);
+          const activeYr = _sharedResolveActiveExamYear();
+          const title = `AbhyasOS ${activeYr} Question Paper — ${sub.nameHindi}` + (isFull ? " (Full Board)" : ` (Ch ${chIds.join(", ") || "Scoped"})`);
           const sess = buildQuestionPool(sub.id, chIds, isFull ? bp.mcqTotal : Math.min(bp.mcqTotal, Math.max(20, (chIds.length || 2) * 12)), isFull ? bp.shortTotal : Math.min(bp.shortTotal, Math.max(6, (chIds.length || 2) * 3)), isFull ? bp.longTotal : Math.min(bp.longTotal, Math.max(2, chIds.length || 1)), title, isFull ? bp.durationMin : 90, isFull, "board", "timed", null, topicIds, subTopicIds);
           printSessionAsA4Pdf(sess);
         };
@@ -19140,7 +19238,8 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       renderDashboard();
       const portalCountdownHandle = setInterval(function() {
         if (MODE !== "dashboard" || document.hidden) return;
-        const activeCd = BSEB_2027_TIMETABLE2.find((x) => x.subjectId === countdownSubjectId) || BSEB_2027_TIMETABLE2[0];
+        const slots = getPortalCountdownSlots(countdownExamYear);
+        const activeCd = slots.find((x) => x.subjectId === countdownSubjectId) || slots[0];
         const p = computeCountdownPortal(activeCd.examIso);
         const dEl = document.getElementById("pCdDays") || document.getElementById("cd-days");
         const hEl = document.getElementById("pCdHours") || document.getElementById("cd-hours");
@@ -19428,7 +19527,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
             });
             return "### ❓ 3 Quick Practice MCQs — " + chLabel + "\n" + blocks.join("\n\n");
           }
-          return isEn ? "### ❓ 3 Quick Check Questions — " + chLabel + "\n1. State the core NCERT definition/law of **" + chLabel + "**.\n2. Write the key SI unit and formula from **" + chLabel + "**.\n3. Mention one high-frequency BSEB 2027 board application." : "### ❓ 3 त्वरित अभ्यास प्रश्न — " + chLabel + "\n1. **" + chLabel + "** का मुख्य NCERT नियम या परिभाषा क्या है?\n2. इस अध्याय से प्रमुख सूत्र और SI मात्रक लिखें।\n3. बिहार बोर्ड 2027 में इसका मुख्य अनुप्रयोग क्या है?";
+          return isEn ? "### ❓ 3 Quick Check Questions — " + chLabel + "\n1. State the core NCERT definition/law of **" + chLabel + "**.\n2. Write the key SI unit and formula from **" + chLabel + "**.\n3. Mention one high-frequency Board exam application." : "### ❓ 3 त्वरित अभ्यास प्रश्न — " + chLabel + "\n1. **" + chLabel + "** का मुख्य NCERT नियम या परिभाषा क्या है?\n2. इस अध्याय से प्रमुख सूत्र और SI मात्रक लिखें।\n3. बोर्ड परीक्षा में इसका मुख्य अनुप्रयोग क्या है?";
         }
         if (modeTag === "explain" && ch) {
           const overview = isEn && ch.overviewEn || ch.overview || "";
@@ -20478,7 +20577,10 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
     seededShuffle,
     hashStr,
     BIHAR_DISTRICTS,
-    BSEB_2027_TIMETABLE,
+    getAvailableExamYears,
+    resolveActiveExamYear,
+    getExamTimetableForSession,
+    getActiveExamCalendar,
     computeExamCountdown,
     autoGradeSubjectiveAnswer,
     evaluateBsebChoiceRule,

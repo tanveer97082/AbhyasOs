@@ -230,7 +230,7 @@ internal fun MainActivity.showStudentProfileDialog() {
     // Target Board Score (75% / 85% / 90%+ / 95%+)
     var selectedTargetScore = AppPreferences.getTargetBoardScore(this)
     body.addView(TextView(this).apply {
-        text = if (isEn) "Target BSEB 2027 Board Score" else "लक्ष्य BSEB 2027 बोर्ड स्कोर"
+        text = if (isEn) "Target Board Exam Score" else "लक्ष्य बोर्ड परीक्षा स्कोर"
         setTextColor(secondaryInk)
         setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.5f)
         setTypeface(null, Typeface.BOLD)
@@ -491,7 +491,7 @@ internal fun MainActivity.showStudentProfileDialog() {
             if (ok) {
                 Toast.makeText(
                     hostActivity,
-                    if (isEn) "📌 Confirm on your Home Screen to place the BSEB 2027 Countdown Widget!"
+                    if (isEn) "📌 Confirm on your Home Screen to place the AbhyasOS Countdown Widget!"
                     else "📌 विजेट जोड़ने के लिए अपने होम स्क्रीन पर पुष्टि करें!",
                     Toast.LENGTH_LONG
                 ).show()
@@ -499,8 +499,8 @@ internal fun MainActivity.showStudentProfileDialog() {
                 MaterialAlertDialogBuilder(hostActivity)
                     .setTitle(if (isEn) "Add Countdown Widget" else "काउंटडाउन विजेट जोड़ें")
                     .setMessage(
-                        if (isEn) "Long-press an empty space on your phone Home Screen → tap 'Widgets' → search 'BSEB Saarthi' → drag 'BSEB 2027 Exam Countdown' onto your screen."
-                        else "अपने फोन के होम स्क्रीन पर खाली जगह को देर तक दबाएँ → 'Widgets' चुनें → 'BSEB Saarthi' खोजें → 'BSEB 2027 Exam Countdown' को स्क्रीन पर रखें।"
+                        if (isEn) "Long-press an empty space on your phone Home Screen → tap 'Widgets' → search 'AbhyasOS' → drag 'AbhyasOS Exam Countdown' onto your screen."
+                        else "अपने फोन के होम स्क्रीन पर खाली जगह को देर तक दबाएँ → 'Widgets' चुनें → 'AbhyasOS' खोजें → 'AbhyasOS Exam Countdown' को स्क्रीन पर रखें।"
                     )
                     .setPositiveButton("OK", null)
                     .show()

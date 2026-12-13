@@ -4,7 +4,10 @@ import {
   type DashboardChartsOptions,
 } from './charts/dashboardCharts';
 import {
-  BSEB_2027_TIMETABLE,
+  getAvailableExamYears,
+  resolveActiveExamYear,
+  getExamTimetableForSession,
+  getActiveExamCalendar,
   type BsebOfficialNotice,
   type OfficialEbooksCatalog,
   computeExamCountdown,
@@ -13,7 +16,7 @@ import {
   type StreakFreezeSyncResult,
   autoGradeSubjectiveAnswer,
   type SubjectiveRubricResult,
-} from './data/bseb2027Data';
+} from './data/examCalendarData';
 import {
   noticeSyncManager,
   normalizeNoticeCategory,
@@ -1678,6 +1681,7 @@ const state = {
   demoStudentMode: false,
   demoStudentProfile: null as { name: string; classLevel: string; trackId: string } | null,
   demoBuilderOpen: false,
+  countdownExamYear: resolveActiveExamYear(),
   countdownSubjectId: initialSettings.defaultSubjectId || 'biology',
   activeStudyDates: loadActiveStudyDates(),
   streakFreezeInfo: syncStreakFreezeShield(loadActiveStudyDates()) as StreakFreezeSyncResult,
@@ -7090,8 +7094,11 @@ function renderDashboardTabHtml(): string {
   if ((!state.qrSubjectId || !isSubjectEnabled(state.qrSubjectId)) && subs[0]) {
     state.qrSubjectId = subs[0].id;
   }
-  const enabledSlots = BSEB_2027_TIMETABLE.filter((slot) => isSubjectEnabled(slot.subjectId));
-  const countdownSlots = enabledSlots.length > 0 ? enabledSlots : BSEB_2027_TIMETABLE;
+  const examCalendar = getActiveExamCalendar(state.countdownExamYear);
+  state.countdownExamYear = examCalendar.year;
+  const availableExamYears = getAvailableExamYears();
+  const enabledSlots = examCalendar.slots.filter((slot) => isSubjectEnabled(slot.subjectId));
+  const countdownSlots = enabledSlots.length > 0 ? enabledSlots : examCalendar.slots;
   if (!countdownSlots.some((slot) => slot.subjectId === state.countdownSubjectId)) {
     state.countdownSubjectId = countdownSlots[0].subjectId;
   }
@@ -7123,7 +7130,12 @@ function renderDashboardTabHtml(): string {
   html += `
     <section class="countdown-card" aria-label="${ui('AbhyasOS Exam Countdown', 'AbhyasOS परीक्षा उल्टी गिनती')}">
       <div class="countdown-head">
-        <div class="countdown-title">⏳ ${esc(activeTrack.shortName)} · ${ui('Science Exam Countdown', 'साइंस परीक्षा काउंटडाउन')}</div>
+        <div class="countdown-title">⏳ ${esc(activeTrack.shortName)} · ${ui(`Exam Countdown ${examCalendar.year}`, `परीक्षा काउंटडाउन ${examCalendar.year}`)}</div>
+        <div class="countdown-year-pills" role="group" aria-label="${ui('Exam Session Year', 'परीक्षा सत्र वर्ष')}">
+          ${availableExamYears
+            .map((yr) => `<button type="button" class="countdown-year-btn ${yr === examCalendar.year ? 'active' : ''}" data-cd-year="${yr}">${yr}</button>`)
+            .join('')}
+        </div>
         <div class="countdown-date-meta">${esc(isEn ? activeSlot.dateLabelEn : activeSlot.dateLabelHi)} · ${esc(isEn ? activeSlot.shiftEn : activeSlot.shiftHi)}</div>
       </div>
       <div class="countdown-digits" id="bsebCountdownDigits">
@@ -8493,7 +8505,7 @@ function getPracticeSetsCatalog(): PracticeCatalogItem[] {
       year: 2027,
       title: isUr
         ? `بہار بورڈ 2027 متوقع گیس ماڈل پیپر — ${sub.nameHindi}`
-        : `BSEB 2027 High-Probability Expected Set — ${sub.nameHindi} (${sub.nameEnglish})`,
+        : `AbhyasOS High-Probability Expected Set — ${sub.nameHindi} (${sub.nameEnglish})`,
       patternLabel: isUr
         ? `مکمل ${marks} نمبر (۳ گھنٹے ۱۵ منٹ): ${bp.mcqTotal} معروضی (${bp.mcqCap} حل) · ${bp.shortTotal} مختصر (${bp.shortCap} حل) · ${bp.longTotal} طویل (${bp.longCap} حل)`
         : `Exact ${marks} Marks · 3h 15m (195m): ${bp.mcqTotal} MCQs (Attempt ${bp.mcqCap}) · ${bp.shortTotal} Short (${bp.shortCap}) · ${bp.longTotal} Long (${bp.longCap})`,
@@ -8852,7 +8864,7 @@ function printTestSessionAsA4Paper(session: ActiveTestSession): void {
   };
   window.addEventListener('afterprint', cleanup);
   window.setTimeout(() => {
-    triggerNativeOrBrowserPrint(`BSEB_Saarthi_${session.subjectId}_Paper`);
+    triggerNativeOrBrowserPrint(`AbhyasOS_${session.subjectId}_Paper`);
     window.setTimeout(cleanup, 1200);
   }, 80);
 }
@@ -11964,6 +11976,8 @@ function renderFocusWarmupHtml(): string {
 let uninstallLockListenerStarted = false;
 let adminUninstallQueueStarted = false;
 let lastHandledUninstallMarker = '';
+let unsubOwnUninstallLock: (() => void) | null = null;
+let unsubAdminUninstallQueue: (() => void) | null = null;
 
 async function startOwnUninstallLockListener(): Promise<void> {
   if (uninstallLockListenerStarted) return;
@@ -11971,7 +11985,7 @@ async function startOwnUninstallLockListener(): Promise<void> {
   if (!uid) return;
   uninstallLockListenerStarted = true;
   const svc = await import('./services/uninstallCloudService');
-  svc.listenOwnUninstallLock(uid, (lock) => {
+  unsubOwnUninstallLock = svc.listenOwnUninstallLock(uid, (lock) => {
     if (!lock) return;
     const status = String(lock.status || '');
     const adminMessage = String(lock.adminMessage || '');
@@ -12013,7 +12027,7 @@ async function startAdminUninstallQueueListener(): Promise<void> {
   if (state.fb.profile?.role !== 'admin') return;
   adminUninstallQueueStarted = true;
   const svc = await import('./services/uninstallCloudService');
-  svc.listenUninstallRequestsQueue((rows) => {
+  unsubAdminUninstallQueue = svc.listenUninstallRequestsQueue((rows) => {
     state.fb.uninstallRequests = rows as unknown as Array<Record<string, unknown>>;
     if (state.fb.adminModalOpen) renderApp();
   });
@@ -12037,12 +12051,50 @@ function renderUninstallReleasePopupHtml(): string {
 }
 
 let authSettingsListenerStarted = false;
+let unsubAuthSettings: (() => void) | null = null;
+let publicConfigBootstrapped = false;
+
+async function bootstrapPublicAppConfigOnce(): Promise<void> {
+  if (publicConfigBootstrapped) return;
+  publicConfigBootstrapped = true;
+  try {
+    const bridge = getNativeBridge();
+    const raw = bridge?.getDeviceOemInfo?.();
+    if (raw) {
+      state.fb.deviceOemInfo = JSON.parse(raw) as typeof state.fb.deviceOemInfo;
+    }
+  } catch {
+    // browser preview — OEM stays unknown, router stays hidden
+  }
+  try {
+    const [authSvc, routerSvc] = await Promise.all([
+      import('./services/authConfigService'),
+      import('./services/updateRouterService'),
+    ]);
+    const [settings, cfg] = await Promise.all([
+      authSvc.loadAuthSettings(),
+      routerSvc.loadUpdateRouterConfig(),
+    ]);
+    const prevWhatsOn = state.fb.authSettings?.whatsappOtpEnabled === true;
+    const prevRouterJson = JSON.stringify(state.fb.updateRouterConfig || {});
+    state.fb.authSettings = settings;
+    state.fb.updateRouterConfig = cfg;
+    if (
+      prevWhatsOn !== (settings.whatsappOtpEnabled === true) ||
+      prevRouterJson !== JSON.stringify(cfg)
+    ) {
+      renderApp();
+    }
+  } catch {
+    // offline cache / defaults already apply
+  }
+}
 
 async function startAuthSettingsListener(): Promise<void> {
-  if (authSettingsListenerStarted) return;
+  if (authSettingsListenerStarted || !state.fb.profile?.uid) return;
   authSettingsListenerStarted = true;
   const svc = await import('./services/authConfigService');
-  svc.listenAuthSettings((settings) => {
+  unsubAuthSettings = svc.listenAuthSettings((settings) => {
     const prevWhatsOn = state.fb.authSettings?.whatsappOtpEnabled === true;
     state.fb.authSettings = settings;
     const nowOn = settings.whatsappOtpEnabled === true;
@@ -12052,12 +12104,13 @@ async function startAuthSettingsListener(): Promise<void> {
 
 let customRolesListenerStarted = false;
 let lastCustomRolesSignature = '';
+let unsubCustomRoles: (() => void) | null = null;
 
 async function startCustomRolesListener(): Promise<void> {
-  if (customRolesListenerStarted) return;
+  if (customRolesListenerStarted || !state.fb.profile?.uid) return;
   customRolesListenerStarted = true;
   const svc = await import('./services/roleBuilderService');
-  svc.listenCustomRoles((roles) => {
+  unsubCustomRoles = svc.listenCustomRoles((roles) => {
     const signature = roles.map((r) => `${r.roleId}:${r.name}`).join('|');
     state.fb.customRoles = roles as unknown as Array<Record<string, unknown>>;
     if (signature !== lastCustomRolesSignature) {
@@ -12068,9 +12121,10 @@ async function startCustomRolesListener(): Promise<void> {
 }
 
 let updateRouterListenerStarted = false;
+let unsubUpdateRouter: (() => void) | null = null;
 
 async function startUpdateRouterListener(): Promise<void> {
-  if (updateRouterListenerStarted) return;
+  if (updateRouterListenerStarted || !state.fb.profile?.uid) return;
   updateRouterListenerStarted = true;
   try {
     const bridge = getNativeBridge();
@@ -12082,11 +12136,31 @@ async function startUpdateRouterListener(): Promise<void> {
     // browser preview — OEM stays unknown, router stays hidden
   }
   const svc = await import('./services/updateRouterService');
-  svc.listenUpdateRouterConfig((cfg) => {
+  unsubUpdateRouter = svc.listenUpdateRouterConfig((cfg) => {
     const prev = state.fb.updateRouterConfig;
     state.fb.updateRouterConfig = cfg;
     if (JSON.stringify(prev || {}) !== JSON.stringify(cfg)) renderApp();
   });
+}
+
+function stopAuthenticatedCloudListeners(): void {
+  uninstallLockListenerStarted = false;
+  adminUninstallQueueStarted = false;
+  authSettingsListenerStarted = false;
+  customRolesListenerStarted = false;
+  updateRouterListenerStarted = false;
+  lastHandledUninstallMarker = '';
+  lastCustomRolesSignature = '';
+  try { unsubOwnUninstallLock?.(); } catch { /* ignore */ }
+  try { unsubAdminUninstallQueue?.(); } catch { /* ignore */ }
+  try { unsubAuthSettings?.(); } catch { /* ignore */ }
+  try { unsubCustomRoles?.(); } catch { /* ignore */ }
+  try { unsubUpdateRouter?.(); } catch { /* ignore */ }
+  unsubOwnUninstallLock = null;
+  unsubAdminUninstallQueue = null;
+  unsubAuthSettings = null;
+  unsubCustomRoles = null;
+  unsubUpdateRouter = null;
 }
 
 function resolveVisibleOemStoreLocal(): {
@@ -12237,7 +12311,7 @@ function renderStudentProfileModalHtml(): string {
     {
       icon: '🎯',
       title: ui(`${d.targetBoardScore}%+ Goal`, `${d.targetBoardScore}%+ लक्ष्य`),
-      sub: totalFocusMins > 0 ? `${totalFocusMins}m ${ui('focused', 'फ़ोकस')}` : ui('BSEB 2027 Topper', 'BSEB 2027 टॉपर'),
+      sub: totalFocusMins > 0 ? `${totalFocusMins}m ${ui('focused', 'फ़ोकस')}` : ui(`AbhyasOS ${resolveActiveExamYear()} Topper`, `AbhyasOS ${resolveActiveExamYear()} टॉपर`),
       unlocked: true,
     },
   ];
@@ -12287,7 +12361,7 @@ function renderStudentProfileModalHtml(): string {
             <div style="min-width:0;flex:1;">
               <div class="profile-hero-name">${esc(d.studentName.trim() || 'Student')}</div>
               <div class="profile-hero-meta">
-                BSEB Class 12 (2027) · ${d.studyMedium === 'en' ? 'English Medium' : 'हिंदी माध्यम'} · 🎯 ${d.targetBoardScore}%+
+                AbhyasOS · Class 12 (${resolveActiveExamYear()}) · ${d.studyMedium === 'en' ? 'English Medium' : 'हिंदी माध्यम'} · 🎯 ${d.targetBoardScore}%+
               </div>
               <div class="profile-hero-stats tabular-nums">
                 <span>🔥 ${streak}d ${ui('Streak', 'स्ट्रीक')}</span>
@@ -12343,7 +12417,7 @@ function renderStudentProfileModalHtml(): string {
         <!-- Target Board Score & Study Medium -->
         <div class="settings-card">
           <div class="settings-card-head">
-            <h3>🏆 ${ui('Target Board Score (BSEB 2027)', 'बोर्ड परीक्षा लक्ष्य (BSEB 2027)')}</h3>
+            <h3>🏆 ${ui(`Target Board Score (${resolveActiveExamYear()})`, `बोर्ड परीक्षा लक्ष्य (${resolveActiveExamYear()})`)}</h3>
           </div>
           <div class="profile-score-grid">
             ${scoreChoices
@@ -13568,7 +13642,7 @@ function renderUnifiedUpdateModalHtml(): string {
                    <button type="button" class="btn btn-ok btn-sm" style="flex:1;" id="btnPopupDownloadApkBg">⬇ ${ui('Download in Background', 'बैकग्राउंड में डाउनलोड करें')}</button>
                    <button type="button" class="btn btn-sm" id="btnPopupHideBtn">${ui('Hide', 'छिपाएँ')}</button>
                  </div>`
-              : `<div style="font-size:12px;color:var(--muted);line-height:1.45;">${esc(state.updateStatusText || ui('Check GitHub Releases for the latest signed BSEB Saarthi APK.', 'नवीनतम BSEB Saarthi APK के लिए GitHub रिलीज़ जांचें।'))}</div>
+              : `<div style="font-size:12px;color:var(--muted);line-height:1.45;">${esc(state.updateStatusText || ui('Check GitHub Releases for the latest signed AbhyasOS APK.', 'नवीनतम AbhyasOS APK के लिए GitHub रिलीज़ जांचें।'))}</div>
                  <div style="display:flex;gap:8px;margin-top:10px;">
                    <button type="button" class="btn btn-primary btn-sm" style="flex:1;" id="btnPopupCheckRelease" ${state.updateChecking ? 'disabled' : ''}>${state.updateChecking ? ui('Checking...', 'जांच हो रही...') : `🔄 ${ui('Scan GitHub Releases', 'GitHub रिलीज़ जांचें')}`}</button>
                    <button type="button" class="btn btn-sm" id="btnPopupHideBtn">${ui('Hide', 'छिपाएँ')}</button>
@@ -13697,7 +13771,7 @@ function getNativeBridge(): NativeAndroidBridge | undefined {
   return win.AndroidBridge || win.NativeBridge;
 }
 
-function triggerNativeOrBrowserPrint(jobTitle = 'BSEB_Saarthi_Report'): void {
+function triggerNativeOrBrowserPrint(jobTitle = 'AbhyasOS_Report'): void {
   const bridge = getNativeBridge();
   if (bridge) {
     try {
@@ -14276,18 +14350,18 @@ function triggerPinCountdownWidget(targetToast: 'profile' | 'settings'): void {
   let msg = '';
   if (res === 'pin_requested' || res === 'pinned') {
     msg = ui(
-      '📌 Home Screen Widget prompt opened! Tap "Add" to pin your BSEB 2027 Countdown Widget.',
-      '📌 होम स्क्रीन विजेट प्रॉम्प्ट खुल गया है! BSEB 2027 काउंटडाउन विजेट जोड़ने के लिए "Add" दबाएँ।',
+      '📌 Home Screen Widget prompt opened! Tap "Add" to pin your AbhyasOS Countdown Widget.',
+      '📌 होम स्क्रीन विजेट प्रॉम्प्ट खुल गया है! AbhyasOS काउंटडाउन विजेट जोड़ने के लिए "Add" दबाएँ।',
     );
   } else if (res) {
     msg = ui(
-      'Long-press your Android Home Screen → Widgets → choose "BSEB 2027 Countdown".',
-      'अपने Android होम स्क्रीन पर लॉन्ग-प्रेस करें → Widgets → "BSEB 2027 Countdown" चुनें।',
+      'Long-press your Android Home Screen → Widgets → choose "AbhyasOS Countdown".',
+      'अपने Android होम स्क्रीन पर लॉन्ग-प्रेस करें → Widgets → "AbhyasOS Countdown" चुनें।',
     );
   } else {
     msg = ui(
-      'On Android APK: Tap here or long-press Home Screen → Widgets → "BSEB 2027 Countdown" (shows live exam countdown + Today\'s X/3 Target).',
-      'Android APK में: यहाँ टैप करें या होम स्क्रीन पर लॉन्ग-प्रेस → Widgets → "BSEB 2027 Countdown" जोड़ें।',
+      'On Android APK: Tap here or long-press Home Screen → Widgets → "AbhyasOS Countdown" (shows live exam countdown + Today\'s X/3 Target).',
+      'Android APK में: यहाँ टैप करें या होम स्क्रीन पर लॉन्ग-प्रेस → Widgets → "AbhyasOS Countdown" जोड़ें।',
     );
   }
   if (targetToast === 'profile') state.profileToastText = msg;
@@ -15200,8 +15274,8 @@ function renderNoticeDrawerHtml(): string {
       icon: '📌',
       titleEn: 'Android Home Screen Exam Countdown Widget',
       titleHi: 'Android होम स्क्रीन परीक्षा काउंटडाउन विजेट',
-      descEn: 'Pin live BSEB Class 12 Exam 2027 Countdown (Days · Hours · Mins), next exam date & Today\'s 3-Step Target (X/3) straight to your home screen.',
-      descHi: 'अपने फ़ोन के होम स्क्रीन पर लाइव BSEB 2027 काउंटडाउन (दिन · घंटे · मिनट), अगली परीक्षा तिथि और आज का 3-चरणीय लक्ष्य (X/3) पिन करें।',
+      descEn: `Pin live AbhyasOS Exam ${resolveActiveExamYear()} Countdown (Days · Hours · Mins), next exam date & Today's 3-Step Target (X/3) straight to your home screen.`,
+      descHi: `अपने फ़ोन के होम स्क्रीन पर लाइव AbhyasOS ${resolveActiveExamYear()} काउंटडाउन (दिन · घंटे · मिनट), अगली परीक्षा तिथि और आज का 3-चरणीय लक्ष्य (X/3) पिन करें।`,
       tag: 'WIDGET',
     },
     {
@@ -15229,8 +15303,8 @@ function renderNoticeDrawerHtml(): string {
           <div style="min-width:0;flex:1;">
             <div class="notice-drawer-title">🔔 ${ui('Notifications & Updates', 'सूचनाएँ एवं सिस्टम अपडेट')}</div>
             <div class="notice-drawer-sub">${ui(
-              `BSEB Class 12 (2027 Batch) · App ${appVerDisplay} · Synced ${syncedLabel}`,
-              `BSEB कक्षा 12 (2027 बैच) · ऐप ${appVerDisplay} · सिंक ${syncedLabel}`,
+              `AbhyasOS · Session ${resolveActiveExamYear()} · App ${appVerDisplay} · Synced ${syncedLabel}`,
+              `AbhyasOS · सत्र ${resolveActiveExamYear()} · ऐप ${appVerDisplay} · सिंक ${syncedLabel}`,
             )}</div>
           </div>
           <div class="notice-head-actions">
@@ -15274,8 +15348,8 @@ function renderNoticeDrawerHtml(): string {
                 ${
                   visibleNotices.length === 0
                     ? `<div class="notice-empty-state">${ui(
-                        'No official BSEB 2027 circulars in this category yet. Tap 🔄 to refresh.',
-                        'इस श्रेणी में अभी कोई आधिकारिक BSEB 2027 परिपत्र नहीं है। ताज़ा करने के लिए 🔄 दबाएँ।',
+                        'No official board circulars in this category yet. Tap 🔄 to refresh.',
+                        'इस श्रेणी में अभी कोई आधिकारिक बोर्ड परिपत्र नहीं है। ताज़ा करने के लिए 🔄 दबाएँ।',
                       )}</div>`
                     : visibleNotices
                         .map((n) => {
@@ -15585,8 +15659,8 @@ function generateContextAwareOfflineAiReply(
       return `### ❓ 3 Quick Practice MCQs — ${chLabel}\n${blocks.join('\n\n')}`;
     }
     return isEn
-      ? `### ❓ 3 Quick Revision Check Questions — ${chLabel}\n1. What is the core NCERT definition/law of **${chLabel}**?\n2. Write the SI unit and governing formula/example from **${chLabel}**.\n3. Name one high-frequency BSEB 2027 board application of **${chLabel}**.\n\n*Tip: Open any chapter in Notes to load its full MCQ bank automatically.*`
-      : `### ❓ 3 त्वरित अभ्यास प्रश्न — ${chLabel}\n1. **${chLabel}** का मुख्य NCERT नियम या परिभाषा क्या है?\n2. **${chLabel}** से संबंधित प्रमुख सूत्र/SI मात्रक या उदाहरण लिखें।\n3. **${chLabel}** का बिहार बोर्ड 2027 में संभावित मुख्य अनुप्रयोग कौन-सा है?\n\n*टिप: अध्याय के वास्तविक MCQs लोड करने के लिए Notes में अध्याय खोलें।*`;
+      ? `### ❓ 3 Quick Revision Check Questions — ${chLabel}\n1. What is the core NCERT definition/law of **${chLabel}**?\n2. Write the SI unit and governing formula/example from **${chLabel}**.\n3. Name one high-frequency board application of **${chLabel}** for ${resolveActiveExamYear()}.\n\n*Tip: Open any chapter in Notes to load its full MCQ bank automatically.*`
+      : `### ❓ 3 त्वरित अभ्यास प्रश्न — ${chLabel}\n1. **${chLabel}** का मुख्य NCERT नियम या परिभाषा क्या है?\n2. **${chLabel}** से संबंधित प्रमुख सूत्र/SI मात्रक या उदाहरण लिखें।\n3. **${chLabel}** का ${resolveActiveExamYear()} बोर्ड परीक्षा में संभावित मुख्य अनुप्रयोग कौन-सा है?\n\n*टिप: अध्याय के वास्तविक MCQs लोड करने के लिए Notes में अध्याय खोलें।*`;
   }
 
   if (modeTag === 'explain' && ch) {
@@ -16749,15 +16823,15 @@ function exportHistoryScorecardPdf(entryId: string): void {
       </div>
 
       <div style="border-top:1px solid #CBD5E1;padding-top:8px;margin-top:12px;display:flex;justify-content:space-between;align-items:center;font-size:9.8px;color:#64748B;">
-        <span>BSEB Class 12 Topper Studio · Official Performance Scorecard</span>
-        <span>Target 2027 · ${page2Html ? 'Page 1 of 2' : 'Page 1 of 1'} · Verified Offline</span>
+        <span>AbhyasOS · Official Performance Scorecard</span>
+        <span>Session ${resolveActiveExamYear()} · ${page2Html ? 'Page 1 of 2' : 'Page 1 of 1'} · Verified Offline</span>
       </div>
     </div>
     ${page2Html}
   `;
 
   host.innerHTML = scorecardHtml;
-  const safeName = `BSEB_Scorecard_${entry.subjectId}_${entry.date || 'report'}.pdf`;
+  const safeName = `AbhyasOS_Scorecard_${entry.subjectId}_${entry.date || 'report'}.pdf`;
   const bridge = getNativeBridge();
   if (bridge && typeof bridge.saveSilentPdf === 'function') {
     try {
@@ -16775,7 +16849,7 @@ function exportHistoryScorecardPdf(entryId: string): void {
   };
   window.addEventListener('afterprint', cleanup);
   window.setTimeout(() => {
-    triggerNativeOrBrowserPrint(`BSEB_Saarthi_Scorecard_${entry.subjectId}`);
+    triggerNativeOrBrowserPrint(`AbhyasOS_Scorecard_${entry.subjectId}`);
     window.setTimeout(cleanup, 1200);
   }, 80);
 }
@@ -19747,6 +19821,7 @@ function startMasterFirebaseAuthListener(): void {
   if (unsubMasterAuthHandle) return;
   unsubMasterAuthHandle = subscribeMasterAuth((user) => {
     if (!user) {
+      stopAuthenticatedCloudListeners();
       state.fb.authReady = true;
       state.fb.profile = null;
       void disconnectStudentVault();
@@ -19768,6 +19843,10 @@ function startMasterFirebaseAuthListener(): void {
         } else if (!createdNew) {
           state.onboardingOpen = false;
         }
+        void startOwnUninstallLockListener();
+        void startAuthSettingsListener();
+        void startCustomRolesListener();
+        void startUpdateRouterListener();
         await mountStudentVaultForProfile(profile, { interactive: false });
         requestCommunityStateRefresh(false);
         renderApp();
@@ -20073,10 +20152,7 @@ function bindFirebaseCloudEvents(): void {
       renderApp();
     };
     refreshDigitalWellbeing();
-    void startOwnUninstallLockListener();
-    void startAuthSettingsListener();
-    void startCustomRolesListener();
-    void startUpdateRouterListener();
+    void bootstrapPublicAppConfigOnce();
     try {
       const demoRaw = localStorage.getItem('abhyasos.demoStudentProfile.v1');
       if (demoRaw) state.demoStudentProfile = JSON.parse(demoRaw);
@@ -21721,7 +21797,7 @@ function renderCommunityLiveBannersHtml(): string {
         <div class="live-test-dash-top">
           <div class="live-test-dash-info">
             <div class="live-test-dash-kicker">🔴 ${ui('LIVE TEST CENTER', 'लाइव टेस्ट सेंटर')}</div>
-            <div class="live-test-dash-title">${esc(subTitle)} · ${ui('BSEB 2027 Pattern Live Test', 'BSEB 2027 पैटर्न लाइव टेस्ट')}</div>
+            <div class="live-test-dash-title">${esc(subTitle)} · ${ui(`AbhyasOS ${resolveActiveExamYear()} Pattern Live Test`, `AbhyasOS ${resolveActiveExamYear()} पैटर्न लाइव टेस्ट`)}</div>
             <div class="live-test-dash-sub">${ui('Start an instant timed live mock test or check the complete syllabus included in this test.', 'तुरंत लाइव मॉक टेस्ट शुरू करें या इस टेस्ट का पूरा सिलेबस देखें।')}</div>
           </div>
           <div class="live-test-dash-actions">
@@ -21775,7 +21851,7 @@ function renderLiveTestSyllabusModalHtml(): string {
   const patMatch = pat.toLowerCase().match(/^custom_(\d+)$/);
   const qCount = patMatch ? Number(patMatch[1]) : (pat === '100m' ? 100 : (pat === 'chapter_sprint' ? 25 : 70));
   const durMin = isLive && ev?.duration_minutes ? ev.duration_minutes : 195;
-  const testTitle = isLive && ev?.title ? ev.title : `${subLbl} · ${ui('BSEB 2027 Live Mock Test', 'BSEB 2027 लाइव मॉक टेस्ट')}`;
+  const testTitle = isLive && ev?.title ? ev.title : `${subLbl} · ${ui(`AbhyasOS ${resolveActiveExamYear()} Live Mock Test`, `AbhyasOS ${resolveActiveExamYear()} लाइव मॉक टेस्ट`)}`;
   const units = (subObj?.units || []).filter((u) => (u.chapterIds || []).some((cid) => includedSet.has(cid)));
   const chById = new Map(allChSums.map((c) => [c.id, c]));
 
@@ -23165,8 +23241,8 @@ function triggerDirectNotesPdfDownload(): void {
     return;
   }
   state.pdfStatusToast = ui(
-    'Preparing Pure-White A4 PDF… Select “Save as PDF” in your browser dialog (on Android APK this saves silently to Downloads/BSEB_Topper_Studio/).',
-    'शुद्ध सफेद A4 PDF तैयार हो रहा है… ब्राउज़र में “Save as PDF” चुनें (Android APK में यह सीधे Downloads/BSEB_Topper_Studio/ में सेव होता है)।',
+    'Preparing Pure-White A4 PDF… Select “Save as PDF” in your browser dialog (on Android APK this saves silently to Downloads/AbhyasOS/).',
+    'शुद्ध सफेद A4 PDF तैयार हो रहा है… ब्राउज़र में “Save as PDF” चुनें (Android APK में यह सीधे Downloads/AbhyasOS/ में सेव होता है)।',
   );
   triggerPrintExport();
 }
@@ -23183,12 +23259,12 @@ async function triggerShareNotesPdf(): Promise<void> {
   }
   const sub = state.subjectCache.get(state.activeSubjectId);
   const ch = sub?.chapters.find((c) => c.id === state.activeChapterId) || sub?.chapters[0];
-  const title = ch ? `${sub?.nameEnglish || 'BSEB'} Ch ${ch.id} — ${ch.titleEnglish || ch.titleHindi}` : 'BSEB Saarthi A4 Notes';
+  const title = ch ? `${sub?.nameEnglish || 'AbhyasOS'} Ch ${ch.id} — ${ch.titleEnglish || ch.titleHindi}` : 'AbhyasOS A4 Notes';
   if (navigator.share) {
     try {
       await navigator.share({
-        title: `${title} — BSEB Saarthi`,
-        text: `Study ${title} on BSEB Saarthi (Class 12 NCERT Notes, PYQs & 2027 Expected Questions).`,
+        title: `${title} — AbhyasOS`,
+        text: `Study ${title} on AbhyasOS (Science & Entrance Notes, PYQs & Expected Questions).`,
         url: window.location.href,
       });
       state.pdfStatusToast = ui('✓ Share sheet opened!', '✓ शेयर शीट खुल गई!');
@@ -23212,7 +23288,7 @@ function triggerPrintExport(): void {
     renderApp();
     window.requestAnimationFrame(() => {
       window.requestAnimationFrame(() => {
-        triggerNativeOrBrowserPrint(`BSEB_Saarthi_${state.activeSubjectId}_Notes`);
+        triggerNativeOrBrowserPrint(`AbhyasOS_${state.activeSubjectId}_Notes`);
       });
     });
   };
@@ -23494,7 +23570,7 @@ function bindEvents(): void {
     try {
       const payload = {
         exportedAt: new Date().toISOString(),
-        app: 'BSEB Saarthi',
+        app: 'AbhyasOS',
         analytics: state.analytics,
         bookmarks: state.bookmarks,
         completedChapters: state.completedChapters,
@@ -23503,7 +23579,7 @@ function bindEvents(): void {
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url;
-      a.download = `BSEB_Test_History_${getTodayIsoLocal()}.json`;
+      a.download = `AbhyasOS_Test_History_${getTodayIsoLocal()}.json`;
       document.body.appendChild(a);
       a.click();
       a.remove();
@@ -24011,8 +24087,8 @@ function bindEvents(): void {
     if (navigator.share) {
       try {
         await navigator.share({
-          title: 'BSEB Saarthi — Class 12 Offline APK',
-          text: 'Download BSEB Saarthi (Bihar Board Class 12 Notes, 2011–2026 PYQs, 2027 Expected Questions & CBT Tests APK):',
+          title: 'AbhyasOS — Class 12 Offline APK',
+          text: 'Download AbhyasOS (Science & Entrance OS — NCERT Notes, PYQs, Expected Questions & CBT Tests APK):',
           url: shareUrl,
         });
         state.shareApkStatusText = ui('Share sheet opened!', 'शेयर शीट खुल गई!');
@@ -24423,6 +24499,16 @@ function bindEvents(): void {
       if (id && !state.noticesSeenIds.includes(id)) {
         state.noticesSeenIds = [...state.noticesSeenIds, id];
         saveSeenNoticeIds(state.noticesSeenIds);
+        renderApp();
+      }
+    });
+  });
+
+  document.querySelectorAll<HTMLButtonElement>('[data-cd-year]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const yr = Number(btn.dataset.cdYear || 0);
+      if (yr >= 2026 && yr <= 2100 && yr !== state.countdownExamYear) {
+        state.countdownExamYear = yr;
         renderApp();
       }
     });
@@ -25383,9 +25469,9 @@ function bindEvents(): void {
           state.latestRelease = {
             tagName: tag,
             releaseName: (data.name || tag || 'Latest Release').trim(),
-            releaseNotes: (data.body || 'Latest BSEB Saarthi release.').trim(),
+            releaseNotes: (data.body || 'Latest AbhyasOS release.').trim(),
             publishedAt: (data.published_at || '').slice(0, 10),
-            apkName: apkAsset.name || 'BSEB_Topper_Studio_Update.apk',
+            apkName: apkAsset.name || 'AbhyasOS_Update.apk',
             apkDownloadUrl: apkAsset.browser_download_url,
             apkSizeBytes: apkAsset.size || 0,
             htmlUrl: data.html_url || '',
@@ -26004,7 +26090,7 @@ function bindEvents(): void {
     renderApp();
   });
   document.getElementById('btnPrintFriendlyNow')?.addEventListener('click', () => {
-    triggerNativeOrBrowserPrint(`BSEB_Saarthi_${state.activeSubjectId}_Ch${state.activeChapterId}_A4`);
+    triggerNativeOrBrowserPrint(`AbhyasOS_${state.activeSubjectId}_Ch${state.activeChapterId}_A4`);
   });
 
   document.getElementById('btnToggleInlinePrint')?.addEventListener('click', () => {
@@ -26544,7 +26630,7 @@ function bindEvents(): void {
     const bridge = getNativeBridge();
     if (bridge && typeof bridge.saveSilentPdf === 'function') {
       try {
-        bridge.saveSilentPdf(html, `BSEB_Formula_Sheet_${data.subjectId}.pdf`);
+        bridge.saveSilentPdf(html, `AbhyasOS_Formula_Sheet_${data.subjectId}.pdf`);
         return;
       } catch {
         // fallback to window.print
@@ -26560,7 +26646,7 @@ function bindEvents(): void {
       };
       window.addEventListener('afterprint', cleanup);
       window.setTimeout(() => {
-        triggerNativeOrBrowserPrint(`BSEB_Saarthi_Formula_Sheet_${data.subjectId}`);
+        triggerNativeOrBrowserPrint(`AbhyasOS_Formula_Sheet_${data.subjectId}`);
         window.setTimeout(cleanup, 1200);
       }, 80);
     }
@@ -28286,7 +28372,7 @@ function bindEvents(): void {
     const bridge = getNativeBridge();
     if (bridge && typeof bridge.saveSilentPdf === 'function') {
       try {
-        bridge.saveSilentPdf(printableHtml, `BSEB_2027_LastHour_${state.qrSubjectId}.pdf`);
+        bridge.saveSilentPdf(printableHtml, `AbhyasOS_LastHour_${state.qrSubjectId}.pdf`);
         return;
       } catch {
         // fall through to window.print
@@ -28302,7 +28388,7 @@ function bindEvents(): void {
       };
       window.addEventListener('afterprint', cleanup);
       window.setTimeout(() => {
-        triggerNativeOrBrowserPrint(`BSEB_Saarthi_LastHour_${state.qrSubjectId}`);
+        triggerNativeOrBrowserPrint(`AbhyasOS_LastHour_${state.qrSubjectId}`);
         window.setTimeout(cleanup, 1200);
       }, 80);
     }
@@ -28625,7 +28711,7 @@ function bindEvents(): void {
       topicIds.length + subTopicIds.length > 0 ? ` · ${topicIds.length + subTopicIds.length} Topics` : '';
     const title = chIds.length
       ? `BSEB Board Pattern Mock — ${sub?.nameHindi || subId} (${chIds.length} Ch${topicSuffix})`
-      : `BSEB 2027 Full Board Exam — ${sub?.nameHindi || subId} (${bp.totalMarks}M · 3h 15m)`;
+      : `AbhyasOS ${resolveActiveExamYear()} Full Board Exam — ${sub?.nameHindi || subId} (${bp.totalMarks}M · 3h 15m)`;
     await startCustomTest(
       subId,
       chIds,
@@ -28810,7 +28896,7 @@ function bindEvents(): void {
     const chIds = Array.from(state.testHubSelectedChapters);
     const topicIds = Array.from(state.testHubSelectedTopicIds);
     const subTopicIds = Array.from(state.testHubSelectedSubTopicIds);
-    const title = `BSEB 2027 Practice Paper — ${sub?.nameHindi || subId}${chIds.length ? ` (Ch ${chIds.join(', ')})` : ''}`;
+    const title = `AbhyasOS ${resolveActiveExamYear()} Practice Paper — ${sub?.nameHindi || subId}${chIds.length ? ` (Ch ${chIds.join(', ')})` : ''}`;
     const session = await buildQuestionPoolSession(
       subId,
       chIds,
@@ -30413,7 +30499,8 @@ async function init(): Promise<void> {
     // Decoupled 1-second Exam Countdown Timer: updates ONLY text nodes via textContent (ZERO renderApp() calls)
     const examCountdownHandle = window.setInterval(() => {
       if (document.hidden || state.tab !== 'dashboard') return;
-      const slot = BSEB_2027_TIMETABLE.find((x) => x.subjectId === state.countdownSubjectId) || BSEB_2027_TIMETABLE[0];
+      const activeCalSlots = getExamTimetableForSession(state.countdownExamYear);
+      const slot = activeCalSlots.find((x) => x.subjectId === state.countdownSubjectId) || activeCalSlots[0];
       if (!slot) return;
       const cd = computeExamCountdown(slot.examIso);
       const dEl = document.getElementById('cdDays') || document.getElementById('cd-days');

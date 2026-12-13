@@ -388,7 +388,7 @@ class MainActivity : AppCompatActivity() {
                     is ApkInstallResult.NeedsUnknownSourcesPermission -> {
                         Toast.makeText(
                             this,
-                            "Please allow 'Install unknown apps' for BSEB Saarthi to finish updating.",
+                            "Please allow 'Install unknown apps' for AbhyasOS to finish updating.",
                             Toast.LENGTH_LONG
                         ).show()
                     }
@@ -997,7 +997,7 @@ class MainActivity : AppCompatActivity() {
         fun openNotices() {
             runOnUiThread {
                 if (!isTrustedBridgeWebView(hostWebView)) return@runOnUiThread
-                runUiSafely("Open Official BSEB 2027 Notices") { showOfficialBsebNoticesDrawer() }
+                runUiSafely("Open Official Board Notices") { showOfficialBsebNoticesDrawer() }
             }
         }
 

@@ -420,10 +420,20 @@ internal fun MainActivity.sanitizeEbookSlug(ebookId: String): String {
 internal fun MainActivity.resolvePublicEbookFile(ebookId: String): File {
     val safeId = sanitizeEbookSlug(ebookId)
     val downloadsDir = Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS)
-    val dir = File(downloadsDir, "BSEB_Topper_Studio/NCERT")
+    val dir = File(downloadsDir, "AbhyasOS/NCERT")
     val canonicalDir = dir.canonicalFile
     val target = File(canonicalDir, "$safeId.pdf").canonicalFile
     require(target.parentFile == canonicalDir) { "Invalid public ebook path" }
+    return target
+}
+
+internal fun MainActivity.resolveLegacyPublicEbookFile(ebookId: String): File {
+    val safeId = sanitizeEbookSlug(ebookId)
+    val downloadsDir = Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS)
+    val dir = File(downloadsDir, "BSEB_Topper_Studio/NCERT")
+    val canonicalDir = dir.canonicalFile
+    val target = File(canonicalDir, "$safeId.pdf").canonicalFile
+    require(target.parentFile == canonicalDir) { "Invalid legacy public ebook path" }
     return target
 }
 
@@ -586,7 +596,8 @@ internal fun MainActivity.isOfficialEbookDownloaded(ebookId: String): Boolean {
         val priv = resolveOfficialEbookFile(ebookId)
         if (isValidPdfFile(priv)) return true
         val pub = resolvePublicEbookFile(ebookId)
-        isValidPdfFile(pub)
+        if (isValidPdfFile(pub)) return true
+        isValidPdfFile(resolveLegacyPublicEbookFile(ebookId))
     }.getOrDefault(false)
 }
 
@@ -624,7 +635,7 @@ internal fun MainActivity.exportVerifiedEbookToPublicDownloads(ebookId: String, 
                 put(MediaStore.Downloads.MIME_TYPE, "application/pdf")
                 put(
                     MediaStore.Downloads.RELATIVE_PATH,
-                    Environment.DIRECTORY_DOWNLOADS + File.separator + "BSEB_Topper_Studio/NCERT"
+                    Environment.DIRECTORY_DOWNLOADS + File.separator + "AbhyasOS/NCERT"
                 )
                 put(MediaStore.Downloads.IS_PENDING, 1)
             }
@@ -689,6 +700,8 @@ internal fun MainActivity.resolveVerifiedEbookFile(ebookId: String): File? {
     if (isValidPdfFile(privFile)) return privFile
     val pubFile = resolvePublicEbookFile(ebookId)
     if (isValidPdfFile(pubFile)) return pubFile
+    val legacyPub = resolveLegacyPublicEbookFile(ebookId)
+    if (isValidPdfFile(legacyPub)) return legacyPub
     return null
 }
 

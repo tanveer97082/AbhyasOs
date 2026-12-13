@@ -137,7 +137,7 @@ export async function fetchAllIndiaTopperLeaderboard(): Promise<TopperShowcaseEn
         const x = d.data() as Record<string, unknown>;
         return {
           uid: d.id,
-          name: String(x.name || 'BSEB Topper'),
+          name: String(x.name || 'AbhyasOS Topper'),
           district: String(x.district || 'Patna'),
           state: String(x.state || 'Bihar'),
           avgScore: Math.max(0, Math.min(100, Number(x.avgScore || 0))),

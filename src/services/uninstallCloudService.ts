@@ -21,7 +21,7 @@ import {
   serverTimestamp,
   setDoc,
 } from 'firebase/firestore';
-import { masterDb, type MasterUserProfile } from './masterFirebase';
+import { masterAuth, masterDb, type MasterUserProfile } from './masterFirebase';
 
 export type UninstallLockStatus =
   | 'none'
@@ -94,16 +94,42 @@ export function listenOwnUninstallLock(
   uid: string,
   callback: (lock: UninstallLockDoc | null) => void
 ): () => void {
-  if (!masterDb) return () => undefined;
-  return onSnapshot(
-    lockRef(uid),
-    (snap) => {
-      callback(snap.exists() ? (snap.data() as UninstallLockDoc) : null);
-    },
-    () => {
-      callback(null);
+  if (!masterDb || !masterAuth?.currentUser) return () => undefined;
+
+  let unsubSnap: (() => void) | null = null;
+  let onlineHandler: (() => void) | null = null;
+  let disposed = false;
+
+  const attach = () => {
+    if (disposed || !masterDb || !masterAuth?.currentUser) return;
+    unsubSnap = onSnapshot(
+      lockRef(uid),
+      (snap) => {
+        callback(snap.exists() ? (snap.data() as UninstallLockDoc) : null);
+      },
+      () => {
+        callback(null);
+      }
+    );
+  };
+
+  if (typeof window !== 'undefined' && typeof navigator !== 'undefined' && navigator.onLine === false) {
+    onlineHandler = () => {
+      onlineHandler = null;
+      attach();
+    };
+    window.addEventListener('online', onlineHandler, { once: true });
+  } else {
+    attach();
+  }
+
+  return () => {
+    disposed = true;
+    if (onlineHandler && typeof window !== 'undefined') {
+      window.removeEventListener('online', onlineHandler);
     }
-  );
+    if (unsubSnap) unsubSnap();
+  };
 }
 
 /**
@@ -113,19 +139,45 @@ export function listenOwnUninstallLock(
 export function listenUninstallRequestsQueue(
   callback: (rows: UninstallRequestRecord[]) => void
 ): () => void {
-  if (!masterDb) return () => undefined;
-  const q = query(collection(masterDb, 'uninstall_requests'), orderBy('updatedAt', 'desc'), limit(50));
-  return onSnapshot(
-    q,
-    (snap) => {
-      callback(
-        snap.docs.map((d) => ({ uid: d.id, ...(d.data() as UninstallLockDoc) }))
-      );
-    },
-    () => {
-      callback([]);
+  if (!masterDb || !masterAuth?.currentUser) return () => undefined;
+
+  let unsubSnap: (() => void) | null = null;
+  let onlineHandler: (() => void) | null = null;
+  let disposed = false;
+
+  const attach = () => {
+    if (disposed || !masterDb || !masterAuth?.currentUser) return;
+    const q = query(collection(masterDb, 'uninstall_requests'), orderBy('updatedAt', 'desc'), limit(50));
+    unsubSnap = onSnapshot(
+      q,
+      (snap) => {
+        callback(
+          snap.docs.map((d) => ({ uid: d.id, ...(d.data() as UninstallLockDoc) }))
+        );
+      },
+      () => {
+        callback([]);
+      }
+    );
+  };
+
+  if (typeof window !== 'undefined' && typeof navigator !== 'undefined' && navigator.onLine === false) {
+    onlineHandler = () => {
+      onlineHandler = null;
+      attach();
+    };
+    window.addEventListener('online', onlineHandler, { once: true });
+  } else {
+    attach();
+  }
+
+  return () => {
+    disposed = true;
+    if (onlineHandler && typeof window !== 'undefined') {
+      window.removeEventListener('online', onlineHandler);
     }
-  );
+    if (unsubSnap) unsubSnap();
+  };
 }
 
 /** Admin sets approved / disapproved / admin_released on both documents. */

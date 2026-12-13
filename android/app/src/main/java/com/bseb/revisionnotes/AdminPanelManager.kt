@@ -193,7 +193,7 @@ object AdminPanelManager {
     ): Result<Unit> = withContext(Dispatchers.IO) {
         try {
             val (_, token) = requireAdminToken(context)
-            val cleanTitle = title.trim().take(140).ifBlank { "BSEB 2027 Live Mega Test" }
+            val cleanTitle = title.trim().take(140).ifBlank { "AbhyasOS Live Mega Test" }
             val cleanSub = subjectId.trim().lowercase().take(32).ifBlank { "biology" }
             val cleanPattern = pattern.trim().take(32).ifBlank { "70m" }
             val dur = durationMinutes.coerceIn(5, 195)

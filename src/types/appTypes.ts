@@ -1,4 +1,4 @@
-import type { SubjectiveRubricResult } from '../data/bseb2027Data';
+import type { SubjectiveRubricResult } from '../data/examCalendarData';
 import type { SpacedCardRecord } from '../data/examMasteryTools';
 import type { NcertTopic } from '../data/topicTaxonomyTools';
 

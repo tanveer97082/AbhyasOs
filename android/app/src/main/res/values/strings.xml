@@ -31,7 +31,7 @@
     <string name="focus_shield_accessibility_desc">Blocks distracting Instagram Reels, YouTube Shorts, and non-study YouTube entertainment videos while keeping educational lectures open for AbhyasOS Science &amp; Entrance preparation.</string>
 
     <!-- Extracted UI & Accessibility Strings -->
-    <string name="cd_official_notices">Official BSEB 2027 Notices</string>
+    <string name="cd_official_notices">Official Board Notices</string>
     <string name="symbol_bell">🔔</string>
     <string name="symbol_settings_gear">⚙</string>
     <string name="symbol_menu">☰</string>
@@ -80,7 +80,7 @@
     <string name="toggle_show_objective_pyqs">1-Mark Objective PYQs (2011–2026)</string>
     <string name="toggle_show_short_pyqs">2-Mark Short Answer PYQs (2011–2026)</string>
     <string name="toggle_show_long_pyqs">5-Mark Long Answer PYQs (2011–2026)</string>
-    <string name="toggle_show_expected_2027">🎯 2027 Board Expected Questions</string>
+    <string name="toggle_show_expected_2027">🎯 Expected Board Questions</string>
     <string name="toggle_show_page_header">Chapter Header &amp; Page Numbers</string>
     <string name="picker_title">Select Subject, Units &amp; Chapters</string>
     <string name="picker_live_topics_default">0 Topics Selected</string>
@@ -89,7 +89,7 @@
     <string name="btn_picker_full_book">Full Book</string>
     <string name="btn_picker_open_selected">Open Selected</string>
     <string name="ebooks_landing_title">NCERT / BSEB E-Books</string>
-    <string name="ebooks_landing_subtitle">Official NCERT + BSEB rationalized chapters saved to Downloads/BSEB_Topper_Studio/NCERT/.</string>
+    <string name="ebooks_landing_subtitle">Official NCERT + BSEB rationalized chapters saved to Downloads/AbhyasOS/NCERT/.</string>
     <string name="btn_back_all_subjects">← सभी विषय (All Subjects)</string>
     <string name="cd_back_all_subjects">Back to All Subjects</string>
     <string name="cd_open_nav_drawer">Open Navigation Drawer</string>
@@ -188,10 +188,10 @@
     <string name="btn_check_updates">📦 APK Update</string>
     <string name="btn_oem_store_update_default">🏪 Update via Device App Store</string>
     <string name="btn_google_auth">🔐 Sign in with Google</string>
-    <string name="widget_default_title">BSEB Class 12 · Exam 2027</string>
+    <string name="widget_default_title">AbhyasOS · Board Exam</string>
     <string name="widget_label_days">DAYS</string>
     <string name="widget_label_hours">HOURS</string>
     <string name="widget_label_mins">MINS</string>
-    <string name="widget_default_next_exam">Next: Biology · 1 Feb 2027</string>
+    <string name="widget_default_next_exam">Next: Biology · Feb</string>
     <string name="widget_default_goal_progress" formatted="false">Target 90%+</string>
 </resources>

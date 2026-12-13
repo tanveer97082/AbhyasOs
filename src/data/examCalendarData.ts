@@ -1,4 +1,5 @@
-export interface BsebExamSlot2027 {
+export interface ExamSlot {
+  year: number;
   subjectId: string;
   labelHi: string;
   labelEn: string;
@@ -10,14 +11,33 @@ export interface BsebExamSlot2027 {
   code: string;
 }
 
-export const BSEB_2027_TIMETABLE: BsebExamSlot2027[] = [
+/** Backward-compatible type alias */
+export type BsebExamSlot2027 = ExamSlot;
+
+export interface ExamSessionCalendar {
+  year: number;
+  boardId: string;
+  titleEn: string;
+  titleHi: string;
+  sessionBadgeEn: string;
+  sessionBadgeHi: string;
+  slots: ExamSlot[];
+}
+
+interface SubjectCalendarTemplate {
+  subjectId: string;
+  labelHi: string;
+  labelEn: string;
+  shiftHi: string;
+  shiftEn: string;
+  code: string;
+}
+
+const SUBJECT_CALENDAR_ORDER: SubjectCalendarTemplate[] = [
   {
     subjectId: 'biology',
     labelHi: 'जीव विज्ञान',
     labelEn: 'Biology',
-    examIso: '2027-02-02T09:30:00+05:30',
-    dateLabelHi: '2 फरवरी 2027 · 09:30 AM',
-    dateLabelEn: 'Feb 2, 2027 · 09:30 AM',
     shiftHi: 'प्रथम पाली (70M + 30M)',
     shiftEn: '1st Sitting (70M + 30M)',
     code: '119',
@@ -26,9 +46,6 @@ export const BSEB_2027_TIMETABLE: BsebExamSlot2027[] = [
     subjectId: 'mathematics',
     labelHi: 'गणित',
     labelEn: 'Mathematics',
-    examIso: '2027-02-03T09:30:00+05:30',
-    dateLabelHi: '3 फरवरी 2027 · 09:30 AM',
-    dateLabelEn: 'Feb 3, 2027 · 09:30 AM',
     shiftHi: 'प्रथम पाली (100M)',
     shiftEn: '1st Sitting (100M)',
     code: '121',
@@ -37,9 +54,6 @@ export const BSEB_2027_TIMETABLE: BsebExamSlot2027[] = [
     subjectId: 'physics',
     labelHi: 'भौतिकी',
     labelEn: 'Physics',
-    examIso: '2027-02-04T09:30:00+05:30',
-    dateLabelHi: '4 फरवरी 2027 · 09:30 AM',
-    dateLabelEn: 'Feb 4, 2027 · 09:30 AM',
     shiftHi: 'प्रथम पाली (70M + 30M)',
     shiftEn: '1st Sitting (70M + 30M)',
     code: '117',
@@ -48,9 +62,6 @@ export const BSEB_2027_TIMETABLE: BsebExamSlot2027[] = [
     subjectId: 'english',
     labelHi: 'अंग्रेजी',
     labelEn: 'English',
-    examIso: '2027-02-05T09:30:00+05:30',
-    dateLabelHi: '5 फरवरी 2027 · 09:30 AM',
-    dateLabelEn: 'Feb 5, 2027 · 09:30 AM',
     shiftHi: 'प्रथम पाली (100M)',
     shiftEn: '1st Sitting (100M)',
     code: '105',
@@ -59,9 +70,6 @@ export const BSEB_2027_TIMETABLE: BsebExamSlot2027[] = [
     subjectId: 'chemistry',
     labelHi: 'रसायन विज्ञान',
     labelEn: 'Chemistry',
-    examIso: '2027-02-06T09:30:00+05:30',
-    dateLabelHi: '6 फरवरी 2027 · 09:30 AM',
-    dateLabelEn: 'Feb 6, 2027 · 09:30 AM',
     shiftHi: 'प्रथम पाली (70M + 30M)',
     shiftEn: '1st Sitting (70M + 30M)',
     code: '118',
@@ -70,9 +78,6 @@ export const BSEB_2027_TIMETABLE: BsebExamSlot2027[] = [
     subjectId: 'hindi',
     labelHi: 'हिंदी',
     labelEn: 'Hindi',
-    examIso: '2027-02-08T09:30:00+05:30',
-    dateLabelHi: '8 फरवरी 2027 · 09:30 AM',
-    dateLabelEn: 'Feb 8, 2027 · 09:30 AM',
     shiftHi: 'प्रथम पाली (100M)',
     shiftEn: '1st Sitting (100M)',
     code: '106',
@@ -81,14 +86,126 @@ export const BSEB_2027_TIMETABLE: BsebExamSlot2027[] = [
     subjectId: 'urdu',
     labelHi: 'उर्दू',
     labelEn: 'Urdu',
-    examIso: '2027-02-09T09:30:00+05:30',
-    dateLabelHi: '9 फरवरी 2027 · 09:30 AM',
-    dateLabelEn: 'Feb 9, 2027 · 09:30 AM',
     shiftHi: 'प्रथम पाली (100M)',
     shiftEn: '1st Sitting (100M)',
     code: '107',
   },
 ];
+
+/**
+ * Verified annual February exam day numbers for historical & current sessions.
+ * Future years (2028+) compute valid weekday dates dynamically starting Feb 2.
+ */
+const VERIFIED_FEB_DAYS_BY_YEAR: Record<number, number[]> = {
+  2026: [2, 3, 4, 5, 6, 9, 10], // Feb 8, 2026 was Sunday
+  2027: [2, 3, 4, 5, 6, 8, 9],  // Feb 7, 2027 is Sunday
+};
+
+const MIN_SUPPORTED_EXAM_YEAR = 2026;
+const MAX_SUPPORTED_EXAM_YEAR = 2099;
+
+function normalizeSessionYear(year: number): number {
+  const n = Math.trunc(Number(year));
+  if (!Number.isFinite(n)) return MIN_SUPPORTED_EXAM_YEAR;
+  return Math.max(MIN_SUPPORTED_EXAM_YEAR, Math.min(MAX_SUPPORTED_EXAM_YEAR, n));
+}
+
+function computeFebExamDays(year: number): number[] {
+  const verified = VERIFIED_FEB_DAYS_BY_YEAR[year];
+  if (verified && verified.length === SUBJECT_CALENDAR_ORDER.length) {
+    return verified;
+  }
+  const days: number[] = [];
+  let day = 2;
+  while (days.length < SUBJECT_CALENDAR_ORDER.length && day <= 28) {
+    const weekday = new Date(Date.UTC(year, 1, day)).getUTCDay();
+    if (weekday !== 0) {
+      days.push(day);
+    }
+    day += 1;
+  }
+  return days;
+}
+
+export function buildExamTimetableForYear(year: number): ExamSlot[] {
+  const safeYear = normalizeSessionYear(year);
+  const febDays = computeFebExamDays(safeYear);
+  return SUBJECT_CALENDAR_ORDER.map((tpl, idx) => {
+    const dayNum = febDays[idx] ?? idx + 2;
+    const dayPadded = String(dayNum).padStart(2, '0');
+    return {
+      year: safeYear,
+      subjectId: tpl.subjectId,
+      labelHi: tpl.labelHi,
+      labelEn: tpl.labelEn,
+      examIso: `${safeYear}-02-${dayPadded}T09:30:00+05:30`,
+      dateLabelHi: `${dayNum} फरवरी ${safeYear} · 09:30 AM`,
+      dateLabelEn: `Feb ${dayNum}, ${safeYear} · 09:30 AM`,
+      shiftHi: tpl.shiftHi,
+      shiftEn: tpl.shiftEn,
+      code: tpl.code,
+    };
+  });
+}
+
+/**
+ * Automatically selects the active upcoming annual exam cycle relative to `referenceDate`:
+ * - On/before Feb 2026 final exam -> 2026
+ * - After Feb 2026 exams through Feb 2027 exams -> 2027
+ * - After Feb 2027 exams -> rolls forward automatically to 2028+
+ */
+export function resolveActiveExamYear(referenceDate: Date = new Date(), preferredYear?: number): number {
+  if (typeof preferredYear === 'number' && Number.isFinite(preferredYear)) {
+    const n = Math.trunc(preferredYear);
+    if (n >= MIN_SUPPORTED_EXAM_YEAR && n <= MAX_SUPPORTED_EXAM_YEAR) {
+      return n;
+    }
+  }
+  const nowMs = referenceDate.getTime();
+  const baseYear = Math.max(MIN_SUPPORTED_EXAM_YEAR, referenceDate.getFullYear());
+  for (let yr = baseYear; yr <= baseYear + 2; yr += 1) {
+    const slots = buildExamTimetableForYear(yr);
+    const hasUpcoming = slots.some((slot) => Date.parse(slot.examIso) > nowMs);
+    if (hasUpcoming) return yr;
+  }
+  return Math.min(MAX_SUPPORTED_EXAM_YEAR, baseYear + 1);
+}
+
+/**
+ * Returns the selectable session years (previous/archived, active, and upcoming cycle)
+ * including 2026, 2027, and future years dynamically as time advances.
+ */
+export function getAvailableExamYears(referenceDate: Date = new Date()): number[] {
+  const active = resolveActiveExamYear(referenceDate);
+  const years = new Set<number>([
+    MIN_SUPPORTED_EXAM_YEAR,
+    Math.max(MIN_SUPPORTED_EXAM_YEAR, active - 1),
+    active,
+    Math.min(MAX_SUPPORTED_EXAM_YEAR, active + 1),
+  ]);
+  return Array.from(years).sort((a, b) => a - b);
+}
+
+export function getExamTimetableForSession(year?: number, referenceDate: Date = new Date()): ExamSlot[] {
+  const resolvedYear = resolveActiveExamYear(referenceDate, year);
+  return buildExamTimetableForYear(resolvedYear);
+}
+
+export function getActiveExamCalendar(year?: number, referenceDate: Date = new Date()): ExamSessionCalendar {
+  const resolvedYear = resolveActiveExamYear(referenceDate, year);
+  return {
+    year: resolvedYear,
+    boardId: 'bseb',
+    titleEn: `AbhyasOS · Board Exam ${resolvedYear}`,
+    titleHi: `AbhyasOS · बोर्ड परीक्षा ${resolvedYear}`,
+    sessionBadgeEn: `Feb ${resolvedYear}`,
+    sessionBadgeHi: `फ़रवरी ${resolvedYear}`,
+    slots: buildExamTimetableForYear(resolvedYear),
+  };
+}
+
+/** Dynamic default timetable resolved for the current active session */
+export const ACTIVE_EXAM_TIMETABLE: ExamSlot[] = getExamTimetableForSession();
 
 export interface BsebOfficialNotice {
   id: string;
@@ -125,11 +242,11 @@ export interface OfficialEbooksCatalog {
   subjects: Record<string, OfficialEbookSubject>;
 }
 
-export function filterSep2026OnwardNotices(list: BsebOfficialNotice[]): BsebOfficialNotice[] {
+export function filterSessionNotices(list: BsebOfficialNotice[], minDate = '2026-09-01'): BsebOfficialNotice[] {
   const seen = new Set<string>();
   return list
     .filter((n) => {
-      if (!n || typeof n.issuedDate !== 'string' || n.issuedDate < '2026-09-01') return false;
+      if (!n || typeof n.issuedDate !== 'string' || n.issuedDate < minDate) return false;
       const key = (n.id || n.circularNo || n.titleEn || n.titleHi).toLowerCase();
       if (!key || seen.has(key)) return false;
       seen.add(key);
@@ -138,9 +255,16 @@ export function filterSep2026OnwardNotices(list: BsebOfficialNotice[]): BsebOffi
     .sort((a, b) => b.issuedDate.localeCompare(a.issuedDate));
 }
 
-export function computeExamCountdown(examIso: string): { days: number; hours: number; mins: number; passed: boolean } {
+export function filterSep2026OnwardNotices(list: BsebOfficialNotice[]): BsebOfficialNotice[] {
+  return filterSessionNotices(list, '2026-09-01');
+}
+
+export function computeExamCountdown(
+  examIso: string,
+  nowMs: number = Date.now(),
+): { days: number; hours: number; mins: number; passed: boolean } {
   const targetMs = Date.parse(examIso);
-  const diff = targetMs - Date.now();
+  const diff = targetMs - nowMs;
   if (!Number.isFinite(diff) || diff <= 0) {
     return { days: 0, hours: 0, mins: 0, passed: true };
   }
@@ -149,6 +273,30 @@ export function computeExamCountdown(examIso: string): { days: number; hours: nu
   const hours = Math.floor((totalMins % (60 * 24)) / 60);
   const mins = totalMins % 60;
   return { days, hours, mins, passed: false };
+}
+
+export function computeNextExamCountdown(
+  slots: ExamSlot[],
+  preferredSubjectId?: string,
+  nowMs: number = Date.now(),
+): {
+  slot: ExamSlot | null;
+  countdown: { days: number; hours: number; mins: number; passed: boolean };
+} {
+  const list = Array.isArray(slots) && slots.length > 0 ? slots : getExamTimetableForSession();
+  const preferred = preferredSubjectId
+    ? list.find((s) => s.subjectId === preferredSubjectId)
+    : undefined;
+  const chosen =
+    (preferred && Date.parse(preferred.examIso) > nowMs ? preferred : undefined) ||
+    list.find((s) => Date.parse(s.examIso) > nowMs) ||
+    preferred ||
+    list[0] ||
+    null;
+  return {
+    slot: chosen,
+    countdown: chosen ? computeExamCountdown(chosen.examIso, nowMs) : { days: 0, hours: 0, mins: 0, passed: true },
+  };
 }
 
 export interface StreakFreezeState {
@@ -346,7 +494,7 @@ export interface SubjectiveRubricResult {
 }
 
 /**
- * 100% Offline On-Device NCERT Rubric & Concept Evaluator (2M / 5M BSEB Pattern).
+ * 100% Offline On-Device NCERT Rubric & Concept Evaluator (2M / 5M Board Pattern).
  * Evaluates written or ML Kit OCR-scanned answers against official NCERT marking points across:
  * 1) Key Concepts, 2) Definitions, 3) Equations / SI Units, and 4) Diagrams / Examples.
  * Awards step-wise marks (0..2 or 0..5) and returns exact missed NCERT marking points.
@@ -404,7 +552,7 @@ export function autoGradeSubjectiveAnswer(
     };
   }
 
-  const eqRegex = /[=→⟶∝∫∑√ΔλμΩπ°]|(\b(si|unit|volt|ampere|ohm|joule|watt|newton|tesla|weber|farad|henry|mol|hz|nm|ev|kg|m\/s|মাত্রक|मात्रक|सूत्र|समीकरण)\b)/i;
+  const eqRegex = /[=→⟶∝∫∑√ΔλμΩπ°]|(\b(si|unit|volt|ampere|ohm|joule|watt|newton|tesla|weber|farad|henry|mol|hz|nm|ev|kg|m\/s|मात्रक|सूत्र|समीकरण)\b)/i;
   const diagExRegex = /\b(diagram|figure|fig|graph|chart|example|e\.g\.|ex:|such as|like|for instance|चित्र|आरेख|ग्राफ|उदाहरण|जैसे)\b/i;
   const defRegex = /\b(is defined as|refers to|means|law states|principle|process of|phenomenon|परिभाषा|नियम|सिद्धांत|प्रक्रिया|कहते हैं|कहलाता)\b/i;
 
@@ -469,7 +617,7 @@ export function autoGradeSubjectiveAnswer(
   const pointRatio = matchedPoints / Math.max(1, pts.length);
   const kwRatio = matchedKeywords / Math.max(1, totalKeywords);
 
-  // Dimension bonuses aligned to BSEB step-wise marking scheme
+  // Dimension bonuses aligned to Board step-wise marking scheme
   const eqBonus = modelNeedsEq && hasEquationsUnits ? 0.1 : 0;
   const diagExBonus = modelNeedsDiagEx && hasDiagramsExamples ? 0.08 : 0;
   const defBonus = hasDefinition && matchedKeywords >= 2 ? 0.06 : 0;
@@ -501,4 +649,3 @@ export function autoGradeSubjectiveAnswer(
     }`,
   };
 }
-

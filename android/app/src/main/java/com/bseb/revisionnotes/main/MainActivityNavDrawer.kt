@@ -306,7 +306,7 @@ internal fun MainActivity.showNavigationDrawerDialog() {
         makeItemCard(
             icon = "🔔",
             title = if (isEn) "Notices & System Updates" else "सूचनाएँ व सिस्टम अपडेट्स",
-            subtitle = if (isEn) "BSEB 2027 circulars & OTA feature releases" else "BSEB 2027 परिपत्र व OTA फ़ीचर अपडेट्स",
+            subtitle = if (isEn) "Official board circulars & OTA feature releases" else "आधिकारिक बोर्ड परिपत्र व OTA फ़ीचर अपडेट्स",
             badgeText = if (unreadNotices > 0) (if (unreadNotices > 9) "9+" else unreadNotices.toString()) else null
         ) {
             dialog.dismiss()

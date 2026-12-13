@@ -1,4 +1,4 @@
-import type { BsebOfficialNotice } from './bseb2027Data';
+import { resolveActiveExamYear, type BsebOfficialNotice } from './examCalendarData';
 
 export type NoticeCategoryFilter =
   | 'all'
@@ -29,8 +29,14 @@ const OFFICIAL_BSEB_HOSTS = [
   'twitter.com/officialbseb',
 ];
 
-const RELEVANCE_TOKENS = [
+const ACTIVE_SESSION_YEAR = resolveActiveExamYear();
+const BASE_RELEVANCE_TOKENS = [
+  '2026',
   '2027',
+  '2028',
+  String(ACTIVE_SESSION_YEAR),
+  `${ACTIVE_SESSION_YEAR - 2}-${String(ACTIVE_SESSION_YEAR).slice(-2)}`,
+  `${ACTIVE_SESSION_YEAR - 2}–${String(ACTIVE_SESSION_YEAR).slice(-2)}`,
   '2025–27',
   '2025-27',
   'inter',
@@ -135,7 +141,7 @@ export function isOfficialBseb2027Notice(raw: Partial<BsebOfficialNotice> | null
 
   const combined = `${titleEn} ${titleHi} ${raw.summaryEn || ''} ${raw.summaryHi || ''} ${raw.category || ''}`.toLowerCase();
   if (SPAM_EXCLUDE_TOKENS.some((bad) => combined.includes(bad))) return false;
-  if (!RELEVANCE_TOKENS.some((tok) => combined.includes(tok))) return false;
+  if (!BASE_RELEVANCE_TOKENS.some((tok) => combined.includes(tok))) return false;
 
   return true;
 }

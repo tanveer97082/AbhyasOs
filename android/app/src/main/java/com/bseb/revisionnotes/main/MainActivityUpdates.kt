@@ -190,7 +190,7 @@ internal fun MainActivity.launchReadyApkInstall(apkFile: File) {
         is ApkInstallResult.NeedsUnknownSourcesPermission -> {
             Toast.makeText(
                 this,
-                "Allow 'Install unknown apps' for BSEB Saarthi to finish updating.",
+                "Allow 'Install unknown apps' for AbhyasOS to finish updating.",
                 Toast.LENGTH_LONG
             ).show()
             unknownSourcesLauncher.launch(installRes.settingsIntent)
@@ -264,7 +264,7 @@ internal fun MainActivity.showUnifiedUpdatePopup(release: GitHubReleaseInfo, ota
         append("\n\nDownload runs in the background so you can keep studying. Once ready, an “Install Update Ready” banner will appear across all screens.")
     }
     MaterialAlertDialogBuilder(this)
-        .setTitle("BSEB Saarthi — Update Available")
+        .setTitle("AbhyasOS — Update Available")
         .setMessage(message)
         .setNeutralButton("Hide") { dialog, _ ->
             AppPreferences.setDismissedApkTag(this, release.tagName)

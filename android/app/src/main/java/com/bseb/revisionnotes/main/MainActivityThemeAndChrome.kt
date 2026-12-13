@@ -362,7 +362,7 @@ internal fun MainActivity.setupTopBar() {
     setSafeClickListener(binding.topAppBar.btnOpenNavDrawer, "Open Navigation Drawer") {
         showNavigationDrawerDialog()
     }
-    setSafeClickListener(binding.topAppBar.btnOpenNotices, "Open Official BSEB 2027 Notices") {
+    setSafeClickListener(binding.topAppBar.btnOpenNotices, "Open Official Board Notices") {
         showOfficialBsebNoticesDrawer()
     }
     setSafeClickListener(binding.topAppBar.btnQuickThemeToggle, "Switch Reading Theme") {

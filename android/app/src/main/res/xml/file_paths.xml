@@ -6,5 +6,6 @@
     <cache-path name="shared_apk_cache" path="shared_apk/" />
     <files-path name="ebooks_files" path="ebooks/" />
     <external-files-path name="apk_updates" path="Download/updates/" />
+    <external-path name="downloads_abhyasos" path="Download/AbhyasOS/" />
     <external-path name="downloads_topper_studio" path="Download/BSEB_Topper_Studio/" />
 </paths>

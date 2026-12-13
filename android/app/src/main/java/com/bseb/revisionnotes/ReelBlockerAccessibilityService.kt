@@ -88,7 +88,7 @@ class ReelBlockerAccessibilityService : AccessibilityService() {
                         mainHandler.post {
                             Toast.makeText(
                                 applicationContext,
-                                "🛡️ Focus Shield blocked $label · Back to BSEB 2027! ($totalBlocked blocked)",
+                                "🛡️ Focus Shield blocked $label · Back to AbhyasOS! ($totalBlocked blocked)",
                                 Toast.LENGTH_SHORT
                             ).show()
                         }
@@ -304,7 +304,7 @@ class ReelBlockerAccessibilityService : AccessibilityService() {
         )
 
         val backToStudyBtn = Button(this).apply {
-            text = "← Back to BSEB 2027 Study"
+            text = "← Back to AbhyasOS Study"
             setTextColor(Color.WHITE)
             textSize = 15f
             typeface = Typeface.DEFAULT_BOLD

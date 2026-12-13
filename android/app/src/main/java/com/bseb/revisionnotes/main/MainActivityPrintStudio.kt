@@ -707,10 +707,10 @@ internal fun MainActivity.buildExportFileName(): String {
     val sub = activeSubject ?: return "BSEB_Notes_A4.pdf"
     val orient = if (printState.isLandscape) "Landscape" else "Portrait"
     return when (activeScope) {
-        ExportScope.SINGLE -> "BSEB_${sub.shortCode}_Ch${activeChapterId}_${orient}_A4.pdf"
-        ExportScope.UNIT -> "BSEB_${sub.shortCode}_${activeUnitId}_${orient}_A4.pdf"
-        ExportScope.CUSTOM -> "BSEB_${sub.shortCode}_Selected_${customSelectedChapterIds.size}Ch_${orient}_A4.pdf"
-        ExportScope.BOOK -> "BSEB_${sub.shortCode}_FullBook_${orient}_A4.pdf"
+        ExportScope.SINGLE -> "AbhyasOS_${sub.shortCode}_Ch${activeChapterId}_${orient}_A4.pdf"
+        ExportScope.UNIT -> "AbhyasOS_${sub.shortCode}_${activeUnitId}_${orient}_A4.pdf"
+        ExportScope.CUSTOM -> "AbhyasOS_${sub.shortCode}_Selected_${customSelectedChapterIds.size}Ch_${orient}_A4.pdf"
+        ExportScope.BOOK -> "AbhyasOS_${sub.shortCode}_FullBook_${orient}_A4.pdf"
     }
 }
 
@@ -736,9 +736,9 @@ internal fun MainActivity.triggerA4SaveExport() {
     Toast.makeText(
         this,
         if (printState.studyMedium == StudyMedium.ENGLISH) {
-            "Saving A4 PDF to Downloads/BSEB_Saarthi/…"
+            "Saving A4 PDF to Downloads/AbhyasOS/…"
         } else {
-            "A4 PDF सीधे Downloads/BSEB_Saarthi/ में सेव हो रहा है…"
+            "A4 PDF सीधे Downloads/AbhyasOS/ में सेव हो रहा है…"
         },
         Toast.LENGTH_SHORT
     ).show()

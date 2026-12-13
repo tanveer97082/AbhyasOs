@@ -174,7 +174,7 @@ object PrintOptimizerManager {
         sb.append("<meta name=\"viewport\" content=\"").append(viewportContent).append("\"/>")
         sb.append("<meta name=\"color-scheme\" content=\"light only\"/>")
         val docSubjectTitle = if (useEnglish) subject.nameEnglish else subject.nameHindi
-        sb.append("<title>").append(PrintMathSanitizer.escapeHtml(docSubjectTitle)).append(" — BSEB Saarthi</title>")
+        sb.append("<title>").append(PrintMathSanitizer.escapeHtml(docSubjectTitle)).append(" — AbhyasOS</title>")
         sb.append("<style>").append(PrintCssBuilder.buildCss(state, safePxPerMmX, safePxPerMmY, isUrdu, useHandwritten)).append("</style></head><body>")
 
         val modeClass = if (state.realPhysicalScale) "real-1to1" else "fit-width"
@@ -491,13 +491,13 @@ object PrintOptimizerManager {
             "${PrintMathSanitizer.escapeHtml(subject.nameHindi)} · ${PrintMathSanitizer.escapeHtml(chapter.unitLabel)} · ${PrintMathSanitizer.escapeHtml(chapter.bsebMarksRange)}"
         }
         val footerLeft = when {
-            isUrdu -> "BSEB Saarthi · ${PrintMathSanitizer.escapeHtml(subject.nameHindi)} · سبق ${chapter.id}"
-            useEnglish -> "BSEB Saarthi · Class 12 ${PrintMathSanitizer.escapeHtml(subject.nameEnglish)} · Ch ${chapter.id}"
-            else -> "BSEB Saarthi · कक्षा 12 ${PrintMathSanitizer.escapeHtml(subject.nameHindi)} · अध्याय ${chapter.id}"
+            isUrdu -> "AbhyasOS · ${PrintMathSanitizer.escapeHtml(subject.nameHindi)} · سبق ${chapter.id}"
+            useEnglish -> "AbhyasOS · Class 12 ${PrintMathSanitizer.escapeHtml(subject.nameEnglish)} · Ch ${chapter.id}"
+            else -> "AbhyasOS · कक्षा 12 ${PrintMathSanitizer.escapeHtml(subject.nameHindi)} · अध्याय ${chapter.id}"
         }
         val footerRight = listOfNotNull(
             state.studentFooterLabel.takeIf { it.isNotBlank() }?.let(PrintMathSanitizer::escapeHtml),
-            if (isUrdu) "۲۰۱۱ تا ۲۰۲۶ سابقہ سوالات · ۲۰۲۷ متوقع · آف لائن A4" else "2011–2026 PYQs · 2027 Expected · A4 Print"
+            if (isUrdu) "۲۰۱۱ تا ۲۰۲۶ سابقہ سوالات · متوقع سوالات · آف لائن A4" else "2011–2026 PYQs · Expected Board Set · A4 Print"
         ).joinToString(" · ")
 
         return """

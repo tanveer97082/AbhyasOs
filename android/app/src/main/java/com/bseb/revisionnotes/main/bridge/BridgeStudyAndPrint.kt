@@ -212,7 +212,7 @@ internal fun MainActivity.bridgePrintActiveWebView(title: String?) {
                 showActionError("Android Print Service is unavailable on this device.")
                 return@runUiSafely
             }
-            val safeTitle = sanitizeBridgePdfName(title.orEmpty(), "BSEB_Saarthi_A4_Report").removeSuffix(".pdf")
+            val safeTitle = sanitizeBridgePdfName(title.orEmpty(), "AbhyasOS_A4_Report").removeSuffix(".pdf")
             val targetWebView = if (binding.notesTabContainer.visibility == View.VISIBLE && notesDocumentReady) {
                 binding.notesReaderStage.notesWebView
             } else {
@@ -271,7 +271,7 @@ internal fun MainActivity.bridgeSaveCustomSilentPdf(html: String, fileName: Stri
         if (isFinishing || isDestroyed) return@runOnUiThread
         runUiSafely("Save custom silent A4 PDF") {
             releaseTempPrintWebView()
-            val safeName = sanitizeBridgePdfName(fileName, "BSEB_Topper_Studio_A4.pdf")
+            val safeName = sanitizeBridgePdfName(fileName, "AbhyasOS_A4.pdf")
             val pdfWv = WebView(host).apply {
                 setBackgroundColor(Color.WHITE)
                 settings.javaScriptEnabled = false

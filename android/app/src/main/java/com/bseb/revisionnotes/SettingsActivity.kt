@@ -30,7 +30,7 @@ import java.io.File
 import java.io.OutputStreamWriter
 
 /**
- * Compact, Multi-Theme Settings screen for BSEB Saarthi:
+ * Compact, Multi-Theme Settings screen for AbhyasOS:
  * 1. Appearance: 6 Themes + System Auto, Custom Accent Color, and 4-step Display Scale
  * 2. Study Medium & Multi-Select Active Subjects via clean dropdown pickers
  * 3. Reading & Exam Experience (Awake + Haptics)
@@ -77,7 +77,7 @@ class SettingsActivity : AppCompatActivity() {
                     is ApkInstallResult.NeedsUnknownSourcesPermission -> {
                         Toast.makeText(
                             this,
-                            "Please allow 'Install unknown apps' for BSEB Saarthi to complete the update.",
+                            "Please allow 'Install unknown apps' for AbhyasOS to complete the update.",
                             Toast.LENGTH_LONG
                         ).show()
                     }

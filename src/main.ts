@@ -1639,7 +1639,12 @@ const state = {
   aiModelTier: initialSettings.aiModelTier as 'lite' | 'standard',
   focusShieldAccessibilityActive: false,
   focusShieldBlockedCount: 0,
-  phoneFocusState: null as { dndFilter: number; focusOff: boolean; nativeFocusActive?: boolean } | null,
+  phoneFocusState: null as {
+    dndFilter: number;
+    focusOff: boolean;
+    nativeFocusActive?: boolean;
+    focusStatus?: string;
+  } | null,
   digitalWellbeingReport: null as DigitalWellbeingReportView | null,
   focusWarmupOpen: false,
   focusWarmupSelections: [] as number[],
@@ -1648,6 +1653,9 @@ const state = {
   uninstallDialogOpen: false,
   uninstallStatus: '',
   uninstallReleasePopup: null as { title: string; message: string; adminMessage?: string } | null,
+  demoStudentMode: false,
+  demoStudentProfile: null as { name: string; classLevel: string; trackId: string } | null,
+  demoBuilderOpen: false,
   countdownSubjectId: initialSettings.defaultSubjectId || 'biology',
   activeStudyDates: loadActiveStudyDates(),
   streakFreezeInfo: syncStreakFreezeShield(loadActiveStudyDates()) as StreakFreezeSyncResult,
@@ -6785,7 +6793,211 @@ function renderTargetSetupWizardControlsHtml(subs: SubjectSummary[]): string {
   `;
 }
 
+function isOwnerFrontProfile(): boolean {
+  const email = (state.fb.profile?.email || '').toLowerCase();
+  return ['tanveeralam.lab@gmail.com', 'tanveer25022@gmail.com', 'admin.abhyasos@gmail.com'].includes(
+    email
+  );
+}
+
+function getFrontPageRole(): string {
+  if (state.demoStudentMode && state.demoStudentProfile) return 'student';
+  const real = state.fb.profile?.role;
+  if (!real) return 'student';
+  if ((real === 'admin' || real === 'tester' || real === 'tutor') && state.fb.viewAsRole) {
+    return state.fb.viewAsRole;
+  }
+  if (real === 'admin') return isOwnerFrontProfile() ? 'owner' : 'admin';
+  return real;
+}
+
+function frontRoleLabel(role: string): string {
+  switch (role) {
+    case 'owner':
+      return '👑 Owner';
+    case 'admin':
+      return '🛡️ Admin';
+    case 'tutor':
+      return '👨‍🏫 Tutor';
+    case 'mentor':
+      return '🧭 Mentor';
+    case 'tester':
+      return '🧪 QA Tester';
+    case 'topper':
+      return '⭐ Verified Student';
+    default:
+      return '🎓 Student';
+  }
+}
+
+function readImportedBankCountBySubject(): Record<string, number> {
+  try {
+    const parsed = JSON.parse(
+      localStorage.getItem('abhyasos.questionBank.imported.v1') || '[]'
+    ) as Array<{ subject?: string }>;
+    const counts: Record<string, number> = {};
+    if (Array.isArray(parsed)) {
+      for (const q of parsed) {
+        const subject = String(q?.subject || 'Other');
+        counts[subject] = (counts[subject] || 0) + 1;
+      }
+    }
+    return counts;
+  } catch {
+    return {};
+  }
+}
+
+function renderDemoStudentBuilderHtml(): string {
+  if (!state.demoBuilderOpen) return '';
+  return `
+    <div class="settings-card">
+      <div class="settings-card-head"><h3>🎭 ${ui('Demo Student Profile Builder', 'Demo Student Profile Builder')}</h3></div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+        <input type="text" id="inpDemoName" class="fb-input" placeholder="${ui('Demo student name', 'Demo छात्र नाम')}" style="flex:1;min-width:160px;" />
+        <select id="selDemoClass" class="fb-input">${[6, 7, 8, 9, 10, 11, 12].map((c) => `<option value="${c}" ${c === 10 ? 'selected' : ''}>Class ${c}</option>`).join('')}</select>
+        <select id="selDemoTrack" class="fb-input">${ABHYAS_TRACKS.map((tr) => `<option value="${esc(tr.id)}">${esc(tr.badge)} ${esc(tr.name)}</option>`).join('')}</select>
+        <button type="button" class="btn btn-primary btn-sm" id="btnCreateDemoStudent">🎭 ${ui('Create & View Demo Student', 'Demo Student बनाएँ व देखें')}</button>
+      </div>
+      <p class="fb-cell-sub" style="margin-top:6px;">${ui('Demo profile sirf is device par simulated hai — real Firestore profile/settings untouched rehte hain.', 'Demo profile केवल इस device पर simulated है।')}</p>
+    </div>`;
+}
+
+function renderRoleFrontPageHtml(role: string): string {
+  const pendingUninstall = state.fb.uninstallRequests.filter(
+    (r) => String(r.status || '') === 'requested'
+  ).length;
+  const openCrashes = state.fb.adminCrashReports.filter(
+    (r) => String((r as { status?: unknown }).status || '') === 'open'
+  ).length;
+  const bankBySubject = readImportedBankCountBySubject();
+  const bankTotal = Object.values(bankBySubject).reduce((a, b) => a + b, 0);
+  const waOn = state.fb.authSettings?.whatsappOtpEnabled === true;
+  const otaLabel = state.latestRelease
+    ? '🆕 Update available'
+    : state.appVersion.otaLastSyncedMs > 0
+      ? '✓ Synced'
+      : 'Offline bundled';
+  const kpiCell = (val: string, lbl: string) =>
+    `<div class="dash-kpi-cell"><div class="dash-kpi-val">${esc(val)}</div><div class="dash-kpi-lbl">${esc(lbl)}</div></div>`;
+  const adminTabBtn = (tab: string, label: string) =>
+    `<button type="button" class="btn btn-sm" data-role-admin-tab="${esc(tab)}">${esc(label)}</button>`;
+  let body = '';
+  if (role === 'owner') {
+    body = `
+      <div class="dash-kpi-grid-4">${kpiCell(String(state.fb.adminUsers.length || '—'), 'Students (loaded page)')}${kpiCell(String(pendingUninstall), 'Pending Uninstall Approvals')}${kpiCell(String(openCrashes), 'Open Crash Reports')}${kpiCell(waOn ? 'ON' : 'OFF', 'WhatsApp OTP')}</div>
+      <div class="settings-card"><h3>✅ ${ui('Pending Approvals', 'Pending Approvals')}</h3>
+        <p class="fb-cell-sub">🔒 Uninstall Requests: <strong>${pendingUninstall}</strong> · 🐞 Crash Reports: <strong>${openCrashes}</strong></p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;">${adminTabBtn('uninstall', '🔒 Uninstall Control')}${adminTabBtn('crashes', '🐞 Crash Vault')}${adminTabBtn('users', '👥 Users & Roles')}</div></div>
+      <div class="settings-card"><h3>🌐 ${ui('System Gateways', 'System Gateways')}</h3>
+        <p class="fb-cell-sub">💬 WhatsApp OTP: <strong>${waOn ? 'ON' : 'OFF — wa.me/Email fallback active'}</strong> · 📦 GitHub OTA: <strong>${esc(otaLabel)}</strong></p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;">${adminTabBtn('cloudotp', '🔐 Auth & OTP Gateway')}<button type="button" class="btn btn-sm" id="btnRoleOpenSettings">⚙️ ${ui('Settings', 'Settings')}</button></div></div>
+      <div class="settings-card"><h3>⚡ ${ui('Quick Admin Actions', 'Quick Actions')}</h3>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">${adminTabBtn('megatest', '🧪 Mega Test')}${adminTabBtn('alerts', '📣 Broadcast')}${adminTabBtn('questions', '📚 Question Manager')}<button type="button" class="btn btn-sm" id="btnToggleDemoBuilder">🎭 Demo Student Profile</button></div></div>
+      ${renderDemoStudentBuilderHtml()}`;
+  } else if (role === 'admin') {
+    body = `
+      <div class="settings-card"><h3>📌 ${ui('Required Admin Tasks', 'Required Admin Tasks')}</h3>
+        <p class="fb-cell-sub">🔒 Uninstall approvals pending: <strong>${pendingUninstall}</strong><br/>🐞 Open crash reports: <strong>${openCrashes}</strong><br/>📚 Imported questions in bank: <strong>${bankTotal}</strong></p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;">${adminTabBtn('uninstall', '🔒 Uninstall Queue')}${adminTabBtn('crashes', '🐞 Crash Vault')}${adminTabBtn('questions', '📚 Content / Question Reviews')}${adminTabBtn('megatest', '🧪 Live Test Controls')}</div></div>
+      <div class="settings-card"><h3>🎭 ${ui('Admin Setup & Demo Student Profile Wizard', 'Admin Setup & Demo Wizard')}</h3>
+        <p class="fb-cell-sub">${ui('Custom Demo Student banao — koi bhi Class/Board/Entrance track select karke student front page exactly waisa hi dekho. Demo sirf is device par simulated hai.', 'Custom Demo Student बनाएँ — Class/Board/Entrance track चुनें।')}</p>
+        <button type="button" class="btn btn-sm" id="btnToggleDemoBuilder">🎭 ${ui('Open Demo Student Wizard', 'Demo Wizard खोलें')}</button></div>
+      ${renderDemoStudentBuilderHtml()}`;
+  } else if (role === 'tutor') {
+    const tutorSubjects = [
+      { id: 'physics', label: 'Physics' },
+      { id: 'chemistry', label: 'Chemistry' },
+      { id: 'biology', label: 'Biology' },
+      { id: 'mathematics', label: 'Maths' },
+    ];
+    const topicStats = state.quickRev.topicStats || {};
+    const subjectPct = (sid: string) => {
+      const entries = Object.values(topicStats).filter((t) => t.subjectId === sid && t.total > 0);
+      if (!entries.length) return 0;
+      const correct = entries.reduce((a, t) => a + t.correct, 0);
+      const total = entries.reduce((a, t) => a + t.total, 0);
+      return total ? Math.round((correct / total) * 100) : 0;
+    };
+    body = `
+      <div class="dash-kpi-grid-4">${tutorSubjects.map((s) => kpiCell(`${subjectPct(s.id)}%`, `${s.label} Syllabus Coverage`)).join('')}</div>
+      <div class="settings-card"><h3>📚 ${ui('Question Bank Contributions', 'Question Bank Contributions')}</h3>
+        <p class="fb-cell-sub">${tutorSubjects.map((s) => `${s.label}: <strong>${bankBySubject[s.label] || 0}</strong>`).join(' · ')}</p></div>
+      <div class="settings-card"><h3>🧭 ${ui('Pending Student Doubt / AI Review Queue', 'Pending Doubt / AI Review')}</h3>
+        <p class="fb-cell-sub">🐞 Open crash/AI reports: <strong>${openCrashes}</strong> · 📚 Imported bank total: <strong>${bankTotal}</strong></p>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;">${adminTabBtn('crashes', '🐞 Review Queue')}${adminTabBtn('questions', '📚 Question Bank')}</div></div>
+      <div class="settings-card"><h3>🧪 ${ui('Subject Quiz Launcher', 'Subject Quiz Launcher')}</h3>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">${tutorSubjects.map((s) => `<button type="button" class="btn btn-sm" data-subject-quiz="${esc(s.id)}">▶️ ${esc(s.label)} Quiz</button>`).join('')}</div></div>`;
+  } else if (role === 'mentor') {
+    const mentors = state.fb.mentorStudents as unknown as Array<Record<string, unknown>>;
+    const streakOf = (entry: Record<string, unknown>) =>
+      Number(entry.streakDays ?? entry.streak ?? 0) || 0;
+    const lowStreak = mentors.filter((entry) => streakOf(entry) > 0 && streakOf(entry) < 3).length;
+    const topicEntries = Object.values(state.quickRev.topicStats || {}).filter((t) => t.total > 0);
+    const weakTopics = topicEntries
+      .map((t) => ({
+        ...t,
+        pct: Math.round((t.correct / Math.max(1, t.total)) * 100),
+        label: String(
+          (t as unknown as Record<string, unknown>).topicName ||
+            (t as unknown as Record<string, unknown>).chapterName ||
+            t.subjectId ||
+            'Topic'
+        ),
+      }))
+      .filter((t) => t.pct < 60)
+      .slice(0, 6);
+    body = `
+      <div class="dash-kpi-grid-4">${kpiCell(String(mentors.length || '—'), 'Assigned Students')}${kpiCell(String(lowStreak), 'Low-Streak Alerts')}${kpiCell(String(weakTopics.length), 'Weak Topics Flagged')}${kpiCell(state.digitalWellbeingReport ? `${state.digitalWellbeingReport.focusIndex24h}/100` : '—', 'Batch Focus Index')}</div>
+      <div class="settings-card"><h3>⚠️ ${ui('Low-Streak / High-Distraction Alerts', 'Alerts')}</h3>
+        <p class="fb-cell-sub">${mentors.length ? (lowStreak ? `${lowStreak} student(s) kam streak par hain — batch list se check karo.` : 'Sab students consistent hain. ✓') : ui('Batch load karne ke liye mentor roster refresh karo.', 'Batch roster load करें।')}</p>
+        <button type="button" class="btn btn-sm" id="btnLoadMentorBatch">🔄 ${ui('Load / Refresh Batch', 'Batch Refresh करें')}</button></div>
+      <div class="settings-card"><h3>🔥 ${ui('Weak-Topic Heatmap', 'Weak-Topic Heatmap')}</h3>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;">${weakTopics.length ? weakTopics.map((t) => `<span class="fb-tag-pill">🔥 ${esc(t.label)} · ${t.pct}%</span>`).join('') : `<span class="fb-cell-sub">${ui('Koi weak topic flag nahi (device analytics).', 'कोई weak topic नहीं।')}</span>`}</div></div>
+      <div class="settings-card"><h3>💬 ${ui('Mentor Feedback / Motivation Broadcast', 'Mentor Broadcast')}</h3>
+        <textarea id="txtMentorBroadcast" class="fb-input" rows="3" style="width:100%;" placeholder="${ui('Message for your batch...', 'Batch के लिए संदेश...')}"></textarea>
+        <button type="button" class="btn btn-sm btn-primary" id="btnMentorBroadcastSend" style="margin-top:8px;">📣 ${ui('Save Broadcast Draft', 'Broadcast सहेजें')}</button>
+        <span id="mentorBroadcastStatus" class="fb-cell-sub" role="status"></span></div>`;
+  } else if (role === 'tester') {
+    const flags = [
+      `WhatsApp OTP: ${waOn ? 'ON' : 'OFF (fallback)'}`,
+      `Email Auth: ${state.fb.authSettings?.emailAuthEnabled !== false ? 'ON' : 'OFF'}`,
+      `Google Auth: ${state.fb.authSettings?.googleAuthEnabled !== false ? 'ON' : 'OFF'}`,
+      `Require Phone Focus: ${state.settings.focusShieldRequirePhoneFocus ? 'ON' : 'OFF'}`,
+      `Strict Focus: ${state.settings.focusShieldStrictMode ? 'ON' : 'OFF'}`,
+    ];
+    body = `
+      <div class="dash-kpi-grid-4">${kpiCell(String(state.appVersion.versionName || '—'), 'App Version')}${kpiCell(String(state.appVersion.otaBundleVersion || 'Bundled'), 'OTA Bundle')}${kpiCell(String(openCrashes), 'Open Crashes')}${kpiCell(otaLabel, 'OTA Status')}</div>
+      <div class="settings-card"><h3>🚩 ${ui('Feature Flags (live auth_settings)', 'Feature Flags')}</h3>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;">${flags.map((f) => `<span class="fb-tag-pill">${esc(f)}</span>`).join('')}</div></div>
+      <div class="settings-card"><h3>🐞 ${ui('Crash / Error Log Simulator', 'Crash Simulator')}</h3>
+        <p class="fb-cell-sub">${ui('Local simulator — ek test crash report banata hai taaki admin triage flow test ho sake.', 'Local simulator — test crash report बनाता है।')}</p>
+        <button type="button" class="btn btn-sm" id="btnSimulateCrash">🧪 ${ui('Simulate Test Crash', 'Test Crash Simulate करें')}</button>
+        <span id="simulateCrashStatus" class="fb-cell-sub" role="status"></span></div>
+      <div class="settings-card"><h3>👁️ ${ui('View As Switcher', 'View As Switcher')}</h3>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button type="button" class="btn btn-sm" data-set-view-as-role="admin">👑 Owner/Admin</button>
+          <button type="button" class="btn btn-sm" data-set-view-as-role="tutor">👨‍🏫 Tutor</button>
+          <button type="button" class="btn btn-sm" data-set-view-as-role="mentor">🧭 Mentor</button>
+          <button type="button" class="btn btn-sm" data-set-view-as-role="student">🎓 Student</button>
+          <button type="button" class="btn btn-sm" data-set-view-as-role="tester">🧪 Tester</button>
+        </div></div>`;
+  }
+  const titles: Record<string, string> = {
+    owner: '👑 Owner Dashboard',
+    admin: '🛡️ Admin Command Dashboard',
+    tutor: '👨‍🏫 Tutor Dashboard',
+    mentor: '🧭 Mentor Dashboard',
+    tester: '🧪 QA Tester Dashboard',
+  };
+  return `<div class="portal-wrap dash-ambient-canvas"><section class="countdown-card" style="margin-bottom:12px;"><div class="countdown-head"><div class="countdown-title">${esc(titles[role] || 'Dashboard')}</div><div class="countdown-date-meta">${esc(frontRoleLabel(role))}</div></div></section>${body}</div>`;
+}
+
 function renderDashboardTabHtml(): string {
+  const frontRole = getFrontPageRole();
+  if (frontRole !== 'student' && frontRole !== 'topper') {
+    return renderRoleFrontPageHtml(frontRole);
+  }
   const subs = getVisibleSubjects();
   if ((!state.qrSubjectId || !isSubjectEnabled(state.qrSubjectId)) && subs[0]) {
     state.qrSubjectId = subs[0].id;
@@ -6815,6 +7027,9 @@ function renderDashboardTabHtml(): string {
   const activeTrack = getTrackMetaById(state.activeTrackId);
   let html = `<div class="portal-wrap dash-ambient-canvas">`;
   html += renderCommunityLiveBannersHtml();
+  if (state.demoStudentMode && state.demoStudentProfile) {
+    html += `<div class="settings-card" style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">🎭 ${ui('Demo Student:', 'Demo Student:')} <strong>${esc(state.demoStudentProfile.name)}</strong> · Class ${esc(state.demoStudentProfile.classLevel)} · ${esc(getTrackMetaById(state.demoStudentProfile.trackId).shortName)} <button type="button" class="btn btn-sm" id="btnExitDemoStudent">✕ ${ui('Exit Demo', 'Demo बंद करें')}</button></div>`;
+  }
 
   // 1. Live Subject-Wise Exam Countdown Card
   html += `
@@ -11192,73 +11407,21 @@ function renderSettingsModalHtml(): string {
           <div class="focus-shield-head">
             <div class="focus-shield-title-wrap">
               <h3>🛡️ ${ui('Focus Shield', 'फ़ोकस शील्ड')}</h3>
-              <span class="focus-shield-subline">${ui('Reels, Shorts & YouTube Distraction Guard', 'रील्स, शॉर्ट्स व YouTube भटकाव सुरक्षा')}</span>
+              <span class="focus-shield-subline">${ui('Native Android Focus Mode Sync · Digital Wellbeing', 'Native Android Focus Mode Sync · Digital Wellbeing')}</span>
             </div>
             <div class="focus-shield-badges">
               <span class="focus-shield-pill ${shieldActiveNow ? 'is-on' : 'is-off'}">
                 ${shieldActiveNow ? ui('Active', 'सक्रिय') : ui('Off', 'बंद')}
               </span>
               <span class="focus-shield-pill ${state.phoneFocusState ? (state.phoneFocusState.focusOff ? 'is-warn' : 'is-ok') : 'is-warn'}">
-                ${state.phoneFocusState ? (state.phoneFocusState.focusOff ? ui('📱 Phone Focus OFF', '📱 फ़ोन फ़ोकस बंद') : ui('📱 Phone Focus ON', '📱 फ़ोन फ़ोकस चालू')) : ui('📱 Phone Focus: Refresh', '📱 फ़ोन फ़ोकस: Refresh')}
+                ${state.phoneFocusState ? (state.phoneFocusState.focusOff ? ui('📱 FOCUS_OFF', '📱 FOCUS_OFF') : ui('📱 FOCUS_ACTIVE', '📱 FOCUS_ACTIVE')) : ui('📱 Phone Focus: Refresh', '📱 फ़ोन फ़ोकस: Refresh')}
               </span>
             </div>
           </div>
 
-          <label class="settings-toggle-row focus-shield-master-row" for="switchFocusShieldMaster">
-            <div class="settings-toggle-text">
-              <span class="settings-toggle-title">${ui('Master Focus Shield', 'मास्टर फ़ोकस शील्ड')}</span>
-              <span class="settings-toggle-sub">${ui('Blocks distracting feeds while keeping NCERT/BSEB study videos open.', 'भटकाव रोकता है जबकि NCERT/BSEB पढ़ाई के वीडियो खुले रहते हैं।')}</span>
-            </div>
-            <span class="toggle-switch">
-              <input type="checkbox" id="switchFocusShieldMaster" ${s.focusShieldEnabled ? 'checked' : ''} />
-              <span class="toggle-slider"></span>
-            </span>
-          </label>
-
-          <div class="focus-shield-compact-list">
-            <label class="focus-shield-compact-row" for="switchFocusShieldInsta">
-              <div class="settings-toggle-text">
-                <span class="settings-toggle-title">📵 ${ui('Instagram Reels', 'Instagram Reels')}</span>
-                <span class="settings-toggle-sub">${ui('Exits Reels feed automatically', 'रील्स फ़ीड से तुरंत बाहर')}</span>
-              </div>
-              <span class="toggle-switch">
-                <input type="checkbox" id="switchFocusShieldInsta" ${s.focusShieldBlockInstaReels ? 'checked' : ''} />
-                <span class="toggle-slider"></span>
-              </span>
-            </label>
-
-            <label class="focus-shield-compact-row" for="switchFocusShieldYt">
-              <div class="settings-toggle-text">
-                <span class="settings-toggle-title">▶️ ${ui('YouTube Shorts', 'YouTube Shorts')}</span>
-                <span class="settings-toggle-sub">${ui('Blocks vertical Shorts shelf & player', 'केवल Shorts प्लेयर ब्लॉक')}</span>
-              </div>
-              <span class="toggle-switch">
-                <input type="checkbox" id="switchFocusShieldYt" ${s.focusShieldBlockYtShorts ? 'checked' : ''} />
-                <span class="toggle-slider"></span>
-              </span>
-            </label>
-
-            <label class="focus-shield-compact-row" for="switchFocusShieldYtEnt">
-              <div class="settings-toggle-text">
-                <span class="settings-toggle-title">🎬 ${ui('YouTube Entertainment Blocker', 'YouTube मनोरंजन ब्लॉकर')}</span>
-                <span class="settings-toggle-sub">${ui('Allows NCERT/BSEB/Lecture videos · Locks Gaming, Vlogs, Music & Movies behind Unlock Key', 'NCERT/BSEB/लेक्चर खुले रहेंगे · गेमिंग, व्लॉग, गाने व मूवी लॉक होंगे')}</span>
-              </div>
-              <span class="toggle-switch">
-                <input type="checkbox" id="switchFocusShieldYtEnt" ${s.focusShieldBlockYtEntertainment ? 'checked' : ''} />
-                <span class="toggle-slider"></span>
-              </span>
-            </label>
-
-            <label class="focus-shield-compact-row" for="switchFocusShieldAutoTimer">
-              <div class="settings-toggle-text">
-                <span class="settings-toggle-title">⏱ ${ui('Auto-On with Focus Timer', 'फ़ोकस टाइमर के साथ स्वतः चालू')}</span>
-                <span class="settings-toggle-sub">${ui('Activates automatically during study sessions', 'अध्ययन सत्र के दौरान स्वतः सक्रिय')}</span>
-              </div>
-              <span class="toggle-switch">
-                <input type="checkbox" id="switchFocusShieldAutoTimer" ${s.focusShieldAutoTimer ? 'checked' : ''} />
-                <span class="toggle-slider"></span>
-              </span>
-            </label>
+          <div class="settings-card" style="margin:0 0 10px;">
+            <p style="font-size:12px;color:var(--muted);margin:0 0 8px;">🎯 ${ui('Phone Focus Mode Sync — blocking ab Android ke built-in Digital Wellbeing Focus se hota hai. Neeche wala button seedha phone ke native Focus panel ko kholta hai; wahan distracting apps select karke Focus ON karo. Custom Reels/Shorts accessibility blocker removed.', 'Phone Focus Mode Sync — blocking Android के built-in Focus से होता है।')}</p>
+            <button type="button" class="btn btn-primary btn-sm" id="btnOpenPhoneFocusPanelMain">⚙️ ${ui('Open Phone Focus Panel', 'Phone Focus Panel खोलें')}</button>
           </div>
 
           <div class="focus-shield-wellbeing">
@@ -11306,42 +11469,10 @@ function renderSettingsModalHtml(): string {
             </span>
           </label>
 
-          <div class="focus-shield-pin-box">
-            <div class="focus-shield-pin-head">
-              <span class="focus-shield-pin-title">🔑 ${ui('Parent / Study Unlock Key (PIN)', 'अभिभावक / स्टडी अनलॉक कुंजी (PIN)')}</span>
-              <span class="focus-shield-pin-state ${s.focusShieldPinSet ? 'is-set' : ''}">
-                ${s.focusShieldPinSet ? ui('Custom Key Set', 'कस्टम कुंजी सेट') : ui('Default: 2027', 'डिफ़ॉल्ट: 2027')}
-              </span>
-            </div>
-            <div class="focus-shield-pin-row">
-              <input
-                type="password"
-                inputmode="numeric"
-                maxlength="8"
-                id="inputFocusShieldPin"
-                class="focus-shield-pin-input"
-                placeholder="${ui('4–8 digit PIN (e.g. 4829)', '4–8 अंकों का PIN दर्ज करें')}"
-                value="${esc(state.focusShieldPinDraft)}"
-                autocomplete="off"
-              />
-              <button type="button" class="btn btn-primary btn-sm" id="btnSaveFocusShieldPin">
-                ${s.focusShieldPinSet ? ui('Update PIN', 'PIN बदलें') : ui('Save PIN', 'PIN सहेजें')}
-              </button>
-            </div>
-            ${
-              state.focusShieldPinStatus
-                ? `<div class="focus-shield-pin-msg">${esc(state.focusShieldPinStatus)}</div>`
-                : ''
-            }
-          </div>
 
-          <div class="focus-shield-tile-strip">
-            <span>🎛️ ${ui('Quick Tile: Pull down status bar → Edit Tiles → add "BSEB Focus Shield".', 'क्विक टाइल: नोटिफ़िकेशन पैनल → Edit Tiles → "BSEB Focus Shield" जोड़ें।')}</span>
-            ${state.focusShieldBlockedCount > 0 ? `<strong class="tabular-nums">${state.focusShieldBlockedCount} ${ui('blocked', 'रोके गए')}</strong>` : ''}
-          </div>
 
           <div class="settings-grid-2" style="margin-top:8px;">
-            <button type="button" class="btn btn-primary btn-sm" id="btnSettingsOpenPhoneFocusSettings">⚙️ ${ui('Open Phone Focus Mode', 'Phone Focus Mode खोलें')}</button>
+            <button type="button" class="btn btn-primary btn-sm" id="btnSettingsOpenPhoneFocusSettings">⚙️ ${ui('Open Phone Focus Panel', 'Phone Focus Panel खोलें')}</button>
             <button type="button" class="btn btn-sm" id="btnSettingsPinWidget">📌 ${ui('Add Home Widget', 'होम विजेट जोड़ें')}</button>
           </div>
         </div>
@@ -11517,6 +11648,8 @@ const VIEW_AS_PERSPECTIVES: ViewAsPerspective[] = [
   { id: 'owner', labelEn: '👑 Owner', labelHi: 'ओनर', role: null },
   { id: 'admin', labelEn: '🛡️ Admin', labelHi: 'एडमिन', role: 'admin' },
   { id: 'tester', labelEn: '🧪 QA Tester', labelHi: 'टेस्टर', role: 'tester' },
+  { id: 'tutor', labelEn: '👨‍🏫 Tutor', labelHi: 'ट्यूटर', role: 'tutor' },
+  { id: 'mentor', labelEn: '🧭 Mentor', labelHi: 'मेंटर', role: 'mentor' },
   { id: 'free-student', labelEn: '🎓 Free Student', labelHi: 'मुफ़्त छात्र', role: 'student' },
   { id: 'verified-student', labelEn: '⭐ Verified Student', labelHi: 'सत्यापित छात्र', role: 'topper' },
   { id: 'entrance', labelEn: '🏫 Entrance 6–10 (JNV/Simultala/AMU/JMI)', labelHi: 'प्रवेश 6–10', role: 'student', track: 'entrance-jnv-simultala-amu-jmi' },
@@ -11614,6 +11747,14 @@ function refreshDigitalWellbeing(): void {
             ? !parsed.nativeFocusActive
             : Boolean(parsed.focusOff),
         nativeFocusActive: parsed.nativeFocusActive,
+        focusStatus:
+          parsed.nativeFocusActive !== undefined
+            ? parsed.nativeFocusActive
+              ? 'FOCUS_ACTIVE'
+              : 'FOCUS_OFF'
+            : Boolean(parsed.focusOff)
+              ? 'FOCUS_OFF'
+              : 'FOCUS_ACTIVE',
       };
     }
   } catch {
@@ -19318,7 +19459,7 @@ function bindFirebaseCloudEvents(): void {
     btn.addEventListener('click', () => {
       if (state.fb.profile?.role !== 'admin' && state.fb.profile?.role !== 'tester') return;
       const role = btn.dataset.setViewAsRole as UserRole;
-      if (!role || !['admin', 'mentor', 'topper', 'student', 'tester'].includes(role)) return;
+      if (!role || !['admin', 'mentor', 'topper', 'student', 'tester', 'tutor'].includes(role)) return;
       state.fb.viewAsRole = role === 'admin' ? null : role;
       if (role !== 'admin') {
         state.fb.adminModalOpen = false;
@@ -19408,6 +19549,19 @@ function bindFirebaseCloudEvents(): void {
     refreshDigitalWellbeing();
     void startOwnUninstallLockListener();
     void startAuthSettingsListener();
+    try {
+      const demoRaw = localStorage.getItem('abhyasos.demoStudentProfile.v1');
+      if (demoRaw) state.demoStudentProfile = JSON.parse(demoRaw);
+      if (localStorage.getItem('abhyasos.demoStudentMode.v1') === '1' && state.demoStudentProfile) {
+        state.demoStudentMode = true;
+      }
+    } catch {
+      // ignore malformed demo storage
+    }
+    if (state.fb.profile?.role === 'admin') {
+      void loadAdminUsersPageAt(0);
+      void loadAdminCrashReports();
+    }
     // Offline first-launch: seed role-gated UI from the cached profile until
     // Firebase Auth + Firestore sync completes (or confirms signed-out).
     if (!state.fb.profile) {
@@ -19431,6 +19585,108 @@ function bindFirebaseCloudEvents(): void {
   document.getElementById('btnToggleTrackPicker')?.addEventListener('click', () => {
     state.trackPickerExpanded = !state.trackPickerExpanded;
     renderApp();
+  });
+  // Role front-page dashboards: demo builder, admin tabs, tutor/mentor/tester tools.
+  document.getElementById('btnToggleDemoBuilder')?.addEventListener('click', () => {
+    state.demoBuilderOpen = !state.demoBuilderOpen;
+    renderApp();
+  });
+  document.getElementById('btnCreateDemoStudent')?.addEventListener('click', () => {
+    const name =
+      (document.getElementById('inpDemoName') as HTMLInputElement | null)?.value.trim() ||
+      'Demo Student';
+    const classLevel =
+      (document.getElementById('selDemoClass') as HTMLSelectElement | null)?.value || '10';
+    const trackId =
+      (document.getElementById('selDemoTrack') as HTMLSelectElement | null)?.value ||
+      state.activeTrackId;
+    const demo = { name, classLevel, trackId };
+    state.demoStudentProfile = demo;
+    state.demoStudentMode = true;
+    state.demoBuilderOpen = false;
+    try {
+      localStorage.setItem('abhyasos.demoStudentProfile.v1', JSON.stringify(demo));
+      localStorage.setItem('abhyasos.demoStudentMode.v1', '1');
+    } catch {
+      // storage unavailable — demo still applies this session
+    }
+    state.activeTrackId = saveSelectedTrackId(trackId);
+    state.tab = 'dashboard';
+    renderApp();
+  });
+  document.getElementById('btnExitDemoStudent')?.addEventListener('click', () => {
+    state.demoStudentMode = false;
+    try {
+      localStorage.removeItem('abhyasos.demoStudentMode.v1');
+    } catch {
+      // ignore
+    }
+    renderApp();
+  });
+  document.querySelectorAll<HTMLButtonElement>('[data-role-admin-tab]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const tab = btn.dataset.roleAdminTab;
+      if (tab) state.fb.adminTab = tab as typeof state.fb.adminTab;
+      void openAdminDashboardModal();
+    });
+  });
+  document.getElementById('btnRoleOpenSettings')?.addEventListener('click', () => {
+    openModal('account');
+  });
+  document.querySelectorAll<HTMLButtonElement>('[data-subject-quiz]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const subjectId = btn.dataset.subjectQuiz;
+      if (subjectId) state.qrSubjectId = subjectId;
+      state.tab = 'tests';
+      renderApp();
+    });
+  });
+  document.getElementById('btnLoadMentorBatch')?.addEventListener('click', () => {
+    void refreshMentorDistrictRoster();
+  });
+  document.getElementById('btnMentorBroadcastSend')?.addEventListener('click', () => {
+    const st = document.getElementById('mentorBroadcastStatus');
+    const message =
+      (document.getElementById('txtMentorBroadcast') as HTMLTextAreaElement | null)?.value.trim() ||
+      '';
+    if (!message) {
+      if (st) st.textContent = 'Pehle message likho.';
+      return;
+    }
+    try {
+      localStorage.setItem(
+        'abhyasos.mentorBroadcastDraft.v1',
+        JSON.stringify({ message, at: new Date().toISOString() })
+      );
+    } catch {
+      // storage unavailable
+    }
+    if (st) st.textContent = '✓ Broadcast draft saved (device-local).';
+  });
+  document.getElementById('btnSimulateCrash')?.addEventListener('click', () => {
+    const st = document.getElementById('simulateCrashStatus');
+    try {
+      const raw = localStorage.getItem('abhyasos.simulatedCrashes.v1');
+      const list = raw ? (JSON.parse(raw) as unknown[]) : [];
+      const entries = Array.isArray(list) ? list : [];
+      entries.push({ at: new Date().toISOString(), source: 'tester-dashboard-simulator' });
+      localStorage.setItem('abhyasos.simulatedCrashes.v1', JSON.stringify(entries.slice(-20)));
+      if (st) st.textContent = `✓ Simulated test crash recorded locally (${entries.length}).`;
+    } catch {
+      if (st) st.textContent = 'Simulation failed — storage unavailable.';
+    }
+  });
+  document.getElementById('btnOpenPhoneFocusPanelMain')?.addEventListener('click', () => {
+    const bridge = getNativeBridge() as unknown as { openPhoneFocusSettings?: () => void } | null;
+    try {
+      bridge?.openPhoneFocusSettings?.();
+    } catch {
+      // re-check below anyway
+    }
+    window.setTimeout(() => {
+      refreshDigitalWellbeing();
+      renderApp();
+    }, 1500);
   });
   document.querySelectorAll<HTMLButtonElement>('[data-select-abhyas-track]').forEach((btn) => {
     btn.addEventListener('click', () => {
@@ -21587,6 +21843,7 @@ function renderApp(): void {
   }
 
   // Top Header Rule: Shown ONLY on main Dashboard and NEVER during active CBT Exam or direct post-submit review
+  const frontRoleHeader = getFrontPageRole();
   const topBarHtml =
     !isLiveExamActive && state.tab === 'dashboard' && !(isDirectExam && state.activeTest)
       ? `
@@ -21595,11 +21852,10 @@ function renderApp(): void {
           <button type="button" class="topbar-menu-btn" id="btnOpenNavDrawer" aria-label="${ui('Open Navigation Menu', 'नेविगेशन मेन्यू खोलें')}" title="${ui('Menu, Notices, AI Tutor & Settings', 'मेन्यू, सूचनाएँ, AI ट्यूटर और सेटिंग्स')}">
             ☰${unreadNotices > 0 ? `<span class="topbar-badge">${unreadNotices > 9 ? '9+' : unreadNotices}</span>` : ''}
           </button>
-          <div class="top-bar-user-trigger" id="topBarGreeting">
-            <span class="top-bar-user-name">${esc(getTimeOfDayGreeting())}, ${esc(getDisplayStudentFirstName())}</span>
-          </div>
+          ${frontRoleHeader === 'student' || frontRoleHeader === 'topper' ? '' : `<span class="fb-tag-pill">${esc(frontRoleLabel(frontRoleHeader))}</span>`}
         </div>
         <div class="topbar-right-actions">
+          ${frontRoleHeader === 'student' || frontRoleHeader === 'topper' ? `
           <button type="button" class="topbar-target-btn ${targetHeaderStatus.stepsDoneCount === 3 ? 'complete' : ''}" id="btnTopBarTarget" aria-label="${ui("Today's Target & Setup Wizard", 'आज का लक्ष्य व सेटअप विज़ार्ड')}" title="${ui("Tap to view or setup Today's 3-Step Target", 'आज का 3-चरणीय लक्ष्य देखने या सेटअप करने के लिए टैप करें')}">
             <span>🎯</span><span>${targetHeaderStatus.stepsDoneCount === 3 ? '✓' : `${targetHeaderStatus.stepsDoneCount}/3`}</span>
           </button>
@@ -21611,7 +21867,7 @@ function renderApp(): void {
           </button>
           <button type="button" class="topbar-leaderboard-btn" id="btnTopBarLeaderboard" aria-label="${ui('All-India Leaderboard', 'ऑल-इंडिया लीडरबोर्ड')}" title="${ui('AbhyasOS Topper Leaderboard', 'AbhyasOS टॉपर लीडरबोर्ड')}">
             <span>🏆</span>
-          </button>
+          </button>` : ''}
           ${state.fb.profile?.role === 'admin' ? `<button type="button" class="topbar-admin-btn" id="btnTopBarAdminConsole" aria-label="${ui('Admin Console', 'एडमिन कंसोल')}" title="${ui('Admin Console', 'एडमिन कंसोल')}">🛡️</button>` : ''}
         </div>
       </header>

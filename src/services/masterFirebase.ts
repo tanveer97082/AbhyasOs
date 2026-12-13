@@ -24,7 +24,7 @@ import {
 } from 'firebase/firestore';
 import provisionedAppletConfig from '../../firebase-applet-config.json';
 
-export type UserRole = 'admin' | 'mentor' | 'topper' | 'student' | 'tester';
+export type UserRole = 'admin' | 'mentor' | 'topper' | 'student' | 'tester' | 'tutor';
 export type StorageMode = 'personal_firebase' | 'local_fallback';
 
 export interface PersonalFirebaseConfig {

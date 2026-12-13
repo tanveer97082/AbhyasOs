@@ -614,6 +614,13 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
+    override fun onStart() {
+        super.onStart()
+        // Native Phone Focus state may have changed while away — push a live
+        // re-check into the WebView (FOCUS_ACTIVE / FOCUS_OFF + paused apps).
+        broadcastJsEvent("if (typeof window.refreshPhoneFocusGate === 'function') window.refreshPhoneFocusGate();")
+    }
+
     override fun onResume() {
         super.onResume()
         suppressExamFocusViolationForPicker = false
@@ -1375,33 +1382,45 @@ class MainActivity : AppCompatActivity() {
         fun openPhoneFocusSettings() {
             runOnUiThread {
                 if (!isTrustedBridgeWebView(hostWebView)) return@runOnUiThread
-                val openedWellbeing = try {
-                    val wellbeingIntent =
-                        packageManager.getLaunchIntentForPackage("com.google.android.apps.wellbeing")
-                    if (wellbeingIntent != null) {
-                        wellbeingIntent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
-                        startActivity(wellbeingIntent)
-                        true
-                    } else {
+                var openedWellbeing = false
+                try {
+                    val focusIntent = Intent().setClassName(
+                        "com.google.android.apps.wellbeing",
+                        "com.google.android.apps.wellbeing.focusmode.ui.FocusModeActivity"
+                    )
+                    focusIntent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                    startActivity(focusIntent)
+                    openedWellbeing = true
+                } catch (_: Exception) {
+                    openedWellbeing = try {
+                        val wellbeingIntent =
+                            packageManager.getLaunchIntentForPackage("com.google.android.apps.wellbeing")
+                        if (wellbeingIntent != null) {
+                            wellbeingIntent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                            startActivity(wellbeingIntent)
+                            true
+                        } else {
+                            false
+                        }
+                    } catch (_: Exception) {
                         false
                     }
-                } catch (_: Exception) {
-                    false
                 }
                 if (!openedWellbeing) {
-                    try {
-                        startActivity(
-                            Intent(android.provider.Settings.ACTION_SOUND_SETTINGS)
-                                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
-                        )
-                    } catch (_: Exception) {
+                    val fallbackActions = listOf(
+                        android.provider.Settings.ACTION_ZEN_MODE_PRIORITY_SETTINGS,
+                        android.provider.Settings.ACTION_USAGE_ACCESS_SETTINGS,
+                        android.provider.Settings.ACTION_SOUND_SETTINGS,
+                        android.provider.Settings.ACTION_SETTINGS
+                    )
+                    for (action in fallbackActions) {
                         try {
                             startActivity(
-                                Intent(android.provider.Settings.ACTION_SETTINGS)
-                                    .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+                                Intent(action).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
                             )
+                            break
                         } catch (_: Exception) {
-                            // No settings activity available — user can open manually.
+                            // Try the next native settings fallback.
                         }
                     }
                 }

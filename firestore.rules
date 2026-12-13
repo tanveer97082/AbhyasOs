@@ -71,7 +71,7 @@ service cloud.firestore {
 
     // ==================== VALIDATION BLUEPRINTS ====================
     function isValidRole(role) {
-      return role is string && role in ['admin', 'mentor', 'topper', 'student', 'tester'];
+      return role is string && role in ['admin', 'mentor', 'topper', 'student', 'tester', 'tutor'];
     }
 
     function isValidStorageMode(mode) {

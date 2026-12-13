@@ -400,7 +400,7 @@ export function renderAdminDashboardModalHtml(ctx: FirebaseUiContext): string {
   const waCfg = getWhatsAppCloudApiConfig();
 
   const activePreviewRole = ctx.viewAsRole || 'admin';
-  const viewAsRoles: UserRole[] = ['admin', 'mentor', 'topper', 'student', 'tester'];
+  const viewAsRoles: UserRole[] = ['admin', 'mentor', 'topper', 'student', 'tester', 'tutor'];
 
   return `
     <div class="modal-backdrop open no-print" id="adminDashBackdrop">
@@ -507,6 +507,7 @@ export function renderAdminDashboardModalHtml(ctx: FirebaseUiContext): string {
               <option value="student" ${ctx.adminRoleFilter === 'student' ? 'selected' : ''}>Student</option>
               <option value="topper" ${ctx.adminRoleFilter === 'topper' ? 'selected' : ''}>Topper</option>
               <option value="mentor" ${ctx.adminRoleFilter === 'mentor' ? 'selected' : ''}>Mentor</option>
+              <option value="tutor" ${ctx.adminRoleFilter === 'tutor' ? 'selected' : ''}>👨‍🏫 Tutor</option>
               <option value="tester" ${ctx.adminRoleFilter === 'tester' ? 'selected' : ''}>🧪 Tester</option>
               <option value="admin" ${ctx.adminRoleFilter === 'admin' ? 'selected' : ''}>Admin</option>
             </select>
@@ -566,6 +567,7 @@ export function renderAdminDashboardModalHtml(ctx: FirebaseUiContext): string {
                                     <option value="student" ${u.role === 'student' ? 'selected' : ''}>🎓 Student</option>
                                     <option value="topper" ${u.role === 'topper' ? 'selected' : ''}>🏅 Topper / Educator</option>
                                     <option value="mentor" ${u.role === 'mentor' ? 'selected' : ''}>🧭 Mentor</option>
+                                    <option value="tutor" ${u.role === 'tutor' ? 'selected' : ''}>👨‍🏫 Tutor</option>
                                     <option value="tester" ${u.role === 'tester' ? 'selected' : ''}>🧪 QA Tester</option>
                                   </select>
                                   <button type="button" class="btn btn-sm" data-admin-save-role="${escHtml(u.uid)}" ${saving ? 'disabled' : ''}>${saving ? '...' : '✓'}</button>

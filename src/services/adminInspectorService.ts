@@ -82,7 +82,7 @@ function mapDocToMasterProfile(d: QueryDocumentSnapshot<DocumentData>): MasterUs
     name: String(x.name || 'Student'),
     district: String(x.district || 'Patna'),
     state: String(x.state || 'Bihar'),
-    role: (['admin', 'mentor', 'topper', 'student', 'tester'].includes(String(x.role))
+    role: (['admin', 'mentor', 'topper', 'student', 'tester', 'tutor'].includes(String(x.role))
       ? String(x.role)
       : 'student') as UserRole,
     personalFirebaseConfig: isValidPersonalConfig(x.personalFirebaseConfig)

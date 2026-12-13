@@ -75,6 +75,86 @@ object GoogleSignInManager {
     )
 
     private const val PREF_GOOGLE_PHONE = "google_auth_phone"
+    private const val ROLE_PREFS_NAME = "abhyasos_user_roles_v1"
+    private const val ROLE_SYNC_TTL_MS = 60_000L
+    private val STANDARD_ROLES = setOf("owner", "admin", "tutor", "mentor", "tester", "topper", "student")
+
+    @Volatile
+    private var lastRoleSyncUid: String = ""
+
+    @Volatile
+    private var lastRoleSyncMs: Long = 0L
+
+    @Volatile
+    private var roleSyncInFlight: Boolean = false
+
+    private fun rolePrefs(context: Context) =
+        context.applicationContext.getSharedPreferences(ROLE_PREFS_NAME, Context.MODE_PRIVATE)
+
+    fun sanitizeUserRole(rawRole: String?): String {
+        val clean = rawRole?.trim()?.lowercase().orEmpty()
+        return when {
+            clean in STANDARD_ROLES -> clean
+            clean.startsWith("custom:") && clean.length in 8..48 -> clean
+            else -> "student"
+        }
+    }
+
+    fun setCachedUserRole(context: Context, uid: String, role: String?) {
+        val cleanUid = uid.trim()
+        if (cleanUid.isBlank()) return
+        val normalized = sanitizeUserRole(role)
+        rolePrefs(context).edit().putString("role_$cleanUid", normalized).apply()
+    }
+
+    private fun getCachedUserRole(context: Context, uid: String): String {
+        val cleanUid = uid.trim()
+        if (cleanUid.isBlank()) return ""
+        val raw = rolePrefs(context).getString("role_$cleanUid", "").orEmpty().trim()
+        return if (raw.isBlank()) "" else sanitizeUserRole(raw)
+    }
+
+    fun getResolvedUserRole(context: Context): String {
+        val user = currentUser(context) ?: return "student"
+        val cached = getCachedUserRole(context, user.uid)
+        val email = user.email.trim().lowercase()
+        val isAllowlistedAdmin = email.isNotBlank() && adminEmails().contains(email)
+        return when {
+            cached == "owner" -> "owner"
+            isAllowlistedAdmin -> "admin"
+            cached.isNotBlank() -> cached
+            else -> "student"
+        }
+    }
+
+    private fun maybeScheduleSilentRoleSync(context: Context, user: GoogleUser) {
+        val appCtx = context.applicationContext
+        val now = System.currentTimeMillis()
+        if (roleSyncInFlight) return
+        if (user.uid == lastRoleSyncUid && (now - lastRoleSyncMs) < ROLE_SYNC_TTL_MS) return
+        roleSyncInFlight = true
+        lastRoleSyncUid = user.uid
+        lastRoleSyncMs = now
+        callbackScope.launch(Dispatchers.IO) {
+            try {
+                syncUserRoleFromFirestore(appCtx)
+            } finally {
+                roleSyncInFlight = false
+            }
+        }
+    }
+
+    suspend fun syncUserRoleFromFirestore(context: Context): String? = withContext(Dispatchers.IO) {
+        val appCtx = context.applicationContext
+        val user = currentUser(appCtx) ?: return@withContext null
+        val idToken = ensureFreshIdToken(appCtx) ?: return@withContext null
+        val fetched = fetchUserDocRoleBestEffort(user.uid, idToken)
+        if (!fetched.isNullOrBlank()) {
+            setCachedUserRole(appCtx, user.uid, fetched)
+            return@withContext getResolvedUserRole(appCtx)
+        }
+        null
+    }
 
     fun isConfigured(): Boolean =
         BuildConfig.GOOGLE_OAUTH_CLIENT_ID.isNotBlank() && BuildConfig.FIREBASE_API_KEY.isNotBlank()
@@ -93,6 +173,9 @@ object GoogleSignInManager {
 
     fun authStateJson(context: Context): String {
         val user = currentUser(context)
+        if (user != null) {
+            maybeScheduleSilentRoleSync(context, user)
+        }
         val fu = if (isSdkReady()) FirebaseAuth.getInstance().currentUser else null
         val providers = fu?.providerData
             ?.mapNotNull { it.providerId }
@@ -103,11 +186,13 @@ object GoogleSignInManager {
             ?: fu?.providerData?.firstOrNull { it.providerId == "phone" }?.phoneNumber
             ?: ""
         val phoneNumber = sdkPhone.ifBlank { user?.phoneNumber.orEmpty() }
+        val resolvedRole = getResolvedUserRole(context)
+        val admin = isAdmin(context)
         return JSONObject().apply {
             put("configured", isConfigured())
             put("signedIn", user != null)
-            put("isAdmin", isAdmin(context))
-            put("role", if (isAdmin(context)) "admin" else "student")
+            put("isAdmin", admin)
+            put("role", resolvedRole)
             put("providers", org.json.JSONArray(providers))
             put("hasGoogle", providers.contains("google.com"))
             put("hasPassword", providers.contains("password"))
@@ -141,8 +226,11 @@ object GoogleSignInManager {
     }
 
     fun isAdmin(context: Context): Boolean {
-        val email = currentUser(context)?.email?.trim()?.lowercase().orEmpty()
-        return email.isNotBlank() && adminEmails().contains(email)
+        val user = currentUser(context) ?: return false
+        val email = user.email.trim().lowercase()
+        if (email.isNotBlank() && adminEmails().contains(email)) return true
+        val cachedRole = getCachedUserRole(context, user.uid)
+        return cachedRole == "admin" || cachedRole == "owner"
     }
 
     suspend fun signInWithEmailPassword(
@@ -247,6 +335,16 @@ object GoogleSignInManager {
                         .putString(AppPreferences.KEY_GOOGLE_DISPLAY_NAME, resolvedName)
                         .putString(AppPreferences.KEY_GOOGLE_PHOTO_URL, "")
                         .apply()
+                    val idToken = json.optString("idToken").trim()
+                    if (idToken.isNotBlank()) {
+                        val appCtx = context.applicationContext
+                        val isAdm = resolvedEmail.isNotBlank() && adminEmails().any { it.equals(resolvedEmail, ignoreCase = true) }
+                        lastRoleSyncUid = uid
+                        lastRoleSyncMs = System.currentTimeMillis()
+                        callbackScope.launch(Dispatchers.IO) {
+                            upsertUserDocBestEffort(appCtx, uid, resolvedEmail, resolvedName, "", isAdm, idToken)
+                        }
+                    }
                     GoogleUser(uid, resolvedEmail, resolvedName, "")
                 }
             }
@@ -393,15 +491,50 @@ object GoogleSignInManager {
         plainEditor.apply()
         val idToken = tokenResult.token.orEmpty()
         if (idToken.isNotBlank()) {
+            val appCtx = context.applicationContext
             val isAdm = resolvedEmail.isNotBlank() && adminEmails().any { it.equals(resolvedEmail, ignoreCase = true) }
+            lastRoleSyncUid = fu.uid
+            lastRoleSyncMs = System.currentTimeMillis()
             callbackScope.launch(Dispatchers.IO) {
-                upsertUserDocBestEffort(fu.uid, resolvedEmail, resolvedName, resolvedPhone, isAdm, idToken)
+                upsertUserDocBestEffort(appCtx, fu.uid, resolvedEmail, resolvedName, resolvedPhone, isAdm, idToken)
             }
         }
         return GoogleUser(fu.uid, resolvedEmail, resolvedName, photoUrl, resolvedPhone)
     }
 
+    private fun fetchUserDocRoleBestEffort(uid: String, idToken: String): String? {
+        return try {
+            val projectId = BuildConfig.FIREBASE_PROJECT_ID.trim()
+            if (projectId.isBlank() || uid.isBlank() || idToken.isBlank()) return null
+            val urlStr = "https://firestore.googleapis.com/v1/projects/$projectId/databases/(default)/documents/users/$uid"
+            val conn = (URL(urlStr).openConnection() as HttpURLConnection).apply {
+                requestMethod = "GET"
+                setRequestProperty("Authorization", "Bearer $idToken")
+                connectTimeout = 8000
+                readTimeout = 8000
+            }
+            try {
+                if (conn.responseCode !in 200..299) return null
+                val text = conn.inputStream?.let { s ->
+                    BufferedReader(InputStreamReader(s, Charsets.UTF_8)).use { it.readText() }
+                }.orEmpty()
+                val rawRole = JSONObject(text)
+                    .optJSONObject("fields")
+                    ?.optJSONObject("role")
+                    ?.optString("stringValue")
+                    ?.trim()
+                    .orEmpty()
+                if (rawRole.isBlank()) null else sanitizeUserRole(rawRole)
+            } finally {
+                conn.disconnect()
+            }
+        } catch (_: Exception) {
+            null
+        }
+    }
+
     private fun upsertUserDocBestEffort(
+        context: Context,
         uid: String,
         email: String,
         name: String,
@@ -412,15 +545,33 @@ object GoogleSignInManager {
         try {
             val projectId = BuildConfig.FIREBASE_PROJECT_ID.trim()
             if (projectId.isBlank() || uid.isBlank()) return
-            val urlStr = "https://firestore.googleapis.com/v1/projects/$projectId/databases/(default)/documents/users/$uid" +
+            val existingRole = fetchUserDocRoleBestEffort(uid, idToken)
+            val resolvedRole = when {
+                existingRole == "owner" -> "owner"
+                isAdminUser && (existingRole.isNullOrBlank() || existingRole == "student") -> "admin"
+                !existingRole.isNullOrBlank() -> existingRole
+                isAdminUser -> "admin"
+                else -> "student"
+            }
+            setCachedUserRole(context, uid, resolvedRole)
+
+            val shouldWriteRole = existingRole.isNullOrBlank() || (isAdminUser && existingRole == "student")
+            val updateMask = StringBuilder(
                 "?updateMask.fieldPaths=uid&updateMask.fieldPaths=email&updateMask.fieldPaths=name" +
-                "&updateMask.fieldPaths=phoneNumber&updateMask.fieldPaths=role&updateMask.fieldPaths=updatedAt"
+                    "&updateMask.fieldPaths=phoneNumber&updateMask.fieldPaths=updatedAt"
+            )
+            if (shouldWriteRole) {
+                updateMask.append("&updateMask.fieldPaths=role")
+            }
+            val urlStr = "https://firestore.googleapis.com/v1/projects/$projectId/databases/(default)/documents/users/$uid$updateMask"
             val fields = JSONObject().apply {
                 put("uid", JSONObject().put("stringValue", uid))
                 put("email", JSONObject().put("stringValue", email))
                 put("name", JSONObject().put("stringValue", name.ifBlank { "Student" }))
                 put("phoneNumber", JSONObject().put("stringValue", phone))
-                put("role", JSONObject().put("stringValue", if (isAdminUser) "admin" else "student"))
+                if (shouldWriteRole) {
+                    put("role", JSONObject().put("stringValue", resolvedRole))
+                }
                 put("updatedAt", JSONObject().put("integerValue", System.currentTimeMillis().toString()))
             }
             val body = JSONObject().put("fields", fields).toString()
@@ -432,8 +583,12 @@ object GoogleSignInManager {
                 readTimeout = 8000
                 doOutput = true
             }
-            OutputStreamWriter(conn.outputStream, Charsets.UTF_8).use { it.write(body) }
-            conn.responseCode
+            try {
+                OutputStreamWriter(conn.outputStream, Charsets.UTF_8).use { it.write(body) }
+                conn.responseCode
+            } finally {
+                conn.disconnect()
+            }
         } catch (_: Exception) {
         }
     }
@@ -790,6 +945,9 @@ object GoogleSignInManager {
         }
         // Clear auth tokens/profile from both EncryptedSharedPreferences and legacy
         // plaintext prefs (completes migration cleanup on sign-out).
+        lastRoleSyncUid = ""
+        lastRoleSyncMs = 0L
+        rolePrefs(context).edit().clear().apply()
         EncryptedAuthPrefs.clearAuthKeys(context)
         AppPreferences.prefs(context).edit()
             .remove(PREF_GOOGLE_PHONE)
@@ -886,6 +1044,16 @@ object GoogleSignInManager {
             .putString(AppPreferences.KEY_GOOGLE_DISPLAY_NAME, user.displayName)
             .putString(AppPreferences.KEY_GOOGLE_PHOTO_URL, user.photoUrl)
             .apply()
+        val idToken = json.optString("idToken").trim()
+        if (idToken.isNotBlank()) {
+            val appCtx = context.applicationContext
+            val isAdm = user.email.isNotBlank() && adminEmails().any { it.equals(user.email, ignoreCase = true) }
+            lastRoleSyncUid = user.uid
+            lastRoleSyncMs = System.currentTimeMillis()
+            callbackScope.launch(Dispatchers.IO) {
+                upsertUserDocBestEffort(appCtx, user.uid, user.email, user.displayName, "", isAdm, idToken)
+            }
+        }
         return user
     }
 

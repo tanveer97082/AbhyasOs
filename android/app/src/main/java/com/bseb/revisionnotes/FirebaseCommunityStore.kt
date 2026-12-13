@@ -66,8 +66,9 @@ object FirebaseCommunityStore {
                 put("googleEmail", gu.email)
                 put("googleDisplayName", gu.displayName)
                 val admin = GoogleSignInManager.isAdmin(appCtx)
+                val role = GoogleSignInManager.getResolvedUserRole(appCtx)
                 put("isAdmin", admin)
-                put("role", if (admin) "admin" else "student")
+                put("role", role)
             }
         }.toString()
     }

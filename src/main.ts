@@ -11767,11 +11767,7 @@ function renderViewAsPillHtml(): string {
 
 // --- Digital Wellbeing + phone Focus gate (native bridge, graceful web fallback) ---
 function refreshDigitalWellbeing(): void {
-  const bridge = getNativeBridge() as unknown as {
-    getDigitalWellbeingReport?: () => string;
-    getNativeFocusReport?: () => string;
-    getPhoneFocusState?: () => string;
-  } | null;
+  const bridge = getNativeBridge();
   try {
     const raw = bridge?.getNativeFocusReport?.() || bridge?.getDigitalWellbeingReport?.();
     if (raw) {
@@ -11936,9 +11932,7 @@ async function startOwnUninstallLockListener(): Promise<void> {
     if (marker === lastHandledUninstallMarker) return;
     if (status === 'approved' || status === 'admin_released') {
       lastHandledUninstallMarker = marker;
-      const bridge = getNativeBridge() as unknown as {
-        releaseUninstallProtectionNatively?: () => void;
-      } | null;
+      const bridge = getNativeBridge();
       try {
         bridge?.releaseUninstallProtectionNatively?.();
       } catch {
@@ -12032,7 +12026,7 @@ async function startUpdateRouterListener(): Promise<void> {
   if (updateRouterListenerStarted) return;
   updateRouterListenerStarted = true;
   try {
-    const bridge = getNativeBridge() as unknown as { getDeviceOemInfo?: () => string } | null;
+    const bridge = getNativeBridge();
     const raw = bridge?.getDeviceOemInfo?.();
     if (raw) {
       state.fb.deviceOemInfo = JSON.parse(raw) as typeof state.fb.deviceOemInfo;
@@ -13545,7 +13539,7 @@ interface NativeAndroidBridge {
   syncAppTheme?: (themeId: string, statusBarHex: string, isLightTheme: boolean) => string;
   setThemeMode?: (mode: string) => string;
   cycleStudyTheme?: () => string;
-  toggleFloatingAiTutor?: (action?: string) => string;
+  toggleFloatingAiTutor?: (action?: string) => void;
   openSettings?: () => void;
   isFloatingAiBubbleEnabled?: () => boolean;
   setFloatingAiBubbleEnabled?: (enabled: boolean) => void;
@@ -13555,20 +13549,21 @@ interface NativeAndroidBridge {
   isSpeaking?: () => boolean;
   getCustomFlashcardsJson?: () => string;
   saveCustomFlashcardsJson?: (json: string) => void;
-  downloadOfflineAiModel?: (action?: string, tierId?: string) => string;
+  downloadOfflineAiModel?: (action?: string, tierId?: string) => void;
   getOfflineAiModelStatus?: () => string;
   getAiModelStatus?: () => string;
-  downloadAiModel?: (variant?: string) => string;
+  downloadAiModel?: (variant?: string) => void;
   generateAiResponse?: (prompt: string, contextJson?: string) => string;
   getAiModelTier?: () => string;
-  setAiModelTier?: (tierId: string) => string;
-  explainInAasanBhasha?: (text: string, medium: string, requestId: string) => string;
+  setAiModelTier?: (tierId: string) => void;
+  explainInAasanBhasha?: (text: string, medium: string, requestId: string) => void;
   captureAndRecognizeAnswer?: (callbackId?: string) => void;
   capturePhotoOcr?: (langOrCallbackId?: string, lang?: string) => void;
   pickGalleryOcr?: (langOrCallbackId?: string, lang?: string) => void;
   captureScreenAreaOcr?: (leftRatio: number, topRatio: number, widthRatio: number, heightRatio: number) => void;
   getStudentName?: () => string;
   setStudentName?: (name: string) => void;
+  setStudentAvatar?: (avatarId: string) => void;
   openStudentProfile?: () => void;
   getTargetBoardScore?: () => number;
   setTargetBoardScore?: (score: number) => void;
@@ -13590,6 +13585,20 @@ interface NativeAndroidBridge {
   setFocusTimerActive?: (active: boolean) => void;
   getOtaReleaseInfoJson?: () => string;
   getInstalledOtaVersion?: () => string;
+  getUpdateRouterConfigJson?: () => string;
+  getDeviceOemInfo?: () => string;
+  openOemStoreUpdate?: (storePackage: string, storeDeepLink: string) => void;
+  getDigitalWellbeingReport?: () => string;
+  getNativeFocusReport?: () => string;
+  getPhoneFocusState?: () => string;
+  openPhoneFocusSettings?: () => void;
+  isUninstallProtectionActive?: () => boolean;
+  enableUninstallProtection?: (adminPinHash: string, approvalUid?: string) => void;
+  requestAdminUninstallApproval?: (enteredPinOrToken: string) => boolean;
+  releaseUninstallProtectionNatively?: () => void;
+  getCachedCloudVaultJson?: () => string;
+  getBookmarksJson?: () => string;
+  getCompletedChaptersJson?: () => string;
   evaluateSubjectiveAnswer?: (
     callbackId: string,
     questionText: string,
@@ -13597,27 +13606,27 @@ interface NativeAndroidBridge {
     modelPointsJson: string,
     maxMarks: number,
   ) => void;
-  downloadOfficialEbook?: (ebookId: string, url: string, title?: string) => string;
+  downloadOfficialEbook?: (ebookId: string, url: string, title?: string) => void;
   isEbookDownloaded?: (ebookId: string) => boolean;
   openDownloadedEbook?: (ebookId: string) => boolean;
   openEbookPdfSession?: (ebookId: string) => string;
   renderEbookPdfPage?: (ebookId: string, pageIndex: number, scale: number, nightMode?: boolean) => string;
   closeEbookPdfSession?: () => boolean;
   fetchOfficialBsebNotices?: () => string;
-  applyOtaUpdate?: () => string;
+  applyOtaUpdate?: () => void;
   saveSilentPdf?: (html?: string, fileName?: string) => void;
-  exportPdfReport?: (title?: string) => boolean;
-  printActiveWebView?: (title?: string) => boolean;
+  exportPdfReport?: (title?: string) => void;
+  printActiveWebView?: (title?: string) => void;
   sharePdfFile?: (fileName?: string) => void;
   setExamMode?: (active: boolean) => void;
-  enterExamLockMode?: (enableScreenPinning?: boolean, enableDnd?: boolean) => string;
-  exitExamLockMode?: () => string;
+  enterExamLockMode?: (enableScreenPinning?: boolean, enableDnd?: boolean) => void;
+  exitExamLockMode?: () => void;
   getExamEnvironmentStatus?: () => string;
   getDeviceProtectionStatus?: () => string;
-  openInternetConnectivityPanel?: () => string;
-  openInternetPanel?: () => string;
+  openInternetConnectivityPanel?: () => void;
+  openInternetPanel?: () => void;
   openAirplaneModeSettings?: () => void;
-  openDndPermissionSettings?: () => string;
+  openDndPermissionSettings?: () => void;
   enableDndNow?: () => void;
   toggleDndMode?: () => void;
   syncCompletedTestsCount?: (count: number) => void;
@@ -13848,11 +13857,13 @@ function controlOfflineAiModelDownload(action: 'start' | 'pause' | 'remove', tie
   const bridge = getNativeBridge();
   if (bridge && (typeof bridge.downloadOfflineAiModel === 'function' || typeof bridge.downloadAiModel === 'function')) {
     try {
-      const res =
-        typeof bridge.downloadOfflineAiModel === 'function'
-          ? bridge.downloadOfflineAiModel(action, tier)
-          : bridge.downloadAiModel?.(action === 'start' ? tier : action);
-      if (res) applyAiModelStatusPayload(res);
+      if (typeof bridge.downloadOfflineAiModel === 'function') {
+        bridge.downloadOfflineAiModel(action, tier);
+      } else {
+        bridge.downloadAiModel?.(action === 'start' ? tier : action);
+      }
+      const statusRaw = bridge.getOfflineAiModelStatus?.() || bridge.getAiModelStatus?.();
+      if (statusRaw) applyAiModelStatusPayload(statusRaw);
     } catch {
       state.settingsToastText = ui('Could not update Android model download.', 'मॉडल डाउनलोड अपडेट नहीं हो सका।');
     }
@@ -14380,7 +14391,28 @@ function captureVisibleScreenTextForTutor(): string {
   return fallback.slice(0, 260);
 }
 
+async function openFormulaPocketSheet(subjectId?: string, unitId = 'all'): Promise<void> {
+  const candidate = subjectId || state.qrSubjectId || state.activeSubjectId || 'physics';
+  const resolvedSub = ['physics', 'chemistry', 'biology', 'mathematics'].includes(candidate)
+    ? candidate
+    : 'physics';
+  state.formulaSheetSubjectId = resolvedSub;
+  state.formulaSheetUnitId = unitId || 'all';
+  state.formulaSheetRevealed = {};
+  state.formulaSheetModalOpen = true;
+  renderApp();
+  if (!state.subjectCache.has(resolvedSub)) {
+    try {
+      await ensureSubjectLoaded(resolvedSub);
+      renderApp();
+    } catch {
+      // Curated formulas remain fully available even offline
+    }
+  }
+}
+
 let aiCallbacksRegistered = false;
+let nativeSignOutInFlight = false;
 function registerNativeAiCallbacks(): void {
   if (aiCallbacksRegistered) return;
   aiCallbacksRegistered = true;
@@ -14391,12 +14423,25 @@ function registerNativeAiCallbacks(): void {
     onNativeVoiceDictationState?: (callbackId: string, status: string, detail?: string) => void;
     onNativeVoiceDictationResult?: (callbackId: string, transcript: string, isFinal?: boolean) => void;
     onNativeExamBackPressed?: () => void;
+    onNativeDirectExamExit?: () => void;
     onNativeExamFocusLost?: (reason?: string) => void;
     onNativeExamEnvStatus?: (payloadJson: string) => void;
     onNativeBridgeEvent?: (eventType: string, payloadJson?: string) => void;
+    onNativeSignedOut?: () => void;
     openTestHistoryHub?: () => void;
     openLeaderboardModal?: () => void;
     openXpBreakdownModal?: () => void;
+    openPortalAccountModal?: () => void;
+    openTargetSetupModal?: () => void;
+    openStreakBreakdownModal?: () => void;
+    openFormulaPocketSheet?: (subjectId?: string, unitId?: string) => void;
+    refreshDashboard?: () => void;
+    openRevisionContext?: (subjectId: string, chapterId?: number) => void;
+    startConfiguredTest?: (configJson: string | Record<string, unknown>) => void;
+    syncFromNative?: (payloadJson: string | Record<string, unknown>) => void;
+    setAppTheme?: (darkOrTheme: boolean | string) => void;
+    setStudyMedium?: (mediumCode: string) => void;
+    setActiveLanguageSubject?: (langCode: string) => void;
     onAasanBhashaResult?: (requestId: string, answer: string) => void;
     onOfficialEbookStatus?: (ebookId: string, status: string, detail?: string) => void;
     onNativeOtaResult?: (payload: string) => void;
@@ -14411,6 +14456,259 @@ function registerNativeAiCallbacks(): void {
   };
   win.openXpBreakdownModal = () => {
     openModal('xp');
+  };
+  win.openPortalAccountModal = () => {
+    openModal('account');
+  };
+  win.openTargetSetupModal = () => {
+    openModal('daily-goal');
+  };
+  win.openStreakBreakdownModal = () => {
+    openModal('streak');
+  };
+  win.openFormulaPocketSheet = (subjectId?: string, unitId = 'all') => {
+    void openFormulaPocketSheet(subjectId, unitId);
+  };
+  win.refreshDashboard = () => {
+    state.completedChapters = loadCompletedChapters();
+    const bridge = getNativeBridge();
+    if (bridge && typeof bridge.getBookmarksJson === 'function') {
+      try {
+        const rawBm = bridge.getBookmarksJson();
+        if (rawBm) {
+          const parsedBm = JSON.parse(rawBm) as unknown;
+          if (Array.isArray(parsedBm)) {
+            state.bookmarks = parsedBm as ChapterBookmark[];
+            saveBookmarks(state.bookmarks);
+          }
+        }
+      } catch {
+        // ignore malformed native bookmarks payload
+      }
+    } else {
+      state.bookmarks = loadBookmarks();
+    }
+    state.analytics = loadAnalytics();
+    refreshDigitalWellbeing();
+    if (!state.activeTest || state.activeTest.submitted) {
+      renderApp();
+    }
+  };
+  win.openRevisionContext = (subjectId: string, chapterId?: number) => {
+    const cleanSub = String(subjectId || '').trim() || state.qrSubjectId || state.activeSubjectId || 'biology';
+    const chId = Number(chapterId);
+    closeAllTopBarSheets();
+    state.navDrawerOpen = false;
+    state.tab = 'revision';
+    state.qrSubjectId = cleanSub;
+    if (Number.isFinite(chId) && chId > 0) {
+      state.qrChapterId = chId;
+      state.qrSelectedChapters = new Set([chId]);
+    } else {
+      state.qrSelectedChapters.clear();
+    }
+    state.qrCardIdx = 0;
+    state.qrCardFlipped = false;
+    state.qrSelectedTopic = '';
+    state.qrMatch = null;
+    renderApp();
+    if (!state.subjectCache.has(cleanSub)) {
+      void ensureSubjectLoaded(cleanSub).then(() => renderApp());
+    }
+  };
+  win.startConfiguredTest = (configJson: string | Record<string, unknown>) => {
+    void (async () => {
+      try {
+        const cfg = (
+          typeof configJson === 'string' ? JSON.parse(configJson || '{}') : configJson || {}
+        ) as Record<string, unknown>;
+        const practiceMode: PracticeMode = cfg.practiceMode === 'instant' ? 'instant' : 'timed';
+        const directExam = Boolean(cfg.directExam || cfg.returnToDashboard);
+        const bypassPreCheck = Boolean(cfg.bypassPreCheck);
+        const catalogId = String(cfg.catalogId || cfg.paperId || cfg.id || '').trim();
+        closeAllTopBarSheets();
+        state.navDrawerOpen = false;
+        if (!directExam) {
+          state.tab = 'tests';
+        }
+        if (catalogId && (cfg.type === 'catalog' || cfg.type === 'model' || !cfg.type)) {
+          const item = getPracticeSetsCatalog().find((c) => c.id === catalogId);
+          if (item) {
+            const session = await buildSessionFromCatalogItem(item, practiceMode);
+            if (directExam) {
+              session.directFromDashboard = true;
+              session.returnToTab = 'dashboard';
+            }
+            requestLaunchExamSession(session, bypassPreCheck);
+            return;
+          }
+        }
+        const subjectId =
+          String(cfg.subjectId || '').trim() ||
+          state.testHubSubjectId ||
+          state.activeSubjectId ||
+          'biology';
+        const chapterIds = Array.isArray(cfg.chapterIds)
+          ? cfg.chapterIds.map(Number).filter((n) => Number.isFinite(n) && n > 0)
+          : [];
+        const mcqCount = Number.isFinite(Number(cfg.mcqCount)) ? Math.max(0, Number(cfg.mcqCount)) : 10;
+        const shortCount = Number.isFinite(Number(cfg.shortCount)) ? Math.max(0, Number(cfg.shortCount)) : 0;
+        const longCount = Number.isFinite(Number(cfg.longCount)) ? Math.max(0, Number(cfg.longCount)) : 0;
+        const durationMin =
+          Number.isFinite(Number(cfg.durationMin)) && Number(cfg.durationMin) > 0
+            ? Number(cfg.durationMin)
+            : 15;
+        const rawDiff = String(cfg.difficulty || 'board');
+        const difficulty: DifficultyMode =
+          rawDiff === 'ncert' || rawDiff === 'vvi' ? rawDiff : 'board';
+        const title = typeof cfg.title === 'string' && cfg.title.trim() ? cfg.title.trim() : undefined;
+        const session = await buildQuestionPoolSession(
+          subjectId,
+          chapterIds,
+          mcqCount,
+          shortCount,
+          longCount,
+          durationMin,
+          Boolean(cfg.officialPattern),
+          difficulty,
+          practiceMode,
+          title,
+        );
+        if (directExam) {
+          session.directFromDashboard = true;
+          session.returnToTab = 'dashboard';
+        }
+        requestLaunchExamSession(session, bypassPreCheck);
+      } catch {
+        // ignore malformed test launch payload
+      }
+    })();
+  };
+  win.setAppTheme = (darkOrTheme: boolean | string) => {
+    const nextMode: ThemeMode =
+      typeof darkOrTheme === 'boolean'
+        ? darkOrTheme
+          ? 'abhyas-dark'
+          : 'abhyas-light'
+        : normalizeThemeMode(darkOrTheme);
+    state.settings.themeMode = nextMode;
+    saveSettings(state.settings);
+    applyDocumentTheme(nextMode, state.settings.accentColor, state.settings.uiScale, false);
+    if (!state.activeTest || state.activeTest.submitted) {
+      renderApp();
+    }
+  };
+  win.setStudyMedium = (mediumCode: string) => {
+    const clean = String(mediumCode || '').trim().toLowerCase();
+    const nextMedium: StudyMedium = clean === 'en' || clean === 'english' ? 'en' : 'hi';
+    if (state.settings.studyMedium === nextMedium) return;
+    state.settings.studyMedium = nextMedium;
+    state.qrMatch = null;
+    state.practiceSetsCatalogCache = null;
+    saveSettings(state.settings);
+    if (!state.activeTest || state.activeTest.submitted) {
+      renderApp();
+    }
+  };
+  win.setActiveLanguageSubject = (langCode: string) => {
+    const clean = String(langCode || '').trim().toLowerCase();
+    const nextLang: ActiveLanguageSubject = clean === 'ur' || clean === 'urdu' ? 'urdu' : 'hindi';
+    if (state.settings.activeLanguageSubject === nextLang) return;
+    state.settings.activeLanguageSubject = nextLang;
+    state.practiceSetsCatalogCache = null;
+    saveSettings(state.settings);
+    if (!state.activeTest || state.activeTest.submitted) {
+      renderApp();
+    }
+  };
+  win.syncFromNative = (payloadJson: string | Record<string, unknown>) => {
+    try {
+      const payload = (
+        typeof payloadJson === 'string' ? JSON.parse(payloadJson || '{}') : payloadJson || {}
+      ) as Record<string, unknown>;
+      const rawTheme = payload.themeMode ?? payload.theme;
+      if (typeof rawTheme === 'string' && rawTheme.trim()) {
+        state.settings.themeMode = normalizeThemeMode(rawTheme);
+      } else if (typeof payload.dark === 'boolean') {
+        state.settings.themeMode = payload.dark ? 'abhyas-dark' : 'abhyas-light';
+      }
+      if (typeof payload.accentColor === 'string') {
+        state.settings.accentColor = payload.accentColor;
+      }
+      const rawScale = Number(payload.uiScale);
+      if (Number.isFinite(rawScale) && [0.9, 1, 1.12, 1.25].includes(rawScale)) {
+        state.settings.uiScale = rawScale;
+      }
+      if (typeof payload.studyMedium === 'string' && payload.studyMedium.trim()) {
+        const m = payload.studyMedium.trim().toLowerCase();
+        state.settings.studyMedium = m === 'en' || m === 'english' ? 'en' : 'hi';
+        state.qrMatch = null;
+        state.practiceSetsCatalogCache = null;
+      }
+      if (typeof payload.activeLanguageSubject === 'string' && payload.activeLanguageSubject.trim()) {
+        const l = payload.activeLanguageSubject.trim().toLowerCase();
+        state.settings.activeLanguageSubject = l === 'ur' || l === 'urdu' ? 'urdu' : 'hindi';
+        state.practiceSetsCatalogCache = null;
+      }
+      if (Array.isArray(payload.enabledSubjects)) {
+        state.settings.enabledSubjects = sanitizeEnabledSubjects(payload.enabledSubjects);
+      }
+      if (typeof payload.floatingAiBubbleEnabled === 'boolean') {
+        state.settings.floatingAiBubbleEnabled = payload.floatingAiBubbleEnabled;
+      }
+      const rawRate = Number(payload.ttsSpeechRate);
+      if (Number.isFinite(rawRate) && rawRate >= 0.75 && rawRate <= 1.75) {
+        state.settings.ttsSpeechRate = rawRate;
+      }
+      const nativeName = typeof payload.studentName === 'string' ? payload.studentName.trim() : '';
+      const nativeDistrict = typeof payload.studentDistrict === 'string' ? payload.studentDistrict.trim() : '';
+      if (nativeName) {
+        state.settings.studentName = nativeName.slice(0, 48);
+      }
+      if (nativeName || nativeDistrict) {
+        saveStudentIdentity(nativeName || state.settings.studentName || 'Student', nativeDistrict || getLocalStudentDistrict());
+      }
+      saveSettings(state.settings);
+      applyDocumentTheme(state.settings.themeMode, state.settings.accentColor, state.settings.uiScale, false);
+      if (!state.activeTest || state.activeTest.submitted) {
+        renderApp();
+      }
+    } catch {
+      // ignore malformed native sync payload
+    }
+  };
+  win.onNativeDirectExamExit = () => {
+    stopCbtTimer();
+    stopCbtVoiceDictation(true);
+    exitExamLockShield();
+    state.cbtPaletteOpen = false;
+    state.cbtSubmitConfirmOpen = false;
+    state.omrDrawerOpen = false;
+    state.pendingExamSession = null;
+    state.pendingSprintLaunch = null;
+    if (state.activeTest) {
+      if (!state.activeTest.submitted) {
+        state.analytics.resumableTest = state.activeTest;
+        persistAnalytics();
+      }
+      const retTab = state.activeTest.returnToTab;
+      if (!state.activeTest.directFromDashboard) {
+        state.testHubSubjectId = state.activeTest.subjectId;
+      }
+      state.activeTest = null;
+      state.cbtChoiceNotice = '';
+      state.tab = retTab || 'dashboard';
+    } else {
+      state.tab = 'dashboard';
+    }
+    renderApp();
+  };
+  win.onNativeSignedOut = () => {
+    if (nativeSignOutInFlight) return;
+    nativeSignOutInFlight = true;
+    void handleGoogleMasterSignOut().finally(() => {
+      nativeSignOutInFlight = false;
+    });
   };
   win.onNativeBridgeEvent = (eventType: string, payloadJson?: string) => {
     const type = String(eventType || '').trim().toUpperCase();
@@ -15324,21 +15622,7 @@ function sendFloatingAiMessage(rawQuery: string, modeTag?: string): void {
       const promptWithCtx = ctx.chapterTitle
         ? `[${ctx.subjectName} - ${ctx.chapterTitle}] ${effectiveQuery}`
         : effectiveQuery;
-      const syncReply = bridge.explainInAasanBhasha(promptWithCtx, isUr ? 'ur' : state.settings.studyMedium, reqId);
-      const cleanReply =
-        syncReply && syncReply !== 'PENDING' ? sanitizeAasanBhashaReply(syncReply) : '';
-      if (cleanReply) {
-        state.floatingAiBusy = false;
-        state.floatingAiOutput = cleanReply;
-        state.floatingAiMessages.push({
-          id: `ai_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
-          role: 'ai',
-          text: cleanReply,
-          isUrdu: containsUrduScript(cleanReply),
-        });
-        renderApp();
-        scrollFloatingAiFeedToBottom();
-      }
+      bridge.explainInAasanBhasha(promptWithCtx, isUr ? 'ur' : state.settings.studyMedium, reqId);
       return;
     } catch {
       state.floatingAiBusy = false;
@@ -19680,7 +19964,7 @@ function bindFirebaseCloudEvents(): void {
   });
   // Phone Focus gate + warm-up sprint + wellbeing bootstrap.
   document.getElementById('btnOpenPhoneFocusSettings')?.addEventListener('click', () => {
-    const bridge = getNativeBridge() as unknown as { openPhoneFocusSettings?: () => void } | null;
+    const bridge = getNativeBridge();
     try {
       bridge?.openPhoneFocusSettings?.();
     } catch {
@@ -19709,7 +19993,7 @@ function bindFirebaseCloudEvents(): void {
     renderApp();
   });
   document.getElementById('btnSettingsOpenPhoneFocusSettings')?.addEventListener('click', () => {
-    const bridge = getNativeBridge() as unknown as { openPhoneFocusSettings?: () => void } | null;
+    const bridge = getNativeBridge();
     try {
       bridge?.openPhoneFocusSettings?.();
     } catch {
@@ -19778,9 +20062,7 @@ function bindFirebaseCloudEvents(): void {
     btn.addEventListener('click', () => {
       const pkg = btn.dataset.oemPkg || '';
       const url = btn.dataset.oemUrl || '';
-      const bridge = getNativeBridge() as unknown as {
-        openOemStoreUpdate?: (pkg: string, url: string) => void;
-      } | null;
+      const bridge = getNativeBridge();
       try {
         if (bridge?.openOemStoreUpdate) bridge.openOemStoreUpdate(pkg, url);
         else if (url) window.open(url, '_blank');
@@ -23299,9 +23581,7 @@ function bindEvents(): void {
       const action = btn.dataset.pendingAction || '';
       state.profileModalOpen = false;
       if (action === 'pendingOpenFocusPanel') {
-        const bridge = getNativeBridge() as unknown as {
-          openPhoneFocusSettings?: () => void;
-        } | null;
+        const bridge = getNativeBridge();
         try {
           bridge?.openPhoneFocusSettings?.();
         } catch {
@@ -24128,16 +24408,17 @@ function bindEvents(): void {
       if (!ebookId || !url) return;
       const bridge = getNativeBridge();
       if (bridge && typeof bridge.downloadOfficialEbook === 'function') {
+        if (bridge.isEbookDownloaded?.(ebookId)) {
+          state.downloadingEbookIds.delete(ebookId);
+          state.downloadedEbookIds[ebookId] = true;
+          saveDownloadedEbooks(state.downloadedEbookIds);
+          renderApp();
+          return;
+        }
         state.downloadingEbookIds.add(ebookId);
         renderApp();
         try {
-          const res = bridge.downloadOfficialEbook(ebookId, url, title);
-          if (res === 'already_downloaded' || res === 'downloaded') {
-            state.downloadingEbookIds.delete(ebookId);
-            state.downloadedEbookIds[ebookId] = true;
-            saveDownloadedEbooks(state.downloadedEbookIds);
-            renderApp();
-          }
+          bridge.downloadOfficialEbook(ebookId, url, title);
         } catch {
           state.downloadingEbookIds.delete(ebookId);
           renderApp();
@@ -24360,8 +24641,10 @@ function bindEvents(): void {
       state.aiModelTotalMb = tier === 'standard' ? 350 : 180;
       saveSettings(state.settings);
       try {
-        const res = getNativeBridge()?.setAiModelTier?.(tier);
-        if (res) applyAiModelStatusPayload(res);
+        const bridge = getNativeBridge();
+        bridge?.setAiModelTier?.(tier);
+        const statusRaw = bridge?.getOfflineAiModelStatus?.() || bridge?.getAiModelStatus?.();
+        if (statusRaw) applyAiModelStatusPayload(statusRaw);
       } catch {
         // ignore bridge error
       }
@@ -24424,13 +24707,7 @@ function bindEvents(): void {
     applyFocusShieldToggle();
   });
   // Uninstall Prevention (native Device Admin; PIN hash encrypted on-device).
-  const uninstallBridge = () =>
-    getNativeBridge() as unknown as {
-      isUninstallProtectionActive?: () => boolean;
-      enableUninstallProtection?: (hash: string, uid?: string) => void;
-      requestAdminUninstallApproval?: (code: string) => boolean;
-      releaseUninstallProtectionNatively?: () => void;
-    } | null;
+  const uninstallBridge = () => getNativeBridge();
   if (state.uninstallProtectionActive === null) {
     try {
       const activeNow = uninstallBridge()?.isUninstallProtectionActive?.();
@@ -26009,24 +26286,6 @@ function bindEvents(): void {
     });
   });
 
-  const openFormulaPocketSheet = async (subjectId: string, unitId = 'all') => {
-    const resolvedSub = ['physics', 'chemistry', 'biology', 'mathematics'].includes(subjectId)
-      ? subjectId
-      : 'physics';
-    state.formulaSheetSubjectId = resolvedSub;
-    state.formulaSheetUnitId = unitId || 'all';
-    state.formulaSheetRevealed = {};
-    state.formulaSheetModalOpen = true;
-    renderApp();
-    if (!state.subjectCache.has(resolvedSub)) {
-      try {
-        await ensureSubjectLoaded(resolvedSub);
-        renderApp();
-      } catch {
-        // Curated formulas remain fully available even offline
-      }
-    }
-  };
   const openChapterQuiz = async (subjectId: string, chapterId: number, asModal: boolean) => {
     if (!state.subjectCache.has(subjectId)) {
       await ensureSubjectLoaded(subjectId);
@@ -29644,8 +29903,10 @@ function bindEvents(): void {
       state.aiModelTotalMb = tier === 'standard' ? 350 : 180;
       saveSettings(state.settings);
       try {
-        const res = getNativeBridge()?.setAiModelTier?.(tier);
-        if (res) applyAiModelStatusPayload(res);
+        const bridge = getNativeBridge();
+        bridge?.setAiModelTier?.(tier);
+        const statusRaw = bridge?.getOfflineAiModelStatus?.() || bridge?.getAiModelStatus?.();
+        if (statusRaw) applyAiModelStatusPayload(statusRaw);
       } catch {
         // ignore bridge error
       }

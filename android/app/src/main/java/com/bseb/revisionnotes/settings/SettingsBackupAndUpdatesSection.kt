@@ -5,6 +5,7 @@ import android.content.ContentValues
 import android.content.Intent
 import android.content.res.ColorStateList
 import android.graphics.Color
+import android.net.Uri
 import android.os.Build
 import android.os.Environment
 import android.provider.MediaStore
@@ -23,8 +24,10 @@ import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import org.json.JSONObject
 import java.io.File
 import java.io.OutputStreamWriter
+import java.util.Locale
 
 internal fun SettingsActivity.setupBackupStorageCard() {
     val hostActivity = this
@@ -243,6 +246,7 @@ internal fun SettingsActivity.setupGitHubUpdaterCard() {
     binding.cardUpdates.btnCheckOtaUpdates.setOnClickListener {
         runUiSafely("Check OTA updates") { runManualOtaCheck() }
     }
+    refreshOemStoreUpdateButton()
 
     binding.cardUpdates.btnGoogleAuth.setOnClickListener {
         runUiSafely("Google sign-in") { runGoogleAuthToggle() }
@@ -271,17 +275,138 @@ internal fun SettingsActivity.refreshGoogleAuthUi() {
     val user = GoogleSignInManager.currentUser(this)
     binding.cardUpdates.tvGoogleAuthStatus.visibility = View.VISIBLE
     if (user != null) {
+        val role = GoogleSignInManager.getResolvedUserRole(this)
         val isAdmin = GoogleSignInManager.isAdmin(this)
+        val rolePrefix = when {
+            role == "owner" -> "👑 Owner"
+            isAdmin -> "👑 Admin"
+            role != "student" -> role.replaceFirstChar { it.uppercase() }
+            else -> "Google"
+        }
         binding.cardUpdates.btnGoogleAuth.text = "👤 Signed in • Tap to Sign Out"
         binding.cardUpdates.tvGoogleAuthStatus.text =
-            (if (isAdmin) "👑 Admin" else "Google") + ": " +
-                user.email.ifBlank { user.displayName.ifBlank { "Account linked" } }
+            "$rolePrefix: " + user.email.ifBlank { user.displayName.ifBlank { "Account linked" } }
     } else {
         binding.cardUpdates.btnGoogleAuth.text = "🔐 Sign in with Google"
         binding.cardUpdates.tvGoogleAuthStatus.text = if (GoogleSignInManager.isConfigured()) {
             "Personal Cloud Vault & cross-device sync"
         } else {
             "Google sign-in is not configured in this build"
+        }
+    }
+}
+
+private data class OemStoreUpdateTarget(
+    val storeLabel: String,
+    val storePackage: String,
+    val updateUrl: String
+)
+
+private fun SettingsActivity.resolveDeviceOemStoreTarget(): OemStoreUpdateTarget? {
+    val rawRouter = AppPreferences.getUpdateRouterJson(this)
+    if (rawRouter.isBlank()) return null
+    val cfg = runCatching { JSONObject(rawRouter) }.getOrNull() ?: return null
+    if (!cfg.optBoolean("globalOemRouterEnabled", false)) return null
+    val stores = cfg.optJSONObject("stores") ?: return null
+
+    val installerPkg = runCatching {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
+            packageManager.getInstallSourceInfo(packageName).installingPackageName
+        } else {
+            @Suppress("DEPRECATION")
+            packageManager.getInstallerPackageName(packageName)
+        }
+    }.getOrNull().orEmpty().trim().lowercase(Locale.US)
+
+    val haystack = "${Build.MANUFACTURER.orEmpty()} ${Build.BRAND.orEmpty()} ${Build.MODEL.orEmpty()}"
+        .lowercase(Locale.US)
+    val oemKey = when {
+        installerPkg == "com.bbk.appstore" -> "vivo"
+        installerPkg == "com.xiaomi.mipicks" -> "xiaomi"
+        installerPkg == "com.sec.android.app.samsungapps" -> "samsung"
+        installerPkg == "com.heytap.market" || installerPkg == "com.oppo.market" -> "oppo_realme_oneplus"
+        installerPkg == "com.indus.appstore" -> "indus"
+        haystack.contains("iqoo") || haystack.contains("vivo") -> "vivo"
+        haystack.contains("xiaomi") || haystack.contains("redmi") || haystack.contains("poco") -> "xiaomi"
+        haystack.contains("samsung") -> "samsung"
+        haystack.contains("oppo") || haystack.contains("realme") ||
+            haystack.contains("oneplus") || haystack.contains("one plus") -> "oppo_realme_oneplus"
+        else -> "indus"
+    }
+
+    val matchedKey = if (stores.optJSONObject(oemKey) != null) oemKey else "indus"
+    val storeObj = stores.optJSONObject(matchedKey) ?: return null
+    if (!storeObj.optBoolean("published", false)) return null
+
+    val url = storeObj.optString("url").trim().ifBlank { storeObj.optString("deepLink").trim() }
+    val lowerUrl = url.lowercase(Locale.US)
+    if (url.isBlank() || (!lowerUrl.startsWith("https://") && !lowerUrl.startsWith("market://"))) {
+        return null
+    }
+
+    val defaultLabel = when (matchedKey) {
+        "vivo" -> "Vivo V-Appstore"
+        "xiaomi" -> "Xiaomi GetApps"
+        "samsung" -> "Samsung Galaxy Store"
+        "oppo_realme_oneplus" -> "Oppo / Realme App Market"
+        else -> "Indus Appstore"
+    }
+    val defaultPkg = when (matchedKey) {
+        "vivo" -> "com.bbk.appstore"
+        "xiaomi" -> "com.xiaomi.mipicks"
+        "samsung" -> "com.sec.android.app.samsungapps"
+        "oppo_realme_oneplus" -> "com.heytap.market"
+        else -> "com.indus.appstore"
+    }
+    return OemStoreUpdateTarget(
+        storeLabel = storeObj.optString("label").trim().ifBlank { defaultLabel },
+        storePackage = storeObj.optString("packageName").trim().ifBlank { defaultPkg },
+        updateUrl = url
+    )
+}
+
+@SuppressLint("SetTextI18n")
+internal fun SettingsActivity.refreshOemStoreUpdateButton() {
+    val btn = binding.cardUpdates.btnOemStoreUpdateSettings
+    val target = resolveDeviceOemStoreTarget()
+    if (target == null) {
+        btn.visibility = View.GONE
+        btn.setOnClickListener(null)
+        return
+    }
+    val isEn = AppPreferences.getStudyMedium(this) == StudyMedium.ENGLISH
+    btn.visibility = View.VISIBLE
+    btn.text = if (isEn) "🏪 Update via ${target.storeLabel}" else "🏪 ${target.storeLabel} से अपडेट करें"
+    btn.setOnClickListener {
+        runUiSafely("Open ${target.storeLabel}") {
+            openOemStoreTarget(target)
+        }
+    }
+}
+
+private fun SettingsActivity.openOemStoreTarget(target: OemStoreUpdateTarget) {
+    val uri = Uri.parse(target.updateUrl)
+    val pkgOpened = if (target.storePackage.isNotBlank()) {
+        runCatching {
+            val intent = Intent(Intent.ACTION_VIEW, uri).apply {
+                setPackage(target.storePackage)
+                addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+            }
+            startActivity(intent)
+        }.isSuccess
+    } else {
+        false
+    }
+    if (!pkgOpened) {
+        val fallbackOpened = runCatching {
+            startActivity(Intent(Intent.ACTION_VIEW, uri).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+        }.isSuccess
+        if (!fallbackOpened) {
+            Toast.makeText(
+                this,
+                "Could not open ${target.storeLabel}. Use APK Update below instead.",
+                Toast.LENGTH_LONG
+            ).show()
         }
     }
 }
@@ -405,6 +530,7 @@ internal fun SettingsActivity.runManualOtaCheck() {
                     "Notes & UI Bundle: ${OtaBundleManager.getInstalledBundleVersion(hostActivity)}"
                 binding.cardUpdates.tvOtaLastSynced.text = formatOtaLastSynced()
                 binding.cardUpdates.tvOtaStatus.text = result.message
+                refreshOemStoreUpdateButton()
                 if (result.status == OtaSyncResult.Status.UPDATED) {
                     Toast.makeText(hostActivity, result.message, Toast.LENGTH_LONG).show()
                 }

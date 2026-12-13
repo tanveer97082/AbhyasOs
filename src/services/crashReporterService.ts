@@ -157,14 +157,14 @@ let lastCapturedAtMs = 0;
 function getNativeBridge(): {
   getPendingNativeCrashJson?: () => string;
   clearPendingNativeCrash?: () => boolean;
-  getAppVersion?: () => string;
+  getAppVersionInfo?: () => string;
 } | null {
   if (typeof window === 'undefined') return null;
   const w = window as unknown as Record<string, unknown>;
   const bridge = (w.AndroidBridge || w.NativeBridge) as {
     getPendingNativeCrashJson?: () => string;
     clearPendingNativeCrash?: () => boolean;
-    getAppVersion?: () => string;
+    getAppVersionInfo?: () => string;
   } | undefined;
   return bridge && typeof bridge === 'object' ? bridge : null;
 }
@@ -189,9 +189,32 @@ export function collectDeviceInfoSummary(): string {
 export function getAppVersionLabel(): string {
   try {
     const bridge = getNativeBridge();
-    if (bridge?.getAppVersion) {
-      const v = String(bridge.getAppVersion() || '').trim();
-      if (v) return v.slice(0, 48);
+    if (bridge?.getAppVersionInfo) {
+      const raw = String(bridge.getAppVersionInfo() || '').trim();
+      if (raw) {
+        try {
+          const parsed = JSON.parse(raw) as {
+            versionName?: unknown;
+            otaBundleVersion?: unknown;
+            otaVersion?: unknown;
+          };
+          const versionName =
+            typeof parsed.versionName === 'string' ? parsed.versionName.trim() : '';
+          const otaVersion =
+            typeof parsed.otaBundleVersion === 'string'
+              ? parsed.otaBundleVersion.trim()
+              : typeof parsed.otaVersion === 'string'
+                ? parsed.otaVersion.trim()
+                : '';
+          const combined =
+            versionName && otaVersion
+              ? `${versionName} (${otaVersion})`
+              : versionName || otaVersion;
+          if (combined) return combined.slice(0, 48);
+        } catch {
+          if (!raw.startsWith('{')) return raw.slice(0, 48);
+        }
+      }
     }
   } catch {
     // ignore

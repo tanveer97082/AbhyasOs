@@ -80,6 +80,14 @@
             android:textSize="12.2sp" />
 
         <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/switchBlockYtEntertainment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="40dp"
+            android:text="@string/switch_block_yt_entertainment"
+            android:textSize="12.2sp" />
+
+        <com.google.android.material.switchmaterial.SwitchMaterial
             android:id="@+id/switchFocusShieldAutoTimer"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -100,6 +108,54 @@
             android:textStyle="bold"
             app:backgroundTint="@color/brand_topbar"
             app:cornerRadius="10dp" />
+
+        <TextView
+            android:id="@+id/tvFocusShieldPinStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/focus_shield_pin_status_default"
+            android:textColor="@color/text_secondary_light"
+            android:textSize="11.5sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnManageFocusShieldPin"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginTop="4dp"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:text="@string/btn_manage_focus_shield_pin"
+            android:textColor="@color/brand_topbar"
+            android:textSize="11.8sp"
+            android:textStyle="bold"
+            app:cornerRadius="10dp"
+            app:strokeColor="@color/brand_topbar" />
+
+        <TextView
+            android:id="@+id/tvUninstallGuardStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/uninstall_guard_status_off"
+            android:textColor="@color/text_secondary_light"
+            android:textSize="11.5sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnToggleUninstallGuard"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:layout_marginTop="4dp"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:text="@string/btn_toggle_uninstall_guard_enable"
+            android:textColor="@color/brand_topbar"
+            android:textSize="11.8sp"
+            android:textStyle="bold"
+            app:cornerRadius="10dp"
+            app:strokeColor="@color/brand_topbar" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnPinCountdownWidgetSettings"

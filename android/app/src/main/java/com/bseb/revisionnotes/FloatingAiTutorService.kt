@@ -185,6 +185,7 @@ class FloatingAiTutorService : Service() {
 
         val cardBg = when (themeKey) {
             "cyber", "high-contrast" -> Color.parseColor("#0B0B0F")
+            "eye-shield" -> Color.parseColor("#12100C")
             "amoled", "forest" -> Color.parseColor("#0C0C0E")
             "midnight", "navy" -> Color.parseColor("#131C31")
             "sepia" -> Color.parseColor("#FBF6EA")
@@ -193,6 +194,7 @@ class FloatingAiTutorService : Service() {
         }
         val inputBg = when (themeKey) {
             "cyber", "high-contrast" -> Color.parseColor("#141419")
+            "eye-shield" -> Color.parseColor("#1A1712")
             "amoled", "forest" -> Color.parseColor("#14161A")
             "midnight", "navy" -> Color.parseColor("#1B2742")
             "sepia" -> Color.parseColor("#EBE0C7")
@@ -201,6 +203,7 @@ class FloatingAiTutorService : Service() {
         }
         val border = when (themeKey) {
             "cyber", "high-contrast" -> Color.parseColor("#FACC15")
+            "eye-shield" -> Color.parseColor("#262118")
             "amoled", "forest" -> Color.parseColor("#1F1F23")
             "midnight", "navy" -> Color.parseColor("#1E293B")
             "sepia" -> Color.parseColor("#DFD1B4")
@@ -209,6 +212,7 @@ class FloatingAiTutorService : Service() {
         }
         val ink = when (themeKey) {
             "cyber", "high-contrast", "amoled", "forest" -> Color.WHITE
+            "eye-shield" -> Color.parseColor("#F5EFE6")
             "midnight", "navy" -> Color.parseColor("#F8FAFC")
             "sepia" -> Color.parseColor("#3B2F2F")
             "editorial" -> Color.parseColor("#1C1917")
@@ -216,6 +220,7 @@ class FloatingAiTutorService : Service() {
         }
         val muted = when (themeKey) {
             "cyber", "high-contrast" -> Color.parseColor("#E5E7EB")
+            "eye-shield" -> Color.parseColor("#C9BDA6")
             "amoled", "forest" -> Color.parseColor("#A1A1AA")
             "midnight", "navy" -> Color.parseColor("#94A3B8")
             "sepia" -> Color.parseColor("#6B5748")
@@ -224,6 +229,7 @@ class FloatingAiTutorService : Service() {
         }
         val accent = customAccent ?: when (themeKey) {
             "cyber", "high-contrast" -> Color.parseColor("#FACC15")
+            "eye-shield" -> Color.parseColor("#D97706")
             "amoled", "forest" -> Color.parseColor("#10B981")
             "midnight", "navy" -> Color.parseColor("#38BDF8")
             "sepia" -> Color.parseColor("#B45309")

@@ -1850,6 +1850,33 @@ class MainActivity : AppCompatActivity() {
             }.format(java.util.Date())
             AppPreferences.setWidgetTargetDoneCount(this@MainActivity, todayKey, doneCount)
         }
+
+        @JavascriptInterface
+        fun submitUninstallRequest(reason: String?) {
+            runOnUiThread {
+                if (isTrustedBridgeWebView(hostWebView)) {
+                    bridgeSubmitUninstallRequest(reason)
+                }
+            }
+        }
+
+        @JavascriptInterface
+        fun fetchOwnUninstallLockJson() {
+            runOnUiThread {
+                if (isTrustedBridgeWebView(hostWebView)) {
+                    bridgeFetchOwnUninstallLock()
+                }
+            }
+        }
+
+        @JavascriptInterface
+        fun fetchAppConfigJson(docId: String?, callbackId: String?) {
+            runOnUiThread {
+                if (isTrustedBridgeWebView(hostWebView)) {
+                    bridgeFetchAppConfig(docId, callbackId)
+                }
+            }
+        }
     }
 
 
@@ -2223,12 +2250,17 @@ class MainActivity : AppCompatActivity() {
             confirmTitle: String,
             confirmMessage: String,
             positiveLabel: String,
+            onCancelled: (() -> Unit)? = null,
             action: () -> Unit
         ) {
             runOnUiThread {
-                if (!isTrustedBridgeWebView(hostWebView, requiredTabId = R.id.nav_dashboard)) return@runOnUiThread
+                if (!isTrustedBridgeWebView(hostWebView, requiredTabId = R.id.nav_dashboard)) {
+                    onCancelled?.invoke()
+                    return@runOnUiThread
+                }
                 if (!GoogleSignInManager.isAdmin(this@MainActivity)) {
                     showActionError("Admin access denied.")
+                    onCancelled?.invoke()
                     return@runOnUiThread
                 }
                 confirmSensitiveBridgeAction(
@@ -2236,12 +2268,14 @@ class MainActivity : AppCompatActivity() {
                     requiredTabId = R.id.nav_dashboard,
                     title = confirmTitle,
                     message = confirmMessage,
-                    positiveLabel = positiveLabel
+                    positiveLabel = positiveLabel,
+                    onCancelled = onCancelled
                 ) {
                     if (GoogleSignInManager.isAdmin(this@MainActivity)) {
                         action()
                     } else {
                         showActionError("Admin access denied.")
+                        onCancelled?.invoke()
                     }
                 }
             }
@@ -2333,6 +2367,75 @@ class MainActivity : AppCompatActivity() {
                 positiveLabel = "Save"
             ) {
                 bridgeAdminSaveQuestionOverride(payloadJson)
+            }
+        }
+
+        @JavascriptInterface
+        fun adminListCollection(collectionName: String?, callbackId: String?) {
+            runOnUiThread {
+                if (!isTrustedBridgeWebView(hostWebView, requiredTabId = R.id.nav_dashboard)) return@runOnUiThread
+                bridgeAdminListCollection(collectionName, callbackId)
+            }
+        }
+
+        @JavascriptInterface
+        fun adminUpsertDoc(relDocPath: String?, payloadJson: String?, callbackId: String?) {
+            val safePath = relDocPath.orEmpty().trim().take(160)
+            val safeCb = callbackId.orEmpty().trim().take(64).ifBlank { "admin_write" }
+            runVerifiedAdminAction(
+                confirmTitle = "Save Cloud Config / Document",
+                confirmMessage = "Apply this admin update to \"$safePath\"?",
+                positiveLabel = "Save",
+                onCancelled = {
+                    val cancelledJson = JSONObject()
+                        .put("ok", false)
+                        .put("path", safePath)
+                        .put("cancelled", true)
+                        .put("error", "Action cancelled or denied.")
+                        .toString()
+                    broadcastJsEvent(
+                        "if (window.onNativeAdminWriteResult) window.onNativeAdminWriteResult(${JSONObject.quote(safeCb)}, ${JSONObject.quote(safePath)}, ${JSONObject.quote(cancelledJson)});"
+                    )
+                }
+            ) {
+                bridgeAdminUpsertDoc(relDocPath, payloadJson, callbackId)
+            }
+        }
+
+        @JavascriptInterface
+        fun adminResolveUninstallRequest(uid: String?, approve: Boolean, callbackId: String?) {
+            val safeUid = uid.orEmpty().trim().take(128)
+            val safeCb = callbackId.orEmpty().trim().take(64).ifBlank { "admin_uninstall" }
+            val relPath = "uninstall_requests/$safeUid"
+            runVerifiedAdminAction(
+                confirmTitle = if (approve) "Approve Uninstall Request" else "Reject Uninstall Request",
+                confirmMessage = if (approve) {
+                    "Approve uninstall protection release for student \"$safeUid\"?"
+                } else {
+                    "Reject uninstall protection release for student \"$safeUid\"?"
+                },
+                positiveLabel = if (approve) "Approve" else "Reject",
+                onCancelled = {
+                    val cancelledJson = JSONObject()
+                        .put("ok", false)
+                        .put("uid", safeUid)
+                        .put("cancelled", true)
+                        .put("error", "Action cancelled or denied.")
+                        .toString()
+                    broadcastJsEvent(
+                        "if (window.onNativeAdminWriteResult) window.onNativeAdminWriteResult(${JSONObject.quote(safeCb)}, ${JSONObject.quote(relPath)}, ${JSONObject.quote(cancelledJson)});"
+                    )
+                }
+            ) {
+                bridgeAdminResolveUninstallRequest(uid, approve, callbackId)
+            }
+        }
+
+        @JavascriptInterface
+        fun adminFetchCustomRoles(callbackId: String?) {
+            runOnUiThread {
+                if (!isTrustedBridgeWebView(hostWebView, requiredTabId = R.id.nav_dashboard)) return@runOnUiThread
+                bridgeAdminFetchCustomRoles(callbackId)
             }
         }
     }

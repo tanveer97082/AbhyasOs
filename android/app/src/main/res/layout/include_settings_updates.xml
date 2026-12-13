@@ -154,6 +154,24 @@
         </LinearLayout>
 
         <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnOemStoreUpdateSettings"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="42dp"
+            android:layout_marginTop="6dp"
+            android:ellipsize="end"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:maxLines="1"
+            android:text="@string/btn_oem_store_update_default"
+            android:textColor="@color/brand_topbar"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:visibility="gone"
+            app:cornerRadius="10dp"
+            app:strokeColor="@color/brand_topbar" />
+
+        <com.google.android.material.button.MaterialButton
             android:id="@+id/btnGoogleAuth"
             style="@style/Widget.Material3.Button.OutlinedButton"
             android:layout_width="match_parent"

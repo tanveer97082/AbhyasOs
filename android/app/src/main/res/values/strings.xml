@@ -134,7 +134,7 @@
     <string name="settings_ai_desc">Instant NCERT simplifier works offline now (0 MB). Pick Ultra-Fast Lite (~180 MB, recommended) or Standard (~350 MB) for on-device AI.</string>
     <string name="btn_ai_tier_lite">⚡ Lite (~180 MB)</string>
     <string name="btn_ai_tier_standard">🧠 Standard (~350 MB)</string>
-    <string name="btn_download_ai_model">⬇️ Download Small AI Model (~350 MB)</string>
+    <string name="btn_download_ai_model">⬇️ Download Offline AI Model (~180 MB)</string>
     <string name="btn_remove_ai_model">🗑 Remove</string>
     <string name="btn_launch_floating_tutor">🤖 Launch Floating AI Explainer (Aasan Bhasha)</string>
     <string name="settings_appearance_heading">Appearance &amp; Theme</string>
@@ -153,13 +153,18 @@
     <string name="btn_reset_stats">🗑 Reset Stats</string>
     <string name="btn_view_crash_log">🛠 View Crash Diagnostics Log</string>
     <string name="settings_focus_shield_heading">🛡️ Focus Shield (Reels &amp; Shorts)</string>
-    <string name="focus_shield_status_setup">Setup Needed</string>
+    <string name="focus_shield_status_setup">Ready</string>
     <string name="settings_focus_shield_desc" formatted="false">Blocks Instagram Reels &amp; YouTube Shorts while keeping regular YouTube study videos 100% accessible. Also toggleable from Android Quick Settings Tile.</string>
     <string name="switch_focus_shield_master">Enable Focus Shield (Synced with Quick Tile)</string>
     <string name="switch_block_insta_reels">Block Instagram Reels</string>
     <string name="switch_block_yt_shorts">Block YouTube Shorts (Keep study videos open)</string>
+    <string name="switch_block_yt_entertainment">Block YouTube Entertainment (Keep lectures open)</string>
     <string name="switch_focus_shield_auto_timer">Auto-Enable During Focus Timer</string>
-    <string name="btn_enable_focus_shield_accessibility">🔐 Enable Focus Shield Accessibility Permission</string>
+    <string name="btn_enable_focus_shield_accessibility">⚙️ Open Phone Focus / Wellbeing Settings</string>
+    <string name="focus_shield_pin_status_default">Study Unlock PIN: Default (2027)</string>
+    <string name="btn_manage_focus_shield_pin">🔑 Set Study Unlock PIN</string>
+    <string name="uninstall_guard_status_off">Uninstall Guard: Inactive</string>
+    <string name="btn_toggle_uninstall_guard_enable">🛡️ Enable Uninstall Guard</string>
     <string name="btn_pin_countdown_widget">📌 Add Countdown Widget to Home Screen</string>
     <string name="settings_reading_heading">Reading &amp; Exam Experience</string>
     <string name="switch_keep_screen_awake">Keep Screen Awake While Reading or Testing</string>
@@ -181,6 +186,7 @@
     <string name="btn_share_app_apk">📤 Share Offline App (APK)</string>
     <string name="btn_check_ota_updates">⚡ OTA Sync</string>
     <string name="btn_check_updates">📦 APK Update</string>
+    <string name="btn_oem_store_update_default">🏪 Update via Device App Store</string>
     <string name="btn_google_auth">🔐 Sign in with Google</string>
     <string name="widget_default_title">BSEB Class 12 · Exam 2027</string>
     <string name="widget_label_days">DAYS</string>

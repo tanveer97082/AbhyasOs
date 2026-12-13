@@ -134,8 +134,9 @@ internal fun MainActivity.showNavigationDrawerDialog() {
         "editorial" -> if (isEn) "Editorial Paper" else "एडिटोरियल पेपर"
         "sepia" -> if (isEn) "Warm Sepia" else "वॉर्म सेपिया"
         "midnight", "navy" -> if (isEn) "Midnight Slate" else "मिडनाइट स्लेट"
-        "amoled", "forest" -> if (isEn) "Pitch-Black AMOLED" else "पिच-ब्लैक AMOLED"
+        "abhyas-dark", "amoled", "forest" -> if (isEn) "Pitch-Black AMOLED" else "पिच-ब्लैक AMOLED"
         "cyber", "high-contrast" -> if (isEn) "Cyber High-Contrast" else "साइबर हाई-कंट्रास्ट"
+        "eye-shield" -> if (isEn) "Amber Eye-Shield" else "एम्बर आई-शील्ड"
         else -> if (isEn) "Studio Light" else "स्टूडियो लाइट"
     }
 
@@ -607,18 +608,27 @@ internal fun MainActivity.showNavigationDrawerDialog() {
     themeBox.addView(themeHdr)
 
     val currentNormTheme = AppThemeMode.fromPref(themeKey)
-    for (rowIdx in 0..1) {
+    val rowStarts = (themeSwatches.indices step 3).toList()
+    for ((rIdx, rowStart) in rowStarts.withIndex()) {
         val rowLayout = LinearLayout(this).apply {
             orientation = LinearLayout.HORIZONTAL
             layoutParams = LinearLayout.LayoutParams(
                 LinearLayout.LayoutParams.MATCH_PARENT,
                 LinearLayout.LayoutParams.WRAP_CONTENT
             ).apply {
-                if (rowIdx == 0) bottomMargin = (6 * dp).roundToInt()
+                if (rIdx < rowStarts.lastIndex) bottomMargin = (6 * dp).roundToInt()
             }
         }
         for (colIdx in 0..2) {
-            val sw = themeSwatches.getOrNull(rowIdx * 3 + colIdx) ?: continue
+            val sw = themeSwatches.getOrNull(rowStart + colIdx)
+            if (sw == null) {
+                rowLayout.addView(View(this).apply {
+                    layoutParams = LinearLayout.LayoutParams(0, 1, 1f).apply {
+                        if (colIdx < 2) marginEnd = (6 * dp).roundToInt()
+                    }
+                })
+                continue
+            }
             val isSelected = currentNormTheme == sw.mode
             val pill = LinearLayout(this).apply {
                 orientation = LinearLayout.HORIZONTAL
@@ -670,6 +680,7 @@ internal fun MainActivity.showNavigationDrawerDialog() {
                 setTextSize(TypedValue.COMPLEX_UNIT_SP, 11f)
                 setTypeface(null, if (isSelected) Typeface.BOLD else Typeface.NORMAL)
                 maxLines = 1
+                ellipsize = android.text.TextUtils.TruncateAt.END
             }
             pill.addView(bgDot)
             pill.addView(accDot)
@@ -694,6 +705,32 @@ internal fun MainActivity.showNavigationDrawerDialog() {
 
     scroll.addView(list)
     drawerPanel.addView(scroll)
+
+    val footerDivider = View(this).apply {
+        setBackgroundColor(borderCol)
+        layoutParams = LinearLayout.LayoutParams(
+            LinearLayout.LayoutParams.MATCH_PARENT,
+            (1 * dp).roundToInt().coerceAtLeast(1)
+        )
+    }
+    val otaTag = AppPreferences.getOtaBundleVersion(this).ifBlank { "bundled" }
+    val verLabel = BuildConfig.VERSION_NAME.trimStart('v', 'V')
+    val footer = LinearLayout(this).apply {
+        orientation = LinearLayout.HORIZONTAL
+        gravity = Gravity.CENTER_VERTICAL
+        setBackgroundColor(cardBg)
+        setPadding((14 * dp).roundToInt(), (10 * dp).roundToInt(), (14 * dp).roundToInt(), (12 * dp).roundToInt())
+        addView(TextView(hostActivity).apply {
+            text = "AbhyasOS · v$verLabel · OTA $otaTag"
+            setTextColor(secondaryInk)
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.2f)
+            maxLines = 1
+            ellipsize = android.text.TextUtils.TruncateAt.END
+            layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
+        })
+    }
+    drawerPanel.addView(footerDivider)
+    drawerPanel.addView(footer)
     backdrop.addView(drawerPanel)
 
     dialog.setContentView(backdrop)

@@ -57,11 +57,14 @@ internal fun SettingsActivity.applyMediumLocalization() {
     binding.cardStudyPrefs.tvActiveSubjectsLbl.text = if (isEn) "Active Subjects (Multi-Select)" else "सक्रिय विषय (मल्टी-सेलेक्ट)"
     binding.cardStudyPrefs.btnSelectSubjects.text = "$subjectsSummary ▾"
     val evalMode = AppPreferences.getSubjectiveEvaluator(this)
-    val modelActive = OfflineAiTutorEngine.getStatus(this).state == AiModelState.SMALL_MODEL_ACTIVE
+    val aiStatus = OfflineAiTutorEngine.getStatus(this)
+    val modelActive = aiStatus.state == AiModelState.SMALL_MODEL_ACTIVE
+    val aiTierName = if (aiStatus.modelTier == "standard") "Standard" else "Lite"
+    val aiApproxMb = aiStatus.approxMb
     binding.cardStudyPrefs.tvEvaluatorLbl.text = if (isEn) "2M / 5M Evaluator" else "2M / 5M मूल्यांकन"
     binding.cardStudyPrefs.btnSelectEvaluator.text = if (evalMode == "small_ai") {
         if (modelActive) {
-            if (isEn) "Small On-Device AI (~350 MB) ▾" else "स्मॉल ऑन-डिवाइस AI (~350 MB) ▾"
+            if (isEn) "Small On-Device AI (~$aiApproxMb MB) ▾" else "स्मॉल ऑन-डिवाइस AI (~$aiApproxMb MB) ▾"
         } else {
             if (isEn) "Small AI (Fallback: Rubric) ▾" else "स्मॉल AI (फ़ॉलबैक: रुब्रिक) ▾"
         }
@@ -73,11 +76,21 @@ internal fun SettingsActivity.applyMediumLocalization() {
     binding.cardOfflineAiModel.tvAiModelHeading.text = if (isEn) "🧠 Offline AI Tutor & Floating Window" else "🧠 ऑफ़लाइन AI ट्यूटर व फ्लोटिंग विंडो"
     binding.cardOfflineAiModel.switchFloatingAiBubble.text = if (isEn) "Enable Floating AI Tutor Bubble" else "फ्लोटिंग AI ट्यूटर बबल सक्रिय करें"
     binding.cardOfflineAiModel.tvAiModelDesc.text = if (isEn) {
-        "Instant NCERT simplifier works offline now (0 MB). Optionally download the ~350 MB small on-device AI model to filesDir/ai_models/."
+        "Instant NCERT simplifier works offline now (0 MB). Selected $aiTierName AI (~$aiApproxMb MB) downloads on demand to filesDir/ai_models/."
     } else {
-        "ऑफ़लाइन NCERT सिम्प्लिफ़ायर अभी तैयार है (0 MB)। चाहें तो ~350 MB का स्मॉल AI मॉडल filesDir/ai_models/ में डाउनलोड करें।"
+        "ऑफ़लाइन NCERT सिम्प्लिफ़ायर अभी तैयार है (0 MB)। चुना गया $aiTierName AI (~$aiApproxMb MB) filesDir/ai_models/ में डाउनलोड किया जा सकता है।"
     }
     refreshOfflineAiModelUi()
+
+    binding.cardFocusShield.tvFocusShieldHeading.text = if (isEn) "🛡️ Focus Shield (Reels & Shorts)" else "🛡️ फ़ोकस शील्ड (Reels & Shorts)"
+    binding.cardFocusShield.switchFocusShieldMaster.text = if (isEn) "Enable Focus Shield (Synced with Quick Tile)" else "फ़ोकस शील्ड चालू करें (Quick Tile सिंक)"
+    binding.cardFocusShield.switchBlockInstaReels.text = if (isEn) "Block Instagram Reels" else "Instagram Reels ब्लॉक करें"
+    binding.cardFocusShield.switchBlockYtShorts.text = if (isEn) "Block YouTube Shorts (Keep study videos open)" else "YouTube Shorts ब्लॉक करें (पढ़ाई के वीडियो खुले रहें)"
+    binding.cardFocusShield.switchBlockYtEntertainment.text = if (isEn) "Block YouTube Entertainment (Keep lectures open)" else "YouTube मनोरंजन ब्लॉक करें (लेक्चर खुले रहें)"
+    binding.cardFocusShield.switchFocusShieldAutoTimer.text = if (isEn) "Auto-Enable During Focus Timer" else "फ़ोकस टाइमर के दौरान अपने-आप चालू"
+    binding.cardFocusShield.btnPinCountdownWidgetSettings.text = if (isEn) "📌 Add Countdown Widget to Home Screen" else "📌 होम स्क्रीन पर काउंटडाउन विजेट जोड़ें"
+    refreshFocusShieldUi()
+
     binding.cardBackupStorage.tvBackupHeading.text = if (isEn) "Backup & Storage" else "बैकअप और स्टोरेज"
     binding.cardBackupStorage.btnExportBackup.text = if (isEn) "💾 Export JSON" else "💾 बैकअप एक्सपोर्ट"
     binding.cardBackupStorage.btnRestoreBackup.text = if (isEn) "📂 Restore" else "📂 रिस्टोर करें"
@@ -88,6 +101,7 @@ internal fun SettingsActivity.applyMediumLocalization() {
     binding.cardUpdates.btnShareAppApk.text = if (isEn) "📤 Share Offline App (APK)" else "📤 ऑफलाइन ऐप शेयर करें (APK)"
     binding.cardUpdates.btnCheckOtaUpdates.text = if (isEn) "⚡ OTA Sync" else "⚡ OTA अपडेट"
     binding.cardUpdates.btnCheckUpdates.text = if (isEn) "📦 APK Update" else "📦 APK अपडेट"
+    refreshOemStoreUpdateButton()
 }
 
 
@@ -172,9 +186,12 @@ internal fun SettingsActivity.applyCurrentThemePalette() {
         binding.cardStudyPrefs.tvEvaluatorLbl,
         binding.cardOfflineAiModel.tvAiModelDesc,
         binding.cardFocusShield.tvFocusShieldDesc,
+        binding.cardFocusShield.tvFocusShieldPinStatus,
+        binding.cardFocusShield.tvUninstallGuardStatus,
         binding.cardBackupStorage.tvStorageUsage,
         binding.cardUpdates.tvOtaBundleVersion,
         binding.cardUpdates.tvOtaLastSynced,
+        binding.cardUpdates.tvGoogleAuthStatus,
         binding.cardUpdates.tvOtaStatus,
         binding.cardUpdates.tvUpdateStatus,
         binding.cardUpdates.tvReleaseNotes,
@@ -198,6 +215,7 @@ internal fun SettingsActivity.applyCurrentThemePalette() {
         binding.cardFocusShield.switchFocusShieldMaster,
         binding.cardFocusShield.switchBlockInstaReels,
         binding.cardFocusShield.switchBlockYtShorts,
+        binding.cardFocusShield.switchBlockYtEntertainment,
         binding.cardFocusShield.switchFocusShieldAutoTimer
     ).forEach { toggle ->
         toggle.setTextColor(textPrimary)
@@ -244,22 +262,24 @@ internal fun SettingsActivity.applyCurrentThemePalette() {
 
     binding.cardOfflineAiModel.btnDownloadAiModel.backgroundTintList = ColorStateList.valueOf(accentSolidBg)
     binding.cardFocusShield.btnEnableFocusShieldAccessibility.backgroundTintList = ColorStateList.valueOf(accentSolidBg)
-    binding.cardFocusShield.btnPinCountdownWidgetSettings.backgroundTintList = ColorStateList.valueOf(releaseBoxBg)
-    binding.cardFocusShield.btnPinCountdownWidgetSettings.setTextColor(accentText)
-    binding.cardFocusShield.btnPinCountdownWidgetSettings.strokeColor = ColorStateList.valueOf(accentText)
-    binding.cardOfflineAiModel.btnLaunchFloatingTutor.backgroundTintList = ColorStateList.valueOf(releaseBoxBg)
-    binding.cardOfflineAiModel.btnLaunchFloatingTutor.setTextColor(accentText)
-    binding.cardOfflineAiModel.btnLaunchFloatingTutor.strokeColor = ColorStateList.valueOf(accentText)
+    listOf(
+        binding.cardFocusShield.btnManageFocusShieldPin,
+        binding.cardFocusShield.btnToggleUninstallGuard,
+        binding.cardFocusShield.btnPinCountdownWidgetSettings,
+        binding.cardOfflineAiModel.btnLaunchFloatingTutor,
+        binding.cardUpdates.btnCheckOtaUpdates,
+        binding.cardUpdates.btnOemStoreUpdateSettings,
+        binding.cardUpdates.btnGoogleAuth,
+        binding.cardBackupStorage.btnViewCrashLog
+    ).forEach { btn ->
+        btn.backgroundTintList = ColorStateList.valueOf(releaseBoxBg)
+        btn.setTextColor(accentText)
+        btn.strokeColor = ColorStateList.valueOf(accentText)
+    }
     binding.cardBackupStorage.btnExportBackup.backgroundTintList = ColorStateList.valueOf(accentSolidBg)
     binding.cardBackupStorage.btnResetAnalytics.backgroundTintList = ColorStateList.valueOf(releaseBoxBg)
     binding.cardOfflineAiModel.btnRemoveAiModel.backgroundTintList = ColorStateList.valueOf(releaseBoxBg)
     binding.cardUpdates.btnCheckUpdates.backgroundTintList = ColorStateList.valueOf(accentSolidBg)
-    binding.cardUpdates.btnCheckOtaUpdates.backgroundTintList = ColorStateList.valueOf(releaseBoxBg)
-    binding.cardUpdates.btnCheckOtaUpdates.setTextColor(accentText)
-    binding.cardUpdates.btnCheckOtaUpdates.strokeColor = ColorStateList.valueOf(accentText)
-    binding.cardBackupStorage.btnViewCrashLog.backgroundTintList = ColorStateList.valueOf(releaseBoxBg)
-    binding.cardBackupStorage.btnViewCrashLog.setTextColor(accentText)
-    binding.cardBackupStorage.btnViewCrashLog.strokeColor = ColorStateList.valueOf(accentText)
     FloatingAiTutorService.refreshThemeIfRunning(this)
 }
 

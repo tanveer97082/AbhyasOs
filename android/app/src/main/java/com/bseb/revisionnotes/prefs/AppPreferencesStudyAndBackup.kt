@@ -104,7 +104,7 @@ fun AppPreferences.restoreBackupJson(context: Context, raw: String) {
         .putBoolean(KEY_USE_HANDWRITTEN_FONT, saved.optBoolean("useHandwrittenFont", false))
         .putString(KEY_PYQ_FILTER_MODE, PyqFilterMode.fromPref(saved.optString("pyqFilterMode", "all")).prefValue)
     val restoredTheme = saved.optString("theme").trim().lowercase()
-    if (restoredTheme in setOf("editorial", "light", "sepia", "midnight", "amoled", "cyber", "system", "navy", "forest", "high-contrast")) {
+    if (restoredTheme in setOf("editorial", "light", "abhyas-light", "sepia", "midnight", "amoled", "abhyas-dark", "cyber", "eye-shield", "system", "navy", "forest", "high-contrast")) {
         editor.putString(KEY_THEME_MODE, AppThemeMode.fromPref(restoredTheme).prefValue)
     }
     val restoredAccent = saved.optString("accentColor", "").trim()

@@ -49,6 +49,7 @@ import android.text.TextWatcher
 import android.util.Base64
 import android.util.Log
 import android.util.TypedValue
+import android.view.GestureDetector
 import android.view.Gravity
 import android.view.HapticFeedbackConstants
 import android.view.MotionEvent
@@ -70,6 +71,7 @@ import android.widget.FrameLayout
 import android.widget.HorizontalScrollView
 import android.widget.ImageView
 import android.widget.LinearLayout
+import android.widget.PopupMenu
 import android.widget.ProgressBar
 import android.widget.ScrollView
 import android.widget.SeekBar
@@ -170,12 +172,12 @@ internal fun MainActivity.renderEbooksSubjectsLanding() {
     val catalog = loadOfficialEbooksCatalog() ?: return
     val subjectsObj = catalog.optJSONObject("subjects") ?: return
     val isEn = printState.studyMedium == StudyMedium.ENGLISH
-    val dark = AppPreferences.isDarkThemeActive(this)
-    val cardBg = if (dark) Color.parseColor("#0B0C0E") else Color.WHITE
-    val cardStroke = if (dark) Color.parseColor("#222222") else ContextCompat.getColor(this, R.color.border_light)
-    val primaryInk = if (dark) Color.WHITE else ContextCompat.getColor(this, R.color.text_primary_light)
-    val secondaryInk = if (dark) Color.parseColor("#9CA3AF") else ContextCompat.getColor(this, R.color.text_secondary_light)
-    val accentInk = if (dark) Color.parseColor("#5EEAD4") else ContextCompat.getColor(this, R.color.brand_topbar)
+    val pal = resolveNativeThemePalette()
+    val cardBg = pal.panelBg
+    val cardStroke = pal.borderColor
+    val primaryInk = pal.primaryInk
+    val secondaryInk = pal.secondaryInk
+    val accentInk = pal.accentColor
     val dp = resources.displayMetrics.density
     val gap = (10 * dp).roundToInt()
 
@@ -280,12 +282,12 @@ internal fun MainActivity.renderEbooksChaptersSubpage() {
     val sub = subjectsObj.optJSONObject(sid) ?: return
     val isEn = printState.studyMedium == StudyMedium.ENGLISH
     val useEnPdf = (sid == "english") || (isEn && sid != "hindi" && sid != "urdu")
-    val dark = AppPreferences.isDarkThemeActive(this)
-    val cardBg = if (dark) Color.parseColor("#0B0C0E") else Color.WHITE
-    val cardStroke = if (dark) Color.parseColor("#222222") else ContextCompat.getColor(this, R.color.border_light)
-    val primaryInk = if (dark) Color.WHITE else ContextCompat.getColor(this, R.color.text_primary_light)
-    val secondaryInk = if (dark) Color.parseColor("#9CA3AF") else ContextCompat.getColor(this, R.color.text_secondary_light)
-    val brandSolid = resolveCustomAccentOrNull() ?: ContextCompat.getColor(this, R.color.brand_topbar)
+    val pal = resolveNativeThemePalette()
+    val cardBg = pal.panelBg
+    val cardStroke = pal.borderColor
+    val primaryInk = pal.primaryInk
+    val secondaryInk = pal.secondaryInk
+    val brandSolid = pal.brandSolid
     val viewPdfBg = Color.parseColor("#059669")
     val dp = resources.displayMetrics.density
 
@@ -882,7 +884,7 @@ internal fun MainActivity.renderActivePdfPageJson(ebookId: String, pageIndex: In
                 return@synchronized JSONObject().put("ok", false).put("error", "Empty PDF").toString()
             }
             val safeIndex = pageIndex.coerceIn(0, total - 1)
-            val safeScale = scale.coerceIn(0.75, 2.5)
+            val safeScale = scale.coerceIn(1.0, 3.0)
             renderer.openPage(safeIndex).use { page ->
                 val rawW = (page.width * safeScale * 1.5).toInt().coerceAtLeast(320)
                 val cappedW = rawW.coerceAtMost(1500)
@@ -936,7 +938,30 @@ internal fun MainActivity.openOfficialEbookPdf(ebookId: String): Boolean {
 }
 
 
-@SuppressLint("SetTextI18n")
+private fun MainActivity.resolveEbookDisplayTitle(ebookId: String): String {
+    val fallback = ebookId.replace('_', ' ').uppercase(Locale.US)
+    val match = Regex("^ncert_([a-z0-9]+)_ch(\\d+)_([a-z]+)$").matchEntire(ebookId) ?: return fallback
+    val sid = match.groupValues[1]
+    val chNum = match.groupValues[2].toIntOrNull() ?: return fallback
+    val med = match.groupValues[3]
+    val catalog = loadOfficialEbooksCatalog() ?: return fallback
+    val chapters = catalog.optJSONObject("subjects")?.optJSONObject(sid)?.optJSONArray("chapters") ?: return fallback
+    for (i in 0 until chapters.length()) {
+        val obj = chapters.optJSONObject(i) ?: continue
+        if (obj.optInt("ch", -1) == chNum) {
+            val rawTitle = if (med == "en") {
+                obj.optString("titleEn").ifBlank { obj.optString("titleHi") }
+            } else {
+                obj.optString("titleHi").ifBlank { obj.optString("titleEn") }
+            }
+            if (rawTitle.isNotBlank()) return "Ch $chNum · $rawTitle"
+        }
+    }
+    return fallback
+}
+
+
+@SuppressLint("SetTextI18n", "ClickableViewAccessibility")
 internal fun MainActivity.showInAppNativePdfDialog(ebookId: String, file: File) {
     runCatching { activeInAppPdfDialog?.dismiss() }
     val pfd = ParcelFileDescriptor.open(file, ParcelFileDescriptor.MODE_READ_ONLY)
@@ -944,62 +969,68 @@ internal fun MainActivity.showInAppNativePdfDialog(ebookId: String, file: File) 
     val totalPages = renderer.pageCount.coerceAtLeast(1)
     var currentPage = 0
     var zoomFactor = 1.0f
+    var fitWidth = true
     var nightInvert = AppPreferences.isDarkThemeActive(this)
+    var chromeVisible = true
 
+    val isEn = printState.studyMedium == StudyMedium.ENGLISH
+    val themeKey = AppPreferences.getResolvedThemeKey(this)
     val pal = resolveNativeThemePalette()
+    val displayTitle = resolveEbookDisplayTitle(ebookId)
     val dialog = Dialog(this, android.R.style.Theme_Black_NoTitleBar_Fullscreen)
     activeInAppPdfDialog = dialog
 
     fun dp(v: Int): Int = TypedValue.applyDimension(TypedValue.COMPLEX_UNIT_DIP, v.toFloat(), resources.displayMetrics).toInt()
 
-    val root = LinearLayout(this).apply {
-        orientation = LinearLayout.VERTICAL
-        setBackgroundColor(pal.surfaceBg)
+    fun resolveStageBgColor(): Int = if (nightInvert) {
+        when (themeKey) {
+            "eye-shield" -> Color.parseColor("#080705")
+            "midnight", "navy" -> Color.parseColor("#0B1120")
+            "cyber", "high-contrast" -> Color.parseColor("#050505")
+            else -> Color.parseColor("#09090B")
+        }
+    } else {
+        when (themeKey) {
+            "sepia" -> Color.parseColor("#F4ECD8")
+            "editorial" -> Color.parseColor("#FAF8F5")
+            "eye-shield" -> Color.parseColor("#F5EFE6")
+            else -> Color.parseColor("#E2E8F0")
+        }
+    }
+
+    fun makeCircleBtn(label: String, wDp: Int = 34, hDp: Int = 34, textSp: Float = 15f): TextView {
+        return TextView(this).apply {
+            text = label
+            setTextColor(pal.primaryInk)
+            textSize = textSp
+            typeface = Typeface.DEFAULT_BOLD
+            gravity = Gravity.CENTER
+            isClickable = true
+            isFocusable = true
+            background = GradientDrawable().apply {
+                cornerRadius = dp(18).toFloat()
+                setColor(pal.inputBg)
+                setStroke(dp(1).coerceAtLeast(1), pal.borderColor)
+            }
+            layoutParams = LinearLayout.LayoutParams(dp(wDp), dp(hDp))
+        }
+    }
+
+    val root = FrameLayout(this).apply {
+        setBackgroundColor(resolveStageBgColor())
         layoutParams = ViewGroup.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT)
     }
 
-    // Top toolbar
-    val header = LinearLayout(this).apply {
-        orientation = LinearLayout.HORIZONTAL
-        gravity = Gravity.CENTER_VERTICAL
-        setBackgroundColor(pal.panelBg)
-        setPadding(dp(12), dp(10), dp(12), dp(10))
+    // Scrollable PDF canvas stage (full screen; top/bottom padding keeps page clear of overlay chrome)
+    val stageContainer = FrameLayout(this).apply {
+        layoutParams = FrameLayout.LayoutParams(FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT)
+        isClickable = true
+        isFocusable = true
     }
-    val titleTv = TextView(this).apply {
-        text = "📘 ${ebookId.replace('_', ' ').uppercase(Locale.US)}"
-        setTextColor(pal.primaryInk)
-        textSize = 14f
-        typeface = Typeface.DEFAULT_BOLD
-        maxLines = 1
-        ellipsize = android.text.TextUtils.TruncateAt.END
-        layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
-    }
-    val btnNight = MaterialButton(this).apply {
-        text = if (nightInvert) "☀️ Day" else "🌙 Night"
-        textSize = 11.5f
-        isAllCaps = false
-        setTextColor(pal.primaryInk)
-        backgroundTintList = ColorStateList.valueOf(pal.inputBg)
-        setPadding(dp(10), dp(4), dp(10), dp(4))
-    }
-    val btnClose = MaterialButton(this).apply {
-        text = "✕"
-        textSize = 14f
-        setTextColor(Color.WHITE)
-        backgroundTintList = ColorStateList.valueOf(Color.parseColor("#DC2626"))
-        setPadding(dp(12), dp(4), dp(12), dp(4))
-        setOnClickListener { dialog.dismiss() }
-    }
-    header.addView(titleTv)
-    header.addView(btnNight, LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT).apply { marginEnd = dp(6) })
-    header.addView(btnClose, LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT))
-    root.addView(header)
-
-    // Scrollable PDF canvas stage
     val scrollV = ScrollView(this).apply {
         isFillViewport = true
-        layoutParams = LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1f)
-        setBackgroundColor(if (nightInvert) Color.parseColor("#0F0F12") else Color.parseColor("#E2E8F0"))
+        layoutParams = FrameLayout.LayoutParams(FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT)
+        setBackgroundColor(resolveStageBgColor())
     }
     val scrollH = HorizontalScrollView(this).apply {
         isFillViewport = true
@@ -1007,99 +1038,177 @@ internal fun MainActivity.showInAppNativePdfDialog(ebookId: String, file: File) 
     val pageImage = ImageView(this).apply {
         scaleType = ImageView.ScaleType.FIT_CENTER
         adjustViewBounds = true
-        setPadding(dp(8), dp(10), dp(8), dp(10))
+        setPadding(dp(8), dp(58), dp(8), dp(80))
     }
     scrollH.addView(pageImage, FrameLayout.LayoutParams(FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.WRAP_CONTENT))
     scrollV.addView(scrollH, FrameLayout.LayoutParams(FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.WRAP_CONTENT))
-    root.addView(scrollV)
+    stageContainer.addView(scrollV)
+    root.addView(stageContainer)
 
-    // Bottom controls bar (Prev, Page Jump, Next, Zoom - / 100% / +)
-    val controls = LinearLayout(this).apply {
+    // Compact 48dp glass topbar
+    val topBarGlassBg = Color.argb(228, Color.red(pal.panelBg), Color.green(pal.panelBg), Color.blue(pal.panelBg))
+    val header = LinearLayout(this).apply {
         orientation = LinearLayout.HORIZONTAL
         gravity = Gravity.CENTER_VERTICAL
-        setBackgroundColor(pal.panelBg)
-        setPadding(dp(10), dp(8), dp(10), dp(10))
+        setBackgroundColor(topBarGlassBg)
+        setPadding(dp(10), 0, dp(10), 0)
+        elevation = dp(6).toFloat()
+        layoutParams = FrameLayout.LayoutParams(FrameLayout.LayoutParams.MATCH_PARENT, dp(48), Gravity.TOP)
     }
-    val btnPrev = MaterialButton(this).apply {
-        text = "◀"
-        textSize = 13f
+    val btnBack = makeCircleBtn("←", wDp = 34, hDp = 34, textSp = 16f).apply {
+        contentDescription = if (isEn) "Back" else "वापस"
+        setOnClickListener { dialog.dismiss() }
+    }
+    val titleTv = TextView(this).apply {
+        text = displayTitle
         setTextColor(pal.primaryInk)
-        backgroundTintList = ColorStateList.valueOf(pal.inputBg)
+        textSize = 13.5f
+        typeface = Typeface.DEFAULT_BOLD
+        maxLines = 1
+        ellipsize = android.text.TextUtils.TruncateAt.END
+        layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f).apply {
+            marginStart = dp(8)
+            marginEnd = dp(8)
+        }
     }
-    val pageJumpInput = EditText(this).apply {
-        setText("1")
-        inputType = InputType.TYPE_CLASS_NUMBER
+    val btnNight = makeCircleBtn(if (nightInvert) "☀️" else "🌙", wDp = 36, hDp = 34, textSp = 14f).apply {
+        contentDescription = if (isEn) "Toggle Day/Night mode" else "डे/नाइट मोड बदलें"
+    }
+    val btnMore = makeCircleBtn("⋮", wDp = 34, hDp = 34, textSp = 17f).apply {
+        contentDescription = if (isEn) "Share & More" else "शेयर व अधिक"
+    }
+    header.addView(btnBack)
+    header.addView(titleTv)
+    header.addView(btnNight, (btnNight.layoutParams as LinearLayout.LayoutParams).apply { marginEnd = dp(6) })
+    header.addView(btnMore)
+    root.addView(header)
+
+    // Floating bottom glass pill bar: Prev | Page X/Y | Next | Fit-Width toggle | Zoom -/+
+    val bottomPill = LinearLayout(this).apply {
+        orientation = LinearLayout.HORIZONTAL
+        gravity = Gravity.CENTER_VERTICAL
+        setPadding(dp(8), dp(5), dp(8), dp(5))
+        elevation = dp(10).toFloat()
+        background = GradientDrawable().apply {
+            cornerRadius = dp(28).toFloat()
+            setColor(Color.argb(232, Color.red(pal.panelBg), Color.green(pal.panelBg), Color.blue(pal.panelBg)))
+            setStroke(dp(1).coerceAtLeast(1), pal.borderColor)
+        }
+        layoutParams = FrameLayout.LayoutParams(
+            FrameLayout.LayoutParams.WRAP_CONTENT,
+            FrameLayout.LayoutParams.WRAP_CONTENT,
+            Gravity.BOTTOM or Gravity.CENTER_HORIZONTAL
+        ).apply {
+            bottomMargin = dp(14)
+            marginStart = dp(8)
+            marginEnd = dp(8)
+        }
+    }
+    val btnPrev = makeCircleBtn("◀", wDp = 32, hDp = 34, textSp = 12f)
+    val pageIndicatorTv = TextView(this).apply {
+        text = "1 / $totalPages"
+        setTextColor(pal.primaryInk)
+        textSize = 12f
+        typeface = Typeface.DEFAULT_BOLD
         gravity = Gravity.CENTER
-        textSize = 13f
-        setTextColor(pal.primaryInk)
-        setBackgroundColor(pal.inputBg)
+        isClickable = true
+        isFocusable = true
         setPadding(dp(6), dp(4), dp(6), dp(4))
     }
-    val pageTotalTv = TextView(this).apply {
-        text = " / $totalPages"
-        setTextColor(pal.secondaryInk)
-        textSize = 12.5f
-        typeface = Typeface.DEFAULT_BOLD
-        setPadding(dp(4), 0, dp(6), 0)
+    val btnNext = makeCircleBtn("▶", wDp = 32, hDp = 34, textSp = 12f)
+    val divider1 = View(this).apply {
+        setBackgroundColor(pal.borderColor)
+        layoutParams = LinearLayout.LayoutParams(dp(1).coerceAtLeast(1), dp(20)).apply {
+            marginStart = dp(5)
+            marginEnd = dp(5)
+        }
     }
-    val btnNext = MaterialButton(this).apply {
-        text = "▶"
-        textSize = 13f
-        setTextColor(pal.primaryInk)
-        backgroundTintList = ColorStateList.valueOf(pal.inputBg)
+    val btnFitWidth = makeCircleBtn("↔", wDp = 36, hDp = 34, textSp = 14f).apply {
+        contentDescription = if (isEn) "Fit Width" else "फ़िट चौड़ाई"
     }
-    val btnZoomOut = MaterialButton(this).apply {
-        text = "−"
-        textSize = 15f
-        setTextColor(pal.primaryInk)
-        backgroundTintList = ColorStateList.valueOf(pal.inputBg)
+    val divider2 = View(this).apply {
+        setBackgroundColor(pal.borderColor)
+        layoutParams = LinearLayout.LayoutParams(dp(1).coerceAtLeast(1), dp(20)).apply {
+            marginStart = dp(5)
+            marginEnd = dp(5)
+        }
     }
+    val btnZoomOut = makeCircleBtn("−", wDp = 30, hDp = 34, textSp = 15f)
     val zoomPctTv = TextView(this).apply {
         text = "100%"
         setTextColor(pal.primaryInk)
         textSize = 11.5f
         typeface = Typeface.DEFAULT_BOLD
         gravity = Gravity.CENTER
-        setPadding(dp(4), 0, dp(4), 0)
+        isClickable = true
+        isFocusable = true
+        minWidth = dp(42)
+        setPadding(dp(2), dp(4), dp(2), dp(4))
     }
-    val btnZoomIn = MaterialButton(this).apply {
-        text = "+"
-        textSize = 15f
-        setTextColor(pal.primaryInk)
-        backgroundTintList = ColorStateList.valueOf(pal.inputBg)
-    }
+    val btnZoomIn = makeCircleBtn("+", wDp = 30, hDp = 34, textSp = 15f)
 
-    controls.addView(btnPrev, LinearLayout.LayoutParams(dp(44), dp(40)).apply { marginEnd = dp(4) })
-    controls.addView(pageJumpInput, LinearLayout.LayoutParams(dp(46), dp(38)))
-    controls.addView(pageTotalTv)
-    controls.addView(btnNext, LinearLayout.LayoutParams(dp(44), dp(40)).apply { marginEnd = dp(10) })
-    controls.addView(btnZoomOut, LinearLayout.LayoutParams(dp(40), dp(40)))
-    controls.addView(zoomPctTv, LinearLayout.LayoutParams(dp(48), LinearLayout.LayoutParams.WRAP_CONTENT))
-    controls.addView(btnZoomIn, LinearLayout.LayoutParams(dp(40), dp(40)))
-    root.addView(controls)
+    bottomPill.addView(btnPrev)
+    bottomPill.addView(pageIndicatorTv)
+    bottomPill.addView(btnNext)
+    bottomPill.addView(divider1)
+    bottomPill.addView(btnFitWidth)
+    bottomPill.addView(divider2)
+    bottomPill.addView(btnZoomOut)
+    bottomPill.addView(zoomPctTv)
+    bottomPill.addView(btnZoomIn)
+    root.addView(bottomPill)
 
     var currentBmp: Bitmap? = null
     // Night mode is handled by applyPdfNightLuminanceInversion() at render
     // time (2-pass HSL inversion + diagram composite-back), not by a raw
     // ColorMatrix invert filter on the ImageView.
 
+    fun updateChromeControlsUi() {
+        pageIndicatorTv.text = "${currentPage + 1} / $totalPages"
+        zoomPctTv.text = "${(zoomFactor * 100).roundToInt()}%"
+        btnPrev.isEnabled = currentPage > 0
+        btnPrev.alpha = if (btnPrev.isEnabled) 1f else 0.4f
+        btnNext.isEnabled = currentPage < totalPages - 1
+        btnNext.alpha = if (btnNext.isEnabled) 1f else 0.4f
+
+        val atMinZoom = fitWidth || zoomFactor <= 1.0f
+        btnZoomOut.isEnabled = !atMinZoom
+        btnZoomOut.alpha = if (btnZoomOut.isEnabled) 1f else 0.4f
+        val atMaxZoom = !fitWidth && zoomFactor >= 3.0f
+        btnZoomIn.isEnabled = !atMaxZoom
+        btnZoomIn.alpha = if (btnZoomIn.isEnabled) 1f else 0.4f
+
+        val fitInk = if (isLightColorInt(pal.accentColor)) Color.parseColor("#06131F") else Color.WHITE
+        btnFitWidth.background = GradientDrawable().apply {
+            cornerRadius = dp(17).toFloat()
+            setColor(if (fitWidth) pal.accentColor else pal.inputBg)
+            if (!fitWidth) setStroke(dp(1).coerceAtLeast(1), pal.borderColor)
+        }
+        btnFitWidth.setTextColor(if (fitWidth) fitInk else pal.primaryInk)
+        btnNight.text = if (nightInvert) "☀️" else "🌙"
+    }
+
     fun renderCurrentPage() {
         val safePage = currentPage.coerceIn(0, totalPages - 1)
         currentPage = safePage
-        pageJumpInput.setText("${safePage + 1}")
-        zoomPctTv.text = "${(zoomFactor * 100).toInt()}%"
-        btnPrev.isEnabled = safePage > 0
-        btnNext.isEnabled = safePage < totalPages - 1
+        updateChromeControlsUi()
         pageImage.colorFilter = null
-        scrollV.setBackgroundColor(if (nightInvert) Color.parseColor("#0F0F12") else Color.parseColor("#E2E8F0"))
+        val stageBg = resolveStageBgColor()
+        root.setBackgroundColor(stageBg)
+        scrollV.setBackgroundColor(stageBg)
 
         runCatching {
             renderer.openPage(safePage).use { page ->
                 val screenW = resources.displayMetrics.widthPixels.coerceAtLeast(720)
-                val targetW = (screenW * zoomFactor).toInt().coerceIn(480, 2200)
-                val scale = targetW.toFloat() / page.width.coerceAtLeast(1).toFloat()
-                val targetH = (page.height * scale).toInt().coerceIn(480, 3200)
-                val bmp = Bitmap.createBitmap(targetW, targetH, Bitmap.Config.ARGB_8888)
+                val displayW = if (fitWidth) {
+                    (screenW - dp(16)).coerceAtLeast(480)
+                } else {
+                    (screenW * zoomFactor).roundToInt().coerceAtLeast(480)
+                }
+                val bmpW = displayW.coerceIn(480, 2200)
+                val scale = bmpW.toFloat() / page.width.coerceAtLeast(1).toFloat()
+                val bmpH = (page.height * scale).toInt().coerceIn(480, 3400)
+                val bmp = Bitmap.createBitmap(bmpW, bmpH, Bitmap.Config.ARGB_8888)
                 val canvas = Canvas(bmp)
                 canvas.drawColor(Color.WHITE)
                 page.render(bmp, null, null, PdfRenderer.Page.RENDER_MODE_FOR_DISPLAY)
@@ -1108,13 +1217,93 @@ internal fun MainActivity.showInAppNativePdfDialog(ebookId: String, file: File) 
                 currentBmp = displayBmp
                 pageImage.setImageBitmap(displayBmp)
                 pageImage.colorFilter = null
-                pageImage.layoutParams = FrameLayout.LayoutParams(targetW, FrameLayout.LayoutParams.WRAP_CONTENT)
+                pageImage.layoutParams = FrameLayout.LayoutParams(
+                    if (fitWidth) FrameLayout.LayoutParams.MATCH_PARENT else displayW,
+                    FrameLayout.LayoutParams.WRAP_CONTENT
+                )
                 if (displayBmp !== bmp && !bmp.isRecycled) bmp.recycle()
                 if (old != null && !old.isRecycled) old.recycle()
             }
         }
         scrollV.scrollTo(0, 0)
     }
+
+    fun toggleChrome() {
+        chromeVisible = !chromeVisible
+        if (chromeVisible) {
+            header.visibility = View.VISIBLE
+            bottomPill.visibility = View.VISIBLE
+            header.animate().alpha(1f).translationY(0f).setDuration(180L).start()
+            bottomPill.animate().alpha(1f).translationY(0f).setDuration(180L).start()
+        } else {
+            header.animate().alpha(0f).translationY(-dp(48).toFloat()).setDuration(160L).withEndAction {
+                if (!chromeVisible) header.visibility = View.GONE
+            }.start()
+            bottomPill.animate().alpha(0f).translationY(dp(64).toFloat()).setDuration(160L).withEndAction {
+                if (!chromeVisible) bottomPill.visibility = View.GONE
+            }.start()
+        }
+    }
+
+    fun openPageJumpPrompt() {
+        val input = EditText(this).apply {
+            inputType = InputType.TYPE_CLASS_NUMBER
+            setText("${currentPage + 1}")
+            setSelection(text.length)
+            gravity = Gravity.CENTER
+            hint = "1 - $totalPages"
+        }
+        MaterialAlertDialogBuilder(this)
+            .setTitle(if (isEn) "Jump to Page (1–$totalPages)" else "पेज पर जाएँ (1–$totalPages)")
+            .setView(input)
+            .setPositiveButton(if (isEn) "Go" else "जाएँ") { _, _ ->
+                val target = (input.text.toString().toIntOrNull() ?: (currentPage + 1)) - 1
+                currentPage = target.coerceIn(0, totalPages - 1)
+                renderCurrentPage()
+            }
+            .setNegativeButton(if (isEn) "Cancel" else "रद्द करें", null)
+            .show()
+    }
+
+    fun shareCurrentPdf() {
+        runCatching {
+            val uri = runCatching {
+                FileProvider.getUriForFile(this, "${packageName}.fileprovider", file)
+            }.getOrElse {
+                val shareDir = File(cacheDir, "shared_pdfs").apply { mkdirs() }
+                val tmp = File(shareDir, "${sanitizeEbookSlug(ebookId)}.pdf")
+                if (!tmp.exists() || tmp.length() != file.length()) {
+                    file.copyTo(tmp, overwrite = true)
+                }
+                FileProvider.getUriForFile(this, "${packageName}.fileprovider", tmp)
+            }
+            val sendIntent = Intent(Intent.ACTION_SEND).apply {
+                type = "application/pdf"
+                putExtra(Intent.EXTRA_STREAM, uri)
+                putExtra(Intent.EXTRA_SUBJECT, displayTitle)
+                addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+            }
+            startActivity(Intent.createChooser(sendIntent, if (isEn) "Share NCERT PDF" else "NCERT PDF शेयर करें"))
+        }.onFailure {
+            Toast.makeText(this, if (isEn) "Could not share PDF" else "PDF शेयर नहीं हो सकी", Toast.LENGTH_SHORT).show()
+        }
+    }
+
+    val tapDetector = GestureDetector(this, object : GestureDetector.SimpleOnGestureListener() {
+        override fun onSingleTapUp(e: MotionEvent): Boolean {
+            toggleChrome()
+            return true
+        }
+    })
+    scrollH.setOnTouchListener { _, ev ->
+        tapDetector.onTouchEvent(ev)
+        false
+    }
+    scrollV.setOnTouchListener { _, ev ->
+        tapDetector.onTouchEvent(ev)
+        false
+    }
+    stageContainer.setOnClickListener { toggleChrome() }
 
     btnPrev.setOnClickListener {
         if (currentPage > 0) {
@@ -1128,25 +1317,52 @@ internal fun MainActivity.showInAppNativePdfDialog(ebookId: String, file: File) 
             renderCurrentPage()
         }
     }
+    pageIndicatorTv.setOnClickListener { openPageJumpPrompt() }
+    btnFitWidth.setOnClickListener {
+        fitWidth = !fitWidth
+        if (fitWidth) zoomFactor = 1.0f
+        renderCurrentPage()
+    }
     btnZoomOut.setOnClickListener {
-        zoomFactor = (zoomFactor - 0.25f).coerceAtLeast(0.75f)
+        fitWidth = false
+        zoomFactor = (zoomFactor - 0.25f).coerceIn(1.0f, 3.0f)
+        if (zoomFactor <= 1.0f) fitWidth = true
         renderCurrentPage()
     }
     btnZoomIn.setOnClickListener {
-        zoomFactor = (zoomFactor + 0.25f).coerceAtMost(2.25f)
+        fitWidth = false
+        zoomFactor = (zoomFactor + 0.25f).coerceIn(1.0f, 3.0f)
+        renderCurrentPage()
+    }
+    zoomPctTv.setOnClickListener {
+        fitWidth = true
+        zoomFactor = 1.0f
         renderCurrentPage()
     }
     btnNight.setOnClickListener {
         nightInvert = !nightInvert
-        btnNight.text = if (nightInvert) "☀️ Day" else "🌙 Night"
-        pageImage.colorFilter = null
         renderCurrentPage()
     }
-    pageJumpInput.setOnEditorActionListener { _, _, _ ->
-        val target = (pageJumpInput.text.toString().toIntOrNull() ?: 1) - 1
-        currentPage = target.coerceIn(0, totalPages - 1)
-        renderCurrentPage()
-        true
+    btnMore.setOnClickListener { anchor ->
+        PopupMenu(this, anchor).apply {
+            menu.add(0, 1, 0, if (isEn) "📤 Share PDF" else "📤 PDF शेयर करें")
+            menu.add(0, 2, 1, if (isEn) "🔢 Jump to Page…" else "🔢 पेज पर जाएँ…")
+            menu.add(0, 3, 2, if (isEn) "🔄 Reset Zoom (Fit Width)" else "🔄 ज़ूम रीसेट (फ़िट चौड़ाई)")
+            setOnMenuItemClickListener { item ->
+                when (item.itemId) {
+                    1 -> { shareCurrentPdf(); true }
+                    2 -> { openPageJumpPrompt(); true }
+                    3 -> {
+                        fitWidth = true
+                        zoomFactor = 1.0f
+                        renderCurrentPage()
+                        true
+                    }
+                    else -> false
+                }
+            }
+            show()
+        }
     }
 
     dialog.setOnDismissListener {

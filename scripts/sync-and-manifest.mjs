@@ -160,6 +160,16 @@ function verifyPortalParity() {
   requireIn('src/main.ts', srcMain, 'openOemStoreUpdate');
   requireIn('portal/exam_portal.js', portalJs, 'enableUninstallProtection');
   requireIn('src/main.ts', srcMain, 'enableUninstallProtection');
+
+  // 8. Callbacks, minimalist PDF viewer, podcast, Firebase Studio, roles, and hybrid auth parity.
+  requireIn('portal/exam_portal.js', portalJs, 'openUninstallApprovalDialog');
+  requireIn('src/main.ts', srcMain, 'openUninstallApprovalDialog');
+  requireIn('portal/exam_portal.js', portalJs, 'openPortalAccountModal');
+  requireIn('src/main.ts', srcMain, 'openPortalAccountModal');
+  requireIn('portal/exam_portal.js', portalJs, 'inapp-pdf-bottom-pill');
+  requireIn('portal/exam_portal.js', portalJs, 'podcast-player-card');
+  requireIn('portal/exam_portal.js', portalJs, 'viewas-pill');
+  requireIn('portal/exam_portal.js', portalJs, 'auth_settings');
 }
 
 function syncOrCheckPublicNotes() {

@@ -804,3 +804,161 @@ internal fun MainActivity.bridgeAdminSaveQuestionOverride(payloadJson: String?) 
         }
     }
 }
+
+internal fun MainActivity.bridgeSubmitUninstallRequest(reason: String?) {
+    val host = this
+    lifecycleScope.launch {
+        val result = com.bseb.revisionnotes.AdminPanelManager.submitOwnUninstallRequest(host, reason.orEmpty())
+        val payload = result.getOrElse {
+            JSONObject()
+                .put("ok", false)
+                .put("error", it.message ?: "Uninstall request submit fail hua")
+                .toString()
+        }
+        if (!host.isFinishing && !host.isDestroyed) {
+            host.broadcastJsEvent(
+                "if (window.onNativeUninstallLockUpdate) window.onNativeUninstallLockUpdate(${JSONObject.quote(payload)});"
+            )
+            result.onSuccess {
+                host.showActionError("Uninstall approval request bhej diya gaya!")
+            }.onFailure {
+                host.showActionError(it.message ?: "Uninstall request submit fail hua")
+            }
+        }
+    }
+}
+
+internal fun MainActivity.bridgeFetchOwnUninstallLock() {
+    val host = this
+    lifecycleScope.launch {
+        val result = com.bseb.revisionnotes.AdminPanelManager.fetchOwnUninstallLock(host)
+        val payload = result.getOrElse {
+            JSONObject()
+                .put("ok", false)
+                .put("error", it.message ?: "Uninstall lock status load fail hua")
+                .toString()
+        }
+        if (!host.isFinishing && !host.isDestroyed) {
+            host.broadcastJsEvent(
+                "if (window.onNativeUninstallLockUpdate) window.onNativeUninstallLockUpdate(${JSONObject.quote(payload)});"
+            )
+        }
+    }
+}
+
+internal fun MainActivity.bridgeFetchAppConfig(docId: String?, callbackId: String?) {
+    val host = this
+    val safeDocId = docId.orEmpty().trim().take(64)
+    val safeCb = callbackId.orEmpty().trim().take(64).ifBlank { "app_config" }
+    lifecycleScope.launch {
+        val result = com.bseb.revisionnotes.AdminPanelManager.fetchAppConfigPublic(host, safeDocId)
+        val payload = result.getOrElse {
+            JSONObject()
+                .put("ok", false)
+                .put("error", it.message ?: "App config load fail hua")
+                .toString()
+        }
+        if (!host.isFinishing && !host.isDestroyed) {
+            host.broadcastJsEvent(
+                "if (window.onNativeAppConfigResult) window.onNativeAppConfigResult(${JSONObject.quote(safeCb)}, ${JSONObject.quote(safeDocId)}, ${JSONObject.quote(payload)});"
+            )
+        }
+    }
+}
+
+internal fun MainActivity.bridgeAdminListCollection(collectionName: String?, callbackId: String?) {
+    val host = this
+    val safeCol = collectionName.orEmpty().trim().take(64)
+    val safeCb = callbackId.orEmpty().trim().take(64).ifBlank { "admin_col" }
+    lifecycleScope.launch {
+        val result = com.bseb.revisionnotes.AdminPanelManager.listCollection(host, safeCol)
+        val payload = result.getOrElse {
+            JSONObject()
+                .put("ok", false)
+                .put("collection", safeCol)
+                .put("error", it.message ?: "Collection load fail hua")
+                .toString()
+        }
+        if (!host.isFinishing && !host.isDestroyed) {
+            host.broadcastJsEvent(
+                "if (window.onNativeAdminCollectionResult) window.onNativeAdminCollectionResult(${JSONObject.quote(safeCb)}, ${JSONObject.quote(safeCol)}, ${JSONObject.quote(payload)});"
+            )
+        }
+    }
+}
+
+internal fun MainActivity.bridgeAdminUpsertDoc(relDocPath: String?, payloadJson: String?, callbackId: String?) {
+    val host = this
+    val safePath = relDocPath.orEmpty().trim().take(160)
+    val safeCb = callbackId.orEmpty().trim().take(64).ifBlank { "admin_write" }
+    lifecycleScope.launch {
+        val result = com.bseb.revisionnotes.AdminPanelManager.upsertDoc(host, safePath, payloadJson.orEmpty())
+        val resJson = result.getOrElse {
+            JSONObject()
+                .put("ok", false)
+                .put("path", safePath)
+                .put("error", it.message ?: "Document update fail hua")
+                .toString()
+        }
+        if (!host.isFinishing && !host.isDestroyed) {
+            host.broadcastJsEvent(
+                "if (window.onNativeAdminWriteResult) window.onNativeAdminWriteResult(${JSONObject.quote(safeCb)}, ${JSONObject.quote(safePath)}, ${JSONObject.quote(resJson)});"
+            )
+            result.onSuccess {
+                host.showActionError("Document update save ho gaya!")
+                bridgeAdminFetchDashboard()
+            }.onFailure {
+                host.showActionError(it.message ?: "Document update fail hua")
+            }
+        }
+    }
+}
+
+internal fun MainActivity.bridgeAdminResolveUninstallRequest(uid: String?, approve: Boolean, callbackId: String?) {
+    val host = this
+    val safeUid = uid.orEmpty().trim().take(128)
+    val safeCb = callbackId.orEmpty().trim().take(64).ifBlank { "admin_uninstall" }
+    val relPath = "uninstall_requests/$safeUid"
+    lifecycleScope.launch {
+        val result = com.bseb.revisionnotes.AdminPanelManager.resolveUninstallRequest(host, safeUid, approve)
+        val resJson = result.getOrElse {
+            JSONObject()
+                .put("ok", false)
+                .put("uid", safeUid)
+                .put("error", it.message ?: "Uninstall request update fail hua")
+                .toString()
+        }
+        if (!host.isFinishing && !host.isDestroyed) {
+            host.broadcastJsEvent(
+                "if (window.onNativeAdminWriteResult) window.onNativeAdminWriteResult(${JSONObject.quote(safeCb)}, ${JSONObject.quote(relPath)}, ${JSONObject.quote(resJson)});"
+            )
+            result.onSuccess {
+                host.showActionError(
+                    if (approve) "Uninstall request approve ho gaya!" else "Uninstall request reject ho gaya."
+                )
+                bridgeAdminFetchDashboard()
+            }.onFailure {
+                host.showActionError(it.message ?: "Uninstall request update fail hua")
+            }
+        }
+    }
+}
+
+internal fun MainActivity.bridgeAdminFetchCustomRoles(callbackId: String?) {
+    val host = this
+    val safeCb = callbackId.orEmpty().trim().take(64).ifBlank { "custom_roles" }
+    lifecycleScope.launch {
+        val result = com.bseb.revisionnotes.AdminPanelManager.fetchCustomRolesAndPolicy(host)
+        val payload = result.getOrElse {
+            JSONObject()
+                .put("ok", false)
+                .put("error", it.message ?: "Custom roles load fail hua")
+                .toString()
+        }
+        if (!host.isFinishing && !host.isDestroyed) {
+            host.broadcastJsEvent(
+                "if (window.onNativeCustomRolesResult) window.onNativeCustomRolesResult(${JSONObject.quote(safeCb)}, ${JSONObject.quote(payload)});"
+            )
+        }
+    }
+}

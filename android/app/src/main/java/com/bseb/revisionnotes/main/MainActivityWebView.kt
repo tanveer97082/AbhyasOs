@@ -253,11 +253,22 @@ internal fun MainActivity.configureWebViews() {
         val rawUrl = request?.url?.toString()?.trim().orEmpty()
         if (rawUrl.isEmpty()) return true
         if (isAllowedLocalWebViewUrl(rawUrl)) return false
-        if (rawUrl.startsWith("https://")) {
+        val lowerUrl = rawUrl.lowercase(Locale.US)
+        val isAllowedExternal = lowerUrl.startsWith("https://") ||
+            lowerUrl.startsWith("mailto:") ||
+            lowerUrl.startsWith("sms:") ||
+            lowerUrl.startsWith("whatsapp://")
+        if (isAllowedExternal) {
             runOnUiThread {
                 if (!isFinishing && !isDestroyed) {
                     runCatching {
-                        startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(rawUrl)))
+                        val uri = Uri.parse(rawUrl)
+                        val intent = when {
+                            lowerUrl.startsWith("mailto:") || lowerUrl.startsWith("sms:") ->
+                                Intent.createChooser(Intent(Intent.ACTION_SENDTO, uri), null)
+                            else -> Intent(Intent.ACTION_VIEW, uri)
+                        }
+                        startActivity(intent)
                     }
                 }
             }

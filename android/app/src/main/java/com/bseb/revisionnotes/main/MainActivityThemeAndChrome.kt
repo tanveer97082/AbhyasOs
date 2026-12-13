@@ -189,7 +189,9 @@ internal fun MainActivity.applyLiveThemeToUi(pushToWebViews: Boolean = true) {
         "editorial" -> "📜"
         "sepia" -> "📖"
         "midnight", "navy" -> "🌑"
-        "abhyas-dark", "amoled", "cyber", "forest", "high-contrast" -> "✦"
+        "cyber", "high-contrast" -> "⚡"
+        "eye-shield" -> "🛡️"
+        "abhyas-dark", "amoled", "forest" -> "✦"
         else -> "☀️"
     }
 
@@ -371,7 +373,9 @@ internal fun MainActivity.setupTopBar() {
             AppThemeMode.EDITORIAL -> if (isEn) "📜 Editorial Paper" else "📜 एडिटोरियल पेपर थीम"
             AppThemeMode.SEPIA -> if (isEn) "📖 Warm Sepia" else "📖 वॉर्म सेपिया थीम"
             AppThemeMode.MIDNIGHT -> if (isEn) "🌑 Midnight Slate" else "🌑 मिडनाइट स्लेट थीम"
-            AppThemeMode.AMOLED_DARK, AppThemeMode.CYBER -> if (isEn) "✦ AbhyasOS Obsidian Dark" else "✦ AbhyasOS ऑब्सीडियन डार्क"
+            AppThemeMode.CYBER -> if (isEn) "⚡ Cyber High-Contrast" else "⚡ साइबर हाई-कंट्रास्ट"
+            AppThemeMode.EYE_SHIELD -> if (isEn) "🛡️ Amber Eye-Shield" else "🛡️ एम्बर आई-शील्ड"
+            AppThemeMode.AMOLED_DARK -> if (isEn) "✦ AbhyasOS Obsidian Dark" else "✦ AbhyasOS ऑब्सीडियन डार्क"
             else -> if (isEn) "☀️ AbhyasOS Studio Light" else "☀️ AbhyasOS स्टूडियो लाइट"
         }
         Toast.makeText(this, msg, Toast.LENGTH_SHORT).show()

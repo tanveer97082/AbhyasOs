@@ -14778,7 +14778,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
             fai.messages.push({
               id: 'ai_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6),
               role: 'ai',
-              text: String(res).trim(),
+              text: sanitizePortalAasanReply(res),
               isUrdu: containsUrduScript(res) || isUr
             });
             renderFai();
@@ -14788,7 +14788,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
         } catch (_e) { fai.busy = false; }
       }
 
-      const reply = simplifyOfflinePortal(q, modeTag, ctx);
+      const reply = sanitizePortalAasanReply(simplifyOfflinePortal(q, modeTag, ctx));
       fai.busy = false;
       fai.messages.push({
         id: 'ai_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6),
@@ -15514,9 +15514,19 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
         renderLiveCbt();
       } catch (_e) {}
     };
+    function sanitizePortalAasanReply(raw) {
+      var text = String(raw || '');
+      var stops = ['<|im_start|>', '<|im_end|>', '</s>', '\nUser:', '\nAssistant:', '\nSystem:', '\nHuman:'];
+      var cut = text.length;
+      for (var i = 0; i < stops.length; i++) { var idx = text.indexOf(stops[i]); if (idx >= 0 && idx < cut) cut = idx; }
+      text = text.slice(0, cut);
+      text = text.replace(/<\|im_(start|end)\|>/g, '').replace(/<\/?s>/g, '');
+      text = text.replace(/^\s*(user|assistant|system|human)\s*:\s*/i, '');
+      return text.replace(/\n{3,}/g, '\n\n').trim();
+    }
     window.onAasanBhashaResult = function (_reqId, answer) {
       fai.busy = false;
-      const reply = String(answer || '').trim();
+      const reply = sanitizePortalAasanReply(String(answer || ''));
       if (reply) {
         fai.messages.push({
           id: 'ai_' + Date.now() + '_' + Math.random().toString(36).slice(2, 6),

@@ -1298,6 +1298,7 @@ const state = {
   inlinePrintBarOpen: false,
   settingsModalOpen: false,
   profileModalOpen: false,
+  forceStudentProfileView: false,
   profileToastText: '',
   profileDraft: {
     studentName: initialSettings.studentName || 'Student',
@@ -1455,7 +1456,7 @@ const state = {
     mentorStudents: [] as MentorDistrictStudent[],
     mentorError: '',
     adminModalOpen: false,
-    adminTab: 'users' as 'users' | 'crashes',
+    adminTab: 'users' as 'users' | 'questions' | 'megatest' | 'alerts' | 'aigen' | 'crashes',
     adminLoading: false,
     adminError: '',
     adminEmailFilter: '',
@@ -10864,6 +10865,24 @@ function renderSettingsModalHtml(): string {
 
         ${state.settingsToastText ? `<div class="settings-toast">${esc(state.settingsToastText)}</div>` : ''}
 
+        <!-- Phone Verification: WhatsApp OTP (primary) + SMS/Email fallback -->
+        <div class="settings-card">
+          <div class="settings-card-head">
+            <h3>📱 ${ui('Phone Verification (WhatsApp OTP)', 'फ़ोन सत्यापन (WhatsApp OTP)')}</h3>
+          </div>
+          <p style="font-size:11.5px;color:var(--muted);margin:4px 0 8px;">${ui('Instant 6-digit OTP on WhatsApp, with SMS/Email as fallback. Code expires in 10 minutes; 5 attempts max.', 'WhatsApp पर तुरंत 6-अंकों का OTP, SMS/Email फ़ॉलबैक के साथ। कोड 10 मिनट में समाप्त होगा; अधिकतम 5 प्रयास।')}</p>
+          <input type="tel" id="inpOtpPhone" class="fb-input" inputmode="tel" placeholder="${ui('Mobile number (10 digits)', 'मोबाइल नंबर (10 अंक)')}" style="width:100%;margin-bottom:8px;" />
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="button" class="btn btn-primary btn-sm" id="btnSendWhatsappOtp">💬 ${ui('Send OTP on WhatsApp', 'WhatsApp पर OTP भेजें')}</button>
+            <button type="button" class="btn btn-sm" id="btnSendSmsOtp">📩 ${ui('SMS / Email OTP', 'SMS / Email OTP')}</button>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;align-items:center;">
+            <input type="text" id="inpOtpCode" class="fb-input" inputmode="numeric" maxlength="6" placeholder="######" style="width:130px;" />
+            <button type="button" class="btn btn-sm" id="btnVerifyPhoneOtp">✓ ${ui('Verify OTP', 'OTP सत्यापित करें')}</button>
+          </div>
+          <div id="otpVerifyStatus" style="font-size:11.5px;color:var(--muted);margin-top:6px;" role="status"></div>
+        </div>
+
         <!-- 0. Quick Shortcuts: Dedicated Student Profile + Onboarding Wizard -->
         <div class="settings-card">
           <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
@@ -11295,6 +11314,52 @@ function renderSettingsModalHtml(): string {
   `;
 }
 
+/** Top-bar sheets governed by the single-active-modal manager. */
+type TopBarSheetId = 'daily-goal' | 'streak' | 'xp' | 'leaderboard' | 'account' | 'profile' | 'admin';
+
+/** Close every top-bar sheet / cloud modal so modals can never stack. */
+function closeAllTopBarSheets(): void {
+  state.streakModalOpen = false;
+  state.xpBreakdownModalOpen = false;
+  state.targetModalOpen = false;
+  state.leaderboardModalOpen = false;
+  state.profileModalOpen = false;
+  state.settingsModalOpen = false;
+  state.fb.adminModalOpen = false;
+  state.fb.byobModalOpen = false;
+  state.fb.topperModalOpen = false;
+  state.fb.mentorModalOpen = false;
+}
+
+/** Open exactly one top-bar sheet; all others close first. */
+function openModal(id: TopBarSheetId): void {
+  closeAllTopBarSheets();
+  switch (id) {
+    case 'daily-goal':
+      state.targetModalOpen = true;
+      break;
+    case 'streak':
+      state.streakModalOpen = true;
+      break;
+    case 'xp':
+      state.xpBreakdownModalOpen = true;
+      break;
+    case 'leaderboard':
+      state.leaderboardModalOpen = true;
+      break;
+    case 'account':
+      state.settingsModalOpen = true;
+      break;
+    case 'profile':
+      state.profileModalOpen = true;
+      break;
+    case 'admin':
+      state.fb.adminModalOpen = true;
+      break;
+  }
+  renderApp();
+}
+
 function openStudentProfileModal(): void {
   const bridge = getNativeBridge();
   if (bridge && typeof bridge.openStudentProfile === 'function') {
@@ -11315,13 +11380,39 @@ function openStudentProfileModal(): void {
   };
   state.profileToastText = '';
   state.navDrawerOpen = false;
-  state.settingsModalOpen = false;
+  closeAllTopBarSheets();
   state.profileModalOpen = true;
   renderApp();
 }
 
 function renderStudentProfileModalHtml(): string {
   if (!state.profileModalOpen) return '';
+  const fbProfile = state.fb.profile;
+  if (fbProfile && fbProfile.role === 'admin' && !state.forceStudentProfileView) {
+    const trackNames = state.subjectsIndex
+      .filter((sub) => state.settings.enabledSubjects.includes(sub.id))
+      .map((sub) => formatSubjectDisplayName(sub));
+    return `
+    <div class="modal-backdrop open no-print" id="studentProfileBackdrop">
+      <div class="settings-modal profile-modal" role="dialog" aria-modal="true" aria-label="${ui('Admin Command Profile', 'एडमिन कमांड प्रोफ़ाइल')}">
+        <div class="modal-head" style="margin-bottom:8px;">
+          <div class="modal-title">👑 ${ui('Admin / Owner Command Profile', 'एडमिन / ओनर कमांड प्रोफ़ाइल')}</div>
+          <button type="button" class="modal-close" id="btnCloseStudentProfile" aria-label="${ui('Close', 'बंद करें')}">✕</button>
+        </div>
+        <div class="settings-card">
+          <div style="font-weight:800;">${esc(fbProfile.name)} <span class="fb-role-pill role-admin">👑 ADMIN / OWNER</span></div>
+          <div style="font-size:11.5px;color:var(--muted);margin-top:4px;">${esc(fbProfile.email)} · 📍 ${esc(fbProfile.district)}, ${esc(fbProfile.state)}</div>
+          <div style="font-size:12px;margin-top:8px;">🎯 ${ui('Creator avg score', 'क्रिएटर औसत स्कोर')}: <strong>${fbProfile.topperStats.avgScore}%</strong> · 🔥 ${fbProfile.topperStats.streakDays}d · ${fbProfile.storageMode === 'personal_firebase' ? '☁️ Cloud vault' : '🔒 Local vault'}</div>
+          <div style="font-size:12px;margin-top:6px;">${ui('Managed tracks', 'प्रबंधित ट्रैक')}: <strong>${trackNames.length ? esc(trackNames.join(', ')) : '—'}</strong></div>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;">
+          <button type="button" class="btn btn-primary btn-sm" id="btnProfileOpenAdminWorkspace">🛡️ ${ui('Open Admin Workspace', 'एडमिन वर्कस्पेस खोलें')}</button>
+          <button type="button" class="btn btn-sm" id="btnProfileSwitchStudentView">👁️ ${ui('Switch to Student View', 'स्टूडेंट व्यू देखें')}</button>
+        </div>
+      </div>
+    </div>
+    `;
+  }
   const d = state.profileDraft;
   const isEn = state.settings.studyMedium === 'en';
   const kpi = computeDashboardStats();
@@ -11383,6 +11474,7 @@ function renderStudentProfileModalHtml(): string {
           <div class="modal-title">👤 ${ui('Student Profile', 'विद्यार्थी प्रोफ़ाइल')}</div>
           <button type="button" class="modal-close" id="btnCloseStudentProfile" aria-label="${ui('Close', 'बंद करें')}">✕</button>
         </div>
+        ${state.fb.profile?.role === 'admin' ? `<div class="settings-card" style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px;"><span>👁️ ${ui('You are previewing the Student View as Admin/Owner.', 'आप एडमिन/ओनर के रूप में स्टूडेंट व्यू देख रहे हैं।')}</span><button type="button" class="btn btn-sm" id="btnProfileSwitchAdminView">👑 ${ui('Switch to Admin View', 'एडमिन व्यू देखें')}</button></div>` : ''}
 
         ${state.profileToastText ? `<div class="settings-toast">${esc(state.profileToastText)}</div>` : ''}
 
@@ -13372,6 +13464,25 @@ function triggerPinCountdownWidget(targetToast: 'profile' | 'settings'): void {
   renderApp();
 }
 
+/**
+ * Strip leaked ChatML/special tokens from local-model tutor replies and
+ * truncate at the first stop sequence, so raw `<|im_start|>` scaffolding,
+ * fake User:/System: turns, or runaway continuations never reach the UI.
+ */
+function sanitizeAasanBhashaReply(raw: string): string {
+  let text = String(raw || '');
+  const stops = ['<|im_start|>', '<|im_end|>', '</s>', '\nUser:', '\nAssistant:', '\nSystem:', '\nHuman:'];
+  let cut = text.length;
+  for (const stop of stops) {
+    const idx = text.indexOf(stop);
+    if (idx >= 0 && idx < cut) cut = idx;
+  }
+  text = text.slice(0, cut);
+  text = text.replace(/<\|im_(start|end)\|>/g, '').replace(/<\/?s>/g, '');
+  text = text.replace(/^\s*(user|assistant|system|human)\s*:\s*/i, '');
+  return text.replace(/\n{3,}/g, '\n\n').trim();
+}
+
 function explainConceptOfflineAasanBhasha(rawText: string, medium: StudyMedium): string {
   const clean = rawText.replace(/\s+/g, ' ').trim();
   const q = clean.toLowerCase();
@@ -13526,8 +13637,7 @@ function registerNativeAiCallbacks(): void {
     openLeaderboardModal(state.activeLiveEventId ? 'mega' : 'all', state.activeLiveEventId || '');
   };
   win.openXpBreakdownModal = () => {
-    state.xpBreakdownModalOpen = true;
-    renderApp();
+    openModal('xp');
   };
   win.onNativeBridgeEvent = (eventType: string, payloadJson?: string) => {
     const type = String(eventType || '').trim().toUpperCase();
@@ -13856,7 +13966,7 @@ function registerNativeAiCallbacks(): void {
   };
   win.onAasanBhashaResult = (_requestId: string, answer: string) => {
     state.floatingAiBusy = false;
-    const reply = String(answer || '').trim();
+    const reply = sanitizeAasanBhashaReply(String(answer || ''));
     if (reply) {
       state.floatingAiOutput = reply;
       state.floatingAiMessages.push({
@@ -14437,14 +14547,16 @@ function sendFloatingAiMessage(rawQuery: string, modeTag?: string): void {
         ? `[${ctx.subjectName} - ${ctx.chapterTitle}] ${effectiveQuery}`
         : effectiveQuery;
       const syncReply = bridge.explainInAasanBhasha(promptWithCtx, isUr ? 'ur' : state.settings.studyMedium, reqId);
-      if (syncReply && syncReply !== 'PENDING') {
+      const cleanReply =
+        syncReply && syncReply !== 'PENDING' ? sanitizeAasanBhashaReply(syncReply) : '';
+      if (cleanReply) {
         state.floatingAiBusy = false;
-        state.floatingAiOutput = syncReply;
+        state.floatingAiOutput = cleanReply;
         state.floatingAiMessages.push({
           id: `ai_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
           role: 'ai',
-          text: syncReply,
-          isUrdu: containsUrduScript(syncReply),
+          text: cleanReply,
+          isUrdu: containsUrduScript(cleanReply),
         });
         renderApp();
         scrollFloatingAiFeedToBottom();
@@ -14455,7 +14567,9 @@ function sendFloatingAiMessage(rawQuery: string, modeTag?: string): void {
     }
   }
 
-  const reply = generateContextAwareOfflineAiReply(effectiveQuery, modeTag, ctx);
+  const reply = sanitizeAasanBhashaReply(
+    generateContextAwareOfflineAiReply(effectiveQuery, modeTag, ctx)
+  );
   state.floatingAiBusy = false;
   state.floatingAiOutput = reply;
   state.floatingAiMessages.push({
@@ -18936,6 +19050,228 @@ function bindFirebaseCloudEvents(): void {
     state.fb.adminCursorStack = [null];
     void loadAdminUsersPageAt(0);
   });
+  // --- Admin Workspace panels: Questions / Mega Test / Alerts / AI Generator ---
+  type QBValid = Awaited<
+    ReturnType<typeof import('./services/questionBankService').validateQuestions>
+  >['valid'];
+  let pendingBankQuestions: QBValid | null = null;
+  const qbStatusEl = (id: string) => document.getElementById(id);
+  const qbSelectValue = (id: string) =>
+    (document.getElementById(id) as HTMLSelectElement | null)?.value || '';
+  const runBankValidation = async (text: string, statusId: string, publishBtnId: string) => {
+    const st = qbStatusEl(statusId);
+    const btn = document.getElementById(publishBtnId) as HTMLButtonElement | null;
+    const qb = await import('./services/questionBankService');
+    const trimmed = text.trim();
+    const result =
+      trimmed.startsWith('[') || trimmed.startsWith('{')
+        ? (() => {
+            try {
+              return qb.validateQuestions(JSON.parse(trimmed));
+            } catch {
+              return { valid: [] as QBValid, errors: ['JSON parse failed — brackets/quotes check karo.'] };
+            }
+          })()
+        : qb.validateCsvQuestions(trimmed);
+    pendingBankQuestions = result.valid.length ? result.valid : null;
+    if (btn) btn.disabled = !pendingBankQuestions;
+    if (st) {
+      st.textContent = result.errors.length
+        ? `✓ ${result.valid.length} valid · ✖ ${result.errors.length} error(s): ${result.errors.slice(0, 4).join(' | ')}`
+        : `✓ All ${result.valid.length} question(s) valid — publish karne ke liye ready.`;
+    }
+    return result;
+  };
+  const bindBankFileInput = (fileId: string, txtId: string) => {
+    document.getElementById(fileId)?.addEventListener('change', async (e) => {
+      const file = (e.target as HTMLInputElement).files?.[0];
+      const txt = document.getElementById(txtId) as HTMLTextAreaElement | null;
+      if (file && txt) txt.value = await file.text();
+    });
+  };
+  bindBankFileInput('fileQbImport', 'txtQbImport');
+  bindBankFileInput('fileAiImport', 'txtAiImport');
+  document.getElementById('btnQbSampleJson')?.addEventListener('click', async () => {
+    const qb = await import('./services/questionBankService');
+    const subjectSel = qbSelectValue('selQbSubject') || 'Biology';
+    const track = qbSelectValue('selQbTrack') || 'Class 12';
+    const qs = qb.buildSampleQuestions(
+      subjectSel === 'All' ? 'Biology' : subjectSel,
+      track === 'All' ? 'Class 12' : track
+    );
+    qb.downloadTextFile(
+      `abhyasos_sample_${subjectSel.toLowerCase()}.json`,
+      qb.questionsToJson(qs),
+      'application/json'
+    );
+  });
+  document.getElementById('btnQbSampleCsv')?.addEventListener('click', async () => {
+    const qb = await import('./services/questionBankService');
+    const subjectSel = qbSelectValue('selQbSubject') || 'Biology';
+    const track = qbSelectValue('selQbTrack') || 'Class 12';
+    const qs = qb.buildSampleQuestions(
+      subjectSel === 'All' ? 'Biology' : subjectSel,
+      track === 'All' ? 'Class 12' : track
+    );
+    qb.downloadTextFile(
+      `abhyasos_sample_${subjectSel.toLowerCase()}.csv`,
+      qb.questionsToCsv(qs),
+      'text/csv'
+    );
+  });
+  document.getElementById('btnQbExport')?.addEventListener('click', async () => {
+    const qb = await import('./services/questionBankService');
+    const subjectSel = qbSelectValue('selQbSubject') || 'All';
+    const track = qbSelectValue('selQbTrack') || 'All';
+    const filtered = qb
+      .loadImportedQuestions()
+      .filter(
+        (q) =>
+          (subjectSel === 'All' || !q.subject || q.subject === subjectSel) &&
+          (track === 'All' || !q.track || q.track === track)
+      );
+    const st = qbStatusEl('qbImportStatus');
+    if (st) {
+      st.textContent = filtered.length
+        ? `Exporting ${filtered.length} filtered question(s)...`
+        : 'Filtered bank khaali hai — pehle kuch questions publish karo.';
+    }
+    if (filtered.length) {
+      qb.downloadTextFile('abhyasos_question_bank_export.json', qb.questionsToJson(filtered), 'application/json');
+    }
+  });
+  document.getElementById('btnQbValidate')?.addEventListener('click', () => {
+    const text = (document.getElementById('txtQbImport') as HTMLTextAreaElement | null)?.value || '';
+    void runBankValidation(text, 'qbImportStatus', 'btnQbPublish');
+  });
+  document.getElementById('btnQbPublish')?.addEventListener('click', async () => {
+    if (!pendingBankQuestions?.length) return;
+    const qb = await import('./services/questionBankService');
+    const total = qb.publishImportedQuestions(pendingBankQuestions);
+    const st = qbStatusEl('qbImportStatus');
+    if (st) st.textContent = `✓ Published ${pendingBankQuestions.length} question(s). Bank total: ${total}.`;
+    pendingBankQuestions = null;
+    const btn = document.getElementById('btnQbPublish') as HTMLButtonElement | null;
+    if (btn) btn.disabled = true;
+  });
+  document.getElementById('btnCopyKaggleScript')?.addEventListener('click', async () => {
+    const script = document.getElementById('kaggleScript')?.textContent || '';
+    const st = qbStatusEl('aiImportStatus');
+    try {
+      await navigator.clipboard.writeText(script);
+      if (st) st.textContent = '✓ Kaggle/Colab script copied — GPU notebook cell me paste karo.';
+    } catch {
+      if (st) st.textContent = 'Clipboard copy nahi hua — script ko manually select karke copy karo.';
+    }
+  });
+  document.getElementById('btnAiValidate')?.addEventListener('click', () => {
+    const text = (document.getElementById('txtAiImport') as HTMLTextAreaElement | null)?.value || '';
+    void runBankValidation(text, 'aiImportStatus', 'btnAiPublish');
+  });
+  document.getElementById('btnAiPublish')?.addEventListener('click', async () => {
+    if (!pendingBankQuestions?.length) return;
+    const qb = await import('./services/questionBankService');
+    const total = qb.publishImportedQuestions(pendingBankQuestions);
+    const st = qbStatusEl('aiImportStatus');
+    if (st) st.textContent = `✓ Published ${pendingBankQuestions.length} generated question(s). Bank total: ${total}.`;
+    pendingBankQuestions = null;
+    const btn = document.getElementById('btnAiPublish') as HTMLButtonElement | null;
+    if (btn) btn.disabled = true;
+  });
+  document.getElementById('btnMtSave')?.addEventListener('click', () => {
+    const st = qbStatusEl('mtStatus');
+    const val = (id: string) =>
+      (document.getElementById(id) as HTMLInputElement | HTMLSelectElement | null)?.value || '';
+    const subjects = Array.from(
+      document.querySelectorAll<HTMLInputElement>('input[name="mtSubject"]:checked')
+    ).map((i) => i.value);
+    const config = {
+      title: val('mtTitle'),
+      track: val('mtTrack'),
+      classLevel: val('mtClass'),
+      subjects,
+      questionCount: Number(val('mtCount')) || 0,
+      scheme: val('mtScheme'),
+      attemptCap: Number(val('mtAttempts')) || 1,
+      durationMinutes: Number(val('mtDuration')) || 0,
+      start: val('mtStart'),
+      end: val('mtEnd'),
+      proctoring: (document.getElementById('mtProctor') as HTMLInputElement | null)?.checked || false,
+      liveLeaderboard:
+        (document.getElementById('mtLeaderboard') as HTMLInputElement | null)?.checked || false,
+      savedAt: new Date().toISOString(),
+    };
+    if (!config.title || !config.questionCount || !config.durationMinutes || subjects.length === 0) {
+      if (st) st.textContent = 'Title, kam-se-kam 1 subject, question count aur duration zaroori hain.';
+      return;
+    }
+    try {
+      localStorage.setItem('abhyasos.megaTest.config.v1', JSON.stringify(config));
+    } catch {
+      // storage unavailable
+    }
+    if (st) {
+      st.textContent = `✓ Saved: ${config.title} · ${config.track} · ${config.questionCount} Q · ${config.scheme} · ${config.subjects.join(', ')}${config.proctoring ? ' · Proctored/OMR' : ''}${config.liveLeaderboard ? ' · Live leaderboard' : ''}`;
+    }
+  });
+  document.getElementById('btnAlertSend')?.addEventListener('click', () => {
+    const st = qbStatusEl('alertStatus');
+    const val = (id: string) =>
+      (document.getElementById(id) as HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement | null)
+        ?.value || '';
+    const message = val('txtAlertMessage').trim();
+    if (!message) {
+      if (st) st.textContent = 'Alert message likho pehle.';
+      return;
+    }
+    const audience = val('selAlertAudience');
+    const mode = val('selAlertMode');
+    const record = {
+      id: `alert_${Date.now()}`,
+      audience,
+      audienceDetail:
+        audience === 'Specific Class'
+          ? val('inpAlertClass')
+          : audience === 'Specific Exam Track'
+            ? val('selAlertTrack')
+            : '',
+      type: val('selAlertType'),
+      message,
+      deeplink: val('inpAlertDeeplink'),
+      mode,
+      scheduledAt: mode === 'scheduled' ? val('inpAlertScheduleAt') : '',
+      createdAt: Date.now(),
+    };
+    let list: unknown[] = [];
+    try {
+      const parsed = JSON.parse(localStorage.getItem('abhyasos.broadcastAlerts.v1') || '[]');
+      if (Array.isArray(parsed)) list = parsed;
+    } catch {
+      list = [];
+    }
+    list.push(record);
+    try {
+      localStorage.setItem('abhyasos.broadcastAlerts.v1', JSON.stringify(list));
+    } catch {
+      // storage unavailable
+    }
+    renderApp();
+  });
+  document.querySelectorAll<HTMLButtonElement>('[data-alert-delete]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const idx = Number(btn.dataset.alertDelete || -1);
+      try {
+        const parsed = JSON.parse(localStorage.getItem('abhyasos.broadcastAlerts.v1') || '[]');
+        if (Array.isArray(parsed) && idx >= 0 && idx < parsed.length) {
+          parsed.splice(idx, 1);
+          localStorage.setItem('abhyasos.broadcastAlerts.v1', JSON.stringify(parsed));
+        }
+      } catch {
+        // storage unavailable
+      }
+      renderApp();
+    });
+  });
   document.getElementById('btnAdminPrevPage')?.addEventListener('click', () => {
     if (state.fb.adminPageIndex > 0) {
       void loadAdminUsersPageAt(state.fb.adminPageIndex - 1);
@@ -19011,7 +19347,10 @@ function bindFirebaseCloudEvents(): void {
   // Admin Console Tab Switcher & Crash Reports Triage Actions
   document.querySelectorAll<HTMLButtonElement>('[data-admin-tab]').forEach((btn) => {
     btn.addEventListener('click', () => {
-      const nextTab = btn.dataset.adminTab === 'crashes' ? 'crashes' : 'users';
+      const validTabs = ['users', 'questions', 'megatest', 'alerts', 'aigen', 'crashes'];
+      const nextTab = (
+        validTabs.includes(btn.dataset.adminTab || '') ? btn.dataset.adminTab : 'users'
+      ) as typeof state.fb.adminTab;
       state.fb.adminTab = nextTab;
       state.fb.adminToast = '';
       renderApp();
@@ -19215,6 +19554,7 @@ function bindFirebaseCloudEvents(): void {
 function openLeaderboardModal(scope?: LeaderboardScope, eventId = ''): void {
   if (scope) state.leaderboardScope = scope;
   state.leaderboardEventId = eventId;
+  closeAllTopBarSheets();
   state.leaderboardModalOpen = true;
   void syncMyStudyXpWeb();
   requestLeaderboardRefresh();
@@ -20482,6 +20822,7 @@ function renderApp(): void {
           <button type="button" class="topbar-leaderboard-btn" id="btnTopBarLeaderboard" aria-label="${ui('All-India Leaderboard', 'ऑल-इंडिया लीडरबोर्ड')}" title="${ui('AbhyasOS Topper Leaderboard', 'AbhyasOS टॉपर लीडरबोर्ड')}">
             <span>🏆</span>
           </button>
+          ${state.fb.profile?.role === 'admin' ? `<button type="button" class="topbar-admin-btn" id="btnTopBarAdminConsole" aria-label="${ui('Admin Console', 'एडमिन कंसोल')}" title="${ui('Admin Console', 'एडमिन कंसोल')}">🛡️</button>` : ''}
         </div>
       </header>
       `
@@ -21234,6 +21575,57 @@ function bindEvents(): void {
   document.getElementById('btnCloseStudentProfile')?.addEventListener('click', closeStudentProfile);
   document.getElementById('studentProfileBackdrop')?.addEventListener('click', (e) => {
     if (e.target === e.currentTarget) closeStudentProfile();
+  });
+  document.getElementById('btnProfileSwitchStudentView')?.addEventListener('click', () => {
+    state.forceStudentProfileView = true;
+    renderApp();
+  });
+  document.getElementById('btnProfileSwitchAdminView')?.addEventListener('click', () => {
+    state.forceStudentProfileView = false;
+    renderApp();
+  });
+  document.getElementById('btnProfileOpenAdminWorkspace')?.addEventListener('click', () => {
+    openModal('admin');
+  });
+  // Phone OTP verification (WhatsApp primary, SMS/email fallback).
+  const otpStatusEl = () => document.getElementById('otpVerifyStatus');
+  const otpPhoneValue = () =>
+    (document.getElementById('inpOtpPhone') as HTMLInputElement | null)?.value || '';
+  document.getElementById('btnSendWhatsappOtp')?.addEventListener('click', async () => {
+    const st = otpStatusEl();
+    if (!st) return;
+    const { issueWhatsAppOtp } = await import('./services/otpVerificationService');
+    const res = await issueWhatsAppOtp(otpPhoneValue());
+    if (!res.ok) {
+      st.textContent = res.reason;
+      return;
+    }
+    window.open(res.deepLink, '_blank');
+    st.textContent = `💬 OTP WhatsApp par bheja gaya — code ${res.code} enter karein (10 min valid).`;
+  });
+  document.getElementById('btnSendSmsOtp')?.addEventListener('click', async () => {
+    const st = otpStatusEl();
+    if (!st) return;
+    const { issueSmsEmailOtp } = await import('./services/otpVerificationService');
+    const res = await issueSmsEmailOtp(otpPhoneValue());
+    if (!res.ok) {
+      st.textContent = res.reason;
+      return;
+    }
+    if (res.smsLink) window.location.href = res.smsLink;
+    st.textContent = `📩 SMS/Email OTP ready — code ${res.code}. SMS composer open hua hai; code copy karke email me bhi use kar sakte hain.`;
+  });
+  document.getElementById('btnVerifyPhoneOtp')?.addEventListener('click', async () => {
+    const st = otpStatusEl();
+    if (!st) return;
+    const code = (document.getElementById('inpOtpCode') as HTMLInputElement | null)?.value || '';
+    const { verifyOtp, describeOtpVerifyFailure } = await import(
+      './services/otpVerificationService'
+    );
+    const vr = await verifyOtp(otpPhoneValue(), code);
+    st.textContent = vr.ok
+      ? `✓ Phone verified: ${vr.phone}`
+      : describeOtpVerifyFailure(vr);
   });
   const profNameInput = document.getElementById('inputProfileStudentName') as HTMLInputElement | null;
   if (profNameInput) {
@@ -26635,12 +27027,10 @@ function bindEvents(): void {
 
   // Top-Right Target Button & Setup Wizard Modal + Inline Target Setup Wizard
   document.getElementById('btnTopBarTarget')?.addEventListener('click', () => {
-    state.targetModalOpen = true;
-    renderApp();
+    openModal('daily-goal');
   });
   document.getElementById('btnKpiOpenTargetModal')?.addEventListener('click', () => {
-    state.targetModalOpen = true;
-    renderApp();
+    openModal('daily-goal');
   });
   document.getElementById('btnCloseTargetModal')?.addEventListener('click', () => {
     state.targetModalOpen = false;
@@ -26808,9 +27198,11 @@ function bindEvents(): void {
   document.getElementById('btnTopBarLeaderboard')?.addEventListener('click', () => {
     openLeaderboardModal(state.activeLiveEventId ? 'mega' : 'all', state.activeLiveEventId || '');
   });
+  document.getElementById('btnTopBarAdminConsole')?.addEventListener('click', () => {
+    void openAdminDashboardModal();
+  });
   document.getElementById('btnTopBarXp')?.addEventListener('click', () => {
-    state.xpBreakdownModalOpen = true;
-    renderApp();
+    openModal('xp');
   });
   document.getElementById('btnCloseXpModal')?.addEventListener('click', () => {
     state.xpBreakdownModalOpen = false;
@@ -26963,8 +27355,7 @@ function bindEvents(): void {
 
   // Top-Right Streak Badge & Breakdown Modal
   document.getElementById('btnTopBarStreak')?.addEventListener('click', () => {
-    state.streakModalOpen = true;
-    renderApp();
+    openModal('streak');
   });
   document.getElementById('btnCloseStreakModal')?.addEventListener('click', () => {
     state.streakModalOpen = false;
@@ -26977,9 +27368,7 @@ function bindEvents(): void {
     }
   });
   document.getElementById('btnStreakJumpTarget')?.addEventListener('click', () => {
-    state.streakModalOpen = false;
-    state.targetModalOpen = true;
-    renderApp();
+    openModal('daily-goal');
   });
 
   // Dashboard 4-Method Interactive Analytics Tabs & Expandable Subject Units

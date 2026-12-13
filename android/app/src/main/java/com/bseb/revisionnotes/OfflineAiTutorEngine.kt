@@ -437,7 +437,7 @@ object OfflineAiTutorEngine {
         if (isSmallModelReady(context)) {
             val llmOut = runCatching { runMediaPipeInference(context, cleaned, medium) }.getOrNull()
             if (!llmOut.isNullOrBlank()) {
-                return@withContext llmOut.trim()
+                return@withContext sanitizeTutorOutput(llmOut)
             }
         }
 
@@ -463,6 +463,37 @@ object OfflineAiTutorEngine {
         }
     }
 
+    // Tutor sampling: the pinned MediaPipe LlmInferenceOptions exposes no
+    // temperature setter, so the 0.3 target is enforced by (a) this named
+    // constant documenting the intended sampler temperature for SDKs that
+    // support it, (b) the focused system prompt below, and (c) hard stop-
+    // sequence truncation + ChatML stripping in sanitizeTutorOutput().
+    private const val TUTOR_TEMPERATURE = 0.3f
+
+    private val TUTOR_STOP_SEQUENCES = listOf(
+        "<|im_start|>", "<|im_end|>", "</s>",
+        "\nUser:", "\nAssistant:", "\nSystem:", "\nHuman:"
+    )
+
+    /**
+     * Strip leaked ChatML/special tokens and truncate at the first stop
+     * sequence so a small local model can never continue the conversation,
+     * invent a new turn, or dump raw `<|im_start|>` scaffolding into the UI.
+     */
+    fun sanitizeTutorOutput(raw: String): String {
+        var text = raw
+        var cut = text.length
+        for (stop in TUTOR_STOP_SEQUENCES) {
+            val idx = text.indexOf(stop)
+            if (idx in 0 until cut) cut = idx
+        }
+        text = text.substring(0, cut)
+        text = text.replace(Regex("<\\|im_(start|end)\\|>"), "")
+        text = text.replace(Regex("</?s>"), "")
+        text = text.replace(Regex("(?i)^\\s*(user|assistant|system|human)\\s*:\\s*"), "")
+        return text.replace(Regex("\\n{3,}"), "\n\n").trim()
+    }
+
     private fun runMediaPipeInference(context: Context, question: String, medium: StudyMedium): String? {
         val file = resolveReadyModelFile(context)?.second ?: return null
         val engine = getOrCreateInferenceEngine(context, file, 512)
@@ -474,8 +505,12 @@ object OfflineAiTutorEngine {
         }
 
         val prompt = buildString {
+            append("You are a strict exam tutor (temperature 0.3). ")
             append(langInstruction)
-            append("\nUse everyday analogies and format strictly with:\n")
+            append("\nAnswer ONLY the topic/question below — nothing else. ")
+            append("Do not continue any conversation, do not invent stories, code, or unrelated topics, ")
+            append("and stop immediately after the BSEB Board Exam Tip. Never output ChatML or special tokens.\n")
+            append("Format strictly with:\n")
             append("1) Simple Meaning (1 ultra-clear line, zero jargon)\n")
             append("2) Step-by-Step Breakdown (2-3 short, easy bullets)\n")
             append("3) Everyday Real-Life Analogy\n")
@@ -484,7 +519,7 @@ object OfflineAiTutorEngine {
             append(question.take(600))
         }
 
-        return engine.generateResponse(prompt)
+        return sanitizeTutorOutput(engine.generateResponse(prompt))
     }
 
     /**

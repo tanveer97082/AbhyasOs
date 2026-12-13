@@ -53,7 +53,7 @@ export interface FirebaseUiContext {
 
   // Admin Dashboard & Live Student Vault Inspector
   adminModalOpen: boolean;
-  adminTab: 'users' | 'crashes';
+  adminTab: 'users' | 'questions' | 'megatest' | 'alerts' | 'aigen' | 'crashes';
   adminLoading: boolean;
   adminError: string;
   adminEmailFilter: string;

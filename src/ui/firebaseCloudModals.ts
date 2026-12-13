@@ -2,6 +2,11 @@ import type { ProvisioningStageId } from '../services/byobProvisioner';
 import type { CrashReportRecord } from '../services/crashReporterService';
 import type { UserRole } from '../services/masterFirebase';
 import { BIHAR_DISTRICTS } from '../data/communitySync';
+import {
+  BANK_SUBJECTS,
+  BANK_TRACKS,
+  loadImportedQuestions,
+} from '../services/questionBankService';
 import { renderAbhyasOsLogoHtml } from './abhyasBrand';
 import {
   roleBadgeMeta,
@@ -432,6 +437,18 @@ export function renderAdminDashboardModalHtml(ctx: FirebaseUiContext): string {
             <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'users' ? 'active' : ''}" data-admin-tab="users">
               👥 ${escHtml(t(ctx.isEn, 'User Directory & Roles', 'उपयोगकर्ता व भूमिकाएँ'))}
             </button>
+            <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'questions' ? 'active' : ''}" data-admin-tab="questions">
+              📚 ${escHtml(t(ctx.isEn, 'Question Manager', 'प्रश्न मैनेजर'))}
+            </button>
+            <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'megatest' ? 'active' : ''}" data-admin-tab="megatest">
+              🧪 ${escHtml(t(ctx.isEn, 'Mega Test Configurator', 'मेगा टेस्ट कॉन्फ़िगरेटर'))}
+            </button>
+            <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'alerts' ? 'active' : ''}" data-admin-tab="alerts">
+              📣 ${escHtml(t(ctx.isEn, 'Broadcast Center', 'ब्रॉडकास्ट सेंटर'))}
+            </button>
+            <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'aigen' ? 'active' : ''}" data-admin-tab="aigen">
+              🤖 ${escHtml(t(ctx.isEn, 'AI Batch Generator', 'AI बैच जेनरेटर'))}
+            </button>
             <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'crashes' ? 'active' : ''}" data-admin-tab="crashes">
               🐞 ${escHtml(t(ctx.isEn, 'Crash & Glitch Reports', 'क्रैश व ग्लिच रिपोर्ट्स'))}
               ${openCrashCount > 0 ? `<span class="fb-crash-count-badge">${openCrashCount}</span>` : ''}
@@ -441,7 +458,15 @@ export function renderAdminDashboardModalHtml(ctx: FirebaseUiContext): string {
           ${
             ctx.adminTab === 'crashes'
               ? renderAdminCrashReportsPanelHtml(ctx)
-              : `
+              : ctx.adminTab === 'questions'
+                ? renderAdminQuestionsPanelHtml(ctx)
+                : ctx.adminTab === 'megatest'
+                  ? renderAdminMegaTestPanelHtml(ctx)
+                  : ctx.adminTab === 'alerts'
+                    ? renderAdminAlertsPanelHtml(ctx)
+                    : ctx.adminTab === 'aigen'
+                      ? renderAdminAiGeneratorPanelHtml(ctx)
+                      : `
           <div class="fb-filter-bar">
             <input type="search" id="inpAdminEmailSearch" class="fb-input" placeholder="${escHtml(t(ctx.isEn, 'Search email prefix...', 'ईमेल से खोजें...'))}" value="${escHtml(ctx.adminEmailFilter)}" />
             <select id="selAdminDistrict" class="fb-input">
@@ -489,6 +514,7 @@ export function renderAdminDashboardModalHtml(ctx: FirebaseUiContext): string {
                             <td>
                               <strong>${escHtml(u.name)}</strong>
                               <div class="fb-cell-sub">${escHtml(u.email)}</div>
+                              <div class="fb-cell-sub">${u.storageMode === 'personal_firebase' ? '✓ Verified · cloud vault' : '🔒 Local only · not verified'}</div>
                               <div class="fb-cell-sub">📍 ${escHtml(u.district)}, ${escHtml(u.state)}</div>
                             </td>
                             <td>
@@ -508,7 +534,7 @@ export function renderAdminDashboardModalHtml(ctx: FirebaseUiContext): string {
                                 <div class="fb-role-action-row">
                                   <select class="fb-input fb-role-select" data-admin-role-select="${escHtml(u.uid)}" ${saving ? 'disabled' : ''}>
                                     <option value="student" ${u.role === 'student' ? 'selected' : ''}>🎓 Student</option>
-                                    <option value="topper" ${u.role === 'topper' ? 'selected' : ''}>🏅 Topper</option>
+                                    <option value="topper" ${u.role === 'topper' ? 'selected' : ''}>🏅 Topper / Educator</option>
                                     <option value="mentor" ${u.role === 'mentor' ? 'selected' : ''}>🧭 Mentor</option>
                                   </select>
                                   <button type="button" class="btn btn-sm" data-admin-save-role="${escHtml(u.uid)}" ${saving ? 'disabled' : ''}>${saving ? '...' : '✓'}</button>
@@ -646,6 +672,189 @@ function renderAdminCrashReportsPanelHtml(ctx: FirebaseUiContext): string {
           </div>
         `
       }
+    </div>
+  `;
+}
+
+const KAGGLE_COLAB_SCRIPT = `# AbhyasOS AI Batch Generator - Kaggle / Google Colab GPU
+# Run this in a GPU runtime cell. Generates batch MCQs in the exact
+# AbhyasOS JSON/CSV schema with an open-weight LLM.
+# !pip install -q transformers accelerate torch
+import json, csv, re, torch
+from transformers import AutoModelForCausalLM, AutoTokenizer
+
+MODEL_ID = 'Qwen/Qwen2.5-7B-Instruct'  # open-weight, free GPU on Kaggle/Colab
+SUBJECT = 'Biology'
+TRACK = 'Class 12'
+COUNT = 20
+
+tok = AutoTokenizer.from_pretrained(MODEL_ID)
+model = AutoModelForCausalLM.from_pretrained(MODEL_ID, torch_dtype=torch.float16, device_map='auto')
+
+prompt = (
+    'Create ' + str(COUNT) + ' MCQs on ' + SUBJECT + ' for ' + TRACK + '. '
+    'Reply ONLY with a JSON array. Each item must have: question (string), '
+    'options (array of 4 strings), answer (0-3 index), chapter, explanation.'
+)
+messages = [{'role': 'user', 'content': prompt}]
+text = tok.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
+inputs = tok([text], return_tensors='pt').to(model.device)
+out = model.generate(**inputs, max_new_tokens=2048, temperature=0.3, do_sample=True)
+raw = tok.decode(out[0][inputs.input_ids.shape[1]:], skip_special_tokens=True)
+
+match = re.search(r'\\[.*\\]', raw, re.S)
+questions = json.loads(match.group(0)) if match else []
+for q in questions:
+    q['subject'] = SUBJECT
+    q['track'] = TRACK
+    q['class'] = '12'
+
+with open('abhyas_questions.json', 'w') as f:
+    json.dump(questions, f, ensure_ascii=False, indent=2)
+
+with open('abhyas_questions.csv', 'w', newline='') as f:
+    w = csv.writer(f)
+    w.writerow(['question', 'option_a', 'option_b', 'option_c', 'option_d', 'answer', 'subject', 'track', 'class', 'chapter', 'explanation'])
+    for q in questions:
+        w.writerow([q['question'], *q['options'], q['answer'], SUBJECT, TRACK, '12', q.get('chapter', ''), q.get('explanation', '')])
+
+print('Generated', len(questions), 'questions -> abhyas_questions.json / abhyas_questions.csv')
+# Next: copy the JSON, paste it in AbhyasOS Admin > AI Generator, Validate, Publish.`;
+
+function renderAdminQuestionsPanelHtml(ctx: FirebaseUiContext): string {
+  const importedCount = loadImportedQuestions().length;
+  return `
+    <div class="fb-modal-body">
+      <div class="fb-filter-bar">
+        <select id="selQbTrack" class="fb-input">
+          <option value="All">${escHtml(t(ctx.isEn, 'All Tracks', 'सभी ट्रैक'))}</option>
+          ${BANK_TRACKS.map((tr) => `<option value="${escHtml(tr)}">${escHtml(tr)}</option>`).join('')}
+        </select>
+        <select id="selQbSubject" class="fb-input">
+          <option value="All">${escHtml(t(ctx.isEn, 'All Subjects', 'सभी विषय'))}</option>
+          ${BANK_SUBJECTS.map((s) => `<option value="${escHtml(s)}">${escHtml(s)}</option>`).join('')}
+        </select>
+        <button type="button" class="btn btn-sm" id="btnQbSampleJson">⬇ ${escHtml(t(ctx.isEn, 'Download Sample JSON', 'सैंपल JSON'))}</button>
+        <button type="button" class="btn btn-sm" id="btnQbSampleCsv">⬇ ${escHtml(t(ctx.isEn, 'Download Sample CSV', 'सैंपल CSV'))}</button>
+        <button type="button" class="btn btn-primary btn-sm" id="btnQbExport">⬇ ${escHtml(t(ctx.isEn, 'Export Filtered Bank', 'बैंक एक्सपोर्ट'))}</button>
+      </div>
+      <div class="fb-inline-ok" style="margin:8px 0;">📚 ${escHtml(t(ctx.isEn, `Imported bank: ${importedCount} question(s) (Class 6-12, CBSE/ICSE/BSEB/Entrance). Schema: question, options[4], answer (0-3 or A-D), subject, track, class, chapter, explanation.`, 'इंपोर्टेड बैंक में प्रश्न हैं।'))}</div>
+      <textarea id="txtQbImport" class="fb-input fb-admin-module-textarea" placeholder="Paste JSON ([{...}]) or CSV here, or upload a file below..."></textarea>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px;">
+        <input type="file" id="fileQbImport" accept=".json,.csv,text/csv,application/json" class="fb-input" />
+        <button type="button" class="btn btn-sm" id="btnQbValidate">✓ ${escHtml(t(ctx.isEn, 'Validate Import', 'इंपोर्ट जाँचें'))}</button>
+        <button type="button" class="btn btn-primary btn-sm" id="btnQbPublish" disabled>🚀 ${escHtml(t(ctx.isEn, 'Publish Validated Questions', 'जाँचे प्रश्न प्रकाशित करें'))}</button>
+      </div>
+      <div id="qbImportStatus" class="fb-cell-sub" style="margin-top:8px;" role="status"></div>
+    </div>
+  `;
+}
+
+function renderAdminMegaTestPanelHtml(ctx: FirebaseUiContext): string {
+  return `
+    <div class="fb-modal-body">
+      <div class="fb-admin-module-grid">
+        <label>${escHtml(t(ctx.isEn, 'Test Title', 'टेस्ट शीर्षक'))}<input type="text" id="mtTitle" class="fb-input" placeholder="BSEB Class 12 Biology Mega Test" style="width:100%;" /></label>
+        <label>${escHtml(t(ctx.isEn, 'Exam Track', 'परीक्षा ट्रैक'))}<select id="mtTrack" class="fb-input" style="width:100%;">${BANK_TRACKS.map((tr) => `<option value="${escHtml(tr)}">${escHtml(tr)}</option>`).join('')}</select></label>
+        <label>${escHtml(t(ctx.isEn, 'Class', 'कक्षा'))}<input type="text" id="mtClass" class="fb-input" placeholder="12" style="width:100%;" /></label>
+        <label>${escHtml(t(ctx.isEn, 'Question Count', 'प्रश्न संख्या'))}<input type="number" id="mtCount" class="fb-input" value="50" min="1" max="500" style="width:100%;" /></label>
+        <label>${escHtml(t(ctx.isEn, 'Marking Scheme', 'अंक योजना'))}<select id="mtScheme" class="fb-input" style="width:100%;"><option value="+4/-1">+4 / -1 (NEET)</option><option value="+1/0">+1 / 0 (Board)</option></select></label>
+        <label>${escHtml(t(ctx.isEn, 'Attempt Cap', 'प्रयास सीमा'))}<input type="number" id="mtAttempts" class="fb-input" value="1" min="1" max="10" style="width:100%;" /></label>
+        <label>${escHtml(t(ctx.isEn, 'Duration (minutes)', 'अवधि (मिनट)'))}<input type="number" id="mtDuration" class="fb-input" value="60" min="1" style="width:100%;" /></label>
+        <label>${escHtml(t(ctx.isEn, 'Schedule Start', 'शुरू समय'))}<input type="datetime-local" id="mtStart" class="fb-input" style="width:100%;" /></label>
+        <label>${escHtml(t(ctx.isEn, 'Schedule End', 'समाप्ति समय'))}<input type="datetime-local" id="mtEnd" class="fb-input" style="width:100%;" /></label>
+      </div>
+      <div style="margin-top:10px;">
+        <div style="font-size:12px;font-weight:800;margin-bottom:6px;">${escHtml(t(ctx.isEn, 'Subjects (multi-select)', 'विषय (बहु-चयन)'))}</div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          ${BANK_SUBJECTS.map((s) => `<label style="font-size:12px;"><input type="checkbox" name="mtSubject" value="${escHtml(s)}" ${s === 'Biology' ? 'checked' : ''} /> ${escHtml(s)}</label>`).join('')}
+        </div>
+      </div>
+      <div style="display:flex;gap:16px;flex-wrap:wrap;margin-top:10px;font-size:12px;">
+        <label><input type="checkbox" id="mtProctor" /> ${escHtml(t(ctx.isEn, 'Proctoring / OMR mode', 'प्रॉक्टरिंग / OMR मोड'))}</label>
+        <label><input type="checkbox" id="mtLeaderboard" checked /> ${escHtml(t(ctx.isEn, 'Live leaderboard', 'लाइव लीडरबोर्ड'))}</label>
+      </div>
+      <div style="margin-top:10px;">
+        <button type="button" class="btn btn-primary btn-sm" id="btnMtSave">💾 ${escHtml(t(ctx.isEn, 'Save Mega Test Config', 'मेगा टेस्ट सेव करें'))}</button>
+      </div>
+      <div id="mtStatus" class="fb-cell-sub" style="margin-top:8px;" role="status"></div>
+    </div>
+  `;
+}
+
+interface BroadcastAlertRecord {
+  id: string;
+  audience: string;
+  audienceDetail: string;
+  type: string;
+  message: string;
+  deeplink: string;
+  mode: string;
+  scheduledAt: string;
+  createdAt: number;
+}
+
+function readBroadcastAlerts(): BroadcastAlertRecord[] {
+  try {
+    const raw = localStorage.getItem('abhyasos.broadcastAlerts.v1');
+    const parsed = raw ? JSON.parse(raw) : [];
+    return Array.isArray(parsed) ? (parsed as BroadcastAlertRecord[]) : [];
+  } catch {
+    return [];
+  }
+}
+
+function renderAdminAlertsPanelHtml(ctx: FirebaseUiContext): string {
+  const alerts = readBroadcastAlerts();
+  return `
+    <div class="fb-modal-body">
+      <div class="fb-admin-module-grid">
+        <label>${escHtml(t(ctx.isEn, 'Target Audience', 'लक्ष्य समूह'))}<select id="selAlertAudience" class="fb-input" style="width:100%;"><option value="All">All</option><option value="Specific Class">Specific Class</option><option value="Specific Exam Track">Specific Exam Track</option></select></label>
+        <label>${escHtml(t(ctx.isEn, 'Class (if specific)', 'कक्षा'))}<input type="text" id="inpAlertClass" class="fb-input" placeholder="12" style="width:100%;" /></label>
+        <label>${escHtml(t(ctx.isEn, 'Exam Track (if specific)', 'ट्रैक'))}<select id="selAlertTrack" class="fb-input" style="width:100%;">${BANK_TRACKS.map((tr) => `<option value="${escHtml(tr)}">${escHtml(tr)}</option>`).join('')}</select></label>
+        <label>${escHtml(t(ctx.isEn, 'Alert Type', 'अलर्ट प्रकार'))}<select id="selAlertType" class="fb-input" style="width:100%;"><option>Exam Alert</option><option>New Notes</option><option>Live Test</option><option>Maintenance</option></select></label>
+        <label>${escHtml(t(ctx.isEn, 'Deep-Link Action', 'डीप-लिंक एक्शन'))}<input type="text" id="inpAlertDeeplink" class="fb-input" placeholder="abhyasos://tests/live" style="width:100%;" /></label>
+        <label>${escHtml(t(ctx.isEn, 'Send', 'भेजें'))}<select id="selAlertMode" class="fb-input" style="width:100%;"><option value="instant">Instant</option><option value="scheduled">Scheduled</option></select></label>
+        <label>${escHtml(t(ctx.isEn, 'Scheduled At', 'शेड्यूल समय'))}<input type="datetime-local" id="inpAlertScheduleAt" class="fb-input" style="width:100%;" /></label>
+      </div>
+      <textarea id="txtAlertMessage" class="fb-input fb-admin-module-textarea" style="margin-top:10px;" placeholder="${escHtml(t(ctx.isEn, 'Alert message for students...', 'विद्यार्थियों के लिए संदेश...'))}"></textarea>
+      <div style="margin-top:8px;">
+        <button type="button" class="btn btn-primary btn-sm" id="btnAlertSend">📣 ${escHtml(t(ctx.isEn, 'Send / Schedule Alert', 'अलर्ट भेजें / शेड्यूल करें'))}</button>
+      </div>
+      <div id="alertStatus" class="fb-cell-sub" style="margin-top:8px;" role="status"></div>
+      <h4 style="margin:14px 0 6px;">${escHtml(t(ctx.isEn, 'Active Alerts', 'सक्रिय अलर्ट'))} (${alerts.length})</h4>
+      ${
+        alerts.length === 0
+          ? `<div class="fb-empty-box">${escHtml(t(ctx.isEn, 'No active alerts yet.', 'अभी कोई अलर्ट नहीं है।'))}</div>`
+          : alerts
+              .map(
+                (a, i) => `
+              <div class="fb-crash-card is-open" style="margin-bottom:8px;">
+                <div class="fb-crash-badges"><span class="fb-tag-pill">${escHtml(a.type)}</span><span class="fb-tag-pill">${escHtml(a.audience)}${a.audienceDetail ? ' · ' + escHtml(a.audienceDetail) : ''}</span><span class="fb-tag-pill">${escHtml(a.mode === 'scheduled' ? 'Scheduled ' + a.scheduledAt : 'Instant')}</span></div>
+                <p style="font-size:12.5px;margin:6px 0;">${escHtml(a.message)}</p>
+                ${a.deeplink ? `<div class="fb-cell-sub">🔗 ${escHtml(a.deeplink)}</div>` : ''}
+                <div class="fb-crash-actions"><button type="button" class="btn btn-sm settings-danger-btn" data-alert-delete="${i}">🗑️ ${escHtml(t(ctx.isEn, 'Delete', 'हटाएँ'))}</button></div>
+              </div>`
+              )
+              .join('')
+      }
+    </div>
+  `;
+}
+
+function renderAdminAiGeneratorPanelHtml(ctx: FirebaseUiContext): string {
+  return `
+    <div class="fb-modal-body">
+      <div class="fb-inline-ok" style="margin-bottom:8px;">🤖 ${escHtml(t(ctx.isEn, '1-click Kaggle/Colab GPU script: generates batch MCQs + NCERT-style notes in exact AbhyasOS JSON/CSV format with an open-weight LLM (Qwen2.5-7B-Instruct). Copy it, run it on a free GPU, then paste/upload the output below.', 'Kaggle/Colab GPU स्क्रिप्ट कॉपी करें, चलाएँ, फिर आउटपुट नीचे पेस्ट करें।'))}</div>
+      <pre id="kaggleScript" class="fb-crash-stack fb-admin-script">${escHtml(KAGGLE_COLAB_SCRIPT)}</pre>
+      <button type="button" class="btn btn-primary btn-sm" id="btnCopyKaggleScript" style="margin-top:8px;">📋 ${escHtml(t(ctx.isEn, 'Copy Kaggle / Colab Script', 'स्क्रिप्ट कॉपी करें'))}</button>
+      <textarea id="txtAiImport" class="fb-input fb-admin-module-textarea" style="margin-top:12px;" placeholder="Paste generated JSON ([{...}]) or CSV here..."></textarea>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px;">
+        <input type="file" id="fileAiImport" accept=".json,.csv,text/csv,application/json" class="fb-input" />
+        <button type="button" class="btn btn-sm" id="btnAiValidate">✓ ${escHtml(t(ctx.isEn, 'Validate Generated JSON', 'बनाया JSON जाँचें'))}</button>
+        <button type="button" class="btn btn-primary btn-sm" id="btnAiPublish" disabled>🚀 ${escHtml(t(ctx.isEn, 'Publish to Question Bank', 'प्रश्न बैंक में डालें'))}</button>
+      </div>
+      <div id="aiImportStatus" class="fb-cell-sub" style="margin-top:8px;" role="status"></div>
     </div>
   `;
 }

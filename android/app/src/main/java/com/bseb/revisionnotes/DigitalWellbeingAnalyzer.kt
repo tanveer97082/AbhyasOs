@@ -133,7 +133,12 @@ object DigitalWellbeingAnalyzer {
         val ownPackage = context.packageName
         for ((pkg, ms) in usageByPackage) {
             val category = try {
-                pm.getApplicationInfo(pkg, 0).category
+                // ApplicationInfo.category requires API 26; app minSdk is 24.
+                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                    pm.getApplicationInfo(pkg, 0).category
+                } else {
+                    ApplicationInfo.CATEGORY_UNDEFINED
+                }
             } catch (_: Exception) {
                 ApplicationInfo.CATEGORY_UNDEFINED
             }

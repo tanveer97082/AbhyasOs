@@ -85,6 +85,20 @@
         </service>
 
         <receiver
+            android:name="com.bseb.revisionnotes.AbhyasDeviceAdminReceiver"
+            android:exported="true"
+            android:description="@string/app_name"
+            android:label="@string/app_name"
+            android:permission="android.permission.BIND_DEVICE_ADMIN">
+            <meta-data
+                android:name="android.app.device_admin"
+                android:resource="@xml/device_admin_policies" />
+            <intent-filter>
+                <action android:name="android.app.action.DEVICE_ADMIN_ENABLED" />
+            </intent-filter>
+        </receiver>
+
+        <receiver
             android:name="com.bseb.revisionnotes.ExamCountdownWidgetProvider"
             android:exported="true"
             android:label="@string/widget_exam_countdown_label">

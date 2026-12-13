@@ -1642,6 +1642,9 @@ const state = {
   focusWarmupOpen: false,
   focusWarmupSelections: [] as number[],
   focusWarmupStatus: '',
+  uninstallProtectionActive: null as boolean | null,
+  uninstallDialogOpen: false,
+  uninstallStatus: '',
   countdownSubjectId: initialSettings.defaultSubjectId || 'biology',
   activeStudyDates: loadActiveStudyDates(),
   streakFreezeInfo: syncStreakFreezeShield(loadActiveStudyDates()) as StreakFreezeSyncResult,
@@ -10892,6 +10895,11 @@ function renderSettingsModalHtml(): string {
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;align-items:center;">
             <input type="text" id="inpOtpCode" class="fb-input" inputmode="numeric" maxlength="6" placeholder="######" style="width:130px;" />
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;align-items:center;width:100%;">
+              <input type="email" id="inpOtpEmail" class="fb-input" inputmode="email" placeholder="${ui('Email for OTP', 'OTP हेतु ईमेल')}" style="flex:1;min-width:180px;" />
+              <button type="button" class="btn btn-sm" id="btnSendEmailOtp">📧 ${ui('Send Email OTP', 'Email OTP भेजें')}</button>
+              <button type="button" class="btn btn-sm" id="btnVerifyEmailOtp">✓ ${ui('Verify Email', 'Email सत्यापित करें')}</button>
+            </div>
             <button type="button" class="btn btn-sm" id="btnVerifyPhoneOtp">✓ ${ui('Verify OTP', 'OTP सत्यापित करें')}</button>
           </div>
           <div id="otpVerifyStatus" style="font-size:11.5px;color:var(--muted);margin-top:6px;" role="status"></div>
@@ -11319,6 +11327,39 @@ function renderSettingsModalHtml(): string {
             <button type="button" class="btn btn-sm" id="btnSettingsPinWidget">📌 ${ui('Add Home Widget', 'होम विजेट जोड़ें')}</button>
           </div>
         </div>
+
+        <!-- Uninstall Prevention (Device Admin, Admin Approval required) -->
+        <div class="settings-card">
+          <div class="settings-card-head">
+            <h3>🔒 ${ui('Uninstall Prevention (Admin Approval Required)', 'Uninstall Prevention (Admin Approval आवश्यक)')}</h3>
+            <span class="focus-shield-pill ${state.uninstallProtectionActive ? 'is-ok' : 'is-warn'}">
+              ${state.uninstallProtectionActive === null ? ui('Checking…', 'जाँच रहे…') : state.uninstallProtectionActive ? ui('🛡️ Protected', '🛡️ सुरक्षित') : ui('Unprotected', 'असुरक्षित')}
+            </span>
+          </div>
+          <p style="font-size:11.5px;color:var(--muted);margin:4px 0 8px;">${ui('Device Admin ON hone par normal uninstall block hoga. Hatane ke liye Parent/Admin PIN ya Owner ka approval code lagega.', 'Device Admin चालू होने पर सामान्य uninstall रुकेगा। हटाने के लिए PIN या approval code लगेगा।')}</p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+            <input type="password" id="inpUninstallPin" class="fb-input" inputmode="numeric" placeholder="${ui('Admin/Parent PIN (4+ digits)', 'Admin/Parent PIN (4+ अंक)')}" style="width:200px;" />
+            <button type="button" class="btn btn-primary btn-sm" id="btnEnableUninstallProtection">🛡️ ${ui('Enable Protection', 'Protection चालू करें')}</button>
+            <button type="button" class="btn btn-sm" id="btnOpenUninstallApproval">🔑 ${ui('Request Admin Approval to Unlock', 'Unlock हेतु Admin Approval लें')}</button>
+          </div>
+          <div id="uninstallStatus" style="font-size:11.5px;color:var(--muted);margin-top:6px;" role="status">${esc(state.uninstallStatus)}</div>
+        </div>
+
+        ${state.uninstallDialogOpen ? `
+        <div class="modal-backdrop open no-print" id="uninstallApprovalBackdrop">
+          <div class="settings-modal" role="dialog" aria-modal="true" aria-label="${ui('Admin Approval Required', 'Admin Approval आवश्यक')}">
+            <div class="modal-head" style="margin-bottom:8px;">
+              <div class="modal-title">🔑 ${ui('Admin Approval Required', 'Admin Approval आवश्यक')}</div>
+              <button type="button" class="modal-close" id="btnCloseUninstallApproval" aria-label="${ui('Close', 'बंद करें')}">✕</button>
+            </div>
+            <p style="font-size:12px;color:var(--muted);">${ui('Parent/Admin PIN ya Owner ka 6-digit approval code dalo — sahi hone par hi Device Admin hatega aur app uninstall ho payega.', 'Parent/Admin PIN या Owner approval code डालें — सही होने पर ही uninstall होगा।')}</p>
+            <input type="text" id="inpUninstallApprovalCode" class="fb-input" placeholder="${ui('PIN or Approval Code', 'PIN या Approval Code')}" style="width:100%;" />
+            <div style="display:flex;gap:8px;margin-top:10px;">
+              <button type="button" class="btn btn-primary btn-sm" id="btnSubmitUninstallApproval">✓ ${ui('Verify & Remove Protection', 'सत्यापित कर Protection हटाएँ')}</button>
+            </div>
+            <div id="uninstallDialogStatus" class="fb-cell-sub" style="margin-top:8px;" role="status"></div>
+          </div>
+        </div>` : ''}
 
         <!-- 2D. Pure Firebase Personal Cloud Vault & Encrypted Backup -->
         ${renderFirebaseVaultSettingsCardHtml(buildFirebaseUiCtx())}
@@ -14270,6 +14311,11 @@ function registerNativeAiCallbacks(): void {
       // ignore malformed payload
     }
   };
+  (window as unknown as { openUninstallApprovalDialog?: () => void }).openUninstallApprovalDialog =
+    () => {
+      state.uninstallDialogOpen = true;
+      renderApp();
+    };
   win.onAasanBhashaResult = (_requestId: string, answer: string) => {
     state.floatingAiBusy = false;
     const reply = sanitizeAasanBhashaReply(String(answer || ''));
@@ -19429,6 +19475,43 @@ function bindFirebaseCloudEvents(): void {
     state.fb.adminCursorStack = [null];
     void loadAdminUsersPageAt(0);
   });
+  document.getElementById('btnGenUninstallApproval')?.addEventListener('click', async () => {
+    const out = document.getElementById('adminApprovalOut');
+    const uid =
+      (document.getElementById('inpAdminApprovalUid') as HTMLInputElement | null)?.value.trim() ||
+      '';
+    if (!out) return;
+    if (!uid) {
+      out.textContent = 'Student UID daalo pehle.';
+      return;
+    }
+    const { deriveUninstallApprovalCode } = await import('./services/uninstallProtectionService');
+    const code = await deriveUninstallApprovalCode(uid);
+    out.textContent = `🔑 Approval code for ${uid}: ${code} (aaj valid)`;
+  });
+  document.getElementById('btnSaveWaCloudConfig')?.addEventListener('click', async () => {
+    const st = document.getElementById('waCloudStatus');
+    const { setWhatsAppCloudApiConfig } = await import('./services/otpVerificationService');
+    const saved = setWhatsAppCloudApiConfig({
+      enabled:
+        (document.getElementById('chkWaCloudEnabled') as HTMLInputElement | null)?.checked ??
+        false,
+      phoneNumberId:
+        (document.getElementById('inpWaPhoneNumberId') as HTMLInputElement | null)?.value.trim() ||
+        '',
+      accessToken:
+        (document.getElementById('inpWaAccessToken') as HTMLInputElement | null)?.value.trim() ||
+        '',
+      templateName:
+        (document.getElementById('inpWaTemplateName') as HTMLInputElement | null)?.value.trim() ||
+        'abhyasos_otp',
+    });
+    if (st) {
+      st.textContent = saved.enabled
+        ? '✓ WhatsApp Cloud API ON — OTP templates ab directly fire honge (config is device par saved).'
+        : 'WhatsApp Cloud API OFF — zero-cost wa.me deep-link active hai.';
+    }
+  });
   // --- Admin Workspace panels: Questions / Mega Test / Alerts / AI Generator ---
   type QBValid = Awaited<
     ReturnType<typeof import('./services/questionBankService').validateQuestions>
@@ -21976,14 +22059,24 @@ function bindEvents(): void {
   document.getElementById('btnSendWhatsappOtp')?.addEventListener('click', async () => {
     const st = otpStatusEl();
     if (!st) return;
-    const { issueWhatsAppOtp } = await import('./services/otpVerificationService');
-    const res = await issueWhatsAppOtp(otpPhoneValue());
+    const svc = await import('./services/otpVerificationService');
+    const res = await svc.issueWhatsAppQuickVerifyToken(otpPhoneValue());
     if (!res.ok) {
       st.textContent = res.reason;
       return;
     }
+    // Future-ready: if the Admin enabled WhatsApp Cloud API, fire the
+    // template message directly; otherwise zero-cost wa.me deep-link.
+    const cfg = svc.getWhatsAppCloudApiConfig();
+    if (cfg.enabled && cfg.phoneNumberId && cfg.accessToken) {
+      const sent = await svc.deliverViaWhatsAppCloudApi(otpPhoneValue(), res.token);
+      if (sent.ok) {
+        st.textContent = `💬 WhatsApp Cloud API se token bhej diya — token ${res.token} enter karein (10 min valid).`;
+        return;
+      }
+    }
     window.open(res.deepLink, '_blank');
-    st.textContent = `💬 OTP WhatsApp par bheja gaya — code ${res.code} enter karein (10 min valid).`;
+    st.textContent = `💬 WhatsApp Quick-Verify khul gaya — token bhej kar wapas aake token ${res.token} enter karein (10 min valid).`;
   });
   document.getElementById('btnSendSmsOtp')?.addEventListener('click', async () => {
     const st = otpStatusEl();
@@ -22007,6 +22100,34 @@ function bindEvents(): void {
     const vr = await verifyOtp(otpPhoneValue(), code);
     st.textContent = vr.ok
       ? `✓ Phone verified: ${vr.phone}`
+      : describeOtpVerifyFailure(vr);
+  });
+  document.getElementById('btnSendEmailOtp')?.addEventListener('click', async () => {
+    const st = otpStatusEl();
+    if (!st) return;
+    const email =
+      (document.getElementById('inpOtpEmail') as HTMLInputElement | null)?.value || '';
+    const svc = await import('./services/otpVerificationService');
+    const res = await svc.issueEmailOtp(email);
+    if (!res.ok) {
+      st.textContent = res.reason;
+      return;
+    }
+    window.location.href = svc.buildEmailOtpLink(email, res.code);
+    st.textContent = `📧 Email OTP ready — code ${res.code} enter karein (10 min valid). Mail app khul gaya hai; chaaho to code copy karke kisi bhi mailbox se bhej sakte ho.`;
+  });
+  document.getElementById('btnVerifyEmailOtp')?.addEventListener('click', async () => {
+    const st = otpStatusEl();
+    if (!st) return;
+    const email =
+      (document.getElementById('inpOtpEmail') as HTMLInputElement | null)?.value || '';
+    const code = (document.getElementById('inpOtpCode') as HTMLInputElement | null)?.value || '';
+    const { verifyEmailOtp, describeOtpVerifyFailure } = await import(
+      './services/otpVerificationService'
+    );
+    const vr = await verifyEmailOtp(email, code);
+    st.textContent = vr.ok
+      ? `✓ Email verified: ${vr.phone}`
       : describeOtpVerifyFailure(vr);
   });
   const profNameInput = document.getElementById('inputProfileStudentName') as HTMLInputElement | null;
@@ -22812,6 +22933,87 @@ function bindEvents(): void {
     state.settings.focusShieldStrictMode = Boolean((ev.currentTarget as HTMLInputElement).checked);
     saveSettings(state.settings);
     applyFocusShieldToggle();
+  });
+  // Uninstall Prevention (native Device Admin; PIN hash encrypted on-device).
+  const uninstallBridge = () =>
+    getNativeBridge() as unknown as {
+      isUninstallProtectionActive?: () => boolean;
+      enableUninstallProtection?: (hash: string, uid?: string) => void;
+      requestAdminUninstallApproval?: (code: string) => boolean;
+    } | null;
+  if (state.uninstallProtectionActive === null) {
+    try {
+      const activeNow = uninstallBridge()?.isUninstallProtectionActive?.();
+      if (typeof activeNow === 'boolean') {
+        state.uninstallProtectionActive = activeNow;
+        renderApp();
+      }
+    } catch {
+      // browser preview — badge stays at Checking/Unprotected
+    }
+  }
+  document.getElementById('btnEnableUninstallProtection')?.addEventListener('click', async () => {
+    const st = document.getElementById('uninstallStatus');
+    const pin =
+      (document.getElementById('inpUninstallPin') as HTMLInputElement | null)?.value || '';
+    if (!/^\d{4,}$/.test(pin)) {
+      if (st) st.textContent = 'Kam se kam 4 digit ka Admin/Parent PIN dalo.';
+      return;
+    }
+    const bridge = uninstallBridge();
+    if (!bridge?.enableUninstallProtection) {
+      if (st) st.textContent = 'Native bridge unavailable (browser preview) — Android app me chalega.';
+      return;
+    }
+    const { hashAdminPin } = await import('./services/uninstallProtectionService');
+    const hash = await hashAdminPin(pin);
+    bridge.enableUninstallProtection(hash, state.fb.profile?.uid || '');
+    if (st) {
+      st.textContent = 'Android Device Admin consent screen khul raha hai — Allow karo to protection ON hoga.';
+    }
+    window.setTimeout(() => {
+      try {
+        state.uninstallProtectionActive =
+          bridge.isUninstallProtectionActive?.() ?? state.uninstallProtectionActive;
+      } catch {
+        // ignore
+      }
+      renderApp();
+    }, 2500);
+  });
+  document.getElementById('btnOpenUninstallApproval')?.addEventListener('click', () => {
+    state.uninstallDialogOpen = true;
+    renderApp();
+  });
+  document.getElementById('btnCloseUninstallApproval')?.addEventListener('click', () => {
+    state.uninstallDialogOpen = false;
+    renderApp();
+  });
+  document.getElementById('uninstallApprovalBackdrop')?.addEventListener('click', (e) => {
+    if (e.target === e.currentTarget) {
+      state.uninstallDialogOpen = false;
+      renderApp();
+    }
+  });
+  document.getElementById('btnSubmitUninstallApproval')?.addEventListener('click', () => {
+    const code =
+      (document.getElementById('inpUninstallApprovalCode') as HTMLInputElement | null)?.value ||
+      '';
+    const st = document.getElementById('uninstallDialogStatus');
+    let ok = false;
+    try {
+      ok = uninstallBridge()?.requestAdminUninstallApproval?.(code) ?? false;
+    } catch {
+      ok = false;
+    }
+    if (ok) {
+      state.uninstallProtectionActive = false;
+      state.uninstallDialogOpen = false;
+      state.uninstallStatus = '✓ Protection removed — ab app uninstall ho sakta hai.';
+      renderApp();
+    } else if (st) {
+      st.textContent = '✖ Galat PIN/approval code. Dobara try karo.';
+    }
   });
   document.getElementById('inputFocusShieldPin')?.addEventListener('input', (ev) => {
     const raw = (ev.currentTarget as HTMLInputElement).value.replace(/\D/g, '').slice(0, 8);

@@ -628,6 +628,10 @@ class MainActivity : AppCompatActivity() {
             "if (typeof window.onNativeExamEnvStatus === 'function') window.onNativeExamEnvStatus(${JSONObject.quote(envJson)});"
         )
         dispatchNativeBridgeEvent("PROTECTION_STATE_CHANGED", envJson)
+        if (intent.getBooleanExtra("abhyasos_open_uninstall_approval", false)) {
+            intent.removeExtra("abhyasos_open_uninstall_approval")
+            broadcastJsEvent("if (typeof window.openUninstallApprovalDialog === 'function') window.openUninstallApprovalDialog();")
+        }
         val savedMedium = AppPreferences.getStudyMedium(this)
         val savedLangSubject = AppPreferences.getActiveLanguageSubject(this)
         val savedHandwritten = AppPreferences.isHandwrittenFontEnabled(this)
@@ -1165,6 +1169,130 @@ class MainActivity : AppCompatActivity() {
         @JavascriptInterface
         fun explainInAasanBhasha(inputText: String?, mediumCode: String?, requestId: String?) =
             bridgeExplainInAasanBhasha(inputText, mediumCode, requestId)
+
+        private fun uninstallGuardPrefs(): android.content.SharedPreferences {
+            val masterKey = androidx.security.crypto.MasterKey.Builder(this@MainActivity)
+                .setKeyScheme(androidx.security.crypto.MasterKey.KeyScheme.AES256_GCM)
+                .build()
+            return androidx.security.crypto.EncryptedSharedPreferences.create(
+                this@MainActivity,
+                "abhyasos_uninstall_guard",
+                masterKey,
+                androidx.security.crypto.EncryptedSharedPreferences.PrefKeyEncryptionScheme.AES256_SIV,
+                androidx.security.crypto.EncryptedSharedPreferences.PrefValueEncryptionScheme.AES256_GCM
+            )
+        }
+
+        private fun uninstallSha256Hex(text: String): String {
+            val digest = java.security.MessageDigest.getInstance("SHA-256")
+                .digest(text.toByteArray(Charsets.UTF_8))
+            return digest.joinToString("") { "%02x".format(it) }
+        }
+
+        private fun uninstallApprovalCodeFor(uid: String, date: java.util.Date): String {
+            val fmt = java.text.SimpleDateFormat("yyyy-MM-dd", java.util.Locale.US)
+            fmt.timeZone = java.util.TimeZone.getTimeZone("UTC")
+            val hex = uninstallSha256Hex("abhyasos-deviceadmin-v1:" + uid.trim() + ":" + fmt.format(date))
+            val numeric = hex.substring(0, 8).toLong(16) % 1_000_000L
+            return String.format(java.util.Locale.US, "%06d", numeric)
+        }
+
+        private fun uninstallAdminComponent() =
+            android.content.ComponentName(this@MainActivity, AbhyasDeviceAdminReceiver::class.java)
+
+        private fun uninstallDevicePolicyManager() =
+            getSystemService(android.content.Context.DEVICE_POLICY_SERVICE)
+                as android.app.admin.DevicePolicyManager
+
+        @JavascriptInterface
+        fun isUninstallProtectionActive(): Boolean {
+            return try {
+                uninstallDevicePolicyManager().isAdminActive(uninstallAdminComponent())
+            } catch (_: Exception) {
+                false
+            }
+        }
+
+        @JavascriptInterface
+        fun enableUninstallProtection(adminPinHash: String) {
+            enableUninstallProtection(adminPinHash, "")
+        }
+
+        @JavascriptInterface
+        fun enableUninstallProtection(adminPinHash: String, approvalUid: String) {
+            try {
+                uninstallGuardPrefs().edit()
+                    .putString("admin_pin_hash", adminPinHash)
+                    .putString("approval_uid", approvalUid)
+                    .apply()
+            } catch (_: Exception) {
+                // Encrypted storage unavailable — still launch the admin consent flow.
+            }
+            runOnUiThread {
+                if (!isTrustedBridgeWebView(hostWebView)) return@runOnUiThread
+                val intent = android.content.Intent(
+                    android.app.admin.DevicePolicyManager.ACTION_ADD_DEVICE_ADMIN
+                )
+                intent.putExtra(
+                    android.app.admin.DevicePolicyManager.EXTRA_DEVICE_ADMIN,
+                    uninstallAdminComponent()
+                )
+                intent.putExtra(
+                    android.app.admin.DevicePolicyManager.EXTRA_ADD_EXPLANATION,
+                    "AbhyasOS uninstall protection: app uninstall karne ke liye " +
+                        "Admin/Parent Approval PIN ya Owner approval code lagega."
+                )
+                try {
+                    startActivity(intent)
+                } catch (_: Exception) {
+                    // Consent screen unavailable on this device build.
+                }
+            }
+        }
+
+        @JavascriptInterface
+        fun requestAdminUninstallApproval(enteredPinOrToken: String): Boolean {
+            val dpm = uninstallDevicePolicyManager()
+            val component = uninstallAdminComponent()
+            val active = try {
+                dpm.isAdminActive(component)
+            } catch (_: Exception) {
+                false
+            }
+            if (!active) return true
+            val entered = enteredPinOrToken.trim()
+            if (entered.isEmpty()) return false
+
+            val prefs = try {
+                uninstallGuardPrefs()
+            } catch (_: Exception) {
+                return false
+            }
+            val storedHash = prefs.getString("admin_pin_hash", "") ?: ""
+            val enteredHash = uninstallSha256Hex("pin:abhyasos-deviceadmin-v1:" + entered)
+            val pinOk = storedHash.isNotBlank() && java.security.MessageDigest.isEqual(
+                storedHash.toByteArray(Charsets.UTF_8),
+                enteredHash.toByteArray(Charsets.UTF_8)
+            )
+
+            var codeOk = false
+            val uid = prefs.getString("approval_uid", "") ?: ""
+            if (uid.isNotBlank()) {
+                val now = System.currentTimeMillis()
+                for (dayOffset in listOf(0L, -86_400_000L)) {
+                    if (entered == uninstallApprovalCodeFor(uid, java.util.Date(now + dayOffset))) {
+                        codeOk = true
+                    }
+                }
+            }
+            if (!pinOk && !codeOk) return false
+            return try {
+                dpm.removeActiveAdmin(component)
+                true
+            } catch (_: Exception) {
+                false
+            }
+        }
 
         @JavascriptInterface
         fun getDigitalWellbeingReport(): String {

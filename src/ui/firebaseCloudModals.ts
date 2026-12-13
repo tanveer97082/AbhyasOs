@@ -7,6 +7,7 @@ import {
   BANK_TRACKS,
   loadImportedQuestions,
 } from '../services/questionBankService';
+import { getWhatsAppCloudApiConfig } from '../services/otpVerificationService';
 import { renderAbhyasOsLogoHtml } from './abhyasBrand';
 import {
   roleBadgeMeta,
@@ -396,6 +397,7 @@ export function renderAdminDashboardModalHtml(ctx: FirebaseUiContext): string {
   if (!p || p.role !== 'admin') return '';
 
   const openCrashCount = ctx.adminCrashReports.filter((r) => r.status === 'open').length;
+  const waCfg = getWhatsAppCloudApiConfig();
 
   const activePreviewRole = ctx.viewAsRole || 'admin';
   const viewAsRoles: UserRole[] = ['admin', 'mentor', 'topper', 'student', 'tester'];
@@ -427,6 +429,23 @@ export function renderAdminDashboardModalHtml(ctx: FirebaseUiContext): string {
               })
               .join('')}
           </div>
+        </div>
+
+        <div class="fb-filter-bar" style="align-items:center;">
+          <strong style="font-size:12px;">🔑 ${escHtml(t(ctx.isEn, 'Generate Uninstall Approval Code', 'Uninstall Approval Code बनाएँ'))}</strong>
+          <input type="text" id="inpAdminApprovalUid" class="fb-input" placeholder="${escHtml(t(ctx.isEn, 'Student UID', 'Student UID'))}" />
+          <button type="button" class="btn btn-sm" id="btnGenUninstallApproval">${escHtml(t(ctx.isEn, 'Generate', 'बनाएँ'))}</button>
+          <span id="adminApprovalOut" class="fb-cell-sub" role="status"></span>
+        </div>
+
+        <div class="fb-filter-bar" style="align-items:center;">
+          <strong style="font-size:12px;">⚙️ ${escHtml(t(ctx.isEn, 'WhatsApp Cloud API (future)', 'WhatsApp Cloud API (भविष्य)'))}</strong>
+          <label style="font-size:11.5px;"><input type="checkbox" id="chkWaCloudEnabled" ${waCfg.enabled ? 'checked' : ''} /> ${escHtml(t(ctx.isEn, 'Enabled', 'चालू'))}</label>
+          <input type="text" id="inpWaPhoneNumberId" class="fb-input" placeholder="Phone Number ID" value="${escHtml(waCfg.phoneNumberId)}" />
+          <input type="password" id="inpWaAccessToken" class="fb-input" placeholder="Access Token" value="${escHtml(waCfg.accessToken)}" autocomplete="off" />
+          <input type="text" id="inpWaTemplateName" class="fb-input" placeholder="Template (abhyasos_otp)" value="${escHtml(waCfg.templateName)}" />
+          <button type="button" class="btn btn-sm" id="btnSaveWaCloudConfig">${escHtml(t(ctx.isEn, 'Save', 'सहेजें'))}</button>
+          <span id="waCloudStatus" class="fb-cell-sub" role="status">${waCfg.enabled ? '✓ ON' : escHtml(t(ctx.isEn, 'OFF — zero-cost wa.me active', 'OFF — wa.me active'))}</span>
         </div>
 
         ${

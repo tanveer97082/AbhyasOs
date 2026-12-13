@@ -1,10 +1,15 @@
 package com.bseb.revisionnotes
 
 import android.annotation.SuppressLint
+import android.app.Notification
+import android.app.NotificationChannel
+import android.app.NotificationManager
+import android.app.PendingIntent
 import android.app.Service
 import android.content.ClipboardManager
 import android.content.Context
 import android.content.Intent
+import android.content.pm.ServiceInfo
 import android.graphics.Color
 import android.graphics.PixelFormat
 import android.graphics.Typeface
@@ -24,6 +29,8 @@ import android.widget.LinearLayout
 import android.widget.ScrollView
 import android.widget.TextView
 import android.widget.Toast
+import androidx.core.app.NotificationCompat
+import androidx.core.content.ContextCompat
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -72,11 +79,56 @@ class FloatingAiTutorService : Service() {
         windowManager = getSystemService(Context.WINDOW_SERVICE) as? WindowManager
     }
 
+    /**
+     * Promote to a real foreground service. Without this the bubble service is
+     * a plain background service: Android 12+ blocks background startService
+     * and the system kills the overlay without warning (bubble "disappears").
+     * Must run promptly on every startForegroundService() call.
+     */
+    private fun promoteToForeground() {
+        val channelId = "floating_ai_tutor"
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+            val channel = NotificationChannel(
+                channelId,
+                "Floating AI Tutor",
+                NotificationManager.IMPORTANCE_LOW
+            ).apply {
+                description = "Keeps the floating tutor bubble alive while you study"
+            }
+            (getSystemService(Context.NOTIFICATION_SERVICE) as? NotificationManager)
+                ?.createNotificationChannel(channel)
+        }
+        val openIntent = PendingIntent.getActivity(
+            this,
+            0,
+            Intent(this, MainActivity::class.java),
+            PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
+        )
+        val notification: Notification = NotificationCompat.Builder(this, channelId)
+            .setSmallIcon(android.R.drawable.ic_dialog_info)
+            .setContentTitle("Aasan Bhasha Tutor chal raha hai")
+            .setContentText("Floating explainer is running. Tap to open AbhyasOs.")
+            .setContentIntent(openIntent)
+            .setOngoing(true)
+            .build()
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
+            startForeground(
+                NOTIFICATION_ID,
+                notification,
+                ServiceInfo.FOREGROUND_SERVICE_TYPE_SPECIAL_USE
+            )
+        } else {
+            startForeground(NOTIFICATION_ID, notification)
+        }
+    }
+
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
         if (intent?.action == ACTION_STOP) {
             stopSelf()
             return START_NOT_STICKY
         }
+
+        promoteToForeground()
 
         if (!Settings.canDrawOverlays(this)) {
             stopSelf()
@@ -811,6 +863,7 @@ class FloatingAiTutorService : Service() {
 
     companion object {
         private const val TAG = "FloatingAiTutorService"
+        private const val NOTIFICATION_ID = 4211
         const val ACTION_START = "com.bseb.revisionnotes.action.FLOATING_AI_START"
         const val ACTION_STOP = "com.bseb.revisionnotes.action.FLOATING_AI_STOP"
         const val ACTION_OPEN_WITH_TEXT = "com.bseb.revisionnotes.action.FLOATING_AI_OPEN_TEXT"
@@ -827,17 +880,15 @@ class FloatingAiTutorService : Service() {
                 action = if (initialText.isNotBlank()) ACTION_OPEN_WITH_TEXT else ACTION_START
                 if (initialText.isNotBlank()) putExtra(EXTRA_TEXT, initialText)
             }
-            runCatching { context.startService(intent) }
+            runCatching { ContextCompat.startForegroundService(context, intent) }
                 .onFailure { Log.w(TAG, "Could not start FloatingAiTutorService", it) }
         }
 
         fun stop(context: Context) {
             if (!isRunning) return
-            val intent = Intent(context, FloatingAiTutorService::class.java).apply {
-                action = ACTION_STOP
-            }
-            runCatching { context.startService(intent) }
-                .onFailure { Log.w(TAG, "Could not stop FloatingAiTutorService", it) }
+            runCatching {
+                context.stopService(Intent(context, FloatingAiTutorService::class.java))
+            }.onFailure { Log.w(TAG, "Could not stop FloatingAiTutorService", it) }
         }
 
         fun pushOcrText(context: Context, recognizedText: String) {
@@ -846,7 +897,7 @@ class FloatingAiTutorService : Service() {
                 action = ACTION_PUSH_OCR_TEXT
                 putExtra(EXTRA_TEXT, recognizedText)
             }
-            runCatching { context.startService(intent) }
+            runCatching { ContextCompat.startForegroundService(context, intent) }
                 .onFailure { Log.w(TAG, "Could not push OCR text to FloatingAiTutorService", it) }
         }
 
@@ -855,7 +906,7 @@ class FloatingAiTutorService : Service() {
             val intent = Intent(context, FloatingAiTutorService::class.java).apply {
                 action = ACTION_REFRESH_THEME
             }
-            runCatching { context.startService(intent) }
+            runCatching { ContextCompat.startForegroundService(context, intent) }
                 .onFailure { Log.w(TAG, "Could not refresh FloatingAiTutorService theme", it) }
         }
     }

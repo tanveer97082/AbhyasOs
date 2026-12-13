@@ -69,7 +69,12 @@
 
         <service
             android:name="com.bseb.revisionnotes.FloatingAiTutorService"
-            android:exported="false" />
+            android:foregroundServiceType="specialUse"
+            android:exported="false">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Floating AI tutor overlay that explains on-screen study content at the user request" />
+        </service>
 
         <service
             android:name="com.bseb.revisionnotes.ReelBlockerAccessibilityService"

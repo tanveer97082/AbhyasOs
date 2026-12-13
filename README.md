@@ -18,6 +18,8 @@
 
 Full-size 1080×1920 store PNGs live in [`docs/store-screenshots/`](docs/store-screenshots/). You can regenerate or re-download them anytime from the standalone [Store Screenshot Generator](public/store_screenshots.html) — open the page and use **Download PNG (1080×1920)** under each card, or **Download All 5 Screenshots**.
 
+**Privacy Policy:** [public/privacy-policy.html](public/privacy-policy.html) · Developer contact: admin.abhyasos@gmail.com
+
 
 ## Subjects
 

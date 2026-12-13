@@ -91,6 +91,66 @@ function verifyCoreAssets() {
   }
 }
 
+// Portal <-> Vite SPA parity guard.
+// The Android WebView loads android/app/src/main/assets/exam_portal.html +
+// portal/exam_portal.js, NOT dist/index.html (built from src/main.ts). Recent
+// fixes once landed only in src/ and never reached the APK because nothing
+// failed when the portal drifted. These markers pin the agreed feature set
+// in BOTH implementations; --check (CI) fails loudly if either side regresses.
+function verifyPortalParity() {
+  const portalJsPath = path.join(ASSETS_DIR, 'portal', 'exam_portal.js');
+  const portalCssPath = path.join(ASSETS_DIR, 'portal', 'exam_portal.css');
+  const portalJs = fs.readFileSync(portalJsPath, 'utf8');
+  const portalCss = fs.readFileSync(portalCssPath, 'utf8');
+  const srcMain = fs.readFileSync(path.join(ROOT, 'src', 'main.ts'), 'utf8');
+  const styleFiles = fs.readdirSync(path.join(ROOT, 'src', 'styles'))
+    .filter((f) => f.endsWith('.css'))
+    .map((f) => fs.readFileSync(path.join(ROOT, 'src', 'styles', f), 'utf8'))
+    .join('\n');
+
+  const requireIn = (label, text, needle) => {
+    if (!text.includes(needle)) {
+      fail(`Parity: ${label} is missing "${needle}". Port the fix into both src/ and portal/ (see verifyPortalParity).`);
+    }
+  };
+  const forbidIn = (label, text, needle) => {
+    if (text.includes(needle)) {
+      fail(`Parity: ${label} still contains removed "${needle}". Port the fix into both src/ and portal/ (see verifyPortalParity).`);
+    }
+  };
+
+  // 1. Full-screen isolated auth: Forgot Password + gate, no hardcoded name.
+  requireIn('portal/exam_portal.js', portalJs, 'Forgot Password');
+  requireIn('portal/exam_portal.js', portalJs, 'btnPortalAuthForgot');
+  requireIn('portal/exam_portal.js', portalJs, 'isPortalAuthGateRequired');
+  requireIn('src/main.ts', srcMain, 'Forgot Password');
+  requireIn('src/main.ts', srcMain, 'renderAuthGateHtml');
+  forbidIn('portal/exam_portal.js', portalJs, 'Tanveer');
+  forbidIn('src/main.ts', srcMain, 'Tanveer');
+
+  // 2. Setup wizard: 3 steps, no avatar picker, no theme picker, no AI download.
+  requireIn('portal/exam_portal.js', portalJs, 'const totalSteps = 3');
+  requireIn('src/main.ts', srcMain, 'const totalSteps = 3');
+  forbidIn('portal/exam_portal.js', portalJs, 'data-p-ob-avatar');
+  forbidIn('portal/exam_portal.js', portalJs, 'data-p-ob-theme');
+  forbidIn('portal/exam_portal.js', portalJs, 'data-p-ob-ai-tier');
+  forbidIn('portal/exam_portal.js', portalJs, 'btnPortalObAiStart');
+
+  // 3. Role front-pages, and no profile card on Home.
+  requireIn('portal/exam_portal.js', portalJs, 'renderPortalRoleFrontPageHtml');
+  requireIn('src/main.ts', srcMain, 'renderRoleFrontPageHtml');
+  forbidIn('portal/exam_portal.js', portalJs, 'renderPortalGoogleAuthCardHtml');
+
+  // 4. Native Android Focus Panel launch button (no custom Reels/Shorts shield UI in portal).
+  requireIn('portal/exam_portal.js', portalJs, 'btnPortalOpenPhoneFocusPanel');
+  requireIn('portal/exam_portal.js', portalJs, 'openPhoneFocusSettings');
+  requireIn('src/main.ts', srcMain, 'btnOpenPhoneFocusPanelMain');
+
+  // 5. Diagram-safe luminance PDF night mode.
+  requireIn('portal/exam_portal.css', portalCss, 'hue-rotate(180deg)');
+  requireIn('src/styles/*.css', styleFiles, 'hue-rotate(180deg)');
+}
+
 function syncOrCheckPublicNotes() {
   const androidFiles = walkFiles(ANDROID_NOTES_DIR);
   const androidSet = new Set(androidFiles);
@@ -255,6 +315,7 @@ function syncOrCheckOtaManifest() {
 }
 
 verifyCoreAssets();
+verifyPortalParity();
 const syncStats = syncOrCheckPublicNotes();
 const manifestStats = syncOrCheckOtaManifest();
 

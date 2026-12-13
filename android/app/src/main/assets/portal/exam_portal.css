@@ -3953,3 +3953,9 @@ html[data-theme="amoled"] .sb-live-btn, html[data-theme="midnight"] .sb-live-btn
 .omr-portal-circle.filled { background:#0f172a; border-color:#0f172a; color:#ffffff; }
 .cbt-exam-shell[data-exam-theme="dark"] .omr-portal-circle { background:#0f172a; border-color:#94a3b8; color:#f8fafc; }
 .cbt-exam-shell[data-exam-theme="dark"] .omr-portal-circle.filled { background:#38bdf8; border-color:#38bdf8; color:#020617; }
+
+/* Diagram-safe luminance PDF night mode (parity with src/styles/08): invert
+   luminance then rotate hue back so diagram colours stay true. The native
+   Android PDF reader applies the equivalent HSL inversion at render time. */
+.inapp-pdf-page-img.is-inverted,
+.inapp-pdf-iframe.is-inverted { filter: invert(0.94) hue-rotate(180deg) contrast(1.06); }

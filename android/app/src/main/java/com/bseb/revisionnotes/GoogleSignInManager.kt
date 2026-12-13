@@ -157,6 +157,39 @@ object GoogleSignInManager {
         password: String
     ): Result<GoogleUser> = emailPasswordAuth(context, signUp = true, email, password)
 
+    suspend fun sendPasswordResetEmail(context: Context, email: String): Result<Unit> {
+        val cleanEmail = email.trim().lowercase()
+        if (!cleanEmail.contains("@") || !cleanEmail.contains(".")) {
+            return Result.failure(IllegalStateException("Please enter a valid email address."))
+        }
+        if (!isConfigured()) {
+            return Result.failure(
+                IllegalStateException("Email sign-in is not configured in this build.")
+            )
+        }
+        return try {
+            if (isSdkReady()) {
+                FirebaseAuth.getInstance().sendPasswordResetEmail(cleanEmail).await()
+            } else {
+                withContext(Dispatchers.IO) {
+                    val endpoint =
+                        "https://identitytoolkit.googleapis.com/v1/accounts:sendOauthResetEmail?key=${BuildConfig.FIREBASE_API_KEY}"
+                    val body = JSONObject().apply {
+                        put("requestType", "PASSWORD_RESET")
+                        put("email", cleanEmail)
+                    }.toString()
+                    postJson(endpoint, body)
+                }
+            }
+            Result.success(Unit)
+        } catch (ex: CancellationException) {
+            throw ex
+        } catch (ex: Exception) {
+            Log.e(TAG, "Password reset email failed", ex)
+            Result.failure(IllegalStateException(friendlyAuthError(ex)))
+        }
+    }
+
     private suspend fun emailPasswordAuth(
         context: Context,
         signUp: Boolean,

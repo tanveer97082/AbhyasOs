@@ -1,8 +1,8 @@
 {
   "appName": "AbhyasOS",
   "tagline": "Science & Entrance Operating System",
-  "bundleVersion": "2026.12.07-85",
-  "generatedAt": "2026-12-13T11:01:45Z",
+  "bundleVersion": "2026.12.07-86",
+  "generatedAt": "2026-12-13T11:21:07Z",
   "repo": "tanveer97082/Bihar-board-notes-pro",
   "branch": "main",
   "fileCount": 101,
@@ -40,8 +40,8 @@
     {
       "path": "exam_portal.html",
       "sourcePath": "android/app/src/main/assets/exam_portal.html",
-      "sha256": "f79d4a50f4fb8e620edddce1320370dd4edb33a5079beada4f33a65e9be90308",
-      "size": 1197
+      "sha256": "fd036cb507235be47d24e1c65155986f17edcb08f1f0c3f49988d3cedea5577f",
+      "size": 1375
     },
     {
       "path": "notes_data/biology/ch01.json",
@@ -634,14 +634,14 @@
     {
       "path": "portal/exam_portal.css",
       "sourcePath": "android/app/src/main/assets/portal/exam_portal.css",
-      "sha256": "c25002ff50a9d1544609df52c32fd3c0eacf0a59027f8068144b424bdf253592",
-      "size": 224600
+      "sha256": "1c3ec284cbd431c45e4aac6e5dd2bbe91c67fbeb18fda600c0a23214a6ef1847",
+      "size": 224954
     },
     {
       "path": "portal/exam_portal.js",
       "sourcePath": "android/app/src/main/assets/portal/exam_portal.js",
-      "sha256": "45dcd8ce8ed518fc7980d645ffec0dc158d3f00241abf5896ea93e2d984599f3",
-      "size": 976372
+      "sha256": "9ac928f73b16dbeb504dafb116bd9b5b4de0f9812629a205ca7cadc69aafe989",
+      "size": 969873
     }
   ]
 }

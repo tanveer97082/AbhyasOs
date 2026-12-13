@@ -480,6 +480,24 @@ internal fun MainActivity.bridgeRequestEmailLinkSignIn(email: String?) {
     }
 }
 
+internal fun MainActivity.bridgeSendPasswordResetEmail(email: String?) {
+    val host = this
+    lifecycleScope.launch {
+        val result = GoogleSignInManager.sendPasswordResetEmail(host, email.orEmpty())
+        if (!host.isFinishing && !host.isDestroyed) {
+            val ok = result.isSuccess
+            val msg = if (ok) {
+                "Password reset email bhej diya — apna inbox check karo."
+            } else {
+                result.exceptionOrNull()?.message ?: "Password reset email nahi bhej paya. Dobara try karo."
+            }
+            host.broadcastJsEvent(
+                "if (window.onNativePasswordResetResult) window.onNativePasswordResetResult($ok, ${JSONObject.quote(msg)});"
+            )
+        }
+    }
+}
+
 internal fun MainActivity.bridgeLinkEmailPassword(email: String?, password: String?) {
     val host = this
     lifecycleScope.launch {

@@ -3057,6 +3057,42 @@
       }
     } catch (e) {}
   }
+  // Full-screen isolated auth gate (mirrors src/main.ts renderAuthGateHtml):
+  // when the native build has Firebase auth configured and nobody is signed
+  // in, the dashboard is covered by the auth sheet with no close affordance.
+  // Unconfigured builds (configured !== true) never gate, so offline/browser
+  // use stays open exactly as before.
+  function isPortalAuthGateRequired() {
+    if (MODE !== 'dashboard') return false;
+    refreshPortalGoogleAuthSync();
+    const a = portalGoogleAuth || {};
+    return a.configured === true && !a.signedIn;
+  }
+  function renderPortalRoleFrontPageHtml() {
+    refreshPortalGoogleAuthSync();
+    const a = portalGoogleAuth || {};
+    if (!a.signedIn) return '';
+    const role = a.isAdmin ? 'admin' : String(a.role || 'student');
+    if (role === 'student' || role === 'topper') return '';
+    const titles = {
+      admin: '🛡️ Admin Command Dashboard',
+      owner: '👑 Owner Dashboard',
+      tutor: '👨‍🏫 Tutor Dashboard',
+      mentor: '🧭 Mentor Dashboard',
+      tester: '🧪 QA Tester Dashboard'
+    };
+    const title = titles[role] || (role.indexOf('custom:') === 0 ? '🧩 Custom Role Dashboard' : '📊 Role Dashboard');
+    const name = a.displayName || a.email || t('Student', 'छात्र');
+    return `<section class="countdown-card" style="margin-bottom:10px;">
+      <div class="countdown-head">
+        <div style="min-width:0;">
+          <div class="countdown-kicker">${esc(title)}</div>
+          <div class="countdown-sub">${esc(name)} · ${esc(role)}</div>
+        </div>
+        ${a.isAdmin ? `<button type="button" class="btn btn-primary btn-sm" id="btnPortalOpenAdmin">👑 ${t('Admin Panel', 'एडमिन पैनल')}</button>` : ''}
+      </div>
+    </section>`;
+  }
   let portalAdminModalOpen = false;
   let portalAdminTab = 'users';
   let portalAdminLoading = false;
@@ -3243,6 +3279,17 @@
     } else if (portalGoogleAuth && portalGoogleAuth.error) {
       portalAuthError = String(portalGoogleAuth.error);
       portalAuthNotice = '';
+    }
+    if (MODE === 'dashboard') renderDashboard();
+  };
+  window.onNativePasswordResetResult = function (ok, message) {
+    portalAuthBusy = false;
+    if (ok) {
+      portalAuthError = '';
+      portalAuthNotice = String(message || t('Password reset email bhej diya — apna inbox check karo.', 'पासवर्ड रीसेट ईमेल भेज दिया — इनबॉक्स चेक करो।'));
+    } else {
+      portalAuthNotice = '';
+      portalAuthError = String(message || t('Password reset email nahi bhej paya. Dobara try karo.', 'पासवर्ड रीसेट ईमेल नहीं भेज पाया। दोबारा कोशिश करो।'));
     }
     if (MODE === 'dashboard') renderDashboard();
   };
@@ -3551,6 +3598,7 @@
         ${portalAuthError ? `<div style="margin-top:12px;padding:9px 11px;border-radius:10px;background:rgba(220,38,38,0.10);border:1px solid rgba(220,38,38,0.35);color:#dc2626;font-size:12px;font-weight:700;">${esc(portalAuthError)}</div>` : ''}
         <button type="button" class="btn btn-primary" id="btnPortalAuthSubmit" style="width:100%;margin-top:14px;" ${busy ? 'disabled' : ''}>${busy ? t('Please wait…', 'रुकें…') : isSignup ? t('Create Account', 'खाता बनाएं') : t('Sign In with Email', 'ईमेल से साइन इन करें')}</button>
         <button type="button" class="btn btn-sm" id="btnPortalAuthToggleMode" style="width:100%;margin-top:8px;">${isSignup ? t('Already have an account? Sign in', 'खाता है? साइन इन करें') : t('New here? Create account', 'नए हैं? खाता बनाएं')}</button>
+        <button type="button" class="btn btn-sm" id="btnPortalAuthForgot" style="width:100%;margin-top:8px;" ${busy ? 'disabled' : ''}>🔑 ${t('Forgot Password?', 'पासवर्ड भूल गए?')}</button>
         ${portalAuthNotice ? `<div style="margin-top:12px;padding:9px 11px;border-radius:10px;background:rgba(22,163,74,0.12);border:1px solid rgba(22,163,74,0.40);color:#16a34a;font-size:12px;font-weight:700;">${esc(portalAuthNotice)}</div>` : ''}
         <div style="text-align:center;font-size:11px;color:var(--muted);margin:14px 0 10px;">— ${t('or mobile OTP', 'या मोबाइल OTP')} —</div>
         <label style="${labelStyle}">${t('Mobile number', 'मोबाइल नंबर')}</label>
@@ -3571,7 +3619,7 @@
         <div class="onboarding-modal" style="max-width:420px;width:100%;">
           <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px;">
             <div style="font-weight:900;font-size:15.5px;color:var(--ink);">🔐 ${t('Account', 'खाता')}</div>
-            <button type="button" class="btn btn-sm" id="btnClosePortalAuth">✕</button>
+            ${isPortalAuthGateRequired() ? '' : '<button type="button" class="btn btn-sm" id="btnClosePortalAuth">✕</button>'}
           </div>
           ${body}
         </div>
@@ -3579,35 +3627,6 @@
     `;
   }
 
-  function renderPortalGoogleAuthCardHtml() {
-    refreshPortalGoogleAuthSync();
-    const a = portalGoogleAuth || {};
-    const wrap = 'display:flex;align-items:center;gap:12px;padding:12px 14px;border:1px solid var(--border);border-radius:14px;background:var(--bg);margin-bottom:10px;';
-    if (a.signedIn) {
-      const name = a.displayName || a.email || t('Student', 'छात्र');
-      const initial = (name.trim().charAt(0) || 'S').toUpperCase();
-      const adminPill = a.isAdmin ? `<span style="display:inline-block;margin-left:7px;padding:2px 9px;border-radius:999px;background:#FEF3C7;border:1px solid #FCD34D;color:#92400E;font-size:10px;font-weight:900;vertical-align:middle;">👑 ${t('ADMIN', 'एडमिन')}</span>` : '';
-      return `<section style="${wrap}">
-        <div style="width:40px;height:40px;flex-shrink:0;border-radius:50%;background:#2563EB;color:#fff;display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:900;">${esc(initial)}</div>
-        <div style="flex:1;min-width:0;">
-          <div style="font-weight:800;font-size:13.5px;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${esc(name)}${adminPill}</div>
-          <div style="font-size:11.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${esc(a.email || a.phoneNumber || '')}${a.email && a.phoneNumber ? ` · 📱 ${esc(String(a.phoneNumber))}` : ''}</div>
-        </div>
-        <div style="display:flex;gap:6px;flex-shrink:0;">
-          ${a.isAdmin ? `<button type="button" class="btn btn-primary btn-sm" id="btnPortalOpenAdmin">👑 ${t('Admin', 'एडमिन')}</button>` : ''}
-          <button type="button" class="btn btn-sm" id="btnPortalOpenAuth">${t('Account', 'खाता')}</button>
-        </div>
-      </section>`;
-    }
-    return `<section style="${wrap}">
-      <div style="width:40px;height:40px;flex-shrink:0;border-radius:50%;background:#2563EB;color:#fff;display:flex;align-items:center;justify-content:center;font-size:17px;font-weight:900;">G</div>
-      <div style="flex:1;min-width:0;">
-        <div style="font-weight:800;font-size:13.5px;color:var(--ink);">${t('Sign in to sync your study', 'अपनी पढ़ाई सिंक करने के लिए साइन इन करें')}</div>
-        <div style="font-size:11.5px;color:var(--muted);">${t('Google or email — your progress stays safe across devices.', 'Google या ईमेल — आपकी प्रगति सभी डिवाइसों पर सुरक्षित।')}</div>
-      </div>
-      <button type="button" class="btn btn-primary btn-sm" id="btnPortalOpenAuth">${t('Sign In', 'साइन इन')}</button>
-    </section>`;
-  }
 
   function getAdminQuestionsList(subId, unitId, chId, topicFilter) {
     const summary = loadSubjectsIndex().find(function (s) { return s.id === subId; }) || {};
@@ -3892,7 +3911,7 @@
     const bc = portalCommunityState.broadcastNotice;
     const ev = portalCommunityState.activeLiveEvent;
     const mods = Array.isArray(portalCommunityState.modularTests) ? portalCommunityState.modularTests : [];
-    let out = renderPortalGoogleAuthCardHtml();
+    let out = '';
     if (bc && bc.is_active && (bc.title || bc.message)) {
       out += `<section class="community-broadcast-banner"><div style="font-size:18px;">📢</div><div style="flex:1;min-width:0;"><div style="font-weight:900;font-size:12.6px;">${esc(bc.title || 'Notice')}</div>${bc.message ? `<div style="font-size:11.4px;color:var(--muted);margin-top:2px;">${esc(bc.message)}</div>` : ''}</div></section>`;
     }
@@ -4200,6 +4219,13 @@
     };
     const btnPortalOpenAdmin = document.getElementById('btnPortalOpenAdmin');
     if (btnPortalOpenAdmin) btnPortalOpenAdmin.onclick = openPortalAdminPanel;
+    const btnPortalOpenPhoneFocusPanel = document.getElementById('btnPortalOpenPhoneFocusPanel');
+    if (btnPortalOpenPhoneFocusPanel) btnPortalOpenPhoneFocusPanel.onclick = function () {
+      try {
+        if (window.AndroidBridge && window.AndroidBridge.openPhoneFocusSettings) window.AndroidBridge.openPhoneFocusSettings();
+        else if (window.NativeBridge && window.NativeBridge.openPhoneFocusSettings) window.NativeBridge.openPhoneFocusSettings();
+      } catch (_e) {}
+    };
     const btnClosePortalAdmin = document.getElementById('btnClosePortalAdmin');
     if (btnClosePortalAdmin) btnClosePortalAdmin.onclick = function () {
       portalAdminModalOpen = false;
@@ -4471,6 +4497,17 @@
       if (portalAuthMode === 'signup' && bridge.requestEmailPasswordSignUp) bridge.requestEmailPasswordSignUp(emailVal, pwVal);
       else if (bridge.requestEmailPasswordSignIn) bridge.requestEmailPasswordSignIn(emailVal, pwVal);
       else { portalAuthBusy = false; portalAuthError = t('Email sign-in is available inside the Android app.', 'ईमेल साइन इन Android ऐप के अंदर उपलब्ध है।'); if (MODE === 'dashboard') renderDashboard(); }
+    };
+    const btnPortalAuthForgot = document.getElementById('btnPortalAuthForgot');
+    if (btnPortalAuthForgot) btnPortalAuthForgot.onclick = function () {
+      const emEl = document.getElementById('portalAuthEmail');
+      const emailVal = emEl ? String(emEl.value || '').trim() : '';
+      portalAuthEmailVal = emailVal;
+      if (!emailVal || emailVal.indexOf('@') < 0 || emailVal.indexOf('.') < 0) { portalAuthError = t('Pehle email address dalo, phir Forgot Password dabao.', 'पहले ईमेल डालो, फिर Forgot Password दबाओ।'); portalAuthNotice = ''; if (MODE === 'dashboard') renderDashboard(); return; }
+      portalAuthBusy = true; portalAuthError = ''; portalAuthNotice = '';
+      if (MODE === 'dashboard') renderDashboard();
+      if (window.AndroidBridge && window.AndroidBridge.sendPasswordResetEmail) window.AndroidBridge.sendPasswordResetEmail(emailVal);
+      else { portalAuthBusy = false; portalAuthError = t('Password reset is available inside the Android app.', 'पासवर्ड रीसेट Android ऐप के अंदर उपलब्ध है।'); if (MODE === 'dashboard') renderDashboard(); }
     };
     const portalPhoneSendHandler = function () {
       const phEl = document.getElementById('portalAuthPhone');
@@ -9135,6 +9172,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
   }
 
   function renderDashboard() {
+    if (isPortalAuthGateRequired()) portalAuthModalOpen = true;
     const subs = loadSubjectsIndex();
     if ((!boardSubId || !isSubjectEnabled(boardSubId)) && subs[0]) {
       boardSubId = subs[0].id;
@@ -9193,6 +9231,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
     }
 
     let html = '<div class="dash-ambient-canvas">';
+    html += renderPortalRoleFrontPageHtml();
     html += renderPortalCommunityBannersHtml();
 
     // 1. Live Subject-Wise BSEB Class 12 Board Exam 2027 Countdown Card
@@ -9223,6 +9262,21 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
           ${cdPills.map(item => `
             <button type="button" class="countdown-pill ${item.subjectId === countdownSubjectId ? 'active' : ''}" data-cd-sub="${esc(item.subjectId)}">${esc(studyMedium === 'en' ? item.labelEn : item.labelHi)}</button>
           `).join('')}
+        </div>
+      </section>
+    `;
+
+    // Native Android Focus Panel launch (Digital Wellbeing Focus Mode).
+    // Custom Reels/Shorts accessibility blocker removed — blocking is
+    // handled by Android's built-in Focus, opened via the native bridge.
+    html += `
+      <section class="countdown-card" style="margin-bottom:10px;">
+        <div class="countdown-head">
+          <div style="min-width:0;">
+            <div class="countdown-kicker">📱 ${t('Phone Focus Mode Sync', 'फ़ोन फ़ोकस मोड सिंक')}</div>
+            <div class="countdown-sub">${t('Distracting apps block karne ke liye phone ke native Focus panel me Focus ON karo.', 'फ़ोन के नेटिव Focus पैनल में Focus ON करें।')}</div>
+          </div>
+          <button type="button" class="btn btn-primary btn-sm" id="btnPortalOpenPhoneFocusPanel">⚙️ ${t('Open Phone Focus Panel', 'Phone Focus Panel खोलें')}</button>
         </div>
       </section>
     `;
@@ -9592,10 +9646,11 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
 
   function renderPortalOnboardingWizardHtml() {
     if (!portalOnboardingOpen) return '';
+    if (isPortalAuthGateRequired()) return '';
     const step = portalOnboardingStep;
     const d = portalOnboardingDraft;
     const obT = (en, hi) => (d.studyMedium === 'en' ? en : hi);
-    const totalSteps = 5;
+    const totalSteps = 3;
     const progressPct = Math.round((step / totalSteps) * 100);
     const subOpts = [
       { id: 'biology', lbl: obT('🧬 Biology', '🧬 जीव विज्ञान') },
@@ -9606,14 +9661,6 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
       { id: 'hindi', lbl: obT('📙 Hindi', '📙 हिंदी') },
       { id: 'urdu', lbl: obT('📗 Urdu (اردو)', '📗 उर्दू (اردو)') }
     ];
-    const themeOpts = [
-      { id: 'editorial', lbl: obT('Editorial Paper', 'एडिटोरियल पेपर'), bg: '#FAF8F5', acc: '#0F4C5C' },
-      { id: 'light', lbl: obT('Studio Light', 'स्टूडियो लाइट'), bg: '#FFFFFF', acc: '#2563EB' },
-      { id: 'sepia', lbl: obT('Warm Sepia', 'वॉर्म सेपिया'), bg: '#F4ECD8', acc: '#B45309' },
-      { id: 'midnight', lbl: obT('Midnight Slate', 'मिडनाइट स्लेट'), bg: '#0B1120', acc: '#38BDF8' },
-      { id: 'amoled', lbl: obT('Pitch-Black AMOLED', 'पिच-ब्लैक AMOLED'), bg: '#000000', acc: '#10B981' },
-      { id: 'cyber', lbl: obT('Cyber High-Contrast', 'साइबर हाई-कंट्रास्ट'), bg: '#050505', acc: '#FACC15' }
-    ];
     const qGoal = Math.max(10, Math.min(60, Number(d.dailyTargetGoal) || 25));
     const cGoal = Math.max(10, Math.min(40, Number(d.cardsGoal) || 20));
     const chGoal = Math.max(1, Math.min(3, Number(d.chaptersGoal) || 1));
@@ -9622,53 +9669,41 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
       : qGoal >= 30 ? obT('🔥 Topper 90%+', '🔥 टॉपर 90%+')
       : qGoal >= 20 ? obT('🎯 Board 85%+', '🎯 बोर्ड 85%+')
       : obT('🌱 Steady Starter', '🌱 नियमित शुरुआत');
-    const aiTier = d.aiModelTier === 'standard' ? 'standard' : 'lite';
-    const aiTargetMb = aiTier === 'standard' ? 350 : 180;
-    const aiSt = portalAiModelStatus;
 
     let body = '';
     if (step === 1) {
       body = `
-        <div class="onboarding-title">👋 ${obT('Welcome! Profile & Avatar', 'स्वागत है! नाम और अवतार')}</div>
-        <div class="onboarding-sub">${obT('Pick an avatar and your name for the personalized study dashboard.', 'अपने पर्सनलाइज़्ड डैशबोर्ड के लिए नाम और अवतार चुनें।')}</div>
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px;">
+          ${renderPortalAvatarSvg(d.studentAvatar || 'scholar')}
+          <div style="min-width:0;">
+            <div class="onboarding-title" style="margin-bottom:2px;">${obT('Welcome to AbhyasOS! Set up your profile', 'AbhyasOS में स्वागत है! प्रोफ़ाइल बनाएँ')}</div>
+            <div class="onboarding-sub" style="margin-bottom:0;">${obT('Enter your name and choose your study medium.', 'अपना नाम लिखें और अध्ययन माध्यम चुनें।')}</div>
+          </div>
+        </div>
+        <label style="display:block;font-size:11px;font-weight:800;color:var(--muted);margin-bottom:5px;">${obT('Full Name', 'पूरा नाम')}</label>
         <input type="text" id="inputPortalObName" maxlength="36" value="${esc(d.studentName)}" placeholder="Your name" style="width:100%;min-height:42px;padding:9px 11px;border-radius:11px;border:1.5px solid var(--brand);background:var(--bg);color:var(--ink);font:inherit;font-size:15px;font-weight:700;" />
         <div style="font-size:11px;font-weight:800;color:var(--muted);margin-top:8px;">${obT('Bihar District (Optional · For Rank List)', 'बिहार जिला (वैकल्पिक · रैंक सूची के लिए)')}</div>
         <select id="selectPortalObDistrict" style="width:100%;min-height:40px;padding:7px 10px;border-radius:10px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:13.5px;font-weight:700;margin-top:4px;">
           ${BIHAR_DISTRICTS_PORTAL.map(dist => `<option value="${esc(dist)}" ${d.studentDistrict === dist ? 'selected' : ''}>${esc(dist)}</option>`).join('')}
         </select>
-        <div style="font-size:11px;font-weight:800;color:var(--muted);margin-top:10px;">${obT('Choose Study Avatar', 'अध्ययन अवतार चुनें')}</div>
-        <div class="avatar-picker-grid">
-          ${PORTAL_AVATARS.map(av => `
-            <button type="button" class="avatar-picker-btn ${d.studentAvatar === av.id ? 'active' : ''}" data-p-ob-avatar="${av.id}">
-              ${renderPortalAvatarSvg(av.id)}
-              <span class="avatar-picker-lbl">${esc(obT(av.labelEn, av.labelHi))}</span>
-            </button>
-          `).join('')}
+        <div style="font-size:11px;font-weight:800;color:var(--muted);margin-top:10px;">${obT('Study Medium', 'अध्ययन माध्यम')}</div>
+        <div class="onboarding-choice-grid">
+          <button type="button" class="onboarding-choice-btn ${d.studyMedium === 'en' ? 'active' : ''}" data-p-ob-med="en"><strong>English Medium</strong><span style="display:block;font-size:10.8px;color:var(--muted);margin-top:2px;">NCERT Science, PYQs & Entrance Notes</span></button>
+          <button type="button" class="onboarding-choice-btn ${d.studyMedium === 'hi' ? 'active' : ''}" data-p-ob-med="hi"><strong>हिंदी माध्यम</strong><span style="display:block;font-size:10.8px;color:var(--muted);margin-top:2px;">हिंदी साइंस नोट्स, PYQ व व्याख्या</span></button>
         </div>
       `;
     } else if (step === 2) {
       body = `
-        <div class="onboarding-title">🌐 ${obT('Choose Study Medium', 'अध्ययन माध्यम चुनें')}</div>
-        <div class="onboarding-sub">${obT('Switch anytime from Profile or Settings.', 'प्रोफ़ाइल या सेटिंग्स से कभी भी बदल सकते हैं।')}</div>
-        <div class="onboarding-choice-grid">
-          <button type="button" class="onboarding-choice-btn ${d.studyMedium === 'hi' ? 'active' : ''}" data-p-ob-med="hi"><strong>हिंदी माध्यम</strong></button>
-          <button type="button" class="onboarding-choice-btn ${d.studyMedium === 'en' ? 'active' : ''}" data-p-ob-med="en"><strong>English Medium</strong></button>
-        </div>
-      `;
-    } else if (step === 3) {
-      body = `
-        <div class="onboarding-title">📚 ${obT('Active Subjects', 'सक्रिय विषय चुनें')}</div>
+        <div class="onboarding-title">📚 ${obT('Goal, Board & Active Subjects', 'लक्ष्य और सक्रिय विषय चुनें')}</div>
         <div class="onboarding-sub">${obT('Choose your Class 12 combination.', 'अपने कक्षा 12 के विषय चुनें।')}</div>
         <div class="onboarding-choice-grid">
           ${subOpts.map(s => `<button type="button" class="onboarding-choice-btn ${d.enabledSubjects.includes(s.id) ? 'active' : ''}" data-p-ob-sub="${s.id}"><strong>${d.enabledSubjects.includes(s.id) ? '✓ ' : ''}${esc(s.lbl)}</strong></button>`).join('')}
         </div>
       `;
-    } else if (step === 4) {
+    } else {
       body = `
-        <div class="onboarding-title">🎛️ ${obT('Theme & Target Intensity', 'थीम और दैनिक लक्ष्य तीव्रता')}</div>
-        <div class="onboarding-choice-grid" style="margin-bottom:10px;">
-          ${themeOpts.map(th => `<button type="button" class="onboarding-choice-btn ${normalizePortalThemeId(d.themeMode) === th.id ? 'active' : ''}" data-p-ob-theme="${th.id}" style="display:flex;align-items:center;gap:8px;text-align:left;"><span class="theme-swatch-cluster"><span class="sw-bg" style="background:${th.bg};"></span><span class="sw-acc" style="background:${th.acc};"></span></span><strong>${esc(th.lbl)}</strong></button>`).join('')}
-        </div>
+        <div class="onboarding-title">🌱 ${obT('Your Lightweight Starter Goal', 'आपका हल्का स्टार्टर लक्ष्य')}</div>
+        <div class="onboarding-sub">${obT('Chhoti shuruaat, roz consistency. Theme abhi System Auto rahega (device dark/light ke hisaab se) — baad me Settings se badal sakte ho.', 'छोटी शुरुआत, रोज़ consistency। Theme अभी System Auto रहेगा — बाद में Settings से बदलें।')}</div>
         <div class="ob-slider-card">
           <div class="ob-slider-header">
             <span class="ob-slider-title">🎯 ${obT('Daily Practice Questions', 'दैनिक अभ्यास प्रश्न')}</span>
@@ -9693,54 +9728,6 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
         <div class="ob-tier-banner">
           <span id="pObTierLabel">${tierLbl}</span>
           <span id="pObEstTime">⏱ ~${estMins} ${obT('min / day', 'मिनट / दिन')}</span>
-        </div>
-      `;
-    } else {
-      body = `
-        <div class="onboarding-title">⚡ ${obT('Fast On-Device AI Tutor (Optional)', 'ऑफ़लाइन AI ट्यूटर डाउनलोड करें (वैकल्पिक)')}</div>
-        <div class="onboarding-sub">${obT('Instant offline NCERT explanations with zero internet. Skip anytime and download later in Settings.', 'बिना इंटरनेट तुरंत आसान NCERT व्याख्या। आप अभी Skip करके बाद में सेटिंग्स से भी डाउनलोड कर सकते हैं।')}</div>
-        <div class="ai-tier-grid">
-          <button type="button" class="ai-tier-card ${aiTier === 'lite' ? 'active' : ''}" data-p-ob-ai-tier="lite" ${aiSt.state === 'DOWNLOADING' ? 'disabled' : ''}>
-            <div class="ai-tier-head">
-              <span class="ai-tier-title">⚡ ${obT('Ultra-Fast Lite AI', 'अल्ट्रा-फ़ास्ट लाइट AI')}</span>
-              <span class="ai-tier-rec">${obT('Recommended', 'अनुशंसित')}</span>
-            </div>
-            <div class="ai-tier-meta">~180 MB · ${obT('Quantized fast model for instant explanations', 'त्वरित व्याख्या के लिए हल्का क्वांटाइज़्ड मॉडल')}</div>
-          </button>
-          <button type="button" class="ai-tier-card ${aiTier === 'standard' ? 'active' : ''}" data-p-ob-ai-tier="standard" ${aiSt.state === 'DOWNLOADING' ? 'disabled' : ''}>
-            <div class="ai-tier-head">
-              <span class="ai-tier-title">🧠 ${obT('Standard AI Model', 'स्टैंडर्ड AI मॉडल')}</span>
-            </div>
-            <div class="ai-tier-meta">~350 MB · ${obT('Higher precision for long 5-mark answers', '5-अंक उत्तरों व व्युत्पत्तियों के लिए उच्च सटीकता')}</div>
-          </button>
-        </div>
-        <div class="ob-ai-download-box">
-          <div class="ob-ai-dl-head">
-            <span style="font-size:12px;font-weight:800;color:var(--ink);">${aiTier === 'standard' ? obT('Standard AI (~350 MB)', 'स्टैंडर्ड AI (~350 MB)') : obT('Ultra-Fast Lite AI (~180 MB)', 'अल्ट्रा-फ़ास्ट लाइट AI (~180 MB)')}</span>
-            <span class="ai-model-status-pill ${aiSt.state === 'SMALL_MODEL_ACTIVE' ? 'active' : ''}">${esc(aiSt.statusLabel)}</span>
-          </div>
-          ${(aiSt.state === 'DOWNLOADING' || aiSt.state === 'PAUSED' || aiSt.state === 'SMALL_MODEL_ACTIVE') ? `
-            <div class="ai-model-progress-track">
-              <div class="ai-model-progress-fill" style="width:${aiSt.state === 'SMALL_MODEL_ACTIVE' ? 100 : Math.max(4, aiSt.progress)}%;"></div>
-            </div>
-            <div style="font-size:11px;font-weight:700;color:var(--brand);margin-bottom:6px;">
-              ${aiSt.state === 'SMALL_MODEL_ACTIVE'
-                ? obT(`✓ Ready offline (${aiSt.totalMb || aiTargetMb} MB)`, `✓ ऑफ़लाइन तैयार (${aiSt.totalMb || aiTargetMb} MB)`)
-                : `${aiSt.state === 'PAUSED' ? obT('Paused', 'रुका हुआ') : obT('Downloading', 'डाउनलोड हो रहा है')} · ${aiSt.progress}% (${aiSt.downloadedMb} / ${aiSt.totalMb || aiTargetMb} MB)`}
-            </div>
-          ` : ''}
-          <div style="display:flex;gap:8px;margin-top:8px;">
-            ${aiSt.state === 'DOWNLOADING'
-              ? `<button type="button" class="btn btn-sm" style="flex:1;" id="btnPortalObAiPause">⏸ ${obT('Pause', 'रोकें')}</button>
-                 <button type="button" class="btn btn-sm" style="flex:1;" id="btnPortalObAiRemove">✕ ${obT('Cancel', 'रद्द करें')}</button>`
-              : aiSt.state === 'PAUSED'
-                ? `<button type="button" class="btn btn-primary btn-sm" style="flex:1;" id="btnPortalObAiStart">▶ ${obT('Resume', 'जारी रखें')}</button>
-                   <button type="button" class="btn btn-sm" style="flex:1;" id="btnPortalObAiRemove">🗑 ${obT('Remove', 'हटाएं')}</button>`
-                : aiSt.state === 'SMALL_MODEL_ACTIVE'
-                  ? `<button type="button" class="btn btn-sm" style="flex:1;" disabled>✓ ${obT('Offline AI Installed', 'ऑफ़लाइन AI इंस्टॉल हो गया')}</button>`
-                  : `<button type="button" class="btn btn-primary btn-sm" style="flex:1;min-height:40px;" id="btnPortalObAiStart">⬇️ ${obT(`Download ${aiTier === 'standard' ? 'Standard (~350 MB)' : 'Ultra-Fast Lite (~180 MB)'}`, `${aiTier === 'standard' ? 'स्टैंडर्ड (~350 MB)' : 'अल्ट्रा-फ़ास्ट लाइट (~180 MB)'} डाउनलोड करें`)}</button>`
-            }
-          </div>
         </div>
       `;
     }
@@ -9770,7 +9757,6 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
           <div class="onboarding-footer">
             ${step > 1 ? `<button type="button" class="btn btn-sm" id="btnPortalObPrev">← ${obT('Back', 'पीछे')}</button>` : '<span></span>'}
             <div style="display:flex;gap:8px;align-items:center;">
-              ${step === totalSteps && aiSt.state !== 'SMALL_MODEL_ACTIVE' ? `<button type="button" class="btn btn-sm" id="btnPortalObAiSkipFinish">${obT('Skip for Now', 'अभी छोड़ें')}</button>` : ''}
               ${step < totalSteps ? `<button type="button" class="btn btn-primary btn-sm" id="btnPortalObNext">${obT('Continue →', 'आगे बढ़ें →')}</button>` : `<button type="button" class="btn btn-primary btn-sm" id="btnPortalObFinish">✓ ${obT('Start Studying', 'शुरू करें')}</button>`}
             </div>
           </div>
@@ -10156,12 +10142,6 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
     const obDistEl = document.getElementById('selectPortalObDistrict');
     if (obDistEl) obDistEl.onchange = function () { portalOnboardingDraft.studentDistrict = this.value || 'Patna'; };
     bindPortalCommunityEvents();
-    document.querySelectorAll('[data-p-ob-avatar]').forEach(b => {
-      b.onclick = function () {
-        portalOnboardingDraft.studentAvatar = this.getAttribute('data-p-ob-avatar') || 'scholar';
-        renderDashboard();
-      };
-    });
     document.querySelectorAll('[data-p-ob-med]').forEach(b => { b.onclick = function () { portalOnboardingDraft.studyMedium = this.getAttribute('data-p-ob-med') === 'en' ? 'en' : 'hi'; renderDashboard(); }; });
     document.querySelectorAll('[data-p-ob-sub]').forEach(b => {
       b.onclick = function () {
@@ -10169,14 +10149,6 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
         const set = new Set(portalOnboardingDraft.enabledSubjects);
         if (set.has(sid)) { if (set.size > 1) set.delete(sid); } else { set.add(sid); }
         portalOnboardingDraft.enabledSubjects = Array.from(set);
-        renderDashboard();
-      };
-    });
-    document.querySelectorAll('[data-p-ob-theme]').forEach(b => {
-      b.onclick = function () {
-        const chosen = normalizePortalThemeId(this.getAttribute('data-p-ob-theme') || 'light');
-        portalOnboardingDraft.themeMode = chosen;
-        applyAppAppearance(chosen, '', true);
         renderDashboard();
       };
     });
@@ -10211,54 +10183,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
     const obPrev = document.getElementById('btnPortalObPrev');
     if (obPrev) obPrev.onclick = function () { if (portalOnboardingStep > 1) { portalOnboardingStepDir = 'prev'; portalOnboardingStep--; renderDashboard(); } };
     const obNext = document.getElementById('btnPortalObNext');
-    if (obNext) obNext.onclick = function () { if (portalOnboardingStep < 5) { portalOnboardingStepDir = 'next'; portalOnboardingStep++; renderDashboard(); } };
-    document.querySelectorAll('[data-p-ob-ai-tier]').forEach(b => {
-      b.onclick = function () {
-        const tier = this.getAttribute('data-p-ob-ai-tier') === 'standard' ? 'standard' : 'lite';
-        portalOnboardingDraft.aiModelTier = tier;
-        portalAiModelStatus.modelTier = tier;
-        portalAiModelStatus.totalMb = tier === 'standard' ? 350 : 180;
-        try {
-          if (window.AndroidBridge && window.AndroidBridge.setAiModelTier) {
-            refreshPortalAiModelStatusFromBridge(window.AndroidBridge.setAiModelTier(tier));
-          }
-        } catch (_e) {}
-        renderDashboard();
-      };
-    });
-    const runPortalObAiAction = function (action) {
-      const tier = portalOnboardingDraft.aiModelTier === 'standard' ? 'standard' : 'lite';
-      if (window.AndroidBridge && window.AndroidBridge.downloadOfflineAiModel) {
-        try {
-          const res = window.AndroidBridge.downloadOfflineAiModel(action, tier);
-          refreshPortalAiModelStatusFromBridge(res);
-        } catch (_e) {}
-        renderDashboard();
-        return;
-      }
-      if (action === 'pause') {
-        portalAiModelStatus.state = 'PAUSED';
-        portalAiModelStatus.statusLabel = `Paused (${portalAiModelStatus.progress}%)`;
-      } else if (action === 'remove') {
-        portalAiModelStatus.state = 'RULE_BASED_ACTIVE';
-        portalAiModelStatus.statusLabel = 'Not Downloaded';
-        portalAiModelStatus.progress = 0;
-        portalAiModelStatus.downloadedMb = 0;
-      } else {
-        portalAiModelStatus.state = 'SMALL_MODEL_ACTIVE';
-        portalAiModelStatus.progress = 100;
-        portalAiModelStatus.totalMb = tier === 'standard' ? 350 : 180;
-        portalAiModelStatus.downloadedMb = portalAiModelStatus.totalMb;
-        portalAiModelStatus.statusLabel = tier === 'standard' ? 'Standard Ready (350 MB)' : 'Lite Ready (180 MB)';
-      }
-      renderDashboard();
-    };
-    const btnObAiStart = document.getElementById('btnPortalObAiStart');
-    if (btnObAiStart) btnObAiStart.onclick = function () { runPortalObAiAction('start'); };
-    const btnObAiPause = document.getElementById('btnPortalObAiPause');
-    if (btnObAiPause) btnObAiPause.onclick = function () { runPortalObAiAction('pause'); };
-    const btnObAiRemove = document.getElementById('btnPortalObAiRemove');
-    if (btnObAiRemove) btnObAiRemove.onclick = function () { runPortalObAiAction('remove'); };
+    if (obNext) obNext.onclick = function () { if (portalOnboardingStep < 3) { portalOnboardingStepDir = 'next'; portalOnboardingStep++; renderDashboard(); } };
     const obGoogle = document.getElementById('btnPortalObGoogleSignIn');
     if (obGoogle) {
       obGoogle.onclick = function () {
@@ -10303,9 +10228,6 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
     };
     const obFinish = document.getElementById('btnPortalObFinish');
     if (obFinish) obFinish.onclick = finishPortalOnboarding;
-    const obAiSkipFinish = document.getElementById('btnPortalObAiSkipFinish');
-    if (obAiSkipFinish) obAiSkipFinish.onclick = finishPortalOnboarding;
-
     document.querySelectorAll('[data-portal-dismiss-note-sub]').forEach(b => {
       b.onclick = function () {
         clearPortalInProgressNote(this.getAttribute('data-portal-dismiss-note-sub') || '', Number(this.getAttribute('data-portal-dismiss-note-ch') || 0));
@@ -14249,6 +14171,13 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
     renderActivePortalMode();
   };
 
+  // Native calls this on resume/start so the dashboard re-evaluates the
+  // Phone Focus gate (FOCUS_ACTIVE / FOCUS_OFF) after returning from the
+  // system Focus panel.
+  window.refreshPhoneFocusGate = function () {
+    if (MODE === 'dashboard' && !portalAuthModalOpen && !portalOnboardingOpen) renderDashboard();
+  };
+
   window.syncFromNative = function (payloadJson) {
     try {
       const data = typeof payloadJson === 'string' ? JSON.parse(payloadJson) : (payloadJson || {});
@@ -15543,7 +15472,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
     window.onOfflineAiModelStatus = function (payload) {
       refreshPortalAiModelStatusFromBridge(payload);
       renderFai();
-      if (portalOnboardingOpen && portalOnboardingStep === 5) {
+      if (portalOnboardingOpen) {
         renderDashboard();
       }
     };

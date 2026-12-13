@@ -79,8 +79,42 @@ object OtaBundleManager {
     }
 
     /**
+     * Wipes any OTA bundle downloaded by an older APK build when a newer APK
+     * (higher [BuildConfig.VERSION_CODE]) is installed, so the fresh install
+     * always loads its own bundled assets instead of a stale OTA cache.
+     * filesDir survives APK reinstalls, so without this the previous build's
+     * ota_bundle/ would keep shadowing the new APK's bundled portal/ assets
+     * (and the OTA sync would short-circuit as UP_TO_DATE on version match).
+     * Returns true when an existing bundle was actually discarded.
+     */
+    fun clearStaleOtaBundleOnApkUpgrade(context: Context): Boolean {
+        val currentVersionCode = BuildConfig.VERSION_CODE
+        val savedVersionCode = AppPreferences.getSavedApkVersionCode(context)
+        AppPreferences.setSavedApkVersionCode(context, currentVersionCode)
+        val isUpgrade = savedVersionCode > 0 && currentVersionCode > savedVersionCode
+        // First run of a build that carries version tracking (saved == 0): an
+        // on-disk bundle can only have come from an older, untracked APK, so
+        // treat its presence as stale too. A fresh install has no bundle and
+        // this is a no-op.
+        val hasStaleBundle = bundleDir(context).exists() || stagingDir(context).exists() ||
+            AppPreferences.getOtaBundleVersion(context).isNotBlank()
+        if (!isUpgrade && !(savedVersionCode == 0 && hasStaleBundle)) return false
+        if (!hasStaleBundle) return false
+        try {
+            bundleDir(context).deleteRecursively()
+            stagingDir(context).deleteRecursively()
+        } catch (_: Exception) {
+            // Fall through: still reset the recorded OTA version below.
+        }
+        AppPreferences.setOtaBundleVersion(context, "")
+        return true
+    }
+
+    /**
      * Resolves exam_portal.html from the verified OTA bundle when available,
-     * falling back cleanly to the APK's bundled asset.
+     * falling back cleanly to the APK's bundled asset. A cache-busting
+     * version query (APK versionCode + installed OTA bundle version) is
+     * appended so WebView never serves a previous build's HTML from cache.
      */
     fun resolveExamPortalUrl(context: Context, mode: String): String {
         val safeMode = when (mode) {
@@ -88,11 +122,15 @@ object OtaBundleManager {
             "revision" -> "revision"
             else -> "dashboard"
         }
+        val installedOtaVersion = AppPreferences.getOtaBundleVersion(context)
+            .replace(Regex("[^A-Za-z0-9._-]"), "_")
+            .ifBlank { "bundled" }
+        val cacheBust = "v=${BuildConfig.VERSION_CODE}.$installedOtaVersion"
         val otaHtml = safeResolveFile(bundleDir(context), "exam_portal.html")
         if (otaHtml != null && otaHtml.isFile && otaHtml.length() > 512) {
-            return "file://${otaHtml.absolutePath}?mode=$safeMode"
+            return "file://${otaHtml.absolutePath}?mode=$safeMode&$cacheBust"
         }
-        return "file:///android_asset/exam_portal.html?mode=$safeMode"
+        return "file:///android_asset/exam_portal.html?mode=$safeMode&$cacheBust"
     }
 
     /**

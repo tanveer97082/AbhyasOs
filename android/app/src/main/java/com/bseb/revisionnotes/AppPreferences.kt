@@ -110,6 +110,7 @@ object AppPreferences {
     internal const val KEY_READY_APK_TAG = "ready_apk_tag"
     internal const val KEY_OTA_BUNDLE_VERSION = "ota_bundle_version"
     internal const val KEY_OTA_LAST_SYNCED_MS = "ota_last_synced_ms"
+    internal const val KEY_SAVED_APK_VERSION_CODE = "saved_apk_version_code"
     internal const val KEY_STUDY_MEDIUM = "study_medium"
     internal const val KEY_ACTIVE_LANGUAGE_SUBJECT = "active_language_subject"
     internal const val KEY_PRINT_SETTINGS_JSON = "print_settings_v1"
@@ -425,6 +426,13 @@ object AppPreferences {
 
     fun setOtaLastSyncedMs(context: Context, timestampMs: Long) {
         prefs(context).edit().putLong(KEY_OTA_LAST_SYNCED_MS, timestampMs).apply()
+    }
+
+    fun getSavedApkVersionCode(context: Context): Int =
+        prefs(context).getInt(KEY_SAVED_APK_VERSION_CODE, 0)
+
+    fun setSavedApkVersionCode(context: Context, versionCode: Int) {
+        prefs(context).edit().putInt(KEY_SAVED_APK_VERSION_CODE, versionCode).apply()
     }
 
     fun getDismissedApkTag(context: Context): String =

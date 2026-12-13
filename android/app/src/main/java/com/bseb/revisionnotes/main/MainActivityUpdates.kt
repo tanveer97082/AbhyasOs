@@ -135,6 +135,12 @@ internal fun MainActivity.reloadAllPortalsAfterOtaUpdate(updatedBundleVersion: S
                 if (activeSubjectSummary != null && notesLevel == NotesLevel.READER) {
                     loadSelectedSubjectChapters()
                 }
+                // Fresh OTA files on disk must not be masked by WebView cache.
+                runCatching {
+                    binding.dashboardWebView.clearCache(true)
+                    binding.revisionWebView.clearCache(true)
+                    binding.testsWebView.clearCache(true)
+                }
                 dashboardPortalLoaded = false
                 dashboardWebViewReady = false
                 loadDashboardPortal()

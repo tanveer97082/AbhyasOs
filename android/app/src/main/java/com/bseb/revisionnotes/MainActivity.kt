@@ -454,7 +454,23 @@ class MainActivity : AppCompatActivity() {
         activeLanguageSubject = AppPreferences.getActiveLanguageSubject(this)
         appliedOtaBundleVersion = AppPreferences.getOtaBundleVersion(this)
 
+        // A newer APK must never load the previous build's OTA bundle: wipe
+        // ota_bundle/ + ota_staging/ (filesDir survives reinstalls) and clear
+        // the WebView cache before the first portal load of this build.
+        val otaWipedForApkUpgrade = runCatching {
+            OtaBundleManager.clearStaleOtaBundleOnApkUpgrade(this)
+        }.getOrDefault(false)
+
         runUiSafely("Initialize WebView") { configureWebViews() }
+        if (otaWipedForApkUpgrade) {
+            appliedOtaBundleVersion = ""
+            runCatching {
+                binding.dashboardWebView.clearCache(true)
+                binding.notesReaderStage.notesWebView.clearCache(true)
+                binding.revisionWebView.clearCache(true)
+                binding.testsWebView.clearCache(true)
+            }
+        }
         setupTopBar()
         setupNotesNavigationAndUtilities()
         setupBottomNavigation()
@@ -1730,6 +1746,15 @@ class MainActivity : AppCompatActivity() {
             runOnUiThread {
                 if (isTrustedBridgeWebView(hostWebView)) {
                     bridgeRequestEmailLinkSignIn(email)
+                }
+            }
+        }
+
+        @JavascriptInterface
+        fun sendPasswordResetEmail(email: String?) {
+            runOnUiThread {
+                if (isTrustedBridgeWebView(hostWebView)) {
+                    bridgeSendPasswordResetEmail(email)
                 }
             }
         }

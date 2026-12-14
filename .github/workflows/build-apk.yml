@@ -110,17 +110,17 @@ jobs:
         run: |
           yes | sdkmanager --licenses || true
 
-      - name: Set up Gradle 8.11.1
+      - name: Set up Gradle 8.13
         uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: '8.11.1'
+          gradle-version: '8.13'
 
       - name: Ensure Gradle Wrapper
         working-directory: android
         run: |
           gradle --version
           if [ ! -f gradle/wrapper/gradle-wrapper.jar ]; then
-            gradle wrapper --gradle-version 8.11.1 --distribution-type bin --validate-url --no-daemon
+            gradle wrapper --gradle-version 8.13 --distribution-type bin --validate-url --no-daemon
           fi
           chmod +x gradlew
 
@@ -129,15 +129,46 @@ jobs:
         env:
           ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
           KEYSTORE_FILE: ${{ github.workspace }}/android/app/release.jks
+          GOOGLE_SERVICES_FILE: ${{ github.workspace }}/android/app/google-services.json
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
           ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
           ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+          VITE_FIREBASE_API_KEY: ${{ secrets.VITE_FIREBASE_API_KEY }}
+          VITE_FIREBASE_APP_ID: ${{ secrets.VITE_FIREBASE_APP_ID }}
+          VITE_FIREBASE_MESSAGING_SENDER_ID: ${{ secrets.VITE_FIREBASE_MESSAGING_SENDER_ID }}
+          VITE_FIREBASE_PROJECT_ID: ${{ secrets.VITE_FIREBASE_PROJECT_ID }}
+          VITE_FIREBASE_STORAGE_BUCKET: ${{ secrets.VITE_FIREBASE_STORAGE_BUCKET }}
+          VITE_GOOGLE_OAUTH_CLIENT_ID: ${{ secrets.VITE_GOOGLE_OAUTH_CLIENT_ID }}
         run: |
           set -euo pipefail
-          trap 'rm -f "$KEYSTORE_FILE"' EXIT
+          trap 'rm -f "$KEYSTORE_FILE" "$GOOGLE_SERVICES_FILE"' EXIT
           printf '%s' "$ANDROID_KEYSTORE_BASE64" | tr -d '\r\n' | base64 --decode > "$KEYSTORE_FILE"
           chmod 600 "$KEYSTORE_FILE"
           test -s "$KEYSTORE_FILE"
+
+          python3 - <<'PY'
+import json, os
+cfg = {
+  "project_info": {
+    "project_number": os.environ["VITE_FIREBASE_MESSAGING_SENDER_ID"],
+    "project_id": os.environ["VITE_FIREBASE_PROJECT_ID"],
+    "storage_bucket": os.environ["VITE_FIREBASE_STORAGE_BUCKET"],
+  },
+  "client": [{
+    "client_info": {
+      "mobilesdk_app_id": os.environ["VITE_FIREBASE_APP_ID"],
+      "android_client_info": {"package_name": "com.abhyasos.prep"},
+    },
+    "oauth_client": [{"client_id": os.environ["VITE_GOOGLE_OAUTH_CLIENT_ID"], "client_type": 3}],
+    "api_key": [{"current_key": os.environ["VITE_FIREBASE_API_KEY"]}],
+    "services": {"appinvite_service": {"other_platform_oauth_client": [{"client_id": os.environ["VITE_GOOGLE_OAUTH_CLIENT_ID"], "client_type": 3}]}},
+  }],
+  "configuration_version": "1",
+}
+with open(os.environ["GOOGLE_SERVICES_FILE"], "w", encoding="utf-8") as f:
+  json.dump(cfg, f)
+PY
+          chmod 600 "$GOOGLE_SERVICES_FILE"
 
           keytool -list -keystore "$KEYSTORE_FILE" -storepass "$ANDROID_KEYSTORE_PASSWORD" -alias "$ANDROID_KEY_ALIAS" >/dev/null
 

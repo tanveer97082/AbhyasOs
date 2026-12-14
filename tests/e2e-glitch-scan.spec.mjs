@@ -120,6 +120,9 @@ test.describe('AbhyasOS Browser Glitch & UI Verification', () => {
       });
 
       await page.addInitScript((fx) => {
+        try {
+          localStorage.setItem('bseb_onboarding_done', '1');
+        } catch (_e) {}
         const authState = {
           configured: true,
           signedIn: true,
@@ -176,6 +179,20 @@ test.describe('AbhyasOS Browser Glitch & UI Verification', () => {
       await assertNoHorizontalOverflow(page, `Android Portal ${mode} (412px)`);
       await assertNoRawMathOrHtmlTagsVisible(page, `Android Portal ${mode}`);
 
+      // Verify #faiBubble is neatly docked at bottom edge instead of floating over mid-screen cards
+      const faiLoc = page.locator('#faiBubble');
+      if (await faiLoc.count()) {
+        const faiBox = await faiLoc.boundingBox();
+        if (faiBox) {
+          expect(
+            faiBox.y + faiBox.height,
+            `Floating AI pill should sit near bottom edge (got bottom=${faiBox.y + faiBox.height} on height=915)`,
+          ).toBeGreaterThanOrEqual(915 - 32);
+        }
+      }
+
+      await page.screenshot({ path: path.join(SCREENSHOTS_DIR, `portal-${mode}-412.png`) });
+
       // Verify all 7 themes resolve non-empty distinct background and ink tokens
       for (const themeId of ['abhyas-dark', 'abhyas-light', 'cyber', 'eye-shield', 'editorial', 'sepia', 'midnight']) {
         await page.evaluate((tid) => {
@@ -197,9 +214,47 @@ test.describe('AbhyasOS Browser Glitch & UI Verification', () => {
         expect(colors.bg, `Missing --bg on theme ${themeId}`).not.toBe('');
         expect(colors.ink, `Missing --ink on theme ${themeId}`).not.toBe('');
         expect(colors.bg).not.toBe(colors.ink);
+        if (mode === 'dashboard') {
+          await page.waitForTimeout(120);
+          await page.screenshot({ path: path.join(SCREENSHOTS_DIR, `portal-theme-${themeId}-412.png`) });
+        }
       }
 
-      await page.screenshot({ path: path.join(SCREENSHOTS_DIR, `portal-${mode}-412.png`) });
+      if (mode === 'revision') {
+        // 1-Page Last-Hour Sheet (Biology)
+        const onePageBtn = page.locator('[data-qr-tab="last_hour"]');
+        if (await onePageBtn.count()) {
+          await onePageBtn.click();
+          await page.waitForTimeout(250);
+          await assertNoHorizontalOverflow(page, 'Portal Revision 1-Page Sheet (412px)');
+          await assertNoRawMathOrHtmlTagsVisible(page, 'Portal Revision 1-Page Sheet');
+          await page.screenshot({ path: path.join(SCREENSHOTS_DIR, 'portal-revision-onepage-412.png') });
+        }
+
+        // Urdu RTL Rendering check
+        const subPicker = page.locator('[data-open-sheet="qrSubject"]');
+        if (await subPicker.count()) {
+          await subPicker.click();
+          await page.locator('[data-bs-opt="urdu"]').click();
+          await page.waitForTimeout(250);
+          await assertNoHorizontalOverflow(page, 'Portal Urdu RTL Revision (412px)');
+          await assertNoRawMathOrHtmlTagsVisible(page, 'Portal Urdu RTL Revision');
+          await page.screenshot({ path: path.join(SCREENSHOTS_DIR, 'portal-urdu-rtl-412.png') });
+        }
+
+        // Physics All-Formula Pocket Sheet modal
+        const formulaBtn = page.locator('#btnOpenPortalFormulaSheet');
+        if (await formulaBtn.count()) {
+          await formulaBtn.click();
+          await page.waitForSelector('#portalFormulaBackdrop', { timeout: 5000 });
+          await page.waitForTimeout(200);
+          await assertNoHorizontalOverflow(page, 'Portal Formula Pocket Sheet (412px)');
+          await assertNoRawMathOrHtmlTagsVisible(page, 'Portal Formula Pocket Sheet');
+          await page.screenshot({ path: path.join(SCREENSHOTS_DIR, 'portal-formula-sheet-412.png') });
+          await page.locator('#btnCloseFormulaSheet').click();
+        }
+      }
+
       expect(errors, `Runtime errors in Android Portal (${mode}): ${errors.join(' | ')}`).toEqual([]);
     });
   }
@@ -207,6 +262,9 @@ test.describe('AbhyasOS Browser Glitch & UI Verification', () => {
   test('Android Portal isolates Admin chrome vs View As Student seamlessly', async ({ page }) => {
     await page.setViewportSize({ width: 360, height: 800 });
     await page.addInitScript((fx) => {
+      try {
+        localStorage.setItem('bseb_onboarding_done', '1');
+      } catch (_e) {}
       let authState = {
         configured: true,
         signedIn: true,
@@ -240,14 +298,39 @@ test.describe('AbhyasOS Browser Glitch & UI Verification', () => {
         syncRoleChrome: (role, demo) => {
           window.__roleChromeCalls.push([String(role || ''), Boolean(demo)]);
         },
-        adminFetchDashboard: () => {},
+        adminFetchDashboard: () => {
+          setTimeout(() => {
+            if (typeof window.onNativeAdminData === 'function') {
+              window.onNativeAdminData(JSON.stringify({
+                users: [
+                  { uid: 'ci_admin_1', email: 'tanveer25022@gmail.com', displayName: 'Tanveer Alam', role: 'admin', district: 'Patna' },
+                  { uid: 'ci_stu_2', email: 'ayesha@bseb.test', displayName: 'Ayesha Khan', role: 'student', district: 'Gaya' },
+                  { uid: 'ci_stu_3', email: 'rohan@bseb.test', displayName: 'Rohan Kumar', role: 'student', district: 'Muzaffarpur' },
+                  { uid: 'ci_tutor_4', email: 'fatima@bseb.test', displayName: 'Fatima Begum', role: 'tutor', district: 'Bhagalpur' },
+                ],
+                crashReports: [],
+                liveTests: [],
+                uninstallRequests: [],
+              }));
+            }
+          }, 30);
+        },
       };
     }, FIXTURES);
 
     await page.goto('/android-portal/exam_portal.html?mode=dashboard', { waitUntil: 'load' });
     await page.waitForSelector('text=Admin Command Dashboard', { timeout: 10000 });
+    await page.waitForSelector('text=4', { timeout: 5000 });
     await assertNoHorizontalOverflow(page, 'Portal Admin Dashboard (360px)');
     await page.screenshot({ path: path.join(SCREENSHOTS_DIR, 'portal-admin-360.png') });
+
+    // Open Admin Panel modal and inspect Active Users list
+    await page.locator('#btnPortalOpenAdmin').click();
+    await page.waitForSelector('#portalAdminBackdrop', { timeout: 5000 });
+    await page.waitForSelector('text=Ayesha Khan', { timeout: 5000 });
+    await assertNoHorizontalOverflow(page, 'Portal Admin Panel Modal (360px)');
+    await page.screenshot({ path: path.join(SCREENSHOTS_DIR, 'portal-admin-panel-360.png') });
+    await page.locator('#btnClosePortalAdmin').click();
 
     const callsAfterAdmin = await page.evaluate(() => window.__roleChromeCalls);
     expect(callsAfterAdmin[callsAfterAdmin.length - 1]).toEqual(['admin', false]);

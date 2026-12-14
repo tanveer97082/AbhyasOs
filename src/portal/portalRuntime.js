@@ -17391,7 +17391,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
         if (Math.abs(dx) > 5 || Math.abs(dy) > 5) moved = true;
         if (!moved) return;
         const maxX = Math.max(10, window.innerWidth - bubbleEl.offsetWidth - 10);
-        const maxY = Math.max(14, window.innerHeight - bubbleEl.offsetHeight - 84);
+        const maxY = Math.max(14, window.innerHeight - bubbleEl.offsetHeight - 16);
         const nx = Math.min(maxX, Math.max(10, ox + dx));
         const ny = Math.min(maxY, Math.max(14, oy + dy));
         bubbleEl.style.left = Math.round(nx) + 'px';
@@ -17411,7 +17411,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
         const r = bubbleEl.getBoundingClientRect();
         const side = (r.left + r.width / 2) < (window.innerWidth / 2) ? 'left' : 'right';
         const targetLeft = side === 'left' ? 10 : Math.max(10, window.innerWidth - r.width - 10);
-        const clampedY = Math.min(Math.max(14, r.top), Math.max(14, window.innerHeight - r.height - 84));
+        const clampedY = Math.min(Math.max(14, r.top), Math.max(14, window.innerHeight - r.height - 16));
         bubbleEl.classList.add('is-snapping');
         bubbleEl.classList.toggle('docked-left', side === 'left');
         bubbleEl.classList.toggle('docked-right', side === 'right');

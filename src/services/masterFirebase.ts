@@ -18,6 +18,7 @@ import {
   doc,
   getDoc,
   getDocFromServer,
+  deleteDoc,
   getDocs,
   setDoc,
   updateDoc,
@@ -1064,5 +1065,29 @@ export async function fetchQuestionReports(maxCount = 50): Promise<QuestionRepor
   } catch (err) {
     console.warn('fetchQuestionReports failed:', err);
     return [];
+  }
+}
+
+
+export async function fetchExamRooms(maxCount = 30): Promise<TeamRoom[]> {
+  if (!masterDb || !masterAuth?.currentUser) return [];
+  try {
+    const q = query(collection(masterDb, 'exam_rooms'), orderBy('createdAt', 'desc'), firestoreLimit(maxCount));
+    const snap = await getDocs(q);
+    return snap.docs.map((d) => d.data() as TeamRoom);
+  } catch (err) {
+    console.warn('fetchExamRooms failed:', err);
+    return [];
+  }
+}
+
+export async function deleteExamRoom(code: string): Promise<boolean> {
+  if (!masterDb || !masterAuth?.currentUser) return false;
+  try {
+    await deleteDoc(doc(masterDb, 'exam_rooms', code));
+    return true;
+  } catch (err) {
+    console.warn('deleteExamRoom failed:', err);
+    return false;
   }
 }

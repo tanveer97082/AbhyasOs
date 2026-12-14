@@ -238,6 +238,7 @@ dependencies {
     // existing Google/Email-Password REST flow remains untouched.
     implementation(platform("com.google.firebase:firebase-bom:33.1.2"))
     implementation("com.google.firebase:firebase-auth")
+    implementation("com.google.firebase:firebase-firestore")
     // Firebase App Check providers (versions managed by firebase-bom above).
     // Play Integrity is the production Android provider; the debug provider
     // class is only *installed* at runtime in DEBUG builds (BuildConfig.DEBUG).

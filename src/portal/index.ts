@@ -74,6 +74,7 @@ import {
 } from '../utils/examUiShared';
 import { EXAM_TRACK_PACKS, getExamTrackPackById } from '../data/examTrackPacks';
 import { renderExamPackHtml, bindExamPackEvents, renderJeeOfficialCardHtml, renderDualDashboardHtml, renderAnalysisDashboardHtml, renderTeamTestHubHtml, renderQuestionReportModalHtml, bindQuestionReportEvents, loadAttempts, recordAttempts, mergeAttempts, loadExamDates } from '../utils/examPackUiShared';
+import { getCompetitivePyqSet } from '../data/competitivePyqSets';
 import { classifySyllabusScope } from '../data/syllabusScope';
 import { ABHYAS_TRACKS } from '../ui/abhyasBrand';
 import {
@@ -159,6 +160,7 @@ export interface PortalSharedDeps {
   recordAttempts: typeof recordAttempts;
   mergeAttempts: typeof mergeAttempts;
   loadExamDates: typeof loadExamDates;
+  getCompetitivePyqSet: typeof getCompetitivePyqSet;
   renderTeamTestHubHtml: typeof renderTeamTestHubHtml;
   renderQuestionReportModalHtml: typeof renderQuestionReportModalHtml;
   bindQuestionReportEvents: typeof bindQuestionReportEvents;
@@ -245,6 +247,7 @@ const sharedDeps: PortalSharedDeps = {
   recordAttempts,
   mergeAttempts,
   loadExamDates,
+  getCompetitivePyqSet,
   renderTeamTestHubHtml,
   renderQuestionReportModalHtml,
   bindQuestionReportEvents,

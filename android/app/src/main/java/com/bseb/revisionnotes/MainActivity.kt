@@ -855,6 +855,25 @@ class MainActivity : AppCompatActivity() {
         }
 
         @JavascriptInterface
+        fun teamRoomUpsert(code: String?, payloadJson: String?, callbackId: String?) {
+            if (!isTrustedBridgeWebViewSync(hostWebView)) return
+            bridgeTeamDocUpsert("exam_rooms", code, payloadJson, callbackId)
+        }
+
+        @JavascriptInterface
+        fun teamRoomFetch(code: String?, callbackId: String?) {
+            if (!isTrustedBridgeWebViewSync(hostWebView)) return
+            bridgeTeamRoomFetch(code, callbackId)
+        }
+
+        @JavascriptInterface
+        fun teamDocUpsert(collectionName: String?, docId: String?, payloadJson: String?, callbackId: String?) {
+            if (!isTrustedBridgeWebViewSync(hostWebView)) return
+            bridgeTeamDocUpsert(collectionName, docId, payloadJson, callbackId)
+        }
+
+
+        @JavascriptInterface
         fun getThemeMode(): String {
             if (!isTrustedBridgeWebViewSync(hostWebView)) return ""
             return AppPreferences.getResolvedThemeKey(this@MainActivity)

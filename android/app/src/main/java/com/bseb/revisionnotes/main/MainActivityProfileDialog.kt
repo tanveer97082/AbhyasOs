@@ -573,9 +573,9 @@ internal fun MainActivity.showStudentProfileDialog() {
             LinearLayout.LayoutParams.WRAP_CONTENT
         ).apply { bottomMargin = (10 * dp).roundToInt() }
     }
-    val goalBtns = mutableListOf<Pair<Int, MaterialButton>>()
+    val goalBtnsDaily = mutableListOf<Pair<Int, MaterialButton>>()
     fun styleGoalBtns() {
-        goalBtns.forEach { (g, btn) ->
+        goalBtnsDaily.forEach { (g, btn) ->
             val active = g == selectedDailyGoal
             btn.backgroundTintList = ColorStateList.valueOf(if (active) accentInk else cardBg)
             btn.setTextColor(if (active) accentBtnText else primaryInk)
@@ -597,7 +597,7 @@ internal fun MainActivity.showStudentProfileDialog() {
             }
             setOnClickListener { selectedDailyGoal = g; styleGoalBtns() }
         }
-        goalBtns.add(g to b)
+        goalBtnsDaily.add(g to b)
         goalRow.addView(b)
     }
     styleGoalBtns()

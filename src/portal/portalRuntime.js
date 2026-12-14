@@ -64,6 +64,7 @@ export function bootPortalRuntime(shared) {
     recordAttempts: _sharedRecordAttempts,
     mergeAttempts: _sharedMergeAttempts,
     loadExamDates: _sharedLoadExamDates,
+    getCompetitivePyqSet: _sharedGetCompetitivePyqSet,
     renderTeamTestHubHtml: _sharedRenderTeamTestHubHtml,
     renderQuestionReportModalHtml: _sharedRenderQuestionReportModalHtml,
     bindQuestionReportEvents: _sharedBindQuestionReportEvents,
@@ -534,7 +535,13 @@ export function bootPortalRuntime(shared) {
 
   let quickRev = loadQuickRev();
   if (_sharedBindQuestionReportEvents) {
-    try { _sharedBindQuestionReportEvents({}); } catch (e) {}
+    try {
+      _sharedBindQuestionReportEvents({
+        onSubmitReport: function (report) {
+          try { void portalTeamDocUpsert('question_reports', report.id, report); } catch (e) {}
+        },
+      });
+    } catch (e) {}
   }
   let qrMode = 'flashcards'; // flashcards | weak_topics | rapid_sheet | sprint | true_false | fill_blank | autoplay | match | mistakes
   let qrSubjectId = 'biology';
@@ -4832,6 +4839,15 @@ export function bootPortalRuntime(shared) {
   let portalAdminSearch = '';
   let portalAdminVault = null;
   let portalAdminQSub = 'biology';
+  const portalAdminNJCache = {};
+  const PORTAL_NJ_FILES = {
+    neetjee_physics11: 'neet-physics11', neetjee_physics12: 'neet-physics12',
+    neetjee_chemistry11: 'neet-chemistry11', neetjee_chemistry12: 'neet-chemistry12',
+    neetjee_biology11: 'neet-biology11', neetjee_biology12: 'neet-biology12',
+    jeejee_physics11: 'jee-physics11', jeejee_physics12: 'jee-physics12',
+    jeejee_chemistry11: 'jee-chemistry11', jeejee_chemistry12: 'jee-chemistry12',
+    jeejee_mathematics11: 'jee-mathematics11', jeejee_mathematics12: 'jee-mathematics12',
+  };
   let portalAdminQClass = 'all';
   let portalAdminQUnit = 'all';
   let portalAdminQCh = 'all';
@@ -6020,6 +6036,51 @@ export function bootPortalRuntime(shared) {
 
 
   function getAdminQuestionsList(subId, unitId, chId, topicFilter) {
+    if (subId === 'neetpyq' || subId === 'jeepyq') {
+      const examName = subId === 'neetpyq' ? 'NEET' : 'JEE';
+      const set = _sharedGetCompetitivePyqSet ? _sharedGetCompetitivePyqSet(examName) : [];
+      const items = (set || []).map(function (pq, idx) {
+        return {
+          id: 'CPYQ-' + examName + '-Q' + String(idx + 1).padStart(2, '0'),
+          chapterId: 1,
+          question: pq.qEn || pq.qHi || '',
+          options: pq.options || ['', '', '', ''],
+          correctIndex: Number(pq.answer || 0),
+          explanation: pq.explainEn || pq.explainHi || '',
+          _unitLabel: examName + ' PYQ',
+          _topicKey: pq.subject || 'General',
+          _topicLabel: pq.subject || 'General',
+        };
+      });
+      return { summary: { id: subId, nameEnglish: examName + ' PYQ Set' }, units: [], chSums: [], unitChIds: [], topicsMap: {}, items: items };
+    }
+    if (String(subId || '').startsWith('neetjee_')) {
+      const file = PORTAL_NJ_FILES[subId];
+      const cached = file ? portalAdminNJCache[file] : null;
+      if (!cached) {
+        if (file) {
+          fetch('./notes_data/neet_jee_bank/' + file + '.json')
+            .then(function (r) { return r.ok ? r.json() : null; })
+            .then(function (bank) {
+              if (bank && Array.isArray(bank.mcqs)) {
+                portalAdminNJCache[file] = bank.mcqs.map(function (m, idx) {
+                  return Object.assign({}, m, {
+                    id: m.id || (file + '-Q' + (idx + 1)),
+                    chapterId: Number(m.chapterId || 1),
+                    _unitLabel: file,
+                    _topicKey: m.topicCode || m.topicId || m.qtype || '',
+                    _topicLabel: m.qtype || m.topicCode || m.topicId || 'General',
+                  });
+                });
+                renderDashboard();
+              }
+            })
+            .catch(function () {});
+        }
+        return { summary: { id: subId, nameEnglish: subId }, units: [], chSums: [], unitChIds: [], topicsMap: {}, items: [] };
+      }
+      return { summary: { id: subId, nameEnglish: subId }, units: [], chSums: [], unitChIds: [], topicsMap: {}, items: cached };
+    }
     if (String(subId || '').startsWith('pack_')) {
       const tid = String(subId).replace(/^pack_/, '');
       const pack = _sharedGetExamTrackPackById ? _sharedGetExamTrackPackById(tid) : null;
@@ -6076,6 +6137,34 @@ export function bootPortalRuntime(shared) {
         }));
       });
     });
+    // expected2027 MCQs from chapter payloads (complete coverage, no skips)
+    chapters.forEach(function (ch) {
+      const expMcqs = ch && ch.expected2027 && Array.isArray(ch.expected2027.mcqs) ? ch.expected2027.mcqs : [];
+      expMcqs.forEach(function (m, idx) {
+        const qid = m.id || (subPrefix + '-EXP' + String(idx + 1).padStart(2, '0'));
+        out.push(Object.assign({}, m, {
+          id: qid,
+          chapterId: Number(ch.id || 1),
+          _unitLabel: 'Expected 2027',
+          _topicKey: m.topicCode || m.topicId || '',
+          _topicLabel: m.topicCode || m.topicId || 'Expected',
+        }));
+      });
+    });
+    // Practice extra bank (bridge-synced, synchronous) — complete coverage
+    try {
+      const bank = loadPracticeExtraBank(subId);
+      const bankMcqs = bank && Array.isArray(bank.mcqs) ? bank.mcqs : [];
+      bankMcqs.forEach(function (m, idx) {
+        out.push(Object.assign({}, m, {
+          id: m.id || (subPrefix + '-PB' + String(idx + 1).padStart(3, '0')),
+          chapterId: Number(m.chapterId || 1),
+          _unitLabel: 'Practice Bank',
+          _topicKey: m.topicCode || m.topicId || '',
+          _topicLabel: m.topicCode || m.topicId || 'Practice',
+        }));
+      });
+    } catch (e) {}
     const finalItems = topicFilter && topicFilter !== 'all'
       ? out.filter(function (m) { return m._topicKey === topicFilter || m.topicId === topicFilter || m.topicCode === topicFilter; })
       : out;
@@ -6148,7 +6237,22 @@ export function bootPortalRuntime(shared) {
         const lvl = portalClassLevelOf(s.id);
         const brd = lvl === '11' ? (' ' + portalBoardOf11(s.id)) : '';
         return { id: s.id, label: (s.nameEnglish || s.nameHindi || s.id) + ' (Cl ' + lvl + brd + ')', classTag: lvl };
-      }).concat(packOptions);
+      }).concat(packOptions).concat([
+        { id: 'neetjee_physics11', label: '🎯 NEET Physics 11 (Bank)', classTag: '11' },
+        { id: 'neetjee_physics12', label: '🎯 NEET Physics 12 (Bank)', classTag: '12' },
+        { id: 'neetjee_chemistry11', label: '🎯 NEET Chemistry 11 (Bank)', classTag: '11' },
+        { id: 'neetjee_chemistry12', label: '🎯 NEET Chemistry 12 (Bank)', classTag: '12' },
+        { id: 'neetjee_biology11', label: '🎯 NEET Biology 11 (Bank)', classTag: '11' },
+        { id: 'neetjee_biology12', label: '🎯 NEET Biology 12 (Bank)', classTag: '12' },
+        { id: 'jeejee_physics11', label: '🚀 JEE Physics 11 (Bank)', classTag: '11' },
+        { id: 'jeejee_physics12', label: '🚀 JEE Physics 12 (Bank)', classTag: '12' },
+        { id: 'jeejee_chemistry11', label: '🚀 JEE Chemistry 11 (Bank)', classTag: '11' },
+        { id: 'jeejee_chemistry12', label: '🚀 JEE Chemistry 12 (Bank)', classTag: '12' },
+        { id: 'jeejee_mathematics11', label: '🚀 JEE Mathematics 11 (Bank)', classTag: '11' },
+        { id: 'jeejee_mathematics12', label: '🚀 JEE Mathematics 12 (Bank)', classTag: '12' },
+        { id: 'neetpyq', label: '🏆 NEET PYQ Set', classTag: 'Exam Pack' },
+        { id: 'jeepyq', label: '🏆 JEE PYQ Set', classTag: 'Exam Pack' },
+      ]);
       const classFilteredSubs = portalAdminQClass === 'all'
         ? subPool
         : subPool.filter(function (s) { return s.classTag === portalAdminQClass; });
@@ -9140,6 +9244,13 @@ export function bootPortalRuntime(shared) {
 
   // ==================== DEDICATED 9-MODE QUICK REVISION STUDIO ====================
   function renderRevisionView() {
+    try {
+      const pendingMode = window.localStorage.getItem('abhyasos_portal_pending_qr_mode');
+      if (pendingMode) {
+        qrMode = pendingMode;
+        window.localStorage.removeItem('abhyasos_portal_pending_qr_mode');
+      }
+    } catch (e) {}
     const subs = loadSubjectsIndex();
     if ((!qrSubjectId || !isSubjectEnabled(qrSubjectId)) && subs[0]) qrSubjectId = subs[0].id;
     const qrSubSummary = subjectSummaryById(qrSubjectId) || subs[0];
@@ -9211,7 +9322,7 @@ export function bootPortalRuntime(shared) {
       return `<div style="border:2px solid #0f766e;background:#ecfdf5;border-radius:14px;padding:10px;margin-bottom:10px">
         <div style="font-weight:900;font-size:13px;color:#065f46">🔀 ${t('Dual Revision — Board + NEET/JEE (Class 11 + 12)', 'Dual Revision — बोर्ड + NEET/JEE (कक्षा 11 + 12)')}</div>
         <div style="display:flex;gap:6px;flex-wrap:wrap;margin:8px 0">${chips}</div>
-        ${activeChSum ? `<div style="font-size:12.5px;color:#334155">${t('Current chapter', 'वर्तमान अध्याय')}: <strong>${esc(chapterDisplayTitle(activeChSum, useEnQr))}</strong> · Board ${tick(true, false)} · NEET ${tick(neetTick, !(groupOf && groupOf.neet))} · JEE ${tick(jeeTick, !(groupOf && groupOf.jee))}</div>` : ''}
+        ${activeChSum ? `<div style="font-size:12.5px;color:#334155">${t('Current chapter', 'वर्तमान अध्याय')}: <strong>${esc(chapterDisplayTitle(activeChSum, useEnQr))}</strong> · Board ${tick(true, false)} · NEET ${tick(neetTick, !(groupOf && groupOf.neet))} · JEE ${tick(jeeTick, !(groupOf && groupOf.jee))}${groupOf && !neetTick && !jeeTick ? ` · <span style="color:#b91c1c;font-weight:700">${t('Extra-syllabus for entrance — revise only if board needs it', 'Entrance के लिए extra-syllabus — केवल बोर्ड के लिए revision करें')}</span>` : ''}</div>` : ''}
       </div>`;
     })();
 
@@ -9963,6 +10074,45 @@ export function bootPortalRuntime(shared) {
     return await res.json();
   }
 
+  const teamRoomPending = new Map();
+  if (typeof window !== 'undefined' && !window.onTeamRoomResult) {
+    window.onTeamRoomResult = function (cbId, payloadJson) {
+      try {
+        const entry = teamRoomPending.get(cbId);
+        if (!entry) return;
+        teamRoomPending.delete(cbId);
+        const parsed = typeof payloadJson === 'string' ? JSON.parse(payloadJson || '{}') : payloadJson;
+        entry(parsed);
+      } catch (e) {}
+    };
+  }
+
+  function portalTeamBridgeCall(kind, code, payload, collectionName) {
+    return new Promise(function (resolve) {
+      const bridge = window.AndroidBridge;
+      const method = kind === 'fetch' ? bridge?.teamRoomFetch : collectionName ? bridge?.teamDocUpsert : bridge?.teamRoomUpsert;
+      if (!bridge || typeof method !== 'function') { resolve(null); return; }
+      const cbId = 'team_' + kind + '_' + Date.now() + '_' + Math.floor(Math.random() * 1e6);
+      teamRoomPending.set(cbId, resolve);
+      try {
+        if (kind === 'fetch') bridge.teamRoomFetch(code, cbId);
+        else if (collectionName) bridge.teamDocUpsert(collectionName, code, JSON.stringify(payload || {}), cbId);
+        else bridge.teamRoomUpsert(code, JSON.stringify(payload || {}), cbId);
+      } catch (e) {
+        teamRoomPending.delete(cbId);
+        resolve(null);
+        return;
+      }
+      setTimeout(function () {
+        if (teamRoomPending.has(cbId)) { teamRoomPending.delete(cbId); resolve(null); }
+      }, 6000);
+    });
+  }
+
+  function portalTeamDocUpsert(collectionName, docId, payload) {
+    return portalTeamBridgeCall('upsert', docId, payload, collectionName);
+  }
+
   const portalTeamTransport = {
     userName: function () {
       try {
@@ -9973,6 +10123,13 @@ export function bootPortalRuntime(shared) {
     userClass: function () { return String(portalOnboardingDraft.classLevel || ''); },
     userId: function () {
       try {
+        if (window.AndroidBridge && window.AndroidBridge.getStudentIdentityJson) {
+          const ident = JSON.parse(window.AndroidBridge.getStudentIdentityJson() || '{}');
+          const guid = String(ident.googleUid || '').trim();
+          if (guid) return guid;
+        }
+      } catch (e) {}
+      try {
         let id = window.localStorage.getItem('abhyasos_team_uid') || '';
         if (!id) {
           id = 'u-' + Date.now().toString(36) + '-' + Math.floor(Math.random() * 1e6).toString(36);
@@ -9981,12 +10138,28 @@ export function bootPortalRuntime(shared) {
         return id;
       } catch (e) { return 'u-local'; }
     },
-    // Native team-room bridge is not wired yet (admin bridge is admin-gated),
-    // so portal always falls back to offline codes — which fully work here.
-    createRoom: async function () { return false; },
-    fetchRoom: async function () { return null; },
-    updateRoom: async function () { return false; },
-    submitResult: async function () { return false; },
+    // Native Firebase bridge (no admin gate): signed-in student creates/joins
+    // rooms in the shared exam_rooms collection. Without bridge/sign-in this
+    // returns false and the shared hub automatically uses offline codes.
+    createRoom: async function (room) {
+      const res = await portalTeamBridgeCall('upsert', room.code, room);
+      if (!res || !res.ok) return false;
+      await new Promise(function (r) { setTimeout(r, 700); });
+      const fetched = await portalTeamBridgeCall('fetch', room.code);
+      return !!(fetched && fetched.exists);
+    },
+    fetchRoom: async function (code) {
+      const res = await portalTeamBridgeCall('fetch', code);
+      return res && res.exists ? res.room : null;
+    },
+    updateRoom: async function (code, partial) {
+      const res = await portalTeamBridgeCall('upsert', code, partial);
+      return !!(res && res.ok);
+    },
+    submitResult: async function (code, uid, result) {
+      const res = await portalTeamBridgeCall('upsert', code, { members: { [uid]: { result } }, results: { [uid]: result } });
+      return !!(res && res.ok);
+    },
   };
 
   function portalNoticeFeedCardHtml(item, kindLabel) {
@@ -12596,7 +12769,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
     `;
 
     // 2A. Team Test hub (prominent, outside deep cards)
-    if (isPortalFeatureActive('exam_packs') && _sharedRenderTeamTestHubHtml) {
+    if ((isPortalFeatureActive('practice_tests') || isPortalFeatureActive('exam_packs')) && _sharedRenderTeamTestHubHtml) {
       const portalTeamPreset = portalExamPackTrackId.startsWith('neet') ? 'NEET' : portalExamPackTrackId.startsWith('jee') ? 'JEE' : portalExamPackTrackId === 'board_neet_jee' ? 'board' : 'competitive';
       html += _sharedRenderTeamTestHubHtml({ isEn: studyMedium === 'en', presetExam: portalTeamPreset });
     }
@@ -12723,10 +12896,12 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
           examDates: _sharedLoadExamDates ? _sharedLoadExamDates() : {},
         });
       }
+    } else if (portalStudentFacing) {
+      html += `<div class="card" style="margin:10px 0;">🔒 ${t('Exam Packs are currently restricted by Admin for your level.', 'Exam Packs अभी admin द्वारा आपके स्तर के लिए बंद हैं।')}</div>`;
     }
 
     // 2C. Official Notices page entry (same page as web 🔔 tab; Board+JEE+NEET)
-    if (isPortalFeatureActive('exam_packs')) {
+    if (isPortalFeatureActive('official_notices') || isPortalFeatureActive('exam_packs')) {
       html += `<div style="border:1.5px solid var(--border,#e2e8f0);border-radius:14px;padding:11px;margin:10px 0;background:#fff">
         <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
           <b style="font-size:14px">🔔 ${t('Official Notices — Board + JEE + NEET', 'आधिकारिक सूचनाएँ — बोर्ड + JEE + NEET')}</b>
@@ -16836,6 +17011,8 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
         <div style="display:flex;gap:6px;flex-wrap:wrap;">
           <button type="button" class="btn btn-sm" id="btnPostSubmitOpenLeaderboard">🏆 ${t('Bihar Rank', 'बिहार रैंक')}</button>
           <button type="button" class="btn btn-sm" id="btnPostSubmitOpenHistory">📊 ${t('Test History', 'टेस्ट इतिहास')}</button>
+          <button type="button" class="btn btn-sm" onclick="window.__portalPostJump && window.__portalPostJump('weak_topics')">🎯 ${t('Weak Topics Revision', 'कमज़ोर टॉपिक revision')}</button>
+          <button type="button" class="btn btn-sm" onclick="window.__portalPostJump && window.__portalPostJump('mistakes')">📕 ${t('Mistake Book', 'मिस्टेक बुक')}</button>
           <button type="button" class="btn btn-sm" id="btnPrintActiveTest">📄 ${t('Print A4', 'प्रिंट A4')}</button>
           <button type="button" class="btn btn-primary btn-sm" id="btnBackToArchive">← ${directExamActivePortal ? t('Dashboard', 'डैशबोर्ड') : t('Tests Hub', 'टेस्ट हब')}</button>
         </div>
@@ -19038,6 +19215,14 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
       } else if (type === 'OTA_UPDATE_RESULT' && window.onNativeOtaResult) {
         window.onNativeOtaResult(typeof payloadJson === 'string' ? payloadJson : JSON.stringify(p));
       }
+    };
+    window.__portalPostJump = function (mode) {
+      try { window.localStorage.setItem('abhyasos_portal_pending_qr_mode', String(mode || 'weak_topics')); } catch (e) {}
+      try {
+        if (window.AndroidBridge && window.AndroidBridge.openRevisionTab) {
+          window.AndroidBridge.openRevisionTab(qrSubjectId || 'biology', 1);
+        }
+      } catch (e) {}
     };
     window.openTestHistoryHub = function () {
       if (activeTest && !activeTest.submitted) return;

@@ -91,6 +91,8 @@ import {
   submitExamRoomResult,
   addQuestionReport,
   fetchQuestionReports,
+  fetchExamRooms,
+  deleteExamRoom,
   type MasterUserProfile,
   type UserRole,
 } from './services/masterFirebase';
@@ -152,7 +154,7 @@ import {
 } from './utils/examUiShared';
 import { getExamTrackPackById } from './data/examTrackPacks';
 import { classifySyllabusScope } from './data/syllabusScope';
-import { renderExamPackHtml, bindExamPackEvents, renderJeeOfficialCardHtml, renderDualDashboardHtml, renderAnalysisDashboardHtml, renderTeamTestHubHtml, renderQuestionReportModalHtml, openQuestionReportModal, loadAttempts, recordAttempts, mergeAttempts, loadExamDates, getWeakestChapterGroups, type JeeOfficialFeed, type AttemptRecord, type DualProgressSummary, type TeamTransport, type QuestionReport } from './utils/examPackUiShared';
+import { renderExamPackHtml, bindExamPackEvents, renderJeeOfficialCardHtml, renderDualDashboardHtml, renderAnalysisDashboardHtml, renderTeamTestHubHtml, renderQuestionReportModalHtml, openQuestionReportModal, loadAttempts, recordAttempts, mergeAttempts, loadExamDates, getWeakestChapterGroups, type JeeOfficialFeed, type AttemptRecord, type DualProgressSummary, type TeamTransport, type QuestionReport, type TeamRoom } from './utils/examPackUiShared';
 
 let firebaseCloudModalsCache: typeof import('./ui/firebaseCloudModals') | null = null;
 async function ensureFirebaseCloudModals(): Promise<typeof import('./ui/firebaseCloudModals')> {
@@ -1579,7 +1581,7 @@ const state = {
     mentorStudents: [] as MentorDistrictStudent[],
     mentorError: '',
     adminModalOpen: false,
-    adminTab: 'users' as 'users' | 'questions' | 'features' | 'megatest' | 'alerts' | 'aigen' | 'uninstall' | 'cloudotp' | 'studio' | 'roles' | 'crashes',
+    adminTab: 'users' as 'users' | 'questions' | 'features' | 'megatest' | 'alerts' | 'aigen' | 'uninstall' | 'cloudotp' | 'studio' | 'roles' | 'crashes' | 'teamrooms',
     adminLoading: false,
     adminQSyncing: false,
     adminQSyncStatus: '',
@@ -1635,6 +1637,7 @@ const state = {
     adminToast: '',
     adminCrashReports: [] as CrashReportRecord[],
     adminQuestionReports: [] as QuestionReport[],
+    adminTeamRooms: [] as TeamRoom[],
     adminCrashLoading: false,
     adminCrashError: '',
     adminCrashExpandedId: '',
@@ -20630,6 +20633,7 @@ function buildFirebaseUiCtx(): FirebaseUiContext {
     adminToast: state.fb.adminToast,
     adminCrashReports: state.fb.adminCrashReports,
     adminQuestionReports: state.fb.adminQuestionReports || [],
+    adminTeamRooms: state.fb.adminTeamRooms || [],
     uninstallRequests: state.fb.uninstallRequests,
     customRoles: state.fb.customRoles,
     googleAuthEnabled: state.fb.authSettings ? state.fb.authSettings.googleAuthEnabled !== false : true,
@@ -21146,6 +21150,16 @@ async function loadAdminCrashReports(): Promise<void> {
     state.fb.adminCrashLoading = false;
     renderApp();
   }
+}
+
+async function loadAdminTeamRooms(): Promise<void> {
+  if (!state.fb.profile || state.fb.profile.role !== 'admin') return;
+  try {
+    state.fb.adminTeamRooms = await fetchExamRooms(30);
+  } catch {
+    state.fb.adminTeamRooms = [];
+  }
+  renderApp();
 }
 
 async function openAdminDashboardModal(): Promise<void> {
@@ -21794,6 +21808,20 @@ function bindFirebaseCloudEvents(): void {
         state.noticesPageFilter = f;
         renderApp();
       }
+    });
+  });
+  document.getElementById('btnAdminRefreshRooms')?.addEventListener('click', () => {
+    void loadAdminTeamRooms();
+  });
+  document.querySelectorAll<HTMLButtonElement>('[data-admin-room-delete]').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const code = btn.dataset.adminRoomDelete || '';
+      if (!code) return;
+      const ok = await deleteExamRoom(code).catch(() => false);
+      state.fb.adminToast = ok
+        ? ui(`Team room ${code} deleted.`, `टीम रूम ${code} हटा दिया गया।`)
+        : ui('Could not delete room (already gone?).', 'रूम नहीं हट सका।');
+      await loadAdminTeamRooms();
     });
   });
   document.getElementById('btnRefreshNoticesPage')?.addEventListener('click', () => {
@@ -22889,7 +22917,7 @@ function bindFirebaseCloudEvents(): void {
 
   document.querySelectorAll<HTMLButtonElement>('[data-admin-tab]').forEach((btn) => {
     btn.addEventListener('click', () => {
-      const validTabs = ['users', 'questions', 'features', 'megatest', 'alerts', 'aigen', 'uninstall', 'cloudotp', 'studio', 'roles', 'crashes'];
+      const validTabs = ['users', 'questions', 'features', 'megatest', 'alerts', 'aigen', 'uninstall', 'cloudotp', 'studio', 'roles', 'crashes', 'teamrooms'];
       const nextTab = (
         validTabs.includes(btn.dataset.adminTab || '') ? btn.dataset.adminTab : 'users'
       ) as typeof state.fb.adminTab;
@@ -22898,6 +22926,9 @@ function bindFirebaseCloudEvents(): void {
       renderApp();
       if (nextTab === 'crashes' && state.fb.adminCrashReports.length === 0 && !state.fb.adminCrashLoading) {
         void loadAdminCrashReports();
+      }
+      if (nextTab === 'teamrooms') {
+        void loadAdminTeamRooms();
       }
       if (nextTab === 'questions' && (!state.fb.adminQItems || state.fb.adminQItems.length === 0) && !state.fb.adminQSyncing) {
         void runAdminFullQuestionSync();

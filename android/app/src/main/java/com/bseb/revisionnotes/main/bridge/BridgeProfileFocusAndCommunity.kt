@@ -8,6 +8,9 @@ import androidx.core.view.WindowInsetsControllerCompat
 import androidx.lifecycle.lifecycleScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
+import com.google.firebase.firestore.FirebaseFirestore
+import com.google.firebase.firestore.SetOptions
+import org.json.JSONArray
 import org.json.JSONObject
 import java.util.Locale
 
@@ -1000,6 +1003,92 @@ internal fun MainActivity.bridgeAdminFetchCustomRoles(callbackId: String?) {
             host.broadcastJsEvent(
                 "if (window.onNativeCustomRolesResult) window.onNativeCustomRolesResult(${JSONObject.quote(safeCb)}, ${JSONObject.quote(payload)});"
             )
+        }
+    }
+}
+
+
+private fun teamJsonValue(v: Any?): Any? {
+    return when (v) {
+        is JSONObject -> teamJsonToMap(v)
+        is JSONArray -> (0 until v.length()).map { idx -> teamJsonValue(v.get(idx)) }
+        JSONObject.NULL -> null
+        else -> v
+    }
+}
+
+private fun teamJsonToMap(obj: JSONObject): MutableMap<String, Any?> {
+    val out = mutableMapOf<String, Any?>()
+    for (key in obj.keys()) {
+        out[key] = teamJsonValue(obj.get(key))
+    }
+    return out
+}
+
+internal fun MainActivity.bridgeTeamDocUpsert(collectionName: String?, docId: String?, payloadJson: String?, callbackId: String?) {
+    val host = this
+    val safeCol = collectionName.orEmpty().trim().take(48)
+    val safeDoc = docId.orEmpty().trim().take(64)
+    val safeCb = callbackId.orEmpty().trim().take(64).ifBlank { "team_doc" }
+    fun reply(payload: JSONObject) {
+        if (!host.isFinishing && !host.isDestroyed) {
+            host.broadcastJsEvent(
+                "if (window.onTeamRoomResult) window.onTeamRoomResult(${JSONObject.quote(safeCb)}, ${JSONObject.quote(payload.toString())});"
+            )
+        }
+    }
+    if ((safeCol != "exam_rooms" && safeCol != "question_reports") || safeDoc.isEmpty()) {
+        reply(JSONObject().put("ok", false).put("error", "bad team doc path"))
+        return
+    }
+    lifecycleScope.launch {
+        try {
+            val data = teamJsonToMap(JSONObject(payloadJson.orEmpty()))
+            FirebaseFirestore.getInstance().collection(safeCol).document(safeDoc)
+                .set(data, SetOptions.merge())
+                .addOnSuccessListener {
+                    reply(JSONObject().put("ok", true).put("code", safeDoc))
+                }
+                .addOnFailureListener { e ->
+                    reply(JSONObject().put("ok", false).put("error", e.message ?: "team doc write failed"))
+                }
+        } catch (e: Exception) {
+            reply(JSONObject().put("ok", false).put("error", e.message ?: "team doc write failed"))
+        }
+    }
+}
+
+internal fun MainActivity.bridgeTeamRoomFetch(code: String?, callbackId: String?) {
+    val host = this
+    val safeCode = code.orEmpty().trim().take(32)
+    val safeCb = callbackId.orEmpty().trim().take(64).ifBlank { "team_room" }
+    fun reply(payload: JSONObject) {
+        if (!host.isFinishing && !host.isDestroyed) {
+            host.broadcastJsEvent(
+                "if (window.onTeamRoomResult) window.onTeamRoomResult(${JSONObject.quote(safeCb)}, ${JSONObject.quote(payload.toString())});"
+            )
+        }
+    }
+    if (safeCode.isEmpty()) {
+        reply(JSONObject().put("ok", false).put("error", "bad code"))
+        return
+    }
+    lifecycleScope.launch {
+        try {
+            FirebaseFirestore.getInstance().collection("exam_rooms").document(safeCode)
+                .get()
+                .addOnSuccessListener { snap ->
+                    val payload = JSONObject().put("ok", true).put("exists", snap.exists())
+                    if (snap.exists()) {
+                        payload.put("room", JSONObject(snap.data ?: emptyMap<String, Any>()))
+                    }
+                    reply(payload)
+                }
+                .addOnFailureListener { e ->
+                    reply(JSONObject().put("ok", false).put("error", e.message ?: "room fetch failed"))
+                }
+        } catch (e: Exception) {
+            reply(JSONObject().put("ok", false).put("error", e.message ?: "room fetch failed"))
         }
     }
 }

@@ -10,6 +10,7 @@ import {
 } from 'firebase/firestore';
 import { masterDb, verifyMasterAdminAuth, type MasterUserProfile } from './masterFirebase';
 import { EXAM_TRACK_PACKS } from '../data/examTrackPacks';
+import { NEET_PYQ_SET, JEE_PYQ_SET } from '../data/competitivePyqSets';
 import { loadImportedQuestions, type BankQuestion } from './questionBankService';
 
 export type QuestionSourceTag =
@@ -17,6 +18,8 @@ export type QuestionSourceTag =
   | 'expected_2027'
   | 'practice_bank'
   | 'exam_pack'
+  | 'neet_jee_bank'
+  | 'competitive_pyq'
   | 'imported_local'
   | 'cloud_bank';
 
@@ -331,7 +334,7 @@ export async function syncAllQuestionBanks(options?: {
     out.push(resolved);
   };
 
-  const totalSteps = targetSubjects.length + 2;
+  const totalSteps = targetSubjects.length + 4;
   let stepDone = 0;
 
   // 1. Load ALL chapters + practice_bank for every target subject (concurrency-bounded batches)
@@ -456,6 +459,75 @@ export async function syncAllQuestionBanks(options?: {
   }
   stepDone++;
   options?.onProgress?.(stepDone, totalSteps, `Included Exam Packs (${out.length} total)...`);
+
+  // 2b. NEET/JEE exam-specific banks (notes_data/neet_jee_bank/*.json) — complete, no skips
+  const NEETJEE_BANK_FILES: Array<{ file: string; indexId: string; label: string; classTag: string; exam: string }> = [
+    { file: 'neet-physics11', indexId: 'physicscb11', label: 'NEET Physics 11', classTag: '11', exam: 'NEET' },
+    { file: 'neet-physics12', indexId: 'physics', label: 'NEET Physics 12', classTag: '12', exam: 'NEET' },
+    { file: 'neet-chemistry11', indexId: 'chemistrycb11', label: 'NEET Chemistry 11', classTag: '11', exam: 'NEET' },
+    { file: 'neet-chemistry12', indexId: 'chemistry', label: 'NEET Chemistry 12', classTag: '12', exam: 'NEET' },
+    { file: 'neet-biology11', indexId: 'biologycb11', label: 'NEET Biology 11', classTag: '11', exam: 'NEET' },
+    { file: 'neet-biology12', indexId: 'biology', label: 'NEET Biology 12', classTag: '12', exam: 'NEET' },
+    { file: 'jee-physics11', indexId: 'physicscb11', label: 'JEE Physics 11', classTag: '11', exam: 'JEE' },
+    { file: 'jee-physics12', indexId: 'physics', label: 'JEE Physics 12', classTag: '12', exam: 'JEE' },
+    { file: 'jee-chemistry11', indexId: 'chemistrycb11', label: 'JEE Chemistry 11', classTag: '11', exam: 'JEE' },
+    { file: 'jee-chemistry12', indexId: 'chemistry', label: 'JEE Chemistry 12', classTag: '12', exam: 'JEE' },
+    { file: 'jee-mathematics11', indexId: 'mathematicscb11', label: 'JEE Mathematics 11', classTag: '11', exam: 'JEE' },
+    { file: 'jee-mathematics12', indexId: 'mathematics', label: 'JEE Mathematics 12', classTag: '12', exam: 'JEE' },
+  ];
+  for (const bank of NEETJEE_BANK_FILES) {
+    const data = await safeFetchJson<{ mcqs?: unknown[] }>(`./notes_data/neet_jee_bank/${bank.file}.json`);
+    if (data && Array.isArray(data.mcqs)) {
+      data.mcqs.forEach((rawM, qIdx) => {
+        const m = (rawM || {}) as Record<string, unknown>;
+        const qText = String(m.questionEn || m.question || '').trim();
+        if (!qText) return;
+        const qid = String(m.id || `${bank.file}-Q${qIdx + 1}`);
+        pushUnique({
+          uid: `${bank.file}::${qid}`,
+          id: qid,
+          subjectId: bank.indexId,
+          subjectLabel: bank.label,
+          classTag: bank.classTag,
+          boardTag: bank.exam,
+          chapterId: Number(m.chapterId ?? 1),
+          chapterTitle: String(m.chapterTitleEn || m.chapterTitle || `Ch ${Number(m.chapterId ?? 1)}`),
+          question: qText,
+          options: normalizeOptionsList(m.optionsEn || m.options),
+          correctIndex: Number(m.correctIndex ?? 0),
+          explanation: String(m.explanationEn || m.explanation || ''),
+          source: 'neet_jee_bank',
+        });
+      });
+    }
+    stepDone++;
+    options?.onProgress?.(stepDone, totalSteps, `Synced ${bank.file} (${out.length} total)...`);
+  }
+
+  // 2c. Competitive tagged PYQ sets (NEET/JEE chapter-tagged practice)
+  for (const [setName, setItems, examName] of [
+    ['NEET_PYQ', NEET_PYQ_SET, 'NEET'],
+    ['JEE_PYQ', JEE_PYQ_SET, 'JEE'],
+  ] as const) {
+    setItems.forEach((pq, idx) => {
+      const qid = `${setName}-Q${String(idx + 1).padStart(2, '0')}`;
+      pushUnique({
+        uid: `${setName}::${qid}`,
+        id: qid,
+        subjectId: setName.toLowerCase(),
+        subjectLabel: `${examName} PYQ (${pq.subject})`,
+        classTag: 'Exam Pack',
+        boardTag: examName,
+        chapterId: 1,
+        chapterTitle: `${examName} PYQ \u00b7 ${pq.subject} \u00b7 ${pq.chapter}`,
+        question: pq.qEn || pq.qHi,
+        options: normalizeOptionsList(pq.options),
+        correctIndex: pq.answer,
+        explanation: pq.explainEn || pq.explainHi,
+        source: 'competitive_pyq',
+      });
+    });
+  }
 
   // 3. Imported CSV/JSON/AI Bank & Custom Overrides
   const imported: BankQuestion[] = loadImportedQuestions();

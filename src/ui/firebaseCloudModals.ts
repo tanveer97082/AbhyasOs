@@ -495,10 +495,15 @@ export function renderAdminDashboardModalHtml(ctx: FirebaseUiContext): string {
               🐞 ${escHtml(t(ctx.isEn, 'Crash & Glitch Reports', 'क्रैश व ग्लिच रिपोर्ट्स'))}
               ${openCrashCount > 0 ? `<span class="fb-crash-count-badge">${openCrashCount}</span>` : ''}
             </button>
+            <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'teamrooms' ? 'active' : ''}" data-admin-tab="teamrooms">
+              👥 ${escHtml(t(ctx.isEn, 'Team Test Rooms', 'टीम टेस्ट रूम्स'))}
+            </button>
           </div>
 
           ${
-            ctx.adminTab === 'crashes'
+            ctx.adminTab === 'teamrooms'
+              ? renderAdminTeamRoomsPanelHtml(ctx)
+              : ctx.adminTab === 'crashes'
               ? renderAdminCrashReportsPanelHtml(ctx)
               : ctx.adminTab === 'questions'
                 ? renderAdminQuestionsPanelHtml(ctx)
@@ -746,6 +751,46 @@ function renderAdminCrashReportsPanelHtml(ctx: FirebaseUiContext): string {
   `;
 }
 
+function renderAdminTeamRoomsPanelHtml(ctx: FirebaseUiContext): string {
+  const rooms = ctx.adminTeamRooms || [];
+  const liveCount = rooms.filter((r) => r.status === 'live' || r.status === 'lobby').length;
+  return `
+    <div class="fb-filter-bar" style="justify-content:space-between;align-items:center;">
+      <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+        <span class="fb-tag-pill">👥 ${rooms.length} ${escHtml(t(ctx.isEn, 'Rooms', 'रूम्स'))}</span>
+        <span class="fb-tag-pill">🟢 ${liveCount} ${escHtml(t(ctx.isEn, 'Lobby/Live', 'लॉबी/लाइव'))}</span>
+      </div>
+      <button type="button" class="btn btn-primary btn-sm" id="btnAdminRefreshRooms">🔄 ${escHtml(t(ctx.isEn, 'Refresh Rooms', 'रूम्स रीफ़्रेश करें'))}</button>
+    </div>
+    <div class="fb-modal-body">
+      ${rooms.length === 0
+        ? `<div class="fb-empty-box">${escHtml(t(ctx.isEn, 'No team test rooms yet. Students create them from the Team Test hub (Dashboard / Tests).', 'अभी कोई टीम टेस्ट रूम नहीं। छात्र Team Test hub (Dashboard / Tests) से बनाते हैं।'))}</div>`
+        : `<div class="fb-crash-list">${rooms
+            .map((r) => {
+              const members = Object.entries(r.members || {});
+              const results = members.filter(([, m]) => m.result);
+              const teamTotal = results.reduce((a, [, m]) => a + (m.result ? m.result.score : 0), 0);
+              return `<article class="fb-crash-card ${r.status === 'live' ? 'is-open' : 'is-resolved'}">
+                <div class="fb-crash-card-head"><div style="min-width:0;flex:1;">
+                  <div class="fb-crash-badges">
+                    <span class="fb-crash-status-pill ${r.status === 'live' ? 'resolved' : 'open'}">${escHtml(String(r.status || 'lobby').toUpperCase())}</span>
+                    <span class="fb-tag-pill">👥 ${escHtml(r.code || '')}</span>
+                    <span class="fb-tag-pill">🎯 ${escHtml(t(ctx.isEn, 'Team total', 'टीम कुल'))}: ${teamTotal}</span>
+                  </div>
+                  <h4 class="fb-crash-msg">${escHtml(r.exam || '')} · Class ${escHtml(r.classLevel || '')} · ${escHtml(r.subject || '')} · ${r.count || 0}Q · ${escHtml(r.level || 'all')}</h4>
+                  <div class="fb-cell-sub">👤 ${escHtml(r.hostName || '')} · ${escHtml(new Date(r.createdAt || 0).toLocaleString())} · ${members.length}/${r.maxMembers || '?'} ${escHtml(t(ctx.isEn, 'joined', 'शामिल'))}</div>
+                  ${members.map(([, m]) => `<div class="fb-cell-sub">• ${escHtml(m.name || '')}${m.result ? ` — ${m.result.score}/${(m.result.total || 0) * 4}` : ''}</div>`).join('')}
+                </div></div>
+                <div class="fb-crash-actions">
+                  <button type="button" class="btn btn-sm settings-danger-btn" data-admin-room-delete="${escHtml(r.code || '')}">🗑️ ${escHtml(t(ctx.isEn, 'Delete Room', 'रूम हटाएँ'))}</button>
+                </div>
+              </article>`;
+            })
+            .join('')}</div>`}
+    </div>
+  `;
+}
+
 const KAGGLE_COLAB_SCRIPT = `# AbhyasOS AI Batch Generator - Kaggle / Google Colab GPU
 # Run this in a GPU runtime cell. Generates batch MCQs in the exact
 # AbhyasOS JSON/CSV schema with an open-weight LLM.
@@ -835,6 +880,9 @@ function renderAdminQuestionsPanelHtml(ctx: FirebaseUiContext): string {
           <span class="fb-tag-pill">📚 ${escHtml(t(ctx.isEn, `Total Synced: ${allItems.length} Qs`, `कुल सिंक प्रश्न: ${allItems.length}`))}</span>
           <span class="fb-tag-pill">🗂️ ${allSubjects.length} ${escHtml(t(ctx.isEn, 'Subjects', 'विषय'))}</span>
           <span class="fb-tag-pill">📥 ${importedCount} ${escHtml(t(ctx.isEn, 'Imported', 'इंपोर्टेड'))}</span>
+          <span class="fb-tag-pill">🎯 NEET/JEE Bank: ${allItems.filter((i) => i.source === 'neet_jee_bank').length} Qs</span>
+          <span class="fb-tag-pill">🏆 Competitive PYQ: ${allItems.filter((i) => i.source === 'competitive_pyq').length} Qs</span>
+          <span class="fb-tag-pill">🧪 Chemistry: ${allItems.filter((i) => i.subjectId.includes('chemistry')).length} Qs</span>
         </div>
         <div style="display:flex;gap:6px;flex-wrap:wrap;">
           <button type="button" class="btn btn-primary btn-sm" id="btnAdminSyncFullBank" ${ctx.adminQSyncing ? 'disabled' : ''}>
@@ -881,6 +929,8 @@ function renderAdminQuestionsPanelHtml(ctx: FirebaseUiContext): string {
           <option value="chapter_mcq" ${srcFilter === 'chapter_mcq' ? 'selected' : ''}>Chapter MCQs</option>
           <option value="expected_2027" ${srcFilter === 'expected_2027' ? 'selected' : ''}>Expected / VVI</option>
           <option value="practice_bank" ${srcFilter === 'practice_bank' ? 'selected' : ''}>Practice Extra Bank</option>
+          <option value="neet_jee_bank" ${srcFilter === 'neet_jee_bank' ? 'selected' : ''}>NEET/JEE Banks</option>
+          <option value="competitive_pyq" ${srcFilter === 'competitive_pyq' ? 'selected' : ''}>NEET/JEE PYQ Sets</option>
           <option value="exam_pack" ${srcFilter === 'exam_pack' ? 'selected' : ''}>Competition Exam Packs</option>
           <option value="imported_local" ${srcFilter === 'imported_local' ? 'selected' : ''}>Imported Bank</option>
           <option value="cloud_bank" ${srcFilter === 'cloud_bank' ? 'selected' : ''}>Cloud / Edited</option>

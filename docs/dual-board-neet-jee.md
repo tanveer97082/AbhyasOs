@@ -147,9 +147,27 @@ Ek hi merged design hai (alag phases nahi):
   jata hai (banks bundled hain, seed same = questions same). Result code
   se host team total jodta hai. Net wapas aaye to pending results room mein
   sync ho sakte hain.
-- Android portal abhi offline-code mode par chalti hai (native team-room
-  bridge baaki hai — admin bridge students ke liye gated hai, isliye
-  galat tarike se use nahi kiya gaya). Web par online lobby live hai.
+- Android portal mein bhi online mode hai: naya native bridge
+  (`teamRoomUpsert`/`teamRoomFetch`/`teamDocUpsert` Kotlin, Firestore SDK
+  direct — koi admin gate/confirm dialog nahi; sirf signed-in student apna
+  room bana/join kar sakta hai). Bridge na ho purane APK mein to wahi
+  offline code fallback automatic hai. Web aur Android dono ek hi
+  `exam_rooms` collection use karte hain, isliye web-hosted room Android
+  se join ho sakta hai aur ulta bhi. (Team methods StudyPortalBridge par
+  hain, isliye dashboard ke saath-saath Tests WebView mein bhi online
+  team chalti hai; member ki pehchan Firebase googleUid se hoti hai
+  jab available ho, warna device id — offline fallback har case mein
+  automatic hai.)
+
+- **Admin workspace:** Admin Dashboard mein saare questions bina skip
+  dikhte hain — chapter MCQs + expected2027 + practice banks +
+  `neet_jee_bank` (12 exam files) + competitive PYQ sets + imported/cloud
+  (dedup key ab source-scoped `uid` hai, isliye NEET/JEE same-id
+  questions bhi alag dikhte hain). Portal admin mein bhi wahi saare
+  sources (practice bank bridge se, NEET/JEE banks fetch se, PYQ sets
+  shared data se) subject list mein milte hain. Naya **Team Rooms tab**
+  bhi hai jisme live/lobby rooms, members aur unke scores dikhte hain
+  aur admin room delete kar sakta hai.
 
 ## Question Report (har question par 🚩)
 

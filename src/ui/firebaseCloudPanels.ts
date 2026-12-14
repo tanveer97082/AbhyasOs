@@ -11,7 +11,7 @@ import type { InspectedStudentVaultData } from '../services/adminInspectorServic
 import type { CrashReportRecord } from '../services/crashReporterService';
 import type { FeatureControlsConfig } from '../services/featureControlService';
 import type { SyncedAdminQuestion } from '../services/adminQuestionSyncService';
-import type { QuestionReport } from '../utils/examPackUiShared';
+import type { QuestionReport, TeamRoom } from '../utils/examPackUiShared';
 
 export interface FirebaseUiContext {
   isEn: boolean;
@@ -52,11 +52,12 @@ export interface FirebaseUiContext {
   mentorLoading: boolean;
   mentorDistrictFilter: string;
   mentorStudents: MentorDistrictStudent[];
+  adminTeamRooms?: TeamRoom[];
   mentorError: string;
 
   // Admin Dashboard & Live Student Vault Inspector
   adminModalOpen: boolean;
-  adminTab: 'users' | 'questions' | 'features' | 'megatest' | 'alerts' | 'aigen' | 'uninstall' | 'cloudotp' | 'studio' | 'roles' | 'crashes';
+  adminTab: 'users' | 'questions' | 'features' | 'megatest' | 'alerts' | 'aigen' | 'uninstall' | 'cloudotp' | 'studio' | 'roles' | 'crashes' | 'teamrooms';
   adminLoading: boolean;
   adminQSyncing?: boolean;
   adminQSyncStatus?: string;

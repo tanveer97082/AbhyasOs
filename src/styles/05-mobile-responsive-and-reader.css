@@ -1487,6 +1487,8 @@ html[data-theme="high-contrast"] .mastery-unit-status.mid {
 .a4-sheet .formula-box,
 .a4-sheet .eq-box {
   display: block;
+  max-width: 100%;
+  box-sizing: border-box;
   margin: 10px auto;
   padding: 10px 14px;
   border-radius: 10px;
@@ -1500,7 +1502,26 @@ html[data-theme="high-contrast"] .mastery-unit-status.mid {
   font-size: 1.04em;
   line-height: 1.65;
   overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
   break-inside: avoid;
+}
+
+.table-scroll-wrap {
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.notes-body-source pre,
+.a4-sheet pre {
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.a4-sheet.rtl-urdu .notes-body-source ul,
+.a4-sheet.rtl-urdu .notes-body-source ol {
+  margin: 2px 15px 4px 0;
 }
 
 /* ==================== MINIMAL SINGLE-ROW STICKY READER HEADER ==================== */

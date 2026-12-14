@@ -2667,6 +2667,7 @@ html[data-theme="high-contrast"] .topbar-leaderboard-btn {
 }
 
 .dash-kpi-cell {
+  min-width: 0;
   padding: 10px 12px;
   border-radius: 10px;
   background: var(--bg-elevated, var(--bg));
@@ -2693,6 +2694,7 @@ html[data-theme="high-contrast"] .topbar-leaderboard-btn {
   color: var(--ink);
   line-height: 1.15;
   font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
 }
 
 .dash-kpi-val.brand {
@@ -2707,6 +2709,27 @@ html[data-theme="high-contrast"] .topbar-leaderboard-btn {
   font-size: 11px;
   font-weight: 700;
   color: var(--muted);
+  overflow-wrap: break-word;
+}
+
+.role-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+@media (min-width: 560px) {
+  .role-kpi-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.role-actions-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 8px;
 }
 
 .dash-svg-chart-wrap {

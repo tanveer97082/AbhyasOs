@@ -110,6 +110,13 @@ import {
   renderFirebaseVaultSettingsCardHtml,
   type FirebaseUiContext,
 } from './ui/firebaseCloudPanels';
+import {
+  renderExamKpiGridHtml,
+  renderQuestionStatusBadgeHtml,
+  renderCbtPaletteLegendHtml,
+  renderCbtSubmitSummaryTableHtml,
+  renderHistoryAttemptCardHtml,
+} from './utils/examUiShared';
 
 let firebaseCloudModalsCache: typeof import('./ui/firebaseCloudModals') | null = null;
 async function ensureFirebaseCloudModals(): Promise<typeof import('./ui/firebaseCloudModals')> {
@@ -163,6 +170,27 @@ import {
   splitFormulaExpression,
   type FormulaPocketEntry,
 } from './data/formulaPocketSheet';
+import {
+  openInAppPdfViewerShared,
+  closeInAppPdfViewerShared,
+  renderNativePdfPageShared,
+  renderInAppPdfModalHtmlShared,
+  bindInAppPdfModalEventsShared,
+  type InAppPdfViewerState,
+  type PdfViewerHostAdapter,
+} from './utils/pdfViewerShared';
+import {
+  renderQrSubjectScopeRowHtml,
+  renderRevisionModeStripHtml,
+  renderFlashcardFilterBarHtml,
+  renderFlashcardAntiRepeatBarHtml,
+  renderCardPrevNextBarHtml,
+  renderAutoPlayControlsHtml,
+  attachSwipeableFlashcardShared,
+  bindImeSafeSearchInput,
+  captureHorizontalScrolls,
+  restoreHorizontalScrolls,
+} from './utils/revisionUiShared';
 import type {
   UnitModel,
   ChapterSummary,
@@ -3441,7 +3469,7 @@ function renderEbooksSubpageHtml(subjectId: string): string {
                       </div>
                       ${
                         downloaded
-                          ? `<button type="button" class="btn btn-sm btn-view-pdf" data-ebook-view="${esc(ebookId)}" data-ebook-url="${esc(pdfUrl)}">👁️ ${ui('Open PDF', 'PDF खोलें')}</button>`
+                          ? `<button type="button" class="btn btn-sm btn-view-pdf" data-ebook-view="${esc(ebookId)}" data-ebook-url="${esc(pdfUrl)}" data-ebook-title="${esc(chTitle)}">👁️ ${ui('Open PDF', 'PDF खोलें')}</button>`
                           : `<button type="button" class="btn btn-sm btn-primary" data-ebook-dl="${esc(ebookId)}" data-ebook-url="${esc(pdfUrl)}" data-ebook-title="${esc(chTitle)}" ${downloading ? 'disabled' : ''}>${downloading ? '⏳ ...' : `⬇️ ${ui('Download', 'डाउनलोड')}`}</button>`
                       }
                     </div>
@@ -5328,6 +5356,90 @@ function ensureWebMatchRound(subjectId: string, chapters: ChapterModel[], forceN
   return state.qrMatch;
 }
 
+function renderWebQrFlashcardDeckHtml(
+  cards: QrFlashcard[],
+  knownCount: number,
+  dueTodayCount: number,
+  isUrQr: boolean,
+): string {
+  const fcScopeKey = `fc_${state.qrSubjectId}`;
+  const unseenFcCount = cards.filter((c) => getSeenTimestamp(fcScopeKey, c.id) === 0).length;
+  const masteredPct = cards.length > 0 ? Math.round((knownCount / cards.length) * 100) : 0;
+  const antiRepeatHtml = renderFlashcardAntiRepeatBarHtml({
+    unseenCount: unseenFcCount,
+    totalCount: cards.length,
+    masteredPct,
+    t: ui,
+  });
+
+  if (cards.length === 0) {
+    return `
+      ${antiRepeatHtml}
+      <div style="font-size:12.4px;color:var(--muted);padding:12px 0;">${ui('No flashcards match this filter. Try switching filter to All.', 'इस फ़िल्टर के लिए कोई कार्ड नहीं मिला। कृपया "सभी" चुनें।')}</div>
+    `;
+  }
+  if (state.qrCardIdx >= cards.length) state.qrCardIdx = 0;
+  const card = cards[state.qrCardIdx] || cards[0];
+  const st = state.quickRev.cardMastery[card.id];
+  const statusLbl = getNextReviewBadge(st, state.settings.studyMedium === 'en');
+  const isCustomSnap = card.id.startsWith('snap_');
+  const isCardUrdu = isUrQr || containsUrduScript(`${card.front} ${card.back}`);
+  return `
+    ${antiRepeatHtml}
+    <div class="qr-stat-strip">
+      <span>${ui('Card', 'कार्ड')} <strong style="font-variant-numeric:tabular-nums;">${state.qrCardIdx + 1}/${cards.length}</strong> · <strong style="color:var(--brand);">${esc(statusLbl)}</strong></span>
+      <span>${ui('Known', 'याद')}: <strong style="color:var(--ok);">${knownCount}</strong> · ${ui('Due', 'बाकी')}: <strong style="color:var(--warn);">${dueTodayCount}</strong></span>
+    </div>
+    <div class="fc-swipe-gesture-hint" aria-hidden="true">
+      <span class="hint-left">← ${ui('Swipe Left: Revise', 'बाएँ स्वाइप: दोहराएं')}</span>
+      <span>${ui('Tap: Flip', 'टैप: पलटें')}</span>
+      <span class="hint-right">${ui('Swipe Right: Mastered', 'दाएँ स्वाइप: याद')} →</span>
+    </div>
+    <div class="fc-swipe-wrap">
+      <div class="fc-swipe-card-shell" id="webQrSwipeShell" data-card-id="${esc(card.id)}" data-card-topic="${esc(card.topic || '')}" data-card-ch="${card.chapterId || state.qrChapterId}">
+        <div class="fc-swipe-stamp stamp-right">✓ ${ui('Mastered', 'याद')}</div>
+        <div class="fc-swipe-stamp stamp-left">↻ ${ui('Revise', 'दोहराएं')}</div>
+        <div class="fc-scene ${isCardUrdu ? 'rtl-urdu urdu-text' : ''}" ${isCardUrdu ? 'dir="rtl" lang="ur"' : ''}>
+          <div class="fc-card ${state.qrCardFlipped ? 'flipped' : ''}" id="webQrFlipCard" data-rev-action="fc-flip" data-card-id="${esc(card.id)}" role="button" tabindex="0">
+            <div class="fc-face fc-front">
+              <div class="fc-tag">${esc(card.tag)}</div>
+              <div class="fc-body">${escMath(card.front)}</div>
+              <div class="fc-hint"><span>${isCardUrdu ? 'جواب دیکھنے کے لیے ٹیپ کریں یا سوائپ کریں' : ui('Tap to flip · Swipe left/right to rate', 'पलटने के लिए टैप · रेट करने हेतु स्वाइप करें')}</span><span>↻</span></div>
+            </div>
+            <div class="fc-face fc-back">
+              <div class="fc-tag">${isCardUrdu ? 'درست جواب / وضاحت' : card.isBioDef ? ui('🧬 NCERT Official Definition', '🧬 NCERT आधिकारिक परिभाषा') : ui('Answer / Board Key', 'उत्तर / बोर्ड कुंजी')}</div>
+              <div class="fc-body">${escMath(card.back)}</div>
+              <div class="fc-hint"><span>${isCardUrdu ? 'دائیں سوائپ: یاد · بائیں سوائپ: دوبارہ' : ui('Rate Hard / Good / Easy below', 'नीचे कठिन / अच्छा / आसान चुनें')}</span><span>✓</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="fc-rate-row">
+      <button type="button" class="fc-rate-btn is-hard" data-rev-action="fc-rate" data-fc-grade="hard" data-web-qr-rate="revise" data-web-qr-card="${esc(card.id)}" data-web-qr-topic="${esc(card.topic || '')}" data-web-qr-ch="${card.chapterId || state.qrChapterId}">↻ ${ui('Hard', 'कठिन')}</button>
+      <button type="button" class="fc-rate-btn is-good" data-rev-action="fc-rate" data-fc-grade="good" data-web-qr-rate="known" data-web-qr-card="${esc(card.id)}" data-web-qr-topic="${esc(card.topic || '')}" data-web-qr-ch="${card.chapterId || state.qrChapterId}">✓ ${ui('Good', 'अच्छा')}</button>
+      <button type="button" class="fc-rate-btn is-easy" data-rev-action="fc-rate" data-fc-grade="easy" data-web-qr-rate="known" data-web-qr-card="${esc(card.id)}" data-web-qr-topic="${esc(card.topic || '')}" data-web-qr-ch="${card.chapterId || state.qrChapterId}">⚡ ${ui('Easy', 'आसान')}</button>
+    </div>
+    ${renderCardPrevNextBarHtml({
+      flipAttr: `data-rev-action="fc-flip" data-card-id="${esc(card.id)}"`,
+      flipLabel: ui('Flip Card', 'पलटें'),
+      prevAttr: 'data-rev-action="fc-nav" data-web-qr-nav="-1"',
+      nextAttr: 'data-rev-action="fc-nav" data-web-qr-nav="1"',
+      t: ui,
+    })}
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;margin-top:8px;">
+      <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+        <button type="button" class="btn btn-sm" id="btnQrListenCard">${state.ttsPlaying && state.ttsActiveSource === 'flashcard' ? `⏹ ${ui('Stop', 'रोकें')}` : `🔊 ${ui('Listen / सुनें', 'सुनें')}`}</button>
+        <button type="button" class="btn btn-sm" id="btnQrCycleTtsSpeed">⚡ ${state.settings.ttsSpeechRate === 1 ? '1.0x' : `${state.settings.ttsSpeechRate}x`}</button>
+      </div>
+      <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+        <button type="button" class="btn btn-sm" id="btnOpenSnapFlashcardQr">📷 ${ui('Snap-to-Flashcard', 'स्नैप कार्ड जोड़ें')}</button>
+        ${isCustomSnap ? `<button type="button" class="btn btn-sm settings-danger-btn" data-delete-snap-card="${esc(card.id)}">🗑 ${ui('Delete', 'हटाएं')}</button>` : ''}
+      </div>
+    </div>
+  `;
+}
+
 function renderRevisionTabHtml(): string {
   const subs = getVisibleSubjects();
   if ((!state.qrSubjectId || !isSubjectEnabled(state.qrSubjectId)) && subs[0]) {
@@ -5541,103 +5653,18 @@ function renderRevisionTabHtml(): string {
       </div>
     `;
   } else if (state.qrMode === 'flashcards') {
-    const fcScopeKey = `fc_${state.qrSubjectId}`;
-    const unseenFcCount = cards.filter((c) => getSeenTimestamp(fcScopeKey, c.id) === 0).length;
-    const masteredPct = cards.length > 0 ? Math.round((knownCount / cards.length) * 100) : 0;
-    const isBioSub = state.qrSubjectId === 'biology';
-
-    const bioDeckBarHtml = isBioSub
-      ? `
-        <div class="bio-fc-deck-bar" role="tablist" aria-label="${ui('Biology Flashcard Deck', 'जीव विज्ञान फ्लैशकार्ड डेक')}">
-          <button type="button" class="bio-fc-seg ${!state.qrBioDefsOnly ? 'active' : ''}" data-rev-action="fc-deck" data-qr-deck-mode="all">🃏 ${ui('All Cards', 'सभी कार्ड')}</button>
-          <button type="button" class="bio-fc-seg ${state.qrBioDefsOnly ? 'active' : ''}" data-rev-action="fc-deck" data-qr-deck-mode="bio_defs">🧬 ${ui('Bio NCERT Terms', 'NCERT परिभाषाएँ')}</button>
-        </div>
-      `
-      : '';
-
-    const filterRowHtml = `
-      <div class="bio-fc-filter-row">
-        <input type="search" class="bio-fc-search" id="inputQrFcSearch" value="${esc(state.qrFcSearch)}" placeholder="${ui('Search term or definition…', 'परिभाषा या शब्द खोजें…')}" />
-        <button type="button" class="btn btn-sm ${state.qrFcFilter === 'all' ? 'btn-primary' : ''}" data-rev-action="fc-filter" data-qr-fc-filter="all">${ui('All', 'सभी')}</button>
-        <button type="button" class="btn btn-sm ${state.qrFcFilter === 'unseen' ? 'btn-primary' : ''}" data-rev-action="fc-filter" data-qr-fc-filter="unseen">${ui('New', 'नए')}</button>
-        <button type="button" class="btn btn-sm ${state.qrFcFilter === 'revise' ? 'btn-primary' : ''}" data-rev-action="fc-filter" data-qr-fc-filter="revise">${ui('Revise', 'दोहराएं')}</button>
-        <button type="button" class="btn btn-sm ${state.qrFcFilter === 'known' ? 'btn-primary' : ''}" data-rev-action="fc-filter" data-qr-fc-filter="known">${ui('Known', 'याद')}</button>
-        <button type="button" class="btn btn-sm" id="btnQrFcShuffle" data-rev-action="fc-shuffle" title="${ui('Shuffle Unseen Cards', 'कार्ड शफल करें')}">🔀</button>
-      </div>
-      <div class="anti-rep-bar">
-        <span>🛡️ ${ui('Smart Anti-Repeat:', 'स्मार्ट एंटी-रिपीट:')} <strong>${unseenFcCount}/${cards.length}</strong> ${ui('fresh cards ahead', 'नए कार्ड बाकी')}</span>
-        ${unseenFcCount < cards.length ? `<button type="button" class="btn btn-sm" id="btnQrResetSeen" data-rev-action="fc-reset-seen" style="padding:2px 8px;min-height:24px;font-size:10.5px;">↺ ${ui('Reset Cycle', 'रीसेट')}</button>` : ''}
-      </div>
-      <div class="bio-fc-progress-track" title="${masteredPct}% ${ui('Mastered', 'याद')}"><div class="bio-fc-progress-fill" style="width:${masteredPct}%;"></div></div>
+    const filterRowHtml = renderFlashcardFilterBarHtml({
+      subjectId: state.qrSubjectId,
+      bioDefsOnly: state.qrBioDefsOnly,
+      searchQuery: state.qrFcSearch,
+      activeFilter: state.qrFcFilter,
+      t: ui,
+    });
+    bodyHtml = `
+      ${activeTopicBanner}
+      ${filterRowHtml}
+      <div id="qrFcDeckArea">${renderWebQrFlashcardDeckHtml(cards, knownCount, dueTodayCount, isUrQr)}</div>
     `;
-
-    if (cards.length === 0) {
-      bodyHtml = `
-        ${bioDeckBarHtml}
-        ${filterRowHtml}
-        <div style="font-size:12.4px;color:var(--muted);padding:12px 0;">${ui('No flashcards match this filter. Try switching filter to All.', 'इस फ़िल्टर के लिए कोई कार्ड नहीं मिला। कृपया "सभी" चुनें।')}</div>
-      `;
-    } else {
-      const card = cards[state.qrCardIdx] || cards[0];
-      const st = state.quickRev.cardMastery[card.id];
-      const statusLbl = getNextReviewBadge(st, state.settings.studyMedium === 'en');
-      const isCustomSnap = card.id.startsWith('snap_');
-      const isCardUrdu = isUrQr || containsUrduScript(`${card.front} ${card.back}`);
-      bodyHtml = `
-        ${activeTopicBanner}
-        ${bioDeckBarHtml}
-        ${filterRowHtml}
-        <div class="qr-stat-strip">
-          <span>${ui('Card', 'कार्ड')} <strong style="font-variant-numeric:tabular-nums;">${state.qrCardIdx + 1}/${cards.length}</strong> · <strong style="color:var(--brand);">${esc(statusLbl)}</strong></span>
-          <span>${ui('Known', 'याद')}: <strong style="color:var(--ok);">${knownCount}</strong> · ${ui('Due', 'बाकी')}: <strong style="color:var(--warn);">${dueTodayCount}</strong></span>
-        </div>
-        <div class="fc-swipe-gesture-hint" aria-hidden="true">
-          <span class="hint-left">← ${ui('Swipe Left: Revise', 'बाएँ स्वाइप: दोहराएं')}</span>
-          <span>${ui('Tap: Flip', 'टैप: पलटें')}</span>
-          <span class="hint-right">${ui('Swipe Right: Mastered', 'दाएँ स्वाइप: याद')} →</span>
-        </div>
-        <div class="fc-swipe-wrap">
-          <div class="fc-swipe-card-shell" id="webQrSwipeShell" data-card-id="${esc(card.id)}" data-card-topic="${esc(card.topic || '')}" data-card-ch="${card.chapterId || state.qrChapterId}">
-            <div class="fc-swipe-stamp stamp-right">✓ ${ui('Mastered', 'याद')}</div>
-            <div class="fc-swipe-stamp stamp-left">↻ ${ui('Revise', 'दोहराएं')}</div>
-            <div class="fc-scene ${isCardUrdu ? 'rtl-urdu urdu-text' : ''}" ${isCardUrdu ? 'dir="rtl" lang="ur"' : ''}>
-              <div class="fc-card ${state.qrCardFlipped ? 'flipped' : ''}" id="webQrFlipCard" data-rev-action="fc-flip" data-card-id="${esc(card.id)}" role="button" tabindex="0">
-                <div class="fc-face fc-front">
-                  <div class="fc-tag">${esc(card.tag)}</div>
-                  <div class="fc-body">${escMath(card.front)}</div>
-                  <div class="fc-hint"><span>${isCardUrdu ? 'جواب دیکھنے کے لیے ٹیپ کریں یا سوائپ کریں' : ui('Tap to flip · Swipe left/right to rate', 'पलटने के लिए टैप · रेट करने हेतु स्वाइप करें')}</span><span>↻</span></div>
-                </div>
-                <div class="fc-face fc-back">
-                  <div class="fc-tag">${isCardUrdu ? 'درست جواب / وضاحت' : card.isBioDef ? ui('🧬 NCERT Official Definition', '🧬 NCERT आधिकारिक परिभाषा') : ui('Answer / Board Key', 'उत्तर / बोर्ड कुंजी')}</div>
-                  <div class="fc-body">${escMath(card.back)}</div>
-                  <div class="fc-hint"><span>${isCardUrdu ? 'دائیں سوائپ: یاد · بائیں سوائپ: دوبارہ' : ui('Rate Hard / Good / Easy below', 'नीचे कठिन / अच्छा / आसान चुनें')}</span><span>✓</span></div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="fc-rate-row">
-          <button type="button" class="fc-rate-btn is-hard" data-rev-action="fc-rate" data-fc-grade="hard" data-web-qr-rate="revise" data-web-qr-card="${esc(card.id)}" data-web-qr-topic="${esc(card.topic || '')}" data-web-qr-ch="${card.chapterId || state.qrChapterId}">↻ ${ui('Hard', 'कठिन')}</button>
-          <button type="button" class="fc-rate-btn is-good" data-rev-action="fc-rate" data-fc-grade="good" data-web-qr-rate="known" data-web-qr-card="${esc(card.id)}" data-web-qr-topic="${esc(card.topic || '')}" data-web-qr-ch="${card.chapterId || state.qrChapterId}">✓ ${ui('Good', 'अच्छा')}</button>
-          <button type="button" class="fc-rate-btn is-easy" data-rev-action="fc-rate" data-fc-grade="easy" data-web-qr-rate="known" data-web-qr-card="${esc(card.id)}" data-web-qr-topic="${esc(card.topic || '')}" data-web-qr-ch="${card.chapterId || state.qrChapterId}">⚡ ${ui('Easy', 'आसान')}</button>
-        </div>
-        <div class="fc-actions" style="margin-top:8px;">
-          <button type="button" class="btn btn-sm" data-rev-action="fc-flip" data-card-id="${esc(card.id)}">↻ ${ui('Flip Card', 'पलटें')}</button>
-          <button type="button" class="btn btn-sm" data-rev-action="fc-nav" data-web-qr-nav="-1" title="${ui('Previous Card (←)', 'पिछला कार्ड')}">◀ ${ui('Prev', 'पिछला')}</button>
-          <button type="button" class="btn btn-sm" data-rev-action="fc-nav" data-web-qr-nav="1" title="${ui('Next Card (→)', 'अगला कार्ड')}">${ui('Next', 'अगला')} ▶</button>
-        </div>
-        <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;margin-top:8px;">
-          <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
-            <button type="button" class="btn btn-sm" id="btnQrListenCard">${state.ttsPlaying && state.ttsActiveSource === 'flashcard' ? `⏹ ${ui('Stop', 'रोकें')}` : `🔊 ${ui('Listen / सुनें', 'सुनें')}`}</button>
-            <button type="button" class="btn btn-sm" id="btnQrCycleTtsSpeed">⚡ ${state.settings.ttsSpeechRate === 1 ? '1.0x' : `${state.settings.ttsSpeechRate}x`}</button>
-          </div>
-          <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
-            <button type="button" class="btn btn-sm" id="btnOpenSnapFlashcardQr">📷 ${ui('Snap-to-Flashcard', 'स्नैप कार्ड जोड़ें')}</button>
-            ${isCustomSnap ? `<button type="button" class="btn btn-sm settings-danger-btn" data-delete-snap-card="${esc(card.id)}">🗑 ${ui('Delete', 'हटाएं')}</button>` : ''}
-          </div>
-        </div>
-      `;
-    }
   } else if (state.qrMode === 'due_today') {
     if (dueQueue.length === 0) {
       bodyHtml = `
@@ -5653,7 +5680,7 @@ function renderRevisionTabHtml(): string {
     } else {
       if (state.qrDueIdx >= dueQueue.length) state.qrDueIdx = 0;
       const item = dueQueue[state.qrDueIdx] || dueQueue[0];
-      const isUrDue = item.subjectId === 'urdu';
+      const isUrDue = item.subjectId === 'urdu' || containsUrduScript(`${item.front} ${item.back}`);
       const nextStepDays = item.intervalDays < 1 ? 1 : item.intervalDays < 3 ? 3 : 7;
       bodyHtml = `
         <div class="qr-stat-strip">
@@ -5685,11 +5712,13 @@ function renderRevisionTabHtml(): string {
           <button type="button" class="fc-rate-btn is-good" data-rev-action="due-rate" data-due-grade="good" data-due-rate="known" data-due-kind="${esc(item.kind)}" data-due-id="${esc(item.id)}" data-due-sub="${esc(item.subjectId)}" data-due-ch="${item.chapterId}" data-due-topic="${esc(item.topic || '')}">✓ ${ui(`Good (+${nextStepDays}d)`, `अच्छा (+${nextStepDays}d)`)}</button>
           <button type="button" class="fc-rate-btn is-easy" data-rev-action="due-rate" data-due-grade="easy" data-due-rate="known" data-due-kind="${esc(item.kind)}" data-due-id="${esc(item.id)}" data-due-sub="${esc(item.subjectId)}" data-due-ch="${item.chapterId}" data-due-topic="${esc(item.topic || '')}">⚡ ${ui('Easy (+7d)', 'आसान (+7d)')}</button>
         </div>
-        <div class="fc-actions" style="margin-top:8px;">
-          <button type="button" class="btn btn-sm" data-rev-action="due-flip">↻ ${ui('Flip', 'पलटें')}</button>
-          <button type="button" class="btn btn-sm" data-rev-action="due-nav" data-due-nav="-1">◀</button>
-          <button type="button" class="btn btn-sm" data-rev-action="due-nav" data-due-nav="1">▶</button>
-        </div>
+        ${renderCardPrevNextBarHtml({
+          flipAttr: 'data-rev-action="due-flip"',
+          flipLabel: ui('Flip', 'पलटें'),
+          prevAttr: 'data-rev-action="due-nav" data-due-nav="-1"',
+          nextAttr: 'data-rev-action="due-nav" data-due-nav="1"',
+          t: ui,
+        })}
       `;
     }
   } else if (state.qrMode === 'diagram_quiz') {
@@ -6265,7 +6294,7 @@ function renderRevisionTabHtml(): string {
           ${
             !answered
               ? `<div class="fb-text-form">
-                  <input type="text" class="fb-text-input" id="inputWebFbAnswer" placeholder="${ui('Or type answer directly…', 'या सीधे उत्तर लिखें…')}" data-fb-id="${esc(item.id)}" data-fb-ans="${esc(item.answer)}" data-fb-topic="${esc(item.topic)}" data-fb-ch="${item.chapterId}" />
+                  <input type="text" class="fb-text-input ${isUrQr ? 'rtl-urdu' : ''}" dir="${isUrQr ? 'rtl' : 'ltr'}" ${isUrQr ? 'lang="ur"' : ''} id="inputWebFbAnswer" placeholder="${ui('Or type answer directly…', 'या सीधे उत्तर लिखें…')}" data-fb-id="${esc(item.id)}" data-fb-ans="${esc(item.answer)}" data-fb-topic="${esc(item.topic)}" data-fb-ch="${item.chapterId}" />
                   <button type="button" class="btn btn-primary btn-sm" data-rev-action="fb-submit-text" data-fb-id="${esc(item.id)}" data-fb-ans="${esc(item.answer)}" data-fb-topic="${esc(item.topic)}" data-fb-ch="${item.chapterId}">${ui('Check', 'जांचें')}</button>
                 </div>`
               : ''
@@ -6467,23 +6496,15 @@ function renderRevisionTabHtml(): string {
           <div class="autoplay-text">${escMath(item.lead)}</div>
           <div class="autoplay-sub">${escMath(item.detail)}</div>
         </div>
-        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:10px;">
-          <div style="display:flex;gap:6px;flex-wrap:wrap;">
-            <button type="button" class="btn btn-sm" data-rev-action="autoplay-nav" data-autoplay-nav="-1">◀</button>
-            <button type="button" class="btn btn-primary btn-sm" id="btnAutoPlayToggle" data-rev-action="autoplay-toggle">${state.qrAutoPlayRunning ? `⏸ ${ui('Pause', 'रोकें')}` : `▶ ${ui('Auto-Play', 'ऑटो-प्ले')}`}</button>
-            <button type="button" class="btn btn-sm" data-rev-action="autoplay-nav" data-autoplay-nav="1">▶</button>
-            ${
-              speechSupported
-                ? `<button type="button" class="btn btn-sm ${state.qrAutoPlayVoice ? 'btn-primary' : ''}" id="btnAutoPlayVoice" data-rev-action="autoplay-voice" title="${ui('Read Aloud Audio', 'बोलकर सुनाएं')}">${state.qrAutoPlayVoice ? `🔊 ${ui('Audio On', 'ऑडियो चालू')}` : `🔈 ${ui('Read Aloud', 'सुनें')}`}</button>`
-                : ''
-            }
-          </div>
-          <div class="seg-group" style="max-width:170px;">
-            <button type="button" class="seg-btn ${state.qrAutoPlaySpeedMs === 2500 ? 'active' : ''}" data-rev-action="autoplay-speed" data-autoplay-speed="2500">2.5s</button>
-            <button type="button" class="seg-btn ${state.qrAutoPlaySpeedMs === 4000 ? 'active' : ''}" data-rev-action="autoplay-speed" data-autoplay-speed="4000">4s</button>
-            <button type="button" class="seg-btn ${state.qrAutoPlaySpeedMs === 6000 ? 'active' : ''}" data-rev-action="autoplay-speed" data-autoplay-speed="6000">6s</button>
-          </div>
-        </div>
+        ${renderAutoPlayControlsHtml({
+          running: state.qrAutoPlayRunning,
+          audioOn: state.qrAutoPlayVoice,
+          showAudioBtn: speechSupported,
+          audioActionAttr: 'autoplay-voice',
+          audioBtnId: 'btnAutoPlayVoice',
+          speedMs: state.qrAutoPlaySpeedMs,
+          t: ui,
+        })}
       `;
     }
   } else if (state.qrMode === 'match') {
@@ -6656,16 +6677,13 @@ function renderRevisionTabHtml(): string {
         </div>
       </div>
 
-      <div class="qr-controls-row" style="margin-bottom:8px;">
-        <button type="button" class="picker-trigger" data-open-sheet="qrSubject">
-          <span class="picker-trigger-text">${esc(qrSubSummary ? formatSubjectOptionLabel(qrSubSummary) : '')}</span>
-          <span class="picker-trigger-caret">▾</span>
-        </button>
-        <button type="button" class="picker-trigger ${isUrQr ? 'rtl-urdu' : ''}" id="btnOpenQrHierarchyPicker" ${isUrQr ? 'dir="rtl" lang="ur"' : ''}>
-          <span class="picker-trigger-text">${esc(scopeTriggerLabel)}</span>
-          <span class="picker-trigger-caret">▾</span>
-        </button>
-      </div>
+      ${renderQrSubjectScopeRowHtml({
+        subjectLabel: qrSubSummary ? formatSubjectOptionLabel(qrSubSummary) : '',
+        scopeLabel: scopeTriggerLabel,
+        isUrdu: isUrQr,
+        scopeTriggerAttr: 'id="btnOpenQrHierarchyPicker"',
+        marginBottomPx: 8,
+      })}
       <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:9px;">
         <button type="button" class="btn btn-primary btn-sm" id="btnOpenFormulaSheetQr">📐 ${ui('All-Formula Pocket Sheet', 'ऑल-फ़ॉर्मूला पॉकेट शीट')}</button>
         <button type="button" class="btn btn-sm" id="btnOpenSnapFlashcardQrTop">📷 ${ui('Snap-to-Flashcard', 'स्नैप-टू-फ्लैशकार्ड')} (${state.customFlashcards.filter((c) => c.subjectId === state.qrSubjectId).length})</button>
@@ -6684,21 +6702,14 @@ function renderRevisionTabHtml(): string {
       ${renderChapterPodcastCardHtml(state.qrSubjectId, activeChapters[0])}
       ${activeMultiTopicBanner}
 
-      <div class="rev-mode-strip" role="tablist">
-        <button type="button" class="rev-mode-btn ${state.qrMode === 'chapter_quiz' ? 'active' : ''}" data-web-qr-tab="chapter_quiz"><span>✓</span><span>${ui('10-Q Chapter Quiz', '10-Q अध्याय क्विज़')}</span></button>
-        <button type="button" class="rev-mode-btn ${state.qrMode === 'due_today' ? 'active' : ''} ${dueTodayCount > 0 ? 'due-pulse' : ''}" data-web-qr-tab="due_today"><span>⏰</span><span>${ui('Due Today', 'आज देय')}${dueTodayCount ? ` (${dueTodayCount})` : ''}</span></button>
-        <button type="button" class="rev-mode-btn ${state.qrMode === 'flashcards' ? 'active' : ''}" data-web-qr-tab="flashcards"><span>🃏</span><span>${ui('Flashcards', 'फ्लैशकार्ड')}</span></button>
-        <button type="button" class="rev-mode-btn ${state.qrMode === 'diagram_quiz' ? 'active' : ''}" data-web-qr-tab="diagram_quiz"><span>🔬</span><span>${ui('Diagram Quiz', 'आरेख क्विज़')}</span></button>
-        <button type="button" class="rev-mode-btn ${state.qrMode === 'last_hour' ? 'active' : ''}" data-web-qr-tab="last_hour"><span>⚡</span><span>${ui('Last-Hour Sheet', '1-पेज शीट')}</span></button>
-        <button type="button" class="rev-mode-btn ${state.qrMode === 'weak_topics' ? 'active' : ''}" data-web-qr-tab="weak_topics"><span>🎯</span><span>${ui('Weak Topics', 'कमज़ोर टॉपिक')}${weakTopicCount ? ` (${weakTopicCount})` : ''}</span></button>
-        <button type="button" class="rev-mode-btn ${state.qrMode === 'rapid_sheet' ? 'active' : ''}" data-web-qr-tab="rapid_sheet"><span>📄</span><span>${ui('5-Min Sheet', '5-मिनट शीट')}</span></button>
-        <button type="button" class="rev-mode-btn ${state.qrMode === 'sprint' ? 'active' : ''}" data-web-qr-tab="sprint"><span>🔥</span><span>${ui('10-Q Sprint', '10-Q स्प्रिंट')}</span></button>
-        <button type="button" class="rev-mode-btn ${state.qrMode === 'true_false' ? 'active' : ''}" data-web-qr-tab="true_false"><span>✓/✕</span><span>${ui('True/False', 'सत्य/असत्य')}</span></button>
-        <button type="button" class="rev-mode-btn ${state.qrMode === 'fill_blank' ? 'active' : ''}" data-web-qr-tab="fill_blank"><span>✎</span><span>${ui('Fill Blanks', 'रिक्त स्थान')}</span></button>
-        <button type="button" class="rev-mode-btn ${state.qrMode === 'autoplay' ? 'active' : ''}" data-web-qr-tab="autoplay"><span>▶</span><span>${ui('Auto / Audio', 'ऑटो / ऑडियो')}</span></button>
-        <button type="button" class="rev-mode-btn ${state.qrMode === 'match' ? 'active' : ''}" data-web-qr-tab="match"><span>🔗</span><span>${ui('Match Pairs', 'मिलान करें')}</span></button>
-        <button type="button" class="rev-mode-btn ${state.qrMode === 'mistakes' ? 'active' : ''}" data-web-qr-tab="mistakes"><span>📕</span><span>${ui('Mistakes', 'मिस्टेक')} (${mistakeCount})</span></button>
-      </div>
+      ${renderRevisionModeStripHtml({
+        qrMode: state.qrMode,
+        dueTodayCount,
+        weakTopicCount,
+        mistakeCount,
+        tabAttr: 'data-web-qr-tab',
+        t: ui,
+      })}
 
       <div class="panel-card">
         ${bodyHtml}
@@ -6894,6 +6905,66 @@ function renderDemoStudentBuilderHtml(): string {
     </div>`;
 }
 
+function renderDashKpiCellHtml(
+  val: string,
+  lbl: string,
+  opts?: { variant?: 'brand' | 'ok'; skeleton?: boolean; buttonId?: string },
+): string {
+  const valCls = opts?.variant ? `dash-kpi-val ${opts.variant}` : 'dash-kpi-val';
+  const innerVal = opts?.skeleton
+    ? `<span class="kpi-skeleton" role="status" aria-label="${esc(ui('Loading', 'लोड हो रहा है'))}"></span>`
+    : esc(val);
+  const content = `<div class="${valCls}">${innerVal}</div><div class="dash-kpi-lbl">${esc(lbl)}</div>`;
+  if (opts?.buttonId) {
+    return `<button type="button" class="dash-kpi-cell interactive" id="${esc(opts.buttonId)}">${content}</button>`;
+  }
+  return `<div class="dash-kpi-cell">${content}</div>`;
+}
+
+function renderDashKpiGridHtml(cells: string[], variant: 'role' | 'dash' = 'dash'): string {
+  const cls = variant === 'role' ? 'role-kpi-grid' : 'dash-kpi-grid-4';
+  return `<div class="${cls}">${cells.join('')}</div>`;
+}
+
+function renderRoleActionCardHtml(title: string, bodyHtml: string, actionsHtml = ''): string {
+  return `<div class="settings-card"><h3>${title}</h3>${bodyHtml}${actionsHtml ? `<div class="role-actions-row">${actionsHtml}</div>` : ''}</div>`;
+}
+
+function renderViewAsSwitcherCardHtml(): string {
+  const roles = [
+    { id: 'admin', label: '👑 Owner/Admin' },
+    { id: 'tutor', label: '👨‍🏫 Tutor' },
+    { id: 'mentor', label: '🧭 Mentor' },
+    { id: 'student', label: '🎓 Student' },
+    { id: 'tester', label: '🧪 Tester' },
+  ];
+  return renderRoleActionCardHtml(
+    `👁️ ${ui('View As Switcher', 'View As Switcher')}`,
+    '',
+    roles
+      .map((r) => `<button type="button" class="btn btn-sm" data-set-view-as-role="${esc(r.id)}">${esc(r.label)}</button>`)
+      .join(''),
+  );
+}
+
+function renderDashSvgChartWrapHtml(
+  title: string,
+  metaHtml: string,
+  svgBodyHtml: string,
+  extraStyle = '',
+): string {
+  const styleAttr = extraStyle ? ` style="${extraStyle}"` : '';
+  return `
+    <div class="dash-svg-chart-wrap"${styleAttr}>
+      <div class="dash-svg-chart-head">
+        <span class="dash-svg-chart-title">${title}</span>
+        <span class="dash-svg-chart-meta">${metaHtml}</span>
+      </div>
+      ${svgBodyHtml}
+    </div>
+  `;
+}
+
 function renderRoleFrontPageHtml(role: string): string {
   if (role.startsWith('custom:')) {
     const customId = role.slice('custom:'.length);
@@ -6907,18 +6978,27 @@ function renderRoleFrontPageHtml(role: string): string {
     const customName = String(customDoc?.name || customId);
     const customIcon = String(customDoc?.icon || '🎭');
     const customTrack = String(customDoc?.trackScope || 'All');
+    const customMode = String(customDoc?.frontPageMode || 'custom');
+    const customKpi = renderDashKpiGridHtml(
+      [
+        renderDashKpiCellHtml(String(granted.length), 'Capabilities'),
+        renderDashKpiCellHtml(customTrack, 'Track Scope'),
+        renderDashKpiCellHtml(customMode, 'Workspace Mode'),
+        renderDashKpiCellHtml('Active', 'Role Status', { variant: 'ok' }),
+      ],
+      'role',
+    );
+    const permPills = granted.length
+      ? granted.map((p) => `<span class="fb-tag-pill">✓ ${esc(p)}</span>`).join('')
+      : `<span class="fb-cell-sub">${ui('No granular permissions granted yet.', 'अभी कोई permission नहीं।')}</span>`;
     return `<div class="portal-wrap dash-ambient-canvas"><section class="countdown-card" style="margin-bottom:12px;"><div class="countdown-head"><div class="countdown-title">${esc(customIcon)} ${esc(customName)} Dashboard</div><div class="countdown-date-meta">${esc(customTrack)} · Custom Role</div></div></section>
-      <div class="settings-card"><h3>🎭 ${esc(customName)}</h3>
-        <p class="fb-cell-sub">${ui('Track scope', 'Track scope')}: <strong>${esc(customTrack)}</strong></p>
-        <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:8px;">${granted.length ? granted.map((p) => `<span class="fb-tag-pill">✓ ${esc(p)}</span>`).join('') : `<span class="fb-cell-sub">${ui('No granular permissions granted yet.', 'अभी कोई permission नहीं।')}</span>`}</div></div>
-      <div class="settings-card"><h3>👁️ ${ui('View As Switcher', 'View As Switcher')}</h3>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;">
-          <button type="button" class="btn btn-sm" data-set-view-as-role="admin">👑 Owner/Admin</button>
-          <button type="button" class="btn btn-sm" data-set-view-as-role="tutor">👨‍🏫 Tutor</button>
-          <button type="button" class="btn btn-sm" data-set-view-as-role="mentor">🧭 Mentor</button>
-          <button type="button" class="btn btn-sm" data-set-view-as-role="student">🎓 Student</button>
-          <button type="button" class="btn btn-sm" data-set-view-as-role="tester">🧪 Tester</button>
-        </div></div></div>`;
+      ${customKpi}
+      ${renderRoleActionCardHtml(
+        `🎭 ${esc(customName)}`,
+        `<p class="fb-cell-sub">${ui('Track scope', 'Track scope')}: <strong>${esc(customTrack)}</strong></p>`,
+        permPills,
+      )}
+      ${renderViewAsSwitcherCardHtml()}</div>`;
   }
   const pendingUninstall = state.fb.uninstallRequests.filter(
     (r) => String(r.status || '') === 'requested'
@@ -6934,15 +7014,10 @@ function renderRoleFrontPageHtml(role: string): string {
     : state.appVersion.otaLastSyncedMs > 0
       ? '✓ Synced'
       : 'Offline bundled';
-  const kpiCell = (val: string, lbl: string) =>
-    `<div class="dash-kpi-cell"><div class="dash-kpi-val">${esc(val)}</div><div class="dash-kpi-lbl">${esc(lbl)}</div></div>`;
-  const kpiSkeletonCell = (lbl: string) =>
-    `<div class="dash-kpi-cell"><div class="dash-kpi-val"><span class="kpi-skeleton" role="status" aria-label="${esc(ui('Loading', 'लोड हो रहा है'))}"></span></div><div class="dash-kpi-lbl">${esc(lbl)}</div></div>`;
   const adminTabBtn = (tab: string, label: string) =>
     `<button type="button" class="btn btn-sm" data-role-admin-tab="${esc(tab)}">${esc(label)}</button>`;
-  let body = '';
-  if (role === 'owner') {
-    const canFetchAdminUsers = state.fb.profile?.role === 'admin';
+  const canFetchAdminUsers = state.fb.profile?.role === 'admin';
+  const ensureAdminUsersLoaded = () => {
     if (
       canFetchAdminUsers &&
       !state.fb.adminLoading &&
@@ -6955,31 +7030,61 @@ function renderRoleFrontPageHtml(role: string): string {
         }
       });
     }
-    const studentsLoading =
-      state.fb.adminLoading ||
-      (canFetchAdminUsers && !state.fb.adminUsersLoaded && !state.fb.adminUsersAttempted);
-    const studentsKpi = studentsLoading
-      ? kpiSkeletonCell('Students (loaded page)')
-      : kpiCell(String(state.fb.adminUsers.length), 'Students (loaded page)');
+  };
+  const studentsLoading =
+    state.fb.adminLoading ||
+    (canFetchAdminUsers && !state.fb.adminUsersLoaded && !state.fb.adminUsersAttempted);
+  let body = '';
+  if (role === 'owner') {
+    ensureAdminUsersLoaded();
     body = `
-      <div class="dash-kpi-grid-4">${studentsKpi}${kpiCell(String(pendingUninstall), 'Pending Uninstall Approvals')}${kpiCell(String(openCrashes), 'Open Crash Reports')}${kpiCell(waOn ? 'ON' : 'OFF', 'WhatsApp OTP')}</div>
-      <div class="settings-card"><h3>✅ ${ui('Pending Approvals', 'Pending Approvals')}</h3>
-        <p class="fb-cell-sub">🔒 Uninstall Requests: <strong>${pendingUninstall}</strong> · 🐞 Crash Reports: <strong>${openCrashes}</strong></p>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;">${adminTabBtn('uninstall', '🔒 Uninstall Control')}${adminTabBtn('crashes', '🐞 Crash Vault')}${adminTabBtn('users', '👥 Users & Roles')}</div></div>
-      <div class="settings-card"><h3>🌐 ${ui('System Gateways', 'System Gateways')}</h3>
-        <p class="fb-cell-sub">💬 WhatsApp OTP: <strong>${waOn ? 'ON' : 'OFF — wa.me/Email fallback active'}</strong> · 📦 GitHub OTA: <strong>${esc(otaLabel)}</strong></p>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;">${adminTabBtn('cloudotp', '🔐 Auth & OTP Gateway')}<button type="button" class="btn btn-sm" id="btnRoleOpenSettings">⚙️ ${ui('Settings', 'Settings')}</button></div></div>
-      <div class="settings-card"><h3>⚡ ${ui('Quick Admin Actions', 'Quick Actions')}</h3>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;">${adminTabBtn('megatest', '🧪 Mega Test')}${adminTabBtn('alerts', '📣 Broadcast')}${adminTabBtn('questions', '📚 Question Manager')}<button type="button" class="btn btn-sm" id="btnToggleDemoBuilder">🎭 Demo Student Profile</button></div></div>
+      ${renderDashKpiGridHtml(
+        [
+          renderDashKpiCellHtml(String(state.fb.adminUsers.length), 'Students (loaded page)', { skeleton: studentsLoading }),
+          renderDashKpiCellHtml(String(pendingUninstall), 'Pending Uninstall Approvals'),
+          renderDashKpiCellHtml(String(openCrashes), 'Open Crash Reports'),
+          renderDashKpiCellHtml(waOn ? 'ON' : 'OFF', 'WhatsApp OTP', { variant: waOn ? 'ok' : undefined }),
+        ],
+        'role',
+      )}
+      ${renderRoleActionCardHtml(
+        `✅ ${ui('Pending Approvals', 'Pending Approvals')}`,
+        `<p class="fb-cell-sub">🔒 Uninstall Requests: <strong>${pendingUninstall}</strong> · 🐞 Crash Reports: <strong>${openCrashes}</strong></p>`,
+        `${adminTabBtn('uninstall', '🔒 Uninstall Control')}${adminTabBtn('crashes', '🐞 Crash Vault')}${adminTabBtn('users', '👥 Users & Roles')}`,
+      )}
+      ${renderRoleActionCardHtml(
+        `🌐 ${ui('System Gateways', 'System Gateways')}`,
+        `<p class="fb-cell-sub">💬 WhatsApp OTP: <strong>${waOn ? 'ON' : 'OFF — wa.me/Email fallback active'}</strong> · 📦 GitHub OTA: <strong>${esc(otaLabel)}</strong></p>`,
+        `${adminTabBtn('cloudotp', '🔐 Auth & OTP Gateway')}<button type="button" class="btn btn-sm" id="btnRoleOpenSettings">⚙️ ${ui('Settings', 'Settings')}</button>`,
+      )}
+      ${renderRoleActionCardHtml(
+        `⚡ ${ui('Quick Admin Actions', 'Quick Actions')}`,
+        '',
+        `${adminTabBtn('megatest', '🧪 Mega Test')}${adminTabBtn('alerts', '📣 Broadcast')}${adminTabBtn('questions', '📚 Question Manager')}<button type="button" class="btn btn-sm" id="btnToggleDemoBuilder">🎭 Demo Student Profile</button>`,
+      )}
       ${renderDemoStudentBuilderHtml()}`;
   } else if (role === 'admin') {
+    ensureAdminUsersLoaded();
     body = `
-      <div class="settings-card"><h3>📌 ${ui('Required Admin Tasks', 'Required Admin Tasks')}</h3>
-        <p class="fb-cell-sub">🔒 Uninstall approvals pending: <strong>${pendingUninstall}</strong><br/>🐞 Open crash reports: <strong>${openCrashes}</strong><br/>📚 Imported questions in bank: <strong>${bankTotal}</strong></p>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;">${adminTabBtn('uninstall', '🔒 Uninstall Queue')}${adminTabBtn('crashes', '🐞 Crash Vault')}${adminTabBtn('questions', '📚 Content / Question Reviews')}${adminTabBtn('megatest', '🧪 Live Test Controls')}</div></div>
-      <div class="settings-card"><h3>🎭 ${ui('Admin Setup & Demo Student Profile Wizard', 'Admin Setup & Demo Wizard')}</h3>
-        <p class="fb-cell-sub">${ui('Custom Demo Student banao — koi bhi Class/Board/Entrance track select karke student front page exactly waisa hi dekho. Demo sirf is device par simulated hai.', 'Custom Demo Student बनाएँ — Class/Board/Entrance track चुनें।')}</p>
-        <button type="button" class="btn btn-sm" id="btnToggleDemoBuilder">🎭 ${ui('Open Demo Student Wizard', 'Demo Wizard खोलें')}</button></div>
+      ${renderDashKpiGridHtml(
+        [
+          renderDashKpiCellHtml(String(state.fb.adminUsers.length), 'Students (loaded page)', { skeleton: studentsLoading }),
+          renderDashKpiCellHtml(String(pendingUninstall), 'Pending Uninstalls'),
+          renderDashKpiCellHtml(String(openCrashes), 'Open Crash Reports'),
+          renderDashKpiCellHtml(String(bankTotal), 'Bank Questions'),
+        ],
+        'role',
+      )}
+      ${renderRoleActionCardHtml(
+        `📌 ${ui('Required Admin Tasks', 'Required Admin Tasks')}`,
+        `<p class="fb-cell-sub">🔒 Uninstall approvals pending: <strong>${pendingUninstall}</strong> · 🐞 Open crash reports: <strong>${openCrashes}</strong> · 📚 Imported questions: <strong>${bankTotal}</strong></p>`,
+        `${adminTabBtn('uninstall', '🔒 Uninstall Queue')}${adminTabBtn('crashes', '🐞 Crash Vault')}${adminTabBtn('questions', '📚 Content / Question Reviews')}${adminTabBtn('megatest', '🧪 Live Test Controls')}`,
+      )}
+      ${renderRoleActionCardHtml(
+        `🎭 ${ui('Admin Setup & Demo Student Profile Wizard', 'Admin Setup & Demo Wizard')}`,
+        `<p class="fb-cell-sub">${ui('Custom Demo Student banao — koi bhi Class/Board/Entrance track select karke student front page exactly waisa hi dekho. Demo sirf is device par simulated hai.', 'Custom Demo Student बनाएँ — Class/Board/Entrance track चुनें।')}</p>`,
+        `<button type="button" class="btn btn-sm" id="btnToggleDemoBuilder">🎭 ${ui('Open Demo Student Wizard', 'Demo Wizard खोलें')}</button>`,
+      )}
       ${renderDemoStudentBuilderHtml()}`;
   } else if (role === 'tutor') {
     const tutorSubjects = [
@@ -6997,14 +7102,24 @@ function renderRoleFrontPageHtml(role: string): string {
       return total ? Math.round((correct / total) * 100) : 0;
     };
     body = `
-      <div class="dash-kpi-grid-4">${tutorSubjects.map((s) => kpiCell(`${subjectPct(s.id)}%`, `${s.label} Syllabus Coverage`)).join('')}</div>
-      <div class="settings-card"><h3>📚 ${ui('Question Bank Contributions', 'Question Bank Contributions')}</h3>
-        <p class="fb-cell-sub">${tutorSubjects.map((s) => `${s.label}: <strong>${bankBySubject[s.label] || 0}</strong>`).join(' · ')}</p></div>
-      <div class="settings-card"><h3>🧭 ${ui('Pending Student Doubt / AI Review Queue', 'Pending Doubt / AI Review')}</h3>
-        <p class="fb-cell-sub">🐞 Open crash/AI reports: <strong>${openCrashes}</strong> · 📚 Imported bank total: <strong>${bankTotal}</strong></p>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;">${adminTabBtn('crashes', '🐞 Review Queue')}${adminTabBtn('questions', '📚 Question Bank')}</div></div>
-      <div class="settings-card"><h3>🧪 ${ui('Subject Quiz Launcher', 'Subject Quiz Launcher')}</h3>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;">${tutorSubjects.map((s) => `<button type="button" class="btn btn-sm" data-subject-quiz="${esc(s.id)}">▶️ ${esc(s.label)} Quiz</button>`).join('')}</div></div>`;
+      ${renderDashKpiGridHtml(
+        tutorSubjects.map((s) => renderDashKpiCellHtml(`${subjectPct(s.id)}%`, `${s.label} Syllabus Coverage`)),
+        'role',
+      )}
+      ${renderRoleActionCardHtml(
+        `📚 ${ui('Question Bank Contributions', 'Question Bank Contributions')}`,
+        `<p class="fb-cell-sub">${tutorSubjects.map((s) => `${s.label}: <strong>${bankBySubject[s.label] || 0}</strong>`).join(' · ')}</p>`,
+      )}
+      ${renderRoleActionCardHtml(
+        `🧭 ${ui('Pending Student Doubt / AI Review Queue', 'Pending Doubt / AI Review')}`,
+        `<p class="fb-cell-sub">🐞 Open crash/AI reports: <strong>${openCrashes}</strong> · 📚 Imported bank total: <strong>${bankTotal}</strong></p>`,
+        `${adminTabBtn('crashes', '🐞 Review Queue')}${adminTabBtn('questions', '📚 Question Bank')}`,
+      )}
+      ${renderRoleActionCardHtml(
+        `🧪 ${ui('Subject Quiz Launcher', 'Subject Quiz Launcher')}`,
+        '',
+        tutorSubjects.map((s) => `<button type="button" class="btn btn-sm" data-subject-quiz="${esc(s.id)}">▶️ ${esc(s.label)} Quiz</button>`).join(''),
+      )}`;
   } else if (role === 'mentor') {
     const mentors = state.fb.mentorStudents as unknown as Array<Record<string, unknown>>;
     const streakOf = (entry: Record<string, unknown>) =>
@@ -7040,20 +7155,46 @@ function renderRoleFrontPageHtml(role: string): string {
     const mentorStudentsLoading =
       state.fb.mentorLoading ||
       (canFetchMentor && !state.fb.mentorStudentsLoaded && !state.fb.mentorStudentsAttempted);
-    const assignedStudentsKpi = mentorStudentsLoading
-      ? kpiSkeletonCell('Assigned Students')
-      : kpiCell(String(mentors.length), 'Assigned Students');
+    const mentorAlertText = mentorStudentsLoading
+      ? ui('Loading assigned batch roster…', 'बैच रोस्टर लोड हो रहा है…')
+      : mentors.length
+        ? (lowStreak
+            ? `${lowStreak} student(s) kam streak par hain — batch list se check karo.`
+            : 'Sab students consistent hain. ✓')
+        : state.fb.mentorStudentsAttempted
+          ? ui('No students assigned to your batch yet. Tap Refresh Batch to check again.', 'अभी आपके बैच में कोई छात्र असाइन नहीं है। पुनः जाँचने के लिए Batch Refresh करें।')
+          : ui('Batch load karne ke liye mentor roster refresh karo.', 'Batch roster load करें।');
     body = `
-      <div class="dash-kpi-grid-4">${assignedStudentsKpi}${kpiCell(String(lowStreak), 'Low-Streak Alerts')}${kpiCell(String(weakTopics.length), 'Weak Topics Flagged')}${kpiCell(state.digitalWellbeingReport ? `${state.digitalWellbeingReport.focusIndex24h}/100` : '—', 'Batch Focus Index')}</div>
-      <div class="settings-card"><h3>⚠️ ${ui('Low-Streak / High-Distraction Alerts', 'Alerts')}</h3>
-        <p class="fb-cell-sub">${mentors.length ? (lowStreak ? `${lowStreak} student(s) kam streak par hain — batch list se check karo.` : 'Sab students consistent hain. ✓') : ui('Batch load karne ke liye mentor roster refresh karo.', 'Batch roster load करें।')}</p>
-        <button type="button" class="btn btn-sm" id="btnLoadMentorBatch">🔄 ${ui('Load / Refresh Batch', 'Batch Refresh करें')}</button></div>
-      <div class="settings-card"><h3>🔥 ${ui('Weak-Topic Heatmap', 'Weak-Topic Heatmap')}</h3>
-        <div style="display:flex;gap:6px;flex-wrap:wrap;">${weakTopics.length ? weakTopics.map((t) => `<span class="fb-tag-pill">🔥 ${esc(t.label)} · ${t.pct}%</span>`).join('') : `<span class="fb-cell-sub">${ui('Koi weak topic flag nahi (device analytics).', 'कोई weak topic नहीं।')}</span>`}</div></div>
+      ${renderDashKpiGridHtml(
+        [
+          renderDashKpiCellHtml(String(mentors.length), 'Assigned Students', { skeleton: mentorStudentsLoading }),
+          renderDashKpiCellHtml(String(lowStreak), 'Low-Streak Alerts'),
+          renderDashKpiCellHtml(String(weakTopics.length), 'Weak Topics Flagged'),
+          renderDashKpiCellHtml(
+            state.digitalWellbeingReport ? `${state.digitalWellbeingReport.focusIndex24h}/100` : '—',
+            'Batch Focus Index',
+          ),
+        ],
+        'role',
+      )}
+      ${renderRoleActionCardHtml(
+        `⚠️ ${ui('Low-Streak / High-Distraction Alerts', 'Alerts')}`,
+        `<p class="fb-cell-sub">${esc(mentorAlertText)}</p>`,
+        `<button type="button" class="btn btn-sm" id="btnLoadMentorBatch">🔄 ${ui('Load / Refresh Batch', 'Batch Refresh करें')}</button>`,
+      )}
+      ${renderRoleActionCardHtml(
+        `🔥 ${ui('Weak-Topic Heatmap', 'Weak-Topic Heatmap')}`,
+        '',
+        weakTopics.length
+          ? weakTopics.map((t) => `<span class="fb-tag-pill">🔥 ${esc(t.label)} · ${t.pct}%</span>`).join('')
+          : `<span class="fb-cell-sub">${ui('Koi weak topic flag nahi (device analytics).', 'कोई weak topic नहीं।')}</span>`,
+      )}
       <div class="settings-card"><h3>💬 ${ui('Mentor Feedback / Motivation Broadcast', 'Mentor Broadcast')}</h3>
         <textarea id="txtMentorBroadcast" class="fb-input" rows="3" style="width:100%;" placeholder="${ui('Message for your batch...', 'Batch के लिए संदेश...')}"></textarea>
-        <button type="button" class="btn btn-sm btn-primary" id="btnMentorBroadcastSend" style="margin-top:8px;">📣 ${ui('Save Broadcast Draft', 'Broadcast सहेजें')}</button>
-        <span id="mentorBroadcastStatus" class="fb-cell-sub" role="status"></span></div>`;
+        <div class="role-actions-row">
+          <button type="button" class="btn btn-sm btn-primary" id="btnMentorBroadcastSend">📣 ${ui('Save Broadcast Draft', 'Broadcast सहेजें')}</button>
+          <span id="mentorBroadcastStatus" class="fb-cell-sub" role="status"></span>
+        </div></div>`;
   } else if (role === 'tester') {
     const flags = [
       `WhatsApp OTP: ${waOn ? 'ON' : 'OFF (fallback)'}`,
@@ -7063,21 +7204,26 @@ function renderRoleFrontPageHtml(role: string): string {
       `Strict Focus: ${state.settings.focusShieldStrictMode ? 'ON' : 'OFF'}`,
     ];
     body = `
-      <div class="dash-kpi-grid-4">${kpiCell(String(state.appVersion.versionName || '—'), 'App Version')}${kpiCell(String(state.appVersion.otaBundleVersion || 'Bundled'), 'OTA Bundle')}${kpiCell(String(openCrashes), 'Open Crashes')}${kpiCell(otaLabel, 'OTA Status')}</div>
-      <div class="settings-card"><h3>🚩 ${ui('Feature Flags (live auth_settings)', 'Feature Flags')}</h3>
-        <div style="display:flex;gap:6px;flex-wrap:wrap;">${flags.map((f) => `<span class="fb-tag-pill">${esc(f)}</span>`).join('')}</div></div>
-      <div class="settings-card"><h3>🐞 ${ui('Crash / Error Log Simulator', 'Crash Simulator')}</h3>
-        <p class="fb-cell-sub">${ui('Local simulator — ek test crash report banata hai taaki admin triage flow test ho sake.', 'Local simulator — test crash report बनाता है।')}</p>
-        <button type="button" class="btn btn-sm" id="btnSimulateCrash">🧪 ${ui('Simulate Test Crash', 'Test Crash Simulate करें')}</button>
-        <span id="simulateCrashStatus" class="fb-cell-sub" role="status"></span></div>
-      <div class="settings-card"><h3>👁️ ${ui('View As Switcher', 'View As Switcher')}</h3>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;">
-          <button type="button" class="btn btn-sm" data-set-view-as-role="admin">👑 Owner/Admin</button>
-          <button type="button" class="btn btn-sm" data-set-view-as-role="tutor">👨‍🏫 Tutor</button>
-          <button type="button" class="btn btn-sm" data-set-view-as-role="mentor">🧭 Mentor</button>
-          <button type="button" class="btn btn-sm" data-set-view-as-role="student">🎓 Student</button>
-          <button type="button" class="btn btn-sm" data-set-view-as-role="tester">🧪 Tester</button>
-        </div></div>`;
+      ${renderDashKpiGridHtml(
+        [
+          renderDashKpiCellHtml(String(state.appVersion.versionName || '—'), 'App Version'),
+          renderDashKpiCellHtml(String(state.appVersion.otaBundleVersion || 'Bundled'), 'OTA Bundle'),
+          renderDashKpiCellHtml(String(openCrashes), 'Open Crashes'),
+          renderDashKpiCellHtml(otaLabel, 'OTA Status'),
+        ],
+        'role',
+      )}
+      ${renderRoleActionCardHtml(
+        `🚩 ${ui('Feature Flags (live auth_settings)', 'Feature Flags')}`,
+        '',
+        flags.map((f) => `<span class="fb-tag-pill">${esc(f)}</span>`).join(''),
+      )}
+      ${renderRoleActionCardHtml(
+        `🐞 ${ui('Crash / Error Log Simulator', 'Crash Simulator')}`,
+        `<p class="fb-cell-sub">${ui('Local simulator — ek test crash report banata hai taaki admin triage flow test ho sake.', 'Local simulator — test crash report बनाता है।')}</p>`,
+        `<button type="button" class="btn btn-sm" id="btnSimulateCrash">🧪 ${ui('Simulate Test Crash', 'Test Crash Simulate करें')}</button><span id="simulateCrashStatus" class="fb-cell-sub" role="status"></span>`,
+      )}
+      ${renderViewAsSwitcherCardHtml()}`;
   }
   const titles: Record<string, string> = {
     owner: '👑 Owner Dashboard',
@@ -7185,24 +7331,18 @@ function renderDashboardTabHtml(): string {
           <div class="dash-ring-sub">${chProg.completed}/${chProg.total} ${ui('chapters done', 'अध्याय पूर्ण')}</div>
         </div>
       </div>
-      <div class="dash-kpi-grid-4">
-        <div class="dash-kpi-cell">
-          <div class="dash-kpi-val brand">${kpi.totalTests > 0 ? `${kpi.avgAccuracy}%` : '0%'}</div>
-          <div class="dash-kpi-lbl">${ui('Avg Accuracy', 'औसत सटीकता')}</div>
-        </div>
-        <div class="dash-kpi-cell">
-          <div class="dash-kpi-val">${kpi.totalTests}</div>
-          <div class="dash-kpi-lbl">${ui('Tests Taken', 'पूर्ण टेस्ट')}</div>
-        </div>
-        <div class="dash-kpi-cell">
-          <div class="dash-kpi-val">${kpi.masteredQ}</div>
-          <div class="dash-kpi-lbl">${ui('Questions Solved', 'हल प्रश्न')}</div>
-        </div>
-        <button type="button" class="dash-kpi-cell interactive" id="btnKpiOpenTargetModal">
-          <div class="dash-kpi-val ${targetStatus.stepsDoneCount === 3 ? 'ok' : 'brand'}">${targetStatus.stepsDoneCount}/3</div>
-          <div class="dash-kpi-lbl">🎯 ${ui("Today's Target", 'आज का लक्ष्य')}</div>
-        </button>
-      </div>
+      ${renderDashKpiGridHtml(
+        [
+          renderDashKpiCellHtml(kpi.totalTests > 0 ? `${kpi.avgAccuracy}%` : '0%', ui('Avg Accuracy', 'औसत सटीकता'), { variant: 'brand' }),
+          renderDashKpiCellHtml(String(kpi.totalTests), ui('Tests Taken', 'पूर्ण टेस्ट')),
+          renderDashKpiCellHtml(String(kpi.masteredQ), ui('Questions Solved', 'हल प्रश्न')),
+          renderDashKpiCellHtml(`${targetStatus.stepsDoneCount}/3`, `🎯 ${ui("Today's Target", 'आज का लक्ष्य')}`, {
+            variant: targetStatus.stepsDoneCount === 3 ? 'ok' : 'brand',
+            buttonId: 'btnKpiOpenTargetModal',
+          }),
+        ],
+        'dash',
+      )}
     </div>
   `;
 
@@ -7406,42 +7546,38 @@ function renderDashboardTabHtml(): string {
           ? `${linePath} L ${pts[pts.length - 1].x.toFixed(1)} ${(padT + plotH).toFixed(1)} L ${pts[0].x.toFixed(1)} ${(padT + plotH).toFixed(1)} Z`
           : '';
       const latestPct = pts[pts.length - 1].pct;
-      trendVisualHtml = `
-        <div class="dash-svg-chart-wrap">
-          <div class="dash-svg-chart-head">
-            <span class="dash-svg-chart-title">${ui('Score Trajectory', 'स्कोर प्रगति ग्राफ़')} (${filteredHist.length} ${ui('tests', 'टेस्ट')})</span>
-            <span class="dash-svg-chart-meta">${ui('Latest:', 'नवीनतम:')} <strong style="color:var(--brand);">${latestPct}%</strong> · ${ui('Target 75%', 'लक्ष्य 75%')}</span>
-          </div>
-          <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${ui('Score Trend Line Chart', 'स्कोर ट्रेंड चार्ट')}">
-            <defs>
-              <linearGradient id="trendGradWeb" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="var(--brand)" stop-opacity="0.28"></stop>
-                <stop offset="100%" stop-color="var(--brand)" stop-opacity="0.02"></stop>
-              </linearGradient>
-            </defs>
-            ${[0, 50, 100]
-              .map((v) => {
-                const gy = padT + plotH * (1 - v / 100);
-                return `<line x1="${padL}" y1="${gy.toFixed(1)}" x2="${W - padR}" y2="${gy.toFixed(1)}" stroke="var(--border)" stroke-width="1"></line>
-                        <text x="${padL - 6}" y="${(gy + 3).toFixed(1)}" text-anchor="end" fill="var(--muted)" font-size="9.5" font-weight="700">${v}%</text>`;
-              })
-              .join('')}
-            <line x1="${padL}" y1="${y75.toFixed(1)}" x2="${W - padR}" y2="${y75.toFixed(1)}" stroke="var(--ok)" stroke-width="1.2" stroke-dasharray="4 4"></line>
-            <text x="${W - padR}" y="${(y75 - 4).toFixed(1)}" text-anchor="end" fill="var(--ok)" font-size="9.5" font-weight="800">75% ${ui('Distinction', 'लक्ष्य')}</text>
-            ${areaPath ? `<path d="${areaPath}" fill="url(#trendGradWeb)"></path>` : ''}
-            ${pts.length > 1 ? `<path d="${linePath}" fill="none" stroke="var(--brand)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path>` : ''}
-            ${pts
-              .map(
-                (p) => `
-                <circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="4.5" fill="var(--bg-card)" stroke="var(--brand)" stroke-width="2.5"></circle>
-                <text x="${p.x.toFixed(1)}" y="${(p.y - 9).toFixed(1)}" text-anchor="middle" fill="var(--ink)" font-size="10" font-weight="800">${p.pct}%</text>
-                <text x="${p.x.toFixed(1)}" y="${H - 6}" text-anchor="middle" fill="var(--muted)" font-size="9.5" font-weight="700">${esc(p.label)}</text>
-              `,
-              )
-              .join('')}
-          </svg>
-        </div>
-      `;
+      trendVisualHtml = renderDashSvgChartWrapHtml(
+        `${ui('Score Trajectory', 'स्कोर प्रगति ग्राफ़')} (${filteredHist.length} ${ui('tests', 'टेस्ट')})`,
+        `${ui('Latest:', 'नवीनतम:')} <strong style="color:var(--brand);">${latestPct}%</strong> · ${ui('Target 75%', 'लक्ष्य 75%')}`,
+        `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${ui('Score Trend Line Chart', 'स्कोर ट्रेंड चार्ट')}">
+          <defs>
+            <linearGradient id="trendGradWeb" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="var(--brand)" stop-opacity="0.28"></stop>
+              <stop offset="100%" stop-color="var(--brand)" stop-opacity="0.02"></stop>
+            </linearGradient>
+          </defs>
+          ${[0, 50, 100]
+            .map((v) => {
+              const gy = padT + plotH * (1 - v / 100);
+              return `<line x1="${padL}" y1="${gy.toFixed(1)}" x2="${W - padR}" y2="${gy.toFixed(1)}" stroke="var(--border)" stroke-width="1"></line>
+                      <text x="${padL - 6}" y="${(gy + 3).toFixed(1)}" text-anchor="end" fill="var(--muted)" font-size="9.5" font-weight="700">${v}%</text>`;
+            })
+            .join('')}
+          <line x1="${padL}" y1="${y75.toFixed(1)}" x2="${W - padR}" y2="${y75.toFixed(1)}" stroke="var(--ok)" stroke-width="1.2" stroke-dasharray="4 4"></line>
+          <text x="${W - padR}" y="${(y75 - 4).toFixed(1)}" text-anchor="end" fill="var(--ok)" font-size="9.5" font-weight="800">75% ${ui('Distinction', 'लक्ष्य')}</text>
+          ${areaPath ? `<path d="${areaPath}" fill="url(#trendGradWeb)"></path>` : ''}
+          ${pts.length > 1 ? `<path d="${linePath}" fill="none" stroke="var(--brand)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path>` : ''}
+          ${pts
+            .map(
+              (p) => `
+              <circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="4.5" fill="var(--bg-card)" stroke="var(--brand)" stroke-width="2.5"></circle>
+              <text x="${p.x.toFixed(1)}" y="${(p.y - 9).toFixed(1)}" text-anchor="middle" fill="var(--ink)" font-size="10" font-weight="800">${p.pct}%</text>
+              <text x="${p.x.toFixed(1)}" y="${H - 6}" text-anchor="middle" fill="var(--muted)" font-size="9.5" font-weight="700">${esc(p.label)}</text>
+            `,
+            )
+            .join('')}
+        </svg>`,
+      );
     }
 
     analyticsBodyHtml = `
@@ -7488,19 +7624,16 @@ function renderDashboardTabHtml(): string {
       })
       .join('');
 
-    analyticsBodyHtml = `
-      <div class="dash-svg-chart-wrap" style="margin-bottom:0;">
-        <div class="dash-svg-chart-head">
-          <span class="dash-svg-chart-title">⏱ ${ui('7-Day Focus Minutes & Consistency', '7-दिवसीय फ़ोकस समय और निरंतरता')}</span>
-          <span class="dash-svg-chart-meta">${totalFocusMinsWeek} ${ui('min/wk', 'मिनट/सप्ताह')} · ${activeDaysWeek}/7 ${ui('days active', 'दिन सक्रिय')}</span>
-        </div>
-        <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${ui('7-Day Focus Bar Chart', '7-दिन फ़ोकस चार्ट')}">
-          <line x1="${padL}" y1="${goalY.toFixed(1)}" x2="${W - padR}" y2="${goalY.toFixed(1)}" stroke="var(--brand)" stroke-width="1" stroke-dasharray="4 4" opacity="0.55"></line>
-          <text x="${W - padR}" y="${(goalY - 4).toFixed(1)}" text-anchor="end" fill="var(--brand)" font-size="9" font-weight="700">30m ${ui('goal', 'लक्ष्य')}</text>
-          ${barsSvg}
-        </svg>
-      </div>
-    `;
+    analyticsBodyHtml = renderDashSvgChartWrapHtml(
+      `⏱ ${ui('7-Day Focus Minutes & Consistency', '7-दिवसीय फ़ोकस समय और निरंतरता')}`,
+      `${totalFocusMinsWeek} ${ui('min/wk', 'मिनट/सप्ताह')} · ${activeDaysWeek}/7 ${ui('days active', 'दिन सक्रिय')}`,
+      `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${ui('7-Day Focus Bar Chart', '7-दिन फ़ोकस चार्ट')}">
+        <line x1="${padL}" y1="${goalY.toFixed(1)}" x2="${W - padR}" y2="${goalY.toFixed(1)}" stroke="var(--brand)" stroke-width="1" stroke-dasharray="4 4" opacity="0.55"></line>
+        <text x="${W - padR}" y="${(goalY - 4).toFixed(1)}" text-anchor="end" fill="var(--brand)" font-size="9" font-weight="700">30m ${ui('goal', 'लक्ष्य')}</text>
+        ${barsSvg}
+      </svg>`,
+      'margin-bottom:0;',
+    );
   }
 
   html += `
@@ -10609,13 +10742,17 @@ function renderCbtPaletteDrawerHtml(t: ActiveTestSession): string {
           ${t.longQuestions.length > 0 ? `<button type="button" class="cbt-psec-btn ${palSec === 'C' ? 'active' : ''}" data-cbt-palette-sec="C">Sec C (${getCbtSectionAttemptedCount(t, 'C')}/${t.longChoiceCap})</button>` : ''}
         </div>
 
-        <div class="cbt-legend-grid" aria-label="Status Legend">
-          <div class="cbt-legend-item"><span class="cbt-legend-dot st-answered">✓</span><span>${ui('Answered', 'उत्तरित')} (${counts.answered})</span></div>
-          <div class="cbt-legend-item"><span class="cbt-legend-dot st-not-answered">!</span><span>${ui('Not Answered', 'अनुत्तरित')} (${counts.notAnswered})</span></div>
-          <div class="cbt-legend-item"><span class="cbt-legend-dot st-not-visited">·</span><span>${ui('Not Visited', 'अदेखा')} (${counts.notVisited})</span></div>
-          <div class="cbt-legend-item"><span class="cbt-legend-dot st-marked">★</span><span>${ui('Marked', 'समीक्षा')} (${counts.marked})</span></div>
-          <div class="cbt-legend-item cbt-legend-wide"><span class="cbt-legend-dot st-answered-marked">★<i class="cbt-mini-check">✓</i></span><span>${ui('Answered & Marked for Review', 'उत्तरित व समीक्षा हेतु चिह्नित')} (${counts.answeredMarked})</span></div>
-        </div>
+        ${renderCbtPaletteLegendHtml(
+          counts,
+          {
+            answered: ui('Answered', 'उत्तरित'),
+            notAnswered: ui('Not Answered', 'अनुत्तरित'),
+            notVisited: ui('Not Visited', 'अदेखा'),
+            marked: ui('Marked', 'समीक्षा'),
+            answeredMarked: ui('Answered & Marked for Review', 'उत्तरित व समीक्षा हेतु चिह्नित'),
+          },
+          'main',
+        )}
 
         <div class="cbt-tile-grid">
           ${Array.from({ length: total }, (_, qi) => {
@@ -10672,35 +10809,26 @@ function renderCbtSubmitConfirmModalHtml(t: ActiveTestSession): string {
         </div>
 
         <div class="cbt-summary-table-wrap">
-          <table class="cbt-summary-table">
-            <thead>
-              <tr>
-                <th>${ui('Section', 'खंड')}</th>
-                <th>${ui('Answered', 'उत्तरित')}</th>
-                <th>${ui('Unanswered', 'अनुत्तरित')}</th>
-                <th>${ui('Marked', 'समीक्षा')}</th>
-                <th>${ui('Not Visited', 'अदेखा')}</th>
-              </tr>
-            </thead>
-            <tbody>
-              ${rows
-                .map((row) => {
-                  const c = getCbtSectionCounts(t, row.sec);
-                  const totalAns = c.answered + c.answeredMarked;
-                  const totalMarked = c.marked + c.answeredMarked;
-                  return `
-                    <tr>
-                      <td><strong>${row.label}</strong><div class="cbt-sum-cap">Max ${row.cap} / ${c.total}</div></td>
-                      <td class="cbt-sum-green">${totalAns}</td>
-                      <td class="cbt-sum-red">${c.notAnswered}</td>
-                      <td class="cbt-sum-purple">${totalMarked}</td>
-                      <td class="cbt-sum-grey">${c.notVisited}</td>
-                    </tr>
-                  `;
-                })
-                .join('')}
-            </tbody>
-          </table>
+          ${renderCbtSubmitSummaryTableHtml(
+            rows.map((row) => {
+              const c = getCbtSectionCounts(t, row.sec);
+              return {
+                label: row.label,
+                capText: `Max ${row.cap} / ${c.total}`,
+                answered: c.answered + c.answeredMarked,
+                unanswered: c.notAnswered,
+                marked: c.marked + c.answeredMarked,
+                notVisited: c.notVisited,
+              };
+            }),
+            {
+              section: ui('Section', 'खंड'),
+              answered: ui('Answered', 'उत्तरित'),
+              unanswered: ui('Unanswered', 'अनुत्तरित'),
+              marked: ui('Marked', 'समीक्षा'),
+              notVisited: ui('Not Visited', 'अदेखा'),
+            },
+          )}
         </div>
 
         <div class="cbt-submit-actions">
@@ -10765,12 +10893,19 @@ function renderPostSubmitAnalyticsHtml(t: ActiveTestSession): string {
     const explMain = showBoth ? (enPrimary && explEn ? explEn : explHi) : resolveMcqExplanation(m, useEnCbt);
     const explAlt = showBoth ? (enPrimary && explEn ? explHi : explEn) : '';
     const saved = isQuestionSaved(t.subjectId, 'mcq', m.question);
-    const badgeCls = isCorrect ? 'st-ok' : isWrong ? 'st-bad' : 'st-skip';
     const badgeTxt = isCorrect
       ? ui('✓ Correct (+1)', '✓ सही (+1)')
       : isWrong
         ? ui('✗ Wrong (0)', '✗ गलत (0)')
         : ui('○ Unattempted', '○ अनुत्तरित');
+    const badgeHtml = renderQuestionStatusBadgeHtml(
+      isCorrect ? 'correct' : isWrong ? 'wrong' : 'unattempted',
+      {
+        label: badgeTxt,
+        isExtraIgnored,
+        ignoredLabel: ui('Extra · Ignored', 'अतिरिक्त · अमान्य'),
+      },
+    );
 
     reviewCards.push(`
       <div class="q-card cbt-review-card ${isUrdu ? 'rtl-urdu' : ''}" ${isUrdu ? 'dir="rtl" lang="ur"' : ''}>
@@ -10778,8 +10913,7 @@ function renderPostSubmitAnalyticsHtml(t: ActiveTestSession): string {
           <div style="flex:1;min-width:0;">
             <div class="cbt-review-badges" style="direction:ltr;">
               <span class="cbt-review-sec-tag">Sec A · Q${idx + 1}</span>
-              <span class="cbt-review-status ${badgeCls}">${badgeTxt}</span>
-              ${isExtraIgnored ? `<span class="omr-tag-extra">⚠ ${ui('Extra · Ignored', 'अतिरिक्त · अमान्य')}</span>` : ''}
+              ${badgeHtml}
             </div>
             <div class="q-head-web" style="font-weight:700;font-size:13.6px;margin-top:4px;">${escMath(qMain)} ${m.year ? `<span class="yr-tag">[${esc(m.year)}]</span>` : ''}</div>
             ${qAlt && qAlt !== qMain ? `<div class="q-bilingual-sub">${escMath(qAlt)}</div>` : ''}
@@ -10839,10 +10973,17 @@ function renderPostSubmitAnalyticsHtml(t: ActiveTestSession): string {
       const ptsAlt = showBoth ? (enPrimary && ptsEn ? ptsHi : ptsEn) : null;
       const saved = isQuestionSaved(t.subjectId, kind, q.question);
       const subTopicInfo = resolveQuestionSubTopic(t.subjectId, q.chapterId || 1, `${q.question} ${q.questionEn || ''}`, useEnCbt);
-      const badgeCls = !attempted ? 'st-skip' : isStrong ? 'st-ok' : 'st-bad';
       const badgeTxt = !attempted
         ? ui('○ Unattempted', '○ अनुत्तरित')
         : `${formatHalfMark(sc)} / ${maxMarks} ${ui('Marks', 'अंक')} (${pct}%)`;
+      const badgeHtml = renderQuestionStatusBadgeHtml(
+        !attempted ? 'unattempted' : isStrong ? 'correct' : 'wrong',
+        {
+          label: badgeTxt,
+          isExtraIgnored: isExtra,
+          ignoredLabel: ui('Extra · Ignored', 'अतिरिक्त · अमान्य'),
+        },
+      );
 
       reviewCards.push(`
         <div class="q-card cbt-review-card ${isUrdu ? 'rtl-urdu' : ''}" ${isUrdu ? 'dir="rtl" lang="ur"' : ''}>
@@ -10850,8 +10991,7 @@ function renderPostSubmitAnalyticsHtml(t: ActiveTestSession): string {
             <div style="flex:1;min-width:0;">
               <div class="cbt-review-badges" style="direction:ltr;">
                 <span class="cbt-review-sec-tag">${secLabel} · Q${idx + 1}</span>
-                <span class="cbt-review-status ${badgeCls}">${badgeTxt}</span>
-                ${isExtra ? `<span class="omr-tag-extra">⚠ ${ui('Extra · Ignored', 'अतिरिक्त · अमान्य')}</span>` : ''}
+                ${badgeHtml}
               </div>
               <div class="q-head-web" style="font-weight:700;font-size:13.6px;margin-top:4px;">${escMath(qMain)} ${q.year ? `<span class="yr-tag">[${esc(q.year)}]</span>` : ''}</div>
               ${qAlt && qAlt !== qMain ? `<div class="q-bilingual-sub">${escMath(qAlt)}</div>` : ''}
@@ -10938,24 +11078,15 @@ function renderPostSubmitAnalyticsHtml(t: ActiveTestSession): string {
           </div>
         </div>
 
-        <div class="kpi-grid cbt-analytics-kpis">
-          <div class="kpi-card">
-            <div class="kpi-label">${ui('Overall Score', 'कुल स्कोर')}</div>
-            <div class="kpi-val">${r.percentage}%</div>
-          </div>
-          <div class="kpi-card">
-            <div class="kpi-label">${ui('Accuracy', 'सटीकता')}</div>
-            <div class="kpi-val">${accuracy}%</div>
-          </div>
-          <div class="kpi-card">
-            <div class="kpi-label">${ui('Time Taken', 'कुल समय')}</div>
-            <div class="kpi-val">${formatDurationShort(totalTimeSec)}</div>
-          </div>
-          <div class="kpi-card">
-            <div class="kpi-label">${ui('Weak Added', 'कमज़ोर प्रश्न')}</div>
-            <div class="kpi-val">${r.mistakesAddedCount || 0}</div>
-          </div>
-        </div>
+        ${renderExamKpiGridHtml(
+          [
+            { label: ui('Overall Score', 'कुल स्कोर'), value: `${r.percentage}%` },
+            { label: ui('Accuracy', 'सटीकता'), value: `${accuracy}%` },
+            { label: ui('Time Taken', 'कुल समय'), value: formatDurationShort(totalTimeSec) },
+            { label: ui('Weak Added', 'कमज़ोर प्रश्न'), value: String(r.mistakesAddedCount || 0) },
+          ],
+          'cbt-main',
+        )}
 
         <div class="cbt-sec-breakdown-grid">
           ${
@@ -11697,10 +11828,26 @@ interface DigitalWellbeingReportView {
 type TopBarSheetId = 'daily-goal' | 'streak' | 'xp' | 'leaderboard' | 'account' | 'profile' | 'admin';
 
 /** Close every top-bar sheet / cloud modal so modals can never stack. */
-function closeAllTopBarSheets(): void {
+let lastFocusedBeforeOverlay: HTMLElement | null = null;
+let wasOverlayOpen = false;
+let globalOverlayKeyAndClickBound = false;
+
+function hideViewAsMenu(): boolean {
+  const menu = document.getElementById('viewAsPillMenu');
+  const pillBtn = document.getElementById('btnViewAsPill');
+  if (!menu || menu.hidden) return false;
+  menu.hidden = true;
+  pillBtn?.setAttribute('aria-expanded', 'false');
+  return true;
+}
+
+/** Close every active modal, drawer, bottom sheet, and expanded overlay. */
+function closeAllOverlays(): void {
   state.streakModalOpen = false;
   state.xpBreakdownModalOpen = false;
   state.targetModalOpen = false;
+  state.targetWizardOpen = false;
+  state.onboardingOpen = false;
   state.leaderboardModalOpen = false;
   state.profileModalOpen = false;
   state.settingsModalOpen = false;
@@ -11710,16 +11857,195 @@ function closeAllTopBarSheets(): void {
   state.shareApkModalOpen = false;
   state.unifiedUpdateModalOpen = false;
   state.chapterPickerOpen = false;
+  state.sheetPicker = null;
   state.notesToolsDrawerOpen = false;
   state.livePopupOpen = false;
   state.liveTestSyllabusModalOpen = false;
   state.crashModalOpen = false;
   state.bookmarksDrawerOpen = false;
+  state.snapFlashcardModalOpen = false;
+  state.formulaSheetModalOpen = false;
+  state.chapterFlashcardsOpen = false;
+  state.chapterQuizModalOpen = false;
+  state.testHistoryHubOpen = false;
+  state.inAppPdfViewer = null;
+  state.pendingExamSession = null;
+  state.pendingSprintLaunch = null;
+  state.topicRecallGate = null;
+  state.screenCrop.active = false;
   if (state.floatingAiOpen) state.floatingAiMinimized = true;
   state.fb.adminModalOpen = false;
   state.fb.byobModalOpen = false;
   state.fb.topperModalOpen = false;
   state.fb.mentorModalOpen = false;
+  state.fb.inspectorOpen = false;
+  hideViewAsMenu();
+}
+
+function closeAllTopBarSheets(): void {
+  closeAllOverlays();
+}
+
+/** Enforce single-active-overlay behavior by closing other overlays before opening a new one. */
+function openExclusiveOverlay(applyOpen: () => void, shouldRender = true): void {
+  closeAllOverlays();
+  applyOpen();
+  if (shouldRender) renderApp();
+}
+
+/** Close the currently active dismissible overlay (used by Escape key). Returns true if closed. */
+function closeActiveOverlay(): boolean {
+  if (hideViewAsMenu()) return true;
+  if (state.screenCrop.active) {
+    state.screenCrop.active = false;
+    renderApp();
+    return true;
+  }
+  if (
+    state.navDrawerOpen ||
+    state.noticesDrawerOpen ||
+    state.bookmarksDrawerOpen ||
+    state.chapterPickerOpen ||
+    state.sheetPicker ||
+    state.settingsModalOpen ||
+    state.profileModalOpen ||
+    state.printModalOpen ||
+    state.shareApkModalOpen ||
+    state.unifiedUpdateModalOpen ||
+    state.crashModalOpen ||
+    state.inAppPdfViewer ||
+    state.snapFlashcardModalOpen ||
+    state.formulaSheetModalOpen ||
+    state.chapterFlashcardsOpen ||
+    state.chapterQuizModalOpen ||
+    state.testHistoryHubOpen ||
+    state.streakModalOpen ||
+    state.xpBreakdownModalOpen ||
+    state.targetModalOpen ||
+    state.targetWizardOpen ||
+    state.leaderboardModalOpen ||
+    state.livePopupOpen ||
+    state.liveTestSyllabusModalOpen ||
+    state.pendingExamSession ||
+    state.pendingSprintLaunch ||
+    state.topicRecallGate ||
+    state.fb.adminModalOpen ||
+    state.fb.byobModalOpen ||
+    state.fb.topperModalOpen ||
+    state.fb.mentorModalOpen ||
+    state.fb.inspectorOpen ||
+    (state.floatingAiOpen && !state.floatingAiMinimized)
+  ) {
+    closeAllOverlays();
+    renderApp();
+    return true;
+  }
+  return false;
+}
+
+/** Sync body/viewport scroll-lock and restore focus when the last overlay closes. */
+function syncOverlayScrollLockAndFocus(): void {
+  const overlayOpen = Boolean(
+    state.settingsModalOpen ||
+      state.profileModalOpen ||
+      state.navDrawerOpen ||
+      state.noticesDrawerOpen ||
+      state.printModalOpen ||
+      state.shareApkModalOpen ||
+      state.unifiedUpdateModalOpen ||
+      state.chapterPickerOpen ||
+      state.sheetPicker ||
+      state.notesToolsDrawerOpen ||
+      state.streakModalOpen ||
+      state.xpBreakdownModalOpen ||
+      state.targetModalOpen ||
+      state.targetWizardOpen ||
+      state.onboardingOpen ||
+      state.leaderboardModalOpen ||
+      state.livePopupOpen ||
+      state.liveTestSyllabusModalOpen ||
+      state.testHistoryHubOpen ||
+      state.pendingExamSession ||
+      state.pendingSprintLaunch ||
+      state.inAppPdfViewer ||
+      state.crashModalOpen ||
+      state.bookmarksDrawerOpen ||
+      state.snapFlashcardModalOpen ||
+      state.formulaSheetModalOpen ||
+      state.chapterFlashcardsOpen ||
+      state.chapterQuizModalOpen ||
+      state.topicRecallGate ||
+      state.screenCrop.active ||
+      state.fb.byobModalOpen ||
+      state.fb.topperModalOpen ||
+      state.fb.mentorModalOpen ||
+      state.fb.adminModalOpen ||
+      state.fb.inspectorOpen ||
+      (state.floatingAiOpen && !state.floatingAiMinimized),
+  );
+  document.documentElement.classList.toggle('overlay-scroll-lock', overlayOpen);
+  document.body.classList.toggle('overlay-scroll-lock', overlayOpen);
+
+  if (overlayOpen && !wasOverlayOpen) {
+    const active = document.activeElement;
+    lastFocusedBeforeOverlay = active instanceof HTMLElement && active !== document.body ? active : null;
+  } else if (!overlayOpen && wasOverlayOpen) {
+    const target = lastFocusedBeforeOverlay;
+    lastFocusedBeforeOverlay = null;
+    if (target && target.isConnected) {
+      window.requestAnimationFrame(() => {
+        try {
+          target.focus({ preventScroll: true });
+        } catch {
+          // ignore unfocusable element
+        }
+      });
+    }
+  }
+  wasOverlayOpen = overlayOpen;
+}
+
+/** Shared backdrop click-to-close helper. */
+function bindBackdropClose(backdropId: string, onClose: () => void, allowClose = true): void {
+  const el = document.getElementById(backdropId);
+  if (!el) return;
+  el.addEventListener('click', (e) => {
+    if (allowClose && e.target === el) onClose();
+  });
+}
+
+/** Shared modal header markup helper. */
+function renderModalHeadHtml(titleHtml: string, closeBtnId: string, subtitleHtml = '', extraClass = ''): string {
+  return `
+    <div class="modal-head${extraClass ? ` ${extraClass}` : ''}">
+      <div style="min-width:0;flex:1;">
+        <div class="modal-title">${titleHtml}</div>
+        ${subtitleHtml ? `<div style="font-size:11.5px;color:var(--muted);margin-top:2px;">${subtitleHtml}</div>` : ''}
+      </div>
+      <button type="button" class="modal-close" id="${esc(closeBtnId)}" aria-label="${ui('Close', 'बंद करें')}">✕</button>
+    </div>
+  `;
+}
+
+/** Shared bottom sheet shell markup helper (bs-backdrop > bs-sheet > bs-handle + bs-header). */
+function renderBottomSheetShellHtml(title: string, bodyHtml: string): string {
+  return `
+    <div class="bs-backdrop" id="bsBackdrop">
+      <div class="bs-sheet" role="dialog" aria-modal="true" aria-label="${esc(title)}">
+        <div class="bs-handle" aria-hidden="true"></div>
+        <div class="bs-header">
+          <div class="bs-title">${esc(title)}</div>
+          <button type="button" class="modal-close" id="btnCloseBs" aria-label="${ui('Close', 'बंद करें')}">✕</button>
+        </div>
+        ${bodyHtml}
+      </div>
+    </div>
+  `;
+}
+
+/** Shared empty/error state markup helper. */
+function renderEmptyStateHtml(message: string, isError = false, extraClass = 'saved-bm-empty'): string {
+  return `<div class="${esc(extraClass)}"${isError ? ' role="alert" style="color:var(--danger,#ef4444);"' : ''}>${esc(message)}</div>`;
 }
 
 /** Open exactly one top-bar sheet; all others close first. */
@@ -12255,6 +12581,7 @@ function openStudentProfileModal(): void {
       // fall through to web profile modal
     }
   }
+  closeAllOverlays();
   state.profileDraft = {
     studentName: state.settings.studentName || '',
     studentAvatar: state.settings.studentAvatar || 'scholar',
@@ -12723,6 +13050,7 @@ function renderPrintStudioModalHtml(): string {
 
 // ==================== THEME-AWARE CUSTOM BOTTOM-SHEET PICKER ====================
 function openBottomSheet(target: string): void {
+  closeAllOverlays();
   const subs = getVisibleSubjects();
   const subjectOptions = (): BottomSheetOption[] =>
     subs.map((s) => ({
@@ -13118,14 +13446,9 @@ function renderBottomSheetPickerHtml(): string {
         opt.label.toLowerCase().includes(q) ||
         (opt.sublabel || '').toLowerCase().includes(q),
     );
-    return `
-      <div class="bs-backdrop" id="bsBackdrop">
-        <div class="bs-sheet" role="dialog" aria-label="${esc(sp.title)}">
-          <div class="bs-handle"></div>
-          <div class="bs-header">
-            <div class="bs-title">${esc(sp.title)}</div>
-            <button type="button" class="modal-close" id="btnCloseBs">✕</button>
-          </div>
+    return renderBottomSheetShellHtml(
+      sp.title,
+      `
           ${
             sp.searchable
               ? `<div class="bs-search-wrap">
@@ -13136,7 +13459,7 @@ function renderBottomSheetPickerHtml(): string {
           <div class="bs-list">
             ${
               filtered.length === 0
-                ? `<div style="padding:18px;text-align:center;color:var(--muted);font-size:12.5px;">${ui('No matching options.', 'कोई विकल्प नहीं मिला।')}</div>`
+                ? renderEmptyStateHtml(ui('No matching options.', 'कोई विकल्प नहीं मिला।'), false, 'bs-empty-state')
                 : filtered
                     .map((opt) => {
                       const sel = opt.value === sp.selectedValue;
@@ -13153,9 +13476,8 @@ function renderBottomSheetPickerHtml(): string {
                     .join('')
             }
           </div>
-        </div>
-      </div>
-    `;
+      `,
+    );
   }
 
   // 4-LEVEL HIERARCHICAL SUBJECT -> MULTI-UNIT -> MULTI-CHAPTER -> MULTI-TOPIC -> MULTI-SUB-TOPIC PICKER
@@ -13379,14 +13701,9 @@ function renderBottomSheetPickerHtml(): string {
         : `📖 ${ui('Start Focused Reading', 'फोकस्ड रीडिंग शुरू करें')}`
       : `✓ ${ui('Apply', 'लागू करें')} (${esc(applySummary)})`;
 
-  return `
-    <div class="bs-backdrop" id="bsBackdrop">
-      <div class="bs-sheet" role="dialog" aria-label="${esc(sp.title)}">
-        <div class="bs-handle"></div>
-        <div class="bs-header">
-          <div class="bs-title">${esc(sp.title)}</div>
-          <button type="button" class="modal-close" id="btnCloseBs">✕</button>
-        </div>
+  return renderBottomSheetShellHtml(
+    sp.title,
+    `
         ${
           isLockedCustomStudy
             ? `<div class="bs-locked-sub-bar" data-sub-id="${esc(activeSubId)}">
@@ -13415,7 +13732,7 @@ function renderBottomSheetPickerHtml(): string {
           ${counts.subTopicsCount > 0 ? `<span class="scope-count-badge">${counts.subTopicsCount} ${ui('Sub-Topics', 'उप-टॉपिक')}</span>` : ''}
         </div>
         <div class="bs-list">
-          ${unitsHtml || `<div style="padding:18px;text-align:center;color:var(--muted);font-size:12.5px;">${ui('No matching chapters or topics.', 'कोई अध्याय या टॉपिक नहीं मिला।')}</div>`}
+          ${unitsHtml || renderEmptyStateHtml(ui('No matching chapters or topics.', 'कोई अध्याय या टॉपिक नहीं मिला।'), false, 'bs-empty-state')}
         </div>
         <div class="bs-footer">
           <div style="display:flex;gap:6px;">
@@ -13433,9 +13750,8 @@ function renderBottomSheetPickerHtml(): string {
             </button>
           </div>
         </div>
-      </div>
-    </div>
-  `;
+    `,
+  );
 }
 
 function renderExamDayChecklistCardHtml(): string {
@@ -13519,16 +13835,13 @@ function renderSavedBookmarksDrawerHtml(): string {
   return `
     <div class="modal-backdrop open no-print" id="bookmarksDrawerBackdrop">
       <div class="modal-card saved-bm-drawer" role="dialog" aria-modal="true" aria-label="${ui('Saved Bookmarks & Pinned Topics', 'सहेजे बुकमार्क व पिन टॉपिक')}">
-        <div class="modal-head">
-          <div class="modal-title">🔖 ${ui('Saved Bookmarks & Pinned Topics', 'सहेजे बुकमार्क व पिन टॉपिक')} (${totalCount})</div>
-          <button type="button" class="modal-close" id="btnCloseBookmarksDrawer">✕</button>
-        </div>
+        ${renderModalHeadHtml(`🔖 ${ui('Saved Bookmarks & Pinned Topics', 'सहेजे बुकमार्क व पिन टॉपिक')} (${totalCount})`, 'btnCloseBookmarksDrawer')}
 
         <div class="saved-bm-body">
           <div class="saved-bm-sec-title">📌 ${ui('Pinned Important Topics', 'पिन किए गए महत्वपूर्ण टॉपिक')} (${visibleTopics.length})</div>
           ${
             visibleTopics.length === 0
-              ? `<div class="saved-bm-empty">${ui('No topics pinned yet. Tap 🔖 Pin Topic while studying any NCERT chapter to jump back here in 1 tap.', 'अभी कोई टॉपिक पिन नहीं है। किसी भी NCERT अध्याय में 🔖 पिन करें बटन दबाएँ।')}</div>`
+              ? renderEmptyStateHtml(ui('No topics pinned yet. Tap 🔖 Pin Topic while studying any NCERT chapter to jump back here in 1 tap.', 'अभी कोई टॉपिक पिन नहीं है। किसी भी NCERT अध्याय में 🔖 पिन करें बटन दबाएँ।'))
               : `<div class="saved-bm-list">
                   ${visibleTopics
                     .map(
@@ -14168,241 +14481,28 @@ function syncFocusShieldConfigWithNative(push: boolean): void {
   }
 }
 
-function closeInAppPdfViewer(): void {
-  const current = state.inAppPdfViewer;
-  if (!current) return;
-  if (current.blobUrl) {
-    try {
-      URL.revokeObjectURL(current.blobUrl);
-    } catch {
-      // ignore revoke errors
-    }
-  }
-  try {
-    getNativeBridge()?.closeEbookPdfSession?.();
-  } catch {
-    // ignore outside Android
-  }
-  state.inAppPdfViewer = null;
-  renderApp();
-}
+const webPdfViewerAdapter: PdfViewerHostAdapter = {
+  getViewer: () => state.inAppPdfViewer as InAppPdfViewerState | null,
+  setViewer: (next) => {
+    state.inAppPdfViewer = next;
+  },
+  getBridge: () => getNativeBridge(),
+  isNightDefault: () => !getThemePresetMeta(resolveEffectiveThemeId(state.settings.themeMode)).isLight,
+  render: () => renderApp(),
+  t: (en, hi) => ui(en, hi),
+  sanitizeUrl: (url) => sanitizeHttpUrl(url, ''),
+};
 
-function renderNativePdfPageIntoViewer(pageIndex: number, zoom: number): void {
-  const viewer = state.inAppPdfViewer;
-  if (!viewer || viewer.mode !== 'native') return;
-  const bridge = getNativeBridge();
-  if (!bridge || typeof bridge.renderEbookPdfPage !== 'function') return;
-  const safePage = Math.max(0, Math.min(Math.max(0, viewer.pageCount - 1), pageIndex));
-  const safeZoom = Math.max(1, Math.min(3, Math.round(zoom * 100) / 100));
-  viewer.currentPage = safePage;
-  viewer.zoom = safeZoom;
-  viewer.loading = true;
-  viewer.error = '';
-  renderApp();
-  window.setTimeout(() => {
-    const active = state.inAppPdfViewer;
-    if (!active || active.ebookId !== viewer.ebookId) return;
-    try {
-      const raw = bridge.renderEbookPdfPage!(active.ebookId, safePage, safeZoom, active.nightMode);
-      const res = JSON.parse(raw) as { ok?: boolean; dataUrl?: string; pageCount?: number; error?: string };
-      if (res.ok && res.dataUrl) {
-        active.pageDataUrl = res.dataUrl;
-        if (typeof res.pageCount === 'number' && res.pageCount > 0) active.pageCount = res.pageCount;
-        active.loading = false;
-        active.error = '';
-      } else {
-        active.loading = false;
-        active.error = res.error || ui('Could not render PDF page.', 'PDF पेज लोड नहीं हो सका।');
-      }
-    } catch {
-      active.loading = false;
-      active.error = ui('PDF renderer unavailable for this file.', 'इस फ़ाइल के लिए PDF रेंडरर उपलब्ध नहीं है।');
-    }
-    renderApp();
-  }, 16);
+function closeInAppPdfViewer(): void {
+  closeInAppPdfViewerShared(webPdfViewerAdapter);
 }
 
 async function openInAppPdfViewer(ebookId: string, title: string, url: string): Promise<void> {
-  if (state.inAppPdfViewer?.blobUrl) {
-    try {
-      URL.revokeObjectURL(state.inAppPdfViewer.blobUrl);
-    } catch {
-      // ignore
-    }
-  }
-  const safeTitle = title.trim() || ebookId.replace(/_/g, ' ');
-  const isCurrentlyDark = !getThemePresetMeta(resolveEffectiveThemeId(state.settings.themeMode)).isLight;
-  const bridge = getNativeBridge();
-
-  // 1. Prefer Android native PdfRenderer bridge inside WebView (strictly in-app, ZERO external chooser)
-  if (bridge && typeof bridge.openEbookPdfSession === 'function' && typeof bridge.renderEbookPdfPage === 'function') {
-    try {
-      const sessionRaw = bridge.openEbookPdfSession(ebookId);
-      const session = JSON.parse(sessionRaw) as { ok?: boolean; pageCount?: number };
-      if (session.ok && Number(session.pageCount || 0) > 0) {
-        state.inAppPdfViewer = {
-          ebookId,
-          title: safeTitle,
-          url,
-          mode: 'native',
-          pageCount: Number(session.pageCount || 1),
-          currentPage: 0,
-          zoom: 1,
-          nightMode: isCurrentlyDark,
-          fitWidth: true,
-          chromeVisible: true,
-          loading: true,
-          pageDataUrl: '',
-          blobUrl: '',
-          error: '',
-        };
-        renderNativePdfPageIntoViewer(0, 1);
-        return;
-      }
-    } catch {
-      // fall through to native in-app dialog or web iframe fallback
-    }
-    if (typeof bridge.openDownloadedEbook === 'function') {
-      try {
-        if (bridge.openDownloadedEbook(ebookId)) return;
-      } catch {
-        // fall through to embedded web viewer
-      }
-    }
-  }
-
-  // 2. Web In-App PDF Reader Modal (Blob fetch -> embedded iframe, with Google PDF embed fallback — NEVER window.open)
-  const cleanUrl = sanitizeHttpUrl(url, '');
-  state.inAppPdfViewer = {
-    ebookId,
-    title: safeTitle,
-    url: cleanUrl,
-    mode: 'web_iframe',
-    pageCount: 1,
-    currentPage: 0,
-    zoom: 1,
-    nightMode: isCurrentlyDark,
-          fitWidth: true,
-          chromeVisible: true,
-    loading: Boolean(cleanUrl),
-    pageDataUrl: '',
-    blobUrl: '',
-    error: cleanUrl ? '' : ui('PDF source URL missing.', 'PDF लिंक उपलब्ध नहीं है।'),
-  };
-  renderApp();
-
-  if (!cleanUrl) return;
-  try {
-    const resp = await fetch(cleanUrl, { mode: 'cors' });
-    if (resp.ok) {
-      const blob = await resp.blob();
-      if (blob.size > 512 && state.inAppPdfViewer && state.inAppPdfViewer.ebookId === ebookId) {
-        const blobUrl = URL.createObjectURL(blob);
-        state.inAppPdfViewer.mode = 'web_blob';
-        state.inAppPdfViewer.blobUrl = blobUrl;
-        state.inAppPdfViewer.loading = false;
-        renderApp();
-        return;
-      }
-    }
-  } catch {
-    // CORS blocked direct fetch; embed safely inside in-app iframe using Google PDF viewer fallback
-  }
-  if (state.inAppPdfViewer && state.inAppPdfViewer.ebookId === ebookId) {
-    state.inAppPdfViewer.mode = 'web_iframe';
-    state.inAppPdfViewer.loading = false;
-    renderApp();
-  }
+  await openInAppPdfViewerShared(webPdfViewerAdapter, ebookId, title, url);
 }
 
 function renderInAppPdfModalHtml(): string {
-  const v = state.inAppPdfViewer;
-  if (!v) return '';
-  const zoomPct = Math.round(v.zoom * 100);
-  const iframeSrc =
-    v.mode === 'web_blob' && v.blobUrl
-      ? `${v.blobUrl}#toolbar=1&navpanes=0&page=${v.currentPage + 1}`
-      : v.url
-        ? `https://docs.google.com/gview?embedded=true&url=${encodeURIComponent(v.url)}`
-        : '';
-
-  return `
-    <div class="modal-backdrop inapp-pdf-backdrop" id="inAppPdfBackdrop" role="dialog" aria-modal="true" aria-label="${esc(v.title)}">
-      <div class="inapp-pdf-shell ${v.nightMode ? 'is-night' : ''} ${!v.chromeVisible ? 'pdf-chrome-hidden-shell' : ''}">
-        <div class="inapp-pdf-topbar">
-          <button type="button" class="inapp-pdf-back-btn" id="btnCloseInAppPdf" aria-label="${ui('Back', 'वापस')}">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 5L8 12L15 19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </button>
-          <div class="inapp-pdf-title">${esc(v.title)}</div>
-          <div class="inapp-pdf-top-actions">
-            <div class="inapp-pdf-seg" role="group" aria-label="${ui('Day / Night', 'डे / नाइट')}">
-              <button type="button" class="inapp-pdf-seg-btn ${!v.nightMode ? 'active' : ''}" id="btnPdfDay">☀️ ${ui('Day', 'डे')}</button>
-              <button type="button" class="inapp-pdf-seg-btn ${v.nightMode ? 'active' : ''}" id="btnPdfNight">🌙 ${ui('Night', 'नाइट')}</button>
-            </div>
-            <button type="button" class="inapp-pdf-fit-btn ${v.fitWidth ? 'active' : ''}" id="btnPdfFitWidth" title="${ui('Fit Width', 'Fit Width')}">↔ ${ui('Fit Width', 'Fit Width')}</button>
-          </div>
-        </div>
-
-        <div class="inapp-pdf-stage ${v.nightMode ? 'is-night' : ''}" id="inAppPdfStage">
-          ${
-            v.error
-              ? `<div class="inapp-pdf-state-card">
-                   <div style="font-size:24px;">📄</div>
-                   <div style="font-weight:800;margin-top:6px;">${esc(v.error)}</div>
-                 </div>`
-              : v.mode === 'native'
-                ? v.loading && !v.pageDataUrl
-                  ? `<div class="inapp-pdf-state-card">${ui('Rendering NCERT PDF page…', 'NCERT PDF पेज लोड हो रहा है…')}</div>`
-                  : `<div class="inapp-pdf-page-scroll">
-                       <img
-                         src="${esc(v.pageDataUrl)}"
-                         alt="${esc(v.title)} — ${ui('Page', 'पृष्ठ')} ${v.currentPage + 1}"
-                         class="inapp-pdf-page-img ${v.nightMode && v.mode !== 'native' ? 'is-inverted' : ''}"
-                         style="width:${v.fitWidth ? 100 : Math.round(v.zoom * 100)}%;"
-                       />
-                     </div>`
-                : v.loading
-                  ? `<div class="inapp-pdf-state-card">${ui('Opening NCERT PDF inside app…', 'ऐप के अंदर NCERT PDF खुल रहा है…')}</div>`
-                  : `<iframe
-                       src="${esc(iframeSrc)}"
-                       title="${esc(v.title)}"
-                       class="inapp-pdf-iframe ${v.nightMode ? 'is-inverted' : ''}"
-                       style="${v.fitWidth ? '' : `transform:scale(${v.zoom.toFixed(2)});transform-origin:top center;`}"
-                       sandbox="allow-scripts allow-same-origin allow-forms"
-                     ></iframe>`
-          }
-        </div>
-
-        <div class="inapp-pdf-bottom-pill">
-          <button type="button" class="pdf-pill-btn" id="btnPdfPrevPage" ${v.mode === 'native' && v.currentPage <= 0 ? 'disabled' : ''} aria-label="${ui('Previous Page', 'पिछला पेज')}">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 5L8 12L15 19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </button>
-          <button type="button" class="pdf-pill-page" id="btnPdfPageJumpBtn" title="${ui('Tap to jump to page', 'पेज पर जाएँ')}"><span class="tabular-nums">${ui('Page', 'पेज')} ${v.currentPage + 1} / ${v.mode === 'native' ? v.pageCount : 'PDF'}</span></button>
-          <input
-            type="number"
-            id="inputPdfPageJump"
-            class="inapp-pdf-page-input"
-            min="1"
-            max="${Math.max(1, v.pageCount)}"
-            value="${v.currentPage + 1}"
-            aria-label="${ui('Jump to page', 'पेज नंबर')}"
-          />
-          <input type="range" id="inputPdfPageScrub" class="pdf-scrub" min="1" max="${Math.max(1, v.pageCount)}" value="${v.currentPage + 1}" aria-label="${ui('Scrub pages', 'पेज स्क्रब करें')}" ${v.mode !== 'native' ? 'disabled' : ''} />
-          <button type="button" class="pdf-pill-btn" id="btnPdfNextPage" ${v.mode === 'native' && v.currentPage >= v.pageCount - 1 ? 'disabled' : ''} aria-label="${ui('Next Page', 'अगला पेज')}">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 5L16 12L9 19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </button>
-          <span class="pdf-pill-divider"></span>
-          <button type="button" class="pdf-pill-btn" id="btnPdfZoomOut" aria-label="${ui('Zoom Out', 'ज़ूम कम करें')}">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12H19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-          </button>
-          <button type="button" class="pdf-pill-zoomval tabular-nums" id="btnPdfZoomReset" title="${ui('Reset zoom to 100%', 'ज़ूम 100% रीसेट करें')}">${zoomPct}%</button>
-          <button type="button" class="pdf-pill-btn" id="btnPdfZoomIn" aria-label="${ui('Zoom In', 'ज़ूम बढ़ाएँ')}">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-          </button>
-        </div>
-      </div>
-    </div>
-  `;
+  return renderInAppPdfModalHtmlShared(state.inAppPdfViewer, (en, hi) => ui(en, hi));
 }
 
 function triggerPinCountdownWidget(targetToast: 'profile' | 'settings'): void {
@@ -14604,6 +14704,7 @@ function registerNativeAiCallbacks(): void {
     onNativeVoiceDictationState?: (callbackId: string, status: string, detail?: string) => void;
     onNativeVoiceDictationResult?: (callbackId: string, transcript: string, isFinal?: boolean) => void;
     onNativeExamBackPressed?: () => void;
+    onNativeTestsBackPressed?: () => boolean;
     onNativeDirectExamExit?: () => void;
     onNativeExamFocusLost?: (reason?: string) => void;
     onNativeExamEnvStatus?: (payloadJson: string) => void;
@@ -15104,7 +15205,28 @@ function registerNativeAiCallbacks(): void {
         state.cbtSubmitConfirmOpen = !state.cbtSubmitConfirmOpen;
       }
       renderApp();
+    } else {
+      getNativeBridge()?.setExamMode?.(false);
     }
+  };
+  win.onNativeTestsBackPressed = () => {
+    if (state.reviewingHistoryId) {
+      state.reviewingHistoryId = null;
+      renderApp();
+      return true;
+    }
+    if (state.testHistoryHubOpen) {
+      state.testHistoryHubOpen = false;
+      renderApp();
+      return true;
+    }
+    if (state.pendingExamSession) {
+      const wasDirect = Boolean(state.pendingExamSession.returnToTab === 'dashboard');
+      state.pendingExamSession = null;
+      renderApp();
+      return !wasDirect;
+    }
+    return false;
   };
   win.onNativeOcrResult = (callbackId: string, recognizedText: string) => {
     const cleaned = String(recognizedText || '').trim();
@@ -16939,14 +17061,13 @@ function renderHistoryAttemptReviewHtml(entry: TestHistoryEntry): string {
       const qMain = resolveMcqQuestion(m, useEn);
       const opts = resolveMcqOptions(m, useEn);
       const expl = resolveMcqExplanation(m, useEn);
-      const statusCls = isCorrect ? 'st-ok' : isWrong ? 'st-bad' : 'st-skip';
       const statusLbl = isCorrect ? ui('✓ Correct (+1)', '✓ सही (+1)') : isWrong ? ui('✗ Wrong (0)', '✗ गलत (0)') : ui('○ Skipped', '○ छोड़ा गया');
 
       itemsHtml.push(`
         <div class="q-card cbt-review-card ${isUrdu ? 'rtl-urdu' : ''}" ${isUrdu ? 'dir="rtl" lang="ur"' : ''}>
           <div class="cbt-review-badges" style="direction:ltr;">
             <span class="cbt-review-sec-tag">Sec A · Q${idx + 1}</span>
-            <span class="cbt-review-status ${statusCls}">${statusLbl}</span>
+            ${renderQuestionStatusBadgeHtml(isCorrect ? 'correct' : isWrong ? 'wrong' : 'skipped', { label: statusLbl })}
           </div>
           <div style="font-weight:700;font-size:13.4px;margin:6px 0 8px;">${escMath(qMain)}</div>
           <div class="opt-grid">
@@ -16990,9 +17111,9 @@ function renderHistoryAttemptReviewHtml(entry: TestHistoryEntry): string {
           <div class="q-card cbt-review-card ${isUrdu ? 'rtl-urdu' : ''}" ${isUrdu ? 'dir="rtl" lang="ur"' : ''}>
             <div class="cbt-review-badges" style="direction:ltr;">
               <span class="cbt-review-sec-tag">${kind === 'short' ? 'Sec B (2M)' : 'Sec C (5M)'} · Q${idx + 1}</span>
-              <span class="cbt-review-status ${!attempted ? 'st-skip' : isStrong ? 'st-ok' : 'st-bad'}">
-                ${!attempted ? ui('○ Skipped', '○ छोड़ा गया') : `${formatHalfMark(sc)} / ${maxMarks} (${pct}%)`}
-              </span>
+              ${renderQuestionStatusBadgeHtml(!attempted ? 'skipped' : isStrong ? 'correct' : 'wrong', {
+                label: !attempted ? ui('○ Skipped', '○ छोड़ा गया') : `${formatHalfMark(sc)} / ${maxMarks} (${pct}%)`,
+              })}
             </div>
             <div style="font-weight:700;font-size:13.4px;margin:6px 0 8px;">${escMath(resolveSubjQuestion(q, useEn))}</div>
             ${
@@ -17323,69 +17444,48 @@ function renderTestHistoryAnalyticsModalHtml(): string {
                                    : item.autoSubmittedByProctor
                                      ? ui(`🚨 Auto-Submitted (${switches}/3)`, `🚨 स्वतः सबमिट (${switches}/3)`)
                                      : ui(`⚠️ ${switches} Focus Switch${switches > 1 ? 'es' : ''}`, `⚠️ ${switches} फ़ोकस स्विच`);
-                               const integrityCls = switches === 0 && !item.autoSubmittedByProctor ? 'verified' : item.autoSubmittedByProctor ? 'danger' : 'warn';
+                               const integrityCls: 'verified' | 'warn' | 'danger' = switches === 0 && !item.autoSubmittedByProctor ? 'verified' : item.autoSubmittedByProctor ? 'danger' : 'warn';
 
-                               return `
-                                 <article class="th-attempt-card">
-                                   <div class="th-attempt-top">
-                                     <div class="th-attempt-info">
-                                       <div class="th-attempt-title">${esc(item.title)}</div>
-                                       <div class="th-attempt-meta">
-                                         <span>${esc(item.subjectHindi)}</span>
-                                         ${item.modeLabel ? `<span aria-hidden="true">·</span><span>${esc(item.modeLabel)}</span>` : ''}
-                                         <span aria-hidden="true">·</span>
-                                         <span>${esc(formatHistoryTimestamp(item))}</span>
-                                         <span aria-hidden="true">·</span>
-                                         <span>⏱ ${esc(dur)}</span>
-                                       </div>
-                                     </div>
-                                     <div class="th-score-chip ${tier.cls}">
-                                       <span class="th-score-val">${item.percentage}%</span>
-                                       <span class="th-score-lbl">${formatHalfMark(earned)}/${maxM} · ${tier.label}</span>
-                                     </div>
-                                   </div>
-
-                                   <div class="th-attempt-stats">
-                                     <span class="th-stat-ok">✓ ${capStats.cC} ${ui('Correct', 'सही')}</span>
-                                     <span class="th-stat-sep" aria-hidden="true">·</span>
-                                     <span class="th-stat-bad">✗ ${capStats.wC} ${ui('Wrong', 'गलत')}</span>
-                                     <span class="th-stat-sep" aria-hidden="true">·</span>
-                                     <span class="th-stat-skip">○ ${capStats.capLeft} ${ui('Left', 'शेष')}${poolNote}</span>
-                                     <span class="th-stat-sep" aria-hidden="true">·</span>
-                                     <span class="th-integrity-inline ${integrityCls}">${integrityTxt}</span>
-                                   </div>
-
-                                   <div class="th-attempt-actions">
-                                     <button type="button" class="btn btn-sm th-act-btn" data-th-review="${esc(item.id)}">🔍 ${ui('Review Solutions', 'उत्तर समीक्षा')}</button>
-                                     <button type="button" class="btn btn-sm th-act-btn" data-th-retry="${esc(item.id)}">🔁 ${ui('Retry Mistakes', 'गलत दोहराएँ')}</button>
-                                     <button type="button" class="btn btn-sm th-act-btn" data-th-pdf="${esc(item.id)}">📥 ${ui('Export PDF', 'PDF एक्सपोर्ट')}</button>
-                                   </div>
-                                 </article>
-                               `;
+                               return renderHistoryAttemptCardHtml({
+                                 id: item.id,
+                                 title: item.title,
+                                 subjectHindi: item.subjectHindi,
+                                 modeLabel: item.modeLabel || '',
+                                 timestampText: formatHistoryTimestamp(item),
+                                 durationText: dur,
+                                 percentage: item.percentage,
+                                 scoreText: `${formatHalfMark(earned)}/${maxM}`,
+                                 tierClass: tier.cls,
+                                 tierLabel: tier.label,
+                                 correctCount: capStats.cC,
+                                 wrongCount: capStats.wC,
+                                 leftCount: capStats.capLeft,
+                                 poolNote,
+                                 integrityText: integrityTxt,
+                                 integrityClass: integrityCls,
+                                 correctLabel: ui('Correct', 'सही'),
+                                 wrongLabel: ui('Wrong', 'गलत'),
+                                 leftLabel: ui('Left', 'शेष'),
+                                 reviewLabel: ui('Review Solutions', 'उत्तर समीक्षा'),
+                                 retryLabel: ui('Retry Mistakes', 'गलत दोहराएँ'),
+                                 exportPdfLabel: ui('Export PDF', 'PDF एक्सपोर्ट'),
+                                 attrPrefix: 'th',
+                               });
                              })
                              .join('')}
                          </div>`
                   }
                 `
                 : `
-                  <div class="th-kpi-grid">
-                    <div class="th-kpi-card">
-                      <div class="th-kpi-label">${ui('Tests Taken', 'कुल टेस्ट')}</div>
-                      <div class="th-kpi-val">${totalTests}</div>
-                    </div>
-                    <div class="th-kpi-card">
-                      <div class="th-kpi-label">${ui('Overall Accuracy', 'कुल सटीकता')}</div>
-                      <div class="th-kpi-val">${overallAcc}%</div>
-                    </div>
-                    <div class="th-kpi-card">
-                      <div class="th-kpi-label">${ui('Avg Time / Q', 'औसत समय/प्रश्न')}</div>
-                      <div class="th-kpi-val">${avgSecPerQ > 0 ? `${avgSecPerQ}s` : '—'}</div>
-                    </div>
-                    <div class="th-kpi-card">
-                      <div class="th-kpi-label">${ui('Best Score', 'सर्वोच्च स्कोर')}</div>
-                      <div class="th-kpi-val">${bestScore}%</div>
-                    </div>
-                  </div>
+                  ${renderExamKpiGridHtml(
+                    [
+                      { label: ui('Tests Taken', 'कुल टेस्ट'), value: String(totalTests) },
+                      { label: ui('Overall Accuracy', 'कुल सटीकता'), value: `${overallAcc}%` },
+                      { label: ui('Avg Time / Q', 'औसत समय/प्रश्न'), value: avgSecPerQ > 0 ? `${avgSecPerQ}s` : '—' },
+                      { label: ui('Best Score', 'सर्वोच्च स्कोर'), value: `${bestScore}%` },
+                    ],
+                    'history',
+                  )}
 
                   <section class="th-section-card">
                     <div class="th-sec-head">
@@ -17503,7 +17603,7 @@ function renderFloatingAiTutorHtml(): string {
     const vertStyle =
       typeof dock.y === 'number' && Number.isFinite(dock.y)
         ? `top:${Math.round(dock.y)}px;bottom:auto;`
-        : 'bottom:84px;top:auto;';
+        : '';
     const statusTitle = isLocalReady
       ? ui('On-device Lite AI ready — tap to ask', 'ऑन-डिवाइस Lite AI तैयार — पूछने के लिए टैप करें')
       : ui('Fast Offline Smart Engine — tap to ask', 'तेज़ ऑफ़लाइन स्मार्ट इंजन — पूछने के लिए टैप करें');
@@ -19210,6 +19310,7 @@ function isAnyModalOrInteractiveOverlayOpen(): boolean {
       state.shareApkModalOpen ||
       state.unifiedUpdateModalOpen ||
       state.chapterPickerOpen ||
+      state.sheetPicker ||
       state.notesToolsDrawerOpen ||
       state.streakModalOpen ||
       state.xpBreakdownModalOpen ||
@@ -22997,6 +23098,7 @@ function renderApp(): void {
   const prevMainScrollTop = document.getElementById('mainViewport')?.scrollTop ?? 0;
   const prevSettingsScrollTop = document.querySelector<HTMLElement>('.settings-modal .modal-body')?.scrollTop ?? 0;
   const prevDrawerScrollTop = document.querySelector<HTMLElement>('.nav-drawer-body')?.scrollTop ?? 0;
+  const prevHorizontalRails = captureHorizontalScrolls(root);
 
   const isDirectExam = Boolean(state.activeTest?.directFromDashboard);
   const isLiveExamActive =
@@ -23039,32 +23141,34 @@ function renderApp(): void {
   }
   const unreadNotices = getUnreadNoticesCount();
 
-  const dashKpiForHeader = computeDashboardStats();
-  const streakCountHeader = Math.max(1, dashKpiForHeader.streak || 1);
-  const topBarXp = computeWebStudyXp();
-  const targetHeaderStatus = getTodayTargetStatus();
-  if (targetHeaderStatus.stepsDoneCount !== lastSyncedWidgetTargetCount) {
-    lastSyncedWidgetTargetCount = targetHeaderStatus.stepsDoneCount;
-    callNativeSyncCountdownWidget({
-      stepsDone: targetHeaderStatus.stepsDoneCount,
-      targetBoardScore: state.settings.targetBoardScore || 90,
-      studyMedium: state.settings.studyMedium,
-    });
-  }
-  try {
-    getNativeBridge()?.updateTopBarXpBadge?.(topBarXp.totalXp);
-  } catch {
-    // ignore native top bar XP sync errors
+  const frontRoleHeader = getFrontPageRole();
+  const isStudentFacingHeader = frontRoleHeader === 'student' || frontRoleHeader === 'topper';
+  const dashKpiForHeader = isStudentFacingHeader ? computeDashboardStats() : null;
+  const streakCountHeader = dashKpiForHeader ? Math.max(1, dashKpiForHeader.streak || 1) : 1;
+  const topBarXp = isStudentFacingHeader ? computeWebStudyXp() : { totalXp: 0 };
+  const targetHeaderStatus = isStudentFacingHeader ? getTodayTargetStatus() : { stepsDoneCount: 0 };
+  if (isStudentFacingHeader) {
+    if (targetHeaderStatus.stepsDoneCount !== lastSyncedWidgetTargetCount) {
+      lastSyncedWidgetTargetCount = targetHeaderStatus.stepsDoneCount;
+      callNativeSyncCountdownWidget({
+        stepsDone: targetHeaderStatus.stepsDoneCount,
+        targetBoardScore: state.settings.targetBoardScore || 90,
+        studyMedium: state.settings.studyMedium,
+      });
+    }
+    try {
+      getNativeBridge()?.updateTopBarXpBadge?.(topBarXp.totalXp);
+    } catch {
+      // ignore native top bar XP sync errors
+    }
   }
 
   // Top Header Rule: Shown ONLY on main Dashboard and NEVER during active CBT Exam or direct post-submit review
-  const frontRoleHeader = getFrontPageRole();
   const showRoleTopBarInlineViewAs =
     !isLiveExamActive &&
     state.tab === 'dashboard' &&
     !(isDirectExam && state.activeTest) &&
-    frontRoleHeader !== 'student' &&
-    frontRoleHeader !== 'topper';
+    !isStudentFacingHeader;
   const topBarHtml =
     !isLiveExamActive && state.tab === 'dashboard' && !(isDirectExam && state.activeTest)
       ? `
@@ -23194,11 +23298,13 @@ function renderApp(): void {
   if (nextDrawerBody && prevDrawerScrollTop > 0) {
     nextDrawerBody.scrollTop = prevDrawerScrollTop;
   }
+  restoreHorizontalScrolls(prevHorizontalRails, root);
 
   document.querySelectorAll<HTMLInputElement>('input[type="checkbox"][data-indeterminate="true"]').forEach((cb) => {
     cb.indeterminate = true;
   });
   bindEvents();
+  syncOverlayScrollLockAndFocus();
   if (!isLiveExamActive && state.tab === 'dashboard') {
     mountDashboardD3Charts();
   }
@@ -23454,11 +23560,30 @@ function triggerPrintExport(): void {
 }
 
 function bindEvents(): void {
+  // Global Escape-key close & View-As menu outside-click dismissal (bound once)
+  if (!globalOverlayKeyAndClickBound) {
+    globalOverlayKeyAndClickBound = true;
+    window.addEventListener('keydown', (ev) => {
+      if (ev.key !== 'Escape') return;
+      if (state.chapterFlashcardsOpen) return; // handled by flashcard key listener
+      if (closeActiveOverlay()) {
+        ev.preventDefault();
+      }
+    });
+    document.addEventListener('click', (ev) => {
+      const target = ev.target as HTMLElement | null;
+      if (!target?.closest('#viewAsPillWrap')) {
+        hideViewAsMenu();
+      }
+    });
+  }
+
   // Clean Top Bar: Settings ONLY
   // Personalized ☰ Navigation Drawer & Quick Actions
   const openNavDrawer = () => {
-    state.navDrawerOpen = true;
-    renderApp();
+    openExclusiveOverlay(() => {
+      state.navDrawerOpen = true;
+    });
   };
   const closeNavDrawer = () => {
     if (!state.navDrawerOpen) return;
@@ -23473,13 +23598,11 @@ function bindEvents(): void {
     btn.addEventListener('click', openNavDrawer);
   });
   document.getElementById('btnCloseNavDrawer')?.addEventListener('click', closeNavDrawer);
-  document.getElementById('navDrawerBackdrop')?.addEventListener('click', (e) => {
-    if (e.target === e.currentTarget) closeNavDrawer();
-  });
+  bindBackdropClose('navDrawerBackdrop', closeNavDrawer);
   document.getElementById('btnNavDrawerNotices')?.addEventListener('click', () => {
-    state.navDrawerOpen = false;
-    state.noticesDrawerOpen = true;
-    renderApp();
+    openExclusiveOverlay(() => {
+      state.noticesDrawerOpen = true;
+    });
     void loadOfficialNotices(false);
   });
   document.getElementById('btnNavDrawerOpenTutor')?.addEventListener('click', () => {
@@ -24203,14 +24326,16 @@ function bindEvents(): void {
   });
   document.querySelectorAll<HTMLButtonElement>('[data-quick-open-settings]').forEach((btn) => {
     btn.addEventListener('click', () => {
-      state.settingsModalOpen = true;
-      renderApp();
+      openExclusiveOverlay(() => {
+        state.settingsModalOpen = true;
+      });
     });
   });
   document.querySelectorAll<HTMLButtonElement>('[data-quick-open-notices]').forEach((btn) => {
     btn.addEventListener('click', () => {
-      state.noticesDrawerOpen = true;
-      renderApp();
+      openExclusiveOverlay(() => {
+        state.noticesDrawerOpen = true;
+      });
       void loadOfficialNotices(false);
     });
   });
@@ -24221,14 +24346,12 @@ function bindEvents(): void {
     renderApp();
   };
   document.getElementById('btnCloseShareApkModal')?.addEventListener('click', closeShareApk);
-  document.getElementById('shareApkModalBackdrop')?.addEventListener('click', (e) => {
-    if (e.target === e.currentTarget) closeShareApk();
-  });
+  bindBackdropClose('shareApkModalBackdrop', closeShareApk);
   document.getElementById('btnSettingsShareApk')?.addEventListener('click', () => {
-    state.settingsModalOpen = false;
-    state.shareApkStatusText = '';
-    state.shareApkModalOpen = true;
-    renderApp();
+    openExclusiveOverlay(() => {
+      state.shareApkStatusText = '';
+      state.shareApkModalOpen = true;
+    });
   });
   document.getElementById('btnWebNativeShareApk')?.addEventListener('click', async () => {
     const shareUrl = state.latestRelease?.apkDownloadUrl || GITHUB_RELEASES_WEB_URL;
@@ -24499,17 +24622,16 @@ function bindEvents(): void {
 
   // Saved Bookmarks & Pinned Topics Drawer
   document.getElementById('btnOpenBookmarksDrawer')?.addEventListener('click', () => {
-    state.bookmarksDrawerOpen = true;
-    renderApp();
+    openExclusiveOverlay(() => {
+      state.bookmarksDrawerOpen = true;
+    });
   });
   const closeBookmarksDrawer = () => {
     state.bookmarksDrawerOpen = false;
     renderApp();
   };
   document.getElementById('btnCloseBookmarksDrawer')?.addEventListener('click', closeBookmarksDrawer);
-  document.getElementById('bookmarksDrawerBackdrop')?.addEventListener('click', (e) => {
-    if (e.target === e.currentTarget) closeBookmarksDrawer();
-  });
+  bindBackdropClose('bookmarksDrawerBackdrop', closeBookmarksDrawer);
   document.querySelectorAll<HTMLButtonElement>('[data-jump-pinned-sub]').forEach((btn) => {
     btn.addEventListener('click', async () => {
       const subId = btn.dataset.jumpPinnedSub || 'biology';
@@ -24581,12 +24703,15 @@ function bindEvents(): void {
       }
     }
     if (forceOpen) {
+      closeAllOverlays();
       state.floatingAiOpen = true;
       state.floatingAiMinimized = false;
     } else if (!state.floatingAiOpen) {
+      closeAllOverlays();
       state.floatingAiOpen = true;
       state.floatingAiMinimized = false;
     } else if (state.floatingAiMinimized) {
+      closeAllOverlays();
       state.floatingAiMinimized = false;
     } else {
       state.floatingAiOpen = false;
@@ -24595,8 +24720,9 @@ function bindEvents(): void {
   };
 
   document.getElementById('btnOpenNoticeDrawer')?.addEventListener('click', () => {
-    state.noticesDrawerOpen = true;
-    renderApp();
+    openExclusiveOverlay(() => {
+      state.noticesDrawerOpen = true;
+    });
     void loadOfficialNotices(true);
   });
 
@@ -24605,11 +24731,9 @@ function bindEvents(): void {
     renderApp();
   });
 
-  document.getElementById('noticeDrawerBackdrop')?.addEventListener('click', (ev) => {
-    if (ev.target === ev.currentTarget) {
-      state.noticesDrawerOpen = false;
-      renderApp();
-    }
+  bindBackdropClose('noticeDrawerBackdrop', () => {
+    state.noticesDrawerOpen = false;
+    renderApp();
   });
 
   document.querySelectorAll<HTMLButtonElement>('[data-notice-tab]').forEach((btn) => {
@@ -24734,165 +24858,16 @@ function bindEvents(): void {
       ev.preventDefault();
       const ebookId = btn.dataset.ebookView || '';
       const url = btn.dataset.ebookUrl || '';
-      const title = btn.dataset.ebookTitle || btn.closest('.ebook-row')?.querySelector('.ebook-title')?.textContent?.trim() || ebookId;
+      const title =
+        btn.dataset.ebookTitle ||
+        btn.closest('.ebook-chapter-row, .ebook-row')?.querySelector('.ebook-chapter-name, .ebook-title')?.textContent?.trim() ||
+        ebookId;
       void openInAppPdfViewer(ebookId, title, url);
     });
   });
 
-  // In-App NCERT PDF Reader Modal controls
-  document.getElementById('btnCloseInAppPdf')?.addEventListener('click', () => closeInAppPdfViewer());
-  document.getElementById('inAppPdfBackdrop')?.addEventListener('click', (ev) => {
-    if (ev.target === ev.currentTarget) closeInAppPdfViewer();
-  });
-  const setPdfNightMode = (night: boolean) => {
-    const v = state.inAppPdfViewer;
-    if (!v || v.nightMode === night) return;
-    v.nightMode = night;
-    if (v.mode === 'native') renderNativePdfPageIntoViewer(v.currentPage, v.zoom);
-    else renderApp();
-  };
-  document.getElementById('btnPdfDay')?.addEventListener('click', () => setPdfNightMode(false));
-  document.getElementById('btnPdfNight')?.addEventListener('click', () => setPdfNightMode(true));
-  document.getElementById('btnPdfFitWidth')?.addEventListener('click', () => {
-    const v = state.inAppPdfViewer;
-    if (!v) return;
-    v.fitWidth = !v.fitWidth;
-    if (v.fitWidth) v.zoom = 1;
-    renderApp();
-  });
-  document.getElementById('btnPdfPrevPage')?.addEventListener('click', () => {
-    const v = state.inAppPdfViewer;
-    if (!v) return;
-    if (v.mode === 'native') {
-      if (v.currentPage > 0) renderNativePdfPageIntoViewer(v.currentPage - 1, v.zoom);
-    } else if (v.currentPage > 0) {
-      v.currentPage -= 1;
-      renderApp();
-    }
-  });
-  document.getElementById('btnPdfNextPage')?.addEventListener('click', () => {
-    const v = state.inAppPdfViewer;
-    if (!v) return;
-    if (v.mode === 'native') {
-      if (v.currentPage < v.pageCount - 1) renderNativePdfPageIntoViewer(v.currentPage + 1, v.zoom);
-    } else {
-      v.currentPage += 1;
-      renderApp();
-    }
-  });
-  document.getElementById('inputPdfPageJump')?.addEventListener('change', (ev) => {
-    const v = state.inAppPdfViewer;
-    if (!v) return;
-    const target = Math.max(1, Number((ev.currentTarget as HTMLInputElement).value || 1)) - 1;
-    if (v.mode === 'native') {
-      renderNativePdfPageIntoViewer(target, v.zoom);
-    } else {
-      v.currentPage = target;
-      renderApp();
-    }
-  });
-  document.getElementById('btnPdfZoomOut')?.addEventListener('click', () => {
-    const v = state.inAppPdfViewer;
-    if (!v) return;
-    const nextZoom = Math.max(1, Math.round((v.zoom - 0.25) * 100) / 100);
-    v.fitWidth = false;
-    if (v.mode === 'native') {
-      renderNativePdfPageIntoViewer(v.currentPage, nextZoom);
-    } else {
-      v.zoom = nextZoom;
-      renderApp();
-    }
-  });
-  document.getElementById('btnPdfZoomIn')?.addEventListener('click', () => {
-    const v = state.inAppPdfViewer;
-    if (!v) return;
-    const nextZoom = Math.min(3, Math.round((v.zoom + 0.25) * 100) / 100);
-    v.fitWidth = false;
-    if (v.mode === 'native') {
-      renderNativePdfPageIntoViewer(v.currentPage, nextZoom);
-    } else {
-      v.zoom = nextZoom;
-      renderApp();
-    }
-  });
-  document.getElementById('btnPdfZoomReset')?.addEventListener('click', () => {
-    const v = state.inAppPdfViewer;
-    if (!v) return;
-    v.fitWidth = true;
-    if (v.mode === 'native') {
-      renderNativePdfPageIntoViewer(v.currentPage, 1);
-    } else {
-      v.zoom = 1;
-      renderApp();
-    }
-  });
-  document.getElementById('btnPdfPageJumpBtn')?.addEventListener('click', () => {
-    document.getElementById('inputPdfPageJump')?.focus();
-  });
-  document.getElementById('inputPdfPageScrub')?.addEventListener('change', (ev) => {
-    const v = state.inAppPdfViewer;
-    if (!v || v.mode !== 'native') return;
-    const target = Math.max(1, Number((ev.currentTarget as HTMLInputElement).value || 1)) - 1;
-    renderNativePdfPageIntoViewer(target, v.zoom);
-  });
-  // Immersive tap-to-hide + native 2-finger pinch zoom (100%-300%) on the stage.
-  const pdfStageEl = document.getElementById('inAppPdfStage');
-  if (pdfStageEl) {
-    let pinchStartDist = 0;
-    let pinchStartZoom = 1;
-    let touchStartTime = 0;
-    let touchMoved = false;
-    let lastTouchEndAt = 0;
-    const twoFingerDist = (touches: TouchList) =>
-      Math.hypot(touches[0].clientX - touches[1].clientX, touches[0].clientY - touches[1].clientY);
-    pdfStageEl.addEventListener(
-      'touchstart',
-      (ev) => {
-        touchMoved = false;
-        touchStartTime = Date.now();
-        const v = state.inAppPdfViewer;
-        if (v && ev.touches.length === 2) {
-          pinchStartDist = twoFingerDist(ev.touches);
-          pinchStartZoom = v.zoom;
-        }
-      },
-      { passive: true }
-    );
-    pdfStageEl.addEventListener(
-      'touchmove',
-      (ev) => {
-        touchMoved = true;
-        const v = state.inAppPdfViewer;
-        if (!v || ev.touches.length !== 2 || pinchStartDist <= 0) return;
-        const next = Math.max(1, Math.min(3, pinchStartZoom * (twoFingerDist(ev.touches) / pinchStartDist)));
-        if (Math.abs(next - v.zoom) > 0.01) {
-          v.zoom = Math.round(next * 100) / 100;
-          v.fitWidth = false;
-          const img = pdfStageEl.querySelector<HTMLImageElement>('.inapp-pdf-page-img');
-          if (img) img.style.width = `${Math.round(v.zoom * 100)}%`;
-          const zoomVal = document.querySelector('.pdf-pill-zoomval');
-          if (zoomVal) zoomVal.textContent = `${Math.round(v.zoom * 100)}%`;
-        }
-      },
-      { passive: true }
-    );
-    pdfStageEl.addEventListener('touchend', (ev) => {
-      lastTouchEndAt = Date.now();
-      const quickTap = Date.now() - touchStartTime < 300;
-      pinchStartDist = 0;
-      if (quickTap && !touchMoved && ev.touches.length === 0 && state.inAppPdfViewer) {
-        state.inAppPdfViewer.chromeVisible = !state.inAppPdfViewer.chromeVisible;
-        renderApp();
-      }
-    });
-    pdfStageEl.addEventListener('click', () => {
-      if (Date.now() - lastTouchEndAt < 500) return; // touchend already handled it
-      const v = state.inAppPdfViewer;
-      if (!v) return;
-      v.chromeVisible = !v.chromeVisible;
-      renderApp();
-    });
-  }
+  // In-App NCERT PDF Reader Modal controls (shared with Portal)
+  bindInAppPdfModalEventsShared(webPdfViewerAdapter);
 
   document.getElementById('btnToggleFloatingAi')?.addEventListener('click', () => {
     openOrToggleFloatingAi(false);
@@ -25735,20 +25710,22 @@ function bindEvents(): void {
     renderApp();
   };
   document.getElementById('btnCloseBs')?.addEventListener('click', closeBs);
-  document.getElementById('bsBackdrop')?.addEventListener('click', (e) => {
-    if (e.target === e.currentTarget) closeBs();
-  });
+  bindBackdropClose('bsBackdrop', closeBs);
   const bsSearchEl = document.getElementById('bsSearchInput') as HTMLInputElement | null;
   if (bsSearchEl && state.sheetPicker) {
-    bsSearchEl.addEventListener('input', () => {
+    bindImeSafeSearchInput(bsSearchEl, (val) => {
       if (!state.sheetPicker) return;
-      const pos = bsSearchEl.selectionStart || bsSearchEl.value.length;
-      state.sheetPicker.searchQuery = bsSearchEl.value;
-      renderApp();
+      const pos = bsSearchEl.selectionStart ?? val.length;
+      state.sheetPicker.searchQuery = val;
+      rerenderPreservingScroll('.bs-list');
       const refreshed = document.getElementById('bsSearchInput') as HTMLInputElement | null;
       if (refreshed) {
-        refreshed.focus();
-        refreshed.setSelectionRange(pos, pos);
+        refreshed.focus({ preventScroll: true });
+        try {
+          refreshed.setSelectionRange(pos, pos);
+        } catch {
+          // ignore on unsupported input types
+        }
       }
     });
   }
@@ -26267,107 +26244,8 @@ function bindEvents(): void {
     void triggerShareNotesPdf();
   });
 
-  // Reusable Pointer/Touch Swipe + Tap-to-Flip helper for Flashcard decks
-  const attachSwipeableFlashcard = (
-    shellEl: HTMLElement | null,
-    onTapFlip: () => void,
-    onSwipeLeft: () => void,
-    onSwipeRight: () => void,
-  ) => {
-    if (!shellEl) return;
-    const stampRight = shellEl.querySelector<HTMLElement>('.stamp-right');
-    const stampLeft = shellEl.querySelector<HTMLElement>('.stamp-left');
-    let pointerId: number | null = null;
-    let startX = 0;
-    let startY = 0;
-    let startTime = 0;
-    let dx = 0;
-    let dy = 0;
-    let draggingHorizontal = false;
-    let lockedVertical = false;
-    let dismissed = false;
-
-    const resetTransform = () => {
-      shellEl.classList.remove('is-dragging');
-      shellEl.style.transform = '';
-      if (stampRight) stampRight.style.opacity = '0';
-      if (stampLeft) stampLeft.style.opacity = '0';
-    };
-
-    shellEl.addEventListener('pointerdown', (ev) => {
-      if (dismissed || ev.button > 0) return;
-      pointerId = ev.pointerId;
-      startX = ev.clientX;
-      startY = ev.clientY;
-      startTime = Date.now();
-      dx = 0;
-      dy = 0;
-      draggingHorizontal = false;
-      lockedVertical = false;
-      try {
-        shellEl.setPointerCapture(ev.pointerId);
-      } catch {
-        // ignore pointer capture error
-      }
-    });
-
-    shellEl.addEventListener('pointermove', (ev) => {
-      if (pointerId !== ev.pointerId || dismissed) return;
-      dx = ev.clientX - startX;
-      dy = ev.clientY - startY;
-      if (!draggingHorizontal && !lockedVertical) {
-        if (Math.abs(dx) > 10 && Math.abs(dx) > Math.abs(dy) * 1.1) {
-          draggingHorizontal = true;
-          shellEl.classList.add('is-dragging');
-        } else if (Math.abs(dy) > 14 && Math.abs(dy) > Math.abs(dx)) {
-          lockedVertical = true;
-          return;
-        }
-      }
-      if (!draggingHorizontal) return;
-      const rot = Math.max(-14, Math.min(14, dx * 0.065));
-      shellEl.style.transform = `translate3d(${dx}px, ${dy * 0.14}px, 0) rotate(${rot}deg)`;
-      const strength = Math.min(1, Math.abs(dx) / 92);
-      if (dx > 12) {
-        if (stampRight) stampRight.style.opacity = String(strength);
-        if (stampLeft) stampLeft.style.opacity = '0';
-      } else if (dx < -12) {
-        if (stampLeft) stampLeft.style.opacity = String(strength);
-        if (stampRight) stampRight.style.opacity = '0';
-      } else {
-        if (stampRight) stampRight.style.opacity = '0';
-        if (stampLeft) stampLeft.style.opacity = '0';
-      }
-    });
-
-    const finishGesture = (ev: PointerEvent, cancelled: boolean) => {
-      if (pointerId !== ev.pointerId || dismissed) return;
-      pointerId = null;
-      const elapsed = Math.max(1, Date.now() - startTime);
-      const velocity = Math.abs(dx) / elapsed;
-      if (!cancelled && draggingHorizontal && (Math.abs(dx) >= 76 || (Math.abs(dx) >= 42 && velocity >= 0.42))) {
-        dismissed = true;
-        shellEl.dataset.justHandledAt = String(Date.now());
-        shellEl.classList.remove('is-dragging');
-        const goRight = dx > 0;
-        shellEl.classList.add(goRight ? 'fly-right' : 'fly-left');
-        window.setTimeout(() => {
-          if (goRight) onSwipeRight();
-          else onSwipeLeft();
-        }, 185);
-        return;
-      }
-      const wasTap = !cancelled && !draggingHorizontal && !lockedVertical && Math.abs(dx) < 12 && Math.abs(dy) < 12;
-      resetTransform();
-      if (wasTap) {
-        shellEl.dataset.justHandledAt = String(Date.now());
-        onTapFlip();
-      }
-    };
-
-    shellEl.addEventListener('pointerup', (ev) => finishGesture(ev, false));
-    shellEl.addEventListener('pointercancel', (ev) => finishGesture(ev, true));
-  };
+  // Reusable Pointer/Touch Swipe + Tap-to-Flip helper for Flashcard decks (shared with Portal)
+  const attachSwipeableFlashcard = attachSwipeableFlashcardShared;
 
   // Chapter Terminology Swipeable Flashcard Modal events
   const rateActiveChapterFlashcard = (status: 'known' | 'revise') => {
@@ -27586,14 +27464,18 @@ function bindEvents(): void {
 
   const dashChSearchEl = document.getElementById('dashChSearch') as HTMLInputElement | null;
   if (dashChSearchEl) {
-    dashChSearchEl.addEventListener('input', () => {
-      const pos = dashChSearchEl.selectionStart || dashChSearchEl.value.length;
-      state.builderChapterSearch = dashChSearchEl.value;
+    bindImeSafeSearchInput(dashChSearchEl, (val) => {
+      const pos = dashChSearchEl.selectionStart ?? val.length;
+      state.builderChapterSearch = val;
       renderApp();
       const refreshed = document.getElementById('dashChSearch') as HTMLInputElement | null;
       if (refreshed) {
-        refreshed.focus();
-        refreshed.setSelectionRange(pos, pos);
+        refreshed.focus({ preventScroll: true });
+        try {
+          refreshed.setSelectionRange(pos, pos);
+        } catch {
+          // ignore
+        }
       }
     });
   }
@@ -28492,18 +28374,71 @@ function bindEvents(): void {
     });
   }
 
-  // Flashcard search input (input event needs direct binding on re-rendered input)
+  // Flashcard search input (IME-safe partial #qrFcDeckArea update preserves keyboard & cursor)
   const qrFcSearchInput = document.getElementById('inputQrFcSearch') as HTMLInputElement | null;
   if (qrFcSearchInput) {
-    qrFcSearchInput.addEventListener('input', () => {
-      state.qrFcSearch = qrFcSearchInput.value;
+    bindImeSafeSearchInput(qrFcSearchInput, (val) => {
+      state.qrFcSearch = val;
       state.qrCardIdx = 0;
       state.qrCardFlipped = false;
-      renderApp();
-      const ref = document.getElementById('inputQrFcSearch') as HTMLInputElement | null;
-      if (ref) {
-        ref.focus();
-        ref.setSelectionRange(ref.value.length, ref.value.length);
+      const deckArea = document.getElementById('qrFcDeckArea');
+      const fullSub = state.subjectCache.get(state.qrSubjectId);
+      if (deckArea && fullSub) {
+        const activeChs = getQrActiveChapters(fullSub);
+        const nextCards = buildWebMultiChapterFlashcards(state.qrSubjectId, activeChs, state.qrSelectedTopic);
+        const nextKnown = nextCards.filter((c) => state.quickRev.cardMastery[c.id]?.status === 'known').length;
+        const dueCount = buildDueTodayQueue().length;
+        deckArea.innerHTML = renderWebQrFlashcardDeckHtml(nextCards, nextKnown, dueCount, state.qrSubjectId === 'urdu');
+        attachSwipeableFlashcard(
+          document.getElementById('webQrSwipeShell'),
+          () => {
+            state.qrCardFlipped = !state.qrCardFlipped;
+            const cardEl = document.getElementById('webQrFlipCard');
+            if (cardEl) {
+              cardEl.classList.toggle('flipped', state.qrCardFlipped);
+              const cid = cardEl.dataset.cardId || '';
+              if (cid && state.qrCardFlipped) recordSeenItem(`fc_${state.qrSubjectId}`, cid);
+            }
+          },
+          () => document.querySelector<HTMLButtonElement>('[data-web-qr-rate="revise"]')?.click(),
+          () => document.querySelector<HTMLButtonElement>('[data-web-qr-rate="known"]')?.click(),
+        );
+        deckArea.querySelectorAll<HTMLButtonElement>('[data-delete-snap-card]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const delId = btn.dataset.deleteSnapCard || '';
+            state.customFlashcards = state.customFlashcards.filter((c) => c.id !== delId);
+            saveCustomSnapFlashcards(state.customFlashcards);
+            renderApp();
+          });
+        });
+        document.getElementById('btnQrListenCard')?.addEventListener('click', () => {
+          if (state.ttsPlaying && state.ttsActiveSource === 'flashcard') {
+            stopSpeechReadAloud();
+            return;
+          }
+          const card = nextCards[state.qrCardIdx] || nextCards[0];
+          if (card) {
+            const lang = state.qrSubjectId === 'urdu' ? 'ur-PK' : useEnglishFor(state.qrSubjectId) ? 'en-IN' : 'hi-IN';
+            speakTextOffline(`${card.front}. ${card.back}`, lang, 'flashcard');
+          }
+        });
+        document.getElementById('btnQrCycleTtsSpeed')?.addEventListener('click', () => {
+          const rates = [0.85, 1.0, 1.25, 1.5];
+          const idx = rates.findIndex((r) => Math.abs(r - state.settings.ttsSpeechRate) < 0.05);
+          setTtsSpeechRate(rates[(idx + 1) % rates.length]);
+        });
+      } else {
+        const pos = qrFcSearchInput.selectionStart ?? val.length;
+        renderApp();
+        const ref = document.getElementById('inputQrFcSearch') as HTMLInputElement | null;
+        if (ref) {
+          ref.focus({ preventScroll: true });
+          try {
+            ref.setSelectionRange(pos, pos);
+          } catch {
+            // ignore
+          }
+        }
       }
     });
   }

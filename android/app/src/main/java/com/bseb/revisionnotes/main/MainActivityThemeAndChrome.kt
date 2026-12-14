@@ -858,13 +858,28 @@ internal fun MainActivity.setupBackHandler() {
                 activeTabId == R.id.nav_notes && notesMode == NotesMode.EBOOKS && activeEbookSubjectId != null -> openEbooksSubjectSubpage(null)
                 activeTabId == R.id.nav_notes && notesMode == NotesMode.A4_NOTES && notesLevel == NotesLevel.READER -> showNotesLevel(NotesLevel.UNITS)
                 activeTabId == R.id.nav_notes && notesMode == NotesMode.A4_NOTES && notesLevel == NotesLevel.UNITS -> showNotesLevel(NotesLevel.SUBJECTS)
-                activeTabId == R.id.nav_tests && isDirectExamFromDashboard -> {
-                    isDirectExamFromDashboard = false
-                    binding.testsWebView.evaluateJavascript(
-                        "if (window.onNativeDirectExamExit) window.onNativeDirectExamExit();",
-                        null
-                    )
-                    binding.bottomNav.selectedItemId = R.id.nav_dashboard
+                activeTabId == R.id.nav_tests -> {
+                    val handleExitToDashboard = {
+                        if (isDirectExamFromDashboard) {
+                            isDirectExamFromDashboard = false
+                            binding.testsWebView.evaluateJavascript(
+                                "if (window.onNativeDirectExamExit) window.onNativeDirectExamExit();",
+                                null
+                            )
+                        }
+                        binding.bottomNav.selectedItemId = R.id.nav_dashboard
+                    }
+                    if (testsWebViewReady) {
+                        binding.testsWebView.evaluateJavascript(
+                            "(function(){ return (typeof window.onNativeTestsBackPressed === 'function') ? !!window.onNativeTestsBackPressed() : false; })();"
+                        ) { res ->
+                            if (res != "true" && !isFinishing && !isDestroyed) {
+                                handleExitToDashboard()
+                            }
+                        }
+                    } else {
+                        handleExitToDashboard()
+                    }
                 }
                 activeTabId != R.id.nav_dashboard -> binding.bottomNav.selectedItemId = R.id.nav_dashboard
                 else -> finish()

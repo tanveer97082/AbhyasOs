@@ -1391,6 +1391,402 @@
       examTip: useEn ? fb.tipEn : fb.tipHi
     };
   }
+  function buildInteractiveDiagramSvg(svgRaw, opts) {
+    const labels = [];
+    if (!svgRaw || typeof DOMParser === "undefined") {
+      return { maskedSvg: svgRaw, labels };
+    }
+    try {
+      const safeSvgRaw = svgRaw.replace(/&(?!amp;|lt;|gt;|quot;|apos;|#\d+;|#x[0-9a-fA-F]+;)/g, "&amp;");
+      const parser = new DOMParser();
+      const doc = parser.parseFromString(safeSvgRaw, "image/svg+xml");
+      const svgEl = doc.querySelector("svg");
+      if (!svgEl || doc.querySelector("parsererror")) return { maskedSvg: svgRaw, labels };
+      svgEl.setAttribute("style", "width:100%;height:auto;max-height:360px;display:block;pointer-events:auto;user-select:none;touch-action:manipulation;position:relative;z-index:5;");
+      const textNodes = Array.from(svgEl.querySelectorAll("text"));
+      let pinNum = 0;
+      textNodes.forEach((node, idx) => {
+        const rawText = (node.textContent || "").replace(/\s+/g, " ").trim();
+        if (!rawText || rawText.length < 2) return;
+        const yAttr = parseFloat(node.getAttribute("y") || "100");
+        const xAttr = parseFloat(node.getAttribute("x") || "100");
+        if (idx === 0 && yAttr <= 32) return;
+        if (/^[→←↑↓↔+\-=()[\].,:;/\\•·0-9]+$/.test(rawText) && rawText.length <= 2) return;
+        pinNum++;
+        const currentPin = pinNum;
+        labels.push({ num: currentPin, text: rawText });
+        const svgNS = "http://www.w3.org/2000/svg";
+        const anchor = node.getAttribute("text-anchor") || "start";
+        const pinX = Number.isFinite(xAttr) ? anchor === "start" ? xAttr + 12 : anchor === "end" ? xAttr - 12 : xAttr : 100;
+        const pinY = Number.isFinite(yAttr) ? yAttr - 4 : 100;
+        const isActive = opts.activePin === currentPin;
+        const isMatched = !!opts.matchedPins?.[currentPin];
+        const isWrong = opts.wrongPin === currentPin;
+        const quizRes = opts.quizResults?.[currentPin];
+        const isQuizTarget = opts.mode === "quiz" && opts.quizTargetPin === currentPin;
+        const g = doc.createElementNS(svgNS, "g");
+        g.setAttribute(
+          "class",
+          `diag-pin-group${isActive ? " is-selected is-active" : ""}${isMatched || quizRes === "correct" ? " is-matched is-correct" : ""}${isWrong || quizRes === "wrong" ? " is-wrong is-wrong-shake" : ""}${isQuizTarget ? " is-target" : ""}`
+        );
+        g.setAttribute("data-diagram-pin", String(currentPin));
+        g.setAttribute("role", "button");
+        g.setAttribute("tabindex", "0");
+        g.setAttribute("aria-label", `Pin ${currentPin}`);
+        if (opts.diagId) g.setAttribute("data-diag-id", opts.diagId);
+        g.setAttribute("style", "cursor:pointer;pointer-events:all;touch-action:manipulation;");
+        const attachPinMeta = (el) => {
+          el.setAttribute("data-diagram-pin", String(currentPin));
+          if (opts.diagId) el.setAttribute("data-diag-id", opts.diagId);
+        };
+        const appendHitArea = (cx, cy, r = 25) => {
+          const hit = doc.createElementNS(svgNS, "circle");
+          hit.setAttribute("class", "diag-hit-area");
+          hit.setAttribute("cx", String(cx));
+          hit.setAttribute("cy", String(cy));
+          hit.setAttribute("r", String(r));
+          hit.setAttribute("fill", "transparent");
+          hit.setAttribute("stroke", "none");
+          hit.setAttribute("pointer-events", "all");
+          hit.setAttribute("style", "cursor:pointer;pointer-events:all;");
+          attachPinMeta(hit);
+          g.appendChild(hit);
+        };
+        if (opts.mode === "explore") {
+          const badgeX = anchor === "end" ? xAttr + 14 : Math.max(16, xAttr - 14);
+          const badgeY = pinY;
+          appendHitArea(badgeX, badgeY, 25);
+          if (isActive) {
+            const halo = doc.createElementNS(svgNS, "circle");
+            halo.setAttribute("cx", String(badgeX));
+            halo.setAttribute("cy", String(badgeY));
+            halo.setAttribute("r", "16");
+            halo.setAttribute("fill", "rgba(59,130,246,0.22)");
+            halo.setAttribute("stroke", "#3b82f6");
+            halo.setAttribute("stroke-width", "2");
+            halo.setAttribute("class", "diag-pulse-ring");
+            halo.setAttribute("pointer-events", "none");
+            g.appendChild(halo);
+          }
+          const circle = doc.createElementNS(svgNS, "circle");
+          circle.setAttribute("class", "diag-pin-circle");
+          circle.setAttribute("cx", String(badgeX));
+          circle.setAttribute("cy", String(badgeY));
+          circle.setAttribute("r", "11");
+          circle.setAttribute("fill", isActive ? "#3b82f6" : "#0f4c5c");
+          circle.setAttribute("stroke", "#ffffff");
+          circle.setAttribute("stroke-width", "1.8");
+          circle.setAttribute("pointer-events", "all");
+          attachPinMeta(circle);
+          g.appendChild(circle);
+          const numTxt = doc.createElementNS(svgNS, "text");
+          numTxt.setAttribute("x", String(badgeX));
+          numTxt.setAttribute("y", String(badgeY + 3.5));
+          numTxt.setAttribute("text-anchor", "middle");
+          numTxt.setAttribute("font-size", "9.5");
+          numTxt.setAttribute("font-weight", "800");
+          numTxt.setAttribute("fill", "#ffffff");
+          numTxt.setAttribute("pointer-events", "none");
+          numTxt.textContent = String(currentPin);
+          g.appendChild(numTxt);
+          const lblClone = node.cloneNode(true);
+          lblClone.setAttribute("fill", isActive ? "#1d4ed8" : node.getAttribute("fill") || "#0f172a");
+          lblClone.setAttribute("font-weight", isActive ? "800" : "600");
+          lblClone.setAttribute("style", "cursor:pointer;pointer-events:all;");
+          attachPinMeta(lblClone);
+          if (isActive) {
+            lblClone.setAttribute("text-decoration", "underline");
+          }
+          g.appendChild(lblClone);
+          node.parentNode?.replaceChild(g, node);
+        } else if (opts.mode === "match") {
+          if (isMatched) {
+            const badgeX = Math.max(15, xAttr - 13);
+            const halo = doc.createElementNS(svgNS, "circle");
+            halo.setAttribute("class", "diag-matched-halo");
+            halo.setAttribute("cx", String(badgeX));
+            halo.setAttribute("cy", String(pinY));
+            halo.setAttribute("r", "13.5");
+            halo.setAttribute("fill", "rgba(16,185,129,0.22)");
+            halo.setAttribute("stroke", "#059669");
+            halo.setAttribute("stroke-width", "1.5");
+            halo.setAttribute("pointer-events", "none");
+            g.appendChild(halo);
+            const badge = doc.createElementNS(svgNS, "circle");
+            badge.setAttribute("class", "diag-pin-circle is-matched");
+            badge.setAttribute("cx", String(badgeX));
+            badge.setAttribute("cy", String(pinY));
+            badge.setAttribute("r", "10.5");
+            badge.setAttribute("fill", "#10b981");
+            badge.setAttribute("stroke", "#ffffff");
+            badge.setAttribute("stroke-width", "2");
+            g.appendChild(badge);
+            const chk = doc.createElementNS(svgNS, "text");
+            chk.setAttribute("x", String(badgeX));
+            chk.setAttribute("y", String(pinY + 3.5));
+            chk.setAttribute("text-anchor", "middle");
+            chk.setAttribute("font-size", "10.5");
+            chk.setAttribute("font-weight", "900");
+            chk.setAttribute("fill", "#ffffff");
+            chk.setAttribute("pointer-events", "none");
+            chk.textContent = "✓";
+            g.appendChild(chk);
+            const lblClone = node.cloneNode(true);
+            lblClone.setAttribute("fill", "#047857");
+            lblClone.setAttribute("font-weight", "800");
+            g.appendChild(lblClone);
+          } else {
+            appendHitArea(pinX, pinY, 25);
+            if (isActive || isWrong) {
+              const ring = doc.createElementNS(svgNS, "circle");
+              ring.setAttribute("cx", String(pinX));
+              ring.setAttribute("cy", String(pinY));
+              ring.setAttribute("r", "19");
+              ring.setAttribute("fill", isWrong ? "rgba(239,68,68,0.26)" : "rgba(59,130,246,0.24)");
+              ring.setAttribute("stroke", isWrong ? "#ef4444" : "#3b82f6");
+              ring.setAttribute("stroke-width", "2.4");
+              ring.setAttribute("class", "diag-pulse-ring");
+              ring.setAttribute("pointer-events", "none");
+              g.appendChild(ring);
+            }
+            const circle = doc.createElementNS(svgNS, "circle");
+            circle.setAttribute("class", "diag-pin-circle");
+            circle.setAttribute("cx", String(pinX));
+            circle.setAttribute("cy", String(pinY));
+            circle.setAttribute("r", "14");
+            circle.setAttribute("fill", isWrong ? "#ef4444" : isActive ? "#3b82f6" : "#0f4c5c");
+            circle.setAttribute("stroke", "#ffffff");
+            circle.setAttribute("stroke-width", "2.2");
+            circle.setAttribute("pointer-events", "all");
+            attachPinMeta(circle);
+            g.appendChild(circle);
+            const numTxt = doc.createElementNS(svgNS, "text");
+            numTxt.setAttribute("x", String(pinX));
+            numTxt.setAttribute("y", String(pinY + 4));
+            numTxt.setAttribute("text-anchor", "middle");
+            numTxt.setAttribute("font-size", "11");
+            numTxt.setAttribute("font-weight", "800");
+            numTxt.setAttribute("fill", "#ffffff");
+            numTxt.setAttribute("pointer-events", "none");
+            numTxt.textContent = isWrong ? "✕" : String(currentPin);
+            g.appendChild(numTxt);
+          }
+          node.parentNode?.replaceChild(g, node);
+        } else if (opts.mode === "label") {
+          const assignedTo = opts.assignedLabels?.[currentPin];
+          const grade = opts.labelGrades?.[currentPin];
+          const isOk = grade === "correct";
+          const isBad = grade === "wrong";
+          appendHitArea(pinX, pinY, 25);
+          if (isActive) {
+            const ring = doc.createElementNS(svgNS, "circle");
+            ring.setAttribute("cx", String(pinX));
+            ring.setAttribute("cy", String(pinY));
+            ring.setAttribute("r", "19");
+            ring.setAttribute("fill", "rgba(59,130,246,0.24)");
+            ring.setAttribute("stroke", "#3b82f6");
+            ring.setAttribute("stroke-width", "2.4");
+            ring.setAttribute("class", "diag-pulse-ring");
+            ring.setAttribute("pointer-events", "none");
+            g.appendChild(ring);
+          }
+          if (isOk || isBad) {
+            const halo = doc.createElementNS(svgNS, "circle");
+            halo.setAttribute("class", "diag-matched-halo");
+            halo.setAttribute("cx", String(pinX));
+            halo.setAttribute("cy", String(pinY));
+            halo.setAttribute("r", "16");
+            halo.setAttribute("fill", isOk ? "rgba(16,185,129,0.22)" : "rgba(239,68,68,0.22)");
+            halo.setAttribute("stroke", isOk ? "#059669" : "#dc2626");
+            halo.setAttribute("stroke-width", "1.8");
+            halo.setAttribute("pointer-events", "none");
+            g.appendChild(halo);
+          }
+          const circle = doc.createElementNS(svgNS, "circle");
+          circle.setAttribute("class", "diag-pin-circle");
+          circle.setAttribute("cx", String(pinX));
+          circle.setAttribute("cy", String(pinY));
+          circle.setAttribute("r", isActive ? "14.5" : "12.5");
+          circle.setAttribute(
+            "fill",
+            isOk ? "#10b981" : isBad ? "#ef4444" : assignedTo ? "#7c3aed" : isActive ? "#3b82f6" : "#0f4c5c"
+          );
+          circle.setAttribute("stroke", "#ffffff");
+          circle.setAttribute("stroke-width", "2.2");
+          circle.setAttribute("pointer-events", "all");
+          attachPinMeta(circle);
+          g.appendChild(circle);
+          const numTxt = doc.createElementNS(svgNS, "text");
+          numTxt.setAttribute("x", String(pinX));
+          numTxt.setAttribute("y", String(pinY + 4));
+          numTxt.setAttribute("text-anchor", "middle");
+          numTxt.setAttribute("font-size", "11");
+          numTxt.setAttribute("font-weight", "900");
+          numTxt.setAttribute("fill", "#ffffff");
+          numTxt.setAttribute("pointer-events", "none");
+          numTxt.textContent = isOk ? "✓" : isBad ? "✕" : String(currentPin);
+          g.appendChild(numTxt);
+          if (assignedTo) {
+            const tag = doc.createElementNS(svgNS, "text");
+            tag.setAttribute("x", String(pinX));
+            tag.setAttribute("y", String(pinY + 21));
+            tag.setAttribute("text-anchor", "middle");
+            tag.setAttribute("font-size", "8.5");
+            tag.setAttribute("font-weight", "900");
+            tag.setAttribute("fill", isBad ? "#dc2626" : isOk ? "#047857" : "#6d28d9");
+            tag.setAttribute("pointer-events", "none");
+            tag.textContent = `#${assignedTo}`;
+            g.appendChild(tag);
+          }
+          node.parentNode?.replaceChild(g, node);
+        } else {
+          if (quizRes === "correct" || quizRes === "wrong") {
+            const isOk = quizRes === "correct";
+            const badge = doc.createElementNS(svgNS, "circle");
+            badge.setAttribute("class", "diag-pin-circle");
+            badge.setAttribute("cx", String(Math.max(15, xAttr - 13)));
+            badge.setAttribute("cy", String(pinY));
+            badge.setAttribute("r", "10");
+            badge.setAttribute("fill", isOk ? "#10b981" : "#ef4444");
+            badge.setAttribute("stroke", "#ffffff");
+            badge.setAttribute("stroke-width", "1.8");
+            g.appendChild(badge);
+            const mark = doc.createElementNS(svgNS, "text");
+            mark.setAttribute("x", String(Math.max(15, xAttr - 13)));
+            mark.setAttribute("y", String(pinY + 3.5));
+            mark.setAttribute("text-anchor", "middle");
+            mark.setAttribute("font-size", "10");
+            mark.setAttribute("font-weight", "900");
+            mark.setAttribute("fill", "#ffffff");
+            mark.setAttribute("pointer-events", "none");
+            mark.textContent = isOk ? "✓" : "✕";
+            g.appendChild(mark);
+            const lblClone = node.cloneNode(true);
+            lblClone.setAttribute("fill", isOk ? "#047857" : "#dc2626");
+            lblClone.setAttribute("font-weight", "800");
+            g.appendChild(lblClone);
+          } else {
+            appendHitArea(pinX, pinY, 22);
+            if (isQuizTarget) {
+              const pulse = doc.createElementNS(svgNS, "circle");
+              pulse.setAttribute("cx", String(pinX));
+              pulse.setAttribute("cy", String(pinY));
+              pulse.setAttribute("r", "20");
+              pulse.setAttribute("fill", "rgba(245,158,11,0.28)");
+              pulse.setAttribute("stroke", "#f59e0b");
+              pulse.setAttribute("stroke-width", "2.5");
+              pulse.setAttribute("class", "diag-pulse-ring");
+              pulse.setAttribute("pointer-events", "none");
+              g.appendChild(pulse);
+            }
+            const circle = doc.createElementNS(svgNS, "circle");
+            circle.setAttribute("class", "diag-pin-circle");
+            circle.setAttribute("cx", String(pinX));
+            circle.setAttribute("cy", String(pinY));
+            circle.setAttribute("r", isQuizTarget ? "14.5" : "11.5");
+            circle.setAttribute("fill", isQuizTarget ? "#f59e0b" : "#64748b");
+            circle.setAttribute("stroke", "#ffffff");
+            circle.setAttribute("stroke-width", "2.2");
+            attachPinMeta(circle);
+            g.appendChild(circle);
+            const numTxt = doc.createElementNS(svgNS, "text");
+            numTxt.setAttribute("x", String(pinX));
+            numTxt.setAttribute("y", String(pinY + 4));
+            numTxt.setAttribute("text-anchor", "middle");
+            numTxt.setAttribute("font-size", isQuizTarget ? "13" : "10");
+            numTxt.setAttribute("font-weight", "900");
+            numTxt.setAttribute("fill", "#ffffff");
+            numTxt.setAttribute("pointer-events", "none");
+            numTxt.textContent = isQuizTarget ? "?" : String(currentPin);
+            g.appendChild(numTxt);
+          }
+          node.parentNode?.replaceChild(g, node);
+        }
+      });
+      const serializer = new XMLSerializer();
+      return { maskedSvg: serializer.serializeToString(svgEl), labels };
+    } catch {
+      return { maskedSvg: svgRaw, labels };
+    }
+  }
+  function buildLastHourSubjectDigest(chapters, useEn) {
+    return chapters.map((ch) => {
+      const title = useEn && ch.titleEnglish || ch.titleHindi || `Ch ${ch.id}`;
+      const items = [];
+      const seen = /* @__PURE__ */ new Set();
+      const pushUnique = (txt) => {
+        const clean = String(txt || "").replace(/\s+/g, " ").trim();
+        if (!clean || clean.length < 4) return;
+        const key = clean.toLowerCase().slice(0, 60);
+        if (seen.has(key)) return;
+        seen.add(key);
+        items.push(clean.length > 150 ? `${clean.slice(0, 147)}…` : clean);
+      };
+      const facts = (useEn && ch.importantFactsEn?.length ? ch.importantFactsEn : ch.importantFacts) || [];
+      const formulaRegex = /=|→|⟶|Δ|λ|μ|Ω|π|∫|∑|°|mol|Hz|m\/s|V|A|N|J|Rule|Law|नियम|सूत्र|अभिक्रिया|Formula|Equation/i;
+      facts.filter((f) => formulaRegex.test(f)).slice(0, 3).forEach(pushUnique);
+      facts.filter((f) => !formulaRegex.test(f)).slice(0, 2).forEach(pushUnique);
+      (ch.definitions || []).slice(0, 2).forEach((d) => {
+        const label = useEn && d.englishTerm ? d.englishTerm : d.term;
+        pushUnique(`${label}: ${d.definition}`);
+      });
+      if (items.length < 3) {
+        const groups = (useEn && ch.keyPointGroupsEn?.length ? ch.keyPointGroupsEn : ch.keyPointGroups) || [];
+        groups.slice(0, 2).forEach((g) => {
+          if (g.points?.[0]) pushUnique(`${g.heading}: ${g.points[0]}`);
+        });
+      }
+      const tbl = useEn && ch.tableEn || ch.table;
+      if (items.length < 4 && tbl && tbl.rows?.length) {
+        tbl.rows.slice(0, 2).forEach((r) => {
+          if (r.length >= 2) pushUnique(`${r[0]} → ${r.slice(1).join(" | ")}`);
+        });
+      }
+      return { chapterId: ch.id, title, items: items.slice(0, 4) };
+    });
+  }
+  function buildLastHourA4PrintHtml(subjectLabel, digests, isEn, isUrdu) {
+    const escHtml = (s) => String(s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    const titleText = isUrdu ? `${subjectLabel} — امتحان سے پہلے 1-صفحہ فوری فارمولا شیٹ (AbhyasOS)` : isEn ? `${subjectLabel} — 1-Page Exam-Morning Last-Hour Formula & Key-Rules Sheet (AbhyasOS)` : `${subjectLabel} — परीक्षा से 10 मिनट पहले 1-पेज फॉर्मूला व मुख्य नियम शीट (AbhyasOS)`;
+    return `<!DOCTYPE html>
+<html lang="${isUrdu ? "ur" : isEn ? "en" : "hi"}" dir="${isUrdu ? "rtl" : "ltr"}">
+<head>
+<meta charset="utf-8"/>
+<meta name="color-scheme" content="light only"/>
+<title>${escHtml(titleText)}</title>
+<style>
+  :root { color-scheme: light only; }
+  @page { size: A4 portrait; margin: 8mm; }
+  * { box-sizing: border-box; }
+  html, body { font-family: 'Noto Sans Devanagari', 'Segoe UI', Arial, sans-serif; color: #000000 !important; background: #ffffff !important; margin: 0; padding: 0; font-size: 8.6pt; line-height: 1.28; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .sheet-head { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #0f4c5c; padding-bottom: 4px; margin-bottom: 6px; }
+  .sheet-head h1 { margin: 0; font-size: 11.5pt; color: #0f4c5c; }
+  .sheet-meta { font-size: 7.8pt; color: #1e293b; font-weight: 700; }
+  .cols { column-count: 2; column-gap: 8px; }
+  .ch-box { break-inside: avoid; border: 1px solid #cbd5e1; border-radius: 5px; padding: 4px 6px; margin-bottom: 5px; background: #f8fafc; color: #000000; }
+  .ch-title { font-size: 8.8pt; font-weight: 800; color: #0f4c5c; border-bottom: 1px dashed #cbd5e1; padding-bottom: 2px; margin-bottom: 3px; }
+  ul { margin: 0; padding-left: 13px; }
+  li { margin: 1.5px 0; color: #000000; }
+</style>
+</head>
+<body>
+  <div class="sheet-head">
+    <h1>⚡ ${escHtml(titleText)}</h1>
+    <div class="sheet-meta">BSEB Class 12 · 2027 Exam-Morning Pocket Sheet</div>
+  </div>
+  <div class="cols">
+    ${digests.map(
+      (d) => `
+      <div class="ch-box">
+        <div class="ch-title">Ch ${d.chapterId}. ${escHtml(d.title)}</div>
+        <ul>${d.items.map((it) => `<li>${escHtml(it)}</li>`).join("")}</ul>
+      </div>
+    `
+    ).join("")}
+  </div>
+</body>
+</html>`;
+  }
   const FORMULA_SUBJECT_TABS = [
     {
       id: "physics",
@@ -1973,6 +2369,771 @@
     }
     return { lhs: "Key Fact", op: ":", rhs: clean };
   }
+  function capturePdfScrollState() {
+    const scroller = document.querySelector(".inapp-pdf-page-scroll") || document.getElementById("inAppPdfStage");
+    return {
+      top: scroller ? scroller.scrollTop : 0,
+      left: scroller ? scroller.scrollLeft : 0
+    };
+  }
+  function restorePdfScrollState(pos) {
+    if (pos.top <= 0 && pos.left <= 0) return;
+    const scroller = document.querySelector(".inapp-pdf-page-scroll") || document.getElementById("inAppPdfStage");
+    if (scroller) {
+      scroller.scrollTop = pos.top;
+      scroller.scrollLeft = pos.left;
+    }
+  }
+  function renderPreservingPdfScroll(adapter) {
+    const pos = capturePdfScrollState();
+    adapter.render();
+    restorePdfScrollState(pos);
+  }
+  function closeInAppPdfViewerShared(adapter) {
+    const current = adapter.getViewer();
+    if (!current) return;
+    if (current.blobUrl) {
+      try {
+        URL.revokeObjectURL(current.blobUrl);
+      } catch {
+      }
+    }
+    try {
+      adapter.getBridge()?.closeEbookPdfSession?.();
+    } catch {
+    }
+    adapter.setViewer(null);
+    adapter.render();
+  }
+  function renderNativePdfPageShared(adapter, pageIndex, zoom) {
+    const viewer = adapter.getViewer();
+    if (!viewer || viewer.mode !== "native") return;
+    const bridge = adapter.getBridge();
+    if (!bridge || typeof bridge.renderEbookPdfPage !== "function") return;
+    const samePage = viewer.currentPage === Math.max(0, Math.min(Math.max(0, viewer.pageCount - 1), pageIndex));
+    const pos = samePage ? capturePdfScrollState() : { top: 0, left: 0 };
+    const safePage = Math.max(0, Math.min(Math.max(0, viewer.pageCount - 1), pageIndex));
+    const safeZoom = Math.max(1, Math.min(3, Math.round(zoom * 100) / 100));
+    viewer.currentPage = safePage;
+    viewer.zoom = safeZoom;
+    viewer.loading = true;
+    viewer.error = "";
+    adapter.render();
+    if (samePage) restorePdfScrollState(pos);
+    window.setTimeout(() => {
+      const active = adapter.getViewer();
+      if (!active || active.ebookId !== viewer.ebookId) return;
+      try {
+        let raw;
+        try {
+          raw = bridge.renderEbookPdfPage(active.ebookId, safePage, safeZoom, active.nightMode);
+        } catch {
+          raw = bridge.renderEbookPdfPage(active.ebookId, safePage, safeZoom);
+        }
+        const res = JSON.parse(raw || "{}");
+        if (res.ok && res.dataUrl) {
+          active.pageDataUrl = res.dataUrl;
+          if (typeof res.pageCount === "number" && res.pageCount > 0) active.pageCount = res.pageCount;
+          active.loading = false;
+          active.error = "";
+        } else {
+          active.loading = false;
+          active.error = res.error || adapter.t("Could not render PDF page.", "PDF पेज लोड नहीं हो सका।");
+        }
+      } catch {
+        active.loading = false;
+        active.error = adapter.t("PDF renderer unavailable for this file.", "इस फ़ाइल के लिए PDF रेंडरर उपलब्ध नहीं है।");
+      }
+      adapter.render();
+      if (samePage) restorePdfScrollState(pos);
+    }, 16);
+  }
+  async function openInAppPdfViewerShared(adapter, ebookId, title, url) {
+    const prev = adapter.getViewer();
+    if (prev?.blobUrl) {
+      try {
+        URL.revokeObjectURL(prev.blobUrl);
+      } catch {
+      }
+    }
+    const safeTitle = String(title || "").trim() || String(ebookId || "").replace(/_/g, " ");
+    const isCurrentlyDark = adapter.isNightDefault();
+    const bridge = adapter.getBridge();
+    if (bridge && typeof bridge.openEbookPdfSession === "function" && typeof bridge.renderEbookPdfPage === "function") {
+      try {
+        const sessionRaw = bridge.openEbookPdfSession(ebookId);
+        const session = JSON.parse(sessionRaw || "{}");
+        if (session.ok && Number(session.pageCount || 0) > 0) {
+          adapter.setViewer({
+            ebookId,
+            title: safeTitle,
+            url: url || "",
+            mode: "native",
+            pageCount: Number(session.pageCount || 1),
+            currentPage: 0,
+            zoom: 1,
+            nightMode: isCurrentlyDark,
+            fitWidth: true,
+            chromeVisible: true,
+            loading: true,
+            pageDataUrl: "",
+            blobUrl: "",
+            error: ""
+          });
+          renderNativePdfPageShared(adapter, 0, 1);
+          return;
+        }
+      } catch {
+      }
+      if (typeof bridge.openDownloadedEbook === "function") {
+        try {
+          if (bridge.openDownloadedEbook(ebookId)) return;
+        } catch {
+        }
+      }
+    }
+    const cleanUrl = adapter.sanitizeUrl ? adapter.sanitizeUrl(url) : sanitizeHttpUrl(url, "");
+    adapter.setViewer({
+      ebookId,
+      title: safeTitle,
+      url: cleanUrl,
+      mode: "web_iframe",
+      pageCount: 1,
+      currentPage: 0,
+      zoom: 1,
+      nightMode: isCurrentlyDark,
+      fitWidth: true,
+      chromeVisible: true,
+      loading: Boolean(cleanUrl),
+      pageDataUrl: "",
+      blobUrl: "",
+      error: cleanUrl ? "" : adapter.t("PDF source URL missing.", "PDF लिंक उपलब्ध नहीं है।")
+    });
+    adapter.render();
+    if (!cleanUrl) return;
+    try {
+      const resp = await fetch(cleanUrl, { mode: "cors" });
+      if (resp.ok) {
+        const blob = await resp.blob();
+        const cur2 = adapter.getViewer();
+        if (blob.size > 512 && cur2 && cur2.ebookId === ebookId) {
+          const blobUrl = URL.createObjectURL(blob);
+          cur2.mode = "web_blob";
+          cur2.blobUrl = blobUrl;
+          cur2.loading = false;
+          adapter.render();
+          return;
+        }
+      }
+    } catch {
+    }
+    const cur = adapter.getViewer();
+    if (cur && cur.ebookId === ebookId) {
+      cur.mode = "web_iframe";
+      cur.loading = false;
+      adapter.render();
+    }
+  }
+  function renderInAppPdfModalHtmlShared(v, t) {
+    if (!v) return "";
+    const zoomPct = Math.round(v.zoom * 100);
+    const isNative = v.mode === "native";
+    const canStepPage = isNative || v.mode === "web_blob";
+    const prevDisabled = !canStepPage || v.currentPage <= 0;
+    const nextDisabled = !canStepPage || isNative && v.currentPage >= v.pageCount - 1;
+    const zoomOutDisabled = v.zoom <= 1;
+    const zoomInDisabled = v.zoom >= 3;
+    const iframeSrc = v.mode === "web_blob" && v.blobUrl ? `${v.blobUrl}#toolbar=1&navpanes=0&page=${v.currentPage + 1}` : v.url ? `https://docs.google.com/gview?embedded=true&url=${encodeURIComponent(v.url)}` : "";
+    return `
+    <div class="modal-backdrop inapp-pdf-backdrop" id="inAppPdfBackdrop" role="dialog" aria-modal="true" aria-label="${esc(v.title)}">
+      <div class="inapp-pdf-shell ${v.nightMode ? "is-night" : ""} ${!v.chromeVisible && !v.error ? "pdf-chrome-hidden-shell" : ""}">
+        <div class="inapp-pdf-topbar">
+          <button type="button" class="inapp-pdf-back-btn" id="btnCloseInAppPdf" aria-label="${t("Back", "वापस")}">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 5L8 12L15 19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="inapp-pdf-title">${esc(v.title)}</div>
+          <div class="inapp-pdf-top-actions">
+            <div class="inapp-pdf-seg" role="group" aria-label="${t("Day / Night", "डे / नाइट")}">
+              <button type="button" class="inapp-pdf-seg-btn ${!v.nightMode ? "active" : ""}" id="btnPdfDay">☀️ ${t("Day", "डे")}</button>
+              <button type="button" class="inapp-pdf-seg-btn ${v.nightMode ? "active" : ""}" id="btnPdfNight">🌙 ${t("Night", "नाइट")}</button>
+            </div>
+            <button type="button" class="inapp-pdf-fit-btn ${v.fitWidth ? "active" : ""}" id="btnPdfFitWidth" title="${t("Fit Width", "Fit Width")}">↔ ${t("Fit Width", "Fit Width")}</button>
+          </div>
+        </div>
+
+        <div class="inapp-pdf-stage ${v.nightMode ? "is-night" : ""}" id="inAppPdfStage">
+          ${v.error ? `<div class="inapp-pdf-state-card">
+                   <div style="font-size:24px;">📄</div>
+                   <div style="font-weight:800;margin-top:6px;">${esc(v.error)}</div>
+                 </div>` : isNative ? v.loading && !v.pageDataUrl ? `<div class="inapp-pdf-state-card">${t("Rendering NCERT PDF page…", "NCERT PDF पेज लोड हो रहा है…")}</div>` : `<div class="inapp-pdf-page-scroll">
+                       <img
+                         src="${esc(v.pageDataUrl)}"
+                         alt="${esc(v.title)} — ${t("Page", "पृष्ठ")} ${v.currentPage + 1}"
+                         class="inapp-pdf-page-img"
+                         style="width:${v.fitWidth ? 100 : zoomPct}%;"
+                       />
+                     </div>` : v.loading ? `<div class="inapp-pdf-state-card">${t("Opening NCERT PDF inside app…", "ऐप के अंदर NCERT PDF खुल रहा है…")}</div>` : `<iframe
+                       src="${esc(iframeSrc)}"
+                       title="${esc(v.title)}"
+                       class="inapp-pdf-iframe ${v.nightMode ? "is-inverted" : ""}"
+                       style="${v.fitWidth ? "" : `transform:scale(${v.zoom.toFixed(2)});transform-origin:top left;`}"
+                       sandbox="allow-scripts allow-same-origin allow-forms"
+                     ></iframe>`}
+        </div>
+
+        <div class="inapp-pdf-bottom-pill">
+          <button type="button" class="pdf-pill-btn" id="btnPdfPrevPage" ${prevDisabled ? "disabled" : ""} aria-label="${t("Previous Page", "पिछला पेज")}">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 5L8 12L15 19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button type="button" class="pdf-pill-page" id="btnPdfPageJumpBtn" title="${t("Tap to jump to page", "पेज पर जाएँ")}"><span class="tabular-nums">${t("Page", "पेज")} ${v.currentPage + 1} / ${isNative ? v.pageCount : "PDF"}</span></button>
+          ${canStepPage ? `<input
+                   type="number"
+                   id="inputPdfPageJump"
+                   class="inapp-pdf-page-input"
+                   min="1"
+                   ${isNative ? `max="${Math.max(1, v.pageCount)}"` : ""}
+                   value="${v.currentPage + 1}"
+                   aria-label="${t("Jump to page", "पेज नंबर")}"
+                 />` : ""}
+          ${isNative ? `<input type="range" id="inputPdfPageScrub" class="pdf-scrub" min="1" max="${Math.max(1, v.pageCount)}" value="${v.currentPage + 1}" aria-label="${t("Scrub pages", "पेज स्क्रब करें")}" />` : ""}
+          <button type="button" class="pdf-pill-btn" id="btnPdfNextPage" ${nextDisabled ? "disabled" : ""} aria-label="${t("Next Page", "अगला पेज")}">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 5L16 12L9 19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <span class="pdf-pill-divider"></span>
+          <button type="button" class="pdf-pill-btn" id="btnPdfZoomOut" ${zoomOutDisabled ? "disabled" : ""} aria-label="${t("Zoom Out", "ज़ूम कम करें")}">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12H19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+          </button>
+          <button type="button" class="pdf-pill-zoomval tabular-nums" id="btnPdfZoomReset" title="${t("Reset zoom to 100%", "ज़ूम 100% रीसेट करें")}">${zoomPct}%</button>
+          <button type="button" class="pdf-pill-btn" id="btnPdfZoomIn" ${zoomInDisabled ? "disabled" : ""} aria-label="${t("Zoom In", "ज़ूम बढ़ाएँ")}">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  `;
+  }
+  function bindInAppPdfModalEventsShared(adapter) {
+    const closeBtn = document.getElementById("btnCloseInAppPdf");
+    if (closeBtn) closeBtn.onclick = () => closeInAppPdfViewerShared(adapter);
+    const backdrop = document.getElementById("inAppPdfBackdrop");
+    if (backdrop) {
+      backdrop.onclick = (ev) => {
+        if (ev.target === backdrop) closeInAppPdfViewerShared(adapter);
+      };
+    }
+    const setNightMode = (night) => {
+      const v = adapter.getViewer();
+      if (!v || v.nightMode === night) return;
+      v.nightMode = night;
+      if (v.mode === "native") renderNativePdfPageShared(adapter, v.currentPage, v.zoom);
+      else renderPreservingPdfScroll(adapter);
+    };
+    const btnDay = document.getElementById("btnPdfDay");
+    if (btnDay) btnDay.onclick = () => setNightMode(false);
+    const btnNight = document.getElementById("btnPdfNight");
+    if (btnNight) btnNight.onclick = () => setNightMode(true);
+    const btnFit = document.getElementById("btnPdfFitWidth");
+    if (btnFit) {
+      btnFit.onclick = () => {
+        const v = adapter.getViewer();
+        if (!v) return;
+        v.fitWidth = !v.fitWidth;
+        if (v.fitWidth) v.zoom = 1;
+        if (v.mode === "native") renderNativePdfPageShared(adapter, v.currentPage, v.zoom);
+        else renderPreservingPdfScroll(adapter);
+      };
+    }
+    const btnPrev = document.getElementById("btnPdfPrevPage");
+    if (btnPrev) {
+      btnPrev.onclick = () => {
+        const v = adapter.getViewer();
+        if (!v || v.currentPage <= 0) return;
+        if (v.mode === "native") renderNativePdfPageShared(adapter, v.currentPage - 1, v.zoom);
+        else if (v.mode === "web_blob") {
+          v.currentPage -= 1;
+          adapter.render();
+        }
+      };
+    }
+    const btnNext = document.getElementById("btnPdfNextPage");
+    if (btnNext) {
+      btnNext.onclick = () => {
+        const v = adapter.getViewer();
+        if (!v) return;
+        if (v.mode === "native") {
+          if (v.currentPage < v.pageCount - 1) renderNativePdfPageShared(adapter, v.currentPage + 1, v.zoom);
+        } else if (v.mode === "web_blob") {
+          v.currentPage += 1;
+          adapter.render();
+        }
+      };
+    }
+    const inpJump = document.getElementById("inputPdfPageJump");
+    if (inpJump) {
+      inpJump.onchange = () => {
+        const v = adapter.getViewer();
+        if (!v) return;
+        const rawNum = Math.max(1, Math.floor(Number(inpJump.value || 1)));
+        const clamped = v.mode === "native" ? Math.min(Math.max(1, v.pageCount), rawNum) : rawNum;
+        const target = clamped - 1;
+        if (v.mode === "native") renderNativePdfPageShared(adapter, target, v.zoom);
+        else if (v.mode === "web_blob") {
+          v.currentPage = target;
+          adapter.render();
+        }
+      };
+    }
+    const btnJump = document.getElementById("btnPdfPageJumpBtn");
+    if (btnJump && inpJump) {
+      btnJump.onclick = () => {
+        inpJump.focus();
+        inpJump.select();
+      };
+    }
+    const inpScrub = document.getElementById("inputPdfPageScrub");
+    if (inpScrub) {
+      inpScrub.onchange = () => {
+        const v = adapter.getViewer();
+        if (!v || v.mode !== "native") return;
+        const target = Math.max(1, Math.min(Math.max(1, v.pageCount), Number(inpScrub.value || 1))) - 1;
+        renderNativePdfPageShared(adapter, target, v.zoom);
+      };
+    }
+    const btnZOut = document.getElementById("btnPdfZoomOut");
+    if (btnZOut) {
+      btnZOut.onclick = () => {
+        const v = adapter.getViewer();
+        if (!v || v.zoom <= 1) return;
+        const nextZoom = Math.max(1, Math.round((v.zoom - 0.25) * 100) / 100);
+        v.fitWidth = nextZoom <= 1;
+        if (v.mode === "native") renderNativePdfPageShared(adapter, v.currentPage, nextZoom);
+        else {
+          v.zoom = nextZoom;
+          renderPreservingPdfScroll(adapter);
+        }
+      };
+    }
+    const btnZIn = document.getElementById("btnPdfZoomIn");
+    if (btnZIn) {
+      btnZIn.onclick = () => {
+        const v = adapter.getViewer();
+        if (!v || v.zoom >= 3) return;
+        const nextZoom = Math.min(3, Math.round((v.zoom + 0.25) * 100) / 100);
+        v.fitWidth = false;
+        if (v.mode === "native") renderNativePdfPageShared(adapter, v.currentPage, nextZoom);
+        else {
+          v.zoom = nextZoom;
+          renderPreservingPdfScroll(adapter);
+        }
+      };
+    }
+    const btnZReset = document.getElementById("btnPdfZoomReset");
+    if (btnZReset) {
+      btnZReset.onclick = () => {
+        const v = adapter.getViewer();
+        if (!v) return;
+        v.fitWidth = true;
+        if (v.mode === "native") renderNativePdfPageShared(adapter, v.currentPage, 1);
+        else {
+          v.zoom = 1;
+          renderPreservingPdfScroll(adapter);
+        }
+      };
+    }
+    const stageEl = document.getElementById("inAppPdfStage");
+    if (stageEl) {
+      let pinchStartDist = 0;
+      let pinchStartZoom = 1;
+      let touchStartTime = 0;
+      let touchMoved = false;
+      let lastTouchEndAt = 0;
+      const twoFingerDist = (touches) => Math.hypot(touches[0].clientX - touches[1].clientX, touches[0].clientY - touches[1].clientY);
+      stageEl.addEventListener(
+        "touchstart",
+        (ev) => {
+          touchMoved = false;
+          touchStartTime = Date.now();
+          const v = adapter.getViewer();
+          if (v && ev.touches.length === 2) {
+            pinchStartDist = twoFingerDist(ev.touches);
+            pinchStartZoom = v.zoom;
+          }
+        },
+        { passive: true }
+      );
+      stageEl.addEventListener(
+        "touchmove",
+        (ev) => {
+          touchMoved = true;
+          const v = adapter.getViewer();
+          if (!v || ev.touches.length !== 2 || pinchStartDist <= 0) return;
+          const next = Math.max(1, Math.min(3, pinchStartZoom * (twoFingerDist(ev.touches) / pinchStartDist)));
+          if (Math.abs(next - v.zoom) > 0.01) {
+            v.zoom = Math.round(next * 100) / 100;
+            v.fitWidth = false;
+            const img = stageEl.querySelector(".inapp-pdf-page-img");
+            if (img) img.style.width = `${Math.round(v.zoom * 100)}%`;
+            const zVal = document.getElementById("btnPdfZoomReset");
+            if (zVal) zVal.textContent = `${Math.round(v.zoom * 100)}%`;
+            const zOutBtn = document.getElementById("btnPdfZoomOut");
+            if (zOutBtn) zOutBtn.disabled = v.zoom <= 1;
+            const zInBtn = document.getElementById("btnPdfZoomIn");
+            if (zInBtn) zInBtn.disabled = v.zoom >= 3;
+          }
+        },
+        { passive: true }
+      );
+      stageEl.addEventListener("touchend", (ev) => {
+        lastTouchEndAt = Date.now();
+        const quickTap = Date.now() - touchStartTime < 300;
+        pinchStartDist = 0;
+        const v = adapter.getViewer();
+        if (quickTap && !touchMoved && ev.touches.length === 0 && v && !v.error && !v.loading) {
+          v.chromeVisible = !v.chromeVisible;
+          renderPreservingPdfScroll(adapter);
+        }
+      });
+      stageEl.addEventListener("click", () => {
+        if (Date.now() - lastTouchEndAt < 500) return;
+        const v = adapter.getViewer();
+        if (!v || v.error || v.loading) return;
+        v.chromeVisible = !v.chromeVisible;
+        renderPreservingPdfScroll(adapter);
+      });
+    }
+  }
+  const REVISION_MODE_DEFS = [
+    { id: "chapter_quiz", icon: "✓", en: "10-Q Chapter Quiz", hi: "10-Q अध्याय क्विज़" },
+    { id: "due_today", icon: "⏰", en: "Due Today", hi: "आज देय" },
+    { id: "flashcards", icon: "🃏", en: "Flashcards", hi: "फ्लैशकार्ड" },
+    { id: "diagram_quiz", icon: "🔬", en: "Diagram Quiz", hi: "आरेख क्विज़" },
+    { id: "last_hour", icon: "⚡", en: "Last-Hour Sheet", hi: "1-पेज शीट" },
+    { id: "weak_topics", icon: "🎯", en: "Weak Topics", hi: "कमज़ोर टॉपिक" },
+    { id: "rapid_sheet", icon: "📄", en: "5-Min Sheet", hi: "5-मिनट शीट" },
+    { id: "sprint", icon: "🔥", en: "10-Q Sprint", hi: "10-Q स्प्रिंट" },
+    { id: "true_false", icon: "✓/✕", en: "True/False", hi: "सत्य/असत्य" },
+    { id: "fill_blank", icon: "✎", en: "Fill Blanks", hi: "रिक्त स्थान" },
+    { id: "autoplay", icon: "▶", en: "Auto / Audio", hi: "ऑटो / ऑडियो", isAutoPlayLabel: true },
+    { id: "match", icon: "🔗", en: "Match Pairs", hi: "मिलान करें" },
+    { id: "mistakes", icon: "📕", en: "Mistakes", hi: "मिस्टेक" }
+  ];
+  function renderQrSubjectScopeRowHtml(opts) {
+    const mb = typeof opts.marginBottomPx === "number" ? opts.marginBottomPx : 8;
+    return `
+    <div class="qr-controls-row" style="margin-bottom:${mb}px;">
+      <button type="button" class="picker-trigger" data-open-sheet="qrSubject">
+        <span class="picker-trigger-text">${esc(opts.subjectLabel)}</span>
+        <span class="picker-trigger-caret">▾</span>
+      </button>
+      <button type="button" class="picker-trigger ${opts.isUrdu ? "rtl-urdu" : ""}" ${opts.scopeTriggerAttr} ${opts.isUrdu ? 'dir="rtl" lang="ur"' : ""}>
+        <span class="picker-trigger-text">${esc(opts.scopeLabel)}</span>
+        <span class="picker-trigger-caret">▾</span>
+      </button>
+    </div>
+  `;
+  }
+  function renderRevisionModeStripHtml(opts) {
+    const { qrMode, dueTodayCount, weakTopicCount = 0, mistakeCount, tabAttr, t } = opts;
+    return `
+    <div class="rev-mode-strip" role="tablist">
+      ${REVISION_MODE_DEFS.map((m) => {
+      const active = qrMode === m.id ? "active" : "";
+      const duePulse = m.id === "due_today" && dueTodayCount > 0 ? "due-pulse" : "";
+      let suffix = "";
+      if (m.id === "due_today" && dueTodayCount > 0) suffix = ` (${dueTodayCount})`;
+      else if (m.id === "weak_topics" && weakTopicCount > 0) suffix = ` (${weakTopicCount})`;
+      else if (m.id === "mistakes") suffix = ` (${mistakeCount})`;
+      return `<button type="button" class="rev-mode-btn ${active} ${duePulse}" ${tabAttr}="${m.id}"><span>${m.icon}</span><span>${t(m.en, m.hi)}${suffix}</span></button>`;
+    }).join("")}
+    </div>
+  `;
+  }
+  function renderFlashcardFilterBarHtml(opts) {
+    const { subjectId, bioDefsOnly, searchQuery, activeFilter, t } = opts;
+    const bioDeckBar = subjectId === "biology" ? `
+        <div class="bio-fc-deck-bar" role="tablist" aria-label="${t("Biology Flashcard Deck", "जीव विज्ञान फ्लैशकार्ड डेक")}">
+          <button type="button" class="bio-fc-seg ${!bioDefsOnly ? "active" : ""}" data-rev-action="fc-deck" data-qr-deck-mode="all">🃏 ${t("All Cards", "सभी कार्ड")}</button>
+          <button type="button" class="bio-fc-seg ${bioDefsOnly ? "active" : ""}" data-rev-action="fc-deck" data-qr-deck-mode="bio_defs">🧬 ${t("Bio NCERT Terms", "NCERT परिभाषाएँ")}</button>
+        </div>
+      ` : "";
+    const filters = [
+      { id: "all", en: "All", hi: "सभी" },
+      { id: "unseen", en: "New", hi: "नए" },
+      { id: "revise", en: "Revise", hi: "दोहराएं" },
+      { id: "known", en: "Known", hi: "याद" }
+    ];
+    return `
+    ${bioDeckBar}
+    <div class="bio-fc-filter-row">
+      <input type="search" class="bio-fc-search" id="inputQrFcSearch" value="${esc(searchQuery)}" placeholder="${t("Search term or definition…", "परिभाषा या शब्द खोजें…")}" />
+      ${filters.map(
+      (f) => `<button type="button" class="btn btn-sm ${activeFilter === f.id ? "btn-primary" : ""}" data-rev-action="fc-filter" data-qr-fc-filter="${f.id}">${t(f.en, f.hi)}</button>`
+    ).join("")}
+      <button type="button" class="btn btn-sm" id="btnQrFcShuffle" data-rev-action="fc-shuffle" title="${t("Shuffle Unseen Cards", "कार्ड शफल करें")}">🔀</button>
+    </div>
+  `;
+  }
+  function renderFlashcardAntiRepeatBarHtml(opts) {
+    const { unseenCount, totalCount, masteredPct, t } = opts;
+    return `
+    <div class="anti-rep-bar">
+      <span>🛡️ ${t("Smart Anti-Repeat:", "स्मार्ट एंटी-रिपीट:")} <strong>${unseenCount}/${totalCount}</strong> ${t("fresh cards ahead", "नए कार्ड बाकी")}</span>
+      ${unseenCount < totalCount ? `<button type="button" class="btn btn-sm" id="btnQrResetSeen" data-rev-action="fc-reset-seen" style="padding:2px 8px;min-height:24px;font-size:10.5px;">↺ ${t("Reset Cycle", "रीसेट")}</button>` : ""}
+    </div>
+    <div class="bio-fc-progress-track" title="${masteredPct}% ${t("Mastered", "याद")}"><div class="bio-fc-progress-fill" style="width:${masteredPct}%;"></div></div>
+  `;
+  }
+  function renderCardPrevNextBarHtml(opts) {
+    const { prevAttr, nextAttr, flipAttr, flipLabel, resetAttr, resetId, t } = opts;
+    return `
+    <div class="fc-actions" style="margin-top:8px;">
+      ${flipAttr ? `<button type="button" class="btn btn-sm" ${flipAttr}>↻ ${flipLabel || t("Flip Card", "पलटें")}</button>` : ""}
+      <button type="button" class="btn btn-sm" ${prevAttr} title="${t("Previous (←)", "पिछला")}">◀ ${t("Prev", "पिछला")}</button>
+      ${resetAttr ? `<button type="button" class="btn btn-sm" ${resetId ? `id="${esc(resetId)}"` : ""} ${resetAttr}>↻ ${t("Reset", "रीसेट")}</button>` : ""}
+      <button type="button" class="btn btn-sm" ${nextAttr} title="${t("Next (→)", "अगला")}">${t("Next", "अगला")} ▶</button>
+    </div>
+  `;
+  }
+  function renderAutoPlayControlsHtml(opts) {
+    const { running, audioOn, showAudioBtn, audioActionAttr, audioBtnId, speedMs, t } = opts;
+    return `
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:10px;">
+      <div style="display:flex;gap:6px;flex-wrap:wrap;">
+        <button type="button" class="btn btn-sm" data-rev-action="autoplay-nav" data-autoplay-nav="-1" aria-label="${t("Previous", "पिछला")}">◀</button>
+        <button type="button" class="btn btn-primary btn-sm" id="btnAutoPlayToggle" data-rev-action="autoplay-toggle">${running ? `⏸ ${t("Pause", "रोकें")}` : `▶ ${t("Auto-Play", "ऑटो-प्ले")}`}</button>
+        <button type="button" class="btn btn-sm" data-rev-action="autoplay-nav" data-autoplay-nav="1" aria-label="${t("Next", "अगला")}">▶</button>
+        ${showAudioBtn ? `<button type="button" class="btn btn-sm ${audioOn ? "btn-ok btn-primary" : ""}" id="${esc(audioBtnId)}" data-rev-action="${esc(audioActionAttr)}" title="${t("Read Aloud Audio", "बोलकर सुनाएं")}">${audioOn ? `🔊 ${t("Audio On", "ऑडियो चालू")}` : `🔇 ${t("Read Aloud", "सुनें")}`}</button>` : ""}
+      </div>
+      <div class="seg-group" style="max-width:170px;">
+        <button type="button" class="seg-btn ${speedMs === 2500 ? "active" : ""}" data-rev-action="autoplay-speed" data-autoplay-speed="2500">2.5s</button>
+        <button type="button" class="seg-btn ${speedMs === 4e3 ? "active" : ""}" data-rev-action="autoplay-speed" data-autoplay-speed="4000">4s</button>
+        <button type="button" class="seg-btn ${speedMs === 6e3 ? "active" : ""}" data-rev-action="autoplay-speed" data-autoplay-speed="6000">6s</button>
+      </div>
+    </div>
+  `;
+  }
+  function attachSwipeableFlashcardShared(shellEl, onTapFlip, onSwipeLeft, onSwipeRight, dismissDelayMs = 185) {
+    if (!shellEl) return;
+    const stampRight = shellEl.querySelector(".stamp-right");
+    const stampLeft = shellEl.querySelector(".stamp-left");
+    let pointerId = null;
+    let startX = 0;
+    let startY = 0;
+    let startTime = 0;
+    let dx = 0;
+    let dy = 0;
+    let draggingHorizontal = false;
+    let lockedVertical = false;
+    let dismissed = false;
+    const resetTransform = () => {
+      shellEl.classList.remove("is-dragging");
+      shellEl.style.transform = "";
+      if (stampRight) stampRight.style.opacity = "0";
+      if (stampLeft) stampLeft.style.opacity = "0";
+    };
+    shellEl.addEventListener("pointerdown", (ev) => {
+      if (dismissed || ev.button > 0) return;
+      pointerId = ev.pointerId;
+      startX = ev.clientX;
+      startY = ev.clientY;
+      startTime = Date.now();
+      dx = 0;
+      dy = 0;
+      draggingHorizontal = false;
+      lockedVertical = false;
+      try {
+        shellEl.setPointerCapture(ev.pointerId);
+      } catch {
+      }
+    });
+    shellEl.addEventListener("pointermove", (ev) => {
+      if (pointerId !== ev.pointerId || dismissed) return;
+      dx = ev.clientX - startX;
+      dy = ev.clientY - startY;
+      if (!draggingHorizontal && !lockedVertical) {
+        if (Math.abs(dx) > 10 && Math.abs(dx) > Math.abs(dy) * 1.1) {
+          draggingHorizontal = true;
+          shellEl.classList.add("is-dragging");
+        } else if (Math.abs(dy) > 14 && Math.abs(dy) > Math.abs(dx)) {
+          lockedVertical = true;
+          return;
+        }
+      }
+      if (!draggingHorizontal) return;
+      const rot = Math.max(-14, Math.min(14, dx * 0.065));
+      shellEl.style.transform = `translate3d(${dx}px, ${dy * 0.14}px, 0) rotate(${rot}deg)`;
+      const strength = Math.min(1, Math.abs(dx) / 92);
+      if (dx > 12) {
+        if (stampRight) stampRight.style.opacity = String(strength);
+        if (stampLeft) stampLeft.style.opacity = "0";
+      } else if (dx < -12) {
+        if (stampLeft) stampLeft.style.opacity = String(strength);
+        if (stampRight) stampRight.style.opacity = "0";
+      } else {
+        if (stampRight) stampRight.style.opacity = "0";
+        if (stampLeft) stampLeft.style.opacity = "0";
+      }
+    });
+    const finishGesture = (ev, cancelled) => {
+      if (pointerId !== ev.pointerId || dismissed) return;
+      pointerId = null;
+      const elapsed = Math.max(1, Date.now() - startTime);
+      const velocity = Math.abs(dx) / elapsed;
+      if (!cancelled && draggingHorizontal && (Math.abs(dx) >= 76 || Math.abs(dx) >= 42 && velocity >= 0.42)) {
+        dismissed = true;
+        shellEl.dataset.justHandledAt = String(Date.now());
+        shellEl.classList.remove("is-dragging");
+        const goRight = dx > 0;
+        shellEl.classList.add(goRight ? "fly-right" : "fly-left");
+        window.setTimeout(() => {
+          if (goRight) onSwipeRight();
+          else onSwipeLeft();
+        }, dismissDelayMs);
+        return;
+      }
+      const wasTap = !cancelled && !draggingHorizontal && !lockedVertical && Math.abs(dx) < 12 && Math.abs(dy) < 12;
+      resetTransform();
+      if (wasTap) {
+        shellEl.dataset.justHandledAt = String(Date.now());
+        onTapFlip();
+      }
+    };
+    shellEl.addEventListener("pointerup", (ev) => finishGesture(ev, false));
+    shellEl.addEventListener("pointercancel", (ev) => finishGesture(ev, true));
+  }
+  function bindImeSafeSearchInput(inputEl, onQueryChange) {
+    if (!inputEl) return;
+    let composing = false;
+    inputEl.addEventListener("compositionstart", () => {
+      composing = true;
+    });
+    inputEl.addEventListener("compositionend", () => {
+      composing = false;
+      onQueryChange(inputEl.value);
+    });
+    inputEl.addEventListener("input", (ev) => {
+      const ie = ev;
+      if (composing || ie.isComposing) return;
+      onQueryChange(inputEl.value);
+    });
+  }
+  const HORIZONTAL_RAIL_SELECTORS = [
+    ".rev-mode-strip",
+    ".diagram-picker-strip",
+    ".topic-pills-rail",
+    ".bs-sub-strip"
+  ];
+  function captureHorizontalScrolls(root = document) {
+    const out = [];
+    for (const selector of HORIZONTAL_RAIL_SELECTORS) {
+      const el = root.querySelector(selector);
+      if (el && el.scrollLeft > 0) {
+        out.push({ selector, scrollLeft: el.scrollLeft });
+      }
+    }
+    return out;
+  }
+  function restoreHorizontalScrolls(saved, root = document) {
+    for (const item of saved) {
+      const el = root.querySelector(item.selector);
+      if (el) el.scrollLeft = item.scrollLeft;
+    }
+  }
+  function renderExamKpiGridHtml(cards, variant = "history") {
+    const gridCls = variant === "history" ? "th-kpi-grid" : variant === "cbt-portal" ? "cbt-kpi-grid" : "kpi-grid cbt-analytics-kpis";
+    const cardCls = variant === "history" ? "th-kpi-card" : variant === "cbt-portal" ? "cbt-kpi-box" : "kpi-card";
+    const lblCls = variant === "history" ? "th-kpi-label" : variant === "cbt-portal" ? "cbt-kpi-lbl" : "kpi-label";
+    const valCls = variant === "history" ? "th-kpi-val" : variant === "cbt-portal" ? "cbt-kpi-val" : "kpi-val";
+    return `<div class="${gridCls}">${cards.map(
+      (c) => `<div class="${cardCls}"><div class="${lblCls}">${esc(c.label)}</div><div class="${valCls}"${c.valueStyle ? ` style="${esc(c.valueStyle)}"` : ""}>${esc(c.value)}</div></div>`
+    ).join("")}</div>`;
+  }
+  function renderQuestionStatusBadgeHtml(status, opts) {
+    const statusCls = status === "correct" ? "st-ok" : status === "wrong" ? "st-bad" : "st-skip";
+    const extraHtml = opts.isExtraIgnored ? ` <span class="omr-tag-extra">⚠ ${esc(opts.ignoredLabel || "Extra · Ignored")}</span>` : "";
+    return `<span class="cbt-review-status ${statusCls}">${esc(opts.label)}</span>${extraHtml}`;
+  }
+  function renderCbtPaletteLegendHtml(counts, labels, variant = "main") {
+    const wrapCls = variant === "portal" ? "cbt-palette-legend" : "cbt-legend-grid";
+    const wideCls = variant === "main" ? " cbt-legend-wide" : "";
+    return `
+    <div class="${wrapCls}" aria-label="Status Legend">
+      <div class="cbt-legend-item"><span class="cbt-legend-dot st-answered">✓</span><span>${esc(labels.answered)} (${counts.answered})</span></div>
+      <div class="cbt-legend-item"><span class="cbt-legend-dot st-not-answered">!</span><span>${esc(labels.notAnswered)} (${counts.notAnswered})</span></div>
+      <div class="cbt-legend-item"><span class="cbt-legend-dot st-not-visited">·</span><span>${esc(labels.notVisited)} (${counts.notVisited})</span></div>
+      <div class="cbt-legend-item"><span class="cbt-legend-dot st-marked">★</span><span>${esc(labels.marked)} (${counts.marked})</span></div>
+      <div class="cbt-legend-item${wideCls}"><span class="cbt-legend-dot st-answered-marked">${variant === "main" ? '★<i class="cbt-mini-check">✓</i>' : "✓"}</span><span>${esc(labels.answeredMarked)} (${counts.answeredMarked})</span></div>
+    </div>
+  `;
+  }
+  function renderCbtSubmitSummaryTableHtml(rows, headers) {
+    return `
+    <table class="cbt-summary-table">
+      <thead>
+        <tr>
+          <th>${esc(headers.section)}</th>
+          <th>${esc(headers.answered)}</th>
+          <th>${esc(headers.unanswered)}</th>
+          <th>${esc(headers.marked)}</th>
+          <th>${esc(headers.notVisited)}</th>
+        </tr>
+      </thead>
+      <tbody>
+        ${rows.map(
+      (r) => `
+          <tr>
+            <td><strong>${esc(r.label)}</strong><div class="cbt-sum-cap">${esc(r.capText)}</div></td>
+            <td class="cbt-sum-green">${r.answered}</td>
+            <td class="cbt-sum-red">${r.unanswered}</td>
+            <td class="cbt-sum-purple">${r.marked}</td>
+            <td class="cbt-sum-grey">${r.notVisited}</td>
+          </tr>`
+    ).join("")}
+      </tbody>
+    </table>
+  `;
+  }
+  function renderHistoryAttemptCardHtml(p) {
+    const idEsc = esc(p.id);
+    const pfx = p.attrPrefix;
+    return `
+    <article class="th-attempt-card">
+      <div class="th-attempt-top">
+        <div class="th-attempt-info">
+          <div class="th-attempt-title">${esc(p.title)}</div>
+          <div class="th-attempt-meta">
+            <span>${esc(p.subjectHindi)}</span>
+            ${p.modeLabel ? `<span aria-hidden="true">·</span><span>${esc(p.modeLabel)}</span>` : ""}
+            <span aria-hidden="true">·</span>
+            <span>${esc(p.timestampText)}</span>
+            <span aria-hidden="true">·</span>
+            <span>⏱ ${esc(p.durationText)}</span>
+          </div>
+        </div>
+        <div class="th-score-chip ${esc(p.tierClass)}">
+          <span class="th-score-val">${p.percentage}%</span>
+          <span class="th-score-lbl">${esc(p.scoreText)} · ${esc(p.tierLabel)}</span>
+        </div>
+      </div>
+
+      <div class="th-attempt-stats">
+        <span class="th-stat-ok">✓ ${p.correctCount} ${esc(p.correctLabel)}</span>
+        <span class="th-stat-sep" aria-hidden="true">·</span>
+        <span class="th-stat-bad">✗ ${p.wrongCount} ${esc(p.wrongLabel)}</span>
+        <span class="th-stat-sep" aria-hidden="true">·</span>
+        <span class="th-stat-skip">○ ${p.leftCount} ${esc(p.leftLabel)}${esc(p.poolNote || "")}</span>
+        <span class="th-stat-sep" aria-hidden="true">·</span>
+        <span class="th-integrity-inline ${esc(p.integrityClass)}">${esc(p.integrityText)}</span>
+      </div>
+
+      <div class="th-attempt-actions">
+        <button type="button" class="btn btn-sm th-act-btn" data-${pfx}-review="${idEsc}">🔍 ${esc(p.reviewLabel)}</button>
+        <button type="button" class="btn btn-sm th-act-btn" data-${pfx}-retry="${idEsc}">🔁 ${esc(p.retryLabel)}</button>
+        <button type="button" class="btn btn-sm th-act-btn" data-${pfx}-pdf="${idEsc}">📥 ${esc(p.exportPdfLabel)}</button>
+      </div>
+    </article>
+  `;
+  }
   function bootPortalRuntime(shared) {
     const {
       THEME_PRESETS: _SHARED_THEME_PRESETS,
@@ -2002,9 +3163,32 @@
       getLocalDateKey: _sharedGetLocalDateKey,
       CURATED_NCERT_DIAGRAMS: _SHARED_CURATED_NCERT_DIAGRAMS,
       getDiagramPartNote: _sharedGetDiagramPartNote,
+      buildInteractiveDiagramSvg: _sharedBuildInteractiveDiagramSvg,
+      buildLastHourSubjectDigest: _sharedBuildLastHourSubjectDigest,
+      buildLastHourA4PrintHtml: _sharedBuildLastHourA4PrintHtml,
       FORMULA_SUBJECT_TABS: _SHARED_FORMULA_SUBJECT_TABS,
       CURATED_FORMULA_BANK: _SHARED_CURATED_FORMULA_BANK,
-      splitFormulaExpression: _sharedSplitFormulaExpression
+      splitFormulaExpression: _sharedSplitFormulaExpression,
+      openInAppPdfViewerShared: _sharedOpenInAppPdfViewerShared,
+      closeInAppPdfViewerShared: _sharedCloseInAppPdfViewerShared,
+      renderNativePdfPageShared: _sharedRenderNativePdfPageShared,
+      renderInAppPdfModalHtmlShared: _sharedRenderInAppPdfModalHtmlShared,
+      bindInAppPdfModalEventsShared: _sharedBindInAppPdfModalEventsShared,
+      renderQrSubjectScopeRowHtml: _sharedRenderQrSubjectScopeRowHtml,
+      renderRevisionModeStripHtml: _sharedRenderRevisionModeStripHtml,
+      renderFlashcardFilterBarHtml: _sharedRenderFlashcardFilterBarHtml,
+      renderFlashcardAntiRepeatBarHtml: _sharedRenderFlashcardAntiRepeatBarHtml,
+      renderCardPrevNextBarHtml: _sharedRenderCardPrevNextBarHtml,
+      renderAutoPlayControlsHtml: _sharedRenderAutoPlayControlsHtml,
+      attachSwipeableFlashcardShared: _sharedAttachSwipeableFlashcardShared,
+      bindImeSafeSearchInput: _sharedBindImeSafeSearchInput,
+      captureHorizontalScrolls: _sharedCaptureHorizontalScrolls,
+      restoreHorizontalScrolls: _sharedRestoreHorizontalScrolls,
+      renderExamKpiGridHtml: _sharedRenderExamKpiGridHtml,
+      renderQuestionStatusBadgeHtml: _sharedRenderQuestionStatusBadgeHtml,
+      renderCbtPaletteLegendHtml: _sharedRenderCbtPaletteLegendHtml,
+      renderCbtSubmitSummaryTableHtml: _sharedRenderCbtSubmitSummaryTableHtml,
+      renderHistoryAttemptCardHtml: _sharedRenderHistoryAttemptCardHtml
     } = shared;
     const params = new URLSearchParams(window.location.search);
     const MODE = params.get("mode") || "dashboard";
@@ -2187,261 +3371,10 @@
       return out;
     }
     function buildInteractiveDiagramPortal(svgRaw, opts) {
-      const labels = [];
-      const o = opts || { mode: "explore" };
-      try {
-        const safeXml = String(svgRaw || "").replace(/&(?!amp;|lt;|gt;|quot;|apos;|#\d+;|#x[0-9a-fA-F]+;)/g, "&amp;");
-        const doc = new DOMParser().parseFromString(safeXml, "image/svg+xml");
-        const svgEl = doc.querySelector("svg");
-        if (!svgEl || doc.querySelector("parsererror")) return { maskedSvg: svgRaw, labels };
-        svgEl.setAttribute("style", "position:relative;z-index:5;width:100%;height:auto;max-height:350px;display:block;pointer-events:auto;user-select:none;touch-action:manipulation;");
-        const nodes = Array.from(svgEl.querySelectorAll("text"));
-        let pin = 0;
-        nodes.forEach((node, idx) => {
-          const txt = (node.textContent || "").replace(/\s+/g, " ").trim();
-          if (!txt || txt.length < 2) return;
-          const y = parseFloat(node.getAttribute("y") || "100");
-          const x = parseFloat(node.getAttribute("x") || "100");
-          if (idx === 0 && y <= 32) return;
-          if (/^[→←↑↓↔+\-=()[\].,:;/\\•·0-9]+$/.test(txt) && txt.length <= 2) return;
-          pin++;
-          const curPin = pin;
-          labels.push({ num: curPin, text: txt });
-          const ns = "http://www.w3.org/2000/svg";
-          const anchor = node.getAttribute("text-anchor") || "start";
-          const px = Number.isFinite(x) ? anchor === "start" ? x + 12 : anchor === "end" ? x - 12 : x : 100;
-          const py = Number.isFinite(y) ? y - 4 : 100;
-          const exploreBx = anchor === "end" ? x + 14 : Math.max(16, x - 14);
-          const matchedBx = Math.max(15, x - 13);
-          const isAct = o.activePin === curPin;
-          const isM = !!(o.matchedPins && o.matchedPins[curPin]);
-          const isW = o.wrongPin === curPin;
-          const qRes = o.quizResults && o.quizResults[curPin];
-          const isTarget = o.mode === "quiz" && o.quizTargetPin === curPin;
-          const g = doc.createElementNS(ns, "g");
-          g.setAttribute("class", `diag-pin-group${isAct ? " is-selected is-active" : ""}${isM || qRes === "correct" ? " is-matched is-correct" : ""}${isW || qRes === "wrong" ? " is-wrong is-wrong-shake" : ""}${isTarget ? " is-target" : ""}`);
-          g.setAttribute("data-diagram-pin", String(curPin));
-          if (o.diagId) g.setAttribute("data-diag-id", o.diagId);
-          g.setAttribute("style", "cursor:pointer;pointer-events:all;");
-          const hitX = o.mode === "explore" ? exploreBx : o.mode === "match" && isM ? matchedBx : o.mode === "quiz" && (qRes === "correct" || qRes === "wrong") ? matchedBx : px;
-          const hit = doc.createElementNS(ns, "circle");
-          hit.setAttribute("class", "diag-hit-area");
-          hit.setAttribute("cx", String(hitX));
-          hit.setAttribute("cy", String(py));
-          hit.setAttribute("r", "25");
-          hit.setAttribute("fill", "transparent");
-          hit.setAttribute("stroke", "none");
-          hit.setAttribute("pointer-events", "all");
-          hit.setAttribute("data-diagram-pin", String(curPin));
-          if (o.diagId) hit.setAttribute("data-diag-id", o.diagId);
-          g.appendChild(hit);
-          if (o.mode === "explore") {
-            const bx = exploreBx;
-            if (isAct) {
-              const halo = doc.createElementNS(ns, "circle");
-              halo.setAttribute("cx", String(bx));
-              halo.setAttribute("cy", String(py));
-              halo.setAttribute("r", "16");
-              halo.setAttribute("fill", "rgba(59,130,246,0.22)");
-              halo.setAttribute("stroke", "#3b82f6");
-              halo.setAttribute("stroke-width", "2");
-              halo.setAttribute("class", "diag-pulse-ring");
-              halo.setAttribute("pointer-events", "none");
-              g.appendChild(halo);
-            }
-            const c = doc.createElementNS(ns, "circle");
-            c.setAttribute("class", "diag-pin-circle");
-            c.setAttribute("cx", String(bx));
-            c.setAttribute("cy", String(py));
-            c.setAttribute("r", "11");
-            c.setAttribute("fill", isAct ? "#3b82f6" : "#0f4c5c");
-            c.setAttribute("stroke", "#fff");
-            c.setAttribute("stroke-width", "1.8");
-            c.setAttribute("data-diagram-pin", String(curPin));
-            if (o.diagId) c.setAttribute("data-diag-id", o.diagId);
-            g.appendChild(c);
-            const nt = doc.createElementNS(ns, "text");
-            nt.setAttribute("x", String(bx));
-            nt.setAttribute("y", String(py + 3.5));
-            nt.setAttribute("text-anchor", "middle");
-            nt.setAttribute("font-size", "9.5");
-            nt.setAttribute("font-weight", "800");
-            nt.setAttribute("fill", "#fff");
-            nt.setAttribute("pointer-events", "none");
-            nt.textContent = String(curPin);
-            g.appendChild(nt);
-            const cl = node.cloneNode(true);
-            cl.setAttribute("fill", isAct ? "#1d4ed8" : node.getAttribute("fill") || "#0f172a");
-            cl.setAttribute("font-weight", isAct ? "800" : "600");
-            cl.setAttribute("data-diagram-pin", String(curPin));
-            if (o.diagId) cl.setAttribute("data-diag-id", o.diagId);
-            cl.setAttribute("style", "cursor:pointer;pointer-events:all;");
-            g.appendChild(cl);
-          } else if (o.mode === "match") {
-            if (isM) {
-              const bx = matchedBx;
-              const halo = doc.createElementNS(ns, "circle");
-              halo.setAttribute("cx", String(bx));
-              halo.setAttribute("cy", String(py));
-              halo.setAttribute("r", "14");
-              halo.setAttribute("fill", "rgba(16,185,129,0.22)");
-              halo.setAttribute("stroke", "#059669");
-              halo.setAttribute("stroke-width", "1.5");
-              halo.setAttribute("pointer-events", "none");
-              g.appendChild(halo);
-              const c = doc.createElementNS(ns, "circle");
-              c.setAttribute("class", "diag-pin-circle");
-              c.setAttribute("cx", String(bx));
-              c.setAttribute("cy", String(py));
-              c.setAttribute("r", "10.5");
-              c.setAttribute("fill", "#10b981");
-              c.setAttribute("stroke", "#fff");
-              c.setAttribute("stroke-width", "2");
-              g.appendChild(c);
-              const chk = doc.createElementNS(ns, "text");
-              chk.setAttribute("x", String(bx));
-              chk.setAttribute("y", String(py + 3.5));
-              chk.setAttribute("text-anchor", "middle");
-              chk.setAttribute("font-size", "10.5");
-              chk.setAttribute("font-weight", "900");
-              chk.setAttribute("fill", "#fff");
-              chk.setAttribute("pointer-events", "none");
-              chk.textContent = "✓";
-              g.appendChild(chk);
-              const cl = node.cloneNode(true);
-              cl.setAttribute("fill", "#047857");
-              cl.setAttribute("font-weight", "800");
-              g.appendChild(cl);
-            } else {
-              if (isAct || isW) {
-                const r = doc.createElementNS(ns, "circle");
-                r.setAttribute("cx", String(px));
-                r.setAttribute("cy", String(py));
-                r.setAttribute("r", "19");
-                r.setAttribute("fill", isW ? "rgba(239,68,68,0.26)" : "rgba(59,130,246,0.24)");
-                r.setAttribute("stroke", isW ? "#ef4444" : "#3b82f6");
-                r.setAttribute("stroke-width", "2.4");
-                r.setAttribute("class", "diag-pulse-ring");
-                r.setAttribute("pointer-events", "none");
-                g.appendChild(r);
-              }
-              const c = doc.createElementNS(ns, "circle");
-              c.setAttribute("class", "diag-pin-circle");
-              c.setAttribute("cx", String(px));
-              c.setAttribute("cy", String(py));
-              c.setAttribute("r", "14");
-              c.setAttribute("fill", isW ? "#ef4444" : isAct ? "#3b82f6" : "#0f4c5c");
-              c.setAttribute("stroke", "#fff");
-              c.setAttribute("stroke-width", "2.2");
-              c.setAttribute("data-diagram-pin", String(curPin));
-              if (o.diagId) c.setAttribute("data-diag-id", o.diagId);
-              g.appendChild(c);
-              const nt = doc.createElementNS(ns, "text");
-              nt.setAttribute("x", String(px));
-              nt.setAttribute("y", String(py + 4));
-              nt.setAttribute("text-anchor", "middle");
-              nt.setAttribute("font-size", "11");
-              nt.setAttribute("font-weight", "800");
-              nt.setAttribute("fill", "#fff");
-              nt.setAttribute("pointer-events", "none");
-              nt.textContent = isW ? "✕" : String(curPin);
-              g.appendChild(nt);
-            }
-          } else {
-            if (qRes === "correct" || qRes === "wrong") {
-              const ok = qRes === "correct";
-              const bx = matchedBx;
-              const c = doc.createElementNS(ns, "circle");
-              c.setAttribute("class", "diag-pin-circle");
-              c.setAttribute("cx", String(bx));
-              c.setAttribute("cy", String(py));
-              c.setAttribute("r", "10");
-              c.setAttribute("fill", ok ? "#10b981" : "#ef4444");
-              c.setAttribute("stroke", "#fff");
-              c.setAttribute("stroke-width", "1.8");
-              g.appendChild(c);
-              const mk = doc.createElementNS(ns, "text");
-              mk.setAttribute("x", String(bx));
-              mk.setAttribute("y", String(py + 3.5));
-              mk.setAttribute("text-anchor", "middle");
-              mk.setAttribute("font-size", "10");
-              mk.setAttribute("font-weight", "900");
-              mk.setAttribute("fill", "#fff");
-              mk.setAttribute("pointer-events", "none");
-              mk.textContent = ok ? "✓" : "✕";
-              g.appendChild(mk);
-              const cl = node.cloneNode(true);
-              cl.setAttribute("fill", ok ? "#047857" : "#dc2626");
-              cl.setAttribute("font-weight", "800");
-              g.appendChild(cl);
-            } else {
-              if (isTarget) {
-                const p = doc.createElementNS(ns, "circle");
-                p.setAttribute("cx", String(px));
-                p.setAttribute("cy", String(py));
-                p.setAttribute("r", "20");
-                p.setAttribute("fill", "rgba(245,158,11,0.28)");
-                p.setAttribute("stroke", "#f59e0b");
-                p.setAttribute("stroke-width", "2.5");
-                p.setAttribute("class", "diag-pulse-ring");
-                p.setAttribute("pointer-events", "none");
-                g.appendChild(p);
-              }
-              const c = doc.createElementNS(ns, "circle");
-              c.setAttribute("class", "diag-pin-circle");
-              c.setAttribute("cx", String(px));
-              c.setAttribute("cy", String(py));
-              c.setAttribute("r", isTarget ? "14.5" : "11.5");
-              c.setAttribute("fill", isTarget ? "#f59e0b" : "#64748b");
-              c.setAttribute("stroke", "#fff");
-              c.setAttribute("stroke-width", "2.2");
-              c.setAttribute("data-diagram-pin", String(curPin));
-              if (o.diagId) c.setAttribute("data-diag-id", o.diagId);
-              g.appendChild(c);
-              const nt = doc.createElementNS(ns, "text");
-              nt.setAttribute("x", String(px));
-              nt.setAttribute("y", String(py + 4));
-              nt.setAttribute("text-anchor", "middle");
-              nt.setAttribute("font-size", isTarget ? "13" : "10");
-              nt.setAttribute("font-weight", "900");
-              nt.setAttribute("fill", "#fff");
-              nt.setAttribute("pointer-events", "none");
-              nt.textContent = isTarget ? "?" : String(curPin);
-              g.appendChild(nt);
-            }
-          }
-          if (node.parentNode) node.parentNode.replaceChild(g, node);
-        });
-        return { maskedSvg: new XMLSerializer().serializeToString(svgEl), labels };
-      } catch (e) {
-        return { maskedSvg: svgRaw, labels };
-      }
+      return _sharedBuildInteractiveDiagramSvg(svgRaw, opts || { mode: "explore" });
     }
     function buildLastHourDigestPortal(chapters, useEn) {
-      const fRe = /=|→|⟶|Δ|λ|μ|Ω|π|∫|∑|°|mol|Hz|m\/s|V|A|N|J|Rule|Law|नियम|सूत्र|अभिक्रिया|Formula|Equation/i;
-      return (chapters || []).map((ch) => {
-        const items = [];
-        const seen = /* @__PURE__ */ new Set();
-        const add = (s) => {
-          const clean = String(s || "").replace(/\s+/g, " ").trim();
-          if (!clean || clean.length < 4) return;
-          const k = clean.toLowerCase().slice(0, 60);
-          if (seen.has(k)) return;
-          seen.add(k);
-          items.push(clean.length > 150 ? clean.slice(0, 147) + "…" : clean);
-        };
-        const facts = useEn && Array.isArray(ch.importantFactsEn) && ch.importantFactsEn.length ? ch.importantFactsEn : ch.importantFacts || [];
-        facts.filter((f) => fRe.test(f)).slice(0, 3).forEach(add);
-        facts.filter((f) => !fRe.test(f)).slice(0, 2).forEach(add);
-        (ch.definitions || []).slice(0, 2).forEach((d) => add((useEn && d.englishTerm ? d.englishTerm : d.term) + ": " + d.definition));
-        if (items.length < 3) {
-          const grps = useEn && Array.isArray(ch.keyPointGroupsEn) && ch.keyPointGroupsEn.length ? ch.keyPointGroupsEn : ch.keyPointGroups || [];
-          grps.slice(0, 2).forEach((g) => {
-            if (g.points && g.points[0]) add(g.heading + ": " + g.points[0]);
-          });
-        }
-        return { chapterId: ch.id, title: chapterDisplayTitle(ch, useEn), items: items.slice(0, 4) };
-      });
+      return _sharedBuildLastHourSubjectDigest(chapters || [], useEn);
     }
     function getTodayLocalIsoPortal() {
       return _sharedGetLocalDateKey();
@@ -2628,6 +3561,7 @@
         renderDashboard();
       }
       syncIndeterminateCheckboxesPortal();
+      if (typeof syncPortalOverlayScrollLockAndFocus === "function") syncPortalOverlayScrollLockAndFocus();
     }
     function rerenderPortalPreservingScroll(selector) {
       const el = selector ? document.querySelector(selector) : null;
@@ -3350,14 +4284,12 @@
         const savedList = loadCustomFlashcardsPortal().filter((c) => c.subjectId === subId);
         out += `
         <div class="portal-modal-backdrop" id="portalSnapBackdrop">
-          <div class="portal-modal-card">
-            <div class="portal-modal-head">
-              <div>
-                <div style="font-weight:800;font-size:14.2px;color:var(--brand-dark);">📷 ${t("Snap-to-Flashcard (Photo OCR)", "स्नैप-टू-फ़्लैशकार्ड (फ़ोटो OCR)")}</div>
-                <div style="font-size:11.2px;color:var(--muted);">${t("Scan Hindi, English or Urdu notes directly into your personal flashcards.", "हिंदी, English या उर्दू नोट्स स्कैन कर सीधे पर्सनल फ़्लैशकार्ड बनाएं।")}</div>
-              </div>
-              <button type="button" class="btn btn-sm" id="btnCloseSnapModal">✕</button>
-            </div>
+          <div class="portal-modal-card" role="dialog" aria-modal="true" aria-label="${t("Snap-to-Flashcard (Photo OCR)", "स्नैप-टू-फ़्लैशकार्ड (फ़ोटो OCR)")}">
+            ${renderPortalModalHeadHtml(
+          `📷 ${t("Snap-to-Flashcard (Photo OCR)", "स्नैप-टू-फ़्लैशकार्ड (फ़ोटो OCR)")}`,
+          "btnCloseSnapModal",
+          t("Scan Hindi, English or Urdu notes directly into your personal flashcards.", "हिंदी, English या उर्दू नोट्स स्कैन कर सीधे पर्सनल फ़्लैशकार्ड बनाएं।")
+        )}
             <input type="file" id="portalSnapWebOcrFile" accept="image/*" capture="environment" style="display:none;" />
             <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
               <select id="portalSnapSubjectSel" style="flex:1;min-width:130px;padding:6px 8px;border-radius:8px;border:1px solid var(--border);background:var(--bg-soft,#f8fafc);color:var(--ink);">
@@ -3419,14 +4351,12 @@
         };
         out += `
         <div class="portal-modal-backdrop" id="portalFormulaBackdrop">
-          <div class="portal-modal-card" style="max-width:780px;">
-            <div class="portal-modal-head">
-              <div>
-                <div style="font-weight:900;font-size:14.4px;color:var(--brand-dark);">📐 ${t("All-Formula Pocket Sheet", "ऑल-फ़ॉर्मूला पॉकेट शीट")}</div>
-                <div style="font-size:11.1px;color:var(--muted);">${t("1-Page Exam-Day Cheat Sheet · Formulas, SI Units, Constants & Board VVI Tips", "1-पेज परीक्षा-दिन चीट शीट · सूत्र, SI मात्रक, नियतांक व बोर्ड VVI टिप्स")}</div>
-              </div>
-              <button type="button" class="btn btn-sm" id="btnCloseFormulaSheet">✕</button>
-            </div>
+          <div class="portal-modal-card" style="max-width:780px;" role="dialog" aria-modal="true" aria-label="${t("All-Formula Pocket Sheet", "ऑल-फ़ॉर्मूला पॉकेट शीट")}">
+            ${renderPortalModalHeadHtml(
+          `📐 ${t("All-Formula Pocket Sheet", "ऑल-फ़ॉर्मूला पॉकेट शीट")}`,
+          "btnCloseFormulaSheet",
+          t("1-Page Exam-Day Cheat Sheet · Formulas, SI Units, Constants & Board VVI Tips", "1-पेज परीक्षा-दिन चीट शीट · सूत्र, SI मात्रक, नियतांक व बोर्ड VVI टिप्स")
+        )}
             <div class="fp-subject-pills">
               ${PORTAL_FP_TABS.map((tab) => `
                 <button type="button" class="fp-subject-pill ${data.subjectId === tab.id ? "active" : ""}" data-portal-fp-sub="${tab.id}">
@@ -3480,15 +4410,10 @@
       return out;
     }
     function bindPortalExtraModalEvents() {
-      const snapBg = document.getElementById("portalSnapBackdrop");
-      if (snapBg) {
-        snapBg.onclick = function(e) {
-          if (e.target === snapBg) {
-            snapModalOpen = false;
-            renderActivePortalMode();
-          }
-        };
-      }
+      bindPortalBackdropClose("portalSnapBackdrop", function() {
+        snapModalOpen = false;
+        renderActivePortalMode();
+      });
       const btnCloseSnap = document.getElementById("btnCloseSnapModal");
       if (btnCloseSnap) btnCloseSnap.onclick = function() {
         snapModalOpen = false;
@@ -4971,6 +5896,7 @@ ${found}` : found;
     let portalLiveSyllabusModalOpen = false;
     let portalStreakModalOpen = false;
     let portalTargetModalOpen = false;
+    let portalTargetWizardOpen = false;
     let portalOnboardingOpen = (function() {
       if (MODE !== "dashboard") return false;
       try {
@@ -5115,11 +6041,53 @@ ${found}` : found;
       }
     })();
     let portalViewAsMenuOpen = false;
+    let portalMinimizeFaiDrawer = null;
+    let portalIsFaiExpanded = null;
+    let lastFocusedBeforePortalOverlay = null;
+    let wasPortalOverlayOpen = false;
+    let portalGlobalOverlayListenersBound = false;
+    function renderPortalModalHeadHtml(titleHtml, closeBtnId, subtitleHtml) {
+      return `
+      <div class="portal-modal-head">
+        <div style="min-width:0;flex:1;">
+          <div style="font-weight:900;font-size:14.2px;color:var(--brand-dark);">${titleHtml}</div>
+          ${subtitleHtml ? `<div style="font-size:11.2px;color:var(--muted);margin-top:2px;">${subtitleHtml}</div>` : ""}
+        </div>
+        <button type="button" class="btn btn-sm" id="${esc2(closeBtnId)}" aria-label="${t("Close", "बंद करें")}">✕</button>
+      </div>
+    `;
+    }
+    function renderPortalBottomSheetShellHtml(title, bodyHtml) {
+      return `
+      <div class="bs-backdrop" id="bsBackdrop">
+        <div class="bs-sheet" role="dialog" aria-modal="true" aria-label="${esc2(title)}">
+          <div class="bs-handle" aria-hidden="true"></div>
+          <div class="bs-header">
+            <div class="bs-title">${esc2(title)}</div>
+            <button type="button" class="btn btn-sm" id="btnCloseBs" aria-label="${t("Close", "बंद करें")}">✕</button>
+          </div>
+          ${bodyHtml}
+        </div>
+      </div>
+    `;
+    }
+    function renderPortalEmptyStateHtml(message, isError) {
+      return `<div class="bs-empty-state"${""}>${esc2(message)}</div>`;
+    }
+    function bindPortalBackdropClose(backdropId, onClose, allowClose) {
+      const el = document.getElementById(backdropId);
+      if (!el) return;
+      el.onclick = function(e) {
+        if (e.target === el) onClose();
+      };
+    }
     function closeAllPortalModals() {
       snapModalOpen = false;
+      formulaSheetOpen = false;
       portalLiveSyllabusModalOpen = false;
       portalStreakModalOpen = false;
       portalTargetModalOpen = false;
+      portalTargetWizardOpen = false;
       portalLeaderboardOpen = false;
       portalXpModalOpen = false;
       portalAuthModalOpen = false;
@@ -5128,8 +6096,65 @@ ${found}` : found;
       portalEbooksModalOpen = false;
       portalAdminModalOpen = false;
       portalLivePopupOpen = false;
+      portalDemoBuilderOpen = false;
+      portalPdfViewer = null;
+      portalUninstallReleasePopup = null;
       if (typeof sheetPicker !== "undefined" && sheetPicker) sheetPicker = null;
-      if (typeof faiState !== "undefined" && faiState) faiState.open = false;
+      if (typeof portalMinimizeFaiDrawer === "function") portalMinimizeFaiDrawer();
+    }
+    function closeActivePortalOverlay() {
+      if (portalViewAsMenuOpen) {
+        portalViewAsMenuOpen = false;
+        renderPortalGlobalOverlays();
+        return true;
+      }
+      const hasOpen = Boolean(
+        snapModalOpen || formulaSheetOpen || portalLiveSyllabusModalOpen || portalStreakModalOpen || portalTargetModalOpen || portalTargetWizardOpen || portalLeaderboardOpen || portalXpModalOpen || portalAuthModalOpen && !isPortalAuthGateRequired() || portalUninstallModalOpen || portalEbooksModalOpen || portalAdminModalOpen || portalLivePopupOpen || portalDemoBuilderOpen || portalPdfViewer || portalUninstallReleasePopup || typeof sheetPicker !== "undefined" && sheetPicker || typeof portalIsFaiExpanded === "function" && portalIsFaiExpanded()
+      );
+      if (!hasOpen) return false;
+      closeAllPortalModals();
+      renderPortalGlobalOverlays();
+      renderActivePortalMode();
+      return true;
+    }
+    function syncPortalOverlayScrollLockAndFocus() {
+      const overlayOpen = Boolean(
+        snapModalOpen || formulaSheetOpen || portalLiveSyllabusModalOpen || portalStreakModalOpen || portalTargetModalOpen || portalTargetWizardOpen || portalLeaderboardOpen || portalXpModalOpen || portalAuthModalOpen || portalUninstallModalOpen || portalEbooksModalOpen || portalAdminModalOpen || portalLivePopupOpen || portalDemoBuilderOpen || portalPdfViewer || typeof sheetPicker !== "undefined" && sheetPicker || typeof portalIsFaiExpanded === "function" && portalIsFaiExpanded()
+      );
+      document.documentElement.classList.toggle("overlay-scroll-lock", overlayOpen);
+      document.body.classList.toggle("overlay-scroll-lock", overlayOpen);
+      if (overlayOpen && !wasPortalOverlayOpen) {
+        const act = document.activeElement;
+        lastFocusedBeforePortalOverlay = act && act !== document.body && typeof act.focus === "function" ? act : null;
+      } else if (!overlayOpen && wasPortalOverlayOpen) {
+        const target = lastFocusedBeforePortalOverlay;
+        lastFocusedBeforePortalOverlay = null;
+        if (target && target.isConnected) {
+          window.requestAnimationFrame(function() {
+            try {
+              target.focus({ preventScroll: true });
+            } catch (_e) {
+            }
+          });
+        }
+      }
+      wasPortalOverlayOpen = overlayOpen;
+    }
+    function ensurePortalGlobalOverlayListeners() {
+      if (portalGlobalOverlayListenersBound) return;
+      portalGlobalOverlayListenersBound = true;
+      window.addEventListener("keydown", function(ev) {
+        if (ev.key !== "Escape") return;
+        if (closeActivePortalOverlay()) ev.preventDefault();
+      });
+      document.addEventListener("click", function(ev) {
+        if (!portalViewAsMenuOpen) return;
+        const tEl = ev.target;
+        if (!tEl || !tEl.closest || !tEl.closest("#portalViewAsPillWrap")) {
+          portalViewAsMenuOpen = false;
+          renderPortalGlobalOverlays();
+        }
+      });
     }
     const PORTAL_AUTH_SETTINGS_CACHE_KEY = "abhyasos_auth_settings_v1";
     const PORTAL_VIEW_AS_POLICY_CACHE_KEY = "abhyasos_view_as_policy_v1";
@@ -5821,188 +6846,25 @@ ${found}` : found;
       </div>
     `;
     }
-    function closePortalPdfViewer() {
-      if (!portalPdfViewer) return;
-      if (portalPdfViewer.blobUrl) {
-        try {
-          URL.revokeObjectURL(portalPdfViewer.blobUrl);
-        } catch (_e) {
-        }
-      }
-      try {
-        const bridge = window.AndroidBridge || window.NativeBridge;
-        if (bridge && typeof bridge.closeEbookPdfSession === "function") {
-          bridge.closeEbookPdfSession();
-        }
-      } catch (_e) {
-      }
-      portalPdfViewer = null;
-      renderPortalGlobalOverlays();
-    }
-    function renderPortalPdfPage(pageIndex, zoom) {
-      const v = portalPdfViewer;
-      if (!v || v.mode !== "native") return;
-      const bridge = window.AndroidBridge || window.NativeBridge;
-      if (!bridge || typeof bridge.renderEbookPdfPage !== "function") return;
-      const safePage = Math.max(0, Math.min(Math.max(0, v.pageCount - 1), pageIndex));
-      const safeZoom = Math.max(1, Math.min(3, Math.round(zoom * 100) / 100));
-      v.currentPage = safePage;
-      v.zoom = safeZoom;
-      v.loading = true;
-      v.error = "";
-      renderPortalGlobalOverlays();
-      window.setTimeout(function() {
-        const active = portalPdfViewer;
-        if (!active || active.ebookId !== v.ebookId) return;
-        try {
-          const raw = bridge.renderEbookPdfPage.length >= 4 ? bridge.renderEbookPdfPage(active.ebookId, safePage, safeZoom, active.nightMode) : bridge.renderEbookPdfPage(active.ebookId, safePage, safeZoom);
-          const res = JSON.parse(raw || "{}");
-          if (res.ok && res.dataUrl) {
-            active.pageDataUrl = res.dataUrl;
-            if (typeof res.pageCount === "number" && res.pageCount > 0) active.pageCount = res.pageCount;
-            active.loading = false;
-            active.error = "";
-          } else {
-            active.loading = false;
-            active.error = res.error || t("Could not render PDF page.", "PDF पेज लोड नहीं हो सका।");
-          }
-        } catch (_e) {
-          active.loading = false;
-          active.error = t("PDF renderer unavailable for this file.", "इस फ़ाइल के लिए PDF रेंडरर उपलब्ध नहीं है।");
-        }
-        renderPortalGlobalOverlays();
-      }, 16);
-    }
+    const portalPdfAdapter = {
+      getViewer: () => portalPdfViewer,
+      setViewer: (next) => {
+        portalPdfViewer = next;
+      },
+      getBridge: () => window.AndroidBridge || window.NativeBridge,
+      isNightDefault: () => {
+        const curTheme = document.documentElement.getAttribute("data-theme") || "abhyas-dark";
+        return !(PORTAL_THEME_META[curTheme] && PORTAL_THEME_META[curTheme].isLight);
+      },
+      render: () => renderPortalGlobalOverlays(),
+      t: (en, hi) => t(en, hi),
+      sanitizeUrl: (u) => _sharedSanitizeHttpUrl(String(u || ""), "")
+    };
     async function openPortalPdfViewer(ebookId, title, url) {
-      if (portalPdfViewer && portalPdfViewer.blobUrl) {
-        try {
-          URL.revokeObjectURL(portalPdfViewer.blobUrl);
-        } catch (_e) {
-        }
-      }
-      const safeTitle = String(title || "").trim() || String(ebookId || "").replace(/_/g, " ");
-      const curTheme = document.documentElement.getAttribute("data-theme") || "abhyas-dark";
-      const isDark = !(PORTAL_THEME_META[curTheme] && PORTAL_THEME_META[curTheme].isLight);
-      const bridge = window.AndroidBridge || window.NativeBridge;
-      if (bridge && typeof bridge.openEbookPdfSession === "function" && typeof bridge.renderEbookPdfPage === "function") {
-        try {
-          const session = JSON.parse(bridge.openEbookPdfSession(ebookId) || "{}");
-          if (session.ok && Number(session.pageCount || 0) > 0) {
-            portalPdfViewer = {
-              ebookId,
-              title: safeTitle,
-              url: url || "",
-              mode: "native",
-              pageCount: Number(session.pageCount || 1),
-              currentPage: 0,
-              zoom: 1,
-              nightMode: isDark,
-              fitWidth: true,
-              chromeVisible: true,
-              loading: true,
-              pageDataUrl: "",
-              blobUrl: "",
-              error: ""
-            };
-            renderPortalPdfPage(0, 1);
-            return;
-          }
-        } catch (_e) {
-        }
-        if (typeof bridge.openDownloadedEbook === "function") {
-          try {
-            if (bridge.openDownloadedEbook(ebookId)) return;
-          } catch (_e) {
-          }
-        }
-      }
-      const cleanUrl = /^https?:\/\//i.test(String(url || "").trim()) ? String(url).trim() : "";
-      portalPdfViewer = {
-        ebookId,
-        title: safeTitle,
-        url: cleanUrl,
-        mode: "web_iframe",
-        pageCount: 1,
-        currentPage: 0,
-        zoom: 1,
-        nightMode: isDark,
-        fitWidth: true,
-        chromeVisible: true,
-        loading: Boolean(cleanUrl),
-        pageDataUrl: "",
-        blobUrl: "",
-        error: cleanUrl ? "" : t("PDF source URL missing.", "PDF लिंक उपलब्ध नहीं है।")
-      };
-      renderPortalGlobalOverlays();
-      if (!cleanUrl) return;
-      try {
-        const resp = await fetch(cleanUrl, { mode: "cors" });
-        if (resp.ok) {
-          const blob = await resp.blob();
-          if (blob.size > 512 && portalPdfViewer && portalPdfViewer.ebookId === ebookId) {
-            portalPdfViewer.mode = "web_blob";
-            portalPdfViewer.blobUrl = URL.createObjectURL(blob);
-            portalPdfViewer.loading = false;
-            renderPortalGlobalOverlays();
-            return;
-          }
-        }
-      } catch (_e) {
-      }
-      if (portalPdfViewer && portalPdfViewer.ebookId === ebookId) {
-        portalPdfViewer.mode = "web_iframe";
-        portalPdfViewer.loading = false;
-        renderPortalGlobalOverlays();
-      }
+      await _sharedOpenInAppPdfViewerShared(portalPdfAdapter, ebookId, title, url);
     }
     function renderPortalPdfModalHtml() {
-      const v = portalPdfViewer;
-      if (!v) return "";
-      const zoomPct = Math.round(v.zoom * 100);
-      const iframeSrc = v.mode === "web_blob" && v.blobUrl ? `${v.blobUrl}#toolbar=1&navpanes=0&page=${v.currentPage + 1}` : v.url ? `https://docs.google.com/gview?embedded=true&url=${encodeURIComponent(v.url)}` : "";
-      return `
-      <div class="inapp-pdf-backdrop" id="portalPdfBackdrop" role="dialog" aria-modal="true" aria-label="${esc2(v.title)}">
-        <div class="inapp-pdf-shell ${v.nightMode ? "is-night" : ""} ${!v.chromeVisible ? "pdf-chrome-hidden-shell" : ""}">
-          <div class="inapp-pdf-topbar">
-            <button type="button" class="inapp-pdf-back-btn" id="btnClosePortalPdf" aria-label="${t("Back", "वापस")}">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 5L8 12L15 19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </button>
-            <div class="inapp-pdf-title">${esc2(v.title)}</div>
-            <div class="inapp-pdf-top-actions">
-              <div class="inapp-pdf-seg" role="group" aria-label="${t("Day / Night", "डे / नाइट")}">
-                <button type="button" class="inapp-pdf-seg-btn ${!v.nightMode ? "active" : ""}" id="btnPortalPdfDay">☀️ ${t("Day", "डे")}</button>
-                <button type="button" class="inapp-pdf-seg-btn ${v.nightMode ? "active" : ""}" id="btnPortalPdfNight">🌙 ${t("Night", "नाइट")}</button>
-              </div>
-              <button type="button" class="inapp-pdf-fit-btn ${v.fitWidth ? "active" : ""}" id="btnPortalPdfFitWidth">↔ ${t("Fit Width", "Fit Width")}</button>
-            </div>
-          </div>
-          <div class="inapp-pdf-stage ${v.nightMode ? "is-night" : ""}" id="portalPdfStage">
-            ${v.error ? `<div class="inapp-pdf-state-card"><div style="font-size:24px;">📄</div><div style="font-weight:800;margin-top:6px;">${esc2(v.error)}</div></div>` : v.mode === "native" ? v.loading && !v.pageDataUrl ? `<div class="inapp-pdf-state-card">${t("Rendering NCERT PDF page…", "NCERT PDF पेज लोड हो रहा है…")}</div>` : `<div class="inapp-pdf-page-scroll">
-                       <img src="${esc2(v.pageDataUrl)}" alt="${esc2(v.title)} — ${t("Page", "पृष्ठ")} ${v.currentPage + 1}" class="inapp-pdf-page-img ${v.nightMode && v.mode !== "native" ? "is-inverted" : ""}" style="width:${v.fitWidth ? 100 : Math.round(v.zoom * 100)}%;" />
-                     </div>` : v.loading ? `<div class="inapp-pdf-state-card">${t("Opening NCERT PDF inside app…", "ऐप के अंदर NCERT PDF खुल रहा है…")}</div>` : `<iframe src="${esc2(iframeSrc)}" title="${esc2(v.title)}" class="inapp-pdf-iframe ${v.nightMode ? "is-inverted" : ""}" style="${v.fitWidth ? "" : `transform:scale(${v.zoom.toFixed(2)});transform-origin:top center;`}" sandbox="allow-scripts allow-same-origin allow-forms"></iframe>`}
-          </div>
-          <div class="inapp-pdf-bottom-pill">
-            <button type="button" class="pdf-pill-btn" id="btnPortalPdfPrev" ${v.mode === "native" && v.currentPage <= 0 ? "disabled" : ""} aria-label="${t("Previous Page", "पिछला पेज")}">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 5L8 12L15 19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </button>
-            <button type="button" class="pdf-pill-page" id="btnPortalPdfPageJumpBtn"><span class="tabular-nums">${t("Page", "पेज")} ${v.currentPage + 1} / ${v.mode === "native" ? v.pageCount : "PDF"}</span></button>
-            <input type="number" id="inpPortalPdfPageJump" class="inapp-pdf-page-input" min="1" max="${Math.max(1, v.pageCount)}" value="${v.currentPage + 1}" aria-label="${t("Jump to page", "पेज नंबर")}" />
-            <input type="range" id="inpPortalPdfScrub" class="pdf-scrub" min="1" max="${Math.max(1, v.pageCount)}" value="${v.currentPage + 1}" aria-label="${t("Scrub pages", "पेज स्क्रब करें")}" ${v.mode !== "native" ? "disabled" : ""} />
-            <button type="button" class="pdf-pill-btn" id="btnPortalPdfNext" ${v.mode === "native" && v.currentPage >= v.pageCount - 1 ? "disabled" : ""} aria-label="${t("Next Page", "अगला पेज")}">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 5L16 12L9 19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </button>
-            <span class="pdf-pill-divider"></span>
-            <button type="button" class="pdf-pill-btn" id="btnPortalPdfZoomOut" aria-label="${t("Zoom Out", "ज़ूम कम करें")}">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12H19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-            </button>
-            <button type="button" class="pdf-pill-zoomval tabular-nums" id="btnPortalPdfZoomReset">${zoomPct}%</button>
-            <button type="button" class="pdf-pill-btn" id="btnPortalPdfZoomIn" aria-label="${t("Zoom In", "ज़ूम बढ़ाएँ")}">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
-            </button>
-          </div>
-        </div>
-      </div>
-    `;
+      return _sharedRenderInAppPdfModalHtmlShared(portalPdfViewer, t);
     }
     function renderPortalEbooksModalHtml() {
       if (!portalEbooksModalOpen) return "";
@@ -6165,157 +7027,7 @@ ${found}` : found;
       };
     }
     function bindPortalPdfModalEvents() {
-      const closeBtn = document.getElementById("btnClosePortalPdf");
-      if (closeBtn) closeBtn.onclick = closePortalPdfViewer;
-      const bg = document.getElementById("portalPdfBackdrop");
-      if (bg) bg.onclick = function(e) {
-        if (e.target === bg) closePortalPdfViewer();
-      };
-      const setNight = function(night) {
-        const v = portalPdfViewer;
-        if (!v || v.nightMode === night) return;
-        v.nightMode = night;
-        if (v.mode === "native") renderPortalPdfPage(v.currentPage, v.zoom);
-        else renderPortalGlobalOverlays();
-      };
-      const btnDay = document.getElementById("btnPortalPdfDay");
-      if (btnDay) btnDay.onclick = function() {
-        setNight(false);
-      };
-      const btnNight = document.getElementById("btnPortalPdfNight");
-      if (btnNight) btnNight.onclick = function() {
-        setNight(true);
-      };
-      const btnFit = document.getElementById("btnPortalPdfFitWidth");
-      if (btnFit) btnFit.onclick = function() {
-        const v = portalPdfViewer;
-        if (!v) return;
-        v.fitWidth = !v.fitWidth;
-        if (v.fitWidth) v.zoom = 1;
-        renderPortalGlobalOverlays();
-      };
-      const btnPrev = document.getElementById("btnPortalPdfPrev");
-      if (btnPrev) btnPrev.onclick = function() {
-        const v = portalPdfViewer;
-        if (!v) return;
-        if (v.mode === "native") {
-          if (v.currentPage > 0) renderPortalPdfPage(v.currentPage - 1, v.zoom);
-        } else if (v.currentPage > 0) {
-          v.currentPage -= 1;
-          renderPortalGlobalOverlays();
-        }
-      };
-      const btnNext = document.getElementById("btnPortalPdfNext");
-      if (btnNext) btnNext.onclick = function() {
-        const v = portalPdfViewer;
-        if (!v) return;
-        if (v.mode === "native") {
-          if (v.currentPage < v.pageCount - 1) renderPortalPdfPage(v.currentPage + 1, v.zoom);
-        } else {
-          v.currentPage += 1;
-          renderPortalGlobalOverlays();
-        }
-      };
-      const inpJump = document.getElementById("inpPortalPdfPageJump");
-      if (inpJump) inpJump.onchange = function() {
-        const v = portalPdfViewer;
-        if (!v) return;
-        const target = Math.max(1, Number(this.value || 1)) - 1;
-        if (v.mode === "native") renderPortalPdfPage(target, v.zoom);
-        else {
-          v.currentPage = target;
-          renderPortalGlobalOverlays();
-        }
-      };
-      const btnJump = document.getElementById("btnPortalPdfPageJumpBtn");
-      if (btnJump && inpJump) btnJump.onclick = function() {
-        inpJump.focus();
-      };
-      const inpScrub = document.getElementById("inpPortalPdfScrub");
-      if (inpScrub) inpScrub.onchange = function() {
-        const v = portalPdfViewer;
-        if (!v || v.mode !== "native") return;
-        renderPortalPdfPage(Math.max(1, Number(this.value || 1)) - 1, v.zoom);
-      };
-      const btnZOut = document.getElementById("btnPortalPdfZoomOut");
-      if (btnZOut) btnZOut.onclick = function() {
-        const v = portalPdfViewer;
-        if (!v) return;
-        const next = Math.max(1, Math.round((v.zoom - 0.25) * 100) / 100);
-        v.fitWidth = false;
-        if (v.mode === "native") renderPortalPdfPage(v.currentPage, next);
-        else {
-          v.zoom = next;
-          renderPortalGlobalOverlays();
-        }
-      };
-      const btnZIn = document.getElementById("btnPortalPdfZoomIn");
-      if (btnZIn) btnZIn.onclick = function() {
-        const v = portalPdfViewer;
-        if (!v) return;
-        const next = Math.min(3, Math.round((v.zoom + 0.25) * 100) / 100);
-        v.fitWidth = false;
-        if (v.mode === "native") renderPortalPdfPage(v.currentPage, next);
-        else {
-          v.zoom = next;
-          renderPortalGlobalOverlays();
-        }
-      };
-      const btnZReset = document.getElementById("btnPortalPdfZoomReset");
-      if (btnZReset) btnZReset.onclick = function() {
-        const v = portalPdfViewer;
-        if (!v) return;
-        v.fitWidth = true;
-        if (v.mode === "native") renderPortalPdfPage(v.currentPage, 1);
-        else {
-          v.zoom = 1;
-          renderPortalGlobalOverlays();
-        }
-      };
-      const stageEl = document.getElementById("portalPdfStage");
-      if (stageEl) {
-        let pinchStartDist = 0, pinchStartZoom = 1, touchStartAt = 0, touchMoved = false, lastTouchEndAt = 0;
-        const dist2 = function(tList) {
-          return Math.hypot(tList[0].clientX - tList[1].clientX, tList[0].clientY - tList[1].clientY);
-        };
-        stageEl.addEventListener("touchstart", function(ev) {
-          touchMoved = false;
-          touchStartAt = Date.now();
-          if (portalPdfViewer && ev.touches.length === 2) {
-            pinchStartDist = dist2(ev.touches);
-            pinchStartZoom = portalPdfViewer.zoom;
-          }
-        }, { passive: true });
-        stageEl.addEventListener("touchmove", function(ev) {
-          touchMoved = true;
-          const v = portalPdfViewer;
-          if (!v || ev.touches.length !== 2 || pinchStartDist <= 0) return;
-          const next = Math.max(1, Math.min(3, pinchStartZoom * (dist2(ev.touches) / pinchStartDist)));
-          if (Math.abs(next - v.zoom) > 0.01) {
-            v.zoom = Math.round(next * 100) / 100;
-            v.fitWidth = false;
-            const img = stageEl.querySelector(".inapp-pdf-page-img");
-            if (img) img.style.width = Math.round(v.zoom * 100) + "%";
-            const zVal = document.getElementById("btnPortalPdfZoomReset");
-            if (zVal) zVal.textContent = Math.round(v.zoom * 100) + "%";
-          }
-        }, { passive: true });
-        stageEl.addEventListener("touchend", function(ev) {
-          lastTouchEndAt = Date.now();
-          const quick = Date.now() - touchStartAt < 300;
-          pinchStartDist = 0;
-          if (quick && !touchMoved && ev.touches.length === 0 && portalPdfViewer) {
-            portalPdfViewer.chromeVisible = !portalPdfViewer.chromeVisible;
-            renderPortalGlobalOverlays();
-          }
-        });
-        stageEl.addEventListener("click", function() {
-          if (Date.now() - lastTouchEndAt < 500) return;
-          if (!portalPdfViewer) return;
-          portalPdfViewer.chromeVisible = !portalPdfViewer.chromeVisible;
-          renderPortalGlobalOverlays();
-        });
-      }
+      _sharedBindInAppPdfModalEventsShared(portalPdfAdapter);
     }
     function getPortalBaseRole() {
       refreshPortalGoogleAuthSync();
@@ -6418,6 +7130,7 @@ ${found}` : found;
     `;
     }
     function renderPortalGlobalOverlays() {
+      ensurePortalGlobalOverlayListeners();
       let host = document.getElementById("portalGlobalOverlayHost");
       if (!host) {
         host = document.createElement("div");
@@ -6450,13 +7163,10 @@ ${found}` : found;
           applyPortalViewAsRole(this.getAttribute("data-portal-view-as") || "");
         };
       });
-      const ebBg = document.getElementById("portalEbooksBackdrop");
-      if (ebBg) ebBg.onclick = function(e) {
-        if (e.target === ebBg) {
-          portalEbooksModalOpen = false;
-          renderPortalGlobalOverlays();
-        }
-      };
+      bindPortalBackdropClose("portalEbooksBackdrop", function() {
+        portalEbooksModalOpen = false;
+        renderPortalGlobalOverlays();
+      });
       const ebClose = document.getElementById("btnClosePortalEbooks");
       if (ebClose) ebClose.onclick = function() {
         portalEbooksModalOpen = false;
@@ -6520,6 +7230,7 @@ ${found}` : found;
         if (MODE === "dashboard") renderDashboard();
       };
       bindPortalPdfModalEvents();
+      syncPortalOverlayScrollLockAndFocus();
     }
     const PORTAL_STUDIO_RULES_TEMPLATES = {
       strict: [
@@ -6736,6 +7447,37 @@ ${found}` : found;
       applyPortalViewAsRole("");
       showPortalToast(t("✓ Demo cleared — real progress restored.", "✓ डेमो हटाया गया — वास्तविक डेटा बहाल।"), "ok");
     }
+    function renderPortalKpiCellHtml(val, lbl, opts) {
+      const o = opts || {};
+      const cls = o.roleStyle ? "role-kpi-card" : "dash-kpi-cell";
+      const valBase = o.roleStyle ? "role-kpi-val" : "dash-kpi-val";
+      const lblBase = o.roleStyle ? "role-kpi-lbl" : "dash-kpi-lbl";
+      const valCls = o.variant ? `${valBase} ${o.variant}` : valBase;
+      const innerVal = o.skeleton ? `<span class="kpi-skeleton" role="status" aria-label="${esc2(t("Loading", "लोड हो रहा है"))}"></span>` : esc2(val);
+      const inner = `<div class="${valCls}">${innerVal}</div><div class="${lblBase}">${esc2(lbl)}</div>`;
+      if (o.buttonId) {
+        return `<button type="button" class="${cls} interactive" id="${esc2(o.buttonId)}">${inner}</button>`;
+      }
+      return `<div class="${cls}">${inner}</div>`;
+    }
+    function renderPortalKpiGridHtml(cells, gridClass) {
+      return `<div class="${gridClass || "role-kpi-grid"}">${cells.join("")}</div>`;
+    }
+    function renderPortalRoleActionsRowHtml(itemsHtml) {
+      return itemsHtml ? `<div class="role-actions-row">${itemsHtml}</div>` : "";
+    }
+    function renderPortalChartWrapHtml(title, metaHtml, svgHtml, extraStyle) {
+      const styleAttr = extraStyle ? ` style="${extraStyle}"` : "";
+      return `
+      <div class="dash-svg-chart-wrap"${styleAttr}>
+        <div class="dash-svg-chart-head">
+          <span class="dash-svg-chart-title">${title}</span>
+          <span class="dash-svg-chart-meta">${metaHtml}</span>
+        </div>
+        ${svgHtml}
+      </div>
+    `;
+    }
     function renderPortalRoleFrontPageHtml() {
       refreshPortalGoogleAuthSync();
       const a = portalGoogleAuth || {};
@@ -6749,6 +7491,9 @@ ${found}` : found;
         <button type="button" class="btn btn-sm" id="btnPortalExitDemoStudent">↩ ${t("Exit & Restore Real Data", "डेमो बंद करें")}</button>
       </div>
     ` : "";
+      if (portalDemoStudent && portalDemoStudent.active) {
+        return demoBanner;
+      }
       if (activeRole === "student" || activeRole === "topper") {
         return `${demoBanner}<section class="countdown-card" style="margin-bottom:10px;">
         <div class="countdown-head">
@@ -6789,13 +7534,13 @@ ${found}` : found;
       const overridesCount = Object.keys(getAdminQuestionOverridesMap() || {}).length;
       const waOn = portalAuthSettings.whatsappOtpEnabled === true;
       const kpiCard = function(val, lbl) {
-        return `<div class="role-kpi-card"><div class="role-kpi-val">${esc2(val)}</div><div class="role-kpi-lbl">${esc2(lbl)}</div></div>`;
-      };
-      const kpiSkeletonCard = function(lbl) {
-        return `<div class="role-kpi-card"><div class="role-kpi-val"><span class="kpi-skeleton" role="status" aria-label="${esc2(t("Loading", "लोड हो रहा है"))}"></span></div><div class="role-kpi-lbl">${esc2(lbl)}</div></div>`;
+        return renderPortalKpiCellHtml(val, lbl, { roleStyle: true });
       };
       const usersKpiHtml = function(lbl) {
-        return portalAdminLoading && users.length === 0 ? kpiSkeletonCard(lbl) : kpiCard(String(users.length), lbl);
+        return renderPortalKpiCellHtml(String(users.length), lbl, {
+          roleStyle: true,
+          skeleton: portalAdminLoading && users.length === 0
+        });
       };
       const name = a.displayName || a.email || t("User", "उपयोगकर्ता");
       const titles = {
@@ -6823,16 +7568,21 @@ ${found}` : found;
           }, 0);
           return (tot ? Math.round(cor / tot * 100) : 0) + "%";
         };
-        kpiGrid = `<div class="role-kpi-grid">${kpiCard(covOf("physics"), "Physics Mastery")}${kpiCard(covOf("chemistry"), "Chemistry Mastery")}${kpiCard(covOf("biology"), "Biology Mastery")}${kpiCard(String(overridesCount), "Edited / Custom Qs")}</div>`;
+        kpiGrid = renderPortalKpiGridHtml([
+          kpiCard(covOf("physics"), "Physics Mastery"),
+          kpiCard(covOf("chemistry"), "Chemistry Mastery"),
+          kpiCard(covOf("biology"), "Biology Mastery"),
+          kpiCard(String(overridesCount), "Edited / Custom Qs")
+        ]);
         extraControls = `
-        <div class="role-actions-row">
+        ${renderPortalRoleActionsRowHtml(`
           <button type="button" class="btn btn-sm" data-portal-tutor-quiz="physics">⚡ Physics Quiz</button>
           <button type="button" class="btn btn-sm" data-portal-tutor-quiz="chemistry">🧪 Chemistry Quiz</button>
           <button type="button" class="btn btn-sm" data-portal-tutor-quiz="biology">🧬 Biology Quiz</button>
           <button type="button" class="btn btn-sm" data-portal-tutor-quiz="mathematics">📐 Maths Quiz</button>
           <button type="button" class="btn btn-primary btn-sm" id="btnPortalToggleTutorGen">📝 ${t("Tutor Question Generator", "प्रश्न जनरेटर")}</button>
           ${a.isAdmin ? `<button type="button" class="btn btn-sm" data-portal-role-admin-tab="questions">📚 ${t("Question Bank", "प्रश्न बैंक")}</button>` : ""}
-        </div>
+        `)}
         ${portalTutorBuilderOpen ? `
           <div class="admin-card-box" style="margin-top:10px;">
             <div style="font-weight:800;font-size:12.5px;margin-bottom:6px;">📝 ${t("Quick Tutor MCQ Generator", "त्वरित MCQ निर्माण")}</div>
@@ -6867,16 +7617,23 @@ ${found}` : found;
         const weakList = Object.values(quickRev && quickRev.topicStats || {}).filter(function(x) {
           return x && x.total > 0 && x.correct / x.total < 0.6;
         }).slice(0, 4);
-        kpiGrid = `<div class="role-kpi-grid">${usersKpiHtml("Batch Students")}${kpiCard(String(lowStreak), "Low-Streak Alerts")}${kpiCard(String(weakList.length), "Weak Topics")}${kpiCard(wb.focusIndex24h != null ? wb.focusIndex24h + "/100" : "—", "Focus Index")}</div>`;
+        kpiGrid = renderPortalKpiGridHtml([
+          usersKpiHtml("Batch Students"),
+          kpiCard(String(lowStreak), "Low-Streak Alerts"),
+          kpiCard(String(weakList.length), "Weak Topics"),
+          kpiCard(wb.focusIndex24h != null ? wb.focusIndex24h + "/100" : "—", "Focus Index")
+        ]);
+        const mentorBatchHint = portalAdminLoading && users.length === 0 ? t("Loading batch students…", "बैच छात्र लोड हो रहे हैं…") : users.length === 0 ? t("No batch students loaded yet. Tap Refresh Batch to check.", "अभी कोई बैच छात्र लोड नहीं है। जाँचने के लिए बैच रीफ़्रेश करें।") : "";
         extraControls = `
         <div class="admin-card-box" style="margin-top:9px;">
           <div style="font-weight:800;font-size:12px;margin-bottom:5px;">📣 ${t("Mentor Batch Broadcast", "मेंटर बैच ब्रॉडकास्ट")}</div>
+          ${mentorBatchHint ? `<div style="font-size:11px;color:var(--muted);margin-bottom:6px;">${esc2(mentorBatchHint)}</div>` : ""}
           <textarea id="txtPortalMentorBroadcast" rows="2" placeholder="${t("Send daily study nudge or target reminder to batch...", "बैच के लिए संदेश लिखें...")}" style="width:100%;padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12px;"></textarea>
-          <div class="role-actions-row">
+          ${renderPortalRoleActionsRowHtml(`
             <button type="button" class="btn btn-primary btn-sm" id="btnPortalMentorBroadcast">📣 ${t("Save / Send Broadcast", "ब्रॉडकास्ट भेजें")}</button>
             ${a.isAdmin ? `<button type="button" class="btn btn-sm" id="btnPortalMentorRefreshBatch">🔄 ${t("Refresh Batch", "बैच रीफ़्रेश")}</button>` : ""}
             <span style="font-size:11px;font-weight:700;color:var(--brand);">${esc2(portalMentorBroadcastStatus)}</span>
-          </div>
+          `)}
         </div>
       `;
       } else if (activeRole === "tester") {
@@ -6887,17 +7644,22 @@ ${found}` : found;
           `Phone SMS: ${portalAuthSettings.phoneSmsEnabled ? "ON" : "OFF"}`,
           `Phone Focus Gate: ${portalRequirePhoneFocus ? "ON" : "OFF"}`
         ];
-        kpiGrid = `<div class="role-kpi-grid">${kpiCard(String(openCrashes), "Open Crashes")}${kpiCard(waOn ? "ON" : "OFF", "WhatsApp OTP")}${kpiCard(portalRequirePhoneFocus ? "ON" : "OFF", "Focus Gate")}${kpiCard(String(portalCustomRoles.length), "Custom Roles")}</div>`;
+        kpiGrid = renderPortalKpiGridHtml([
+          kpiCard(String(openCrashes), "Open Crashes"),
+          kpiCard(waOn ? "ON" : "OFF", "WhatsApp OTP"),
+          kpiCard(portalRequirePhoneFocus ? "ON" : "OFF", "Focus Gate"),
+          kpiCard(String(portalCustomRoles.length), "Custom Roles")
+        ]);
         extraControls = `
-        <div class="role-actions-row">${flags.map(function(f) {
+        ${renderPortalRoleActionsRowHtml(flags.map(function(f) {
           return `<span class="role-flag-pill">🚩 ${esc2(f)}</span>`;
-        }).join("")}</div>
-        <div class="role-actions-row">
+        }).join(""))}
+        ${renderPortalRoleActionsRowHtml(`
           <button type="button" class="btn btn-sm" id="btnPortalSimulateCrash">🧪 ${t("Crash Sim", "क्रैश सिम्युलेटर")}</button>
           <button type="button" class="btn btn-sm" id="btnPortalTesterToggleFocusFlag">🎛️ ${t("Toggle Focus Flag", "फ़ोकस फ़्लैग बदलें")}</button>
           <button type="button" class="btn btn-sm" id="btnPortalToggleDemoBuilder">🎭 ${t("Demo Student Builder", "डेमो छात्र बिल्डर")}</button>
           <button type="button" class="btn btn-sm" data-portal-view-as="student">🎓 ${t("View as Student", "Student व्यू")}</button>
-        </div>
+        `)}
         ${portalTesterFlagMsg ? `<div style="font-size:11px;font-weight:700;color:var(--brand);margin-top:6px;">${esc2(portalTesterFlagMsg)}</div>` : ""}
         ${renderPortalDemoBuilderHtml()}
       `;
@@ -6906,12 +7668,17 @@ ${found}` : found;
         const grantedKeys = Object.keys(perms).filter(function(k) {
           return perms[k] === true;
         });
-        kpiGrid = `<div class="role-kpi-grid">${kpiCard(String(grantedKeys.length), "Capabilities")}${kpiCard(String(customDoc.trackScope || "All"), "Track Scope")}${kpiCard(String(customDoc.frontPageMode || "custom"), "Workspace Mode")}${usersKpiHtml("Active Users")}</div>`;
+        kpiGrid = renderPortalKpiGridHtml([
+          kpiCard(String(grantedKeys.length), "Capabilities"),
+          kpiCard(String(customDoc.trackScope || "All"), "Track Scope"),
+          kpiCard(String(customDoc.frontPageMode || "custom"), "Workspace Mode"),
+          usersKpiHtml("Active Users")
+        ]);
         extraControls = `
-        <div class="role-actions-row">${grantedKeys.map(function(k) {
+        ${renderPortalRoleActionsRowHtml(grantedKeys.map(function(k) {
           return `<span class="role-badge-pill">✓ ${esc2(k)}</span>`;
-        }).join("") || `<span style="font-size:11px;color:var(--muted);">${t("No capabilities toggled yet.", "कोई क्षमता सक्रिय नहीं।")}</span>`}</div>
-        <div class="role-actions-row">
+        }).join("") || `<span style="font-size:11px;color:var(--muted);">${t("No capabilities toggled yet.", "कोई क्षमता सक्रिय नहीं।")}</span>`)}
+        ${renderPortalRoleActionsRowHtml(`
           ${perms.canEditQuestions ? `<button type="button" class="btn btn-sm" data-portal-role-admin-tab="questions">📚 ${t("Questions", "प्रश्न")}</button>` : ""}
           ${perms.canLaunchLiveTests ? `<button type="button" class="btn btn-sm" data-portal-role-admin-tab="tests">🔴 ${t("Live Tests", "लाइव टेस्ट")}</button>` : ""}
           ${perms.canViewCrashReports ? `<button type="button" class="btn btn-sm" data-portal-role-admin-tab="crashes">🐞 ${t("Crashes", "क्रैश")}</button>` : ""}
@@ -6919,12 +7686,17 @@ ${found}` : found;
           ${perms.canCreateRoles ? `<button type="button" class="btn btn-sm" data-portal-role-admin-tab="roles">🎭 ${t("Role Architect", "Role Architect")}</button>` : ""}
           ${perms.canApproveUninstall ? `<button type="button" class="btn btn-sm" data-portal-role-admin-tab="uninstall">🔒 ${t("Uninstall Queue", "अनइंस्टॉल")}</button>` : ""}
           <button type="button" class="btn btn-sm" data-portal-view-as="student">🎓 ${t("View as Student", "Student व्यू")}</button>
-        </div>
+        `)}
       `;
       } else if (a.isAdmin || activeRole === "admin" || activeRole === "owner") {
-        kpiGrid = `<div class="role-kpi-grid">${usersKpiHtml("Active Users")}${kpiCard(String(pendingUninstall), "Uninstall Queue")}${kpiCard(String(openCrashes), "Open Crashes")}${kpiCard(waOn ? "WA ON" : "Email+Google", "Auth Gateway")}</div>`;
+        kpiGrid = renderPortalKpiGridHtml([
+          usersKpiHtml("Active Users"),
+          kpiCard(String(pendingUninstall), "Uninstall Queue"),
+          kpiCard(String(openCrashes), "Open Crashes"),
+          kpiCard(waOn ? "WA ON" : "Email+Google", "Auth Gateway")
+        ]);
         extraControls = `
-        <div class="role-actions-row">
+        ${renderPortalRoleActionsRowHtml(`
           <button type="button" class="btn btn-sm" data-portal-role-admin-tab="studio">🔥 ${t("Firebase Studio", "Firebase Studio")}</button>
           <button type="button" class="btn btn-sm" data-portal-role-admin-tab="roles">🎭 ${t("Role Architect", "Role Architect")}</button>
           <button type="button" class="btn btn-sm" data-portal-role-admin-tab="auth">🔐 ${t("Auth & OTP", "Auth & OTP")}</button>
@@ -6932,7 +7704,7 @@ ${found}` : found;
           <button type="button" class="btn btn-sm" data-portal-role-admin-tab="uninstall">🔒 ${t("Uninstall Queue", "अनइंस्टॉल")} (${pendingUninstall})</button>
           <button type="button" class="btn btn-sm" id="btnPortalToggleDemoBuilder">🎭 ${t("Demo Student Builder", "डेमो छात्र बिल्डर")}</button>
           <button type="button" class="btn btn-sm" data-portal-view-as="student">🎓 ${t("View as Student", "Student व्यू")}</button>
-        </div>
+        `)}
         ${renderPortalDemoBuilderHtml()}
       `;
       }
@@ -10492,6 +11264,7 @@ ${found}` : found;
       return qrMatch;
     }
     function openSheetPicker(target) {
+      closeAllPortalModals();
       const subs = loadSubjectsIndex();
       const subOpts = subs.map((s) => ({
         value: s.id,
@@ -10700,14 +11473,9 @@ ${found}` : found;
         });
         const hasAnySel = draft.size > 0 || draftTopics.size > 0 || draftSubs.size > 0;
         const applyCount = draftSubs.size > 0 ? draftSubs.size : draftTopics.size > 0 ? draftTopics.size : draft.size;
-        return `
-        <div class="bs-backdrop" id="bsBackdrop">
-          <div class="bs-sheet" role="dialog" aria-label="${esc2(sheetPicker.title)}">
-            <div class="bs-handle"></div>
-            <div class="bs-header">
-              <div class="bs-title">${esc2(sheetPicker.title)}</div>
-              <button type="button" class="btn btn-sm" id="btnCloseBs">✕</button>
-            </div>
+        return renderPortalBottomSheetShellHtml(
+          sheetPicker.title,
+          `
             <div class="bs-scope-summary">
               <span class="scope-count-badge">${selUnitCount} ${t("Units", "इकाई")}</span>
               <span class="scope-count-badge">${draft.size} ${t("Ch", "अध्याय")}</span>
@@ -10719,29 +11487,29 @@ ${found}` : found;
             </div>
             <div class="bs-list ${isUr ? "rtl-urdu urdu-text" : ""}" ${isUr ? 'dir="rtl" lang="ur"' : ""}>
               ${units.map((u) => {
-          const uChsAll = chSums.filter((c) => (u.chapterIds || []).includes(c.id));
-          const uTitle = isUr ? `${u.roman} — ${u.titleHindi}` : `${u.roman} · ${useEn && u.titleEnglish ? u.titleEnglish : u.titleHindi}`;
-          const unitMatchesSq = !sq || uTitle.toLowerCase().includes(sq) || String(u.titleEnglish || "").toLowerCase().includes(sq) || String(u.titleHindi || "").toLowerCase().includes(sq);
-          const renderedChapters = uChsAll.map((ch) => {
-            const chLbl = isUr ? `سبق ${ch.id}: ${ch.titleHindi}` : `Ch ${ch.id}. ${chapterDisplayTitle(ch, useEn)}`;
-            const chMatchesSq = !sq || unitMatchesSq || chLbl.toLowerCase().includes(sq) || String(ch.titleEnglish || "").toLowerCase().includes(sq) || String(ch.titleHindi || "").toLowerCase().includes(sq);
-            const isChExp = expChs.has(ch.id) || Boolean(sq);
-            const chTopics = isChExp || sq ? ensureChapterTopicsLoadedPortal(targetSubId, ch.id) : getChapterNcertTopicsPortal(targetSubId, ch.id, null);
-            const matchingTopics = chTopics.filter((tp) => {
-              if (!sq || chMatchesSq) return true;
-              const tpTxt = `${tp.code || ""} ${tp.titleEn || ""} ${tp.titleHi || ""}`.toLowerCase();
-              if (tpTxt.includes(sq)) return true;
-              return (tp.subTopics || []).some((st) => `${st.code || ""} ${st.titleEn || ""} ${st.titleHi || ""}`.toLowerCase().includes(sq));
-            });
-            if (sq && !chMatchesSq && matchingTopics.length === 0) return "";
-            const chSt = treeStates.chapters.get(ch.id);
-            const chChecked = Boolean(chSt && chSt.checked);
-            const chIndet = Boolean(chSt && chSt.indeterminate);
-            const chTopicSelCount = chTopics.filter((tp) => {
-              const ts = treeStates.topics.get(tp.id);
-              return Boolean(ts && (ts.checked || ts.indeterminate));
-            }).length;
-            return `
+            const uChsAll = chSums.filter((c) => (u.chapterIds || []).includes(c.id));
+            const uTitle = isUr ? `${u.roman} — ${u.titleHindi}` : `${u.roman} · ${useEn && u.titleEnglish ? u.titleEnglish : u.titleHindi}`;
+            const unitMatchesSq = !sq || uTitle.toLowerCase().includes(sq) || String(u.titleEnglish || "").toLowerCase().includes(sq) || String(u.titleHindi || "").toLowerCase().includes(sq);
+            const renderedChapters = uChsAll.map((ch) => {
+              const chLbl = isUr ? `سبق ${ch.id}: ${ch.titleHindi}` : `Ch ${ch.id}. ${chapterDisplayTitle(ch, useEn)}`;
+              const chMatchesSq = !sq || unitMatchesSq || chLbl.toLowerCase().includes(sq) || String(ch.titleEnglish || "").toLowerCase().includes(sq) || String(ch.titleHindi || "").toLowerCase().includes(sq);
+              const isChExp = expChs.has(ch.id) || Boolean(sq);
+              const chTopics = isChExp || sq ? ensureChapterTopicsLoadedPortal(targetSubId, ch.id) : getChapterNcertTopicsPortal(targetSubId, ch.id, null);
+              const matchingTopics = chTopics.filter((tp) => {
+                if (!sq || chMatchesSq) return true;
+                const tpTxt = `${tp.code || ""} ${tp.titleEn || ""} ${tp.titleHi || ""}`.toLowerCase();
+                if (tpTxt.includes(sq)) return true;
+                return (tp.subTopics || []).some((st) => `${st.code || ""} ${st.titleEn || ""} ${st.titleHi || ""}`.toLowerCase().includes(sq));
+              });
+              if (sq && !chMatchesSq && matchingTopics.length === 0) return "";
+              const chSt = treeStates.chapters.get(ch.id);
+              const chChecked = Boolean(chSt && chSt.checked);
+              const chIndet = Boolean(chSt && chSt.indeterminate);
+              const chTopicSelCount = chTopics.filter((tp) => {
+                const ts = treeStates.topics.get(tp.id);
+                return Boolean(ts && (ts.checked || ts.indeterminate));
+              }).length;
+              return `
                     <div class="bs-ch-wrap">
                       <div class="bs-ch-head">
                         <input type="checkbox" class="bs-hier-ch-chk" value="${ch.id}" ${chChecked ? "checked" : ""} ${chIndet ? 'data-indeterminate="true"' : ""} />
@@ -10752,15 +11520,15 @@ ${found}` : found;
                       </div>
                       ${isChExp ? `<div class="bs-topic-list">
                         ${matchingTopics.length === 0 ? `<div style="font-size:11px;color:var(--muted);padding:3px 6px;">${t("All core concepts of this chapter included.", "इस अध्याय के सभी मुख्य टॉपिक शामिल हैं।")}</div>` : matchingTopics.map((tp) => {
-              const tpSubs = Array.isArray(tp.subTopics) ? tp.subTopics : [];
-              const filteredSubs = sq && !chMatchesSq && !`${tp.code || ""} ${tp.titleEn || ""} ${tp.titleHi || ""}`.toLowerCase().includes(sq) ? tpSubs.filter((st) => `${st.code || ""} ${st.titleEn || ""} ${st.titleHi || ""}`.toLowerCase().includes(sq)) : tpSubs;
-              const isTpExp = expTopics.has(tp.id) || Boolean(sq) && filteredSubs.length > 0;
-              const tpTitle = useEn ? tp.titleEn || tp.titleHi : tp.titleHi || tp.titleEn;
-              const tpSt = treeStates.topics.get(tp.id);
-              const tpChecked = Boolean(tpSt && tpSt.checked);
-              const tpIndet = Boolean(tpSt && tpSt.indeterminate);
-              const pickedSubsCnt = tpSt ? tpSt.selectedCount : 0;
-              return `
+                const tpSubs = Array.isArray(tp.subTopics) ? tp.subTopics : [];
+                const filteredSubs = sq && !chMatchesSq && !`${tp.code || ""} ${tp.titleEn || ""} ${tp.titleHi || ""}`.toLowerCase().includes(sq) ? tpSubs.filter((st) => `${st.code || ""} ${st.titleEn || ""} ${st.titleHi || ""}`.toLowerCase().includes(sq)) : tpSubs;
+                const isTpExp = expTopics.has(tp.id) || Boolean(sq) && filteredSubs.length > 0;
+                const tpTitle = useEn ? tp.titleEn || tp.titleHi : tp.titleHi || tp.titleEn;
+                const tpSt = treeStates.topics.get(tp.id);
+                const tpChecked = Boolean(tpSt && tpSt.checked);
+                const tpIndet = Boolean(tpSt && tpSt.indeterminate);
+                const pickedSubsCnt = tpSt ? tpSt.selectedCount : 0;
+                return `
                                 <div class="bs-topic-wrap">
                                   <div class="bs-topic-head">
                                     <input type="checkbox" class="bs-hier-topic-chk" data-ch-id="${ch.id}" value="${esc2(tp.id)}" ${tpChecked ? "checked" : ""} ${tpIndet ? 'data-indeterminate="true"' : ""} />
@@ -10771,26 +11539,26 @@ ${found}` : found;
                                   </div>
                                   ${isTpExp && filteredSubs.length > 0 ? `<div class="bs-subtopic-list">
                                     ${filteredSubs.map((st) => {
-                const stTitle = useEn ? st.titleEn || st.titleHi : st.titleHi || st.titleEn;
-                const stChecked = draftSubs.has(st.id) || tpChecked;
-                return `<label class="bs-subtopic-row"><input type="checkbox" class="bs-hier-subtopic-chk" data-ch-id="${ch.id}" data-topic-id="${esc2(tp.id)}" value="${esc2(st.id)}" ${stChecked ? "checked" : ""} /><span><span class="bs-topic-code">${esc2(st.code || "")}</span> ${esc2(stTitle)}</span></label>`;
-              }).join("")}
+                  const stTitle = useEn ? st.titleEn || st.titleHi : st.titleHi || st.titleEn;
+                  const stChecked = draftSubs.has(st.id) || tpChecked;
+                  return `<label class="bs-subtopic-row"><input type="checkbox" class="bs-hier-subtopic-chk" data-ch-id="${ch.id}" data-topic-id="${esc2(tp.id)}" value="${esc2(st.id)}" ${stChecked ? "checked" : ""} /><span><span class="bs-topic-code">${esc2(st.code || "")}</span> ${esc2(stTitle)}</span></label>`;
+                }).join("")}
                                   </div>` : ""}
                                 </div>`;
-            }).join("")}
+              }).join("")}
                       </div>` : ""}
                     </div>`;
-          }).filter(Boolean);
-          if (sq && !unitMatchesSq && renderedChapters.length === 0) return "";
-          const uSt = treeStates.units.get(u.id);
-          const allChecked = Boolean(uSt && uSt.checked);
-          const unitIndet = Boolean(uSt && uSt.indeterminate);
-          const selCnt = uChsAll.filter((c) => {
-            const cs = treeStates.chapters.get(c.id);
-            return Boolean(cs && (cs.checked || cs.indeterminate) || draft.has(c.id));
-          }).length;
-          const exp = expUnits.has(u.id) || Boolean(sq);
-          return `
+            }).filter(Boolean);
+            if (sq && !unitMatchesSq && renderedChapters.length === 0) return "";
+            const uSt = treeStates.units.get(u.id);
+            const allChecked = Boolean(uSt && uSt.checked);
+            const unitIndet = Boolean(uSt && uSt.indeterminate);
+            const selCnt = uChsAll.filter((c) => {
+              const cs = treeStates.chapters.get(c.id);
+              return Boolean(cs && (cs.checked || cs.indeterminate) || draft.has(c.id));
+            }).length;
+            const exp = expUnits.has(u.id) || Boolean(sq);
+            return `
                   <div class="bs-hier-unit">
                     <div class="bs-hier-head">
                       <input type="checkbox" class="bs-hier-unit-chk" data-bs-unit="${esc2(u.id)}" ${allChecked ? "checked" : ""} ${unitIndet ? 'data-indeterminate="true"' : ""} />
@@ -10804,34 +11572,28 @@ ${found}` : found;
                     </div>
                     ${exp ? `<div class="bs-hier-chs">${renderedChapters.join("")}</div>` : ""}
                   </div>`;
-        }).join("")}
+          }).join("")}
             </div>
             <div class="bs-footer-actions">
               <button type="button" class="btn btn-sm" id="btnBsSelectAllCh" style="flex:1;">${t("Select All", "सभी चुनें")}</button>
               <button type="button" class="btn btn-sm" id="btnBsClearAllCh" style="flex:0.8;">${t("Clear", "साफ करें")}</button>
               <button type="button" class="btn btn-primary btn-sm" id="btnBsApplyHierarchy" style="flex:1.4;">✓ ${t("Apply", "लागू करें")}${hasAnySel ? ` (${applyCount})` : ""}</button>
             </div>
-          </div>
-        </div>
-      `;
+        `
+        );
       }
       const q = (sheetPicker.searchQuery || "").trim().toLowerCase();
       const filtered = (sheetPicker.options || []).filter(
         (o) => !q || (o.label || "").toLowerCase().includes(q) || (o.sublabel || "").toLowerCase().includes(q)
       );
-      return `
-      <div class="bs-backdrop" id="bsBackdrop">
-        <div class="bs-sheet" role="dialog" aria-label="${esc2(sheetPicker.title)}">
-          <div class="bs-handle"></div>
-          <div class="bs-header">
-            <div class="bs-title">${esc2(sheetPicker.title)}</div>
-            <button type="button" class="btn btn-sm" id="btnCloseBs">✕</button>
-          </div>
+      return renderPortalBottomSheetShellHtml(
+        sheetPicker.title,
+        `
           ${sheetPicker.searchable ? `<div class="bs-search-wrap"><input type="text" class="bs-search-input" id="bsSearchInput" placeholder="${t("Search...", "खोजें...")}" value="${esc2(sheetPicker.searchQuery)}" /></div>` : ""}
           <div class="bs-list">
-            ${filtered.length === 0 ? `<div style="padding:18px;text-align:center;color:var(--muted);font-size:12.5px;">${t("No matching options.", "कोई विकल्प नहीं मिला।")}</div>` : filtered.map((o) => {
-        const sel = String(o.value) === String(sheetPicker.selectedValue);
-        return `
+            ${filtered.length === 0 ? renderPortalEmptyStateHtml(t("No matching options.", "कोई विकल्प नहीं मिला।")) : filtered.map((o) => {
+          const sel = String(o.value) === String(sheetPicker.selectedValue);
+          return `
                     <button type="button" class="bs-option ${sel ? "selected" : ""}" data-bs-opt="${esc2(o.value)}">
                       <span style="min-width:0;flex:1;">
                         <span>${esc2(o.label)}</span>
@@ -10839,11 +11601,10 @@ ${found}` : found;
                       </span>
                       <span style="flex-shrink:0;color:var(--brand);font-weight:800;">${sel ? "✓" : ""}</span>
                     </button>`;
-      }).join("")}
+        }).join("")}
           </div>
-        </div>
-      </div>
-    `;
+      `
+      );
     }
     function bindBottomSheetEvents() {
       document.querySelectorAll("[data-open-sheet]").forEach((btn) => {
@@ -10857,22 +11618,23 @@ ${found}` : found;
       };
       const btnClose = document.getElementById("btnCloseBs");
       if (btnClose) btnClose.onclick = closeBs;
-      const bd = document.getElementById("bsBackdrop");
-      if (bd) bd.onclick = function(e) {
-        if (e.target === bd) closeBs();
-      };
+      bindPortalBackdropClose("bsBackdrop", closeBs);
       const inp = document.getElementById("bsSearchInput");
       if (inp && sheetPicker) {
-        inp.oninput = function() {
-          const pos = this.selectionStart || this.value.length;
-          sheetPicker.searchQuery = this.value;
-          renderActivePortalMode();
+        _sharedBindImeSafeSearchInput(inp, function(val) {
+          if (!sheetPicker) return;
+          const pos = inp.selectionStart != null ? inp.selectionStart : val.length;
+          sheetPicker.searchQuery = val;
+          rerenderPortalPreservingScroll(".bs-list");
           const el = document.getElementById("bsSearchInput");
           if (el) {
-            el.focus();
-            el.setSelectionRange(pos, pos);
+            el.focus({ preventScroll: true });
+            try {
+              el.setSelectionRange(pos, pos);
+            } catch (_e) {
+            }
           }
-        };
+        });
       }
       document.querySelectorAll("[data-bs-opt]").forEach((btn) => {
         btn.onclick = function() {
@@ -11101,13 +11863,12 @@ ${found}` : found;
       const fcScope = `fc_${qrSubjectId}`;
       const unseenFcCount = cards.filter((c) => getSeenTsPortal(fcScope, c.id) === 0).length;
       const masteredPct = cards.length > 0 ? Math.round(knownCount / cards.length * 100) : 0;
-      const metaHtml = `
-      <div class="anti-rep-bar">
-        <span>🛡️ ${t("Anti-Repeat:", "एंटी-रिपीट:")} <strong>${unseenFcCount}/${cards.length}</strong> ${t("fresh cards", "नए कार्ड")}</span>
-        ${unseenFcCount < cards.length ? `<button type="button" class="btn btn-sm" id="btnQrResetSeen" data-rev-action="fc-reset-seen" style="padding:2px 8px;min-height:24px;font-size:10.5px;">↺ ${t("Reset", "रीसेट")}</button>` : ""}
-      </div>
-      <div class="bio-fc-progress-track"><div class="bio-fc-progress-fill" style="width:${masteredPct}%;"></div></div>
-    `;
+      const metaHtml = _sharedRenderFlashcardAntiRepeatBarHtml({
+        unseenCount: unseenFcCount,
+        totalCount: cards.length,
+        masteredPct,
+        t
+      });
       if (cards.length === 0) {
         return `${metaHtml}<div class="weak-meta">${t("No flashcards match this filter.", "इस फ़िल्टर के लिए कोई फ्लैशकार्ड नहीं मिला।")}</div>`;
       }
@@ -11158,10 +11919,11 @@ ${found}` : found;
         <button type="button" class="fc-rate-btn is-good" data-rev-action="fc-rate" data-qr-rate="good" data-qr-card="${esc2(card.id)}" data-qr-ch="${card.chapterId || qrChapterId}" data-qr-topic="${esc2(card.topic || "")}">👍 ${t("Good", "ठीक")}</button>
         <button type="button" class="fc-rate-btn is-easy" data-rev-action="fc-rate" data-qr-rate="easy" data-qr-card="${esc2(card.id)}" data-qr-ch="${card.chapterId || qrChapterId}" data-qr-topic="${esc2(card.topic || "")}">✓ ${t("Easy", "आसान")}</button>
       </div>
-      <div class="fc-actions" style="margin-top:8px;">
-        <button type="button" class="btn btn-sm" data-rev-action="fc-nav" data-qr-nav="-1">◀ ${t("Prev", "पिछला")}</button>
-        <button type="button" class="btn btn-sm" data-rev-action="fc-nav" data-qr-nav="1">${t("Next", "अगला")} ▶</button>
-      </div>
+      ${_sharedRenderCardPrevNextBarHtml({
+        prevAttr: 'data-rev-action="fc-nav" data-qr-nav="-1"',
+        nextAttr: 'data-rev-action="fc-nav" data-qr-nav="1"',
+        t
+      })}
     `;
     }
     function renderQrAutoPlayStageHtml(stream, isUrQr) {
@@ -11223,23 +11985,15 @@ ${found}` : found;
         }
         bodyHtml = portalChapterQuiz ? renderPortalChapterQuizHtml(portalChapterQuiz) : `<div class="weak-meta">${t("Select a chapter to start the 10-question NCERT quiz.", "10-प्रश्न NCERT क्विज़ के लिए अध्याय चुनें।")}</div>`;
       } else if (qrMode === "flashcards") {
-        const bioDeckBar = qrSubjectId === "biology" ? `<div class="bio-fc-deck-bar">
-             <button type="button" class="bio-fc-seg ${!qrBioDefsOnly ? "active" : ""}" data-rev-action="fc-deck" data-qr-deck-mode="all">🃏 ${t("All Cards", "सभी कार्ड")}</button>
-             <button type="button" class="bio-fc-seg ${qrBioDefsOnly ? "active" : ""}" data-rev-action="fc-deck" data-qr-deck-mode="bio_defs">🧬 ${t("Bio NCERT Terms", "NCERT परिभाषाएँ")}</button>
-           </div>` : "";
-        const filterBar = `
-        <div class="bio-fc-filter-row">
-          <input type="search" class="bio-fc-search" id="inputQrFcSearch" value="${esc2(qrFcSearch)}" placeholder="${t("Search term or definition…", "परिभाषा या शब्द खोजें…")}" />
-          <button type="button" class="btn btn-sm ${qrFcFilter === "all" ? "btn-primary" : ""}" data-rev-action="fc-filter" data-qr-fc-filter="all">${t("All", "सभी")}</button>
-          <button type="button" class="btn btn-sm ${qrFcFilter === "unseen" ? "btn-primary" : ""}" data-rev-action="fc-filter" data-qr-fc-filter="unseen">${t("New", "नए")}</button>
-          <button type="button" class="btn btn-sm ${qrFcFilter === "revise" ? "btn-primary" : ""}" data-rev-action="fc-filter" data-qr-fc-filter="revise">${t("Revise", "दोहराएं")}</button>
-          <button type="button" class="btn btn-sm ${qrFcFilter === "known" ? "btn-primary" : ""}" data-rev-action="fc-filter" data-qr-fc-filter="known">${t("Known", "याद")}</button>
-          <button type="button" class="btn btn-sm" id="btnQrFcShuffle" data-rev-action="fc-shuffle">🔀</button>
-        </div>
-      `;
+        const filterBar = _sharedRenderFlashcardFilterBarHtml({
+          subjectId: qrSubjectId,
+          bioDefsOnly: qrBioDefsOnly,
+          searchQuery: qrFcSearch,
+          activeFilter: qrFcFilter,
+          t
+        });
         bodyHtml = `
         ${topicBannerHtml}
-        ${bioDeckBar}
         ${filterBar}
         <div id="qrFcDeckArea">${renderQrFlashcardDeckHtml(cards, knownCount, reviseCount, isUrQr)}</div>
       `;
@@ -11255,7 +12009,7 @@ ${found}` : found;
         } else {
           if (qrDueIdx >= dueQueue.length) qrDueIdx = 0;
           const item = dueQueue[qrDueIdx] || dueQueue[0];
-          const isUrDue = item.subjectId === "urdu";
+          const isUrDue = item.subjectId === "urdu" || containsUrduScript(`${item.front} ${item.back}`);
           const nextDays = item.intervalDays < 1 ? 1 : item.intervalDays < 3 ? 3 : 7;
           bodyHtml = `
           <div class="qr-stat-strip">
@@ -11287,11 +12041,13 @@ ${found}` : found;
             <button type="button" class="fc-rate-btn is-good" data-rev-action="due-rate" data-due-rate="good" data-due-kind="${esc2(item.kind)}" data-due-id="${esc2(item.id)}" data-due-sub="${esc2(item.subjectId)}" data-due-ch="${item.chapterId}" data-due-topic="${esc2(item.topic || "")}">👍 ${t(`Good (+${nextDays}d)`, `ठीक (+${nextDays}d)`)}</button>
             <button type="button" class="fc-rate-btn is-easy" data-rev-action="due-rate" data-due-rate="easy" data-due-kind="${esc2(item.kind)}" data-due-id="${esc2(item.id)}" data-due-sub="${esc2(item.subjectId)}" data-due-ch="${item.chapterId}" data-due-topic="${esc2(item.topic || "")}">✓ ${t("Easy (+7d)", "आसान (+7d)")}</button>
           </div>
-          <div class="fc-actions" style="margin-top:8px;">
-            <button type="button" class="btn btn-sm" data-rev-action="due-nav" data-due-nav="-1">◀ ${t("Prev", "पिछला")}</button>
-            <button type="button" class="btn btn-sm" data-rev-action="due-flip">↻ ${qrDueFlipped ? t("Question", "प्रश्न") : t("Flip", "पलटें")}</button>
-            <button type="button" class="btn btn-sm" data-rev-action="due-nav" data-due-nav="1">${t("Next", "अगला")} ▶</button>
-          </div>`;
+          ${_sharedRenderCardPrevNextBarHtml({
+            flipAttr: 'data-rev-action="due-flip"',
+            flipLabel: qrDueFlipped ? t("Question", "प्रश्न") : t("Flip", "पलटें"),
+            prevAttr: 'data-rev-action="due-nav" data-due-nav="-1"',
+            nextAttr: 'data-rev-action="due-nav" data-due-nav="1"',
+            t
+          })}`;
         }
       } else if (qrMode === "diagram_quiz") {
         const allChs = (loadSubjectFull(qrSubjectId) || {}).chapters || activeChapters;
@@ -11429,7 +12185,7 @@ ${found}` : found;
             <button type="button" class="diag-mode-btn ${dMode === "quiz" ? "active" : ""}" data-diag-mode="quiz">🎯 ${t("Diagram Quiz", "आरेख क्विज़")}</button>
             <button type="button" class="diag-mode-reset" id="btnPortalDiagResetTop" data-diag-id="${esc2(diag.id)}">↻ ${t("Reset", "रीसेट")}</button>
           </div>
-          <div class="diagram-quiz-stage" data-diag-id="${esc2(diag.id)}">${rendered.maskedSvg}</div>
+          <div class="diagram-quiz-stage" data-diag-id="${esc2(diag.id)}" data-diag-mode="${dMode}">${rendered.maskedSvg}</div>
           ${labHtml}`;
         }
       } else if (qrMode === "last_hour") {
@@ -11637,24 +12393,29 @@ ${found}` : found;
           const picked = qrTfAnswers[curTf.id];
           const answered = picked !== void 0;
           const isRight = answered && picked === curTf.isTrue;
-          const pct = Math.round((qrTfIdx + 1) / tfItems.length * 100);
+          const correctCount = tfItems.filter((it) => qrTfAnswers[it.id] === it.isTrue).length;
+          const doneCount = tfItems.filter((it) => qrTfAnswers[it.id] !== void 0).length;
+          const pct = Math.round((qrTfIdx + (answered ? 1 : 0)) / tfItems.length * 100);
           bodyHtml = `
           ${topicBannerHtml}
           <div class="qr-stat-strip">
             <span><strong>${qrTfIdx + 1}/${tfItems.length}</strong> · ${esc2(curTf.topic || "")}</span>
-            <span>${t("Speed True/False", "रैपिड सत्य / असत्य")}</span>
+            <span>${t("Score", "स्कोर")}: <strong style="color:var(--ok);">${correctCount}/${doneCount}</strong></span>
           </div>
           <div class="sprint-progress-track"><div class="sprint-progress-fill" style="width:${pct}%;"></div></div>
-          <div class="autoplay-card ${isUrQr ? "rtl-urdu" : ""}" ${isUrQr ? 'dir="rtl" lang="ur"' : ""}>
-            <div class="autoplay-text">${escMath2(curTf.statement)}</div>
+          <div class="${isUrQr ? "rtl-urdu urdu-text" : ""}" ${isUrQr ? 'dir="rtl" lang="ur"' : ""}>
+            <div class="autoplay-card ${isUrQr ? "rtl-urdu" : ""}">
+              <div class="autoplay-text">${escMath2(curTf.statement)}</div>
+            </div>
+            <div class="tf-btn-row">
+              <button type="button" class="tf-choice-btn ${answered ? curTf.isTrue ? "correct" : picked === true ? "wrong" : "" : ""}" data-rev-action="tf-pick" data-tf-pick="true" data-tf-id="${esc2(curTf.id)}" data-tf-ans="${curTf.isTrue}" data-tf-ch="${curTf.chapterId}" data-tf-topic="${esc2(curTf.topic || "")}" ${answered ? "disabled" : ""}>✓ ${t("TRUE", "सत्य")}</button>
+              <button type="button" class="tf-choice-btn ${answered ? !curTf.isTrue ? "correct" : picked === false ? "wrong" : "" : ""}" data-rev-action="tf-pick" data-tf-pick="false" data-tf-id="${esc2(curTf.id)}" data-tf-ans="${curTf.isTrue}" data-tf-ch="${curTf.chapterId}" data-tf-topic="${esc2(curTf.topic || "")}" ${answered ? "disabled" : ""}>✕ ${t("FALSE", "असत्य")}</button>
+            </div>
+            ${answered ? `<div class="explain-box" style="margin-top:10px;"><strong>${isRight ? "✓ " + t("Correct!", "बिल्कुल सही!") : "✕ " + t("Incorrect.", "गलत।")}</strong> ${t("Correct answer:", "सही उत्तर:")} <strong>${escMath2(curTf.answerText)}</strong>${curTf.explanation ? " — " + escMath2(curTf.explanation) : ""}</div>` : ""}
           </div>
-          <div class="tf-btn-row">
-            <button type="button" class="tf-choice-btn ${answered ? curTf.isTrue ? "correct" : picked === true ? "wrong" : "" : ""}" data-rev-action="tf-pick" data-tf-pick="true" data-tf-id="${esc2(curTf.id)}" data-tf-ans="${curTf.isTrue}" data-tf-ch="${curTf.chapterId}" data-tf-topic="${esc2(curTf.topic || "")}" ${answered ? "disabled" : ""}>✓ ${t("TRUE", "सत्य")}</button>
-            <button type="button" class="tf-choice-btn ${answered ? !curTf.isTrue ? "correct" : picked === false ? "wrong" : "" : ""}" data-rev-action="tf-pick" data-tf-pick="false" data-tf-id="${esc2(curTf.id)}" data-tf-ans="${curTf.isTrue}" data-tf-ch="${curTf.chapterId}" data-tf-topic="${esc2(curTf.topic || "")}" ${answered ? "disabled" : ""}>✕ ${t("FALSE", "असत्य")}</button>
-          </div>
-          ${answered ? `<div class="explain-box" style="margin-top:10px;"><strong>${isRight ? "✓ " + t("Correct!", "बिल्कुल सही!") : "✕ " + t("Incorrect.", "गलत।")}</strong> ${t("Correct answer:", "सही उत्तर:")} <strong>${escMath2(curTf.answerText)}</strong>${curTf.explanation ? " — " + escMath2(curTf.explanation) : ""}</div>` : ""}
           <div style="display:flex;justify-content:space-between;gap:8px;margin-top:10px;">
             <button type="button" class="btn btn-sm" data-rev-action="tf-nav" data-tf-nav="-1">◀ ${t("Prev", "पिछला")}</button>
+            <button type="button" class="btn btn-sm" id="btnResetTfDrill" data-rev-action="tf-reset">↻ ${t("Reset", "रीसेट")}</button>
             <button type="button" class="btn btn-primary btn-sm" data-rev-action="tf-nav" data-tf-nav="1">${t("Next", "अगला")} ▶</button>
           </div>
         `;
@@ -11671,7 +12432,9 @@ ${found}` : found;
           const ansRec = qrFillAnswers[curFb.id] || null;
           const answered = !!ansRec;
           const isCorrect = answered && !!ansRec.ok;
-          const pct = Math.round((qrFillIdx + 1) / fbItems.length * 100);
+          const correctCount = fbItems.filter((it) => qrFillAnswers[it.id] && qrFillAnswers[it.id].ok).length;
+          const doneCount = fbItems.filter((it) => !!qrFillAnswers[it.id]).length;
+          const pct = Math.round((qrFillIdx + (answered ? 1 : 0)) / fbItems.length * 100);
           const slotHtml = answered ? `<span class="fb-blank-slot ${isCorrect ? "is-correct" : "is-wrong"}">${isCorrect ? "✓ " : "✕ "}${escMath2(ansRec.picked)}</span>` : `<span class="fb-blank-slot">________</span>`;
           const promptParts = String(curFb.prompt || "").split("________");
           const renderedPrompt = promptParts.length > 1 ? promptParts.map((p) => escMath2(p)).join(slotHtml) : `${escMath2(curFb.prompt)} ${slotHtml}`;
@@ -11681,14 +12444,15 @@ ${found}` : found;
           ${topicBannerHtml}
           <div class="qr-stat-strip">
             <span><strong>${qrFillIdx + 1}/${fbItems.length}</strong> · ${esc2(curFb.topic || "")}</span>
-            <span>${t("Word-Bank & Direct Input", "शब्द-बैंक व टाइपिंग अभ्यास")}</span>
+            <span>${t("Score", "स्कोर")}: <strong style="color:var(--ok);">${correctCount}/${doneCount}</strong></span>
           </div>
           <div class="sprint-progress-track"><div class="sprint-progress-fill" style="width:${pct}%;"></div></div>
-          <div class="autoplay-card ${isUrQr ? "rtl-urdu" : ""}" ${isUrQr ? 'dir="rtl" lang="ur"' : ""}>
-            <div class="autoplay-text" style="line-height:1.65;">${renderedPrompt}</div>
-          </div>
-          <div class="opt-list" style="margin-top:10px;">
-            ${choices.map((chOpt, ci) => {
+          <div class="${isUrQr ? "rtl-urdu urdu-text" : ""}" ${isUrQr ? 'dir="rtl" lang="ur"' : ""}>
+            <div class="autoplay-card ${isUrQr ? "rtl-urdu" : ""}">
+              <div class="autoplay-text" style="line-height:1.65;">${renderedPrompt}</div>
+            </div>
+            <div class="opt-list" style="margin-top:10px;">
+              ${choices.map((chOpt, ci) => {
             let cls = "opt-btn";
             let badge = "";
             const isExactAns = String(chOpt).trim().toLowerCase() === String(curFb.answer).trim().toLowerCase();
@@ -11704,17 +12468,18 @@ ${found}` : found;
             }
             return `<button type="button" class="${cls}" data-rev-action="fb-pick" data-fb-id="${esc2(curFb.id)}" data-fb-choice="${esc2(chOpt)}" data-fb-answer="${esc2(curFb.answer)}" data-fb-ch="${curFb.chapterId}" data-fb-topic="${esc2(curFb.topic || "")}" ${answered ? "disabled" : ""}><strong>(${labels[ci] || ci + 1})</strong><span>${escMath2(chOpt)}${badge}</span></button>`;
           }).join("")}
-          </div>
-          ${!answered ? `
-            <div class="fb-text-form">
-              <input type="text" class="fb-text-input" id="inputPortalFbAnswer" placeholder="${t("Or type exact answer here…", "या यहाँ सही उत्तर टाइप करें…")}" data-fb-id="${esc2(curFb.id)}" data-fb-answer="${esc2(curFb.answer)}" data-fb-ch="${curFb.chapterId}" data-fb-topic="${esc2(curFb.topic || "")}" />
-              <button type="button" class="btn btn-primary btn-sm" data-rev-action="fb-submit-text" data-fb-id="${esc2(curFb.id)}" data-fb-answer="${esc2(curFb.answer)}" data-fb-ch="${curFb.chapterId}" data-fb-topic="${esc2(curFb.topic || "")}">${t("Check", "जाँचें")} ✓</button>
+            </div>
+            ${!answered ? `
+              <div class="fb-text-form">
+                <input type="text" class="fb-text-input ${isUrQr ? "rtl-urdu" : ""}" dir="${isUrQr ? "rtl" : "ltr"}" ${isUrQr ? 'lang="ur"' : ""} id="inputPortalFbAnswer" placeholder="${t("Or type exact answer here…", "या यहाँ सही उत्तर टाइप करें…")}" data-fb-id="${esc2(curFb.id)}" data-fb-answer="${esc2(curFb.answer)}" data-fb-ch="${curFb.chapterId}" data-fb-topic="${esc2(curFb.topic || "")}" />
+                <button type="button" class="btn btn-primary btn-sm" data-rev-action="fb-submit-text" data-fb-id="${esc2(curFb.id)}" data-fb-answer="${esc2(curFb.answer)}" data-fb-ch="${curFb.chapterId}" data-fb-topic="${esc2(curFb.topic || "")}">${t("Check", "जाँचें")} ✓</button>
+              </div>` : ""}
+            ${answered ? `<div class="explain-box" style="margin-top:10px;">
+              <strong>${isCorrect ? "✓ " + t("Correct!", "बिल्कुल सही!") : "✕ " + t("Incorrect.", "गलत।")}</strong>
+              ${t("Right NCERT Answer:", "सही NCERT उत्तर:")} <strong>${escMath2(curFb.answer)}</strong>
+              ${curFb.hint ? `<div style="margin-top:4px;font-size:11.6px;opacity:.92;">💡 ${escMath2(curFb.hint)}</div>` : ""}
             </div>` : ""}
-          ${answered ? `<div class="explain-box" style="margin-top:10px;">
-            <strong>${isCorrect ? "✓ " + t("Correct!", "बिल्कुल सही!") : "✕ " + t("Incorrect.", "गलत।")}</strong>
-            ${t("Right NCERT Answer:", "सही NCERT उत्तर:")} <strong>${escMath2(curFb.answer)}</strong>
-            ${curFb.hint ? `<div style="margin-top:4px;font-size:11.6px;opacity:.92;">💡 ${escMath2(curFb.hint)}</div>` : ""}
-          </div>` : ""}
+          </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;justify-content:space-between;">
             <button type="button" class="btn btn-sm" data-rev-action="fb-nav" data-fb-nav="-1">◀ ${t("Prev", "पिछला")}</button>
             ${answered ? `<button type="button" class="btn btn-sm" data-rev-action="fb-reset" data-fb-id="${esc2(curFb.id)}">↻ ${t("Retry", "पुनः प्रयास")}</button>` : ""}
@@ -11731,19 +12496,15 @@ ${found}` : found;
         } else {
           bodyHtml = `
           <div id="qrAutoPlayStage">${renderQrAutoPlayStageHtml(stream, isUrQr)}</div>
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:10px;">
-            <div style="display:flex;gap:6px;flex-wrap:wrap;">
-              <button type="button" class="btn btn-sm" data-rev-action="autoplay-nav" data-autoplay-nav="-1">◀</button>
-              <button type="button" class="btn btn-primary btn-sm" id="btnAutoPlayToggle" data-rev-action="autoplay-toggle">${qrAutoPlayRunning ? `⏸ ${t("Pause", "रोकें")}` : `▶ ${t("Auto-Play", "ऑटो-प्ले")}`}</button>
-              <button type="button" class="btn btn-sm" data-rev-action="autoplay-nav" data-autoplay-nav="1">▶</button>
-              <button type="button" class="btn btn-sm ${qrAutoPlayAudio ? "btn-ok" : ""}" id="btnAutoPlayAudio" data-rev-action="autoplay-audio">${qrAutoPlayAudio ? `🔊 ${t("Audio On", "ऑडियो चालू")}` : `🔇 ${t("Read Aloud", "सुनें")}`}</button>
-            </div>
-            <div class="seg-group" style="max-width:170px;">
-              <button type="button" class="seg-btn ${qrAutoPlaySpeedMs === 2500 ? "active" : ""}" data-rev-action="autoplay-speed" data-autoplay-speed="2500">2.5s</button>
-              <button type="button" class="seg-btn ${qrAutoPlaySpeedMs === 4e3 ? "active" : ""}" data-rev-action="autoplay-speed" data-autoplay-speed="4000">4s</button>
-              <button type="button" class="seg-btn ${qrAutoPlaySpeedMs === 6e3 ? "active" : ""}" data-rev-action="autoplay-speed" data-autoplay-speed="6000">6s</button>
-            </div>
-          </div>
+          ${_sharedRenderAutoPlayControlsHtml({
+            running: qrAutoPlayRunning,
+            audioOn: qrAutoPlayAudio,
+            showAudioBtn: true,
+            audioActionAttr: "autoplay-audio",
+            audioBtnId: "btnAutoPlayAudio",
+            speedMs: qrAutoPlaySpeedMs,
+            t
+          })}
         `;
         }
       } else if (qrMode === "match") {
@@ -11856,16 +12617,13 @@ ${found}` : found;
         </div>
         ${renderSubHeaderQuickActionsHtml()}
       </div>
-      <div class="qr-controls-row" style="margin-bottom:10px;">
-        <button type="button" class="picker-trigger" data-open-sheet="qrSubject">
-          <span class="picker-trigger-text">${esc2(qrSubSummary ? formatSubjectName(qrSubSummary) : "")}</span>
-          <span class="picker-trigger-caret">▾</span>
-        </button>
-        <button type="button" class="picker-trigger ${isUrQr ? "rtl-urdu" : ""}" data-open-sheet="qrChapter" ${isUrQr ? 'dir="rtl" lang="ur"' : ""}>
-          <span class="picker-trigger-text">${esc2(chTriggerLbl)}</span>
-          <span class="picker-trigger-caret">▾</span>
-        </button>
-      </div>
+      ${_sharedRenderQrSubjectScopeRowHtml({
+        subjectLabel: qrSubSummary ? formatSubjectName(qrSubSummary) : "",
+        scopeLabel: chTriggerLbl,
+        isUrdu: isUrQr,
+        scopeTriggerAttr: 'data-open-sheet="qrChapter"',
+        marginBottomPx: 10
+      })}
       <div class="rev-quick-tools-row">
         <button type="button" class="btn btn-primary btn-sm" id="btnOpenPortalChapterQuiz">✓ ${t("10-Q Chapter Quiz", "10-Q अध्याय क्विज़")}</button>
         <button type="button" class="btn btn-sm" id="btnOpenPortalSnapFc">📷 ${t("Snap-to-Flashcard", "फ़ोटो से फ़्लैशकार्ड")}</button>
@@ -11874,21 +12632,14 @@ ${found}` : found;
       ${renderPortalFocusBarHtml(qrSubjectId, activeCh ? activeCh.id : qrChapterId, activeCh ? isUrQr ? `سبق ${activeCh.id}: ${activeCh.titleHindi}` : `Ch ${activeCh.id}: ${chapterDisplayTitle(activeCh, useEnQr)}` : `Ch ${qrChapterId}`)}
       ${renderPortalChapterPodcastCardHtml(qrSubjectId, activeCh)}
       ${qrMultiScopeBannerHtml}
-      <div class="rev-mode-strip" role="tablist">
-        <button type="button" class="rev-mode-btn ${qrMode === "chapter_quiz" ? "active" : ""}" data-qr-tab="chapter_quiz"><span>✓</span><span>${t("10-Q Chapter Quiz", "10-Q अध्याय क्विज़")}</span></button>
-        <button type="button" class="rev-mode-btn ${qrMode === "due_today" ? "active" : ""} ${dueTodayCount > 0 ? "due-pulse" : ""}" data-qr-tab="due_today"><span>⏰</span><span>${t("Due Today", "आज देय")}${dueTodayCount ? ` (${dueTodayCount})` : ""}</span></button>
-        <button type="button" class="rev-mode-btn ${qrMode === "flashcards" ? "active" : ""}" data-qr-tab="flashcards"><span>🃏</span><span>${t("Flashcards", "फ्लैशकार्ड")}</span></button>
-        <button type="button" class="rev-mode-btn ${qrMode === "diagram_quiz" ? "active" : ""}" data-qr-tab="diagram_quiz"><span>🔬</span><span>${t("Diagram Quiz", "आरेख क्विज़")}</span></button>
-        <button type="button" class="rev-mode-btn ${qrMode === "last_hour" ? "active" : ""}" data-qr-tab="last_hour"><span>⚡</span><span>${t("Last-Hour Sheet", "1-पेज शीट")}</span></button>
-        <button type="button" class="rev-mode-btn ${qrMode === "weak_topics" ? "active" : ""}" data-qr-tab="weak_topics"><span>🎯</span><span>${t("Weak Topics", "कमज़ोर टॉपिक")}</span></button>
-        <button type="button" class="rev-mode-btn ${qrMode === "rapid_sheet" ? "active" : ""}" data-qr-tab="rapid_sheet"><span>📄</span><span>${t("5-Min Sheet", "5-मिनट शीट")}</span></button>
-        <button type="button" class="rev-mode-btn ${qrMode === "sprint" ? "active" : ""}" data-qr-tab="sprint"><span>🔥</span><span>${t("10-Q Sprint", "10-Q स्प्रिंट")}</span></button>
-        <button type="button" class="rev-mode-btn ${qrMode === "true_false" ? "active" : ""}" data-qr-tab="true_false"><span>✓/✕</span><span>${t("True/False", "सत्य/असत्य")}</span></button>
-        <button type="button" class="rev-mode-btn ${qrMode === "fill_blank" ? "active" : ""}" data-qr-tab="fill_blank"><span>✎</span><span>${t("Fill Blanks", "रिक्त स्थान")}</span></button>
-        <button type="button" class="rev-mode-btn ${qrMode === "autoplay" ? "active" : ""}" data-qr-tab="autoplay"><span>▶</span><span>${t("Auto-Play", "ऑटो-प्ले")}</span></button>
-        <button type="button" class="rev-mode-btn ${qrMode === "match" ? "active" : ""}" data-qr-tab="match"><span>🔗</span><span>${t("Match Pairs", "मिलान करें")}</span></button>
-        <button type="button" class="rev-mode-btn ${qrMode === "mistakes" ? "active" : ""}" data-qr-tab="mistakes"><span>📕</span><span>${t("Mistakes", "मिस्टेक")} (${mistakeCount})</span></button>
-      </div>
+      ${_sharedRenderRevisionModeStripHtml({
+        qrMode,
+        dueTodayCount,
+        weakTopicCount: 0,
+        mistakeCount,
+        tabAttr: "data-qr-tab",
+        t
+      })}
       <div class="card">
         ${bodyHtml}
       </div>
@@ -11899,6 +12650,7 @@ ${found}` : found;
       const stayInRevision = !!(appEl && appEl.querySelector(".rev-mode-strip"));
       const prevAppScrollTop = appEl ? appEl.scrollTop : 0;
       const prevWinScrollY = window.scrollY || (document.documentElement ? document.documentElement.scrollTop : 0) || 0;
+      const prevHorizontalRails = appEl ? _sharedCaptureHorizontalScrolls(appEl) : [];
       if (appEl) appEl.innerHTML = html;
       bindRevisionEvents();
       bindBottomSheetEvents();
@@ -11907,6 +12659,7 @@ ${found}` : found;
         if (appEl && prevAppScrollTop > 0) appEl.scrollTop = prevAppScrollTop;
         if (prevWinScrollY > 0) window.scrollTo(0, prevWinScrollY);
       }
+      if (appEl) _sharedRestoreHorizontalScrolls(prevHorizontalRails, appEl);
     }
     function bindRevisionEvents() {
       bindSubHeaderQuickActions();
@@ -12498,6 +13251,12 @@ ${found}` : found;
             renderRevisionView();
             return;
           }
+          if (act === "tf-reset") {
+            qrTfAnswers = {};
+            qrTfIdx = 0;
+            renderRevisionView();
+            return;
+          }
           if (act === "fb-pick") {
             gradePortalFillBlank(
               actEl.getAttribute("data-fb-id") || "",
@@ -12629,8 +13388,7 @@ ${found}` : found;
             const digests = buildLastHourDigestPortal(fullSub.chapters || actChs, useEn);
             const subObj = subjectSummaryById(qrSubjectId);
             const subName = subObj ? formatSubjectName(subObj) : qrSubjectId;
-            const activeYr = _sharedResolveActiveExamYear();
-            const docHtml = `<!DOCTYPE html><html lang="${isUr ? "ur" : "hi"}" dir="${isUr ? "rtl" : "ltr"}"><head><meta charset="utf-8"/><meta name="color-scheme" content="light only"/><style>:root{color-scheme:light only;}@page{size:A4 portrait;margin:8mm;}*{box-sizing:border-box;}html,body{background:#FFFFFF !important;color:#000000 !important;font-family:sans-serif;font-size:8.6pt;line-height:1.28;margin:0;padding:0;-webkit-print-color-adjust:exact;print-color-adjust:exact;}.h{border-bottom:2px solid #0f4c5c;padding-bottom:4px;margin-bottom:6px;font-weight:800;font-size:11pt;color:#0f4c5c;}.c{column-count:2;column-gap:8px;}.b{break-inside:avoid;border:1px solid #cbd5e1;border-radius:5px;padding:4px 6px;margin-bottom:5px;background:#f8fafc;color:#000000;}.t{font-weight:800;color:#0f4c5c;border-bottom:1px dashed #cbd5e1;padding-bottom:2px;margin-bottom:3px;}ul{margin:0;padding-left:13px;}li{margin:1.5px 0;color:#000000;}</style></head><body><div class="h">⚡ ${esc2(subName)} — 1-Page Exam-Morning Last-Hour Sheet (AbhyasOS · ${activeYr})</div><div class="c">${digests.map((d) => `<div class="b"><div class="t">Ch ${d.chapterId}. ${esc2(d.title)}</div><ul>${d.items.map((it) => `<li>${esc2(it)}</li>`).join("")}</ul></div>`).join("")}</div></body></html>`;
+            const docHtml = _sharedBuildLastHourA4PrintHtml(subName, digests, useEn, isUr);
             if (window.AndroidBridge && window.AndroidBridge.printCustomHtmlDocument) {
               window.AndroidBridge.printCustomHtmlDocument(docHtml, `AbhyasOS_LastHour_${qrSubjectId}`);
             } else if (window.AndroidBridge && typeof window.AndroidBridge.exportPdfReport === "function") {
@@ -12723,84 +13481,7 @@ ${found}` : found;
       }
       bindPortalFocusEvents();
       const attachPortalSwipeCard = (shellEl, onTapFlip, onSwipeLeft, onSwipeRight) => {
-        if (!shellEl) return;
-        const stampR = shellEl.querySelector(".stamp-right");
-        const stampL = shellEl.querySelector(".stamp-left");
-        let pid = null, sx = 0, sy = 0, st = 0, dx = 0, dy = 0, dragging = false, vlock = false, done = false;
-        const reset = () => {
-          shellEl.classList.remove("is-dragging");
-          shellEl.style.transform = "";
-          if (stampR) stampR.style.opacity = "0";
-          if (stampL) stampL.style.opacity = "0";
-        };
-        shellEl.addEventListener("pointerdown", (ev) => {
-          if (done || ev.button > 0) return;
-          pid = ev.pointerId;
-          sx = ev.clientX;
-          sy = ev.clientY;
-          st = Date.now();
-          dx = 0;
-          dy = 0;
-          dragging = false;
-          vlock = false;
-          try {
-            shellEl.setPointerCapture(ev.pointerId);
-          } catch (_) {
-          }
-        });
-        shellEl.addEventListener("pointermove", (ev) => {
-          if (pid !== ev.pointerId || done) return;
-          dx = ev.clientX - sx;
-          dy = ev.clientY - sy;
-          if (!dragging && !vlock) {
-            if (Math.abs(dx) > 10 && Math.abs(dx) > Math.abs(dy) * 1.1) {
-              dragging = true;
-              shellEl.classList.add("is-dragging");
-            } else if (Math.abs(dy) > 14 && Math.abs(dy) > Math.abs(dx)) {
-              vlock = true;
-              return;
-            }
-          }
-          if (!dragging) return;
-          const rot = Math.max(-14, Math.min(14, dx * 0.065));
-          shellEl.style.transform = `translate3d(${dx}px, ${dy * 0.14}px, 0) rotate(${rot}deg)`;
-          const alpha = Math.min(1, Math.abs(dx) / 90);
-          if (dx > 12) {
-            if (stampR) stampR.style.opacity = String(alpha);
-            if (stampL) stampL.style.opacity = "0";
-          } else if (dx < -12) {
-            if (stampL) stampL.style.opacity = String(alpha);
-            if (stampR) stampR.style.opacity = "0";
-          } else {
-            if (stampR) stampR.style.opacity = "0";
-            if (stampL) stampL.style.opacity = "0";
-          }
-        });
-        const endSwipe = (ev, cancelled) => {
-          if (pid !== ev.pointerId || done) return;
-          pid = null;
-          const vel = Math.abs(dx) / Math.max(1, Date.now() - st);
-          if (!cancelled && dragging && (Math.abs(dx) >= 76 || Math.abs(dx) >= 42 && vel >= 0.42)) {
-            done = true;
-            shellEl.dataset.justHandledAt = String(Date.now());
-            shellEl.classList.remove("is-dragging");
-            const right = dx > 0;
-            shellEl.classList.add(right ? "fly-right" : "fly-left");
-            setTimeout(() => {
-              if (right) onSwipeRight();
-              else onSwipeLeft();
-            }, 265);
-            return;
-          }
-          const wasTap = !cancelled && !dragging && !vlock && Math.abs(dx) < 12 && Math.abs(dy) < 12;
-          reset();
-          if (wasTap) {
-            shellEl.dataset.justHandledAt = String(Date.now());
-            onTapFlip();
-          }
-        };
-        shellEl.addEventListener("pointerup", (ev) => endSwipe(ev, false));
-        shellEl.addEventListener("pointercancel", (ev) => endSwipe(ev, true));
+        _sharedAttachSwipeableFlashcardShared(shellEl, onTapFlip, onSwipeLeft, onSwipeRight, 265);
       };
       const bindQrFlashcardSwipe = () => {
         attachPortalSwipeCard(
@@ -12826,8 +13507,8 @@ ${found}` : found;
       bindQrFlashcardSwipe();
       const fcSearchEl = document.getElementById("inputQrFcSearch");
       if (fcSearchEl) {
-        fcSearchEl.oninput = function() {
-          qrFcSearch = this.value;
+        _sharedBindImeSafeSearchInput(fcSearchEl, function(val) {
+          qrFcSearch = val;
           qrCardIdx = 0;
           qrCardFlipped = false;
           const deckArea = document.getElementById("qrFcDeckArea");
@@ -12840,14 +13521,18 @@ ${found}` : found;
             deckArea.innerHTML = renderQrFlashcardDeckHtml(nextCards, nextKnown, nextRevise, qrSubjectId === "urdu");
             bindQrFlashcardSwipe();
           } else {
+            const pos = fcSearchEl.selectionStart != null ? fcSearchEl.selectionStart : val.length;
             renderRevisionView();
             const ref = document.getElementById("inputQrFcSearch");
             if (ref) {
-              ref.focus();
-              ref.setSelectionRange(ref.value.length, ref.value.length);
+              ref.focus({ preventScroll: true });
+              try {
+                ref.setSelectionRange(pos, pos);
+              } catch (_e) {
+              }
             }
           }
-        };
+        });
       }
       attachPortalSwipeCard(
         document.getElementById("qrDueSwipeShell"),
@@ -14325,16 +15010,20 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       const step2Done = (dpToday.cardsReviewed || 0) >= portalTargetPlan.cardsGoal;
       const step3Done = (dpToday.testsDone || 0) >= 1;
       const stepsDone = (step1Done ? 1 : 0) + (step2Done ? 1 : 0) + (step3Done ? 1 : 0);
-      if (window.AndroidBridge && window.AndroidBridge.updateTopBarTargetBadge) {
-        try {
-          window.AndroidBridge.updateTopBarTargetBadge(stepsDone, 3);
-        } catch (_e) {
+      const portalEffectiveRole = getPortalEffectiveRole();
+      const portalStudentFacing = !!(portalDemoStudent && portalDemoStudent.active) || portalEffectiveRole === "student" || portalEffectiveRole === "topper";
+      if (portalStudentFacing) {
+        if (window.AndroidBridge && window.AndroidBridge.updateTopBarTargetBadge) {
+          try {
+            window.AndroidBridge.updateTopBarTargetBadge(stepsDone, 3);
+          } catch (_e) {
+          }
         }
-      }
-      if (window.AndroidBridge && window.AndroidBridge.syncWidgetTargetProgress) {
-        try {
-          window.AndroidBridge.syncWidgetTargetProgress(stepsDone);
-        } catch (_e) {
+        if (window.AndroidBridge && window.AndroidBridge.syncWidgetTargetProgress) {
+          try {
+            window.AndroidBridge.syncWidgetTargetProgress(stepsDone);
+          } catch (_e) {
+          }
         }
       }
       const syllabusPct = chProg.total > 0 ? Math.round(chProg.completed / chProg.total * 100) : 0;
@@ -14351,30 +15040,30 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         return (portalOnboardingDraft.studentName || "Student").trim() || "Student";
       })();
       const streakCount = Math.max(1, kpi.streakDays || 1);
-      const portalXp = computePortalStudyXp();
-      const bridgeRef = window.AndroidBridge || window.NativeBridge;
-      if (bridgeRef && bridgeRef.updateTopBarStreakBadge) {
-        try {
-          bridgeRef.updateTopBarStreakBadge(streakCount);
-        } catch (_e) {
+      const portalXp = portalStudentFacing ? computePortalStudyXp() : { totalXp: 0 };
+      if (portalStudentFacing) {
+        const bridgeRef = window.AndroidBridge || window.NativeBridge;
+        if (bridgeRef && bridgeRef.updateTopBarStreakBadge) {
+          try {
+            bridgeRef.updateTopBarStreakBadge(streakCount);
+          } catch (_e) {
+          }
         }
-      }
-      if (bridgeRef && bridgeRef.updateTopBarXpBadge) {
-        try {
-          bridgeRef.updateTopBarXpBadge(portalXp.totalXp);
-        } catch (_e) {
+        if (bridgeRef && bridgeRef.updateTopBarXpBadge) {
+          try {
+            bridgeRef.updateTopBarXpBadge(portalXp.totalXp);
+          } catch (_e) {
+          }
         }
-      }
-      if (bridgeRef && bridgeRef.syncCountdownWidget) {
-        try {
-          bridgeRef.syncCountdownWidget(JSON.stringify({ stepsDone, studyMedium }));
-        } catch (_e) {
+        if (bridgeRef && bridgeRef.syncCountdownWidget) {
+          try {
+            bridgeRef.syncCountdownWidget(JSON.stringify({ stepsDone, studyMedium }));
+          } catch (_e) {
+          }
         }
       }
       let html = '<div class="dash-ambient-canvas">';
       html += renderPortalRoleFrontPageHtml();
-      const portalEffectiveRole = getPortalEffectiveRole();
-      const portalStudentFacing = !!(portalDemoStudent && portalDemoStudent.active) || portalEffectiveRole === "student" || portalEffectiveRole === "topper";
       if (!portalStudentFacing) {
         html += "</div>";
         html += renderPortalAdminModalHtml();
@@ -14469,24 +15158,15 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
               <div class="dash-ring-sub">${chProg.completed}/${chProg.total} ${t("chapters done", "अध्याय पूर्ण")}</div>
             </div>
           </div>
-          <div class="dash-kpi-grid-4">
-            <div class="dash-kpi-cell">
-              <div class="dash-kpi-val brand">${kpi.totalTests > 0 ? kpi.avgAccuracy + "%" : "0%"}</div>
-              <div class="dash-kpi-lbl">${t("Avg Accuracy", "औसत सटीकता")}</div>
-            </div>
-            <div class="dash-kpi-cell">
-              <div class="dash-kpi-val">${kpi.totalTests}</div>
-              <div class="dash-kpi-lbl">${t("Tests Taken", "पूर्ण टेस्ट")}</div>
-            </div>
-            <div class="dash-kpi-cell">
-              <div class="dash-kpi-val">${kpi.masteredQ}</div>
-              <div class="dash-kpi-lbl">${t("Questions Solved", "हल प्रश्न")}</div>
-            </div>
-            <button type="button" class="dash-kpi-cell interactive" id="btnPortalKpiTarget">
-              <div class="dash-kpi-val ${stepsDone === 3 ? "ok" : "brand"}">${stepsDone}/3</div>
-              <div class="dash-kpi-lbl">🎯 ${t("Today's Target", "आज का लक्ष्य")}</div>
-            </button>
-          </div>
+          ${renderPortalKpiGridHtml([
+        renderPortalKpiCellHtml(kpi.totalTests > 0 ? kpi.avgAccuracy + "%" : "0%", t("Avg Accuracy", "औसत सटीकता"), { variant: "brand" }),
+        renderPortalKpiCellHtml(String(kpi.totalTests), t("Tests Taken", "पूर्ण टेस्ट")),
+        renderPortalKpiCellHtml(String(kpi.masteredQ), t("Questions Solved", "हल प्रश्न")),
+        renderPortalKpiCellHtml(`${stepsDone}/3`, `🎯 ${t("Today's Target", "आज का लक्ष्य")}`, {
+          variant: stepsDone === 3 ? "ok" : "brand",
+          buttonId: "btnPortalKpiTarget"
+        })
+      ], "dash-kpi-grid-4")}
         </div>
       </div>
     `;
@@ -14628,21 +15308,17 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
           const y75 = pT + pH * 0.25;
           const lp = pts.map((p, i) => `${i === 0 ? "M" : "L"} ${p.x.toFixed(1)} ${p.y.toFixed(1)}`).join(" ");
           const ap = pts.length > 1 ? `${lp} L ${pts[pts.length - 1].x.toFixed(1)} ${(pT + pH).toFixed(1)} L ${pts[0].x.toFixed(1)} ${(pT + pH).toFixed(1)} Z` : "";
-          trendSvg = `
-          <div class="dash-svg-chart-wrap">
-            <div class="dash-svg-chart-head">
-              <span class="dash-svg-chart-title">${t("Score Trajectory", "स्कोर प्रगति ग्राफ़")} (${fHist.length})</span>
-              <span class="dash-svg-chart-meta">${t("Latest:", "नवीनतम:")} <strong style="color:var(--brand);">${pts[pts.length - 1].pct}%</strong> · 75% ${t("Target", "लक्ष्य")}</span>
-            </div>
-            <svg viewBox="0 0 ${W} ${H}">
-              <defs><linearGradient id="pTrendGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="var(--brand)" stop-opacity="0.28"></stop><stop offset="100%" stop-color="var(--brand)" stop-opacity="0.02"></stop></linearGradient></defs>
-              <line x1="${pL}" y1="${y75.toFixed(1)}" x2="${W - pR}" y2="${y75.toFixed(1)}" stroke="var(--ok)" stroke-width="1.2" stroke-dasharray="4 4"></line>
-              ${ap ? `<path d="${ap}" fill="url(#pTrendGrad)"></path>` : ""}
-              ${pts.length > 1 ? `<path d="${lp}" fill="none" stroke="var(--brand)" stroke-width="2.5" stroke-linecap="round"></path>` : ""}
-              ${pts.map((p) => `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="4.2" fill="var(--card)" stroke="var(--brand)" stroke-width="2.4"></circle><text x="${p.x.toFixed(1)}" y="${(p.y - 8).toFixed(1)}" text-anchor="middle" fill="var(--ink)" font-size="9.8" font-weight="800">${p.pct}%</text><text x="${p.x.toFixed(1)}" y="${H - 6}" text-anchor="middle" fill="var(--muted)" font-size="9.5" font-weight="700">${p.lbl}</text>`).join("")}
-            </svg>
-          </div>
-        `;
+          trendSvg = renderPortalChartWrapHtml(
+            `${t("Score Trajectory", "स्कोर प्रगति ग्राफ़")} (${fHist.length})`,
+            `${t("Latest:", "नवीनतम:")} <strong style="color:var(--brand);">${pts[pts.length - 1].pct}%</strong> · 75% ${t("Target", "लक्ष्य")}`,
+            `<svg viewBox="0 0 ${W} ${H}">
+            <defs><linearGradient id="pTrendGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="var(--brand)" stop-opacity="0.28"></stop><stop offset="100%" stop-color="var(--brand)" stop-opacity="0.02"></stop></linearGradient></defs>
+            <line x1="${pL}" y1="${y75.toFixed(1)}" x2="${W - pR}" y2="${y75.toFixed(1)}" stroke="var(--ok)" stroke-width="1.2" stroke-dasharray="4 4"></line>
+            ${ap ? `<path d="${ap}" fill="url(#pTrendGrad)"></path>` : ""}
+            ${pts.length > 1 ? `<path d="${lp}" fill="none" stroke="var(--brand)" stroke-width="2.5" stroke-linecap="round"></path>` : ""}
+            ${pts.map((p) => `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="4.2" fill="var(--card)" stroke="var(--brand)" stroke-width="2.4"></circle><text x="${p.x.toFixed(1)}" y="${(p.y - 8).toFixed(1)}" text-anchor="middle" fill="var(--ink)" font-size="9.8" font-weight="800">${p.pct}%</text><text x="${p.x.toFixed(1)}" y="${H - 6}" text-anchor="middle" fill="var(--muted)" font-size="9.5" font-weight="700">${p.lbl}</text>`).join("")}
+          </svg>`
+          );
         }
         analyticsBody = `
         ${histSubs.length > 1 ? `<div class="d3-trend-filters" style="margin-bottom:7px;"><button type="button" class="d3-filter-chip ${dashTrendSubject === "all" ? "active" : ""}" data-dash-trend-sub="all">${t("All", "सभी")}</button>${histSubs.map((sid) => {
@@ -14654,25 +15330,22 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       } else {
         const W = 500, H = 152, pL = 22, pR = 14, pT = 22, pB = 24, pW = W - pL - pR, pH = H - pT - pB, cW = pW / 7;
         const goalY = pT + pH * (1 - Math.min(1, 30 / maxFocusDay));
-        analyticsBody = `
-        <div class="dash-svg-chart-wrap" style="margin-bottom:0;">
-          <div class="dash-svg-chart-head">
-            <span class="dash-svg-chart-title">⏱ ${t("7-Day Focus Minutes", "7-दिवसीय फ़ोकस समय")}</span>
-            <span class="dash-svg-chart-meta">${totalFocusMinsWeek} ${t("min/wk", "मिनट/सप्ताह")} · ${activeDaysWeek}/7 ${t("active", "सक्रिय")}</span>
-          </div>
-          <svg viewBox="0 0 ${W} ${H}">
-            <line x1="${pL}" y1="${goalY.toFixed(1)}" x2="${W - pR}" y2="${goalY.toFixed(1)}" stroke="var(--brand)" stroke-width="1" stroke-dasharray="4 4" opacity="0.55"></line>
-            ${focusByDay.map((d, i) => {
-          const cx = pL + i * cW + cW / 2;
-          const bW = Math.min(32, cW * 0.52);
-          const hPx = d.mins > 0 ? Math.max(12, Math.round(d.mins / maxFocusDay * pH)) : d.active ? 10 : 4;
-          const y = pT + pH - hPx;
-          const fill = d.isToday ? "var(--brand)" : d.mins > 0 ? "var(--ok)" : "var(--border)";
-          return `<rect x="${(cx - bW / 2).toFixed(1)}" y="${y.toFixed(1)}" width="${bW.toFixed(1)}" height="${hPx}" rx="5" fill="${fill}" opacity="${d.mins > 0 || d.active ? 1 : 0.45}"></rect><text x="${cx.toFixed(1)}" y="${(y - 5).toFixed(1)}" text-anchor="middle" fill="var(--ink)" font-size="9.6" font-weight="800">${d.mins > 0 ? `${d.mins}m` : d.active ? "✓" : "0"}</text><text x="${cx.toFixed(1)}" y="${H - 6}" text-anchor="middle" fill="${d.isToday ? "var(--brand)" : "var(--muted)"}" font-size="10" font-weight="${d.isToday ? 900 : 700}">${esc2(d.label)}</text>`;
-        }).join("")}
-          </svg>
-        </div>
-      `;
+        analyticsBody = renderPortalChartWrapHtml(
+          `⏱ ${t("7-Day Focus Minutes", "7-दिवसीय फ़ोकस समय")}`,
+          `${totalFocusMinsWeek} ${t("min/wk", "मिनट/सप्ताह")} · ${activeDaysWeek}/7 ${t("active", "सक्रिय")}`,
+          `<svg viewBox="0 0 ${W} ${H}">
+          <line x1="${pL}" y1="${goalY.toFixed(1)}" x2="${W - pR}" y2="${goalY.toFixed(1)}" stroke="var(--brand)" stroke-width="1" stroke-dasharray="4 4" opacity="0.55"></line>
+          ${focusByDay.map((d, i) => {
+            const cx = pL + i * cW + cW / 2;
+            const bW = Math.min(32, cW * 0.52);
+            const hPx = d.mins > 0 ? Math.max(12, Math.round(d.mins / maxFocusDay * pH)) : d.active ? 10 : 4;
+            const y = pT + pH - hPx;
+            const fill = d.isToday ? "var(--brand)" : d.mins > 0 ? "var(--ok)" : "var(--border)";
+            return `<rect x="${(cx - bW / 2).toFixed(1)}" y="${y.toFixed(1)}" width="${bW.toFixed(1)}" height="${hPx}" rx="5" fill="${fill}" opacity="${d.mins > 0 || d.active ? 1 : 0.45}"></rect><text x="${cx.toFixed(1)}" y="${(y - 5).toFixed(1)}" text-anchor="middle" fill="var(--ink)" font-size="9.6" font-weight="800">${d.mins > 0 ? `${d.mins}m` : d.active ? "✓" : "0"}</text><text x="${cx.toFixed(1)}" y="${H - 6}" text-anchor="middle" fill="${d.isToday ? "var(--brand)" : "var(--muted)"}" font-size="10" font-weight="${d.isToday ? 900 : 700}">${esc2(d.label)}</text>`;
+          }).join("")}
+        </svg>`,
+          "margin-bottom:0;"
+        );
       }
       html += `
       <section class="dash-analytics-card">
@@ -15108,6 +15781,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       };
       const toggleWizBtn = document.getElementById("btnPortalToggleTargetWizard");
       if (toggleWizBtn) toggleWizBtn.onclick = function() {
+        portalTargetWizardOpen = !portalTargetWizardOpen;
         renderDashboard();
       };
       document.querySelectorAll("[data-ptw-preset]").forEach((b) => {
@@ -15171,6 +15845,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       const saveTwBtn = document.getElementById("btnPortalSaveTargetWizard");
       if (saveTwBtn) saveTwBtn.onclick = function() {
         savePortalTargetPlan();
+        portalTargetWizardOpen = false;
         renderDashboard();
       };
       const applyTwModal = document.getElementById("btnPortalApplyTargetModal");
@@ -15439,16 +16114,18 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       });
       const chSearch = document.getElementById("dashChSearch");
       if (chSearch) {
-        chSearch.oninput = function() {
-          const pos = this.selectionStart || this.value.length;
-          this.value;
+        _sharedBindImeSafeSearchInput(chSearch, function(val) {
+          const pos = chSearch.selectionStart != null ? chSearch.selectionStart : val.length;
           renderDashboard();
           const el = document.getElementById("dashChSearch");
           if (el) {
-            el.focus();
-            el.setSelectionRange(pos, pos);
+            el.focus({ preventScroll: true });
+            try {
+              el.setSelectionRange(pos, pos);
+            } catch (_e) {
+            }
           }
-        };
+        });
       }
       document.querySelectorAll("[data-toggle-ch]").forEach((btn) => {
         btn.onclick = function() {
@@ -16451,8 +17128,11 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
               if (historyReviewFilterPortal === "unattempted" && ans) return;
               const opts = mcqOptionsList(m, useEn);
               const expl = mcqExplanationText(m, useEn);
+              const mcqBadge = _sharedRenderQuestionStatusBadgeHtml(ok ? "correct" : bad ? "wrong" : "skipped", {
+                label: ok ? "✓ +1" : bad ? "✗ 0" : "○ Skipped"
+              });
               cards.push(`<div class="cbt-review-q-card ${isUr ? "rtl-urdu" : ""}" ${isUr ? 'dir="rtl" lang="ur"' : ""}>
-              <div style="font-size:11.4px;font-weight:800;margin-bottom:4px;direction:ltr;">Sec A · Q${idx + 1} · <span style="color:${ok ? "#059669" : bad ? "#dc2626" : "var(--muted)"};">${ok ? "✓ +1" : bad ? "✗ 0" : "○ Skipped"}</span></div>
+              <div class="cbt-review-badges" style="direction:ltr;margin-bottom:4px;"><span class="cbt-review-sec-tag">Sec A · Q${idx + 1}</span>${mcqBadge}</div>
               <div class="q-head">${escMath2(mcqQuestionText(m, useEn))}</div>
               ${opts.map((opt, oi) => `<div class="cbt-review-opt ${oi === Number(m.correctIndex) ? "is-correct" : ans && Number(picked) === oi ? "is-wrong" : ""}"><strong>(${labels[oi] || oi})</strong><span>${escMath2(opt)}</span></div>`).join("")}
               <div class="explain-box"><strong>${t("Correct:", "सही:")} (${labels[m.correctIndex] || "A"})</strong> ${expl ? "— " + escMath2(expl) : ""}</div>
@@ -16473,8 +17153,11 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
                 if (historyReviewFilterPortal === "unattempted" && att) return;
                 const aiDet = snap.autoGradeDetails ? snap.autoGradeDetails[`${kind}_${idx}`] : null;
                 const pts = subjPointsList(q, useEn);
+                const subjBadge = _sharedRenderQuestionStatusBadgeHtml(!att ? "skipped" : p >= 60 ? "correct" : "wrong", {
+                  label: att ? `${formatHalfMarkPortal(sc)}/${maxMarks} (${p}%)` : "○ Skipped"
+                });
                 cards.push(`<div class="cbt-review-q-card ${isUr ? "rtl-urdu" : ""}" ${isUr ? 'dir="rtl" lang="ur"' : ""}>
-                <div style="font-size:11.4px;font-weight:800;margin-bottom:4px;direction:ltr;">${kind === "short" ? "Sec B (2M)" : "Sec C (5M)"} · Q${idx + 1} · ${att ? `${formatHalfMarkPortal(sc)}/${maxMarks} (${p}%)` : "○ Skipped"}</div>
+                <div class="cbt-review-badges" style="direction:ltr;margin-bottom:4px;"><span class="cbt-review-sec-tag">${kind === "short" ? "Sec B (2M)" : "Sec C (5M)"} · Q${idx + 1}</span>${subjBadge}</div>
                 <div class="q-head">${escMath2(subjQuestionText(q, useEn))}</div>
                 ${dr ? `<div style="margin:6px 0;padding:8px 10px;border-radius:8px;border:1px solid var(--border);background:var(--bg);font-size:12.2px;"><strong>${t("Your Answer:", "आपका उत्तर:")}</strong> ${esc2(dr)}</div>` : ""}
                 ${aiDet ? `<div style="margin:6px 0;padding:8px 10px;border-radius:8px;background:var(--brand-soft);font-size:12px;"><strong style="display:inline-flex;align-items:center;gap:5px;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2.4L14.42 9.08L21.1 11.5L14.42 13.92L12 20.6L9.58 13.92L2.9 11.5L9.58 9.08L12 2.4Z" fill="currentColor"/><path d="M18.9 3.4L19.78 5.62L22 6.5L19.78 7.38L18.9 9.6L18.02 7.38L15.8 6.5L18.02 5.62L18.9 3.4Z" fill="currentColor" opacity="0.88"/></svg> ${esc2(aiDet.engine || "AI Evaluator")}:</strong> ${esc2(aiDet.feedback || "")}</div>` : ""}
@@ -16518,30 +17201,33 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
             const capStats = computeEntryCapStatsPortal(item);
             const sw = item.focusSwitches || 0;
             const intTxt = sw === 0 && !item.autoSubmittedByProctor ? item.wasOffline ? t("🔒 Verified Offline · 0 Switches", "🔒 ऑफ़लाइन सत्यापित · 0 स्विच") : t("🔒 Verified · 0 Switches", "🔒 सत्यापित · 0 स्विच") : item.autoSubmittedByProctor ? `🚨 Auto-Submitted (${sw}/3)` : `⚠️ ${sw} Switches`;
+            const intCls = sw === 0 && !item.autoSubmittedByProctor ? "verified" : item.autoSubmittedByProctor ? "danger" : "warn";
             const poolNote = capStats.poolTotal > capStats.capTotal ? ` (${capStats.attemptedItems}/${capStats.capTotal})` : "";
-            return `<article class="th-attempt-card">
-              <div class="th-attempt-top">
-                <div class="th-attempt-info">
-                  <div class="th-attempt-title">${esc2(item.title)}</div>
-                  <div class="th-attempt-meta"><span>${esc2(item.subjectHindi)}</span>${item.modeLabel ? `<span>·</span><span>${esc2(item.modeLabel)}</span>` : ""}<span>·</span><span>${esc2(formatHistTimePortal(item))}</span><span>·</span><span>⏱ ${esc2(dur)}</span></div>
-                </div>
-                <div class="th-score-chip ${tier.cls}"><span class="th-score-val">${item.percentage || 0}%</span><span class="th-score-lbl">${formatHalfMarkPortal(earned)}/${maxM} · ${tier.label}</span></div>
-              </div>
-              <div class="th-attempt-stats">
-                <span style="color:#059669;">✓ ${capStats.cC} ${t("Correct", "सही")}</span>
-                <span style="color:var(--border);">·</span>
-                <span style="color:#dc2626;">✗ ${capStats.wC} ${t("Wrong", "गलत")}</span>
-                <span style="color:var(--border);">·</span>
-                <span style="color:var(--muted);">○ ${capStats.capLeft} ${t("Left", "शेष")}${poolNote}</span>
-                <span style="color:var(--border);">·</span>
-                <span style="color:${sw === 0 ? "#059669" : "#b45309"};">${intTxt}</span>
-              </div>
-              <div class="th-attempt-actions">
-                <button type="button" class="btn btn-sm th-act-btn" data-pth-review="${esc2(item.id)}">🔍 ${t("Review Solutions", "उत्तर समीक्षा")}</button>
-                <button type="button" class="btn btn-sm th-act-btn" data-pth-retry="${esc2(item.id)}">🔁 ${t("Retry Mistakes", "गलत दोहराएँ")}</button>
-                <button type="button" class="btn btn-sm th-act-btn" data-pth-pdf="${esc2(item.id)}">📥 ${t("Export PDF", "PDF एक्सपोर्ट")}</button>
-              </div>
-            </article>`;
+            return _sharedRenderHistoryAttemptCardHtml({
+              id: item.id,
+              title: item.title,
+              subjectHindi: item.subjectHindi,
+              modeLabel: item.modeLabel || "",
+              timestampText: formatHistTimePortal(item),
+              durationText: dur,
+              percentage: item.percentage || 0,
+              scoreText: `${formatHalfMarkPortal(earned)}/${maxM}`,
+              tierClass: tier.cls,
+              tierLabel: tier.label,
+              correctCount: capStats.cC,
+              wrongCount: capStats.wC,
+              leftCount: capStats.capLeft,
+              poolNote,
+              integrityText: intTxt,
+              integrityClass: intCls,
+              correctLabel: t("Correct", "सही"),
+              wrongLabel: t("Wrong", "गलत"),
+              leftLabel: t("Left", "शेष"),
+              reviewLabel: t("Review Solutions", "उत्तर समीक्षा"),
+              retryLabel: t("Retry Mistakes", "गलत दोहराएँ"),
+              exportPdfLabel: t("Export PDF", "PDF एक्सपोर्ट"),
+              attrPrefix: "pth"
+            });
           }).join("") + `</div>`}
         `;
         } else {
@@ -16578,12 +17264,12 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
           }).filter((r) => r.att > 0).sort((a, b) => b.avg - a.avg);
           const weakRows = Object.values(analytics.chapterStats || {}).filter((st) => st.total > 0 && isSubjectEnabled(st.subjectId)).map((st) => Object.assign({}, st, { pct: Math.round(st.correct / Math.max(1, st.total) * 100) })).sort((a, b) => a.pct - b.pct).slice(0, 6);
           bodyHtml = `
-          <div class="th-kpi-grid">
-            <div class="th-kpi-card"><div class="th-kpi-label">${t("Tests Taken", "कुल टेस्ट")}</div><div class="th-kpi-val">${totalT}</div></div>
-            <div class="th-kpi-card"><div class="th-kpi-label">${t("Accuracy", "सटीकता")}</div><div class="th-kpi-val">${overallAcc}%</div></div>
-            <div class="th-kpi-card"><div class="th-kpi-label">${t("Avg Time/Q", "औसत समय")}</div><div class="th-kpi-val">${avgQ > 0 ? avgQ + "s" : "—"}</div></div>
-            <div class="th-kpi-card"><div class="th-kpi-label">${t("Best Score", "सर्वोच्च")}</div><div class="th-kpi-val">${bestSc}%</div></div>
-          </div>
+          ${_sharedRenderExamKpiGridHtml([
+            { label: t("Tests Taken", "कुल टेस्ट"), value: String(totalT) },
+            { label: t("Accuracy", "सटीकता"), value: `${overallAcc}%` },
+            { label: t("Avg Time/Q", "औसत समय"), value: avgQ > 0 ? avgQ + "s" : "—" },
+            { label: t("Best Score", "सर्वोच्च"), value: `${bestSc}%` }
+          ], "history")}
           <section class="th-section-card">
             <div class="th-sec-head"><strong>📈 ${t("Score Trend (Recent Tests)", "स्कोर ट्रेंड")}</strong><span style="font-size:11.6px;color:var(--muted);">${t("Target: 80%+", "लक्ष्य: 80%+")}</span></div>
             ${totalT > 0 ? renderScoreTrendSvgPortal(allHist) : `<div style="font-size:12.4px;color:var(--muted);">${t("Complete your first test to see your score progression.", "स्कोर ट्रेंड देखने के लिए पहला टेस्ट दें।")}</div>`}
@@ -18190,13 +18876,13 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
             <button type="button" class="btn btn-sm" id="btnCloseCbtPalette">✕</button>
           </div>
           <div class="cbt-palette-body">
-            <div class="cbt-palette-legend">
-              <div class="cbt-legend-item"><span class="cbt-legend-dot st-answered"></span><span>${t("Answered", "उत्तरित")} (${cnt.answered})</span></div>
-              <div class="cbt-legend-item"><span class="cbt-legend-dot st-not-answered"></span><span>${t("Not Answered", "अनुत्तरित")} (${cnt.notAnswered})</span></div>
-              <div class="cbt-legend-item"><span class="cbt-legend-dot st-marked"></span><span>${t("Marked Review", "समीक्षा चिह्नित")} (${cnt.marked})</span></div>
-              <div class="cbt-legend-item"><span class="cbt-legend-dot st-answered-marked">✓</span><span>${t("Ans & Marked", "उत्तर+समीक्षा")} (${cnt.answeredMarked})</span></div>
-              <div class="cbt-legend-item"><span class="cbt-legend-dot st-not-visited"></span><span>${t("Not Visited", "अदेखा")} (${cnt.notVisited})</span></div>
-            </div>
+            ${_sharedRenderCbtPaletteLegendHtml(cnt, {
+        answered: t("Answered", "उत्तरित"),
+        notAnswered: t("Not Answered", "अनुत्तरित"),
+        notVisited: t("Not Visited", "अदेखा"),
+        marked: t("Marked Review", "समीक्षा चिह्नित"),
+        answeredMarked: t("Ans & Marked", "उत्तर+समीक्षा")
+      }, "portal")}
             ${secs.length > 1 ? `<div class="cbt-sec-switcher" style="padding-top:0;margin-bottom:8px;">${secs.map((s) => `<button type="button" class="cbt-sec-tab ${s.id === palSec ? "active" : ""}" data-pal-sec="${s.id}">${s.label}</button>`).join("")}</div>` : ""}
             <div class="cbt-palette-grid">${tiles}</div>
           </div>
@@ -18219,20 +18905,23 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         <div class="cbt-submit-modal" role="dialog" aria-label="Confirm Exam Submission">
           <div style="font-size:15.5px;font-weight:900;">✓ ${t("Submit Exam for AI Evaluation?", "AI मूल्यांकन के लिए परीक्षा सबमिट करें?")}</div>
           <div style="font-size:12px;color:var(--muted);margin-top:4px;">${t("All MCQ and written/scanned/dictated subjective answers will be automatically graded against NCERT marking keys.", "सभी वस्तुनिष्ठ और लिखित/स्कैन/बोलकर लिखे दीर्घ उत्तरों का NCERT अंकन कुंजी से स्वतः मूल्यांकन होगा।")}</div>
-          <table class="cbt-summary-table">
-            <thead>
-              <tr>
-                <th>${t("Section", "खंड")}</th>
-                <th>${t("Ans", "उत्तरित")}</th>
-                <th>${t("Unans", "अनुत्तरित")}</th>
-                <th>${t("Marked", "चिह्नित")}</th>
-                <th>${t("Not Visited", "अदेखा")}</th>
-              </tr>
-            </thead>
-            <tbody>
-              ${rows.map((r) => `<tr><td>${r.label} <span style="color:var(--muted);font-weight:600;">(max ${r.c.cap})</span></td><td style="color:#059669;font-weight:800;">${r.c.totalAttempted}</td><td style="color:#dc2626;font-weight:800;">${r.c.notAnswered}</td><td style="color:#7c3aed;font-weight:800;">${r.c.marked + r.c.answeredMarked}</td><td>${r.c.notVisited}</td></tr>`).join("")}
-            </tbody>
-          </table>
+          ${_sharedRenderCbtSubmitSummaryTableHtml(
+        rows.map((r) => ({
+          label: r.label,
+          capText: `max ${r.c.cap}`,
+          answered: r.c.totalAttempted,
+          unanswered: r.c.notAnswered,
+          marked: r.c.marked + r.c.answeredMarked,
+          notVisited: r.c.notVisited
+        })),
+        {
+          section: t("Section", "खंड"),
+          answered: t("Ans", "उत्तरित"),
+          unanswered: t("Unans", "अनुत्तरित"),
+          marked: t("Marked", "चिह्नित"),
+          notVisited: t("Not Visited", "अदेखा")
+        }
+      )}
           <div style="display:flex;flex-direction:column;gap:8px;">
             <button type="button" class="cbt-submit-hdr-btn" style="justify-content:center;min-height:44px;font-size:13.5px;" id="btnConfirmFinalSubmit">✓ ${t("Confirm & Submit Exam Now", "पुष्टि करें और परीक्षा सबमिट करें")}</button>
             <div style="display:flex;gap:8px;">
@@ -18312,12 +19001,12 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
           </div>
           <div class="cbt-score-big">${formatHalfMarkPortal(r.totalEarned)} / ${r.totalMax} <span style="font-size:14px;">(${r.percentage || 0}%)</span></div>
         </div>
-        <div class="cbt-kpi-grid">
-          <div class="cbt-kpi-box"><div class="cbt-kpi-lbl">${t("Overall Score", "कुल स्कोर")}</div><div class="cbt-kpi-val">${r.percentage || 0}%</div></div>
-          <div class="cbt-kpi-box"><div class="cbt-kpi-lbl">${t("Accuracy", "सटीकता")}</div><div class="cbt-kpi-val">${r.accuracyPct || 0}%</div></div>
-          <div class="cbt-kpi-box"><div class="cbt-kpi-lbl">${t("Total Time", "कुल समय")}</div><div class="cbt-kpi-val">${formatDurationShortPortal(r.totalTimeSec || 0)}</div></div>
-          <div class="cbt-kpi-box"><div class="cbt-kpi-lbl">${t("Mistakes Logged", "मिस्टेक बुक")}</div><div class="cbt-kpi-val" style="color:${(r.mistakesAddedCount || 0) > 0 ? "var(--danger)" : "var(--ok)"};">${r.mistakesAddedCount || 0}</div></div>
-        </div>
+        ${_sharedRenderExamKpiGridHtml([
+        { label: t("Overall Score", "कुल स्कोर"), value: `${r.percentage || 0}%` },
+        { label: t("Accuracy", "सटीकता"), value: `${r.accuracyPct || 0}%` },
+        { label: t("Total Time", "कुल समय"), value: formatDurationShortPortal(r.totalTimeSec || 0) },
+        { label: t("Mistakes Logged", "मिस्टेक बुक"), value: String(r.mistakesAddedCount || 0), valueStyle: `color:${(r.mistakesAddedCount || 0) > 0 ? "var(--danger)" : "var(--ok)"};` }
+      ], "cbt-portal")}
         <div class="cbt-sec-time-grid">
           ${cur.mcqs.length ? `<div class="cbt-sec-time-card"><span><strong>Sec A (MCQ)</strong><br><span style="color:var(--muted);font-size:11px;">✓${r.mcqCorrectCount || 0} · ✗${r.mcqWrongCount || 0} · ⏱ ${formatDurationShortPortal(secTimes.A)}</span></span><strong>${r.mcqEarned}/${r.mcqMax}</strong></div>` : ""}
           ${cur.shortQuestions.length ? `<div class="cbt-sec-time-card"><span><strong>Sec B (2M)</strong><br><span style="color:var(--muted);font-size:11px;">${t("Attempted", "प्रयास")}: ${r.shortAttemptedCount || 0} · ⏱ ${formatDurationShortPortal(secTimes.B)}</span></span><strong>${formatHalfMarkPortal(r.shortEarned)}/${r.shortMax}</strong></div>` : ""}
@@ -18387,12 +19076,16 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
             const opts = showBothCbt ? enPrimary ? optsEn : optsHi : useEnCbt ? optsEn : optsHi;
             const explMain = mcqExplanationText(m, useEnCbt);
             const saved = isQuestionSaved(cur.subjectId, "mcq", m.question);
-            const badge = entry.status === "correct" ? `<span style="color:#059669;font-weight:800;">✓ +1</span>` : entry.status === "wrong" ? `<span style="color:#dc2626;font-weight:800;">✗ 0/1</span>` : `<span style="color:var(--muted);font-weight:700;">— ${t("Unattempted", "छूटा")}</span>`;
+            const badge = _sharedRenderQuestionStatusBadgeHtml(entry.status === "correct" ? "correct" : entry.status === "wrong" ? "wrong" : "unattempted", {
+              label: entry.status === "correct" ? "✓ +1" : entry.status === "wrong" ? "✗ 0/1" : `— ${t("Unattempted", "छूटा")}`,
+              isExtraIgnored: Boolean(entry.isIgnored),
+              ignoredLabel: t("Extra · Ignored", "अतिरिक्त · अमान्य")
+            });
             html += `
             <div class="cbt-review-q-card">
               <div class="q-card-top">
                 <div style="flex:1;min-width:0;">
-                  <div class="q-head">${isUrdu ? `سوال ${entry.idx + 1}. ` : `Q${entry.idx + 1}. `}${escMath2(qMain)} ${badge} ${entry.isIgnored ? `<span class="omr-tag-extra">⚠️ Extra Ignored</span>` : ""}</div>
+                  <div class="q-head">${isUrdu ? `سوال ${entry.idx + 1}. ` : `Q${entry.idx + 1}. `}${escMath2(qMain)} ${badge}</div>
                   ${qAlt && qAlt !== qMain ? `<div class="q-bilingual-sub">${escMath2(qAlt)}</div>` : ""}
                 </div>
                 <button type="button" class="btn-save-q ${saved ? "saved" : ""}" data-save-mcq="${entry.idx}">${saved ? "★" : "🔖"}</button>
@@ -20042,6 +20735,8 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
           const curVh = Math.max(1, window.innerHeight || 640);
           const extracted = extractPortalRectText(crop);
           ov.remove();
+          fai.minimized = false;
+          closeAllPortalModals();
           fai.open = true;
           fai.minimized = false;
           if (extracted) {
@@ -20065,15 +20760,17 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         refreshModelBadge();
         if (!fai.open || isPortalExamActive()) {
           host.innerHTML = "";
+          syncPortalOverlayScrollLockAndFocus();
           return;
         }
         const isEn = studyMedium === "en";
         if (fai.minimized) {
           const dockClass = fai.dock.side === "left" ? "docked-left" : "docked-right";
           const hStyle = fai.dock.side === "left" ? "left:10px;right:auto;" : "right:10px;left:auto;";
-          const vStyle = typeof fai.dock.y === "number" && Number.isFinite(fai.dock.y) ? "top:" + Math.round(fai.dock.y) + "px;bottom:auto;" : "bottom:84px;top:auto;";
+          const vStyle = typeof fai.dock.y === "number" && Number.isFinite(fai.dock.y) ? "top:" + Math.round(fai.dock.y) + "px;bottom:auto;" : "";
           host.innerHTML = '<button type="button" class="fai-bubble ' + dockClass + '" id="faiBubble" style="' + hStyle + vStyle + '" aria-label="Open BSEB AI Tutor"><span class="fai-bubble-emoji" aria-hidden="true">🤖</span><span class="fai-bubble-label">AI</span><span class="fai-status-dot ' + (fai.localModelReady ? "is-local" : "is-smart") + '" aria-hidden="true"></span></button>';
           bindEdgeSnapDrag(document.getElementById("faiBubble"));
+          syncPortalOverlayScrollLockAndFocus();
           return;
         }
         const ctx = getPortalAiContext();
@@ -20096,6 +20793,18 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
           fai.fullscreen = false;
           renderFai();
         }
+        portalMinimizeFaiDrawer = function() {
+          if (fai.open && !fai.minimized) {
+            stopPortalVoice(true);
+            fai.minimized = true;
+            fai.fullscreen = false;
+            renderFai();
+          }
+        };
+        portalIsFaiExpanded = function() {
+          return Boolean(fai.open && !fai.minimized);
+        };
+        syncPortalOverlayScrollLockAndFocus();
         const bd = document.getElementById("faiBackdrop");
         if (bd) bd.addEventListener("click", minimizeDrawer);
         const minBtn = document.getElementById("faiMin");
@@ -20328,6 +21037,8 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
           }
         }
         if (callbackId === "screen_crop_tutor" || callbackId === "floating_tutor" || !callbackId) {
+          fai.minimized = false;
+          closeAllPortalModals();
           fai.open = true;
           fai.minimized = false;
           if (cleaned) {
@@ -20401,7 +21112,10 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         renderLiveCbt();
       };
       window.onNativeExamBackPressed = function() {
-        if (!activeTest || activeTest.submitted) return;
+        if (!activeTest || activeTest.submitted) {
+          syncNativeExamModePortal(false);
+          return;
+        }
         if (cbtPaletteOpen) {
           cbtPaletteOpen = false;
           renderLiveCbt();
@@ -20409,6 +21123,24 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         }
         cbtSubmitConfirmOpen = !cbtSubmitConfirmOpen;
         renderLiveCbt();
+      };
+      window.onNativeTestsBackPressed = function() {
+        if (reviewingHistoryIdPortal) {
+          reviewingHistoryIdPortal = null;
+          renderPortalFeatureOverlays();
+          return true;
+        }
+        if (testHistoryHubOpenPortal) {
+          testHistoryHubOpenPortal = false;
+          renderPortalFeatureOverlays();
+          return true;
+        }
+        if (pendingExamPortal) {
+          pendingExamPortal = null;
+          renderPortalFeatureOverlays();
+          return !directExamActivePortal;
+        }
+        return false;
       };
       window.onNativeDirectExamExit = function() {
         stopTimer();
@@ -20688,8 +21420,11 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         renderFai();
       };
       window.openPortalFloatingAiTutor = function() {
+        closeAllPortalModals();
         fai.open = true;
         fai.minimized = false;
+        renderPortalGlobalOverlays();
+        renderActivePortalMode();
         renderFai();
         scrollFaiFeed();
       };
@@ -20730,9 +21465,32 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
     getLocalDateKey,
     CURATED_NCERT_DIAGRAMS,
     getDiagramPartNote,
+    buildInteractiveDiagramSvg,
+    buildLastHourSubjectDigest,
+    buildLastHourA4PrintHtml,
     FORMULA_SUBJECT_TABS,
     CURATED_FORMULA_BANK,
-    splitFormulaExpression
+    splitFormulaExpression,
+    openInAppPdfViewerShared,
+    closeInAppPdfViewerShared,
+    renderNativePdfPageShared,
+    renderInAppPdfModalHtmlShared,
+    bindInAppPdfModalEventsShared,
+    renderQrSubjectScopeRowHtml,
+    renderRevisionModeStripHtml,
+    renderFlashcardFilterBarHtml,
+    renderFlashcardAntiRepeatBarHtml,
+    renderCardPrevNextBarHtml,
+    renderAutoPlayControlsHtml,
+    attachSwipeableFlashcardShared,
+    bindImeSafeSearchInput,
+    captureHorizontalScrolls,
+    restoreHorizontalScrolls,
+    renderExamKpiGridHtml,
+    renderQuestionStatusBadgeHtml,
+    renderCbtPaletteLegendHtml,
+    renderCbtSubmitSummaryTableHtml,
+    renderHistoryAttemptCardHtml
   };
   bootPortalRuntime(sharedDeps);
 })();

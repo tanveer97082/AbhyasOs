@@ -830,7 +830,7 @@ export function buildInteractiveDiagramSvg(
     const svgEl = doc.querySelector('svg');
     if (!svgEl || doc.querySelector('parsererror')) return { maskedSvg: svgRaw, labels };
 
-    svgEl.setAttribute('style', 'width:100%;height:auto;max-height:360px;display:block;pointer-events:auto;user-select:none;position:relative;z-index:5;');
+    svgEl.setAttribute('style', 'width:100%;height:auto;max-height:360px;display:block;pointer-events:auto;user-select:none;touch-action:manipulation;position:relative;z-index:5;');
     const textNodes = Array.from(svgEl.querySelectorAll('text'));
     let pinNum = 0;
 
@@ -867,14 +867,14 @@ export function buildInteractiveDiagramSvg(
       g.setAttribute('tabindex', '0');
       g.setAttribute('aria-label', `Pin ${currentPin}`);
       if (opts.diagId) g.setAttribute('data-diag-id', opts.diagId);
-      g.setAttribute('style', 'cursor:pointer;pointer-events:all;');
+      g.setAttribute('style', 'cursor:pointer;pointer-events:all;touch-action:manipulation;');
 
       const attachPinMeta = (el: Element) => {
         el.setAttribute('data-diagram-pin', String(currentPin));
         if (opts.diagId) el.setAttribute('data-diag-id', opts.diagId);
       };
 
-      const appendHitArea = (cx: number, cy: number, r = 24) => {
+      const appendHitArea = (cx: number, cy: number, r = 25) => {
         const hit = doc.createElementNS(svgNS, 'circle');
         hit.setAttribute('class', 'diag-hit-area');
         hit.setAttribute('cx', String(cx));
@@ -891,7 +891,7 @@ export function buildInteractiveDiagramSvg(
       if (opts.mode === 'explore') {
         const badgeX = anchor === 'end' ? xAttr + 14 : Math.max(16, xAttr - 14);
         const badgeY = pinY;
-        appendHitArea(badgeX, badgeY, 22);
+        appendHitArea(badgeX, badgeY, 25);
 
         if (isActive) {
           const halo = doc.createElementNS(svgNS, 'circle');

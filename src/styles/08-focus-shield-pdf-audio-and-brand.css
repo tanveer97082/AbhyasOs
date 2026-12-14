@@ -485,7 +485,7 @@
   overflow: auto;
   display: flex;
   align-items: flex-start;
-  justify-content: center;
+  justify-content: flex-start;
 }
 
 .inapp-pdf-stage.is-night {
@@ -494,18 +494,18 @@
 
 .inapp-pdf-page-scroll {
   width: 100%;
-  min-height: 100%;
+  height: 100%;
   padding: 0;
   overflow: auto;
-  display: flex;
-  justify-content: center;
-  align-items: flex-start;
+  -webkit-overflow-scrolling: touch;
+  display: block;
 }
 
 .inapp-pdf-page-img {
   display: block;
   max-width: none;
   height: auto;
+  margin: 0 auto;
   border-radius: 6px;
   background: #ffffff;
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
@@ -552,6 +552,29 @@
   font-size: 12px;
   font-weight: 800;
   color: var(--text-secondary, var(--muted));
+}
+
+@media (max-width: 540px) {
+  .inapp-pdf-bottom-pill {
+    gap: 4px;
+    padding: 6px 8px calc(8px + env(safe-area-inset-bottom));
+  }
+  .pdf-pill-btn {
+    width: 36px;
+    height: 36px;
+  }
+  .pdf-scrub {
+    width: 48px;
+  }
+  .inapp-pdf-page-input {
+    width: 44px;
+    min-height: 34px;
+    font-size: 12px;
+  }
+  .pdf-pill-zoomval {
+    min-width: 42px;
+    font-size: 11.4px;
+  }
 }
 
 /* ==================== GLITCH-FREE 6-THEME TRANSITION & MODAL SYNC ==================== */

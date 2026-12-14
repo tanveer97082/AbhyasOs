@@ -15,8 +15,9 @@
 
 .diag-mode-btn,
 .diag-mode-reset {
-  min-height: 40px;
+  min-height: 44px;
   padding: 7px 10px;
+  touch-action: manipulation;
   border-radius: 10px;
   border: 1.5px solid var(--border-subtle);
   background: var(--bg-elevated);
@@ -54,7 +55,10 @@
   border-radius: 12px;
   background: #f8fafc;
   padding: 6px;
-  overflow: hidden;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+  touch-action: manipulation;
   margin-bottom: 10px;
 }
 
@@ -63,11 +67,14 @@
   height: auto;
   display: block;
   pointer-events: auto;
+  touch-action: manipulation;
 }
 
-.diagram-quiz-stage .diag-pin-group {
+.diagram-quiz-stage .diag-pin-group,
+.diagram-quiz-stage .diag-hit-area {
   cursor: pointer;
   pointer-events: all;
+  touch-action: manipulation;
 }
 
 @keyframes diagPulseAnim {
@@ -152,6 +159,11 @@
   gap: 6px;
 }
 
+.diag-pin-chip {
+  min-height: 44px;
+  touch-action: manipulation;
+}
+
 .diag-pin-chip.active-inspect {
   border-color: #10b981;
   background: rgba(16, 185, 129, 0.14);
@@ -197,7 +209,7 @@
   z-index: 5;
   pointer-events: auto;
   touch-action: manipulation;
-  min-height: 38px;
+  min-height: 44px;
   padding: 6px 12px;
   border-radius: 9px;
   border: 1.5px solid var(--border-subtle);
@@ -484,7 +496,7 @@ html[data-theme="editorial"] .cq-opt-btn.is-wrong {
 .fb-text-input {
   flex: 1;
   min-width: 0;
-  min-height: 40px;
+  min-height: 44px;
   padding: 7px 11px;
   border-radius: 9px;
   border: 1.5px solid var(--border-subtle, var(--border));
@@ -492,6 +504,35 @@ html[data-theme="editorial"] .cq-opt-btn.is-wrong {
   color: var(--text-primary, var(--ink));
   font: inherit;
   font-size: 13px;
+}
+
+.rtl-urdu .autoplay-text,
+.rtl-urdu .autoplay-sub,
+.rtl-urdu .match-item,
+.rtl-urdu .fb-text-input,
+.rtl-urdu .last-hour-card,
+.rtl-urdu .last-hour-ch-title,
+.rtl-urdu .weak-topic-title,
+.rtl-urdu .weak-topic-meta {
+  font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', 'Nafees Web Naskh', serif !important;
+  direction: rtl;
+  text-align: right;
+  line-height: 2.15 !important;
+  word-spacing: 2px !important;
+  letter-spacing: 0 !important;
+}
+
+.rtl-urdu .last-hour-list {
+  padding-left: 0 !important;
+  padding-right: 18px !important;
+}
+
+.rapid-sheet-box,
+.autoplay-card,
+.fc-body {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-wrap: anywhere;
 }
 
 .fc-rate-row {
@@ -2589,6 +2630,13 @@ html[data-theme] body button.diag-match-pill.is-wrong-shake {
 @media (max-width: 600px) {
   .cbt-bottom-bar {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .cbt-nav-btn {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    padding: 8px 7px;
+    font-size: 11.8px;
   }
   .cbt-voice-lang-group {
     margin-left: 0;

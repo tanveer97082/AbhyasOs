@@ -37,12 +37,41 @@ import {
   getLocalDateKey,
   CURATED_NCERT_DIAGRAMS,
   getDiagramPartNote,
+  buildInteractiveDiagramSvg,
+  buildLastHourSubjectDigest,
+  buildLastHourA4PrintHtml,
 } from '../data/examMasteryTools';
 import {
   FORMULA_SUBJECT_TABS,
   CURATED_FORMULA_BANK,
   splitFormulaExpression,
 } from '../data/formulaPocketSheet';
+import {
+  openInAppPdfViewerShared,
+  closeInAppPdfViewerShared,
+  renderNativePdfPageShared,
+  renderInAppPdfModalHtmlShared,
+  bindInAppPdfModalEventsShared,
+} from '../utils/pdfViewerShared';
+import {
+  renderQrSubjectScopeRowHtml,
+  renderRevisionModeStripHtml,
+  renderFlashcardFilterBarHtml,
+  renderFlashcardAntiRepeatBarHtml,
+  renderCardPrevNextBarHtml,
+  renderAutoPlayControlsHtml,
+  attachSwipeableFlashcardShared,
+  bindImeSafeSearchInput,
+  captureHorizontalScrolls,
+  restoreHorizontalScrolls,
+} from '../utils/revisionUiShared';
+import {
+  renderExamKpiGridHtml,
+  renderQuestionStatusBadgeHtml,
+  renderCbtPaletteLegendHtml,
+  renderCbtSubmitSummaryTableHtml,
+  renderHistoryAttemptCardHtml,
+} from '../utils/examUiShared';
 import { bootPortalRuntime } from './portalRuntime';
 
 export interface PortalSharedDeps {
@@ -73,9 +102,32 @@ export interface PortalSharedDeps {
   getLocalDateKey: typeof getLocalDateKey;
   CURATED_NCERT_DIAGRAMS: typeof CURATED_NCERT_DIAGRAMS;
   getDiagramPartNote: typeof getDiagramPartNote;
+  buildInteractiveDiagramSvg: typeof buildInteractiveDiagramSvg;
+  buildLastHourSubjectDigest: typeof buildLastHourSubjectDigest;
+  buildLastHourA4PrintHtml: typeof buildLastHourA4PrintHtml;
   FORMULA_SUBJECT_TABS: typeof FORMULA_SUBJECT_TABS;
   CURATED_FORMULA_BANK: typeof CURATED_FORMULA_BANK;
   splitFormulaExpression: typeof splitFormulaExpression;
+  openInAppPdfViewerShared: typeof openInAppPdfViewerShared;
+  closeInAppPdfViewerShared: typeof closeInAppPdfViewerShared;
+  renderNativePdfPageShared: typeof renderNativePdfPageShared;
+  renderInAppPdfModalHtmlShared: typeof renderInAppPdfModalHtmlShared;
+  bindInAppPdfModalEventsShared: typeof bindInAppPdfModalEventsShared;
+  renderQrSubjectScopeRowHtml: typeof renderQrSubjectScopeRowHtml;
+  renderRevisionModeStripHtml: typeof renderRevisionModeStripHtml;
+  renderFlashcardFilterBarHtml: typeof renderFlashcardFilterBarHtml;
+  renderFlashcardAntiRepeatBarHtml: typeof renderFlashcardAntiRepeatBarHtml;
+  renderCardPrevNextBarHtml: typeof renderCardPrevNextBarHtml;
+  renderAutoPlayControlsHtml: typeof renderAutoPlayControlsHtml;
+  attachSwipeableFlashcardShared: typeof attachSwipeableFlashcardShared;
+  bindImeSafeSearchInput: typeof bindImeSafeSearchInput;
+  captureHorizontalScrolls: typeof captureHorizontalScrolls;
+  restoreHorizontalScrolls: typeof restoreHorizontalScrolls;
+  renderExamKpiGridHtml: typeof renderExamKpiGridHtml;
+  renderQuestionStatusBadgeHtml: typeof renderQuestionStatusBadgeHtml;
+  renderCbtPaletteLegendHtml: typeof renderCbtPaletteLegendHtml;
+  renderCbtSubmitSummaryTableHtml: typeof renderCbtSubmitSummaryTableHtml;
+  renderHistoryAttemptCardHtml: typeof renderHistoryAttemptCardHtml;
 }
 
 const sharedDeps: PortalSharedDeps = {
@@ -106,9 +158,32 @@ const sharedDeps: PortalSharedDeps = {
   getLocalDateKey,
   CURATED_NCERT_DIAGRAMS,
   getDiagramPartNote,
+  buildInteractiveDiagramSvg,
+  buildLastHourSubjectDigest,
+  buildLastHourA4PrintHtml,
   FORMULA_SUBJECT_TABS,
   CURATED_FORMULA_BANK,
   splitFormulaExpression,
+  openInAppPdfViewerShared,
+  closeInAppPdfViewerShared,
+  renderNativePdfPageShared,
+  renderInAppPdfModalHtmlShared,
+  bindInAppPdfModalEventsShared,
+  renderQrSubjectScopeRowHtml,
+  renderRevisionModeStripHtml,
+  renderFlashcardFilterBarHtml,
+  renderFlashcardAntiRepeatBarHtml,
+  renderCardPrevNextBarHtml,
+  renderAutoPlayControlsHtml,
+  attachSwipeableFlashcardShared,
+  bindImeSafeSearchInput,
+  captureHorizontalScrolls,
+  restoreHorizontalScrolls,
+  renderExamKpiGridHtml,
+  renderQuestionStatusBadgeHtml,
+  renderCbtPaletteLegendHtml,
+  renderCbtSubmitSummaryTableHtml,
+  renderHistoryAttemptCardHtml,
 };
 
 bootPortalRuntime(sharedDeps);

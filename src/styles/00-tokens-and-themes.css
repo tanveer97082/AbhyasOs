@@ -461,11 +461,13 @@ body {
   flex-direction: column;
   overflow: hidden;
   box-sizing: border-box;
+  padding-bottom: env(safe-area-inset-bottom, 0px);
   box-shadow: 0 -10px 40px rgba(0, 0, 0, 0.36);
 }
 @media (min-width: 640px) {
   .bs-sheet {
     border-radius: 16px;
+    padding-bottom: 0;
   }
 }
 .bs-handle {

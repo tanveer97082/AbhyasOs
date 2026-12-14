@@ -550,6 +550,13 @@ html[data-theme="amoled"] .blueprint-bar {
   overflow-wrap: anywhere;
 }
 
+.bs-empty-state {
+  padding: 18px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 12.5px;
+}
+
 .bs-search-wrap {
   padding: 9px 14px;
   border-bottom: 1px solid var(--border-subtle);

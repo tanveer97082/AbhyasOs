@@ -75,17 +75,72 @@ export function bootPortalRuntime(shared) {
       if (Array.isArray(parsedSubs) && parsedSubs.length > 0) enabledSubjectsSet = new Set(parsedSubs);
     }
   } catch (e) {}
+  const PORTAL_CLASS6_IDS = new Set(['physics6', 'chemistry6', 'mathematics6', 'biology6', 'english6', 'hindi6', 'urdu6']);
+  const PORTAL_CLASS7_IDS = new Set(['physics7', 'chemistry7', 'mathematics7', 'biology7', 'english7', 'hindi7', 'urdu7']);
+  const PORTAL_CLASS8_IDS = new Set(['physics8', 'chemistry8', 'mathematics8', 'biology8', 'english8', 'hindi8', 'urdu8']);
+  const PORTAL_CLASS9_IDS = new Set(['physics9', 'chemistry9', 'mathematics9', 'biology9', 'english9', 'hindi9', 'urdu9']);
+  const PORTAL_CLASS10_IDS = new Set(['physics10', 'chemistry10', 'mathematics10', 'biology10', 'english10', 'hindi10', 'urdu10']);
+  const PORTAL_CLASS11_IDS = new Set(['physics11', 'chemistry11', 'mathematics11', 'biology11', 'english11', 'hindi11', 'urdu11']);
+  const PORTAL_CLASS11_CBSE_IDS = new Set(['physicscb11', 'chemistrycb11', 'mathematicscb11', 'biologycb11', 'englishcb11', 'hindicb11', 'urducb11']);
+  const PORTAL_CLASS11_BSEB_IDS = new Set(['physicsbseb11', 'chemistrybseb11', 'mathematicsbseb11', 'biologybseb11', 'englishbseb11', 'hindibseb11', 'urdubseb11']);
   const configuredPracticeMode = window.AndroidBridge && window.AndroidBridge.getDefaultPracticeMode
     ? window.AndroidBridge.getDefaultPracticeMode()
     : 'timed';
   let analytics = loadAnalytics();
 
+  function baseSubjectIdPortal(subjectId) {
+    var m = String(subjectId || '').match(/^(physics|chemistry|mathematics|biology|english|hindi|urdu)(10|[6-9]|(cb|bseb)?11)$/);
+    return m ? m[1] : subjectId;
+  }
+  function portalClassSuffix(classLevel, board11) {
+    var lvl = String(classLevel || '').replace(/th$/, '');
+    if (lvl === '6' || lvl === '7' || lvl === '8' || lvl === '9') return lvl;
+    if (lvl === '10') return '10';
+    if (lvl === '11') return board11 === 'BSEB' ? 'bseb11' : 'cb11';
+    return '';
+  }
+  function portalBoardOf11(subjectId) {
+    return PORTAL_CLASS11_BSEB_IDS.has(subjectId) ? 'BSEB' : 'CBSE';
+  }
+  function activePortalBoard11() {
+    if (enabledSubjectsSet && enabledSubjectsSet.size > 0) {
+      var bseb = 0, cbse = 0;
+      enabledSubjectsSet.forEach(function (id) { if (PORTAL_CLASS11_BSEB_IDS.has(id)) bseb++; else if (PORTAL_CLASS11_CBSE_IDS.has(id) || PORTAL_CLASS11_IDS.has(id)) cbse++; });
+      return bseb > cbse ? 'BSEB' : 'CBSE';
+    }
+    return 'CBSE';
+  }
+  function isUrduSubjectPortal(subjectId) {
+    return baseSubjectIdPortal(subjectId) === 'urdu';
+  }
+  function portalClassLevelOf(subjectId) {
+    if (PORTAL_CLASS6_IDS.has(subjectId)) return '6';
+    if (PORTAL_CLASS7_IDS.has(subjectId)) return '7';
+    if (PORTAL_CLASS8_IDS.has(subjectId)) return '8';
+    if (PORTAL_CLASS9_IDS.has(subjectId)) return '9';
+    if (PORTAL_CLASS10_IDS.has(subjectId)) return '10';
+    return (PORTAL_CLASS11_IDS.has(subjectId) || PORTAL_CLASS11_CBSE_IDS.has(subjectId) || PORTAL_CLASS11_BSEB_IDS.has(subjectId)) ? '11' : '12';
+  }
+  function activePortalClassLevel() {
+    if (enabledSubjectsSet && enabledSubjectsSet.size > 0) {
+      const counts = {};
+      enabledSubjectsSet.forEach(function (id) { const lvl = portalClassLevelOf(id); counts[lvl] = (counts[lvl] || 0) + 1; });
+      let best = '12', bestN = counts['12'] || 0;
+      ['11', '10', '9', '8', '7', '6'].forEach(function (lvl) { if ((counts[lvl] || 0) > bestN) { best = lvl; bestN = counts[lvl]; } });
+      return best;
+    }
+    return '12';
+  }
   function isSubjectEnabled(subjectId) {
+    var lvl = portalClassLevelOf(subjectId);
+    if (lvl !== activePortalClassLevel()) return false;
+    if (lvl === '11' && portalBoardOf11(subjectId) !== activePortalBoard11()) return false;
     if (enabledSubjectsSet && enabledSubjectsSet.size > 0) {
       return enabledSubjectsSet.has(subjectId);
     }
-    if (subjectId === 'hindi') return activeLanguageSubject === 'hindi';
-    if (subjectId === 'urdu') return activeLanguageSubject === 'urdu';
+    const base = baseSubjectIdPortal(subjectId);
+    if (base === 'hindi') return activeLanguageSubject === 'hindi';
+    if (isUrduSubjectPortal(base)) return isUrduSubjectPortal(activeLanguageSubject);
     return true;
   }
 
@@ -94,7 +149,8 @@ export function bootPortalRuntime(shared) {
   }
 
   function supportsMediumToggle(subjectId) {
-    return subjectId === 'biology' || subjectId === 'physics' || subjectId === 'chemistry' || subjectId === 'mathematics';
+    const base = baseSubjectIdPortal(subjectId);
+    return base === 'biology' || base === 'physics' || base === 'chemistry' || base === 'mathematics';
   }
 
   function useEnglishFor(subjectId) {
@@ -103,14 +159,14 @@ export function bootPortalRuntime(shared) {
 
   function formatSubjectName(s) {
     if (!s) return '';
-    if (s.id === 'urdu') return studyMedium === 'en' ? 'Urdu' : 'उर्दू';
+    if (isUrduSubjectPortal(s.id)) return studyMedium === 'en' ? 'Urdu' : 'उर्दू';
     if (studyMedium === 'en') return `${s.nameEnglish} (${s.nameHindi})`;
     return `${s.nameHindi} (${s.nameEnglish})`;
   }
 
   function subjectShortLabel(s) {
     if (!s) return '';
-    if (s.id === 'urdu') return studyMedium === 'en' ? 'Urdu' : 'उर्दू';
+    if (isUrduSubjectPortal(s.id)) return studyMedium === 'en' ? 'Urdu' : 'उर्दू';
     return studyMedium === 'en' ? s.nameEnglish : s.nameHindi;
   }
 
@@ -640,7 +696,7 @@ export function bootPortalRuntime(shared) {
 
   function buildChapterFlashcards(subjectId, chapter) {
     if (!chapter) return [];
-    const isUrdu = subjectId === 'urdu';
+    const isUrdu = isUrduSubjectPortal(subjectId);
     const useEn = useEnglishFor(subjectId);
     const cards = [];
 
@@ -795,7 +851,7 @@ export function bootPortalRuntime(shared) {
 
   function buildOneLiners(subjectId, chapter) {
     if (!chapter) return [];
-    const isUrdu = subjectId === 'urdu';
+    const isUrdu = isUrduSubjectPortal(subjectId);
     const useEn = useEnglishFor(subjectId);
     const items = [];
     const facts = (useEn && Array.isArray(chapter.importantFactsEn) && chapter.importantFactsEn.length)
@@ -942,7 +998,7 @@ export function bootPortalRuntime(shared) {
 
   function buildPortalChapterPodcastItems(subjectId, ch) {
     if (!ch) return [];
-    const isUr = subjectId === 'urdu';
+    const isUr = isUrduSubjectPortal(subjectId);
     const useEn = useEnglishFor(subjectId);
     const lang = isUr ? 'ur' : (useEn ? 'en' : 'hi');
     const items = [];
@@ -1122,7 +1178,7 @@ export function bootPortalRuntime(shared) {
     if (!qrAutoPlayAudio || !item) return;
     const text = `${item.lead || ''}. ${item.detail || ''}`.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
     if (!text) return;
-    const lang = subjectId === 'urdu' ? 'ur' : (useEnglishFor(subjectId) ? 'en' : 'hi');
+    const lang = isUrduSubjectPortal(subjectId) ? 'ur' : (useEnglishFor(subjectId) ? 'en' : 'hi');
     speakPortalOffline(text, lang, 'autoplay');
   }
 
@@ -1275,7 +1331,7 @@ export function bootPortalRuntime(shared) {
       const subId = activeSub ? activeSub.id : (qrSubjectId || 'biology');
       const chSums = (activeSub && activeSub.chapterSummaries) ? activeSub.chapterSummaries : [];
       if (!chSums.some(c => c.id === snapChapterId) && chSums[0]) snapChapterId = chSums[0].id;
-      const isUr = subId === 'urdu' || containsUrduScript(snapFront) || containsUrduScript(snapBack);
+      const isUr = isUrduSubjectPortal(subId) || containsUrduScript(snapFront) || containsUrduScript(snapBack);
       const savedList = loadCustomFlashcardsPortal().filter(c => c.subjectId === subId);
       out += `
         <div class="portal-modal-backdrop" id="portalSnapBackdrop">
@@ -1491,7 +1547,7 @@ export function bootPortalRuntime(shared) {
           back: cardBack,
           tag: '📷 Snap Card',
           createdAt: Date.now(),
-          isUrdu: subId === 'urdu' || containsUrduScript(cardFront + ' ' + cardBack)
+          isUrdu: isUrduSubjectPortal(subId) || containsUrduScript(cardFront + ' ' + cardBack)
         });
         saveCustomFlashcardsPortal(list);
         snapFront = '';
@@ -1645,7 +1701,7 @@ export function bootPortalRuntime(shared) {
     return arr;
   }
   function buildPortalChapter10Quiz(subjectId, chapter) {
-    const isUrdu = subjectId === 'urdu';
+    const isUrdu = isUrduSubjectPortal(subjectId);
     const useEn = useEnglishFor(subjectId);
     const chapterTitle = isUrdu
       ? `سبق ${chapter.id}: ${chapter.titleHindi}`
@@ -2909,7 +2965,7 @@ export function bootPortalRuntime(shared) {
       urdu: { en: 'URD', hi: 'اردو' }
     };
     const info = map[id] || { en: id.slice(0, 4).toUpperCase() || 'SUB', hi: id.slice(0, 4).toUpperCase() || 'विषय' };
-    const lbl = id === 'urdu' ? info.hi : (useEn ? info.en : info.hi);
+    const lbl = isUrduSubjectPortal(id) ? info.hi : (useEn ? info.en : info.hi);
     const cls = map[id] ? `sub-ind-${id}` : '';
     return `<span class="sub-ind-badge ${cls}"><span class="sub-ind-swatch" aria-hidden="true"></span>${esc(lbl)}</span>`;
   }
@@ -3887,7 +3943,7 @@ export function bootPortalRuntime(shared) {
     const activeSid = catSubjects[portalEbooksSubjectId] ? portalEbooksSubjectId : ((subs[0] && subs[0].id) || 'biology');
     const subCatalog = catSubjects[activeSid] || null;
     const chapters = (subCatalog && Array.isArray(subCatalog.chapters)) ? subCatalog.chapters : [];
-    const useEn = activeSid === 'english' || (studyMedium === 'en' && activeSid !== 'hindi' && activeSid !== 'urdu');
+    const useEn = activeSid === 'english' || (studyMedium === 'en' && activeSid !== 'hindi' && !isUrduSubjectPortal(activeSid));
     return `
       <div class="onboarding-backdrop" id="portalEbooksBackdrop" style="z-index:1770;">
         <div class="onboarding-modal" style="max-width:540px;width:100%;max-height:88vh;display:flex;flex-direction:column;">
@@ -3913,7 +3969,7 @@ export function bootPortalRuntime(shared) {
                   return `<div class="portal-ebook-row">
                     <div style="min-width:0;flex:1;">
                       <div class="portal-ebook-row-title">Ch ${chNum}. ${esc(chTitle)}</div>
-                      <div class="portal-ebook-row-meta">${useEn ? 'English' : (activeSid === 'urdu' ? 'Urdu / BSEB' : 'हिंदी')}${ch.bsebRationalized ? ' · BSEB Archive' : ''}</div>
+                      <div class="portal-ebook-row-meta">${useEn ? 'English' : (isUrduSubjectPortal(activeSid) ? 'Urdu / BSEB' : 'हिंदी')}${ch.bsebRationalized ? ' · BSEB Archive' : ''}</div>
                     </div>
                     ${downloaded
                       ? `<button type="button" class="btn btn-primary btn-sm" data-pebook-view="${esc(ebookId)}" data-pebook-url="${esc(pdfUrl)}" data-pebook-title="${esc(chTitle)}">👁️ ${t('Open PDF', 'PDF खोलें')}</button>`
@@ -6495,7 +6551,7 @@ export function bootPortalRuntime(shared) {
     const includedCount = includedSet.size;
     const doneCount = Array.from(includedSet).filter(cid => chDoneMap[`${subId}:${cid}`]).length;
     const readyPct = includedCount > 0 ? Math.round((doneCount / includedCount) * 100) : 0;
-    const is100 = (subId === 'mathematics' || subId === 'hindi' || subId === 'english' || subId === 'urdu');
+    const is100 = (subId === 'mathematics' || subId === 'hindi' || subId === 'english' || isUrduSubjectPortal(subId));
     const pat = String((isLive && ev.pattern) || (is100 ? '100m' : '70m')).toLowerCase();
     const patMatch = pat.match(/^custom_(\d+)$/);
     const qCount = patMatch ? Number(patMatch[1]) : (pat === '100m' ? 100 : (pat === 'chapter_sprint' ? 25 : 70));
@@ -7478,7 +7534,7 @@ export function bootPortalRuntime(shared) {
         const subs = loadSubjectsIndex();
         const subObj = subs.find(s => s.id === subId);
         const subLbl = subObj ? formatSubjectName(subObj) : subId.toUpperCase();
-        const is100 = (subId === 'mathematics' || subId === 'hindi' || subId === 'english' || subId === 'urdu');
+        const is100 = (subId === 'mathematics' || subId === 'hindi' || subId === 'english' || isUrduSubjectPortal(subId));
         const pat = is100 ? '100m' : '70m';
         payload = buildPortalLiveEventLaunchPayload({
           id: 'live-' + subId + '-' + Date.now(),
@@ -8003,7 +8059,7 @@ export function bootPortalRuntime(shared) {
       qrAutoPlayIdx = (qrAutoPlayIdx + 1) % totalItems;
       const stageEl = document.getElementById('qrAutoPlayStage');
       if (stageEl && Array.isArray(streamRef) && streamRef.length) {
-        stageEl.innerHTML = renderQrAutoPlayStageHtml(streamRef, qrSubjectId === 'urdu');
+        stageEl.innerHTML = renderQrAutoPlayStageHtml(streamRef, isUrduSubjectPortal(qrSubjectId));
       } else {
         renderRevisionView();
       }
@@ -8291,7 +8347,7 @@ export function bootPortalRuntime(shared) {
     if (sheetPicker.mode === 'hierarchy' && (sheetPicker.target === 'qrHierarchy' || sheetPicker.target === 'testsHierarchy')) {
       const targetSubId = sheetPicker.subjectId || (sheetPicker.target === 'testsHierarchy' ? testHubSubjectId : qrSubjectId);
       const sub = subjectSummaryById(targetSubId) || loadSubjectsIndex()[0];
-      const isUr = targetSubId === 'urdu';
+      const isUr = isUrduSubjectPortal(targetSubId);
       const useEn = useEnglishFor(targetSubId);
       const draft = sheetPicker.draftSelected || new Set();
       const draftTopics = sheetPicker.draftTopics || new Set();
@@ -8813,7 +8869,7 @@ export function bootPortalRuntime(shared) {
     const chSummaries = (qrSubSummary && qrSubSummary.chapterSummaries) ? qrSubSummary.chapterSummaries : [];
     if (!chSummaries.some(c => c.id === qrChapterId) && chSummaries[0]) qrChapterId = chSummaries[0].id;
 
-    const isUrQr = qrSubjectId === 'urdu';
+    const isUrQr = isUrduSubjectPortal(qrSubjectId);
     const useEnQr = useEnglishFor(qrSubjectId);
     const activeChIds = getQrActiveChapterIds(qrSubSummary);
     const activeChapters = getQrActiveChapters(qrSubjectId, qrSubSummary);
@@ -8891,7 +8947,7 @@ export function bootPortalRuntime(shared) {
       } else {
         if (qrDueIdx >= dueQueue.length) qrDueIdx = 0;
         const item = dueQueue[qrDueIdx] || dueQueue[0];
-        const isUrDue = item.subjectId === 'urdu' || containsUrduScript(`${item.front} ${item.back}`);
+        const isUrDue = isUrduSubjectPortal(item.subjectId) || containsUrduScript(`${item.front} ${item.back}`);
         const nextDays = item.intervalDays < 1 ? 1 : (item.intervalDays < 3 ? 3 : 7);
         bodyHtml = `
           <div class="qr-stat-strip">
@@ -9238,7 +9294,7 @@ export function bootPortalRuntime(shared) {
       } else {
         const sp = qrSprint;
         const m = sp.mcqs[sp.idx];
-        const isUrSp = sp.subjectId === 'urdu';
+        const isUrSp = isUrduSubjectPortal(sp.subjectId);
         const useEnSp = useEnglishFor(sp.subjectId);
         const opts = mcqOptionsList(m, useEnSp);
         const labels = isUrSp ? ['الف', 'ب', 'ج', 'د'] : ['A', 'B', 'C', 'D'];
@@ -9477,7 +9533,7 @@ export function bootPortalRuntime(shared) {
           ${mistakeCount === 0
             ? `<div class="weak-meta">${t('No mistakes logged yet! Wrong MCQs or <60% 2M/5M subjective answers appear here automatically.', 'अभी कोई गलती दर्ज नहीं है! गलत MCQ या 60% से कम अंक वाले 2M/5M उत्तर यहाँ स्वतः जुड़ते हैं।')}</div>`
             : quickRev.mistakes.slice(0, 12).map(mk => {
-                const isUrM = mk.subjectId === 'urdu';
+                const isUrM = isUrduSubjectPortal(mk.subjectId);
                 const useEnM = useEnglishFor(mk.subjectId);
                 const isSubj = mk.kind === 'short' || mk.kind === 'long';
                 const opts = mcqOptionsList(mk, useEnM);
@@ -10059,7 +10115,7 @@ export function bootPortalRuntime(shared) {
           const c = curCards[qrCardIdx] || curCards[0];
           if (!c) return;
           const txt = qrCardFlipped ? `${c.back}` : `${c.front}. ${c.back}`;
-          const lang = qrSubjectId === 'urdu' || containsUrduScript(txt) ? 'ur' : (useEnglishFor(qrSubjectId) ? 'en' : 'hi');
+          const lang = isUrduSubjectPortal(qrSubjectId) || containsUrduScript(txt) ? 'ur' : (useEnglishFor(qrSubjectId) ? 'en' : 'hi');
           speakPortalOffline(txt, lang, 'flashcard');
           renderRevisionView();
           return;
@@ -10251,7 +10307,7 @@ export function bootPortalRuntime(shared) {
         }
         if (act === 'print-last-hour') {
           const fullSub = loadSubjectFull(qrSubjectId) || { chapters: actChs };
-          const isUr = qrSubjectId === 'urdu';
+          const isUr = isUrduSubjectPortal(qrSubjectId);
           const useEn = useEnglishFor(qrSubjectId);
           const digests = buildLastHourDigestPortal(fullSub.chapters || actChs, useEn);
           const subObj = subjectSummaryById(qrSubjectId);
@@ -10375,7 +10431,7 @@ export function bootPortalRuntime(shared) {
           const nextCards = buildMultiChapterFlashcards(qrSubjectId, actChs, qrTopicFilter);
           const nextKnown = nextCards.filter(c => quickRev.cardMastery[c.id] && quickRev.cardMastery[c.id].status === 'known').length;
           const nextRevise = nextCards.filter(c => quickRev.cardMastery[c.id] && quickRev.cardMastery[c.id].status === 'revise').length;
-          deckArea.innerHTML = renderQrFlashcardDeckHtml(nextCards, nextKnown, nextRevise, qrSubjectId === 'urdu');
+          deckArea.innerHTML = renderQrFlashcardDeckHtml(nextCards, nextKnown, nextRevise, isUrduSubjectPortal(qrSubjectId));
           bindQrFlashcardSwipe();
         } else {
           const pos = fcSearchEl.selectionStart != null ? fcSearchEl.selectionStart : val.length;
@@ -10711,7 +10767,7 @@ export function bootPortalRuntime(shared) {
 
   function resolveVoiceLocalePortal() {
     if (cbtVoiceLang && cbtVoiceLang !== 'auto') return cbtVoiceLang;
-    if (activeTest && activeTest.subjectId === 'urdu') return 'ur-PK';
+    if (activeTest && isUrduSubjectPortal(activeTest.subjectId)) return 'ur-PK';
     if (activeTest && activeTest.subjectId === 'english') return 'en-IN';
     if (activeTest && activeTest.subjectId === 'hindi') return 'hi-IN';
     return (cbtLangMode === 'en' || studyMedium === 'en') ? 'en-IN' : 'hi-IN';
@@ -11388,7 +11444,7 @@ export function bootPortalRuntime(shared) {
     session.mcqChoiceCap = Number.isFinite(session.mcqChoiceCap) ? session.mcqChoiceCap : session.mcqs.length;
     session.shortChoiceCap = Number.isFinite(session.shortChoiceCap) ? session.shortChoiceCap : session.shortQuestions.length;
     session.longChoiceCap = Number.isFinite(session.longChoiceCap) ? session.longChoiceCap : session.longQuestions.length;
-    const isUrdu = session.subjectId === 'urdu';
+    const isUrdu = isUrduSubjectPortal(session.subjectId);
     const isBilingualSub = !isUrdu && session.subjectId !== 'hindi' && session.subjectId !== 'english';
     const printMode = isBilingualSub ? cbtLangMode : (useEnglishFor(session.subjectId) ? 'en' : 'hi');
     const useEn = printMode === 'en';
@@ -11610,7 +11666,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
 
     subs.forEach(sub => {
       const bp = getBoardBlueprint(sub.id);
-      const isUr = sub.id === 'urdu';
+      const isUr = isUrduSubjectPortal(sub.id);
       const marks = bp.totalMarks;
       const chCount = (sub.chapterSummaries || []).length;
 
@@ -12322,7 +12378,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
     }
 
     midwayNotes.slice(0, 3).forEach(it => {
-      const isUrN = it.subjectId === 'urdu';
+      const isUrN = isUrduSubjectPortal(it.subjectId);
       continueItems.push(`
         <div class="continue-study-item" data-sub-id="${esc(it.subjectId)}">
           <div ${isUrN ? 'class="rtl-urdu" dir="rtl" lang="ur" style="min-width:0;flex:1;"' : 'style="min-width:0;flex:1;"'}>
@@ -12424,14 +12480,15 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
     const obT = (en, hi) => (d.studyMedium === 'en' ? en : hi);
     const totalSteps = 3;
     const progressPct = Math.round((step / totalSteps) * 100);
+    const obSfx = portalClassSuffix(d.classLevel, d.board);
     const subOpts = [
-      { id: 'biology', lbl: obT('🧬 Biology', '🧬 जीव विज्ञान') },
-      { id: 'mathematics', lbl: obT('📐 Mathematics', '📐 गणित') },
-      { id: 'physics', lbl: obT('⚡ Physics', '⚡ भौतिकी') },
-      { id: 'chemistry', lbl: obT('🧪 Chemistry', '🧪 रसायन विज्ञान') },
-      { id: 'english', lbl: obT('📘 English', '📘 अंग्रेज़ी') },
-      { id: 'hindi', lbl: obT('📙 Hindi', '📙 हिंदी') },
-      { id: 'urdu', lbl: obT('📗 Urdu (اردو)', '📗 उर्दू (اردو)') }
+      { id: `biology${obSfx}`, lbl: obT('🧬 Biology', '🧬 जीव विज्ञान') },
+      { id: `mathematics${obSfx}`, lbl: obT('📐 Mathematics', '📐 गणित') },
+      { id: `physics${obSfx}`, lbl: obT('⚡ Physics', '⚡ भौतिकी') },
+      { id: `chemistry${obSfx}`, lbl: obT('🧪 Chemistry', '🧪 रसायन विज्ञान') },
+      { id: `english${obSfx}`, lbl: obT('📘 English', '📘 अंग्रेज़ी') },
+      { id: `hindi${obSfx}`, lbl: obT('📙 Hindi', '📙 हिंदी') },
+      { id: `urdu${obSfx}`, lbl: obT('📗 Urdu (اردو)', '📗 उर्दू (اردو)') }
     ];
     const goalOpts = [
       { id: 'board_12', title: obT('🏫 School Boards (Class 10–12)', '🏫 स्कूल बोर्ड (कक्षा 10–12)'), sub: 'BSEB · CBSE · NCERT' },
@@ -12439,7 +12496,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
       { id: 'foundation', title: obT('🏛️ Foundation (Class 10–11)', '🏛️ फ़ाउंडेशन (कक्षा 10–11)'), sub: obT('Strong NCERT concepts & Olympiads', 'मज़बूत NCERT आधार') }
     ];
     const boardOpts = ['BSEB', 'CBSE', 'NCERT'];
-    const classOpts = ['12th', '11th', '10th'];
+    const classOpts = ['12th', '11th', '10th', '9th', '8th', '7th', '6th'];
     const qGoal = Math.max(10, Math.min(60, Number(d.dailyTargetGoal) || 10));
     const cGoal = Math.max(5, Math.min(40, Number(d.cardsGoal) || 5));
     const chGoal = Math.max(1, Math.min(3, Number(d.chaptersGoal) || 1));
@@ -12801,8 +12858,8 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
     bindPortalCommunityEvents();
     document.querySelectorAll('[data-p-ob-med]').forEach(b => { b.onclick = function () { portalOnboardingDraft.studyMedium = this.getAttribute('data-p-ob-med') === 'en' ? 'en' : 'hi'; renderDashboard(); }; });
     document.querySelectorAll('[data-p-ob-goal]').forEach(b => { b.onclick = function () { portalOnboardingDraft.goalCategory = this.getAttribute('data-p-ob-goal') || 'board_12'; renderDashboard(); }; });
-    document.querySelectorAll('[data-p-ob-board]').forEach(b => { b.onclick = function () { portalOnboardingDraft.board = this.getAttribute('data-p-ob-board') || 'BSEB'; renderDashboard(); }; });
-    document.querySelectorAll('[data-p-ob-class]').forEach(b => { b.onclick = function () { portalOnboardingDraft.classLevel = this.getAttribute('data-p-ob-class') || '12th'; renderDashboard(); }; });
+    document.querySelectorAll('[data-p-ob-board]').forEach(b => { b.onclick = function () { portalOnboardingDraft.board = this.getAttribute('data-p-ob-board') || 'BSEB'; if (portalOnboardingDraft.classLevel === '11th') { const sfx = portalClassSuffix('11th', portalOnboardingDraft.board); const mapped = Array.from(new Set((portalOnboardingDraft.enabledSubjects || []).map(function (id) { return baseSubjectIdPortal(id) + sfx; }))); portalOnboardingDraft.enabledSubjects = mapped.length > 0 ? mapped : ['biology', 'physics', 'chemistry', 'mathematics', 'english', 'hindi'].map(function (id) { return id + sfx; }); } renderDashboard(); }; });
+    document.querySelectorAll('[data-p-ob-class]').forEach(b => { b.onclick = function () { portalOnboardingDraft.classLevel = this.getAttribute('data-p-ob-class') || '12th'; const sfx = portalClassSuffix(portalOnboardingDraft.classLevel, portalOnboardingDraft.board); const mapped = Array.from(new Set((portalOnboardingDraft.enabledSubjects || []).map(function (id) { return baseSubjectIdPortal(id) + sfx; }))); portalOnboardingDraft.enabledSubjects = mapped.length > 0 ? mapped : ['biology', 'physics', 'chemistry', 'mathematics', 'english', 'hindi'].map(function (id) { return id + sfx; }); renderDashboard(); }; });
     document.querySelectorAll('[data-p-ob-sub]').forEach(b => {
       b.onclick = function () {
         const sid = this.getAttribute('data-p-ob-sub');
@@ -12868,6 +12925,14 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
       };
     }
     const finishPortalOnboarding = function () {
+      if (portalOnboardingDraft.classLevel === '6th' || portalOnboardingDraft.classLevel === '7th' || portalOnboardingDraft.classLevel === '8th' || portalOnboardingDraft.classLevel === '9th' || portalOnboardingDraft.classLevel === '10th' || portalOnboardingDraft.classLevel === '11th' || portalOnboardingDraft.classLevel === '12th') {
+        const sfx = portalClassSuffix(portalOnboardingDraft.classLevel, portalOnboardingDraft.board);
+        portalOnboardingDraft.enabledSubjects = Array.from(new Set((portalOnboardingDraft.enabledSubjects || []).map(function (id) { return baseSubjectIdPortal(id) + sfx; })));
+        enabledSubjectsSet = new Set(portalOnboardingDraft.enabledSubjects);
+        modelPapers = [];
+        practiceSetsCatalogCache = null;
+        rawSubjectsIndex = [];
+      }
       portalOnboardingOpen = false;
       portalStudentAvatar = portalOnboardingDraft.studentAvatar || 'scholar';
       const chosenTheme = normalizePortalThemeId(
@@ -13665,7 +13730,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
 
     const snap = entry.reviewSnapshot;
     const useEn = useEnglishFor(entry.subjectId);
-    const isUr = entry.subjectId === 'urdu';
+    const isUr = isUrduSubjectPortal(entry.subjectId);
     const optLbls = isUr ? ['الف', 'ب', 'ج', 'د'] : ['A', 'B', 'C', 'D'];
     const chMap = {};
     const mistakeItems = [];
@@ -14080,7 +14145,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
       let bodyHtml = '';
       if (reviewing) {
         const snap = reviewing.reviewSnapshot;
-        const isUr = reviewing.subjectId === 'urdu';
+        const isUr = isUrduSubjectPortal(reviewing.subjectId);
         const useEn = useEnglishFor(reviewing.subjectId);
         const labels = isUr ? ['الف', 'ب', 'ج', 'د'] : ['A', 'B', 'C', 'D'];
         const tier = scoreTierPortal(reviewing.percentage || 0);
@@ -14987,7 +15052,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
         <div class="test-sub-grid">
       `;
       subs.forEach(sub => {
-        const isUr = sub.id === 'urdu';
+        const isUr = isUrduSubjectPortal(sub.id);
         const bp = getBoardBlueprint(sub.id);
         const subSetsCount = catalog.filter(c => c.subjectId === sub.id).length;
         const subSavedCount = savedQuestions.filter(q => q.subjectId === sub.id).length;
@@ -15030,7 +15095,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
 
     // LEVEL 2: PROGRESSIVE SUBJECT HUB (Subject -> Unit -> Multi-Chapter -> Mode)
     const sub = subs.find(s => s.id === testHubSubjectId) || subs[0];
-    const isUr = sub.id === 'urdu';
+    const isUr = isUrduSubjectPortal(sub.id);
     const useEn = useEnglishFor(sub.id);
     const bp = getBoardBlueprint(sub.id);
     const prog = getSubjectChapterProgress(sub);
@@ -16067,7 +16132,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
       return;
     }
     ensureCbtMetaPortal(cur);
-    const isUrdu = cur.subjectId === 'urdu';
+    const isUrdu = isUrduSubjectPortal(cur.subjectId);
     const isBilingualSub = !isUrdu && cur.subjectId !== 'hindi' && cur.subjectId !== 'english';
     const activeLangMode = isBilingualSub ? cbtLangMode : (useEnglishFor(cur.subjectId) ? 'en' : 'hi');
     const useEnCbt = activeLangMode === 'en';
@@ -16504,7 +16569,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
           const val = this.value;
           if (kind === 'short') activeTest.shortDrafts[idx] = val;
           else activeTest.longDrafts[idx] = val;
-          const isUr = activeTest.subjectId === 'urdu' || containsUrduScript(val);
+          const isUr = isUrduSubjectPortal(activeTest.subjectId) || containsUrduScript(val);
           this.dir = isUr ? 'rtl' : 'ltr';
           this.classList.toggle('rtl-urdu', isUr);
           const wcEl = document.getElementById('cbtWordCount');
@@ -16829,7 +16894,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
   };
 
   window.setActiveLanguageSubject = function (langCode) {
-    const next = langCode === 'urdu' ? 'urdu' : 'hindi';
+    const next = isUrduSubjectPortal(langCode) ? 'urdu' : 'hindi';
     if (next === activeLanguageSubject) return;
     activeLanguageSubject = next;
     modelPapers = [];
@@ -16882,7 +16947,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
         if (nextMed !== studyMedium) { studyMedium = nextMed; qrMatch = null; changed = true; }
       }
       if (data.activeLanguageSubject) {
-        const nextLang = data.activeLanguageSubject === 'urdu' ? 'urdu' : 'hindi';
+        const nextLang = isUrduSubjectPortal(data.activeLanguageSubject) ? 'urdu' : 'hindi';
         if (nextLang !== activeLanguageSubject) {
           activeLanguageSubject = nextLang;
           modelPapers = [];
@@ -17073,7 +17138,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
       const fullSub = subjectChapterCache.get(subId) || null;
       const chObj = (fullSub && fullSub.chapters && (fullSub.chapters.find(function (c) { return c.id === chId; }) || fullSub.chapters[0])) || null;
       const chSum = (subSum && subSum.chapterSummaries && (subSum.chapterSummaries.find(function (c) { return c.id === chId; }) || subSum.chapterSummaries[0])) || null;
-      const isUrdu = subId === 'urdu';
+      const isUrdu = isUrduSubjectPortal(subId);
       const subjectName = subSum
         ? (isUrdu ? (subSum.nameHindi || 'اردو') : (isEn ? subSum.nameEnglish : subSum.nameHindi))
         : subId;

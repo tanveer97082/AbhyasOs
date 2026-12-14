@@ -177,8 +177,50 @@ object AppPreferences {
         "Kaimur (Bhabua)", "Kishanganj", "Araria", "Supaul", "Madhepura", "Sitamarhi",
         "Sheohar", "Lakhisarai", "Sheikhpura", "Banka", "Khagaria", "Arwal"
     )
-    internal val CORE_SUBJECT_IDS = setOf("biology", "physics", "chemistry", "mathematics", "hindi", "english", "urdu")
-    private val MEDIUM_SWITCHABLE_SUBJECTS = setOf("biology", "physics", "chemistry", "mathematics")
+    internal val CORE_SUBJECT_IDS = setOf(
+        "biology", "physics", "chemistry", "mathematics", "hindi", "english", "urdu",
+        "biology6", "physics6", "chemistry6", "mathematics6", "hindi6", "english6", "urdu6",
+        "biology7", "physics7", "chemistry7", "mathematics7", "hindi7", "english7", "urdu7",
+        "biology8", "physics8", "chemistry8", "mathematics8", "hindi8", "english8", "urdu8",
+        "biology9", "physics9", "chemistry9", "mathematics9", "hindi9", "english9", "urdu9",
+        "biology10", "physics10", "chemistry10", "mathematics10", "hindi10", "english10", "urdu10",
+        "biology11", "physics11", "chemistry11", "mathematics11", "hindi11", "english11", "urdu11",
+        "biologycb11", "physicscb11", "chemistrycb11", "mathematicscb11", "englishcb11", "hindicb11", "urducb11",
+        "biologybseb11", "physicsbseb11", "chemistrybseb11", "mathematicsbseb11", "englishbseb11", "hindibseb11", "urdubseb11"
+    )
+    private val MEDIUM_SWITCHABLE_SUBJECTS = setOf(
+        "biology", "physics", "chemistry", "mathematics",
+        "biology6", "physics6", "chemistry6", "mathematics6",
+        "biology7", "physics7", "chemistry7", "mathematics7",
+        "biology8", "physics8", "chemistry8", "mathematics8",
+        "biology9", "physics9", "chemistry9", "mathematics9",
+        "biology10", "physics10", "chemistry10", "mathematics10",
+        "biology11", "physics11", "chemistry11", "mathematics11",
+        "biologycb11", "physicscb11", "chemistrycb11", "mathematicscb11",
+        "biologybseb11", "physicsbseb11", "chemistrybseb11", "mathematicsbseb11"
+    )
+
+    internal fun classSuffixOf(subjectId: String): String = when {
+        subjectId in CORE_SUBJECT_IDS && subjectId.endsWith("bseb11") -> "bseb11"
+        subjectId in CORE_SUBJECT_IDS && subjectId.endsWith("cb11") -> "cb11"
+        subjectId in CORE_SUBJECT_IDS && subjectId.endsWith("10") -> "10"
+        subjectId in CORE_SUBJECT_IDS && subjectId.endsWith("11") -> "11"
+        subjectId in CORE_SUBJECT_IDS && subjectId.endsWith("9") -> "9"
+        subjectId in CORE_SUBJECT_IDS && subjectId.endsWith("8") -> "8"
+        subjectId in CORE_SUBJECT_IDS && subjectId.endsWith("7") -> "7"
+        subjectId in CORE_SUBJECT_IDS && subjectId.endsWith("6") -> "6"
+        else -> ""
+    }
+
+    internal fun baseSubjectIdOf(subjectId: String): String {
+        val m = Regex("^(physics|chemistry|mathematics|biology|english|hindi|urdu)(10|[6-9]|(cb|bseb)?11)$").matchEntire(subjectId)
+        return m?.groupValues?.get(1) ?: subjectId
+    }
+
+    internal fun migratedEnabledSubjectId(subjectId: String): String {
+        val legacy = Regex("^(physics|chemistry|mathematics|biology|english|hindi|urdu)11$").matchEntire(subjectId)
+        return if (legacy != null) legacy.groupValues[1] + "cb11" else subjectId
+    }
 
     internal fun prefs(context: Context) =
         context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
@@ -200,16 +242,27 @@ object AppPreferences {
     fun setActiveLanguageSubject(context: Context, lang: ActiveLanguageSubject) {
         val currentEnabled = getEnabledSubjects(context).toMutableSet()
         val disabledId = if (lang == ActiveLanguageSubject.URDU) "hindi" else "urdu"
+        val classSuffix = currentEnabled.firstNotNullOfOrNull { id ->
+            classSuffixOf(id).takeIf { it.isNotEmpty() }
+        } ?: ""
         currentEnabled.remove(disabledId)
-        currentEnabled.add(lang.prefValue)
+        currentEnabled.remove(disabledId + "6")
+        currentEnabled.remove(disabledId + "7")
+        currentEnabled.remove(disabledId + "8")
+        currentEnabled.remove(disabledId + "9")
+        currentEnabled.remove(disabledId + "10")
+        currentEnabled.remove(disabledId + "11")
+        currentEnabled.remove(disabledId + "cb11")
+        currentEnabled.remove(disabledId + "bseb11")
+        currentEnabled.add(lang.prefValue + classSuffix)
         val arr = org.json.JSONArray()
         currentEnabled.forEach { arr.put(it) }
         val editor = prefs(context).edit()
             .putString(KEY_ACTIVE_LANGUAGE_SUBJECT, lang.prefValue)
             .putString(KEY_ENABLED_SUBJECTS_JSON, arr.toString())
         val currentDefault = prefs(context).getString(KEY_DEFAULT_SUBJECT, "biology") ?: "biology"
-        if (currentDefault == disabledId) {
-            editor.putString(KEY_DEFAULT_SUBJECT, lang.prefValue)
+        if (baseSubjectIdOf(currentDefault) == disabledId) {
+            editor.putString(KEY_DEFAULT_SUBJECT, lang.prefValue + classSuffixOf(currentDefault))
         }
         editor.apply()
     }
@@ -221,7 +274,7 @@ object AppPreferences {
                 val arr = org.json.JSONArray(raw)
                 val set = LinkedHashSet<String>()
                 for (i in 0 until arr.length()) {
-                    val id = arr.optString(i)
+                    val id = migratedEnabledSubjectId(arr.optString(i))
                     if (id in CORE_SUBJECT_IDS) set.add(id)
                 }
                 if (set.isNotEmpty()) return set
@@ -245,9 +298,11 @@ object AppPreferences {
         val arr = org.json.JSONArray()
         clean.forEach { arr.put(it) }
         val editor = prefs(context).edit().putString(KEY_ENABLED_SUBJECTS_JSON, arr.toString())
-        if ("urdu" in clean && "hindi" !in clean) {
+        val hasUrdu = clean.any { baseSubjectIdOf(it) == "urdu" }
+        val hasHindi = clean.any { baseSubjectIdOf(it) == "hindi" }
+        if (hasUrdu && !hasHindi) {
             editor.putString(KEY_ACTIVE_LANGUAGE_SUBJECT, ActiveLanguageSubject.URDU.prefValue)
-        } else if ("hindi" in clean && "urdu" !in clean) {
+        } else if (hasHindi && !hasUrdu) {
             editor.putString(KEY_ACTIVE_LANGUAGE_SUBJECT, ActiveLanguageSubject.HINDI.prefValue)
         }
         val currentDefault = prefs(context).getString(KEY_DEFAULT_SUBJECT, "biology") ?: "biology"
@@ -546,17 +601,25 @@ object AppPreferences {
         if (savedSubjectId in CORE_SUBJECT_IDS && isSubjectEnabled(context, savedSubjectId)) {
             return savedSubjectId
         }
-        val fallback = if (savedSubjectId == "hindi" || savedSubjectId == "urdu") {
-            getActiveLanguageSubject(context).prefValue
-        } else {
-            "biology"
+        val enabledNow = getEnabledSubjects(context)
+        val fallback = when (baseSubjectIdOf(savedSubjectId)) {
+            "hindi", "urdu" -> {
+                val langId = getActiveLanguageSubject(context).prefValue
+                val sfx = classSuffixOf(savedSubjectId)
+                val langCandidate = if (sfx.isNotEmpty() && langId + sfx in enabledNow) langId + sfx else langId
+                if (langCandidate in enabledNow) langCandidate else enabledNow.firstOrNull() ?: "biology"
+            }
+            else -> if ("biology" in enabledNow) "biology" else if ("biology10" in enabledNow) "biology10" else if ("biology11" in enabledNow) "biology11" else enabledNow.firstOrNull() ?: "biology"
         }
         preferences.edit().putString(KEY_DEFAULT_SUBJECT, fallback).apply()
         return fallback
     }
 
     fun setDefaultSubjectId(context: Context, subjectId: String) {
-        val safeSubjectId = subjectId.takeIf { it in CORE_SUBJECT_IDS && isSubjectEnabled(context, it) } ?: "biology"
+        val safeSubjectId = subjectId.takeIf { it in CORE_SUBJECT_IDS && isSubjectEnabled(context, it) }
+            ?: getEnabledSubjects(context).firstOrNull { it == "biology" || it == "biology10" || it == "biology11" }
+            ?: getEnabledSubjects(context).firstOrNull()
+            ?: "biology"
         prefs(context).edit().putString(KEY_DEFAULT_SUBJECT, safeSubjectId).apply()
     }
 

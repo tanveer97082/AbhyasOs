@@ -189,7 +189,7 @@ internal fun MainActivity.renderNotesSubjectsLanding() {
                 )
             }
 
-            val isUrdu = sub.id == "urdu"
+            val isUrdu = (AppPreferences.baseSubjectIdOf(sub.id) == "urdu")
             val titleView = TextView(this).apply {
                 text = when {
                     isUrdu -> if (isEn) "Urdu" else "उर्दू"
@@ -338,7 +338,7 @@ internal fun MainActivity.renderNotesUnitsBrowser() {
 
     val dark = AppPreferences.isDarkThemeActive(this)
     val isEn = printState.studyMedium == StudyMedium.ENGLISH
-    val isUrdu = summary.id == "urdu"
+    val isUrdu = (AppPreferences.baseSubjectIdOf(summary.id) == "urdu")
     val useEnglish = !isUrdu && (summary.id == "english" || (isEn && AppPreferences.supportsMediumToggle(summary.id)))
 
     binding.notesUnitsBrowser.tvNotesUnitsSubjectTitle.text = when {
@@ -989,7 +989,7 @@ internal fun MainActivity.updateChapterUnitPickerLabel() {
         return
     }
     val chapterSummaries = summary.chapterSummaries
-    val isUrdu = summary.id == "urdu"
+    val isUrdu = (AppPreferences.baseSubjectIdOf(summary.id) == "urdu")
     val useEnglish = !isUrdu &&
         (summary.id == "english" || (printState.studyMedium == StudyMedium.ENGLISH && AppPreferences.supportsMediumToggle(summary.id)))
     val label = when (activeScope) {
@@ -1106,7 +1106,7 @@ internal fun MainActivity.updateBookmarkButtonUi() {
 internal fun MainActivity.updateCompleteChapterButtonUi() {
     val summary = activeSubjectSummary ?: return
     val completed = AppPreferences.isChapterCompleted(this, summary.id, activeChapterId)
-    val isUrdu = summary.id == "urdu"
+    val isUrdu = (AppPreferences.baseSubjectIdOf(summary.id) == "urdu")
     val isEn = printState.studyMedium == StudyMedium.ENGLISH
     val dark = AppPreferences.isDarkThemeActive(this)
     val completeInk = if (dark) Color.parseColor("#6EE7B7") else Color.parseColor("#047857")

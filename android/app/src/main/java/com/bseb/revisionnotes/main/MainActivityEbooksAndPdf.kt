@@ -141,8 +141,8 @@ internal fun MainActivity.loadOfficialEbooksCatalog(): JSONObject? {
 
 internal fun MainActivity.buildOfficialEbookId(subjectId: String, chNum: Int): String {
     val effMed = when {
-        subjectId == "hindi" || subjectId == "urdu" -> "hi"
-        subjectId == "english" -> "en"
+        AppPreferences.baseSubjectIdOf(subjectId) == "hindi" || AppPreferences.baseSubjectIdOf(subjectId) == "urdu" -> "hi"
+        AppPreferences.baseSubjectIdOf(subjectId) == "english" -> "en"
         printState.studyMedium == StudyMedium.ENGLISH -> "en"
         else -> "hi"
     }
@@ -281,7 +281,7 @@ internal fun MainActivity.renderEbooksChaptersSubpage() {
     val subjectsObj = catalog.optJSONObject("subjects") ?: return
     val sub = subjectsObj.optJSONObject(sid) ?: return
     val isEn = printState.studyMedium == StudyMedium.ENGLISH
-    val useEnPdf = (sid == "english") || (isEn && sid != "hindi" && sid != "urdu")
+    val useEnPdf = (AppPreferences.baseSubjectIdOf(sid) == "english") || (isEn && AppPreferences.baseSubjectIdOf(sid) != "hindi" && AppPreferences.baseSubjectIdOf(sid) != "urdu")
     val pal = resolveNativeThemePalette()
     val cardBg = pal.panelBg
     val cardStroke = pal.borderColor
@@ -347,7 +347,7 @@ internal fun MainActivity.renderEbooksChaptersSubpage() {
             setTypeface(null, Typeface.BOLD)
         })
         val metaParts = ArrayList<String>()
-        metaParts.add(if (useEnPdf) "English Medium" else if (sid == "urdu") "Urdu / BSEB" else "हिंदी माध्यम")
+        metaParts.add(if (useEnPdf) "English Medium" else if (AppPreferences.baseSubjectIdOf(sid) == "urdu") "Urdu / BSEB" else "हिंदी माध्यम")
         if (isRationalized) {
             metaParts.add(if (isEn) "BSEB Syllabus (NCERT Deleted)" else "BSEB पाठ्यक्रम (NCERT से हटाया)")
         }

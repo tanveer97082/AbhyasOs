@@ -9,6 +9,7 @@
     "build:web": "vite build",
     "build:portal": "node scripts/build-portal.mjs",
     "sync:android": "node scripts/sync-and-manifest.mjs",
+    "generate:class10": "node scripts/generate-class10.mjs",
     "security:check": "node scripts/security-check.mjs",
     "test:portal": "node scripts/test-portal-boot.mjs",
     "test:e2e": "playwright test",

@@ -696,6 +696,8 @@ export interface StoredSettings {
   themeMode: ThemeMode;
   accentColor: string;
   uiScale: number;
+  classLevel: '6' | '7' | '8' | '9' | '10' | '11' | '12';
+  board11: 'CBSE' | 'BSEB';
   enabledSubjects: string[];
   defaultSubjectId: string;
   defaultPrintPreset: PresetPref;

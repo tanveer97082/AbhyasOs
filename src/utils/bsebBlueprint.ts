@@ -44,8 +44,24 @@ export function classifyMcqLayer(m: McqItem): 1 | 2 | 3 | 4 {
   return 2;
 }
 
+export function baseSubjectIdOf(subjectId: string): string {
+  const m = subjectId.match(/^(physics|chemistry|mathematics|biology|english|hindi|urdu)(10|[6-9]|(cb|bseb)?11)$/);
+  return m ? m[1] : subjectId;
+}
+
+export function subjectBoardOf(subjectId: string): 'CBSE' | 'BSEB' | null {
+  if (/bseb11$/.test(subjectId)) return 'BSEB';
+  if (/cb11$/.test(subjectId)) return 'CBSE';
+  if (/^(physics|chemistry|mathematics|biology|english|hindi|urdu)11$/.test(subjectId)) return 'CBSE';
+  return null;
+}
+
+export function board11SuffixOf(board: 'CBSE' | 'BSEB' | string): string {
+  return board === 'BSEB' ? 'bseb11' : 'cb11';
+}
+
 export function isHundredMarkSubject(subjectId: string): boolean {
-  return ['mathematics', 'hindi', 'english', 'urdu'].includes(subjectId);
+  return ['mathematics', 'hindi', 'english', 'urdu'].includes(baseSubjectIdOf(subjectId));
 }
 
 export function getBoardBlueprint(subjectId: string): BoardBlueprint {
@@ -76,7 +92,7 @@ export function getBoardBlueprint(subjectId: string): BoardBlueprint {
 }
 
 export function supportsMediumToggle(subjectId: string): boolean {
-  return ['biology', 'physics', 'chemistry', 'mathematics'].includes(subjectId);
+  return ['biology', 'physics', 'chemistry', 'mathematics'].includes(baseSubjectIdOf(subjectId));
 }
 
 export function countDistinctYears(yearText?: string, variants?: QuestionVariant[]): number {

@@ -33,8 +33,17 @@ class AppLaunchSmokeTest {
         )
         val repo = NotesRepository(context)
         val subjects = repo.getSubjectSummaries()
-        assertEquals("Expected all 7 Class 12 BSEB subjects", 7, subjects.size)
-        val expectedIds = setOf("biology", "physics", "chemistry", "mathematics", "hindi", "english", "urdu")
+        assertEquals("Expected 7 subjects each for Class 12, 11-CBSE, 11-BSEB, 10, 9, 8, 7 and 6", 56, subjects.size)
+        val expectedIds = setOf(
+            "biology", "physics", "chemistry", "mathematics", "hindi", "english", "urdu",
+            "biology10", "physics10", "chemistry10", "mathematics10", "hindi10", "english10", "urdu10",
+            "biologycb11", "physicscb11", "chemistrycb11", "mathematicscb11", "englishcb11", "hindicb11", "urducb11",
+            "biologybseb11", "physicsbseb11", "chemistrybseb11", "mathematicsbseb11", "englishbseb11", "hindibseb11", "urdubseb11",
+            "biology6", "physics6", "chemistry6", "mathematics6", "hindi6", "english6", "urdu6",
+            "biology7", "physics7", "chemistry7", "mathematics7", "hindi7", "english7", "urdu7",
+            "biology8", "physics8", "chemistry8", "mathematics8", "hindi8", "english8", "urdu8",
+            "biology9", "physics9", "chemistry9", "mathematics9", "hindi9", "english9", "urdu9"
+        )
         assertEquals(expectedIds, subjects.map { it.id }.toSet())
 
         subjects.forEach { summary ->

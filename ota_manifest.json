@@ -1,8 +1,8 @@
 {
   "appName": "AbhyasOS",
   "tagline": "Science & Entrance Operating System",
-  "bundleVersion": "2026.12.07-105",
-  "generatedAt": "2026-12-14T05:49:01Z",
+  "bundleVersion": "2026.12.07-109",
+  "generatedAt": "2026-12-14T06:38:43Z",
   "repo": "tanveer97082/AbhyasOs",
   "branch": "main",
   "fileCount": 101,
@@ -40,8 +40,8 @@
     {
       "path": "exam_portal.html",
       "sourcePath": "android/app/src/main/assets/exam_portal.html",
-      "sha256": "fd036cb507235be47d24e1c65155986f17edcb08f1f0c3f49988d3cedea5577f",
-      "size": 1375
+      "sha256": "785b7f81b9a24a8943f7aedc0e9015222902bcb5327c0defcefc987d865aaec7",
+      "size": 1395
     },
     {
       "path": "notes_data/biology/ch01.json",
@@ -448,44 +448,44 @@
     {
       "path": "notes_data/physics/ch01.json",
       "sourcePath": "android/app/src/main/assets/notes_data/physics/ch01.json",
-      "sha256": "800a7d673fdb6e5a58e3bf56a62abf04c86b2ff915d873735ea8f78908aff33e",
-      "size": 180566
+      "sha256": "8c5342e668b7e5032e43edb7f205c3a7afdfd7937dec5b2c78994178e6fcfefd",
+      "size": 271918
     },
     {
       "path": "notes_data/physics/ch02.json",
       "sourcePath": "android/app/src/main/assets/notes_data/physics/ch02.json",
-      "sha256": "a9a9fa63684a24953611d2fc38f845f52858f94947186c309bd136e77a7891a7",
-      "size": 159601
+      "sha256": "933286e8d2936ef6371e60f380694484c1b6a4272812a5f301e7677b2d9e2a5b",
+      "size": 260899
     },
     {
       "path": "notes_data/physics/ch03.json",
       "sourcePath": "android/app/src/main/assets/notes_data/physics/ch03.json",
-      "sha256": "42465bc372eb3d3020b195215ef20cbbb9634c30a56f9ab36c932f48f6fbdc19",
-      "size": 162006
+      "sha256": "e65cacd6ccad7b29d0c7c75385d85c723ea39054127d32d5bf16e67227d3e0a0",
+      "size": 259711
     },
     {
       "path": "notes_data/physics/ch04.json",
       "sourcePath": "android/app/src/main/assets/notes_data/physics/ch04.json",
-      "sha256": "2876ccd460cc2f0e7b7f825132a62c98e0a4b2a3c516b33dd02266f6f67ef10e",
-      "size": 149713
+      "sha256": "96ee5b366f8391a6bf1c5c5e6618b834f21ce0e030053d2f6a5eeb6be5539cae",
+      "size": 236411
     },
     {
       "path": "notes_data/physics/ch05.json",
       "sourcePath": "android/app/src/main/assets/notes_data/physics/ch05.json",
-      "sha256": "fc5b85dae844c3bbd513df5cc0d939aa1371b9b0ec8fed8d1bc28fdd65c4d85f",
-      "size": 142349
+      "sha256": "b6b8239998ba46e6dafbe4ddb60c9131f62cd977541024ced7930c1fe8e98bb1",
+      "size": 205024
     },
     {
       "path": "notes_data/physics/ch06.json",
       "sourcePath": "android/app/src/main/assets/notes_data/physics/ch06.json",
-      "sha256": "7dc1c023bfcdc971693f4bcdc7dd0ef432d7ad215140b3f5ea48fe46cf95e2a9",
-      "size": 149328
+      "sha256": "53487e9cda296fd565e87497b66f8a50faf2fcf28c67a2d53f2f063254753968",
+      "size": 233181
     },
     {
       "path": "notes_data/physics/ch07.json",
       "sourcePath": "android/app/src/main/assets/notes_data/physics/ch07.json",
-      "sha256": "ac7c9ee48431c3249e20b0ef7799e7ee580405a59eb65cd8fe5c112a01df6529",
-      "size": 134356
+      "sha256": "84eec91c9aa812011cdfe496f6ee4e6de646cdb993496f2a2987a98194d9f820",
+      "size": 228294
     },
     {
       "path": "notes_data/physics/ch08.json",
@@ -580,8 +580,8 @@
     {
       "path": "notes_data/subject_physics.json",
       "sourcePath": "android/app/src/main/assets/notes_data/subject_physics.json",
-      "sha256": "f3e6184092bcb7d01a90556933bd5db0ff61cdb15d0a8de46694b310d219d4d5",
-      "size": 1636439
+      "sha256": "d375446c24ec00d3e0c16a58df2a78945bf0f117c2c1bae1823e73bdbdc865af",
+      "size": 2407523
     },
     {
       "path": "notes_data/subjects_index.json",

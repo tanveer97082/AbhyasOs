@@ -152,11 +152,30 @@ object GoogleSignInManager {
         roleSyncInFlight = true
         lastRoleSyncUid = user.uid
         lastRoleSyncMs = now
+        // WeakReference: the portal WebViews snapshot role state via
+        // getGoogleAuthStateJson() on render, so a role that resolves
+        // asynchronously here (cached Firestore role) must be pushed back
+        // with onNativeGoogleAuthResult or the already-rendered dashboard
+        // keeps showing the Student front page until the next re-render.
+        val activityRef = java.lang.ref.WeakReference(context)
+        val roleBefore = getResolvedUserRole(appCtx) + "|" + isAdmin(appCtx)
         callbackScope.launch(Dispatchers.IO) {
             try {
                 syncUserRoleFromFirestore(appCtx)
             } finally {
                 roleSyncInFlight = false
+            }
+            val roleAfter = getResolvedUserRole(appCtx) + "|" + isAdmin(appCtx)
+            if (roleAfter == roleBefore) return@launch
+            val activity = activityRef.get() as? MainActivity ?: return@launch
+            activity.runOnUiThread {
+                if (!activity.isFinishing && !activity.isDestroyed) {
+                    val payload = authStateJson(activity)
+                    activity.pushNativeStateToWebViews()
+                    activity.broadcastJsEvent(
+                        "if (window.onNativeGoogleAuthResult) window.onNativeGoogleAuthResult(${JSONObject.quote(payload)});"
+                    )
+                }
             }
         }
     }

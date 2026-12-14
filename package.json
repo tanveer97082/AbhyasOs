@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite --port=3000 --host=0.0.0.0",
-    "build": "node scripts/build-portal.mjs && node scripts/sync-and-manifest.mjs && vite build",
+    "build": "node scripts/build-portal.mjs && node scripts/sync-and-manifest.mjs && vite build && node scripts/sync-and-manifest.mjs --check",
     "build:web": "vite build",
     "build:portal": "node scripts/build-portal.mjs",
     "sync:android": "node scripts/sync-and-manifest.mjs",

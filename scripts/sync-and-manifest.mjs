@@ -5,6 +5,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 
 const ROOT = process.cwd();
+const DIST_DIR = path.join(ROOT, 'dist');
 const ASSETS_DIR = path.join(ROOT, 'android', 'app', 'src', 'main', 'assets');
 const ANDROID_NOTES_DIR = path.join(ASSETS_DIR, 'notes_data');
 const PUBLIC_NOTES_DIR = path.join(ROOT, 'public', 'notes_data');
@@ -420,6 +421,17 @@ function syncOrCheckOtaManifest() {
     }
   }
 
+  // Byte-stable no-op when nothing changed: rewriting generatedAt here
+  // would churn ota_manifest.json on every standalone sync and instantly
+  // stale the dist/ copy produced by the preceding `vite build`.
+  if (!changed && existing && Array.isArray(existing.files) && existing.bundleVersion) {
+    if (!fs.existsSync(PUBLIC_MANIFEST_PATH) || sha256File(PUBLIC_MANIFEST_PATH).sha256 !== sha256File(MANIFEST_PATH).sha256) {
+      fs.mkdirSync(path.dirname(PUBLIC_MANIFEST_PATH), { recursive: true });
+      fs.copyFileSync(MANIFEST_PATH, PUBLIC_MANIFEST_PATH);
+    }
+    return { bundleVersion: existing.bundleVersion, fileCount: freshFiles.length, changed: false };
+  }
+
   const manifest = {
     appName: 'AbhyasOS',
     tagline: 'Science & Entrance Operating System',
@@ -439,10 +451,41 @@ function syncOrCheckOtaManifest() {
   return { bundleVersion: nextVersion, fileCount: freshFiles.length, changed };
 }
 
+// Web-preview parity guard (check mode only): dist/ must carry the exact
+// ota_manifest.json and notes_data/ that were just synced into public/.
+// `vite build` copies public/ -> dist/, so a dist/ built before the latest
+// sync (or never rebuilt after portal/notes changes) is stale and would
+// serve the old UI on web while Android serves the new portal bundle.
+// Non-check sync runs before `vite build` inside `npm run build`, so it
+// must not fail on the not-yet-rebuilt dist/; the trailing --check does.
+function verifyDistParity() {
+  const distIndexPath = path.join(DIST_DIR, 'index.html');
+  if (!fs.existsSync(distIndexPath)) {
+    fail('dist/index.html is missing. Run: npm run build');
+  }
+  const distManifestPath = path.join(DIST_DIR, 'ota_manifest.json');
+  if (!fs.existsSync(distManifestPath) || sha256File(distManifestPath).sha256 !== sha256File(MANIFEST_PATH).sha256) {
+    fail('dist/ota_manifest.json is stale vs ota_manifest.json. Run: npm run build');
+  }
+  const distNotesDir = path.join(DIST_DIR, 'notes_data');
+  const publicFiles = walkFiles(PUBLIC_NOTES_DIR);
+  const distFiles = walkFiles(distNotesDir);
+  if (distFiles.length !== publicFiles.length) {
+    fail(`dist/notes_data is stale (${distFiles.length} files vs ${publicFiles.length} in public/notes_data). Run: npm run build`);
+  }
+  for (const rel of publicFiles) {
+    const distFile = path.join(distNotesDir, rel);
+    if (!fs.existsSync(distFile) || sha256File(distFile).sha256 !== sha256File(path.join(PUBLIC_NOTES_DIR, rel)).sha256) {
+      fail(`dist/notes_data/${rel} is stale vs public/notes_data. Run: npm run build`);
+    }
+  }
+}
+
 verifyCoreAssets();
 verifyPortalParity();
 const syncStats = syncOrCheckPublicNotes();
 const manifestStats = syncOrCheckOtaManifest();
+if (CHECK_ONLY) verifyDistParity();
 
 console.log(
   `[sync-and-manifest] ${CHECK_ONLY ? 'CHECK PASSED' : 'SYNC COMPLETE'} | notes_data=${syncStats.total} files (copied=${syncStats.copied}, removed=${syncStats.removed}) | ota_manifest v${manifestStats.bundleVersion} (${manifestStats.fileCount} entries)`

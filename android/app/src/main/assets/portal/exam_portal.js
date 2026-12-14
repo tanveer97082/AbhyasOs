@@ -4990,7 +4990,237 @@
       resultEl.classList.add("ep-show");
     }
   }
-  function initAbhyasChapterWise(doc) {
+  function renderTimedMockSectionHtml(exam, isEn) {
+    const isNeet = exam === "NEET";
+    const pattern = isNeet ? isEn ? "NEET pattern: 180 questions (Physics 45 · Chemistry 45 · Biology 90), 3 hours, +4 / −1. Quick test: 45 questions, 45 minutes." : "NEET pattern: 180 प्रश्न (Physics 45 · Chemistry 45 · Biology 90), 3 घंटे, +4 / −1। Quick test: 45 प्रश्न, 45 मिनट।" : isEn ? "JEE (Main) pattern: 75 questions (Physics 25 · Chemistry 25 · Mathematics 25), 3 hours, +4 / −1. Quick test: 45 questions, 45 minutes." : "JEE (Main) pattern: 75 प्रश्न (Physics 25 · Chemistry 25 · Mathematics 25), 3 घंटे, +4 / −1। Quick test: 45 प्रश्न, 45 मिनट।";
+    return `<div data-mock-wrap data-exam="${exam}" data-lang="${isEn ? "en" : "hi"}" style="border:2px solid #7c3aed;background:#faf5ff;border-radius:14px;padding:12px;margin:12px 0">
+    <h4 class="ep-h4" style="margin-top:0;color:#5b21b6">⏱️ ${isEn ? `Timed Mock Test — ${exam} pattern (from this bank)` : `Timed Mock Test — ${exam} pattern (इस bank से)`}</h4>
+    <p class="ep-pattern">${esc(pattern)} ${isEn ? "Only current-syllabus chapters are used. Wrong answers automatically go to your Revision Mistake Book." : "केवल current syllabus के chapters इस्तेमाल होते हैं। गलत उत्तर अपने आप Revision Mistake Book में जुड़ते हैं।"}</p>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+      <button type="button" class="ep-openbtn" data-mock-start="full" style="background:#7c3aed;border-color:#7c3aed">${isEn ? isNeet ? "▶ Start Full Mock (180 Q)" : "▶ Start Full Mock (75 Q)" : isNeet ? "▶ Full Mock शुरू करें (180 Q)" : "▶ Full Mock शुरू करें (75 Q)"}</button>
+      <button type="button" class="ep-openbtn" data-mock-start="quick" style="background:#fff;color:#5b21b6;border-color:#7c3aed">${isEn ? "⚡ Quick Test (45 Q)" : "⚡ Quick Test (45 Q)"}</button>
+      <span class="ep-timer" data-mock-timer style="display:none">0:00</span>
+    </div>
+    <div data-mock-area style="display:none;margin-top:10px">
+      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:space-between">
+        <span class="ep-score" data-mock-progress></span>
+        <button type="button" class="ep-openbtn" data-mock-submit style="background:#dc2626;border-color:#dc2626">${isEn ? "Submit Mock" : "Mock Submit करें"}</button>
+      </div>
+      <div data-mock-palette style="display:flex;gap:4px;flex-wrap:wrap;margin:8px 0"></div>
+      <div data-mock-question></div>
+      <div style="display:flex;gap:8px;margin-top:8px">
+        <button type="button" class="btn btn-sm" data-mock-prev>◀ ${isEn ? "Prev" : "पिछला"}</button>
+        <button type="button" class="btn btn-primary btn-sm" data-mock-next>${isEn ? "Next" : "अगला"} ▶</button>
+      </div>
+    </div>
+    <div data-mock-result style="display:none;margin-top:10px;border:1.5px solid #7c3aed;background:#fff;border-radius:12px;padding:12px"></div>
+  </div>`;
+  }
+  function initTimedMockSection(doc, callbacks = {}) {
+    doc.querySelectorAll("[data-mock-wrap]").forEach((wrap) => {
+      if (wrap.dataset.mockBound) return;
+      wrap.dataset.mockBound = "1";
+      const exam = wrap.dataset.exam === "NEET" ? "NEET" : "JEE";
+      const isEn = wrap.dataset.lang === "en";
+      const areaEl = wrap.querySelector("[data-mock-area]");
+      const questionEl = wrap.querySelector("[data-mock-question]");
+      const paletteEl = wrap.querySelector("[data-mock-palette]");
+      const timerEl = wrap.querySelector("[data-mock-timer]");
+      const progressEl = wrap.querySelector("[data-mock-progress]");
+      const resultEl = wrap.querySelector("[data-mock-result]");
+      if (!areaEl || !questionEl || !paletteEl || !timerEl || !progressEl || !resultEl) return;
+      let pool = [];
+      let currentIdx = 0;
+      const answers = /* @__PURE__ */ new Map();
+      let remainingSec = 0;
+      let timerId;
+      let submitted = false;
+      const fmtTime = (secs) => {
+        const h = Math.floor(secs / 3600);
+        const m = Math.floor(secs % 3600 / 60);
+        const sec = secs % 60;
+        return h > 0 ? `${h}:${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}` : `${m}:${String(sec).padStart(2, "0")}`;
+      };
+      const stopTimer = () => {
+        if (timerId !== void 0) {
+          window.clearInterval(timerId);
+          timerId = void 0;
+        }
+      };
+      const shuffle = (arr) => {
+        const a = [...arr];
+        for (let i = a.length - 1; i > 0; i -= 1) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [a[i], a[j]] = [a[j], a[i]];
+        }
+        return a;
+      };
+      const renderPalette = () => {
+        paletteEl.innerHTML = pool.map((_, i) => {
+          const answered = answers.has(i);
+          const cur = i === currentIdx;
+          const bg = cur ? "#7c3aed;color:#fff" : answered ? "#dcfce7;color:#166534" : "#f1f5f9;color:#334155";
+          return `<button type="button" data-mock-pal="${i}" style="border:1.5px solid #cbd5e1;border-radius:8px;min-width:32px;padding:4px 6px;font-size:11px;font-weight:800;cursor:pointer;${bg}">${i + 1}</button>`;
+        }).join("");
+        progressEl.textContent = `${currentIdx + 1} / ${pool.length} · ${isEn ? "Answered" : "उत्तर दिए"}: ${answers.size}`;
+      };
+      const renderCurrent = () => {
+        const item = pool[currentIdx];
+        if (!item) return;
+        const comp = {
+          subject: item.subject,
+          chapter: item.chapterLabel,
+          status: "current",
+          qtype: item.raw.qtype,
+          level: item.raw.level === "easy" || item.raw.level === "hard" ? item.raw.level : "normal",
+          qEn: item.raw.questionEn || item.raw.question || "",
+          qHi: item.raw.question || item.raw.questionEn || "",
+          options: (isEn ? item.raw.optionsEn || item.raw.options : item.raw.options || item.raw.optionsEn) || [],
+          answer: Number(item.raw.correctIndex || 0),
+          explainEn: item.raw.explanationEn || item.raw.explanation || "",
+          explainHi: item.raw.explanation || item.raw.explanationEn || ""
+        };
+        questionEl.innerHTML = competitiveQuestionHtml(comp, isEn, currentIdx);
+        const chosen = answers.get(currentIdx);
+        if (chosen !== void 0) {
+          const opts = questionEl.querySelectorAll("[data-ep-opt]");
+          opts[chosen]?.classList.add("ep-chosen");
+        }
+        renderPalette();
+      };
+      const submitMock = (auto = false) => {
+        if (submitted || pool.length === 0) return;
+        submitted = true;
+        stopTimer();
+        let correct = 0;
+        let wrong = 0;
+        const perSubject = /* @__PURE__ */ new Map();
+        const mistakes = [];
+        pool.forEach((item, idx) => {
+          const st = perSubject.get(item.subject) || { c: 0, w: 0, s: 0 };
+          const chosen = answers.get(idx);
+          if (chosen === void 0) {
+            st.s += 1;
+          } else if (chosen === Number(item.raw.correctIndex || 0)) {
+            correct += 1;
+            st.c += 1;
+          } else {
+            wrong += 1;
+            st.w += 1;
+            mistakes.push({
+              subjectId: item.subjectId,
+              chapterId: item.chapterId,
+              question: item.raw.question || item.raw.questionEn || "",
+              questionEn: item.raw.questionEn || item.raw.question || "",
+              options: item.raw.options || item.raw.optionsEn || [],
+              optionsEn: item.raw.optionsEn || item.raw.options || [],
+              correctIndex: Number(item.raw.correctIndex || 0),
+              explanation: item.raw.explanation || "",
+              explanationEn: item.raw.explanationEn || ""
+            });
+          }
+          perSubject.set(item.subject, st);
+        });
+        const score = correct * 4 - wrong;
+        const maxScore = pool.length * 4;
+        if (mistakes.length && callbacks.onQuestionMistakes) callbacks.onQuestionMistakes(mistakes);
+        const subjLines = [...perSubject.entries()].map(([subj, st]) => `${esc(subj)}: ${st.c * 4 - st.w} (${st.c}✓ ${st.w}✗ ${st.s}—)`).join(" · ");
+        resultEl.style.display = "";
+        resultEl.innerHTML = `<div style="font-weight:900;font-size:16px;color:#5b21b6">${isEn ? "Mock Result" : "Mock Result"}${auto ? ` (${isEn ? "time over — auto submitted" : "समय समाप्त — auto submit"})` : ""}</div>
+        <div style="font-size:14px;margin:4px 0"><strong>${score} / ${maxScore}</strong> · ${isEn ? "Correct" : "सही"}: ${correct} · ${isEn ? "Wrong (−1)" : "गलत (−1)"}: ${wrong} · ${isEn ? "Skipped" : "छोड़े"}: ${pool.length - correct - wrong}</div>
+        <div style="font-size:12.5px;color:#475569">${subjLines}</div>
+        <div style="font-size:12.5px;color:#475569;margin-top:4px">${isEn ? `${wrong} wrong questions were added to your Revision Mistake Book automatically.` : `${wrong} गलत प्रश्न अपने आप आपकी Revision Mistake Book में जुड़ गए।`}</div>`;
+        progressEl.textContent = `${isEn ? "Submitted" : "Submit हो गया"} · ${score}/${maxScore}`;
+      };
+      wrap.addEventListener("click", (ev) => {
+        const target = ev.target;
+        const startBtn = target.closest("[data-mock-start]");
+        if (startBtn) {
+          const mode = startBtn.dataset.mockStart === "quick" ? "quick" : "full";
+          void (async () => {
+            try {
+              const data = await loadAbhyasChapterData(exam);
+              const spec = exam === "NEET" ? mode === "quick" ? { Physics: 15, Chemistry: 15, Biology: 15 } : { Physics: 45, Chemistry: 45, Biology: 90 } : mode === "quick" ? { Physics: 15, Chemistry: 15, Mathematics: 15 } : { Physics: 25, Chemistry: 25, Mathematics: 25 };
+              const picked = [];
+              for (const [subject, count] of Object.entries(spec)) {
+                const chapters = (data.get(subject) || []).filter((c) => c.status === "current");
+                const flat = [];
+                for (const ch of chapters) {
+                  for (const raw of ch.questions) {
+                    flat.push({ subject, subjectId: ch.subjectId, chapterId: ch.chapterId, chapterLabel: `${ch.classLabel} · ${isEn ? ch.titleEn : ch.titleHi}`, raw });
+                  }
+                }
+                picked.push(...shuffle(flat).slice(0, count));
+              }
+              if (picked.length === 0) throw new Error("empty pool");
+              pool = picked;
+              answers.clear();
+              currentIdx = 0;
+              submitted = false;
+              stopTimer();
+              remainingSec = mode === "quick" ? 45 * 60 : 180 * 60;
+              timerEl.style.display = "";
+              timerEl.textContent = fmtTime(remainingSec);
+              resultEl.style.display = "none";
+              resultEl.innerHTML = "";
+              areaEl.style.display = "";
+              renderCurrent();
+              timerId = window.setInterval(() => {
+                remainingSec -= 1;
+                timerEl.textContent = fmtTime(Math.max(0, remainingSec));
+                if (remainingSec <= 0) submitMock(true);
+              }, 1e3);
+            } catch {
+              resultEl.style.display = "";
+              resultEl.innerHTML = `<div style="font-size:13px;color:#b91c1d">${isEn ? "Could not start mock (question bank not loaded)." : "Mock शुरू नहीं हुआ (question bank लोड नहीं हुआ)।"}</div>`;
+            }
+          })();
+          return;
+        }
+        if (submitted) return;
+        const submitBtn = target.closest("[data-mock-submit]");
+        if (submitBtn) {
+          submitMock(false);
+          return;
+        }
+        const nextBtn = target.closest("[data-mock-next]");
+        if (nextBtn) {
+          if (currentIdx < pool.length - 1) {
+            currentIdx += 1;
+            renderCurrent();
+          }
+          return;
+        }
+        const prevBtn = target.closest("[data-mock-prev]");
+        if (prevBtn) {
+          if (currentIdx > 0) {
+            currentIdx -= 1;
+            renderCurrent();
+          }
+          return;
+        }
+        const palBtn = target.closest("[data-mock-pal]");
+        if (palBtn) {
+          currentIdx = Number(palBtn.dataset.mockPal || 0);
+          renderCurrent();
+          return;
+        }
+        const optBtn = target.closest("[data-ep-opt]");
+        if (optBtn) {
+          const qEl = optBtn.closest("[data-ep-question]");
+          if (!qEl) return;
+          const opts = Array.from(qEl.querySelectorAll("[data-ep-opt]"));
+          const idx = opts.indexOf(optBtn);
+          answers.set(currentIdx, idx);
+          opts.forEach((o) => o.classList.remove("ep-chosen"));
+          optBtn.classList.add("ep-chosen");
+          qEl.dataset.epSelected = String(idx);
+          renderPalette();
+        }
+      });
+    });
+  }
+  function initAbhyasChapterWise(doc, callbacks = {}) {
     doc.querySelectorAll("[data-abhyas-wrap]").forEach((wrap) => {
       if (wrap.dataset.abhyasBound) return;
       wrap.dataset.abhyasBound = "1";
@@ -5022,6 +5252,7 @@
       };
       let currentChapter = null;
       let currentSubjectForLevel = "";
+      let currentBankItems = [];
       const levelOf = (item) => {
         const l = item.level;
         return l === "easy" || l === "hard" || l === "normal" ? l : "normal";
@@ -5034,6 +5265,7 @@
         for (const item of chapter.questions) counts[levelOf(item)] = (counts[levelOf(item)] || 0) + 1;
         const filtered = activeLevel === "all" ? chapter.questions : chapter.questions.filter((item) => levelOf(item) === activeLevel);
         const capped = filtered.slice(0, 25);
+        currentBankItems = capped;
         const items = capped.map((item) => ({
           exam,
           subject,
@@ -5127,7 +5359,31 @@
           opts.forEach((o) => {
             if (o.dataset.correct === "1") o.classList.add("ep-correct");
           });
-          if (optBtn.dataset.correct !== "1") optBtn.classList.add("ep-wrong");
+          if (optBtn.dataset.correct !== "1") {
+            optBtn.classList.add("ep-wrong");
+            if (!qEl.dataset.epMistakeRecorded && currentChapter && callbacks.onQuestionMistakes) {
+              qEl.dataset.epMistakeRecorded = "1";
+              const qIndex = Array.from(questionsEl.querySelectorAll("[data-ep-question]")).indexOf(qEl);
+              const raw = currentBankItems[qIndex];
+              if (raw) {
+                callbacks.onQuestionMistakes([
+                  {
+                    subjectId: currentChapter.subjectId,
+                    chapterId: currentChapter.chapterId,
+                    question: raw.question || raw.questionEn || "",
+                    questionEn: raw.questionEn || raw.question || "",
+                    options: raw.options || raw.optionsEn || [],
+                    optionsEn: raw.optionsEn || raw.options || [],
+                    correctIndex: Number(raw.correctIndex || 0),
+                    explanation: raw.explanation || "",
+                    explanationEn: raw.explanationEn || ""
+                  }
+                ]);
+              }
+            }
+          } else {
+            delete qEl.dataset.epMistakeRecorded;
+          }
           qEl.querySelector("[data-ep-explain]")?.classList.add("ep-show");
           updateAbhyasScore();
         }
@@ -5252,7 +5508,8 @@
         else callbacks.onOpenTab?.("revision");
       });
     });
-    initAbhyasChapterWise(doc);
+    initAbhyasChapterWise(doc, callbacks);
+    initTimedMockSection(doc, callbacks);
     initDualSyllabus(doc, callbacks);
   }
   function competitiveQuestionHtml(item, isEn, idx) {
@@ -5359,6 +5616,8 @@
             const meta = titleById.get(cid);
             const titleEn = meta?.e || `Chapter ${cid}`;
             chapters.push({
+              subjectId: indexId,
+              chapterId: cid,
               classLabel: indexId.includes("cb11") ? "Class 11" : "Class 12",
               titleEn,
               titleHi: meta?.h || titleEn,
@@ -5572,6 +5831,7 @@
   <div>${links}</div>
   ${renderCompetitivePyqHtml(examId, isEn)}
   ${renderAbhyasChapterWiseHtml(examId, isEn)}
+  ${renderTimedMockSectionHtml(examId, isEn)}
 </section>`;
     }
     const notifications = Array.isArray(feed.notifications) ? feed.notifications : [];
@@ -5610,6 +5870,7 @@
   <button type="button" class="ep-openbtn" data-ep-open-tab="tests">${isEn ? "Open full Test Engine →" : "पूरा Test Engine खोलें →"}</button>
   ${renderCompetitivePyqHtml(examId, isEn)}
   ${renderAbhyasChapterWiseHtml(examId, isEn)}
+  ${renderTimedMockSectionHtml(examId, isEn)}
   ${sourceLine ? `<p class="ep-note">Sources: ${sourceLine}</p>` : ""}
 </section>`;
   }
@@ -19214,6 +19475,14 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
               if (bridge && bridge.openRevisionTab) bridge.openRevisionTab(subjectId, 1);
             } catch (_e) {
             }
+          },
+          onQuestionMistakes: function(items) {
+            try {
+              (items || []).forEach(function(it) {
+                recordMistakeMcq(it.subjectId, it.chapterId, it, null);
+              });
+            } catch (_e) {
+            }
           }
         });
       }
@@ -19251,6 +19520,14 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
                         const quickTestBtn = document.getElementById("btnPortalQuickLiveTest");
                         if (quickTestBtn) quickTestBtn.click();
                       }
+                    } catch (_e) {
+                    }
+                  },
+                  onQuestionMistakes: function(items) {
+                    try {
+                      (items || []).forEach(function(it) {
+                        recordMistakeMcq(it.subjectId, it.chapterId, it, null);
+                      });
                     } catch (_e) {
                     }
                   }

@@ -68,6 +68,25 @@ ke baad milte hain, isliye unhe copy nahi kiya gaya. Upar wala chapter-wise
 practice is app ke apne verified practice bank se hai, Abhyas pattern par —
 bina koi link jode.
 
+## Timed Mock + Mistake Book loop (NEET/JEE)
+
+NEET aur JEE cards mein chapter-wise practice ke neeche **Timed Mock Test**
+section hai (`renderTimedMockSectionHtml` + `initTimedMockSection`):
+
+- **Full Mock:** NEET 180Q (Physics 45 · Chemistry 45 · Biology 90) / JEE 75Q
+  (25 per subject), 3 hours, +4/−1. **Quick Test:** 45Q, 45 minutes.
+- Ek question ek time par, Prev/Next + palette (answered/current colour),
+  live timer (khatam hone par auto-submit), result mein total + subject-wise
+  score/correct/wrong/skipped.
+- Pool sirf **current-syllabus chapters** se banta hai (`neet_jee_bank` files,
+  classified chapters), extra-syllabus chapters mock mein nahi aate.
+- **Mistake loop:** mock mein galat hue questions — aur chapter-wise practice
+  mein galat hue questions (ek baar per question) — automatically existing
+  **Revision Mistake Book** (`recordQuickRevMistake` web /
+  `recordMistakeMcq` portal) mein jud jate hain, wahan se Due-Today spaced
+  revision mein aate hain. Callback: `onQuestionMistakes` in
+  `examPackUiShared.ts`.
+
 ## Auto-fetch
 
 - JEE: `node scripts/fetch-jee-official.mjs` → `jee_official_feed.json`

@@ -13310,6 +13310,11 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
             if (bridge && bridge.openRevisionTab) bridge.openRevisionTab(subjectId, 1);
           } catch (_e) {}
         },
+        onQuestionMistakes: function (items) {
+          try {
+            (items || []).forEach(function (it) { recordMistakeMcq(it.subjectId, it.chapterId, it, null); });
+          } catch (_e) {}
+        },
       });
     }
     const portalNoticesEntryBtn = document.getElementById('btnPortalOpenNoticesPage');
@@ -13344,6 +13349,11 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
                       const quickTestBtn = document.getElementById('btnPortalQuickLiveTest');
                       if (quickTestBtn) quickTestBtn.click();
                     }
+                  } catch (_e) {}
+                },
+                onQuestionMistakes: function (items) {
+                  try {
+                    (items || []).forEach(function (it) { recordMistakeMcq(it.subjectId, it.chapterId, it, null); });
                   } catch (_e) {}
                 },
               });

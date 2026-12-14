@@ -21435,6 +21435,11 @@ function bindFirebaseCloudEvents(): void {
       renderApp();
       window.scrollTo({ top: 0 });
     },
+    onQuestionMistakes: (items) => {
+      for (const it of items) {
+        recordQuickRevMistake(it.subjectId, it.chapterId, it as never);
+      }
+    },
   });
   document.querySelectorAll<HTMLElement>('[data-official-feed-card]').forEach((el) => {
     if (el.dataset.jeeFeedLoaded) return;
@@ -21456,6 +21461,11 @@ function bindFirebaseCloudEvents(): void {
               state.tab = tab === 'tests' ? 'tests' : tab === 'revision' ? 'revision' : 'notes';
               renderApp();
               window.scrollTo({ top: 0 });
+            },
+            onQuestionMistakes: (items) => {
+              for (const it of items) {
+                recordQuickRevMistake(it.subjectId, it.chapterId, it as never);
+              }
             },
           });
         }

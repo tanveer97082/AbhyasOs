@@ -788,7 +788,7 @@ function renderAdminQuestionsPanelHtml(ctx: FirebaseUiContext): string {
         <button type="button" class="btn btn-sm" id="btnQbSampleCsv">⬇ ${escHtml(t(ctx.isEn, 'Download Sample CSV', 'सैंपल CSV'))}</button>
         <button type="button" class="btn btn-primary btn-sm" id="btnQbExport">⬇ ${escHtml(t(ctx.isEn, 'Export Filtered Bank', 'बैंक एक्सपोर्ट'))}</button>
       </div>
-      <div class="fb-inline-ok" style="margin:8px 0;">📚 ${escHtml(t(ctx.isEn, `Imported bank: ${importedCount} question(s) (Class 6-12, CBSE/ICSE/BSEB/Entrance). Schema: question, options[4], answer (0-3 or A-D), subject, track, class, chapter, explanation.`, 'इंपोर्टेड बैंक में प्रश्न हैं।'))}</div>
+      <div class="fb-inline-ok" style="margin:8px 0;">📚 ${escHtml(t(ctx.isEn, `Imported bank: ${importedCount} question(s) (Class 6-12, CBSE/ICSE/BSEB/Entrance). Schema: question, options[4], answer (0-3 or A-D), subject, track, class, chapter, explanation.`, `इंपोर्टेड बैंक: ${importedCount} प्रश्न (कक्षा 6-12, CBSE/ICSE/BSEB/Entrance)। स्कीमा: question, options[4], answer (0-3 या A-D), subject, track, class, chapter, explanation.`))}</div>
       <textarea id="txtQbImport" class="fb-input fb-admin-module-textarea" placeholder="Paste JSON ([{...}]) or CSV here, or upload a file below..."></textarea>
       <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px;">
         <input type="file" id="fileQbImport" accept=".json,.csv,text/csv,application/json" class="fb-input" />

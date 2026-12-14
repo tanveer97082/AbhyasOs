@@ -11,29 +11,32 @@ const MATH_SUB_MAP: Record<string, string> = {
 };
 
 const MATH_CMD_MAP: ReadonlyArray<readonly [RegExp, string]> = [
-  [/\\rightleftharpoons\b/g, '⇌'], [/\\Leftrightarrow\b|\\iff\b/g, '⇔'], [/\\leftrightarrow\b/g, '↔'],
-  [/\\Rightarrow\b/g, '⇒'], [/\\Leftarrow\b/g, '⇐'], [/\\rightarrow\b|\\to\b/g, '→'], [/\\leftarrow\b/g, '←'],
-  [/\\varepsilon\b|\\epsilon\b/g, 'ε'], [/\\alpha\b/g, 'α'], [/\\beta\b/g, 'β'], [/\\gamma\b/g, 'γ'],
-  [/\\Delta\b/g, 'Δ'], [/\\delta\b/g, 'δ'], [/\\rho\b/g, 'ρ'], [/\\Sigma\b/g, 'Σ'], [/\\sigma\b/g, 'σ'],
-  [/\\Omega\b/g, 'Ω'], [/\\omega\b/g, 'ω'], [/\\Theta\b/g, 'Θ'], [/\\theta\b/g, 'θ'], [/\\Phi\b/g, 'Φ'],
-  [/\\phi\b|\\varphi\b/g, 'φ'], [/\\lambda\b/g, 'λ'], [/\\Lambda\b/g, 'Λ'], [/\\mu\b/g, 'μ'], [/\\nu\b/g, 'ν'],
-  [/\\tau\b/g, 'τ'], [/\\eta\b/g, 'η'], [/\\pi\b/g, 'π'], [/\\chi\b/g, 'χ'], [/\\kappa\b/g, 'κ'],
-  [/\\oint\b/g, '∮'], [/\\int\b/g, '∫'], [/\\sum\b/g, '∑'], [/\\infty\b/g, '∞'], [/\\times\b/g, '×'],
-  [/\\cdot\b/g, '·'], [/\\pm\b/g, '±'], [/\\leq?\b/g, '≤'], [/\\geq?\b/g, '≥'], [/\\neq?\b/g, '≠'],
-  [/\\approx\b/g, '≈'], [/\\propto\b/g, '∝'], [/\\circ\b/g, '°'], [/\\AA\b/g, 'Å'], [/\\cap\b/g, '∩'],
-  [/\\cup\b/g, '∪'], [/\\in\b/g, '∈'], [/\\notin\b/g, '∉'], [/\\forall\b/g, '∀'], [/\\exists\b/g, '∃'],
-  [/\\dots\b|\\ldots\b/g, '…'], [/\\uparrow\b/g, '↑'], [/\\downarrow\b/g, '↓'], [/\\gg\b/g, '≫'],
-  [/\\(sin|cos|tan|cot|sec|csc|log|ln|lim|exp)\b/g, '$1'],
-  [/\\(?:left|right)\b/g, ''], [/\\[,;: ]/g, ' '], [/\\!/g, ''],
+  [/\\rightleftharpoons(?![A-Za-z])/g, '⇌'], [/\\Leftrightarrow(?![A-Za-z])|\\iff(?![A-Za-z])/g, '⇔'], [/\\leftrightarrow(?![A-Za-z])/g, '↔'],
+  [/\\Rightarrow(?![A-Za-z])/g, '⇒'], [/\\Leftarrow(?![A-Za-z])/g, '⇐'], [/\\rightarrow(?![A-Za-z])|\\to(?![A-Za-z])/g, '→'], [/\\leftarrow(?![A-Za-z])/g, '←'],
+  [/\\varepsilon(?![A-Za-z])|\\epsilon(?![A-Za-z])/g, 'ε'], [/\\alpha(?![A-Za-z])/g, 'α'], [/\\beta(?![A-Za-z])/g, 'β'], [/\\gamma(?![A-Za-z])/g, 'γ'],
+  [/\\Delta(?![A-Za-z])/g, 'Δ'], [/\\delta(?![A-Za-z])/g, 'δ'], [/\\rho(?![A-Za-z])/g, 'ρ'], [/\\Sigma(?![A-Za-z])/g, 'Σ'], [/\\sigma(?![A-Za-z])/g, 'σ'],
+  [/\\Omega(?![A-Za-z])/g, 'Ω'], [/\\omega(?![A-Za-z])/g, 'ω'], [/\\Theta(?![A-Za-z])/g, 'Θ'], [/\\theta(?![A-Za-z])/g, 'θ'], [/\\Phi(?![A-Za-z])/g, 'Φ'],
+  [/\\phi(?![A-Za-z])|\\varphi(?![A-Za-z])/g, 'φ'], [/\\lambda(?![A-Za-z])/g, 'λ'], [/\\Lambda(?![A-Za-z])/g, 'Λ'], [/\\mu(?![A-Za-z])/g, 'μ'], [/\\nu(?![A-Za-z])/g, 'ν'],
+  [/\\tau(?![A-Za-z])/g, 'τ'], [/\\eta(?![A-Za-z])/g, 'η'], [/\\pi(?![A-Za-z])/g, 'π'], [/\\chi(?![A-Za-z])/g, 'χ'], [/\\kappa(?![A-Za-z])/g, 'κ'],
+  [/\\oint(?![A-Za-z])/g, '∮'], [/\\int(?![A-Za-z])/g, '∫'], [/\\sum(?![A-Za-z])/g, '∑'], [/\\infty(?![A-Za-z])/g, '∞'], [/\\times(?![A-Za-z])/g, '×'],
+  [/\\cdot(?![A-Za-z])/g, '·'], [/\\pm(?![A-Za-z])/g, '±'], [/\\leq?(?![A-Za-z])/g, '≤'], [/\\geq?(?![A-Za-z])/g, '≥'], [/\\neq?(?![A-Za-z])/g, '≠'],
+  [/\\approx(?![A-Za-z])/g, '≈'], [/\\propto(?![A-Za-z])/g, '∝'], [/\\circ(?![A-Za-z])/g, '°'], [/\\AA(?![A-Za-z])/g, 'Å'], [/\\cap(?![A-Za-z])/g, '∩'],
+  [/\\cup(?![A-Za-z])/g, '∪'], [/\\in(?![A-Za-z])/g, '∈'], [/\\notin(?![A-Za-z])/g, '∉'], [/\\forall(?![A-Za-z])/g, '∀'], [/\\exists(?![A-Za-z])/g, '∃'],
+  [/\\dots(?![A-Za-z])|\\ldots(?![A-Za-z])/g, '…'], [/\\uparrow(?![A-Za-z])/g, '↑'], [/\\downarrow(?![A-Za-z])/g, '↓'], [/\\gg(?![A-Za-z])/g, '≫'],
+  [/\\(sin|cos|tan|cot|sec|csc|log|ln|lim|exp)(?![A-Za-z])/g, '$1'],
+  [/\\(?:left|right)(?![A-Za-z])/g, ''], [/\\[,;: ]/g, ' '], [/\\!/g, ''],
 ];
 
-const HAS_RAW_LATEX_RE = /\u20D7|\$[^$\n]{1,260}\$|\\(?:frac|dfrac|tfrac|vec|hat|bar|overline|sqrt|text|mathrm|mathbf|operatorname|mathbb|xrightarrow|varepsilon|epsilon|alpha|beta|gamma|Delta|delta|rho|sigma|omega|theta|phi|Phi|lambda|mu|nu|tau|pi|oint|int|sum|infty|times|cdot|pm|leq|le|geq|ge|neq|ne|approx|propto|Rightarrow|rightarrow|to|rightleftharpoons|circ|AA|sin|cos|tan|log|ln)\b|\*\*[^*\n]{1,220}\*\*|[A-Za-zΦΔεμλσρθωΩαβγτΛχ°]_(?:\{[^{}]{1,16}\}|1\/2|[A-Za-z0-9+-]{1,12}(?![A-Za-z0-9_]))|[A-Za-z0-9)\]]\^(?:\{[^{}]{1,14}\}|[-+]?[A-Za-z0-9]{1,8}(?![A-Za-z0-9]))/;
+const HAS_RAW_LATEX_RE = /\u20D7|\$[^$\n]{1,260}\$|\\(?:frac|dfrac|tfrac|vec|hat|bar|overline|sqrt|text|mathrm|mathbf|operatorname|mathbb|xrightarrow|varepsilon|epsilon|alpha|beta|gamma|Delta|delta|rho|Sigma|sigma|Omega|omega|Theta|theta|phi|varphi|Phi|lambda|Lambda|mu|nu|tau|eta|pi|chi|kappa|oint|int|sum|infty|times|cdot|pm|leq|le|geq|ge|neq|ne|approx|propto|Rightarrow|Leftarrow|Leftrightarrow|iff|leftrightarrow|rightarrow|leftarrow|to|rightleftharpoons|circ|AA|cap|cup|in|notin|forall|exists|dots|ldots|uparrow|downarrow|gg|sin|cos|tan|cot|sec|csc|log|ln|lim|exp|left|right)(?![A-Za-z])|\*\*[^*\n]{1,220}\*\*|[A-Za-zΦΔεμλσρθωΩαβγτΛχ°\u0302\u0304]_(?:\{[^{}]{1,16}\}|1\/2|[A-Za-z0-9+-]{1,12}(?![A-Za-z0-9_]))|[A-Za-z0-9)\]}₀-₉\u0302\u0304]\^(?:\{[^{}]{1,14}\}|[-+]?[A-Za-z0-9]{1,8}(?![A-Za-z0-9]))/;
 const COMBINING_VEC_TOKEN_RE = /(?:d[A-Za-z]|Δ[A-Za-z]|[A-Za-zΦΔεμλσρθωΩαβγτΛχ])\u20D7/g;
 
 export function convertLatexInline(expr: string, allowHtml: boolean): string {
   let s = expr
     .replace(/\\\u20D7tau/g, allowHtml ? '<span class="math-vec">τ</span>' : 'τ')
-    .replace(/\\%/g, '%')
+    .replace(/\\%/g, '%');
+  // Replace symbol/command tokens before stripping \text{...} and parsing _/^ so boundaries like \epsilon_0 and \cdot\text{m} are preserved.
+  for (const [re, sym] of MATH_CMD_MAP) s = s.replace(re, sym);
+  s = s
     .replace(/\\(?:text|mathrm|mathbf|operatorname)\{([^{}]*)\}/g, '$1')
     .replace(/\\mathbb\{([A-Z])\}/g, (_, c: string) => ({ R: 'ℝ', N: 'ℕ', Z: 'ℤ', Q: 'ℚ', C: 'ℂ' }[c] || c))
     .replace(/\\xrightarrow\{([^{}]*)\}/g, (_, l: string) => (l.trim() ? ` —(${l.trim()})→ ` : ' → '))
@@ -62,9 +65,8 @@ export function convertLatexInline(expr: string, allowHtml: boolean): string {
       return `${ns}/${ds}`;
     })
     .replace(/\\sqrt\{([^{}]+)\}/g, (_, v: string) => (/^[a-zA-Z0-9πλμ]+$/.test(v.trim()) ? `√${v.trim()}` : `√(${v.trim()})`));
-  for (const [re, sym] of MATH_CMD_MAP) s = s.replace(re, sym);
   s = s.replace(/\*\*([^*\n]{1,220}?)\*\*/g, allowHtml ? '<strong>$1</strong>' : '$1');
-  s = s.replace(/([A-Za-z0-9)\]])\^(?:\{([^{}]{1,14})\}|([-+]?[A-Za-z0-9°]{1,8})(?![A-Za-z0-9]))/g, (_, base: string, grp?: string, ch?: string) => {
+  s = s.replace(/(<span class="math-vec">[^<]+<\/span>|[A-Za-z0-9)\]}₀-₉\u0302\u0304])\^(?:\{([^{}]{1,14})\}|([-+]?[A-Za-z0-9°]{1,8})(?![A-Za-z0-9]))/g, (_, base: string, grp?: string, ch?: string) => {
     const val = (grp ?? ch ?? '').trim();
     if (val === '°') return `${base}°`;
     const chars = [...val];
@@ -74,7 +76,7 @@ export function convertLatexInline(expr: string, allowHtml: boolean): string {
     if (allowHtml) return `${base}<sup>${val}</sup>`;
     return `${base}${chars.every((c) => MATH_SUP_MAP[c]) ? chars.map((c) => MATH_SUP_MAP[c]).join('') : `^${val}`}`;
   });
-  s = s.replace(/([A-Za-zΦΔεμλσρθωΩαβγτΛχ°])_(?:\{([^{}]{1,16})\}|(1\/2|[A-Za-z0-9+-]{1,12})(?![A-Za-z0-9_]))/g, (_, base: string, grp?: string, ch?: string) => {
+  s = s.replace(/(<span class="math-vec">[^<]+<\/span>|[A-Za-zΦΔεμλσρθωΩαβγτΛχ°\u0302\u0304])_(?:\{([^{}]{1,16})\}|(1\/2|[A-Za-z0-9+-]{1,12})(?![A-Za-z0-9_]))/g, (_, base: string, grp?: string, ch?: string) => {
     const val = (grp ?? ch ?? '').trim();
     if (val === '1/2') return allowHtml ? `${base}<sub>1/2</sub>` : `${base}₁/₂`;
     const chars = [...val];

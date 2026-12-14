@@ -1444,6 +1444,7 @@ const state = {
     authBusy: false,
     authError: '',
     profile: null as MasterUserProfile | null,
+    emailVerified: false,
     viewAsRole: null as UserRole | null,
     lastOauthAccessToken: null as string | null,
     vaultSnapshot: getActiveStudentVaultSnapshot() as StudentVaultSnapshot,
@@ -7287,7 +7288,7 @@ function renderRoleFrontPageHtml(role: string): string {
     body = `
       ${renderDashKpiGridHtml(
         [
-          renderDashKpiCellHtml(String(state.appVersion.versionName || '—'), 'App Version'),
+          renderDashKpiCellHtml(String(state.appVersion.versionName || state.appVersion.otaBundleVersion || 'Web Build'), 'App Version'),
           renderDashKpiCellHtml(String(state.appVersion.otaBundleVersion || 'Bundled'), 'OTA Bundle'),
           renderDashKpiCellHtml(String(openCrashes), 'Open Crashes'),
           renderDashKpiCellHtml(otaLabel, 'OTA Status'),
@@ -10411,6 +10412,14 @@ function renderTestsTabHtml(): string {
   `;
 }
 
+function renderCbtBookmarkBtnHtml(kind: 'mcq' | 'short' | 'long', idx: number, saved: boolean): string {
+  const ariaLabel = saved
+    ? ui(`Remove bookmark for Question ${idx + 1}`, `प्रश्न ${idx + 1} का बुकमार्क हटाएँ`)
+    : ui(`Bookmark Question ${idx + 1}`, `प्रश्न ${idx + 1} बुकमार्क करें`);
+  const title = saved ? ui('Remove bookmark', 'बुकमार्क हटाएँ') : ui('Bookmark question', 'प्रश्न बुकमार्क करें');
+  return `<button type="button" class="btn-save-q ${saved ? 'saved' : ''}" data-save-cbt-q="${kind}" data-q-idx="${idx}" aria-label="${esc(ariaLabel)}" aria-pressed="${saved ? 'true' : 'false'}" title="${esc(title)}">${saved ? '★' : '🔖'}</button>`;
+}
+
 function renderLiveCbtHtml(t: ActiveTestSession): string {
   ensureCbtSessionMeta(t);
   if (t.submitted && t.resultSummary) {
@@ -10483,7 +10492,7 @@ function renderActiveCbtFullscreenHtml(t: ActiveTestSession): string {
             ${isOmrLocked ? `<span class="omr-locked-badge">🔒 ${ui('OMR Locked', 'OMR लॉक्ड')}</span>` : ''}
             ${isMarked ? `<span class="cbt-marked-pill">★ ${ui('Marked for Review', 'समीक्षा हेतु चिह्नित')}</span>` : ''}
           </div>
-          <button type="button" class="btn-save-q ${saved ? 'saved' : ''}" data-save-cbt-q="mcq" data-q-idx="${idx}">${saved ? '★' : '🔖'}</button>
+          ${renderCbtBookmarkBtnHtml('mcq', idx, saved)}
         </div>
 
         ${
@@ -10587,7 +10596,7 @@ function renderActiveCbtFullscreenHtml(t: ActiveTestSession): string {
             ${qItem.year ? `<span class="yr-tag">[${esc(qItem.year)}]</span>` : ''}
             ${isMarked ? `<span class="cbt-marked-pill">★ ${ui('Marked for Review', 'समीक्षा हेतु चिह्नित')}</span>` : ''}
           </div>
-          <button type="button" class="btn-save-q ${saved ? 'saved' : ''}" data-save-cbt-q="${kind}" data-q-idx="${idx}">${saved ? '★' : '🔖'}</button>
+          ${renderCbtBookmarkBtnHtml(kind, idx, saved)}
         </div>
 
         <div class="cbt-q-prompt">
@@ -11001,7 +11010,7 @@ function renderPostSubmitAnalyticsHtml(t: ActiveTestSession): string {
             <div class="q-head-web" style="font-weight:700;font-size:13.6px;margin-top:4px;">${escMath(qMain)} ${m.year ? `<span class="yr-tag">[${esc(m.year)}]</span>` : ''}</div>
             ${qAlt && qAlt !== qMain ? `<div class="q-bilingual-sub">${escMath(qAlt)}</div>` : ''}
           </div>
-          <button type="button" class="btn-save-q ${saved ? 'saved' : ''}" data-save-cbt-q="mcq" data-q-idx="${idx}">${saved ? '★' : '🔖'}</button>
+          ${renderCbtBookmarkBtnHtml('mcq', idx, saved)}
         </div>
         <div class="opt-grid">
           ${optsMain
@@ -11080,7 +11089,7 @@ function renderPostSubmitAnalyticsHtml(t: ActiveTestSession): string {
               ${qAlt && qAlt !== qMain ? `<div class="q-bilingual-sub">${escMath(qAlt)}</div>` : ''}
               <div style="font-size:10.8px;color:var(--muted);margin-top:3px;direction:ltr;">🎯 Ch ${q.chapterId || 1} → ${esc(subTopicInfo.subTopicLabel)}</div>
             </div>
-            <button type="button" class="btn-save-q ${saved ? 'saved' : ''}" data-save-cbt-q="${kind}" data-q-idx="${idx}">${saved ? '★' : '🔖'}</button>
+            ${renderCbtBookmarkBtnHtml(kind, idx, saved)}
           </div>
 
           ${
@@ -11421,41 +11430,69 @@ function renderSettingsModalHtml(): string {
 
         ${state.settingsToastText ? `<div class="settings-toast">${esc(state.settingsToastText)}</div>` : ''}
 
-        <!-- Account Verification: Email/Google by default; WhatsApp card only when admin enables it -->
-        <div class="settings-card">
-          <div class="settings-card-head">
-            <h3>🔐 ${ui('Account Verification', 'खाता सत्यापन')}</h3>
-          </div>
-          <p style="font-size:11.5px;color:var(--muted);margin:4px 0 8px;">${ui('1-Tap Google (neeche vault card) ya Email OTP se verify karo — koi SIM nahi chahiye. WhatsApp OTP admin enable karega to yahan card dikhega.', 'Google ya Email OTP से सत्यापन करें — SIM नहीं चाहिए। WhatsApp OTP admin चालू करेगा तो यहाँ दिखेगा।')}</p>
-          ${authWhatsappEnabled ? `
-          <div style="display:flex;gap:8px;align-items:center;margin-bottom:8px;">
-            <span class="fb-input" style="width:54px;text-align:center;font-weight:800;">+91</span>
-            <input type="tel" id="inpOtpPhone" class="fb-input" inputmode="tel" placeholder="${ui('10-digit mobile number', '10-अंकों का मोबाइल नंबर')}" style="flex:1;" />
-          </div>
-          <div style="display:flex;gap:8px;flex-wrap:wrap;">
-            <button type="button" class="btn btn-primary btn-sm" id="btnSendWhatsappOtp">💬 ${ui('Send WhatsApp OTP', 'WhatsApp OTP भेजें')}</button>
-            <button type="button" class="btn btn-sm" id="btnSendSmsOtp">📩 ${ui('SMS OTP (fallback)', 'SMS OTP (फ़ॉलबैक)')}</button>
-          </div>` : `<p class="fb-cell-sub" style="margin:2px 0 8px;">💬 ${ui('WhatsApp OTP abhi admin dwara band hai — Email/Google se verify karo.', 'WhatsApp OTP अभी admin द्वारा बंद है — Email/Google से सत्यापन करें।')}</p>`}
-          ${authEmailEnabled ? `
-          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;align-items:center;">
-            <input type="email" id="inpOtpEmail" class="fb-input" inputmode="email" placeholder="${ui('Email address', 'ईमेल पता')}" style="flex:1;min-width:180px;" />
-            <button type="button" class="btn btn-sm" id="btnSendEmailOtp">📧 ${ui('Send Email OTP', 'Email OTP भेजें')}</button>
-            <button type="button" class="btn btn-sm" id="btnResendEmailOtp">🔄 ${ui('Resend', 'पुनः भेजें')}</button>
-            <button type="button" class="btn btn-sm" id="btnForgotPassword">❓ ${ui('Forgot Password', 'पासवर्ड भूल गए')}</button>
-          </div>
-          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;align-items:center;">
-            <input type="password" id="inpAuthPassword" class="fb-input" placeholder="${ui('Password', 'पासवर्ड')}" style="width:170px;" autocomplete="current-password" />
-            <button type="button" class="btn btn-sm" id="btnEmailPasswordSignIn">${ui('Sign In with Email', 'Email से Sign In')}</button>
-            <button type="button" class="btn btn-sm" id="btnEmailPasswordSignUp">${ui('Create Account', 'खाता बनाएँ')}</button>
-            <button type="button" class="btn btn-sm" id="btnResendVerification">✉️ ${ui('Resend Verification', 'Verification फिर भेजें')}</button>
-          </div>` : ''}
-          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;align-items:center;">
-            <input type="text" id="inpOtpCode" class="fb-input" inputmode="numeric" maxlength="10" placeholder="######" style="width:140px;" />
-            ${authWhatsappEnabled ? `<button type="button" class="btn btn-sm" id="btnVerifyPhoneOtp">✓ ${ui('Verify WhatsApp Code', 'WhatsApp कोड सत्यापित करें')}</button>` : ''}
-            <button type="button" class="btn btn-sm" id="btnVerifyEmailOtp">✓ ${ui('Verify Email Code', 'Email कोड सत्यापित करें')}</button>
-          </div>
-          <div id="otpVerifyStatus" style="font-size:11.5px;color:var(--muted);margin-top:6px;" role="status"></div>
-        </div>
+        <!-- Account Verification: compact summary when signed in; full sign-in/OTP controls when signed out -->
+        ${(() => {
+          const signedInProfile = state.fb.profile;
+          const isEmailVerified = Boolean(state.fb.emailVerified);
+          const verificationControlsHtml = `
+            ${authWhatsappEnabled ? `
+            <div style="display:flex;gap:8px;align-items:center;margin-bottom:8px;">
+              <span class="fb-input" style="width:54px;text-align:center;font-weight:800;">+91</span>
+              <input type="tel" id="inpOtpPhone" class="fb-input" inputmode="tel" placeholder="${ui('10-digit mobile number', '10-अंकों का मोबाइल नंबर')}" style="flex:1;" />
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <button type="button" class="btn btn-primary btn-sm" id="btnSendWhatsappOtp">💬 ${ui('Send WhatsApp OTP', 'WhatsApp OTP भेजें')}</button>
+              <button type="button" class="btn btn-sm" id="btnSendSmsOtp">📩 ${ui('SMS OTP (fallback)', 'SMS OTP (फ़ॉलबैक)')}</button>
+            </div>` : `<p class="fb-cell-sub" style="margin:2px 0 8px;">💬 ${ui('WhatsApp OTP abhi admin dwara band hai — Email/Google se verify karo.', 'WhatsApp OTP अभी admin द्वारा बंद है — Email/Google से सत्यापन करें।')}</p>`}
+            ${authEmailEnabled ? `
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;align-items:center;">
+              <input type="email" id="inpOtpEmail" class="fb-input" inputmode="email" value="${esc(signedInProfile?.email || '')}" placeholder="${ui('Email address', 'ईमेल पता')}" style="flex:1;min-width:180px;" />
+              <button type="button" class="btn btn-sm" id="btnSendEmailOtp">📧 ${ui('Send Email OTP', 'Email OTP भेजें')}</button>
+              <button type="button" class="btn btn-sm" id="btnResendEmailOtp">🔄 ${ui('Resend', 'पुनः भेजें')}</button>
+              <button type="button" class="btn btn-sm" id="btnForgotPassword">❓ ${ui('Forgot Password', 'पासवर्ड भूल गए')}</button>
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;align-items:center;">
+              <input type="password" id="inpAuthPassword" class="fb-input" placeholder="${ui('Password', 'पासवर्ड')}" style="width:170px;" autocomplete="current-password" />
+              <button type="button" class="btn btn-sm" id="btnEmailPasswordSignIn">${ui('Sign In with Email', 'Email से Sign In')}</button>
+              <button type="button" class="btn btn-sm" id="btnEmailPasswordSignUp">${ui('Create Account', 'खाता बनाएँ')}</button>
+              ${!signedInProfile ? `<button type="button" class="btn btn-sm" id="btnResendVerification">✉️ ${ui('Resend Verification', 'Verification फिर भेजें')}</button>` : ''}
+            </div>` : ''}
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;align-items:center;">
+              <input type="text" id="inpOtpCode" class="fb-input" inputmode="numeric" maxlength="10" placeholder="######" style="width:140px;" />
+              ${authWhatsappEnabled ? `<button type="button" class="btn btn-sm" id="btnVerifyPhoneOtp">✓ ${ui('Verify WhatsApp Code', 'WhatsApp कोड सत्यापित करें')}</button>` : ''}
+              <button type="button" class="btn btn-sm" id="btnVerifyEmailOtp">✓ ${ui('Verify Email Code', 'Email कोड सत्यापित करें')}</button>
+            </div>
+          `;
+          if (signedInProfile) {
+            return `
+              <div class="settings-card">
+                <div class="settings-card-head">
+                  <h3>🔐 ${ui('Account Verification', 'खाता सत्यापन')}</h3>
+                  <span class="focus-shield-pill ${isEmailVerified ? 'is-ok' : 'is-warn'}">${isEmailVerified ? `✅ ${ui('Verified', 'सत्यापित')}` : `⚠️ ${ui('Unverified', 'असत्यापित')}`}</span>
+                </div>
+                <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:4px;">
+                  <span style="font-size:12px;color:var(--muted);min-width:0;overflow:hidden;text-overflow:ellipsis;">${esc(signedInProfile.email || signedInProfile.name || 'Signed in')}</span>
+                  ${!isEmailVerified ? `<button type="button" class="btn btn-sm" id="btnResendVerification">✉️ ${ui('Resend Verification', 'Verification फिर भेजें')}</button>` : ''}
+                </div>
+                <div id="otpVerifyStatus" style="font-size:11.5px;color:var(--muted);margin-top:6px;" role="status"></div>
+                <details style="margin-top:8px;">
+                  <summary style="cursor:pointer;font-size:11.8px;font-weight:700;color:var(--muted);">${ui('Manage OTP & Password Actions', 'OTP व पासवर्ड विकल्प')}</summary>
+                  <div style="margin-top:8px;">${verificationControlsHtml}</div>
+                </details>
+              </div>
+            `;
+          }
+          return `
+            <div class="settings-card">
+              <div class="settings-card-head">
+                <h3>🔐 ${ui('Account Verification', 'खाता सत्यापन')}</h3>
+              </div>
+              <p style="font-size:11.5px;color:var(--muted);margin:4px 0 8px;">${ui('1-Tap Google (neeche vault card) ya Email OTP se verify karo — koi SIM nahi chahiye. WhatsApp OTP admin enable karega to yahan card dikhega.', 'Google ya Email OTP से सत्यापन करें — SIM नहीं चाहिए। WhatsApp OTP admin चालू करेगा तो यहाँ दिखेगा।')}</p>
+              ${verificationControlsHtml}
+              <div id="otpVerifyStatus" style="font-size:11.5px;color:var(--muted);margin-top:6px;" role="status"></div>
+            </div>
+          `;
+        })()}
 
         <!-- 0. Quick Shortcuts: Dedicated Student Profile + Onboarding Wizard -->
         <div class="settings-card">
@@ -19291,6 +19328,27 @@ function renderChapterQuizBodyHtml(session: ChapterQuizSession, isModal: boolean
   `;
 }
 
+async function openChapterQuiz(subjectId: string, chapterId: number, asModal: boolean): Promise<void> {
+  if (!state.subjectCache.has(subjectId)) {
+    await ensureSubjectLoaded(subjectId);
+  }
+  const fullSub = state.subjectCache.get(subjectId);
+  const ch = fullSub?.chapters.find((c) => c.id === chapterId) || fullSub?.chapters[0];
+  if (!ch) return;
+  state.chapterQuiz = buildChapter10QuestionQuiz(subjectId, ch);
+  if (asModal) {
+    state.chapterQuizModalOpen = true;
+  } else {
+    state.qrSubjectId = subjectId;
+    state.qrChapterId = ch.id;
+    state.qrSelectedChapters = new Set([ch.id]);
+    state.qrMode = 'chapter_quiz';
+    state.tab = 'revision';
+    warmRevisionAssets(subjectId);
+  }
+  renderApp();
+}
+
 function renderChapterQuizModalHtml(): string {
   if (!state.chapterQuizModalOpen || !state.chapterQuiz) return '';
   return `
@@ -19892,6 +19950,7 @@ async function handleGoogleMasterSignIn(triggerByobRetry = false): Promise<void>
     });
 
     state.fb.profile = res.profile;
+    state.fb.emailVerified = Boolean(res.user.emailVerified);
     state.fb.lastOauthAccessToken = res.oauthAccessToken;
     state.fb.authReady = true;
     if (res.profile.name && (!state.settings.studentName || state.settings.studentName === 'Student')) {
@@ -20099,6 +20158,7 @@ function clearUserLocalDataOnSignOut(): void {
 
   // 5) Reset auth/session state.
   state.fb.profile = null;
+  state.fb.emailVerified = false;
   state.fb.lastOauthAccessToken = null;
   state.fb.viewAsRole = null;
   state.demoStudentMode = false;
@@ -20192,6 +20252,7 @@ function startMasterFirebaseAuthListener(): void {
       postAuthWarmupScheduled = false;
       state.fb.authReady = true;
       state.fb.profile = null;
+      state.fb.emailVerified = false;
       void disconnectStudentVault();
       renderApp();
       return;
@@ -20204,6 +20265,7 @@ function startMasterFirebaseAuthListener(): void {
       .then(async ({ profile, createdNew }) => {
         state.fb.authReady = true;
         state.fb.profile = profile;
+        state.fb.emailVerified = Boolean(user.emailVerified);
         rehydrateViewAsRoleFromStorage();
         if (createdNew && !isOnboardingDone()) {
           state.onboardingDraft.studentName = profile.name || '';
@@ -20453,13 +20515,19 @@ function bindFirebaseCloudEvents(): void {
       if (role !== 'student' && role !== 'topper') {
         state.tab = 'dashboard';
       }
+      const perspectiveId =
+        role === 'student'
+          ? 'free-student'
+          : role === 'topper'
+            ? 'verified-student'
+            : role;
       try {
         localStorage.setItem(
           'abhyasos.viewAsPerspective.v1',
-          JSON.stringify({ id: role, role: state.fb.viewAsRole, track: null, at: Date.now() })
+          JSON.stringify({ id: perspectiveId, role: state.fb.viewAsRole, track: null, at: Date.now() })
         );
         localStorage.removeItem('abhyasos.viewAsTrack.v1');
-        localStorage.setItem('abhyasos_view_as_role_v1', role);
+        localStorage.setItem('abhyasos_view_as_role_v1', perspectiveId);
       } catch {
         // storage unavailable — perspective still applies for this session
       }
@@ -20737,10 +20805,9 @@ function bindFirebaseCloudEvents(): void {
   });
   document.querySelectorAll<HTMLButtonElement>('[data-subject-quiz]').forEach((btn) => {
     btn.addEventListener('click', () => {
-      const subjectId = btn.dataset.subjectQuiz;
-      if (subjectId) state.qrSubjectId = subjectId;
-      state.tab = 'tests';
-      renderApp();
+      const subjectId = btn.dataset.subjectQuiz || 'physics';
+      state.qrSubjectId = subjectId;
+      void openChapterQuiz(subjectId, 1, true).catch(() => undefined);
     });
   });
   document.getElementById('btnLoadMentorBatch')?.addEventListener('click', () => {
@@ -26667,27 +26734,6 @@ function bindEvents(): void {
       }
     });
   });
-
-  const openChapterQuiz = async (subjectId: string, chapterId: number, asModal: boolean) => {
-    if (!state.subjectCache.has(subjectId)) {
-      await ensureSubjectLoaded(subjectId);
-    }
-    const fullSub = state.subjectCache.get(subjectId);
-    const ch = fullSub?.chapters.find((c) => c.id === chapterId) || fullSub?.chapters[0];
-    if (!ch) return;
-    state.chapterQuiz = buildChapter10QuestionQuiz(subjectId, ch);
-    if (asModal) {
-      state.chapterQuizModalOpen = true;
-    } else {
-      state.qrSubjectId = subjectId;
-      state.qrChapterId = ch.id;
-      state.qrSelectedChapters = new Set([ch.id]);
-      state.qrMode = 'chapter_quiz';
-      state.tab = 'revision';
-      warmRevisionAssets(subjectId);
-    }
-    renderApp();
-  };
 
   document.getElementById('btnToggleNotesFocusTimer')?.addEventListener('click', () => {
     state.focusTimer.notesOpen = !state.focusTimer.notesOpen;

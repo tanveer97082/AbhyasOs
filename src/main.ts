@@ -26,7 +26,6 @@ import {
   BIHAR_DISTRICTS,
   getOrCreateLocalDeviceUuid,
   getLocalStudentDistrict,
-  setLocalStudentDistrict,
   getStudentIdentity,
   saveStudentIdentity,
   submitLeaderboardScore,
@@ -45,8 +44,6 @@ import {
   type LeaderboardScope,
   type LeaderboardSnapshot,
   type LiveCommunityState,
-  type LiveMegaEvent,
-  type ModularScheduledTest,
   type StudyXpBreakdown,
 } from './data/communitySync';
 import type { DocumentData, QueryDocumentSnapshot } from 'firebase/firestore';
@@ -55,6 +52,7 @@ import {
   signInWithGoogleMaster,
   signOutMaster,
   ensureMasterUserProfile,
+  isMasterAdminEmail,
   savePersonalVaultConfigToMaster,
   saveDiagnosticConsentToMaster,
   updateMasterTopperMilestone,
@@ -140,17 +138,14 @@ import {
   getNextReviewBadge,
   getLocalDateKey,
   extractChapterSvgDiagrams,
-  buildMaskedDiagramQuiz,
   buildInteractiveDiagramSvg,
   getDiagramPartNote,
   buildLastHourSubjectDigest,
   buildLastHourA4PrintHtml,
-  type SpacedCardRecord,
   type DiagramLabMode,
   type DiagramQuizEntry,
 } from './data/examMasteryTools';
 import {
-  type NcertTopic,
   type TopicTaxonomyMap,
   getChapterNcertTopics,
   getFlatNcertSubTopics,
@@ -173,7 +168,6 @@ import {
 import {
   openInAppPdfViewerShared,
   closeInAppPdfViewerShared,
-  renderNativePdfPageShared,
   renderInAppPdfModalHtmlShared,
   bindInAppPdfModalEventsShared,
   type InAppPdfViewerState,
@@ -192,15 +186,8 @@ import {
   restoreHorizontalScrolls,
 } from './utils/revisionUiShared';
 import type {
-  UnitModel,
-  ChapterSummary,
   SubjectSummary,
-  QuestionVariant,
   McqItem,
-  BankFlashcardItem,
-  BankTrueFalseItem,
-  BankMatchPairItem,
-  BankQuickRevPoint,
   PracticeExtraSubjectBank,
   PracticeCategory,
   DifficultyMode,
@@ -208,9 +195,6 @@ import type {
   StudyMedium,
   ActiveLanguageSubject,
   PyqFilterMode,
-  Expected2027Model,
-  QuickRevMistake,
-  TopicMasteryStat,
   QuickRevState,
   RapidSprintSession,
   PracticeCatalogItem,
@@ -220,8 +204,6 @@ import type {
   ModelPaper,
   TestResultSummary,
   ActiveTestSession,
-  AutoGradeDetail,
-  TestHistoryReviewSnapshot,
   TestHistoryEntry,
   LiveSystemEventArchiveItem,
   ExamEnvironmentStatus,
@@ -230,14 +212,12 @@ import type {
   ActiveTab,
   ExportScope,
   ThemeMode,
-  PresetPref,
   QrMode,
   SubTopicRouteMeta,
   ChapterQuizQuestion,
   ChapterQuizSession,
   ChapterQuizScoreRecord,
   ChapterFocusStat,
-  FocusSessionLogEntry,
   FocusTrackerStore,
   NotesViewMode,
   BottomSheetOption,
@@ -253,10 +233,8 @@ import type {
   DailyTargetPlan,
   InProgressNoteEntry,
   InProgressRevisionEntry,
-  BoardBlueprint,
 } from './types/appTypes';
 import {
-  convertLatexInline,
   sanitizeMathText,
   sanitizeMathHtml,
   esc,
@@ -264,16 +242,10 @@ import {
   sanitizeHttpUrl,
 } from './utils/mathSanitizer';
 import {
-  safeStorageGet,
-  safeStorageSet,
-  safeJsonParse,
-} from './utils/safeStorage';
-import {
   classifyMcqLayer,
   isHundredMarkSubject,
   getBoardBlueprint,
   supportsMediumToggle,
-  countDistinctYears,
   matchesPyqFilter,
   resolveMcqQuestion,
   resolveMcqOptions,
@@ -281,7 +253,6 @@ import {
   hashStr,
   seededShuffle,
   normalizeSubjectsIndex,
-  readabilityLabel,
 } from './utils/bsebBlueprint';
 import {
   hexToRgba,
@@ -290,7 +261,6 @@ import {
   normalizeThemeMode,
   resolveEffectiveThemeId,
   getThemePresetMeta,
-  type ThemePresetMeta,
 } from './utils/themeRegistry';
 
 const LIVE_SYSTEM_EVENTS_LOG_KEY = 'abhyas_live_system_events_v1';
@@ -6836,10 +6806,7 @@ function renderTargetSetupWizardControlsHtml(subs: SubjectSummary[]): string {
 }
 
 function isOwnerFrontProfile(): boolean {
-  const email = (state.fb.profile?.email || '').toLowerCase();
-  return ['tanveeralam.lab@gmail.com', 'tanveer25022@gmail.com', 'admin.abhyasos@gmail.com'].includes(
-    email
-  );
+  return isMasterAdminEmail(state.fb.profile?.email);
 }
 
 function getFrontPageRole(): string {

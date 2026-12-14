@@ -21,7 +21,13 @@ import {
   setDoc,
   updateDoc,
 } from 'firebase/firestore';
-import { masterAuth, masterDb, verifyMasterAdminAuth, type MasterUserProfile } from './masterFirebase';
+import {
+  MASTER_ADMIN_EMAILS,
+  masterAuth,
+  masterDb,
+  verifyMasterAdminAuth,
+  type MasterUserProfile,
+} from './masterFirebase';
 
 export const PERMISSION_KEYS = [
   'canManageUsers',
@@ -102,11 +108,7 @@ export interface CustomRoleDoc {
   updatedAt?: unknown;
 }
 
-export const OWNER_EMAILS = [
-  'tanveeralam.lab@gmail.com',
-  'tanveer25022@gmail.com',
-  'admin.abhyasos@gmail.com',
-];
+export const OWNER_EMAILS: string[] = [...MASTER_ADMIN_EMAILS];
 
 export function isOwnerEmail(email: string | null | undefined): boolean {
   return OWNER_EMAILS.includes(String(email || '').trim().toLowerCase());

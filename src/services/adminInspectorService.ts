@@ -512,7 +512,7 @@ export async function inspectStudentPersonalVault(params: {
         inspectedAtIso: nowIso,
         notice: anyReadOk
           ? undefined
-          : 'Connected to student project, but personal vault rules require Admin sign-in matching VITE_ADMIN_EMAIL or student has not synced diagnostic consent yet.',
+          : 'Connected to student project, but personal vault rules require Admin sign-in with an authorized owner admin email or student has not synced diagnostic consent yet.',
       },
       cleanup,
     };

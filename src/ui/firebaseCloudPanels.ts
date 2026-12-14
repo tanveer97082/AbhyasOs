@@ -9,7 +9,6 @@ import type {
 } from '../services/topperService';
 import type { InspectedStudentVaultData } from '../services/adminInspectorService';
 import type { CrashReportRecord } from '../services/crashReporterService';
-import { renderAbhyasOsLogoHtml } from './abhyasBrand';
 
 export interface FirebaseUiContext {
   isEn: boolean;

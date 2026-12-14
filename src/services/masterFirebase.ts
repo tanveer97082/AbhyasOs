@@ -3,7 +3,6 @@ import {
   getAuth,
   GoogleAuthProvider,
   signInWithPopup,
-  signInWithRedirect,
   signOut,
   onAuthStateChanged,
   type Auth,
@@ -97,24 +96,6 @@ export interface FirestoreErrorInfo {
   };
 }
 
-function readRuntimeEnv(key: string): string {
-  try {
-    const metaEnv = (import.meta as unknown as { env?: Record<string, string | undefined> }).env;
-    const fromVite = metaEnv?.[key];
-    if (typeof fromVite === 'string' && fromVite.trim()) return fromVite.trim();
-  } catch {
-    // ignore in non-Vite runtimes
-  }
-  try {
-    const procEnv = (globalThis as unknown as { process?: { env?: Record<string, string | undefined> } }).process?.env;
-    const fromProc = procEnv?.[key];
-    if (typeof fromProc === 'string' && fromProc.trim()) return fromProc.trim();
-  } catch {
-    // ignore in browser without process shim
-  }
-  return '';
-}
-
 interface ProvisionedConfigShape {
   apiKey?: string;
   authDomain?: string;
@@ -126,44 +107,26 @@ interface ProvisionedConfigShape {
   oAuthClientId?: string;
 }
 
-const fallbackCfg = (provisionedAppletConfig || {}) as ProvisionedConfigShape;
-
-const envProjectId = readRuntimeEnv('VITE_FIREBASE_PROJECT_ID');
-const useEnvConfig = Boolean(
-  envProjectId &&
-    readRuntimeEnv('VITE_FIREBASE_API_KEY') &&
-    readRuntimeEnv('VITE_FIREBASE_APP_ID') &&
-    !envProjectId.startsWith('your-master-'),
-);
+const appletCfg = (provisionedAppletConfig || {}) as ProvisionedConfigShape;
 
 export const MASTER_FIREBASE_CONFIG = {
-  apiKey: useEnvConfig ? readRuntimeEnv('VITE_FIREBASE_API_KEY') : (fallbackCfg.apiKey || ''),
-  authDomain: useEnvConfig
-    ? readRuntimeEnv('VITE_FIREBASE_AUTH_DOMAIN') || `${envProjectId}.firebaseapp.com`
-    : (fallbackCfg.authDomain || ''),
-  projectId: useEnvConfig ? envProjectId : (fallbackCfg.projectId || ''),
-  storageBucket: useEnvConfig
-    ? readRuntimeEnv('VITE_FIREBASE_STORAGE_BUCKET') || `${envProjectId}.firebasestorage.app`
-    : (fallbackCfg.storageBucket || ''),
-  messagingSenderId: useEnvConfig
-    ? readRuntimeEnv('VITE_FIREBASE_MESSAGING_SENDER_ID')
-    : (fallbackCfg.messagingSenderId || ''),
-  appId: useEnvConfig ? readRuntimeEnv('VITE_FIREBASE_APP_ID') : (fallbackCfg.appId || ''),
+  apiKey: appletCfg.apiKey || '',
+  authDomain: appletCfg.authDomain || '',
+  projectId: appletCfg.projectId || '',
+  storageBucket: appletCfg.storageBucket || '',
+  messagingSenderId: appletCfg.messagingSenderId || '',
+  appId: appletCfg.appId || '',
 };
 
-export const MASTER_FIRESTORE_DATABASE_ID: string =
-  readRuntimeEnv('VITE_FIREBASE_DATABASE_ID') ||
-  (!useEnvConfig ? (fallbackCfg.firestoreDatabaseId || '') : '');
+export const MASTER_FIRESTORE_DATABASE_ID: string = appletCfg.firestoreDatabaseId || '';
 
-export const GOOGLE_OAUTH_CLIENT_ID: string =
-  readRuntimeEnv('VITE_GOOGLE_OAUTH_CLIENT_ID') || fallbackCfg.oAuthClientId || '';
+export const GOOGLE_OAUTH_CLIENT_ID: string = appletCfg.oAuthClientId || '';
 
-export const MASTER_ADMIN_EMAILS: string[] = (
-  readRuntimeEnv('VITE_ADMIN_EMAIL') || 'tanveeralam.lab@gmail.com,tanveer25022@gmail.com,admin.abhyasos@gmail.com'
-)
-  .split(/[,\s]+/)
-  .map((e) => e.trim().toLowerCase())
-  .filter(Boolean);
+export const MASTER_ADMIN_EMAILS: string[] = [
+  'tanveeralam.lab@gmail.com',
+  'tanveer25022@gmail.com',
+  'admin.abhyasos@gmail.com',
+];
 
 export const MASTER_ADMIN_EMAIL: string = MASTER_ADMIN_EMAILS[0] || '';
 
@@ -424,7 +387,7 @@ export async function signInWithGoogleMaster(options?: {
   requestByobScopes?: boolean;
 }): Promise<MasterSignInResult> {
   if (!masterAuth || !masterDb) {
-    throw new Error('Master Firebase is not configured. Check VITE_FIREBASE_* environment variables.');
+    throw new Error('Master Firebase is not configured. Check firebase-applet-config.json.');
   }
 
   const wantCloudScopes = options?.requestByobScopes !== false;

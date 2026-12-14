@@ -1,0 +1,21 @@
+# Gitleaks config — used by .github/workflows/security-scan.yml.
+# Default rules stay ON via [extend]; only public-by-design identifiers are
+# allowlisted below. Never add a real secret path here to silence a finding:
+# rotate the secret and remove it from history instead.
+
+title = "AbhyasOS secret scanning"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Firebase web API key in the committed web applet config is a public client identifier, not a secret. Access is controlled by Firestore rules, App Check, and Google Cloud key restrictions."
+paths = [
+  '''firebase-applet-config\.json''',
+]
+regexes = [
+  '''AIza[0-9A-Za-z_-]{35}''',
+]
+stopwords = [
+  "abhyasos",
+]

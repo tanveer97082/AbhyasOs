@@ -1,4 +1,5 @@
 import { initializeApp, getApps, getApp, type FirebaseApp } from 'firebase/app';
+import { initializeAppCheck, ReCaptchaV3Provider } from 'firebase/app-check';
 import {
   getAuth,
   GoogleAuthProvider,
@@ -181,6 +182,28 @@ if (isMasterFirebaseConfigured()) {
   masterAppInstance = getApps().some((a) => a.name === '[DEFAULT]')
     ? getApp('[DEFAULT]')
     : initializeApp(MASTER_FIREBASE_CONFIG);
+  // Firebase App Check (web): env-gated and fail-open while console
+  // enforcement is OFF. Set VITE_RECAPTCHA_SITE_KEY after registering the
+  // reCAPTCHA v3 provider in Firebase Console > App Check. In DEV builds
+  // the debug token is auto-enabled so the console-printed token can be
+  // whitelisted for local testing. Enforcement is a console toggle per
+  // service (Auth first, then Firestore) — never enable it from here.
+  try {
+    const viteEnv = (import.meta as unknown as { env?: Record<string, string | undefined> }).env;
+    const appCheckSiteKey = viteEnv?.VITE_RECAPTCHA_SITE_KEY;
+    if (typeof window !== 'undefined' && appCheckSiteKey) {
+      if (viteEnv?.DEV) {
+        (window as unknown as Record<string, unknown>).FIREBASE_APPCHECK_DEBUG_TOKEN = true;
+      }
+      initializeAppCheck(masterAppInstance, {
+        provider: new ReCaptchaV3Provider(appCheckSiteKey),
+        isTokenAutoRefreshEnabled: true,
+      });
+    }
+  } catch {
+    // App Check is optional until enforcement is enabled in the console;
+    // a failed init must never break auth/Firestore startup.
+  }
   masterAuthInstance = getAuth(masterAppInstance);
   masterDbInstance = initResilientFirestore(
     masterAppInstance,

@@ -36,6 +36,9 @@ import android.net.NetworkCapabilities
 import android.net.Uri
 import android.os.Build
 import android.os.Bundle
+import com.google.firebase.appcheck.FirebaseAppCheck
+import com.google.firebase.appcheck.debug.DebugAppCheckProviderFactory
+import com.google.firebase.appcheck.playintegrity.PlayIntegrityAppCheckProviderFactory
 import android.os.Environment
 import android.os.ParcelFileDescriptor
 import android.provider.MediaStore
@@ -470,6 +473,21 @@ class MainActivity : AppCompatActivity() {
         rendererRecoveryAttempts = savedInstanceState?.getInt(KEY_RENDERER_RECOVERY_ATTEMPTS) ?: 0
         AppPreferences.applyNightMode(AppPreferences.getThemeMode(this))
         super.onCreate(savedInstanceState)
+        // Firebase App Check: install the provider factory before any
+        // Firebase Auth/Firestore call in this activity. Production uses
+        // Play Integrity; DEBUG builds use the debug provider (whitelist
+        // the console-printed debug token in Firebase Console > App Check).
+        // Enforcement itself stays OFF until enabled per-service in the
+        // Firebase Console — this only makes tokens available. Failures
+        // are swallowed so App Check setup can never break app startup.
+        runCatching {
+            val appCheck = FirebaseAppCheck.getInstance()
+            if (BuildConfig.DEBUG) {
+                appCheck.installAppCheckProviderFactory(DebugAppCheckProviderFactory.getInstance())
+            } else {
+                appCheck.installAppCheckProviderFactory(PlayIntegrityAppCheckProviderFactory.getInstance())
+            }
+        }
         CrashLog.install(this)
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)

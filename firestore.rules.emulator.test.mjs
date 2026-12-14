@@ -304,6 +304,34 @@ console.log('default deny:');
   await check('verified user denied on unknown collection (read)', getDoc(doc(studentA.firestore(), 'secrets', 'foo')), false);
 }
 
+// ---------- app_config public flag docs ----------
+// auth_settings / update_router / view_as_policy hold ONLY public feature
+// flags (booleans, store URLs, role lists) and must stay single-doc readable
+// before sign-in (onboarding). Secrets live in admin-only system_config.
+// Lock that contract: unknown config docs, listing, and non-admin writes denied.
+console.log('app_config public flags:');
+await testEnv.withSecurityRulesDisabled(async (ctx) => {
+  const db = ctx.firestore();
+  await setDoc(doc(db, 'users', 'admin1'), userPayload('admin1', 'admin@example.com', 'admin'));
+  await setDoc(doc(db, 'app_config', 'auth_settings'), {
+    emailAuthEnabled: true, googleAuthEnabled: true, whatsappOtpEnabled: false,
+    whatsappProvider: 'meta_cloud_api', whatsappPhoneNumberId: '', whatsappTemplateName: 'abhyasos_otp_verify', whatsappWebhookUrl: '',
+  });
+  await setDoc(doc(db, 'app_config', 'update_router'), { globalOemRouterEnabled: false, stores: {} });
+  await setDoc(doc(db, 'app_config', 'view_as_policy'), { ownerOnlyRoles: ['owner'], adminAllowedViewAs: ['admin'], testerAllowedViewAs: ['admin'] });
+  await setDoc(doc(db, 'app_config', 'internal_notes'), { note: 'not a public config doc' });
+});
+{
+  await check('unauthenticated get auth_settings allowed (pre-login flags)', getDoc(doc(unauth.firestore(), 'app_config', 'auth_settings')), true);
+  await check('unauthenticated get update_router allowed', getDoc(doc(unauth.firestore(), 'app_config', 'update_router')), true);
+  await check('unauthenticated get view_as_policy allowed', getDoc(doc(unauth.firestore(), 'app_config', 'view_as_policy')), true);
+  await check('unauthenticated get unknown app_config doc denied', getDoc(doc(unauth.firestore(), 'app_config', 'internal_notes')), false);
+  await check('unauthenticated list app_config denied', getDocs(collection(unauth.firestore(), 'app_config')), false);
+  await check('unauthenticated write auth_settings denied', setDoc(doc(unauth.firestore(), 'app_config', 'auth_settings'), { whatsappOtpEnabled: true }), false);
+  await check('non-admin verified write auth_settings denied', setDoc(doc(studentA.firestore(), 'app_config', 'auth_settings'), { whatsappOtpEnabled: true }), false);
+  await check('admin write auth_settings allowed', setDoc(doc(admin1.firestore(), 'app_config', 'auth_settings'), { whatsappOtpEnabled: true }), true);
+}
+
 await testEnv.cleanup();
 console.log(`\nFirestore rules emulator tests: ${passed} passed, ${failed} failed`);
 if (failures.length) {

@@ -82,6 +82,32 @@ JEE ✓/✗** tags. Isse appearing student ek hi revision system se board +
 entrance dono ki taiyari karta hai — alag revision system nahi banaya gaya.
 (Android portal revision view mein bhi yahi banner/chips hain.)
 
+## Performance Analysis (saare methods, teeno jagah)
+
+Shared renderer `renderAnalysisDashboardHtml` + attempt store
+(`loadAttempts`/`recordAttempts`, localStorage `abhyasos_attempt_history_v1`,
+last 800 attempts) — chapter-wise practice, timed mocks aur board tests
+(teeno) se attempts record hote hain (sahi/galat, samay, chapter, batch).
+
+Dashboard par dikhai dene wale methods:
+
+1. **Chapter mastery heatmap** — subject·chapter wise accuracy chips
+   (lal <50% · peela 50–70% · hara ≥70%), chip click → us chapter ke Notes.
+2. **Weakest chapters** — accuracy ascending (min 3 attempts), Notes/Revise buttons.
+3. **Weakest topics** — topicCode/topic-wise galatiyon ki ginti.
+4. **Speed vs accuracy quadrant** (per subject): Strong / Careless /
+   Time-pressure / Concept gap (avg time vs overall avg time × accuracy ≥70%).
+5. **Error patterns** — galat answers: Careless (<10s) · Concept gap ·
+   Time-pressure (>120s).
+6. **Mock score trend** — batch-wise score% ki line (2+ mocks par).
+7. **False-completion alerts** — chapter "done" mark hai lekin ≥5 attempts
+   mein accuracy <50% hai, to warning + Revise button.
+
+Placements: Dual dashboard (scope: all), NEET/JEE official cards
+(scope: exam-wise), aur **board Tests page** (scope: board) — web aur
+Android portal dono mein. Board test submit par counted MCQs automatically
+attempts mein judte hain.
+
 ## Notifications page (apna page, dual-enabled)
 
 Bottom nav mein alag **🔔 Notices** tab/page hai (drawer ke alawa):

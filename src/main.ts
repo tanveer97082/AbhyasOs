@@ -146,7 +146,7 @@ import {
 } from './utils/examUiShared';
 import { getExamTrackPackById } from './data/examTrackPacks';
 import { classifySyllabusScope } from './data/syllabusScope';
-import { renderExamPackHtml, bindExamPackEvents, renderJeeOfficialCardHtml, renderDualDashboardHtml, type JeeOfficialFeed } from './utils/examPackUiShared';
+import { renderExamPackHtml, bindExamPackEvents, renderJeeOfficialCardHtml, renderDualDashboardHtml, renderAnalysisDashboardHtml, loadAttempts, recordAttempts, type JeeOfficialFeed, type AttemptRecord } from './utils/examPackUiShared';
 
 let firebaseCloudModalsCache: typeof import('./ui/firebaseCloudModals') | null = null;
 async function ensureFirebaseCloudModals(): Promise<typeof import('./ui/firebaseCloudModals')> {
@@ -7595,13 +7595,13 @@ function renderDashboardTabHtml(): string {
       }
     } else if (state.activeTrackId === 'jee_main_adv') {
       if (isFeatureActive('exam_packs')) {
-        html += renderJeeOfficialCardHtml(jeeOfficialFeedCache, state.settings.studyMedium === 'en', 'JEE');
+        html += renderJeeOfficialCardHtml(jeeOfficialFeedCache, state.settings.studyMedium === 'en', 'JEE', { attempts: loadAttempts(), completedKeys: Object.keys(state.completedChapters) });
       } else {
         html += renderFeatureRestrictedCardHtml('exam_packs');
       }
     } else if (state.activeTrackId === 'neet_ug') {
       if (isFeatureActive('exam_packs')) {
-        html += renderJeeOfficialCardHtml(neetOfficialFeedCache, state.settings.studyMedium === 'en', 'NEET');
+        html += renderJeeOfficialCardHtml(neetOfficialFeedCache, state.settings.studyMedium === 'en', 'NEET', { attempts: loadAttempts(), completedKeys: Object.keys(state.completedChapters) });
       } else {
         html += renderFeatureRestrictedCardHtml('exam_packs');
       }
@@ -7704,6 +7704,8 @@ function renderDashboardTabHtml(): string {
           subjects: dualSubjects,
           examProgress,
           dualTargets,
+          attempts: loadAttempts(),
+          completedKeys: Object.keys(state.completedChapters),
         });
       } else {
         html += renderFeatureRestrictedCardHtml('exam_packs');
@@ -9694,6 +9696,7 @@ function submitActiveTest(): void {
     });
   };
 
+  const boardAttempts: AttemptRecord[] = [];
   t.mcqs.forEach((m, idx) => {
     const picked = t.mcqAnswers[idx];
     if (picked !== undefined) {
@@ -9714,6 +9717,21 @@ function submitActiveTest(): void {
         ...subTopic,
         lastSource: 'mcq',
       });
+      if (isCountedByOmr) {
+        boardAttempts.push({
+          id: `board-${Date.now()}-${idx}`,
+          ts: Date.now(),
+          scope: 'board',
+          source: 'boardtest',
+          subject: t.subjectHindi || t.subjectId,
+          subjectId: t.subjectId,
+          chapterId: cid,
+          chapterTitle: m.chapterTitle || subTopic.chapterTitle || `Chapter ${cid}`,
+          correct: ok,
+          attempted: true,
+          topic: subTopic.subTopicCode || subTopic.subTopicLabel || '',
+        });
+      }
       if (!ok) {
         recordQuickRevMistake(t.subjectId, cid, m, subTopic);
         mistakesAddedCount++;
@@ -9736,6 +9754,8 @@ function submitActiveTest(): void {
       if (ok) chDelta[key].correct += 1;
     }
   });
+
+  recordAttempts(boardAttempts);
 
   // Automatically evaluate all written/scanned/dictated 2-Mark subjective answers (post-submit)
   let shortAttemptedCount = 0;
@@ -16220,6 +16240,18 @@ function renderNoticesPageListHtml(): string {
   return parts.join('');
 }
 
+function renderBoardAnalysisHtml(): string {
+  if (!isFeatureActive('practice_tests')) return '';
+  return renderAnalysisDashboardHtml({
+    isEn: state.settings.studyMedium === 'en',
+    scope: 'board',
+    attempts: loadAttempts(),
+    completedKeys: Object.keys(state.completedChapters),
+    titleEn: 'Board Test Analysis',
+    titleHi: 'बोर्ड टेस्ट विश्लेषण',
+  });
+}
+
 function renderNoticesPageHtml(): string {
   const isEn = state.settings.studyMedium === 'en';
   if (!isFeatureActive('official_notices')) {
@@ -21544,12 +21576,40 @@ function bindFirebaseCloudEvents(): void {
           if (kind === 'NEET') neetOfficialFeedCache = feed;
           else jeeOfficialFeedCache = feed;
         }
-        el.outerHTML = renderJeeOfficialCardHtml(feed, state.settings.studyMedium === 'en', kind);
+        el.outerHTML = renderJeeOfficialCardHtml(feed, state.settings.studyMedium === 'en', kind, { attempts: loadAttempts(), completedKeys: Object.keys(state.completedChapters) });
         const newCard = document.querySelector<HTMLElement>('[data-official-feed-card]');
         if (newCard) {
           bindExamPackEvents(newCard, {
             onOpenTab: (tab) => {
               state.tab = tab === 'tests' ? 'tests' : tab === 'revision' ? 'revision' : 'notes';
+              renderApp();
+              window.scrollTo({ top: 0 });
+            },
+            onOpenNotes: (subjectId, chapterId) => {
+              void (async () => {
+                state.tab = 'notes';
+                state.notesTopMode = 'notes';
+                state.activeSubjectId = subjectId;
+                state.qrSubjectId = subjectId;
+                state.activeScope = 'single';
+                state.activeChapterId = chapterId;
+                state.activeSelectedChapterIds = new Set([chapterId]);
+                try {
+                  const loaded = await ensureSubjectLoaded(subjectId);
+                  const foundCh = loaded.chapters.find((c) => c.id === chapterId);
+                  if (foundCh) state.activeUnitId = foundCh.unitId;
+                } catch {
+                  // notes view will load on render
+                }
+                state.notesViewMode = 'reader';
+                renderApp();
+                document.getElementById('mainViewport')?.scrollTo(0, 0);
+              })();
+            },
+            onOpenRevision: (subjectId) => {
+              state.qrSubjectId = subjectId;
+              state.activeSubjectId = subjectId;
+              state.tab = 'revision';
               renderApp();
               window.scrollTo({ top: 0 });
             },
@@ -24435,7 +24495,7 @@ function renderApp(): void {
             ? renderRevisionTabHtml()
             : state.tab === 'notices'
               ? renderNoticesPageHtml()
-              : renderTestsTabHtml();
+              : `${renderBoardAnalysisHtml()}${renderTestsTabHtml()}`;
 
   const fullScreenCls = state.tab === 'notes' && state.notesViewMode === 'reader' && state.notesFullScreen ? ' notes-fullscreen' : '';
   const printFriendlyCls = state.tab === 'notes' && state.notesViewMode === 'reader' && state.notesPrintFriendly ? ' notes-print-friendly' : '';

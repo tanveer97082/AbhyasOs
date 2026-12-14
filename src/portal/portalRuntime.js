@@ -59,6 +59,9 @@ export function bootPortalRuntime(shared) {
     bindExamPackEvents: _sharedBindExamPackEvents,
     renderJeeOfficialCardHtml: _sharedRenderJeeOfficialCardHtml,
     renderDualDashboardHtml: _sharedRenderDualDashboardHtml,
+    renderAnalysisDashboardHtml: _sharedRenderAnalysisDashboardHtml,
+    loadAttempts: _sharedLoadAttempts,
+    recordAttempts: _sharedRecordAttempts,
     classifySyllabusScope: _sharedClassifySyllabusScope,
     ABHYAS_TRACKS: _SHARED_ABHYAS_TRACKS,
     APP_FEATURES_CATALOG: _SHARED_APP_FEATURES_CATALOG,
@@ -12560,9 +12563,9 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
           selectedTrackId: portalExamPackTrackId,
         });
       } else if (portalExamPackTrackId === 'jee_main_adv' && _sharedRenderJeeOfficialCardHtml) {
-        html += _sharedRenderJeeOfficialCardHtml(portalJeeFeedCache, studyMedium === 'en', 'JEE');
+        html += _sharedRenderJeeOfficialCardHtml(portalJeeFeedCache, studyMedium === 'en', 'JEE', { attempts: _sharedLoadAttempts ? _sharedLoadAttempts() : [], completedKeys: Object.keys(completedChaptersMap || {}) });
       } else if (portalExamPackTrackId === 'neet_ug' && _sharedRenderJeeOfficialCardHtml) {
-        html += _sharedRenderJeeOfficialCardHtml(portalNeetFeedCache, studyMedium === 'en', 'NEET');
+        html += _sharedRenderJeeOfficialCardHtml(portalNeetFeedCache, studyMedium === 'en', 'NEET', { attempts: _sharedLoadAttempts ? _sharedLoadAttempts() : [], completedKeys: Object.keys(completedChaptersMap || {}) });
       } else if (portalExamPackTrackId === 'board_neet_jee' && _sharedRenderDualDashboardHtml) {
         const dualGroups = [
           { subject: 'Physics', neet: true, jee: true, ids: ['physicscb11', 'physics'] },
@@ -12667,6 +12670,8 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
           subjects: dualSubjects,
           examProgress: examProgress,
           dualTargets: dualTargets,
+          attempts: _sharedLoadAttempts ? _sharedLoadAttempts() : [],
+          completedKeys: Object.keys(completedChaptersMap || {}),
         });
       }
     }
@@ -13429,10 +13434,22 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
             else portalJeeFeedCache = feed;
           }
           if (_sharedRenderJeeOfficialCardHtml) {
-            el.outerHTML = _sharedRenderJeeOfficialCardHtml(feed, studyMedium === 'en', kind);
+            el.outerHTML = _sharedRenderJeeOfficialCardHtml(feed, studyMedium === 'en', kind, { attempts: _sharedLoadAttempts ? _sharedLoadAttempts() : [], completedKeys: Object.keys(loadCompletedChaptersMap()) });
             const newCard = document.querySelector('[data-official-feed-card]');
             if (newCard && _sharedBindExamPackEvents) {
               _sharedBindExamPackEvents(newCard, {
+                onOpenNotes: function (subjectId, chapterId) {
+                  try {
+                    const bridge = window.AndroidBridge;
+                    if (bridge && bridge.openChapterNotes) bridge.openChapterNotes(subjectId, chapterId);
+                  } catch (_e) {}
+                },
+                onOpenRevision: function (subjectId) {
+                  try {
+                    const bridge = window.AndroidBridge;
+                    if (bridge && bridge.openRevisionTab) bridge.openRevisionTab(subjectId, 1);
+                  } catch (_e) {}
+                },
                 onOpenTab: function (tab) {
                   try {
                     const bridge = window.AndroidBridge;
@@ -15352,6 +15369,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
 
   function recalculateSubmittedSummaryPortal() {
     if (!activeTest || !activeTest.submitted || !activeTest.resultSummary) return;
+    if (_sharedRecordAttempts) { try { _sharedRecordAttempts(boardAttempts); } catch (e) {} }
     const shortCap = activeTest.shortChoiceCap || activeTest.shortQuestions.length;
     const longCap = activeTest.longChoiceCap || activeTest.longQuestions.length;
     const shortEval = evaluateBsebChoicePortal(activeTest.shortScores || {}, shortCap);
@@ -15489,6 +15507,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
       });
     };
 
+    const boardAttempts = [];
     activeTest.mcqs.forEach((m, idx) => {
       const picked = activeTest.mcqAnswers[idx];
       if (picked !== undefined && picked !== null) {
@@ -15501,6 +15520,21 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
         const cid = m.chapterId || 1;
         const subTopic = resolveQuestionSubTopicPortal(activeTest.subjectId, cid, `${m.question || ''} ${m.questionEn || ''}`, useEnSubj);
         recordTopicAttempt(activeTest.subjectId, cid, subTopic.subTopicLabel, ok, Object.assign({}, subTopic, { lastSource: 'mcq' }));
+        if (isCounted) {
+          boardAttempts.push({
+            id: 'board-' + Date.now() + '-' + idx,
+            ts: Date.now(),
+            scope: 'board',
+            source: 'boardtest',
+            subject: activeTest.subjectHindi || activeTest.subjectId,
+            subjectId: activeTest.subjectId,
+            chapterId: cid,
+            chapterTitle: m.chapterTitle || subTopic.chapterTitle || ('Chapter ' + cid),
+            correct: ok,
+            attempted: true,
+            topic: subTopic.subTopicCode || subTopic.subTopicLabel || '',
+          });
+        }
         if (!ok) {
           recordMistakeMcq(activeTest.subjectId, cid, m, subTopic);
           mistakesAddedCount++;
@@ -15783,6 +15817,14 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
       const histList = analytics.history || [];
       const avgHist = histList.length ? Math.round(histList.reduce((a, b) => a + (b.percentage || 0), 0) / histList.length) : 0;
       const verHist = histList.filter(h => (h.focusSwitches || 0) === 0 && !h.autoSubmittedByProctor).length;
+      const portalBoardAnalysisHtml = _sharedRenderAnalysisDashboardHtml ? _sharedRenderAnalysisDashboardHtml({
+        isEn: studyMedium === 'en',
+        scope: 'board',
+        attempts: _sharedLoadAttempts ? _sharedLoadAttempts() : [],
+        completedKeys: Object.keys(loadCompletedChaptersMap()),
+        titleEn: 'Board Test Analysis',
+        titleHi: 'बोर्ड टेस्ट विश्लेषण',
+      }) : '';
       let html = `
         <div class="subhdr-sticky">
           <div class="subhdr-title-wrap">
@@ -15791,6 +15833,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
           </div>
           ${renderSubHeaderQuickActionsHtml()}
         </div>
+        ${portalBoardAnalysisHtml}
         <button type="button" class="th-shortcut-card" id="btnTestsOpenHistoryHub">
           <div class="th-shortcut-left">
             <span class="th-shortcut-ico">📊</span>
@@ -16142,6 +16185,22 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
     document.getElementById('app').innerHTML = html;
     bindArchiveEvents();
     bindBottomSheetEvents();
+    document.querySelectorAll('[data-analysis-notes]').forEach(function (btn) {
+      btn.onclick = function () {
+        try {
+          const parts = String(this.getAttribute('data-analysis-notes') || '').split('|');
+          if (window.AndroidBridge && window.AndroidBridge.openChapterNotes) window.AndroidBridge.openChapterNotes(parts[0], Number(parts[1]) || 1);
+        } catch (e) {}
+      };
+    });
+    document.querySelectorAll('[data-analysis-revision]').forEach(function (btn) {
+      btn.onclick = function () {
+        try {
+          const sid = this.getAttribute('data-analysis-revision');
+          if (window.AndroidBridge && window.AndroidBridge.openRevisionTab) window.AndroidBridge.openRevisionTab(sid, 1);
+        } catch (e) {}
+      };
+    });
   }
 
   function launchSavedQuestionsQuiz(subjectFilter) {

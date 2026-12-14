@@ -3603,17 +3603,14 @@ function renderNotesTabHtml(): string {
                   ? `Unit ${u.roman}: ${u.titleEnglish || u.titleHindi}`
                   : `इकाई ${u.roman}: ${u.titleHindi}`;
               return `
-                <div class="unit-accordion ${expanded ? 'expanded' : ''} ${isUrdu ? 'rtl-urdu urdu-text' : ''}" ${isUrdu ? 'dir="rtl" lang="ur"' : ''}>
-                  <button type="button" class="unit-acc-head" data-toggle-notes-unit="${esc(u.id)}" aria-expanded="${expanded ? 'true' : 'false'}">
+                <div class="unit-accordion expanded ${isUrdu ? 'rtl-urdu urdu-text' : ''}" ${isUrdu ? 'dir="rtl" lang="ur"' : ''}>
+                  <div class="unit-acc-head">
                     <div class="unit-acc-head-info">
                       <div class="unit-acc-title">${esc(unitTitle)}</div>
                       <div class="unit-acc-meta">${unitChapters.length} ${ui('Chapters', 'अध्याय')}${u.bsebWeightage ? ` · ${esc(u.bsebWeightage)}` : ''}${unitDoneCount > 0 ? ` · <span class="ch-complete-inline">✓ ${unitDoneCount}/${unitChapters.length} ${isUrdu ? 'مکمل' : ui('Complete', 'पूर्ण')}</span>` : ''}</div>
                     </div>
-                    <span class="unit-acc-chevron" aria-hidden="true">${expanded ? '▴' : '▾'}</span>
-                  </button>
-                  ${
-                    expanded
-                      ? `<div class="unit-acc-body">
+                  </div>
+                  <div class="unit-acc-body">
                           <div class="unit-full-row">
                             <button type="button" class="unit-full-pill" data-open-notes-unit="${esc(u.id)}">📖 ${ui('Full Unit', 'पूरी इकाई')}</button>
                           </div>
@@ -3652,19 +3649,13 @@ function renderNotesTabHtml(): string {
                                         ${renderSubjectIndicatorBadgeHtml(subSummary.id, useEn)}
                                         <span class="unit-ch-marks-meta">${esc(marksPillText)}</span>
                                       </div>
-                                      <div class="unit-ch-card-actions">
-                                        <button type="button" class="unit-ch-quiz-btn" data-start-chapter-quiz-sub="${esc(subSummary.id)}" data-start-chapter-quiz-ch="${ch.id}" title="${ui('Take 10-Question NCERT Chapter MCQ Quiz', '10-प्रश्न NCERT अध्याय MCQ क्विज़ दें')}">${esc(quizBtnLabel)}</button>
-                                        <button type="button" class="unit-ch-read-btn" data-open-notes-chapter="${ch.id}" data-open-notes-chapter-unit="${esc(u.id)}">📖 ${ui('Read →', 'पढ़ें →')}</button>
-                                      </div>
                                     </div>
                                   </div>
                                 `;
                               })
                               .join('')}
                           </div>
-                        </div>`
-                      : ''
-                  }
+                        </div>
                 </div>
               `;
             })
@@ -6126,7 +6117,7 @@ function renderRevisionTabHtml(): string {
           ${diagrams
             .map(
               (d, di) =>
-                `<button type="button" class="d3-filter-chip ${di === state.qrDiagramIdx ? 'active' : ''}" data-diag-select="${di}">${d.curated ? '⭐ ' : ''}Ch ${d.chapterId} · ${esc((useEnQr && d.titleEn ? d.titleEn : d.title).replace(/^Ch \d+:\s*/, '').slice(0, 26))}</button>`,
+                `<button type="button" class="d3-filter-chip ${di === state.qrDiagramIdx ? 'active' : ''}" data-diag-select="${di}">${d.curated ? '⭐ ' : ''}Ch ${d.chapterId} · ${esc((useEnQr && d.titleEn ? d.titleEn : d.title).replace(/^Ch \d+:\s*/, '').slice(0, 44))}</button>`,
             )
             .join('')}
         </div>
@@ -7251,6 +7242,7 @@ function renderDashboardTabHtml(): string {
         <div class="countdown-title">⏳ ${esc(activeTrack.shortName)} · ${ui(`Exam Countdown ${examCalendar.year}`, `परीक्षा काउंटडाउन ${examCalendar.year}`)}</div>
         <div class="countdown-year-pills" role="group" aria-label="${ui('Exam Session Year', 'परीक्षा सत्र वर्ष')}">
           ${availableExamYears
+            .filter((yr) => yr >= 2027)
             .map((yr) => `<button type="button" class="countdown-year-btn ${yr === examCalendar.year ? 'active' : ''}" data-cd-year="${yr}">${yr}</button>`)
             .join('')}
         </div>
@@ -22005,33 +21997,15 @@ function renderCommunityLiveBannersHtml(): string {
         </div>
       </section>
     `;
-  } else {
-    const activeSubObj = state.subjectsIndex.find((s) => s.id === (state.countdownSubjectId || state.activeSubjectId)) || state.subjectsIndex[0];
-    const subTitle = activeSubObj ? formatSubjectDisplayName(activeSubObj) : 'Biology';
-    out += `
-      <section class="live-test-dash-card" aria-label="${ui('Live Test Center', 'लाइव टेस्ट केंद्र')}">
-        <div class="live-test-dash-top">
-          <div class="live-test-dash-info">
-            <div class="live-test-dash-kicker">🔴 ${ui('LIVE TEST CENTER', 'लाइव टेस्ट सेंटर')}</div>
-            <div class="live-test-dash-title">${esc(subTitle)} · ${ui(`AbhyasOS ${resolveActiveExamYear()} Pattern Live Test`, `AbhyasOS ${resolveActiveExamYear()} पैटर्न लाइव टेस्ट`)}</div>
-            <div class="live-test-dash-sub">${ui('Start an instant timed live mock test or check the complete syllabus included in this test.', 'तुरंत लाइव मॉक टेस्ट शुरू करें या इस टेस्ट का पूरा सिलेबस देखें।')}</div>
-          </div>
-          <div class="live-test-dash-actions">
-            <button type="button" class="btn btn-sm" id="btnDashLiveOpenSyllabus">📋 ${ui('Test Syllabus', 'टेस्ट सिलेबस')}</button>
-            <button type="button" class="btn btn-primary btn-sm" id="btnDashQuickLiveTest">🚀 ${ui('Start Live Test', 'लाइव टेस्ट शुरू करें')}</button>
-          </div>
-        </div>
-      </section>
-    `;
   }
 
   if (mods.length > 0) {
     out += `
       <section class="modular-tests-strip">
-        <div class="modular-tests-head">📅 ${ui('Scheduled Modular Tests', 'निर्धारित मॉड्यूलर टेस्ट')} (${mods.length})</div>
-        <div class="modular-tests-list">
-          ${mods.slice(0, 4).map((m) => `
-            <div class="modular-test-card">
+        <div class="modular-tests-head">📅 ${ui('Upcoming & Live Subject Tests', 'आगामी और लाइव विषय टेस्ट')} (${mods.length})</div>
+        <div class="modular-tests-list" style="display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;-webkit-overflow-scrolling:touch;">
+          ${mods.map((m) => `
+            <div class="modular-test-card" style="flex:0 0 260px;scroll-snap-align:start;">
               <div style="min-width:0;flex:1;">
                 <div style="font-weight:800;font-size:12.6px;color:var(--ink);">${esc(m.title)}</div>
                 <div style="font-size:11px;color:var(--muted);">${esc(m.subject_id.toUpperCase())} · ${m.question_count} Qs · ${m.duration_minutes} min</div>
@@ -27699,7 +27673,8 @@ function bindEvents(): void {
     });
 
     appRootEl.addEventListener('click', (ev) => {
-      const rawTarget = ev.target as Element | null;
+      const rawNode = ev.target as Node | null;
+      const rawTarget = (rawNode && rawNode.nodeType === 3 ? rawNode.parentElement : rawNode) as Element | null;
       if (!rawTarget || typeof rawTarget.closest !== 'function') return;
 
       // 1. All-Formula Pocket Sheet & Snap-to-Flashcard Quick Revision top triggers

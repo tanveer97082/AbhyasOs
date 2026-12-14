@@ -1,780 +1,128 @@
 {
   "id": 5,
-  "unitId": "eng-u2",
-  "unitLabel": "Poetry Part-2 (Poems 6–10 — Rainbow Part-II)",
-  "titleHindi": "The Soldier, Macavity, Fire-Hymn, Snake & My Grandmother’s House",
-  "titleEnglish": "Poetry Chapters 6–10 Summary & Poets",
-  "bsebMarksRange": "15 अंक",
-  "overview": "Rupert Brooke (War Sonnet), T. S. Eliot (Macavity the Mystery Cat), Keki N. Daruwalla (Fire-Hymn — पारसी श्मशान), D. H. Lawrence (Snake) तथा Kamala Das (My Grandmother’s House)।",
+  "unitId": "eng-u1",
+  "unitLabel": "Prose (Rainbow Part II)",
+  "titleHindi": "5. Ideas That Have Helped Mankind (मानवता की मदद करने वाले विचार) — Bertrand Russell",
+  "titleEnglish": "Ideas That Have Helped Mankind — Bertrand Russell",
+  "bsebMarksRange": "4–6 Marks",
+  "overview": "Bertrand Russell traces the major ideas—both technical and moral—that helped humanity progress from prehistoric survival to civilization. Technical ideas include the use of fire, taming of animals, agriculture, and writing; moral ideas include brotherhood, justice, and tolerance.",
   "keyPointGroups": [
     {
-      "heading": "1. Poems 6–10 Master Notes",
+      "heading": "Author & Core Ideas",
       "points": [
-        "6. The Soldier — Rupert Brooke (War Poet, 14-line Sonnet): यदि वे विदेशी धरती पर शहीद हों, तो वह कोना “for ever England” कहलाएगा।",
-        "7. Macavity: The Mystery Cat — T. S. Eliot (1948 Nobel Prize): मैकेविटी एक रहस्यमय अपराधी बिल्ली (‘Hidden Paw’, Napoleon of Crime) है जो Scotland Yard को चकमा देती है।",
-        "8. Fire-Hymn — Keki N. Daruwalla (Parsi/Zoroastrian): बर्निंग घाट पर अधजले अंग देखकर कवि को पीड़ा होती है; अपने प्रथम शिशु को अग्नि को समर्पित करने का अपराधबोध।",
-        "9. Snake — D. H. Lawrence: सिसिली की जुलाई गर्मी में जल-पात्र पर आए सुनहरे साँप को शिक्षा के दबाव में लकड़ी मारने पर कवि को गहरा पश्चाताप होता है।",
-        "10. My Grandmother’s House — Kamala Das (Indian English Poetess): दादी के घर के निःस्वार्थ प्रेम की स्मृति और आधुनिक जीवन के अकेलेपन की पीड़ा।"
+        "Author: Bertrand Russell (1872–1970), British philosopher, mathematician, and Nobel laureate (1950).",
+        "Two categories of ideas: (1) Knowledge & Technique, (2) Morals & Politics.",
+        "Numbers & Language: Crucial early inventions.",
+        "Fire: First used to keep away wild beasts, later for cooking.",
+        "Domestication of animals & Agriculture: Made settled life possible."
       ]
     }
   ],
   "definitions": [
     {
-      "term": "Sonnet (सॉनेट)",
-      "englishTerm": "14-Line Poem",
-      "definition": "14 पंक्तियों की कविता (8 पंक्ति Octave + 6 पंक्ति Sestet) — उदा. “The Soldier”।"
+      "term": "Technical Ideas",
+      "def": "Inventions like fire, language, writing, and agriculture that increased human survival and comfort."
+    },
+    {
+      "term": "Moral Ideas",
+      "def": "Concepts of justice, equality, and kindness that help humans live peacefully together."
     }
   ],
   "table": {
-    "title": "Poetry Part-2: Poet, Form & Core Symbol (VVI)",
     "headers": [
-      "Poem",
-      "Poet",
-      "Form / Key Detail"
+      "Category",
+      "Examples"
     ],
     "rows": [
       [
-        "The Soldier",
-        "Rupert Brooke",
-        "Patriotic Sonnet (14 lines)"
+        "Knowledge & Technique",
+        "Fire, Language, Writing, Agriculture, Domestication of animals"
       ],
       [
-        "Macavity: The Mystery Cat",
-        "T. S. Eliot",
-        "Light Humorous Poem (Hidden Paw)"
-      ],
-      [
-        "Fire-Hymn",
-        "Keki N. Daruwalla",
-        "Zoroastrian Tower of Silence"
-      ],
-      [
-        "Snake",
-        "D. H. Lawrence",
-        "Sicily, Water-trough, Etna"
-      ],
-      [
-        "My Grandmother’s House",
-        "Kamala Das",
-        "Autobiographical Lyric"
+        "Morals & Politics",
+        "Brotherhood, Tolerance, Justice, Freedom"
       ]
     ]
   },
   "importantFacts": [
-    "In “The Soldier”, the word ‘England’ or ‘English’ is used 6 times; Rupert Brooke died of septicaemia in 1915."
+    "Bertrand Russell won the Nobel Prize in Literature in 1950.",
+    "Writing was invented after language and was crucial for recording history."
   ],
-  "diagram": {
-    "title": "Rainbow Part-II Poetry (Ch 6–10): Poets, Forms & Key Themes",
-    "caption": "Figure 5.1",
-    "svgMarkup": "<svg class=\"bio-svg\" viewBox=\"0 0 640 205\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"640\" height=\"205\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">Rainbow Poetry Part-2 (Poems 6–10) Poet-Theme Map</text><rect x=\"25\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><text x=\"120\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e3a8a\">War & Humour</text><text x=\"120\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Rupert Brooke (Sonnet)</text><text x=\"120\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">T. S. Eliot (Macavity)</text><text x=\"120\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">Napoleon of Crime</text><rect x=\"225\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#059669\" stroke-width=\"1.6\"/><text x=\"320\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#065f46\">Fire & Nature</text><text x=\"320\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Keki N. Daruwalla (Ghat)</text><text x=\"320\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">D. H. Lawrence (Sicily)</text><text x=\"320\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">Golden Snake · Etna</text><rect x=\"425\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.6\"/><text x=\"520\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#92400e\">Nostalgia</text><text x=\"520\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Kamala Das (India)</text><text x=\"520\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Grandmother's House</text><text x=\"520\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">Begging for Love at Doors</text></svg>"
-  },
+  "diagram": null,
   "mcqs": [
     {
-      "id": "eng05-m1",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "english-5-t1",
-      "subTopicId": "english-5-t1-s1",
-      "topicCode": "5.1.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2012, 2016, 2020, 2024",
-      "question": "'The Soldier' is a patriotic ______ of 14 lines by Rupert Brooke.",
-      "questionEn": "'The Soldier' is a patriotic ______ of 14 lines by Rupert Brooke.",
+      "id": "eng-ch5-mcq-1",
+      "q": "Who wrote \"Ideas That Have Helped Mankind\"?",
       "options": [
-        "sonnet",
-        "ballad",
-        "elegy",
-        "ode"
+        "Bertrand Russell",
+        "H. E. Bates",
+        "Pearl S. Buck",
+        "Mahatma Gandhi"
       ],
-      "optionsEn": [
-        "sonnet",
-        "ballad",
-        "elegy",
-        "ode"
-      ],
-      "correctIndex": 0,
-      "explanation": "A 14-line poem is called a sonnet.",
-      "explanationEn": "A 14-line poem is called a sonnet."
+      "ans": 0,
+      "exp": "Bertrand Russell wrote this essay."
     },
     {
-      "id": "eng05-m2",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "english-5-t1",
-      "subTopicId": "english-5-t1-s2",
-      "topicCode": "5.1.2",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2013, 2017, 2021, 2025",
-      "question": "Macavity is called the 'Hidden Paw' and the ______ of Crime.",
-      "questionEn": "Macavity is called the 'Hidden Paw' and the ______ of Crime.",
-      "options": [
-        "Napoleon",
-        "Alexander",
-        "Caesar",
-        "Hitler"
-      ],
-      "optionsEn": [
-        "Napoleon",
-        "Alexander",
-        "Caesar",
-        "Hitler"
-      ],
-      "correctIndex": 0,
-      "explanation": "T. S. Eliot calls Macavity 'the Napoleon of Crime'.",
-      "explanationEn": "T. S. Eliot calls Macavity 'the Napoleon of Crime'."
-    },
-    {
-      "id": "eng05-m3",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "english-5-t1",
-      "subTopicId": "english-5-t1-s3",
-      "topicCode": "5.1.3",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2014, 2018, 2022, 2026",
-      "question": "Keki N. Daruwalla belongs to the ______ religion.",
-      "questionEn": "Keki N. Daruwalla belongs to the ______ religion.",
-      "options": [
-        "Zoroastrian (Parsi)",
-        "Hindu",
-        "Christian",
-        "Buddhist"
-      ],
-      "optionsEn": [
-        "Zoroastrian (Parsi)",
-        "Hindu",
-        "Christian",
-        "Buddhist"
-      ],
-      "correctIndex": 0,
-      "explanation": "Daruwalla is a Zoroastrian (Parsi) who disposes of the dead in the Tower of Silence.",
-      "explanationEn": "Daruwalla is a Zoroastrian (Parsi) who disposes of the dead in the Tower of Silence."
-    },
-    {
-      "id": "eng05-m4",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "english-5-t2",
-      "subTopicId": "english-5-t2-s1",
-      "topicCode": "5.2.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2015, 2019, 2023",
-      "question": "In D. H. Lawrence's 'Snake', the poet came to the water-trough wearing:",
-      "questionEn": "In D. H. Lawrence's 'Snake', the poet came to the water-trough wearing:",
-      "options": [
-        "pyjamas",
-        "a coat",
-        "a uniform",
-        "a raincoat"
-      ],
-      "optionsEn": [
-        "pyjamas",
-        "a coat",
-        "a uniform",
-        "a raincoat"
-      ],
-      "correctIndex": 0,
-      "explanation": "He came down on a hot day in his pyjamas carrying a pitcher.",
-      "explanationEn": "He came down on a hot day in his pyjamas carrying a pitcher."
-    },
-    {
-      "id": "eng05-m5",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "english-5-t2",
-      "subTopicId": "english-5-t2-s2",
-      "topicCode": "5.2.2",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2016, 2020, 2024",
-      "question": "'My Grandmother's House' is an autobiographical poem written by:",
-      "questionEn": "'My Grandmother's House' is an autobiographical poem written by:",
-      "options": [
-        "Kamala Das",
-        "Sarojini Naidu",
-        "Toru Dutt",
-        "Mahadevi Verma"
-      ],
-      "optionsEn": [
-        "Kamala Das",
-        "Sarojini Naidu",
-        "Toru Dutt",
-        "Mahadevi Verma"
-      ],
-      "correctIndex": 0,
-      "explanation": "Kamala Das wrote 'My Grandmother's House'.",
-      "explanationEn": "Kamala Das wrote 'My Grandmother's House'."
-    },
-    {
-      "id": "eng05-u1",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "english-5-t1",
-      "subTopicId": "english-5-t1-s1",
-      "topicCode": "5.1.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2021",
-      "question": "How many times does the word 'England' or 'English' occur in 'The Soldier'?",
-      "questionEn": "How many times does the word 'England' or 'English' occur in 'The Soldier'?",
-      "options": [
-        "6 times (England 4 + English 2)",
-        "2 times",
-        "10 times",
-        "1 time"
-      ],
-      "optionsEn": [
-        "6 times (England 4 + English 2)",
-        "2 times",
-        "10 times",
-        "1 time"
-      ],
-      "correctIndex": 0,
-      "explanation": "'England' appears 4 times and 'English' 2 times (total 6).",
-      "explanationEn": "'England' appears 4 times and 'English' 2 times (total 6)."
-    },
-    {
-      "id": "eng05-u2",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "english-5-t2",
-      "subTopicId": "english-5-t2-s1",
-      "topicCode": "5.2.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2023",
-      "question": "Which volcano is mentioned in the poem 'Snake'?",
-      "questionEn": "Which volcano is mentioned in the poem 'Snake'?",
-      "options": [
-        "Etna (Sicily)",
-        "Vesuvius",
-        "Fuji",
-        "Krakatoa"
-      ],
-      "optionsEn": [
-        "Etna (Sicily)",
-        "Vesuvius",
-        "Fuji",
-        "Krakatoa"
-      ],
-      "correctIndex": 0,
-      "explanation": "Lawrence mentions 'Sicilian July, with Etna smoking'.",
-      "explanationEn": "Lawrence mentions 'Sicilian July, with Etna smoking'."
-    },
-    {
-      "id": "eng05-u3",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "english-5-t1",
-      "subTopicId": "english-5-t1-s2",
-      "topicCode": "5.1.2",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2025",
-      "question": "T. S. Eliot was awarded the Nobel Prize in Literature in:",
-      "questionEn": "T. S. Eliot was awarded the Nobel Prize in Literature in:",
+      "id": "eng-ch5-mcq-2",
+      "q": "Bertrand Russell won the Nobel Prize in Literature in:",
       "options": [
         "1948",
         "1950",
-        "1938",
-        "1964"
+        "1952",
+        "1955"
       ],
-      "optionsEn": [
-        "1948",
-        "1950",
-        "1938",
-        "1964"
-      ],
-      "correctIndex": 0,
-      "explanation": "T. S. Eliot won the Nobel Prize in Literature in 1948.",
-      "explanationEn": "T. S. Eliot won the Nobel Prize in Literature in 1948."
+      "ans": 1,
+      "exp": "He won it in 1950."
     },
     {
-      "id": "eng5-m9",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "english-5-t1",
-      "subTopicId": "english-5-t1-s1",
-      "topicCode": "5.1.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2016, 2021, 2025",
-      "question": "\"The Soldier\" by Rupert Brooke is a:",
-      "questionEn": "\"The Soldier\" by Rupert Brooke is a:",
+      "id": "eng-ch5-mcq-3",
+      "q": "The taming of domestic animals made life much:",
       "options": [
-        "Ballad",
-        "Ode",
-        "War Sonnet (14 lines)",
-        "Elegy"
+        "harder",
+        "pleasanter",
+        "shorter",
+        "dangerous"
       ],
-      "optionsEn": [
-        "Ballad",
-        "Ode",
-        "War Sonnet (14 lines)",
-        "Elegy"
-      ],
-      "correctIndex": 2,
-      "explanation": "The Soldier is a 14-line patriotic war sonnet.",
-      "explanationEn": "It is a 14-line war sonnet."
+      "ans": 1,
+      "exp": "It made human life much pleasanter and more secure."
     },
     {
-      "id": "eng5-m10",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "english-5-t1",
-      "subTopicId": "english-5-t1-s2",
-      "topicCode": "5.1.2",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2017, 2022",
-      "question": "T.S. Eliot calls Macavity the \"____ of Crime\":",
-      "questionEn": "T.S. Eliot calls Macavity the \"____ of Crime\":",
+      "id": "eng-ch5-mcq-4",
+      "q": "Fire was first used by early man to:",
       "options": [
-        "Caesar",
-        "Napoleon",
-        "Alexander",
-        "King"
+        "cook food",
+        "keep away wild beasts",
+        "melt iron",
+        "burn forests"
       ],
-      "optionsEn": [
-        "Caesar",
-        "Napoleon",
-        "Alexander",
-        "King"
-      ],
-      "correctIndex": 1,
-      "explanation": "Eliot describes Macavity as \"the Napoleon of Crime\".",
-      "explanationEn": "Called the Napoleon of Crime."
-    },
-    {
-      "id": "eng5-m11",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "english-5-t1",
-      "subTopicId": "english-5-t1-s3",
-      "topicCode": "5.1.3",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2018, 2024",
-      "question": "Keki N. Daruwalla is a follower of which religion?",
-      "questionEn": "Keki N. Daruwalla belongs to which religion?",
-      "options": [
-        "Hinduism",
-        "Zoroastrianism (Parsi)",
-        "Buddhism",
-        "Christianity"
-      ],
-      "optionsEn": [
-        "Hinduism",
-        "Zoroastrianism (Parsi)",
-        "Buddhism",
-        "Christianity"
-      ],
-      "correctIndex": 1,
-      "explanation": "Daruwalla is a Parsi (Zoroastrian) who worships fire and disposes of the dead at the Tower of Silence.",
-      "explanationEn": "Zoroastrian (Parsi)."
-    },
-    {
-      "id": "eng5-m12",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "english-5-t2",
-      "subTopicId": "english-5-t2-s1",
-      "topicCode": "5.2.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2019, 2025",
-      "question": "In \"My Grandmother's House\", snakes moved among ____ after the grandmother died:",
-      "questionEn": "In \"My Grandmother's House\", snakes moved among ____ after her death:",
-      "options": [
-        "Beds",
-        "Books",
-        "Chairs",
-        "Trees"
-      ],
-      "optionsEn": [
-        "Beds",
-        "Books",
-        "Chairs",
-        "Trees"
-      ],
-      "correctIndex": 1,
-      "explanation": "\"That house withdrew into silence, snakes moved among books...\"",
-      "explanationEn": "Snakes moved among books."
+      "ans": 1,
+      "exp": "Initially used to ward off wild animals."
     }
   ],
   "shortQuestions": [
     {
-      "id": "eng05-s1",
-      "year": "BSEB 2015, 2020, 2024",
-      "question": "How would the soldier like to be remembered if he dies in a foreign land?",
-      "answerPoints": [
-        "He wants that corner of the foreign field to be thought of as 'for ever England', enriched by his English dust and memories."
-      ],
-      "variants": [],
-      "questionEn": "How would the soldier like to be remembered if he dies in a foreign land?",
-      "answerPointsEn": [
-        "He wants that corner of the foreign field to be thought of as 'for ever England', enriched by his English dust and memories."
-      ]
+      "id": "eng-ch5-sq-1",
+      "q": "What are the two broad categories of ideas that have helped mankind?",
+      "a": "First, those that contribute to knowledge and technique (fire, language, agriculture); second, those concerned with morals and politics.",
+      "marks": 2
     },
     {
-      "id": "eng05-s2",
-      "year": "BSEB 2016, 2021, 2025",
-      "question": "Why is Macavity called a 'mystery cat'?",
-      "answerPoints": [
-        "He commits daring crimes and breaks every human and natural law, yet vanishes before Scotland Yard arrives—'Macavity's not there!'"
-      ],
-      "variants": [],
-      "questionEn": "Why is Macavity called a 'mystery cat'?",
-      "answerPointsEn": [
-        "He commits daring crimes and breaks every human and natural law, yet vanishes before Scotland Yard arrives—'Macavity's not there!'"
-      ]
-    },
-    {
-      "id": "eng05-s3",
-      "year": "BSEB 2018, 2022",
-      "question": "Why did Keki N. Daruwalla consign his first-born child to the flames?",
-      "answerPoints": [
-        "Because the nearest Parsi Tower of Silence was a thousand miles away, forcing him to break his religious custom."
-      ],
-      "variants": [],
-      "questionEn": "Why did Keki N. Daruwalla consign his first-born child to the flames?",
-      "answerPointsEn": [
-        "Because the nearest Parsi Tower of Silence was a thousand miles away, forcing him to break his religious custom."
-      ]
-    },
-    {
-      "id": "eng05-su1",
-      "year": "BSEB 2023",
-      "question": "Why did D. H. Lawrence feel sorry after throwing a log at the snake?",
-      "answerPoints": [
-        "He realized he had obeyed cowardly human prejudice against a majestic, harmless creature ('one of the lords of life') and wished it would return."
-      ],
-      "variants": [],
-      "questionEn": "Why did D. H. Lawrence feel sorry after throwing a log at the snake?",
-      "answerPointsEn": [
-        "He realized he had obeyed cowardly human prejudice against a majestic, harmless creature ('one of the lords of life') and wished it would return."
-      ]
-    },
-    {
-      "id": "eng5-s5",
-      "year": "BSEB 2018, 2023",
-      "marks": 2,
-      "question": "Why did the poet in \"Snake\" throw a clumsy log at the snake and then regret it?",
-      "questionEn": "Why did D.H. Lawrence throw a log at the snake and later regret it?",
-      "answerPoints": [
-        "The voice of \"accursed human education\" told him golden Sicilian snakes must be killed; after throwing a log, he immediately felt ashamed of his petty act against a majestic \"lord of life\"."
-      ],
-      "answerPointsEn": [
-        "Prompted by fear/education he threw a log, then felt deep guilt and wished the \"king in exile\" would return."
-      ],
-      "variants": []
-    },
-    {
-      "id": "eng5-s6",
-      "year": "BSEB 2019, 2025",
-      "marks": 2,
-      "question": "Why does Kamala Das say she now \"begs at strangers' doors\"?",
-      "questionEn": "Why does Kamala Das say she begs at strangers' doors?",
-      "answerPoints": [
-        "After her grandmother's death she lost pure, unconditional love and now longs for even a small measure of affection (\"small change\") from strangers in a cold world."
-      ],
-      "answerPointsEn": [
-        "She misses her grandmother's unconditional affection and now craves even small love from strangers."
-      ],
-      "variants": []
+      "id": "eng-ch5-sq-2",
+      "q": "How did the domestication of animals help mankind?",
+      "a": "It provided steady food, milk, and labour, making human life safer and more comfortable.",
+      "marks": 2
     }
   ],
   "longQuestions": [
     {
-      "id": "eng05-l1",
-      "year": "BSEB 2014, 2018, 2022, 2025",
-      "question": "Write a summary of the poem 'The Soldier' by Rupert Brooke.",
-      "answer": "'The Soldier' is a deeply patriotic 14-line sonnet written by English war poet Rupert Brooke during World War I. Brooke does not fear dying in a foreign battlefield; instead, he feels proud that his body—born, shaped, and nourished by England's air, rivers, and flowers—will turn that patch of foreign earth into 'for ever England'. In the sestet, he imagines his purified soul returning to an 'English heaven', carrying back the laughter, gentleness, and friendship England gave him.",
-      "variants": [],
-      "questionEn": "Write a summary of the poem 'The Soldier' by Rupert Brooke.",
-      "answerEn": "'The Soldier' is a deeply patriotic 14-line sonnet written by English war poet Rupert Brooke during World War I. Brooke does not fear dying in a foreign battlefield; instead, he feels proud that his body—born, shaped, and nourished by England's air, rivers, and flowers—will turn that patch of foreign earth into 'for ever England'. In the sestet, he imagines his purified soul returning to an 'English heaven', carrying back the laughter, gentleness, and friendship England gave him."
-    },
-    {
-      "id": "eng05-l2",
-      "year": "BSEB 2016, 2020, 2024",
-      "question": "Write a summary of 'My Grandmother's House' by Kamala Das.",
-      "answer": "In this touching autobiographical poem, Kamala Das longs for the unconditional love and emotional warmth she once enjoyed at her grandmother's house. After her grandmother's death, the house fell into eerie silence, snakes moved among books she was too young to read, and her blood turned cold like the moon. Married and living far away, she feels lonely and confesses that she now begs for love at strangers' doors, even in small change.",
-      "variants": [],
-      "questionEn": "Write a summary of 'My Grandmother's House' by Kamala Das.",
-      "answerEn": "In this touching autobiographical poem, Kamala Das longs for the unconditional love and emotional warmth she once enjoyed at her grandmother's house. After her grandmother's death, the house fell into eerie silence, snakes moved among books she was too young to read, and her blood turned cold like the moon. Married and living far away, she feels lonely and confesses that she now begs for love at strangers' doors, even in small change."
-    },
-    {
-      "id": "eng5-l3",
-      "year": "BSEB 2016, 2022, 2025",
-      "marks": 5,
-      "question": "Write a 120-word summary of \"The Soldier\" OR \"Snake\" OR \"My Grandmother's House\".",
-      "questionEn": "Write a 120-word summary of \"The Soldier\" OR \"Snake\".",
-      "answerPoints": [
-        "The Soldier (Rupert Brooke): A deeply patriotic war sonnet expressing a British soldier's calm readiness to die for England. He feels that wherever his body is buried, that foreign earth becomes forever England, having been shaped, washed by rivers, and blessed by England's suns, laughter, and gentleness.",
-        "Snake (D.H. Lawrence): On a hot July day in Sicily, a golden snake visits the poet's water-trough like an honoured guest. Torn between admiration and human fear, the poet throws a log as it departs and feels lasting remorse."
-      ],
-      "answerPointsEn": [
-        "Complete 5-mark summaries of The Soldier and Snake."
-      ],
-      "variants": []
+      "id": "eng-ch5-lq-1",
+      "q": "Summarize Bertrand Russell’s \"Ideas That Have Helped Mankind\".",
+      "a": "Bertrand Russell explains how humanity progressed through both technical inventions (fire, language, writing, agriculture, domestication of animals) and moral ideas (justice, brotherhood). He notes that while technology gave us power, moral wisdom is essential to use that power for human welfare.",
+      "marks": 5
     }
   ],
-  "extras": null,
-  "fullNotesHtml": "<section class=\"ncert-subtopic\" data-topic-code=\"5.1\" data-section=\"theory\"><h2>5.1 Poem 6: The Soldier — Rupert Brooke</h2>\n<p class=\"ncert-overview-lead\"><strong>Chapter Overview:</strong> Rupert Brooke (War Sonnet), T. S. Eliot (Macavity the Mystery Cat), Keki N. Daruwalla (Fire-Hymn — पारसी श्मशान), D. H. Lawrence (Snake) तथा Kamala Das (My Grandmother’s House)।</p>\n<p class=\"ncert-concept-lead\">Patriotic 14-line sonnet; \"Some corner of a foreign field / That is for ever England\".</p>\n<ul><li><b>Poem 6: The Soldier — Rupert Brooke (War Poet, 1887–1915, Patriotic Sonnet — 14 lines):</b> Expresses deep love for <b>England</b> (mentioned 6 times!). Says if he dies in a foreign battlefield, that corner will become <i>'for ever England'</i>. Died of septicaemia in WWI.</li><li><b>Poem 7: Macavity: The Mystery Cat — T. S. Eliot (Nobel Prize 1948, Light Humorous Poem):</b> From <i>Old Possum's Book of Practical Cats</i>. Macavity is a ginger cat called the <b>Hidden Paw</b>, <b>Napoleon of Crime</b>, and bafflement of <b>Scotland Yard</b>—he breaks every law (even the law of gravity!) and is never found at the crime scene.</li><li><b>Poem 8: Fire-Hymn — Keki N. Daruwalla (Indian Parsi/Zoroastrian Poet, Sahitya Akademi 1984):</b> Describes a burning ghat where half-burnt limbs shock the young poet. Because the Tower of Silence was 1,000 miles away, he had to consign his first-born child to flames—asking Fire to forgive his 'sin' and swearing to save fire from the sin of forgetting.</li><li><b>Poem 9: Snake — D. H. Lawrence (British Poet, 1885–1930):</b> On a hot July day in <b>Sicily (near Mount Etna)</b>, a golden-brown venomous snake comes to the poet's water-trough. Torn between natural awe and 'voices of education' telling him to kill it, Lawrence throws a clumsy log—and immediately regrets his petty act like the Ancient Mariner killing the albatross.</li><li><b>Poem 10: My Grandmother's House — Kamala Das (Indian English Poetess, Shortlisted for Nobel 1984):</b> Nostalgic autobiographical poem remembering the unconditional love received at her grandmother's house. After grandmother's death, the house fell silent with snakes among books; now the poet begs for love at strangers' doors in small change.</li></ul></div>\n<div class=\"notes-section\" data-section=\"theory\">\n<ul><li><b>Sonnet Structure:</b> 'The Soldier' is a <b>14-line sonnet</b> (8-line Octave + 6-line Sestet).</li><li><b>Religion & Awards:</b> Keki N. Daruwalla = <b>Zoroastrian (Parsi)</b>, Sahitya Akademi 1984; T. S. Eliot = <b>Nobel Prize 1948</b>; Kamala Das = <i>Summer in Calcutta</i>.</li></ul></div>\n\n<div class=\"vvi-alert\" data-section=\"vvi\"><b>👨‍🏫 Teacher Trick (Poetry Ch-5):</b> Remember: <b>Rupert Brooke = War Poet (Sonnet = 14 lines)</b>, <b>Macavity = Ginger cat & Napoleon of Crime</b>, <b>Daruwalla = Zoroastrian/Tower of Silence</b>, <b>Lawrence = Sicily/Etna</b>!</div>\n<div data-ncert-enriched=\"true\"><div data-section=\"tables\" class=\"overflow-x-auto my-2\">\n</div></div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">🔥 BSEB 100-Mark English Board Format &amp; Scoring Tip</span><p>VVI Objective Tip: Sonnet = 14 lines (Octave 8 + Sestet 6 in \"The Soldier\"); Keki N. Daruwalla is a Zoroastrian (Parsi) poet; Kamala Das was shortlisted for the Nobel Prize in 1984.</p></div></div><div class=\"notes-section\" data-section=\"theory\"><h4>Teacher-Style Critical Analysis &amp; 4-Mark Explanations (Poems 6–10)</h4><p><b>Distinctive Poetic Voices:</b> <b>Rupert Brooke's</b> <i>The Soldier</i> is a Petrarchan patriotic sonnet (8-line Octave + 6-line Sestet) idealising England. <b>T.S. Eliot's</b> <i>Macavity: The Mystery Cat</i> (from <i>Old Possum's Book of Practical Cats</i>) is light comic satire. <b>Keki N. Daruwalla</b> (Sahitya Akademi 1984, Parsi/Zoroastrian) reflects on the sin of consigning his first-born to flames when the Tower of Silence was far away. <b>D.H. Lawrence's</b> <i>Snake</i> dramatises the clash between natural reverence and \"accursed human education\", while <b>Kamala Das</b> mourns lost ancestral warmth in <i>My Grandmother's House</i>.</p><div class=\"box-ncert print-avoid-break\"><span class=\"box-title\">✍️ VVI 4-Mark Poetry Quotes (Poems 6–10)</span><ul><li><b>\"If I should die, think only this of me: That there's some corner of a foreign field that is for ever England.\"</b> — Rupert Brooke (<i>The Soldier</i>).</li><li><b>\"Macavity's a Mystery Cat: he's called the Hidden Paw—For he's the master criminal who can defy the Law.\"</b> — T.S. Eliot.</li><li><b>\"And I thought of the albatross, And I wished he would come back, my snake.\"</b> — D.H. Lawrence (allusion to Coleridge's <i>Rime of the Ancient Mariner</i>).</li><li><b>\"There is a house now far away where once I received love...\"</b> — Kamala Das (<i>My Grandmother's House</i>).</li></ul></div></div><div class=\"notes-section\" data-section=\"tables\">\n<ul><li>6. The Soldier — Rupert Brooke (War Poet, 14-line Sonnet): यदि वे विदेशी धरती पर शहीद हों, तो वह कोना “for ever England” कहलाएगा।</li></ul>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>Poem</th><th>Poet</th><th>Form / Background</th><th>Central Theme & VVI Facts</th></tr></thead><tbody><tr><td>6. The Soldier</td><td>Rupert Brooke (War Poet)</td><td>Petrarchan Sonnet (14 lines)</td><td>Patriotic love for England: \"some corner of a foreign field that is forever England\"</td></tr><tr><td>7. Macavity: The Mystery Cat</td><td>T. S. Eliot (Nobel 1948)</td><td>Mock-Heroic Humorous Verse</td><td>\"Hidden Paw\" & \"Napoleon of Crime\" — defies Scotland Yard, never found at crime scene</td></tr><tr><td>8. Fire-Hymn</td><td>Keki N. Daruwalla (Parsi)</td><td>Free Verse</td><td>Zoroastrian Tower of Silence vs burning Ghat; poet vows to save fire from forgetting</td></tr><tr><td>9. Snake</td><td>D. H. Lawrence</td><td>Free Verse (Sicily, July)</td><td>Conflict between education (kill golden snake) & awe/respect for nature (\"King in exile\")</td></tr><tr><td>10. My Grandmother's House</td><td>Kamala Das</td><td>Autobiographical Lyric</td><td>Nostalgic longing for unconditional love at her late grandmother's silent ancestral house</td></tr></tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>Poem</th><th>Poet &amp; Identity</th><th>Form / Key Symbol</th><th>Award / BSEB Fact</th></tr></thead><tbody><tr><td>The Soldier</td><td>Rupert Brooke (1887–1915)</td><td>Patriotic War Sonnet (14 lines)</td><td>Called \"handsomest young man in England\" by Yeats</td></tr><tr><td>Macavity: The Mystery Cat</td><td>T.S. Eliot (1888–1965)</td><td>Mock-heroic light verse</td><td>Nobel Prize 1948; <i>The Waste Land</i></td></tr><tr><td>Fire-Hymn</td><td>Keki N. Daruwalla (b. 1937)</td><td>Zoroastrian Tower of Silence</td><td>Sahitya Akademi 1984; Landscape poet</td></tr><tr><td>Snake</td><td>D.H. Lawrence (1885–1930)</td><td>Etna (Sicily), Carob-tree, Albatross</td><td>Black snakes innocent, gold venomous in Sicily</td></tr><tr><td>My Grandmother's House</td><td>Kamala Das (1934–2009)</td><td>Autobiographical lyric</td><td>Shortlisted for Nobel 1984; <i>Summer in Calcutta</i></td></tr></tbody></table></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"5.2\" data-section=\"theory\"><h2>5.2 Poem 7: Macavity: The Mystery Cat — T. S. Eliot</h2>\n<p class=\"ncert-concept-lead\">Hidden Paw, Napoleon of Crime, defies law of gravity; \"Macavity’s not there!\".</p>\n</div></div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">⚡ BSEB Topper 100-Mark English Scoring Tip</span><p>Four Super-Repeated MCQs from Poems 6–10: (1) <em>The Soldier</em> is a <strong>Sonnet (14 lines)</strong>; (2) Macavity is called <strong>The Hidden Paw / Napoleon of Crime</strong>; (3) Daruwalla belongs to the <strong>Zoroastrian (Parsi)</strong> religion; (4) In Sicily, <strong>black snakes are innocent and gold are venomous</strong>!</p></div>\n<ul><li>7. Macavity: The Mystery Cat — T. S. Eliot (1948 Nobel Prize): मैकेविटी एक रहस्यमय अपराधी बिल्ली (‘Hidden Paw’, Napoleon of Crime) है जो Scotland Yard को चकमा देती है।</li></ul>\n<div class=\"table-wrap\" data-section=\"tables\"><div class=\"table-title\">Poetry Chapters 6–10 Master Poet & Key Facts Table</div><table class=\"bio-table\"><thead><tr><th>Poem</th><th>Poet & Epithet</th><th>Must-Know Board Fact</th></tr></thead><tbody><tr><td>The Soldier</td><td>Rupert Brooke (War Poet)</td><td>14-line patriotic sonnet; 'England' appears 6 times</td></tr><tr><td>Macavity: The Mystery Cat</td><td>T. S. Eliot (Nobel 1948)</td><td>'Hidden Paw', 'Napoleon of Crime', baffles Scotland Yard</td></tr><tr><td>Fire-Hymn</td><td>Keki N. Daruwalla (Parsi)</td><td>Burning ghat; Tower of Silence (1000 miles away); Sahitya Akademi 1984</td></tr><tr><td>Snake</td><td>D. H. Lawrence</td><td>Hot day in Sicily (Etna); golden-brown snake; throws a log & regrets</td></tr><tr><td>My Grandmother's House</td><td>Kamala Das</td><td>Unconditional love; snakes moved among books; begs love at strangers' doors</td></tr></tbody></table></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (5.2)</div>\n    <div class=\"ncert-intext-q\">Why is Macavity called a 'mystery cat'?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">He commits daring crimes and breaks every human and natural law, yet vanishes before Scotland Yard arrives—'Macavity's not there!'</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"5.3\" data-section=\"theory\"><h2>5.3 Poem 8: Fire-Hymn — Keki N. Daruwalla</h2>\n<p class=\"ncert-concept-lead\">Zoroastrian poet’s guilt over consigning firstborn to flames at burning ghat; Fire’s debauchery.</p>\n<ul><li>8. Fire-Hymn — Keki N. Daruwalla (Parsi/Zoroastrian): बर्निंग घाट पर अधजले अंग देखकर कवि को पीड़ा होती है; अपने प्रथम शिशु को अग्नि को समर्पित करने का अपराधबोध।</li></ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"5.4\" data-section=\"theory\"><h2>5.4 Poem 9: Snake — D. H. Lawrence</h2>\n<p class=\"ncert-concept-lead\">Hot Sicilian July day; Golden cobra at water-trough; Conflict between education & inner respect (\"petty act\").</p>\n<ul><li>9. Snake — D. H. Lawrence: सिसिली की जुलाई गर्मी में जल-पात्र पर आए सुनहरे साँप को शिक्षा के दबाव में लकड़ी मारने पर कवि को गहरा पश्चाताप होता है।</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (5.4)</div>\n    <div class=\"ncert-intext-q\">Why did D. H. Lawrence feel sorry after throwing a log at the snake?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">He realized he had obeyed cowardly human prejudice against a majestic, harmless creature ('one of the lords of life') and wished it would return.</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"5.5\" data-section=\"theory\"><h2>5.5 Poem 10: My Grandmother’s House — Kamala Das</h2>\n<p class=\"ncert-concept-lead\">Autobiographical nostalgia for unconditional love in grandmother’s house; Begging for love at strangers’ doors.</p>\n<ul><li>10. My Grandmother’s House — Kamala Das (Indian English Poetess): दादी के घर के निःस्वार्थ प्रेम की स्मृति और आधुनिक जीवन के अकेलेपन की पीड़ा।</li></ul>\n<div class=\"diagram-figure\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 205\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"640\" height=\"205\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">Rainbow Poetry Part-2 (Poems 6–10) Poet-Theme Map</text><rect x=\"25\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><text x=\"120\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e3a8a\">War & Humour</text><text x=\"120\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Rupert Brooke (Sonnet)</text><text x=\"120\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">T. S. Eliot (Macavity)</text><text x=\"120\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">Napoleon of Crime</text><rect x=\"225\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#059669\" stroke-width=\"1.6\"/><text x=\"320\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#065f46\">Fire & Nature</text><text x=\"320\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Keki N. Daruwalla (Ghat)</text><text x=\"320\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">D. H. Lawrence (Sicily)</text><text x=\"320\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">Golden Snake · Etna</text><rect x=\"425\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.6\"/><text x=\"520\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#92400e\">Nostalgia</text><text x=\"520\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Kamala Das (India)</text><text x=\"520\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Grandmother's House</text><text x=\"520\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">Begging for Love at Doors</text></svg><div class=\"diagram-caption\">Figure 5.1: Rainbow Part-II &amp; Grammar Board Mind Map</div>\n<div class=\"diagram-figure print-avoid-break\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Rainbow Part-II Poetry Ch 6–10: War, Wit, Conscience &amp; Memory\"><rect width=\"640\" height=\"220\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">Rainbow Part-II Poetry Ch 6–10: War, Wit, Conscience &amp; Memory</text><rect x=\"34\" y=\"46\" width=\"276\" height=\"154\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#1d4ed8\"/><text x=\"172\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">Poems 6–8: Brooke, Eliot, Daruwalla</text><text x=\"172\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">6. Rupert Brooke (War Poet) — The Soldier</text><text x=\"172\" y=\"117\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Patriotic sonnet (14 lines): \"corner of a foreign field\"</text><text x=\"172\" y=\"138\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">7. T.S. Eliot (Nobel 1948) — Macavity</text><text x=\"172\" y=\"159\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Hidden Paw, Napoleon of Crime, baffles Scotland Yard</text><text x=\"172\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">8. Keki N. Daruwalla (Parsi) — Fire-Hymn</text><text x=\"172\" y=\"201\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Burning ghat, Zoroastrian vows to save fire from sin</text><rect x=\"330\" y=\"46\" width=\"276\" height=\"154\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#059669\"/><text x=\"468\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#065f46\">Poems 9–10: D.H. Lawrence &amp; Kamala Das</text><text x=\"468\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">9. D.H. Lawrence (UK) — Snake (Sicily, July)</text><text x=\"468\" y=\"117\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Golden-brown venomous snake drinks at water-trough</text><text x=\"468\" y=\"138\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Poet throws log → feels deep guilt (like Albatross)</text><text x=\"468\" y=\"159\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">10. Kamala Das (India) — My Grandmother's House</text><text x=\"468\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Nostalgia for unconditional love; now begs at strangers</text></svg><div class=\"diagram-caption\">Figure 5.2: Rainbow Part-II Poetry Chapters 6–10 — Complete Poet & Theme Map</div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (5.5)</div>\n    <div class=\"ncert-intext-q\">Why does Kamala Das say she begs at strangers' doors?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">She misses her grandmother's unconditional affection and now craves even small love from strangers.</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>VVI Exam Facts & High-Yield One-Liners</h3><ul><li>In “The Soldier”, the word ‘England’ or ‘English’ is used 6 times; Rupert Brooke died of septicaemia in 1915.</li></ul></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"5.EX\" data-section=\"theory\">\n    <h2>📘 NCERT Solved Examples (Chapter 5)</h2>\n    <p class=\"ncert-sec-intro\">Step-by-step NCERT worked derivations, numericals, and board-scoring solution frames:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 5.1</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Write a summary of the poem 'The Soldier' by Rupert Brooke.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 5.2</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Write a summary of 'My Grandmother's House' by Kamala Das.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 5.3</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">How would the soldier like to be remembered if he dies in a foreign land?</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>He wants that corner of the foreign field to be thought of as 'for ever England', enriched by his English dust and memories.</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 5.4</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Why is Macavity called a 'mystery cat'?</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>He commits daring crimes and breaks every human and natural law, yet vanishes before Scotland Yard arrives—'Macavity's not there!'</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"5.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT Final Chapter-End Exercise Questions (Chapter 5)</h2>\n    <p class=\"ncert-sec-intro\">Tap any NCERT chapter-end exercise question below to expand its complete board-ready solution:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.1</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">How would the soldier like to be remembered if he dies in a foreign land?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>He wants that corner of the foreign field to be thought of as 'for ever England', enriched by his English dust and memories.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.2</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Why is Macavity called a 'mystery cat'?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>He commits daring crimes and breaks every human and natural law, yet vanishes before Scotland Yard arrives—'Macavity's not there!'</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.3</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Why did Keki N. Daruwalla consign his first-born child to the flames?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Because the nearest Parsi Tower of Silence was a thousand miles away, forcing him to break his religious custom.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.4</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Why did D. H. Lawrence feel sorry after throwing a log at the snake?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>He realized he had obeyed cowardly human prejudice against a majestic, harmless creature ('one of the lords of life') and wished it would return.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.5</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Why did D.H. Lawrence throw a log at the snake and later regret it?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Prompted by fear/education he threw a log, then felt deep guilt and wished the \"king in exile\" would return.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.6</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Why does Kamala Das say she begs at strangers' doors?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>She misses her grandmother's unconditional affection and now craves even small love from strangers.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.7</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write a summary of the poem 'The Soldier' by Rupert Brooke.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.8</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write a summary of 'My Grandmother's House' by Kamala Das.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.9</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write a 120-word summary of \"The Soldier\" OR \"Snake\".</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Complete 5-mark summaries of The Soldier and Snake.</li></ul>\n        </details>\n      </div>\n  </section>",
-  "fullNotesHtmlEn": "<section class=\"ncert-subtopic\" data-topic-code=\"5.1\" data-section=\"theory\"><h2>5.1 Poem 6: The Soldier — Rupert Brooke</h2>\n<p class=\"ncert-overview-lead\"><strong>Chapter Overview:</strong> Rupert Brooke (War Sonnet), T. S. Eliot (Macavity the Mystery Cat), Keki N. Daruwalla (Fire-Hymn — पारसी श्मशान), D. H. Lawrence (Snake) तथा Kamala Das (My Grandmother’s House)।</p>\n<p class=\"ncert-concept-lead\">Patriotic 14-line sonnet; \"Some corner of a foreign field / That is for ever England\".</p>\n<ul><li><b>Poem 6: The Soldier — Rupert Brooke (War Poet, 1887–1915, Patriotic Sonnet — 14 lines):</b> Expresses deep love for <b>England</b> (mentioned 6 times!). Says if he dies in a foreign battlefield, that corner will become <i>'for ever England'</i>. Died of septicaemia in WWI.</li><li><b>Poem 7: Macavity: The Mystery Cat — T. S. Eliot (Nobel Prize 1948, Light Humorous Poem):</b> From <i>Old Possum's Book of Practical Cats</i>. Macavity is a ginger cat called the <b>Hidden Paw</b>, <b>Napoleon of Crime</b>, and bafflement of <b>Scotland Yard</b>—he breaks every law (even the law of gravity!) and is never found at the crime scene.</li><li><b>Poem 8: Fire-Hymn — Keki N. Daruwalla (Indian Parsi/Zoroastrian Poet, Sahitya Akademi 1984):</b> Describes a burning ghat where half-burnt limbs shock the young poet. Because the Tower of Silence was 1,000 miles away, he had to consign his first-born child to flames—asking Fire to forgive his 'sin' and swearing to save fire from the sin of forgetting.</li><li><b>Poem 9: Snake — D. H. Lawrence (British Poet, 1885–1930):</b> On a hot July day in <b>Sicily (near Mount Etna)</b>, a golden-brown venomous snake comes to the poet's water-trough. Torn between natural awe and 'voices of education' telling him to kill it, Lawrence throws a clumsy log—and immediately regrets his petty act like the Ancient Mariner killing the albatross.</li><li><b>Poem 10: My Grandmother's House — Kamala Das (Indian English Poetess, Shortlisted for Nobel 1984):</b> Nostalgic autobiographical poem remembering the unconditional love received at her grandmother's house. After grandmother's death, the house fell silent with snakes among books; now the poet begs for love at strangers' doors in small change.</li></ul></div>\n<div class=\"notes-section\" data-section=\"theory\">\n<ul><li><b>Sonnet Structure:</b> 'The Soldier' is a <b>14-line sonnet</b> (8-line Octave + 6-line Sestet).</li><li><b>Religion & Awards:</b> Keki N. Daruwalla = <b>Zoroastrian (Parsi)</b>, Sahitya Akademi 1984; T. S. Eliot = <b>Nobel Prize 1948</b>; Kamala Das = <i>Summer in Calcutta</i>.</li></ul></div>\n\n<div class=\"vvi-alert\" data-section=\"vvi\"><b>👨‍🏫 Teacher Trick (Poetry Ch-5):</b> Remember: <b>Rupert Brooke = War Poet (Sonnet = 14 lines)</b>, <b>Macavity = Ginger cat & Napoleon of Crime</b>, <b>Daruwalla = Zoroastrian/Tower of Silence</b>, <b>Lawrence = Sicily/Etna</b>!</div>\n<div data-ncert-enriched=\"true\"><div data-section=\"tables\" class=\"overflow-x-auto my-2\">\n</div></div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">🔥 BSEB 100-Mark English Board Format &amp; Scoring Tip</span><p>VVI Objective Tip: Sonnet = 14 lines (Octave 8 + Sestet 6 in \"The Soldier\"); Keki N. Daruwalla is a Zoroastrian (Parsi) poet; Kamala Das was shortlisted for the Nobel Prize in 1984.</p></div></div><div class=\"notes-section\" data-section=\"theory\"><h4>Teacher-Style Critical Analysis &amp; 4-Mark Explanations (Poems 6–10)</h4><p><b>Distinctive Poetic Voices:</b> <b>Rupert Brooke's</b> <i>The Soldier</i> is a Petrarchan patriotic sonnet (8-line Octave + 6-line Sestet) idealising England. <b>T.S. Eliot's</b> <i>Macavity: The Mystery Cat</i> (from <i>Old Possum's Book of Practical Cats</i>) is light comic satire. <b>Keki N. Daruwalla</b> (Sahitya Akademi 1984, Parsi/Zoroastrian) reflects on the sin of consigning his first-born to flames when the Tower of Silence was far away. <b>D.H. Lawrence's</b> <i>Snake</i> dramatises the clash between natural reverence and \"accursed human education\", while <b>Kamala Das</b> mourns lost ancestral warmth in <i>My Grandmother's House</i>.</p><div class=\"box-ncert print-avoid-break\"><span class=\"box-title\">✍️ VVI 4-Mark Poetry Quotes (Poems 6–10)</span><ul><li><b>\"If I should die, think only this of me: That there's some corner of a foreign field that is for ever England.\"</b> — Rupert Brooke (<i>The Soldier</i>).</li><li><b>\"Macavity's a Mystery Cat: he's called the Hidden Paw—For he's the master criminal who can defy the Law.\"</b> — T.S. Eliot.</li><li><b>\"And I thought of the albatross, And I wished he would come back, my snake.\"</b> — D.H. Lawrence (allusion to Coleridge's <i>Rime of the Ancient Mariner</i>).</li><li><b>\"There is a house now far away where once I received love...\"</b> — Kamala Das (<i>My Grandmother's House</i>).</li></ul></div></div><div class=\"notes-section\" data-section=\"tables\">\n<ul><li>6. The Soldier — Rupert Brooke (War Poet, 14-line Sonnet): यदि वे विदेशी धरती पर शहीद हों, तो वह कोना “for ever England” कहलाएगा।</li></ul>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>Poem</th><th>Poet</th><th>Form / Background</th><th>Central Theme & VVI Facts</th></tr></thead><tbody><tr><td>6. The Soldier</td><td>Rupert Brooke (War Poet)</td><td>Petrarchan Sonnet (14 lines)</td><td>Patriotic love for England: \"some corner of a foreign field that is forever England\"</td></tr><tr><td>7. Macavity: The Mystery Cat</td><td>T. S. Eliot (Nobel 1948)</td><td>Mock-Heroic Humorous Verse</td><td>\"Hidden Paw\" & \"Napoleon of Crime\" — defies Scotland Yard, never found at crime scene</td></tr><tr><td>8. Fire-Hymn</td><td>Keki N. Daruwalla (Parsi)</td><td>Free Verse</td><td>Zoroastrian Tower of Silence vs burning Ghat; poet vows to save fire from forgetting</td></tr><tr><td>9. Snake</td><td>D. H. Lawrence</td><td>Free Verse (Sicily, July)</td><td>Conflict between education (kill golden snake) & awe/respect for nature (\"King in exile\")</td></tr><tr><td>10. My Grandmother's House</td><td>Kamala Das</td><td>Autobiographical Lyric</td><td>Nostalgic longing for unconditional love at her late grandmother's silent ancestral house</td></tr></tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>Poem</th><th>Poet &amp; Identity</th><th>Form / Key Symbol</th><th>Award / BSEB Fact</th></tr></thead><tbody><tr><td>The Soldier</td><td>Rupert Brooke (1887–1915)</td><td>Patriotic War Sonnet (14 lines)</td><td>Called \"handsomest young man in England\" by Yeats</td></tr><tr><td>Macavity: The Mystery Cat</td><td>T.S. Eliot (1888–1965)</td><td>Mock-heroic light verse</td><td>Nobel Prize 1948; <i>The Waste Land</i></td></tr><tr><td>Fire-Hymn</td><td>Keki N. Daruwalla (b. 1937)</td><td>Zoroastrian Tower of Silence</td><td>Sahitya Akademi 1984; Landscape poet</td></tr><tr><td>Snake</td><td>D.H. Lawrence (1885–1930)</td><td>Etna (Sicily), Carob-tree, Albatross</td><td>Black snakes innocent, gold venomous in Sicily</td></tr><tr><td>My Grandmother's House</td><td>Kamala Das (1934–2009)</td><td>Autobiographical lyric</td><td>Shortlisted for Nobel 1984; <i>Summer in Calcutta</i></td></tr></tbody></table></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"5.2\" data-section=\"theory\"><h2>5.2 Poem 7: Macavity: The Mystery Cat — T. S. Eliot</h2>\n<p class=\"ncert-concept-lead\">Hidden Paw, Napoleon of Crime, defies law of gravity; \"Macavity’s not there!\".</p>\n</div></div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">⚡ BSEB Topper 100-Mark English Scoring Tip</span><p>Four Super-Repeated MCQs from Poems 6–10: (1) <em>The Soldier</em> is a <strong>Sonnet (14 lines)</strong>; (2) Macavity is called <strong>The Hidden Paw / Napoleon of Crime</strong>; (3) Daruwalla belongs to the <strong>Zoroastrian (Parsi)</strong> religion; (4) In Sicily, <strong>black snakes are innocent and gold are venomous</strong>!</p></div>\n<ul><li>7. Macavity: The Mystery Cat — T. S. Eliot (1948 Nobel Prize): मैकेविटी एक रहस्यमय अपराधी बिल्ली (‘Hidden Paw’, Napoleon of Crime) है जो Scotland Yard को चकमा देती है।</li></ul>\n<div class=\"table-wrap\" data-section=\"tables\"><div class=\"table-title\">Poetry Chapters 6–10 Master Poet & Key Facts Table</div><table class=\"bio-table\"><thead><tr><th>Poem</th><th>Poet & Epithet</th><th>Must-Know Board Fact</th></tr></thead><tbody><tr><td>The Soldier</td><td>Rupert Brooke (War Poet)</td><td>14-line patriotic sonnet; 'England' appears 6 times</td></tr><tr><td>Macavity: The Mystery Cat</td><td>T. S. Eliot (Nobel 1948)</td><td>'Hidden Paw', 'Napoleon of Crime', baffles Scotland Yard</td></tr><tr><td>Fire-Hymn</td><td>Keki N. Daruwalla (Parsi)</td><td>Burning ghat; Tower of Silence (1000 miles away); Sahitya Akademi 1984</td></tr><tr><td>Snake</td><td>D. H. Lawrence</td><td>Hot day in Sicily (Etna); golden-brown snake; throws a log & regrets</td></tr><tr><td>My Grandmother's House</td><td>Kamala Das</td><td>Unconditional love; snakes moved among books; begs love at strangers' doors</td></tr></tbody></table></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (5.2)</div>\n    <div class=\"ncert-intext-q\">Why is Macavity called a 'mystery cat'?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">He commits daring crimes and breaks every human and natural law, yet vanishes before Scotland Yard arrives—'Macavity's not there!'</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"5.3\" data-section=\"theory\"><h2>5.3 Poem 8: Fire-Hymn — Keki N. Daruwalla</h2>\n<p class=\"ncert-concept-lead\">Zoroastrian poet’s guilt over consigning firstborn to flames at burning ghat; Fire’s debauchery.</p>\n<ul><li>8. Fire-Hymn — Keki N. Daruwalla (Parsi/Zoroastrian): बर्निंग घाट पर अधजले अंग देखकर कवि को पीड़ा होती है; अपने प्रथम शिशु को अग्नि को समर्पित करने का अपराधबोध।</li></ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"5.4\" data-section=\"theory\"><h2>5.4 Poem 9: Snake — D. H. Lawrence</h2>\n<p class=\"ncert-concept-lead\">Hot Sicilian July day; Golden cobra at water-trough; Conflict between education & inner respect (\"petty act\").</p>\n<ul><li>9. Snake — D. H. Lawrence: सिसिली की जुलाई गर्मी में जल-पात्र पर आए सुनहरे साँप को शिक्षा के दबाव में लकड़ी मारने पर कवि को गहरा पश्चाताप होता है।</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (5.4)</div>\n    <div class=\"ncert-intext-q\">Why did D. H. Lawrence feel sorry after throwing a log at the snake?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">He realized he had obeyed cowardly human prejudice against a majestic, harmless creature ('one of the lords of life') and wished it would return.</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"5.5\" data-section=\"theory\"><h2>5.5 Poem 10: My Grandmother’s House — Kamala Das</h2>\n<p class=\"ncert-concept-lead\">Autobiographical nostalgia for unconditional love in grandmother’s house; Begging for love at strangers’ doors.</p>\n<ul><li>10. My Grandmother’s House — Kamala Das (Indian English Poetess): दादी के घर के निःस्वार्थ प्रेम की स्मृति और आधुनिक जीवन के अकेलेपन की पीड़ा।</li></ul>\n<div class=\"diagram-figure\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 205\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"640\" height=\"205\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">Rainbow Poetry Part-2 (Poems 6–10) Poet-Theme Map</text><rect x=\"25\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><text x=\"120\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e3a8a\">War & Humour</text><text x=\"120\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Rupert Brooke (Sonnet)</text><text x=\"120\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">T. S. Eliot (Macavity)</text><text x=\"120\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">Napoleon of Crime</text><rect x=\"225\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#059669\" stroke-width=\"1.6\"/><text x=\"320\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#065f46\">Fire & Nature</text><text x=\"320\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Keki N. Daruwalla (Ghat)</text><text x=\"320\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">D. H. Lawrence (Sicily)</text><text x=\"320\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">Golden Snake · Etna</text><rect x=\"425\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.6\"/><text x=\"520\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#92400e\">Nostalgia</text><text x=\"520\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Kamala Das (India)</text><text x=\"520\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Grandmother's House</text><text x=\"520\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">Begging for Love at Doors</text></svg><div class=\"diagram-caption\">Figure 5.1: Rainbow Part-II &amp; Grammar Board Mind Map</div>\n<div class=\"diagram-figure print-avoid-break\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Rainbow Part-II Poetry Ch 6–10: War, Wit, Conscience &amp; Memory\"><rect width=\"640\" height=\"220\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">Rainbow Part-II Poetry Ch 6–10: War, Wit, Conscience &amp; Memory</text><rect x=\"34\" y=\"46\" width=\"276\" height=\"154\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#1d4ed8\"/><text x=\"172\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">Poems 6–8: Brooke, Eliot, Daruwalla</text><text x=\"172\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">6. Rupert Brooke (War Poet) — The Soldier</text><text x=\"172\" y=\"117\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Patriotic sonnet (14 lines): \"corner of a foreign field\"</text><text x=\"172\" y=\"138\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">7. T.S. Eliot (Nobel 1948) — Macavity</text><text x=\"172\" y=\"159\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Hidden Paw, Napoleon of Crime, baffles Scotland Yard</text><text x=\"172\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">8. Keki N. Daruwalla (Parsi) — Fire-Hymn</text><text x=\"172\" y=\"201\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Burning ghat, Zoroastrian vows to save fire from sin</text><rect x=\"330\" y=\"46\" width=\"276\" height=\"154\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#059669\"/><text x=\"468\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#065f46\">Poems 9–10: D.H. Lawrence &amp; Kamala Das</text><text x=\"468\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">9. D.H. Lawrence (UK) — Snake (Sicily, July)</text><text x=\"468\" y=\"117\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Golden-brown venomous snake drinks at water-trough</text><text x=\"468\" y=\"138\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Poet throws log → feels deep guilt (like Albatross)</text><text x=\"468\" y=\"159\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">10. Kamala Das (India) — My Grandmother's House</text><text x=\"468\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Nostalgia for unconditional love; now begs at strangers</text></svg><div class=\"diagram-caption\">Figure 5.2: Rainbow Part-II Poetry Chapters 6–10 — Complete Poet & Theme Map</div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (5.5)</div>\n    <div class=\"ncert-intext-q\">Why does Kamala Das say she begs at strangers' doors?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">She misses her grandmother's unconditional affection and now craves even small love from strangers.</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>VVI Exam Facts & High-Yield One-Liners</h3><ul><li>In “The Soldier”, the word ‘England’ or ‘English’ is used 6 times; Rupert Brooke died of septicaemia in 1915.</li></ul></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"5.EX\" data-section=\"theory\">\n    <h2>📘 NCERT Solved Examples (Chapter 5)</h2>\n    <p class=\"ncert-sec-intro\">Step-by-step NCERT worked derivations, numericals, and board-scoring solution frames:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 5.1</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Write a summary of the poem 'The Soldier' by Rupert Brooke.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 5.2</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Write a summary of 'My Grandmother's House' by Kamala Das.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 5.3</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">How would the soldier like to be remembered if he dies in a foreign land?</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>He wants that corner of the foreign field to be thought of as 'for ever England', enriched by his English dust and memories.</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 5.4</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Why is Macavity called a 'mystery cat'?</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>He commits daring crimes and breaks every human and natural law, yet vanishes before Scotland Yard arrives—'Macavity's not there!'</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"5.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT Final Chapter-End Exercise Questions (Chapter 5)</h2>\n    <p class=\"ncert-sec-intro\">Tap any NCERT chapter-end exercise question below to expand its complete board-ready solution:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.1</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">How would the soldier like to be remembered if he dies in a foreign land?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>He wants that corner of the foreign field to be thought of as 'for ever England', enriched by his English dust and memories.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.2</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Why is Macavity called a 'mystery cat'?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>He commits daring crimes and breaks every human and natural law, yet vanishes before Scotland Yard arrives—'Macavity's not there!'</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.3</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Why did Keki N. Daruwalla consign his first-born child to the flames?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Because the nearest Parsi Tower of Silence was a thousand miles away, forcing him to break his religious custom.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.4</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Why did D. H. Lawrence feel sorry after throwing a log at the snake?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>He realized he had obeyed cowardly human prejudice against a majestic, harmless creature ('one of the lords of life') and wished it would return.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.5</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Why did D.H. Lawrence throw a log at the snake and later regret it?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Prompted by fear/education he threw a log, then felt deep guilt and wished the \"king in exile\" would return.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.6</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Why does Kamala Das say she begs at strangers' doors?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>She misses her grandmother's unconditional affection and now craves even small love from strangers.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.7</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write a summary of the poem 'The Soldier' by Rupert Brooke.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.8</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write a summary of 'My Grandmother's House' by Kamala Das.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.9</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write a 120-word summary of \"The Soldier\" OR \"Snake\".</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Complete 5-mark summaries of The Soldier and Snake.</li></ul>\n        </details>\n      </div>\n  </section>",
-  "expected2027": {
-    "mcqs": [
-      {
-        "id": "eng05-e1",
-        "chapterId": 5,
-        "chapterTitle": "अध्याय 5",
-        "chapterTitleEn": "Chapter 5",
-        "topicId": "english-5-t2",
-        "subTopicId": "english-5-t2-s1",
-        "topicCode": "5.2.1",
-        "layer": 2,
-        "level": "L2",
-        "difficulty": "ncert",
-        "source": "ncert",
-        "year": "2027 Expected",
-        "question": "What colour was the snake in D. H. Lawrence's poem 'Snake'?",
-        "questionEn": "What colour was the snake in D. H. Lawrence's poem 'Snake'?",
-        "options": [
-          "Yellow-brown (earth-golden)",
-          "Jet black",
-          "Bright green",
-          "Pure white"
-        ],
-        "optionsEn": [
-          "Yellow-brown (earth-golden)",
-          "Jet black",
-          "Bright green",
-          "Pure white"
-        ],
-        "correctIndex": 0,
-        "explanation": "In Sicily, black snakes are innocent while gold/yellow-brown ones are venomous.",
-        "explanationEn": "In Sicily, black snakes are innocent while gold/yellow-brown ones are venomous."
-      }
-    ],
-    "shortQuestions": [
-      {
-        "id": "eng05-es1",
-        "year": "2027 Expected",
-        "question": "What happened to the grandmother's house after her death?",
-        "answerPoints": [
-          "Silence withdrew into the house, snakes moved among the books, and darkness filled the frozen air behind the bedroom door."
-        ],
-        "variants": [],
-        "questionEn": "What happened to the grandmother's house after her death?",
-        "answerPointsEn": [
-          "Silence withdrew into the house, snakes moved among the books, and darkness filled the frozen air behind the bedroom door."
-        ]
-      }
-    ],
-    "longQuestions": [
-      {
-        "id": "eng05-el1",
-        "year": "2027 Expected",
-        "question": "Write a summary of 'Snake' by D. H. Lawrence.",
-        "answer": "On a scorching July day in Sicily near Mount Etna, D. H. Lawrence goes to his water-trough and finds a golden-brown snake drinking peacefully. Honoured like a host, he waits respectfully. Yet the 'voice of education' urges him to kill the venomous gold snake. Torn between instinct and prejudice, he hurls a clumsy log as the snake retreats into a dark hole. Instantly filled with shame and remorse, he regrets missing his chance with 'one of the lords of life'.",
-        "variants": [],
-        "questionEn": "Write a summary of 'Snake' by D. H. Lawrence.",
-        "answerEn": "On a scorching July day in Sicily near Mount Etna, D. H. Lawrence goes to his water-trough and finds a golden-brown snake drinking peacefully. Honoured like a host, he waits respectfully. Yet the 'voice of education' urges him to kill the venomous gold snake. Torn between instinct and prejudice, he hurls a clumsy log as the snake retreats into a dark hole. Instantly filled with shame and remorse, he regrets missing his chance with 'one of the lords of life'."
-      }
-    ]
-  },
-  "secondaryTable": {
-    "title": "Rainbow Part-II Poetry (Ch 6–10): Poets, Forms & Key Themes",
-    "headers": [
-      "Poem",
-      "Poet",
-      "Form / Background",
-      "Central Theme & VVI Facts"
-    ],
-    "rows": [
-      [
-        "6. The Soldier",
-        "Rupert Brooke (War Poet)",
-        "Petrarchan Sonnet (14 lines)",
-        "Patriotic love for England: \"some corner of a foreign field that is forever England\""
-      ],
-      [
-        "7. Macavity: The Mystery Cat",
-        "T. S. Eliot (Nobel 1948)",
-        "Mock-Heroic Humorous Verse",
-        "\"Hidden Paw\" & \"Napoleon of Crime\" — defies Scotland Yard, never found at crime scene"
-      ],
-      [
-        "8. Fire-Hymn",
-        "Keki N. Daruwalla (Parsi)",
-        "Free Verse",
-        "Zoroastrian Tower of Silence vs burning Ghat; poet vows to save fire from forgetting"
-      ],
-      [
-        "9. Snake",
-        "D. H. Lawrence",
-        "Free Verse (Sicily, July)",
-        "Conflict between education (kill golden snake) & awe/respect for nature (\"King in exile\")"
-      ],
-      [
-        "10. My Grandmother's House",
-        "Kamala Das",
-        "Autobiographical Lyric",
-        "Nostalgic longing for unconditional love at her late grandmother's silent ancestral house"
-      ]
-    ]
-  },
-  "secondaryTableEn": {
-    "title": "Rainbow Part-II Poetry (Ch 6–10): Poets, Forms & Key Themes",
-    "headers": [
-      "Poem",
-      "Poet",
-      "Form / Background",
-      "Central Theme & VVI Facts"
-    ],
-    "rows": [
-      [
-        "6. The Soldier",
-        "Rupert Brooke (War Poet)",
-        "Petrarchan Sonnet (14 lines)",
-        "Patriotic love for England: \"some corner of a foreign field that is forever England\""
-      ],
-      [
-        "7. Macavity: The Mystery Cat",
-        "T. S. Eliot (Nobel 1948)",
-        "Mock-Heroic Humorous Verse",
-        "\"Hidden Paw\" & \"Napoleon of Crime\" — defies Scotland Yard, never found at crime scene"
-      ],
-      [
-        "8. Fire-Hymn",
-        "Keki N. Daruwalla (Parsi)",
-        "Free Verse",
-        "Zoroastrian Tower of Silence vs burning Ghat; poet vows to save fire from forgetting"
-      ],
-      [
-        "9. Snake",
-        "D. H. Lawrence",
-        "Free Verse (Sicily, July)",
-        "Conflict between education (kill golden snake) & awe/respect for nature (\"King in exile\")"
-      ],
-      [
-        "10. My Grandmother's House",
-        "Kamala Das",
-        "Autobiographical Lyric",
-        "Nostalgic longing for unconditional love at her late grandmother's silent ancestral house"
-      ]
-    ]
-  },
-  "ncertTopics": [
-    {
-      "id": "english-5-t1",
-      "code": "5.1",
-      "titleEn": "Poem 6: The Soldier — Rupert Brooke",
-      "titleHi": "कविता 6: The Soldier — रूपर्ट ब्रूक (War Sonnet)",
-      "subTopics": [
-        {
-          "id": "english-5-t1-s1",
-          "code": "5.1.1",
-          "titleEn": "Poem 6: The Soldier — Rupert Brooke",
-          "titleHi": "कविता 6: The Soldier — रूपर्ट ब्रूक (War Sonnet)"
-        }
-      ]
-    },
-    {
-      "id": "english-5-t2",
-      "code": "5.2",
-      "titleEn": "Poem 7: Macavity: The Mystery Cat — T. S. Eliot",
-      "titleHi": "कविता 7: Macavity: The Mystery Cat — टी. एस. एलियट",
-      "subTopics": [
-        {
-          "id": "english-5-t2-s1",
-          "code": "5.2.1",
-          "titleEn": "Poem 7: Macavity: The Mystery Cat — T. S. Eliot",
-          "titleHi": "कविता 7: Macavity: The Mystery Cat — टी. एस. एलियट"
-        }
-      ]
-    },
-    {
-      "id": "english-5-t3",
-      "code": "5.3",
-      "titleEn": "Poem 8: Fire-Hymn — Keki N. Daruwalla",
-      "titleHi": "कविता 8: Fire-Hymn — केकी एन. दारूवाला",
-      "subTopics": [
-        {
-          "id": "english-5-t3-s1",
-          "code": "5.3.1",
-          "titleEn": "Poem 8: Fire-Hymn — Keki N. Daruwalla",
-          "titleHi": "कविता 8: Fire-Hymn — केकी एन. दारूवाला"
-        }
-      ]
-    },
-    {
-      "id": "english-5-t4",
-      "code": "5.4",
-      "titleEn": "Poem 9: Snake — D. H. Lawrence",
-      "titleHi": "कविता 9: Snake — डी. एच. लॉरेंस",
-      "subTopics": [
-        {
-          "id": "english-5-t4-s1",
-          "code": "5.4.1",
-          "titleEn": "Poem 9: Snake — D. H. Lawrence",
-          "titleHi": "कविता 9: Snake — डी. एच. लॉरेंस"
-        }
-      ]
-    },
-    {
-      "id": "english-5-t5",
-      "code": "5.5",
-      "titleEn": "Poem 10: My Grandmother’s House — Kamala Das",
-      "titleHi": "कविता 10: My Grandmother’s House — कमला दास",
-      "subTopics": [
-        {
-          "id": "english-5-t5-s1",
-          "code": "5.5.1",
-          "titleEn": "Poem 10: My Grandmother’s House — Kamala Das",
-          "titleHi": "कविता 10: My Grandmother’s House — कमला दास"
-        }
-      ]
-    }
+  "extras": [],
+  "expected2027": [
+    "Two categories of ideas that helped mankind"
   ]
 }

@@ -1,794 +1,144 @@
 {
   "id": 6,
-  "unitId": "eng-u3",
-  "unitLabel": "Story of English & English Grammar (35 Marks)",
-  "titleHindi": "Story of English, Tense, Voice, Narration, Preposition & Essay",
-  "titleEnglish": "Story of English & Complete Board Grammar",
-  "bsebMarksRange": "35 अंक",
-  "overview": "Old, Middle & Modern English का इतिहास, Future of English in India, तथा BSEB Grammar के सबसे अधिक पूछे जाने वाले नियम (Tense, Active-Passive Voice, Narration, Prepositions, Modals, Essay & Application)।",
+  "unitId": "eng-u1",
+  "unitLabel": "Prose (Rainbow Part II)",
+  "titleHindi": "6. The Artist (कलाकार) — Shiga Naoya",
+  "titleEnglish": "The Artist — Shiga Naoya",
+  "bsebMarksRange": "4–6 Marks",
+  "overview": "\"The Artist\" is a touching short story by Japanese writer Shiga Naoya. It tells the story of Seibei, a 12-year-old boy passionate about collecting and polishing gourds (कद्दू/लौकी). His father and teacher suppress his artistic talent, forcing him to give up gourds and turn to painting pictures.",
   "keyPointGroups": [
     {
-      "heading": "1. Story of English (5-Mark VVI Short Notes)",
+      "heading": "Story & Characters",
       "points": [
-        "Old English (AD 449–1066): Anglo-Saxon काल; Beowulf प्रसिद्ध रचना।",
-        "Middle English (AD 1150–1500): Geoffrey Chaucer (Father of English Poetry — The Canterbury Tales); 1476 में William Caxton ने Printing Press शुरू की।",
-        "Modern English (AD 1500–Present): William Shakespeare (King Lear, Hamlet, Macbeth); English आज Global/International Link Language है।"
-      ]
-    },
-    {
-      "heading": "2. Essential Grammar Rules (Voice, Narration, Tense)",
-      "points": [
-        "Passive Voice Rule: Object → Subject + Aux Verb + V₃ + by + Subject (Simple Present: is/am/are + V₃; Simple Past: was/were + V₃).",
-        "Direct → Indirect Narration: Reporting verb Past में हो तो Present Tense → Past Tense में बदलता है (Universal truth नहीं बदलता)।",
-        "Preposition Tricks: समय बिंदु (since 2015), अवधि (for 2 hours), स्थिर अंदर (in), गति से अंदर (into), दो के बीच (between), दो से अधिक (among)।"
+        "Author: Shiga Naoya (1883–1971), famous Japanese short-story writer.",
+        "Seibei: A 12-year-old schoolboy obsessed with gourds (Bakin gourds).",
+        "Conflict: His ethics teacher catches him polishing a gourd in class and confiscates it; his father smashes all his gourds with a hammer.",
+        "Irony: The confiscated gourd, bought by Seibei for 10 sen, is later sold by a curio-dealer for 600 yen!"
       ]
     }
   ],
   "definitions": [
     {
-      "term": "Global Language",
-      "englishTerm": "International Link Language",
-      "definition": "व्यापार, विज्ञान, इंटरनेट और कूटनीति में विश्वभर में प्रयुक्त संपर्क भाषा — अंग्रेजी।"
+      "term": "Curio-dealer",
+      "def": "A person who buys and sells rare, artistic, or antique objects."
     }
   ],
   "table": {
-    "title": "Three Periods of English Language (Story of English VVI)",
     "headers": [
-      "Period",
-      "Timeline",
-      "Key Milestone / Writer"
+      "Item",
+      "Detail"
     ],
     "rows": [
       [
-        "Old English",
-        "AD 449 – 1066",
-        "Anglo-Saxons, Beowulf"
+        "Seibei’s Age",
+        "12 years old"
       ],
       [
-        "Middle English",
-        "AD 1150 – 1500",
-        "Geoffrey Chaucer, Printing Press (1476)"
+        "Seibei’s Passion",
+        "Collecting and polishing gourds"
       ],
       [
-        "Modern English",
-        "AD 1500 – Present",
-        "Shakespeare, Standard & Global English"
+        "Price Seibei paid",
+        "10 sen"
+      ],
+      [
+        "Final selling price",
+        "600 yen (by the curio-dealer)"
       ]
     ]
   },
   "importantFacts": [
-    "Great Vowel Shift (GVS) Middle English से Modern English में संक्रमण की सबसे बड़ी ध्वनि घटना थी।"
+    "Seibei lived in a harbour town in Japan.",
+    "He used to buy gourds for a few sen and polish them with tea-leaves."
   ],
-  "diagram": {
-    "title": "Story of English, Complete Board Grammar, Letter, Precis & Essay Guide (35–45 Marks)",
-    "caption": "Figure 6.1",
-    "svgMarkup": "<svg class=\"bio-svg\" viewBox=\"0 0 640 205\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"640\" height=\"205\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">English Grammar, Story of English & Writing Formats (45M)</text><rect x=\"25\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><text x=\"120\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e3a8a\">Grammar Core (20M)</text><text x=\"120\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Tense · Active-Passive</text><text x=\"120\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Direct-Indirect Speech</text><text x=\"120\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">Articles · Prepositions · Modals</text><rect x=\"225\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#059669\" stroke-width=\"1.6\"/><text x=\"320\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#065f46\">Story of English (8M)</text><text x=\"320\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Old (449) · Middle (1150)</text><text x=\"320\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Modern (1500+) · Global</text><text x=\"320\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">Drama & Indian Novelists</text><rect x=\"425\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.6\"/><text x=\"520\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#92400e\">Writing Formats (17M)</text><text x=\"520\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Formal Letter / App (5M)</text><text x=\"520\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Precis = 1/3 + Title (4M)</text><text x=\"520\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">Essay: 3-Part Flow (8M)</text></svg>"
-  },
+  "diagram": null,
   "mcqs": [
     {
-      "id": "eng06-m1",
-      "chapterId": 6,
-      "chapterTitle": "अध्याय 6",
-      "chapterTitleEn": "Chapter 6",
-      "topicId": "english-6-t1",
-      "subTopicId": "english-6-t1-s1",
-      "topicCode": "6.1.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2012, 2016, 2020, 2024",
-      "question": "The Printing Press was set up in England by William Caxton in:",
-      "questionEn": "The Printing Press was set up in England by William Caxton in:",
+      "id": "eng-ch6-mcq-1",
+      "q": "\"The Artist\" is written by:",
       "options": [
-        "1476",
-        "1066",
-        "1500",
-        "1600"
+        "Shiga Naoya",
+        "Pearl S. Buck",
+        "Anton Chekhov",
+        "H. E. Bates"
       ],
-      "optionsEn": [
-        "1476",
-        "1066",
-        "1500",
-        "1600"
-      ],
-      "correctIndex": 0,
-      "explanation": "William Caxton introduced the printing press in England in 1476.",
-      "explanationEn": "William Caxton introduced the printing press in England in 1476."
+      "ans": 0,
+      "exp": "Japanese writer Shiga Naoya wrote The Artist."
     },
     {
-      "id": "eng06-m2",
-      "chapterId": 6,
-      "chapterTitle": "अध्याय 6",
-      "chapterTitleEn": "Chapter 6",
-      "topicId": "english-6-t2",
-      "subTopicId": "english-6-t2-s1",
-      "topicCode": "6.2.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2013, 2017, 2021, 2025",
-      "question": "Choose the correct Passive Voice: 'He teaches English.'",
-      "questionEn": "Choose the correct Passive Voice: 'He teaches English.'",
+      "id": "eng-ch6-mcq-2",
+      "q": "Seibei was a ___ year old Japanese boy:",
       "options": [
-        "English is taught by him.",
-        "English was taught by him.",
-        "English is being taught by him.",
-        "English has taught by him."
+        "10",
+        "12",
+        "14",
+        "16"
       ],
-      "optionsEn": [
-        "English is taught by him.",
-        "English was taught by him.",
-        "English is being taught by him.",
-        "English has taught by him."
-      ],
-      "correctIndex": 0,
-      "explanation": "Simple Present (V5) changes to is/am/are + V3.",
-      "explanationEn": "Simple Present (V5) changes to is/am/are + V3."
+      "ans": 1,
+      "exp": "Seibei was 12 years old."
     },
     {
-      "id": "eng06-m3",
-      "chapterId": 6,
-      "chapterTitle": "अध्याय 6",
-      "chapterTitleEn": "Chapter 6",
-      "topicId": "english-6-t2",
-      "subTopicId": "english-6-t2-s1",
-      "topicCode": "6.2.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2014, 2018, 2022, 2026",
-      "question": "Choose the correct Indirect Narration: He said, 'The earth moves round the sun.'",
-      "questionEn": "Choose the correct Indirect Narration: He said, 'The earth moves round the sun.'",
+      "id": "eng-ch6-mcq-3",
+      "q": "Seibei was passionately interested in:",
       "options": [
-        "He said that the earth moves round the sun.",
-        "He said that the earth moved round the sun.",
-        "He told that the earth is moving round the sun.",
-        "He asked if the earth moves round the sun."
+        "stamps",
+        "gourds",
+        "coins",
+        "kites"
       ],
-      "optionsEn": [
-        "He said that the earth moves round the sun.",
-        "He said that the earth moved round the sun.",
-        "He told that the earth is moving round the sun.",
-        "He asked if the earth moves round the sun."
-      ],
-      "correctIndex": 0,
-      "explanation": "Universal truth does NOT change tense in indirect speech.",
-      "explanationEn": "Universal truth does NOT change tense in indirect speech."
+      "ans": 1,
+      "exp": "He loved collecting and polishing gourds."
     },
     {
-      "id": "eng06-m4",
-      "chapterId": 6,
-      "chapterTitle": "अध्याय 6",
-      "chapterTitleEn": "Chapter 6",
-      "topicId": "english-6-t1",
-      "subTopicId": "english-6-t1-s1",
-      "topicCode": "6.1.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2015, 2019, 2023",
-      "question": "He is ______ European who studies in ______ university.",
-      "questionEn": "He is ______ European who studies in ______ university.",
+      "id": "eng-ch6-mcq-4",
+      "q": "How much did Seibei pay for the special gourd?",
       "options": [
-        "a, a",
-        "an, an",
-        "a, an",
-        "an, a"
+        "5 sen",
+        "10 sen",
+        "50 sen",
+        "100 yen"
       ],
-      "optionsEn": [
-        "a, a",
-        "an, an",
-        "a, an",
-        "an, a"
-      ],
-      "correctIndex": 0,
-      "explanation": "Both 'European' and 'university' begin with the consonant sound /yu/ ⇒ 'a'.",
-      "explanationEn": "Both 'European' and 'university' begin with the consonant sound /yu/ ⇒ 'a'."
+      "ans": 1,
+      "exp": "He bought it for 10 sen."
     },
     {
-      "id": "eng06-m5",
-      "chapterId": 6,
-      "chapterTitle": "अध्याय 6",
-      "chapterTitleEn": "Chapter 6",
-      "topicId": "english-6-t1",
-      "subTopicId": "english-6-t1-s1",
-      "topicCode": "6.1.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2016, 2020, 2024",
-      "question": "She is senior ______ me by two years.",
-      "questionEn": "She is senior ______ me by two years.",
+      "id": "eng-ch6-mcq-5",
+      "q": "The curio-dealer finally sold the gourd for:",
       "options": [
-        "to",
-        "than",
-        "from",
-        "with"
+        "50 yen",
+        "600 yen",
+        "100 yen",
+        "1000 yen"
       ],
-      "optionsEn": [
-        "to",
-        "than",
-        "from",
-        "with"
-      ],
-      "correctIndex": 0,
-      "explanation": "Adjectives ending in -ior (senior, junior, superior, prefer) always take 'to'.",
-      "explanationEn": "Adjectives ending in -ior (senior, junior, superior, prefer) always take 'to'."
-    },
-    {
-      "id": "eng06-u1",
-      "chapterId": 6,
-      "chapterTitle": "अध्याय 6",
-      "chapterTitleEn": "Chapter 6",
-      "topicId": "english-6-t1",
-      "subTopicId": "english-6-t1-s1",
-      "topicCode": "6.1.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2021",
-      "question": "The Old English period lasted from:",
-      "questionEn": "The Old English period lasted from:",
-      "options": [
-        "AD 449 to AD 1066",
-        "AD 1150 to AD 1500",
-        "AD 1500 to present",
-        "AD 800 to AD 1400"
-      ],
-      "optionsEn": [
-        "AD 449 to AD 1066",
-        "AD 1150 to AD 1500",
-        "AD 1500 to present",
-        "AD 800 to AD 1400"
-      ],
-      "correctIndex": 0,
-      "explanation": "Old English spans AD 449–1066 (Norman Conquest).",
-      "explanationEn": "Old English spans AD 449–1066 (Norman Conquest)."
-    },
-    {
-      "id": "eng06-u2",
-      "chapterId": 6,
-      "chapterTitle": "अध्याय 6",
-      "chapterTitleEn": "Chapter 6",
-      "topicId": "english-6-t2",
-      "subTopicId": "english-6-t2-s1",
-      "topicCode": "6.2.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2023",
-      "question": "Choose the correct tense: 'It ______ since morning.'",
-      "questionEn": "Choose the correct tense: 'It ______ since morning.'",
-      "options": [
-        "has been raining",
-        "is raining",
-        "was raining",
-        "rained"
-      ],
-      "optionsEn": [
-        "has been raining",
-        "is raining",
-        "was raining",
-        "rained"
-      ],
-      "correctIndex": 0,
-      "explanation": "'Since morning' requires Present Perfect Continuous (has been raining).",
-      "explanationEn": "'Since morning' requires Present Perfect Continuous (has been raining)."
-    },
-    {
-      "id": "eng06-u3",
-      "chapterId": 6,
-      "chapterTitle": "अध्याय 6",
-      "chapterTitleEn": "Chapter 6",
-      "topicId": "english-6-t1",
-      "subTopicId": "english-6-t1-s1",
-      "topicCode": "6.1.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2025",
-      "question": "Who is known as the 'Father of English Poetry'?",
-      "questionEn": "Who is known as the 'Father of English Poetry'?",
-      "options": [
-        "Geoffrey Chaucer",
-        "William Shakespeare",
-        "John Milton",
-        "John Keats"
-      ],
-      "optionsEn": [
-        "Geoffrey Chaucer",
-        "William Shakespeare",
-        "John Milton",
-        "John Keats"
-      ],
-      "correctIndex": 0,
-      "explanation": "Geoffrey Chaucer (Middle English) is the Father of English Poetry.",
-      "explanationEn": "Geoffrey Chaucer (Middle English) is the Father of English Poetry."
-    },
-    {
-      "id": "eng6-m9",
-      "chapterId": 6,
-      "chapterTitle": "अध्याय 6",
-      "chapterTitleEn": "Chapter 6",
-      "topicId": "english-6-t1",
-      "subTopicId": "english-6-t1-s1",
-      "topicCode": "6.1.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2016, 2021, 2025",
-      "question": "The Printing Press was set up in England in 1476 by:",
-      "questionEn": "The Printing Press was set up in England in 1476 by:",
-      "options": [
-        "Geoffrey Chaucer",
-        "William Caxton",
-        "William Shakespeare",
-        "Dr. Samuel Johnson"
-      ],
-      "optionsEn": [
-        "Geoffrey Chaucer",
-        "William Caxton",
-        "William Shakespeare",
-        "Dr. Samuel Johnson"
-      ],
-      "correctIndex": 1,
-      "explanation": "William Caxton established the first printing press in England in 1476.",
-      "explanationEn": "William Caxton set it up in 1476."
-    },
-    {
-      "id": "eng6-m10",
-      "chapterId": 6,
-      "chapterTitle": "अध्याय 6",
-      "chapterTitleEn": "Chapter 6",
-      "topicId": "english-6-t2",
-      "subTopicId": "english-6-t2-s1",
-      "topicCode": "6.2.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2017, 2022",
-      "question": "Choose the correct passive voice: \"Who taught you English?\"",
-      "questionEn": "Choose the correct passive voice: \"Who taught you English?\"",
-      "options": [
-        "By whom were you taught English?",
-        "By whom was you taught English?",
-        "Who was taught English by you?",
-        "By whom are you taught English?"
-      ],
-      "optionsEn": [
-        "By whom were you taught English?",
-        "By whom was you taught English?",
-        "Who was taught English by you?",
-        "By whom are you taught English?"
-      ],
-      "correctIndex": 0,
-      "explanation": "Simple past passive of \"Who\" uses \"By whom + were + you + V3\".",
-      "explanationEn": "By whom were you taught English?"
-    },
-    {
-      "id": "eng6-m11",
-      "chapterId": 6,
-      "chapterTitle": "अध्याय 6",
-      "chapterTitleEn": "Chapter 6",
-      "topicId": "english-6-t1",
-      "subTopicId": "english-6-t1-s1",
-      "topicCode": "6.1.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2018, 2024",
-      "question": "He is senior ____ me by two years. (Choose the best preposition)",
-      "questionEn": "He is senior ____ me by two years.",
-      "options": [
-        "than",
-        "from",
-        "to",
-        "of"
-      ],
-      "optionsEn": [
-        "than",
-        "from",
-        "to",
-        "of"
-      ],
-      "correctIndex": 2,
-      "explanation": "Latin comparatives (senior, junior, superior, inferior, prefer) always take \"to\".",
-      "explanationEn": "Senior always takes preposition \"to\"."
-    },
-    {
-      "id": "eng6-m12",
-      "chapterId": 6,
-      "chapterTitle": "अध्याय 6",
-      "chapterTitleEn": "Chapter 6",
-      "topicId": "english-6-t1",
-      "subTopicId": "english-6-t1-s1",
-      "topicCode": "6.1.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2019, 2025",
-      "question": "The \"Great Vowel Shift\" took place during:",
-      "questionEn": "The \"Great Vowel Shift\" took place during:",
-      "options": [
-        "Old English",
-        "Middle English",
-        "Modern English",
-        "British English only"
-      ],
-      "optionsEn": [
-        "Old English",
-        "Middle English",
-        "Modern English",
-        "British English only"
-      ],
-      "correctIndex": 1,
-      "explanation": "The Great Vowel Shift began in late Middle English (~1400) transforming long vowels.",
-      "explanationEn": "Took place during late Middle English."
+      "ans": 1,
+      "exp": "He sold it to a wealthy collector for 600 yen."
     }
   ],
   "shortQuestions": [
     {
-      "id": "eng06-s1",
-      "year": "BSEB 2015, 2020, 2024",
-      "question": "Write the names of the four dialects of Old English.",
-      "answerPoints": [
-        "1. Kentish",
-        "2. Northumbrian",
-        "3. Mercian",
-        "4. West Saxon."
-      ],
-      "variants": [],
-      "questionEn": "Write the names of the four dialects of Old English.",
-      "answerPointsEn": [
-        "1. Kentish",
-        "2. Northumbrian",
-        "3. Mercian",
-        "4. West Saxon."
-      ]
+      "id": "eng-ch6-sq-1",
+      "q": "What was Seibei’s hobby and why did his father dislike it?",
+      "a": "Seibei’s hobby was collecting and polishing gourds. His father disliked it because he thought it was a useless pastime that distracted Seibei from his studies.",
+      "marks": 2
     },
     {
-      "id": "eng06-s2",
-      "year": "BSEB 2016, 2021, 2025",
-      "question": "Write a short note on English as a World / International Language.",
-      "answerPoints": [
-        "English is spoken and understood across all continents as the language of science, technology, trade, aviation, diplomacy, and the internet.",
-        "It serves as a link language connecting diverse nations and cultures."
-      ],
-      "variants": [],
-      "questionEn": "Write a short note on English as a World / International Language.",
-      "answerPointsEn": [
-        "English is spoken and understood across all continents as the language of science, technology, trade, aviation, diplomacy, and the internet.",
-        "It serves as a link language connecting diverse nations and cultures."
-      ]
-    },
-    {
-      "id": "eng06-s3",
-      "year": "BSEB 2018, 2022",
-      "question": "What was the Great Vowel Shift in Middle English?",
-      "answerPoints": [
-        "A major phonological change (around AD 1400–1500) in which the pronunciation of long vowels shifted upward, marking the transition to Modern English."
-      ],
-      "variants": [],
-      "questionEn": "What was the Great Vowel Shift in Middle English?",
-      "answerPointsEn": [
-        "A major phonological change (around AD 1400–1500) in which the pronunciation of long vowels shifted upward, marking the transition to Modern English."
-      ]
-    },
-    {
-      "id": "eng06-su1",
-      "year": "BSEB 2023",
-      "question": "Name any four famous Indian English novelists with one work each.",
-      "answerPoints": [
-        "1. R. K. Narayan — The Guide",
-        "2. Mulk Raj Anand — Untouchable",
-        "3. Raja Rao — Kanthapura",
-        "4. Rabindranath Tagore — Gitanjali."
-      ],
-      "variants": [],
-      "questionEn": "Name any four famous Indian English novelists with one work each.",
-      "answerPointsEn": [
-        "1. R. K. Narayan — The Guide",
-        "2. Mulk Raj Anand — Untouchable",
-        "3. Raja Rao — Kanthapura",
-        "4. Rabindranath Tagore — Gitanjali."
-      ]
-    },
-    {
-      "id": "eng6-s5",
-      "year": "BSEB 2018, 2023",
-      "marks": 2,
-      "question": "Name the three periods of English language with their approximate dates.",
-      "questionEn": "Name the three periods of English language with dates.",
-      "answerPoints": [
-        "1. Old English: AD 449 – 1066. 2. Middle English: AD 1150 – 1500. 3. Modern English: AD 1500 onwards."
-      ],
-      "answerPointsEn": [
-        "Old English (449–1066), Middle English (1150–1500), Modern English (1500–present)."
-      ],
-      "variants": []
-    },
-    {
-      "id": "eng6-s6",
-      "year": "BSEB 2019, 2025",
-      "marks": 2,
-      "question": "Name any four Indian English writers with one famous work each.",
-      "questionEn": "Name four Indian English writers with one famous work each.",
-      "answerPoints": [
-        "1. Rabindranath Tagore — Gitanjali; 2. R.K. Narayan — The Guide; 3. Mulk Raj Anand — Untouchable; 4. Raja Rao — Kanthapura (or Sri Aurobindo — Savitri)."
-      ],
-      "answerPointsEn": [
-        "Tagore (Gitanjali), R.K. Narayan (The Guide), Mulk Raj Anand (Untouchable), Raja Rao (Kanthapura)."
-      ],
-      "variants": []
+      "id": "eng-ch6-sq-2",
+      "q": "What happened to the gourd confiscated by the ethics teacher?",
+      "a": "The teacher gave it to the school porter, who sold it to a curio-dealer for 50 yen, and the curio-dealer sold it to a wealthy collector for 600 yen.",
+      "marks": 2
     }
   ],
   "longQuestions": [
     {
-      "id": "eng06-l1",
-      "year": "BSEB 2015, 2019, 2023, 2025",
-      "question": "Write a short note on the future of English in India.",
-      "answer": "English holds a bright and indispensable future in India. Historically introduced during British rule, it has evolved into India's vital link language connecting states with diverse regional tongues. Today, English dominates higher education, science, medicine, engineering, law, banking, and India's booming global IT industry. Millions of Indian youth achieve global careers through English proficiency while preserving their mother tongues. Thus, English is no longer a foreign language in India—it is a window to the modern world.",
-      "variants": [],
-      "questionEn": "Write a short note on the future of English in India.",
-      "answerEn": "English holds a bright and indispensable future in India. Historically introduced during British rule, it has evolved into India's vital link language connecting states with diverse regional tongues. Today, English dominates higher education, science, medicine, engineering, law, banking, and India's booming global IT industry. Millions of Indian youth achieve global careers through English proficiency while preserving their mother tongues. Thus, English is no longer a foreign language in India—it is a window to the modern world."
-    },
-    {
-      "id": "eng06-l2",
-      "year": "BSEB 2017, 2021, 2024",
-      "question": "Write an application to your Principal requesting leave for five days due to illness.",
-      "answer": "To,\nThe Principal,\n+2 High School, Patna.\nSubject: Application for five days' sick leave.\nSir,\nWith due respect, I beg to state that I am a regular student of Class XII (Science) of your school. I have been suffering from high fever since last night, and the doctor has advised me complete bed rest for five days.\nTherefore, I kindly request you to grant me leave from 10th to 14th of this month. I shall be highly obliged to you.\nYours obediently,\nName: X.Y.Z. | Class: XII | Roll No.: 12",
-      "variants": [],
-      "questionEn": "Write an application to your Principal requesting leave for five days due to illness.",
-      "answerEn": "To,\nThe Principal,\n+2 High School, Patna.\nSubject: Application for five days' sick leave.\nSir,\nWith due respect, I beg to state that I am a regular student of Class XII (Science) of your school. I have been suffering from high fever since last night, and the doctor has advised me complete bed rest for five days.\nTherefore, I kindly request you to grant me leave from 10th to 14th of this month. I shall be highly obliged to you.\nYours obediently,\nName: X.Y.Z. | Class: XII | Roll No.: 12"
-    },
-    {
-      "id": "eng6-l3",
-      "year": "BSEB 2016, 2022, 2025",
-      "marks": 5,
-      "question": "Write a short note on \"English as an International / Global Language\" OR \"The Future of English in India\".",
-      "questionEn": "Write a note on English as a Global Language OR Future of English in India.",
-      "answerPoints": [
-        "1. Global status: English is spoken across continents as the lingua franca of science, aviation, diplomacy, higher education, IT, and international trade.",
-        "2. Future in India: Bright and indispensable—links diverse linguistic states, powers India's global software/business economy, and enriches Indian English literature."
-      ],
-      "answerPointsEn": [
-        "Covers global reach across science, IT, diplomacy, and India's bright future with English as link language."
-      ],
-      "variants": []
+      "id": "eng-ch6-lq-1",
+      "q": "Summarize \"The Artist\" by Shiga Naoya.",
+      "a": "Seibei, a 12-year-old Japanese boy, has an extraordinary eye for gourds. When his ethics teacher catches him polishing a gourd in class, he confiscates it and complains to Seibei’s father, who smashes all his gourds. Ironically, the confiscated gourd turns out to be a priceless piece sold for 600 yen. The story highlights how adults often crush children’s natural artistic talents.",
+      "marks": 5
     }
   ],
-  "extras": null,
-  "fullNotesHtml": "<section class=\"ncert-subtopic\" data-topic-code=\"6.1\" data-section=\"theory\"><h2>6.1 Story of English: Old, Middle &amp; Modern English</h2>\n<p class=\"ncert-overview-lead\"><strong>Chapter Overview:</strong> Old, Middle & Modern English का इतिहास, Future of English in India, तथा BSEB Grammar के सबसे अधिक पूछे जाने वाले नियम (Tense, Active-Passive Voice, Narration, Prepositions, Modals, Essay & Application)।</p>\n<p class=\"ncert-concept-lead\">Old (AD 449–1066), Middle (1150–1500, Great Vowel Shift, Printing 1476), Modern (1500+); Global & Indian English.</p>\n<ul><li><b>Three Periods of English:</b> (1) <b>Old English (AD 449–1066)</b> — Anglo-Saxon era, 4 dialects (Kentish, Northumbrian, Mercian, West Saxon), ends with Norman Conquest (1066); (2) <b>Middle English (AD 1150–1500)</b> — Geoffrey Chaucer ('Father of English Poetry', <i>The Canterbury Tales</i>), William Caxton set up the <b>Printing Press in 1476</b>, Great Vowel Shift; (3) <b>Modern English (AD 1500–Present)</b> — Shakespeare, Global/World Language.</li><li><b>Indian English Writers (VVI!):</b> R. K. Narayan (<i>The Guide</i>), Mulk Raj Anand (<i>Untouchable</i>), Raja Rao (<i>Kanthapura</i>), Rabindranath Tagore (<i>Gitanjali</i>, Nobel 1913), Sarojini Naidu ('Nightingale of India').</li><li><b>Father of Modern Novel:</b> Richardson; <b>Greatest Dramatist:</b> William Shakespeare (<i>Hamlet, Macbeth, Othello, King Lear</i>); <b>Greek word 'Drama'</b> means 'thing done'.</li></ul></div>\n</div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">🔥 BSEB 100-Mark English Board Format &amp; Scoring Tip</span><p>Official Application Template (5 Marks): \"To, The Principal, +2 High School, Patna. Date: ___. Subject: Application for five days' leave / fee concession. Sir, Most humbly and respectfully I beg to state that... Therefore, I request you to kindly grant... Yours obediently, [Name], Class XII.\"</p></div></div><div class=\"notes-section\" data-section=\"theory\"><h4>Complete Story of English + High-Scoring Grammar, Essay, Letter &amp; Precis Formats</h4><p><b>Story of English Mastery:</b> Three historic stages — <b>Old English (449–1066)</b> brought by Angles, Saxons, and Jutes (Beowulf); <b>Middle English (1150–1500)</b> shaped by the Norman Conquest (1066), Geoffrey Chaucer (<i>The Canterbury Tales</i> — Father of English Poetry), and William Caxton's Printing Press (1476); <b>Modern English (1500–present)</b> marked by the Great Vowel Shift, Shakespeare (1564–1616), and Dr. Samuel Johnson's Dictionary (1755). Indian English pioneers: Toru Dutt, Sarojini Naidu, Rabindranath Tagore (<i>Gitanjali</i>, Nobel 1913), Mulk Raj Anand (<i>Untouchable</i>), R.K. Narayan (<i>The Guide</i>), Raja Rao (<i>Kanthapura</i>).</p><div class=\"box-ncert print-avoid-break\"><span class=\"box-title\">✍️ Ready-to-Use Board Writing Templates (17 Marks Guaranteed!)</span><ul><li><b>Formal Application (5M):</b> <i>To, The Principal, [School Name] / Date: ... / Subject: Application for ... / Respected Sir, With due respect, I beg to state that... / Yours obediently, [Name], Class XII.</i></li><li><b>Precis Writing (4M):</b> Count total words → write exactly <b>1/3rd words</b> in indirect third-person speech → NEVER copy sentences verbatim → MUST give a crisp <b>Suitable Title</b> (1 mark for title alone!).</li><li><b>High-Probability 2027 Essays (8M):</b> (1) Digital India &amp; Artificial Intelligence, (2) Environmental Pollution &amp; Climate Change, (3) Importance of Discipline / Education, (4) Women Empowerment, (5) Unemployment &amp; Youth.</li></ul></div></div></div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">⚡ BSEB Topper 100-Mark English Scoring Tip</span><p>Top 4 Story of English Objectives: (1) Printing Press in England: <strong>1476 (William Caxton)</strong>; (2) Father of Modern Novel: <strong>Richardson / Fielding</strong>; (3) <em>Savitri</em> was written by <strong>Sri Aurobindo</strong>; (4) <em>Tughlaq</em> was written by <strong>Girish Karnad</strong>; (5) <em>Arms and the Man</em> by <strong>G.B. Shaw</strong>!</p></div>\n<ul><li>Old English (AD 449–1066): Anglo-Saxon काल; Beowulf प्रसिद्ध रचना।</li></ul>\n<div class=\"diagram-figure\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 205\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"640\" height=\"205\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">English Grammar, Story of English & Writing Formats (45M)</text><rect x=\"25\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><text x=\"120\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e3a8a\">Grammar Core (20M)</text><text x=\"120\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Tense · Active-Passive</text><text x=\"120\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Direct-Indirect Speech</text><text x=\"120\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">Articles · Prepositions · Modals</text><rect x=\"225\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#059669\" stroke-width=\"1.6\"/><text x=\"320\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#065f46\">Story of English (8M)</text><text x=\"320\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Old (449) · Middle (1150)</text><text x=\"320\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Modern (1500+) · Global</text><text x=\"320\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">Drama & Indian Novelists</text><rect x=\"425\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.6\"/><text x=\"520\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#92400e\">Writing Formats (17M)</text><text x=\"520\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Formal Letter / App (5M)</text><text x=\"520\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Precis = 1/3 + Title (4M)</text><text x=\"520\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">Essay: 3-Part Flow (8M)</text></svg><div class=\"diagram-caption\">Figure 6.1: Rainbow Part-II &amp; Grammar Board Mind Map</div>\n<div class=\"diagram-figure print-avoid-break\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Story of English Timeline + Complete Board Grammar &amp; Writing\"><rect width=\"640\" height=\"220\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">Story of English Timeline + Complete Board Grammar &amp; Writing</text><rect x=\"34\" y=\"46\" width=\"276\" height=\"154\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#1d4ed8\"/><text x=\"172\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">Story of English (15 Marks!)</text><text x=\"172\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Old English: AD 449 – 1066 (Anglo-Saxon)</text><text x=\"172\" y=\"117\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Middle English: AD 1150 – 1500 (Chaucer)</text><text x=\"172\" y=\"138\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Modern English: AD 1500 – Present (Printing 1476)</text><text x=\"172\" y=\"159\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Great Vowel Shift (1400–1700); Global Lingua Franca</text><text x=\"172\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Drama: Greek \"Dran\"; Tragedy, Comedy, Farce</text><rect x=\"330\" y=\"46\" width=\"276\" height=\"154\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#059669\"/><text x=\"468\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#065f46\">Board Writing &amp; Grammar Blueprint</text><text x=\"468\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Voice: Obj + be + V3 + by + Subj</text><text x=\"468\" y=\"117\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Narration: Present→Past; Today→That day</text><text x=\"468\" y=\"138\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Essay (8M): Intro → Body (3 pts) → Conclusion</text><text x=\"468\" y=\"159\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Letter/Application (5M): Sender → Date → Subject</text><text x=\"468\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Precis (4M): Title + 1/3rd length in own words</text></svg><div class=\"diagram-caption\">Figure 6.2: Story of English Timeline + Complete BSEB 100-Mark Grammar & Writing Architecture</div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>Topic</th><th>Core Rules & BSEB Focus</th><th>Official Format / High-Scoring Tip</th></tr></thead><tbody><tr><td>Story of English (5–8M)</td><td>Old English (449–1066), Middle (1150–1500, Chaucer), Modern (1500+); Global Language; 5 Elements of Drama</td><td>Remember: Father of Modern Novel = Richardson; Indian English: R.K. Narayan, Mulk Raj Anand</td></tr><tr><td>Tense, Voice & Narration (15M)</td><td>Active→Passive: Obj + Be-form + V3 + by + Sub | Narration: Backshift tense when reporting verb is Past</td><td>Check universal truths (no tense change) and modal passive (can be + V3)</td></tr><tr><td>Prepositions, Articles & Modals</td><td>In/On/At (time & place), Since (point) vs For (period), A/An (vowel sound: an honest man, a university)</td><td>Fixed prepositions: fond of, afraid of, good at, senior to, prefer to</td></tr><tr><td>Application / Formal Letter (5M)</td><td>To, The Principal, [School] → Date → Subject → Sir/Madam (Body) → Yours obediently, [Name/Class]</td><td>Formal tone, concise 1-line Subject, clear paragraphing</td></tr><tr><td>Precis (4M) & Essay (8M)</td><td>Precis: 1/3rd words + Suitable Title + Word Count | Essay: Intro → Body (2 paras) → Conclusion (150–200 words)</td><td>Hot 2027 Essay Topics: Digital India, Climate Change, Discipline, AI in Education</td></tr></tbody></table></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"6.2\" data-section=\"theory\"><h2>6.2 Tenses &amp; Subject-Verb Agreement</h2>\n<p class=\"ncert-concept-lead\">12 Tense structures, conditional sentences, and high-yield BSEB fill-in-the-blank triggers.</p>\n<ul>\n            <li><strong>NCERT Core Concept:</strong> Tenses & Subject-Verb Agreement forms a foundational board topic under Chapter 6. Key relation: 12 Tense structures, conditional sentences, and high-yield BSEB fill-in-the-blank triggers.</li>\n            <li><strong>Board Exam Focus:</strong> Memorize the exact definitions, SI units, boundary conditions, and formula derivations from this NCERT section for 1M, 2M, and 5M BSEB questions.</li>\n          </ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (6.2)</div>\n    <div class=\"ncert-intext-q\">Write the names of the four dialects of Old English.</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">1. Kentish 2. Northumbrian</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"6.3\" data-section=\"theory\"><h2>6.3 Active &amp; Passive Voice</h2>\n<p class=\"ncert-concept-lead\">Object → Subject + be-form + V3 + by + Agent; Imperative & Modal passive rules.</p>\n<ul><li><b>Tenses (Golden Triggers):</b> <i>daily, always, every day</i> → <b>Simple Present (V1/V5)</b>; <i>now, at present</i> → <b>is/am/are + V4</b>; <i>just, already, yet</i> → <b>has/have + V3</b>; <i>yesterday, ago, last year</i> → <b>Simple Past (V2)</b>; <i>since/for + time</i> → <b>has/have been + V4</b>.</li><li><b>Active → Passive Voice:</b> Object becomes Subject + <b>be-form + V3 + by + Subject</b>. (V1/V5 → is/am/are + V3; V2 → was/were + V3; is/are+V4 → is/are+being+V3; has/have+V3 → has/have+been+V3; Modal+V1 → Modal+be+V3).</li><li><b>Direct → Indirect Narration:</b> Reporting verb in Past → Tense shifts back (is→was, V1→V2, will→would, can→could). <b>SON Rule:</b> 1st person → Subject, 2nd → Object, 3rd → No change. <b>Universal Truth NEVER changes tense!</b></li><li><b>VVI Fixed Prepositions:</b> fond <b>of</b>, afraid <b>of</b>, proud <b>of</b>, die <b>of</b> (disease), good <b>at</b>, interested <b>in</b>, listen <b>to</b>, senior/junior/prefer <b>to</b>, congratulate <b>on</b>, knock <b>at</b>, abide <b>by</b>, deal <b>in</b> (goods) / deal <b>with</b> (person).</li><li><b>Articles (a / an / the):</b> Use <b>an</b> before vowel SOUND (an honest man, an hour, an M.A., an umbrella); use <b>a</b> before consonant SOUND (a university, a European, a one-rupee note); use <b>the</b> before rivers, holy books, superlatives, unique objects.</li><li><b>Letter / Application (5M) & Essay (8M):</b> Format for Application: <i>To, The Principal → Subject → Sir/Madam → Body → Yours obediently</i>. Always write Essays in 3–4 neat paragraphs (Introduction, Body, Conclusion).</li></ul></div>\n\n<div class=\"vvi-alert\" data-section=\"vvi\"><b>👨‍🏫 Teacher Trick (English Grammar):</b> In BSEB 100-mark English, <b>60 out of 100 MCQs are Grammar + Story of English</b>! Memorize: <b>Printing Press = 1476 (Caxton)</b>, <b>an hour / a university</b>, <b>senior/junior/prefer + to</b>, and <b>Universal Truth never changes tense in Narration</b>!</div>\n<div data-ncert-enriched=\"true\"><div data-section=\"tables\" class=\"overflow-x-auto my-2\">\n<ul><li>Passive Voice Rule: Object → Subject + Aux Verb + V₃ + by + Subject (Simple Present: is/am/are + V₃; Simple Past: was/were + V₃).</li><li>Preposition Tricks: समय बिंदु (since 2015), अवधि (for 2 hours), स्थिर अंदर (in), गति से अंदर (into), दो के बीच (between), दो से अधिक (among)।</li></ul>\n<div class=\"table-wrap\" data-section=\"tables\"><div class=\"table-title\">Complete English Grammar Quick-Formula & Voice/Narration Table</div><table class=\"bio-table\"><thead><tr><th>Grammar Topic</th><th>Active / Direct / Trigger</th><th>Passive / Indirect / Rule</th></tr></thead><tbody><tr><td>Voice (Simple Present/Past)</td><td>He writes a letter / He wrote a letter</td><td>A letter is written by him / A letter was written by him</td></tr><tr><td>Voice (Continuous / Perfect)</td><td>She is singing a song / He has done it</td><td>A song is being sung by her / It has been done by him</td></tr><tr><td>Narration (Statement / Question)</td><td>He said to me, 'I am busy.'</td><td>He told me that he was busy. (Questions use asked + if/wh-)</td></tr><tr><td>Fixed Prepositions (VVI)</td><td>fond__, senior__, good__, died__ fever</td><td>fond of, senior to, good at, died of fever</td></tr><tr><td>Tricky Articles (Sound Rule)</td><td>__ university, __ honest man, __ M.A.</td><td>a university, an honest man, an M.A.</td></tr></tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>Grammar Topic</th><th>Golden Rule</th><th>BSEB Exam Example</th></tr></thead><tbody><tr><td>Active → Passive Voice</td><td>Continuous adds <b>being</b>; Perfect adds <b>been</b>; Modal adds <b>be + V3</b></td><td>She is writing a letter → A letter <b>is being written</b> by her.</td></tr><tr><td>Direct → Indirect Speech</td><td>Universal truth stays same; Interrogative uses <b>if/whether</b></td><td>He said, \"Honesty is best.\" → He said that honesty <b>is</b> best.</td></tr><tr><td>Fixed Prepositions (VVI)</td><td>Die <b>of</b> (disease), Fond <b>of</b>, Good <b>at</b>, Senior <b>to</b>, Prefer <b>to</b></td><td>He died <b>of</b> cholera; She is senior <b>to</b> me.</td></tr><tr><td>Subject-Verb Agreement</td><td>Either/Neither + singular; Each/Every + singular</td><td>Neither of the boys <b>was</b> present; Slow and steady <b>wins</b>.</td></tr></tbody></table></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"6.4\" data-section=\"theory\"><h2>6.4 Direct &amp; Indirect Narration</h2>\n<p class=\"ncert-concept-lead\">Reporting verb tense shift, pronoun SON/123 rule, interrogative/imperative/exclamatory changes.</p>\n<ul><li>Direct → Indirect Narration: Reporting verb Past में हो तो Present Tense → Past Tense में बदलता है (Universal truth नहीं बदलता)।</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (6.4)</div>\n    <div class=\"ncert-intext-q\">What was the Great Vowel Shift in Middle English?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">A major phonological change (around AD 1400–1500) in which the pronunciation of long vowels shifted upward, marking the transition to Modern English.</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"6.5\" data-section=\"theory\"><h2>6.5 Prepositions, Articles &amp; Modal Auxiliaries</h2>\n<p class=\"ncert-concept-lead\">Fixed prepositions (fond of, died of, senior to), a/an/the rules, can/could/must/should/ought to.</p>\n<ul>\n            <li><strong>NCERT Core Concept:</strong> Prepositions, Articles & Modal Auxiliaries forms a foundational board topic under Chapter 6. Key relation: Fixed prepositions (fond of, died of, senior to), a/an/the rules, can/could/must/should/ought to.</li>\n            \n          </ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"6.6\" data-section=\"theory\"><h2>6.6 Essay (8M), Letter/Application (5M) &amp; Precis/Passage</h2>\n<p class=\"ncert-concept-lead\">Board-scoring structure for 8-mark essays, formal applications, and 4-mark precis.</p>\n<ul>\n            <li><strong>NCERT Core Concept:</strong> Essay (8M), Letter/Application (5M) & Precis/Passage forms a foundational board topic under Chapter 6. Key relation: Board-scoring structure for 8-mark essays, formal applications, and 4-mark precis.</li>\n            \n          </ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (6.6)</div>\n    <div class=\"ncert-intext-q\">The Old English period lasted from:</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">AD 449 to AD 1066 — Old English spans AD 449–1066 (Norman Conquest).</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>VVI Exam Facts & High-Yield One-Liners</h3><ul><li>Great Vowel Shift (GVS) Middle English से Modern English में संक्रमण की सबसे बड़ी ध्वनि घटना थी।</li></ul></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"6.EX\" data-section=\"theory\">\n    <h2>📘 NCERT Solved Examples (Chapter 6)</h2>\n    <p class=\"ncert-sec-intro\">Step-by-step NCERT worked derivations, numericals, and board-scoring solution frames:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 6.1</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Write a short note on the future of English in India.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 6.2</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Write an application to your Principal requesting leave for five days due to illness.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 6.3</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Write the names of the four dialects of Old English.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>1. Kentish</li><li>2. Northumbrian</li><li>3. Mercian</li><li>4. West Saxon.</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 6.4</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Write a short note on English as a World / International Language.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>English is spoken and understood across all continents as the language of science, technology, trade, aviation, diplomacy, and the internet.</li><li>It serves as a link language connecting diverse nations and cultures.</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"6.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT Final Chapter-End Exercise Questions (Chapter 6)</h2>\n    <p class=\"ncert-sec-intro\">Tap any NCERT chapter-end exercise question below to expand its complete board-ready solution:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 6.1</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write the names of the four dialects of Old English.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>1. Kentish</li><li>2. Northumbrian</li><li>3. Mercian</li><li>4. West Saxon.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 6.2</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write a short note on English as a World / International Language.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>English is spoken and understood across all continents as the language of science, technology, trade, aviation, diplomacy, and the internet.</li><li>It serves as a link language connecting diverse nations and cultures.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 6.3</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What was the Great Vowel Shift in Middle English?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>A major phonological change (around AD 1400–1500) in which the pronunciation of long vowels shifted upward, marking the transition to Modern English.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 6.4</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Name any four famous Indian English novelists with one work each.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>1. R. K. Narayan — The Guide</li><li>2. Mulk Raj Anand — Untouchable</li><li>3. Raja Rao — Kanthapura</li><li>4. Rabindranath Tagore — Gitanjali.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 6.5</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Name the three periods of English language with dates.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Old English (449–1066), Middle English (1150–1500), Modern English (1500–present).</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 6.6</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Name four Indian English writers with one famous work each.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Tagore (Gitanjali), R.K. Narayan (The Guide), Mulk Raj Anand (Untouchable), Raja Rao (Kanthapura).</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 6.7</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write a short note on the future of English in India.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 6.8</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write an application to your Principal requesting leave for five days due to illness.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 6.9</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write a note on English as a Global Language OR Future of English in India.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Covers global reach across science, IT, diplomacy, and India's bright future with English as link language.</li></ul>\n        </details>\n      </div>\n  </section>",
-  "fullNotesHtmlEn": "<section class=\"ncert-subtopic\" data-topic-code=\"6.1\" data-section=\"theory\"><h2>6.1 Story of English: Old, Middle &amp; Modern English</h2>\n<p class=\"ncert-overview-lead\"><strong>Chapter Overview:</strong> Old, Middle & Modern English का इतिहास, Future of English in India, तथा BSEB Grammar के सबसे अधिक पूछे जाने वाले नियम (Tense, Active-Passive Voice, Narration, Prepositions, Modals, Essay & Application)।</p>\n<p class=\"ncert-concept-lead\">Old (AD 449–1066), Middle (1150–1500, Great Vowel Shift, Printing 1476), Modern (1500+); Global & Indian English.</p>\n<ul><li><b>Three Periods of English:</b> (1) <b>Old English (AD 449–1066)</b> — Anglo-Saxon era, 4 dialects (Kentish, Northumbrian, Mercian, West Saxon), ends with Norman Conquest (1066); (2) <b>Middle English (AD 1150–1500)</b> — Geoffrey Chaucer ('Father of English Poetry', <i>The Canterbury Tales</i>), William Caxton set up the <b>Printing Press in 1476</b>, Great Vowel Shift; (3) <b>Modern English (AD 1500–Present)</b> — Shakespeare, Global/World Language.</li><li><b>Indian English Writers (VVI!):</b> R. K. Narayan (<i>The Guide</i>), Mulk Raj Anand (<i>Untouchable</i>), Raja Rao (<i>Kanthapura</i>), Rabindranath Tagore (<i>Gitanjali</i>, Nobel 1913), Sarojini Naidu ('Nightingale of India').</li><li><b>Father of Modern Novel:</b> Richardson; <b>Greatest Dramatist:</b> William Shakespeare (<i>Hamlet, Macbeth, Othello, King Lear</i>); <b>Greek word 'Drama'</b> means 'thing done'.</li></ul></div>\n</div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">🔥 BSEB 100-Mark English Board Format &amp; Scoring Tip</span><p>Official Application Template (5 Marks): \"To, The Principal, +2 High School, Patna. Date: ___. Subject: Application for five days' leave / fee concession. Sir, Most humbly and respectfully I beg to state that... Therefore, I request you to kindly grant... Yours obediently, [Name], Class XII.\"</p></div></div><div class=\"notes-section\" data-section=\"theory\"><h4>Complete Story of English + High-Scoring Grammar, Essay, Letter &amp; Precis Formats</h4><p><b>Story of English Mastery:</b> Three historic stages — <b>Old English (449–1066)</b> brought by Angles, Saxons, and Jutes (Beowulf); <b>Middle English (1150–1500)</b> shaped by the Norman Conquest (1066), Geoffrey Chaucer (<i>The Canterbury Tales</i> — Father of English Poetry), and William Caxton's Printing Press (1476); <b>Modern English (1500–present)</b> marked by the Great Vowel Shift, Shakespeare (1564–1616), and Dr. Samuel Johnson's Dictionary (1755). Indian English pioneers: Toru Dutt, Sarojini Naidu, Rabindranath Tagore (<i>Gitanjali</i>, Nobel 1913), Mulk Raj Anand (<i>Untouchable</i>), R.K. Narayan (<i>The Guide</i>), Raja Rao (<i>Kanthapura</i>).</p><div class=\"box-ncert print-avoid-break\"><span class=\"box-title\">✍️ Ready-to-Use Board Writing Templates (17 Marks Guaranteed!)</span><ul><li><b>Formal Application (5M):</b> <i>To, The Principal, [School Name] / Date: ... / Subject: Application for ... / Respected Sir, With due respect, I beg to state that... / Yours obediently, [Name], Class XII.</i></li><li><b>Precis Writing (4M):</b> Count total words → write exactly <b>1/3rd words</b> in indirect third-person speech → NEVER copy sentences verbatim → MUST give a crisp <b>Suitable Title</b> (1 mark for title alone!).</li><li><b>High-Probability 2027 Essays (8M):</b> (1) Digital India &amp; Artificial Intelligence, (2) Environmental Pollution &amp; Climate Change, (3) Importance of Discipline / Education, (4) Women Empowerment, (5) Unemployment &amp; Youth.</li></ul></div></div></div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">⚡ BSEB Topper 100-Mark English Scoring Tip</span><p>Top 4 Story of English Objectives: (1) Printing Press in England: <strong>1476 (William Caxton)</strong>; (2) Father of Modern Novel: <strong>Richardson / Fielding</strong>; (3) <em>Savitri</em> was written by <strong>Sri Aurobindo</strong>; (4) <em>Tughlaq</em> was written by <strong>Girish Karnad</strong>; (5) <em>Arms and the Man</em> by <strong>G.B. Shaw</strong>!</p></div>\n<ul><li>Old English (AD 449–1066): Anglo-Saxon काल; Beowulf प्रसिद्ध रचना।</li></ul>\n<div class=\"diagram-figure\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 205\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"640\" height=\"205\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">English Grammar, Story of English & Writing Formats (45M)</text><rect x=\"25\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><text x=\"120\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e3a8a\">Grammar Core (20M)</text><text x=\"120\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Tense · Active-Passive</text><text x=\"120\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Direct-Indirect Speech</text><text x=\"120\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">Articles · Prepositions · Modals</text><rect x=\"225\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#059669\" stroke-width=\"1.6\"/><text x=\"320\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#065f46\">Story of English (8M)</text><text x=\"320\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Old (449) · Middle (1150)</text><text x=\"320\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Modern (1500+) · Global</text><text x=\"320\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">Drama & Indian Novelists</text><rect x=\"425\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.6\"/><text x=\"520\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#92400e\">Writing Formats (17M)</text><text x=\"520\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Formal Letter / App (5M)</text><text x=\"520\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Precis = 1/3 + Title (4M)</text><text x=\"520\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">Essay: 3-Part Flow (8M)</text></svg><div class=\"diagram-caption\">Figure 6.1: Rainbow Part-II &amp; Grammar Board Mind Map</div>\n<div class=\"diagram-figure print-avoid-break\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Story of English Timeline + Complete Board Grammar &amp; Writing\"><rect width=\"640\" height=\"220\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">Story of English Timeline + Complete Board Grammar &amp; Writing</text><rect x=\"34\" y=\"46\" width=\"276\" height=\"154\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#1d4ed8\"/><text x=\"172\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">Story of English (15 Marks!)</text><text x=\"172\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Old English: AD 449 – 1066 (Anglo-Saxon)</text><text x=\"172\" y=\"117\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Middle English: AD 1150 – 1500 (Chaucer)</text><text x=\"172\" y=\"138\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Modern English: AD 1500 – Present (Printing 1476)</text><text x=\"172\" y=\"159\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Great Vowel Shift (1400–1700); Global Lingua Franca</text><text x=\"172\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Drama: Greek \"Dran\"; Tragedy, Comedy, Farce</text><rect x=\"330\" y=\"46\" width=\"276\" height=\"154\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#059669\"/><text x=\"468\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#065f46\">Board Writing &amp; Grammar Blueprint</text><text x=\"468\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Voice: Obj + be + V3 + by + Subj</text><text x=\"468\" y=\"117\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Narration: Present→Past; Today→That day</text><text x=\"468\" y=\"138\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Essay (8M): Intro → Body (3 pts) → Conclusion</text><text x=\"468\" y=\"159\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Letter/Application (5M): Sender → Date → Subject</text><text x=\"468\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Precis (4M): Title + 1/3rd length in own words</text></svg><div class=\"diagram-caption\">Figure 6.2: Story of English Timeline + Complete BSEB 100-Mark Grammar & Writing Architecture</div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>Topic</th><th>Core Rules & BSEB Focus</th><th>Official Format / High-Scoring Tip</th></tr></thead><tbody><tr><td>Story of English (5–8M)</td><td>Old English (449–1066), Middle (1150–1500, Chaucer), Modern (1500+); Global Language; 5 Elements of Drama</td><td>Remember: Father of Modern Novel = Richardson; Indian English: R.K. Narayan, Mulk Raj Anand</td></tr><tr><td>Tense, Voice & Narration (15M)</td><td>Active→Passive: Obj + Be-form + V3 + by + Sub | Narration: Backshift tense when reporting verb is Past</td><td>Check universal truths (no tense change) and modal passive (can be + V3)</td></tr><tr><td>Prepositions, Articles & Modals</td><td>In/On/At (time & place), Since (point) vs For (period), A/An (vowel sound: an honest man, a university)</td><td>Fixed prepositions: fond of, afraid of, good at, senior to, prefer to</td></tr><tr><td>Application / Formal Letter (5M)</td><td>To, The Principal, [School] → Date → Subject → Sir/Madam (Body) → Yours obediently, [Name/Class]</td><td>Formal tone, concise 1-line Subject, clear paragraphing</td></tr><tr><td>Precis (4M) & Essay (8M)</td><td>Precis: 1/3rd words + Suitable Title + Word Count | Essay: Intro → Body (2 paras) → Conclusion (150–200 words)</td><td>Hot 2027 Essay Topics: Digital India, Climate Change, Discipline, AI in Education</td></tr></tbody></table></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"6.2\" data-section=\"theory\"><h2>6.2 Tenses &amp; Subject-Verb Agreement</h2>\n<p class=\"ncert-concept-lead\">12 Tense structures, conditional sentences, and high-yield BSEB fill-in-the-blank triggers.</p>\n<ul>\n            <li><strong>NCERT Core Concept:</strong> Tenses & Subject-Verb Agreement forms a foundational board topic under Chapter 6. Key relation: 12 Tense structures, conditional sentences, and high-yield BSEB fill-in-the-blank triggers.</li>\n            <li><strong>Board Exam Focus:</strong> Memorize the exact definitions, SI units, boundary conditions, and formula derivations from this NCERT section for 1M, 2M, and 5M BSEB questions.</li>\n          </ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (6.2)</div>\n    <div class=\"ncert-intext-q\">Write the names of the four dialects of Old English.</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">1. Kentish 2. Northumbrian</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"6.3\" data-section=\"theory\"><h2>6.3 Active &amp; Passive Voice</h2>\n<p class=\"ncert-concept-lead\">Object → Subject + be-form + V3 + by + Agent; Imperative & Modal passive rules.</p>\n<ul><li><b>Tenses (Golden Triggers):</b> <i>daily, always, every day</i> → <b>Simple Present (V1/V5)</b>; <i>now, at present</i> → <b>is/am/are + V4</b>; <i>just, already, yet</i> → <b>has/have + V3</b>; <i>yesterday, ago, last year</i> → <b>Simple Past (V2)</b>; <i>since/for + time</i> → <b>has/have been + V4</b>.</li><li><b>Active → Passive Voice:</b> Object becomes Subject + <b>be-form + V3 + by + Subject</b>. (V1/V5 → is/am/are + V3; V2 → was/were + V3; is/are+V4 → is/are+being+V3; has/have+V3 → has/have+been+V3; Modal+V1 → Modal+be+V3).</li><li><b>Direct → Indirect Narration:</b> Reporting verb in Past → Tense shifts back (is→was, V1→V2, will→would, can→could). <b>SON Rule:</b> 1st person → Subject, 2nd → Object, 3rd → No change. <b>Universal Truth NEVER changes tense!</b></li><li><b>VVI Fixed Prepositions:</b> fond <b>of</b>, afraid <b>of</b>, proud <b>of</b>, die <b>of</b> (disease), good <b>at</b>, interested <b>in</b>, listen <b>to</b>, senior/junior/prefer <b>to</b>, congratulate <b>on</b>, knock <b>at</b>, abide <b>by</b>, deal <b>in</b> (goods) / deal <b>with</b> (person).</li><li><b>Articles (a / an / the):</b> Use <b>an</b> before vowel SOUND (an honest man, an hour, an M.A., an umbrella); use <b>a</b> before consonant SOUND (a university, a European, a one-rupee note); use <b>the</b> before rivers, holy books, superlatives, unique objects.</li><li><b>Letter / Application (5M) & Essay (8M):</b> Format for Application: <i>To, The Principal → Subject → Sir/Madam → Body → Yours obediently</i>. Always write Essays in 3–4 neat paragraphs (Introduction, Body, Conclusion).</li></ul></div>\n\n<div class=\"vvi-alert\" data-section=\"vvi\"><b>👨‍🏫 Teacher Trick (English Grammar):</b> In BSEB 100-mark English, <b>60 out of 100 MCQs are Grammar + Story of English</b>! Memorize: <b>Printing Press = 1476 (Caxton)</b>, <b>an hour / a university</b>, <b>senior/junior/prefer + to</b>, and <b>Universal Truth never changes tense in Narration</b>!</div>\n<div data-ncert-enriched=\"true\"><div data-section=\"tables\" class=\"overflow-x-auto my-2\">\n<ul><li>Passive Voice Rule: Object → Subject + Aux Verb + V₃ + by + Subject (Simple Present: is/am/are + V₃; Simple Past: was/were + V₃).</li><li>Preposition Tricks: समय बिंदु (since 2015), अवधि (for 2 hours), स्थिर अंदर (in), गति से अंदर (into), दो के बीच (between), दो से अधिक (among)।</li></ul>\n<div class=\"table-wrap\" data-section=\"tables\"><div class=\"table-title\">Complete English Grammar Quick-Formula & Voice/Narration Table</div><table class=\"bio-table\"><thead><tr><th>Grammar Topic</th><th>Active / Direct / Trigger</th><th>Passive / Indirect / Rule</th></tr></thead><tbody><tr><td>Voice (Simple Present/Past)</td><td>He writes a letter / He wrote a letter</td><td>A letter is written by him / A letter was written by him</td></tr><tr><td>Voice (Continuous / Perfect)</td><td>She is singing a song / He has done it</td><td>A song is being sung by her / It has been done by him</td></tr><tr><td>Narration (Statement / Question)</td><td>He said to me, 'I am busy.'</td><td>He told me that he was busy. (Questions use asked + if/wh-)</td></tr><tr><td>Fixed Prepositions (VVI)</td><td>fond__, senior__, good__, died__ fever</td><td>fond of, senior to, good at, died of fever</td></tr><tr><td>Tricky Articles (Sound Rule)</td><td>__ university, __ honest man, __ M.A.</td><td>a university, an honest man, an M.A.</td></tr></tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>Grammar Topic</th><th>Golden Rule</th><th>BSEB Exam Example</th></tr></thead><tbody><tr><td>Active → Passive Voice</td><td>Continuous adds <b>being</b>; Perfect adds <b>been</b>; Modal adds <b>be + V3</b></td><td>She is writing a letter → A letter <b>is being written</b> by her.</td></tr><tr><td>Direct → Indirect Speech</td><td>Universal truth stays same; Interrogative uses <b>if/whether</b></td><td>He said, \"Honesty is best.\" → He said that honesty <b>is</b> best.</td></tr><tr><td>Fixed Prepositions (VVI)</td><td>Die <b>of</b> (disease), Fond <b>of</b>, Good <b>at</b>, Senior <b>to</b>, Prefer <b>to</b></td><td>He died <b>of</b> cholera; She is senior <b>to</b> me.</td></tr><tr><td>Subject-Verb Agreement</td><td>Either/Neither + singular; Each/Every + singular</td><td>Neither of the boys <b>was</b> present; Slow and steady <b>wins</b>.</td></tr></tbody></table></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"6.4\" data-section=\"theory\"><h2>6.4 Direct &amp; Indirect Narration</h2>\n<p class=\"ncert-concept-lead\">Reporting verb tense shift, pronoun SON/123 rule, interrogative/imperative/exclamatory changes.</p>\n<ul><li>Direct → Indirect Narration: Reporting verb Past में हो तो Present Tense → Past Tense में बदलता है (Universal truth नहीं बदलता)।</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (6.4)</div>\n    <div class=\"ncert-intext-q\">What was the Great Vowel Shift in Middle English?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">A major phonological change (around AD 1400–1500) in which the pronunciation of long vowels shifted upward, marking the transition to Modern English.</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"6.5\" data-section=\"theory\"><h2>6.5 Prepositions, Articles &amp; Modal Auxiliaries</h2>\n<p class=\"ncert-concept-lead\">Fixed prepositions (fond of, died of, senior to), a/an/the rules, can/could/must/should/ought to.</p>\n<ul>\n            <li><strong>NCERT Core Concept:</strong> Prepositions, Articles & Modal Auxiliaries forms a foundational board topic under Chapter 6. Key relation: Fixed prepositions (fond of, died of, senior to), a/an/the rules, can/could/must/should/ought to.</li>\n            \n          </ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"6.6\" data-section=\"theory\"><h2>6.6 Essay (8M), Letter/Application (5M) &amp; Precis/Passage</h2>\n<p class=\"ncert-concept-lead\">Board-scoring structure for 8-mark essays, formal applications, and 4-mark precis.</p>\n<ul>\n            <li><strong>NCERT Core Concept:</strong> Essay (8M), Letter/Application (5M) & Precis/Passage forms a foundational board topic under Chapter 6. Key relation: Board-scoring structure for 8-mark essays, formal applications, and 4-mark precis.</li>\n            \n          </ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (6.6)</div>\n    <div class=\"ncert-intext-q\">The Old English period lasted from:</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">AD 449 to AD 1066 — Old English spans AD 449–1066 (Norman Conquest).</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>VVI Exam Facts & High-Yield One-Liners</h3><ul><li>Great Vowel Shift (GVS) Middle English से Modern English में संक्रमण की सबसे बड़ी ध्वनि घटना थी।</li></ul></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"6.EX\" data-section=\"theory\">\n    <h2>📘 NCERT Solved Examples (Chapter 6)</h2>\n    <p class=\"ncert-sec-intro\">Step-by-step NCERT worked derivations, numericals, and board-scoring solution frames:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 6.1</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Write a short note on the future of English in India.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 6.2</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Write an application to your Principal requesting leave for five days due to illness.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 6.3</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Write the names of the four dialects of Old English.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>1. Kentish</li><li>2. Northumbrian</li><li>3. Mercian</li><li>4. West Saxon.</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 6.4</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Write a short note on English as a World / International Language.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>English is spoken and understood across all continents as the language of science, technology, trade, aviation, diplomacy, and the internet.</li><li>It serves as a link language connecting diverse nations and cultures.</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"6.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT Final Chapter-End Exercise Questions (Chapter 6)</h2>\n    <p class=\"ncert-sec-intro\">Tap any NCERT chapter-end exercise question below to expand its complete board-ready solution:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 6.1</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write the names of the four dialects of Old English.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>1. Kentish</li><li>2. Northumbrian</li><li>3. Mercian</li><li>4. West Saxon.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 6.2</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write a short note on English as a World / International Language.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>English is spoken and understood across all continents as the language of science, technology, trade, aviation, diplomacy, and the internet.</li><li>It serves as a link language connecting diverse nations and cultures.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 6.3</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What was the Great Vowel Shift in Middle English?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>A major phonological change (around AD 1400–1500) in which the pronunciation of long vowels shifted upward, marking the transition to Modern English.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 6.4</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Name any four famous Indian English novelists with one work each.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>1. R. K. Narayan — The Guide</li><li>2. Mulk Raj Anand — Untouchable</li><li>3. Raja Rao — Kanthapura</li><li>4. Rabindranath Tagore — Gitanjali.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 6.5</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Name the three periods of English language with dates.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Old English (449–1066), Middle English (1150–1500), Modern English (1500–present).</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 6.6</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Name four Indian English writers with one famous work each.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Tagore (Gitanjali), R.K. Narayan (The Guide), Mulk Raj Anand (Untouchable), Raja Rao (Kanthapura).</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 6.7</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write a short note on the future of English in India.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 6.8</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write an application to your Principal requesting leave for five days due to illness.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 6.9</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write a note on English as a Global Language OR Future of English in India.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Covers global reach across science, IT, diplomacy, and India's bright future with English as link language.</li></ul>\n        </details>\n      </div>\n  </section>",
-  "expected2027": {
-    "mcqs": [
-      {
-        "id": "eng06-e1",
-        "chapterId": 6,
-        "chapterTitle": "अध्याय 6",
-        "chapterTitleEn": "Chapter 6",
-        "topicId": "english-6-t1",
-        "subTopicId": "english-6-t1-s1",
-        "topicCode": "6.1.1",
-        "layer": 2,
-        "level": "L2",
-        "difficulty": "ncert",
-        "source": "ncert",
-        "year": "2027 Expected",
-        "question": "He died ______ cholera last week.",
-        "questionEn": "He died ______ cholera last week.",
-        "options": [
-          "of",
-          "from",
-          "by",
-          "with"
-        ],
-        "optionsEn": [
-          "of",
-          "from",
-          "by",
-          "with"
-        ],
-        "correctIndex": 0,
-        "explanation": "With diseases, we always use 'died of' (e.g., died of fever/cholera).",
-        "explanationEn": "With diseases, we always use 'died of' (e.g., died of fever/cholera)."
-      }
-    ],
-    "shortQuestions": [
-      {
-        "id": "eng06-es1",
-        "year": "2027 Expected",
-        "question": "Change into Passive Voice: (a) Open the door. (b) Who broke the glass?",
-        "answerPoints": [
-          "(a) Let the door be opened.",
-          "(b) By whom was the glass broken?"
-        ],
-        "variants": [],
-        "questionEn": "Change into Passive Voice: (a) Open the door. (b) Who broke the glass?",
-        "answerPointsEn": [
-          "(a) Let the door be opened.",
-          "(b) By whom was the glass broken?"
-        ]
-      }
-    ],
-    "longQuestions": [
-      {
-        "id": "eng06-el1",
-        "year": "2027 Expected",
-        "question": "Write an essay (150–200 words) on 'Discipline in Student Life'.",
-        "answer": "Discipline means training the mind and character to follow rules and self-control. In student life, discipline is the golden key to success. Even nature obeys strict discipline—the sun rises on time and seasons follow an orderly cycle. A disciplined student manages time wisely, respects teachers and parents, avoids distractions, and builds strong study habits. Without discipline, even brilliant talent goes to waste. Therefore, every student must practise self-discipline to become a responsible and successful citizen.",
-        "variants": [],
-        "questionEn": "Write an essay (150–200 words) on 'Discipline in Student Life'.",
-        "answerEn": "Discipline means training the mind and character to follow rules and self-control. In student life, discipline is the golden key to success. Even nature obeys strict discipline—the sun rises on time and seasons follow an orderly cycle. A disciplined student manages time wisely, respects teachers and parents, avoids distractions, and builds strong study habits. Without discipline, even brilliant talent goes to waste. Therefore, every student must practise self-discipline to become a responsible and successful citizen."
-      }
-    ]
-  },
-  "secondaryTable": {
-    "title": "Story of English, Complete Board Grammar, Letter, Precis & Essay Guide (35–45 Marks)",
-    "headers": [
-      "Topic",
-      "Core Rules & BSEB Focus",
-      "Official Format / High-Scoring Tip"
-    ],
-    "rows": [
-      [
-        "Story of English (5–8M)",
-        "Old English (449–1066), Middle (1150–1500, Chaucer), Modern (1500+); Global Language; 5 Elements of Drama",
-        "Remember: Father of Modern Novel = Richardson; Indian English: R.K. Narayan, Mulk Raj Anand"
-      ],
-      [
-        "Tense, Voice & Narration (15M)",
-        "Active→Passive: Obj + Be-form + V3 + by + Sub | Narration: Backshift tense when reporting verb is Past",
-        "Check universal truths (no tense change) and modal passive (can be + V3)"
-      ],
-      [
-        "Prepositions, Articles & Modals",
-        "In/On/At (time & place), Since (point) vs For (period), A/An (vowel sound: an honest man, a university)",
-        "Fixed prepositions: fond of, afraid of, good at, senior to, prefer to"
-      ],
-      [
-        "Application / Formal Letter (5M)",
-        "To, The Principal, [School] → Date → Subject → Sir/Madam (Body) → Yours obediently, [Name/Class]",
-        "Formal tone, concise 1-line Subject, clear paragraphing"
-      ],
-      [
-        "Precis (4M) & Essay (8M)",
-        "Precis: 1/3rd words + Suitable Title + Word Count | Essay: Intro → Body (2 paras) → Conclusion (150–200 words)",
-        "Hot 2027 Essay Topics: Digital India, Climate Change, Discipline, AI in Education"
-      ]
-    ]
-  },
-  "secondaryTableEn": {
-    "title": "Story of English, Complete Board Grammar, Letter, Precis & Essay Guide (35–45 Marks)",
-    "headers": [
-      "Topic",
-      "Core Rules & BSEB Focus",
-      "Official Format / High-Scoring Tip"
-    ],
-    "rows": [
-      [
-        "Story of English (5–8M)",
-        "Old English (449–1066), Middle (1150–1500, Chaucer), Modern (1500+); Global Language; 5 Elements of Drama",
-        "Remember: Father of Modern Novel = Richardson; Indian English: R.K. Narayan, Mulk Raj Anand"
-      ],
-      [
-        "Tense, Voice & Narration (15M)",
-        "Active→Passive: Obj + Be-form + V3 + by + Sub | Narration: Backshift tense when reporting verb is Past",
-        "Check universal truths (no tense change) and modal passive (can be + V3)"
-      ],
-      [
-        "Prepositions, Articles & Modals",
-        "In/On/At (time & place), Since (point) vs For (period), A/An (vowel sound: an honest man, a university)",
-        "Fixed prepositions: fond of, afraid of, good at, senior to, prefer to"
-      ],
-      [
-        "Application / Formal Letter (5M)",
-        "To, The Principal, [School] → Date → Subject → Sir/Madam (Body) → Yours obediently, [Name/Class]",
-        "Formal tone, concise 1-line Subject, clear paragraphing"
-      ],
-      [
-        "Precis (4M) & Essay (8M)",
-        "Precis: 1/3rd words + Suitable Title + Word Count | Essay: Intro → Body (2 paras) → Conclusion (150–200 words)",
-        "Hot 2027 Essay Topics: Digital India, Climate Change, Discipline, AI in Education"
-      ]
-    ]
-  },
-  "ncertTopics": [
-    {
-      "id": "english-6-t1",
-      "code": "6.1",
-      "titleEn": "Story of English: Old, Middle & Modern English",
-      "titleHi": "Story of English: प्राचीन, मध्य एवं आधुनिक अंग्रेज़ी",
-      "subTopics": [
-        {
-          "id": "english-6-t1-s1",
-          "code": "6.1.1",
-          "titleEn": "Story of English: Old, Middle & Modern English",
-          "titleHi": "Story of English: प्राचीन, मध्य एवं आधुनिक अंग्रेज़ी"
-        }
-      ]
-    },
-    {
-      "id": "english-6-t2",
-      "code": "6.2",
-      "titleEn": "Tenses & Subject-Verb Agreement",
-      "titleHi": "काल (Tenses) एवं कर्ता-क्रिया अन्विति",
-      "subTopics": [
-        {
-          "id": "english-6-t2-s1",
-          "code": "6.2.1",
-          "titleEn": "Tenses & Subject-Verb Agreement",
-          "titleHi": "काल (Tenses) एवं कर्ता-क्रिया अन्विति"
-        }
-      ]
-    },
-    {
-      "id": "english-6-t3",
-      "code": "6.3",
-      "titleEn": "Active & Passive Voice",
-      "titleHi": "वाच्य परिवर्तन (Active & Passive Voice)",
-      "subTopics": [
-        {
-          "id": "english-6-t3-s1",
-          "code": "6.3.1",
-          "titleEn": "Active & Passive Voice",
-          "titleHi": "वाच्य परिवर्तन (Active & Passive Voice)"
-        }
-      ]
-    },
-    {
-      "id": "english-6-t4",
-      "code": "6.4",
-      "titleEn": "Direct & Indirect Narration",
-      "titleHi": "प्रत्यक्ष एवं अप्रत्यक्ष कथन (Narration)",
-      "subTopics": [
-        {
-          "id": "english-6-t4-s1",
-          "code": "6.4.1",
-          "titleEn": "Direct & Indirect Narration",
-          "titleHi": "प्रत्यक्ष एवं अप्रत्यक्ष कथन (Narration)"
-        }
-      ]
-    },
-    {
-      "id": "english-6-t5",
-      "code": "6.5",
-      "titleEn": "Prepositions, Articles & Modal Auxiliaries",
-      "titleHi": "पूर्वसर्ग, आर्टिकल एवं मॉडल क्रियाएँ",
-      "subTopics": [
-        {
-          "id": "english-6-t5-s1",
-          "code": "6.5.1",
-          "titleEn": "Prepositions, Articles & Modal Auxiliaries",
-          "titleHi": "पूर्वसर्ग, आर्टिकल एवं मॉडल क्रियाएँ"
-        }
-      ]
-    },
-    {
-      "id": "english-6-t6",
-      "code": "6.6",
-      "titleEn": "Essay (8M), Letter/Application (5M) & Precis/Passage",
-      "titleHi": "निबंध, पत्र एवं संक्षेपण लेखन",
-      "subTopics": [
-        {
-          "id": "english-6-t6-s1",
-          "code": "6.6.1",
-          "titleEn": "Essay (8M), Letter/Application (5M) & Precis/Passage",
-          "titleHi": "निबंध, पत्र एवं संक्षेपण लेखन"
-        }
-      ]
-    }
+  "extras": [],
+  "expected2027": [
+    "Character of Seibei",
+    "Irony of the 600 yen gourd"
   ]
 }

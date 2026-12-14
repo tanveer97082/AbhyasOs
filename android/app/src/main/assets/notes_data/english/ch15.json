@@ -1,0 +1,97 @@
+{
+  "id": 15,
+  "unitId": "eng-u2",
+  "unitLabel": "Poetry (Rainbow Part II)",
+  "titleHindi": "15. Ode to Autumn (शरद ऋतु को समर्पित गीत) — John Keats",
+  "titleEnglish": "Ode to Autumn — John Keats",
+  "bsebMarksRange": "4–6 Marks",
+  "overview": "John Keats’s \"Ode to Autumn\" is a rich sensory celebration of the autumn season—its ripeness, harvest, warmth, and music—personifying Autumn as a peaceful harvester.",
+  "keyPointGroups": [
+    {
+      "heading": "Poet & Three Stanzas",
+      "points": [
+        "Poet: John Keats (1795–1821), great Romantic poet.",
+        "Stanza 1: Ripeness & abundance (fruits, apples, gourds, hazel shells).",
+        "Stanza 2: Autumn personified as a reaper, gleaner, and cider-presser.",
+        "Stanza 3: Music of Autumn (gnats, lambs, hedge-crickets, red-breast, swallows)."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Ode",
+      "def": "A lyrical poem of formal address celebrating a person, season, or idea."
+    }
+  ],
+  "table": {
+    "headers": [
+      "Stanza",
+      "Focus"
+    ],
+    "rows": [
+      [
+        "Stanza 1",
+        "Fruits and ripeness"
+      ],
+      [
+        "Stanza 2",
+        "Harvesting activities"
+      ],
+      [
+        "Stanza 3",
+        "Sounds and music of autumn"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "John Keats is a Romantic poet.",
+    "Autumn is called the \"close bosom-friend of the maturing sun\"."
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "eng-ch15-mcq-1",
+      "q": "\"Ode to Autumn\" is written by:",
+      "options": [
+        "John Keats",
+        "John Donne",
+        "W. H. Auden",
+        "D. H. Lawrence"
+      ],
+      "ans": 0,
+      "exp": "John Keats wrote Ode to Autumn."
+    },
+    {
+      "id": "eng-ch15-mcq-2",
+      "q": "Autumn is a close bosom-friend of the maturing:",
+      "options": [
+        "moon",
+        "sun",
+        "wind",
+        "rain"
+      ],
+      "ans": 1,
+      "exp": "Close bosom-friend of the maturing sun."
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "eng-ch15-sq-1",
+      "q": "How does Keats personify Autumn in the second stanza?",
+      "a": "He personifies Autumn as a carefree farmer/harvester sitting on a granary floor, sleeping on a half-reaped furrow, or watching a cider-press.",
+      "marks": 2
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "eng-ch15-lq-1",
+      "q": "Summarize \"Ode to Autumn\" by John Keats.",
+      "a": "Keats celebrates autumn in three vivid stanzas: first describing the ripening of fruits with the sun, second personifying autumn as a harvester resting amidst abundance, and third praising autumn’s own gentle evening music.",
+      "marks": 5
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Summary of Ode to Autumn"
+  ]
+}

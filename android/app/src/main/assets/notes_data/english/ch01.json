@@ -1,776 +1,271 @@
 {
   "id": 1,
   "unitId": "eng-u1",
-  "unitLabel": "Prose Part-1 (Ch 1–4 — Rainbow Part-II)",
-  "titleHindi": "Indian Civilization, Bharat is My Home, A Pinch of Snuff & I Have a Dream",
-  "titleEnglish": "Prose Chapters 1–4 Summary & Writers",
-  "bsebMarksRange": "12 अंक",
-  "overview": "Rainbow Part-II के पहले 4 सबसे ज्यादा पूछे जाने वाले Prose अध्याय — Mahatma Gandhi, Dr. Zakir Husain, Manohar Malgaonkar (Nanukaka) और Martin Luther King Jr. (सरल हिंदी व्याख्या + English board keywords सहित)।",
+  "unitLabel": "Prose (Rainbow Part II)",
+  "titleHindi": "1. Indian Civilization and Culture (भारतीय सभ्यता और संस्कृति) — Mahatma Gandhi",
+  "titleEnglish": "Indian Civilization and Culture — Mahatma Gandhi",
+  "bsebMarksRange": "5–7 Marks",
+  "overview": "Mahatma Gandhi’s essay \"Indian Civilization and Culture\" compares Indian moral civilization with Western material civilization. Gandhi argues that true civilization is \"that mode of conduct which points out to man the path of duty.\" While Western civilization worships machinery and endless wants, Indian civilization elevates moral being, self-restraint, and simple living.",
   "keyPointGroups": [
     {
-      "heading": "1. Four High-Yield Prose Chapters (Hindi + English Keywords)",
+      "heading": "Author & Literary Context (लेखक परिचय)",
       "points": [
-        "Ch 1 — Indian Civilization and Culture (Mahatma Gandhi): भारतीय सभ्यता नैतिकता (Morality) पर आधारित है जबकि पश्चिमी सभ्यता भौतिकवाद (Materialism) पर। “Mind is a restless bird — the more it gets, the more it wants.”",
-        "Ch 2 — Bharat is My Home (Dr. Zakir Husain): 1967 में राष्ट्रपति शपथ भाषण; “The whole of Bharat is my home and its people are my family.” Education is the prime instrument of national purpose.",
-        "Ch 3 — A Pinch of Snuff (Manohar Malgaonkar): हास्य कहानी; Nanukaka (मामाजी) अपनी चतुराई से सोहनलाल व वेलफेयर मिनिस्टर से आसानी से मिल लेते हैं।",
-        "Ch 4 — I Have a Dream (Martin Luther King Jr.): 28 August 1963 को Lincoln Memorial (Washington DC) में भाषण — रंगभेद के विरुद्ध Negro समुदाय की स्वतंत्रता का सपना (1964 Nobel Peace Prize)।"
+        "Author: Mahatma Gandhi (Mohandas Karamchand Gandhi, 1869–1948), known as the Father of the Nation (Bapu).",
+        "Autobiography: \"My Experiments with Truth\" (सत्य के साथ मेरे प्रयोग).",
+        "Journal: Young India (यंग इंडिया) — many of his essays were published here.",
+        "Core Philosophy: Truth (सत्य) and Non-violence (अहिंसा) as chief weapons against British rule."
+      ]
+    },
+    {
+      "heading": "Core Theme: Indian vs Western Civilization",
+      "points": [
+        "Civilization = \"Good conduct\" (सदाचार) and performance of duty & observance of morality.",
+        "Mind is a \"restless bird\" (बेचैन पक्षी): the more it gets, the more it wants, and still remains unsatisfied.",
+        "Indian ancestors set limits to indulgences because happiness is largely a mental condition.",
+        "Ancestors dissuaded us from luxuries and pleasures; they enjoyed true Home Rule (स्वराज) in villages.",
+        "Gandhi is not a hater of the West, but warns against blind imitation of Western materialism."
       ]
     }
   ],
   "definitions": [
     {
       "term": "Civilization (सभ्यता)",
-      "englishTerm": "Gandhi’s Definition",
-      "definition": "“Civilization is that mode of conduct which points out to man the path of duty.”"
+      "def": "That mode of conduct which points out to man the path of duty; observance of morality."
     },
     {
-      "term": "Emancipation Proclamation",
-      "englishTerm": "1863 Decree",
-      "definition": "अमेरिकी राष्ट्रपति Abraham Lincoln द्वारा दास प्रथा मुक्ति की घोषणा (I Have a Dream में उल्लेख)।"
+      "term": "Plain Living and High Thinking",
+      "def": "The motto of Western philosophers adopted by Gandhi as the ideal for Indian life."
+    },
+    {
+      "term": "Swaraj (Home Rule)",
+      "def": "Self-governance and moral self-control practiced in traditional Indian villages."
     }
   ],
   "table": {
-    "title": "Match the Following Master Table (BSEB 5 Marks Guaranteed)",
     "headers": [
-      "Chapter Name",
-      "Author",
-      "Type / Origin",
-      "Key Fact"
+      "Aspect",
+      "Indian Civilization",
+      "Western Civilization"
     ],
     "rows": [
       [
-        "Indian Civilization and Culture",
-        "Mahatma Gandhi",
-        "Essay (India)",
-        "My Experiments with Truth"
+        "Core Foundation",
+        "Morality & Soul-force (नैतिकता)",
+        "Materialism & Machinery (भौतिकवाद)"
       ],
       [
-        "Bharat is My Home",
-        "Dr. Zakir Husain",
-        "Speech (1967)",
-        "3rd President of India"
+        "Attitude to Wants",
+        "Restriction of wants (इच्छाओं पर नियंत्रण)",
+        "Indefinite multiplication of wants"
       ],
       [
-        "A Pinch of Snuff",
-        "Manohar Malgaonkar",
-        "Short Story",
-        "Character: Nanukaka"
+        "Ideal",
+        "Simple living, high thinking",
+        "Luxury and bodily comfort"
       ],
       [
-        "I Have a Dream",
-        "Martin Luther King Jr.",
-        "Speech (1963)",
-        "Nobel Peace Prize (1964)"
+        "Result",
+        "Steadfast & immovable for thousands of years",
+        "Restless & prone to decay"
       ]
     ]
   },
   "importantFacts": [
-    "बिहार बोर्ड में लेखक व पाठ मिलान (Match List-A with List-B) से हर साल सीधे 10 अंक (5 Prose + 5 Poetry) आते हैं।"
+    "Gibbon is associated with Italy (Decline and Fall of the Roman Empire).",
+    "European civilization will mean ruin for India if we endeavour to copy it.",
+    "Pharaohs were rulers of ancient Egypt; Attic civilization belonged to Greece.",
+    "Gandhi’s chief weapons were Truth and Non-violence."
   ],
-  "diagram": {
-    "title": "Rainbow Part-II Prose (Ch 1–4): Authors, Genres & Central Themes",
-    "caption": "Figure 1.1",
-    "svgMarkup": "<svg class=\"bio-svg\" viewBox=\"0 0 640 205\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"640\" height=\"205\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">Rainbow Prose Part-1 (Ch 1–4) Board Recall Map</text><rect x=\"25\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><text x=\"120\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e3a8a\">Nation & Morality</text><text x=\"120\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Gandhi: Indian Civilization</text><text x=\"120\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Dr. Zakir Husain (1967)</text><text x=\"120\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">Moral Duty & Education</text><rect x=\"225\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#059669\" stroke-width=\"1.6\"/><text x=\"320\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#065f46\">Wit & Satire</text><text x=\"320\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">A Pinch of Snuff</text><text x=\"320\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Nanukaka + Narrator</text><text x=\"320\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">Clever Political Comedy</text><rect x=\"425\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.6\"/><text x=\"520\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#92400e\">Civil Rights Speech</text><text x=\"520\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">I Have a Dream (1963)</text><text x=\"520\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Martin Luther King Jr.</text><text x=\"520\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">Nobel Peace Prize 1964</text></svg>"
-  },
+  "diagram": null,
   "mcqs": [
     {
-      "id": "eng01-m1",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "topicId": "english-1-t1",
-      "subTopicId": "english-1-t1-s1",
-      "topicCode": "1.1.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2012, 2016, 2020, 2024",
-      "question": "'Indian Civilization and Culture' has been written by:",
-      "questionEn": "'Indian Civilization and Culture' has been written by:",
+      "id": "eng-ch1-mcq-1",
+      "q": "Who wrote \"Indian Civilization and Culture\"?",
       "options": [
+        "Dr. Zakir Hussain",
         "Mahatma Gandhi",
-        "Dr. Zakir Husain",
-        "Jawaharlal Nehru",
-        "Manohar Malgonkar"
+        "Bertrand Russell",
+        "H. E. Bates"
       ],
-      "optionsEn": [
-        "Mahatma Gandhi",
-        "Dr. Zakir Husain",
-        "Jawaharlal Nehru",
-        "Manohar Malgonkar"
-      ],
-      "correctIndex": 0,
-      "explanation": "Mahatma Gandhi wrote 'Indian Civilization and Culture'.",
-      "explanationEn": "Mahatma Gandhi wrote 'Indian Civilization and Culture'."
+      "ans": 1,
+      "exp": "Mahatma Gandhi wrote this essay."
     },
     {
-      "id": "eng01-m2",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "topicId": "english-1-t1",
-      "subTopicId": "english-1-t1-s1",
-      "topicCode": "1.1.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2013, 2017, 2021, 2025",
-      "question": "According to Mahatma Gandhi, mind is a restless ______; the more it gets, the more it wants.",
-      "questionEn": "According to Mahatma Gandhi, mind is a restless ______; the more it gets, the more it wants.",
+      "id": "eng-ch1-mcq-2",
+      "q": "Gandhi’s autobiography is titled:",
       "options": [
-        "bird",
-        "monkey",
-        "dog",
-        "cow"
+        "Discovery of India",
+        "My Experiments with Truth",
+        "Hind Swaraj",
+        "India Wins Freedom"
       ],
-      "optionsEn": [
-        "bird",
-        "monkey",
-        "dog",
-        "cow"
-      ],
-      "correctIndex": 0,
-      "explanation": "Gandhi calls mind a 'restless bird'.",
-      "explanationEn": "Gandhi calls mind a 'restless bird'."
+      "ans": 1,
+      "exp": "My Experiments with Truth is Gandhi’s autobiography."
     },
     {
-      "id": "eng01-m3",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "topicId": "english-1-t1",
-      "subTopicId": "english-1-t1-s2",
-      "topicCode": "1.1.2",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2014, 2018, 2022, 2026",
-      "question": "Dr. Zakir Husain delivered his speech 'Bharat is My Home' in:",
-      "questionEn": "Dr. Zakir Husain delivered his speech 'Bharat is My Home' in:",
+      "id": "eng-ch1-mcq-3",
+      "q": "According to Gandhi, the mind is a:",
       "options": [
-        "1967",
-        "1965",
-        "1969",
-        "1947"
+        "restless bird",
+        "calm ocean",
+        "wandering cloud",
+        "sharp sword"
       ],
-      "optionsEn": [
-        "1967",
-        "1965",
-        "1969",
-        "1947"
-      ],
-      "correctIndex": 0,
-      "explanation": "He delivered the speech in 1967 upon becoming the President of India.",
-      "explanationEn": "He delivered the speech in 1967 upon becoming the President of India."
+      "ans": 0,
+      "exp": "Gandhi calls the mind a restless bird because the more it gets, the more it wants."
     },
     {
-      "id": "eng01-m4",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "topicId": "english-1-t2",
-      "subTopicId": "english-1-t2-s1",
-      "topicCode": "1.2.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2015, 2019, 2023",
-      "question": "Nanukaka travelled in ______ class on a third-class ticket.",
-      "questionEn": "Nanukaka travelled in ______ class on a third-class ticket.",
+      "id": "eng-ch1-mcq-4",
+      "q": "Civilization is that mode of conduct which points out to man:",
       "options": [
-        "second",
-        "first",
-        "sleeper",
-        "air-conditioned"
+        "the path of wealth",
+        "the path of duty",
+        "the path of power",
+        "the path of luxury"
       ],
-      "optionsEn": [
-        "second",
-        "first",
-        "sleeper",
-        "air-conditioned"
-      ],
-      "correctIndex": 0,
-      "explanation": "Nanukaka cleverly travelled in 2nd class on a 3rd class ticket.",
-      "explanationEn": "Nanukaka cleverly travelled in 2nd class on a 3rd class ticket."
+      "ans": 1,
+      "exp": "Civilization points out to man the path of duty."
     },
     {
-      "id": "eng01-m5",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "topicId": "english-1-t2",
-      "subTopicId": "english-1-t2-s2",
-      "topicCode": "1.2.2",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2016, 2020, 2024",
-      "question": "Martin Luther King, Jr. received the Nobel Peace Prize in:",
-      "questionEn": "Martin Luther King, Jr. received the Nobel Peace Prize in:",
+      "id": "eng-ch1-mcq-5",
+      "q": "Our ancestors dissuaded us from:",
       "options": [
-        "1964",
-        "1963",
-        "1968",
-        "1960"
+        "education",
+        "luxuries and pleasures",
+        "agriculture",
+        "morality"
       ],
-      "optionsEn": [
-        "1964",
-        "1963",
-        "1968",
-        "1960"
-      ],
-      "correctIndex": 0,
-      "explanation": "He won the Nobel Peace Prize in 1964.",
-      "explanationEn": "He won the Nobel Peace Prize in 1964."
+      "ans": 1,
+      "exp": "They saw that happiness is a mental condition, not dependent on luxuries."
     },
     {
-      "id": "eng01-u1",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "topicId": "english-1-t1",
-      "subTopicId": "english-1-t1-s1",
-      "topicCode": "1.1.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2021",
-      "question": "The Pharaohs were rulers of ancient:",
-      "questionEn": "The Pharaohs were rulers of ancient:",
+      "id": "eng-ch1-mcq-6",
+      "q": "Pharaohs were rulers of ancient:",
       "options": [
+        "Russia",
         "Egypt",
-        "Greece",
-        "Rome",
-        "India"
+        "India",
+        "Greece"
       ],
-      "optionsEn": [
-        "Egypt",
-        "Greece",
-        "Rome",
-        "India"
-      ],
-      "correctIndex": 0,
-      "explanation": "Gandhi mentions Pharaohs as rulers of ancient Egypt.",
-      "explanationEn": "Gandhi mentions Pharaohs as rulers of ancient Egypt."
+      "ans": 1,
+      "exp": "Pharaohs were ancient Egyptian rulers."
     },
     {
-      "id": "eng01-u2",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "topicId": "english-1-t1",
-      "subTopicId": "english-1-t1-s2",
-      "topicCode": "1.1.2",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2023",
-      "question": "Dr. Zakir Husain entered the office of the President in a spirit of ______ humility.",
-      "questionEn": "Dr. Zakir Husain entered the office of the President in a spirit of ______ humility.",
+      "id": "eng-ch1-mcq-7",
+      "q": "Gibbon is associated with:",
       "options": [
-        "prayerful",
-        "proud",
-        "political",
-        "royal"
+        "Italy",
+        "Sweden",
+        "Russia",
+        "America"
       ],
-      "optionsEn": [
-        "prayerful",
-        "proud",
-        "political",
-        "royal"
-      ],
-      "correctIndex": 0,
-      "explanation": "He entered in a spirit of 'prayerful humility and total dedication'.",
-      "explanationEn": "He entered in a spirit of 'prayerful humility and total dedication'."
+      "ans": 0,
+      "exp": "Edward Gibbon wrote about Rome/Italy."
     },
     {
-      "id": "eng01-u3",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "topicId": "english-1-t2",
-      "subTopicId": "english-1-t2-s1",
-      "topicCode": "1.2.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2025",
-      "question": "'I Have a Dream' was delivered on the steps of the Lincoln Memorial on:",
-      "questionEn": "'I Have a Dream' was delivered on the steps of the Lincoln Memorial on:",
+      "id": "eng-ch1-mcq-8",
+      "q": "\"Plain living and high thinking\" is the motto of a:",
       "options": [
-        "August 28, 1963",
-        "July 4, 1963",
-        "August 15, 1964",
-        "January 26, 1963"
+        "Eastern philosopher",
+        "Western philosopher",
+        "Indian saint",
+        "Greek king"
       ],
-      "optionsEn": [
-        "August 28, 1963",
-        "July 4, 1963",
-        "August 15, 1964",
-        "January 26, 1963"
-      ],
-      "correctIndex": 0,
-      "explanation": "Delivered on August 28, 1963 in Washington, D.C.",
-      "explanationEn": "Delivered on August 28, 1963 in Washington, D.C."
+      "ans": 1,
+      "exp": "Gandhi quotes this as the motto of a Western philosopher."
     },
     {
-      "id": "eng1-m9",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "topicId": "english-1-t1",
-      "subTopicId": "english-1-t1-s2",
-      "topicCode": "1.1.2",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2016, 2021, 2025",
-      "question": "Dr. Zakir Hussain took the oath as the President of India in the year:",
-      "questionEn": "Dr. Zakir Hussain took the oath as the President of India in the year:",
+      "id": "eng-ch1-mcq-9",
+      "q": "Our ancestors enjoyed true:",
       "options": [
-        "1965",
-        "1967",
-        "1969",
-        "1963"
+        "Home Rule",
+        "Industrialization",
+        "Capitalism",
+        "Imperialism"
       ],
-      "optionsEn": [
-        "1965",
-        "1967",
-        "1969",
-        "1963"
-      ],
-      "correctIndex": 1,
-      "explanation": "Dr. Zakir Hussain delivered \"Bharat is My Home\" in 1967 after taking oath as President.",
-      "explanationEn": "Dr. Zakir Hussain became President of India in 1967."
+      "ans": 0,
+      "exp": "They lived independently in villages and enjoyed true Home Rule."
     },
     {
-      "id": "eng1-m10",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "topicId": "english-1-t2",
-      "subTopicId": "english-1-t2-s2",
-      "topicCode": "1.2.2",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2017, 2022",
-      "question": "Martin Luther King Jr. was awarded the Nobel Peace Prize in:",
-      "questionEn": "Martin Luther King Jr. was awarded the Nobel Peace Prize in:",
+      "id": "eng-ch1-mcq-10",
+      "q": "The Gujarati equivalent for civilization means:",
       "options": [
-        "1963",
-        "1964",
-        "1968",
-        "1960"
+        "good conduct",
+        "wealth",
+        "strength",
+        "education"
       ],
-      "optionsEn": [
-        "1963",
-        "1964",
-        "1968",
-        "1960"
-      ],
-      "correctIndex": 1,
-      "explanation": "He received the Nobel Peace Prize in 1964 for his non-violent civil rights struggle.",
-      "explanationEn": "Awarded Nobel Peace Prize in 1964."
+      "ans": 0,
+      "exp": "In Gujarati, civilization means good conduct (सदाचार)."
     },
     {
-      "id": "eng1-m11",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "topicId": "english-1-t2",
-      "subTopicId": "english-1-t2-s1",
-      "topicCode": "1.2.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2018, 2024",
-      "question": "Nanukaka had to meet a Minister in:",
-      "questionEn": "Nanukaka had to meet a Minister in:",
+      "id": "eng-ch1-mcq-11",
+      "q": "European civilization will mean ___ for India if we copy it:",
       "options": [
-        "North Block",
-        "South Block",
-        "Red Fort",
-        "Parliament House"
+        "progress",
+        "ruin",
+        "peace",
+        "prosperity"
       ],
-      "optionsEn": [
-        "North Block",
-        "South Block",
-        "Red Fort",
-        "Parliament House"
-      ],
-      "correctIndex": 0,
-      "explanation": "Nanukaka visited the Welfare Minister in North Block, New Delhi.",
-      "explanationEn": "Nanukaka went to North Block to meet the minister."
+      "ans": 1,
+      "exp": "Gandhi warns that blind imitation of European civilization will mean ruin for India."
     },
     {
-      "id": "eng1-m12",
-      "chapterId": 1,
-      "chapterTitle": "अध्याय 1",
-      "chapterTitleEn": "Chapter 1",
-      "topicId": "english-1-t1",
-      "subTopicId": "english-1-t1-s1",
-      "topicCode": "1.1.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2019, 2025",
-      "question": "Mahatma Gandhi wrote many articles for the journal:",
-      "questionEn": "Mahatma Gandhi wrote many articles for the journal:",
+      "id": "eng-ch1-mcq-12",
+      "q": "Mahatma Gandhi was more a ___ than a politician:",
       "options": [
-        "Young India",
-        "The Times",
-        "Kesari",
-        "Gitanjali"
+        "spiritual leader",
+        "scientist",
+        "poet",
+        "novelist"
       ],
-      "optionsEn": [
-        "Young India",
-        "The Times",
-        "Kesari",
-        "Gitanjali"
-      ],
-      "correctIndex": 0,
-      "explanation": "Gandhi edited and wrote extensively for Young India.",
-      "explanationEn": "Gandhi wrote for Young India."
+      "ans": 0,
+      "exp": "He was primarily a spiritual leader."
     }
   ],
   "shortQuestions": [
     {
-      "id": "eng01-s1",
-      "year": "BSEB 2015, 2020, 2024",
-      "question": "How is Indian civilization different from European civilization?",
-      "answerPoints": [
-        "Indian civilization elevates moral being and relies on self-restraint.",
-        "Western civilization promotes materialism, endless wants, and machinery."
-      ],
-      "variants": [],
-      "questionEn": "How is Indian civilization different from European civilization?",
-      "answerPointsEn": [
-        "Indian civilization elevates moral being and relies on self-restraint.",
-        "Western civilization promotes materialism, endless wants, and machinery."
-      ]
+      "id": "eng-ch1-sq-1",
+      "q": "How is Indian civilization different from European civilization?",
+      "a": "Indian civilization elevates the moral being and restricts wants, whereas European civilization is based on materialism and multiplies human wants.",
+      "marks": 2
     },
     {
-      "id": "eng01-s2",
-      "year": "BSEB 2016, 2021, 2025",
-      "question": "Why does Dr. Zakir Husain call India 'the young state of an ancient people'?",
-      "answerPoints": [
-        "India became a modern democratic republic recently (1947), yet its people carry thousands of years of timeless cultural heritage."
-      ],
-      "variants": [],
-      "questionEn": "Why does Dr. Zakir Husain call India 'the young state of an ancient people'?",
-      "answerPointsEn": [
-        "India became a modern democratic republic recently (1947), yet its people carry thousands of years of timeless cultural heritage."
-      ]
+      "id": "eng-ch1-sq-2",
+      "q": "Why does Gandhi say that \"mind is a restless bird\"?",
+      "a": "Because the more the mind gets, the more it wants, and still remains unsatisfied.",
+      "marks": 2
     },
     {
-      "id": "eng01-s3",
-      "year": "BSEB 2018, 2022",
-      "question": "What was the important information Nanukaka collected at Ratiram's house?",
-      "answerPoints": [
-        "He learned that the Welfare Minister had fixed his daughter's marriage with the Prince of Ninnore, which Nanukaka exploited to meet him."
-      ],
-      "variants": [],
-      "questionEn": "What was the important information Nanukaka collected at Ratiram's house?",
-      "answerPointsEn": [
-        "He learned that the Welfare Minister had fixed his daughter's marriage with the Prince of Ninnore, which Nanukaka exploited to meet him."
-      ]
+      "id": "eng-ch1-sq-3",
+      "q": "What is civilization in the real sense of the term?",
+      "a": "Civilization in the real sense consists not in the multiplication, but in the deliberate and voluntary restriction of wants.",
+      "marks": 2
     },
     {
-      "id": "eng01-su1",
-      "year": "BSEB 2023",
-      "question": "What does Martin Luther King, Jr. mean by 'the bank of justice is bankrupt'?",
-      "answerPoints": [
-        "He rejects the idea that America lacks enough justice for Negroes and demands equal constitutional rights immediately."
-      ],
-      "variants": [],
-      "questionEn": "What does Martin Luther King, Jr. mean by 'the bank of justice is bankrupt'?",
-      "answerPointsEn": [
-        "He rejects the idea that America lacks enough justice for Negroes and demands equal constitutional rights immediately."
-      ]
-    },
-    {
-      "id": "eng1-s5",
-      "year": "BSEB 2018, 2023",
-      "marks": 2,
-      "question": "What does Dr. Zakir Hussain mean by \"Work on One's Self\" and \"Work for Society\"?",
-      "questionEn": "What does Dr. Zakir Hussain mean by \"Work on One's Self\" and \"Work for Society\"?",
-      "answerPoints": [
-        "Work on one's self means moral development as a free disciplined citizen; work for society means contributing to collective national progress. Both are mutually fruitful."
-      ],
-      "answerPointsEn": [
-        "Individual moral self-development and collective social service are twin mutually reinforcing aspects of national work."
-      ],
-      "variants": []
-    },
-    {
-      "id": "eng1-s6",
-      "year": "BSEB 2019, 2025",
-      "marks": 2,
-      "question": "How did Nanukaka impress Sohanlal Ratiram and the Welfare Minister?",
-      "questionEn": "How did Nanukaka impress Sohanlal Ratiram and the Welfare Minister?",
-      "answerPoints": [
-        "Nanukaka posed as the hereditary astrologer of the Maharaja of Ninnore, borrowed a grand car from Sikka Auto Dealers, and wrote his flamboyant title in the minister's visitor book."
-      ],
-      "answerPointsEn": [
-        "Using sheer wit, borrowed luxury car, and signing as Hereditary Astrologer to Maharaja of Ninnore in the visitor book."
-      ],
-      "variants": []
+      "id": "eng-ch1-sq-4",
+      "q": "Why did our ancestors dissuade us from luxuries and pleasures?",
+      "a": "Because they knew that happiness is largely a mental condition, not a result of wealth or luxuries.",
+      "marks": 2
     }
   ],
   "longQuestions": [
     {
-      "id": "eng01-l1",
-      "year": "BSEB 2014, 2018, 2022, 2025",
-      "question": "Write a summary of 'Indian Civilization and Culture' by Mahatma Gandhi.",
-      "answer": "In 'Indian Civilization and Culture', Mahatma Gandhi compares the timeless moral foundation of Indian civilization with modern Western materialism. While ancient civilizations like Rome, Greece, and Egypt perished, India has remained immovable because our ancestors prioritized simple living, high thinking, and control over passions. Gandhi calls the mind a 'restless bird' whose desires never end. True happiness lies not in luxuries or machines, but in duty, morality, and contentment.",
-      "variants": [],
-      "questionEn": "Write a summary of 'Indian Civilization and Culture' by Mahatma Gandhi.",
-      "answerEn": "In 'Indian Civilization and Culture', Mahatma Gandhi compares the timeless moral foundation of Indian civilization with modern Western materialism. While ancient civilizations like Rome, Greece, and Egypt perished, India has remained immovable because our ancestors prioritized simple living, high thinking, and control over passions. Gandhi calls the mind a 'restless bird' whose desires never end. True happiness lies not in luxuries or machines, but in duty, morality, and contentment."
+      "id": "eng-ch1-lq-1",
+      "q": "Summarize the main ideas of Mahatma Gandhi’s essay \"Indian Civilization and Culture\".",
+      "a": "Mahatma Gandhi contrasts Indian moral civilization with Western materialism. He defines civilization as good conduct and duty. While great ancient civilizations like Rome and Greece perished, India’s foundation remains immovable because our ancestors prioritized self-restraint, village life, and spiritual values over machinery and greed. Gandhi urges Indians to cling to their own civilization while learning only what is good from the West.",
+      "marks": 5
     },
     {
-      "id": "eng01-l2",
-      "year": "BSEB 2016, 2020, 2024",
-      "question": "Write a summary of 'Bharat is My Home' by Dr. Zakir Husain.",
-      "answer": "In his 1967 Presidential Oath speech 'Bharat is My Home', Dr. Zakir Husain pledges total dedication to India's culture and declares that the whole of Bharat is his home and its people are his family. He praises Dr. S. Radhakrishnan for bringing mental equipment and wealth of experience to the Presidency. He identifies education as the prime instrument of national progress and urges every citizen to perform two-fold work: individual self-improvement and social welfare.",
-      "variants": [],
-      "questionEn": "Write a summary of 'Bharat is My Home' by Dr. Zakir Husain.",
-      "answerEn": "In his 1967 Presidential Oath speech 'Bharat is My Home', Dr. Zakir Husain pledges total dedication to India's culture and declares that the whole of Bharat is his home and its people are his family. He praises Dr. S. Radhakrishnan for bringing mental equipment and wealth of experience to the Presidency. He identifies education as the prime instrument of national progress and urges every citizen to perform two-fold work: individual self-improvement and social welfare."
-    },
-    {
-      "id": "eng1-l3",
-      "year": "BSEB 2017, 2022, 2025",
-      "marks": 5,
-      "question": "Write a 120-word summary of \"Bharat is My Home\" OR \"I Have a Dream\".",
-      "questionEn": "Write a 120-word summary of \"Bharat is My Home\" OR \"I Have a Dream\".",
-      "answerPoints": [
-        "Bharat is My Home (Dr. Zakir Hussain, 1967): Expresses gratitude to citizens, praises Dr. Radhakrishnan's scholarship, pledges loyalty to India's composite culture regardless of caste or creed, calls education the prime instrument of national character, and urges citizens to combine personal moral work with social service.",
-        "I Have a Dream (Martin Luther King Jr., 1963): Highlights century-old racial injustice against Negroes in America, advocates non-violent dignity, and envisions a future where Alabama and Mississippi transform into oases of freedom and children are judged by character, not skin colour."
-      ],
-      "answerPointsEn": [
-        "Complete 5-mark board summaries of Bharat is My Home and I Have a Dream covering author, occasion, central argument, and concluding message."
-      ],
-      "variants": []
+      "id": "eng-ch1-lq-2",
+      "q": "What does Gandhi say about the \"mind as a restless bird\" and \"Plain living and high thinking\"?",
+      "a": "Gandhi explains that human desires have no end; therefore, our ancestors set a limit to our indulgences. Happiness is a mental state, not a material one. Adopting the motto \"Plain living and high thinking,\" Gandhi advises avoiding blind imitation of Western luxury.",
+      "marks": 5
     }
   ],
-  "extras": null,
-  "fullNotesHtml": "<section class=\"ncert-subtopic\" data-topic-code=\"1.1\" data-section=\"theory\"><h2>1.1 Ch 1: Indian Civilization and Culture — Mahatma Gandhi</h2>\n<p class=\"ncert-overview-lead\"><strong>Chapter Overview:</strong> Rainbow Part-II के पहले 4 सबसे ज्यादा पूछे जाने वाले Prose अध्याय — Mahatma Gandhi, Dr. Zakir Husain, Manohar Malgaonkar (Nanukaka) और Martin Luther King Jr. (सरल हिंदी व्याख्या + English board keywords सहित)।</p>\n<p class=\"ncert-concept-lead\">Moral elevation over material indulgence; \"Mind is a restless bird\"; Simple living & high thinking.</p>\n<ul><li><b>Ch-1: Indian Civilization and Culture — Mahatma Gandhi (1869–1948, Essay):</b> Compares ancient Indian moral civilization with modern Western materialism. Famous line: <i>'Mind is a restless bird, the more it gets the more it wants.'</i> Gandhi preferred moral elevation over blind imitation of Europe; autobiography: <b>My Experiments with Truth</b>.</li><li><b>Ch-2: Bharat is My Home — Dr. Zakir Husain (1897–1969, Speech, 1967):</b> Delivered after taking oath as the <b>3rd President of India</b>. Called India a 'young state of an ancient people' and pledged loyalty to India's composite culture. Emphasized <b>education as the prime instrument of national purpose</b> and two aspects of work: <i>work on oneself</i> and <i>work for society</i>.</li><li><b>Ch-3: A Pinch of Snuff — Manohar Malgonkar (Short Story):</b> Humorous story about maternal uncle <b>Nanukaka</b> who visits Delhi to meet a Minister. By sheer wit, a pinch of snuff, and pretending to be hereditary astrologer of the Maharaja of Ninnore (using Sikka Auto Dealers' new car), he gets the Welfare Minister himself to visit his house!</li><li><b>Ch-4: I Have a Dream — Martin Luther King, Jr. (Speech, 28 Aug 1963):</b> Delivered on the steps of <b>Lincoln Memorial, Washington D.C.</b> for civil rights of American Negroes (African Americans). Won the <b>Nobel Peace Prize in 1964</b>. Mentions <b>Emancipation Proclamation</b> (100 years earlier) and sweltering heat of <b>Mississippi & Alabama</b>.</li></ul></div>\n<div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">🔥 BSEB 100-Mark English Board Format &amp; Scoring Tip</span><p>4-Mark Explanation Format: \"These lines have been taken from the prose piece [Chapter] written by [Author]. Here the writer highlights that... Thus the passage conveys the message of...\"</p></div></div><div class=\"notes-section\" data-section=\"theory\"><h4>Teacher-Style In-Depth Critical Appreciation &amp; 4-Mark Explanation Templates (Ch 1–4)</h4><p><b>Scoring Full Marks in BSEB Prose:</b> In Bihar Board 100-Mark English, Prose Chapters 1–4 contribute directly to Objective MCQs (author birth/death, country, autobiography), <b>4-Mark Reference to Context Explanations</b>, and <b>5-Mark Summaries</b>. Always mention the exact genre (Essay / Speech / Short Story) and one iconic quotation from the text.</p><div class=\"box-ncert print-avoid-break\"><span class=\"box-title\">✍️ Ready-to-Write 4-Mark Explanation Lines (BSEB VVI Quotes)</span><ul><li><b>\"Mind is a restless bird, the more it gets the more it wants...\"</b> — From <i>Indian Civilization and Culture</i> by Mahatma Gandhi; warns against endless material indulgence and praises Indian self-restraint.</li><li><b>\"The past is not dead and static, it is alive and dynamic...\"</b> — From <i>Bharat is My Home</i> by Dr. Zakir Hussain; stresses that India's cultural heritage shapes present and future progress.</li><li><b>\"I have a dream that my four little children will one day live in a nation where they will not be judged by the colour of their skin...\"</b> — From <i>I Have a Dream</i> by Martin Luther King Jr. (Aug 28, 1963).</li></ul></div></div><div class=\"notes-section\" data-section=\"tables\">\n<ul><li>Ch 1 — Indian Civilization and Culture (Mahatma Gandhi): भारतीय सभ्यता नैतिकता (Morality) पर आधारित है जबकि पश्चिमी सभ्यता भौतिकवाद (Materialism) पर। “Mind is a restless bird — the more it gets, the more it wants.”</li></ul>\n<div class=\"table-wrap\" data-section=\"tables\"><div class=\"table-title\">Prose Chapters 1–4 Master Author, Genre & Key Facts Table</div><table class=\"bio-table\"><thead><tr><th>Chapter</th><th>Author</th><th>Genre / Year</th><th>Must-Know Board Fact</th></tr></thead><tbody><tr><td>Indian Civilization & Culture</td><td>Mahatma Gandhi</td><td>Essay</td><td>Plain living & high thinking; 'Mind is a restless bird'</td></tr><tr><td>Bharat is My Home</td><td>Dr. Zakir Husain</td><td>Presidential Speech (1967)</td><td>3rd President of India; praised Dr. Radhakrishnan</td></tr><tr><td>A Pinch of Snuff</td><td>Manohar Malgonkar</td><td>Humorous Short Story</td><td>Nanukaka stayed for 2–3 days; travelled 2nd class on 3rd class ticket</td></tr><tr><td>I Have a Dream</td><td>Martin Luther King, Jr.</td><td>Speech (28 Aug 1963)</td><td>Nobel Peace Prize 1964; Lincoln Memorial, Washington D.C.</td></tr></tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>Chapter</th><th>Author (Lifespan)</th><th>Genre</th><th>Central Theme & Board Explanation Key</th></tr></thead><tbody><tr><td>1. Indian Civilization & Culture</td><td>Mahatma Gandhi (1869–1948)</td><td>Essay</td><td>Moral elevation over Western materialism; \"Plain living and high thinking\"</td></tr><tr><td>2. Bharat is My Home</td><td>Dr. Zakir Husain (1897–1969)</td><td>Presidential Speech (1967)</td><td>Education is the prime instrument of national purpose; India as one family</td></tr><tr><td>3. A Pinch of Snuff</td><td>Manohar Malgaonkar (1913–2010)</td><td>Humorous Short Story</td><td>Nanukaka's witty bluffing of ministers using a silver snuffbox & charm</td></tr><tr><td>4. I Have a Dream</td><td>Martin Luther King Jr. (1929–1968)</td><td>Speech (28 Aug 1963)</td><td>Lincoln Memorial speech for racial equality & non-violent civil rights in USA</td></tr></tbody></table></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.2\" data-section=\"theory\"><h2>1.2 Ch 2: Bharat is My Home — Dr. Zakir Husain</h2>\n<p class=\"ncert-concept-lead\">1967 Presidential Oath Speech; \"The past is not dead and static\"; Education as prime instrument.</p>\n<ul><li><b>Match-the-Following Trick:</b> Remember <b>G-Z-M-K</b> = <b>G</b> andhi (Indian Civilization), <b>Z</b> akir Husain (Bharat is My Home), <b>M</b> algonkar (Pinch of Snuff), <b>K</b> ing Jr. (I Have a Dream).</li><li><b>4M Explanation Format:</b> Always open with: <i>'These lines have been taken from the prose piece [Chapter Name] written by [Author Name]. In these lines, the author expresses...'</i></li></ul></div>\n\n<div class=\"vvi-alert\" data-section=\"vvi\"><b>👨‍🏫 Teacher Trick (English Ch-1):</b> Memorize <b>author names + exact spellings</b> for the 5-mark Match-the-Following question! And remember: <b>Zakir Husain = 1967</b>, <b>MLK Jr. Speech = 1963 / Nobel = 1964</b>, <b>Nanukaka = 2nd class on 3rd class ticket</b>!</div>\n<div data-ncert-enriched=\"true\"><div data-section=\"tables\" class=\"overflow-x-auto my-2\">\n<ul><li>Ch 2 — Bharat is My Home (Dr. Zakir Husain): 1967 में राष्ट्रपति शपथ भाषण; “The whole of Bharat is my home and its people are my family.” Education is the prime instrument of national purpose.</li></ul>\n<div class=\"diagram-figure print-avoid-break\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Rainbow Part-II Prose Ch 1–4: Authors, Dates &amp; Core Themes\"><rect width=\"640\" height=\"220\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">Rainbow Part-II Prose Ch 1–4: Authors, Dates &amp; Core Themes</text><rect x=\"34\" y=\"46\" width=\"276\" height=\"154\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#1d4ed8\"/><text x=\"172\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">Ch 1–2: Indian Values &amp; Nation</text><text x=\"172\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Ch-1: Mahatma Gandhi (1869–1948) — Essay</text><text x=\"172\" y=\"117\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Moral elevation over Western materialism</text><text x=\"172\" y=\"138\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Ch-2: Dr. Zakir Hussain (1897–1969) — Speech</text><text x=\"172\" y=\"159\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">1967 Presidential oath: Whole Bharat is home</text><text x=\"172\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Education = prime instrument of national growth</text><rect x=\"330\" y=\"46\" width=\"276\" height=\"154\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#059669\"/><text x=\"468\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#065f46\">Ch 3–4: Satire &amp; Civil Rights</text><text x=\"468\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Ch-3: Manohar Malgaonkar — Humorous Story</text><text x=\"468\" y=\"117\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Nanukaka: wit, pinch of snuff, Sikka Auto trick</text><text x=\"468\" y=\"138\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Ch-4: Martin Luther King Jr. (1929–68) — Speech</text><text x=\"468\" y=\"159\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">1963 Lincoln Memorial: Nobel Peace Prize 1964</text><text x=\"468\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Dream of racial equality &amp; brotherhood</text></svg><div class=\"diagram-caption\">Figure 1.1: Rainbow Part-II Prose Chapters 1–4 — Writer, Genre & Theme Mind Map</div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (1.2)</div>\n    <div class=\"ncert-intext-q\">Why does Dr. Zakir Husain call India 'the young state of an ancient people'?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">India became a modern democratic republic recently (1947), yet its people carry thousands of years of timeless cultural heritage.</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.3\" data-section=\"theory\"><h2>1.3 Ch 3: A Pinch of Snuff — Manohar Malgonkar</h2>\n<p class=\"ncert-concept-lead\">Humorous story of Nanukaka’s wit, Sohanlal Ratiram, Welfare Minister & Kaka’s silver snuffbox.</p>\n<ul><li>Ch 3 — A Pinch of Snuff (Manohar Malgaonkar): हास्य कहानी; Nanukaka (मामाजी) अपनी चतुराई से सोहनलाल व वेलफेयर मिनिस्टर से आसानी से मिल लेते हैं।</li></ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.4\" data-section=\"theory\"><h2>1.4 Ch 4: I Have a Dream — Martin Luther King, Jr.</h2>\n<p class=\"ncert-concept-lead\">1963 Lincoln Memorial speech; Civil rights, non-violence, \"Content of their character\".</p>\n</div></div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">⚡ BSEB Topper 100-Mark English Scoring Tip</span><p>Always verify matching-column questions (5 Marks guaranteed in BSEB!): Gandhi → Indian Civilization; Zakir Hussain → Bharat is My Home; Malgaonkar → A Pinch of Snuff; Martin Luther King Jr. → I Have a Dream.</p></div>\n<ul><li>Ch 4 — I Have a Dream (Martin Luther King Jr.): 28 August 1963 को Lincoln Memorial (Washington DC) में भाषण — रंगभेद के विरुद्ध Negro समुदाय की स्वतंत्रता का सपना (1964 Nobel Peace Prize)।</li></ul>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>Chapter</th><th>Author &amp; Nationality</th><th>Genre</th><th>Famous Work / Honour</th></tr></thead><tbody><tr><td>Indian Civilization &amp; Culture</td><td>Mahatma Gandhi (Indian)</td><td>Essay</td><td>My Experiments with Truth; Young India</td></tr><tr><td>Bharat is My Home</td><td>Dr. Zakir Hussain (Indian)</td><td>Speech (1967)</td><td>3rd President of India; Bharat Ratna (1963)</td></tr><tr><td>A Pinch of Snuff</td><td>Manohar Malgaonkar (Indian)</td><td>Short Story</td><td>Distant Drum, A Bend in the Ganges</td></tr><tr><td>I Have a Dream</td><td>Martin Luther King Jr. (American)</td><td>Speech (1963)</td><td>Nobel Peace Prize (1964); Stride Toward Freedom</td></tr></tbody></table></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (1.4)</div>\n    <div class=\"ncert-intext-q\">What does Martin Luther King, Jr. mean by 'the bank of justice is bankrupt'?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">He rejects the idea that America lacks enough justice for Negroes and demands equal constitutional rights immediately.</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.5\" data-section=\"theory\"><h2>1.5 Match-the-Following &amp; 4-Mark Explanation Strategy (Ch 1–4)</h2>\n<p class=\"ncert-concept-lead\">Exact author-chapter pairs, birth/death dates, and board-scoring quotation templates.</p>\n<ul><li>बिहार बोर्ड में लेखक व पाठ मिलान (Match List-A with List-B) से हर साल सीधे 10 अंक (5 Prose + 5 Poetry) आते हैं।</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (1.5)</div>\n    <div class=\"ncert-intext-q\">How did Nanukaka impress Sohanlal Ratiram and the Welfare Minister?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">Using sheer wit, borrowed luxury car, and signing as Hereditary Astrologer to Maharaja of Ninnore in the visitor book.</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>VVI Exam Facts & High-Yield One-Liners</h3></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"1.EX\" data-section=\"theory\">\n    <h2>📘 NCERT Solved Examples (Chapter 1)</h2>\n    <p class=\"ncert-sec-intro\">Step-by-step NCERT worked derivations, numericals, and board-scoring solution frames:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 1.1</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Write a summary of 'Indian Civilization and Culture' by Mahatma Gandhi.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 1.2</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Write a summary of 'Bharat is My Home' by Dr. Zakir Husain.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 1.3</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">How is Indian civilization different from European civilization?</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>Indian civilization elevates moral being and relies on self-restraint.</li><li>Western civilization promotes materialism, endless wants, and machinery.</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 1.4</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Why does Dr. Zakir Husain call India 'the young state of an ancient people'?</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>India became a modern democratic republic recently (1947), yet its people carry thousands of years of timeless cultural heritage.</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"1.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT Final Chapter-End Exercise Questions (Chapter 1)</h2>\n    <p class=\"ncert-sec-intro\">Tap any NCERT chapter-end exercise question below to expand its complete board-ready solution:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.1</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">How is Indian civilization different from European civilization?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Indian civilization elevates moral being and relies on self-restraint.</li><li>Western civilization promotes materialism, endless wants, and machinery.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.2</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Why does Dr. Zakir Husain call India 'the young state of an ancient people'?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>India became a modern democratic republic recently (1947), yet its people carry thousands of years of timeless cultural heritage.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.3</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What was the important information Nanukaka collected at Ratiram's house?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>He learned that the Welfare Minister had fixed his daughter's marriage with the Prince of Ninnore, which Nanukaka exploited to meet him.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.4</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What does Martin Luther King, Jr. mean by 'the bank of justice is bankrupt'?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>He rejects the idea that America lacks enough justice for Negroes and demands equal constitutional rights immediately.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.5</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What does Dr. Zakir Hussain mean by \"Work on One's Self\" and \"Work for Society\"?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Individual moral self-development and collective social service are twin mutually reinforcing aspects of national work.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.6</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">How did Nanukaka impress Sohanlal Ratiram and the Welfare Minister?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Using sheer wit, borrowed luxury car, and signing as Hereditary Astrologer to Maharaja of Ninnore in the visitor book.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.7</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write a summary of 'Indian Civilization and Culture' by Mahatma Gandhi.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.8</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write a summary of 'Bharat is My Home' by Dr. Zakir Husain.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.9</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write a 120-word summary of \"Bharat is My Home\" OR \"I Have a Dream\".</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Complete 5-mark board summaries of Bharat is My Home and I Have a Dream covering author, occasion, central argument, and concluding message.</li></ul>\n        </details>\n      </div>\n  </section>",
-  "fullNotesHtmlEn": "<section class=\"ncert-subtopic\" data-topic-code=\"1.1\" data-section=\"theory\"><h2>1.1 Ch 1: Indian Civilization and Culture — Mahatma Gandhi</h2>\n<p class=\"ncert-overview-lead\"><strong>Chapter Overview:</strong> Rainbow Part-II के पहले 4 सबसे ज्यादा पूछे जाने वाले Prose अध्याय — Mahatma Gandhi, Dr. Zakir Husain, Manohar Malgaonkar (Nanukaka) और Martin Luther King Jr. (सरल हिंदी व्याख्या + English board keywords सहित)।</p>\n<p class=\"ncert-concept-lead\">Moral elevation over material indulgence; \"Mind is a restless bird\"; Simple living & high thinking.</p>\n<ul><li><b>Ch-1: Indian Civilization and Culture — Mahatma Gandhi (1869–1948, Essay):</b> Compares ancient Indian moral civilization with modern Western materialism. Famous line: <i>'Mind is a restless bird, the more it gets the more it wants.'</i> Gandhi preferred moral elevation over blind imitation of Europe; autobiography: <b>My Experiments with Truth</b>.</li><li><b>Ch-2: Bharat is My Home — Dr. Zakir Husain (1897–1969, Speech, 1967):</b> Delivered after taking oath as the <b>3rd President of India</b>. Called India a 'young state of an ancient people' and pledged loyalty to India's composite culture. Emphasized <b>education as the prime instrument of national purpose</b> and two aspects of work: <i>work on oneself</i> and <i>work for society</i>.</li><li><b>Ch-3: A Pinch of Snuff — Manohar Malgonkar (Short Story):</b> Humorous story about maternal uncle <b>Nanukaka</b> who visits Delhi to meet a Minister. By sheer wit, a pinch of snuff, and pretending to be hereditary astrologer of the Maharaja of Ninnore (using Sikka Auto Dealers' new car), he gets the Welfare Minister himself to visit his house!</li><li><b>Ch-4: I Have a Dream — Martin Luther King, Jr. (Speech, 28 Aug 1963):</b> Delivered on the steps of <b>Lincoln Memorial, Washington D.C.</b> for civil rights of American Negroes (African Americans). Won the <b>Nobel Peace Prize in 1964</b>. Mentions <b>Emancipation Proclamation</b> (100 years earlier) and sweltering heat of <b>Mississippi & Alabama</b>.</li></ul></div>\n<div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">🔥 BSEB 100-Mark English Board Format &amp; Scoring Tip</span><p>4-Mark Explanation Format: \"These lines have been taken from the prose piece [Chapter] written by [Author]. Here the writer highlights that... Thus the passage conveys the message of...\"</p></div></div><div class=\"notes-section\" data-section=\"theory\"><h4>Teacher-Style In-Depth Critical Appreciation &amp; 4-Mark Explanation Templates (Ch 1–4)</h4><p><b>Scoring Full Marks in BSEB Prose:</b> In Bihar Board 100-Mark English, Prose Chapters 1–4 contribute directly to Objective MCQs (author birth/death, country, autobiography), <b>4-Mark Reference to Context Explanations</b>, and <b>5-Mark Summaries</b>. Always mention the exact genre (Essay / Speech / Short Story) and one iconic quotation from the text.</p><div class=\"box-ncert print-avoid-break\"><span class=\"box-title\">✍️ Ready-to-Write 4-Mark Explanation Lines (BSEB VVI Quotes)</span><ul><li><b>\"Mind is a restless bird, the more it gets the more it wants...\"</b> — From <i>Indian Civilization and Culture</i> by Mahatma Gandhi; warns against endless material indulgence and praises Indian self-restraint.</li><li><b>\"The past is not dead and static, it is alive and dynamic...\"</b> — From <i>Bharat is My Home</i> by Dr. Zakir Hussain; stresses that India's cultural heritage shapes present and future progress.</li><li><b>\"I have a dream that my four little children will one day live in a nation where they will not be judged by the colour of their skin...\"</b> — From <i>I Have a Dream</i> by Martin Luther King Jr. (Aug 28, 1963).</li></ul></div></div><div class=\"notes-section\" data-section=\"tables\">\n<ul><li>Ch 1 — Indian Civilization and Culture (Mahatma Gandhi): भारतीय सभ्यता नैतिकता (Morality) पर आधारित है जबकि पश्चिमी सभ्यता भौतिकवाद (Materialism) पर। “Mind is a restless bird — the more it gets, the more it wants.”</li></ul>\n<div class=\"table-wrap\" data-section=\"tables\"><div class=\"table-title\">Prose Chapters 1–4 Master Author, Genre & Key Facts Table</div><table class=\"bio-table\"><thead><tr><th>Chapter</th><th>Author</th><th>Genre / Year</th><th>Must-Know Board Fact</th></tr></thead><tbody><tr><td>Indian Civilization & Culture</td><td>Mahatma Gandhi</td><td>Essay</td><td>Plain living & high thinking; 'Mind is a restless bird'</td></tr><tr><td>Bharat is My Home</td><td>Dr. Zakir Husain</td><td>Presidential Speech (1967)</td><td>3rd President of India; praised Dr. Radhakrishnan</td></tr><tr><td>A Pinch of Snuff</td><td>Manohar Malgonkar</td><td>Humorous Short Story</td><td>Nanukaka stayed for 2–3 days; travelled 2nd class on 3rd class ticket</td></tr><tr><td>I Have a Dream</td><td>Martin Luther King, Jr.</td><td>Speech (28 Aug 1963)</td><td>Nobel Peace Prize 1964; Lincoln Memorial, Washington D.C.</td></tr></tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>Chapter</th><th>Author (Lifespan)</th><th>Genre</th><th>Central Theme & Board Explanation Key</th></tr></thead><tbody><tr><td>1. Indian Civilization & Culture</td><td>Mahatma Gandhi (1869–1948)</td><td>Essay</td><td>Moral elevation over Western materialism; \"Plain living and high thinking\"</td></tr><tr><td>2. Bharat is My Home</td><td>Dr. Zakir Husain (1897–1969)</td><td>Presidential Speech (1967)</td><td>Education is the prime instrument of national purpose; India as one family</td></tr><tr><td>3. A Pinch of Snuff</td><td>Manohar Malgaonkar (1913–2010)</td><td>Humorous Short Story</td><td>Nanukaka's witty bluffing of ministers using a silver snuffbox & charm</td></tr><tr><td>4. I Have a Dream</td><td>Martin Luther King Jr. (1929–1968)</td><td>Speech (28 Aug 1963)</td><td>Lincoln Memorial speech for racial equality & non-violent civil rights in USA</td></tr></tbody></table></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.2\" data-section=\"theory\"><h2>1.2 Ch 2: Bharat is My Home — Dr. Zakir Husain</h2>\n<p class=\"ncert-concept-lead\">1967 Presidential Oath Speech; \"The past is not dead and static\"; Education as prime instrument.</p>\n<ul><li><b>Match-the-Following Trick:</b> Remember <b>G-Z-M-K</b> = <b>G</b> andhi (Indian Civilization), <b>Z</b> akir Husain (Bharat is My Home), <b>M</b> algonkar (Pinch of Snuff), <b>K</b> ing Jr. (I Have a Dream).</li><li><b>4M Explanation Format:</b> Always open with: <i>'These lines have been taken from the prose piece [Chapter Name] written by [Author Name]. In these lines, the author expresses...'</i></li></ul></div>\n\n<div class=\"vvi-alert\" data-section=\"vvi\"><b>👨‍🏫 Teacher Trick (English Ch-1):</b> Memorize <b>author names + exact spellings</b> for the 5-mark Match-the-Following question! And remember: <b>Zakir Husain = 1967</b>, <b>MLK Jr. Speech = 1963 / Nobel = 1964</b>, <b>Nanukaka = 2nd class on 3rd class ticket</b>!</div>\n<div data-ncert-enriched=\"true\"><div data-section=\"tables\" class=\"overflow-x-auto my-2\">\n<ul><li>Ch 2 — Bharat is My Home (Dr. Zakir Husain): 1967 में राष्ट्रपति शपथ भाषण; “The whole of Bharat is my home and its people are my family.” Education is the prime instrument of national purpose.</li></ul>\n<div class=\"diagram-figure print-avoid-break\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Rainbow Part-II Prose Ch 1–4: Authors, Dates &amp; Core Themes\"><rect width=\"640\" height=\"220\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">Rainbow Part-II Prose Ch 1–4: Authors, Dates &amp; Core Themes</text><rect x=\"34\" y=\"46\" width=\"276\" height=\"154\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#1d4ed8\"/><text x=\"172\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">Ch 1–2: Indian Values &amp; Nation</text><text x=\"172\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Ch-1: Mahatma Gandhi (1869–1948) — Essay</text><text x=\"172\" y=\"117\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Moral elevation over Western materialism</text><text x=\"172\" y=\"138\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Ch-2: Dr. Zakir Hussain (1897–1969) — Speech</text><text x=\"172\" y=\"159\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">1967 Presidential oath: Whole Bharat is home</text><text x=\"172\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Education = prime instrument of national growth</text><rect x=\"330\" y=\"46\" width=\"276\" height=\"154\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#059669\"/><text x=\"468\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#065f46\">Ch 3–4: Satire &amp; Civil Rights</text><text x=\"468\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Ch-3: Manohar Malgaonkar — Humorous Story</text><text x=\"468\" y=\"117\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Nanukaka: wit, pinch of snuff, Sikka Auto trick</text><text x=\"468\" y=\"138\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Ch-4: Martin Luther King Jr. (1929–68) — Speech</text><text x=\"468\" y=\"159\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">1963 Lincoln Memorial: Nobel Peace Prize 1964</text><text x=\"468\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Dream of racial equality &amp; brotherhood</text></svg><div class=\"diagram-caption\">Figure 1.1: Rainbow Part-II Prose Chapters 1–4 — Writer, Genre & Theme Mind Map</div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (1.2)</div>\n    <div class=\"ncert-intext-q\">Why does Dr. Zakir Husain call India 'the young state of an ancient people'?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">India became a modern democratic republic recently (1947), yet its people carry thousands of years of timeless cultural heritage.</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.3\" data-section=\"theory\"><h2>1.3 Ch 3: A Pinch of Snuff — Manohar Malgonkar</h2>\n<p class=\"ncert-concept-lead\">Humorous story of Nanukaka’s wit, Sohanlal Ratiram, Welfare Minister & Kaka’s silver snuffbox.</p>\n<ul><li>Ch 3 — A Pinch of Snuff (Manohar Malgaonkar): हास्य कहानी; Nanukaka (मामाजी) अपनी चतुराई से सोहनलाल व वेलफेयर मिनिस्टर से आसानी से मिल लेते हैं।</li></ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.4\" data-section=\"theory\"><h2>1.4 Ch 4: I Have a Dream — Martin Luther King, Jr.</h2>\n<p class=\"ncert-concept-lead\">1963 Lincoln Memorial speech; Civil rights, non-violence, \"Content of their character\".</p>\n</div></div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">⚡ BSEB Topper 100-Mark English Scoring Tip</span><p>Always verify matching-column questions (5 Marks guaranteed in BSEB!): Gandhi → Indian Civilization; Zakir Hussain → Bharat is My Home; Malgaonkar → A Pinch of Snuff; Martin Luther King Jr. → I Have a Dream.</p></div>\n<ul><li>Ch 4 — I Have a Dream (Martin Luther King Jr.): 28 August 1963 को Lincoln Memorial (Washington DC) में भाषण — रंगभेद के विरुद्ध Negro समुदाय की स्वतंत्रता का सपना (1964 Nobel Peace Prize)।</li></ul>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>Chapter</th><th>Author &amp; Nationality</th><th>Genre</th><th>Famous Work / Honour</th></tr></thead><tbody><tr><td>Indian Civilization &amp; Culture</td><td>Mahatma Gandhi (Indian)</td><td>Essay</td><td>My Experiments with Truth; Young India</td></tr><tr><td>Bharat is My Home</td><td>Dr. Zakir Hussain (Indian)</td><td>Speech (1967)</td><td>3rd President of India; Bharat Ratna (1963)</td></tr><tr><td>A Pinch of Snuff</td><td>Manohar Malgaonkar (Indian)</td><td>Short Story</td><td>Distant Drum, A Bend in the Ganges</td></tr><tr><td>I Have a Dream</td><td>Martin Luther King Jr. (American)</td><td>Speech (1963)</td><td>Nobel Peace Prize (1964); Stride Toward Freedom</td></tr></tbody></table></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (1.4)</div>\n    <div class=\"ncert-intext-q\">What does Martin Luther King, Jr. mean by 'the bank of justice is bankrupt'?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">He rejects the idea that America lacks enough justice for Negroes and demands equal constitutional rights immediately.</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.5\" data-section=\"theory\"><h2>1.5 Match-the-Following &amp; 4-Mark Explanation Strategy (Ch 1–4)</h2>\n<p class=\"ncert-concept-lead\">Exact author-chapter pairs, birth/death dates, and board-scoring quotation templates.</p>\n<ul><li>बिहार बोर्ड में लेखक व पाठ मिलान (Match List-A with List-B) से हर साल सीधे 10 अंक (5 Prose + 5 Poetry) आते हैं।</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (1.5)</div>\n    <div class=\"ncert-intext-q\">How did Nanukaka impress Sohanlal Ratiram and the Welfare Minister?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">Using sheer wit, borrowed luxury car, and signing as Hereditary Astrologer to Maharaja of Ninnore in the visitor book.</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>VVI Exam Facts & High-Yield One-Liners</h3></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"1.EX\" data-section=\"theory\">\n    <h2>📘 NCERT Solved Examples (Chapter 1)</h2>\n    <p class=\"ncert-sec-intro\">Step-by-step NCERT worked derivations, numericals, and board-scoring solution frames:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 1.1</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Write a summary of 'Indian Civilization and Culture' by Mahatma Gandhi.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 1.2</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Write a summary of 'Bharat is My Home' by Dr. Zakir Husain.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 1.3</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">How is Indian civilization different from European civilization?</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>Indian civilization elevates moral being and relies on self-restraint.</li><li>Western civilization promotes materialism, endless wants, and machinery.</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 1.4</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Why does Dr. Zakir Husain call India 'the young state of an ancient people'?</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>India became a modern democratic republic recently (1947), yet its people carry thousands of years of timeless cultural heritage.</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"1.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT Final Chapter-End Exercise Questions (Chapter 1)</h2>\n    <p class=\"ncert-sec-intro\">Tap any NCERT chapter-end exercise question below to expand its complete board-ready solution:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.1</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">How is Indian civilization different from European civilization?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Indian civilization elevates moral being and relies on self-restraint.</li><li>Western civilization promotes materialism, endless wants, and machinery.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.2</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Why does Dr. Zakir Husain call India 'the young state of an ancient people'?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>India became a modern democratic republic recently (1947), yet its people carry thousands of years of timeless cultural heritage.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.3</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What was the important information Nanukaka collected at Ratiram's house?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>He learned that the Welfare Minister had fixed his daughter's marriage with the Prince of Ninnore, which Nanukaka exploited to meet him.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.4</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What does Martin Luther King, Jr. mean by 'the bank of justice is bankrupt'?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>He rejects the idea that America lacks enough justice for Negroes and demands equal constitutional rights immediately.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.5</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What does Dr. Zakir Hussain mean by \"Work on One's Self\" and \"Work for Society\"?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Individual moral self-development and collective social service are twin mutually reinforcing aspects of national work.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.6</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">How did Nanukaka impress Sohanlal Ratiram and the Welfare Minister?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Using sheer wit, borrowed luxury car, and signing as Hereditary Astrologer to Maharaja of Ninnore in the visitor book.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.7</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write a summary of 'Indian Civilization and Culture' by Mahatma Gandhi.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.8</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write a summary of 'Bharat is My Home' by Dr. Zakir Husain.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.9</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write a 120-word summary of \"Bharat is My Home\" OR \"I Have a Dream\".</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Complete 5-mark board summaries of Bharat is My Home and I Have a Dream covering author, occasion, central argument, and concluding message.</li></ul>\n        </details>\n      </div>\n  </section>",
-  "expected2027": {
-    "mcqs": [
-      {
-        "id": "eng01-e1",
-        "chapterId": 1,
-        "chapterTitle": "अध्याय 1",
-        "chapterTitleEn": "Chapter 1",
-        "topicId": "english-1-t2",
-        "subTopicId": "english-1-t2-s1",
-        "topicCode": "1.2.1",
-        "layer": 2,
-        "level": "L2",
-        "difficulty": "ncert",
-        "source": "ncert",
-        "year": "2027 Expected",
-        "question": "Who was Nanukaka's sister's son (the narrator) in 'A Pinch of Snuff'?",
-        "questionEn": "Who was Nanukaka's sister's son (the narrator) in 'A Pinch of Snuff'?",
-        "options": [
-          "An Under-Secretary on probation",
-          "A Minister",
-          "A Doctor",
-          "A Lawyer"
-        ],
-        "optionsEn": [
-          "An Under-Secretary on probation",
-          "A Minister",
-          "A Doctor",
-          "A Lawyer"
-        ],
-        "correctIndex": 0,
-        "explanation": "The narrator worked as an Under-Secretary on probation in Delhi.",
-        "explanationEn": "The narrator worked as an Under-Secretary on probation in Delhi."
-      }
-    ],
-    "shortQuestions": [
-      {
-        "id": "eng01-es1",
-        "year": "2027 Expected",
-        "question": "Why did our ancestors dissuade us from luxuries and pleasures?",
-        "answerPoints": [
-          "They saw that happiness is largely a mental condition, not wealth.",
-          "Indulgence in passions makes humans slaves to desires."
-        ],
-        "variants": [],
-        "questionEn": "Why did our ancestors dissuade us from luxuries and pleasures?",
-        "answerPointsEn": [
-          "They saw that happiness is largely a mental condition, not wealth.",
-          "Indulgence in passions makes humans slaves to desires."
-        ]
-      }
-    ],
-    "longQuestions": [
-      {
-        "id": "eng01-el1",
-        "year": "2027 Expected",
-        "question": "Write a summary of 'I Have a Dream' by Martin Luther King, Jr.",
-        "answer": "Delivered on August 28, 1963 at the Lincoln Memorial, 'I Have a Dream' is a historic plea for racial equality and civil rights for African Americans. King laments that even 100 years after Abraham Lincoln's Emancipation Proclamation, Negroes suffer segregation and poverty. He dreams of a united America where his four little children will be judged not by the colour of their skin but by the content of their character.",
-        "variants": [],
-        "questionEn": "Write a summary of 'I Have a Dream' by Martin Luther King, Jr.",
-        "answerEn": "Delivered on August 28, 1963 at the Lincoln Memorial, 'I Have a Dream' is a historic plea for racial equality and civil rights for African Americans. King laments that even 100 years after Abraham Lincoln's Emancipation Proclamation, Negroes suffer segregation and poverty. He dreams of a united America where his four little children will be judged not by the colour of their skin but by the content of their character."
-      }
-    ]
-  },
-  "secondaryTable": {
-    "title": "Rainbow Part-II Prose (Ch 1–4): Authors, Genres & Central Themes",
-    "headers": [
-      "Chapter",
-      "Author (Lifespan)",
-      "Genre",
-      "Central Theme & Board Explanation Key"
-    ],
-    "rows": [
-      [
-        "1. Indian Civilization & Culture",
-        "Mahatma Gandhi (1869–1948)",
-        "Essay",
-        "Moral elevation over Western materialism; \"Plain living and high thinking\""
-      ],
-      [
-        "2. Bharat is My Home",
-        "Dr. Zakir Husain (1897–1969)",
-        "Presidential Speech (1967)",
-        "Education is the prime instrument of national purpose; India as one family"
-      ],
-      [
-        "3. A Pinch of Snuff",
-        "Manohar Malgaonkar (1913–2010)",
-        "Humorous Short Story",
-        "Nanukaka's witty bluffing of ministers using a silver snuffbox & charm"
-      ],
-      [
-        "4. I Have a Dream",
-        "Martin Luther King Jr. (1929–1968)",
-        "Speech (28 Aug 1963)",
-        "Lincoln Memorial speech for racial equality & non-violent civil rights in USA"
-      ]
-    ]
-  },
-  "secondaryTableEn": {
-    "title": "Rainbow Part-II Prose (Ch 1–4): Authors, Genres & Central Themes",
-    "headers": [
-      "Chapter",
-      "Author (Lifespan)",
-      "Genre",
-      "Central Theme & Board Explanation Key"
-    ],
-    "rows": [
-      [
-        "1. Indian Civilization & Culture",
-        "Mahatma Gandhi (1869–1948)",
-        "Essay",
-        "Moral elevation over Western materialism; \"Plain living and high thinking\""
-      ],
-      [
-        "2. Bharat is My Home",
-        "Dr. Zakir Husain (1897–1969)",
-        "Presidential Speech (1967)",
-        "Education is the prime instrument of national purpose; India as one family"
-      ],
-      [
-        "3. A Pinch of Snuff",
-        "Manohar Malgaonkar (1913–2010)",
-        "Humorous Short Story",
-        "Nanukaka's witty bluffing of ministers using a silver snuffbox & charm"
-      ],
-      [
-        "4. I Have a Dream",
-        "Martin Luther King Jr. (1929–1968)",
-        "Speech (28 Aug 1963)",
-        "Lincoln Memorial speech for racial equality & non-violent civil rights in USA"
-      ]
-    ]
-  },
-  "ncertTopics": [
-    {
-      "id": "english-1-t1",
-      "code": "1.1",
-      "titleEn": "Ch 1: Indian Civilization and Culture — Mahatma Gandhi",
-      "titleHi": "अध्याय 1: Indian Civilization and Culture — महात्मा गांधी",
-      "subTopics": [
-        {
-          "id": "english-1-t1-s1",
-          "code": "1.1.1",
-          "titleEn": "Ch 1: Indian Civilization and Culture — Mahatma Gandhi",
-          "titleHi": "अध्याय 1: Indian Civilization and Culture — महात्मा गांधी"
-        }
-      ]
-    },
-    {
-      "id": "english-1-t2",
-      "code": "1.2",
-      "titleEn": "Ch 2: Bharat is My Home — Dr. Zakir Husain",
-      "titleHi": "अध्याय 2: Bharat is My Home — डॉ. ज़ाकिर हुसैन",
-      "subTopics": [
-        {
-          "id": "english-1-t2-s1",
-          "code": "1.2.1",
-          "titleEn": "Ch 2: Bharat is My Home — Dr. Zakir Husain",
-          "titleHi": "अध्याय 2: Bharat is My Home — डॉ. ज़ाकिर हुसैन"
-        }
-      ]
-    },
-    {
-      "id": "english-1-t3",
-      "code": "1.3",
-      "titleEn": "Ch 3: A Pinch of Snuff — Manohar Malgonkar",
-      "titleHi": "अध्याय 3: A Pinch of Snuff — मनोहर मालगांवकर",
-      "subTopics": [
-        {
-          "id": "english-1-t3-s1",
-          "code": "1.3.1",
-          "titleEn": "Ch 3: A Pinch of Snuff — Manohar Malgonkar",
-          "titleHi": "अध्याय 3: A Pinch of Snuff — मनोहर मालगांवकर"
-        }
-      ]
-    },
-    {
-      "id": "english-1-t4",
-      "code": "1.4",
-      "titleEn": "Ch 4: I Have a Dream — Martin Luther King, Jr.",
-      "titleHi": "अध्याय 4: I Have a Dream — मार्टिन लूथर किंग जूनियर",
-      "subTopics": [
-        {
-          "id": "english-1-t4-s1",
-          "code": "1.4.1",
-          "titleEn": "Ch 4: I Have a Dream — Martin Luther King, Jr.",
-          "titleHi": "अध्याय 4: I Have a Dream — मार्टिन लूथर किंग जूनियर"
-        }
-      ]
-    },
-    {
-      "id": "english-1-t5",
-      "code": "1.5",
-      "titleEn": "Match-the-Following & 4-Mark Explanation Strategy (Ch 1–4)",
-      "titleHi": "बोर्ड 5-अंक मिलान एवं 4-अंक व्याख्या कुंजी",
-      "subTopics": [
-        {
-          "id": "english-1-t5-s1",
-          "code": "1.5.1",
-          "titleEn": "Match-the-Following & 4-Mark Explanation Strategy (Ch 1–4)",
-          "titleHi": "बोर्ड 5-अंक मिलान एवं 4-अंक व्याख्या कुंजी"
-        }
-      ]
-    }
+  "extras": [],
+  "expected2027": [
+    "Summary of Indian Civilization and Culture (5 Marks)",
+    "Difference between Indian and Western civilization (2 Marks)"
   ]
 }

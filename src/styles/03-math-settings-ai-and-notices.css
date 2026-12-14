@@ -1925,6 +1925,14 @@ html[data-theme="forest"] .ebook-rationalized-tag {
   display: none;
 }
 
+.diagram-picker-strip .d3-filter-chip {
+  flex: 0 0 auto;
+  white-space: nowrap;
+  max-width: 240px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
 .diagram-quiz-stage {
   position: relative;
   z-index: 5;

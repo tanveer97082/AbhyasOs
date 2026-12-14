@@ -5,68 +5,171 @@
   "titleHindi": "संचार व्यवस्था",
   "titleEnglish": "Communication Systems",
   "bsebMarksRange": "5 अंक",
-  "overview": "बिहार बोर्ड में यह अध्याय विशेष रूप से पूछा जाता है - संचार के तीन मूल घटक, मॉडुलन (AM, FM), भू-तरंग, व्योम तरंग, आकाश तरंग तथा ऐंटेना परास सूत्र d = √(2Rh)।",
+  "overview": "संचार व्यवस्था (Communication Systems) अध्याय में सूचना के प्रेषण, चैनल में संचरण (भू-तरंग, व्योम तरंग, आकाश तरंग), मॉडुलन (विशेषतः आयाम मॉडुलन AM) तथा विमॉडुलन के सिद्धांतों का अध्ययन किया जाता है। बिहार बोर्ड परीक्षा में इस अध्याय से मॉडुलन सूचकांक, एंटीना की ऊँचाई व परास, आवृत्ति बैंड तथा ब्लॉक आरेख से नियमित प्रश्न पूछे जाते हैं।",
   "keyPointGroups": [
     {
-      "heading": "1. संचार व्यवस्था के तत्व, मॉडुलन एवं तरंग संचरण",
+      "heading": "1. संचार तंत्र के मूल तत्व व शब्दावली (Elements & Terminology)",
       "points": [
-        "तीन मूल भाग: प्रेषित्र (Transmitter) → संचार चैनल → अभिग्राही (Receiver)।",
-        "मॉडुलन (Modulation): निम्न आवृत्ति संदेश सिग्नल को उच्च आवृत्ति वाहक तरंग पर अध्यारोपित करना (ऐंटेना ऊँचाई कम करने व परास बढ़ाने हेतु)।",
-        "TV प्रसारण टावर (ऊँचाई h) का अधिकतम परास: d = √(2Rh) जहाँ पृथ्वी त्रिज्या R = 6400 km।",
-        "आयाम मॉडुलन सूचकांक μ = Aₘ / Ac (बिना विरूपण के μ ≤ 1)।"
+        "संचार तंत्र के तीन अनिवार्य भाग हैं: प्रेषित्र (Transmitter), चैनल (Channel/माध्यम) तथा अभिग्राही (Receiver)।",
+        "ट्रांसड्यूसर (Transducer): वह युक्ति जो ऊर्जा के एक रूप (जैसे ध्वनि/प्रकाश) को विद्युत संकेत में या इसके विपरीत बदलती है (जैसे माइक्रोफोन, लाउडस्पीकर)।",
+        "सिग्नल (Signal): प्रेषण के लिए विद्युत रूप में परिवर्तित सूचना — एनालॉग (सतत) या डिजिटल (असतत/बाइनरी) हो सकता है।",
+        "शोर (Noise): अवांछित विद्युत संकेत जो चैनल में जुड़कर मूल संदेश सिग्नल को विकृत करते हैं।",
+        "क्षीणन (Attenuation): माध्यम से गुजरते समय सिग्नल की प्रबलता/शक्ति में होने वाली कमी।",
+        "प्रवर्धन (Amplification): इलेक्ट्रॉनिक परिपथ (एम्प्लीफायर) द्वारा क्षीण सिग्नल के आयाम/शक्ति को बढ़ाना।",
+        "परास (Range): स्रोत व गंतव्य के बीच की अधिकतम दूरी जहाँ तक सिग्नल पर्याप्त प्रबलता से प्राप्त हो सके।",
+        "पुनरावर्तक (Repeater): अभिग्राही व प्रेषित्र का संयोजन जो सिग्नल प्राप्त कर, प्रवर्धित कर आगे भेजता है (संचार परास बढ़ाने हेतु)।"
+      ]
+    },
+    {
+      "heading": "2. सिग्नल व माध्यम की बैंडविड्थ (Bandwidth of Signals & Media)",
+      "points": [
+        "वाक् सिग्नल (Speech): आवृत्ति परास 300 Hz से 3100 Hz → बैंडविड्थ = 2800 Hz (लगभग 3 kHz)।",
+        "संगीत सिग्नल (Music): उच्च गुणता ऑडियो हेतु आवृत्ति परास 20 Hz से 20 kHz → बैंडविड्थ ≈ 20 kHz।",
+        "वीडियो सिग्नल (Video): टीवी तस्वीर हेतु आवश्यक बैंडविड्थ ≈ 4.2 MHz; पूर्ण TV सिग्नल (ध्वनि + चित्र) ≈ 6 MHz।",
+        "डिजिटल सिग्नल: अनंत हार्मोनिक्स का योग होने के कारण सिद्धांततः अनंत बैंडविड्थ रखते हैं, परंतु व्यावहारिक रूप से मुख्य हार्मोनिक्स पर्याप्त होते हैं।",
+        "संचरण माध्यम: तार/समाक्षीय केबल (Coaxial cable) ~750 MHz तक, मुक्त आकाश (रेडियो तरंगें) कुछ सौ kHz से कुछ GHz तक, तथा प्रकाशिक तंतु (Optical Fibre) > 100 GHz बैंडविड्थ प्रदान करता है।"
+      ]
+    },
+    {
+      "heading": "3. विद्युत-चुंबकीय तरंगों का संचरण (Propagation of EM Waves)",
+      "points": [
+        "भू-तरंग संचरण (Ground/Surface Wave): < 2 MHz आवृत्तियों (AM रेडियो) के लिए; पृथ्वी की सतह के अनुदिश चलती है, उच्च आवृत्ति पर क्षीणन तेजी से बढ़ता है।",
+        "व्योम तरंग संचरण (Sky Wave / Ionospheric): 2 MHz से 30–40 MHz (शॉर्टवेव रेडियो) के लिए; आयनमंडल (65–400 km) से पूर्ण आंतरिक परावर्तन द्वारा लौटती है।",
+        "क्रांतिक आवृत्ति fc = 9√Nmax तथा अधिकतम उपयोगी आवृत्ति (MUF) = fc sec θ होती है।",
+        "आकाश तरंग संचरण (Space Wave / Line-of-Sight): > 40 MHz (FM, TV, रडार, माइक्रोवेव) के लिए; आयनमंडल को भेद जाती हैं, अतः सीधी दृष्टि रेखा (LOS) में चलती हैं।",
+        "प्रेषी एंटीना की ऊँचाई hT होने पर रेडियो क्षितिज दूरी dT = √(2 R hT), जहाँ R = 6400 km पृथ्वी की त्रिज्या है।",
+        "प्रेषी (hT) व अभिग्राही (hR) एंटीना के बीच अधिकतम दृष्टि-रेखा दूरी: dM = √(2 R hT) + √(2 R hR)।"
+      ]
+    },
+    {
+      "heading": "4. मॉडुलन की आवश्यकता व आयाम मॉडुलन (Modulation & AM)",
+      "points": [
+        "मॉडुलन की तीन मुख्य आवश्यकताएँ: (1) व्यावहारिक एंटीना लंबाई (l ≥ λ/4), (2) एंटीना द्वारा प्रभावी विकिरण शक्ति (P ∝ (l/λ)²), (3) विभिन्न संकेतों का मिश्रण रोकना (मल्टीप्लेक्सिंग)।",
+        "आयाम मॉडुलन (AM) में वाहक तरंग c(t) = Ac sin(ωc t) का आयाम संदेश तरंग m(t) = Am sin(ωm t) के अनुसार बदलता है।",
+        "मॉडुलन सूचकांक (Modulation Index): μ = Am / Ac = (Amax − Amin) / (Amax + Amin); विरूपण से बचने हेतु μ ≤ 1 रखा जाता है।",
+        "AM तरंग के तीन आवृत्ति घटक होते हैं: वाहक आवृत्ति fc, उच्च पार्श्व बैंड (USB = fc + fm), तथा निम्न पार्श्व बैंड (LSB = fc − fm)।",
+        "AM तरंग की कुल बैंडविड्थ = USB − LSB = 2 fm होती है।",
+        "कुल प्रेषित शक्ति Pt = Pc (1 + μ² / 2); अधिकतम दक्षता (μ = 1 पर) केवल 33.3% होती है (दोनों पार्श्व बैंडों में)।",
+        "AM का उत्पादन वर्ग-नियम युक्ति (Square-law device) + बैंडपास फ़िल्टर से तथा संसूचन (Detection) रेक्टिफायर + एनवेलप डिटेक्टर (RC परिपथ) से होता है।"
+      ]
+    },
+    {
+      "heading": "5. आधुनिक संचार: उपग्रह, प्रकाशिक तंतु व इंटरनेट",
+      "points": [
+        "भू-तुल्यकालिक उपग्रह (Geostationary Satellite): विषुवत वृत्त तल में ~35,786 km ऊँचाई पर 24 घंटे आवर्तकाल के साथ घूमता है; अपलिंक ~6 GHz, डाउनलिंक ~4 GHz।",
+        "प्रकाशिक तंतु (Optical Fibre): पूर्ण आंतरिक परावर्तन (TIR) पर आधारित; न्यूनतम क्षीणन, विद्युत-चुंबकीय हस्तक्षेप से मुक्त।",
+        "मॉडेम (MODEM = Modulator + Demodulator): कंप्यूटर के डिजिटल डेटा को टेलीफोन लाइन हेतु एनालॉग और पुनः डिजिटल में बदलता है।",
+        "फैक्स (FAX): दस्तावेज़ों को इलेक्ट्रॉनिक स्कैनिंग द्वारा दूरस्थ स्थान पर हूबहू प्रतिलिपि (Facsimile) के रूप में भेजने की प्रणाली।"
       ]
     }
   ],
   "definitions": [
     {
-      "term": "मॉडुलन",
+      "term": "ट्रांसड्यूसर (Transducer)",
+      "englishTerm": "Transducer",
+      "definition": "वह युक्ति जो ऊर्जा के एक रूप को दूसरे रूप (विशेषतः भौतिक संकेत को विद्युत संकेत में) परिवर्तित करती है; जैसे माइक्रोफोन व लाउडस्पीकर।"
+    },
+    {
+      "term": "क्षीणन (Attenuation)",
+      "englishTerm": "Attenuation",
+      "definition": "माध्यम से संचरण के दौरान सिग्नल की प्रबलता या आयाम में होने वाली क्रमिक कमी।"
+    },
+    {
+      "term": "मॉडुलन (Modulation)",
       "englishTerm": "Modulation",
-      "definition": "निम्न आवृत्ति के मूल संदेश सिग्नल को उच्च आवृत्ति की वाहक तरंग के साथ मिलाना।"
+      "definition": "निम्न आवृत्ति के संदेश संकेत को उच्च आवृत्ति की वाहक तरंग के किसी प्राचल (आयाम, आवृत्ति या कला) पर अध्यारोपित करने की प्रक्रिया।"
     },
     {
-      "term": "बैंड चौड़ाई",
+      "term": "मॉडुलन सूचकांक (Modulation Index)",
+      "englishTerm": "Modulation Index (μ)",
+      "definition": "मॉडुलक सिग्नल के आयाम Am तथा वाहक तरंग के आयाम Ac का अनुपात: μ = Am / Ac।"
+    },
+    {
+      "term": "विमॉडुलन / संसूचन (Demodulation)",
+      "englishTerm": "Demodulation / Detection",
+      "definition": "अभिग्राही पर मॉडुलित वाहक तरंग से मूल संदेश संकेत को पुनः प्राप्त करने की प्रक्रिया।"
+    },
+    {
+      "term": "बैंडविड्थ (Bandwidth)",
       "englishTerm": "Bandwidth",
-      "definition": "सिग्नल के संचरण हेतु आवश्यक आवृत्तियों का परास (वाक् सिग्नल हेतु 2800 Hz, संगीत हेतु 20 kHz, TV हेतु 6 MHz)।"
+      "definition": "किसी सिग्नल या संचार चैनल में उपस्थित उच्चतम तथा निम्नतम आवृत्तियों का अंतर (fmax − fmin)।"
     },
     {
-      "term": "विमॉडुलन",
-      "englishTerm": "Demodulation",
-      "definition": "अभिग्राही (Receiver) पर मॉडुलित वाहक तरंग से मूल संदेश सिग्नल को पुनः अलग करने की प्रक्रिया।"
+      "term": "पुनरावर्तक (Repeater)",
+      "englishTerm": "Repeater",
+      "definition": "अभिग्राही और प्रेषित्र का संयोजन जो क्षीण सिग्नल को ग्रहण कर, प्रवर्धित कर आगे प्रेषित करता है ताकि संचार परास बढ़ सके।"
+    },
+    {
+      "term": "व्योम तरंग (Sky Wave)",
+      "englishTerm": "Sky Wave",
+      "definition": "2 MHz से 30–40 MHz आवृत्ति की रेडियो तरंगें जो आयनमंडल से परावर्तित होकर पृथ्वी पर दूरस्थ स्थानों तक पहुँचती हैं।"
+    },
+    {
+      "term": "आकाश तरंग / दृष्टि-रेखा संचरण (Space Wave)",
+      "englishTerm": "Space Wave (LOS)",
+      "definition": "40 MHz से अधिक आवृत्ति की तरंगें जो प्रेषी एंटीना से सीधे अभिग्राही एंटीना तक सीधी रेखा में या भू-परावर्तन से पहुँचती हैं।"
+    },
+    {
+      "term": "पार्श्व बैंड (Sidebands)",
+      "englishTerm": "Sidebands (USB & LSB)",
+      "definition": "AM तरंग में वाहक आवृत्ति fc के दोनों ओर बनने वाली दो नई आवृत्तियाँ: उच्च पार्श्व बैंड (fc + fm) तथा निम्न पार्श्व बैंड (fc − fm)।"
     }
   ],
   "table": {
-    "title": "रेडियो तरंग संचरण की तीन विधियाँ (BSEB VVI)",
+    "title": "संचार तरंग संचरण विधियाँ व मानक बैंडविड्थ (BSEB सारणी)",
     "headers": [
-      "विधि",
-      "आवृत्ति परास",
-      "मुख्य उपयोग"
+      "संचरण / सिग्नल प्रकार",
+      "आवृत्ति / बैंडविड्थ परास",
+      "प्रमुख सूत्र / उदाहरण"
     ],
     "rows": [
       [
         "भू-तरंग (Ground Wave)",
-        "< 2 MHz",
-        "स्थानीय AM रेडियो प्रसारण"
+        "< 2 MHz (500 kHz–1500 kHz)",
+        "AM रेडियो प्रसारण; सतह क्षीणन"
       ],
       [
         "व्योम तरंग (Sky Wave)",
-        "3 MHz - 30 MHz",
-        "आयनमंडल परावर्तन द्वारा लंबी दूरी संचार"
+        "2 MHz – 30/40 MHz",
+        "आयनमंडल परावर्तन; fc = 9√Nmax"
       ],
       [
         "आकाश तरंग (Space Wave)",
-        "> 40 MHz",
-        "TV प्रसारण, उपग्रह व मोबाइल संचार"
+        "> 40 MHz (VHF/UHF)",
+        "FM, TV, रडार; dM = √(2RhT)+√(2RhR)"
+      ],
+      [
+        "वाक् व संगीत सिग्नल",
+        "वाक्: 2.8 kHz · संगीत: 20 kHz",
+        "टेलीफोनी व FM ऑडियो"
+      ],
+      [
+        "टेलीविज़न (TV) सिग्नल",
+        "वीडियो: 4.2 MHz · कुल TV: 6 MHz",
+        "चित्र + ध्वनि वाहक"
+      ],
+      [
+        "आयाम मॉडुलन (AM)",
+        "बैंडविड्थ = 2 fm · μ = Am/Ac",
+        "Pt = Pc(1 + μ²/2), max η = 33.3%"
       ]
     ]
   },
   "importantFacts": [
-    "इंटरनेट का पूर्ण रूप World Wide Web (WWW) तथा FAX का Facsimile Telegraphy होता है।",
-    "प्रभावी विकिरण हेतु ऐंटेना की न्यूनतम लंबाई λ/4 होनी चाहिए।"
+    "λ/4 लंबाई के एंटीना हेतु यदि आवृत्ति 1 MHz है तो λ = 300 m → एंटीना लंबाई = 75 m; यही 20 kHz पर 3.75 km होगी (अतः मॉडुलन अनिवार्य है)।",
+    "आवृत्ति मॉडुलन (FM) में वाहक का आयाम स्थिर रहता है तथा आवृत्ति संदेश के अनुसार बदलती है; इसमें शोर (Noise) बहुत कम होता है।",
+    "भारत में वाणिज्यिक FM प्रसारण 88 MHz से 108 MHz बैंड में होता है।",
+    "आयनमंडल की मुख्य परतें D (65–75 km), E (100 km), F1 (170–190 km) और F2 (250–400 km) हैं।",
+    "सैटेलाइट संचार में अपलिंक आवृत्ति (6 GHz) हमेशा डाउनलिंक आवृत्ति (4 GHz) से अधिक रखी जाती है।",
+    "AM तरंग में यदि μ = 1 (100% मॉडुलन) हो, तो कुल शक्ति का 2/3 भाग वाहक में और 1/3 भाग (33.3%) दोनों पार्श्व बैंडों में होता है।",
+    "पृथ्वी की त्रिज्या R = 6400 km लेने पर, 32 m ऊँचे एंटीना की रेडियो क्षितिज दूरी d = √(2 × 6.4×10⁶ × 32) ≈ 20.2 km होती है।",
+    "फैक्स, ई-मेल, वॉयस मेल व WWW आधुनिक इलेक्ट्रॉनिक संचार के प्रमुख उदाहरण हैं।"
   ],
   "diagram": {
-    "title": "संचार व्यवस्था — NCERT SVG आरेख",
-    "caption": "चित्र 15.1: संचार व्यवस्था",
-    "svgMarkup": "<svg class=\"bio-svg\" viewBox=\"0 0 640 215\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"arrB\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"arrR\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#dc2626\"/></marker><marker id=\"arrG\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\"/></marker><marker id=\"arrK\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"215\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">संचार व्यवस्था का ब्लॉक आरेख एवं आयाम मॉडुलन (AM Wave)</text><rect x=\"30\" y=\"62\" width=\"100\" height=\"38\" rx=\"5\" fill=\"#dbeafe\" stroke=\"#1d4ed8\"/><text x=\"80\" y=\"85\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\">प्रेषित्र (Tx)</text><line x1=\"130\" y1=\"81\" x2=\"178\" y2=\"81\" stroke=\"#0f172a\" stroke-width=\"2\" marker-end=\"url(#arrK)\"/><rect x=\"182\" y=\"62\" width=\"110\" height=\"38\" rx=\"5\" fill=\"#fef3c7\" stroke=\"#d97706\"/><text x=\"237\" y=\"85\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\">चैनल + रव</text><line x1=\"292\" y1=\"81\" x2=\"340\" y2=\"81\" stroke=\"#0f172a\" stroke-width=\"2\" marker-end=\"url(#arrK)\"/><rect x=\"344\" y=\"62\" width=\"100\" height=\"38\" rx=\"5\" fill=\"#dcfce7\" stroke=\"#059669\"/><text x=\"394\" y=\"85\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\">अभिग्राही (Rx)</text><line x1=\"444\" y1=\"81\" x2=\"486\" y2=\"81\" stroke=\"#0f172a\" stroke-width=\"2\" marker-end=\"url(#arrK)\"/><rect x=\"490\" y=\"62\" width=\"115\" height=\"38\" rx=\"5\" fill=\"#ede9fe\" stroke=\"#7c3aed\"/><text x=\"547\" y=\"85\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\">उपयोगकर्ता</text><path d=\"M55,152 Q115,126 175,152 T295,152 T415,152 T535,152\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-dasharray=\"4,3\"/><path d=\"M55,152 L70,136 L85,168 L100,130 L115,174 L130,134 L145,170 L160,145 L175,159 L190,145 L205,168 L220,130 L235,174 L250,136 L265,168 L280,148\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><text x=\"455\" y=\"156\" font-size=\"10.8\" font-weight=\"700\" fill=\"#1e3a8a\">μ = Aₘ/Ac ≤ 1 | BW = 2fₘ</text><text x=\"320\" y=\"196\" text-anchor=\"middle\" font-size=\"10.6\" font-weight=\"700\" fill=\"#065f46\">LOS Range: d = √(2Rh<tspan baseline-shift=\"sub\" font-size=\"72%\">T</tspan>) + √(2Rh<tspan baseline-shift=\"sub\" font-size=\"72%\">R</tspan>) | Antenna l = λ/4</text></svg>"
+    "title": "संचार तंत्र का ब्लॉक आरेख",
+    "titleEn": "Block Diagram of Communication System",
+    "caption": "NCERT Physics Ch 15 · Fig 15.1",
+    "svgMarkup": "<svg viewBox=\"0 0 600 240\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"600\" height=\"240\" fill=\"#f8fafc\" rx=\"10\"/><text x=\"300\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">Generalized Communication System</text><rect x=\"20\" y=\"88\" width=\"96\" height=\"48\" rx=\"8\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"2\"/><rect x=\"144\" y=\"88\" width=\"98\" height=\"48\" rx=\"8\" fill=\"#dcfce7\" stroke=\"#15803d\" stroke-width=\"2\"/><rect x=\"270\" y=\"88\" width=\"90\" height=\"48\" rx=\"8\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"2\"/><rect x=\"388\" y=\"88\" width=\"90\" height=\"48\" rx=\"8\" fill=\"#ede9fe\" stroke=\"#6d28d9\" stroke-width=\"2\"/><rect x=\"504\" y=\"88\" width=\"76\" height=\"48\" rx=\"8\" fill=\"#fce7f3\" stroke=\"#be185d\" stroke-width=\"2\"/><line x1=\"116\" y1=\"112\" x2=\"144\" y2=\"112\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"242\" y1=\"112\" x2=\"270\" y2=\"112\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"360\" y1=\"112\" x2=\"388\" y2=\"112\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"478\" y1=\"112\" x2=\"504\" y2=\"112\" stroke=\"#0f172a\" stroke-width=\"2.2\"/><line x1=\"315\" y1=\"184\" x2=\"315\" y2=\"136\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-dasharray=\"4 3\"/><text x=\"68\" y=\"116\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e3a8a\">Info Source</text><text x=\"193\" y=\"116\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#14532d\">Transmitter</text><text x=\"315\" y=\"116\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#78350f\">Channel</text><text x=\"433\" y=\"116\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#4c1d95\">Receiver</text><text x=\"542\" y=\"116\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#831843\">User</text><text x=\"315\" y=\"204\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" fill=\"#dc2626\">Channel Noise</text></svg>"
   },
   "mcqs": [
     {
@@ -440,6 +543,510 @@
       "correctIndex": 0,
       "explanation": "3–30 MHz की तरंगें आयनमंडल से परावर्तित होकर व्योम तरंग संचार करती हैं।",
       "explanationEn": "3–30 MHz waves reflect from the ionosphere for sky-wave propagation."
+    },
+    {
+      "question": "मॉडुलन सूचकांक (Modulation Index) μ का मान विरूपण से बचने के लिए कितना होना चाहिए?",
+      "questionEnglish": "To avoid distortion in AM, the modulation index μ should be:",
+      "options": [
+        "μ > 1",
+        "0 ≤ μ ≤ 1",
+        "μ = ∞",
+        "μ < 0"
+      ],
+      "optionsEnglish": [
+        "μ > 1",
+        "0 ≤ μ ≤ 1",
+        "μ = ∞",
+        "μ < 0"
+      ],
+      "correctIndex": 1,
+      "explanation": "μ > 1 होने पर अति-मॉडुलन (over-modulation) के कारण सिग्नल विकृत हो जाता है।"
+    },
+    {
+      "question": "यदि प्रेषी एंटीना की ऊँचाई h है और पृथ्वी की त्रिज्या R है, तो प्रसारण परास (Range) का सूत्र है:",
+      "questionEnglish": "If transmitting antenna height is h and Earth radius is R, the broadcast range is:",
+      "options": [
+        "√(Rh)",
+        "√(2Rh)",
+        "2√(Rh)",
+        "R/h"
+      ],
+      "optionsEnglish": [
+        "√(Rh)",
+        "√(2Rh)",
+        "2√(Rh)",
+        "R/h"
+      ],
+      "correctIndex": 1,
+      "explanation": "रेडियो क्षितिज दूरी d = √(2Rh) होती है।"
+    },
+    {
+      "question": "वाक् सिग्नल (Speech signal) की आवृत्ति बैंडविड्थ लगभग कितनी होती है?",
+      "questionEnglish": "The bandwidth of a standard speech signal is approximately:",
+      "options": [
+        "300 Hz",
+        "2800 Hz",
+        "20 kHz",
+        "6 MHz"
+      ],
+      "optionsEnglish": [
+        "300 Hz",
+        "2800 Hz",
+        "20 kHz",
+        "6 MHz"
+      ],
+      "correctIndex": 1,
+      "explanation": "वाक् सिग्नल 300 Hz से 3100 Hz के बीच होता है, अतः बैंडविड्थ = 3100 − 300 = 2800 Hz।"
+    },
+    {
+      "question": "TV प्रसारण के लिए प्रयुक्त आवृत्ति बैंड सामान्यतः किस परास में होता है?",
+      "questionEnglish": "The frequency band used for TV broadcast generally lies in:",
+      "options": [
+        "30–300 Hz",
+        "30–300 kHz",
+        "30–300 MHz",
+        "30–300 GHz"
+      ],
+      "optionsEnglish": [
+        "30–300 Hz",
+        "30–300 kHz",
+        "30–300 MHz",
+        "30–300 GHz"
+      ],
+      "correctIndex": 2,
+      "explanation": "TV सिग्नल आकाश तरंग (VHF/UHF: 30–300 MHz) द्वारा संचरित होते हैं।"
+    },
+    {
+      "question": "आयाम मॉडुलित (AM) तरंग की कुल बैंडविड्थ कितनी होती है (जहाँ fm संदेश आवृत्ति है)?",
+      "questionEnglish": "The total bandwidth of an AM wave (with modulating frequency fm) is:",
+      "options": [
+        "fm",
+        "2 fm",
+        "fc + fm",
+        "fc − fm"
+      ],
+      "optionsEnglish": [
+        "fm",
+        "2 fm",
+        "fc + fm",
+        "fc − fm"
+      ],
+      "correctIndex": 1,
+      "explanation": "AM बैंडविड्थ = USB − LSB = (fc + fm) − (fc − fm) = 2 fm।"
+    },
+    {
+      "question": "व्योम तरंग संचरण (Sky wave propagation) किस आवृत्ति परास में कार्य करता है?",
+      "questionEnglish": "Sky wave propagation works in the frequency range of:",
+      "options": [
+        "< 500 kHz",
+        "2 MHz से 30 MHz",
+        "> 100 MHz",
+        "> 1 GHz"
+      ],
+      "optionsEnglish": [
+        "< 500 kHz",
+        "2 MHz to 30 MHz",
+        "> 100 MHz",
+        "> 1 GHz"
+      ],
+      "correctIndex": 1,
+      "explanation": "2–30 MHz की तरंगें आयनमंडल से परावर्तित होकर पृथ्वी पर लौटती हैं।"
+    },
+    {
+      "question": "आयाम मॉडुलन में 100% मॉडुलन (μ = 1) पर कुल प्रेषित शक्ति Pt तथा वाहक शक्ति Pc का अनुपात है:",
+      "questionEnglish": "At 100% AM modulation (μ = 1), the ratio of total transmitted power Pt to carrier power Pc is:",
+      "options": [
+        "1.0",
+        "1.5",
+        "2.0",
+        "0.5"
+      ],
+      "optionsEnglish": [
+        "1.0",
+        "1.5",
+        "2.0",
+        "0.5"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pt = Pc(1 + μ²/2) → μ = 1 पर Pt/Pc = 1 + 0.5 = 1.5।"
+    },
+    {
+      "question": "वह युक्ति जो भौतिक ऊर्जा को विद्युत संकेत में बदलती है, कहलाती है:",
+      "questionEnglish": "A device that converts physical energy into an electrical signal is called:",
+      "options": [
+        "प्रवर्धक",
+        "ट्रांसड्यूसर",
+        "मॉडुलक",
+        "रिपीटर"
+      ],
+      "optionsEnglish": [
+        "Amplifier",
+        "Transducer",
+        "Modulator",
+        "Repeater"
+      ],
+      "correctIndex": 1,
+      "explanation": "ट्रांसड्यूसर ऊर्जा के एक रूप को दूसरे रूप में बदलता है।"
+    },
+    {
+      "question": "100 MHz आवृत्ति के लिए अर्ध-तरंग द्विध्रुव एंटीना (λ/2) की लंबाई कितनी होगी?",
+      "questionEnglish": "What is the length of a half-wave dipole antenna (λ/2) for 100 MHz?",
+      "options": [
+        "3 m",
+        "1.5 m",
+        "0.75 m",
+        "6 m"
+      ],
+      "optionsEnglish": [
+        "3 m",
+        "1.5 m",
+        "0.75 m",
+        "6 m"
+      ],
+      "correctIndex": 1,
+      "explanation": "λ = c/f = 3×10⁸ / 10⁸ = 3 m, अतः λ/2 = 1.5 m।"
+    },
+    {
+      "question": "आयनमंडल से परावर्तित होने वाली अधिकतम क्रांतिक आवृत्ति fc का सूत्र है:",
+      "questionEnglish": "The critical frequency fc for ionospheric reflection is given by:",
+      "options": [
+        "9√Nmax",
+        "9 Nmax",
+        "√(2Rh)",
+        "2 fm"
+      ],
+      "optionsEnglish": [
+        "9√Nmax",
+        "9 Nmax",
+        "√(2Rh)",
+        "2 fm"
+      ],
+      "correctIndex": 0,
+      "explanation": "क्रांतिक आवृत्ति fc = 9√Nmax, जहाँ Nmax इलेक्ट्रॉन घनत्व है।"
+    },
+    {
+      "question": "प्रकाशिक तंतु (Optical Fibre) किस सिद्धांत पर कार्य करता है?",
+      "questionEnglish": "Optical fibre works on the principle of:",
+      "options": [
+        "विवर्तन",
+        "व्यतिकरण",
+        "पूर्ण आंतरिक परावर्तन",
+        "ध्रुवण"
+      ],
+      "optionsEnglish": [
+        "Diffraction",
+        "Interference",
+        "Total Internal Reflection",
+        "Polarization"
+      ],
+      "correctIndex": 2,
+      "explanation": "प्रकाशिक तंतु में प्रकाश का संचरण पूर्ण आंतरिक परावर्तन (TIR) द्वारा होता है।"
+    },
+    {
+      "question": "एक टीवी टावर की ऊँचाई 80 m है। यह पृथ्वी पर लगभग कितनी दूरी तक प्रसारण करेगा? (R = 6400 km)",
+      "questionEnglish": "A TV tower is 80 m tall. What is its approximate broadcast range? (R = 6400 km)",
+      "options": [
+        "16 km",
+        "32 km",
+        "64 km",
+        "80 km"
+      ],
+      "optionsEnglish": [
+        "16 km",
+        "32 km",
+        "64 km",
+        "80 km"
+      ],
+      "correctIndex": 1,
+      "explanation": "d = √(2 × 6.4×10⁶ × 80) = √(1.024×10⁹) = 32,000 m = 32 km।"
+    },
+    {
+      "question": "भू-तुल्यकालिक उपग्रह (Geostationary satellite) की पृथ्वी सतह से ऊँचाई लगभग होती है:",
+      "questionEnglish": "The approximate height of a geostationary satellite above Earth surface is:",
+      "options": [
+        "400 km",
+        "3600 km",
+        "35,786 km",
+        "6400 km"
+      ],
+      "optionsEnglish": [
+        "400 km",
+        "3600 km",
+        "35,786 km",
+        "6400 km"
+      ],
+      "correctIndex": 2,
+      "explanation": "24 घंटे आवर्तकाल के लिए ऊँचाई ≈ 35,786 km (~36,000 km) होती है।"
+    },
+    {
+      "question": "AM तरंग के संसूचन (Detection) में किस परिपथ का उपयोग होता है?",
+      "questionEnglish": "Which circuit is used for detection (demodulation) of an AM wave?",
+      "options": [
+        "केवल प्रेरक",
+        "दिष्टकारी व एनवेलप डिटेक्टर",
+        "ट्रांसफॉर्मर",
+        "साइक्लोट्रॉन"
+      ],
+      "optionsEnglish": [
+        "Inductor only",
+        "Rectifier & Envelope detector",
+        "Transformer",
+        "Cyclotron"
+      ],
+      "correctIndex": 1,
+      "explanation": "डायोड दिष्टकारी तथा RC एनवेलप डिटेक्टर से मूल संदेश प्राप्त किया जाता है।"
+    },
+    {
+      "question": "भारत में वाणिज्यिक FM रेडियो प्रसारण की आवृत्ति परास क्या है?",
+      "questionEnglish": "What is the frequency range of commercial FM broadcast in India?",
+      "options": [
+        "530–1710 kHz",
+        "88–108 MHz",
+        "3–30 MHz",
+        "4–6 GHz"
+      ],
+      "optionsEnglish": [
+        "530–1710 kHz",
+        "88–108 MHz",
+        "3–30 MHz",
+        "4–6 GHz"
+      ],
+      "correctIndex": 1,
+      "explanation": "व्यावसायिक FM रेडियो 88 MHz से 108 MHz बैंड में प्रसारित होता है।"
+    },
+    {
+      "question": "यदि AM तरंग का अधिकतम आयाम 10 V तथा न्यूनतम आयाम 2 V है, तो मॉडुलन सूचकांक μ होगा:",
+      "questionEnglish": "If max amplitude of AM wave is 10 V and min amplitude is 2 V, modulation index μ is:",
+      "options": [
+        "0.5",
+        "0.67",
+        "0.8",
+        "0.2"
+      ],
+      "optionsEnglish": [
+        "0.5",
+        "0.67",
+        "0.8",
+        "0.2"
+      ],
+      "correctIndex": 1,
+      "explanation": "μ = (Amax − Amin)/(Amax + Amin) = (10 − 2)/(10 + 2) = 8/12 = 0.67।"
+    },
+    {
+      "question": "निम्न में से किस माध्यम की बैंडविड्थ सर्वाधिक होती है?",
+      "questionEnglish": "Which transmission medium offers the highest bandwidth?",
+      "options": [
+        "ट्विस्टेड पेयर केबल",
+        "समाक्षीय केबल",
+        "प्रकाशिक तंतु",
+        "भू-तरंग"
+      ],
+      "optionsEnglish": [
+        "Twisted pair cable",
+        "Coaxial cable",
+        "Optical fibre",
+        "Ground wave"
+      ],
+      "correctIndex": 2,
+      "explanation": "प्रकाशिक तंतु > 100 GHz की सर्वाधिक बैंडविड्थ प्रदान करता है।"
+    },
+    {
+      "question": "सैटेलाइट संचार में अपलिंक (Uplink) तथा डाउनलिंक (Downlink) आवृत्तियाँ क्रमशः होती हैं:",
+      "questionEnglish": "In satellite communication, uplink and downlink frequencies are typically:",
+      "options": [
+        "4 GHz व 6 GHz",
+        "6 GHz व 4 GHz",
+        "50 Hz व 60 Hz",
+        "1 MHz व 2 MHz"
+      ],
+      "optionsEnglish": [
+        "4 GHz and 6 GHz",
+        "6 GHz and 4 GHz",
+        "50 Hz and 60 Hz",
+        "1 MHz and 2 MHz"
+      ],
+      "correctIndex": 1,
+      "explanation": "अपलिंक (~6 GHz) को डाउनलिंक (~4 GHz) से अधिक रखा जाता है।"
+    },
+    {
+      "question": "MODEM का पूर्ण रूप क्या है?",
+      "questionEnglish": "What is the full form of MODEM?",
+      "options": [
+        "Mode Demode",
+        "Modulator-Demodulator",
+        "Modern Memory",
+        "Mobile Device"
+      ],
+      "optionsEnglish": [
+        "Mode Demode",
+        "Modulator-Demodulator",
+        "Modern Memory",
+        "Mobile Device"
+      ],
+      "correctIndex": 1,
+      "explanation": "MODEM = Modulator-Demodulator।"
+    },
+    {
+      "question": "फैक्स (FAX) मशीन का उपयोग किस लिए किया जाता है?",
+      "questionEnglish": "A FAX machine is used for:",
+      "options": [
+        "आवाज़ रिकॉर्ड करने",
+        "दस्तावेज़ की हूबहू प्रति भेजने",
+        "ताप मापने",
+        "दूरी मापने"
+      ],
+      "optionsEnglish": [
+        "Recording voice",
+        "Sending exact copy of documents",
+        "Measuring temperature",
+        "Measuring distance"
+      ],
+      "correctIndex": 1,
+      "explanation": "फैक्स (Facsimile telegraphy) दस्तावेज़ों की प्रतिलिपि दूर भेजता है।"
+    },
+    {
+      "question": "आयाम मॉडुलन की तुलना में आवृत्ति मॉडुलन (FM) का मुख्य लाभ क्या है?",
+      "questionEnglish": "The main advantage of FM over AM is:",
+      "options": [
+        "कम बैंडविड्थ",
+        "शोर से बेहतर सुरक्षा",
+        "सरल परिपथ",
+        "कम आवृत्ति"
+      ],
+      "optionsEnglish": [
+        "Lower bandwidth",
+        "Better noise immunity",
+        "Simpler circuit",
+        "Lower frequency"
+      ],
+      "correctIndex": 1,
+      "explanation": "FM में आयाम स्थिर रहने से रव (Noise) का प्रभाव बहुत कम होता है।"
+    },
+    {
+      "question": "एक पूर्ण TV सिग्नल (चित्र + ध्वनि) की आवश्यक बैंडविड्थ लगभग होती है:",
+      "questionEnglish": "The bandwidth required for a complete TV signal (video + audio) is:",
+      "options": [
+        "20 kHz",
+        "300 kHz",
+        "6 MHz",
+        "100 MHz"
+      ],
+      "optionsEnglish": [
+        "20 kHz",
+        "300 kHz",
+        "6 MHz",
+        "100 MHz"
+      ],
+      "correctIndex": 2,
+      "explanation": "वीडियो 4.2 MHz तथा ध्वनि सहित पूर्ण TV चैनल की बैंडविड्थ ≈ 6 MHz होती है।"
+    },
+    {
+      "question": "आवृत्ति fc की वाहक तरंग को fm से मॉडुलित करने पर प्राप्त पार्श्व बैंड आवृत्तियाँ हैं:",
+      "questionEnglish": "When carrier fc is amplitude modulated by fm, the sideband frequencies are:",
+      "options": [
+        "fc व fm",
+        "fc + fm व fc − fm",
+        "2fc व 2fm",
+        "fc/fm व fm/fc"
+      ],
+      "optionsEnglish": [
+        "fc and fm",
+        "fc + fm and fc − fm",
+        "2fc and 2fm",
+        "fc/fm and fm/fc"
+      ],
+      "correctIndex": 1,
+      "explanation": "USB = fc + fm तथा LSB = fc − fm।"
+    },
+    {
+      "question": "संचार तंत्र में पुनरावर्तक (Repeater) का कार्य क्या है?",
+      "questionEnglish": "What is the function of a repeater in a communication system?",
+      "options": [
+        "शोर बढ़ाना",
+        "संचार परास बढ़ाना",
+        "सिग्नल रोकना",
+        "आवृत्ति शून्य करना"
+      ],
+      "optionsEnglish": [
+        "Increase noise",
+        "Extend communication range",
+        "Block signal",
+        "Zero frequency"
+      ],
+      "correctIndex": 1,
+      "explanation": "रिपीटर सिग्नल को प्राप्त कर, प्रवर्धित कर पुनः प्रेषित करता है।"
+    },
+    {
+      "question": "भू-तरंग संचरण में आवृत्ति बढ़ने पर सिग्नल का क्षीणन:",
+      "questionEnglish": "In ground wave propagation, as frequency increases, attenuation:",
+      "options": [
+        "घटता है",
+        "तेज़ी से बढ़ता है",
+        "अपरिवर्तित रहता है",
+        "शून्य हो जाता है"
+      ],
+      "optionsEnglish": [
+        "Decreases",
+        "Increases rapidly",
+        "Remains unchanged",
+        "Becomes zero"
+      ],
+      "correctIndex": 1,
+      "explanation": "पृथ्वी द्वारा अवशोषण आवृत्ति बढ़ने पर बहुत तेज़ी से बढ़ता है।"
+    },
+    {
+      "question": "संगीत सिग्नल के संचरण के लिए लगभग कितनी बैंडविड्थ आवश्यक होती है?",
+      "questionEnglish": "Approximate bandwidth required for transmitting high-quality music is:",
+      "options": [
+        "2.8 kHz",
+        "20 kHz",
+        "4.2 MHz",
+        "6 MHz"
+      ],
+      "optionsEnglish": [
+        "2.8 kHz",
+        "20 kHz",
+        "4.2 MHz",
+        "6 MHz"
+      ],
+      "correctIndex": 1,
+      "explanation": "मानव श्रव्य परास 20 Hz–20 kHz होने के कारण ~20 kHz बैंडविड्थ चाहिए।"
+    },
+    {
+      "question": "100 kW वाहक शक्ति वाले AM प्रेषित्र में 60% मॉडुलन (μ = 0.6) पर कुल प्रेषित शक्ति होगी:",
+      "questionEnglish": "For a 100 kW carrier AM transmitter at 60% modulation (μ = 0.6), total power is:",
+      "options": [
+        "100 kW",
+        "118 kW",
+        "136 kW",
+        "150 kW"
+      ],
+      "optionsEnglish": [
+        "100 kW",
+        "118 kW",
+        "136 kW",
+        "150 kW"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pt = 100(1 + 0.36/2) = 100 × 1.18 = 118 kW।"
+    },
+    {
+      "question": "डिजिटल सिग्नल को एनालॉग सिग्नल में बदलने की प्रक्रिया किसमें प्रयुक्त होती है?",
+      "questionEnglish": "Converting digital signal to analog signal is used in:",
+      "options": [
+        "टेलीफोन लाइन मॉडेम",
+        "केवल बैटरी",
+        "फ्यूज़",
+        "गैल्वेनोमीटर"
+      ],
+      "optionsEnglish": [
+        "Telephone line MODEM",
+        "Battery only",
+        "Fuse",
+        "Galvanometer"
+      ],
+      "correctIndex": 0,
+      "explanation": "मॉडेम डिजिटल डेटा को एनालॉग व एनालॉग को डिजिटल में बदलता है।"
     }
   ],
   "shortQuestions": [
@@ -535,6 +1142,42 @@
         "2. FAX: Electronic reproduction and transmission of documents over telephone lines."
       ],
       "variants": []
+    },
+    {
+      "question": "संचार व्यवस्था में मॉडुलन (Modulation) क्यों आवश्यक है? तीन कारण लिखें।",
+      "questionEnglish": "Why is modulation necessary in communication? Write three reasons.",
+      "answer": "(1) व्यावहारिक एंटीना लंबाई (l ≥ λ/4) प्राप्त करने हेतु, (2) एंटीना द्वारा प्रभावी शक्ति विकिरण P ∝ (l/λ)² बढ़ाने हेतु, (3) विभिन्न सिग्नलों के आपसी मिश्रण को रोकने (मल्टीप्लेक्सिंग) हेतु।",
+      "marks": 2
+    },
+    {
+      "question": "भू-तरंग, व्योम तरंग तथा आकाश तरंग संचरण के आवृत्ति परास लिखें।",
+      "questionEnglish": "Write the frequency ranges of ground wave, sky wave, and space wave propagation.",
+      "answer": "भू-तरंग: < 2 MHz; व्योम तरंग: 2 MHz से 30–40 MHz; आकाश तरंग (LOS): > 40 MHz।",
+      "marks": 2
+    },
+    {
+      "question": "मॉडुलन सूचकांक (μ) को परिभाषित करें। इसका मान 1 से अधिक क्यों नहीं रखा जाता?",
+      "questionEnglish": "Define modulation index (μ). Why is it not kept greater than 1?",
+      "answer": "μ = Am / Ac जहाँ Am संदेश आयाम व Ac वाहक आयाम है। μ > 1 होने पर अति-मॉडुलन होता है जिससे तरंग विकृत हो जाती है।",
+      "marks": 2
+    },
+    {
+      "question": "ट्रांसड्यूसर तथा पुनरावर्तक (Repeater) में क्या अंतर है?",
+      "questionEnglish": "Differentiate between a transducer and a repeater.",
+      "answer": "ट्रांसड्यूसर ऊर्जा के एक रूप को विद्युत संकेत में बदलता है (जैसे माइक), जबकि रिपीटर (अभिग्राही + प्रेषित्र) क्षीण सिग्नल को प्रवर्धित कर संचार परास बढ़ाता है।",
+      "marks": 2
+    },
+    {
+      "question": "एक 1000 kHz की वाहक तरंग को 10 kHz के श्रव्य संकेत से आयाम मॉडुलित किया जाता है। पार्श्व बैंड आवृत्तियाँ व बैंडविड्थ ज्ञात करें।",
+      "questionEnglish": "A 1000 kHz carrier is AM modulated by a 10 kHz audio signal. Find sidebands and bandwidth.",
+      "answer": "USB = 1000 + 10 = 1010 kHz; LSB = 1000 − 10 = 990 kHz; बैंडविड्थ = 2 × 10 = 20 kHz।",
+      "marks": 2
+    },
+    {
+      "question": "क्षीणन (Attenuation) तथा प्रवर्धन (Amplification) को स्पष्ट करें।",
+      "questionEnglish": "Explain attenuation and amplification.",
+      "answer": "संचरण के दौरान माध्यम में सिग्नल शक्ति का घटना क्षीणन है, जबकि एम्प्लीफायर द्वारा सिग्नल के आयाम/शक्ति को बढ़ाना प्रवर्धन है।",
+      "marks": 2
     }
   ],
   "longQuestions": [
@@ -589,55 +1232,130 @@
         "2. Derivation: By Pythagoras theorem, (R+h)² = R² + d² ⇒ d² = 2Rh + h² ≈ 2Rh (since h<<R) ⇒ d = √(2Rh)."
       ],
       "variants": []
+    },
+    {
+      "question": "संचार तंत्र का नामांकित ब्लॉक आरेख खींचें तथा प्रेषित्र, चैनल, शोर व अभिग्राही की भूमिका समझाएँ।",
+      "questionEnglish": "Draw a labeled block diagram of a communication system and explain the role of transmitter, channel, noise, and receiver.",
+      "answer": "सूचना स्रोत → प्रेषित्र (मॉडुलक + प्रवर्धक + एंटीना) → चैनल (जहाँ शोर जुड़ता है) → अभिग्राही (प्रवर्धक + विमॉडुलक) → उपयोगकर्ता। प्रेषित्र संकेत को चैनल के अनुकूल बनाता है, चैनल माध्यम प्रदान करता है, और अभिग्राही मूल संदेश पुनः प्राप्त करता है।",
+      "marks": 5
+    },
+    {
+      "question": "आयाम मॉडुलन (AM) का गणितीय विश्लेषण कर पार्श्व बैंड आवृत्तियाँ, बैंडविड्थ तथा कुल शक्ति का व्यंजक प्राप्त करें।",
+      "questionEnglish": "Derive expressions for sideband frequencies, bandwidth, and total power of an Amplitude Modulated (AM) wave.",
+      "answer": "c(t)=Ac sin(ωct) व m(t)=Am sin(ωmt) के संयोजन से cm(t) = Ac sin(ωct) + (μAc/2)cos(ωc−ωm)t − (μAc/2)cos(ωc+ωm)t प्राप्त होता है। अतः तीन आवृत्तियाँ fc, fc+fm (USB), fc−fm (LSB) बनती हैं, बैंडविड्थ = 2fm, तथा कुल शक्ति Pt = Pc(1 + μ²/2)।",
+      "marks": 5
+    },
+    {
+      "question": "पृथ्वी की वक्रता के कारण प्रेषी एंटीना की ऊँचाई hT व अभिग्राही एंटीना की ऊँचाई hR के लिए अधिकतम दृष्टि-रेखा परास (dM) का सूत्र व्युत्पन्न करें।",
+      "questionEnglish": "Derive the expression for maximum line-of-sight (LOS) distance dM between transmitting (hT) and receiving (hR) antennas.",
+      "answer": "समकोण त्रिभुज से (R+hT)² = R² + dT² ⇒ dT² = 2RhT + hT² ≈ 2RhT (चूँकि hT ≪ R), अतः dT = √(2RhT)। इसी प्रकार dR = √(2RhR), इसलिए कुल दृष्टि-रेखा परास dM = √(2RhT) + √(2RhR)।",
+      "marks": 5
     }
   ],
   "unitLabelEn": "Unit IX: Electronic Devices & Communication",
-  "overviewEn": "Elements of communication system, bandwidth of signals & media, propagation of EM waves (ground, sky, space wave), TV tower range d = √(2Rh), need for modulation, AM/FM/PM, modulation index, and modern systems (WWW, FAX, Internet).",
+  "overviewEn": "Communication Systems covers the transmission of information from source to user, propagation of electromagnetic waves (ground, sky, and space waves), need for modulation, Amplitude Modulation (AM), and detection. BSEB exams frequently test modulation index, line-of-sight antenna range, bandwidth formulas, and block diagrams.",
   "keyPointGroupsEn": [
     {
-      "heading": "1. Propagation Modes & Antenna Range",
+      "heading": "1. Elements of Communication System & Basic Terms",
       "points": [
-        "Ground wave: < 2 MHz (AM radio). Sky wave (ionospheric reflection): 3–30 MHz (shortwave). Space wave (LOS / satellite / TV / mobile): > 40 MHz.",
-        "Line-of-Sight (LOS) transmission range of an antenna of height h: d = √(2Rh), where R = 6400 km (Earth's radius)."
+        "Three essential blocks: Transmitter, Channel (medium), and Receiver.",
+        "Transducer: Converts one form of energy (sound/light) into electrical signal or vice versa (e.g., Microphone, Loudspeaker).",
+        "Signal: Information converted into electrical form — Analog (continuous) or Digital (discrete/binary).",
+        "Noise: Unwanted electrical signals that interfere with and distort the message signal in the channel.",
+        "Attenuation: Loss of signal strength while propagating through a transmission medium.",
+        "Amplification: Increasing signal amplitude/strength using electronic amplifiers to compensate attenuation.",
+        "Range: Largest distance between source and destination up to which signal is received with sufficient strength.",
+        "Repeater: Combination of receiver and transmitter used to pick up, amplify, and retransmit signals to extend range."
       ]
     },
     {
-      "heading": "2. Modulation & Modulation Index",
+      "heading": "2. Bandwidth of Signals & Transmission Media",
       "points": [
-        "Modulation superimposes low-frequency baseband signal onto high-frequency carrier wave to reduce antenna height (l ≥ λ/4), increase power radiated (∝ 1/λ²), and prevent signal mixing.",
-        "Amplitude Modulation Index μ = Aₘ / Ac (kept ≤ 1 to avoid over-modulation distortion). AM Bandwidth = 2 fₘ; FM radio band = 88–108 MHz."
+        "Speech signal: 300 Hz to 3100 Hz → Bandwidth = 2800 Hz (~3 kHz).",
+        "Music signal: 20 Hz to 20 kHz → Bandwidth ≈ 20 kHz.",
+        "Video signal: Bandwidth ≈ 4.2 MHz; Complete TV signal (audio + video) requires ~6 MHz.",
+        "Media bandwidths: Coaxial cable up to ~750 MHz; Optical fibre > 100 GHz; Free space supports kHz to GHz."
+      ]
+    },
+    {
+      "heading": "3. Propagation of Electromagnetic Waves",
+      "points": [
+        "Ground (Surface) Wave: Below ~2 MHz (AM broadcast); glides over Earth surface, attenuation rises sharply with frequency.",
+        "Sky Wave (Ionospheric): 2 MHz to 30–40 MHz (Shortwave); reflected back to Earth by the ionosphere (65–400 km).",
+        "Critical frequency fc = 9√Nmax; Maximum Usable Frequency (MUF) = fc sec θ.",
+        "Space Wave (Line-of-Sight): Above 40 MHz (FM, TV, Radar, Microwave); penetrates ionosphere, travels in straight LOS path.",
+        "Radio horizon of transmitting antenna of height hT: dT = √(2 R hT), where R = 6400 km.",
+        "Maximum Line-of-Sight (LOS) distance between transmitting (hT) and receiving (hR) antennas: dM = √(2 R hT) + √(2 R hR)."
+      ]
+    },
+    {
+      "heading": "4. Need for Modulation & Amplitude Modulation (AM)",
+      "points": [
+        "Three reasons for modulation: (1) Practical antenna height (l ≥ λ/4), (2) Effective power radiated P ∝ (l/λ)², (3) Avoiding mixing of signals (Multiplexing).",
+        "In AM, carrier amplitude Ac varies linearly with modulating signal m(t) = Am sin(ωm t).",
+        "Modulation index μ = Am / Ac = (Amax − Amin)/(Amax + Amin); kept μ ≤ 1 to avoid over-modulation distortion.",
+        "AM spectrum has 3 frequencies: carrier fc, Upper Sideband (fc + fm), Lower Sideband (fc − fm); Bandwidth = 2 fm.",
+        "Total transmitted power Pt = Pc (1 + μ² / 2); maximum efficiency at μ = 1 is 33.3%.",
+        "AM is generated by a square-law device + bandpass filter and detected using a rectifier + envelope detector (RC circuit)."
+      ]
+    },
+    {
+      "heading": "5. Satellite, Optical Fibre & Modern Communication",
+      "points": [
+        "Geostationary satellite orbits at ~35,786 km in equatorial plane with 24 h period (uplink ~6 GHz, downlink ~4 GHz).",
+        "Optical fibres guide light by Total Internal Reflection (TIR) with ultra-low loss and immunity to EM interference.",
+        "MODEM (Modulator-Demodulator) converts digital computer signals to analog for telephone lines and back."
       ]
     }
   ],
   "tableEn": {
-    "title": "Wave Propagation Frequency Bands",
+    "title": "Wave Propagation Modes & Standard Bandwidths",
     "headers": [
-      "Mode",
-      "Frequency Range",
-      "Examples"
+      "Mode / Signal Type",
+      "Frequency / Bandwidth",
+      "Key Formula / Application"
     ],
     "rows": [
       [
         "Ground Wave",
-        "< 2 MHz",
-        "Local AM radio broadcast"
+        "< 2 MHz (500–1500 kHz)",
+        "Local AM broadcast; surface attenuation"
       ],
       [
         "Sky Wave",
-        "3 MHz – 30 MHz",
-        "Shortwave long-distance radio"
+        "2 MHz – 30/40 MHz",
+        "Ionospheric reflection; fc = 9√Nmax"
       ],
       [
         "Space Wave (LOS)",
-        "> 40 MHz",
-        "TV, FM radio, Satellite, Mobile"
+        "> 40 MHz (VHF/UHF)",
+        "FM, TV, Radar; dM = √(2RhT)+√(2RhR)"
+      ],
+      [
+        "Speech & Music",
+        "Speech: 2.8 kHz · Music: 20 kHz",
+        "Telephony & Hi-Fi audio"
+      ],
+      [
+        "Television (TV)",
+        "Video: 4.2 MHz · Total: 6 MHz",
+        "Picture + Audio carrier"
+      ],
+      [
+        "Amplitude Modulation",
+        "BW = 2 fm · μ = Am/Ac",
+        "Pt = Pc(1 + μ²/2), max η = 33.3%"
       ]
     ]
   },
   "importantFactsEn": [
-    "Maximum LOS distance covered by a transmitting tower of height h is d = √(2Rh).",
-    "Modulation index μ = Aₘ / Ac should satisfy 0 ≤ μ ≤ 1.",
-    "Minimum antenna height required for efficient radiation is λ/4."
+    "For a λ/4 antenna at 1 MHz (λ = 300 m), length is 75 m; at 20 kHz it would be an impractical 3.75 km — proving the need for modulation.",
+    "In Frequency Modulation (FM), carrier amplitude stays constant while frequency varies; FM has much higher noise immunity than AM.",
+    "Commercial FM broadcast in India operates in the 88 MHz – 108 MHz band.",
+    "Ionospheric layers are D (65–75 km), E (100 km), F1 (170–190 km), and F2 (250–400 km).",
+    "In satellite communication, uplink frequency (~6 GHz) is kept higher than downlink frequency (~4 GHz).",
+    "At 100% AM modulation (μ = 1), 2/3 of total power stays in the carrier and only 1/3 (33.3%) goes to the two sidebands.",
+    "With R = 6400 km, a 32 m tall antenna covers d = √(2 × 6.4×10⁶ × 32) ≈ 20.2 km radio horizon."
   ],
   "fullNotesHtmlEn": "<section class=\"ncert-subtopic\" data-topic-code=\"15.1\" data-section=\"theory\"><h2>15.1 Introduction</h2>\n<p class=\"ncert-overview-lead\"><strong>Chapter Overview:</strong> Elements of communication system, bandwidth of signals & media, propagation of EM waves (ground, sky, space wave), TV tower range d = √(2Rh), need for modulation, AM/FM/PM, modulation index, and modern systems (WWW, FAX, Internet).</p>\n<p class=\"ncert-concept-lead\">Transmission, reception, and processing of information over long distances.</p>\n<ul>\n            <li><strong>NCERT Core Concept:</strong> Introduction forms a foundational board topic under Chapter 15. Key relation: Transmission, reception, and processing of information over long distances.</li>\n            <li><strong>Board Exam Focus:</strong> Memorize the exact definitions, SI units, boundary conditions, and formula derivations from this NCERT section for 1M, 2M, and 5M BSEB questions.</li>\n          </ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"15.2\" data-section=\"theory\"><h2>15.2 Elements of a Communication System</h2>\n<p class=\"ncert-concept-lead\">Information source → Transmitter → Channel (Noise) → Receiver → User</p>\n<ul>\n            <li><strong>NCERT Core Concept:</strong> Elements of a Communication System forms a foundational board topic under Chapter 15. Key relation: Information source → Transmitter → Channel (Noise) → Receiver → User</li>\n            \n          </ul>\n<div class=\"diagram-card\" data-section=\"diagrams\"><div class=\"svg-box\"><svg viewBox=\"0 0 560 110\" width=\"100%\" aria-label=\"Communication System Block Diagram\">\n<rect x=\"8\" y=\"28\" width=\"90\" height=\"44\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#0f4c5c\" stroke-width=\"1.6\"/>\n<text x=\"53\" y=\"47\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#0f4c5c\">Info Source</text>\n<text x=\"53\" y=\"61\" text-anchor=\"middle\" font-size=\"9\" fill=\"#334155\">(Info Source)</text>\n<line x1=\"98\" y1=\"50\" x2=\"118\" y2=\"50\" stroke=\"#0f4c5c\" stroke-width=\"1.6\"/>\n<rect x=\"118\" y=\"28\" width=\"94\" height=\"44\" rx=\"6\" fill=\"#dcfce7\" stroke=\"#166534\" stroke-width=\"1.6\"/>\n<text x=\"165\" y=\"47\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#166534\">Transmitter</text>\n<text x=\"165\" y=\"61\" text-anchor=\"middle\" font-size=\"9\" fill=\"#334155\">(Transmitter)</text>\n<line x1=\"212\" y1=\"50\" x2=\"232\" y2=\"50\" stroke=\"#0f4c5c\" stroke-width=\"1.6\"/>\n<rect x=\"232\" y=\"28\" width=\"96\" height=\"44\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"1.6\"/>\n<text x=\"280\" y=\"47\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#92400e\">Channel</text>\n<text x=\"280\" y=\"61\" text-anchor=\"middle\" font-size=\"9\" fill=\"#334155\">(Channel + Noise)</text>\n<line x1=\"328\" y1=\"50\" x2=\"348\" y2=\"50\" stroke=\"#0f4c5c\" stroke-width=\"1.6\"/>\n<rect x=\"348\" y=\"28\" width=\"94\" height=\"44\" rx=\"6\" fill=\"#ede9fe\" stroke=\"#5b21b6\" stroke-width=\"1.6\"/>\n<text x=\"395\" y=\"47\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#5b21b6\">Receiver</text>\n<text x=\"395\" y=\"61\" text-anchor=\"middle\" font-size=\"9\" fill=\"#334155\">(Receiver)</text>\n<line x1=\"442\" y1=\"50\" x2=\"462\" y2=\"50\" stroke=\"#0f4c5c\" stroke-width=\"1.6\"/>\n<rect x=\"462\" y=\"28\" width=\"90\" height=\"44\" rx=\"6\" fill=\"#fee2e2\" stroke=\"#991b1b\" stroke-width=\"1.6\"/>\n<text x=\"507\" y=\"47\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#991b1b\">User</text>\n<text x=\"507\" y=\"61\" text-anchor=\"middle\" font-size=\"9\" fill=\"#334155\">(User)</text>\n<text x=\"280\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#0f4c5c\">TV Range: d = √(2Rh) | Modulation Index: μ = Aₘ / Ac (0 ≤ μ ≤ 1)</text>\n</svg></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (15.2)</div>\n    <div class=\"ncert-intext-q\">Sky wave propagation is based on:</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">Reflection by the ionosphere — Radio waves between 3 MHz and 30 MHz reflect off the ionosphere for long-distance communication.</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"15.3\" data-section=\"theory\"><h2>15.3 Basic Terminology in Electronic Communication</h2>\n<p class=\"ncert-concept-lead\">Transducer, Signal, Noise, Attenuation, Amplification, Range, Bandwidth, Modulation, Repeater</p>\n<ul><li>Modulation index μ = Aₘ / Ac should satisfy 0 ≤ μ ≤ 1.</li></ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"15.4\" data-section=\"theory\"><h2>15.4 Bandwidth of Signals</h2>\n<p class=\"ncert-concept-lead\">Speech: 2800 Hz (300–3100 Hz); Music: 20 kHz; Video: 4.2 MHz; TV: 6 MHz</p>\n<ul>\n            <li><strong>NCERT Core Concept:</strong> Bandwidth of Signals forms a foundational board topic under Chapter 15. Key relation: Speech: 2800 Hz (300–3100 Hz); Music: 20 kHz; Video: 4.2 MHz; TV: 6 MHz</li>\n            \n          </ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (15.4)</div>\n    <div class=\"ncert-intext-q\">A MODEM is a device that performs:</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">Both modulation and demodulation — MODEM stands for MOdulator-DEModulator.</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"15.5\" data-section=\"theory\"><h2>15.5 Bandwidth of Transmission Medium</h2>\n<p class=\"ncert-concept-lead\">Coaxial cable (~750 MHz), Free space radio waves, Optical fibre (>100 GHz)</p>\n<ul>\n            <li><strong>NCERT Core Concept:</strong> Bandwidth of Transmission Medium forms a foundational board topic under Chapter 15. Key relation: Coaxial cable (~750 MHz), Free space radio waves, Optical fibre (>100 GHz)</li>\n            \n          </ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"15.6\" data-section=\"theory\"><h2>15.6 Propagation of Electromagnetic Waves</h2>\n<div class=\"math-eq-callout\">Ground wave (<2 MHz), Sky wave (3–30 MHz ionosphere), Space wave (LOS: d_T = √(2Rh_T))</div>\n<ul>\n<li><b>Three Core Blocks:</b> Transmitter → Communication Channel (wire, optical fiber, free space) → Receiver. Transducer converts one form of energy into an electrical signal.</li>\n<li><b>Signal Bandwidth:</b> Speech: 300–3100 Hz (2800 Hz); Music: 20 kHz; TV signal: 6 MHz.</li>\n<li><b>Three Propagation Modes:</b>\n  <ul>\n  <li><b>Ground Wave:</b> &lt; 2 MHz (glides over Earth's surface).</li>\n  <li><b>Sky Wave:</b> <b>3 MHz – 30 MHz</b> — reflected back to Earth by the <b>Ionosphere</b>.</li>\n  <li><b>Space Wave (Line-of-Sight):</b> &gt; 40 MHz — direct propagation (TV, FM radio, satellites).</li>\n  </ul>\n</li>\n<li><b>Maximum TV Tower Range:</b> For tower height h, <b>d = √(2Rh)</b> (R = 6400 km). With receiving antenna height h<sub>R</sub>: d<sub>max</sub> = √(2Rh<sub>T</sub>) + √(2Rh<sub>R</sub>).</li>\n</ul></div>\n</div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">⚡ BSEB Topper NCERT Exception &amp; Scoring Tip</span><p>Top 3 repeated BSEB questions: (1) TV broadcast frequency range is 30 MHz - 300 MHz, (2) AM modulation index lies between 0 and 1, (3) FAX stands for Facsimile Telegraphy for exact electronic document reproduction.</p></div>\n<ul><li>Ground wave: < 2 MHz (AM radio). Sky wave (ionospheric reflection): 3–30 MHz (shortwave). Space wave (LOS / satellite / TV / mobile): > 40 MHz.</li><li>Line-of-Sight (LOS) transmission range of an antenna of height h: d = √(2Rh), where R = 6400 km (Earth's radius).</li></ul>\n<div class=\"diagram-caption\">Figure 15.1: Standard Block Diagram of a Communication System & Key Formulas</div></div>\n<div class=\"vvi-alert\" data-section=\"vvi\"><b>👨‍🏫 Teacher's Golden Board Trick (Ch-15):</b> <b>TV Range d = √(2Rh)</b>, <b>Sky Wave = Ionosphere reflection (3–30 MHz)</b>, <b>Modulation index 0 ≤ μ ≤ 1</b>, <b>WWW = World Wide Web</b>, and <b>FAX = Facsimile Telegraphy</b>!</div>\n<div data-ncert-enriched=\"true\"><div class=\"box-ncert print-avoid-break\" data-section=\"theory\"><span class=\"box-title\">⭐ NCERT Exact Constants, Formulas & Step-by-Step Derivation</span><p><b>Key Constants & Formulas:</b> Earth radius R = 6400 km | TV tower coverage range d = √(2Rh) | Speech frequency = 300–3100 Hz (BW = 2800 Hz) | AM bandwidth = 2f<sub>m</sub> | Modulation index μ = Aₘ/A<sub>c</sub> (μ ≤ 1 avoids distortion)</p><p><b>Board Derivation Steps:</b> AM Wave derivation: cₘ(t) = (A<sub>c</sub> + Aₘ sinωₘₜ) sinω<sub>ct</sub> = A<sub>c</sub> sinω<sub>ct</sub> + (μA<sub>c</sub>/2)cos(ω<sub>c-</sub>ω<sub>m</sub>)t - (μA<sub>c</sub>/2)cos(ω<sub>c+</sub>ω<sub>m</sub>)t. Contains 3 frequencies: Carrier f<sub>c</sub>, LSB (f<sub>c</sub> - fₘ), and USB (f<sub>c</sub> + fₘ).</p></div><div data-section=\"tables\" class=\"overflow-x-auto my-2\"><h3 class=\"sub-heading print-heading\">📊 Communication Services Bandwidth & Propagation</h3><table class=\"bio-table\"><thead><tr><th>Service / Medium</th><th>Frequency Range / Bandwidth</th><th>Propagation Mode</th></tr></thead><tbody><tr><td>Speech Signal</td><td>300 Hz – 3100 Hz (BW 2.8 kHz)</td><td>Baseband / Telephone</td></tr><tr><td>AM Radio Broadcast</td><td>540 – 1600 kHz (BW 10 kHz)</td><td>Ground & Sky Wave</td></tr><tr><td>FM Radio Broadcast</td><td>88 – 108 MHz (BW 150 kHz)</td><td>Space Wave (LOS)</td></tr><tr><td>Optical Fibre</td><td>> 100 GHz bandwidth</td><td>Total Internal Reflection (TIR)</td></tr></tbody></table></div><div class=\"diagram-figure\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 215\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"arrB\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"arrR\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#dc2626\"/></marker><marker id=\"arrG\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\"/></marker><marker id=\"arrK\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"215\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">Radio Wave Propagation Modes (Ground, Sky & Space Wave)</text><path d=\"M40,175 Q320,140 600,175\" fill=\"none\" stroke=\"#059669\" stroke-width=\"3\"/><path d=\"M40,72 Q320,38 600,72\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\" stroke-dasharray=\"6,3\"/><text x=\"320\" y=\"50\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#7c3aed\">Ionosphere (65–400 km)</text><polyline points=\"110,162 320,66 530,162\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\" marker-end=\"url(#arrR)\"/><text x=\"320\" y=\"100\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">Sky Wave (3–30 MHz)</text><line x1=\"110\" y1=\"158\" x2=\"290\" y2=\"146\" stroke=\"#1d4ed8\" stroke-width=\"2\" marker-end=\"url(#arrB)\"/><text x=\"210\" y=\"140\" font-size=\"10\" font-weight=\"700\" fill=\"#1d4ed8\">Space Wave (&gt;40 MHz)</text><text x=\"320\" y=\"196\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#065f46\">Ground Wave (&lt;2 MHz) | Optical Fibre = Total Internal Reflection (TIR)</text></svg><div class=\"diagram-caption\">Figure 15.2: Radio Wave Propagation Modes (Ground, Sky & Space Wave)</div>\n<div class=\"table-wrap\" data-section=\"tables\"><div class=\"table-title\">EM Wave Propagation Modes & Frequency Ranges (BSEB VVI)</div>\n<table class=\"bio-table\"><thead><tr><th>Propagation Mode</th><th>Frequency Range</th><th>Mechanism / Applications</th></tr></thead><tbody>\n<tr><td>Ground Wave</td><td>&lt; 2 MHz</td><td>Along Earth's surface (local AM broadcast)</td></tr>\n<tr><td>Sky Wave</td><td><b>3 MHz – 30 MHz</b></td><td><b>Ionospheric reflection</b> (short-wave radio)</td></tr>\n<tr><td>Space Wave (LOS)</td><td>&gt; 40 MHz (VHF/UHF)</td><td>Line-of-sight (TV, FM 88–108 MHz, satellites)</td></tr>\n</tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>Propagation Mode</th><th>Frequency Range</th><th>Key Applications</th></tr></thead><tbody><tr><td>Ground Wave</td><td>&lt; 2 MHz</td><td>Local AM radio broadcasting</td></tr><tr><td>Sky Wave</td><td>3 MHz - 30 MHz</td><td>Long-distance short-wave radio via ionosphere</td></tr><tr><td>Space Wave (LOS)</td><td>> 40 MHz (UHF/VHF)</td><td>TV broadcast, cellular &amp; satellite links</td></tr><tr><td>Standard Bandwidths</td><td colspan=\"2\"><b>Speech:</b> 2800 Hz (300–3100 Hz) | <b>Music:</b> 20 kHz | <b>TV:</b> 6 MHz | <b>AM:</b> 10 kHz | <b>FM:</b> 150 kHz</td></tr></tbody></table></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (15.6)</div>\n    <div class=\"ncert-intext-q\">Suitable frequency range for ground wave propagation is:</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">Below 2 MHz (< 2 MHz) — Frequencies below 2 MHz propagate along Earth's surface with low attenuation.</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"15.7\" data-section=\"theory\"><h2>15.7 Modulation and its Necessity</h2>\n<div class=\"math-eq-callout\">Antenna size l = λ/4, Effective power radiated ∝ (l/λ)², Avoiding mixing of signals</div>\n<ul>\n<li><b>Modulation:</b> Superimposing low-frequency message signal onto a high-frequency carrier wave. <b>Demodulation:</b> Recovering original message at receiver.</li>\n<li><b>Three Reasons for Modulation:</b> (1) Practical antenna height (l = λ/4), (2) High effective radiated power (P ∝ 1/λ²), (3) Preventing mixing/interference of signals.</li>\n<li><b>Modulation Index:</b> <b>μ = Aₘ / A<sub>c</sub></b>. For distortion-free AM transmission: <b>0 ≤ μ ≤ 1</b>. AM bandwidth = <b>2f<sub>m</sub></b>.</li>\n<li><b>Key Full Forms (VVI):</b> <b>WWW</b> = World Wide Web, <b>FAX</b> = Facsimile Telegraphy, <b>MODEM</b> = Modulator-Demodulator, <b>LASER</b> = Light Amplification by Stimulated Emission of Radiation.</li>\n</ul></div>\n\n</div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">🔥 BSEB Board Exam Writing Tip & Key Exceptions</span><p>Why Modulation is Essential (3 Points — 5M VVI): (1) Practical antenna height l = λ/4 (unfeasible 15 km at audio freq), (2) Radiated power P ∝ (l/λ)², (3) Avoids mixing of simultaneous signals.</p></div></div><div class=\"notes-section\" data-section=\"theory\"><h4>Teacher-Style NCERT Analysis: Communication Systems, Modulation &amp; Antenna Range</h4><p><b>Three Essential Reasons for Modulation:</b> Low-frequency baseband signals (&lt;20 kHz) cannot be radiated directly because: (1) <b>Antenna size</b> h = λ/4 becomes impractical (~5 km for 15 kHz); (2) <b>Effective power radiated</b> P ∝ (l/λ)² is negligible; (3) Signals from multiple transmitters would interfere/mix together.</p><div class=\"box-ncert print-avoid-break\"><span class=\"box-title\">📐 5M Board Formulas (Communication Systems &amp; AM)</span><ul><li><b>TV Antenna Line-of-Sight Range:</b> d = √2Rh (R = 6400 km); between Tₓ and Rₓ: d<sub>M</sub> = √(2Rh<sub>T</sub>) + √(2Rh<sub>R</sub>).</li><li><b>AM Modulation Index:</b> μ = Aₘ/A<sub>c</sub> = (Aₘₐₓ-Aₘᵢₙ)/(Aₘₐₓ+Aₘᵢₙ) (kept μ ≤ 1 to avoid over-modulation distortion).</li><li><b>AM Bandwidth:</b> BW = (f<sub>c</sub>+fₘ) - (f<sub>c</sub>-fₘ) = 2fₘ.</li><li><b>Critical Frequency of Ionosphere:</b> f<sub>c</sub> = 9√(Nₘₐₓ).</li></ul></div></div><div class=\"notes-section\" data-section=\"tables\">\n<ul><li>Modulation superimposes low-frequency baseband signal onto high-frequency carrier wave to reduce antenna height (l ≥ λ/4), increase power radiated (∝ 1/λ²), and prevent signal mixing.</li></ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"15.8\" data-section=\"theory\"><h2>15.8 Amplitude Modulation (AM)</h2>\n<div class=\"math-eq-callout\">μ = A_m / A_c (≤ 1); Sidebands: f_c + f_m (USB) & f_c - f_m (LSB); Bandwidth = 2f_m</div>\n<ul><li>Amplitude Modulation Index μ = Aₘ / Ac (kept ≤ 1 to avoid over-modulation distortion). AM Bandwidth = 2 fₘ; FM radio band = 88–108 MHz.</li></ul>\n<div class=\"diagram-figure print-avoid-break\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Amplitude Modulation Spectrum\"><defs><marker id=\"pArrB\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"pArrR\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 Z\" fill=\"#dc2626\"/></marker><marker id=\"pArrG\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 Z\" fill=\"#059669\"/></marker><marker id=\"pArrK\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"220\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n      <text x=\"320\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">Amplitude Modulation (AM): μ = (Aₘₐₓ - Aₘᵢₙ)/(Aₘₐₓ + Aₘᵢₙ) &amp; Bandwidth = 2fₘ</text>\n      <line x1=\"40\" y1=\"120\" x2=\"365\" y2=\"120\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/>\n      <path d=\"M48,88 Q125,52 202,88 Q280,108 355,88\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/>\n      <path d=\"M48,152 Q125,188 202,152 Q280,132 355,152\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/>\n      <path d=\"M52,120 L62,84 L74,158 L86,74 L98,170 L110,66 L122,176 L134,64 L146,174 L158,72 L170,164 L182,82 L194,156 L206,90 L218,148 L230,96 L242,142 L254,100 L266,138 L278,100 L290,140 L302,96 L314,146 L326,92 L338,150 L350,88\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.8\"/>\n      <text x=\"200\" y=\"200\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#1d4ed8\">AM Wave Envelope (No distortion when μ ≤ 1)</text>\n      <line x1=\"405\" y1=\"175\" x2=\"608\" y2=\"175\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#pArrK)\"/>\n      <line x1=\"506\" y1=\"175\" x2=\"506\" y2=\"66\" stroke=\"#1d4ed8\" stroke-width=\"3.5\"/>\n      <line x1=\"452\" y1=\"175\" x2=\"452\" y2=\"112\" stroke=\"#059669\" stroke-width=\"3\"/>\n      <line x1=\"560\" y1=\"175\" x2=\"560\" y2=\"112\" stroke=\"#059669\" stroke-width=\"3\"/>\n      <text x=\"506\" y=\"58\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#1d4ed8\">Carrier (fc)</text>\n      <text x=\"452\" y=\"191\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#059669\">LSB (fc-fₘ)</text>\n      <text x=\"560\" y=\"191\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#059669\">USB (fc+fₘ)</text>\n      <text x=\"506\" y=\"208\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#dc2626\">Bandwidth = 2 fₘ</text>\n    </svg><div class=\"diagram-caption\">Figure 15.3: Amplitude Modulated (AM) Waveform (μ = Aₘ/Ac) & Sideband Spectrum (BW = 2f<sub>m</sub>)</div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (15.8)</div>\n    <div class=\"ncert-intext-q\">What is modulation? Name its types.</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">Superimposing a low-frequency message signal onto a high-frequency carrier wave is called modulation. Types: Amplitude Modulation (AM), Frequency Modulation (FM), and Phase Modulation (PM).</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"15.9\" data-section=\"theory\"><h2>15.9 Production of Amplitude Modulated Wave</h2>\n<p class=\"ncert-concept-lead\">Message + Carrier → Square-law device → Bandpass filter → AM output</p>\n<ul>\n            <li><strong>NCERT Core Concept:</strong> Production of Amplitude Modulated Wave forms a foundational board topic under Chapter 15. Key relation: Message + Carrier → Square-law device → Bandpass filter → AM output</li>\n            \n          </ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"15.10\" data-section=\"theory\"><h2>15.10 Detection of Amplitude Modulated Wave</h2>\n<p class=\"ncert-concept-lead\">AM wave → Rectifier → Envelope detector (RC low-pass filter) → Original message signal</p>\n<ul>\n            <li><strong>NCERT Core Concept:</strong> Detection of Amplitude Modulated Wave forms a foundational board topic under Chapter 15. Key relation: AM wave → Rectifier → Envelope detector (RC low-pass filter) → Original message signal</li>\n            \n          </ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (15.10)</div>\n    <div class=\"ncert-intext-q\">Which frequency range is used for TV broadcasting?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">30 MHz – 300 MHz — TV transmission operates in the 30 MHz – 300 MHz band.</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>VVI Exam Facts & High-Yield One-Liners</h3><ul><li>Maximum LOS distance covered by a transmitting tower of height h is d = √(2Rh).</li><li>Minimum antenna height required for efficient radiation is λ/4.</li></ul></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"15.EX\" data-section=\"theory\">\n    <h2>📘 NCERT Solved Examples (Chapter 15)</h2>\n    <p class=\"ncert-sec-intro\">Step-by-step NCERT worked derivations, numericals, and board-scoring solution frames:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 15.1</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Draw the block diagram of a communication system and explain three main reasons for the need of modulation.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>Block diagram: Information Source → Transmitter → Communication Channel (with Noise) → Receiver → User.</li><li>1. To obtain practical antenna height (λ/4).</li><li>2. To increase effective power radiated by antenna (P ∝ 1/λ²).</li><li>3. To avoid mixing/interference of signals from multiple transmitters.</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 15.2</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Draw the block diagram of a communication system and describe its elements. Why is modulation necessary?</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>1. Elements: Information Source → Transmitter → Channel (where Noise enters) → Receiver → User.</li><li>2. Three needs for modulation: (a) Practical antenna height λ/4, (b) High radiated power P∝(l/λ)², (c) Avoiding signal mixing from multiple transmitters.</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 15.3</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">What is modulation? Name its types.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>Superimposing a low-frequency message signal onto a high-frequency carrier wave is called modulation.</li><li>Types: Amplitude Modulation (AM), Frequency Modulation (FM), and Phase Modulation (PM).</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 15.4</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Write the full forms of WWW and FAX.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>WWW: World Wide Web</li><li>FAX: Facsimile Telegraphy</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"15.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT Final Chapter-End Exercise Questions (Chapter 15)</h2>\n    <p class=\"ncert-sec-intro\">Tap any NCERT chapter-end exercise question below to expand its complete board-ready solution:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 15.1</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What is modulation? Name its types.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Superimposing a low-frequency message signal onto a high-frequency carrier wave is called modulation.</li><li>Types: Amplitude Modulation (AM), Frequency Modulation (FM), and Phase Modulation (PM).</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 15.2</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write the full forms of WWW and FAX.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>WWW: World Wide Web</li><li>FAX: Facsimile Telegraphy</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 15.3</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Define attenuation and amplification.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Attenuation: Loss of signal strength while propagating through a communication medium.</li><li>Amplification: Boosting the amplitude and strength of a weak signal using an electronic amplifier.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 15.4</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What is modulation? Name its three types.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Process of superimposing a low-frequency message signal onto a high-frequency carrier wave. Types: Amplitude Modulation (AM), Frequency Modulation (FM), Phase Modulation (PM).</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 15.5</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Distinguish between Analog and Digital signals.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>1. Analog signal: Continuously varying voltage/current with time (speech).</li><li>2. Digital signal: Discrete binary levels 0 and 1 (computers, noise-resistant).</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 15.6</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What are WWW and FAX?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>1. WWW: Global system of interlinked hypertext documents on the Internet.</li><li>2. FAX: Electronic reproduction and transmission of documents over telephone lines.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 15.7</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Draw the block diagram of a communication system and explain three main reasons for the need of modulation.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Block diagram: Information Source → Transmitter → Communication Channel (with Noise) → Receiver → User.</li><li>1. To obtain practical antenna height (λ/4).</li><li>2. To increase effective power radiated by antenna (P ∝ 1/λ²).</li><li>3. To avoid mixing/interference of signals from multiple transmitters.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 15.8</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Draw the block diagram of a communication system and describe its elements. Why is modulation necessary?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>1. Elements: Information Source → Transmitter → Channel (where Noise enters) → Receiver → User.</li><li>2. Three needs for modulation: (a) Practical antenna height λ/4, (b) High radiated power P∝(l/λ)², (c) Avoiding signal mixing from multiple transmitters.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 15.9</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Explain ground wave, sky wave, and space wave propagation. Derive d = √(2Rh) for a TV antenna of height h.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>1. Ground (<2 MHz) along surface; Sky (3-30 MHz) ionospheric reflection; Space (>40 MHz) line-of-sight.</li><li>2. Derivation: By Pythagoras theorem, (R+h)² = R² + d² ⇒ d² = 2Rh + h² ≈ 2Rh (since h<<R) ⇒ d = √(2Rh).</li></ul>\n        </details>\n      </div>\n  </section>",
   "fullNotesHtml": "<section class=\"ncert-subtopic\" data-topic-code=\"15.1\" data-section=\"theory\"><h2>15.1 भूमिका (संचार व्यवस्था) (Introduction)</h2>\n<p class=\"ncert-overview-lead\"><strong>अध्याय परिचय:</strong> बिहार बोर्ड में यह अध्याय विशेष रूप से पूछा जाता है - संचार के तीन मूल घटक, मॉडुलन (AM, FM), भू-तरंग, व्योम तरंग, आकाश तरंग तथा ऐंटेना परास सूत्र d = √(2Rh)।</p>\n<p class=\"ncert-concept-lead\">Transmission, reception, and processing of information over long distances.</p>\n<ul><li>TV प्रसारण टावर (ऊँचाई h) का अधिकतम परास: d = √(2Rh) जहाँ पृथ्वी त्रिज्या R = 6400 km।</li><li>आयाम मॉडुलन सूचकांक μ = Aₘ / Ac (बिना विरूपण के μ ≤ 1)।</li></ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"15.2\" data-section=\"theory\"><h2>15.2 संचार व्यवस्था के मूल अवयव (Elements of a Communication System)</h2>\n<p class=\"ncert-concept-lead\">Information source → Transmitter → Channel (Noise) → Receiver → User</p>\n<ul><li>तीन मूल भाग: प्रेषित्र (Transmitter) → संचार चैनल → अभिग्राही (Receiver)।</li></ul>\n<div class=\"diagram-card\" data-section=\"diagrams\"><div class=\"svg-box\"><svg viewBox=\"0 0 560 110\" width=\"100%\" aria-label=\"संचार व्यवस्था ब्लॉक आरेख\">\n<rect x=\"8\" y=\"28\" width=\"90\" height=\"44\" rx=\"6\" fill=\"#e0f2fe\" stroke=\"#0f4c5c\" stroke-width=\"1.6\"/>\n<text x=\"53\" y=\"47\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#0f4c5c\">सूचना स्रोत</text>\n<text x=\"53\" y=\"61\" text-anchor=\"middle\" font-size=\"9\" fill=\"#334155\">(Info Source)</text>\n<line x1=\"98\" y1=\"50\" x2=\"118\" y2=\"50\" stroke=\"#0f4c5c\" stroke-width=\"1.6\"/>\n<rect x=\"118\" y=\"28\" width=\"94\" height=\"44\" rx=\"6\" fill=\"#dcfce7\" stroke=\"#166534\" stroke-width=\"1.6\"/>\n<text x=\"165\" y=\"47\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#166534\">प्रेषित्र</text>\n<text x=\"165\" y=\"61\" text-anchor=\"middle\" font-size=\"9\" fill=\"#334155\">(Transmitter)</text>\n<line x1=\"212\" y1=\"50\" x2=\"232\" y2=\"50\" stroke=\"#0f4c5c\" stroke-width=\"1.6\"/>\n<rect x=\"232\" y=\"28\" width=\"96\" height=\"44\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"1.6\"/>\n<text x=\"280\" y=\"47\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#92400e\">संचार चैनल</text>\n<text x=\"280\" y=\"61\" text-anchor=\"middle\" font-size=\"9\" fill=\"#334155\">(Channel + Noise)</text>\n<line x1=\"328\" y1=\"50\" x2=\"348\" y2=\"50\" stroke=\"#0f4c5c\" stroke-width=\"1.6\"/>\n<rect x=\"348\" y=\"28\" width=\"94\" height=\"44\" rx=\"6\" fill=\"#ede9fe\" stroke=\"#5b21b6\" stroke-width=\"1.6\"/>\n<text x=\"395\" y=\"47\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#5b21b6\">अभिग्राही</text>\n<text x=\"395\" y=\"61\" text-anchor=\"middle\" font-size=\"9\" fill=\"#334155\">(Receiver)</text>\n<line x1=\"442\" y1=\"50\" x2=\"462\" y2=\"50\" stroke=\"#0f4c5c\" stroke-width=\"1.6\"/>\n<rect x=\"462\" y=\"28\" width=\"90\" height=\"44\" rx=\"6\" fill=\"#fee2e2\" stroke=\"#991b1b\" stroke-width=\"1.6\"/>\n<text x=\"507\" y=\"47\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#991b1b\">उपयोगकर्ता</text>\n<text x=\"507\" y=\"61\" text-anchor=\"middle\" font-size=\"9\" fill=\"#334155\">(User)</text>\n<text x=\"280\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"bold\" fill=\"#0f4c5c\">TV परास: d = √(2Rh) | मॉडुलन सूचकांक: μ = Aₘ / Ac (0 ≤ μ ≤ 1)</text>\n</svg></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 15.2)</div>\n    <div class=\"ncert-intext-q\">व्योम तरंग (Sky Wave) संचरण आधारित है:</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">आयनमंडल (Ionosphere) द्वारा परावर्तन पर — 3 MHz से 30 MHz की रेडियो तरंगें आयनमंडल से परावर्तित होकर लंबी दूरी तय करती हैं।</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"15.3\" data-section=\"theory\"><h2>15.3 संचार व्यवस्था की मूल शब्दावली (Basic Terminology in Electronic Communication)</h2>\n<p class=\"ncert-concept-lead\">Transducer, Signal, Noise, Attenuation, Amplification, Range, Bandwidth, Modulation, Repeater</p>\n<ul>\n<li><b>मॉडुलन:</b> निम्न आवृत्ति के संदेश सिग्नल को उच्च आवृत्ति की वाहक तरंग (Carrier Wave) पर अध्यारोपित करना। <b>विमॉडुलन (Demodulation):</b> अभिग्राही पर वाहक से संदेश को पुनः प्राप्त करना।</li>\n<li><b>मॉडुलन की 3 आवश्यकताएँ:</b> (1) ऐंटेना की व्यावहारिक ऊँचाई (l = λ/4), (2) प्रभावी विकिरण शक्ति (P ∝ 1/λ²), (3) विभिन्न संकेतों के व्यतिकरण (Mixing) को रोकना।</li>\n<li><b>मॉडुलन सूचकांक (Modulation Index):</b> <b>μ = Aₘ / A<sub>c</sub></b>। बिना विरूपण (Distortion) के प्रसारण हेतु <b>0 ≤ μ ≤ 1</b>। AM बैंड-चौड़ाई = <b>2f<sub>m</sub></b>।</li>\n<li><b>पूर्ण रूप (VVI):</b> <b>WWW</b> = World Wide Web, <b>FAX</b> = Facsimile Telegraphy, <b>MODEM</b> = Modulator-Demodulator, <b>LASER</b> = Light Amplification by Stimulated Emission of Radiation।</li>\n</ul></div>\n\n</div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">🔥 BSEB बोर्ड परीक्षा लेखन टिप एवं अपवाद</span><p>मॉडुलन क्यों आवश्यक है (3 कारण — 5M VVI): (1) व्यावहारिक ऐंटीना लंबाई l = λ/4 (निम्न आवृत्ति हेतु 15 km असंभव!), (2) ऐंटीना विकिरण शक्ति P ∝ (l/λ)², (3) विभिन्न चैनलों के संकेतों के मिश्रण से बचाव।</p></div></div><div class=\"notes-section\" data-section=\"theory\"><h4>शिक्षक शैली NCERT व्याख्या: संचार व्यवस्था, मॉडुलन, व्योम तरंग एवं एंटीना परास</h4><p><b>मॉडुलन की तीन अनिवार्य आवश्यकताएँ:</b> निम्न आवृत्ति संदेश सिग्नल (&lt;20 kHz) को बिना मॉडुलन के दूर तक नहीं भेजा जा सकता क्योंकि: (1) <b>एंटीना की ऊँचाई</b> h = λ/4 किलोमीटरों में हो जाएगी (15 kHz हेतु 5 km); (2) <b>प्रभावी विकिरित शक्ति</b> P ∝ (l/λ)² अति अल्प होगी; (3) विभिन्न स्टेशनों के सिग्नल आपस में मिल (Mixing) जाएँगे।</p><div class=\"box-ncert print-avoid-break\"><span class=\"box-title\">📐 5M बोर्ड सूत्र (संचार व्यवस्था एवं AM मॉडुलन)</span><ul><li><b>TV प्रेषण एंटीना की अधिकतम दृष्टि-रेखा दूरी (Line of Sight):</b> d = √(2 R h) (जहाँ R = 6400 km); दो एंटीना हेतु d<sub>M</sub> = √(2Rh<sub>T</sub>) + √(2Rh<sub>R</sub>)।</li><li><b>AM मॉडुलन सूचकांक:</b> μ = Aₘ/A<sub>c</sub> = (Aₘₐₓ - Aₘᵢₙ)/(Aₘₐₓ + Aₘᵢₙ) (विकृति से बचने हेतु μ ≤ 1)।</li><li><b>AM बैंड-चौड़ाई:</b> BW = (f<sub>c</sub> + fₘ) - (f<sub>c</sub> - fₘ) = 2 fₘ।</li><li><b>आयनमंडल की क्रांतिक आवृत्ति:</b> f<sub>c</sub> = 9√(Nₘₐₓ) (जहाँ Nₘₐₓ अधिकतम इलेक्ट्रॉन घनत्व)।</li></ul></div></div><div class=\"notes-section\" data-section=\"tables\">\n<ul><li>मॉडुलन (Modulation): निम्न आवृत्ति संदेश सिग्नल को उच्च आवृत्ति वाहक तरंग पर अध्यारोपित करना (ऐंटेना ऊँचाई कम करने व परास बढ़ाने हेतु)।</li></ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"15.4\" data-section=\"theory\"><h2>15.4 सिग्नलों की बैंड-चौड़ाई (Bandwidth of Signals)</h2>\n<p class=\"ncert-concept-lead\">Speech: 2800 Hz (300–3100 Hz); Music: 20 kHz; Video: 4.2 MHz; TV: 6 MHz</p>\n</div></div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">⚡ BSEB टॉपर NCERT अपवाद एवं स्कोरिंग मंत्र</span><p>BSEB के सबसे अधिक पूछे जाने वाले 3 प्रश्न: (1) TV प्रसारण हेतु आवृत्ति परास 30 MHz - 300 MHz, (2) AM मॉडुलन सूचकांक का मान 0 से 1 के बीच होता है, (3) FAX (Facsimile Telegraphy) का कार्य दस्तावेज़ की हूबहू इलेक्ट्रॉनिक प्रतिलिपि भेजना है।</p></div>\n<ul><li><strong>बैंड चौड़ाई (Bandwidth):</strong> सिग्नल के संचरण हेतु आवश्यक आवृत्तियों का परास (वाक् सिग्नल हेतु 2800 Hz, संगीत हेतु 20 kHz, TV हेतु 6 MHz)।</li></ul>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>संचरण विधि</th><th>आवृत्ति परास</th><th>प्रमुख अनुप्रयोग</th></tr></thead><tbody><tr><td>भू-तरंग (Ground Wave)</td><td>&lt; 2 MHz (AM प्रसारण)</td><td>स्थानीय रेडियो प्रसारण</td></tr><tr><td>व्योम तरंग (Sky Wave)</td><td>3 MHz - 30 MHz</td><td>आयनमंडल परावर्तन द्वारा शॉर्ट-वेव रेडियो</td></tr><tr><td>आकाश तरंग (Space Wave)</td><td>> 40 MHz (UHF/VHF)</td><td>TV प्रसारण, मोबाइल व उपग्रह संचार (LOS)</td></tr><tr><td>बैंड-चौड़ाई (Bandwidth)</td><td colspan=\"2\"><b>वाक् (Speech):</b> 2800 Hz (300–3100 Hz) | <b>संगीत:</b> 20 kHz | <b>TV सिग्नल:</b> 6 MHz | <b>AM:</b> 10 kHz | <b>FM:</b> 150 kHz</td></tr></tbody></table></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 15.4)</div>\n    <div class=\"ncert-intext-q\">मॉडेम (MODEM) एक ऐसी युक्ति है जो कार्य करती है:</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">मॉडुलन एवं विमॉडुलन दोनों का — MODEM = MOdulator + DEModulator।</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"15.5\" data-section=\"theory\"><h2>15.5 संचरण माध्यम की बैंड-चौड़ाई (Bandwidth of Transmission Medium)</h2>\n<p class=\"ncert-concept-lead\">Coaxial cable (~750 MHz), Free space radio waves, Optical fibre (>100 GHz)</p>\n<ul>\n            <li><strong>NCERT मुख्य अवधारणा:</strong> संचरण माध्यम की बैंड-चौड़ाई अध्याय 15 का प्रमुख बोर्ड टॉपिक है। मुख्य सूत्र/तथ्य: Coaxial cable (~750 MHz), Free space radio waves, Optical fibre (>100 GHz)</li>\n            <li><strong>बोर्ड परीक्षा फोकस:</strong> इस NCERT उप-टॉपिक की परिभाषा, SI मात्रक, शर्तें एवं व्यंजक 1-अंक, 2-अंक तथा 5-अंक के प्रश्नों के लिए अत्यंत उपयोगी हैं।</li>\n          </ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"15.6\" data-section=\"theory\"><h2>15.6 विद्युतचुंबकीय तरंगों का संचरण (Propagation of Electromagnetic Waves)</h2>\n<div class=\"math-eq-callout\">Ground wave (<2 MHz), Sky wave (3–30 MHz ionosphere), Space wave (LOS: d_T = √(2Rh_T))</div>\n<ul>\n<li><b>संचार के 3 मुख्य भाग:</b> प्रेषित्र (Transmitter) → संचार चैनल (Channel — तार, प्रकाशिक तंतु या मुक्त आकाश) → अभिग्राही (Receiver)। ट्रांसड्यूसर ऊर्जा के एक रूप को विद्युत सिग्नल में बदलता है।</li>\n<li><b>बैंड-चौड़ाई (Bandwidth):</b> वाक् सिग्नल (Speech): 300–3100 Hz (2800 Hz); संगीत: 20 kHz; TV सिग्नल: 6 MHz।</li>\n<li><b>विद्युतचुंबकीय तरंगों का संचरण (3 विधियाँ):</b>\n  <ul>\n  <li><b>भू-तरंग (Ground Wave):</b> &lt; 2 MHz (पृथ्वी की सतह के अनुदिश)।</li>\n  <li><b>व्योम तरंग (Sky Wave):</b> <b>3 MHz – 30 MHz</b> — <b>आयनमंडल (Ionosphere)</b> द्वारा परावर्तित होकर लंबी दूरी संचार।</li>\n  <li><b>आकाश तरंग (Space Wave / LOS):</b> &gt; 40 MHz — सीधी दृष्टि रेखा (TV, FM, उपग्रह संचार)।</li>\n  </ul>\n</li>\n<li><b>TV प्रेषण टावर की अधिकतम परास (Range):</b> h ऊँचाई के टावर से <b>d = √(2Rh)</b> (जहाँ R = 6400 km पृथ्वी की त्रिज्या)। अभिग्राही ऐंटेना h<sub>R</sub> भी हो तो d<sub>max</sub> = √(2Rh<sub>T</sub>) + √(2Rh<sub>R</sub>)।</li>\n</ul></div>\n<div class=\"notes-section\" data-section=\"theory\">\n<div class=\"diagram-caption\">चित्र 15.1: संचार व्यवस्था (Communication System) का मानक ब्लॉक आरेख एवं मुख्य सूत्र</div></div>\n<div class=\"vvi-alert\" data-section=\"vvi\"><b>👨‍🏫 टीचर का गोल्डन ट्रिक (Ch-15):</b> <b>TV परास d = √(2Rh)</b>, <b>व्योम तरंग = आयनमंडल परावर्तन (3–30 MHz)</b>, <b>मॉडुलन सूचकांक 0 ≤ μ ≤ 1</b>, <b>WWW = World Wide Web</b>, और <b>FAX = Facsimile Telegraphy</b>!</div>\n<div data-ncert-enriched=\"true\"><div class=\"box-ncert print-avoid-break\" data-section=\"theory\"><span class=\"box-title\">⭐ NCERT मानक नियतांक, सूत्र एवं व्युत्पत्ति</span><p><b>प्रमुख मान व सूत्र:</b> पृथ्वी की त्रिज्या R = 6400 km | टीवी टॉवर परास d = √(2Rh) | मानव वाक् आवृत्ति = 300–3100 Hz (BW = 2800 Hz) | AM बैंडचौड़ाई = 2f<sub>m</sub> | मॉडुलन सूचकांक μ = Aₘ/A<sub>c</sub> (विरूपण से बचने हेतु μ ≤ 1)</p><p><b>बोर्ड व्युत्पत्ति:</b> AM तरंग व्युत्पत्ति: cₘ(t) = (A<sub>c</sub> + Aₘ sinωₘₜ) sinω<sub>ct</sub> = A<sub>c</sub> sinω<sub>ct</sub> + (μA<sub>c</sub>/2)cos(ω<sub>c-</sub>ω<sub>m</sub>)t - (μA<sub>c</sub>/2)cos(ω<sub>c+</sub>ω<sub>m</sub>)t। अतः तीन आवृत्तियाँ: वाहक f<sub>c</sub>, LSB (f<sub>c</sub> - fₘ), तथा USB (f<sub>c</sub> + fₘ)।</p></div><div data-section=\"tables\" class=\"overflow-x-auto my-2\"><h3 class=\"sub-heading print-heading\">📊 संचार प्रणालियों की बैंडचौड़ाई एवं आवृत्ति परास</h3><table class=\"bio-table\"><thead><tr><th>सेवा / माध्यम</th><th>आवृत्ति परास / बैंडचौड़ाई</th><th>संचरण विधा</th></tr></thead><tbody><tr><td>वाक् संकेत (Speech)</td><td>300 Hz – 3100 Hz (BW 2.8 kHz)</td><td>बेसबैंड / टेलीफोन</td></tr><tr><td>AM रेडियो प्रसारण</td><td>540 – 1600 kHz (BW 10 kHz)</td><td>भू-तरंग एवं व्योम तरंग</td></tr><tr><td>FM रेडियो प्रसारण</td><td>88 – 108 MHz (BW 150 kHz)</td><td>आकाश तरंग (LOS)</td></tr><tr><td>प्रकाशिक तंतु (Optical Fibre)</td><td>> 100 GHz बैंडचौड़ाई</td><td>पूर्ण आंतरिक परावर्तन (TIR)</td></tr></tbody></table></div><div class=\"diagram-figure\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 215\" xmlns=\"http://www.w3.org/2000/svg\"><defs><marker id=\"arrB\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"arrR\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#dc2626\"/></marker><marker id=\"arrG\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#059669\"/></marker><marker id=\"arrK\" markerWidth=\"8\" markerHeight=\"8\" refX=\"6\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L7,3 L0,6 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"215\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"20\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">रेडियो तरंग संचरण विधियाँ (भू-तरंग, व्योम तरंग एवं आकाश तरंग)</text><path d=\"M40,175 Q320,140 600,175\" fill=\"none\" stroke=\"#059669\" stroke-width=\"3\"/><path d=\"M40,72 Q320,38 600,72\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\" stroke-dasharray=\"6,3\"/><text x=\"320\" y=\"50\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#7c3aed\">आयनमंडल (Ionosphere: 65–400 km)</text><polyline points=\"110,162 320,66 530,162\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\" marker-end=\"url(#arrR)\"/><text x=\"320\" y=\"100\" text-anchor=\"middle\" font-size=\"10.5\" font-weight=\"700\" fill=\"#dc2626\">Sky Wave (3–30 MHz)</text><line x1=\"110\" y1=\"158\" x2=\"290\" y2=\"146\" stroke=\"#1d4ed8\" stroke-width=\"2\" marker-end=\"url(#arrB)\"/><text x=\"210\" y=\"140\" font-size=\"10\" font-weight=\"700\" fill=\"#1d4ed8\">Space Wave (&gt;40 MHz)</text><text x=\"320\" y=\"196\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#065f46\">Ground Wave (&lt;2 MHz) | Optical Fibre = Total Internal Reflection (TIR)</text></svg><div class=\"diagram-caption\">चित्र 15.2: रेडियो तरंग संचरण विधियाँ (भू-तरंग, व्योम तरंग एवं आकाश तरंग)</div>\n<div class=\"table-wrap\" data-section=\"tables\"><div class=\"table-title\">तरंग संचरण विधियाँ एवं AM बनाम FM तुलना (BSEB VVI)</div>\n<table class=\"bio-table\"><thead><tr><th>संचरण विधि</th><th>आवृत्ति परास</th><th>संचरण माध्यम / उपयोग</th></tr></thead><tbody>\n<tr><td>भू-तरंग (Ground Wave)</td><td>&lt; 2 MHz</td><td>पृथ्वी सतह के साथ (AM स्थानीय प्रसारण)</td></tr>\n<tr><td>व्योम तरंग (Sky Wave)</td><td><b>3 MHz – 30 MHz</b></td><td><b>आयनमंडल से परावर्तन</b> (शॉर्ट-वेव रेडियो)</td></tr>\n<tr><td>आकाश तरंग (Space Wave)</td><td>&gt; 40 MHz (VHF/UHF)</td><td>दृष्टि रेखा (TV प्रसारण, FM 88–108 MHz, उपग्रह)</td></tr>\n</tbody></table></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 15.6)</div>\n    <div class=\"ncert-intext-q\">भू-तरंग संचरण (Ground Wave Propagation) के लिए उपयुक्त आवृत्ति परास है:</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">2 MHz से कम (< 2 MHz) — कम आवृत्ति (< 2 MHz) की तरंगें पृथ्वी की सतह के साथ कम क्षीणन से चलती हैं।</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"15.7\" data-section=\"theory\"><h2>15.7 मॉडुलन एवं इसकी आवश्यकता (Modulation and its Necessity)</h2>\n<div class=\"math-eq-callout\">Antenna size l = λ/4, Effective power radiated ∝ (l/λ)², Avoiding mixing of signals</div>\n<ul>\n            <li><strong>NCERT मुख्य अवधारणा:</strong> मॉडुलन एवं इसकी आवश्यकता अध्याय 15 का प्रमुख बोर्ड टॉपिक है। मुख्य सूत्र/तथ्य: Antenna size l = λ/4, Effective power radiated ∝ (l/λ)², Avoiding mixing of signals</li>\n            \n          </ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"15.8\" data-section=\"theory\"><h2>15.8 आयाम मॉडुलन (Amplitude Modulation) (Amplitude Modulation (AM))</h2>\n<div class=\"math-eq-callout\">μ = A_m / A_c (≤ 1); Sidebands: f_c + f_m (USB) & f_c - f_m (LSB); Bandwidth = 2f_m</div>\n<ul>\n            <li><strong>NCERT मुख्य अवधारणा:</strong> आयाम मॉडुलन (Amplitude Modulation) अध्याय 15 का प्रमुख बोर्ड टॉपिक है। मुख्य सूत्र/तथ्य: μ = A_m / A_c (≤ 1); Sidebands: f_c + f_m (USB) & f_c - f_m (LSB); Bandwidth = 2f_m</li>\n            \n          </ul>\n<ul><li><strong>मॉडुलन (Modulation):</strong> निम्न आवृत्ति के मूल संदेश सिग्नल को उच्च आवृत्ति की वाहक तरंग के साथ मिलाना।</li></ul>\n<div class=\"diagram-figure print-avoid-break\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Amplitude Modulation Spectrum\"><defs><marker id=\"pArrB\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"pArrR\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 Z\" fill=\"#dc2626\"/></marker><marker id=\"pArrG\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 Z\" fill=\"#059669\"/></marker><marker id=\"pArrK\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"220\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n      <text x=\"320\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">Amplitude Modulation (AM): μ = (Aₘₐₓ - Aₘᵢₙ)/(Aₘₐₓ + Aₘᵢₙ) &amp; Bandwidth = 2fₘ</text>\n      <line x1=\"40\" y1=\"120\" x2=\"365\" y2=\"120\" stroke=\"#94a3b8\" stroke-width=\"1.2\"/>\n      <path d=\"M48,88 Q125,52 202,88 Q280,108 355,88\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/>\n      <path d=\"M48,152 Q125,188 202,152 Q280,132 355,152\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-dasharray=\"4,3\"/>\n      <path d=\"M52,120 L62,84 L74,158 L86,74 L98,170 L110,66 L122,176 L134,64 L146,174 L158,72 L170,164 L182,82 L194,156 L206,90 L218,148 L230,96 L242,142 L254,100 L266,138 L278,100 L290,140 L302,96 L314,146 L326,92 L338,150 L350,88\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.8\"/>\n      <text x=\"200\" y=\"200\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#1d4ed8\">AM Wave Envelope (No distortion when μ ≤ 1)</text>\n      <line x1=\"405\" y1=\"175\" x2=\"608\" y2=\"175\" stroke=\"#0f172a\" stroke-width=\"1.5\" marker-end=\"url(#pArrK)\"/>\n      <line x1=\"506\" y1=\"175\" x2=\"506\" y2=\"66\" stroke=\"#1d4ed8\" stroke-width=\"3.5\"/>\n      <line x1=\"452\" y1=\"175\" x2=\"452\" y2=\"112\" stroke=\"#059669\" stroke-width=\"3\"/>\n      <line x1=\"560\" y1=\"175\" x2=\"560\" y2=\"112\" stroke=\"#059669\" stroke-width=\"3\"/>\n      <text x=\"506\" y=\"58\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#1d4ed8\">Carrier (fc)</text>\n      <text x=\"452\" y=\"191\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#059669\">LSB (fc-fₘ)</text>\n      <text x=\"560\" y=\"191\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#059669\">USB (fc+fₘ)</text>\n      <text x=\"506\" y=\"208\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#dc2626\">Bandwidth = 2 fₘ</text>\n    </svg><div class=\"diagram-caption\">चित्र 15.3: आयाम मॉडुलित (AM) तरंग एवं साइडबैंड आवृत्ति स्पेक्ट्रम (fc - fₘ से fc + fₘ)</div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 15.8)</div>\n    <div class=\"ncert-intext-q\">मॉडुलन (Modulation) क्या है? इसके प्रकार लिखें।</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">निम्न आवृत्ति के संदेश सिग्नल को उच्च आवृत्ति की वाहक तरंग पर अध्यारोपित करने की प्रक्रिया मॉडुलन कहलाती है। प्रकार: आयाम मॉडुलन (AM), आवृत्ति मॉडुलन (FM) तथा कला मॉडुलन (PM)।</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"15.9\" data-section=\"theory\"><h2>15.9 आयाम मॉडुलित तरंग का उत्पादन (Production of Amplitude Modulated Wave)</h2>\n<p class=\"ncert-concept-lead\">Message + Carrier → Square-law device → Bandpass filter → AM output</p>\n<ul>\n            <li><strong>NCERT मुख्य अवधारणा:</strong> आयाम मॉडुलित तरंग का उत्पादन अध्याय 15 का प्रमुख बोर्ड टॉपिक है। मुख्य सूत्र/तथ्य: Message + Carrier → Square-law device → Bandpass filter → AM output</li>\n            \n          </ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"15.10\" data-section=\"theory\"><h2>15.10 आयाम मॉडुलित तरंग का संसूचन (Demodulation) (Detection of Amplitude Modulated Wave)</h2>\n<p class=\"ncert-concept-lead\">AM wave → Rectifier → Envelope detector (RC low-pass filter) → Original message signal</p>\n<ul>\n            <li><strong>NCERT मुख्य अवधारणा:</strong> आयाम मॉडुलित तरंग का संसूचन (Demodulation) अध्याय 15 का प्रमुख बोर्ड टॉपिक है। मुख्य सूत्र/तथ्य: AM wave → Rectifier → Envelope detector (RC low-pass filter) → Original message signal</li>\n            \n          </ul>\n<ul><li><strong>विमॉडुलन (Demodulation):</strong> अभिग्राही (Receiver) पर मॉडुलित वाहक तरंग से मूल संदेश सिग्नल को पुनः अलग करने की प्रक्रिया।</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 15.10)</div>\n    <div class=\"ncert-intext-q\">TV प्रसारण के लिए किस आवृत्ति परास का उपयोग होता है?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">30 MHz – 300 MHz — TV प्रसारण VHF/UHF (30 MHz – 300 MHz) आकाश तरंग द्वारा होता है।</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>परीक्षा-उपयोगी मुख्य तथ्य (Board VVI One-Liners)</h3><ul><li>इंटरनेट का पूर्ण रूप World Wide Web (WWW) तथा FAX का Facsimile Telegraphy होता है।</li><li>प्रभावी विकिरण हेतु ऐंटेना की न्यूनतम लंबाई λ/4 होनी चाहिए।</li></ul></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"15.EX\" data-section=\"theory\">\n    <h2>📘 NCERT हल किए गए उदाहरण (Solved Examples — अध्याय 15)</h2>\n    <p class=\"ncert-sec-intro\">बोर्ड परीक्षा में पूरे अंक पाने हेतु चरण-दर-चरण हल, सूत्र एवं व्यंजक:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 15.1</span>\n          <span class=\"ncert-ex-tag\">विस्तृत उदाहरण / व्यंजक</span>\n        </div>\n        <div class=\"ncert-example-q\">संचार व्यवस्था का ब्लॉक आरेख बनाएँ तथा मॉडुलन की आवश्यकता को तीन प्रमुख बिंदुओं में समझाएँ।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>ब्लॉक आरेख: सूचना स्रोत → प्रेषित्र (Transmitter) → संचार चैनल (रव/Noise सहित) → अभिग्राही (Receiver) → उपयोगकर्ता।</li><li>1. ऐंटेना की व्यावहारिक ऊँचाई (λ/4) प्राप्त करने हेतु।</li><li>2. ऐंटेना द्वारा विकिरित प्रभावी शक्ति (P ∝ 1/λ²) बढ़ाने हेतु।</li><li>3. विभिन्न ट्रांसमीटरों के संकेतों को आपस में मिलने (व्यतिकरण) से बचाने हेतु।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 15.2</span>\n          <span class=\"ncert-ex-tag\">विस्तृत उदाहरण / व्यंजक</span>\n        </div>\n        <div class=\"ncert-example-q\">संचार व्यवस्था का ब्लॉक आरेख खींचें तथा इसके मुख्य अवयवों (प्रेषित्र, चैनल, अभिग्राही, ट्रांसड्यूसर, रव) का वर्णन करें। मॉडुलन क्यों आवश्यक है?</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>1. अवयव: सूचना स्रोत → प्रेषित्र (ट्रांसमीटर) → संचार चैनल (तार/फाइबर/आकाश; यहीं रव/Noise जुड़ता है) → अभिग्राही (रिसीवर) → उपयोगकर्ता।</li><li>2. मॉडुलन की 3 आवश्यकताएँ: (a) व्यावहारिक एंटीना ऊँचाई h=λ/4, (b) उच्च विकिरण शक्ति P∝(l/λ)², (c) विभिन्न स्टेशनों के सिग्नल मिलने से रोकना।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 15.3</span>\n          <span class=\"ncert-ex-tag\">हल किया गया NCERT उदाहरण</span>\n        </div>\n        <div class=\"ncert-example-q\">मॉडुलन (Modulation) क्या है? इसके प्रकार लिखें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>निम्न आवृत्ति के संदेश सिग्नल को उच्च आवृत्ति की वाहक तरंग पर अध्यारोपित करने की प्रक्रिया मॉडुलन कहलाती है।</li><li>प्रकार: आयाम मॉडुलन (AM), आवृत्ति मॉडुलन (FM) तथा कला मॉडुलन (PM)।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 15.4</span>\n          <span class=\"ncert-ex-tag\">हल किया गया NCERT उदाहरण</span>\n        </div>\n        <div class=\"ncert-example-q\">WWW तथा FAX का पूर्ण रूप लिखें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>WWW: World Wide Web</li><li>FAX: Facsimile Telegraphy</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"15.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT अंतिम अभ्यास प्रश्नोत्तर (Final Chapter-End Exercise — अध्याय 15)</h2>\n    <p class=\"ncert-sec-intro\">संपूर्ण बोर्ड-स्तरीय उत्तर देखने के लिए किसी भी NCERT अभ्यास प्रश्न पर टैप करें:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 15.1</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">मॉडुलन (Modulation) क्या है? इसके प्रकार लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>निम्न आवृत्ति के संदेश सिग्नल को उच्च आवृत्ति की वाहक तरंग पर अध्यारोपित करने की प्रक्रिया मॉडुलन कहलाती है।</li><li>प्रकार: आयाम मॉडुलन (AM), आवृत्ति मॉडुलन (FM) तथा कला मॉडुलन (PM)।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 15.2</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">WWW तथा FAX का पूर्ण रूप लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>WWW: World Wide Web</li><li>FAX: Facsimile Telegraphy</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 15.3</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">क्षीणन (Attenuation) तथा प्रवर्धन (Amplification) को परिभाषित करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>क्षीणन: संचार माध्यम से गुजरते समय सिग्नल की प्रबलता में होने वाली कमी।</li><li>प्रवर्धन: इलेक्ट्रॉनिक परिपथ (प्रवर्धक) द्वारा क्षीण सिग्नल के आयाम व प्रबलता को पुनः बढ़ाना।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 15.4</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">मॉडुलन (Modulation) क्या है? इसके तीन प्रकार लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>निम्न आवृत्ति के संदेश सिग्नल को उच्च आवृत्ति की वाहक तरंग पर अध्यारोपित करने की प्रक्रिया मॉडुलन कहलाती है। प्रकार: (1) आयाम मॉडुलन (AM), (2) आवृत्ति मॉडुलन (FM), (3) कला मॉडुलन (PM)।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 15.5</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">एनालॉग (Analog) तथा डिजिटल (Digital) सिग्नल में अंतर बताएँ।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>1. एनालॉग सिग्नल: समय के साथ सतत रूप से बदलने वाला सिग्नल (उदा. मानव वाणी, साइन तरंग)।</li><li>2. डिजिटल सिग्नल: केवल विविक्त (Discrete) द्विआधारी स्तरों 0 और 1 के रूप में (उदा. कंप्यूटर डेटा, शोर-प्रतिरोधी)।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 15.6</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">WWW तथा FAX क्या हैं?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>1. WWW (World Wide Web): इंटरनेट पर हाइपरलिंक दस्तावेज़ों व सूचनाओं का विश्वव्यापी तंत्र (खोज: टिम बर्नर्स-ली)।</li><li>2. FAX (Facsimile Telegraphy): टेलीफोन लाइन से किसी दस्तावेज़ की हूबहू इलेक्ट्रॉनिक प्रतिलिपि भेजने की प्रणाली।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 15.7</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">संचार व्यवस्था का ब्लॉक आरेख बनाएँ तथा मॉडुलन की आवश्यकता को तीन प्रमुख बिंदुओं में समझाएँ।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>ब्लॉक आरेख: सूचना स्रोत → प्रेषित्र (Transmitter) → संचार चैनल (रव/Noise सहित) → अभिग्राही (Receiver) → उपयोगकर्ता।</li><li>1. ऐंटेना की व्यावहारिक ऊँचाई (λ/4) प्राप्त करने हेतु।</li><li>2. ऐंटेना द्वारा विकिरित प्रभावी शक्ति (P ∝ 1/λ²) बढ़ाने हेतु।</li><li>3. विभिन्न ट्रांसमीटरों के संकेतों को आपस में मिलने (व्यतिकरण) से बचाने हेतु।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 15.8</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">संचार व्यवस्था का ब्लॉक आरेख खींचें तथा इसके मुख्य अवयवों (प्रेषित्र, चैनल, अभिग्राही, ट्रांसड्यूसर, रव) का वर्णन करें। मॉडुलन क्यों आवश्यक है?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>1. अवयव: सूचना स्रोत → प्रेषित्र (ट्रांसमीटर) → संचार चैनल (तार/फाइबर/आकाश; यहीं रव/Noise जुड़ता है) → अभिग्राही (रिसीवर) → उपयोगकर्ता।</li><li>2. मॉडुलन की 3 आवश्यकताएँ: (a) व्यावहारिक एंटीना ऊँचाई h=λ/4, (b) उच्च विकिरण शक्ति P∝(l/λ)², (c) विभिन्न स्टेशनों के सिग्नल मिलने से रोकना।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 15.9</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">भू-तरंग, व्योम तरंग तथा आकाश तरंग संचरण की व्याख्या करें। h ऊँचाई के TV एंटीना के परास d = √(2Rh) का व्यंजक सिद्ध करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>1. भू-तरंग (<2 MHz): पृथ्वी की सतह के अनुदिश। व्योम तरंग (3-30 MHz): आयनमंडल से पूर्ण आंतरिक परावर्तन। आकाश तरंग (>40 MHz): सीधी दृष्टि-रेखा (TV, उपग्रह)।</li><li>2. व्युत्पत्ति: समकोण Δ में (R + h)² = R² + d² ⇒ R² + 2Rh + h² = R² + d²। चूँकि h << R, h² नगण्य ⇒ d² = 2Rh ⇒ d = √(2Rh)।</li></ul>\n        </details>\n      </div>\n  </section>",

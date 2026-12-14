@@ -1,771 +1,224 @@
 {
   "id": 2,
   "unitId": "eng-u1",
-  "unitLabel": "Prose Part-2 (Ch 5–8 — Rainbow Part-II)",
-  "titleHindi": "Ideas That Have Helped Mankind, The Artist, A Child is Born & How Free is the Press",
-  "titleEnglish": "Prose Chapters 5–8 Summary & Writers",
-  "bsebMarksRange": "12 अंक",
-  "overview": "Bertrand Russell, Shiga Naoya (Seibei और लौकी/Gourd की कहानी), Germaine Greer (पारंपरिक प्रसव संस्कृति) और Dorothy L. Sayers (प्रेस की स्वतंत्रता)।",
+  "unitLabel": "Prose (Rainbow Part II)",
+  "titleHindi": "2. Bharat is My Home (भारत मेरा घर है) — Dr. Zakir Hussain",
+  "titleEnglish": "Bharat is My Home — Dr. Zakir Hussain",
+  "bsebMarksRange": "5–7 Marks",
+  "overview": "\"Bharat is My Home\" is an extract from the speech delivered by Dr. Zakir Hussain in 1967 after taking the oath as the 3rd President of India. He pledges loyalty to the Constitution, emphasizes education as the prime instrument of national purpose, and defines India as his home where all citizens are his family.",
   "keyPointGroups": [
     {
-      "heading": "1. Prose Chapters 5–8 Key Points",
+      "heading": "Author & Speech Context",
       "points": [
-        "Ch 5 — Ideas That Have Helped Mankind (Bertrand Russell — 1950 Nobel Prize): आग (Fire) का आविष्कार, कृषि, भाषा व लेखन कला ने मानव को सभ्य बनाया।",
-        "Ch 6 — The Artist (Shiga Naoya — Japan): 12 वर्षीय जापानी बालक Seibei को लौकी (Gourds) इकट्ठा कर चमकाने का शौक था; शिक्षक ने छीनकर चपरासी को दे दी जो बाद में 600 येन में बिकी।",
-        "Ch 7 — A Child is Born (Germaine Greer — Australia): पारंपरिक समाजों (जैसे बांग्लादेश का ‘रुपठोका’) में गर्भवती महिला को पूरे परिवार का स्नेह मिलता है।",
-        "Ch 8 — How Free is the Press (Dorothy L. Sayers): प्रेस की स्वतंत्रता को नियंत्रित करने वाले दो प्रमुख कारक — विज्ञापनदाता (Advertisers) और समाचार-पत्र के मालिक (Proprietors)।"
+        "Author: Dr. Zakir Hussain (1897–1969), born in Hyderabad.",
+        "Role: 3rd President of India (1967–1969); previously Governor of Bihar.",
+        "Occasion: Presidential Oath-taking speech delivered in 1967.",
+        "Role Model: Dr. S. Radhakrishnan, whom he praises for bringing mental equipment and rare degree of erudition."
+      ]
+    },
+    {
+      "heading": "Key Themes",
+      "points": [
+        "The Past is not dead and static; it is alive and dynamic.",
+        "Education is the prime instrument of national purpose.",
+        "Two aspects of work: Work on oneself (moral development) and Work for society (social welfare).",
+        "Power should be used only for moral purposes."
       ]
     }
   ],
   "definitions": [
     {
-      "term": "Rupthoka",
-      "englishTerm": "Bangladeshi Fairy Tales",
-      "definition": "बांग्लादेश में बच्चों को परिवार की महिलाओं द्वारा सुनाई जाने वाली लोककथाएँ (A Child is Born)।"
+      "term": "Dual Aspect of Work",
+      "def": "Individual work (self-discipline/moral growth) and Social work (service to the nation), both interdependent."
+    },
+    {
+      "term": "Dynamic Past",
+      "def": "Indian culture is not dead; it shapes the quality of our present and future."
     }
   ],
   "table": {
-    "title": "Prose Chapters 5–8 Quick Reference Table",
     "headers": [
-      "Chapter",
-      "Author",
-      "Nationality",
-      "Key Character / Concept"
+      "Key Concept",
+      "Dr. Zakir Hussain’s View"
     ],
     "rows": [
       [
-        "Ideas That Have Helped Mankind",
-        "Bertrand Russell",
-        "British",
-        "Fire, Language, Morality"
+        "Bharat",
+        "My home, and its people are my family"
       ],
       [
-        "The Artist",
-        "Shiga Naoya",
-        "Japanese",
-        "Seibei (12 yrs), Gourds"
+        "Education",
+        "Prime instrument of national purpose"
       ],
       [
-        "A Child is Born",
-        "Germaine Greer",
-        "Australian",
-        "Traditional childbirth"
+        "Past",
+        "Alive and dynamic, not dead and static"
       ],
       [
-        "How Free is the Press",
-        "Dorothy L. Sayers",
-        "British",
-        "Advertisers & Proprietors"
+        "Power",
+        "Must be used only for moral purposes"
       ]
     ]
   },
   "importantFacts": [
-    "Seibei lived in a harbour town and bought a 5-inch gourd for 10 sen, which the curio-dealer later sold to a wealthy collector for 600 yen."
+    "Dr. Zakir Hussain took the oath as President of India in 1967.",
+    "He entered the office in a spirit of prayerful humility and total dedication.",
+    "He was also the Governor of Bihar before becoming Vice-President and President."
   ],
-  "diagram": {
-    "title": "Rainbow Part-II Prose (Ch 5–8): Authors, Themes & Line Keys",
-    "caption": "Figure 2.1",
-    "svgMarkup": "<svg class=\"bio-svg\" viewBox=\"0 0 640 205\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"640\" height=\"205\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">Rainbow Prose Part-2 (Ch 5–8) Board Recall Map</text><rect x=\"25\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><text x=\"120\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e3a8a\">Philosophy & Talent</text><text x=\"120\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Bertrand Russell (Nobel)</text><text x=\"120\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Shiga Naoya: Seibei</text><text x=\"120\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">Gourds & Child Creativity</text><rect x=\"225\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#059669\" stroke-width=\"1.6\"/><text x=\"320\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#065f46\">Culture & Media</text><text x=\"320\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Germaine Greer: Childbirth</text><text x=\"320\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Dorothy L. Sayers: Press</text><text x=\"320\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">Advertisers vs Free Press</text><rect x=\"425\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.6\"/><text x=\"520\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#92400e\">Board Answer Structure</text><text x=\"520\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">1. Title & Author Intro</text><text x=\"520\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">2. Core Plot / Argument</text><text x=\"520\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">3. Moral Conclusion</text></svg>"
-  },
+  "diagram": null,
   "mcqs": [
     {
-      "id": "eng02-m1",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "english-2-t1",
-      "subTopicId": "english-2-t1-s1",
-      "topicCode": "2.1.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2012, 2016, 2020, 2024",
-      "question": "Bertrand Russell was awarded the Nobel Prize in Literature in:",
-      "questionEn": "Bertrand Russell was awarded the Nobel Prize in Literature in:",
+      "id": "eng-ch2-mcq-1",
+      "q": "\"Bharat is My Home\" is written by:",
       "options": [
-        "1950",
-        "1952",
-        "1948",
-        "1964"
+        "Mahatma Gandhi",
+        "Dr. Zakir Hussain",
+        "Dr. S. Radhakrishnan",
+        "Anton Chekhov"
       ],
-      "optionsEn": [
-        "1950",
-        "1952",
-        "1948",
-        "1964"
-      ],
-      "correctIndex": 0,
-      "explanation": "Bertrand Russell received the Nobel Prize in Literature in 1950.",
-      "explanationEn": "Bertrand Russell received the Nobel Prize in Literature in 1950."
+      "ans": 1,
+      "exp": "Dr. Zakir Hussain delivered this speech."
     },
     {
-      "id": "eng02-m2",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "english-2-t1",
-      "subTopicId": "english-2-t1-s2",
-      "topicCode": "2.1.2",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2013, 2017, 2021, 2025",
-      "question": "Seibei was a twelve-year-old ______ boy passionately interested in gourds.",
-      "questionEn": "Seibei was a twelve-year-old ______ boy passionately interested in gourds.",
+      "id": "eng-ch2-mcq-2",
+      "q": "Dr. Zakir Hussain took the oath as the President of India in:",
       "options": [
-        "Japanese",
-        "Chinese",
-        "Korean",
-        "Indian"
+        "1965",
+        "1967",
+        "1969",
+        "1971"
       ],
-      "optionsEn": [
-        "Japanese",
-        "Chinese",
-        "Korean",
-        "Indian"
-      ],
-      "correctIndex": 0,
-      "explanation": "Shiga Naoya's story is set in Japan; Seibei is a 12-year-old Japanese boy.",
-      "explanationEn": "Shiga Naoya's story is set in Japan; Seibei is a 12-year-old Japanese boy."
+      "ans": 1,
+      "exp": "He became President in 1967."
     },
     {
-      "id": "eng02-m3",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "english-2-t1",
-      "subTopicId": "english-2-t1-s2",
-      "topicCode": "2.1.2",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2014, 2018, 2022, 2026",
-      "question": "The curio-dealer sold Seibei's confiscated gourd to a wealthy collector for:",
-      "questionEn": "The curio-dealer sold Seibei's confiscated gourd to a wealthy collector for:",
+      "id": "eng-ch2-mcq-3",
+      "q": "Dr. Zakir Hussain was born in:",
       "options": [
-        "600 yen",
-        "50 yen",
-        "10 sen",
-        "100 yen"
+        "Delhi",
+        "Hyderabad",
+        "Patna",
+        "Lucknow"
       ],
-      "optionsEn": [
-        "600 yen",
-        "50 yen",
-        "10 sen",
-        "100 yen"
-      ],
-      "correctIndex": 0,
-      "explanation": "Bought for 10 sen, porter sold it for 50 yen, curio-dealer sold it for 600 yen.",
-      "explanationEn": "Bought for 10 sen, porter sold it for 50 yen, curio-dealer sold it for 600 yen."
+      "ans": 1,
+      "exp": "He was born in Hyderabad in 1897."
     },
     {
-      "id": "eng02-m4",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "english-2-t2",
-      "subTopicId": "english-2-t2-s1",
-      "topicCode": "2.2.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2015, 2019, 2023",
-      "question": "'A Child is Born' is written by the Australian writer:",
-      "questionEn": "'A Child is Born' is written by the Australian writer:",
+      "id": "eng-ch2-mcq-4",
+      "q": "According to Dr. Zakir Hussain, what is the prime instrument of national purpose?",
       "options": [
-        "Germaine Greer",
-        "Dorothy L. Sayers",
-        "Pearl S. Buck",
-        "Kamala Das"
+        "Industry",
+        "Education",
+        "Military",
+        "Trade"
       ],
-      "optionsEn": [
-        "Germaine Greer",
-        "Dorothy L. Sayers",
-        "Pearl S. Buck",
-        "Kamala Das"
-      ],
-      "correctIndex": 0,
-      "explanation": "Germaine Greer wrote 'A Child is Born'.",
-      "explanationEn": "Germaine Greer wrote 'A Child is Born'."
+      "ans": 1,
+      "exp": "He calls education the prime instrument of national purpose."
     },
     {
-      "id": "eng02-m5",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "english-2-t2",
-      "subTopicId": "english-2-t2-s2",
-      "topicCode": "2.2.2",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2016, 2020, 2024",
-      "question": "According to Dorothy L. Sayers, the press in peacetime is mainly controlled by:",
-      "questionEn": "According to Dorothy L. Sayers, the press in peacetime is mainly controlled by:",
+      "id": "eng-ch2-mcq-5",
+      "q": "The past is not dead and static, it is:",
       "options": [
-        "Advertisers and wealthy owners",
-        "Only judges",
-        "Only readers",
-        "Teachers"
+        "boring",
+        "alive and dynamic",
+        "useless",
+        "forgotten"
       ],
-      "optionsEn": [
-        "Advertisers and wealthy owners",
-        "Only judges",
-        "Only readers",
-        "Teachers"
-      ],
-      "correctIndex": 0,
-      "explanation": "Revenue from advertisers and ownership by wealthy proprietors restrict press freedom.",
-      "explanationEn": "Revenue from advertisers and ownership by wealthy proprietors restrict press freedom."
+      "ans": 1,
+      "exp": "He describes the past as alive and dynamic."
     },
     {
-      "id": "eng02-u1",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "english-2-t1",
-      "subTopicId": "english-2-t1-s2",
-      "topicCode": "2.1.2",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2021",
-      "question": "Seibei bought the five-inch symmetrical gourd from an old woman for:",
-      "questionEn": "Seibei bought the five-inch symmetrical gourd from an old woman for:",
+      "id": "eng-ch2-mcq-6",
+      "q": "Who brought a rare degree of erudition and wealth of experience to the Presidency?",
       "options": [
-        "10 sen",
-        "5 sen",
-        "50 yen",
-        "1 yen"
+        "Dr. Rajendra Prasad",
+        "Dr. S. Radhakrishnan",
+        "V. V. Giri",
+        "Mahatma Gandhi"
       ],
-      "optionsEn": [
-        "10 sen",
-        "5 sen",
-        "50 yen",
-        "1 yen"
-      ],
-      "correctIndex": 0,
-      "explanation": "He paid 10 sen for the five-inch gourd.",
-      "explanationEn": "He paid 10 sen for the five-inch gourd."
+      "ans": 1,
+      "exp": "Dr. Zakir Hussain praises his predecessor Dr. S. Radhakrishnan."
     },
     {
-      "id": "eng02-u2",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "english-2-t2",
-      "subTopicId": "english-2-t2-s1",
-      "topicCode": "2.2.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2023",
-      "question": "In Bangladesh, ______ is a kind of fairy tale told to children.",
-      "questionEn": "In Bangladesh, ______ is a kind of fairy tale told to children.",
+      "id": "eng-ch2-mcq-7",
+      "q": "Dr. Zakir Hussain had earlier served as the Governor of:",
       "options": [
-        "Rupthoka",
-        "Jataka",
-        "Panchatantra",
-        "Haiku"
+        "Uttar Pradesh",
+        "Bihar",
+        "Maharashtra",
+        "Punjab"
       ],
-      "optionsEn": [
-        "Rupthoka",
-        "Jataka",
-        "Panchatantra",
-        "Haiku"
-      ],
-      "correctIndex": 0,
-      "explanation": "Germaine Greer mentions 'Rupthoka' fairy tales in Bangladesh.",
-      "explanationEn": "Germaine Greer mentions 'Rupthoka' fairy tales in Bangladesh."
+      "ans": 1,
+      "exp": "He served as the Governor of Bihar."
     },
     {
-      "id": "eng02-u3",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "english-2-t2",
-      "subTopicId": "english-2-t2-s2",
-      "topicCode": "2.2.2",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2025",
-      "question": "The editorial policy of a popular daily is controlled by ______ chief factors.",
-      "questionEn": "The editorial policy of a popular daily is controlled by ______ chief factors.",
+      "id": "eng-ch2-mcq-8",
+      "q": "Power should be used only for:",
       "options": [
-        "two",
-        "three",
-        "four",
-        "five"
+        "personal gain",
+        "moral purposes",
+        "political dominance",
+        "wealth"
       ],
-      "optionsEn": [
-        "two",
-        "three",
-        "four",
-        "five"
-      ],
-      "correctIndex": 0,
-      "explanation": "Dorothy L. Sayers states two chief factors: advertisers and the proprietor.",
-      "explanationEn": "Dorothy L. Sayers states two chief factors: advertisers and the proprietor."
+      "ans": 1,
+      "exp": "He quotes Gandhi’s view that power must be used only for moral purposes."
     },
     {
-      "id": "eng2-m9",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "english-2-t1",
-      "subTopicId": "english-2-t1-s1",
-      "topicCode": "2.1.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2016, 2021, 2025",
-      "question": "Bertrand Russell was awarded the Nobel Prize in Literature in:",
-      "questionEn": "Bertrand Russell was awarded the Nobel Prize in Literature in:",
+      "id": "eng-ch2-mcq-9",
+      "q": "The two aspects of work are work on oneself and work for:",
       "options": [
-        "1948",
-        "1950",
-        "1952",
-        "1955"
+        "family only",
+        "the society around",
+        "foreigners",
+        "wealth"
       ],
-      "optionsEn": [
-        "1948",
-        "1950",
-        "1952",
-        "1955"
-      ],
-      "correctIndex": 1,
-      "explanation": "Bertrand Russell received the Nobel Prize in Literature in 1950.",
-      "explanationEn": "Russell won the Nobel Prize in 1950."
+      "ans": 1,
+      "exp": "Individual and social work go hand in hand."
     },
     {
-      "id": "eng2-m10",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "english-2-t1",
-      "subTopicId": "english-2-t1-s2",
-      "topicCode": "2.1.2",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2017, 2022",
-      "question": "The curio-dealer finally sold Seibei's gourd to a wealthy collector for:",
-      "questionEn": "The curio-dealer finally sold Seibei's gourd to a wealthy collector for:",
+      "id": "eng-ch2-mcq-10",
+      "q": "Dr. Zakir Hussain died in:",
       "options": [
-        "10 sen",
-        "50 yen",
-        "600 yen",
-        "100 yen"
+        "1967",
+        "1968",
+        "1969",
+        "1970"
       ],
-      "optionsEn": [
-        "10 sen",
-        "50 yen",
-        "600 yen",
-        "100 yen"
-      ],
-      "correctIndex": 2,
-      "explanation": "10 sen → 50 yen → 600 yen.",
-      "explanationEn": "Sold for 600 yen."
-    },
-    {
-      "id": "eng2-m11",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "english-2-t2",
-      "subTopicId": "english-2-t2-s1",
-      "topicCode": "2.2.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2018, 2024",
-      "question": "In Bangladesh, \"Rupthoka\" is a kind of:",
-      "questionEn": "In Bangladesh, \"Rupthoka\" is a kind of:",
-      "options": [
-        "Sweet dish",
-        "Fairy tale",
-        "Folk dance",
-        "Wedding dress"
-      ],
-      "optionsEn": [
-        "Sweet dish",
-        "Fairy tale",
-        "Folk dance",
-        "Wedding dress"
-      ],
-      "correctIndex": 1,
-      "explanation": "Rupthoka refers to traditional Bengali fairy tales told to children.",
-      "explanationEn": "Rupthoka are traditional fairy tales."
-    },
-    {
-      "id": "eng2-m12",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "english-2-t2",
-      "subTopicId": "english-2-t2-s2",
-      "topicCode": "2.2.2",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2019, 2025",
-      "question": "According to Dorothy L. Sayers, the editorial policy of a popular daily is controlled by two chief factors:",
-      "questionEn": "According to Dorothy L. Sayers, editorial policy is controlled by:",
-      "options": [
-        "Advertisers and Proprietors",
-        "Readers and Poets",
-        "Teachers and Judges",
-        "Doctors and Farmers"
-      ],
-      "optionsEn": [
-        "Advertisers and Proprietors",
-        "Readers and Poets",
-        "Teachers and Judges",
-        "Doctors and Farmers"
-      ],
-      "correctIndex": 0,
-      "explanation": "Interest of advertisers and wealth/opinion of the proprietor control editorial policy.",
-      "explanationEn": "Controlled by advertisers and proprietors."
+      "ans": 2,
+      "exp": "He died in office in 1969."
     }
   ],
   "shortQuestions": [
     {
-      "id": "eng02-s1",
-      "year": "BSEB 2015, 2020, 2024",
-      "question": "What are the two broad categories of ideas that have helped mankind?",
-      "answerPoints": [
-        "(1) Ideas contributing to knowledge and technique (fire, language, agriculture).",
-        "(2) Ideas concerning morality and politics."
-      ],
-      "variants": [],
-      "questionEn": "What are the two broad categories of ideas that have helped mankind?",
-      "answerPointsEn": [
-        "(1) Ideas contributing to knowledge and technique (fire, language, agriculture).",
-        "(2) Ideas concerning morality and politics."
-      ]
+      "id": "eng-ch2-sq-1",
+      "q": "On what occasion did Dr. Zakir Hussain deliver this speech?",
+      "a": "He delivered this speech in 1967 after taking the oath as the President of India.",
+      "marks": 2
     },
     {
-      "id": "eng02-s2",
-      "year": "BSEB 2016, 2021, 2025",
-      "question": "Why did Seibei's father shout at him and smash his gourds?",
-      "answerPoints": [
-        "Seibei's ethics teacher caught him polishing a gourd during class and complained at home.",
-        "His father considered it an effeminate, useless pastime and smashed all his gourds with a hammer."
-      ],
-      "variants": [],
-      "questionEn": "Why did Seibei's father shout at him and smash his gourds?",
-      "answerPointsEn": [
-        "Seibei's ethics teacher caught him polishing a gourd during class and complained at home.",
-        "His father considered it an effeminate, useless pastime and smashed all his gourds with a hammer."
-      ]
+      "id": "eng-ch2-sq-2",
+      "q": "Why does Dr. Zakir Hussain call India \"the young state of an ancient people\"?",
+      "a": "Because India achieved independence recently as a modern state, yet its people carry thousands of years of ancient cultural heritage.",
+      "marks": 2
     },
     {
-      "id": "eng02-s3",
-      "year": "BSEB 2018, 2022",
-      "question": "How are pregnant women treated in traditional societies like Sylhet?",
-      "answerPoints": [
-        "They visit their mother's house, are freed from heavy work, and receive constant love and care from the whole family."
-      ],
-      "variants": [],
-      "questionEn": "How are pregnant women treated in traditional societies like Sylhet?",
-      "answerPointsEn": [
-        "They visit their mother's house, are freed from heavy work, and receive constant love and care from the whole family."
-      ]
-    },
-    {
-      "id": "eng02-su1",
-      "year": "BSEB 2023",
-      "question": "What is the 'chief source of revenue' of a newspaper?",
-      "answerPoints": [
-        "Advertisements are the chief source of revenue of a newspaper, making papers reluctant to offend big advertisers."
-      ],
-      "variants": [],
-      "questionEn": "What is the 'chief source of revenue' of a newspaper?",
-      "answerPointsEn": [
-        "Advertisements are the chief source of revenue of a newspaper, making papers reluctant to offend big advertisers."
-      ]
-    },
-    {
-      "id": "eng2-s5",
-      "year": "BSEB 2018, 2023",
-      "marks": 2,
-      "question": "Why did the ethics teacher punish Seibei and complain to his father?",
-      "questionEn": "Why did the ethics teacher punish Seibei and complain to his father?",
-      "answerPoints": [
-        "Seibei was caught polishing a gourd under his desk during the ethics class; the angry teacher confiscated it and complained to Seibei's father, who smashed all his gourds."
-      ],
-      "answerPointsEn": [
-        "Caught polishing a gourd in ethics class; teacher confiscated it and his father smashed his collection."
-      ],
-      "variants": []
-    },
-    {
-      "id": "eng2-s6",
-      "year": "BSEB 2019, 2025",
-      "marks": 2,
-      "question": "What are the two ways a newspaper can suppress or distort public opinion?",
-      "questionEn": "What are the two ways a newspaper can distort news according to Sayers?",
-      "answerPoints": [
-        "Sensational headlines, garbling/quoting out of context, inaccurate reporting, outright suppression, and miraculous \"miracle-mongering\" to please advertisers and owners."
-      ],
-      "answerPointsEn": [
-        "Sensationalism, garbling, inaccurate reporting, suppression, and pleasing advertisers/owners."
-      ],
-      "variants": []
+      "id": "eng-ch2-sq-3",
+      "q": "What are the two aspects of work according to Dr. Zakir Hussain?",
+      "a": "Work on oneself (moral self-development) and work for the society around (social service).",
+      "marks": 2
     }
   ],
   "longQuestions": [
     {
-      "id": "eng02-l1",
-      "year": "BSEB 2014, 2018, 2022, 2025",
-      "question": "Write a summary of the short story 'The Artist' by Shiga Naoya.",
-      "answer": "'The Artist' by Shiga Naoya highlights how adult insensitivity destroys a child's natural creative talent. Seibei, a 12-year-old Japanese schoolboy, has an extraordinary eye for symmetrical gourds. One day he buys a rare 5-inch gourd for 10 sen and polishes it lovingly. Caught polishing it in ethics class, his teacher confiscates it and complains to Seibei's father, who furiously smashes all his gourds. Ironically, the school porter sells that single confiscated gourd for 50 yen to a curio-dealer, who resells it to a wealthy collector for 600 yen—proving Seibei's true artistic genius.",
-      "variants": [],
-      "questionEn": "Write a summary of the short story 'The Artist' by Shiga Naoya.",
-      "answerEn": "'The Artist' by Shiga Naoya highlights how adult insensitivity destroys a child's natural creative talent. Seibei, a 12-year-old Japanese schoolboy, has an extraordinary eye for symmetrical gourds. One day he buys a rare 5-inch gourd for 10 sen and polishes it lovingly. Caught polishing it in ethics class, his teacher confiscates it and complains to Seibei's father, who furiously smashes all his gourds. Ironically, the school porter sells that single confiscated gourd for 50 yen to a curio-dealer, who resells it to a wealthy collector for 600 yen—proving Seibei's true artistic genius."
-    },
-    {
-      "id": "eng02-l2",
-      "year": "BSEB 2016, 2020, 2024",
-      "question": "Write a summary of 'Ideas That Have Helped Mankind' by Bertrand Russell.",
-      "answer": "Bertrand Russell traces humanity's remarkable rise from weak, scarce creatures to masters of the earth through ideas. He classifies helpful ideas into knowledge/technique and morality/politics. Early breakthroughs like language, fire, domestication of animals, agriculture, and the art of writing allowed humans to multiply and build civilizations. However, Russell cautions that while human intelligence and technical skill have progressed enormously, moral wisdom must keep pace to ensure lasting peace.",
-      "variants": [],
-      "questionEn": "Write a summary of 'Ideas That Have Helped Mankind' by Bertrand Russell.",
-      "answerEn": "Bertrand Russell traces humanity's remarkable rise from weak, scarce creatures to masters of the earth through ideas. He classifies helpful ideas into knowledge/technique and morality/politics. Early breakthroughs like language, fire, domestication of animals, agriculture, and the art of writing allowed humans to multiply and build civilizations. However, Russell cautions that while human intelligence and technical skill have progressed enormously, moral wisdom must keep pace to ensure lasting peace."
-    },
-    {
-      "id": "eng2-l3",
-      "year": "BSEB 2016, 2022, 2025",
-      "marks": 5,
-      "question": "Write a 120-word summary of \"The Artist\" OR \"A Child is Born\".",
-      "questionEn": "Write a 120-word summary of \"The Artist\" OR \"A Child is Born\".",
-      "answerPoints": [
-        "The Artist (Shiga Naoya): Tells the poignant story of 12-year-old Japanese boy Seibei who passionately collects symmetrical gourds. Caught polishing a 5-inch gourd in ethics class, he is scolded and his father crushes his gourds. Ironically, that confiscated gourd fetches 600 yen from a collector—proving adults often fail to recognize a child's true artistic genius.",
-        "A Child is Born (Germaine Greer): Contrasts traditional society childbirth, where a pregnant woman is celebrated by family and rituals (e.g., Sylheti customs), with modern Western hospital births that isolate mothers."
-      ],
-      "answerPointsEn": [
-        "Complete 5-mark summaries of The Artist and A Child is Born."
-      ],
-      "variants": []
+      "id": "eng-ch2-lq-1",
+      "q": "Write the summary of \"Bharat is My Home\".",
+      "a": "In his 1967 Presidential oath speech, Dr. Zakir Hussain pledges total dedication to India’s Constitution and culture. He praises Dr. Radhakrishnan, calls education the prime instrument of national purpose, and declares that the whole of Bharat is his home and its people are his family. He urges citizens to combine individual moral growth with social service.",
+      "marks": 5
     }
   ],
-  "extras": null,
-  "fullNotesHtml": "<section class=\"ncert-subtopic\" data-topic-code=\"2.1\" data-section=\"theory\"><h2>2.1 Ch 5: Ideas That Have Helped Mankind — Bertrand Russell</h2>\n<p class=\"ncert-overview-lead\"><strong>Chapter Overview:</strong> Bertrand Russell, Shiga Naoya (Seibei और लौकी/Gourd की कहानी), Germaine Greer (पारंपरिक प्रसव संस्कृति) और Dorothy L. Sayers (प्रेस की स्वतंत्रता)।</p>\n<p class=\"ncert-concept-lead\">Numbers, fire, language, agriculture, and moral/political ideas that raised humans above animals.</p>\n<ul><li><b>Ch-5: Ideas That Have Helped Mankind — Bertrand Russell (Essay, British Philosopher, Nobel Prize in Literature 1950):</b> Divides helpful ideas into two categories: (1) those contributing to <b>knowledge & technique</b> (language, fire, agriculture, writing, domestication of animals), and (2) those concerning <b>morality & politics</b>.</li><li><b>Ch-6: The Artist — Shiga Naoya (Japanese Short Story):</b> Story of a 12-year-old Japanese schoolboy <b>Seibei</b> who passionately collects and polishes <b>gourds (लौकी)</b>. His father and ethics teacher crush his hobby; a gourd he bought for <b>10 sen</b> is later sold by the curio-dealer to a rich collector for <b>600 yen</b>!</li><li><b>Ch-7: A Child is Born — Germaine Greer (Essay, Australian Feminist Writer):</b> Compares childbirth in traditional societies (Sylheti/Bangladesh & India) with modern Western hospitals. Traditional customs give pregnant women full family warmth, emotional security, and celebration (naming ceremony, Rupthoka stories).</li><li><b>Ch-8: How Free is the Press — Dorothy L. Sayers (Essay, First woman to graduate from Oxford):</b> Explains that in peacetime Britain, press freedom is NOT threatened by government censorship alone, but secretly controlled by two masters: <b>(1) Advertisers</b> (financial revenue) and <b>(2) Wealthy Press Proprietors</b> (personal/political bias).</li></ul></div>\n</div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">🔥 BSEB 100-Mark English Board Format &amp; Scoring Tip</span><p>5-Mark Match-the-Following Hack: Always memorize exact Author-Chapter pairs (Russell=Ideas, Shiga Naoya=The Artist, Germaine Greer=A Child is Born, Dorothy L. Sayers=Press) for 10 guaranteed marks!</p></div></div><div class=\"notes-section\" data-section=\"theory\"><h4>Teacher-Style Critical Analysis &amp; 4-Mark Explanation Guide (Ch 5–8)</h4><p><b>Connecting the Four Chapters:</b> Chapters 5–8 examine human civilization from four lenses — <b>Bertrand Russell</b> traces prehistoric milestones (fire, speech, agriculture, writing); <b>Shiga Naoya</b> critiques rigid adult suppression of a child's artistic talent (Seibei's polished gourds); <b>Germaine Greer</b> contrasts warm traditional community childbirth (Bangladesh/Sylhet) against cold hospital technocracy; and <b>Dorothy L. Sayers</b> exposes hidden commercial restrictions on press freedom in peacetime (advertisers and wealthy proprietors).</p><div class=\"box-ncert print-avoid-break\"><span class=\"box-title\">✍️ VVI 4-Mark Quotes &amp; Explanations (Ch 5–8)</span><ul><li><b>\"The taming of domestic animals made life much pleasanter and more secure...\"</b> — Bertrand Russell (<i>Ideas That Have Helped Mankind</i>).</li><li><b>\"Seibei is now engrossed in his pictures...\"</b> — Shiga Naoya (<i>The Artist</i>); shows how creative talent survives despite adult discouragement.</li><li><b>\"A free press is essential to democracy, yet press freedom is restricted during war and by advertisers in peace.\"</b> — Dorothy L. Sayers (<i>How Free is the Press</i>).</li></ul></div></div><div class=\"notes-section\" data-section=\"tables\">\n<ul><li>Ch 5 — Ideas That Have Helped Mankind (Bertrand Russell — 1950 Nobel Prize): आग (Fire) का आविष्कार, कृषि, भाषा व लेखन कला ने मानव को सभ्य बनाया।</li></ul>\n<div class=\"table-wrap\" data-section=\"tables\"><div class=\"table-title\">Prose Chapters 5–8 Master Author & Key Facts Table</div><table class=\"bio-table\"><thead><tr><th>Chapter</th><th>Author & Nationality</th><th>Core Theme / Key Fact</th></tr></thead><tbody><tr><td>Ideas That Have Helped Mankind</td><td>Bertrand Russell (British)</td><td>Nobel Prize 1950; Knowledge/Technique & Morality/Politics</td></tr><tr><td>The Artist</td><td>Shiga Naoya (Japanese)</td><td>12-yr boy Seibei loves gourds; 10 sen → 50 yen → 600 yen</td></tr><tr><td>A Child is Born</td><td>Germaine Greer (Australian)</td><td>Traditional family-centered childbirth vs clinical Western hospitals</td></tr><tr><td>How Free is the Press</td><td>Dorothy L. Sayers (British)</td><td>Two real controllers of press: Advertisers & Wealthy Owners</td></tr></tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>Chapter</th><th>Author</th><th>Country / Genre</th><th>Key Theme & Exam Points</th></tr></thead><tbody><tr><td>5. Ideas That Have Helped Mankind</td><td>Bertrand Russell (1872–1970)</td><td>Britain · Essay</td><td>Knowledge/technique (fire, agriculture, language) + moral/political ideas; Nobel 1950</td></tr><tr><td>6. The Artist</td><td>Shiga Naoya (1883–1971)</td><td>Japan · Short Story</td><td>12-year-old Seibei's passion for polishing gourds crushed by adult narrow-mindedness</td></tr><tr><td>7. A Child is Born</td><td>Germaine Greer (b. 1939)</td><td>Australia · Essay</td><td>Traditional community-supported childbirth vs isolated technological Western hospitals</td></tr><tr><td>8. How Free is the Press</td><td>Dorothy L. Sayers (1893–1957)</td><td>Britain · Essay</td><td>Press freedom is restricted by two chief forces: Advertisers & Newspaper Proprietors</td></tr></tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>Chapter</th><th>Author (Country)</th><th>Key Character / Concept</th><th>BSEB Objective Fact</th></tr></thead><tbody><tr><td>Ideas That Have Helped Mankind</td><td>Bertrand Russell (UK)</td><td>Human vs Animal intelligence</td><td>Nobel Prize in Literature (1950)</td></tr><tr><td>The Artist</td><td>Shiga Naoya (Japan)</td><td>Seibei (12 yrs, primary school)</td><td>Gourd sold: 10 sen → 50 yen → 600 yen</td></tr><tr><td>A Child is Born</td><td>Germaine Greer (Australia)</td><td>Sylheti woman, Rupthoka tales</td><td>From book <i>Sex and Destiny</i></td></tr><tr><td>How Free is the Press</td><td>Dorothy L. Sayers (UK)</td><td>Advertisers &amp; Press Owners</td><td>First woman to graduate from Oxford</td></tr></tbody></table></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"2.2\" data-section=\"theory\"><h2>2.2 Ch 6: The Artist — Shiga Naoya</h2>\n<p class=\"ncert-concept-lead\">12-year-old Seibei’s passion for gourds crushed by his father & teacher; Curio-dealer sells gourd for 600 yen.</p>\n<ul><li><b>Bertrand Russell:</b> Nobel Prize in Literature = <b>1950</b>; invention of <b>fire</b> and <b>language</b> came before writing.</li><li><b>Seibei's Gourd Prices (MCQ Hot!):</b> Bought from old woman = <b>10 sen</b> → Porter sold to curio-dealer = <b>50 yen</b> → Curio-dealer sold to collector = <b>600 yen</b>!</li><li><b>Germaine Greer:</b> From book <i>Sex and Destiny</i>; mentions <b>Sylheti</b> women visiting their mother's house during pregnancy.</li></ul></div>\n\n<div class=\"vvi-alert\" data-section=\"vvi\"><b>👨‍🏫 Teacher Trick (English Ch-2):</b> Remember Seibei's price chain <b>10 sen → 50 yen → 600 yen</b>, Russell's Nobel year <b>1950</b>, and Sayers' two press controllers: <b>Advertisers + Owners</b>!</div>\n<div data-ncert-enriched=\"true\"><div data-section=\"tables\" class=\"overflow-x-auto my-2\">\n</div></div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">⚡ BSEB Topper 100-Mark English Scoring Tip</span><p>Remember the exact price chain in \"The Artist\" (asked almost every year!): Seibei bought the 5-inch gourd for <strong>10 sen</strong>, the school porter sold it to the curio-dealer for <strong>50 yen</strong>, and the curio-dealer sold it to a wealthy collector for <strong>600 yen</strong>!</p></div>\n<ul><li>Ch 6 — The Artist (Shiga Naoya — Japan): 12 वर्षीय जापानी बालक Seibei को लौकी (Gourds) इकट्ठा कर चमकाने का शौक था; शिक्षक ने छीनकर चपरासी को दे दी जो बाद में 600 येन में बिकी।</li></ul>\n<div class=\"diagram-figure print-avoid-break\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Rainbow Part-II Prose Ch 5–8: Human Progress, Art &amp; Press\"><rect width=\"640\" height=\"220\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">Rainbow Part-II Prose Ch 5–8: Human Progress, Art &amp; Press</text><rect x=\"34\" y=\"46\" width=\"276\" height=\"154\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#1d4ed8\"/><text x=\"172\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">Ch 5–6: Russell &amp; Shiga Naoya</text><text x=\"172\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Ch-5: Bertrand Russell (Nobel 1950) — Essay</text><text x=\"172\" y=\"117\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Fire, language, agriculture, taming animals</text><text x=\"172\" y=\"138\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Ch-6: Shiga Naoya (Japan) — Short Story</text><text x=\"172\" y=\"159\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Seibei (12 yrs): gourd collector, 5-inch gourd</text><text x=\"172\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Bought 10 sen → Curio dealer sold 600 yen!</text><rect x=\"330\" y=\"46\" width=\"276\" height=\"154\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#059669\"/><text x=\"468\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#065f46\">Ch 7–8: Greer &amp; Dorothy L. Sayers</text><text x=\"468\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Ch-7: Germaine Greer (Australia) — Essay</text><text x=\"468\" y=\"117\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Traditional vs technocratic childbirth care</text><text x=\"468\" y=\"138\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Sylheti mother supported by family &amp; rituals</text><text x=\"468\" y=\"159\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Ch-8: Dorothy L. Sayers (Britain) — Essay</text><text x=\"468\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Press controlled by Advertisers &amp; Proprietors</text></svg><div class=\"diagram-caption\">Figure 2.2: Rainbow Part-II Prose Chapters 5–8 — Key Facts & Board Story Map</div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (2.2)</div>\n    <div class=\"ncert-intext-q\">Why did the ethics teacher punish Seibei and complain to his father?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">Caught polishing a gourd in ethics class; teacher confiscated it and his father smashed his collection.</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"2.3\" data-section=\"theory\"><h2>2.3 Ch 7: A Child is Born — Germaine Greer</h2>\n<p class=\"ncert-concept-lead\">Traditional social vs modern technological childbirth; Sylheti & Bangladeshi customs.</p>\n<ul><li>Ch 7 — A Child is Born (Germaine Greer — Australia): पारंपरिक समाजों (जैसे बांग्लादेश का ‘रुपठोका’) में गर्भवती महिला को पूरे परिवार का स्नेह मिलता है।</li></ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"2.4\" data-section=\"theory\"><h2>2.4 Ch 8: How Free is the Press — Dorothy L. Sayers</h2>\n<p class=\"ncert-concept-lead\">Freedom of press limited by advertisers & press barons; 7 ways of distorting truth.</p>\n<ul><li>Ch 8 — How Free is the Press (Dorothy L. Sayers): प्रेस की स्वतंत्रता को नियंत्रित करने वाले दो प्रमुख कारक — विज्ञापनदाता (Advertisers) और समाचार-पत्र के मालिक (Proprietors)।</li></ul>\n<div class=\"diagram-figure\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 205\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"640\" height=\"205\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">Rainbow Prose Part-2 (Ch 5–8) Board Recall Map</text><rect x=\"25\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><text x=\"120\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e3a8a\">Philosophy & Talent</text><text x=\"120\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Bertrand Russell (Nobel)</text><text x=\"120\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Shiga Naoya: Seibei</text><text x=\"120\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">Gourds & Child Creativity</text><rect x=\"225\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#059669\" stroke-width=\"1.6\"/><text x=\"320\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#065f46\">Culture & Media</text><text x=\"320\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Germaine Greer: Childbirth</text><text x=\"320\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Dorothy L. Sayers: Press</text><text x=\"320\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">Advertisers vs Free Press</text><rect x=\"425\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.6\"/><text x=\"520\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#92400e\">Board Answer Structure</text><text x=\"520\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">1. Title & Author Intro</text><text x=\"520\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">2. Core Plot / Argument</text><text x=\"520\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">3. Moral Conclusion</text></svg><div class=\"diagram-caption\">Figure 2.1: Rainbow Part-II &amp; Grammar Board Mind Map</div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (2.4)</div>\n    <div class=\"ncert-intext-q\">What are the two ways a newspaper can distort news according to Sayers?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">Sensationalism, garbling, inaccurate reporting, suppression, and pleasing advertisers/owners.</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"2.5\" data-section=\"theory\"><h2>2.5 Board Comparison Table &amp; Key Quotations (Ch 5–8)</h2>\n<p class=\"ncert-concept-lead\">Quick-recall facts for 1M Objectives and 4M Reference-to-Context explanations.</p>\n<ul><li>Seibei lived in a harbour town and bought a 5-inch gourd for 10 sen, which the curio-dealer later sold to a wealthy collector for 600 yen.</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (2.5)</div>\n    <div class=\"ncert-intext-q\">Why did Seibei's father shout at him and smash his gourds?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">Seibei's ethics teacher caught him polishing a gourd during class and complained at home. His father considered it an effeminate, useless pastime and smashed all his gourds with a hammer.</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>VVI Exam Facts & High-Yield One-Liners</h3></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"2.EX\" data-section=\"theory\">\n    <h2>📘 NCERT Solved Examples (Chapter 2)</h2>\n    <p class=\"ncert-sec-intro\">Step-by-step NCERT worked derivations, numericals, and board-scoring solution frames:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 2.1</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Write a summary of the short story 'The Artist' by Shiga Naoya.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 2.2</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Write a summary of 'Ideas That Have Helped Mankind' by Bertrand Russell.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 2.3</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">What are the two broad categories of ideas that have helped mankind?</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>(1) Ideas contributing to knowledge and technique (fire, language, agriculture).</li><li>(2) Ideas concerning morality and politics.</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 2.4</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Why did Seibei's father shout at him and smash his gourds?</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>Seibei's ethics teacher caught him polishing a gourd during class and complained at home.</li><li>His father considered it an effeminate, useless pastime and smashed all his gourds with a hammer.</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"2.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT Final Chapter-End Exercise Questions (Chapter 2)</h2>\n    <p class=\"ncert-sec-intro\">Tap any NCERT chapter-end exercise question below to expand its complete board-ready solution:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 2.1</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What are the two broad categories of ideas that have helped mankind?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>(1) Ideas contributing to knowledge and technique (fire, language, agriculture).</li><li>(2) Ideas concerning morality and politics.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 2.2</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Why did Seibei's father shout at him and smash his gourds?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Seibei's ethics teacher caught him polishing a gourd during class and complained at home.</li><li>His father considered it an effeminate, useless pastime and smashed all his gourds with a hammer.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 2.3</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">How are pregnant women treated in traditional societies like Sylhet?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>They visit their mother's house, are freed from heavy work, and receive constant love and care from the whole family.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 2.4</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What is the 'chief source of revenue' of a newspaper?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Advertisements are the chief source of revenue of a newspaper, making papers reluctant to offend big advertisers.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 2.5</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Why did the ethics teacher punish Seibei and complain to his father?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Caught polishing a gourd in ethics class; teacher confiscated it and his father smashed his collection.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 2.6</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What are the two ways a newspaper can distort news according to Sayers?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Sensationalism, garbling, inaccurate reporting, suppression, and pleasing advertisers/owners.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 2.7</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write a summary of the short story 'The Artist' by Shiga Naoya.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 2.8</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write a summary of 'Ideas That Have Helped Mankind' by Bertrand Russell.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 2.9</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write a 120-word summary of \"The Artist\" OR \"A Child is Born\".</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Complete 5-mark summaries of The Artist and A Child is Born.</li></ul>\n        </details>\n      </div>\n  </section>",
-  "fullNotesHtmlEn": "<section class=\"ncert-subtopic\" data-topic-code=\"2.1\" data-section=\"theory\"><h2>2.1 Ch 5: Ideas That Have Helped Mankind — Bertrand Russell</h2>\n<p class=\"ncert-overview-lead\"><strong>Chapter Overview:</strong> Bertrand Russell, Shiga Naoya (Seibei और लौकी/Gourd की कहानी), Germaine Greer (पारंपरिक प्रसव संस्कृति) और Dorothy L. Sayers (प्रेस की स्वतंत्रता)।</p>\n<p class=\"ncert-concept-lead\">Numbers, fire, language, agriculture, and moral/political ideas that raised humans above animals.</p>\n<ul><li><b>Ch-5: Ideas That Have Helped Mankind — Bertrand Russell (Essay, British Philosopher, Nobel Prize in Literature 1950):</b> Divides helpful ideas into two categories: (1) those contributing to <b>knowledge & technique</b> (language, fire, agriculture, writing, domestication of animals), and (2) those concerning <b>morality & politics</b>.</li><li><b>Ch-6: The Artist — Shiga Naoya (Japanese Short Story):</b> Story of a 12-year-old Japanese schoolboy <b>Seibei</b> who passionately collects and polishes <b>gourds (लौकी)</b>. His father and ethics teacher crush his hobby; a gourd he bought for <b>10 sen</b> is later sold by the curio-dealer to a rich collector for <b>600 yen</b>!</li><li><b>Ch-7: A Child is Born — Germaine Greer (Essay, Australian Feminist Writer):</b> Compares childbirth in traditional societies (Sylheti/Bangladesh & India) with modern Western hospitals. Traditional customs give pregnant women full family warmth, emotional security, and celebration (naming ceremony, Rupthoka stories).</li><li><b>Ch-8: How Free is the Press — Dorothy L. Sayers (Essay, First woman to graduate from Oxford):</b> Explains that in peacetime Britain, press freedom is NOT threatened by government censorship alone, but secretly controlled by two masters: <b>(1) Advertisers</b> (financial revenue) and <b>(2) Wealthy Press Proprietors</b> (personal/political bias).</li></ul></div>\n</div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">🔥 BSEB 100-Mark English Board Format &amp; Scoring Tip</span><p>5-Mark Match-the-Following Hack: Always memorize exact Author-Chapter pairs (Russell=Ideas, Shiga Naoya=The Artist, Germaine Greer=A Child is Born, Dorothy L. Sayers=Press) for 10 guaranteed marks!</p></div></div><div class=\"notes-section\" data-section=\"theory\"><h4>Teacher-Style Critical Analysis &amp; 4-Mark Explanation Guide (Ch 5–8)</h4><p><b>Connecting the Four Chapters:</b> Chapters 5–8 examine human civilization from four lenses — <b>Bertrand Russell</b> traces prehistoric milestones (fire, speech, agriculture, writing); <b>Shiga Naoya</b> critiques rigid adult suppression of a child's artistic talent (Seibei's polished gourds); <b>Germaine Greer</b> contrasts warm traditional community childbirth (Bangladesh/Sylhet) against cold hospital technocracy; and <b>Dorothy L. Sayers</b> exposes hidden commercial restrictions on press freedom in peacetime (advertisers and wealthy proprietors).</p><div class=\"box-ncert print-avoid-break\"><span class=\"box-title\">✍️ VVI 4-Mark Quotes &amp; Explanations (Ch 5–8)</span><ul><li><b>\"The taming of domestic animals made life much pleasanter and more secure...\"</b> — Bertrand Russell (<i>Ideas That Have Helped Mankind</i>).</li><li><b>\"Seibei is now engrossed in his pictures...\"</b> — Shiga Naoya (<i>The Artist</i>); shows how creative talent survives despite adult discouragement.</li><li><b>\"A free press is essential to democracy, yet press freedom is restricted during war and by advertisers in peace.\"</b> — Dorothy L. Sayers (<i>How Free is the Press</i>).</li></ul></div></div><div class=\"notes-section\" data-section=\"tables\">\n<ul><li>Ch 5 — Ideas That Have Helped Mankind (Bertrand Russell — 1950 Nobel Prize): आग (Fire) का आविष्कार, कृषि, भाषा व लेखन कला ने मानव को सभ्य बनाया।</li></ul>\n<div class=\"table-wrap\" data-section=\"tables\"><div class=\"table-title\">Prose Chapters 5–8 Master Author & Key Facts Table</div><table class=\"bio-table\"><thead><tr><th>Chapter</th><th>Author & Nationality</th><th>Core Theme / Key Fact</th></tr></thead><tbody><tr><td>Ideas That Have Helped Mankind</td><td>Bertrand Russell (British)</td><td>Nobel Prize 1950; Knowledge/Technique & Morality/Politics</td></tr><tr><td>The Artist</td><td>Shiga Naoya (Japanese)</td><td>12-yr boy Seibei loves gourds; 10 sen → 50 yen → 600 yen</td></tr><tr><td>A Child is Born</td><td>Germaine Greer (Australian)</td><td>Traditional family-centered childbirth vs clinical Western hospitals</td></tr><tr><td>How Free is the Press</td><td>Dorothy L. Sayers (British)</td><td>Two real controllers of press: Advertisers & Wealthy Owners</td></tr></tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>Chapter</th><th>Author</th><th>Country / Genre</th><th>Key Theme & Exam Points</th></tr></thead><tbody><tr><td>5. Ideas That Have Helped Mankind</td><td>Bertrand Russell (1872–1970)</td><td>Britain · Essay</td><td>Knowledge/technique (fire, agriculture, language) + moral/political ideas; Nobel 1950</td></tr><tr><td>6. The Artist</td><td>Shiga Naoya (1883–1971)</td><td>Japan · Short Story</td><td>12-year-old Seibei's passion for polishing gourds crushed by adult narrow-mindedness</td></tr><tr><td>7. A Child is Born</td><td>Germaine Greer (b. 1939)</td><td>Australia · Essay</td><td>Traditional community-supported childbirth vs isolated technological Western hospitals</td></tr><tr><td>8. How Free is the Press</td><td>Dorothy L. Sayers (1893–1957)</td><td>Britain · Essay</td><td>Press freedom is restricted by two chief forces: Advertisers & Newspaper Proprietors</td></tr></tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>Chapter</th><th>Author (Country)</th><th>Key Character / Concept</th><th>BSEB Objective Fact</th></tr></thead><tbody><tr><td>Ideas That Have Helped Mankind</td><td>Bertrand Russell (UK)</td><td>Human vs Animal intelligence</td><td>Nobel Prize in Literature (1950)</td></tr><tr><td>The Artist</td><td>Shiga Naoya (Japan)</td><td>Seibei (12 yrs, primary school)</td><td>Gourd sold: 10 sen → 50 yen → 600 yen</td></tr><tr><td>A Child is Born</td><td>Germaine Greer (Australia)</td><td>Sylheti woman, Rupthoka tales</td><td>From book <i>Sex and Destiny</i></td></tr><tr><td>How Free is the Press</td><td>Dorothy L. Sayers (UK)</td><td>Advertisers &amp; Press Owners</td><td>First woman to graduate from Oxford</td></tr></tbody></table></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"2.2\" data-section=\"theory\"><h2>2.2 Ch 6: The Artist — Shiga Naoya</h2>\n<p class=\"ncert-concept-lead\">12-year-old Seibei’s passion for gourds crushed by his father & teacher; Curio-dealer sells gourd for 600 yen.</p>\n<ul><li><b>Bertrand Russell:</b> Nobel Prize in Literature = <b>1950</b>; invention of <b>fire</b> and <b>language</b> came before writing.</li><li><b>Seibei's Gourd Prices (MCQ Hot!):</b> Bought from old woman = <b>10 sen</b> → Porter sold to curio-dealer = <b>50 yen</b> → Curio-dealer sold to collector = <b>600 yen</b>!</li><li><b>Germaine Greer:</b> From book <i>Sex and Destiny</i>; mentions <b>Sylheti</b> women visiting their mother's house during pregnancy.</li></ul></div>\n\n<div class=\"vvi-alert\" data-section=\"vvi\"><b>👨‍🏫 Teacher Trick (English Ch-2):</b> Remember Seibei's price chain <b>10 sen → 50 yen → 600 yen</b>, Russell's Nobel year <b>1950</b>, and Sayers' two press controllers: <b>Advertisers + Owners</b>!</div>\n<div data-ncert-enriched=\"true\"><div data-section=\"tables\" class=\"overflow-x-auto my-2\">\n</div></div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">⚡ BSEB Topper 100-Mark English Scoring Tip</span><p>Remember the exact price chain in \"The Artist\" (asked almost every year!): Seibei bought the 5-inch gourd for <strong>10 sen</strong>, the school porter sold it to the curio-dealer for <strong>50 yen</strong>, and the curio-dealer sold it to a wealthy collector for <strong>600 yen</strong>!</p></div>\n<ul><li>Ch 6 — The Artist (Shiga Naoya — Japan): 12 वर्षीय जापानी बालक Seibei को लौकी (Gourds) इकट्ठा कर चमकाने का शौक था; शिक्षक ने छीनकर चपरासी को दे दी जो बाद में 600 येन में बिकी।</li></ul>\n<div class=\"diagram-figure print-avoid-break\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Rainbow Part-II Prose Ch 5–8: Human Progress, Art &amp; Press\"><rect width=\"640\" height=\"220\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">Rainbow Part-II Prose Ch 5–8: Human Progress, Art &amp; Press</text><rect x=\"34\" y=\"46\" width=\"276\" height=\"154\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#1d4ed8\"/><text x=\"172\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">Ch 5–6: Russell &amp; Shiga Naoya</text><text x=\"172\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Ch-5: Bertrand Russell (Nobel 1950) — Essay</text><text x=\"172\" y=\"117\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Fire, language, agriculture, taming animals</text><text x=\"172\" y=\"138\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Ch-6: Shiga Naoya (Japan) — Short Story</text><text x=\"172\" y=\"159\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Seibei (12 yrs): gourd collector, 5-inch gourd</text><text x=\"172\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Bought 10 sen → Curio dealer sold 600 yen!</text><rect x=\"330\" y=\"46\" width=\"276\" height=\"154\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#059669\"/><text x=\"468\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#065f46\">Ch 7–8: Greer &amp; Dorothy L. Sayers</text><text x=\"468\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Ch-7: Germaine Greer (Australia) — Essay</text><text x=\"468\" y=\"117\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Traditional vs technocratic childbirth care</text><text x=\"468\" y=\"138\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Sylheti mother supported by family &amp; rituals</text><text x=\"468\" y=\"159\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Ch-8: Dorothy L. Sayers (Britain) — Essay</text><text x=\"468\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">Press controlled by Advertisers &amp; Proprietors</text></svg><div class=\"diagram-caption\">Figure 2.2: Rainbow Part-II Prose Chapters 5–8 — Key Facts & Board Story Map</div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (2.2)</div>\n    <div class=\"ncert-intext-q\">Why did the ethics teacher punish Seibei and complain to his father?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">Caught polishing a gourd in ethics class; teacher confiscated it and his father smashed his collection.</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"2.3\" data-section=\"theory\"><h2>2.3 Ch 7: A Child is Born — Germaine Greer</h2>\n<p class=\"ncert-concept-lead\">Traditional social vs modern technological childbirth; Sylheti & Bangladeshi customs.</p>\n<ul><li>Ch 7 — A Child is Born (Germaine Greer — Australia): पारंपरिक समाजों (जैसे बांग्लादेश का ‘रुपठोका’) में गर्भवती महिला को पूरे परिवार का स्नेह मिलता है।</li></ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"2.4\" data-section=\"theory\"><h2>2.4 Ch 8: How Free is the Press — Dorothy L. Sayers</h2>\n<p class=\"ncert-concept-lead\">Freedom of press limited by advertisers & press barons; 7 ways of distorting truth.</p>\n<ul><li>Ch 8 — How Free is the Press (Dorothy L. Sayers): प्रेस की स्वतंत्रता को नियंत्रित करने वाले दो प्रमुख कारक — विज्ञापनदाता (Advertisers) और समाचार-पत्र के मालिक (Proprietors)।</li></ul>\n<div class=\"diagram-figure\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 205\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"640\" height=\"205\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">Rainbow Prose Part-2 (Ch 5–8) Board Recall Map</text><rect x=\"25\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><text x=\"120\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e3a8a\">Philosophy & Talent</text><text x=\"120\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Bertrand Russell (Nobel)</text><text x=\"120\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Shiga Naoya: Seibei</text><text x=\"120\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">Gourds & Child Creativity</text><rect x=\"225\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#059669\" stroke-width=\"1.6\"/><text x=\"320\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#065f46\">Culture & Media</text><text x=\"320\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Germaine Greer: Childbirth</text><text x=\"320\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">Dorothy L. Sayers: Press</text><text x=\"320\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">Advertisers vs Free Press</text><rect x=\"425\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.6\"/><text x=\"520\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#92400e\">Board Answer Structure</text><text x=\"520\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">1. Title & Author Intro</text><text x=\"520\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">2. Core Plot / Argument</text><text x=\"520\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">3. Moral Conclusion</text></svg><div class=\"diagram-caption\">Figure 2.1: Rainbow Part-II &amp; Grammar Board Mind Map</div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (2.4)</div>\n    <div class=\"ncert-intext-q\">What are the two ways a newspaper can distort news according to Sayers?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">Sensationalism, garbling, inaccurate reporting, suppression, and pleasing advertisers/owners.</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"2.5\" data-section=\"theory\"><h2>2.5 Board Comparison Table &amp; Key Quotations (Ch 5–8)</h2>\n<p class=\"ncert-concept-lead\">Quick-recall facts for 1M Objectives and 4M Reference-to-Context explanations.</p>\n<ul><li>Seibei lived in a harbour town and bought a 5-inch gourd for 10 sen, which the curio-dealer later sold to a wealthy collector for 600 yen.</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (2.5)</div>\n    <div class=\"ncert-intext-q\">Why did Seibei's father shout at him and smash his gourds?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">Seibei's ethics teacher caught him polishing a gourd during class and complained at home. His father considered it an effeminate, useless pastime and smashed all his gourds with a hammer.</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>VVI Exam Facts & High-Yield One-Liners</h3></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"2.EX\" data-section=\"theory\">\n    <h2>📘 NCERT Solved Examples (Chapter 2)</h2>\n    <p class=\"ncert-sec-intro\">Step-by-step NCERT worked derivations, numericals, and board-scoring solution frames:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 2.1</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Write a summary of the short story 'The Artist' by Shiga Naoya.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 2.2</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Write a summary of 'Ideas That Have Helped Mankind' by Bertrand Russell.</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 2.3</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">What are the two broad categories of ideas that have helped mankind?</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>(1) Ideas contributing to knowledge and technique (fire, language, agriculture).</li><li>(2) Ideas concerning morality and politics.</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 2.4</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">Why did Seibei's father shout at him and smash his gourds?</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>Seibei's ethics teacher caught him polishing a gourd during class and complained at home.</li><li>His father considered it an effeminate, useless pastime and smashed all his gourds with a hammer.</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"2.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT Final Chapter-End Exercise Questions (Chapter 2)</h2>\n    <p class=\"ncert-sec-intro\">Tap any NCERT chapter-end exercise question below to expand its complete board-ready solution:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 2.1</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What are the two broad categories of ideas that have helped mankind?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>(1) Ideas contributing to knowledge and technique (fire, language, agriculture).</li><li>(2) Ideas concerning morality and politics.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 2.2</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Why did Seibei's father shout at him and smash his gourds?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Seibei's ethics teacher caught him polishing a gourd during class and complained at home.</li><li>His father considered it an effeminate, useless pastime and smashed all his gourds with a hammer.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 2.3</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">How are pregnant women treated in traditional societies like Sylhet?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>They visit their mother's house, are freed from heavy work, and receive constant love and care from the whole family.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 2.4</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What is the 'chief source of revenue' of a newspaper?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Advertisements are the chief source of revenue of a newspaper, making papers reluctant to offend big advertisers.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 2.5</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Why did the ethics teacher punish Seibei and complain to his father?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Caught polishing a gourd in ethics class; teacher confiscated it and his father smashed his collection.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 2.6</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">What are the two ways a newspaper can distort news according to Sayers?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Sensationalism, garbling, inaccurate reporting, suppression, and pleasing advertisers/owners.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 2.7</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write a summary of the short story 'The Artist' by Shiga Naoya.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 2.8</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write a summary of 'Ideas That Have Helped Mankind' by Bertrand Russell.</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 2.9</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write a 120-word summary of \"The Artist\" OR \"A Child is Born\".</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Complete 5-mark summaries of The Artist and A Child is Born.</li></ul>\n        </details>\n      </div>\n  </section>",
-  "expected2027": {
-    "mcqs": [
-      {
-        "id": "eng02-e1",
-        "chapterId": 2,
-        "chapterTitle": "अध्याय 2",
-        "chapterTitleEn": "Chapter 2",
-        "topicId": "english-2-t2",
-        "subTopicId": "english-2-t2-s2",
-        "topicCode": "2.2.2",
-        "layer": 2,
-        "level": "L2",
-        "difficulty": "ncert",
-        "source": "ncert",
-        "year": "2027 Expected",
-        "question": "Who was the first woman to graduate from Oxford University?",
-        "questionEn": "Who was the first woman to graduate from Oxford University?",
-        "options": [
-          "Dorothy L. Sayers",
-          "Germaine Greer",
-          "Pearl S. Buck",
-          "Sarojini Naidu"
-        ],
-        "optionsEn": [
-          "Dorothy L. Sayers",
-          "Germaine Greer",
-          "Pearl S. Buck",
-          "Sarojini Naidu"
-        ],
-        "correctIndex": 0,
-        "explanation": "Dorothy L. Sayers (1893–1957) was one of the first women to graduate from Oxford.",
-        "explanationEn": "Dorothy L. Sayers (1893–1957) was one of the first women to graduate from Oxford."
-      }
-    ],
-    "shortQuestions": [
-      {
-        "id": "eng02-es1",
-        "year": "2027 Expected",
-        "question": "What happened to Seibei's hobby after his father smashed his gourds?",
-        "answerPoints": [
-          "Seibei stopped collecting gourds and turned his passion toward painting pictures."
-        ],
-        "variants": [],
-        "questionEn": "What happened to Seibei's hobby after his father smashed his gourds?",
-        "answerPointsEn": [
-          "Seibei stopped collecting gourds and turned his passion toward painting pictures."
-        ]
-      }
-    ],
-    "longQuestions": [
-      {
-        "id": "eng02-el1",
-        "year": "2027 Expected",
-        "question": "Write a summary of 'How Free is the Press' by Dorothy L. Sayers.",
-        "answer": "Dorothy L. Sayers argues that a free press is vital for democracy, yet in peacetime Britain press freedom is subtly compromised. Without government censorship, newspapers remain bound by two masters: advertisers who fund the paper and wealthy proprietors who impose personal prejudices. She warns readers against sensational headlines, misquotations, and suppression of facts, urging citizens to read newspapers critically.",
-        "variants": [],
-        "questionEn": "Write a summary of 'How Free is the Press' by Dorothy L. Sayers.",
-        "answerEn": "Dorothy L. Sayers argues that a free press is vital for democracy, yet in peacetime Britain press freedom is subtly compromised. Without government censorship, newspapers remain bound by two masters: advertisers who fund the paper and wealthy proprietors who impose personal prejudices. She warns readers against sensational headlines, misquotations, and suppression of facts, urging citizens to read newspapers critically."
-      }
-    ]
-  },
-  "secondaryTable": {
-    "title": "Rainbow Part-II Prose (Ch 5–8): Authors, Themes & Line Keys",
-    "headers": [
-      "Chapter",
-      "Author",
-      "Country / Genre",
-      "Key Theme & Exam Points"
-    ],
-    "rows": [
-      [
-        "5. Ideas That Have Helped Mankind",
-        "Bertrand Russell (1872–1970)",
-        "Britain · Essay",
-        "Knowledge/technique (fire, agriculture, language) + moral/political ideas; Nobel 1950"
-      ],
-      [
-        "6. The Artist",
-        "Shiga Naoya (1883–1971)",
-        "Japan · Short Story",
-        "12-year-old Seibei's passion for polishing gourds crushed by adult narrow-mindedness"
-      ],
-      [
-        "7. A Child is Born",
-        "Germaine Greer (b. 1939)",
-        "Australia · Essay",
-        "Traditional community-supported childbirth vs isolated technological Western hospitals"
-      ],
-      [
-        "8. How Free is the Press",
-        "Dorothy L. Sayers (1893–1957)",
-        "Britain · Essay",
-        "Press freedom is restricted by two chief forces: Advertisers & Newspaper Proprietors"
-      ]
-    ]
-  },
-  "secondaryTableEn": {
-    "title": "Rainbow Part-II Prose (Ch 5–8): Authors, Themes & Line Keys",
-    "headers": [
-      "Chapter",
-      "Author",
-      "Country / Genre",
-      "Key Theme & Exam Points"
-    ],
-    "rows": [
-      [
-        "5. Ideas That Have Helped Mankind",
-        "Bertrand Russell (1872–1970)",
-        "Britain · Essay",
-        "Knowledge/technique (fire, agriculture, language) + moral/political ideas; Nobel 1950"
-      ],
-      [
-        "6. The Artist",
-        "Shiga Naoya (1883–1971)",
-        "Japan · Short Story",
-        "12-year-old Seibei's passion for polishing gourds crushed by adult narrow-mindedness"
-      ],
-      [
-        "7. A Child is Born",
-        "Germaine Greer (b. 1939)",
-        "Australia · Essay",
-        "Traditional community-supported childbirth vs isolated technological Western hospitals"
-      ],
-      [
-        "8. How Free is the Press",
-        "Dorothy L. Sayers (1893–1957)",
-        "Britain · Essay",
-        "Press freedom is restricted by two chief forces: Advertisers & Newspaper Proprietors"
-      ]
-    ]
-  },
-  "ncertTopics": [
-    {
-      "id": "english-2-t1",
-      "code": "2.1",
-      "titleEn": "Ch 5: Ideas That Have Helped Mankind — Bertrand Russell",
-      "titleHi": "अध्याय 5: Ideas That Have Helped Mankind — बर्ट्रेंड रसेल",
-      "subTopics": [
-        {
-          "id": "english-2-t1-s1",
-          "code": "2.1.1",
-          "titleEn": "Ch 5: Ideas That Have Helped Mankind — Bertrand Russell",
-          "titleHi": "अध्याय 5: Ideas That Have Helped Mankind — बर्ट्रेंड रसेल"
-        }
-      ]
-    },
-    {
-      "id": "english-2-t2",
-      "code": "2.2",
-      "titleEn": "Ch 6: The Artist — Shiga Naoya",
-      "titleHi": "अध्याय 6: The Artist — शिगा नाओया",
-      "subTopics": [
-        {
-          "id": "english-2-t2-s1",
-          "code": "2.2.1",
-          "titleEn": "Ch 6: The Artist — Shiga Naoya",
-          "titleHi": "अध्याय 6: The Artist — शिगा नाओया"
-        }
-      ]
-    },
-    {
-      "id": "english-2-t3",
-      "code": "2.3",
-      "titleEn": "Ch 7: A Child is Born — Germaine Greer",
-      "titleHi": "अध्याय 7: A Child is Born — जर्मेन ग्रीयर",
-      "subTopics": [
-        {
-          "id": "english-2-t3-s1",
-          "code": "2.3.1",
-          "titleEn": "Ch 7: A Child is Born — Germaine Greer",
-          "titleHi": "अध्याय 7: A Child is Born — जर्मेन ग्रीयर"
-        }
-      ]
-    },
-    {
-      "id": "english-2-t4",
-      "code": "2.4",
-      "titleEn": "Ch 8: How Free is the Press — Dorothy L. Sayers",
-      "titleHi": "अध्याय 8: How Free is the Press — डोरोथी एल. सेयर्स",
-      "subTopics": [
-        {
-          "id": "english-2-t4-s1",
-          "code": "2.4.1",
-          "titleEn": "Ch 8: How Free is the Press — Dorothy L. Sayers",
-          "titleHi": "अध्याय 8: How Free is the Press — डोरोथी एल. सेयर्स"
-        }
-      ]
-    },
-    {
-      "id": "english-2-t5",
-      "code": "2.5",
-      "titleEn": "Board Comparison Table & Key Quotations (Ch 5–8)",
-      "titleHi": "बोर्ड तुलना सारणी एवं महत्वपूर्ण उद्धरण",
-      "subTopics": [
-        {
-          "id": "english-2-t5-s1",
-          "code": "2.5.1",
-          "titleEn": "Board Comparison Table & Key Quotations (Ch 5–8)",
-          "titleHi": "बोर्ड तुलना सारणी एवं महत्वपूर्ण उद्धरण"
-        }
-      ]
-    }
+  "extras": [],
+  "expected2027": [
+    "Summary of Bharat is My Home",
+    "Role of education in national purpose"
   ]
 }

@@ -1,0 +1,104 @@
+{
+  "id": 8,
+  "unitId": "eng-u1",
+  "unitLabel": "Prose (Rainbow Part II)",
+  "titleHindi": "8. How Free is the Press (प्रेस कितना स्वतंत्र है) — Dorothy L. Sayers",
+  "titleEnglish": "How Free is the Press — Dorothy L. Sayers",
+  "bsebMarksRange": "4–6 Marks",
+  "overview": "Dorothy L. Sayers examines the true meaning of press freedom. She argues that a free press is essential for democracy, but warns that even without government censorship, newspapers are controlled by two hidden masters: rich advertisers and wealthy proprietors.",
+  "keyPointGroups": [
+    {
+      "heading": "Author & Core Argument",
+      "points": [
+        "Author: Dorothy L. Sayers (1893–1957), one of the first women to graduate from Oxford University.",
+        "Without a free press, there can be no free people.",
+        "Two real controllers of the press: (1) Advertisers (विज्ञापनदाता), (2) Proprietors (मालिक)."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Censorship",
+      "def": "Official suppression of news or ideas; in peacetime, commercial pressure replaces state censorship."
+    }
+  ],
+  "table": {
+    "headers": [
+      "Controller",
+      "How they limit Press Freedom"
+    ],
+    "rows": [
+      [
+        "Advertisers",
+        "Newspapers avoid offending big companies that pay for ads"
+      ],
+      [
+        "Proprietors",
+        "Owners push their own political or business agendas"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "Dorothy L. Sayers was a British crime writer and essayist.",
+    "The editorial policy of a popular daily is controlled by two chief factors: advertisers and the proprietor."
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "eng-ch8-mcq-1",
+      "q": "\"How Free is the Press\" is written by:",
+      "options": [
+        "Dorothy L. Sayers",
+        "Germaine Greer",
+        "Pearl S. Buck",
+        "Kamala Das"
+      ],
+      "ans": 0,
+      "exp": "Dorothy L. Sayers wrote this essay."
+    },
+    {
+      "id": "eng-ch8-mcq-2",
+      "q": "The editorial policy of a popular daily is controlled by ___ chief factors:",
+      "options": [
+        "two",
+        "three",
+        "four",
+        "five"
+      ],
+      "ans": 0,
+      "exp": "Two chief factors: advertisers and proprietors."
+    },
+    {
+      "id": "eng-ch8-mcq-3",
+      "q": "Without a free press, there can be no:",
+      "options": [
+        "free people",
+        "rich people",
+        "kings",
+        "wars"
+      ],
+      "ans": 0,
+      "exp": "A free press is the bedrock of a free people."
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "eng-ch8-sq-1",
+      "q": "What are the two chief factors that control the editorial policy of a newspaper?",
+      "a": "The interest of the advertisers and the wealth/personal agenda of the proprietor (owner).",
+      "marks": 2
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "eng-ch8-lq-1",
+      "q": "Summarize \"How Free is the Press\" by Dorothy L. Sayers.",
+      "a": "Dorothy L. Sayers argues that press freedom is vital for democracy, yet in peacetime newspapers are not truly free because they depend on revenue from advertisers and the whims of wealthy proprietors. Thus, commercial interests often censor truth more effectively than governments.",
+      "marks": 5
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Two factors controlling editorial policy"
+  ]
+}

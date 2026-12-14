@@ -1,0 +1,108 @@
+{
+  "id": 7,
+  "unitId": "eng-u1",
+  "unitLabel": "Prose (Rainbow Part II)",
+  "titleHindi": "7. A Child is Born (एक बच्चे का जन्म) — Germaine Greer",
+  "titleEnglish": "A Child is Born — Germaine Greer",
+  "bsebMarksRange": "4–5 Marks",
+  "overview": "Germaine Greer’s essay \"A Child is Born\" explores how traditional societies (like India and Bangladesh) support pregnant women and new mothers through community care, rituals, and family support, contrasting this with the isolation of modern Western hospital births.",
+  "keyPointGroups": [
+    {
+      "heading": "Author & Key Observations",
+      "points": [
+        "Author: Germaine Greer (born 1939), Australian feminist writer.",
+        "Traditional societies: Pregnancy is a family and community celebration; the mother is never alone.",
+        "In India/Bangladesh: A pregnant woman often goes to her mother’s house for the birth of her first child.",
+        "Sylheti women: Return to their parental home for childbirth."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Technocratic Birth",
+      "def": "Modern Western hospital-centered childbirth that often isolates the mother from family support."
+    }
+  ],
+  "table": {
+    "headers": [
+      "Aspect",
+      "Traditional Society",
+      "Modern Western Society"
+    ],
+    "rows": [
+      [
+        "Support",
+        "Entire family & community",
+        "Isolated in hospital"
+      ],
+      [
+        "Naming Ceremony",
+        "Celebrated with songs & rituals",
+        "Formal/private"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "Germaine Greer is an Australian writer and feminist.",
+    "In traditional societies, the whole matter of pregnancy is one of celebration."
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "eng-ch7-mcq-1",
+      "q": "\"A Child is Born\" is written by:",
+      "options": [
+        "Germaine Greer",
+        "Dorothy L. Sayers",
+        "Pearl S. Buck",
+        "Kamala Das"
+      ],
+      "ans": 0,
+      "exp": "Germaine Greer wrote this essay."
+    },
+    {
+      "id": "eng-ch7-mcq-2",
+      "q": "Germaine Greer is an ___ writer:",
+      "options": [
+        "American",
+        "Australian",
+        "Indian",
+        "British"
+      ],
+      "ans": 1,
+      "exp": "She is an Australian feminist writer."
+    },
+    {
+      "id": "eng-ch7-mcq-3",
+      "q": "In traditional societies, a pregnant woman is:",
+      "options": [
+        "isolated",
+        "supported by the whole family",
+        "ignored",
+        "sent away"
+      ],
+      "ans": 1,
+      "exp": "She receives full emotional and physical support from her family."
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "eng-ch7-sq-1",
+      "q": "How are pregnant women treated in traditional societies according to Germaine Greer?",
+      "a": "They are surrounded by family care, rituals, and community support, reducing their fear and anxiety.",
+      "marks": 2
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "eng-ch7-lq-1",
+      "q": "Summarize \"A Child is Born\" by Germaine Greer.",
+      "a": "Germaine Greer compares childbirth in traditional societies with modern Western societies. In traditional cultures, childbirth is a collective celebration where the mother is cared for by relatives, whereas modern Western hospitals often treat birth as a clinical, isolating event.",
+      "marks": 5
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Comparison of traditional vs modern childbirth"
+  ]
+}

@@ -2761,3 +2761,27 @@ html[data-theme] .a4-sheet .notes-quiz-mistake-note {
   }
 }
 
+
+/* === Global Notes Reader Table & Card Overflow Guard === */
+.chapter-view,
+.notes-content,
+.study-card,
+.ch-card,
+.notes-section-card {
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+.chapter-view table,
+.notes-content table,
+.study-card table,
+.ch-card table,
+.notes-section-card table {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  box-sizing: border-box;
+}

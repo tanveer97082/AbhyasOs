@@ -860,7 +860,23 @@
     "e": "Hindi",
     "s": "Hin",
     "t": "दिगंत भाग-2 + व्याकरण · 100 अंक",
-    "u": "गद्य, पद्य, प्रतिपूर्ति एवं व्याकरण (6 मॉड्यूल)",
+    "u": [
+      {
+        "i": "hin-u1",
+        "l": "गद्य खंड (दिगंत भाग 2)",
+        "h": "गद्य खंड (Prose)"
+      },
+      {
+        "i": "hin-u2",
+        "l": "काव्य खंड (दिगंत भाग 2)",
+        "h": "काव्य खंड (Poetry)"
+      },
+      {
+        "i": "hin-u3",
+        "l": "हिंदी व्याकरण एवं रचना",
+        "h": "व्याकरण एवं रचना"
+      }
+    ],
     "r": [
       [
         "hin-u1",
@@ -909,56 +925,219 @@
       {
         "i": 1,
         "u": "hin-u1",
-        "l": "खंड I · गद्यखंड (दिगंत भाग-2)",
-        "h": "गद्यखंड भाग-1: बातचीत से एक लेख और एक पत्र (अध्याय 1–6)",
-        "e": "Prose Part-1: Baatcheet to Ek Lekh Aur Ek Patra (Ch 1–6)",
-        "m": "18-22 अंक",
-        "f": "hindi/ch01.json"
+        "h": "1. बातचीत (बालकृष्ण भट्ट)",
+        "e": "Baatchit (Balkrishna Bhatt)",
+        "m": "3–5 Marks"
       },
       {
         "i": 2,
         "u": "hin-u1",
-        "l": "खंड I · गद्यखंड (दिगंत भाग-2)",
-        "h": "गद्यखंड भाग-2: ओ सदानीरा से शिक्षा (अध्याय 7–13)",
-        "e": "Prose Part-2: O Sadanira to Shiksha (Ch 7–13)",
-        "m": "18-22 अंक",
-        "f": "hindi/ch02.json"
+        "h": "2. उसने कहा था (चंद्रधर शर्मा गुलेरी)",
+        "e": "Usne Kaha Tha (Chandradhar Sharma Guleri)",
+        "m": "3–5 Marks"
       },
       {
         "i": 3,
-        "u": "hin-u2",
-        "l": "खंड II · पद्यखंड (दिगंत भाग-2)",
-        "h": "पद्यखंड भाग-1: कड़बक से कवित्त (अध्याय 1–6)",
-        "e": "Poetry Part-1: Kadbak to Kavitt (Ch 1–6)",
-        "m": "15-18 अंक",
-        "f": "hindi/ch03.json"
+        "u": "hin-u1",
+        "h": "3. संपूर्ण क्रांति (जयप्रकाश नारायण)",
+        "e": "Sampoorna Kranti (Jayaprakash Narayan)",
+        "m": "3–5 Marks"
       },
       {
         "i": 4,
-        "u": "hin-u2",
-        "l": "खंड II · पद्यखंड (दिगंत भाग-2)",
-        "h": "पद्यखंड भाग-2: तुमुल कोलाहल कलह में से गाँव का घर (अध्याय 7–13)",
-        "e": "Poetry Part-2: Tumul Kolahal Kalah Mein to Gaon Ka Ghar (Ch 7–13)",
-        "m": "15-18 अंक",
-        "f": "hindi/ch04.json"
+        "u": "hin-u1",
+        "h": "4. अर्धनारीश्वर (रामधारी सिंह दिनकर)",
+        "e": "Ardhanarishwar (Ramdhari Singh Dinkar)",
+        "m": "3–5 Marks"
       },
       {
         "i": 5,
-        "u": "hin-u3",
-        "l": "खंड III · प्रतिपूर्ति (विश्व साहित्य)",
-        "h": "प्रतिपूर्ति: रस्सी का टुकड़ा, क्लर्क की मौत एवं पेशगी",
-        "e": "Pratipoorti: Rassi Ka Tukda, Clerk Ki Maut & Peshgi",
-        "m": "8-10 अंक",
-        "f": "hindi/ch05.json"
+        "u": "hin-u1",
+        "h": "5. रोज़ (अज्ञेय)",
+        "e": "Roz (Agyeya)",
+        "m": "3–5 Marks"
       },
       {
         "i": 6,
-        "u": "hin-u4",
-        "l": "खंड IV · हिंदी व्याकरण एवं रचना (100 अंक मास्टर पैक)",
-        "h": "संपूर्ण हिंदी व्याकरण, संक्षेपण, पत्र-लेखन एवं निबंध",
-        "e": "Complete Hindi Grammar, Precis, Letter & Essay Writing",
-        "m": "40-45 अंक",
-        "f": "hindi/ch06.json"
+        "u": "hin-u1",
+        "h": "6. एक लेख और एक पत्र (भगत सिंह)",
+        "e": "Ek Lekh aur Ek Patra (Bhagat Singh)",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 7,
+        "u": "hin-u1",
+        "h": "7. ओ सदानीरा (जगदीश चंद्र माथुर)",
+        "e": "O Sadanira (Jagdish Chandra Mathur)",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 8,
+        "u": "hin-u1",
+        "h": "8. सिपाही की माँ (मोहन राकेश)",
+        "e": "Sipahi Ki Maa (Mohan Rakesh)",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 9,
+        "u": "hin-u1",
+        "h": "9. प्रगीत और समाज (नामवर सिंह)",
+        "e": "Pragit aur Samaj (Namvar Singh)",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 10,
+        "u": "hin-u1",
+        "h": "10. जूठन (ओमप्रकाश वाल्मीकि)",
+        "e": "Joothan (Omprakash Valmiki)",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 11,
+        "u": "hin-u1",
+        "h": "11. हँसते हुए मेरा अकेलापन (मलयज)",
+        "e": "Hanste Hue Mera Akelapan (Malyaj)",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 12,
+        "u": "hin-u1",
+        "h": "12. तिरिछ (उदय प्रकाश)",
+        "e": "Tirichh (Uday Prakash)",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 13,
+        "u": "hin-u1",
+        "h": "13. शिक्षा (जे. कृष्णमूर्ति)",
+        "e": "Shiksha (J. Krishnamurti)",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 14,
+        "u": "hin-u2",
+        "h": "14. कड़बक (मलिक मुहम्मद जायसी)",
+        "e": "Kadbak (Malik Muhammad Jayasi)",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 15,
+        "u": "hin-u2",
+        "h": "15. पद (सूरदास)",
+        "e": "Pad (Surdas)",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 16,
+        "u": "hin-u2",
+        "h": "16. पद (तुलसीदास)",
+        "e": "Pad (Tulsidas)",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 17,
+        "u": "hin-u2",
+        "h": "17. छप्पय (नाभादास)",
+        "e": "Chhappay (Nabhadas)",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 18,
+        "u": "hin-u2",
+        "h": "18. कवित्त (भूषण)",
+        "e": "Kavitt (Bhushan)",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 19,
+        "u": "hin-u2",
+        "h": "19. तुमुल कोलाहल कलह में (जयशंकर प्रसाद)",
+        "e": "Tumul Kolahal Kalah Mein (Prasad)",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 20,
+        "u": "hin-u2",
+        "h": "20. पुत्र वियोग (सुभद्रा कुमारी चौहान)",
+        "e": "Putra Viyog (Subhadra Kumari Chauhan)",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 21,
+        "u": "hin-u2",
+        "h": "21. उषा (शमशेर बहादुर सिंह)",
+        "e": "Usha (Shamsher Bahadur Singh)",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 22,
+        "u": "hin-u2",
+        "h": "22. जन-जन का चेहरा एक (मुक्तिबोध)",
+        "e": "Jan-Jan Ka Chehra Ek (Muktibodh)",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 23,
+        "u": "hin-u2",
+        "h": "23. अधिनायक (रघुवीर सहाय)",
+        "e": "Adhinayak (Raghuvir Sahay)",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 24,
+        "u": "hin-u2",
+        "h": "24. प्यारे नन्हें बेटे को (विनोद कुमार शुक्ल)",
+        "e": "Pyare Nanhe Bete Ko (Vinod Kumar Shukla)",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 25,
+        "u": "hin-u2",
+        "h": "25. हार-जीत (अशोक वाजपेयी)",
+        "e": "Haar-Jeet (Ashok Vajpeyi)",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 26,
+        "u": "hin-u2",
+        "h": "26. गाँव का घर (ज्ञानेंद्रपति)",
+        "e": "Gaanv Ka Ghar (Gyanendrapati)",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 27,
+        "u": "hin-u3",
+        "h": "27. संज्ञा, सर्वनाम, विशेषण, क्रिया, काल और कारक",
+        "e": "Sangya, Sarvanam, Visheshan, Kriya, Kaal & Karak",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 28,
+        "u": "hin-u3",
+        "h": "28. संधि, समास, उपसर्ग और प्रत्यय",
+        "e": "Sandhi, Samas, Upsarg & Pratyay",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 29,
+        "u": "hin-u3",
+        "h": "29. पर्यायवाची, विलोम, अनेक शब्दों के लिए एक शब्द और लिंग/वचन",
+        "e": "Paryayvachi, Vilom, One-Word & Ling-Vachan",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 30,
+        "u": "hin-u3",
+        "h": "30. मुहावरे, लोकोक्तियाँ और वाक्य शुद्धि",
+        "e": "Muhavare, Lokoktiyan & Vakya Shuddhi",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 31,
+        "u": "hin-u3",
+        "h": "31. निबंध लेखन, पत्र/आवेदन लेखन और संक्षेपण",
+        "e": "Nibandh, Patra Lekhan & Sankshepan",
+        "m": "3–5 Marks"
       }
     ]
   },
@@ -968,7 +1147,28 @@
     "e": "English",
     "s": "Eng",
     "t": "Rainbow Part-II + Grammar · 100 Marks",
-    "u": "Prose, Poetry & Grammar (6 Modules)",
+    "u": [
+      {
+        "i": "eng-u1",
+        "l": "Prose (Rainbow Part II)",
+        "h": "गद्य खंड (Prose)"
+      },
+      {
+        "i": "eng-u2",
+        "l": "Poetry (Rainbow Part II)",
+        "h": "काव्य खंड (Poetry)"
+      },
+      {
+        "i": "eng-u3",
+        "l": "Story of English",
+        "h": "स्टोरी ऑफ इंग्लिश"
+      },
+      {
+        "i": "eng-u4",
+        "l": "Grammar & Composition",
+        "h": "व्याकरण और लेखन"
+      }
+    ],
     "r": [
       [
         "eng-u1",
@@ -1008,56 +1208,219 @@
       {
         "i": 1,
         "u": "eng-u1",
-        "l": "Prose Part-1 (Ch 1–4 — Rainbow Part-II)",
-        "h": "Indian Civilization, Bharat is My Home, A Pinch of Snuff & I Have a Dream",
-        "e": "Prose Chapters 1–4 Summary & Writers",
-        "m": "12 अंक",
-        "f": "english/ch01.json"
+        "h": "1. Indian Civilization and Culture (भारतीय सभ्यता और संस्कृति) — Mahatma Gandhi",
+        "e": "Indian Civilization and Culture — Mahatma Gandhi",
+        "m": "5–7 Marks"
       },
       {
         "i": 2,
         "u": "eng-u1",
-        "l": "Prose Part-2 (Ch 5–8 — Rainbow Part-II)",
-        "h": "Ideas That Have Helped Mankind, The Artist, A Child is Born & How Free is the Press",
-        "e": "Prose Chapters 5–8 Summary & Writers",
-        "m": "12 अंक",
-        "f": "english/ch02.json"
+        "h": "2. Bharat is My Home (भारत मेरा घर है) — Dr. Zakir Hussain",
+        "e": "Bharat is My Home — Dr. Zakir Hussain",
+        "m": "5–7 Marks"
       },
       {
         "i": 3,
         "u": "eng-u1",
-        "l": "Prose Part-3 (Ch 9–11 — Rainbow Part-II)",
-        "h": "The Earth, India Through a Traveller’s Eyes & A Marriage Proposal",
-        "e": "Prose Chapters 9–11 Summary & Writers",
-        "m": "11 अंक",
-        "f": "english/ch03.json"
+        "h": "3. A Pinch of Snuff (एक चुटकी सुंघनी) — Manohar Malgonkar",
+        "e": "A Pinch of Snuff — Manohar Malgonkar",
+        "m": "4–6 Marks"
       },
       {
         "i": 4,
-        "u": "eng-u2",
-        "l": "Poetry Part-1 (Poems 1–5 — Rainbow Part-II)",
-        "h": "Sweetest Love, Song of Myself, Now the Leaves, Ode to Autumn & An Epitaph",
-        "e": "Poetry Chapters 1–5 Summary & Poets",
-        "m": "15 अंक",
-        "f": "english/ch04.json"
+        "u": "eng-u1",
+        "h": "4. I Have a Dream (मेरा एक सपना है) — Martin Luther King, Jr.",
+        "e": "I Have a Dream — Martin Luther King, Jr.",
+        "m": "5–7 Marks"
       },
       {
         "i": 5,
-        "u": "eng-u2",
-        "l": "Poetry Part-2 (Poems 6–10 — Rainbow Part-II)",
-        "h": "The Soldier, Macavity, Fire-Hymn, Snake & My Grandmother’s House",
-        "e": "Poetry Chapters 6–10 Summary & Poets",
-        "m": "15 अंक",
-        "f": "english/ch05.json"
+        "u": "eng-u1",
+        "h": "5. Ideas That Have Helped Mankind (मानवता की मदद करने वाले विचार) — Bertrand Russell",
+        "e": "Ideas That Have Helped Mankind — Bertrand Russell",
+        "m": "4–6 Marks"
       },
       {
         "i": 6,
+        "u": "eng-u1",
+        "h": "6. The Artist (कलाकार) — Shiga Naoya",
+        "e": "The Artist — Shiga Naoya",
+        "m": "4–6 Marks"
+      },
+      {
+        "i": 7,
+        "u": "eng-u1",
+        "h": "7. A Child is Born (एक बच्चे का जन्म) — Germaine Greer",
+        "e": "A Child is Born — Germaine Greer",
+        "m": "4–5 Marks"
+      },
+      {
+        "i": 8,
+        "u": "eng-u1",
+        "h": "8. How Free is the Press (प्रेस कितना स्वतंत्र है) — Dorothy L. Sayers",
+        "e": "How Free is the Press — Dorothy L. Sayers",
+        "m": "4–6 Marks"
+      },
+      {
+        "i": 9,
+        "u": "eng-u1",
+        "h": "9. The Earth (धरती) — H. E. Bates",
+        "e": "The Earth — H. E. Bates",
+        "m": "4–6 Marks"
+      },
+      {
+        "i": 10,
+        "u": "eng-u1",
+        "h": "10. India Through a Traveller’s Eyes (यात्री की नज़र से भारत) — Pearl S. Buck",
+        "e": "India Through a Traveller’s Eyes — Pearl S. Buck",
+        "m": "4–6 Marks"
+      },
+      {
+        "i": 11,
+        "u": "eng-u1",
+        "h": "11. A Marriage Proposal (विवाह का प्रस्ताव) — Anton Chekhov",
+        "e": "A Marriage Proposal — Anton Chekhov",
+        "m": "4–6 Marks"
+      },
+      {
+        "i": 12,
+        "u": "eng-u2",
+        "h": "12. Sweetest Love I Do Not Goe (प्यारी प्रिया मैं नहीं जाता) — John Donne",
+        "e": "Sweetest Love I Do Not Goe — John Donne",
+        "m": "4–6 Marks"
+      },
+      {
+        "i": 13,
+        "u": "eng-u2",
+        "h": "13. Song of Myself (स्वयं का गीत) — Walt Whitman",
+        "e": "Song of Myself — Walt Whitman",
+        "m": "4–6 Marks"
+      },
+      {
+        "i": 14,
+        "u": "eng-u2",
+        "h": "14. Now the Leaves Are Falling Fast (अब पत्ते तेज़ी से झड़ रहे हैं) — W. H. Auden",
+        "e": "Now the Leaves Are Falling Fast — W. H. Auden",
+        "m": "4–6 Marks"
+      },
+      {
+        "i": 15,
+        "u": "eng-u2",
+        "h": "15. Ode to Autumn (शरद ऋतु को समर्पित गीत) — John Keats",
+        "e": "Ode to Autumn — John Keats",
+        "m": "4–6 Marks"
+      },
+      {
+        "i": 16,
+        "u": "eng-u2",
+        "h": "16. An Epitaph (एक समाधि-लेख) — Walter de la Mare",
+        "e": "An Epitaph — Walter de la Mare",
+        "m": "4–6 Marks"
+      },
+      {
+        "i": 17,
+        "u": "eng-u2",
+        "h": "17. The Soldier (सैनिक) — Rupert Brooke",
+        "e": "The Soldier — Rupert Brooke",
+        "m": "4–6 Marks"
+      },
+      {
+        "i": 18,
+        "u": "eng-u2",
+        "h": "18. Macavity: The Mystery Cat (मैकैविटी: रहस्यमयी बिल्ली) — T. S. Eliot",
+        "e": "Macavity: The Mystery Cat — T. S. Eliot",
+        "m": "4–6 Marks"
+      },
+      {
+        "i": 19,
+        "u": "eng-u2",
+        "h": "19. Fire-Hymn (अग्नि-स्तवन) — Keki N. Daruwalla",
+        "e": "Fire-Hymn — Keki N. Daruwalla",
+        "m": "4–6 Marks"
+      },
+      {
+        "i": 20,
+        "u": "eng-u2",
+        "h": "20. Snake (साँप) — D. H. Lawrence",
+        "e": "Snake — D. H. Lawrence",
+        "m": "4–6 Marks"
+      },
+      {
+        "i": 21,
+        "u": "eng-u2",
+        "h": "21. My Grandmother’s House (मेरी दादी का घर) — Kamala Das",
+        "e": "My Grandmother’s House — Kamala Das",
+        "m": "4–6 Marks"
+      },
+      {
+        "i": 22,
         "u": "eng-u3",
-        "l": "Story of English & English Grammar (35 Marks)",
-        "h": "Story of English, Tense, Voice, Narration, Preposition & Essay",
-        "e": "Story of English & Complete Board Grammar",
-        "m": "35 अंक",
-        "f": "english/ch06.json"
+        "h": "22. Old, Middle & Modern English (अंग्रेज़ी का इतिहास)",
+        "e": "Old, Middle & Modern English",
+        "m": "5–8 Marks"
+      },
+      {
+        "i": 23,
+        "u": "eng-u3",
+        "h": "23. English as a World Language & Future of English",
+        "e": "English as a World Language & Future of English",
+        "m": "5–8 Marks"
+      },
+      {
+        "i": 24,
+        "u": "eng-u3",
+        "h": "24. Story of English Drama, Novel & Indian Writers",
+        "e": "Story of English Drama, Novel & Indian Writers",
+        "m": "5–8 Marks"
+      },
+      {
+        "i": 25,
+        "u": "eng-u4",
+        "h": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+        "e": "Tense, Time & Sequence of Tenses",
+        "m": "5–8 Marks"
+      },
+      {
+        "i": 26,
+        "u": "eng-u4",
+        "h": "26. Active & Passive Voice (वाच्य परिवर्तन)",
+        "e": "Active & Passive Voice",
+        "m": "5–8 Marks"
+      },
+      {
+        "i": 27,
+        "u": "eng-u4",
+        "h": "27. Direct & Indirect Narration (प्रत्यक्ष और अप्रत्यक्ष कथन)",
+        "e": "Direct & Indirect Narration",
+        "m": "5–8 Marks"
+      },
+      {
+        "i": 28,
+        "u": "eng-u4",
+        "h": "28. Prepositions, Articles & Determiners",
+        "e": "Prepositions, Articles & Determiners",
+        "m": "5–8 Marks"
+      },
+      {
+        "i": 29,
+        "u": "eng-u4",
+        "h": "29. Modals, Auxiliaries & Subject-Verb Agreement",
+        "e": "Modals, Auxiliaries & Subject-Verb Agreement",
+        "m": "5–8 Marks"
+      },
+      {
+        "i": 30,
+        "u": "eng-u4",
+        "h": "30. Synthesis, Transformation, Idioms, Antonyms & Synonyms",
+        "e": "Synthesis, Transformation, Idioms, Antonyms & Synonyms",
+        "m": "5–8 Marks"
+      },
+      {
+        "i": 31,
+        "u": "eng-u4",
+        "h": "31. Essay, Letter/Application, Precis & Comprehension",
+        "e": "Essay, Letter/Application, Precis & Comprehension",
+        "m": "5–8 Marks"
       }
     ]
   },
@@ -1067,7 +1430,23 @@
     "e": "Urdu",
     "s": "اردو",
     "t": "کہکشاں حصہ دوم + اردو قواعد · کل ۱۰۰ نمبر",
-    "u": "حصہ نثر، افسانہ، نظم، غزل اور اردو قواعد (۶ ابواب)",
+    "u": [
+      {
+        "i": "urd-u1",
+        "l": "حصہ نثر (کہکشاں حصہ دوم)",
+        "h": "حصہ نثر (Nasr)"
+      },
+      {
+        "i": "urd-u2",
+        "l": "حصہ نظم و غزل (کہکشاں)",
+        "h": "حصہ نظم و غزل (Nazm & Ghazal)"
+      },
+      {
+        "i": "urd-u3",
+        "l": "اردو قواعد و انشاء (Grammar)",
+        "h": "اردو قواعد (Grammar)"
+      }
+    ],
     "r": [
       [
         "urd-u1",
@@ -1107,56 +1486,156 @@
       {
         "i": 1,
         "u": "urd-u1",
-        "l": "حصہ نثر · اسباق ۱ تا ۳",
-        "h": "نذیر احمد کی کہانی، مٹی کا تیل اور بعض پرانے لفظوں کی نئی تحقیق",
-        "e": "Nazir Ahmad ki Kahani, Mitti ka Tel & Baaz Purane Lafzon ki Nayi Tahqeeq",
-        "m": "۱۵ نمبر",
-        "f": "urdu/ch01.json"
+        "h": "1. نذیر احمد کی کہانی (فرحت اللہ بیگ)",
+        "e": "Nazir Ahmad Ki Kahani (Farhatullah Baig)",
+        "m": "3–5 Marks"
       },
       {
         "i": 2,
         "u": "urd-u1",
-        "l": "حصہ نثر · اسباق ۴ تا ۶",
-        "h": "انشائیہ کیا ہے، ہجرت اور باغ و بہار",
-        "e": "Inshaiya Kya Hai, Hijrat & Bagh-o-Bahar",
-        "m": "۱۵ نمبر",
-        "f": "urdu/ch02.json"
+        "h": "2. مٹی کا تیل (خواجہ حسن نظامی)",
+        "e": "Mitti Ka Tel (Khwaja Hasan Nizami)",
+        "m": "3–5 Marks"
       },
       {
         "i": 3,
-        "u": "urd-u2",
-        "l": "حصہ افسانہ · افسانے",
-        "h": "ٹوبہ ٹیک سنگھ، پرومس، بھولے بسرے گیت اور ابراہیم سقا",
-        "e": "Toba Tek Singh, Promise, Bhoole Bisre Geet & Ibrahim Saqqa",
-        "m": "۱۵ نمبر",
-        "f": "urdu/ch03.json"
+        "u": "urd-u1",
+        "h": "3. بعض پرانے لفظوں کی نئی تحقیق (سید سلیمان ندوی)",
+        "e": "Baaz Purane Lafzon Ki Nayi Tehqeeq",
+        "m": "3–5 Marks"
       },
       {
         "i": 4,
-        "u": "urd-u2",
-        "l": "حصہ نظم · جدید و طنزیہ نظمیں",
-        "h": "گفتگو، میرا سفر، کھیتی، برقِ کلیسا اور متشاعر",
-        "e": "Guftagu, Mera Safar, Kheti, Barq-e-Kaleesa & Mutashair",
-        "m": "۱۲ نمبر",
-        "f": "urdu/ch04.json"
+        "u": "urd-u1",
+        "h": "4. انشائیہ کیا ہے (وزیر آغا)",
+        "e": "Inshaiya Kya Hai (Wazir Agha)",
+        "m": "3–5 Marks"
       },
       {
         "i": 5,
-        "u": "urd-u2",
-        "l": "حصہ غزل اور قطعہ تاریخ",
-        "h": "مرزا غالب، یگانہ چنگیزی، خلیل الرحمٰن اعظمی اور عطا کاکوی",
-        "e": "Ghazals — Ghalib, Yagana Changezi, Khalil-ur-Rahman Azmi & Ata Kakwi",
-        "m": "۱۳ نمبر",
-        "f": "urdu/ch05.json"
+        "u": "urd-u1",
+        "h": "5. ہجرت (احمد جمال پاشا)",
+        "e": "Hijrat (Ahmad Jamal Pasha)",
+        "m": "3–5 Marks"
       },
       {
         "i": 6,
+        "u": "urd-u1",
+        "h": "6. باغ و بہار (میر امن دہلوی)",
+        "e": "Bagh-o-Bahar (Mir Amman Dehlavi)",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 7,
+        "u": "urd-u1",
+        "h": "7. ٹوبہ ٹیک سنگھ (سعادت حسن منٹو)",
+        "e": "Toba Tek Singh (Saadat Hasan Manto)",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 8,
+        "u": "urd-u1",
+        "h": "8. پرومس (جیلانی بانو)",
+        "e": "Promise (Jeelani Bano)",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 9,
+        "u": "urd-u1",
+        "h": "9. بھولے بسرے گیت (شفیع جاوید)",
+        "e": "Bhoole Bisre Geet (Shafi Javed)",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 10,
+        "u": "urd-u1",
+        "h": "10. ابراہیم سقا (سلام بن رزاق)",
+        "e": "Ibrahim Saqqa (Salam Bin Razzaq)",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 11,
+        "u": "urd-u2",
+        "h": "11. گفتگو اور میرا سفر (علی سردار جعفری)",
+        "e": "Guftagu & Mera Safar (Ali Sardar Jafri)",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 12,
+        "u": "urd-u2",
+        "h": "12. کھیتی (عمیق حنفی)",
+        "e": "Kheti (Ameeq Hanafi)",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 13,
+        "u": "urd-u2",
+        "h": "13. برق کلیسا (اکبر الہ آبادی)",
+        "e": "Barq-e-Kaleesa (Akbar Allahabadi)",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 14,
+        "u": "urd-u2",
+        "h": "14. متشاعر (ظفر کمالی)",
+        "e": "Mutashair (Zafar Kamali)",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 15,
+        "u": "urd-u2",
+        "h": "15. ہم نہیں جانتے (یوجینیو مونٹالے)",
+        "e": "Hum Nahi Jante (Eugenio Montale)",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 16,
+        "u": "urd-u2",
+        "h": "16. غزل — ولی دکنی و میر تقی میر",
+        "e": "Ghazal (Wali Dakani & Mir Taqi Mir)",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 17,
+        "u": "urd-u2",
+        "h": "17. غزل — مرزا غالب و یگانہ چنگیزی",
+        "e": "Ghazal (Mirza Ghalib & Yagana Changezi)",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 18,
+        "u": "urd-u2",
+        "h": "18. غزل — خلیل الرحمٰن اعظمی و عطا کاکوی",
+        "e": "Ghazal (Khalil-ur-Rahman Azmi & Ata Kakvi)",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 19,
         "u": "urd-u3",
-        "l": "اردو قواعد اور انشا پردازی",
-        "h": "اردو قواعد (اسم، ضمیر، صفت، زمانے، واحد جمع، اضداد، محاورے، مضمون اور خطوط)",
-        "e": "Complete Urdu Grammar, Essays, Applications & Letters",
-        "m": "۳۰ نمبر",
-        "f": "urdu/ch06.json"
+        "h": "19. اسم، ضمیر، صفت اور فعل (اردو قواعد)",
+        "e": "Ism, Zameer, Sifat & Fail",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 20,
+        "u": "urd-u3",
+        "h": "20. مترادف، متضاد، واحد جمع اور تذکیر و تانیث",
+        "e": "Mutaradif, Mutazad, Wahid-Jama & Tazkeer-o-Tanees",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 21,
+        "u": "urd-u3",
+        "h": "21. محاورات، ضرب الامثال اور سابقہ و لاحقہ",
+        "e": "Muhavarat, Zarb-ul-Amsal, Sabiqa & Lahiqa",
+        "m": "3–5 Marks"
+      },
+      {
+        "i": 22,
+        "u": "urd-u3",
+        "h": "22. مضمون نگاری، خطوط نویسی اور تلخیص",
+        "e": "Mazmoon, Khutoot Nawisi & Talkhees",
+        "m": "3–5 Marks"
       }
     ],
     "d": "rtl",

@@ -1,0 +1,131 @@
+{
+  "id": 25,
+  "unitId": "eng-u4",
+  "unitLabel": "English Grammar & Composition",
+  "titleHindi": "25. Tense, Time & Sequence of Tenses (काल और नियम)",
+  "titleEnglish": "Tense, Time & Sequence of Tenses",
+  "bsebMarksRange": "5–8 Marks",
+  "overview": "Complete BSEB Grammar guide to Present, Past, and Future Tenses (Simple, Continuous, Perfect, Perfect Continuous), conditional sentences, and Sequence of Tenses used in 10+ MCQs in Bihar Board.",
+  "keyPointGroups": [
+    {
+      "heading": "12 Tense Structures & Golden Rules",
+      "points": [
+        "Simple Present (V1/V5): Universal truths, daily habits (e.g., \"The sun rises in the east\", \"He goes to school daily\").",
+        "Present Perfect (has/have + V3): Actions just completed or with \"yet, already, just, ever, since, for\".",
+        "Simple Past (V2): Definite past time markers (\"yesterday, ago, last night, in 1947\").",
+        "Past Continuous + Simple Past: \"When I was reading, he came.\"",
+        "Conditional Type 2: If + Past Simple, ... would + V1 (\"If I were a bird, I would fly\")."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Tense",
+      "def": "The form of a verb that shows the time of an action and its degree of completeness."
+    }
+  ],
+  "table": {
+    "headers": [
+      "Tense",
+      "Structure",
+      "Signal Words"
+    ],
+    "rows": [
+      [
+        "Simple Present",
+        "S + V1/V5 + O",
+        "always, daily, usually, every day"
+      ],
+      [
+        "Present Continuous",
+        "S + is/am/are + V4 + O",
+        "now, at present, look!"
+      ],
+      [
+        "Present Perfect",
+        "S + has/have + V3 + O",
+        "just, already, yet, ever"
+      ],
+      [
+        "Simple Past",
+        "S + V2 + O",
+        "yesterday, ago, last week"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "With \"since/for + time\", use Perfect or Perfect Continuous tense.",
+    "After \"It is time / It is high time\", use V2 (Simple Past)."
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "eng-ch25-mcq-1",
+      "q": "She ___ to Patna yesterday.",
+      "options": [
+        "go",
+        "goes",
+        "went",
+        "gone"
+      ],
+      "ans": 2,
+      "exp": "\"yesterday\" takes Simple Past (V2 = went)."
+    },
+    {
+      "id": "eng-ch25-mcq-2",
+      "q": "It has been raining ___ morning.",
+      "options": [
+        "for",
+        "since",
+        "from",
+        "by"
+      ],
+      "ans": 1,
+      "exp": "Point of time (\"morning\") takes \"since\"."
+    },
+    {
+      "id": "eng-ch25-mcq-3",
+      "q": "If I ___ a king, I would help the poor.",
+      "options": [
+        "am",
+        "was",
+        "were",
+        "had"
+      ],
+      "ans": 2,
+      "exp": "Imaginary condition takes \"were\" with all subjects."
+    },
+    {
+      "id": "eng-ch25-mcq-4",
+      "q": "The patient ___ before the doctor came.",
+      "options": [
+        "died",
+        "had died",
+        "dies",
+        "has died"
+      ],
+      "ans": 1,
+      "exp": "Earlier of two past actions takes Past Perfect (had died)."
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "eng-ch25-sq-1",
+      "q": "What is the difference between \"since\" and \"for\"?",
+      "a": "\"Since\" is used for a point of time (since 2020, since Monday), while \"for\" is used for a period of time (for two hours, for five days).",
+      "marks": 2
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "eng-ch25-lq-1",
+      "q": "Explain the rules of Conditional Sentences with examples.",
+      "a": "Type 1 (Probable): If + Simple Present, Simple Future. Type 2 (Imaginary): If + Simple Past (were/V2), would + V1. Type 3 (Unfulfilled Past): If + Past Perfect (had + V3), would have + V3.",
+      "marks": 5
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Tense fill-in-the-blanks (4–6 MCQs)"
+  ]
+}

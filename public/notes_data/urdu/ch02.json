@@ -1,753 +1,81 @@
 {
   "id": 2,
   "unitId": "urd-u1",
-  "unitLabel": "حصہ نثر · اسباق ۴ تا ۶",
-  "titleHindi": "انشائیہ کیا ہے، ہجرت اور باغ و بہار",
-  "titleEnglish": "Inshaiya Kya Hai, Hijrat & Bagh-o-Bahar",
-  "bsebMarksRange": "۱۵ نمبر",
-  "overview": "ڈاکٹر وزیر آغا کا تنقیدی مضمون «انشائیہ کیا ہے»، احمد جمال پاشا کا طنز و مزاح سے بھرپور انشائیہ «ہجرت» اور میر امن دہلوی کی لازوال داستان «باغ و بہار» (فورٹ ولیم کالج، کلکتہ)۔",
+  "unitLabel": "حصہ نثر (کہکشاں حصہ دوم)",
+  "titleHindi": "2. مٹی کا تیل (خواجہ حسن نظامی)",
+  "titleEnglish": "Mitti Ka Tel (Khwaja Hasan Nizami)",
+  "bsebMarksRange": "3–5 Marks",
+  "overview": "خواجہ حسن نظامی کا دلچسپ مضمون جس میں مٹی کے تیل کی افادیت، عاجزی اور انسانی زندگی میں اس کی اہمیت کو بیان کیا گیا ہے۔",
   "keyPointGroups": [
     {
-      "heading": "اہم نثری نکات اور بورڈ حقائق",
+      "heading": "مصنف / شاعر کا تعارف اور اہم نکات",
       "points": [
-        "انشائیہ کیا ہے — مصنف: ڈاکٹر وزیر آغا (پیدائش ۱۹۲۲ء، سرگودھا)؛ انشائیہ کی اصل پہچان شگفتگی، غیر رسمی انداز، اختصار اور عدم تکمیل ہے۔",
-        "ہجرت — مصنف: احمد جمال پاشا (پیدائش ۱۹۲۹ء، الہ آباد؛ وفات ۱۹۸۷ء، پٹنہ)؛ اس انشائیے میں بنجاروں کی خانہ بدوش زندگی اور سفرِ حیات پر لطیف طنز کیا گیا ہے۔",
-        "باغ و بہار — مصنف: میر امن دہلوی؛ یہ کتاب فورٹ ولیم کالج، کلکتہ میں ڈاکٹر جان گلکرسٹ کی فرمائش پر ۱۸۰۱ء تا ۱۸۰۳ء میں تصنیف کی گئی۔",
-        "«باغ و بہار» فارسی کی مشہور داستان «قصہ چہار درویش» کا سادہ، محاورہ دار اور سلیس اردو ترجمہ ہے؛ اس کتاب پر میر امن کو ۵۰۰ روپے انعام ملا تھا۔",
-        "غبارِ خاطر (مولانا ابوالکلام آزاد کے خطوط) — قلعہ احمد نگر کی اسیری کے دوران مولانا حبیب الرحمٰن خاں شیروانی کے نام لکھے گئے۔"
+        "خواجہ حسن نظامی کا دلچسپ مضمون جس میں مٹی کے تیل کی افادیت، عاجزی اور انسانی زندگی میں اس کی اہمیت کو بیان کیا گیا ہے۔"
       ]
     }
   ],
   "definitions": [
     {
-      "term": "انشائیہ",
-      "englishTerm": "Light Personal Essay",
-      "definition": "ہلکے پھلکے، بے تکلف اور شگفتہ انداز میں لکھی گئی نثری صنف جس میں مصنف کی شخصیت، تازگی اور آزاد خیالی جھلکتی ہے۔"
-    },
-    {
-      "term": "داستان",
-      "englishTerm": "Classical Romance / Tale",
-      "definition": "طویل خیالی اور مافوق الفطرت قصہ جس میں شہزادوں، پریوں، جنوں اور مہمات کا دلکش بیان ہوتا ہے۔"
+      "term": "مرکزی خیال",
+      "def": "خواجہ حسن نظامی کا دلچسپ مضمون جس میں مٹی کے تیل کی افادیت، عاجزی اور انسانی زندگی میں اس کی اہمیت کو بیان کیا گیا ہے۔"
     }
   ],
   "table": {
-    "title": "انشائیہ، داستان اور خطوط کا تقابلی چارٹ",
     "headers": [
-      "سبق / کتاب",
-      "صنف",
-      "مصنف",
-      "اہم امتحانی نکتہ"
+      "عنوان",
+      "تفصیل"
     ],
     "rows": [
       [
-        "انشائیہ کیا ہے",
-        "تنقیدی مضمون",
-        "ڈاکٹر وزیر آغا",
-        "شگفتگی اور غیر رسمی اسلوب"
+        "سبق / باب",
+        "2. مٹی کا تیل (خواجہ حسن نظامی)"
       ],
       [
-        "ہجرت",
-        "انشائیہ",
-        "احمد جمال پاشا",
-        "بنجاروں کی زندگی اور طنز و مزاح"
+        "حصہ",
+        "حصہ نثر (کہکشاں حصہ دوم)"
       ],
       [
-        "باغ و بہار",
-        "داستان",
-        "میر امن دہلوی",
-        "فورٹ ولیم کالج کلکتہ (۱۸۰۱ء–۱۸۰۳ء)"
-      ],
-      [
-        "غبارِ خاطر",
-        "مکتوبات (خطوط)",
-        "مولانا ابوالکلام آزاد",
-        "قلعہ احمد نگر · کل ۲۴ خطوط"
+        "بورڈ نمبر",
+        "3–5 Marks"
       ]
     ]
   },
   "importantFacts": [
-    "فورٹ ولیم کالج کا قیام ۱۸۰۰ء میں کلکتہ میں ہوا اور میر امن کا تخلص «لطف» تھا۔",
-    "احمد جمال پاشا کی وفات پٹنہ میں ہوئی اور وہ سیوان (بہار) کے کالج میں پروفیسر بھی رہے۔",
-    "«موت کو آخری ہجرت» احمد جمال پاشا نے اپنے انشائیے «ہجرت» میں قرار دیا ہے۔"
+    "خواجہ حسن نظامی کا دلچسپ مضمون جس میں مٹی کے تیل کی افادیت، عاجزی اور انسانی زندگی میں اس کی اہمیت کو بیان کیا گیا ہے۔"
   ],
+  "diagram": null,
   "mcqs": [
     {
-      "id": "urd02-m1",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "urdu-2-t1",
-      "subTopicId": "urdu-2-t1-s1",
-      "topicCode": "2.1.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2012, 2016, 2020, 2024",
-      "question": "«انشائیہ کیا ہے؟» کے مصنف کون ہیں؟",
-      "questionEn": "«انشائیہ کیا ہے؟» کے مصنف کون ہیں؟",
+      "id": "urd-ch2-mcq-1",
+      "q": "\"مٹی کا تیل\" کس کا مضمون ہے؟",
       "options": [
+        "خواجہ حسن نظامی",
         "وزیر آغا",
-        "احمد جمال پاشا",
-        "میر امن",
-        "مولانا آزاد"
+        "سید سلیمان ندوی",
+        "احمد جمال پاشا"
       ],
-      "optionsEn": [
-        "وزیر آغا",
-        "احمد جمال پاشا",
-        "میر امن",
-        "مولانا آزاد"
-      ],
-      "correctIndex": 0,
-      "explanation": "وزیر آغا اردو کے نامور نقاد اور انشائیہ نگار ہیں۔",
-      "explanationEn": "وزیر آغا اردو کے نامور نقاد اور انشائیہ نگار ہیں۔"
-    },
-    {
-      "id": "urd02-m2",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "urdu-2-t1",
-      "subTopicId": "urdu-2-t1-s2",
-      "topicCode": "2.1.2",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2013, 2017, 2021, 2025",
-      "question": "«ہجرت» کس صنفِ ادب سے تعلق رکھتا ہے؟",
-      "questionEn": "«ہجرت» کس صنفِ ادب سے تعلق رکھتا ہے؟",
-      "options": [
-        "انشائیہ",
-        "افسانہ",
-        "خاکہ",
-        "داستان"
-      ],
-      "optionsEn": [
-        "انشائیہ",
-        "افسانہ",
-        "خاکہ",
-        "داستان"
-      ],
-      "correctIndex": 0,
-      "explanation": "احمد جمال پاشا کا سبق «ہجرت» ایک مشہور انشائیہ ہے۔",
-      "explanationEn": "احمد جمال پاشا کا سبق «ہجرت» ایک مشہور انشائیہ ہے۔"
-    },
-    {
-      "id": "urd02-m3",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "urdu-2-t1",
-      "subTopicId": "urdu-2-t1-s3",
-      "topicCode": "2.1.3",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2014, 2018, 2022, 2026",
-      "question": "«باغ و بہار» کس کالج میں لکھی گئی؟",
-      "questionEn": "«باغ و بہار» کس کالج میں لکھی گئی؟",
-      "options": [
-        "فورٹ ولیم کالج، کلکتہ",
-        "علی گڑھ کالج",
-        "دہلی کالج",
-        "پٹنہ کالج"
-      ],
-      "optionsEn": [
-        "فورٹ ولیم کالج، کلکتہ",
-        "علی گڑھ کالج",
-        "دہلی کالج",
-        "پٹنہ کالج"
-      ],
-      "correctIndex": 0,
-      "explanation": "میر امن نے 1801–1803ء کے دوران فورٹ ولیم کالج کلکتہ میں باغ و بہار لکھی۔",
-      "explanationEn": "میر امن نے 1801–1803ء کے دوران فورٹ ولیم کالج کلکتہ میں باغ و بہار لکھی۔"
-    },
-    {
-      "id": "urd02-m4",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "urdu-2-t1",
-      "subTopicId": "urdu-2-t1-s3",
-      "topicCode": "2.1.3",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2015, 2019, 2023",
-      "question": "«باغ و بہار» لکھنے پر میر امن کو کتنا انعام ملا تھا؟",
-      "questionEn": "«باغ و بہار» لکھنے پر میر امن کو کتنا انعام ملا تھا؟",
-      "options": [
-        "500 روپے",
-        "100 روپے",
-        "1000 روپے",
-        "200 روپے"
-      ],
-      "optionsEn": [
-        "500 روپے",
-        "100 روپے",
-        "1000 روپے",
-        "200 روپے"
-      ],
-      "correctIndex": 0,
-      "explanation": "فورٹ ولیم کالج کی جانب سے میر امن کو 500 روپے انعام ملا۔",
-      "explanationEn": "فورٹ ولیم کالج کی جانب سے میر امن کو 500 روپے انعام ملا۔"
-    },
-    {
-      "id": "urd02-m5",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "urdu-2-t1",
-      "subTopicId": "urdu-2-t1-s2",
-      "topicCode": "2.1.2",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2016, 2020, 2024",
-      "question": "انسان کی آخری ہجرت کیا ہے؟",
-      "questionEn": "انسان کی آخری ہجرت کیا ہے؟",
-      "options": [
-        "موت",
-        "سفر",
-        "جنگل",
-        "شہر"
-      ],
-      "optionsEn": [
-        "موت",
-        "سفر",
-        "جنگل",
-        "شہر"
-      ],
-      "correctIndex": 0,
-      "explanation": "احمد جمال پاشا کے مطابق موت انسان کی آخری ہجرت ہے۔",
-      "explanationEn": "احمد جمال پاشا کے مطابق موت انسان کی آخری ہجرت ہے۔"
-    },
-    {
-      "id": "urd02-u1",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "urdu-2-t1",
-      "subTopicId": "urdu-2-t1-s3",
-      "topicCode": "2.1.3",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2021",
-      "question": "میر امن کی دوسری مشہور کتاب کا نام کیا ہے؟",
-      "questionEn": "میر امن کی دوسری مشہور کتاب کا نام کیا ہے؟",
-      "options": [
-        "گنجِ خوبی",
-        "فسانۂ عجائب",
-        "سب رس",
-        "توبۃ النصوح"
-      ],
-      "optionsEn": [
-        "گنجِ خوبی",
-        "فسانۂ عجائب",
-        "سب رس",
-        "توبۃ النصوح"
-      ],
-      "correctIndex": 0,
-      "explanation": "میر امن نے «گنجِ خوبی» (اخلاقِ محسنی کا ترجمہ) بھی لکھی۔",
-      "explanationEn": "میر امن نے «گنجِ خوبی» (اخلاقِ محسنی کا ترجمہ) بھی لکھی۔"
-    },
-    {
-      "id": "urd02-u2",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "urdu-2-t1",
-      "subTopicId": "urdu-2-t1-s2",
-      "topicCode": "2.1.2",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2023",
-      "question": "احمد جمال پاشا کی وفات کس شہر میں ہوئی؟",
-      "questionEn": "احمد جمال پاشا کی وفات کس شہر میں ہوئی؟",
-      "options": [
-        "پٹنہ",
-        "دہلی",
-        "لکھنؤ",
-        "کلکتہ"
-      ],
-      "optionsEn": [
-        "پٹنہ",
-        "دہلی",
-        "لکھنؤ",
-        "کلکتہ"
-      ],
-      "correctIndex": 0,
-      "explanation": "احمد جمال پاشا کا انتقال 1987ء میں پٹنہ میں ہوا۔",
-      "explanationEn": "احمد جمال پاشا کا انتقال 1987ء میں پٹنہ میں ہوا۔"
-    },
-    {
-      "id": "urd02-u3",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "urdu-2-t1",
-      "subTopicId": "urdu-2-t1-s1",
-      "topicCode": "2.1.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2025",
-      "question": "«باغ و بہار» میں کتنے درویشوں کے قصے بیان کیے گئے ہیں؟",
-      "questionEn": "«باغ و بہار» میں کتنے درویشوں کے قصے بیان کیے گئے ہیں؟",
-      "options": [
-        "چار درویش",
-        "دو درویش",
-        "تین درویش",
-        "پانچ درویش"
-      ],
-      "optionsEn": [
-        "چار درویش",
-        "دو درویش",
-        "تین درویش",
-        "پانچ درویش"
-      ],
-      "correctIndex": 0,
-      "explanation": "باغ و بہار فارسی کتاب «قصۂ چہار درویش» کا سلیس اردو ترجمہ ہے۔",
-      "explanationEn": "باغ و بہار فارسی کتاب «قصۂ چہار درویش» کا سلیس اردو ترجمہ ہے۔"
-    },
-    {
-      "id": "urd2-m9",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "urdu-2-t1",
-      "subTopicId": "urdu-2-t1-s1",
-      "topicCode": "2.1.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2016, 2021, 2025",
-      "question": "فورٹ ولیم کالج کہاں اور کب قائم ہوا؟",
-      "questionEn": "Where and when was Fort William College established?",
-      "options": [
-        "دہلی، 1857ء",
-        "کلکتہ، 1800ء",
-        "پٹنہ، 1810ء",
-        "لکھنؤ، 1790ء"
-      ],
-      "optionsEn": [
-        "Delhi, 1857",
-        "Calcutta, 1800",
-        "Patna, 1810",
-        "Lucknow, 1790"
-      ],
-      "correctIndex": 1,
-      "explanation": "فورٹ ولیم کالج 1800ء میں کلکتہ میں قائم ہوا۔",
-      "explanationEn": "Established in Calcutta in 1800."
-    },
-    {
-      "id": "urd2-m10",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "urdu-2-t1",
-      "subTopicId": "urdu-2-t1-s1",
-      "topicCode": "2.1.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2017, 2022",
-      "question": "\"باغ و بہار\" کس فارسی کتاب کا سلیس اردو ترجمہ ہے؟",
-      "questionEn": "Bagh-o-Bahar is the Urdu rendering of which Persian tale?",
-      "options": [
-        "گلستان",
-        "قصہ چہار درویش",
-        "شاہنامہ",
-        "بوستان"
-      ],
-      "optionsEn": [
-        "Gulistan",
-        "Qissa Chahar Darvesh",
-        "Shahnama",
-        "Bostan"
-      ],
-      "correctIndex": 1,
-      "explanation": "باغ و بہار \"قصہ چہار درویش\" کا آسان اردو ترجمہ ہے۔",
-      "explanationEn": "Based on Qissa Chahar Darvesh."
-    },
-    {
-      "id": "urd2-m11",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "urdu-2-t1",
-      "subTopicId": "urdu-2-t1-s2",
-      "topicCode": "2.1.2",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2018, 2024",
-      "question": "انشائیہ \"ہجرت\" میں کن پرندوں کے سفر کا ذکر کیا گیا ہے؟",
-      "questionEn": "Which migratory birds are mentioned in \"Hijrat\"?",
-      "options": [
-        "سائبیریا کے مرغابیوں",
-        "کبوتروں",
-        "طوطوں",
-        "شاہینوں"
-      ],
-      "optionsEn": [
-        "Siberian waterfowl",
-        "Pigeons",
-        "Parrots",
-        "Falcons"
-      ],
-      "correctIndex": 0,
-      "explanation": "احمد جمال پاشا نے سائبیریا کی مرغابیوں کی موسمی ہجرت کا ذکر کیا ہے۔",
-      "explanationEn": "Siberian migratory birds."
-    },
-    {
-      "id": "urd2-m12",
-      "chapterId": 2,
-      "chapterTitle": "अध्याय 2",
-      "chapterTitleEn": "Chapter 2",
-      "topicId": "urdu-2-t1",
-      "subTopicId": "urdu-2-t1-s3",
-      "topicCode": "2.1.3",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2019, 2025",
-      "question": "میر امن دہلوی کا تخلص کیا تھا؟",
-      "questionEn": "What was the pen-name (takhallus) of Mir Amman Dehlavi?",
-      "options": [
-        "ذوق",
-        "لطف",
-        "درد",
-        "سودا"
-      ],
-      "optionsEn": [
-        "Zauq",
-        "Lutf",
-        "Dard",
-        "Sauda"
-      ],
-      "correctIndex": 1,
-      "explanation": "میر امن کا تخلص \"لطف\" تھا۔",
-      "explanationEn": "Mir Amman's takhallus was Lutf."
+      "ans": 0,
+      "exp": "خواجہ حسن نظامی۔"
     }
   ],
   "shortQuestions": [
     {
-      "id": "urd02-s1",
-      "year": "BSEB 2015, 2020, 2024",
-      "question": "انشائیہ اور مضمون میں دو بنیادی فرق لکھیں۔",
-      "questionEn": "انشائیہ اور مضمون میں دو بنیادی فرق لکھیں۔",
-      "answerPoints": [
-        "مضمون سنجیدہ، رسمی اور منطقی ترتیب کا پابند ہوتا ہے۔",
-        "انشائیہ غیر رسمی، شگفتہ، آزاد اور عدم تکمیل کی کیفیت رکھتا ہے۔"
-      ],
-      "answerPointsEn": [
-        "مضمون سنجیدہ، رسمی اور منطقی ترتیب کا پابند ہوتا ہے۔",
-        "انشائیہ غیر رسمی، شگفتہ، آزاد اور عدم تکمیل کی کیفیت رکھتا ہے۔"
-      ],
-      "variants": []
-    },
-    {
-      "id": "urd02-s2",
-      "year": "BSEB 2016, 2021, 2025",
-      "question": "«باغ و بہار» کی ادبی اہمیت پر دو نکات لکھیں۔",
-      "questionEn": "«باغ و بہار» کی ادبی اہمیت پر دو نکات لکھیں۔",
-      "answerPoints": [
-        "1. میر امن نے دقیق فارسی آمیز نثر کے بجائے دہلی کی سادہ، رواں اور محاورہ دار زبان استعمال کی۔",
-        "2. یہ اردو کی جدید سادہ نثر کا سنگِ بنیاد سمجھی جاتی ہے۔"
-      ],
-      "answerPointsEn": [
-        "1. میر امن نے دقیق فارسی آمیز نثر کے بجائے دہلی کی سادہ، رواں اور محاورہ دار زبان استعمال کی۔",
-        "2. یہ اردو کی جدید سادہ نثر کا سنگِ بنیاد سمجھی جاتی ہے۔"
-      ],
-      "variants": []
-    },
-    {
-      "id": "urd02-s3",
-      "year": "BSEB 2018, 2022",
-      "question": "احمد جمال پاشا نے ہجرت کے سلسلے میں پرندوں کا ذکر کیوں کیا ہے؟",
-      "questionEn": "احمد جمال پاشا نے ہجرت کے سلسلے میں پرندوں کا ذکر کیوں کیا ہے؟",
-      "answerPoints": [
-        "سائبیریا کے مرغابی سردی سے بچنے کے لیے موسمی ہجرت کر کے گرم علاقوں میں آتے ہیں، جس سے ہجرت کے فطری قانون کی وضاحت ہوتی ہے۔"
-      ],
-      "answerPointsEn": [
-        "سائبیریا کے مرغابی سردی سے بچنے کے لیے موسمی ہجرت کر کے گرم علاقوں میں آتے ہیں، جس سے ہجرت کے فطری قانون کی وضاحت ہوتی ہے۔"
-      ],
-      "variants": []
-    },
-    {
-      "id": "urd02-su1",
-      "year": "BSEB 2023",
-      "question": "وزیر آغا کے مطابق انشائیہ میں «عدم تکمیل» سے کیا مراد ہے؟",
-      "questionEn": "وزیر آغا کے مطابق انشائیہ میں «عدم تکمیل» سے کیا مراد ہے؟",
-      "answerPoints": [
-        "انشائیہ کسی حتمی نتیجے یا فیصلے پر ختم نہیں ہوتا بلکہ قاری کے ذہن میں سوچ کے نئے دریچے کھول دیتا ہے۔"
-      ],
-      "answerPointsEn": [
-        "انشائیہ کسی حتمی نتیجے یا فیصلے پر ختم نہیں ہوتا بلکہ قاری کے ذہن میں سوچ کے نئے دریچے کھول دیتا ہے۔"
-      ],
-      "variants": []
-    },
-    {
-      "id": "urd2-s5",
-      "year": "BSEB 2018, 2023",
-      "marks": 2,
-      "question": "انشائیہ اور عام مضمون میں دو بنیادی فرق بیان کیجیے۔",
-      "questionEn": "State two basic differences between an Inshaiya and an ordinary essay.",
-      "answerPoints": [
-        "(1) مضمون سنجیدہ اور باقاعدہ ہوتا ہے، جبکہ انشائیہ غیر رسمی، شگفتہ اور ہلکے پھلکے مزاح سے بھرپور ہوتا ہے۔ (2) انشائیہ میں عدمِ تکمیل اور مصنف کی شخصیت کی جھلک نمایاں رہتی ہے۔"
-      ],
-      "answerPointsEn": [
-        "Inshaiya is informal, witty, personal, and open-ended unlike a formal structured essay."
-      ],
-      "variants": []
-    },
-    {
-      "id": "urd2-s6",
-      "year": "BSEB 2019, 2025",
-      "marks": 2,
-      "question": "\"باغ و بہار\" کی مقبولیت کے دو اہم اسباب تحریر کیجیے۔",
-      "questionEn": "Give two reasons for the enduring popularity of Bagh-o-Bahar.",
-      "answerPoints": [
-        "(1) دہلی کی سادہ، شگفتہ اور محاورہ دار بول چال کی زبان کا استعمال۔ (2) دلچسپ قصہ گوئی اور اس دور کی تہذیب و معاشرت کی سچی عکاسی۔"
-      ],
-      "answerPointsEn": [
-        "Simple idiomatic Delhi Urdu and vivid portrayal of contemporary culture."
-      ],
-      "variants": []
+      "id": "urd-ch2-sq-1",
+      "q": "مٹی کے تیل کو سب سے زیادہ بے عزت کیوں سمجھا جاتا تھا؟",
+      "a": "اس کی بدبو اور سستا ہونے کی وجہ سے، حالانکہ وہ روشنی پھیلاتا ہے۔",
+      "marks": 2
     }
   ],
   "longQuestions": [
     {
-      "id": "urd02-l1",
-      "year": "BSEB 2014, 2018, 2022, 2025",
-      "question": "انشائیہ «ہجرت» کا خلاصہ اپنے الفاظ میں لکھیں۔",
-      "questionEn": "انشائیہ «ہجرت» کا خلاصہ اپنے الفاظ میں لکھیں۔",
-      "answer": "احمد جمال پاشا کا انشائیہ «ہجرت» طنز و مزاح اور فلسفۂ حیات کا حسین امتزاج ہے۔ مصنف کہتے ہیں کہ ہجرت انسان اور کائنات کی فطرت میں شامل ہے۔ قدیم خانہ بدوش، موسمی پرندے (سائبیریا کے مرغابی) اور حضرت یوسفؑ کے واقعات سب ہجرت کی مختلف صورتیں ہیں۔ انسان زندگی بھر بہتر منزل کی تلاش میں سفر کرتا رہتا ہے اور آخرکار اس دنیا سے اگلے جہاں کی طرف موت کی صورت میں اپنی آخری ہجرت کر جاتا ہے۔",
-      "answerEn": "احمد جمال پاشا کا انشائیہ «ہجرت» طنز و مزاح اور فلسفۂ حیات کا حسین امتزاج ہے۔ مصنف کہتے ہیں کہ ہجرت انسان اور کائنات کی فطرت میں شامل ہے۔ قدیم خانہ بدوش، موسمی پرندے (سائبیریا کے مرغابی) اور حضرت یوسفؑ کے واقعات سب ہجرت کی مختلف صورتیں ہیں۔ انسان زندگی بھر بہتر منزل کی تلاش میں سفر کرتا رہتا ہے اور آخرکار اس دنیا سے اگلے جہاں کی طرف موت کی صورت میں اپنی آخری ہجرت کر جاتا ہے۔",
-      "variants": []
-    },
-    {
-      "id": "urd02-l2",
-      "year": "BSEB 2016, 2020, 2024",
-      "question": "«باغ و بہار» (قصۂ آزاد بخت / درویش) کی زبان و بیان کی خصوصیات پر روشنی ڈالیں۔",
-      "questionEn": "«باغ و بہار» (قصۂ آزاد بخت / درویش) کی زبان و بیان کی خصوصیات پر روشنی ڈالیں۔",
-      "answer": "میر امن دہلوی نے فورٹ ولیم کالج کلکتہ میں ڈاکٹر جان گلکرسٹ کی فرمائش پر «باغ و بہار» تصنیف کی۔ اس کی سب سے بڑی خوبی روزمرہ کی ٹکسالی، سادہ اور شگفتہ اردو زبان ہے۔ میر امن نے مافوق الفطرت داستانوی واقعات کو بھی نہایت فطری مکالموں اور ہندوستانی تہذیب کے رنگ میں ڈھال دیا۔ اسی لیے سر سید احمد خاں اور مولوی عبدالحق نے اسے اردو نثر کا لازوال شاہکار قرار دیا۔",
-      "answerEn": "میر امن دہلوی نے فورٹ ولیم کالج کلکتہ میں ڈاکٹر جان گلکرسٹ کی فرمائش پر «باغ و بہار» تصنیف کی۔ اس کی سب سے بڑی خوبی روزمرہ کی ٹکسالی، سادہ اور شگفتہ اردو زبان ہے۔ میر امن نے مافوق الفطرت داستانوی واقعات کو بھی نہایت فطری مکالموں اور ہندوستانی تہذیب کے رنگ میں ڈھال دیا۔ اسی لیے سر سید احمد خاں اور مولوی عبدالحق نے اسے اردو نثر کا لازوال شاہکار قرار دیا۔",
-      "variants": []
-    },
-    {
-      "id": "urd2-l3",
-      "year": "BSEB 2016, 2022, 2025",
-      "marks": 5,
-      "question": "احمد جمال پاشا کے انشائیہ \"ہجرت\" کا مرکزی خیال اور خلاصہ بیان کیجیے۔",
-      "questionEn": "Write the central theme and summary of \"Hijrat\" by Ahmad Jamal Pasha.",
-      "answerPoints": [
-        "احمد جمال پاشا نے \"ہجرت\" میں یہ نکتہ پیش کیا ہے کہ نقل مکانی اور سفر انسانی فطرت کا حصہ ہے۔ جنت سے حضرت آدم کی آمد پہلی ہجرت تھی؛ پھر خانہ بدوش بنجاروں اور سائبیریا کے پرندوں کی مثال دے کر ثابت کیا کہ موسم، روزی اور بقا کے لیے ہجرت جاری رہتی ہے اور آخری ہجرت موت ہے جب انسان دنیا سے آخرت کی طرف کوچ کرتا ہے۔"
-      ],
-      "answerPointsEn": [
-        "Complete 5-mark Urdu summary of Hijrat covering human/natural migration and philosophical wit."
-      ],
-      "variants": []
+      "id": "urd-ch2-lq-1",
+      "q": "\"مٹی کا تیل\" مضمون کا خلاصہ لکھیں۔",
+      "a": "خواجہ حسن نظامی بتاتے ہیں کہ مٹی کا تیل خود جل کر دوسروں کو روشنی دیتا ہے، جو ایثار اور خدمت خلق کی بہترین مثال ہے۔",
+      "marks": 5
     }
   ],
-  "fullNotesHtml": "<section class=\"ncert-subtopic\" data-topic-code=\"2.1\" data-section=\"theory\"><h2>2.1 سبق 4: انشائیہ کیا ہے — وزیر آغا (مضمون)</h2>\n<p class=\"ncert-overview-lead\"><strong>سبق کا تعارف:</strong> ڈاکٹر وزیر آغا کا تنقیدی مضمون «انشائیہ کیا ہے»، احمد جمال پاشا کا طنز و مزاح سے بھرپور انشائیہ «ہجرت» اور میر امن دہلوی کی لازوال داستان «باغ و بہار» (فورٹ ولیم کالج، کلکتہ)۔</p>\n<p class=\"ncert-concept-lead\">انشائیہ کی تعریف، شگفتہ بیانی، غیر رسمی انداز اور مضمون سے فرق۔</p>\n<ul><li>انشائیہ کیا ہے — مصنف: ڈاکٹر وزیر آغا (پیدائش ۱۹۲۲ء، سرگودھا)؛ انشائیہ کی اصل پہچان شگفتگی، غیر رسمی انداز، اختصار اور عدم تکمیل ہے۔</li></ul>\n<ul><li><strong>انشائیہ (Light Personal Essay):</strong> ہلکے پھلکے، بے تکلف اور شگفتہ انداز میں لکھی گئی نثری صنف جس میں مصنف کی شخصیت، تازگی اور آزاد خیالی جھلکتی ہے۔</li></ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"2.2\" data-section=\"theory\"><h2>2.2 سبق 5: ہجرت — احمد جمال پاشا</h2>\n<p class=\"ncert-concept-lead\">یعقوب اور خانہ بدوشوں کی ہجرت پر لطیف طنز و مزاح؛ \"ہجرت بنجاروں کا مقدر ہے۔\"</p>\n<ul><li><b>انشائیہ کی پہچان:</b> شگفتہ مزاجی، اختصار، غیر رسمی انداز اور <b>عدم تکمیل</b>۔</li><li><b>احمد جمال پاشا:</b> ذکیہ کالج سیوان (بہار) میں پروفیسر رہے؛ طنز و مزاح کے عظیم قلمکار۔</li><li><b>فورٹ ولیم کالج (کلکتہ):</b> قیام <b>1800ء</b>؛ میر امن کی دوسری کتاب <b>گنجِ خوبی</b>۔</li></ul></div>\n\n<div class=\"vvi-alert\" data-section=\"vvi\" dir=\"rtl\" lang=\"ur\"><b>👨‍🏫 استاد کا خاص مشورہ (باب 2):</b> <b>فورٹ ولیم کالج = کلکتہ (1800ء)</b>، <b>باغ و بہار = میر امن (500 روپے انعام)</b>، اور <b>ہجرت = احمد جمال پاشا (انشائیہ)</b> — یہ 3 نکات 100% یاد رکھیں!</div>\n<div data-ncert-enriched=\"true\" dir=\"rtl\" lang=\"ur\"><div data-section=\"tables\" class=\"overflow-x-auto my-2\">\n<ul><li>ہجرت — مصنف: احمد جمال پاشا (پیدائش ۱۹۲۹ء، الہ آباد؛ وفات ۱۹۸۷ء، پٹنہ)؛ اس انشائیے میں بنجاروں کی خانہ بدوش زندگی اور سفرِ حیات پر لطیف طنز کیا گیا ہے۔</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT درسی سوال (In-Text 2.2)</div>\n    <div class=\"ncert-intext-q\">احمد جمال پاشا نے ہجرت کے سلسلے میں پرندوں کا ذکر کیوں کیا ہے؟</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ مختصر جواب دیکھیں</summary>\n      <div class=\"ncert-intext-ans\">سائبیریا کے مرغابی سردی سے بچنے کے لیے موسمی ہجرت کر کے گرم علاقوں میں آتے ہیں، جس سے ہجرت کے فطری قانون کی وضاحت ہوتی ہے۔</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"2.3\" data-section=\"theory\"><h2>2.3 سبق 6: باغ و بہار — میر امن دہلوی (داستان)</h2>\n<p class=\"ncert-concept-lead\">فورٹ ولیم کالج (1801–1803)، سادہ سلیس اردو نثر، ملک صادق اور آزاد بخت کا قصہ۔</p>\n<ul><li><b>سبق 4: انشائیہ کیا ہے؟ — مصنف: وزیر آغا (1922–2010ء، سرگودھا):</b> انشائیہ ایک <b>غیر رسمی (Informal)</b>، شگفتہ اور آزاد نثری صنف ہے جس میں مصنف بغیر کسی رسمی قید کے اپنے ذاتی مشاہدات اور <b>عدم تکمیل</b> کے انداز میں تازگی پیش کرتا ہے۔</li><li><b>سبق 5: ہجرت (انشائیہ) — مصنف: احمد جمال پاشا (1929–1987ء، الہ آباد/سیوان):</b> مصنف نے خانہ بدوشوں، پرندوں اور انسانوں کی ہجرت کو طنزیہ و ظریفانہ پیرائے میں بیان کیا ہے اور آخر میں <b>موت کو انسان کی آخری ہجرت</b> قرار دیا ہے۔ یعقوب اور یوسف علیہ السلام کے قصے اور سائبربیا کے مرغابیوں کا ذکر موجود ہے۔</li><li><b>سبق 6: باغ و بہار (داستان) — مصنف: میر امن دہلوی (فورٹ ولیم کالج، کلکتہ، 1801–1803ء):</b> <b>قصۂ چہار درویش</b> کا سادہ و سلیس اردو ترجمہ، جسے <b>ڈاکٹر جان گلکرسٹ</b> کی فرمائش پر لکھا گیا۔ اس پر میر امن کو <b>500 روپے انعام</b> ملا۔ کتاب کا تاریخی نام «باغ و بہار» (1217 ہجری) ہے۔</li></ul></div>\n</div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">🔥 بہار بورڈ اردو امتحانی خاکہ اور خصوصی ہدایت</span><p>VVI معروضی نکتہ: \"باغ و بہار\" ۱۸۰۳ء میں فورٹ ولیم کالج (کلکتہ) میں ڈاکٹر جان گلکرسٹ کی فرمائش پر لکھی گئی؛ انشائیہ میں رسمی سنجیدگی نہیں بلکہ شگفتہ انداز ہوتا ہے۔</p></div></div><div class=\"notes-section\" data-section=\"theory\" dir=\"rtl\" lang=\"ur\"><h4>انشائیہ اور داستان کا تقابلی مطالعہ (اسباق 4 تا 6)</h4><p><b>انشائیہ کی پہچان (وزیر آغا):</b> انشائیہ مضمون سے مختلف ایک لطیف ادبی صنف ہے جس میں عدمِ تکمیل، شگفتگی، اختصار اور مصنف کی ذاتی شخصیت کا رنگ نمایاں ہوتا ہے۔ <b>احمد جمال پاشا</b> کا انشائیہ <i>\"ہجرت\"</i> طنز و ظرافت سے بھرپور ہے جس میں انسانی و فطری ہجرت (سائبیریا کے مرغابیاں اور خانہ بدوش بنجارے) کو خوبصورت انداز میں بیان کیا گیا ہے۔ <b>میر امن دہلوی</b> کی <i>\"باغ و بہار\"</i> (1801–1803ء، فورٹ ولیم کالج کلکتہ) اردو نثر کی اولین مقبول ترین داستان ہے جو سادگی اور روزمرہ محاوروں کے لیے مشہور ہے۔</p><div class=\"box-ncert print-avoid-break\"><span class=\"box-title\">✍️ فورٹ ولیم کالج اور باغ و بہار کے 5 سنہری نکات</span><ul><li><b>قیامِ فورٹ ولیم کالج:</b> 1800ء کلکتہ (بانی: لارڈ ویلزلی، شعبۂ اردو کے سربراہ: ڈاکٹر جان گلکرسٹ)۔</li><li><b>تاریخی نام \"باغ و بہار\":</b> اس کے حروفِ ابجد سے سنِ تصنیف 1217 ہجری (1802ء) نکلتا ہے!</li><li><b>مرکزی کردار:</b> روم کا بادشاہ آزاد بخت اور چار درویش۔</li></ul></div></div></div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\" dir=\"rtl\" lang=\"ur\"><span class=\"box-title\">⚡ بہار بورڈ ٹاپر نوٹ اور یقینی امتحانی نکات</span><p>100% امتحانی سوال: باغ و بہار کے مصنف <strong>میر امن دہلوی</strong> ہیں، یہ <strong>فورٹ ولیم کالج (کلکتہ)</strong> میں <strong>ڈاکٹر جان گلکرسٹ</strong> کی فرمائش پر لکھی گئی اور اس پر میر امن کو <strong>500 روپے انعام</strong> ملا!</p></div>\n<ul><li>باغ و بہار — مصنف: میر امن دہلوی؛ یہ کتاب فورٹ ولیم کالج، کلکتہ میں ڈاکٹر جان گلکرسٹ کی فرمائش پر ۱۸۰۱ء تا ۱۸۰۳ء میں تصنیف کی گئی۔</li><li>«باغ و بہار» فارسی کی مشہور داستان «قصہ چہار درویش» کا سادہ، محاورہ دار اور سلیس اردو ترجمہ ہے؛ اس کتاب پر میر امن کو ۵۰۰ روپے انعام ملا تھا۔</li></ul>\n<ul><li><strong>داستان (Classical Romance / Tale):</strong> طویل خیالی اور مافوق الفطرت قصہ جس میں شہزادوں، پریوں، جنوں اور مہمات کا دلکش بیان ہوتا ہے۔</li></ul>\n<div class=\"diagram-figure\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 205\" xmlns=\"http://www.w3.org/2000/svg\" direction=\"rtl\"><rect width=\"640\" height=\"205\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">انشائیہ اور داستان (اسباق ۴ تا ۶) — خاکہ</text><rect x=\"25\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><text x=\"120\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e3a8a\">فنِ انشائیہ</text><text x=\"120\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">وزیر آغا (تنقید)</text><text x=\"120\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">شگفتہ موڈ اور بے تکلفی</text><text x=\"120\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">غیر رسمی ادبی صنف</text><rect x=\"225\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#059669\" stroke-width=\"1.6\"/><text x=\"320\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#065f46\">ہجرت (انشائیہ)</text><text x=\"320\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">احمد جمال پاشا</text><text x=\"320\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">خانہ بدوش اور پرندے</text><text x=\"320\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">طنز و ظرافت کا حسین امتزاج</text><rect x=\"425\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.6\"/><text x=\"520\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#92400e\">باغ و بہار (داستان)</text><text x=\"520\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">میر امن دہلوی</text><text x=\"520\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">فورٹ ولیم کالج ۱۸۰۳ء</text><text x=\"520\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">آسان اور شگفتہ اردو نثر</text></svg><div class=\"diagram-caption\">خاکہ 2.1: کہکشاں حصہ دوم و اردو قواعد نقشہ</div>\n<div class=\"diagram-figure print-avoid-break\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"کہکشاں حصہ دوم — انشائیہ، ہجرت اور باغ و بہار (داستان)\" direction=\"rtl\"><rect width=\"640\" height=\"220\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">کہکشاں حصہ دوم — انشائیہ، ہجرت اور باغ و بہار (داستان)</text><rect x=\"34\" y=\"46\" width=\"276\" height=\"154\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#1d4ed8\"/><text x=\"172\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">انشائیہ اور ہجرت</text><text x=\"172\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">سبق 4: انشائیہ کیا ہے — وزیر آغا</text><text x=\"172\" y=\"117\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">انشائیہ میں شگفتگی، تازگی اور غیر رسمی انداز</text><text x=\"172\" y=\"138\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">سبق 5: ہجرت — احمد جمال پاشا (پیدائش: الہ آباد)</text><text x=\"172\" y=\"159\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">بنجاروں اور سائبیریا کے پرندوں کا خوبصورت تذکرہ</text><text x=\"172\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">سیوان (بہار) کے زکیہ آفاق اسلامیہ کالج میں استاد</text><rect x=\"330\" y=\"46\" width=\"276\" height=\"154\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#059669\"/><text x=\"468\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#065f46\">داستان: باغ و بہار</text><text x=\"468\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">سبق 6: باغ و بہار — میر امن دہلوی (1801ء)</text><text x=\"468\" y=\"117\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">فورٹ ولیم کالج (کلکتہ) میں ڈاکٹر گلکرسٹ کی فرمائش پر</text><text x=\"468\" y=\"138\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">قصہ چہار درویش کا سلیس اردو ترجمہ</text><text x=\"468\" y=\"159\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">آزاد بخت (بادشاہ) اور چار درویشوں کی داستان</text><text x=\"468\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">سادہ، رواں اور محاورہ دار دہلوی اردو کا شاہکار</text></svg><div class=\"diagram-caption\" dir=\"rtl\" lang=\"ur\">خاکہ 2.2: انشائیہ کیا ہے، ہجرت اور باغ و بہار — ادبی خصوصیات کا خلاصہ</div>\n<div class=\"table-wrap\" data-section=\"tables\" dir=\"rtl\" lang=\"ur\"><div class=\"table-title\">سبق 4 تا 6 — مصنف، صنف اور خاص معلومات کا جدول</div><table class=\"bio-table\"><thead><tr><th>سبق</th><th>مصنف</th><th>صنفِ ادب</th><th>اہم امتحانی حقیقت</th></tr></thead><tbody><tr><td>انشائیہ کیا ہے؟</td><td>وزیر آغا</td><td>تنقیدی مضمون</td><td>انشائیہ کی خاص صفت: شگفتگی اور عدم تکمیل</td></tr><tr><td>ہجرت</td><td>احمد جمال پاشا</td><td>انشائیہ</td><td>موت انسان کی آخری ہجرت ہے؛ سیوان سے تعلق</td></tr><tr><td>باغ و بہار</td><td>میر امن دہلوی</td><td>داستان</td><td>فورٹ ولیم کالج کلکتہ؛ جان گلکرسٹ؛ 500 روپے انعام</td></tr></tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>سبق کا عنوان</th><th>مصنف</th><th>صنفِ ادب</th><th>کلیدی نکات و مرکزی موضوع</th></tr></thead><tbody><tr><td>۴۔ انشائیہ کیا ہے</td><td>وزیر آغا</td><td>تنقیدی مضمون</td><td>انشائیہ کی تعریف: شگفتہ موڈ، عدم تکمیل اور بے تکلف اظہار</td></tr><tr><td>۵۔ ہجرت</td><td>احمد جمال پاشا</td><td>انشائیہ</td><td>سائبیریا کے خانہ بدوش پرندوں کے حوالے سے ہجرت کی فلسفیانہ و طنزیہ تعبیر</td></tr><tr><td>۶۔ باغ و بہار (قصہ چوتھے درویش کا)</td><td>میر امن دہلوی</td><td>داستان</td><td>فورٹ ولیم کالج (۱۸۰۳ء)؛ سادہ دہلوی نثر اور اخلاقی قصہ گوئی</td></tr></tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>سبق</th><th>مصنف</th><th>صنف</th><th>اہم تصنیف / حوالہ</th></tr></thead><tbody><tr><td>انشائیہ کیا ہے</td><td>ڈاکٹر وزیر آغا (1922–2010ء)</td><td>تنقیدی مضمون</td><td>اردو ادب میں طنز و مزاح، چوری سے یاری تک</td></tr><tr><td>ہجرت</td><td>احمد جمال پاشا (1929–1987ء)</td><td>انشائیہ</td><td>اندیشۂ شہر، ستم ایجاد، مضامینِ پاشا</td></tr><tr><td>باغ و بہار</td><td>میر امن دہلوی (تخلص: لطف)</td><td>داستان</td><td>گنجِ خوبی، باغ و بہار (فورٹ ولیم کالج)</td></tr></tbody></table></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"2.4\" data-section=\"theory\"><h2>2.4 اسباق 4 تا 6 کا امتحانی خلاصہ</h2>\n<p class=\"ncert-concept-lead\">انشائیہ اور داستان کے فرق اور بورڈ کے بار بار پوچھے جانے والے سوالات۔</p>\n<ul><li>غبارِ خاطر (مولانا ابوالکلام آزاد کے خطوط) — قلعہ احمد نگر کی اسیری کے دوران مولانا حبیب الرحمٰن خاں شیروانی کے نام لکھے گئے۔</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT درسی سوال (In-Text 2.4)</div>\n    <div class=\"ncert-intext-q\">انشائیہ اور مضمون میں دو بنیادی فرق لکھیں۔</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ مختصر جواب دیکھیں</summary>\n      <div class=\"ncert-intext-ans\">مضمون سنجیدہ، رسمی اور منطقی ترتیب کا پابند ہوتا ہے۔ انشائیہ غیر رسمی، شگفتہ، آزاد اور عدم تکمیل کی کیفیت رکھتا ہے۔</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>امتحان کے لیے اہم نکات (Board VVI One-Liners)</h3><ul><li>فورٹ ولیم کالج کا قیام ۱۸۰۰ء میں کلکتہ میں ہوا اور میر امن کا تخلص «لطف» تھا۔</li><li>احمد جمال پاشا کی وفات پٹنہ میں ہوئی اور وہ سیوان (بہار) کے کالج میں پروفیسر بھی رہے۔</li><li>«موت کو آخری ہجرت» احمد جمال پاشا نے اپنے انشائیے «ہجرت» میں قرار دیا ہے۔</li></ul></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"2.EX\" data-section=\"theory\">\n    <h2>📘 NCERT حل شدہ مثالیں (Solved Examples — سبق 2)</h2>\n    <p class=\"ncert-sec-intro\">امتحان میں مکمل نمبر حاصل کرنے کے لیے مرحلہ وار حل اور مساوات:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">مثال 2.1</span>\n          <span class=\"ncert-ex-tag\">تفصیلی مثال (5 نمبر)</span>\n        </div>\n        <div class=\"ncert-example-q\">انشائیہ «ہجرت» کا خلاصہ اپنے الفاظ میں لکھیں۔</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">مرحلہ وار حل:</div>\n          <ol></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">مثال 2.2</span>\n          <span class=\"ncert-ex-tag\">تفصیلی مثال (5 نمبر)</span>\n        </div>\n        <div class=\"ncert-example-q\">«باغ و بہار» (قصۂ آزاد بخت / درویش) کی زبان و بیان کی خصوصیات پر روشنی ڈالیں۔</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">مرحلہ وار حل:</div>\n          <ol></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">مثال 2.3</span>\n          <span class=\"ncert-ex-tag\">حل شدہ مثال</span>\n        </div>\n        <div class=\"ncert-example-q\">انشائیہ اور مضمون میں دو بنیادی فرق لکھیں۔</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">مرحلہ وار حل:</div>\n          <ol><li>مضمون سنجیدہ، رسمی اور منطقی ترتیب کا پابند ہوتا ہے۔</li><li>انشائیہ غیر رسمی، شگفتہ، آزاد اور عدم تکمیل کی کیفیت رکھتا ہے۔</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">مثال 2.4</span>\n          <span class=\"ncert-ex-tag\">حل شدہ مثال</span>\n        </div>\n        <div class=\"ncert-example-q\">«باغ و بہار» کی ادبی اہمیت پر دو نکات لکھیں۔</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">مرحلہ وار حل:</div>\n          <ol><li>1. میر امن نے دقیق فارسی آمیز نثر کے بجائے دہلی کی سادہ، رواں اور محاورہ دار زبان استعمال کی۔</li><li>2. یہ اردو کی جدید سادہ نثر کا سنگِ بنیاد سمجھی جاتی ہے۔</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"2.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT اختتامی مشقی سوالات (Final Chapter-End Exercise — سبق 2)</h2>\n    <p class=\"ncert-sec-intro\">حل دیکھنے کے لیے کسی بھی مشقی سوال پر ٹیپ کریں:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">سوال 2.1</span>\n          <span class=\"ncert-ex-marks\">مختصر (۲ نمبر)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">انشائیہ اور مضمون میں دو بنیادی فرق لکھیں۔</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ مکمل حل دیکھیں</summary>\n          <ul class=\"ncert-sol-list\"><li>مضمون سنجیدہ، رسمی اور منطقی ترتیب کا پابند ہوتا ہے۔</li><li>انشائیہ غیر رسمی، شگفتہ، آزاد اور عدم تکمیل کی کیفیت رکھتا ہے۔</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">سوال 2.2</span>\n          <span class=\"ncert-ex-marks\">مختصر (۲ نمبر)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">«باغ و بہار» کی ادبی اہمیت پر دو نکات لکھیں۔</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ مکمل حل دیکھیں</summary>\n          <ul class=\"ncert-sol-list\"><li>1. میر امن نے دقیق فارسی آمیز نثر کے بجائے دہلی کی سادہ، رواں اور محاورہ دار زبان استعمال کی۔</li><li>2. یہ اردو کی جدید سادہ نثر کا سنگِ بنیاد سمجھی جاتی ہے۔</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">سوال 2.3</span>\n          <span class=\"ncert-ex-marks\">مختصر (۲ نمبر)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">احمد جمال پاشا نے ہجرت کے سلسلے میں پرندوں کا ذکر کیوں کیا ہے؟</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ مکمل حل دیکھیں</summary>\n          <ul class=\"ncert-sol-list\"><li>سائبیریا کے مرغابی سردی سے بچنے کے لیے موسمی ہجرت کر کے گرم علاقوں میں آتے ہیں، جس سے ہجرت کے فطری قانون کی وضاحت ہوتی ہے۔</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">سوال 2.4</span>\n          <span class=\"ncert-ex-marks\">مختصر (۲ نمبر)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">وزیر آغا کے مطابق انشائیہ میں «عدم تکمیل» سے کیا مراد ہے؟</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ مکمل حل دیکھیں</summary>\n          <ul class=\"ncert-sol-list\"><li>انشائیہ کسی حتمی نتیجے یا فیصلے پر ختم نہیں ہوتا بلکہ قاری کے ذہن میں سوچ کے نئے دریچے کھول دیتا ہے۔</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">سوال 2.5</span>\n          <span class=\"ncert-ex-marks\">مختصر (۲ نمبر)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">انشائیہ اور عام مضمون میں دو بنیادی فرق بیان کیجیے۔</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ مکمل حل دیکھیں</summary>\n          <ul class=\"ncert-sol-list\"><li>(1) مضمون سنجیدہ اور باقاعدہ ہوتا ہے، جبکہ انشائیہ غیر رسمی، شگفتہ اور ہلکے پھلکے مزاح سے بھرپور ہوتا ہے۔ (2) انشائیہ میں عدمِ تکمیل اور مصنف کی شخصیت کی جھلک نمایاں رہتی ہے۔</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">سوال 2.6</span>\n          <span class=\"ncert-ex-marks\">مختصر (۲ نمبر)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">\"باغ و بہار\" کی مقبولیت کے دو اہم اسباب تحریر کیجیے۔</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ مکمل حل دیکھیں</summary>\n          <ul class=\"ncert-sol-list\"><li>(1) دہلی کی سادہ، شگفتہ اور محاورہ دار بول چال کی زبان کا استعمال۔ (2) دلچسپ قصہ گوئی اور اس دور کی تہذیب و معاشرت کی سچی عکاسی۔</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">سوال 2.7</span>\n          <span class=\"ncert-ex-marks\">طویل (۵ نمبر)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">انشائیہ «ہجرت» کا خلاصہ اپنے الفاظ میں لکھیں۔</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ مکمل حل دیکھیں</summary>\n          <ul class=\"ncert-sol-list\"></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">سوال 2.8</span>\n          <span class=\"ncert-ex-marks\">طویل (۵ نمبر)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">«باغ و بہار» (قصۂ آزاد بخت / درویش) کی زبان و بیان کی خصوصیات پر روشنی ڈالیں۔</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ مکمل حل دیکھیں</summary>\n          <ul class=\"ncert-sol-list\"></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">سوال 2.9</span>\n          <span class=\"ncert-ex-marks\">طویل (۵ نمبر)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">احمد جمال پاشا کے انشائیہ \"ہجرت\" کا مرکزی خیال اور خلاصہ بیان کیجیے۔</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ مکمل حل دیکھیں</summary>\n          <ul class=\"ncert-sol-list\"><li>احمد جمال پاشا نے \"ہجرت\" میں یہ نکتہ پیش کیا ہے کہ نقل مکانی اور سفر انسانی فطرت کا حصہ ہے۔ جنت سے حضرت آدم کی آمد پہلی ہجرت تھی؛ پھر خانہ بدوش بنجاروں اور سائبیریا کے پرندوں کی مثال دے کر ثابت کیا کہ موسم، روزی اور بقا کے لیے ہجرت جاری رہتی ہے اور آخری ہجرت موت ہے جب انسان دنیا سے آخرت کی طرف کوچ کرتا ہے۔</li></ul>\n        </details>\n      </div>\n  </section>",
-  "dir": "rtl",
-  "lang": "ur",
-  "fullNotesHtmlEn": "<section class=\"ncert-subtopic\" data-topic-code=\"2.1\" data-section=\"theory\"><h2>2.1 سبق 4: انشائیہ کیا ہے — وزیر آغا (مضمون)</h2>\n<p class=\"ncert-overview-lead\"><strong>سبق کا تعارف:</strong> ڈاکٹر وزیر آغا کا تنقیدی مضمون «انشائیہ کیا ہے»، احمد جمال پاشا کا طنز و مزاح سے بھرپور انشائیہ «ہجرت» اور میر امن دہلوی کی لازوال داستان «باغ و بہار» (فورٹ ولیم کالج، کلکتہ)۔</p>\n<p class=\"ncert-concept-lead\">انشائیہ کی تعریف، شگفتہ بیانی، غیر رسمی انداز اور مضمون سے فرق۔</p>\n<ul><li>انشائیہ کیا ہے — مصنف: ڈاکٹر وزیر آغا (پیدائش ۱۹۲۲ء، سرگودھا)؛ انشائیہ کی اصل پہچان شگفتگی، غیر رسمی انداز، اختصار اور عدم تکمیل ہے۔</li></ul>\n<ul><li><strong>انشائیہ (Light Personal Essay):</strong> ہلکے پھلکے، بے تکلف اور شگفتہ انداز میں لکھی گئی نثری صنف جس میں مصنف کی شخصیت، تازگی اور آزاد خیالی جھلکتی ہے۔</li></ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"2.2\" data-section=\"theory\"><h2>2.2 سبق 5: ہجرت — احمد جمال پاشا</h2>\n<p class=\"ncert-concept-lead\">یعقوب اور خانہ بدوشوں کی ہجرت پر لطیف طنز و مزاح؛ \"ہجرت بنجاروں کا مقدر ہے۔\"</p>\n<ul><li><b>انشائیہ کی پہچان:</b> شگفتہ مزاجی، اختصار، غیر رسمی انداز اور <b>عدم تکمیل</b>۔</li><li><b>احمد جمال پاشا:</b> ذکیہ کالج سیوان (بہار) میں پروفیسر رہے؛ طنز و مزاح کے عظیم قلمکار۔</li><li><b>فورٹ ولیم کالج (کلکتہ):</b> قیام <b>1800ء</b>؛ میر امن کی دوسری کتاب <b>گنجِ خوبی</b>۔</li></ul></div>\n\n<div class=\"vvi-alert\" data-section=\"vvi\" dir=\"rtl\" lang=\"ur\"><b>👨‍🏫 استاد کا خاص مشورہ (باب 2):</b> <b>فورٹ ولیم کالج = کلکتہ (1800ء)</b>، <b>باغ و بہار = میر امن (500 روپے انعام)</b>، اور <b>ہجرت = احمد جمال پاشا (انشائیہ)</b> — یہ 3 نکات 100% یاد رکھیں!</div>\n<div data-ncert-enriched=\"true\" dir=\"rtl\" lang=\"ur\"><div data-section=\"tables\" class=\"overflow-x-auto my-2\">\n<ul><li>ہجرت — مصنف: احمد جمال پاشا (پیدائش ۱۹۲۹ء، الہ آباد؛ وفات ۱۹۸۷ء، پٹنہ)؛ اس انشائیے میں بنجاروں کی خانہ بدوش زندگی اور سفرِ حیات پر لطیف طنز کیا گیا ہے۔</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT درسی سوال (In-Text 2.2)</div>\n    <div class=\"ncert-intext-q\">احمد جمال پاشا نے ہجرت کے سلسلے میں پرندوں کا ذکر کیوں کیا ہے؟</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ مختصر جواب دیکھیں</summary>\n      <div class=\"ncert-intext-ans\">سائبیریا کے مرغابی سردی سے بچنے کے لیے موسمی ہجرت کر کے گرم علاقوں میں آتے ہیں، جس سے ہجرت کے فطری قانون کی وضاحت ہوتی ہے۔</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"2.3\" data-section=\"theory\"><h2>2.3 سبق 6: باغ و بہار — میر امن دہلوی (داستان)</h2>\n<p class=\"ncert-concept-lead\">فورٹ ولیم کالج (1801–1803)، سادہ سلیس اردو نثر، ملک صادق اور آزاد بخت کا قصہ۔</p>\n<ul><li><b>سبق 4: انشائیہ کیا ہے؟ — مصنف: وزیر آغا (1922–2010ء، سرگودھا):</b> انشائیہ ایک <b>غیر رسمی (Informal)</b>، شگفتہ اور آزاد نثری صنف ہے جس میں مصنف بغیر کسی رسمی قید کے اپنے ذاتی مشاہدات اور <b>عدم تکمیل</b> کے انداز میں تازگی پیش کرتا ہے۔</li><li><b>سبق 5: ہجرت (انشائیہ) — مصنف: احمد جمال پاشا (1929–1987ء، الہ آباد/سیوان):</b> مصنف نے خانہ بدوشوں، پرندوں اور انسانوں کی ہجرت کو طنزیہ و ظریفانہ پیرائے میں بیان کیا ہے اور آخر میں <b>موت کو انسان کی آخری ہجرت</b> قرار دیا ہے۔ یعقوب اور یوسف علیہ السلام کے قصے اور سائبربیا کے مرغابیوں کا ذکر موجود ہے۔</li><li><b>سبق 6: باغ و بہار (داستان) — مصنف: میر امن دہلوی (فورٹ ولیم کالج، کلکتہ، 1801–1803ء):</b> <b>قصۂ چہار درویش</b> کا سادہ و سلیس اردو ترجمہ، جسے <b>ڈاکٹر جان گلکرسٹ</b> کی فرمائش پر لکھا گیا۔ اس پر میر امن کو <b>500 روپے انعام</b> ملا۔ کتاب کا تاریخی نام «باغ و بہار» (1217 ہجری) ہے۔</li></ul></div>\n</div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">🔥 بہار بورڈ اردو امتحانی خاکہ اور خصوصی ہدایت</span><p>VVI معروضی نکتہ: \"باغ و بہار\" ۱۸۰۳ء میں فورٹ ولیم کالج (کلکتہ) میں ڈاکٹر جان گلکرسٹ کی فرمائش پر لکھی گئی؛ انشائیہ میں رسمی سنجیدگی نہیں بلکہ شگفتہ انداز ہوتا ہے۔</p></div></div><div class=\"notes-section\" data-section=\"theory\" dir=\"rtl\" lang=\"ur\"><h4>انشائیہ اور داستان کا تقابلی مطالعہ (اسباق 4 تا 6)</h4><p><b>انشائیہ کی پہچان (وزیر آغا):</b> انشائیہ مضمون سے مختلف ایک لطیف ادبی صنف ہے جس میں عدمِ تکمیل، شگفتگی، اختصار اور مصنف کی ذاتی شخصیت کا رنگ نمایاں ہوتا ہے۔ <b>احمد جمال پاشا</b> کا انشائیہ <i>\"ہجرت\"</i> طنز و ظرافت سے بھرپور ہے جس میں انسانی و فطری ہجرت (سائبیریا کے مرغابیاں اور خانہ بدوش بنجارے) کو خوبصورت انداز میں بیان کیا گیا ہے۔ <b>میر امن دہلوی</b> کی <i>\"باغ و بہار\"</i> (1801–1803ء، فورٹ ولیم کالج کلکتہ) اردو نثر کی اولین مقبول ترین داستان ہے جو سادگی اور روزمرہ محاوروں کے لیے مشہور ہے۔</p><div class=\"box-ncert print-avoid-break\"><span class=\"box-title\">✍️ فورٹ ولیم کالج اور باغ و بہار کے 5 سنہری نکات</span><ul><li><b>قیامِ فورٹ ولیم کالج:</b> 1800ء کلکتہ (بانی: لارڈ ویلزلی، شعبۂ اردو کے سربراہ: ڈاکٹر جان گلکرسٹ)۔</li><li><b>تاریخی نام \"باغ و بہار\":</b> اس کے حروفِ ابجد سے سنِ تصنیف 1217 ہجری (1802ء) نکلتا ہے!</li><li><b>مرکزی کردار:</b> روم کا بادشاہ آزاد بخت اور چار درویش۔</li></ul></div></div></div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\" dir=\"rtl\" lang=\"ur\"><span class=\"box-title\">⚡ بہار بورڈ ٹاپر نوٹ اور یقینی امتحانی نکات</span><p>100% امتحانی سوال: باغ و بہار کے مصنف <strong>میر امن دہلوی</strong> ہیں، یہ <strong>فورٹ ولیم کالج (کلکتہ)</strong> میں <strong>ڈاکٹر جان گلکرسٹ</strong> کی فرمائش پر لکھی گئی اور اس پر میر امن کو <strong>500 روپے انعام</strong> ملا!</p></div>\n<ul><li>باغ و بہار — مصنف: میر امن دہلوی؛ یہ کتاب فورٹ ولیم کالج، کلکتہ میں ڈاکٹر جان گلکرسٹ کی فرمائش پر ۱۸۰۱ء تا ۱۸۰۳ء میں تصنیف کی گئی۔</li><li>«باغ و بہار» فارسی کی مشہور داستان «قصہ چہار درویش» کا سادہ، محاورہ دار اور سلیس اردو ترجمہ ہے؛ اس کتاب پر میر امن کو ۵۰۰ روپے انعام ملا تھا۔</li></ul>\n<ul><li><strong>داستان (Classical Romance / Tale):</strong> طویل خیالی اور مافوق الفطرت قصہ جس میں شہزادوں، پریوں، جنوں اور مہمات کا دلکش بیان ہوتا ہے۔</li></ul>\n<div class=\"diagram-figure\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 205\" xmlns=\"http://www.w3.org/2000/svg\" direction=\"rtl\"><rect width=\"640\" height=\"205\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">انشائیہ اور داستان (اسباق ۴ تا ۶) — خاکہ</text><rect x=\"25\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><text x=\"120\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e3a8a\">فنِ انشائیہ</text><text x=\"120\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">وزیر آغا (تنقید)</text><text x=\"120\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">شگفتہ موڈ اور بے تکلفی</text><text x=\"120\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">غیر رسمی ادبی صنف</text><rect x=\"225\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#059669\" stroke-width=\"1.6\"/><text x=\"320\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#065f46\">ہجرت (انشائیہ)</text><text x=\"320\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">احمد جمال پاشا</text><text x=\"320\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">خانہ بدوش اور پرندے</text><text x=\"320\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">طنز و ظرافت کا حسین امتزاج</text><rect x=\"425\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.6\"/><text x=\"520\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#92400e\">باغ و بہار (داستان)</text><text x=\"520\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">میر امن دہلوی</text><text x=\"520\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">فورٹ ولیم کالج ۱۸۰۳ء</text><text x=\"520\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">آسان اور شگفتہ اردو نثر</text></svg><div class=\"diagram-caption\">خاکہ 2.1: کہکشاں حصہ دوم و اردو قواعد نقشہ</div>\n<div class=\"diagram-figure print-avoid-break\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"کہکشاں حصہ دوم — انشائیہ، ہجرت اور باغ و بہار (داستان)\" direction=\"rtl\"><rect width=\"640\" height=\"220\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">کہکشاں حصہ دوم — انشائیہ، ہجرت اور باغ و بہار (داستان)</text><rect x=\"34\" y=\"46\" width=\"276\" height=\"154\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#1d4ed8\"/><text x=\"172\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">انشائیہ اور ہجرت</text><text x=\"172\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">سبق 4: انشائیہ کیا ہے — وزیر آغا</text><text x=\"172\" y=\"117\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">انشائیہ میں شگفتگی، تازگی اور غیر رسمی انداز</text><text x=\"172\" y=\"138\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">سبق 5: ہجرت — احمد جمال پاشا (پیدائش: الہ آباد)</text><text x=\"172\" y=\"159\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">بنجاروں اور سائبیریا کے پرندوں کا خوبصورت تذکرہ</text><text x=\"172\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">سیوان (بہار) کے زکیہ آفاق اسلامیہ کالج میں استاد</text><rect x=\"330\" y=\"46\" width=\"276\" height=\"154\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#059669\"/><text x=\"468\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#065f46\">داستان: باغ و بہار</text><text x=\"468\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">سبق 6: باغ و بہار — میر امن دہلوی (1801ء)</text><text x=\"468\" y=\"117\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">فورٹ ولیم کالج (کلکتہ) میں ڈاکٹر گلکرسٹ کی فرمائش پر</text><text x=\"468\" y=\"138\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">قصہ چہار درویش کا سلیس اردو ترجمہ</text><text x=\"468\" y=\"159\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">آزاد بخت (بادشاہ) اور چار درویشوں کی داستان</text><text x=\"468\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">سادہ، رواں اور محاورہ دار دہلوی اردو کا شاہکار</text></svg><div class=\"diagram-caption\" dir=\"rtl\" lang=\"ur\">خاکہ 2.2: انشائیہ کیا ہے، ہجرت اور باغ و بہار — ادبی خصوصیات کا خلاصہ</div>\n<div class=\"table-wrap\" data-section=\"tables\" dir=\"rtl\" lang=\"ur\"><div class=\"table-title\">سبق 4 تا 6 — مصنف، صنف اور خاص معلومات کا جدول</div><table class=\"bio-table\"><thead><tr><th>سبق</th><th>مصنف</th><th>صنفِ ادب</th><th>اہم امتحانی حقیقت</th></tr></thead><tbody><tr><td>انشائیہ کیا ہے؟</td><td>وزیر آغا</td><td>تنقیدی مضمون</td><td>انشائیہ کی خاص صفت: شگفتگی اور عدم تکمیل</td></tr><tr><td>ہجرت</td><td>احمد جمال پاشا</td><td>انشائیہ</td><td>موت انسان کی آخری ہجرت ہے؛ سیوان سے تعلق</td></tr><tr><td>باغ و بہار</td><td>میر امن دہلوی</td><td>داستان</td><td>فورٹ ولیم کالج کلکتہ؛ جان گلکرسٹ؛ 500 روپے انعام</td></tr></tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>سبق کا عنوان</th><th>مصنف</th><th>صنفِ ادب</th><th>کلیدی نکات و مرکزی موضوع</th></tr></thead><tbody><tr><td>۴۔ انشائیہ کیا ہے</td><td>وزیر آغا</td><td>تنقیدی مضمون</td><td>انشائیہ کی تعریف: شگفتہ موڈ، عدم تکمیل اور بے تکلف اظہار</td></tr><tr><td>۵۔ ہجرت</td><td>احمد جمال پاشا</td><td>انشائیہ</td><td>سائبیریا کے خانہ بدوش پرندوں کے حوالے سے ہجرت کی فلسفیانہ و طنزیہ تعبیر</td></tr><tr><td>۶۔ باغ و بہار (قصہ چوتھے درویش کا)</td><td>میر امن دہلوی</td><td>داستان</td><td>فورٹ ولیم کالج (۱۸۰۳ء)؛ سادہ دہلوی نثر اور اخلاقی قصہ گوئی</td></tr></tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>سبق</th><th>مصنف</th><th>صنف</th><th>اہم تصنیف / حوالہ</th></tr></thead><tbody><tr><td>انشائیہ کیا ہے</td><td>ڈاکٹر وزیر آغا (1922–2010ء)</td><td>تنقیدی مضمون</td><td>اردو ادب میں طنز و مزاح، چوری سے یاری تک</td></tr><tr><td>ہجرت</td><td>احمد جمال پاشا (1929–1987ء)</td><td>انشائیہ</td><td>اندیشۂ شہر، ستم ایجاد، مضامینِ پاشا</td></tr><tr><td>باغ و بہار</td><td>میر امن دہلوی (تخلص: لطف)</td><td>داستان</td><td>گنجِ خوبی، باغ و بہار (فورٹ ولیم کالج)</td></tr></tbody></table></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"2.4\" data-section=\"theory\"><h2>2.4 اسباق 4 تا 6 کا امتحانی خلاصہ</h2>\n<p class=\"ncert-concept-lead\">انشائیہ اور داستان کے فرق اور بورڈ کے بار بار پوچھے جانے والے سوالات۔</p>\n<ul><li>غبارِ خاطر (مولانا ابوالکلام آزاد کے خطوط) — قلعہ احمد نگر کی اسیری کے دوران مولانا حبیب الرحمٰن خاں شیروانی کے نام لکھے گئے۔</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT درسی سوال (In-Text 2.4)</div>\n    <div class=\"ncert-intext-q\">انشائیہ اور مضمون میں دو بنیادی فرق لکھیں۔</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ مختصر جواب دیکھیں</summary>\n      <div class=\"ncert-intext-ans\">مضمون سنجیدہ، رسمی اور منطقی ترتیب کا پابند ہوتا ہے۔ انشائیہ غیر رسمی، شگفتہ، آزاد اور عدم تکمیل کی کیفیت رکھتا ہے۔</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>امتحان کے لیے اہم نکات (Board VVI One-Liners)</h3><ul><li>فورٹ ولیم کالج کا قیام ۱۸۰۰ء میں کلکتہ میں ہوا اور میر امن کا تخلص «لطف» تھا۔</li><li>احمد جمال پاشا کی وفات پٹنہ میں ہوئی اور وہ سیوان (بہار) کے کالج میں پروفیسر بھی رہے۔</li><li>«موت کو آخری ہجرت» احمد جمال پاشا نے اپنے انشائیے «ہجرت» میں قرار دیا ہے۔</li></ul></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"2.EX\" data-section=\"theory\">\n    <h2>📘 NCERT حل شدہ مثالیں (Solved Examples — سبق 2)</h2>\n    <p class=\"ncert-sec-intro\">امتحان میں مکمل نمبر حاصل کرنے کے لیے مرحلہ وار حل اور مساوات:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">مثال 2.1</span>\n          <span class=\"ncert-ex-tag\">تفصیلی مثال (5 نمبر)</span>\n        </div>\n        <div class=\"ncert-example-q\">انشائیہ «ہجرت» کا خلاصہ اپنے الفاظ میں لکھیں۔</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">مرحلہ وار حل:</div>\n          <ol></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">مثال 2.2</span>\n          <span class=\"ncert-ex-tag\">تفصیلی مثال (5 نمبر)</span>\n        </div>\n        <div class=\"ncert-example-q\">«باغ و بہار» (قصۂ آزاد بخت / درویش) کی زبان و بیان کی خصوصیات پر روشنی ڈالیں۔</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">مرحلہ وار حل:</div>\n          <ol></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">مثال 2.3</span>\n          <span class=\"ncert-ex-tag\">حل شدہ مثال</span>\n        </div>\n        <div class=\"ncert-example-q\">انشائیہ اور مضمون میں دو بنیادی فرق لکھیں۔</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">مرحلہ وار حل:</div>\n          <ol><li>مضمون سنجیدہ، رسمی اور منطقی ترتیب کا پابند ہوتا ہے۔</li><li>انشائیہ غیر رسمی، شگفتہ، آزاد اور عدم تکمیل کی کیفیت رکھتا ہے۔</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">مثال 2.4</span>\n          <span class=\"ncert-ex-tag\">حل شدہ مثال</span>\n        </div>\n        <div class=\"ncert-example-q\">«باغ و بہار» کی ادبی اہمیت پر دو نکات لکھیں۔</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">مرحلہ وار حل:</div>\n          <ol><li>1. میر امن نے دقیق فارسی آمیز نثر کے بجائے دہلی کی سادہ، رواں اور محاورہ دار زبان استعمال کی۔</li><li>2. یہ اردو کی جدید سادہ نثر کا سنگِ بنیاد سمجھی جاتی ہے۔</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"2.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT اختتامی مشقی سوالات (Final Chapter-End Exercise — سبق 2)</h2>\n    <p class=\"ncert-sec-intro\">حل دیکھنے کے لیے کسی بھی مشقی سوال پر ٹیپ کریں:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">سوال 2.1</span>\n          <span class=\"ncert-ex-marks\">مختصر (۲ نمبر)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">انشائیہ اور مضمون میں دو بنیادی فرق لکھیں۔</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ مکمل حل دیکھیں</summary>\n          <ul class=\"ncert-sol-list\"><li>مضمون سنجیدہ، رسمی اور منطقی ترتیب کا پابند ہوتا ہے۔</li><li>انشائیہ غیر رسمی، شگفتہ، آزاد اور عدم تکمیل کی کیفیت رکھتا ہے۔</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">سوال 2.2</span>\n          <span class=\"ncert-ex-marks\">مختصر (۲ نمبر)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">«باغ و بہار» کی ادبی اہمیت پر دو نکات لکھیں۔</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ مکمل حل دیکھیں</summary>\n          <ul class=\"ncert-sol-list\"><li>1. میر امن نے دقیق فارسی آمیز نثر کے بجائے دہلی کی سادہ، رواں اور محاورہ دار زبان استعمال کی۔</li><li>2. یہ اردو کی جدید سادہ نثر کا سنگِ بنیاد سمجھی جاتی ہے۔</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">سوال 2.3</span>\n          <span class=\"ncert-ex-marks\">مختصر (۲ نمبر)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">احمد جمال پاشا نے ہجرت کے سلسلے میں پرندوں کا ذکر کیوں کیا ہے؟</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ مکمل حل دیکھیں</summary>\n          <ul class=\"ncert-sol-list\"><li>سائبیریا کے مرغابی سردی سے بچنے کے لیے موسمی ہجرت کر کے گرم علاقوں میں آتے ہیں، جس سے ہجرت کے فطری قانون کی وضاحت ہوتی ہے۔</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">سوال 2.4</span>\n          <span class=\"ncert-ex-marks\">مختصر (۲ نمبر)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">وزیر آغا کے مطابق انشائیہ میں «عدم تکمیل» سے کیا مراد ہے؟</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ مکمل حل دیکھیں</summary>\n          <ul class=\"ncert-sol-list\"><li>انشائیہ کسی حتمی نتیجے یا فیصلے پر ختم نہیں ہوتا بلکہ قاری کے ذہن میں سوچ کے نئے دریچے کھول دیتا ہے۔</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">سوال 2.5</span>\n          <span class=\"ncert-ex-marks\">مختصر (۲ نمبر)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">انشائیہ اور عام مضمون میں دو بنیادی فرق بیان کیجیے۔</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ مکمل حل دیکھیں</summary>\n          <ul class=\"ncert-sol-list\"><li>(1) مضمون سنجیدہ اور باقاعدہ ہوتا ہے، جبکہ انشائیہ غیر رسمی، شگفتہ اور ہلکے پھلکے مزاح سے بھرپور ہوتا ہے۔ (2) انشائیہ میں عدمِ تکمیل اور مصنف کی شخصیت کی جھلک نمایاں رہتی ہے۔</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">سوال 2.6</span>\n          <span class=\"ncert-ex-marks\">مختصر (۲ نمبر)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">\"باغ و بہار\" کی مقبولیت کے دو اہم اسباب تحریر کیجیے۔</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ مکمل حل دیکھیں</summary>\n          <ul class=\"ncert-sol-list\"><li>(1) دہلی کی سادہ، شگفتہ اور محاورہ دار بول چال کی زبان کا استعمال۔ (2) دلچسپ قصہ گوئی اور اس دور کی تہذیب و معاشرت کی سچی عکاسی۔</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">سوال 2.7</span>\n          <span class=\"ncert-ex-marks\">طویل (۵ نمبر)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">انشائیہ «ہجرت» کا خلاصہ اپنے الفاظ میں لکھیں۔</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ مکمل حل دیکھیں</summary>\n          <ul class=\"ncert-sol-list\"></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">سوال 2.8</span>\n          <span class=\"ncert-ex-marks\">طویل (۵ نمبر)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">«باغ و بہار» (قصۂ آزاد بخت / درویش) کی زبان و بیان کی خصوصیات پر روشنی ڈالیں۔</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ مکمل حل دیکھیں</summary>\n          <ul class=\"ncert-sol-list\"></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">سوال 2.9</span>\n          <span class=\"ncert-ex-marks\">طویل (۵ نمبر)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">احمد جمال پاشا کے انشائیہ \"ہجرت\" کا مرکزی خیال اور خلاصہ بیان کیجیے۔</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ مکمل حل دیکھیں</summary>\n          <ul class=\"ncert-sol-list\"><li>احمد جمال پاشا نے \"ہجرت\" میں یہ نکتہ پیش کیا ہے کہ نقل مکانی اور سفر انسانی فطرت کا حصہ ہے۔ جنت سے حضرت آدم کی آمد پہلی ہجرت تھی؛ پھر خانہ بدوش بنجاروں اور سائبیریا کے پرندوں کی مثال دے کر ثابت کیا کہ موسم، روزی اور بقا کے لیے ہجرت جاری رہتی ہے اور آخری ہجرت موت ہے جب انسان دنیا سے آخرت کی طرف کوچ کرتا ہے۔</li></ul>\n        </details>\n      </div>\n  </section>",
-  "expected2027": {
-    "mcqs": [
-      {
-        "id": "urd02-e1",
-        "chapterId": 2,
-        "chapterTitle": "अध्याय 2",
-        "chapterTitleEn": "Chapter 2",
-        "topicId": "urdu-2-t1",
-        "subTopicId": "urdu-2-t1-s1",
-        "topicCode": "2.1.1",
-        "layer": 2,
-        "level": "L2",
-        "difficulty": "ncert",
-        "source": "ncert",
-        "year": "2027 Expected",
-        "question": "فورٹ ولیم کالج کا قیام کس سال عمل میں آیا؟",
-        "questionEn": "فورٹ ولیم کالج کا قیام کس سال عمل میں آیا؟",
-        "options": [
-          "1800ء",
-          "1857ء",
-          "1757ء",
-          "1820ء"
-        ],
-        "optionsEn": [
-          "1800ء",
-          "1857ء",
-          "1757ء",
-          "1820ء"
-        ],
-        "correctIndex": 0,
-        "explanation": "فورٹ ولیم کالج 1800ء میں کلکتہ میں قائم ہوا۔",
-        "explanationEn": "فورٹ ولیم کالج 1800ء میں کلکتہ میں قائم ہوا۔"
-      }
-    ],
-    "shortQuestions": [
-      {
-        "id": "urd02-es1",
-        "year": "2027 Expected",
-        "question": "«باغ و بہار» کس فارسی کتاب کا ترجمہ ہے اور کس کی فرمائش پر لکھی گئی؟",
-        "questionEn": "«باغ و بہار» کس فارسی کتاب کا ترجمہ ہے اور کس کی فرمائش پر لکھی گئی؟",
-        "answerPoints": [
-          "یہ «قصۂ چہار درویش» کا ترجمہ ہے اور ڈاکٹر جان گلکرسٹ کی فرمائش پر لکھی گئی۔"
-        ],
-        "answerPointsEn": [
-          "یہ «قصۂ چہار درویش» کا ترجمہ ہے اور ڈاکٹر جان گلکرسٹ کی فرمائش پر لکھی گئی۔"
-        ],
-        "variants": []
-      }
-    ],
-    "longQuestions": [
-      {
-        "id": "urd02-el1",
-        "year": "2027 Expected",
-        "question": "وزیر آغا کے مضمون «انشائیہ کیا ہے؟» کا خلاصہ تحریر کریں۔",
-        "questionEn": "وزیر آغا کے مضمون «انشائیہ کیا ہے؟» کا خلاصہ تحریر کریں۔",
-        "answer": "وزیر آغا نے اس مضمون میں انشائیہ کی تعریف اور خصوصیات بیان کی ہیں۔ ان کے مطابق انشائیہ نہ تو خشک علمی مضمون ہے اور نہ محض مزاحیہ تحریر، بلکہ یہ ایک ایسی شگفتہ صنف ہے جس میں مصنف زندگی کے عام مظاہر کو انوکھے اور ذاتی زاویے سے دیکھتا ہے۔",
-        "answerEn": "وزیر آغا نے اس مضمون میں انشائیہ کی تعریف اور خصوصیات بیان کی ہیں۔ ان کے مطابق انشائیہ نہ تو خشک علمی مضمون ہے اور نہ محض مزاحیہ تحریر، بلکہ یہ ایک ایسی شگفتہ صنف ہے جس میں مصنف زندگی کے عام مظاہر کو انوکھے اور ذاتی زاویے سے دیکھتا ہے۔",
-        "variants": []
-      }
-    ]
-  },
-  "diagram": {
-    "title": "کہکشاں حصہ دوم — انشائیہ، ہجرت اور داستان (اسباق ۴ تا ۶)",
-    "caption": "خاکہ 2.1",
-    "svgMarkup": "<svg class=\"bio-svg\" viewBox=\"0 0 640 205\" xmlns=\"http://www.w3.org/2000/svg\" direction=\"rtl\"><rect width=\"640\" height=\"205\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">انشائیہ اور داستان (اسباق ۴ تا ۶) — خاکہ</text><rect x=\"25\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><text x=\"120\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e3a8a\">فنِ انشائیہ</text><text x=\"120\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">وزیر آغا (تنقید)</text><text x=\"120\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">شگفتہ موڈ اور بے تکلفی</text><text x=\"120\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">غیر رسمی ادبی صنف</text><rect x=\"225\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#059669\" stroke-width=\"1.6\"/><text x=\"320\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#065f46\">ہجرت (انشائیہ)</text><text x=\"320\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">احمد جمال پاشا</text><text x=\"320\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">خانہ بدوش اور پرندے</text><text x=\"320\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">طنز و ظرافت کا حسین امتزاج</text><rect x=\"425\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.6\"/><text x=\"520\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#92400e\">باغ و بہار (داستان)</text><text x=\"520\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">میر امن دہلوی</text><text x=\"520\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">فورٹ ولیم کالج ۱۸۰۳ء</text><text x=\"520\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">آسان اور شگفتہ اردو نثر</text></svg>"
-  },
-  "secondaryTable": {
-    "title": "کہکشاں حصہ دوم — انشائیہ، ہجرت اور داستان (اسباق ۴ تا ۶)",
-    "headers": [
-      "سبق کا عنوان",
-      "مصنف",
-      "صنفِ ادب",
-      "کلیدی نکات و مرکزی موضوع"
-    ],
-    "rows": [
-      [
-        "۴۔ انشائیہ کیا ہے",
-        "وزیر آغا",
-        "تنقیدی مضمون",
-        "انشائیہ کی تعریف: شگفتہ موڈ، عدم تکمیل اور بے تکلف اظہار"
-      ],
-      [
-        "۵۔ ہجرت",
-        "احمد جمال پاشا",
-        "انشائیہ",
-        "سائبیریا کے خانہ بدوش پرندوں کے حوالے سے ہجرت کی فلسفیانہ و طنزیہ تعبیر"
-      ],
-      [
-        "۶۔ باغ و بہار (قصہ چوتھے درویش کا)",
-        "میر امن دہلوی",
-        "داستان",
-        "فورٹ ولیم کالج (۱۸۰۳ء)؛ سادہ دہلوی نثر اور اخلاقی قصہ گوئی"
-      ]
-    ]
-  },
-  "secondaryTableEn": {
-    "title": "کہکشاں حصہ دوم — انشائیہ، ہجرت اور داستان (اسباق ۴ تا ۶)",
-    "headers": [
-      "سبق کا عنوان",
-      "مصنف",
-      "صنفِ ادب",
-      "کلیدی نکات و مرکزی موضوع"
-    ],
-    "rows": [
-      [
-        "۴۔ انشائیہ کیا ہے",
-        "وزیر آغا",
-        "تنقیدی مضمون",
-        "انشائیہ کی تعریف: شگفتہ موڈ، عدم تکمیل اور بے تکلف اظہار"
-      ],
-      [
-        "۵۔ ہجرت",
-        "احمد جمال پاشا",
-        "انشائیہ",
-        "سائبیریا کے خانہ بدوش پرندوں کے حوالے سے ہجرت کی فلسفیانہ و طنزیہ تعبیر"
-      ],
-      [
-        "۶۔ باغ و بہار (قصہ چوتھے درویش کا)",
-        "میر امن دہلوی",
-        "داستان",
-        "فورٹ ولیم کالج (۱۸۰۳ء)؛ سادہ دہلوی نثر اور اخلاقی قصہ گوئی"
-      ]
-    ]
-  },
-  "ncertTopics": [
-    {
-      "id": "urdu-2-t1",
-      "code": "2.1",
-      "titleEn": "سبق 4: انشائیہ کیا ہے — وزیر آغا",
-      "titleHi": "سبق 4: انشائیہ کیا ہے — وزیر آغا (مضمون)",
-      "subTopics": [
-        {
-          "id": "urdu-2-t1-s1",
-          "code": "2.1.1",
-          "titleEn": "سبق 4: انشائیہ کیا ہے — وزیر آغا",
-          "titleHi": "سبق 4: انشائیہ کیا ہے — وزیر آغا (مضمون)"
-        }
-      ]
-    },
-    {
-      "id": "urdu-2-t2",
-      "code": "2.2",
-      "titleEn": "سبق 5: ہجرت — احمد جمال پاشا (انشائیہ)",
-      "titleHi": "سبق 5: ہجرت — احمد جمال پاشا",
-      "subTopics": [
-        {
-          "id": "urdu-2-t2-s1",
-          "code": "2.2.1",
-          "titleEn": "سبق 5: ہجرت — احمد جمال پاشا (انشائیہ)",
-          "titleHi": "سبق 5: ہجرت — احمد جمال پاشا"
-        }
-      ]
-    },
-    {
-      "id": "urdu-2-t3",
-      "code": "2.3",
-      "titleEn": "سبق 6: باغ و بہار (قصہ درویش کا) — میر امن دہلوی",
-      "titleHi": "سبق 6: باغ و بہار — میر امن دہلوی (داستان)",
-      "subTopics": [
-        {
-          "id": "urdu-2-t3-s1",
-          "code": "2.3.1",
-          "titleEn": "سبق 6: باغ و بہار (قصہ درویش کا) — میر امن دہلوی",
-          "titleHi": "سبق 6: باغ و بہار — میر امن دہلوی (داستان)"
-        }
-      ]
-    },
-    {
-      "id": "urdu-2-t4",
-      "code": "2.4",
-      "titleEn": "اسباق 4 تا 6: اصناف و اہم امتحانی جدول",
-      "titleHi": "اسباق 4 تا 6 کا امتحانی خلاصہ",
-      "subTopics": [
-        {
-          "id": "urdu-2-t4-s1",
-          "code": "2.4.1",
-          "titleEn": "اسباق 4 تا 6: اصناف و اہم امتحانی جدول",
-          "titleHi": "اسباق 4 تا 6 کا امتحانی خلاصہ"
-        }
-      ]
-    }
+  "extras": [],
+  "expected2027": [
+    "Mitti Ka Tel (Khwaja Hasan Nizami) کا خلاصہ اور اہم سوالات"
   ]
 }

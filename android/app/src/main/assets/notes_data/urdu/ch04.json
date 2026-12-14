@@ -1,778 +1,81 @@
 {
   "id": 4,
-  "unitId": "urd-u2",
-  "unitLabel": "حصہ نظم · جدید و طنزیہ نظمیں",
-  "titleHindi": "گفتگو، میرا سفر، کھیتی، برقِ کلیسا اور متشاعر",
-  "titleEnglish": "Guftagu, Mera Safar, Kheti, Barq-e-Kaleesa & Mutashair",
-  "bsebMarksRange": "۱۲ نمبر",
-  "overview": "علی سردار جعفری کی نظمیں «گفتگو» اور «میرا سفر»، عمیق حنفی کی آزاد نظم «کھیتی»، اکبر الہ آبادی کی ظریفانہ نظم «برقِ کلیسا» اور ظفر کمالی کی طنزیہ نظم «متشاعر»۔",
+  "unitId": "urd-u1",
+  "unitLabel": "حصہ نثر (کہکشاں حصہ دوم)",
+  "titleHindi": "4. انشائیہ کیا ہے (وزیر آغا)",
+  "titleEnglish": "Inshaiya Kya Hai (Wazir Agha)",
+  "bsebMarksRange": "3–5 Marks",
+  "overview": "ڈاکٹر وزیر آغا کا تنقیدی مضمون جس میں انشائیہ کی تعریف، اس کے مزاج اور مضمون سے اس کے فرق کو واضح کیا گیا ہے۔",
   "keyPointGroups": [
     {
-      "heading": "اہم نظمیں اور شعرا کا تعارف",
+      "heading": "مصنف / شاعر کا تعارف اور اہم نکات",
       "points": [
-        "گفتگو اور میرا سفر — شاعر: علی سردار جعفری (پیدائش ۱۹۱۳ء، بلرام پور)؛ ترقی پسند تحریک کے سرکردہ شاعر اور گیان پیٹھ ایوارڈ یافتہ۔ نظم «گفتگو» ہندوستان اور پاکستان کی دوستی کے نام ہے۔",
-        "کھیتی — شاعر: عمیق حنفی (اصل نام: عبدالعزیز حنفی، پیدائش ۱۹۲۸ء اندور)؛ وقت کو کھیت اور انسان کو فصل کے روپ میں پیش کرنے والی فلسفیانہ آزاد نظم۔",
-        "برقِ کلیسا — شاعر: اکبر الہ آبادی (لسان العصر، ۱۸۴۶ء–۱۹۲۱ء)؛ مغربی تہذیب کی اندھی تقلید پر لطیف طنز و مزاح۔",
-        "متشاعر — شاعر: ظفر کمالی (پیدائش ۱۹۵۹ء، سیوان، بہار)؛ نقلی، خوشامدی اور ادھار کے اشعار پڑھنے والے شاعروں پر کرارا طنز۔",
-        "ہم نہیں جانتے (یوجینیو مونتالے، اطالوی شاعر) — اردو ترجمہ: زاہدہ زیدی۔"
+        "ڈاکٹر وزیر آغا کا تنقیدی مضمون جس میں انشائیہ کی تعریف، اس کے مزاج اور مضمون سے اس کے فرق کو واضح کیا گیا ہے۔"
       ]
     }
   ],
   "definitions": [
     {
-      "term": "آزاد نظم",
-      "englishTerm": "Free Verse (Azad Nazm)",
-      "definition": "ایسی نظم جس میں قافیہ اور ردیف کی پابندی نہیں ہوتی اور مصرعے چھوٹے بڑے ہو سکتے ہیں، البتہ بحر کے ارکان اور آہنگ برقرار رہتا ہے۔"
-    },
-    {
-      "term": "متشاعر",
-      "englishTerm": "Pseudo-Poet",
-      "definition": "وہ شخص جو حقیقی شاعر نہ ہو بلکہ دکھاوے، خوشامد اور دوسروں کے اشعار چرا کر شاعر بننے کا ڈھونگ رچائے۔"
+      "term": "مرکزی خیال",
+      "def": "ڈاکٹر وزیر آغا کا تنقیدی مضمون جس میں انشائیہ کی تعریف، اس کے مزاج اور مضمون سے اس کے فرق کو واضح کیا گیا ہے۔"
     }
   ],
   "table": {
-    "title": "حصہ نظم کے شعرا، اصناف اور مرکزی موضوعات",
     "headers": [
-      "نظم کا عنوان",
-      "شاعر",
-      "ہیئت / نوعیت",
-      "مرکزی پیغام"
+      "عنوان",
+      "تفصیل"
     ],
     "rows": [
       [
-        "گفتگو / میرا سفر",
-        "علی سردار جعفری",
-        "آزاد نظم",
-        "ہند پاک دوستی اور موت کے بعد بھی سفرِ حیات"
+        "سبق / باب",
+        "4. انشائیہ کیا ہے (وزیر آغا)"
       ],
       [
-        "کھیتی",
-        "عمیق حنفی",
-        "آزاد نظم",
-        "وقت کی بے رحمی اور انسان کی ناپائیداری"
+        "حصہ",
+        "حصہ نثر (کہکشاں حصہ دوم)"
       ],
       [
-        "برقِ کلیسا",
-        "اکبر الہ آبادی",
-        "ظریفانہ نظم",
-        "مغربی تہذیب کی تقلید پر طنز"
-      ],
-      [
-        "متشاعر",
-        "ظفر کمالی",
-        "طنزیہ نظم",
-        "جعلی اور خوشامدی شاعروں پر چوٹ"
+        "بورڈ نمبر",
+        "3–5 Marks"
       ]
     ]
   },
   "importantFacts": [
-    "«گفتگو بند نہ ہو، بات سے بات چلے» — علی سردار جعفری کی نظم «گفتگو» کا مقبول ترین مصرع ہے۔",
-    "اکبر الہ آبادی کو «لسان العصر» (زمانے کی زبان) کے خطاب سے نوازا گیا۔",
-    "ظفر کمالی کا تعلق بہار کے ضلع سیوان سے ہے اور ان کی نظم «متشاعر» دورِ حاضر کے نقلی شاعروں کا آئینہ ہے۔"
+    "ڈاکٹر وزیر آغا کا تنقیدی مضمون جس میں انشائیہ کی تعریف، اس کے مزاج اور مضمون سے اس کے فرق کو واضح کیا گیا ہے۔"
   ],
+  "diagram": null,
   "mcqs": [
     {
-      "id": "urd04-m1",
-      "chapterId": 4,
-      "chapterTitle": "अध्याय 4",
-      "chapterTitleEn": "Chapter 4",
-      "topicId": "urdu-4-t1",
-      "subTopicId": "urdu-4-t1-s1",
-      "topicCode": "4.1.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2012, 2016, 2020, 2024",
-      "question": "نظم «گفتگو» کس شاعر کی تخلیق ہے؟",
-      "questionEn": "نظم «گفتگو» کس شاعر کی تخلیق ہے؟",
+      "id": "urd-ch4-mcq-1",
+      "q": "انشائیہ کی اہم خصوصیت کیا ہے؟",
       "options": [
-        "علی سردار جعفری",
-        "عمیق حنفی",
-        "اکبر الہ آبادی",
-        "ظفر کمالی"
+        "سخت سنجیدگی",
+        "شگفتگی اور غیر رسمی انداز",
+        "صرف تاریخ",
+        "شاعری"
       ],
-      "optionsEn": [
-        "علی سردار جعفری",
-        "عمیق حنفی",
-        "اکبر الہ آبادی",
-        "ظفر کمالی"
-      ],
-      "correctIndex": 0,
-      "explanation": "«گفتگو» اور «میرا سفر» دونوں علی سردار جعفری کی نظمیں ہیں۔",
-      "explanationEn": "«گفتگو» اور «میرا سفر» دونوں علی سردار جعفری کی نظمیں ہیں۔"
-    },
-    {
-      "id": "urd04-m2",
-      "chapterId": 4,
-      "chapterTitle": "अध्याय 4",
-      "chapterTitleEn": "Chapter 4",
-      "topicId": "urdu-4-t1",
-      "subTopicId": "urdu-4-t1-s3",
-      "topicCode": "4.1.3",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2013, 2017, 2021, 2025",
-      "question": "«برقِ کلیسا» کس قسم کی نظم ہے اور اس کے شاعر کون ہیں؟",
-      "questionEn": "«برقِ کلیسا» کس قسم کی نظم ہے اور اس کے شاعر کون ہیں؟",
-      "options": [
-        "ظریفانہ نظم؛ اکبر الہ آبادی",
-        "مرثیہ؛ میر انیس",
-        "مثنوی؛ میر حسن",
-        "رباعی؛ امجد حیدرآبادی"
-      ],
-      "optionsEn": [
-        "ظریفانہ نظم؛ اکبر الہ آبادی",
-        "مرثیہ؛ میر انیس",
-        "مثنوی؛ میر حسن",
-        "رباعی؛ امجد حیدرآبادی"
-      ],
-      "correctIndex": 0,
-      "explanation": "اکبر الہ آبادی کی نظم «برقِ کلیسا» مشہور ظریفانہ نظم ہے۔",
-      "explanationEn": "اکبر الہ آبادی کی نظم «برقِ کلیسا» مشہور ظریفانہ نظم ہے۔"
-    },
-    {
-      "id": "urd04-m3",
-      "chapterId": 4,
-      "chapterTitle": "अध्याय 4",
-      "chapterTitleEn": "Chapter 4",
-      "topicId": "urdu-4-t1",
-      "subTopicId": "urdu-4-t1-s2",
-      "topicCode": "4.1.2",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2014, 2018, 2022, 2026",
-      "question": "«کھیتی» نظم کس کی لکھی ہوئی ہے؟",
-      "questionEn": "«کھیتی» نظم کس کی لکھی ہوئی ہے؟",
-      "options": [
-        "عمیق حنفی",
-        "علی سردار جعفری",
-        "ظفر کمالی",
-        "مرزا غالب"
-      ],
-      "optionsEn": [
-        "عمیق حنفی",
-        "علی سردار جعفری",
-        "ظفر کمالی",
-        "مرزا غالب"
-      ],
-      "correctIndex": 0,
-      "explanation": "عمیق حنفی نے جدید آزاد نظم «کھیتی» لکھی۔",
-      "explanationEn": "عمیق حنفی نے جدید آزاد نظم «کھیتی» لکھی۔"
-    },
-    {
-      "id": "urd04-m4",
-      "chapterId": 4,
-      "chapterTitle": "अध्याय 4",
-      "chapterTitleEn": "Chapter 4",
-      "topicId": "urdu-4-t1",
-      "subTopicId": "urdu-4-t1-s3",
-      "topicCode": "4.1.3",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2015, 2019, 2023",
-      "question": "نظم «متشاعر» کے شاعر کون ہیں؟",
-      "questionEn": "نظم «متشاعر» کے شاعر کون ہیں؟",
-      "options": [
-        "ظفر کمالی",
-        "اکبر الہ آبادی",
-        "دلاور فگار",
-        "رضی الدین"
-      ],
-      "optionsEn": [
-        "ظفر کمالی",
-        "اکبر الہ آبادی",
-        "دلاور فگار",
-        "رضی الدین"
-      ],
-      "correctIndex": 0,
-      "explanation": "سیوان (بہار) کے شاعر ظفر کمالی «متشاعر» کے مصنف ہیں۔",
-      "explanationEn": "سیوان (بہار) کے شاعر ظفر کمالی «متشاعر» کے مصنف ہیں۔"
-    },
-    {
-      "id": "urd04-m5",
-      "chapterId": 4,
-      "chapterTitle": "अध्याय 4",
-      "chapterTitleEn": "Chapter 4",
-      "topicId": "urdu-4-t1",
-      "subTopicId": "urdu-4-t1-s3",
-      "topicCode": "4.1.3",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2016, 2020, 2024",
-      "question": "«لسان العصر» کس شاعر کا خطاب ہے؟",
-      "questionEn": "«لسان العصر» کس شاعر کا خطاب ہے؟",
-      "options": [
-        "اکبر الہ آبادی",
-        "علی سردار جعفری",
-        "علامہ اقبال",
-        "حالی"
-      ],
-      "optionsEn": [
-        "اکبر الہ آبادی",
-        "علی سردار جعفری",
-        "علامہ اقبال",
-        "حالی"
-      ],
-      "correctIndex": 0,
-      "explanation": "اکبر الہ آبادی کو لسان العصر کہا جاتا ہے۔",
-      "explanationEn": "اکبر الہ آبادی کو لسان العصر کہا جاتا ہے۔"
-    },
-    {
-      "id": "urd04-u1",
-      "chapterId": 4,
-      "chapterTitle": "अध्याय 4",
-      "chapterTitleEn": "Chapter 4",
-      "topicId": "urdu-4-t1",
-      "subTopicId": "urdu-4-t1-s1",
-      "topicCode": "4.1.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2021",
-      "question": "نظم «گفتگو» کن دو ممالک کی دوستی کے نام معنون ہے؟",
-      "questionEn": "نظم «گفتگو» کن دو ممالک کی دوستی کے نام معنون ہے؟",
-      "options": [
-        "ہندوستان اور پاکستان",
-        "ہندوستان اور چین",
-        "ایران اور عراق",
-        "ہندوستان اور نیپال"
-      ],
-      "optionsEn": [
-        "ہندوستان اور پاکستان",
-        "ہندوستان اور چین",
-        "ایران اور عراق",
-        "ہندوستان اور نیپال"
-      ],
-      "correctIndex": 0,
-      "explanation": "علی سردار جعفری نے یہ نظم ہند پاک دوستی کے نام لکھی۔",
-      "explanationEn": "علی سردار جعفری نے یہ نظم ہند پاک دوستی کے نام لکھی۔"
-    },
-    {
-      "id": "urd04-u2",
-      "chapterId": 4,
-      "chapterTitle": "अध्याय 4",
-      "chapterTitleEn": "Chapter 4",
-      "topicId": "urdu-4-t1",
-      "subTopicId": "urdu-4-t1-s1",
-      "topicCode": "4.1.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2023",
-      "question": "علی سردار جعفری کو «گیان پیٹھ ایوارڈ» کب ملا؟",
-      "questionEn": "علی سردار جعفری کو «گیان پیٹھ ایوارڈ» کب ملا؟",
-      "options": [
-        "1997ء",
-        "1980ء",
-        "2000ء",
-        "1990ء"
-      ],
-      "optionsEn": [
-        "1997ء",
-        "1980ء",
-        "2000ء",
-        "1990ء"
-      ],
-      "correctIndex": 0,
-      "explanation": "1997ء میں انھیں ہندوستان کا سب سے بڑا ادبی اعزاز گیان پیٹھ ملا۔",
-      "explanationEn": "1997ء میں انھیں ہندوستان کا سب سے بڑا ادبی اعزاز گیان پیٹھ ملا۔"
-    },
-    {
-      "id": "urd04-u3",
-      "chapterId": 4,
-      "chapterTitle": "अध्याय 4",
-      "chapterTitleEn": "Chapter 4",
-      "topicId": "urdu-4-t1",
-      "subTopicId": "urdu-4-t1-s1",
-      "topicCode": "4.1.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2025",
-      "question": "«متشاعر» کسے کہتے ہیں؟",
-      "questionEn": "«متشاعر» کسے کہتے ہیں؟",
-      "options": [
-        "نقلی یا بناوٹی شاعر کو",
-        "بڑے استاد شاعر کو",
-        "مرثیہ گو کو",
-        "نعت گو کو"
-      ],
-      "optionsEn": [
-        "نقلی یا بناوٹی شاعر کو",
-        "بڑے استاد شاعر کو",
-        "مرثیہ گو کو",
-        "نعت گو کو"
-      ],
-      "correctIndex": 0,
-      "explanation": "جو شاعر نہ ہو مگر زبردستی شاعر بنے اسے متشاعر کہتے ہیں۔",
-      "explanationEn": "جو شاعر نہ ہو مگر زبردستی شاعر بنے اسے متشاعر کہتے ہیں۔"
-    },
-    {
-      "id": "urd4-m9",
-      "chapterId": 4,
-      "chapterTitle": "अध्याय 4",
-      "chapterTitleEn": "Chapter 4",
-      "topicId": "urdu-4-t1",
-      "subTopicId": "urdu-4-t1-s3",
-      "topicCode": "4.1.3",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2016, 2021, 2025",
-      "question": "کس شاعر کو \"لسان العصر\" کے خطاب سے یاد کیا جاتا ہے؟",
-      "questionEn": "Which poet is known by the title \"Lisan-ul-Asr\"?",
-      "options": [
-        "مرزا غالب",
-        "اکبر الہ آبادی",
-        "علی سردار جعفری",
-        "عمیق حنفی"
-      ],
-      "optionsEn": [
-        "Ghalib",
-        "Akbar Allahabadi",
-        "Ali Sardar Jafri",
-        "Ameeq Hanfi"
-      ],
-      "correctIndex": 1,
-      "explanation": "اکبر الہ آبادی کو لسان العصر کہا جاتا ہے۔",
-      "explanationEn": "Akbar Allahabadi is titled Lisan-ul-Asr."
-    },
-    {
-      "id": "urd4-m10",
-      "chapterId": 4,
-      "chapterTitle": "अध्याय 4",
-      "chapterTitleEn": "Chapter 4",
-      "topicId": "urdu-4-t1",
-      "subTopicId": "urdu-4-t1-s1",
-      "topicCode": "4.1.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2017, 2022",
-      "question": "نظم \"گفتگو\" کو شاعر نے کس کے نام معنون کیا ہے؟",
-      "questionEn": "To whom did Ali Sardar Jafri dedicate \"Guftagu\"?",
-      "options": [
-        "ہند و پاک کی دوستی کے نام",
-        "اپنے والد کے نام",
-        "تاج محل کے نام",
-        "بہار کے نام"
-      ],
-      "optionsEn": [
-        "Indo-Pak friendship",
-        "His father",
-        "Taj Mahal",
-        "Bihar"
-      ],
-      "correctIndex": 0,
-      "explanation": "علی سردار جعفری نے گفتگو کو ہندوستان اور پاکستان کی دوستی کے نام منسوب کیا۔",
-      "explanationEn": "Dedicated to Indo-Pak friendship."
-    },
-    {
-      "id": "urd4-m11",
-      "chapterId": 4,
-      "chapterTitle": "अध्याय 4",
-      "chapterTitleEn": "Chapter 4",
-      "topicId": "urdu-4-t1",
-      "subTopicId": "urdu-4-t1-s2",
-      "topicCode": "4.1.2",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2018, 2024",
-      "question": "نظم \"کھیتی\" کس کی تخلیق ہے؟",
-      "questionEn": "Who wrote the poem \"Kheti\"?",
-      "options": [
-        "ظفر کمالی",
-        "عمیق حنفی",
-        "اکبر الہ آبادی",
-        "فیض احمد فیض"
-      ],
-      "optionsEn": [
-        "Zafar Kamali",
-        "Ameeq Hanfi",
-        "Akbar Allahabadi",
-        "Faiz"
-      ],
-      "correctIndex": 1,
-      "explanation": "کھیتی عمیق حنفی کی مشہور آزاد نظم ہے۔",
-      "explanationEn": "Kheti was written by Ameeq Hanfi."
-    },
-    {
-      "id": "urd4-m12",
-      "chapterId": 4,
-      "chapterTitle": "अध्याय 4",
-      "chapterTitleEn": "Chapter 4",
-      "topicId": "urdu-4-t1",
-      "subTopicId": "urdu-4-t1-s1",
-      "topicCode": "4.1.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2019, 2025",
-      "question": "نظم \"متشاعر\" کا مرکزی کردار کس چیز کا عادی ہے؟",
-      "questionEn": "What habit does the fake poet in \"Mutashair\" have?",
-      "options": [
-        "تحقیق کا",
-        "جی حضوری اور خوشامد کا",
-        "سفر کا",
-        "زراعت کا"
-      ],
-      "optionsEn": [
-        "Research",
-        "Flattery and plagiarism",
-        "Travelling",
-        "Farming"
-      ],
-      "correctIndex": 1,
-      "explanation": "متشاعر میں خوشامد، نقل اور تذمین کاری پر طنز کیا گیا ہے۔",
-      "explanationEn": "Satirises flattery and plagiarism."
+      "ans": 1,
+      "exp": "شگفتگی اور غیر رسمی انداز۔"
     }
   ],
   "shortQuestions": [
     {
-      "id": "urd04-s1",
-      "year": "BSEB 2015, 2020, 2024",
-      "question": "نظم «گفتگو» کا مرکزی پیغام دو جملوں میں لکھیں۔",
-      "questionEn": "نظم «گفتگو» کا مرکزی پیغام دو جملوں میں لکھیں۔",
-      "answerPoints": [
-        "شاعر چاہتے ہیں کہ اختلافات کے باوجود بات چیت کا دروازہ کبھی بند نہ ہو۔",
-        "محبت اور مکالمے سے ہی نفرت کی دیواریں گرائی جا سکتی ہیں۔"
-      ],
-      "answerPointsEn": [
-        "شاعر چاہتے ہیں کہ اختلافات کے باوجود بات چیت کا دروازہ کبھی بند نہ ہو۔",
-        "محبت اور مکالمے سے ہی نفرت کی دیواریں گرائی جا سکتی ہیں۔"
-      ],
-      "variants": []
-    },
-    {
-      "id": "urd04-s2",
-      "year": "BSEB 2016, 2021, 2025",
-      "question": "نظم «کھیتی» میں شاعر نے وقت کو کسان کیوں کہا ہے؟",
-      "questionEn": "نظم «کھیتی» میں شاعر نے وقت کو کسان کیوں کہا ہے؟",
-      "answerPoints": [
-        "جس طرح کسان کھیت بوتا، سینچتا اور آخرکار فصل کاٹ لیتا ہے، اسی طرح وقت انسانوں کو پیدا کرتا اور ایک دن فنا کر دیتا ہے۔"
-      ],
-      "answerPointsEn": [
-        "جس طرح کسان کھیت بوتا، سینچتا اور آخرکار فصل کاٹ لیتا ہے، اسی طرح وقت انسانوں کو پیدا کرتا اور ایک دن فنا کر دیتا ہے۔"
-      ],
-      "variants": []
-    },
-    {
-      "id": "urd04-s3",
-      "year": "BSEB 2018, 2022",
-      "question": "«برقِ کلیسا» میں اکبر الہ آبادی نے کس بات پر طنز کیا ہے؟",
-      "questionEn": "«برقِ کلیسا» میں اکبر الہ آبادی نے کس بات پر طنز کیا ہے؟",
-      "answerPoints": [
-        "انھوں نے مغربی تہذیب کی ظاہری چمک دمک اور انگریزی ماحول کی اندھی تقلید پر شگفتہ طنز کیا ہے۔"
-      ],
-      "answerPointsEn": [
-        "انھوں نے مغربی تہذیب کی ظاہری چمک دمک اور انگریزی ماحول کی اندھی تقلید پر شگفتہ طنز کیا ہے۔"
-      ],
-      "variants": []
-    },
-    {
-      "id": "urd04-su1",
-      "year": "BSEB 2023",
-      "question": "ظفر کمالی کے مطابق متشاعر کس طرح شہرت حاصل کرتا ہے؟",
-      "questionEn": "ظفر کمالی کے مطابق متشاعر کس طرح شہرت حاصل کرتا ہے؟",
-      "answerPoints": [
-        "دوسروں کے اشعار چرا کر، پیروڈی بنا کر اور منتظمین کی چاپلوسی کر کے داد وصول کرتا ہے۔"
-      ],
-      "answerPointsEn": [
-        "دوسروں کے اشعار چرا کر، پیروڈی بنا کر اور منتظمین کی چاپلوسی کر کے داد وصول کرتا ہے۔"
-      ],
-      "variants": []
-    },
-    {
-      "id": "urd4-s5",
-      "year": "BSEB 2018, 2023",
-      "marks": 2,
-      "question": "آزاد نظم اور پابند نظم میں کیا فرق ہے؟",
-      "questionEn": "What is the difference between Azad Nazm and Paband Nazm?",
-      "answerPoints": [
-        "پابند نظم میں بحر، وزن اور قافیے کی مکمل پابندی ہوتی ہے، جبکہ آزاد نظم میں قافیے کی قید نہیں ہوتی اور مصرعے چھوٹے بڑے ہو سکتے ہیں۔"
-      ],
-      "answerPointsEn": [
-        "Paband nazm follows strict rhyme and metre; Azad nazm is free from rhyme and equal line-length constraints."
-      ],
-      "variants": []
-    },
-    {
-      "id": "urd4-s6",
-      "year": "BSEB 2019, 2025",
-      "marks": 2,
-      "question": "نظم \"میرا سفر\" میں شاعر نے کس امید کا اظہار کیا ہے؟",
-      "questionEn": "What hope does Ali Sardar Jafri express in \"Mera Safar\"?",
-      "answerPoints": [
-        "شاعر کہتا ہے کہ جسم فنا ہو جانے کے بعد بھی اس کی محبت، انسان دوستی اور شاعری نئی نسلوں کی آنکھوں اور دلوں میں زندہ رہے گی۔"
-      ],
-      "answerPointsEn": [
-        "Even after death, his love and progressive poetry will live on in future generations."
-      ],
-      "variants": []
+      "id": "urd-ch4-sq-1",
+      "q": "انشائیہ اور عام مضمون میں کیا فرق ہے؟",
+      "a": "عام مضمون میں سنجیدگی اور باقاعدگی ہوتی ہے جبکہ انشائیہ میں شگفتگی، اختصار اور ذاتی تاثر ہوتا ہے۔",
+      "marks": 2
     }
   ],
   "longQuestions": [
     {
-      "id": "urd04-l1",
-      "year": "BSEB 2014, 2018, 2022, 2025",
-      "question": "علی سردار جعفری کی نظم «میرا سفر» کا خلاصہ بیان کریں۔",
-      "questionEn": "علی سردار جعفری کی نظم «میرا سفر» کا خلاصہ بیان کریں۔",
-      "answer": "نظم «میرا سفر» میں شاعر نے زندگی کے لافانی ہونے کا پُرامید پیغام دیا ہے۔ شاعر کا یقین ہے کہ موت زندگی کا اختتام نہیں بلکہ ایک نیا آغاز ہے۔ جب میری آنکھیں بند ہو جائیں گی تو میں مر کر مٹ نہیں جاؤں گا بلکہ مٹی سے نکلنے والی ہری گھاس، پھولوں کی خوشبو، بچوں کی مسکراہٹ اور نئی نسل کے خوابوں میں زندہ رہوں گا۔",
-      "answerEn": "نظم «میرا سفر» میں شاعر نے زندگی کے لافانی ہونے کا پُرامید پیغام دیا ہے۔ شاعر کا یقین ہے کہ موت زندگی کا اختتام نہیں بلکہ ایک نیا آغاز ہے۔ جب میری آنکھیں بند ہو جائیں گی تو میں مر کر مٹ نہیں جاؤں گا بلکہ مٹی سے نکلنے والی ہری گھاس، پھولوں کی خوشبو، بچوں کی مسکراہٹ اور نئی نسل کے خوابوں میں زندہ رہوں گا۔",
-      "variants": []
-    },
-    {
-      "id": "urd04-l2",
-      "year": "BSEB 2016, 2020, 2024",
-      "question": "نظم «برقِ کلیسا» کا خلاصہ اور طنزیہ پہلو واضح کریں۔",
-      "questionEn": "نظم «برقِ کلیسا» کا خلاصہ اور طنزیہ پہلو واضح کریں۔",
-      "answer": "اکبر الہ آبادی کی مشہور ظریفانہ نظم «برقِ کلیسا» میں شاعر ایک انگریز حسینہ (مس) سے کلیسا میں ملاقات اور مکالمے کو مزاحیہ پیرائے میں پیش کرتے ہیں۔ شاعر کی ظرافت کے پیچھے یہ سنجیدہ فکر پوشیدہ ہے کہ جدید مغربی تعلیم اور طرزِ زندگی کی چمک کہیں ہماری مشرقی اقدار اور تہذیب کو نقصان نہ پہنچائے۔",
-      "answerEn": "اکبر الہ آبادی کی مشہور ظریفانہ نظم «برقِ کلیسا» میں شاعر ایک انگریز حسینہ (مس) سے کلیسا میں ملاقات اور مکالمے کو مزاحیہ پیرائے میں پیش کرتے ہیں۔ شاعر کی ظرافت کے پیچھے یہ سنجیدہ فکر پوشیدہ ہے کہ جدید مغربی تعلیم اور طرزِ زندگی کی چمک کہیں ہماری مشرقی اقدار اور تہذیب کو نقصان نہ پہنچائے۔",
-      "variants": []
-    },
-    {
-      "id": "urd4-l3",
-      "year": "BSEB 2016, 2022, 2025",
-      "marks": 5,
-      "question": "نظم \"گفتگو\" یا \"برقِ کلیسا\" کا مرکزی خیال اور خلاصہ تفصیل سے بیان کیجیے۔",
-      "questionEn": "Write the summary and central idea of \"Guftagu\" OR \"Barq-e-Kaleesa\".",
-      "answerPoints": [
-        "گفتگو (علی سردار جعفری): شاعر جنگ و نفرت کے بجائے محبت اور مکالمے کی دعوت دیتا ہے۔ اس کا پیغام ہے کہ خواہ اختلاف کتنا ہی گہرا ہو، بات چیت کا دروازہ کھلا رہنا چاہیے کیونکہ مکالمے ہی سے صبحِ امن طلوع ہوتی ہے۔",
-        "برقِ کلیسا (اکبر الہ آبادی): شاعر ایک انگریز حسینہ کے حسن کے بہانے مغربی تہذیب کی ظاہری چمک دمک اور جدید مادہ پرستی پر شگفتہ طنز کرتا ہے۔"
-      ],
-      "answerPointsEn": [
-        "Complete 5-mark Urdu summaries of Guftagu and Barq-e-Kaleesa."
-      ],
-      "variants": []
+      "id": "urd-ch4-lq-1",
+      "q": "وزیر آغا کے مطابق انشائیہ کی خصوصیات بیان کریں۔",
+      "a": "انشائیہ ایک آزاد صنف ہے جو قاری کو سوچنے کی دعوت دیتی ہے اور بغیر کسی بوجھل پن کے زندگی کے لطیف پہلوؤں کو اجاگر کرتی ہے۔",
+      "marks": 5
     }
   ],
-  "fullNotesHtml": "<section class=\"ncert-subtopic\" data-topic-code=\"4.1\" data-section=\"theory\"><h2>4.1 نظم 1: گفتگو — علی سردار جعفری</h2>\n<p class=\"ncert-overview-lead\"><strong>سبق کا تعارف:</strong> علی سردار جعفری کی نظمیں «گفتگو» اور «میرا سفر»، عمیق حنفی کی آزاد نظم «کھیتی»، اکبر الہ آبادی کی ظریفانہ نظم «برقِ کلیسا» اور ظفر کمالی کی طنزیہ نظم «متشاعر»۔</p>\n<p class=\"ncert-concept-lead\">ہندوستان اور پاکستان کی دوستی اور امن کی دعوت؛ \"گفتگو بند نہ ہو\"۔</p>\n<ul><li><b>نظم 1: گفتگو — شاعر: علی سردار جعفری (1913–2000ء، گیان پیٹھ ایوارڈ 1997ء):</b> ہندوستان اور پاکستان کی دوستی اور امن کے نام لکھی گئی آزاد نظم۔ پیغام: <b>«گفتگو بند نہ ہو، بات سے بات چلے»</b>۔</li><li><b>نظم 2: میرا سفر — شاعر: علی سردار جعفری:</b> زندگی کی بقا اور امید کا نغمہ۔ شاعر کہتے ہیں کہ موت کے بعد بھی میں <b>مٹی کے نیچے سے ہری گھاس اور نئی کونپلوں</b> کی شکل میں زندہ رہوں گا۔</li><li><b>نظم 3: کھیتی — شاعر: عمیق حنفی (1928–1988ء، مدھیہ پردیش):</b> کائنات کو <b>وقت کی کھیتی</b> سے تشبیہ دی گئی ہے۔ سارے انسان وقت کی فصل ہیں جنھیں ایک دن کٹنا (فنا ہونا) ہے۔</li><li><b>نظم 4: برقِ کلیسا (ظریفانہ نظم) — شاعر: اکبر الہ آبادی (1846–1921ء، لسان العصر):</b> مغربی تہذیب اور انگریزی تعلیم کی اندھی تقلید پر طنز۔ ایک انگریز حسینہ (مس) سے گرجا گھر (کلیسا) میں ملاقات کا دلچسپ اور طنزیہ مکالمہ۔</li><li><b>نظم 5: متشاعر (ظریفانہ نظم) — شاعر: ظفر کمالی (سیوان، بہار):</b> نقلی و جعلی شاعروں (متشاعروں) پر کرارا طنز جو دوسروں کے دیوان چرا کر اور خوشامد سے مشاعروں میں داد لوٹتے ہیں۔</li></ul></div>\n<div class=\"notes-section\" data-section=\"theory\" dir=\"rtl\" lang=\"ur\">\n<ul><li><b>اکبر الہ آبادی</b> = لسان العصر (ظریفانہ شاعری کے امام)؛ <b>علی سردار جعفری</b> = ترقی پسند تحریک کے سرخیل، گیان پیٹھ 1997ء؛ <b>ظفر کمالی</b> = بہار (سیوان) کے مشہور طنز و مزاح کے شاعر۔</li></ul></div>\n\n<div class=\"vvi-alert\" data-section=\"vvi\" dir=\"rtl\" lang=\"ur\"><b>👨‍🏫 استاد کا خاص مشورہ (باب 4):</b> یاد رکھیں: <b>لسان العصر = اکبر الہ آبادی</b>، <b>گیان پیٹھ ایوارڈ = علی سردار جعفری</b>، <b>کھیتی = عمیق حنفی</b>، اور <b>متشاعر = ظفر کمالی</b>!</div>\n<div data-ncert-enriched=\"true\" dir=\"rtl\" lang=\"ur\"><div data-section=\"tables\" class=\"overflow-x-auto my-2\">\n</div></div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">🔥 بہار بورڈ اردو امتحانی خاکہ اور خصوصی ہدایت</span><p>امتحانی نکتہ: اکبر الہ آبادی کو \"لسان العصر\" کہا جاتا ہے؛ علی سردار جعفری کو گیان پیٹھ ایوارڈ ملا؛ نظم کی تشریح میں شاعر کا تخلص اور نظم کا مرکزی خیال لازماً لکھیں۔</p></div></div><div class=\"notes-section\" data-section=\"theory\" dir=\"rtl\" lang=\"ur\"><h4>اردو نظموں کی تشریح اور شعرا کا ادبی مقام</h4><p><b>پانچوں نظموں کا نچوڑ:</b> <b>علی سردار جعفری</b> (ترقی پسند تحریک کے عظیم شاعر، گیان پیٹھ ایوارڈ یافتہ) نے <i>\"گفتگو\"</i> میں برصغیر کے امن و دوستی کا پیغام دیا (\"گفتگو بند نہ ہو، بات سے بات چلے\") اور <i>\"میرا سفر\"</i> میں موت کے بعد بھی فکر و محبت کے زندہ رہنے کا اعلان کیا۔ <b>عمیق حنفی</b> کی آزاد نظم <i>\"کھیتی\"</i> وقت کو ایک کھیت قرار دیتی ہے جہاں وقت ہی کاشتکار اور فصل دونوں ہے۔ <b>اکبر الہ آبادی</b> (لسان العصر) نے <i>\"برقِ کلیسا\"</i> میں مغربی تہذیب کی چکاچوند پر طنز کیا، جبکہ بہار کے شاعر <b>ظفر کمالی</b> نے <i>\"متشاعر\"</i> میں جھوٹے اور خوشامدی شاعروں کی قلعی کھولی ہے۔</p><div class=\"box-ncert print-avoid-break\"><span class=\"box-title\">✍️ اشعار کی تشریح کا معیاری طریقہ (۴ نمبر)</span><ul><li><b>حوالۂ شعر:</b> یہ شعر ہماری درسی کتاب کہکشاں حصہ دوم کی نظم <i>\"[نظم]\"</i> سے لیا گیا ہے جس کے شاعر <b>[شاعر]</b> ہیں۔</li><li><b>تشریح:</b> شاعر کے مرکزی خیال، علامات اور طنزیہ/اخلاقی پیغام کو دو پیراگراف میں واضح کیجیے۔</li></ul></div></div></div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\" dir=\"rtl\" lang=\"ur\"><span class=\"box-title\">⚡ بہار بورڈ ٹاپر نوٹ اور یقینی امتحانی نکات</span><p>یقینی معروضی سوالات: (1) اکبر الہ آبادی کا خطاب <strong>\"لسان العصر\"</strong> ہے؛ (2) علی سردار جعفری کو <strong>گیان پیٹھ ایوارڈ (1997ء)</strong> ملا؛ (3) نظم \"متشاعر\" میں <strong>جی حضوری اور خوشامد</strong> کرنے والے جعلی شاعر پر طنز ہے۔</p></div>\n<ul><li>گفتگو اور میرا سفر — شاعر: علی سردار جعفری (پیدائش ۱۹۱۳ء، بلرام پور)؛ ترقی پسند تحریک کے سرکردہ شاعر اور گیان پیٹھ ایوارڈ یافتہ۔ نظم «گفتگو» ہندوستان اور پاکستان کی دوستی کے نام ہے۔</li><li>ہم نہیں جانتے (یوجینیو مونتالے، اطالوی شاعر) — اردو ترجمہ: زاہدہ زیدی۔</li></ul>\n<ul><li><strong>آزاد نظم (Free Verse (Azad Nazm)):</strong> ایسی نظم جس میں قافیہ اور ردیف کی پابندی نہیں ہوتی اور مصرعے چھوٹے بڑے ہو سکتے ہیں، البتہ بحر کے ارکان اور آہنگ برقرار رہتا ہے۔</li></ul>\n<div class=\"diagram-figure\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 205\" xmlns=\"http://www.w3.org/2000/svg\" direction=\"rtl\"><rect width=\"640\" height=\"205\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">جدید و ظریفانہ نظمیں — شاعر اور موضوع نقشہ</text><rect x=\"25\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><text x=\"120\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e3a8a\">ترقی پسند شاعری</text><text x=\"120\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">علی سردار جعفری</text><text x=\"120\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">گفتگو اور میرا سفر</text><text x=\"120\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">امن، دوستی اور امید</text><rect x=\"225\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#059669\" stroke-width=\"1.6\"/><text x=\"320\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#065f46\">علامتی نظم</text><text x=\"320\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">عمیق حنفی</text><text x=\"320\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">نظم: کھیتی</text><text x=\"320\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">وقت اور انسانی محنت</text><rect x=\"425\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.6\"/><text x=\"520\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#92400e\">طنز و ظرافت</text><text x=\"520\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">اکبر الہ آبادی (برقِ کلیسا)</text><text x=\"520\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">ظفر کمالی (متشاعر)</text><text x=\"520\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">اصلاحِ معاشرہ کا انداز</text></svg><div class=\"diagram-caption\">خاکہ 4.1: کہکشاں حصہ دوم و اردو قواعد نقشہ</div>\n<div class=\"diagram-figure print-avoid-break\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"کہکشاں حصہ دوم — اردو نظمیں (ترقی پسند، جدید اور ظریفانہ)\" direction=\"rtl\"><rect width=\"640\" height=\"220\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">کہکشاں حصہ دوم — اردو نظمیں (ترقی پسند، جدید اور ظریفانہ)</text><rect x=\"34\" y=\"46\" width=\"276\" height=\"154\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#1d4ed8\"/><text x=\"172\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">سردار جعفری اور عمیق حنفی</text><text x=\"172\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">گفتگو — علی سردار جعفری (گیان پیٹھ 1997ء)</text><text x=\"172\" y=\"117\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">ہندوستان-پاکستان دوستی اور مکالمے کی دعوت</text><text x=\"172\" y=\"138\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">میرا سفر — علی سردار جعفری (زندگی کا تسلسل)</text><text x=\"172\" y=\"159\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">کھیتی — عمیق حنفی (آزاد نظم)</text><text x=\"172\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">وقت کی کھیتی اور انسانی عمر کا فلسفیانہ استعارہ</text><rect x=\"330\" y=\"46\" width=\"276\" height=\"154\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#059669\"/><text x=\"468\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#065f46\">اکبر الہ آبادی اور ظفر کمالی</text><text x=\"468\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">برقِ کلیسا — اکبر الہ آبادی (لسان العصر)</text><text x=\"468\" y=\"117\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">مغربی تہذیب پر شگفتہ طنز و مزاح</text><text x=\"468\" y=\"138\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">متشاعر — ظفر کمالی (سیوان، بہار)</text><text x=\"468\" y=\"159\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">نقال اور بے ہنر شاعروں پر طنزیہ نظم</text><text x=\"468\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">آزاد نظم، پابند نظم اور ظریفانہ نظم کا فرق</text></svg><div class=\"diagram-caption\" dir=\"rtl\" lang=\"ur\">خاکہ 4.2: اردو نظمیں (گفتگو، میرا سفر، کھیتی، برقِ کلیسا، متشاعر) کا خاکہ</div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"4.2\" data-section=\"theory\"><h2>4.2 نظم 2: میرا سفر — علی سردار جعفری</h2>\n<p class=\"ncert-concept-lead\">زندگی کے تسلسل اور نئے عہد کی امید کا ولولہ انگیز پیغام۔</p>\n<ul><li>«گفتگو بند نہ ہو، بات سے بات چلے» — علی سردار جعفری کی نظم «گفتگو» کا مقبول ترین مصرع ہے۔</li><li>ظفر کمالی کا تعلق بہار کے ضلع سیوان سے ہے اور ان کی نظم «متشاعر» دورِ حاضر کے نقلی شاعروں کا آئینہ ہے۔</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT درسی سوال (In-Text 4.2)</div>\n    <div class=\"ncert-intext-q\">نظم \"میرا سفر\" میں شاعر نے کس امید کا اظہار کیا ہے؟</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ مختصر جواب دیکھیں</summary>\n      <div class=\"ncert-intext-ans\">شاعر کہتا ہے کہ جسم فنا ہو جانے کے بعد بھی اس کی محبت، انسان دوستی اور شاعری نئی نسلوں کی آنکھوں اور دلوں میں زندہ رہے گی۔</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"4.3\" data-section=\"theory\"><h2>4.3 نظم 3: کھیتی — عمیق حنفی</h2>\n<p class=\"ncert-concept-lead\">آزاد نظم؛ انسانی زندگی کی کاشت، محنت اور وقت کی فصل کا استعارہ۔</p>\n<ul><li>کھیتی — شاعر: عمیق حنفی (اصل نام: عبدالعزیز حنفی، پیدائش ۱۹۲۸ء اندور)؛ وقت کو کھیت اور انسان کو فصل کے روپ میں پیش کرنے والی فلسفیانہ آزاد نظم۔</li></ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"4.4\" data-section=\"theory\"><h2>4.4 نظم 4: برقِ کلیسا — اکبر الٰہ آبادی (ظریفانہ نظم)</h2>\n<p class=\"ncert-concept-lead\">مغربی تہذیب کی اندھی تقلید پر شگفتہ طنز و مزاح۔</p>\n<ul><li>برقِ کلیسا — شاعر: اکبر الہ آبادی (لسان العصر، ۱۸۴۶ء–۱۹۲۱ء)؛ مغربی تہذیب کی اندھی تقلید پر لطیف طنز و مزاح۔</li></ul>\n<div class=\"table-wrap\" data-section=\"tables\" dir=\"rtl\" lang=\"ur\"><div class=\"table-title\">نظمیں — شاعر، صنف اور مرکزی پیغام کا جدول</div><table class=\"bio-table\"><thead><tr><th>نظم کا نام</th><th>شاعر</th><th>قسم / لقب</th><th>مرکزی پیغام</th></tr></thead><tbody><tr><td>گفتگو</td><td>علی سردار جعفری</td><td>آزاد نظم (گیان پیٹھ)</td><td>ہند پاک دوستی؛ گفتگو کا سلسلہ جاری رہے</td></tr><tr><td>میرا سفر</td><td>علی سردار جعفری</td><td>آزاد نظم</td><td>موت کے بعد بھی تخلیق و حیات کا تسلسل</td></tr><tr><td>کھیتی</td><td>عمیق حنفی</td><td>آزاد نظم</td><td>کائنات وقت کی کھیتی ہے اور ہم اس کی فصل ہیں</td></tr><tr><td>برقِ کلیسا</td><td>اکبر الہ آبادی</td><td>ظریفانہ نظم (لسان العصر)</td><td>مغربی تہذیب پر شگفتہ طنز</td></tr><tr><td>متشاعر</td><td>ظفر کمالی (سیوان)</td><td>ظریفانہ نظم</td><td>نقلی اور سرقہ کرنے والے شاعروں پر طنز</td></tr></tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>نظم</th><th>شاعر</th><th>ہیئت / انداز</th><th>مرکزی موضوع و شعری خصوصیت</th></tr></thead><tbody><tr><td>۱۔ گفتگو · ۲۔ میرا سفر</td><td>علی سردار جعفری</td><td>آزاد نظم (ترقی پسند)</td><td>ہند و پاک امن و دوستی کا پیغام؛ موت کے بعد بھی تخلیقی بقا</td></tr><tr><td>۳۔ کھیتی</td><td>عمیق حنفی</td><td>آزاد نظم</td><td>وقت کی حرکت اور زندگی کی مسلسل کاشتکاری کی علامت</td></tr><tr><td>۴۔ برقِ کلیسا</td><td>اکبر الہ آبادی</td><td>ظریفانہ نظم</td><td>مغربی تہذیب کی اندھی تقلید پر طنز و مزاح (لسان العصر)</td></tr><tr><td>۵۔ متشاعر</td><td>ظفر کمالی</td><td>ظریفانہ نظم</td><td>بناوٹی اور نقلی شاعروں کی خودنمائی پر دلچسپ طنز</td></tr></tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>نظم</th><th>شاعر</th><th>ہیئت / صنف</th><th>خاص امتحانی نکتہ</th></tr></thead><tbody><tr><td>گفتگو / میرا سفر</td><td>علی سردار جعفری (1913–2000ء)</td><td>آزاد نظم</td><td>پدم شری 1967ء، گیان پیٹھ ایوارڈ 1997ء</td></tr><tr><td>کھیتی</td><td>عمیق حنفی (1928–1988ء)</td><td>آزاد نظم</td><td>سنگِ پیراہن، سندباد (طویل نظم)</td></tr><tr><td>برقِ کلیسا</td><td>اکبر الہ آبادی (1846–1921ء)</td><td>ظریفانہ نظم</td><td>خطاب: لسان العصر، خان بہادر</td></tr><tr><td>متشاعر</td><td>ظفر کمالی (پیدائش 1959ء)</td><td>ظریفانہ نظم</td><td>تعلق: سیوان (بہار)؛ نقال شاعر پر طنز</td></tr></tbody></table></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT درسی سوال (In-Text 4.4)</div>\n    <div class=\"ncert-intext-q\">«برقِ کلیسا» میں اکبر الہ آبادی نے کس بات پر طنز کیا ہے؟</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ مختصر جواب دیکھیں</summary>\n      <div class=\"ncert-intext-ans\">انھوں نے مغربی تہذیب کی ظاہری چمک دمک اور انگریزی ماحول کی اندھی تقلید پر شگفتہ طنز کیا ہے۔</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"4.5\" data-section=\"theory\"><h2>4.5 نظم 5: متشاعر — ظفر کمالی (ظریفانہ نظم)</h2>\n<p class=\"ncert-concept-lead\">جعلی اور خوشامدی شاعروں کے طرزِ عمل پر لطیف طنز۔</p>\n<ul><li>متشاعر — شاعر: ظفر کمالی (پیدائش ۱۹۵۹ء، سیوان، بہار)؛ نقلی، خوشامدی اور ادھار کے اشعار پڑھنے والے شاعروں پر کرارا طنز۔</li></ul>\n<ul><li><strong>متشاعر (Pseudo-Poet):</strong> وہ شخص جو حقیقی شاعر نہ ہو بلکہ دکھاوے، خوشامد اور دوسروں کے اشعار چرا کر شاعر بننے کا ڈھونگ رچائے۔</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT درسی سوال (In-Text 4.5)</div>\n    <div class=\"ncert-intext-q\">ظفر کمالی کے مطابق متشاعر کس طرح شہرت حاصل کرتا ہے؟</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ مختصر جواب دیکھیں</summary>\n      <div class=\"ncert-intext-ans\">دوسروں کے اشعار چرا کر، پیروڈی بنا کر اور منتظمین کی چاپلوسی کر کے داد وصول کرتا ہے۔</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>امتحان کے لیے اہم نکات (Board VVI One-Liners)</h3><ul><li>اکبر الہ آبادی کو «لسان العصر» (زمانے کی زبان) کے خطاب سے نوازا گیا۔</li></ul></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"4.EX\" data-section=\"theory\">\n    <h2>📘 NCERT حل شدہ مثالیں (Solved Examples — سبق 4)</h2>\n    <p class=\"ncert-sec-intro\">امتحان میں مکمل نمبر حاصل کرنے کے لیے مرحلہ وار حل اور مساوات:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">مثال 4.1</span>\n          <span class=\"ncert-ex-tag\">تفصیلی مثال (5 نمبر)</span>\n        </div>\n        <div class=\"ncert-example-q\">علی سردار جعفری کی نظم «میرا سفر» کا خلاصہ بیان کریں۔</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">مرحلہ وار حل:</div>\n          <ol></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">مثال 4.2</span>\n          <span class=\"ncert-ex-tag\">تفصیلی مثال (5 نمبر)</span>\n        </div>\n        <div class=\"ncert-example-q\">نظم «برقِ کلیسا» کا خلاصہ اور طنزیہ پہلو واضح کریں۔</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">مرحلہ وار حل:</div>\n          <ol></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">مثال 4.3</span>\n          <span class=\"ncert-ex-tag\">حل شدہ مثال</span>\n        </div>\n        <div class=\"ncert-example-q\">نظم «گفتگو» کا مرکزی پیغام دو جملوں میں لکھیں۔</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">مرحلہ وار حل:</div>\n          <ol><li>شاعر چاہتے ہیں کہ اختلافات کے باوجود بات چیت کا دروازہ کبھی بند نہ ہو۔</li><li>محبت اور مکالمے سے ہی نفرت کی دیواریں گرائی جا سکتی ہیں۔</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">مثال 4.4</span>\n          <span class=\"ncert-ex-tag\">حل شدہ مثال</span>\n        </div>\n        <div class=\"ncert-example-q\">نظم «کھیتی» میں شاعر نے وقت کو کسان کیوں کہا ہے؟</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">مرحلہ وار حل:</div>\n          <ol><li>جس طرح کسان کھیت بوتا، سینچتا اور آخرکار فصل کاٹ لیتا ہے، اسی طرح وقت انسانوں کو پیدا کرتا اور ایک دن فنا کر دیتا ہے۔</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"4.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT اختتامی مشقی سوالات (Final Chapter-End Exercise — سبق 4)</h2>\n    <p class=\"ncert-sec-intro\">حل دیکھنے کے لیے کسی بھی مشقی سوال پر ٹیپ کریں:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">سوال 4.1</span>\n          <span class=\"ncert-ex-marks\">مختصر (۲ نمبر)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">نظم «گفتگو» کا مرکزی پیغام دو جملوں میں لکھیں۔</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ مکمل حل دیکھیں</summary>\n          <ul class=\"ncert-sol-list\"><li>شاعر چاہتے ہیں کہ اختلافات کے باوجود بات چیت کا دروازہ کبھی بند نہ ہو۔</li><li>محبت اور مکالمے سے ہی نفرت کی دیواریں گرائی جا سکتی ہیں۔</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">سوال 4.2</span>\n          <span class=\"ncert-ex-marks\">مختصر (۲ نمبر)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">نظم «کھیتی» میں شاعر نے وقت کو کسان کیوں کہا ہے؟</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ مکمل حل دیکھیں</summary>\n          <ul class=\"ncert-sol-list\"><li>جس طرح کسان کھیت بوتا، سینچتا اور آخرکار فصل کاٹ لیتا ہے، اسی طرح وقت انسانوں کو پیدا کرتا اور ایک دن فنا کر دیتا ہے۔</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">سوال 4.3</span>\n          <span class=\"ncert-ex-marks\">مختصر (۲ نمبر)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">«برقِ کلیسا» میں اکبر الہ آبادی نے کس بات پر طنز کیا ہے؟</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ مکمل حل دیکھیں</summary>\n          <ul class=\"ncert-sol-list\"><li>انھوں نے مغربی تہذیب کی ظاہری چمک دمک اور انگریزی ماحول کی اندھی تقلید پر شگفتہ طنز کیا ہے۔</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">سوال 4.4</span>\n          <span class=\"ncert-ex-marks\">مختصر (۲ نمبر)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">ظفر کمالی کے مطابق متشاعر کس طرح شہرت حاصل کرتا ہے؟</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ مکمل حل دیکھیں</summary>\n          <ul class=\"ncert-sol-list\"><li>دوسروں کے اشعار چرا کر، پیروڈی بنا کر اور منتظمین کی چاپلوسی کر کے داد وصول کرتا ہے۔</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">سوال 4.5</span>\n          <span class=\"ncert-ex-marks\">مختصر (۲ نمبر)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">آزاد نظم اور پابند نظم میں کیا فرق ہے؟</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ مکمل حل دیکھیں</summary>\n          <ul class=\"ncert-sol-list\"><li>پابند نظم میں بحر، وزن اور قافیے کی مکمل پابندی ہوتی ہے، جبکہ آزاد نظم میں قافیے کی قید نہیں ہوتی اور مصرعے چھوٹے بڑے ہو سکتے ہیں۔</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">سوال 4.6</span>\n          <span class=\"ncert-ex-marks\">مختصر (۲ نمبر)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">نظم \"میرا سفر\" میں شاعر نے کس امید کا اظہار کیا ہے؟</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ مکمل حل دیکھیں</summary>\n          <ul class=\"ncert-sol-list\"><li>شاعر کہتا ہے کہ جسم فنا ہو جانے کے بعد بھی اس کی محبت، انسان دوستی اور شاعری نئی نسلوں کی آنکھوں اور دلوں میں زندہ رہے گی۔</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">سوال 4.7</span>\n          <span class=\"ncert-ex-marks\">طویل (۵ نمبر)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">علی سردار جعفری کی نظم «میرا سفر» کا خلاصہ بیان کریں۔</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ مکمل حل دیکھیں</summary>\n          <ul class=\"ncert-sol-list\"></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">سوال 4.8</span>\n          <span class=\"ncert-ex-marks\">طویل (۵ نمبر)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">نظم «برقِ کلیسا» کا خلاصہ اور طنزیہ پہلو واضح کریں۔</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ مکمل حل دیکھیں</summary>\n          <ul class=\"ncert-sol-list\"></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">سوال 4.9</span>\n          <span class=\"ncert-ex-marks\">طویل (۵ نمبر)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">نظم \"گفتگو\" یا \"برقِ کلیسا\" کا مرکزی خیال اور خلاصہ تفصیل سے بیان کیجیے۔</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ مکمل حل دیکھیں</summary>\n          <ul class=\"ncert-sol-list\"><li>گفتگو (علی سردار جعفری): شاعر جنگ و نفرت کے بجائے محبت اور مکالمے کی دعوت دیتا ہے۔ اس کا پیغام ہے کہ خواہ اختلاف کتنا ہی گہرا ہو، بات چیت کا دروازہ کھلا رہنا چاہیے کیونکہ مکالمے ہی سے صبحِ امن طلوع ہوتی ہے۔</li><li>برقِ کلیسا (اکبر الہ آبادی): شاعر ایک انگریز حسینہ کے حسن کے بہانے مغربی تہذیب کی ظاہری چمک دمک اور جدید مادہ پرستی پر شگفتہ طنز کرتا ہے۔</li></ul>\n        </details>\n      </div>\n  </section>",
-  "dir": "rtl",
-  "lang": "ur",
-  "fullNotesHtmlEn": "<section class=\"ncert-subtopic\" data-topic-code=\"4.1\" data-section=\"theory\"><h2>4.1 نظم 1: گفتگو — علی سردار جعفری</h2>\n<p class=\"ncert-overview-lead\"><strong>سبق کا تعارف:</strong> علی سردار جعفری کی نظمیں «گفتگو» اور «میرا سفر»، عمیق حنفی کی آزاد نظم «کھیتی»، اکبر الہ آبادی کی ظریفانہ نظم «برقِ کلیسا» اور ظفر کمالی کی طنزیہ نظم «متشاعر»۔</p>\n<p class=\"ncert-concept-lead\">ہندوستان اور پاکستان کی دوستی اور امن کی دعوت؛ \"گفتگو بند نہ ہو\"۔</p>\n<ul><li><b>نظم 1: گفتگو — شاعر: علی سردار جعفری (1913–2000ء، گیان پیٹھ ایوارڈ 1997ء):</b> ہندوستان اور پاکستان کی دوستی اور امن کے نام لکھی گئی آزاد نظم۔ پیغام: <b>«گفتگو بند نہ ہو، بات سے بات چلے»</b>۔</li><li><b>نظم 2: میرا سفر — شاعر: علی سردار جعفری:</b> زندگی کی بقا اور امید کا نغمہ۔ شاعر کہتے ہیں کہ موت کے بعد بھی میں <b>مٹی کے نیچے سے ہری گھاس اور نئی کونپلوں</b> کی شکل میں زندہ رہوں گا۔</li><li><b>نظم 3: کھیتی — شاعر: عمیق حنفی (1928–1988ء، مدھیہ پردیش):</b> کائنات کو <b>وقت کی کھیتی</b> سے تشبیہ دی گئی ہے۔ سارے انسان وقت کی فصل ہیں جنھیں ایک دن کٹنا (فنا ہونا) ہے۔</li><li><b>نظم 4: برقِ کلیسا (ظریفانہ نظم) — شاعر: اکبر الہ آبادی (1846–1921ء، لسان العصر):</b> مغربی تہذیب اور انگریزی تعلیم کی اندھی تقلید پر طنز۔ ایک انگریز حسینہ (مس) سے گرجا گھر (کلیسا) میں ملاقات کا دلچسپ اور طنزیہ مکالمہ۔</li><li><b>نظم 5: متشاعر (ظریفانہ نظم) — شاعر: ظفر کمالی (سیوان، بہار):</b> نقلی و جعلی شاعروں (متشاعروں) پر کرارا طنز جو دوسروں کے دیوان چرا کر اور خوشامد سے مشاعروں میں داد لوٹتے ہیں۔</li></ul></div>\n<div class=\"notes-section\" data-section=\"theory\" dir=\"rtl\" lang=\"ur\">\n<ul><li><b>اکبر الہ آبادی</b> = لسان العصر (ظریفانہ شاعری کے امام)؛ <b>علی سردار جعفری</b> = ترقی پسند تحریک کے سرخیل، گیان پیٹھ 1997ء؛ <b>ظفر کمالی</b> = بہار (سیوان) کے مشہور طنز و مزاح کے شاعر۔</li></ul></div>\n\n<div class=\"vvi-alert\" data-section=\"vvi\" dir=\"rtl\" lang=\"ur\"><b>👨‍🏫 استاد کا خاص مشورہ (باب 4):</b> یاد رکھیں: <b>لسان العصر = اکبر الہ آبادی</b>، <b>گیان پیٹھ ایوارڈ = علی سردار جعفری</b>، <b>کھیتی = عمیق حنفی</b>، اور <b>متشاعر = ظفر کمالی</b>!</div>\n<div data-ncert-enriched=\"true\" dir=\"rtl\" lang=\"ur\"><div data-section=\"tables\" class=\"overflow-x-auto my-2\">\n</div></div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">🔥 بہار بورڈ اردو امتحانی خاکہ اور خصوصی ہدایت</span><p>امتحانی نکتہ: اکبر الہ آبادی کو \"لسان العصر\" کہا جاتا ہے؛ علی سردار جعفری کو گیان پیٹھ ایوارڈ ملا؛ نظم کی تشریح میں شاعر کا تخلص اور نظم کا مرکزی خیال لازماً لکھیں۔</p></div></div><div class=\"notes-section\" data-section=\"theory\" dir=\"rtl\" lang=\"ur\"><h4>اردو نظموں کی تشریح اور شعرا کا ادبی مقام</h4><p><b>پانچوں نظموں کا نچوڑ:</b> <b>علی سردار جعفری</b> (ترقی پسند تحریک کے عظیم شاعر، گیان پیٹھ ایوارڈ یافتہ) نے <i>\"گفتگو\"</i> میں برصغیر کے امن و دوستی کا پیغام دیا (\"گفتگو بند نہ ہو، بات سے بات چلے\") اور <i>\"میرا سفر\"</i> میں موت کے بعد بھی فکر و محبت کے زندہ رہنے کا اعلان کیا۔ <b>عمیق حنفی</b> کی آزاد نظم <i>\"کھیتی\"</i> وقت کو ایک کھیت قرار دیتی ہے جہاں وقت ہی کاشتکار اور فصل دونوں ہے۔ <b>اکبر الہ آبادی</b> (لسان العصر) نے <i>\"برقِ کلیسا\"</i> میں مغربی تہذیب کی چکاچوند پر طنز کیا، جبکہ بہار کے شاعر <b>ظفر کمالی</b> نے <i>\"متشاعر\"</i> میں جھوٹے اور خوشامدی شاعروں کی قلعی کھولی ہے۔</p><div class=\"box-ncert print-avoid-break\"><span class=\"box-title\">✍️ اشعار کی تشریح کا معیاری طریقہ (۴ نمبر)</span><ul><li><b>حوالۂ شعر:</b> یہ شعر ہماری درسی کتاب کہکشاں حصہ دوم کی نظم <i>\"[نظم]\"</i> سے لیا گیا ہے جس کے شاعر <b>[شاعر]</b> ہیں۔</li><li><b>تشریح:</b> شاعر کے مرکزی خیال، علامات اور طنزیہ/اخلاقی پیغام کو دو پیراگراف میں واضح کیجیے۔</li></ul></div></div></div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\" dir=\"rtl\" lang=\"ur\"><span class=\"box-title\">⚡ بہار بورڈ ٹاپر نوٹ اور یقینی امتحانی نکات</span><p>یقینی معروضی سوالات: (1) اکبر الہ آبادی کا خطاب <strong>\"لسان العصر\"</strong> ہے؛ (2) علی سردار جعفری کو <strong>گیان پیٹھ ایوارڈ (1997ء)</strong> ملا؛ (3) نظم \"متشاعر\" میں <strong>جی حضوری اور خوشامد</strong> کرنے والے جعلی شاعر پر طنز ہے۔</p></div>\n<ul><li>گفتگو اور میرا سفر — شاعر: علی سردار جعفری (پیدائش ۱۹۱۳ء، بلرام پور)؛ ترقی پسند تحریک کے سرکردہ شاعر اور گیان پیٹھ ایوارڈ یافتہ۔ نظم «گفتگو» ہندوستان اور پاکستان کی دوستی کے نام ہے۔</li><li>ہم نہیں جانتے (یوجینیو مونتالے، اطالوی شاعر) — اردو ترجمہ: زاہدہ زیدی۔</li></ul>\n<ul><li><strong>آزاد نظم (Free Verse (Azad Nazm)):</strong> ایسی نظم جس میں قافیہ اور ردیف کی پابندی نہیں ہوتی اور مصرعے چھوٹے بڑے ہو سکتے ہیں، البتہ بحر کے ارکان اور آہنگ برقرار رہتا ہے۔</li></ul>\n<div class=\"diagram-figure\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 205\" xmlns=\"http://www.w3.org/2000/svg\" direction=\"rtl\"><rect width=\"640\" height=\"205\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">جدید و ظریفانہ نظمیں — شاعر اور موضوع نقشہ</text><rect x=\"25\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><text x=\"120\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e3a8a\">ترقی پسند شاعری</text><text x=\"120\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">علی سردار جعفری</text><text x=\"120\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">گفتگو اور میرا سفر</text><text x=\"120\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">امن، دوستی اور امید</text><rect x=\"225\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#059669\" stroke-width=\"1.6\"/><text x=\"320\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#065f46\">علامتی نظم</text><text x=\"320\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">عمیق حنفی</text><text x=\"320\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">نظم: کھیتی</text><text x=\"320\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">وقت اور انسانی محنت</text><rect x=\"425\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.6\"/><text x=\"520\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#92400e\">طنز و ظرافت</text><text x=\"520\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">اکبر الہ آبادی (برقِ کلیسا)</text><text x=\"520\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">ظفر کمالی (متشاعر)</text><text x=\"520\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">اصلاحِ معاشرہ کا انداز</text></svg><div class=\"diagram-caption\">خاکہ 4.1: کہکشاں حصہ دوم و اردو قواعد نقشہ</div>\n<div class=\"diagram-figure print-avoid-break\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"کہکشاں حصہ دوم — اردو نظمیں (ترقی پسند، جدید اور ظریفانہ)\" direction=\"rtl\"><rect width=\"640\" height=\"220\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">کہکشاں حصہ دوم — اردو نظمیں (ترقی پسند، جدید اور ظریفانہ)</text><rect x=\"34\" y=\"46\" width=\"276\" height=\"154\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#1d4ed8\"/><text x=\"172\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">سردار جعفری اور عمیق حنفی</text><text x=\"172\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">گفتگو — علی سردار جعفری (گیان پیٹھ 1997ء)</text><text x=\"172\" y=\"117\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">ہندوستان-پاکستان دوستی اور مکالمے کی دعوت</text><text x=\"172\" y=\"138\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">میرا سفر — علی سردار جعفری (زندگی کا تسلسل)</text><text x=\"172\" y=\"159\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">کھیتی — عمیق حنفی (آزاد نظم)</text><text x=\"172\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">وقت کی کھیتی اور انسانی عمر کا فلسفیانہ استعارہ</text><rect x=\"330\" y=\"46\" width=\"276\" height=\"154\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#059669\"/><text x=\"468\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#065f46\">اکبر الہ آبادی اور ظفر کمالی</text><text x=\"468\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">برقِ کلیسا — اکبر الہ آبادی (لسان العصر)</text><text x=\"468\" y=\"117\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">مغربی تہذیب پر شگفتہ طنز و مزاح</text><text x=\"468\" y=\"138\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">متشاعر — ظفر کمالی (سیوان، بہار)</text><text x=\"468\" y=\"159\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">نقال اور بے ہنر شاعروں پر طنزیہ نظم</text><text x=\"468\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">آزاد نظم، پابند نظم اور ظریفانہ نظم کا فرق</text></svg><div class=\"diagram-caption\" dir=\"rtl\" lang=\"ur\">خاکہ 4.2: اردو نظمیں (گفتگو، میرا سفر، کھیتی، برقِ کلیسا، متشاعر) کا خاکہ</div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"4.2\" data-section=\"theory\"><h2>4.2 نظم 2: میرا سفر — علی سردار جعفری</h2>\n<p class=\"ncert-concept-lead\">زندگی کے تسلسل اور نئے عہد کی امید کا ولولہ انگیز پیغام۔</p>\n<ul><li>«گفتگو بند نہ ہو، بات سے بات چلے» — علی سردار جعفری کی نظم «گفتگو» کا مقبول ترین مصرع ہے۔</li><li>ظفر کمالی کا تعلق بہار کے ضلع سیوان سے ہے اور ان کی نظم «متشاعر» دورِ حاضر کے نقلی شاعروں کا آئینہ ہے۔</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT درسی سوال (In-Text 4.2)</div>\n    <div class=\"ncert-intext-q\">نظم \"میرا سفر\" میں شاعر نے کس امید کا اظہار کیا ہے؟</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ مختصر جواب دیکھیں</summary>\n      <div class=\"ncert-intext-ans\">شاعر کہتا ہے کہ جسم فنا ہو جانے کے بعد بھی اس کی محبت، انسان دوستی اور شاعری نئی نسلوں کی آنکھوں اور دلوں میں زندہ رہے گی۔</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"4.3\" data-section=\"theory\"><h2>4.3 نظم 3: کھیتی — عمیق حنفی</h2>\n<p class=\"ncert-concept-lead\">آزاد نظم؛ انسانی زندگی کی کاشت، محنت اور وقت کی فصل کا استعارہ۔</p>\n<ul><li>کھیتی — شاعر: عمیق حنفی (اصل نام: عبدالعزیز حنفی، پیدائش ۱۹۲۸ء اندور)؛ وقت کو کھیت اور انسان کو فصل کے روپ میں پیش کرنے والی فلسفیانہ آزاد نظم۔</li></ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"4.4\" data-section=\"theory\"><h2>4.4 نظم 4: برقِ کلیسا — اکبر الٰہ آبادی (ظریفانہ نظم)</h2>\n<p class=\"ncert-concept-lead\">مغربی تہذیب کی اندھی تقلید پر شگفتہ طنز و مزاح۔</p>\n<ul><li>برقِ کلیسا — شاعر: اکبر الہ آبادی (لسان العصر، ۱۸۴۶ء–۱۹۲۱ء)؛ مغربی تہذیب کی اندھی تقلید پر لطیف طنز و مزاح۔</li></ul>\n<div class=\"table-wrap\" data-section=\"tables\" dir=\"rtl\" lang=\"ur\"><div class=\"table-title\">نظمیں — شاعر، صنف اور مرکزی پیغام کا جدول</div><table class=\"bio-table\"><thead><tr><th>نظم کا نام</th><th>شاعر</th><th>قسم / لقب</th><th>مرکزی پیغام</th></tr></thead><tbody><tr><td>گفتگو</td><td>علی سردار جعفری</td><td>آزاد نظم (گیان پیٹھ)</td><td>ہند پاک دوستی؛ گفتگو کا سلسلہ جاری رہے</td></tr><tr><td>میرا سفر</td><td>علی سردار جعفری</td><td>آزاد نظم</td><td>موت کے بعد بھی تخلیق و حیات کا تسلسل</td></tr><tr><td>کھیتی</td><td>عمیق حنفی</td><td>آزاد نظم</td><td>کائنات وقت کی کھیتی ہے اور ہم اس کی فصل ہیں</td></tr><tr><td>برقِ کلیسا</td><td>اکبر الہ آبادی</td><td>ظریفانہ نظم (لسان العصر)</td><td>مغربی تہذیب پر شگفتہ طنز</td></tr><tr><td>متشاعر</td><td>ظفر کمالی (سیوان)</td><td>ظریفانہ نظم</td><td>نقلی اور سرقہ کرنے والے شاعروں پر طنز</td></tr></tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>نظم</th><th>شاعر</th><th>ہیئت / انداز</th><th>مرکزی موضوع و شعری خصوصیت</th></tr></thead><tbody><tr><td>۱۔ گفتگو · ۲۔ میرا سفر</td><td>علی سردار جعفری</td><td>آزاد نظم (ترقی پسند)</td><td>ہند و پاک امن و دوستی کا پیغام؛ موت کے بعد بھی تخلیقی بقا</td></tr><tr><td>۳۔ کھیتی</td><td>عمیق حنفی</td><td>آزاد نظم</td><td>وقت کی حرکت اور زندگی کی مسلسل کاشتکاری کی علامت</td></tr><tr><td>۴۔ برقِ کلیسا</td><td>اکبر الہ آبادی</td><td>ظریفانہ نظم</td><td>مغربی تہذیب کی اندھی تقلید پر طنز و مزاح (لسان العصر)</td></tr><tr><td>۵۔ متشاعر</td><td>ظفر کمالی</td><td>ظریفانہ نظم</td><td>بناوٹی اور نقلی شاعروں کی خودنمائی پر دلچسپ طنز</td></tr></tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>نظم</th><th>شاعر</th><th>ہیئت / صنف</th><th>خاص امتحانی نکتہ</th></tr></thead><tbody><tr><td>گفتگو / میرا سفر</td><td>علی سردار جعفری (1913–2000ء)</td><td>آزاد نظم</td><td>پدم شری 1967ء، گیان پیٹھ ایوارڈ 1997ء</td></tr><tr><td>کھیتی</td><td>عمیق حنفی (1928–1988ء)</td><td>آزاد نظم</td><td>سنگِ پیراہن، سندباد (طویل نظم)</td></tr><tr><td>برقِ کلیسا</td><td>اکبر الہ آبادی (1846–1921ء)</td><td>ظریفانہ نظم</td><td>خطاب: لسان العصر، خان بہادر</td></tr><tr><td>متشاعر</td><td>ظفر کمالی (پیدائش 1959ء)</td><td>ظریفانہ نظم</td><td>تعلق: سیوان (بہار)؛ نقال شاعر پر طنز</td></tr></tbody></table></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT درسی سوال (In-Text 4.4)</div>\n    <div class=\"ncert-intext-q\">«برقِ کلیسا» میں اکبر الہ آبادی نے کس بات پر طنز کیا ہے؟</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ مختصر جواب دیکھیں</summary>\n      <div class=\"ncert-intext-ans\">انھوں نے مغربی تہذیب کی ظاہری چمک دمک اور انگریزی ماحول کی اندھی تقلید پر شگفتہ طنز کیا ہے۔</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"4.5\" data-section=\"theory\"><h2>4.5 نظم 5: متشاعر — ظفر کمالی (ظریفانہ نظم)</h2>\n<p class=\"ncert-concept-lead\">جعلی اور خوشامدی شاعروں کے طرزِ عمل پر لطیف طنز۔</p>\n<ul><li>متشاعر — شاعر: ظفر کمالی (پیدائش ۱۹۵۹ء، سیوان، بہار)؛ نقلی، خوشامدی اور ادھار کے اشعار پڑھنے والے شاعروں پر کرارا طنز۔</li></ul>\n<ul><li><strong>متشاعر (Pseudo-Poet):</strong> وہ شخص جو حقیقی شاعر نہ ہو بلکہ دکھاوے، خوشامد اور دوسروں کے اشعار چرا کر شاعر بننے کا ڈھونگ رچائے۔</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT درسی سوال (In-Text 4.5)</div>\n    <div class=\"ncert-intext-q\">ظفر کمالی کے مطابق متشاعر کس طرح شہرت حاصل کرتا ہے؟</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ مختصر جواب دیکھیں</summary>\n      <div class=\"ncert-intext-ans\">دوسروں کے اشعار چرا کر، پیروڈی بنا کر اور منتظمین کی چاپلوسی کر کے داد وصول کرتا ہے۔</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>امتحان کے لیے اہم نکات (Board VVI One-Liners)</h3><ul><li>اکبر الہ آبادی کو «لسان العصر» (زمانے کی زبان) کے خطاب سے نوازا گیا۔</li></ul></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"4.EX\" data-section=\"theory\">\n    <h2>📘 NCERT حل شدہ مثالیں (Solved Examples — سبق 4)</h2>\n    <p class=\"ncert-sec-intro\">امتحان میں مکمل نمبر حاصل کرنے کے لیے مرحلہ وار حل اور مساوات:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">مثال 4.1</span>\n          <span class=\"ncert-ex-tag\">تفصیلی مثال (5 نمبر)</span>\n        </div>\n        <div class=\"ncert-example-q\">علی سردار جعفری کی نظم «میرا سفر» کا خلاصہ بیان کریں۔</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">مرحلہ وار حل:</div>\n          <ol></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">مثال 4.2</span>\n          <span class=\"ncert-ex-tag\">تفصیلی مثال (5 نمبر)</span>\n        </div>\n        <div class=\"ncert-example-q\">نظم «برقِ کلیسا» کا خلاصہ اور طنزیہ پہلو واضح کریں۔</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">مرحلہ وار حل:</div>\n          <ol></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">مثال 4.3</span>\n          <span class=\"ncert-ex-tag\">حل شدہ مثال</span>\n        </div>\n        <div class=\"ncert-example-q\">نظم «گفتگو» کا مرکزی پیغام دو جملوں میں لکھیں۔</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">مرحلہ وار حل:</div>\n          <ol><li>شاعر چاہتے ہیں کہ اختلافات کے باوجود بات چیت کا دروازہ کبھی بند نہ ہو۔</li><li>محبت اور مکالمے سے ہی نفرت کی دیواریں گرائی جا سکتی ہیں۔</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">مثال 4.4</span>\n          <span class=\"ncert-ex-tag\">حل شدہ مثال</span>\n        </div>\n        <div class=\"ncert-example-q\">نظم «کھیتی» میں شاعر نے وقت کو کسان کیوں کہا ہے؟</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">مرحلہ وار حل:</div>\n          <ol><li>جس طرح کسان کھیت بوتا، سینچتا اور آخرکار فصل کاٹ لیتا ہے، اسی طرح وقت انسانوں کو پیدا کرتا اور ایک دن فنا کر دیتا ہے۔</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"4.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT اختتامی مشقی سوالات (Final Chapter-End Exercise — سبق 4)</h2>\n    <p class=\"ncert-sec-intro\">حل دیکھنے کے لیے کسی بھی مشقی سوال پر ٹیپ کریں:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">سوال 4.1</span>\n          <span class=\"ncert-ex-marks\">مختصر (۲ نمبر)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">نظم «گفتگو» کا مرکزی پیغام دو جملوں میں لکھیں۔</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ مکمل حل دیکھیں</summary>\n          <ul class=\"ncert-sol-list\"><li>شاعر چاہتے ہیں کہ اختلافات کے باوجود بات چیت کا دروازہ کبھی بند نہ ہو۔</li><li>محبت اور مکالمے سے ہی نفرت کی دیواریں گرائی جا سکتی ہیں۔</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">سوال 4.2</span>\n          <span class=\"ncert-ex-marks\">مختصر (۲ نمبر)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">نظم «کھیتی» میں شاعر نے وقت کو کسان کیوں کہا ہے؟</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ مکمل حل دیکھیں</summary>\n          <ul class=\"ncert-sol-list\"><li>جس طرح کسان کھیت بوتا، سینچتا اور آخرکار فصل کاٹ لیتا ہے، اسی طرح وقت انسانوں کو پیدا کرتا اور ایک دن فنا کر دیتا ہے۔</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">سوال 4.3</span>\n          <span class=\"ncert-ex-marks\">مختصر (۲ نمبر)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">«برقِ کلیسا» میں اکبر الہ آبادی نے کس بات پر طنز کیا ہے؟</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ مکمل حل دیکھیں</summary>\n          <ul class=\"ncert-sol-list\"><li>انھوں نے مغربی تہذیب کی ظاہری چمک دمک اور انگریزی ماحول کی اندھی تقلید پر شگفتہ طنز کیا ہے۔</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">سوال 4.4</span>\n          <span class=\"ncert-ex-marks\">مختصر (۲ نمبر)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">ظفر کمالی کے مطابق متشاعر کس طرح شہرت حاصل کرتا ہے؟</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ مکمل حل دیکھیں</summary>\n          <ul class=\"ncert-sol-list\"><li>دوسروں کے اشعار چرا کر، پیروڈی بنا کر اور منتظمین کی چاپلوسی کر کے داد وصول کرتا ہے۔</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">سوال 4.5</span>\n          <span class=\"ncert-ex-marks\">مختصر (۲ نمبر)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">آزاد نظم اور پابند نظم میں کیا فرق ہے؟</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ مکمل حل دیکھیں</summary>\n          <ul class=\"ncert-sol-list\"><li>پابند نظم میں بحر، وزن اور قافیے کی مکمل پابندی ہوتی ہے، جبکہ آزاد نظم میں قافیے کی قید نہیں ہوتی اور مصرعے چھوٹے بڑے ہو سکتے ہیں۔</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">سوال 4.6</span>\n          <span class=\"ncert-ex-marks\">مختصر (۲ نمبر)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">نظم \"میرا سفر\" میں شاعر نے کس امید کا اظہار کیا ہے؟</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ مکمل حل دیکھیں</summary>\n          <ul class=\"ncert-sol-list\"><li>شاعر کہتا ہے کہ جسم فنا ہو جانے کے بعد بھی اس کی محبت، انسان دوستی اور شاعری نئی نسلوں کی آنکھوں اور دلوں میں زندہ رہے گی۔</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">سوال 4.7</span>\n          <span class=\"ncert-ex-marks\">طویل (۵ نمبر)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">علی سردار جعفری کی نظم «میرا سفر» کا خلاصہ بیان کریں۔</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ مکمل حل دیکھیں</summary>\n          <ul class=\"ncert-sol-list\"></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">سوال 4.8</span>\n          <span class=\"ncert-ex-marks\">طویل (۵ نمبر)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">نظم «برقِ کلیسا» کا خلاصہ اور طنزیہ پہلو واضح کریں۔</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ مکمل حل دیکھیں</summary>\n          <ul class=\"ncert-sol-list\"></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">سوال 4.9</span>\n          <span class=\"ncert-ex-marks\">طویل (۵ نمبر)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">نظم \"گفتگو\" یا \"برقِ کلیسا\" کا مرکزی خیال اور خلاصہ تفصیل سے بیان کیجیے۔</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ مکمل حل دیکھیں</summary>\n          <ul class=\"ncert-sol-list\"><li>گفتگو (علی سردار جعفری): شاعر جنگ و نفرت کے بجائے محبت اور مکالمے کی دعوت دیتا ہے۔ اس کا پیغام ہے کہ خواہ اختلاف کتنا ہی گہرا ہو، بات چیت کا دروازہ کھلا رہنا چاہیے کیونکہ مکالمے ہی سے صبحِ امن طلوع ہوتی ہے۔</li><li>برقِ کلیسا (اکبر الہ آبادی): شاعر ایک انگریز حسینہ کے حسن کے بہانے مغربی تہذیب کی ظاہری چمک دمک اور جدید مادہ پرستی پر شگفتہ طنز کرتا ہے۔</li></ul>\n        </details>\n      </div>\n  </section>",
-  "expected2027": {
-    "mcqs": [
-      {
-        "id": "urd04-e1",
-        "chapterId": 4,
-        "chapterTitle": "अध्याय 4",
-        "chapterTitleEn": "Chapter 4",
-        "topicId": "urdu-4-t1",
-        "subTopicId": "urdu-4-t1-s1",
-        "topicCode": "4.1.1",
-        "layer": 2,
-        "level": "L2",
-        "difficulty": "ncert",
-        "source": "ncert",
-        "year": "2027 Expected",
-        "question": "علی سردار جعفری کس ادبی تحریک سے وابستہ تھے؟",
-        "questionEn": "علی سردار جعفری کس ادبی تحریک سے وابستہ تھے؟",
-        "options": [
-          "ترقی پسند تحریک",
-          "علی گڑھ تحریک",
-          "رومانوی تحریک",
-          "جدیدیت"
-        ],
-        "optionsEn": [
-          "ترقی پسند تحریک",
-          "علی گڑھ تحریک",
-          "رومانوی تحریک",
-          "جدیدیت"
-        ],
-        "correctIndex": 0,
-        "explanation": "علی سردار جعفری ترقی پسند تحریک کے سرکردہ شاعر تھے۔",
-        "explanationEn": "علی سردار جعفری ترقی پسند تحریک کے سرکردہ شاعر تھے۔"
-      }
-    ],
-    "shortQuestions": [
-      {
-        "id": "urd04-es1",
-        "year": "2027 Expected",
-        "question": "آزاد نظم کی تعریف لکھیں۔",
-        "questionEn": "آزاد نظم کی تعریف لکھیں۔",
-        "answerPoints": [
-          "وہ نظم جس میں قافیہ اور ردیف کی پابندی نہ ہو اور مصرعے چھوٹے بڑے ہوں، آزاد نظم کہلاتی ہے۔"
-        ],
-        "answerPointsEn": [
-          "وہ نظم جس میں قافیہ اور ردیف کی پابندی نہ ہو اور مصرعے چھوٹے بڑے ہوں، آزاد نظم کہلاتی ہے۔"
-        ],
-        "variants": []
-      }
-    ],
-    "longQuestions": [
-      {
-        "id": "urd04-el1",
-        "year": "2027 Expected",
-        "question": "نظم «متشاعر» کا خلاصہ اپنے الفاظ میں لکھیں۔",
-        "questionEn": "نظم «متشاعر» کا خلاصہ اپنے الفاظ میں لکھیں۔",
-        "answer": "ظفر کمالی کی ظریفانہ نظم «متشاعر» آج کے ادبی ماحول میں جعلی شاعروں کے عروج پر بھرپور طنز ہے۔ متشاعر کو وزن و بحر کی خبر نہیں ہوتی مگر وہ دوسروں کے کلام چرا کر، خوشامد اور دولت کے زور پر بڑے بڑے مشاعروں کی صدارت کرتا ہے جبکہ سچے شاعر گوشہ نشین ہو جاتے ہیں۔",
-        "answerEn": "ظفر کمالی کی ظریفانہ نظم «متشاعر» آج کے ادبی ماحول میں جعلی شاعروں کے عروج پر بھرپور طنز ہے۔ متشاعر کو وزن و بحر کی خبر نہیں ہوتی مگر وہ دوسروں کے کلام چرا کر، خوشامد اور دولت کے زور پر بڑے بڑے مشاعروں کی صدارت کرتا ہے جبکہ سچے شاعر گوشہ نشین ہو جاتے ہیں۔",
-        "variants": []
-      }
-    ]
-  },
-  "diagram": {
-    "title": "کہکشاں حصہ دوم — نظمیں (گفتگو، میرا سفر، کھیتی، برقِ کلیسا، متشاعر)",
-    "caption": "خاکہ 4.1",
-    "svgMarkup": "<svg class=\"bio-svg\" viewBox=\"0 0 640 205\" xmlns=\"http://www.w3.org/2000/svg\" direction=\"rtl\"><rect width=\"640\" height=\"205\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">جدید و ظریفانہ نظمیں — شاعر اور موضوع نقشہ</text><rect x=\"25\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><text x=\"120\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e3a8a\">ترقی پسند شاعری</text><text x=\"120\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">علی سردار جعفری</text><text x=\"120\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">گفتگو اور میرا سفر</text><text x=\"120\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">امن، دوستی اور امید</text><rect x=\"225\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#059669\" stroke-width=\"1.6\"/><text x=\"320\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#065f46\">علامتی نظم</text><text x=\"320\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">عمیق حنفی</text><text x=\"320\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">نظم: کھیتی</text><text x=\"320\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">وقت اور انسانی محنت</text><rect x=\"425\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.6\"/><text x=\"520\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#92400e\">طنز و ظرافت</text><text x=\"520\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">اکبر الہ آبادی (برقِ کلیسا)</text><text x=\"520\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">ظفر کمالی (متشاعر)</text><text x=\"520\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">اصلاحِ معاشرہ کا انداز</text></svg>"
-  },
-  "secondaryTable": {
-    "title": "کہکشاں حصہ دوم — نظمیں (گفتگو، میرا سفر، کھیتی، برقِ کلیسا، متشاعر)",
-    "headers": [
-      "نظم",
-      "شاعر",
-      "ہیئت / انداز",
-      "مرکزی موضوع و شعری خصوصیت"
-    ],
-    "rows": [
-      [
-        "۱۔ گفتگو · ۲۔ میرا سفر",
-        "علی سردار جعفری",
-        "آزاد نظم (ترقی پسند)",
-        "ہند و پاک امن و دوستی کا پیغام؛ موت کے بعد بھی تخلیقی بقا"
-      ],
-      [
-        "۳۔ کھیتی",
-        "عمیق حنفی",
-        "آزاد نظم",
-        "وقت کی حرکت اور زندگی کی مسلسل کاشتکاری کی علامت"
-      ],
-      [
-        "۴۔ برقِ کلیسا",
-        "اکبر الہ آبادی",
-        "ظریفانہ نظم",
-        "مغربی تہذیب کی اندھی تقلید پر طنز و مزاح (لسان العصر)"
-      ],
-      [
-        "۵۔ متشاعر",
-        "ظفر کمالی",
-        "ظریفانہ نظم",
-        "بناوٹی اور نقلی شاعروں کی خودنمائی پر دلچسپ طنز"
-      ]
-    ]
-  },
-  "secondaryTableEn": {
-    "title": "کہکشاں حصہ دوم — نظمیں (گفتگو، میرا سفر، کھیتی، برقِ کلیسا، متشاعر)",
-    "headers": [
-      "نظم",
-      "شاعر",
-      "ہیئت / انداز",
-      "مرکزی موضوع و شعری خصوصیت"
-    ],
-    "rows": [
-      [
-        "۱۔ گفتگو · ۲۔ میرا سفر",
-        "علی سردار جعفری",
-        "آزاد نظم (ترقی پسند)",
-        "ہند و پاک امن و دوستی کا پیغام؛ موت کے بعد بھی تخلیقی بقا"
-      ],
-      [
-        "۳۔ کھیتی",
-        "عمیق حنفی",
-        "آزاد نظم",
-        "وقت کی حرکت اور زندگی کی مسلسل کاشتکاری کی علامت"
-      ],
-      [
-        "۴۔ برقِ کلیسا",
-        "اکبر الہ آبادی",
-        "ظریفانہ نظم",
-        "مغربی تہذیب کی اندھی تقلید پر طنز و مزاح (لسان العصر)"
-      ],
-      [
-        "۵۔ متشاعر",
-        "ظفر کمالی",
-        "ظریفانہ نظم",
-        "بناوٹی اور نقلی شاعروں کی خودنمائی پر دلچسپ طنز"
-      ]
-    ]
-  },
-  "ncertTopics": [
-    {
-      "id": "urdu-4-t1",
-      "code": "4.1",
-      "titleEn": "نظم 1: گفتگو — علی سردار جعفری",
-      "titleHi": "نظم 1: گفتگو — علی سردار جعفری",
-      "subTopics": [
-        {
-          "id": "urdu-4-t1-s1",
-          "code": "4.1.1",
-          "titleEn": "نظم 1: گفتگو — علی سردار جعفری",
-          "titleHi": "نظم 1: گفتگو — علی سردار جعفری"
-        }
-      ]
-    },
-    {
-      "id": "urdu-4-t2",
-      "code": "4.2",
-      "titleEn": "نظم 2: میرا سفر — علی سردار جعفری",
-      "titleHi": "نظم 2: میرا سفر — علی سردار جعفری",
-      "subTopics": [
-        {
-          "id": "urdu-4-t2-s1",
-          "code": "4.2.1",
-          "titleEn": "نظم 2: میرا سفر — علی سردار جعفری",
-          "titleHi": "نظم 2: میرا سفر — علی سردار جعفری"
-        }
-      ]
-    },
-    {
-      "id": "urdu-4-t3",
-      "code": "4.3",
-      "titleEn": "نظم 3: کھیتی — عمیق حنفی",
-      "titleHi": "نظم 3: کھیتی — عمیق حنفی",
-      "subTopics": [
-        {
-          "id": "urdu-4-t3-s1",
-          "code": "4.3.1",
-          "titleEn": "نظم 3: کھیتی — عمیق حنفی",
-          "titleHi": "نظم 3: کھیتی — عمیق حنفی"
-        }
-      ]
-    },
-    {
-      "id": "urdu-4-t4",
-      "code": "4.4",
-      "titleEn": "نظم 4: برقِ کلیسا — اکبر الٰہ آبادی",
-      "titleHi": "نظم 4: برقِ کلیسا — اکبر الٰہ آبادی (ظریفانہ نظم)",
-      "subTopics": [
-        {
-          "id": "urdu-4-t4-s1",
-          "code": "4.4.1",
-          "titleEn": "نظم 4: برقِ کلیسا — اکبر الٰہ آبادی",
-          "titleHi": "نظم 4: برقِ کلیسا — اکبر الٰہ آبادی (ظریفانہ نظم)"
-        }
-      ]
-    },
-    {
-      "id": "urdu-4-t5",
-      "code": "4.5",
-      "titleEn": "نظم 5: متشاعر — ظفر کمالی",
-      "titleHi": "نظم 5: متشاعر — ظفر کمالی (ظریفانہ نظم)",
-      "subTopics": [
-        {
-          "id": "urdu-4-t5-s1",
-          "code": "4.5.1",
-          "titleEn": "نظم 5: متشاعر — ظفر کمالی",
-          "titleHi": "نظم 5: متشاعر — ظفر کمالی (ظریفانہ نظم)"
-        }
-      ]
-    }
+  "extras": [],
+  "expected2027": [
+    "Inshaiya Kya Hai (Wazir Agha) کا خلاصہ اور اہم سوالات"
   ]
 }

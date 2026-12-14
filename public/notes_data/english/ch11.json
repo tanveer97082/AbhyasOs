@@ -1,0 +1,127 @@
+{
+  "id": 11,
+  "unitId": "eng-u1",
+  "unitLabel": "Prose (Rainbow Part II)",
+  "titleHindi": "11. A Marriage Proposal (विवाह का प्रस्ताव) — Anton Chekhov",
+  "titleEnglish": "A Marriage Proposal — Anton Chekhov",
+  "bsebMarksRange": "4–6 Marks",
+  "overview": "\"A Marriage Proposal\" is a famous one-act farce/comedy by Russian dramatist Anton Chekhov. Lomov, a nervous, hypochondriac landowner, comes to propose to Natalia, the daughter of his neighbour Chubukov. Instead of proposing romantically, they quarrel violently over Ox Meadows and their hunting dogs (Guess vs. Leap) before finally getting engaged.",
+  "keyPointGroups": [
+    {
+      "heading": "Characters & Comedy",
+      "points": [
+        "Author: Anton Chekhov (1860–1904), Russian playwright and short-story writer.",
+        "Lomov (Ivan Vassilevitch Lomov): 35-year-old nervous landowner who suffers from palpitations.",
+        "Chubukov (Stepan Stepanovitch Chubukov): Landowner and Natalia’s father.",
+        "Natalia (Natalia Stepanovna): 25-year-old daughter of Chubukov, quarrelsome yet eager to marry."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Farce",
+      "def": "A comic dramatic work using exaggerated situations and absurd quarrels."
+    }
+  ],
+  "table": {
+    "headers": [
+      "Quarrel Topic",
+      "Lomov’s Claim",
+      "Natalia’s Claim"
+    ],
+    "rows": [
+      [
+        "Ox Meadows",
+        "Belongs to Lomov’s aunt’s grandmother",
+        "Belongs to Chubukovs for 300 years"
+      ],
+      [
+        "Hunting Dogs",
+        "His dog Guess is better (cost 125 roubles)",
+        "Her dog Leap is better (cost 85 roubles)"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "Lomov is 35 years old; Natalia is 25 years old.",
+    "The play is a one-act comedy/farce."
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "eng-ch11-mcq-1",
+      "q": "\"A Marriage Proposal\" is written by:",
+      "options": [
+        "Anton Chekhov",
+        "H. E. Bates",
+        "Shiga Naoya",
+        "Bertrand Russell"
+      ],
+      "ans": 0,
+      "exp": "Russian writer Anton Chekhov wrote this one-act play."
+    },
+    {
+      "id": "eng-ch11-mcq-2",
+      "q": "How old is Lomov?",
+      "options": [
+        "25",
+        "30",
+        "35",
+        "40"
+      ],
+      "ans": 2,
+      "exp": "Lomov is 35 years old."
+    },
+    {
+      "id": "eng-ch11-mcq-3",
+      "q": "What is the name of Lomov’s dog?",
+      "options": [
+        "Leap",
+        "Guess",
+        "Bruno",
+        "Tiger"
+      ],
+      "ans": 1,
+      "exp": "Lomov’s dog is Guess; Natalia’s dog is Leap."
+    },
+    {
+      "id": "eng-ch11-mcq-4",
+      "q": "Lomov and Natalia first quarrel over:",
+      "options": [
+        "Ox Meadows",
+        "Birchwoods",
+        "Money",
+        "A house"
+      ],
+      "ans": 0,
+      "exp": "They quarrel over the ownership of Ox Meadows."
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "eng-ch11-sq-1",
+      "q": "Why did Lomov come to Chubukov’s house?",
+      "a": "Lomov came to Chubukov’s house to propose marriage to his daughter Natalia.",
+      "marks": 2
+    },
+    {
+      "id": "eng-ch11-sq-2",
+      "q": "What are the two things Lomov and Natalia quarrel over?",
+      "a": "First, the ownership of Ox Meadows, and second, whose hunting dog (Guess or Leap) is superior.",
+      "marks": 2
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "eng-ch11-lq-1",
+      "q": "Summarize \"A Marriage Proposal\" by Anton Chekhov.",
+      "a": "Lomov visits his neighbour Chubukov to propose to Natalia. However, Lomov’s nervousness and Natalia’s argumentative nature lead to absurd quarrels over Ox Meadows and their dogs, Guess and Leap. Eventually, Chubukov forces them to accept the proposal, and they continue arguing even after getting engaged.",
+      "marks": 5
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Character of Lomov",
+    "Reasons for quarrel between Lomov and Natalia"
+  ]
+}

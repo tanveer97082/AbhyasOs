@@ -1,0 +1,96 @@
+{
+  "id": 18,
+  "unitId": "eng-u2",
+  "unitLabel": "Poetry (Rainbow Part II)",
+  "titleHindi": "18. Macavity: The Mystery Cat (मैकैविटी: रहस्यमयी बिल्ली) — T. S. Eliot",
+  "titleEnglish": "Macavity: The Mystery Cat — T. S. Eliot",
+  "bsebMarksRange": "4–6 Marks",
+  "overview": "T. S. Eliot’s humorous mock-heroic poem describes Macavity, a master criminal cat (\"the Hidden Paw\") who commits every crime—from looting the larder to stealing treaties—and always vanishes before Scotland Yard arrives.",
+  "keyPointGroups": [
+    {
+      "heading": "Poet & Cat’s Traits",
+      "points": [
+        "Poet: T. S. Eliot (1888–1965), Nobel Prize in Literature (1948).",
+        "Nickname: The Hidden Paw; \"Napoleon of Crime\".",
+        "Appearance: Ginger cat, tall and thin, sunken eyes, dusty coat, uncombed whiskers."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Hidden Paw",
+      "def": "Macavity’s nickname because he leaves no trace at the crime scene."
+    }
+  ],
+  "table": {
+    "headers": [
+      "Trait",
+      "Description"
+    ],
+    "rows": [
+      [
+        "Colour",
+        "Ginger cat"
+      ],
+      [
+        "Nicknames",
+        "Hidden Paw, Napoleon of Crime"
+      ],
+      [
+        "Police",
+        "Scotland Yard & Flying Squad are baffled"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "T. S. Eliot won the Nobel Prize in 1948.",
+    "Macavity is compared to a fiend in feline shape and a monster of depravity."
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "eng-ch18-mcq-1",
+      "q": "\"Macavity: The Mystery Cat\" is written by:",
+      "options": [
+        "T. S. Eliot",
+        "D. H. Lawrence",
+        "Kamala Das",
+        "Keki N. Daruwalla"
+      ],
+      "ans": 0,
+      "exp": "T. S. Eliot wrote this poem."
+    },
+    {
+      "id": "eng-ch18-mcq-2",
+      "q": "Macavity is called:",
+      "options": [
+        "The Hidden Paw",
+        "The Red Paw",
+        "The Fast Cat",
+        "The Jungle King"
+      ],
+      "ans": 0,
+      "exp": "He is called the Hidden Paw."
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "eng-ch18-sq-1",
+      "q": "Why is Macavity called \"the Hidden Paw\"?",
+      "a": "Because he is a master criminal who defies every human law and is never found at the scene of the crime.",
+      "marks": 2
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "eng-ch18-lq-1",
+      "q": "Write a character sketch of Macavity.",
+      "a": "Macavity is a tall, thin ginger cat with sunken eyes and a dusty coat. Known as the \"Hidden Paw\" and \"Napoleon of Crime,\" he commits thefts and political crimes while baffling Scotland Yard by never being at the scene.",
+      "marks": 5
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Character of Macavity"
+  ]
+}

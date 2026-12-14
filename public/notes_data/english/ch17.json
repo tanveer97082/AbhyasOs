@@ -1,0 +1,91 @@
+{
+  "id": 17,
+  "unitId": "eng-u2",
+  "unitLabel": "Poetry (Rainbow Part II)",
+  "titleHindi": "17. The Soldier (सैनिक) — Rupert Brooke",
+  "titleEnglish": "The Soldier — Rupert Brooke",
+  "bsebMarksRange": "4–6 Marks",
+  "overview": "Rupert Brooke’s patriotic sonnet \"The Soldier\" expresses a young English soldier’s deep love for his motherland, declaring that even if he dies in a foreign land, that corner of the field will remain \"forever England\".",
+  "keyPointGroups": [
+    {
+      "heading": "Poet & Structure",
+      "points": [
+        "Poet: Rupert Brooke (1887–1915), famous English War Poet of World War I.",
+        "Form: A 14-line Sonnet (Octave + Sestet)."
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Sonnet",
+      "def": "A 14-line poem with a formal rhyme scheme, divided into an 8-line octave and 6-line sestet."
+    }
+  ],
+  "table": {
+    "headers": [
+      "Element",
+      "Detail"
+    ],
+    "rows": [
+      [
+        "Genre",
+        "War Sonnet (14 lines)"
+      ],
+      [
+        "Tone",
+        "Patriotic and idealistic"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "Rupert Brooke is a War Poet.",
+    "The word \"England\" / \"English\" appears 6 times in the poem."
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "eng-ch17-mcq-1",
+      "q": "\"The Soldier\" is a ___ poem:",
+      "options": [
+        "nature",
+        "war",
+        "satirical",
+        "comic"
+      ],
+      "ans": 1,
+      "exp": "It is a patriotic war sonnet."
+    },
+    {
+      "id": "eng-ch17-mcq-2",
+      "q": "A sonnet consists of ___ lines:",
+      "options": [
+        "10",
+        "12",
+        "14",
+        "16"
+      ],
+      "ans": 2,
+      "exp": "A sonnet has 14 lines."
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "eng-ch17-sq-1",
+      "q": "How does the soldier want to be remembered if he dies in a foreign field?",
+      "a": "He wants that piece of foreign land to be thought of as \"forever England\" because it holds his English body.",
+      "marks": 2
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "eng-ch17-lq-1",
+      "q": "Summarize \"The Soldier\" by Rupert Brooke.",
+      "a": "In this patriotic sonnet, Rupert Brooke expresses complete devotion to England. The speaker does not fear death in war, believing that his dust will enrich the foreign soil and his soul will return to the peaceful English heaven.",
+      "marks": 5
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Summary of The Soldier"
+  ]
+}

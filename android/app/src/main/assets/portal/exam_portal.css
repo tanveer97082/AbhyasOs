@@ -2855,6 +2855,7 @@ html[data-theme="high-contrast"] .fai-bubble, html[data-theme="high-contrast"] .
 .omr-row-status.extra { color: #D97706; }
 .diagram-picker-strip { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 8px; scrollbar-width: none; }
 .diagram-picker-strip::-webkit-scrollbar { display: none; }
+.diagram-picker-strip .d3-filter-chip { flex: 0 0 auto; white-space: nowrap; max-width: 240px; overflow: hidden; text-overflow: ellipsis; }
 /* Diagram Lab stage, grid, and pin styles unified below */
 .last-hour-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 8px; margin-top: 8px; }
 .last-hour-card { border: 1px solid var(--border); border-radius: 9px; padding: 8px 10px; background: var(--bg); }

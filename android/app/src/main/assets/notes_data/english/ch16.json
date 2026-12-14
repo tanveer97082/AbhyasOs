@@ -1,0 +1,91 @@
+{
+  "id": 16,
+  "unitId": "eng-u2",
+  "unitLabel": "Poetry (Rainbow Part II)",
+  "titleHindi": "16. An Epitaph (एक समाधि-लेख) — Walter de la Mare",
+  "titleEnglish": "An Epitaph — Walter de la Mare",
+  "bsebMarksRange": "4–6 Marks",
+  "overview": "Walter de la Mare’s short, melancholic poem \"An Epitaph\" reflects on a beautiful lady of the West Country lying in her tomb, reminding us that physical beauty vanishes with death.",
+  "keyPointGroups": [
+    {
+      "heading": "Poet & Theme",
+      "points": [
+        "Poet: Walter de la Mare (1873–1956), known for children’s poetry and supernatural/melancholic themes.",
+        "Theme: Transience of physical beauty; \"Beauty vanishes; beauty passes.\""
+      ]
+    }
+  ],
+  "definitions": [
+    {
+      "term": "Epitaph",
+      "def": "An inscription written on a tombstone in memory of the deceased."
+    }
+  ],
+  "table": {
+    "headers": [
+      "Element",
+      "Detail"
+    ],
+    "rows": [
+      [
+        "Subject",
+        "A most beautiful lady of the West Country"
+      ],
+      [
+        "Message",
+        "Physical beauty is temporary"
+      ]
+    ]
+  },
+  "importantFacts": [
+    "Walter de la Mare received the Order of Merit in 1953.",
+    "The lady belonged to the West Country."
+  ],
+  "diagram": null,
+  "mcqs": [
+    {
+      "id": "eng-ch16-mcq-1",
+      "q": "\"An Epitaph\" is written by:",
+      "options": [
+        "Walter de la Mare",
+        "Rupert Brooke",
+        "T. S. Eliot",
+        "John Keats"
+      ],
+      "ans": 0,
+      "exp": "Walter de la Mare wrote An Epitaph."
+    },
+    {
+      "id": "eng-ch16-mcq-2",
+      "q": "The lady mentioned in \"An Epitaph\" belonged to the:",
+      "options": [
+        "East Country",
+        "West Country",
+        "North Country",
+        "South Country"
+      ],
+      "ans": 1,
+      "exp": "She was the most beautiful lady that ever was in the West Country."
+    }
+  ],
+  "shortQuestions": [
+    {
+      "id": "eng-ch16-sq-1",
+      "q": "What does the poet mean by \"And when I crumble, who will remember\"?",
+      "a": "He worries that after his death, no one will remember the beautiful lady lying in the grave.",
+      "marks": 2
+    }
+  ],
+  "longQuestions": [
+    {
+      "id": "eng-ch16-lq-1",
+      "q": "Summarize \"An Epitaph\" by Walter de la Mare.",
+      "a": "Standing beside the tomb of a beautiful lady of the West Country, the poet reflects on the fleeting nature of physical beauty and wonders who will remember her once he too dies.",
+      "marks": 5
+    }
+  ],
+  "extras": [],
+  "expected2027": [
+    "Central idea of An Epitaph"
+  ]
+}

@@ -1191,6 +1191,203 @@
       <text x="368" y="156" font-size="12" font-weight="600" fill="#2563eb">Constraint Line L1</text>
       <text x="20" y="246" font-size="12" font-weight="600" fill="#334155">Non-Negative (x,y ≥ 0)</text>
     </svg>`
+    },
+    {
+      id: "cur_phy_wheatstone",
+      subjectId: "physics",
+      chapterId: 3,
+      title: "व्हीटस्टोन सेतु (Wheatstone Bridge)",
+      titleEn: "Balanced Wheatstone Bridge",
+      caption: "NCERT Physics Ch 3 · Fig 3.25",
+      curated: true,
+      svgRaw: `<svg viewBox="0 0 600 265" xmlns="http://www.w3.org/2000/svg">
+      <rect width="600" height="265" fill="#f8fafc" rx="10"/>
+      <text x="300" y="22" text-anchor="middle" font-size="13" font-weight="700" fill="#0f4c5c">Wheatstone Bridge (Balanced Condition: P/Q = R/S)</text>
+      <!-- Diamond Bridge Arms -->
+      <line x1="160" y1="125" x2="300" y2="55" stroke="#0f172a" stroke-width="2.2"/>
+      <line x1="300" y1="55" x2="440" y2="125" stroke="#0f172a" stroke-width="2.2"/>
+      <line x1="160" y1="125" x2="300" y2="195" stroke="#0f172a" stroke-width="2.2"/>
+      <line x1="300" y1="195" x2="440" y2="125" stroke="#0f172a" stroke-width="2.2"/>
+      <!-- Resistor boxes -->
+      <rect x="210" y="76" width="38" height="16" rx="3" transform="rotate(-26 229 84)" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6"/>
+      <rect x="352" y="76" width="38" height="16" rx="3" transform="rotate(26 371 84)" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6"/>
+      <rect x="210" y="156" width="38" height="16" rx="3" transform="rotate(26 229 164)" fill="#dcfce7" stroke="#15803d" stroke-width="1.6"/>
+      <rect x="352" y="156" width="38" height="16" rx="3" transform="rotate(-26 371 164)" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+      <!-- Galvanometer branch BD -->
+      <line x1="300" y1="55" x2="300" y2="195" stroke="#0f172a" stroke-width="2"/>
+      <circle cx="300" cy="125" r="18" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+      <text x="300" y="130" text-anchor="middle" font-size="13" font-weight="800" fill="#dc2626">G</text>
+      <!-- Battery loop -->
+      <polyline points="160,125 110,125 110,232 490,232 490,125 440,125" fill="none" stroke="#334155" stroke-width="2"/>
+      <rect x="284" y="222" width="32" height="20" fill="#f8fafc"/>
+      <line x1="292" y1="220" x2="292" y2="244" stroke="#0f172a" stroke-width="3"/>
+      <line x1="308" y1="226" x2="308" y2="238" stroke="#0f172a" stroke-width="2"/>
+      <!-- Labels -->
+      <text x="155" y="64" font-size="12" font-weight="600" fill="#1d4ed8">Known Resistor P</text>
+      <text x="392" y="64" font-size="12" font-weight="600" fill="#1d4ed8">Ratio Arm Q</text>
+      <text x="148" y="196" font-size="12" font-weight="600" fill="#15803d">Known Variable R</text>
+      <text x="394" y="196" font-size="12" font-weight="600" fill="#b45309">Unknown Resistor S</text>
+      <text x="328" y="129" font-size="12" font-weight="600" fill="#dc2626">Galvanometer (Ig=0)</text>
+      <text x="330" y="252" font-size="12" font-weight="600" fill="#0f172a">EMF Source (Battery)</text>
+    </svg>`
+    },
+    {
+      id: "cur_phy_transformer",
+      subjectId: "physics",
+      chapterId: 7,
+      title: "ट्रांसफॉर्मर (Step-Up / Step-Down Transformer)",
+      titleEn: "Transformer (Mutual Induction)",
+      caption: "NCERT Physics Ch 7 · Fig 7.20",
+      curated: true,
+      svgRaw: `<svg viewBox="0 0 600 260" xmlns="http://www.w3.org/2000/svg">
+      <rect width="600" height="260" fill="#f8fafc" rx="10"/>
+      <text x="300" y="22" text-anchor="middle" font-size="13" font-weight="700" fill="#0f4c5c">AC Transformer (Vs / Vp = Ns / Np)</text>
+      <!-- Laminated Core -->
+      <rect x="190" y="65" width="220" height="150" rx="8" fill="#cbd5e1" stroke="#334155" stroke-width="2.5"/>
+      <rect x="235" y="102" width="130" height="76" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+      <!-- Primary Coil -->
+      <path d="M168,95 Q208,95 208,108 Q168,108 168,121 Q208,121 208,134 Q168,134 168,147 Q208,147 208,160 Q168,160 168,173" fill="none" stroke="#dc2626" stroke-width="3"/>
+      <line x1="115" y1="95" x2="168" y2="95" stroke="#dc2626" stroke-width="2.2"/>
+      <line x1="115" y1="173" x2="168" y2="173" stroke="#dc2626" stroke-width="2.2"/>
+      <!-- Secondary Coil -->
+      <path d="M432,88 Q392,88 392,100 Q432,100 432,112 Q392,112 392,124 Q432,124 432,136 Q392,136 392,148 Q432,148 432,160 Q392,160 392,172 Q432,172 432,184" fill="none" stroke="#2563eb" stroke-width="3"/>
+      <line x1="432" y1="88" x2="485" y2="88" stroke="#2563eb" stroke-width="2.2"/>
+      <line x1="432" y1="184" x2="485" y2="184" stroke="#2563eb" stroke-width="2.2"/>
+      <!-- Flux arrow -->
+      <path d="M250,82 L350,82" stroke="#0f766e" stroke-width="2.2" stroke-dasharray="6 4"/>
+      <!-- Labels -->
+      <text x="20" y="136" font-size="12" font-weight="600" fill="#dc2626">Primary Coil (Np)</text>
+      <text x="455" y="138" font-size="12" font-weight="600" fill="#2563eb">Secondary Coil (Ns)</text>
+      <text x="300" y="54" text-anchor="middle" font-size="12" font-weight="600" fill="#0f766e">Magnetic Flux (Φ)</text>
+      <text x="300" y="144" text-anchor="middle" font-size="12" font-weight="600" fill="#334155">Laminated Iron Core</text>
+      <text x="58" y="205" font-size="12" font-weight="600" fill="#0f172a">AC Input (Vp)</text>
+      <text x="452" y="212" font-size="12" font-weight="600" fill="#0f172a">Output Load (Vs)</text>
+    </svg>`
+    },
+    {
+      id: "cur_phy_comm_sys",
+      subjectId: "physics",
+      chapterId: 15,
+      title: "संचार तंत्र का ब्लॉक आरेख (Communication System)",
+      titleEn: "Block Diagram of Communication System",
+      caption: "NCERT Physics Ch 15 · Fig 15.1",
+      curated: true,
+      svgRaw: `<svg viewBox="0 0 600 240" xmlns="http://www.w3.org/2000/svg">
+      <rect width="600" height="240" fill="#f8fafc" rx="10"/>
+      <text x="300" y="24" text-anchor="middle" font-size="13" font-weight="700" fill="#0f4c5c">Generalized Communication System</text>
+      <!-- Blocks -->
+      <rect x="20" y="88" width="96" height="48" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+      <rect x="144" y="88" width="98" height="48" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+      <rect x="270" y="88" width="90" height="48" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="2"/>
+      <rect x="388" y="88" width="90" height="48" rx="8" fill="#ede9fe" stroke="#6d28d9" stroke-width="2"/>
+      <rect x="504" y="88" width="76" height="48" rx="8" fill="#fce7f3" stroke="#be185d" stroke-width="2"/>
+      <!-- Arrows -->
+      <line x1="116" y1="112" x2="144" y2="112" stroke="#0f172a" stroke-width="2.2"/>
+      <line x1="242" y1="112" x2="270" y2="112" stroke="#0f172a" stroke-width="2.2"/>
+      <line x1="360" y1="112" x2="388" y2="112" stroke="#0f172a" stroke-width="2.2"/>
+      <line x1="478" y1="112" x2="504" y2="112" stroke="#0f172a" stroke-width="2.2"/>
+      <!-- Noise arrow -->
+      <line x1="315" y1="184" x2="315" y2="136" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="4 3"/>
+      <!-- Labels -->
+      <text x="68" y="116" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e3a8a">Info Source</text>
+      <text x="193" y="116" text-anchor="middle" font-size="11.5" font-weight="700" fill="#14532d">Transmitter</text>
+      <text x="315" y="116" text-anchor="middle" font-size="11.5" font-weight="700" fill="#78350f">Channel</text>
+      <text x="433" y="116" text-anchor="middle" font-size="11.5" font-weight="700" fill="#4c1d95">Receiver</text>
+      <text x="542" y="116" text-anchor="middle" font-size="11.5" font-weight="700" fill="#831843">User</text>
+      <text x="315" y="204" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">Channel Noise</text>
+    </svg>`
+    },
+    {
+      id: "cur_bio_pbr322",
+      subjectId: "biology",
+      chapterId: 11,
+      title: "क्लोनिंग संवाहक pBR322 (Cloning Vector pBR322)",
+      titleEn: "E. coli Cloning Vector pBR322",
+      caption: "NCERT Biology Ch 11 · Fig 11.4",
+      curated: true,
+      svgRaw: `<svg viewBox="0 0 600 280" xmlns="http://www.w3.org/2000/svg">
+      <rect width="600" height="280" fill="#f8fafc" rx="10"/>
+      <text x="300" y="22" text-anchor="middle" font-size="13" font-weight="700" fill="#0f4c5c">Cloning Vector pBR322 (4361 bp)</text>
+      <circle cx="300" cy="148" r="76" fill="none" stroke="#334155" stroke-width="7"/>
+      <path d="M234,110 A76,76 0 0,1 300,72" fill="none" stroke="#2563eb" stroke-width="10"/>
+      <path d="M342,84 A76,76 0 0,1 374,166" fill="none" stroke="#dc2626" stroke-width="10"/>
+      <path d="M340,214 A76,76 0 0,1 268,218" fill="none" stroke="#16a34a" stroke-width="10"/>
+      <path d="M228,172 A76,76 0 0,1 228,124" fill="none" stroke="#d97706" stroke-width="10"/>
+      <!-- Callouts -->
+      <line x1="258" y1="84" x2="180" y2="56" stroke="#334155" stroke-width="1.3"/>
+      <text x="48" y="56" font-size="12" font-weight="600" fill="#1d4ed8">ampR (Selectable Marker)</text>
+      <line x1="364" y1="112" x2="432" y2="74" stroke="#334155" stroke-width="1.3"/>
+      <text x="438" y="76" font-size="12" font-weight="600" fill="#dc2626">tetR (BamHI / SalI)</text>
+      <line x1="300" y1="72" x2="300" y2="48" stroke="#334155" stroke-width="1.3"/>
+      <text x="306" y="48" font-size="12" font-weight="600" fill="#0f172a">EcoRI Restriction Site</text>
+      <line x1="226" y1="148" x2="150" y2="148" stroke="#334155" stroke-width="1.3"/>
+      <text x="36" y="152" font-size="12" font-weight="600" fill="#b45309">ori (Origin of Replication)</text>
+      <line x1="304" y1="224" x2="352" y2="250" stroke="#334155" stroke-width="1.3"/>
+      <text x="358" y="254" font-size="12" font-weight="600" fill="#15803d">rop (Replication Proteins)</text>
+    </svg>`
+    },
+    {
+      id: "cur_bio_antibody",
+      subjectId: "biology",
+      chapterId: 8,
+      title: "प्रतिरक्षी अणु की संरचना (Antibody H2L2)",
+      titleEn: "Structure of an Antibody Molecule (H2L2)",
+      caption: "NCERT Biology Ch 8 · Fig 8.4",
+      curated: true,
+      svgRaw: `<svg viewBox="0 0 600 270" xmlns="http://www.w3.org/2000/svg">
+      <rect width="600" height="270" fill="#f8fafc" rx="10"/>
+      <text x="300" y="22" text-anchor="middle" font-size="13" font-weight="700" fill="#0f4c5c">Antibody Molecule (H2L2 Dimer)</text>
+      <!-- Heavy chains -->
+      <path d="M286,232 L286,140 L216,74" fill="none" stroke="#1d4ed8" stroke-width="10" stroke-linecap="round"/>
+      <path d="M314,232 L314,140 L384,74" fill="none" stroke="#1d4ed8" stroke-width="10" stroke-linecap="round"/>
+      <!-- Light chains -->
+      <path d="M240,126 L192,82" fill="none" stroke="#10b981" stroke-width="8" stroke-linecap="round"/>
+      <path d="M360,126 L408,82" fill="none" stroke="#10b981" stroke-width="8" stroke-linecap="round"/>
+      <!-- Disulfide bonds -->
+      <line x1="286" y1="158" x2="314" y2="158" stroke="#dc2626" stroke-width="3"/>
+      <line x1="286" y1="176" x2="314" y2="176" stroke="#dc2626" stroke-width="3"/>
+      <!-- Labels -->
+      <line x1="204" y1="76" x2="148" y2="56" stroke="#334155" stroke-width="1.3"/>
+      <text x="16" y="56" font-size="12" font-weight="600" fill="#be123c">Antigen Binding Site</text>
+      <line x1="204" y1="106" x2="136" y2="128" stroke="#334155" stroke-width="1.3"/>
+      <text x="20" y="134" font-size="12" font-weight="600" fill="#047857">Light Chain (L)</text>
+      <line x1="354" y1="104" x2="436" y2="80" stroke="#334155" stroke-width="1.3"/>
+      <text x="442" y="84" font-size="12" font-weight="600" fill="#1d4ed8">Heavy Chain (H)</text>
+      <line x1="316" y1="166" x2="432" y2="166" stroke="#334155" stroke-width="1.3"/>
+      <text x="438" y="170" font-size="12" font-weight="600" fill="#dc2626">Disulphide Bonds (-S-S-)</text>
+      <line x1="284" y1="210" x2="180" y2="220" stroke="#334155" stroke-width="1.3"/>
+      <text x="42" y="224" font-size="12" font-weight="600" fill="#334155">Constant Region (Fc)</text>
+    </svg>`
+    },
+    {
+      id: "cur_chem_she",
+      subjectId: "chemistry",
+      chapterId: 3,
+      title: "मानक हाइड्रोजन इलेक्ट्रोड (SHE)",
+      titleEn: "Standard Hydrogen Electrode (SHE, E° = 0 V)",
+      caption: "NCERT Chemistry Ch 3 · Fig 3.3",
+      curated: true,
+      svgRaw: `<svg viewBox="0 0 600 265" xmlns="http://www.w3.org/2000/svg">
+      <rect width="600" height="265" fill="#f8fafc" rx="10"/>
+      <text x="300" y="22" text-anchor="middle" font-size="13" font-weight="700" fill="#0f4c5c">Standard Hydrogen Electrode (E° = 0.00 V at 298 K)</text>
+      <!-- Beaker & 1M HCl -->
+      <rect x="195" y="96" width="210" height="140" rx="8" fill="#e0f2fe" stroke="#0284c7" stroke-width="2.2"/>
+      <!-- Glass jacket -->
+      <rect x="278" y="54" width="44" height="144" rx="6" fill="#f8fafc" fill-opacity="0.7" stroke="#475569" stroke-width="1.8"/>
+      <line x1="300" y1="42" x2="300" y2="176" stroke="#334155" stroke-width="2.4"/>
+      <rect x="288" y="174" width="24" height="22" fill="#334155" stroke="#0f172a" stroke-width="1.5"/>
+      <!-- Gas inlet -->
+      <polyline points="236,80 278,80" fill="none" stroke="#0f766e" stroke-width="2.4"/>
+      <!-- Labels -->
+      <line x1="300" y1="54" x2="395" y2="48" stroke="#334155" stroke-width="1.3"/>
+      <text x="400" y="52" font-size="12" font-weight="600" fill="#0f172a">Platinum Wire</text>
+      <line x1="236" y1="80" x2="170" y2="72" stroke="#334155" stroke-width="1.3"/>
+      <text x="26" y="76" font-size="12" font-weight="600" fill="#0f766e">H2 Gas (1 bar)</text>
+      <line x1="312" y1="185" x2="412" y2="174" stroke="#334155" stroke-width="1.3"/>
+      <text x="418" y="178" font-size="12" font-weight="600" fill="#1e293b">Pt Black Foil</text>
+      <line x1="220" y1="204" x2="150" y2="204" stroke="#334155" stroke-width="1.3"/>
+      <text x="22" y="208" font-size="12" font-weight="600" fill="#0369a1">1 M HCl (H+ Ions)</text>
+    </svg>`
     }
   ];
   const DIAGRAM_PART_NOTES = [
@@ -1328,6 +1525,36 @@
       match: /salt bridge/i,
       en: { fn: "Inverted U-tube filled with inert electrolyte (KCl / KNO3 in agar-agar) that completes the internal circuit and maintains electrical neutrality.", tip: "BSEB 2M VVI: Prevents liquid junction potential." },
       hi: { fn: "अक्रिय वैद्युत-अपघट्य (KCl / KNO3) से भरी उल्टी U-नली जो आंतरिक परिपथ पूर्ण करती है व विद्युत उदासीनता बनाए रखती है।", tip: "BSEB 2M VVI: द्रव संधि विभव को रोकता है।" }
+    },
+    {
+      match: /galvanometer|unknown resistor|ratio arm|known resistor/i,
+      en: { fn: "In a balanced Wheatstone bridge (Ig = 0), potential at B equals D, giving P/Q = R/S to measure unknown resistance S accurately.", tip: "BSEB 5M VVI: Meter Bridge works on Wheatstone Bridge principle." },
+      hi: { fn: "संतुलित व्हीटस्टोन सेतु (Ig = 0) में B व D समान विभव पर होते हैं, जिससे P/Q = R/S प्राप्त होता है।", tip: "BSEB 5M VVI: मीटर सेतु इसी सिद्धांत पर कार्य करता है।" }
+    },
+    {
+      match: /primary coil|secondary coil|laminated iron|magnetic flux/i,
+      en: { fn: "Works on mutual induction: AC in primary creates alternating flux Φ in laminated soft-iron core (reduces eddy currents), inducing Vs = (Ns/Np)·Vp.", tip: "BSEB 5M VVI: Lamination reduces eddy current loss." },
+      hi: { fn: "अन्योन्य प्रेरण पर आधारित: पटलित नर्म लोहे का क्रोड भंवर धारा हानि घटाता है तथा Vs/Vp = Ns/Np होता है।", tip: "BSEB 5M VVI: केवल AC पर कार्य करता है, DC पर नहीं।" }
+    },
+    {
+      match: /transmitter|channel noise|receiver|info source/i,
+      en: { fn: "Transmitter modulates the message signal for the channel; noise is unwanted interference; receiver demodulates and reconstructs the signal for the user.", tip: "BSEB VVI: Modulation shifts baseband signal to high frequency." },
+      hi: { fn: "प्रेषित्र (Transmitter) संदेश को मॉडुलित कर चैनल में भेजता है, शोर (Noise) अवांछित संकेत है, तथा अभिग्राही (Receiver) विमॉडुलन करता है।", tip: "BSEB VVI: मॉडुलन से एंटीना की लंबाई घटती है।" }
+    },
+    {
+      match: /ampR|tetR|ori|rop|EcoRI/i,
+      en: { fn: "pBR322 features ori (copy number), selectable markers (ampR, tetR for insertional inactivation), and unique restriction sites (EcoRI, BamHI, SalI).", tip: "BSEB 5M VVI: Insertional inactivation of tetR identifies recombinants." },
+      hi: { fn: "pBR322 में ori (प्रतिकृति उद्भव), वरणयोग्य चिह्नक (ampR, tetR) तथा प्रतिबंधन स्थल (EcoRI, BamHI) होते हैं।", tip: "BSEB 5M VVI: tetR का निवेशन निष्क्रियण पुनर्योगज की पहचान करता है।" }
+    },
+    {
+      match: /antigen binding|light chain|heavy chain|disulphide|constant region/i,
+      en: { fn: "Each Ig molecule (H2L2) has 2 light + 2 heavy chains linked by disulphide bonds (-S-S-), with variable N-terminal tips forming the antigen-binding site.", tip: "BSEB 5M VVI: IgA (colostrum), IgE (allergy), IgG (placenta)." },
+      hi: { fn: "प्रतिरक्षी (H2L2) में 2 लघु व 2 भारी श्रृंखलाएँ डाइसल्फ़ाइड बंधों से जुड़ी होती हैं; परिवर्ती सिरा प्रतिजन से जुड़ता है।", tip: "BSEB 5M VVI: IgA (कोलोस्ट्रम), IgE (एलर्जी), IgG (अपरा पार)।" }
+    },
+    {
+      match: /platinum wire|h2 gas|pt black|1 m hcl/i,
+      en: { fn: "SHE consists of a Pt-black coated foil dipped in 1 M H+ (HCl) with pure H2 gas bubbled at 1 bar and 298 K; assigned E° = 0.00 V.", tip: "BSEB 5M VVI: Acts as both anode and cathode reference." },
+      hi: { fn: "SHE में 1 M HCl विलयन में डूबी Pt-ब्लैक पन्नी पर 298 K व 1 bar पर H2 गैस प्रवाहित होती है; इसका मानक विभव E° = 0.00 V है।", tip: "BSEB 5M VVI: यह एनोड व कैथोड दोनों की भाँति कार्य कर सकता है।" }
     },
     {
       match: /zinc anode|znso4/i,
@@ -12192,7 +12419,7 @@ ${found}` : found;
             <span>${dMode === "explore" ? `${totalParts} ${t("Parts", "भाग")}` : dMode === "match" ? `${t("Matched", "मिले")}: <strong style="color:#10b981;">${matchedCnt}/${totalParts}</strong>` : `${t("Score", "स्कोर")}: <strong style="color:#10b981;">${qz.score}/${totalParts}</strong>`}</span>
           </div>
           <div class="diagram-picker-strip">
-            ${diagrams.slice(0, 14).map((d, di) => `<button type="button" class="d3-filter-chip ${di === qrDiagramIdx ? "active" : ""}" data-diag-select="${di}">${d.curated ? "⭐ " : ""}${esc2((useEnQr && d.titleEn ? d.titleEn : d.title).slice(0, 26))}</button>`).join("")}
+            ${diagrams.slice(0, 24).map((d, di) => `<button type="button" class="d3-filter-chip ${di === qrDiagramIdx ? "active" : ""}" data-diag-select="${di}">${d.curated ? "⭐ " : ""}${esc2((useEnQr && d.titleEn ? d.titleEn : d.title).slice(0, 44))}</button>`).join("")}
           </div>
           <div class="diag-mode-bar" role="tablist">
             <button type="button" class="diag-mode-btn ${dMode === "explore" ? "active" : ""}" data-diag-mode="explore">🔍 ${t("Explore Parts", "भाग जानें")}</button>
@@ -12876,7 +13103,7 @@ ${found}` : found;
           );
         });
         portalAppRoot.addEventListener("click", (ev) => {
-          const rawTarget = ev.target;
+          const rawTarget = ev.target && ev.target.nodeType === 3 ? ev.target.parentElement : ev.target;
           if (!rawTarget || typeof rawTarget.closest !== "function") return;
           if (rawTarget.closest("#btnOpenPortalChapterQuiz")) {
             const curActiveChs = getCurActiveChapters();

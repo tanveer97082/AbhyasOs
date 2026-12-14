@@ -1,700 +1,93 @@
 {
   "id": 5,
-  "unitId": "hin-u3",
-  "unitLabel": "खंड III · प्रतिपूर्ति (विश्व साहित्य)",
-  "titleHindi": "प्रतिपूर्ति: रस्सी का टुकड़ा, क्लर्क की मौत एवं पेशगी",
-  "titleEnglish": "Pratipoorti: Rassi Ka Tukda, Clerk Ki Maut & Peshgi",
-  "bsebMarksRange": "8-10 अंक",
-  "overview": "दिगंत भाग-2 के प्रतिपूर्ति खंड की तीनों विश्वप्रसिद्ध कहानियाँ — रस्सी का टुकड़ा (गाई डि मोपासाँ, फ्रांस), क्लर्क की मौत (अंतोन चेखव, रूस) तथा पेशगी (हेनरी लोपेज़, कांगो) का संपूर्ण सार, मुख्य पात्र एवं बोर्ड PYQs।",
+  "unitId": "hin-u1",
+  "unitLabel": "गद्य खंड (दिगंत भाग 2)",
+  "titleHindi": "5. रोज़ (अज्ञेय)",
+  "titleEnglish": "Roz (Agyeya)",
+  "bsebMarksRange": "3–5 Marks",
+  "overview": "सच्चिदानंद हीरानंद वात्स्यायन \"अज्ञेय\" की मनोवैज्ञानिक कहानी जिसमें मालती के नीरस और यांत्रिक वैवाहिक जीवन का चित्रण है।",
   "keyPointGroups": [
     {
-      "heading": "1. रस्सी का टुकड़ा (गाई डि मोपासाँ — फ्रांस)",
+      "heading": "लेखक/कवि परिचय एवं मुख्य बिंदु",
       "points": [
-        "मुख्य पात्र: होशेकोर्न (गरीब किसान), मलाँदे (जीनसाज/शत्रु), मेयर तथा होउलब्रेक (जिसका 500 फ्रैंक वाला बटुआ खोया था)।",
-        "कथा-सार: बाज़ार के दिन होशेकोर्न सड़क से एक रस्सी का टुकड़ा उठाता है; उसका शत्रु मलाँदे झूठा आरोप लगा देता है कि उसने खोया हुआ बटुआ उठाया है। बाद में बटुआ किसी और को मिल जाने पर भी लोग होशेकोर्न को बेईमान समझते रहते हैं और अपमान के सदमे में वह मरते दम तक रस्सी की सफाई देता रहता है।"
-      ]
-    },
-    {
-      "heading": "2. क्लर्क की मौत (अंतोन चेखव — रूस) एवं पेशगी (हेनरी लोपेज़ — कांगो)",
-      "points": [
-        "क्लर्क की मौत: मुख्य पात्र इवान दमित्रीच चेर्व्याकोव (क्लर्क) तथा जनरल ब्रीजालोव (यातायात विभाग के अधिकारी)। ओपेरा देखते समय चेर्व्याकोव को छींक आ जाती है जिसकी छींटें आगे बैठे जनरल के गंजे सिर पर पड़ती हैं। बार-बार माफ़ी माँगने पर जब जनरल झल्लाकर ‘दफ़ा हो जाओ’ कहते हैं, तो भय व हीनभावना से चेर्व्याकोव की मृत्यु हो जाती है।",
-        "पेशगी: लेखक हेनरी लोपेज़ (कांगो, अफ्रीका)। मुख्य पात्र: कारमेन (मेहनती आया), फ्रांक्वा (बच्चा) तथा मैडम। कारमेन अपनी मृत भतीजी के अंतिम संस्कार के लिए वेतन की पेशगी (Advance) माँगने में संकोच करती है; यह कहानी अफ़्रीकी समाज में वर्ग-भेद और मानवीय संवेदना को उजागर करती है।"
+        "सच्चिदानंद हीरानंद वात्स्यायन \"अज्ञेय\" की मनोवैज्ञानिक कहानी जिसमें मालती के नीरस और यांत्रिक वैवाहिक जीवन का चित्रण है।"
       ]
     }
   ],
   "definitions": [
     {
-      "term": "प्रतिपूर्ति",
-      "englishTerm": "Supplementary Reading",
-      "definition": "दिगंत भाग-2 का वह खंड जिसमें विश्व साहित्य की तीन कालजयी अनूदित कहानियाँ संकलित हैं।"
+      "term": "मुख्य भाव",
+      "def": "सच्चिदानंद हीरानंद वात्स्यायन \"अज्ञेय\" की मनोवैज्ञानिक कहानी जिसमें मालती के नीरस और यांत्रिक वैवाहिक जीवन का चित्रण है।"
     }
   ],
   "table": {
-    "title": "प्रतिपूर्ति खंड: कहानी, लेखक, देश एवं प्रमुख पात्र (BSEB VVI)",
     "headers": [
-      "क्र.",
-      "कहानी",
-      "लेखक",
-      "देश",
-      "प्रमुख पात्र"
+      "तत्व",
+      "विवरण"
     ],
     "rows": [
       [
-        "1",
-        "रस्सी का टुकड़ा",
-        "गाई डि मोपासाँ",
-        "फ्रांस",
-        "होशेकोर्न, मलाँदे, होउलब्रेक"
+        "शीर्षक",
+        "5. रोज़ (अज्ञेय)"
       ],
       [
-        "2",
-        "क्लर्क की मौत",
-        "अंतोन चेखव",
-        "रूस",
-        "इवान चेर्व्याकोव, जनरल ब्रीजालोव"
+        "खंड",
+        "गद्य खंड (दिगंत भाग 2)"
       ],
       [
-        "3",
-        "पेशगी",
-        "हेनरी लोपेज़",
-        "कांगो (अफ़्रीका)",
-        "कारमेन (आया), फ्रांक्वा, मैडम"
+        "बोर्ड अंक भार",
+        "3–5 Marks"
       ]
     ]
   },
   "importantFacts": [
-    "‘रस्सी का टुकड़ा’ में होउलब्रेक का बटुआ खोया था जिसमें 500 फ्रैंक और ज़रूरी कागज़ात थे।",
-    "अंतोन चेखव महान रूसी कथाकार व नाटककार थे; ‘क्लर्क की मौत’ नौकरशाही के भय और लघुमानव की मानसिकता का व्यंग्य है।",
-    "हेनरी लोपेज़ कांगो के प्रसिद्ध लेखक व प्रधानमंत्री रहे हैं।"
+    "सच्चिदानंद हीरानंद वात्स्यायन \"अज्ञेय\" की मनोवैज्ञानिक कहानी जिसमें मालती के नीरस और यांत्रिक वैवाहिक जीवन का चित्रण है।"
   ],
+  "diagram": null,
   "mcqs": [
     {
-      "id": "hin5-m1",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "hindi-5-t1",
-      "subTopicId": "hindi-5-t1-s1",
-      "topicCode": "5.1.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2016, 2019, 2022, 2025",
-      "question": "‘रस्सी का टुकड़ा’ कहानी के रचनाकार कौन हैं?",
-      "questionEn": "‘रस्सी का टुकड़ा’ कहानी के रचनाकार कौन हैं?",
+      "id": "hin-ch5-mcq-1",
+      "q": "\"रोज़\" कहानी की मुख्य पात्र कौन है?",
       "options": [
-        "अंतोन चेखव",
-        "गाई डि मोपासाँ",
-        "हेनरी लोपेज़",
-        "लियो टॉलस्टॉय"
+        "मालती",
+        "शीला",
+        "बिश्नी",
+        "मुन्नी"
       ],
-      "optionsEn": [
-        "अंतोन चेखव",
-        "गाई डि मोपासाँ",
-        "हेनरी लोपेज़",
-        "लियो टॉलस्टॉय"
-      ],
-      "correctIndex": 1,
-      "explanation": "फ्रांसीसी कथाकार गाई डि मोपासाँ ने ‘रस्सी का टुकड़ा’ लिखी।",
-      "explanationEn": "फ्रांसीसी कथाकार गाई डि मोपासाँ ने ‘रस्सी का टुकड़ा’ लिखी।"
+      "ans": 0,
+      "exp": "मालती इस कहानी की मुख्य पात्र है।"
     },
     {
-      "id": "hin5-m2",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "hindi-5-t1",
-      "subTopicId": "hindi-5-t1-s2",
-      "topicCode": "5.1.2",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2017, 2020, 2023, 2026",
-      "question": "‘क्लर्क की मौत’ कहानी में क्लर्क का नाम क्या था?",
-      "questionEn": "‘क्लर्क की मौत’ कहानी में क्लर्क का नाम क्या था?",
+      "id": "hin-ch5-mcq-2",
+      "q": "मालती के पति महेश्वर किस बीमारी का इलाज करते थे?",
       "options": [
-        "इवान दमित्रीच चेर्व्याकोव",
-        "होशेकोर्न",
-        "फ्रांक्वा",
-        "ब्रीजालोव"
+        "टीबी",
+        "गैंग्रीन",
+        "मलेरिया",
+        "कैंसर"
       ],
-      "optionsEn": [
-        "इवान दमित्रीच चेर्व्याकोव",
-        "होशेकोर्न",
-        "फ्रांक्वा",
-        "ब्रीजालोव"
-      ],
-      "correctIndex": 0,
-      "explanation": "क्लर्क इवान दमित्रीच चेर्व्याकोव ओपेरा देखते समय जनरल ब्रीजालोव पर छींक देता है।",
-      "explanationEn": "क्लर्क इवान दमित्रीच चेर्व्याकोव ओपेरा देखते समय जनरल ब्रीजालोव पर छींक देता है।"
-    },
-    {
-      "id": "hin5-m3",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "hindi-5-t1",
-      "subTopicId": "hindi-5-t1-s3",
-      "topicCode": "5.1.3",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2018, 2021, 2024, 2026",
-      "question": "‘पेशगी’ कहानी के लेखक हेनरी लोपेज़ किस देश के रहने वाले थे?",
-      "questionEn": "‘पेशगी’ कहानी के लेखक हेनरी लोपेज़ किस देश के रहने वाले थे?",
-      "options": [
-        "फ्रांस",
-        "रूस",
-        "कांगो (अफ़्रीका)",
-        "इंग्लैंड"
-      ],
-      "optionsEn": [
-        "फ्रांस",
-        "रूस",
-        "कांगो (अफ़्रीका)",
-        "इंग्लैंड"
-      ],
-      "correctIndex": 2,
-      "explanation": "हेनरी लोपेज़ कांगो (अफ़्रीका) के प्रसिद्ध साहित्यकार हैं।",
-      "explanationEn": "हेनरी लोपेज़ कांगो (अफ़्रीका) के प्रसिद्ध साहित्यकार हैं।"
-    },
-    {
-      "id": "hin5-m4",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "hindi-5-t1",
-      "subTopicId": "hindi-5-t1-s1",
-      "topicCode": "5.1.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2019, 2022, 2025",
-      "question": "‘रस्सी का टुकड़ा’ कहानी में किसका 500 फ्रैंक वाला बटुआ खोया था?",
-      "questionEn": "‘रस्सी का टुकड़ा’ कहानी में किसका 500 फ्रैंक वाला बटुआ खोया था?",
-      "options": [
-        "होउलब्रेक का",
-        "मलाँदे का",
-        "मेयर का",
-        "चेर्व्याकोव का"
-      ],
-      "optionsEn": [
-        "होउलब्रेक का",
-        "मलाँदे का",
-        "मेयर का",
-        "चेर्व्याकोव का"
-      ],
-      "correctIndex": 0,
-      "explanation": "मेनविल के होउलब्रेक का चमड़े का काला बटुआ बाज़ार के रास्ते में खो गया था।",
-      "explanationEn": "मेनविल के होउलब्रेक का चमड़े का काला बटुआ बाज़ार के रास्ते में खो गया था।"
-    },
-    {
-      "id": "hin05-u1",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "hindi-5-t1",
-      "subTopicId": "hindi-5-t1-s1",
-      "topicCode": "5.1.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2021",
-      "question": "‘रस्सी का टुकड़ा’ कहानी के लेखक गाइ डी मोपासाँ किस देश के निवासी थे?",
-      "questionEn": "‘रस्सी का टुकड़ा’ कहानी के लेखक गाइ डी मोपासाँ किस देश के निवासी थे?",
-      "options": [
-        "फ्रांस",
-        "रूस",
-        "कांगो",
-        "इंग्लैंड"
-      ],
-      "optionsEn": [
-        "फ्रांस",
-        "रूस",
-        "कांगो",
-        "इंग्लैंड"
-      ],
-      "correctIndex": 0,
-      "explanation": "मोपासाँ प्रसिद्ध फ्रांसीसी कथाकार थे।",
-      "explanationEn": "मोपासाँ प्रसिद्ध फ्रांसीसी कथाकार थे।"
-    },
-    {
-      "id": "hin05-u2",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "hindi-5-t1",
-      "subTopicId": "hindi-5-t1-s2",
-      "topicCode": "5.1.2",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2022",
-      "question": "‘क्लर्क की मौत’ कहानी में क्लर्क का नाम क्या था?",
-      "questionEn": "‘क्लर्क की मौत’ कहानी में क्लर्क का नाम क्या था?",
-      "options": [
-        "इवान दिमित्रिच चेर्व्याकोव",
-        "ब्रिजालोव",
-        "होचेकोर्न",
-        "कारमेन"
-      ],
-      "optionsEn": [
-        "इवान दिमित्रिच चेर्व्याकोव",
-        "ब्रिजालोव",
-        "होचेकोर्न",
-        "कारमेन"
-      ],
-      "correctIndex": 0,
-      "explanation": "चेर्व्याकोव थियेटर में जनरल ब्रिजालोव के ऊपर छींक देने के भय से अंततः मर जाता है।",
-      "explanationEn": "चेर्व्याकोव थियेटर में जनरल ब्रिजालोव के ऊपर छींक देने के भय से अंततः मर जाता है।"
-    },
-    {
-      "id": "hin05-u3",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "hindi-5-t1",
-      "subTopicId": "hindi-5-t1-s3",
-      "topicCode": "5.1.3",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2024",
-      "question": "‘पेशगी’ कहानी के लेखक हेनरी लोपेज किस देश के थे?",
-      "questionEn": "‘पेशगी’ कहानी के लेखक हेनरी लोपेज किस देश के थे?",
-      "options": [
-        "कांगो (अफ्रीका)",
-        "रूस",
-        "फ्रांस",
-        "जर्मनी"
-      ],
-      "optionsEn": [
-        "कांगो (अफ्रीका)",
-        "रूस",
-        "फ्रांस",
-        "जर्मनी"
-      ],
-      "correctIndex": 0,
-      "explanation": "हेनरी लोपेज अफ्रीकी देश कांगो के प्रसिद्ध लेखक व प्रधानमंत्री रहे।",
-      "explanationEn": "हेनरी लोपेज अफ्रीकी देश कांगो के प्रसिद्ध लेखक व प्रधानमंत्री रहे।"
-    },
-    {
-      "id": "hin05-u4",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "hindi-5-t1",
-      "subTopicId": "hindi-5-t1-s1",
-      "topicCode": "5.1.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2025",
-      "question": "‘रस्सी का टुकड़ा’ कहानी में मैत्रे होचेकोर्न पर किस चीज़ की चोरी का झूठा आरोप लगा?",
-      "questionEn": "‘रस्सी का टुकड़ा’ कहानी में मैत्रे होचेकोर्न पर किस चीज़ की चोरी का झूठा आरोप लगा?",
-      "options": [
-        "चमड़े के बटुए (500 फ्रैंक)",
-        "घड़ी",
-        "अंगूठी",
-        "रस्सी"
-      ],
-      "optionsEn": [
-        "चमड़े के बटुए (500 फ्रैंक)",
-        "घड़ी",
-        "अंगूठी",
-        "रस्सी"
-      ],
-      "correctIndex": 0,
-      "explanation": "बाजार में रस्सी उठाते देख दुश्मन मलांदें ने बटुआ चुराने का झूठा इल्जाम लगाया।",
-      "explanationEn": "बाजार में रस्सी उठाते देख दुश्मन मलांदें ने बटुआ चुराने का झूठा इल्जाम लगाया।"
-    },
-    {
-      "id": "hin5-m9",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "hindi-5-t1",
-      "subTopicId": "hindi-5-t1-s1",
-      "topicCode": "5.1.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2016, 2021, 2025",
-      "question": "\"रस्सी का टुकड़ा\" के रचनाकार गाइ डी मोपासाँ किस देश के थे?",
-      "questionEn": "Guy de Maupassant (author of Rassi Ka Tukda) belonged to:",
-      "options": [
-        "रूस",
-        "फ्रांस",
-        "कांगो",
-        "इंग्लैंड"
-      ],
-      "optionsEn": [
-        "Russia",
-        "France",
-        "Congo",
-        "England"
-      ],
-      "correctIndex": 1,
-      "explanation": "गाइ डी मोपासाँ प्रसिद्ध फ्रांसीसी कथाकार थे।",
-      "explanationEn": "Maupassant was French."
-    },
-    {
-      "id": "hin5-m10",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "hindi-5-t1",
-      "subTopicId": "hindi-5-t1-s2",
-      "topicCode": "5.1.2",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2017, 2022",
-      "question": "\"क्लर्क की मौत\" में क्लर्क इवान चेरव्याकोव ने किस पर छींक दिया था?",
-      "questionEn": "Upon whom did clerk Ivan Chervyakov sneeze in \"Clerk Ki Maut\"?",
-      "options": [
-        "मेयर पर",
-        "जनरल ब्रिजालोव पर",
-        "मालदें पर",
-        "फ्रांस्वा पर"
-      ],
-      "optionsEn": [
-        "Mayor",
-        "General Brizzhalov",
-        "Malandain",
-        "Francois"
-      ],
-      "correctIndex": 1,
-      "explanation": "थिएटर में जनरल ब्रिजालोव के गंजे सिर पर छींक पड़ गई थी।",
-      "explanationEn": "Sneezed on General Brizzhalov."
-    },
-    {
-      "id": "hin5-m11",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "hindi-5-t1",
-      "subTopicId": "hindi-5-t1-s3",
-      "topicCode": "5.1.3",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2018, 2024",
-      "question": "\"पेशगी\" कहानी के लेखक हेनरी लोपेज किस देश से संबंधित हैं?",
-      "questionEn": "Henri Lopes (author of Peshgi) belonged to:",
-      "options": [
-        "फ्रांस",
-        "रूस",
-        "कांगो (अफ्रीका)",
-        "जर्मनी"
-      ],
-      "optionsEn": [
-        "France",
-        "Russia",
-        "Congo (Africa)",
-        "Germany"
-      ],
-      "correctIndex": 2,
-      "explanation": "हेनरी लोपेज कांगो के प्रसिद्ध लेखक व राजनेता थे।",
-      "explanationEn": "Henri Lopes was from Congo."
-    },
-    {
-      "id": "hin5-m12",
-      "chapterId": 5,
-      "chapterTitle": "अध्याय 5",
-      "chapterTitleEn": "Chapter 5",
-      "topicId": "hindi-5-t1",
-      "subTopicId": "hindi-5-t1-s1",
-      "topicCode": "5.1.1",
-      "layer": 2,
-      "level": "L2",
-      "difficulty": "ncert",
-      "source": "ncert",
-      "year": "BSEB 2019, 2025",
-      "question": "\"रस्सी का टुकड़ा\" में खोए हुए बटुए में कितने फ्रैंक थे?",
-      "questionEn": "How many francs were in the lost wallet in \"Rassi Ka Tukda\"?",
-      "options": [
-        "100 फ्रैंक",
-        "500 फ्रैंक",
-        "1000 फ्रैंक",
-        "200 फ्रैंक"
-      ],
-      "optionsEn": [
-        "100 francs",
-        "500 francs",
-        "1000 francs",
-        "200 francs"
-      ],
-      "correctIndex": 1,
-      "explanation": "बटुए में 500 फ्रैंक और व्यापार के कागजात थे।",
-      "explanationEn": "500 francs were in the wallet."
+      "ans": 1,
+      "exp": "वे गैंग्रीन का ऑपरेशन करते थे।"
     }
   ],
   "shortQuestions": [
     {
-      "id": "hin5-s1",
-      "year": "BSEB 2017, 2021, 2025",
-      "marks": 2,
-      "question": "‘क्लर्क की मौत’ कहानी का मुख्य संदेश क्या है?",
-      "answerPoints": [
-        "यह कहानी सामंती नौकरशाही में छोटे कर्मचारियों की भयग्रस्त और दब्बू मानसिकता पर गहरा व्यंग्य करती है।",
-        "चेर्व्याकोव का अनावश्यक अपराधबोध और उच्च अधिकारी का क्रोध अंततः उसकी जान ले लेता है।"
-      ],
-      "variants": []
-    },
-    {
-      "id": "hin5-s2",
-      "year": "BSEB 2018, 2022, 2026",
-      "marks": 2,
-      "question": "होशेकोर्न पर बटुआ चुराने का झूठा आरोप किसने और क्यों लगाया?",
-      "answerPoints": [
-        "होशेकोर्न के पुराने विरोधी जीनसाज मलाँदे ने उसे सड़क से रस्सी का टुकड़ा उठाते देखकर द्वेषवश मेयर के सामने बटुआ उठाने की झूठी गवाही दी।"
-      ],
-      "variants": []
-    },
-    {
-      "id": "hin05-su1",
-      "year": "BSEB 2023",
-      "question": "‘पेशगी’ कहानी में कारमेन ने पेशगी (अग्रिम वेतन) क्यों माँगी थी?",
-      "answerPoints": [
-        "अपने मृत भाई के अंतिम संस्कार और परिवार की सहायता के लिए।",
-        "यह कहानी औपनिवेशिक समाज में संवेदनशील मानवीय रिश्तों को दर्शाती है।"
-      ],
-      "variants": []
-    },
-    {
-      "id": "hin05-su2",
-      "year": "BSEB 2020, 2024",
-      "question": "‘क्लर्क की मौत’ कहानी में चेर्व्याकोव जनरल ब्रिजालोव से बार-बार माफी क्यों माँगता रहा?",
-      "answerPoints": [
-        "नौकरशाही के अत्यधिक भय और हीन-भावना के कारण उसे लगा कि जनरल नाराज हो गए हैं।",
-        "बार-बार सफाई देने के तनाव ने ही उसकी जान ले ली।"
-      ],
-      "variants": []
-    },
-    {
-      "id": "hin5-s5",
-      "year": "BSEB 2018, 2023",
-      "marks": 2,
-      "question": "होशकॉम पर चोरी का झूठा इल्ज़ाम किसने और क्यों लगाया?",
-      "questionEn": "Who falsely accused Hauchecorne of theft and why?",
-      "answerPoints": [
-        "उसके पुराने दुश्मन जीनसाज मालदें ने उसे सड़क से रस्सी का टुकड़ा उठाते देख लिया और द्वेषवश मेयर के सामने बटुआ चुराने की झूठी शिकायत कर दी।"
-      ],
-      "answerPointsEn": [
-        "His enemy Malandain saw him picking up a string and falsely accused him of stealing the wallet."
-      ],
-      "variants": []
-    },
-    {
-      "id": "hin5-s6",
-      "year": "BSEB 2019, 2025",
-      "marks": 2,
-      "question": "चेरव्याकोव की मृत्यु किन परिस्थितियों में हुई?",
-      "questionEn": "Under what circumstances did Chervyakov die?",
-      "answerPoints": [
-        "छींकने के बाद बार-बार माफी माँगने से परेशान होकर जब जनरल ब्रिजालोव ने उसे गुस्से में भगा दिया, तो मानसिक सदमे और भय से घर आकर सोफे पर लेटते ही उसकी मृत्यु हो गई।"
-      ],
-      "answerPointsEn": [
-        "Terrified after General Brizzhalov shouted at him for repeatedly apologising, he went home and died of shock."
-      ],
-      "variants": []
+      "id": "hin-ch5-sq-1",
+      "q": "मालती के घर का वातावरण कैसा था?",
+      "a": "मालती के घर का वातावरण अत्यंत नीरस, उदास और यांत्रिक था।",
+      "marks": 2
     }
   ],
   "longQuestions": [
     {
-      "id": "hin5-l1",
-      "year": "BSEB 2019, 2023",
-      "marks": 5,
-      "question": "‘रस्सी का टुकड़ा’ कहानी का सारांश लिखें।",
-      "answerPoints": [
-        "गोदरविल बाज़ार जाते समय मितव्ययी किसान होशेकोर्न सड़क से एक रस्सी का टुकड़ा उठाता है; उसका शत्रु मलाँदे इसे देखकर उस पर 500 फ्रैंक का बटुआ चुराने का आरोप लगा देता है।",
-        "अगले दिन असली बटुआ वापस मिल जाने के बावजूद गाँव के लोग होशेकोर्न को चालाक और बेईमान समझते रहते हैं; इस निरंतर अविश्वास और अपमान से टूटकर वह मृत्यु को प्राप्त होता है।"
-      ],
-      "variants": []
-    },
-    {
-      "id": "hin05-l2",
-      "year": "BSEB 2020, 2024",
-      "question": "‘क्लर्क की मौत’ कहानी के माध्यम से अंतोन चेखव ने किस सामाजिक मानसिकता पर व्यंग्य किया है?",
-      "answer": "चेखव ने नौकरशाही के भय और हीन-भावना से ग्रस्त छोटे कर्मचारी (चेर्व्याकोव) की त्रासदी दिखाई है। थियेटर में अनजाने में जनरल ब्रिजालोव पर छींक पड़ जाने पर जनरल ने उसे तुरंत माफ कर दिया, किंतु चेर्व्याकोव बार-बार गिड़गिड़ाकर माफी माँगता रहा। अंततः जनरल के झल्लाकर बाहर निकलने को कहने पर वह सदमे से घर आकर मर जाता है। यह व्यवस्था के सामने आत्मसम्मान खोने पर तीखा व्यंग्य है।",
-      "variants": []
-    },
-    {
-      "id": "hin5-l3",
-      "year": "BSEB 2016, 2022, 2025",
-      "marks": 5,
-      "question": "\"रस्सी का टुकड़ा\" अथवा \"क्लर्क की मौत\" कहानी का सारांश एवं उद्देश्य अपने शब्दों में लिखें।",
-      "questionEn": "Write the summary and theme of \"Rassi Ka Tukda\" OR \"Clerk Ki Maut\".",
-      "answerPoints": [
-        "रस्सी का टुकड़ा (मोपासाँ): ईमानदार किसान होशकॉम रस्सी उठाने के कारण बटुआ चोरी के झूठे आरोप में फँसता है। बटुआ मिल जाने पर भी समाज उस पर हँसता रहा और वह \"सिर्फ रस्सी का टुकड़ा था\" कहते हुए प्राण त्याग देता है। संदेश: समाज का पूर्वाग्रह निर्दोष को तोड़ देता है।",
-        "क्लर्क की मौत (चेखव): छोटे बाबू चेरव्याकोव का उच्चाधिकारी के प्रति अतिरंजित भय दिखाता है कि चापलूसी और हीनभावना इंसान का स्वाभिमान व जीवन दोनों छीन लेती है।"
-      ],
-      "answerPointsEn": [
-        "Complete 5-mark summaries of Rassi Ka Tukda and Clerk Ki Maut."
-      ],
-      "variants": []
+      "id": "hin-ch5-lq-1",
+      "q": "\"रोज़\" कहानी का सारांश लिखें।",
+      "a": "लेखक चार साल बाद अपनी दूर की बहन मालती से मिलने जाता है। वह देखता है कि चंचल मालती अब विवाह के बाद रोज़ के एक जैसे घरेलू कामों में मशीन की तरह घिस रही है।",
+      "marks": 5
     }
   ],
-  "fullNotesHtml": "<section class=\"ncert-subtopic\" data-topic-code=\"5.1\" data-section=\"theory\"><h2>5.1 प्रतिपूर्ति 1: रस्सी का टुकड़ा — गाइ डी मोपासाँ (प्रतिपूर्ति 1: रस्सी का टुकड़ा — गाइ डी मोपासाँ)</h2>\n<p class=\"ncert-overview-lead\"><strong>अध्याय परिचय:</strong> दिगंत भाग-2 के प्रतिपूर्ति खंड की तीनों विश्वप्रसिद्ध कहानियाँ — रस्सी का टुकड़ा (गाई डि मोपासाँ, फ्रांस), क्लर्क की मौत (अंतोन चेखव, रूस) तथा पेशगी (हेनरी लोपेज़, कांगो) का संपूर्ण सार, मुख्य पात्र एवं बोर्ड PYQs।</p>\n<p class=\"ncert-concept-lead\">होशकोम की निर्दोषता, झूठा बटुआ चोरी आरोप और समाज का अविश्वास।</p>\n<ul><li>मुख्य पात्र: होशेकोर्न (गरीब किसान), मलाँदे (जीनसाज/शत्रु), मेयर तथा होउलब्रेक (जिसका 500 फ्रैंक वाला बटुआ खोया था)।</li><li>कथा-सार: बाज़ार के दिन होशेकोर्न सड़क से एक रस्सी का टुकड़ा उठाता है; उसका शत्रु मलाँदे झूठा आरोप लगा देता है कि उसने खोया हुआ बटुआ उठाया है। बाद में बटुआ किसी और को मिल जाने पर भी लोग होशेकोर्न को बेईमान समझते रहते हैं और अपमान के सदमे में वह मरते दम तक रस्सी की सफाई देता रहता है।</li></ul></div>\n<div class=\"notes-section\" data-section=\"theory\">\n<div class=\"diagram-figure print-avoid-break\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"दिगंत भाग-2 प्रतिपूर्ति (विश्व की तीन श्रेष्ठ कहानियाँ)\"><rect width=\"640\" height=\"220\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">दिगंत भाग-2 प्रतिपूर्ति (विश्व की तीन श्रेष्ठ कहानियाँ)</text><rect x=\"34\" y=\"46\" width=\"276\" height=\"154\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#1d4ed8\"/><text x=\"172\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">मोपासाँ एवं चेखव</text><text x=\"172\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">1. रस्सी का टुकड़ा — गाइ डी मोपासाँ (फ्रांस)</text><text x=\"172\" y=\"117\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">पात्र: होशकॉम (किसान), मालदें (जीनसाज), मेयर</text><text x=\"172\" y=\"138\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">रस्सी उठाने पर बटुआ चोरी का झूठा कलंक → मृत्यु</text><text x=\"172\" y=\"159\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">2. क्लर्क की मौत — एंटोन चेखव (रूस)</text><text x=\"172\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">पात्र: इवान चेरव्याकोव (क्लर्क), जनरल ब्रिजालोव</text><rect x=\"330\" y=\"46\" width=\"276\" height=\"154\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#059669\"/><text x=\"468\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#065f46\">हेनरी लोपेज एवं परीक्षा अंक रणनीति</text><text x=\"468\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">3. पेशगी — हेनरी लोपेज (कांगो, अफ्रीका)</text><text x=\"468\" y=\"117\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">पात्र: कारमेन (आया), फ्रांस्वा व पत्नी, छोटी बच्ची</text><text x=\"468\" y=\"138\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">गरीब माँ की ममता व मालिक की संवेदनशीलता</text><text x=\"468\" y=\"159\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">बोर्ड में इन तीन पाठों से 4–6 निश्चित Objective</text><text x=\"468\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">लेखकों के देश (फ्रांस, रूस, कांगो) व पात्र याद रखें!</text></svg><div class=\"diagram-caption\">चित्र 5.2: दिगंत भाग-2 प्रतिपूर्ति (रस्सी का टुकड़ा, क्लर्क की मौत, पेशगी) — लेखक, देश व पात्र मानचित्र</div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"5.2\" data-section=\"theory\"><h2>5.2 प्रतिपूर्ति 2: क्लर्क की मौत — अंतोन चेखव (प्रतिपूर्ति 2: क्लर्क की मौत — अंतोन चेखव)</h2>\n<p class=\"ncert-concept-lead\">इवान चेर्व्याकोव की छींक, जनरल ब्रिजालोव से बार-बार क्षमायाचना व भय से मृत्यु।</p>\n<ul><li>क्लर्क की मौत: मुख्य पात्र इवान दमित्रीच चेर्व्याकोव (क्लर्क) तथा जनरल ब्रीजालोव (यातायात विभाग के अधिकारी)। ओपेरा देखते समय चेर्व्याकोव को छींक आ जाती है जिसकी छींटें आगे बैठे जनरल के गंजे सिर पर पड़ती हैं। बार-बार माफ़ी माँगने पर जब जनरल झल्लाकर ‘दफ़ा हो जाओ’ कहते हैं, तो भय व हीनभावना से चेर्व्याकोव की मृत्यु हो जाती है।</li><li>पेशगी: लेखक हेनरी लोपेज़ (कांगो, अफ्रीका)। मुख्य पात्र: कारमेन (मेहनती आया), फ्रांक्वा (बच्चा) तथा मैडम। कारमेन अपनी मृत भतीजी के अंतिम संस्कार के लिए वेतन की पेशगी (Advance) माँगने में संकोच करती है; यह कहानी अफ़्रीकी समाज में वर्ग-भेद और मानवीय संवेदना को उजागर करती है।</li></ul></div>\n\n<div class=\"vvi-alert\" data-section=\"vvi\"><strong>BSEB VVI मुख्य तथ्य</strong><ul><li>‘रस्सी का टुकड़ा’ में होउलब्रेक का बटुआ खोया था जिसमें 500 फ्रैंक और ज़रूरी कागज़ात थे।</li><li>अंतोन चेखव महान रूसी कथाकार व नाटककार थे; ‘क्लर्क की मौत’ नौकरशाही के भय और लघुमानव की मानसिकता का व्यंग्य है।</li><li>हेनरी लोपेज़ कांगो के प्रसिद्ध लेखक व प्रधानमंत्री रहे हैं।</li></ul></div>\n<div data-ncert-enriched=\"true\"><div data-section=\"tables\" class=\"overflow-x-auto my-2\">\n<div class=\"diagram-figure\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 205\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"640\" height=\"205\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">प्रतिपूर्ति: विश्व साहित्य की 3 कालजयी कहानियाँ</text><rect x=\"25\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><text x=\"120\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e3a8a\">रस्सी का टुकड़ा (फ्रांस)</text><text x=\"120\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">मोपासाँ (1850–1893)</text><text x=\"120\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">पात्र: होशकॉर्न</text><text x=\"120\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">झूठे आरोप की त्रासदी</text><rect x=\"225\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#059669\" stroke-width=\"1.6\"/><text x=\"320\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#065f46\">क्लर्क की मौत (रूस)</text><text x=\"320\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">अंतोन चेखव</text><text x=\"320\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">पात्र: चेर्व्याकोव</text><text x=\"320\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">थिएटर में छींक का भय</text><rect x=\"425\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.6\"/><text x=\"520\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#92400e\">पेशगी (कांगो)</text><text x=\"520\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">हेनरी लोपेज</text><text x=\"520\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">पात्र: कारमेन</text><text x=\"520\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">ममता और श्रम-शोषण</text></svg><div class=\"diagram-caption\">चित्र 5.1: दिगंत भाग-2 / व्याकरण त्वरित मानचित्र</div>\n<div class=\"table-wrap\" data-section=\"tables\">\n<div class=\"table-title\">प्रतिपूर्ति खंड: कहानी, लेखक, देश एवं प्रमुख पात्र (BSEB VVI)</div><table><thead><tr><th>क्र.</th><th>कहानी</th><th>लेखक</th><th>देश</th><th>प्रमुख पात्र</th></tr></thead><tbody>\n<tr><td>1</td><td>रस्सी का टुकड़ा</td><td>गाई डि मोपासाँ</td><td>फ्रांस</td><td>होशेकोर्न, मलाँदे, होउलब्रेक</td></tr>\n<tr><td>2</td><td>क्लर्क की मौत</td><td>अंतोन चेखव</td><td>रूस</td><td>इवान चेर्व्याकोव, जनरल ब्रीजालोव</td></tr>\n<tr><td>3</td><td>पेशगी</td><td>हेनरी लोपेज़</td><td>कांगो (अफ़्रीका)</td><td>कारमेन (आया), फ्रांक्वा, मैडम</td></tr>\n</tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>कहानी</th><th>लेखक (देश)</th><th>मुख्य पात्र</th><th>केंद्रीय व्यंग्य / संवेदना</th></tr></thead><tbody><tr><td>1. रस्सी का टुकड़ा</td><td>गाइ डी मोपासाँ (फ्रांस)</td><td>होशब्रेक (मैत्रे होशकॉर्न), मलंदैं</td><td>झूठे संदेह व अपमान की पीड़ा से निर्दोष किसान की मृत्यु</td></tr><tr><td>2. क्लर्क की मौत</td><td>अंतोन चेखव (रूस)</td><td>इवान दमित्रीच चेर्व्याकोव, जनरल ब्रिजालोव</td><td>नौकरशाही के अनावश्यक भय व मानसिक हीनभावना पर करारा व्यंग्य</td></tr><tr><td>3. पेशगी</td><td>हेनरी लोपेज (कांगो)</td><td>कारमेन (दाई), मैडम और मिस्टर दंपति</td><td>औपनिवेशिक समाज में घरेलू श्रमिक की ममता और विवशता</td></tr></tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>कहानी</th><th>लेखक (देश)</th><th>प्रमुख पात्र</th><th>केंद्रीय संदेश</th></tr></thead><tbody><tr><td>रस्सी का टुकड़ा</td><td>गाइ डी मोपासाँ (फ्रांस)</td><td>होशकॉम, मालदें, मेयर</td><td>झूठे कलंक व सामाजिक अविश्वास की त्रासदी</td></tr><tr><td>क्लर्क की मौत</td><td>एंटोन चेखव (रूस)</td><td>इवान चेरव्याकोव, जनरल ब्रिजालोव</td><td>नौकरशाही का भय व हीनभावना पर व्यंग्य</td></tr><tr><td>पेशगी</td><td>हेनरी लोपेज (कांगो)</td><td>कारमेन, फ्रांस्वा, हेक्टर</td><td>मातृत्व पीड़ा व मानवीय करुणा</td></tr></tbody></table></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 5.2)</div>\n    <div class=\"ncert-intext-q\">‘क्लर्क की मौत’ कहानी में चेर्व्याकोव जनरल ब्रिजालोव से बार-बार माफी क्यों माँगता रहा?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">नौकरशाही के अत्यधिक भय और हीन-भावना के कारण उसे लगा कि जनरल नाराज हो गए हैं। बार-बार सफाई देने के तनाव ने ही उसकी जान ले ली।</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"5.3\" data-section=\"theory\"><h2>5.3 प्रतिपूर्ति 3: पेशगी — हेनरी लोपेज़ (प्रतिपूर्ति 3: पेशगी — हेनरी लोपेज़)</h2>\n<p class=\"ncert-concept-lead\">कांगो की कार्मेन का मातृत्व, अपने बीमार बच्चे की दवा के लिए पेशगी की तड़प।</p>\n</section>\n<section class=\"ncert-subtopic\" data-topic-code=\"5.4\" data-section=\"theory\"><h2>5.4 प्रतिपूर्ति: पात्र, देश एवं केंद्रीय संवेदना सारणी (प्रतिपूर्ति: पात्र-परिचय एवं 100% बोर्ड तुलना तालिका)</h2>\n<p class=\"ncert-concept-lead\">फ्रांस, रूस और कांगो की तीनों विश्व-प्रसिद्ध कहानियों का त्वरित सार।</p>\n<p>दिगंत भाग-2 के प्रतिपूर्ति खंड की तीनों विश्वप्रसिद्ध कहानियाँ — रस्सी का टुकड़ा (गाई डि मोपासाँ, फ्रांस), क्लर्क की मौत (अंतोन चेखव, रूस) तथा पेशगी (हेनरी लोपेज़, कांगो) का संपूर्ण सार, मुख्य पात्र एवं बोर्ड PYQs।</p></div>\n</div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">🔥 BSEB 100-अंक हिंदी बोर्ड लेखन प्रारूप व टिप</span><p>बोर्ड टिप: प्रतिपूर्ति से 100% 2–3 वस्तुनिष्ठ प्रश्न (लेखक का देश, मुख्य पात्र का नाम) तथा 1 लघु उत्तरीय प्रश्न निश्चित आता है।</p></div></div><div class=\"notes-section\" data-section=\"theory\"><h4>विश्व साहित्य की तीनों प्रतिपूर्ति कहानियों का सार एवं मानवीय संवेदना</h4><p><b>प्रतिपूर्ति खंड का महत्व:</b> छात्र अक्सर अंतिम 3 कहानियों को छोड़ देते हैं, जबकि बिहार बोर्ड में इनसे हर वर्ष 4–6 सीधे Objective और 2M प्रश्न पूछे जाते हैं। (1) <b>गाइ डी मोपासाँ (फ्रांस)</b> की <i>\"रस्सी का टुकड़ा\"</i> में मितव्ययी किसान <b>होशकॉम</b> बाजार में एक रस्सी का टुकड़ा उठाता है, पर दुश्मन <b>मालदें</b> उस पर 500 फ्रैंक का बटुआ चुराने का झूठा आरोप मढ़ देता है; बटुआ मिल जाने के बाद भी समाज उस पर विश्वास नहीं करता और वह कलंक के दुःख में मर जाता है। (2) <b>एंटोन चेखव (रूस)</b> की <i>\"क्लर्क की मौत\"</i> में छोटा कर्मचारी <b>इवान चेरव्याकोव</b> ओपेरा में गलती से जनरल ब्रिजालोव पर छींक देता है और बार-बार माफी माँगते हुए डर के मारे मर जाता है। (3) <b>हेनरी लोपेज (कांगो)</b> की <i>\"पेशगी\"</i> में नौकरानी कारमेन बीमार बच्चे के इलाज हेतु पेशगी माँगती है।</p><div class=\"box-ncert print-avoid-break\"><span class=\"box-title\">✍️ प्रतिपूर्ति के 100% VVI तथ्य</span><ul><li><b>रस्सी का टुकड़ा:</b> बटुए में <strong>500 फ्रैंक</strong> और व्यापारिक कागजात थे; बाजार का शहर <strong>गोदेरविले</strong>।</li><li><b>क्लर्क की मौत:</b> जनरल ब्रिजालोव <strong>यातायात मंत्रालय</strong> के उच्च अधिकारी थे; ओपेरा का नाम <strong>द बेल्स ऑफ कॉर्नेविले</strong>।</li><li><b>पेशगी:</b> हेनरी लोपेज <strong>कांगो</strong> के प्रधानमंत्री भी रहे थे!</li></ul></div></div></div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">⚡ BSEB टॉपर हिंदी 100-अंक स्कोरिंग मंत्र</span><p>इन तीन देशों को कभी न भूलें: मोपासाँ = <strong>फ्रांस</strong>, एंटोन चेखव = <strong>रूस</strong>, हेनरी लोपेज = <strong>कांगो (अफ्रीका)</strong>!</p></div>\n<ul><li><strong>प्रतिपूर्ति (Supplementary Reading):</strong> दिगंत भाग-2 का वह खंड जिसमें विश्व साहित्य की तीन कालजयी अनूदित कहानियाँ संकलित हैं।</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 5.4)</div>\n    <div class=\"ncert-intext-q\">‘रस्सी का टुकड़ा’ कहानी में किसका 500 फ्रैंक वाला बटुआ खोया था?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">होउलब्रेक का — मेनविल के होउलब्रेक का चमड़े का काला बटुआ बाज़ार के रास्ते में खो गया था।</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>परीक्षा-उपयोगी मुख्य तथ्य (Board VVI One-Liners)</h3></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"5.EX\" data-section=\"theory\">\n    <h2>📘 NCERT हल किए गए उदाहरण (Solved Examples — अध्याय 5)</h2>\n    <p class=\"ncert-sec-intro\">बोर्ड परीक्षा में पूरे अंक पाने हेतु चरण-दर-चरण हल, सूत्र एवं व्यंजक:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 5.1</span>\n          <span class=\"ncert-ex-tag\">विस्तृत उदाहरण / व्यंजक</span>\n        </div>\n        <div class=\"ncert-example-q\">‘रस्सी का टुकड़ा’ कहानी का सारांश लिखें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>गोदरविल बाज़ार जाते समय मितव्ययी किसान होशेकोर्न सड़क से एक रस्सी का टुकड़ा उठाता है; उसका शत्रु मलाँदे इसे देखकर उस पर 500 फ्रैंक का बटुआ चुराने का आरोप लगा देता है।</li><li>अगले दिन असली बटुआ वापस मिल जाने के बावजूद गाँव के लोग होशेकोर्न को चालाक और बेईमान समझते रहते हैं; इस निरंतर अविश्वास और अपमान से टूटकर वह मृत्यु को प्राप्त होता है।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 5.2</span>\n          <span class=\"ncert-ex-tag\">विस्तृत उदाहरण / व्यंजक</span>\n        </div>\n        <div class=\"ncert-example-q\">‘क्लर्क की मौत’ कहानी के माध्यम से अंतोन चेखव ने किस सामाजिक मानसिकता पर व्यंग्य किया है?</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 5.3</span>\n          <span class=\"ncert-ex-tag\">हल किया गया NCERT उदाहरण</span>\n        </div>\n        <div class=\"ncert-example-q\">‘क्लर्क की मौत’ कहानी का मुख्य संदेश क्या है?</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>यह कहानी सामंती नौकरशाही में छोटे कर्मचारियों की भयग्रस्त और दब्बू मानसिकता पर गहरा व्यंग्य करती है।</li><li>चेर्व्याकोव का अनावश्यक अपराधबोध और उच्च अधिकारी का क्रोध अंततः उसकी जान ले लेता है।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 5.4</span>\n          <span class=\"ncert-ex-tag\">हल किया गया NCERT उदाहरण</span>\n        </div>\n        <div class=\"ncert-example-q\">होशेकोर्न पर बटुआ चुराने का झूठा आरोप किसने और क्यों लगाया?</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>होशेकोर्न के पुराने विरोधी जीनसाज मलाँदे ने उसे सड़क से रस्सी का टुकड़ा उठाते देखकर द्वेषवश मेयर के सामने बटुआ उठाने की झूठी गवाही दी।</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"5.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT अंतिम अभ्यास प्रश्नोत्तर (Final Chapter-End Exercise — अध्याय 5)</h2>\n    <p class=\"ncert-sec-intro\">संपूर्ण बोर्ड-स्तरीय उत्तर देखने के लिए किसी भी NCERT अभ्यास प्रश्न पर टैप करें:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.1</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">‘क्लर्क की मौत’ कहानी का मुख्य संदेश क्या है?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>यह कहानी सामंती नौकरशाही में छोटे कर्मचारियों की भयग्रस्त और दब्बू मानसिकता पर गहरा व्यंग्य करती है।</li><li>चेर्व्याकोव का अनावश्यक अपराधबोध और उच्च अधिकारी का क्रोध अंततः उसकी जान ले लेता है।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.2</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">होशेकोर्न पर बटुआ चुराने का झूठा आरोप किसने और क्यों लगाया?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>होशेकोर्न के पुराने विरोधी जीनसाज मलाँदे ने उसे सड़क से रस्सी का टुकड़ा उठाते देखकर द्वेषवश मेयर के सामने बटुआ उठाने की झूठी गवाही दी।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.3</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">‘पेशगी’ कहानी में कारमेन ने पेशगी (अग्रिम वेतन) क्यों माँगी थी?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>अपने मृत भाई के अंतिम संस्कार और परिवार की सहायता के लिए।</li><li>यह कहानी औपनिवेशिक समाज में संवेदनशील मानवीय रिश्तों को दर्शाती है।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.4</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">‘क्लर्क की मौत’ कहानी में चेर्व्याकोव जनरल ब्रिजालोव से बार-बार माफी क्यों माँगता रहा?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>नौकरशाही के अत्यधिक भय और हीन-भावना के कारण उसे लगा कि जनरल नाराज हो गए हैं।</li><li>बार-बार सफाई देने के तनाव ने ही उसकी जान ले ली।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.5</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">होशकॉम पर चोरी का झूठा इल्ज़ाम किसने और क्यों लगाया?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>उसके पुराने दुश्मन जीनसाज मालदें ने उसे सड़क से रस्सी का टुकड़ा उठाते देख लिया और द्वेषवश मेयर के सामने बटुआ चुराने की झूठी शिकायत कर दी।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.6</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">चेरव्याकोव की मृत्यु किन परिस्थितियों में हुई?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>छींकने के बाद बार-बार माफी माँगने से परेशान होकर जब जनरल ब्रिजालोव ने उसे गुस्से में भगा दिया, तो मानसिक सदमे और भय से घर आकर सोफे पर लेटते ही उसकी मृत्यु हो गई।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.7</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">‘रस्सी का टुकड़ा’ कहानी का सारांश लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>गोदरविल बाज़ार जाते समय मितव्ययी किसान होशेकोर्न सड़क से एक रस्सी का टुकड़ा उठाता है; उसका शत्रु मलाँदे इसे देखकर उस पर 500 फ्रैंक का बटुआ चुराने का आरोप लगा देता है।</li><li>अगले दिन असली बटुआ वापस मिल जाने के बावजूद गाँव के लोग होशेकोर्न को चालाक और बेईमान समझते रहते हैं; इस निरंतर अविश्वास और अपमान से टूटकर वह मृत्यु को प्राप्त होता है।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.8</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">‘क्लर्क की मौत’ कहानी के माध्यम से अंतोन चेखव ने किस सामाजिक मानसिकता पर व्यंग्य किया है?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.9</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">\"रस्सी का टुकड़ा\" अथवा \"क्लर्क की मौत\" कहानी का सारांश एवं उद्देश्य अपने शब्दों में लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>रस्सी का टुकड़ा (मोपासाँ): ईमानदार किसान होशकॉम रस्सी उठाने के कारण बटुआ चोरी के झूठे आरोप में फँसता है। बटुआ मिल जाने पर भी समाज उस पर हँसता रहा और वह \"सिर्फ रस्सी का टुकड़ा था\" कहते हुए प्राण त्याग देता है। संदेश: समाज का पूर्वाग्रह निर्दोष को तोड़ देता है।</li><li>क्लर्क की मौत (चेखव): छोटे बाबू चेरव्याकोव का उच्चाधिकारी के प्रति अतिरंजित भय दिखाता है कि चापलूसी और हीनभावना इंसान का स्वाभिमान व जीवन दोनों छीन लेती है।</li></ul>\n        </details>\n      </div>\n  </section>",
-  "expected2027": {
-    "mcqs": [
-      {
-        "id": "hin05-e1",
-        "chapterId": 5,
-        "chapterTitle": "अध्याय 5",
-        "chapterTitleEn": "Chapter 5",
-        "topicId": "hindi-5-t1",
-        "subTopicId": "hindi-5-t1-s2",
-        "topicCode": "5.1.2",
-        "layer": 2,
-        "level": "L2",
-        "difficulty": "ncert",
-        "source": "ncert",
-        "year": "2027 Expected",
-        "question": "अंतोन चेखव किस देश के महान कथाकार थे?",
-        "questionEn": "अंतोन चेखव किस देश के महान कथाकार थे?",
-        "options": [
-          "रूस",
-          "फ्रांस",
-          "इटली",
-          "कांगो"
-        ],
-        "optionsEn": [
-          "रूस",
-          "फ्रांस",
-          "इटली",
-          "कांगो"
-        ],
-        "correctIndex": 0,
-        "explanation": "अंतोन चेखव रूस के विश्वप्रसिद्ध कहानीकार एवं नाटककार थे।",
-        "explanationEn": "अंतोन चेखव रूस के विश्वप्रसिद्ध कहानीकार एवं नाटककार थे।"
-      }
-    ],
-    "shortQuestions": [
-      {
-        "id": "hin05-es1",
-        "year": "2027 Expected",
-        "question": "मैत्रे होचेकोर्न अपनी निर्दोषिता सिद्ध करने के लिए अंत तक क्यों तड़पता रहा?",
-        "answerPoints": [
-          "चमड़े का बटुआ मिल जाने के बाद भी गाँव के लोग उस पर संदेह करते रहे।",
-          "अपमान और अविश्वास के मानसिक आघात से उसकी मृत्यु हो गई।"
-        ],
-        "variants": []
-      }
-    ],
-    "longQuestions": [
-      {
-        "id": "hin05-el1",
-        "year": "2027 Expected",
-        "question": "‘रस्सी का टुकड़ा’ कहानी का मूल संदेश स्पष्ट करें।",
-        "answer": "गाइ डी मोपासाँ की यह कहानी दिखाती है कि समाज में फैलाया गया एक छोटा-सा झूठा कलंक किसी ईमानदार व्यक्ति का पूरा जीवन नष्ट कर सकता है। होचेकोर्न ने केवल एक रस्सी उठाई थी, पर ईर्ष्यालु शत्रु के आरोप से वह जीवनभर खुद को निर्दोष सिद्ध करते-करते मृत्यु को प्राप्त हो गया।",
-        "variants": []
-      }
-    ]
-  },
-  "diagram": {
-    "title": "प्रतिपूर्ति (विश्व साहित्य की 3 कहानियाँ) — लेखक, देश एवं मुख्य पात्र",
-    "caption": "चित्र 5.1",
-    "svgMarkup": "<svg class=\"bio-svg\" viewBox=\"0 0 640 205\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"640\" height=\"205\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">प्रतिपूर्ति: विश्व साहित्य की 3 कालजयी कहानियाँ</text><rect x=\"25\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><text x=\"120\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e3a8a\">रस्सी का टुकड़ा (फ्रांस)</text><text x=\"120\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">मोपासाँ (1850–1893)</text><text x=\"120\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">पात्र: होशकॉर्न</text><text x=\"120\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">झूठे आरोप की त्रासदी</text><rect x=\"225\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#059669\" stroke-width=\"1.6\"/><text x=\"320\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#065f46\">क्लर्क की मौत (रूस)</text><text x=\"320\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">अंतोन चेखव</text><text x=\"320\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">पात्र: चेर्व्याकोव</text><text x=\"320\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">थिएटर में छींक का भय</text><rect x=\"425\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.6\"/><text x=\"520\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#92400e\">पेशगी (कांगो)</text><text x=\"520\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">हेनरी लोपेज</text><text x=\"520\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">पात्र: कारमेन</text><text x=\"520\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">ममता और श्रम-शोषण</text></svg>"
-  },
-  "secondaryTable": {
-    "title": "प्रतिपूर्ति (विश्व साहित्य की 3 कहानियाँ) — लेखक, देश एवं मुख्य पात्र",
-    "headers": [
-      "कहानी",
-      "लेखक (देश)",
-      "मुख्य पात्र",
-      "केंद्रीय व्यंग्य / संवेदना"
-    ],
-    "rows": [
-      [
-        "1. रस्सी का टुकड़ा",
-        "गाइ डी मोपासाँ (फ्रांस)",
-        "होशब्रेक (मैत्रे होशकॉर्न), मलंदैं",
-        "झूठे संदेह व अपमान की पीड़ा से निर्दोष किसान की मृत्यु"
-      ],
-      [
-        "2. क्लर्क की मौत",
-        "अंतोन चेखव (रूस)",
-        "इवान दमित्रीच चेर्व्याकोव, जनरल ब्रिजालोव",
-        "नौकरशाही के अनावश्यक भय व मानसिक हीनभावना पर करारा व्यंग्य"
-      ],
-      [
-        "3. पेशगी",
-        "हेनरी लोपेज (कांगो)",
-        "कारमेन (दाई), मैडम और मिस्टर दंपति",
-        "औपनिवेशिक समाज में घरेलू श्रमिक की ममता और विवशता"
-      ]
-    ]
-  },
-  "fullNotesHtmlEn": "<section class=\"ncert-subtopic\" data-topic-code=\"5.1\" data-section=\"theory\"><h2>5.1 प्रतिपूर्ति 1: रस्सी का टुकड़ा — गाइ डी मोपासाँ</h2>\n<p class=\"ncert-overview-lead\"><strong>Chapter Overview:</strong> दिगंत भाग-2 के प्रतिपूर्ति खंड की तीनों विश्वप्रसिद्ध कहानियाँ — रस्सी का टुकड़ा (गाई डि मोपासाँ, फ्रांस), क्लर्क की मौत (अंतोन चेखव, रूस) तथा पेशगी (हेनरी लोपेज़, कांगो) का संपूर्ण सार, मुख्य पात्र एवं बोर्ड PYQs।</p>\n<p class=\"ncert-concept-lead\">होशकोम की निर्दोषता, झूठा बटुआ चोरी आरोप और समाज का अविश्वास।</p>\n<ul><li>मुख्य पात्र: होशेकोर्न (गरीब किसान), मलाँदे (जीनसाज/शत्रु), मेयर तथा होउलब्रेक (जिसका 500 फ्रैंक वाला बटुआ खोया था)।</li><li>कथा-सार: बाज़ार के दिन होशेकोर्न सड़क से एक रस्सी का टुकड़ा उठाता है; उसका शत्रु मलाँदे झूठा आरोप लगा देता है कि उसने खोया हुआ बटुआ उठाया है। बाद में बटुआ किसी और को मिल जाने पर भी लोग होशेकोर्न को बेईमान समझते रहते हैं और अपमान के सदमे में वह मरते दम तक रस्सी की सफाई देता रहता है।</li></ul></div>\n<div class=\"notes-section\" data-section=\"theory\">\n<div class=\"diagram-figure print-avoid-break\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"दिगंत भाग-2 प्रतिपूर्ति (विश्व की तीन श्रेष्ठ कहानियाँ)\"><rect width=\"640\" height=\"220\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">दिगंत भाग-2 प्रतिपूर्ति (विश्व की तीन श्रेष्ठ कहानियाँ)</text><rect x=\"34\" y=\"46\" width=\"276\" height=\"154\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#1d4ed8\"/><text x=\"172\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">मोपासाँ एवं चेखव</text><text x=\"172\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">1. रस्सी का टुकड़ा — गाइ डी मोपासाँ (फ्रांस)</text><text x=\"172\" y=\"117\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">पात्र: होशकॉम (किसान), मालदें (जीनसाज), मेयर</text><text x=\"172\" y=\"138\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">रस्सी उठाने पर बटुआ चोरी का झूठा कलंक → मृत्यु</text><text x=\"172\" y=\"159\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">2. क्लर्क की मौत — एंटोन चेखव (रूस)</text><text x=\"172\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">पात्र: इवान चेरव्याकोव (क्लर्क), जनरल ब्रिजालोव</text><rect x=\"330\" y=\"46\" width=\"276\" height=\"154\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#059669\"/><text x=\"468\" y=\"70\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#065f46\">हेनरी लोपेज एवं परीक्षा अंक रणनीति</text><text x=\"468\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">3. पेशगी — हेनरी लोपेज (कांगो, अफ्रीका)</text><text x=\"468\" y=\"117\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">पात्र: कारमेन (आया), फ्रांस्वा व पत्नी, छोटी बच्ची</text><text x=\"468\" y=\"138\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">गरीब माँ की ममता व मालिक की संवेदनशीलता</text><text x=\"468\" y=\"159\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">बोर्ड में इन तीन पाठों से 4–6 निश्चित Objective</text><text x=\"468\" y=\"180\" text-anchor=\"middle\" font-size=\"10\" fill=\"#0f172a\">लेखकों के देश (फ्रांस, रूस, कांगो) व पात्र याद रखें!</text></svg><div class=\"diagram-caption\">चित्र 5.2: दिगंत भाग-2 प्रतिपूर्ति (रस्सी का टुकड़ा, क्लर्क की मौत, पेशगी) — लेखक, देश व पात्र मानचित्र</div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"5.2\" data-section=\"theory\"><h2>5.2 प्रतिपूर्ति 2: क्लर्क की मौत — अंतोन चेखव</h2>\n<p class=\"ncert-concept-lead\">इवान चेर्व्याकोव की छींक, जनरल ब्रिजालोव से बार-बार क्षमायाचना व भय से मृत्यु।</p>\n<ul><li>क्लर्क की मौत: मुख्य पात्र इवान दमित्रीच चेर्व्याकोव (क्लर्क) तथा जनरल ब्रीजालोव (यातायात विभाग के अधिकारी)। ओपेरा देखते समय चेर्व्याकोव को छींक आ जाती है जिसकी छींटें आगे बैठे जनरल के गंजे सिर पर पड़ती हैं। बार-बार माफ़ी माँगने पर जब जनरल झल्लाकर ‘दफ़ा हो जाओ’ कहते हैं, तो भय व हीनभावना से चेर्व्याकोव की मृत्यु हो जाती है।</li><li>पेशगी: लेखक हेनरी लोपेज़ (कांगो, अफ्रीका)। मुख्य पात्र: कारमेन (मेहनती आया), फ्रांक्वा (बच्चा) तथा मैडम। कारमेन अपनी मृत भतीजी के अंतिम संस्कार के लिए वेतन की पेशगी (Advance) माँगने में संकोच करती है; यह कहानी अफ़्रीकी समाज में वर्ग-भेद और मानवीय संवेदना को उजागर करती है।</li></ul></div>\n\n<div class=\"vvi-alert\" data-section=\"vvi\"><strong>BSEB VVI मुख्य तथ्य</strong><ul><li>‘रस्सी का टुकड़ा’ में होउलब्रेक का बटुआ खोया था जिसमें 500 फ्रैंक और ज़रूरी कागज़ात थे।</li><li>अंतोन चेखव महान रूसी कथाकार व नाटककार थे; ‘क्लर्क की मौत’ नौकरशाही के भय और लघुमानव की मानसिकता का व्यंग्य है।</li><li>हेनरी लोपेज़ कांगो के प्रसिद्ध लेखक व प्रधानमंत्री रहे हैं।</li></ul></div>\n<div data-ncert-enriched=\"true\"><div data-section=\"tables\" class=\"overflow-x-auto my-2\">\n<div class=\"diagram-figure\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 205\" xmlns=\"http://www.w3.org/2000/svg\"><rect width=\"640\" height=\"205\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\" rx=\"6\"/><text x=\"320\" y=\"24\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f4c5c\">प्रतिपूर्ति: विश्व साहित्य की 3 कालजयी कहानियाँ</text><rect x=\"25\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/><text x=\"120\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e3a8a\">रस्सी का टुकड़ा (फ्रांस)</text><text x=\"120\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">मोपासाँ (1850–1893)</text><text x=\"120\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">पात्र: होशकॉर्न</text><text x=\"120\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">झूठे आरोप की त्रासदी</text><rect x=\"225\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#ecfdf5\" stroke=\"#059669\" stroke-width=\"1.6\"/><text x=\"320\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#065f46\">क्लर्क की मौत (रूस)</text><text x=\"320\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">अंतोन चेखव</text><text x=\"320\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">पात्र: चेर्व्याकोव</text><text x=\"320\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">थिएटर में छींक का भय</text><rect x=\"425\" y=\"46\" width=\"190\" height=\"145\" rx=\"6\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.6\"/><text x=\"520\" y=\"70\" text-anchor=\"middle\" font-size=\"11.5\" font-weight=\"700\" fill=\"#92400e\">पेशगी (कांगो)</text><text x=\"520\" y=\"100\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">हेनरी लोपेज</text><text x=\"520\" y=\"128\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#0f172a\">पात्र: कारमेन</text><text x=\"520\" y=\"156\" text-anchor=\"middle\" font-size=\"10.2\" fill=\"#334155\">ममता और श्रम-शोषण</text></svg><div class=\"diagram-caption\">चित्र 5.1: दिगंत भाग-2 / व्याकरण त्वरित मानचित्र</div>\n<div class=\"table-wrap\" data-section=\"tables\">\n<div class=\"table-title\">प्रतिपूर्ति खंड: कहानी, लेखक, देश एवं प्रमुख पात्र (BSEB VVI)</div><table><thead><tr><th>क्र.</th><th>कहानी</th><th>लेखक</th><th>देश</th><th>प्रमुख पात्र</th></tr></thead><tbody>\n<tr><td>1</td><td>रस्सी का टुकड़ा</td><td>गाई डि मोपासाँ</td><td>फ्रांस</td><td>होशेकोर्न, मलाँदे, होउलब्रेक</td></tr>\n<tr><td>2</td><td>क्लर्क की मौत</td><td>अंतोन चेखव</td><td>रूस</td><td>इवान चेर्व्याकोव, जनरल ब्रीजालोव</td></tr>\n<tr><td>3</td><td>पेशगी</td><td>हेनरी लोपेज़</td><td>कांगो (अफ़्रीका)</td><td>कारमेन (आया), फ्रांक्वा, मैडम</td></tr>\n</tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>कहानी</th><th>लेखक (देश)</th><th>मुख्य पात्र</th><th>केंद्रीय व्यंग्य / संवेदना</th></tr></thead><tbody><tr><td>1. रस्सी का टुकड़ा</td><td>गाइ डी मोपासाँ (फ्रांस)</td><td>होशब्रेक (मैत्रे होशकॉर्न), मलंदैं</td><td>झूठे संदेह व अपमान की पीड़ा से निर्दोष किसान की मृत्यु</td></tr><tr><td>2. क्लर्क की मौत</td><td>अंतोन चेखव (रूस)</td><td>इवान दमित्रीच चेर्व्याकोव, जनरल ब्रिजालोव</td><td>नौकरशाही के अनावश्यक भय व मानसिक हीनभावना पर करारा व्यंग्य</td></tr><tr><td>3. पेशगी</td><td>हेनरी लोपेज (कांगो)</td><td>कारमेन (दाई), मैडम और मिस्टर दंपति</td><td>औपनिवेशिक समाज में घरेलू श्रमिक की ममता और विवशता</td></tr></tbody></table></div>\n<div class=\"table-wrap\" data-section=\"tables\"><table class=\"bio-table\"><thead><tr><th>कहानी</th><th>लेखक (देश)</th><th>प्रमुख पात्र</th><th>केंद्रीय संदेश</th></tr></thead><tbody><tr><td>रस्सी का टुकड़ा</td><td>गाइ डी मोपासाँ (फ्रांस)</td><td>होशकॉम, मालदें, मेयर</td><td>झूठे कलंक व सामाजिक अविश्वास की त्रासदी</td></tr><tr><td>क्लर्क की मौत</td><td>एंटोन चेखव (रूस)</td><td>इवान चेरव्याकोव, जनरल ब्रिजालोव</td><td>नौकरशाही का भय व हीनभावना पर व्यंग्य</td></tr><tr><td>पेशगी</td><td>हेनरी लोपेज (कांगो)</td><td>कारमेन, फ्रांस्वा, हेक्टर</td><td>मातृत्व पीड़ा व मानवीय करुणा</td></tr></tbody></table></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (5.2)</div>\n    <div class=\"ncert-intext-q\">‘क्लर्क की मौत’ कहानी में चेर्व्याकोव जनरल ब्रिजालोव से बार-बार माफी क्यों माँगता रहा?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">नौकरशाही के अत्यधिक भय और हीन-भावना के कारण उसे लगा कि जनरल नाराज हो गए हैं। बार-बार सफाई देने के तनाव ने ही उसकी जान ले ली।</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"5.3\" data-section=\"theory\"><h2>5.3 प्रतिपूर्ति 3: पेशगी — हेनरी लोपेज़</h2>\n<p class=\"ncert-concept-lead\">कांगो की कार्मेन का मातृत्व, अपने बीमार बच्चे की दवा के लिए पेशगी की तड़प।</p>\n</section>\n<section class=\"ncert-subtopic\" data-topic-code=\"5.4\" data-section=\"theory\"><h2>5.4 प्रतिपूर्ति: पात्र-परिचय एवं 100% बोर्ड तुलना तालिका</h2>\n<p class=\"ncert-concept-lead\">फ्रांस, रूस और कांगो की तीनों विश्व-प्रसिद्ध कहानियों का त्वरित सार।</p>\n<p>दिगंत भाग-2 के प्रतिपूर्ति खंड की तीनों विश्वप्रसिद्ध कहानियाँ — रस्सी का टुकड़ा (गाई डि मोपासाँ, फ्रांस), क्लर्क की मौत (अंतोन चेखव, रूस) तथा पेशगी (हेनरी लोपेज़, कांगो) का संपूर्ण सार, मुख्य पात्र एवं बोर्ड PYQs।</p></div>\n</div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">🔥 BSEB 100-अंक हिंदी बोर्ड लेखन प्रारूप व टिप</span><p>बोर्ड टिप: प्रतिपूर्ति से 100% 2–3 वस्तुनिष्ठ प्रश्न (लेखक का देश, मुख्य पात्र का नाम) तथा 1 लघु उत्तरीय प्रश्न निश्चित आता है।</p></div></div><div class=\"notes-section\" data-section=\"theory\"><h4>विश्व साहित्य की तीनों प्रतिपूर्ति कहानियों का सार एवं मानवीय संवेदना</h4><p><b>प्रतिपूर्ति खंड का महत्व:</b> छात्र अक्सर अंतिम 3 कहानियों को छोड़ देते हैं, जबकि बिहार बोर्ड में इनसे हर वर्ष 4–6 सीधे Objective और 2M प्रश्न पूछे जाते हैं। (1) <b>गाइ डी मोपासाँ (फ्रांस)</b> की <i>\"रस्सी का टुकड़ा\"</i> में मितव्ययी किसान <b>होशकॉम</b> बाजार में एक रस्सी का टुकड़ा उठाता है, पर दुश्मन <b>मालदें</b> उस पर 500 फ्रैंक का बटुआ चुराने का झूठा आरोप मढ़ देता है; बटुआ मिल जाने के बाद भी समाज उस पर विश्वास नहीं करता और वह कलंक के दुःख में मर जाता है। (2) <b>एंटोन चेखव (रूस)</b> की <i>\"क्लर्क की मौत\"</i> में छोटा कर्मचारी <b>इवान चेरव्याकोव</b> ओपेरा में गलती से जनरल ब्रिजालोव पर छींक देता है और बार-बार माफी माँगते हुए डर के मारे मर जाता है। (3) <b>हेनरी लोपेज (कांगो)</b> की <i>\"पेशगी\"</i> में नौकरानी कारमेन बीमार बच्चे के इलाज हेतु पेशगी माँगती है।</p><div class=\"box-ncert print-avoid-break\"><span class=\"box-title\">✍️ प्रतिपूर्ति के 100% VVI तथ्य</span><ul><li><b>रस्सी का टुकड़ा:</b> बटुए में <strong>500 फ्रैंक</strong> और व्यापारिक कागजात थे; बाजार का शहर <strong>गोदेरविले</strong>।</li><li><b>क्लर्क की मौत:</b> जनरल ब्रिजालोव <strong>यातायात मंत्रालय</strong> के उच्च अधिकारी थे; ओपेरा का नाम <strong>द बेल्स ऑफ कॉर्नेविले</strong>।</li><li><b>पेशगी:</b> हेनरी लोपेज <strong>कांगो</strong> के प्रधानमंत्री भी रहे थे!</li></ul></div></div></div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">⚡ BSEB टॉपर हिंदी 100-अंक स्कोरिंग मंत्र</span><p>इन तीन देशों को कभी न भूलें: मोपासाँ = <strong>फ्रांस</strong>, एंटोन चेखव = <strong>रूस</strong>, हेनरी लोपेज = <strong>कांगो (अफ्रीका)</strong>!</p></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT In-Text Question (5.4)</div>\n    <div class=\"ncert-intext-q\">‘रस्सी का टुकड़ा’ कहानी में किसका 500 फ्रैंक वाला बटुआ खोया था?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ Show Concise Solution</summary>\n      <div class=\"ncert-intext-ans\">होउलब्रेक का — मेनविल के होउलब्रेक का चमड़े का काला बटुआ बाज़ार के रास्ते में खो गया था।</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>VVI Exam Facts & High-Yield One-Liners</h3></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"5.EX\" data-section=\"theory\">\n    <h2>📘 NCERT Solved Examples (Chapter 5)</h2>\n    <p class=\"ncert-sec-intro\">Step-by-step NCERT worked derivations, numericals, and board-scoring solution frames:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 5.1</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">‘रस्सी का टुकड़ा’ कहानी का सारांश लिखें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>गोदरविल बाज़ार जाते समय मितव्ययी किसान होशेकोर्न सड़क से एक रस्सी का टुकड़ा उठाता है; उसका शत्रु मलाँदे इसे देखकर उस पर 500 फ्रैंक का बटुआ चुराने का आरोप लगा देता है।</li><li>अगले दिन असली बटुआ वापस मिल जाने के बावजूद गाँव के लोग होशेकोर्न को चालाक और बेईमान समझते रहते हैं; इस निरंतर अविश्वास और अपमान से टूटकर वह मृत्यु को प्राप्त होता है।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 5.2</span>\n          <span class=\"ncert-ex-tag\">Derivation / Worked Example</span>\n        </div>\n        <div class=\"ncert-example-q\">‘क्लर्क की मौत’ कहानी के माध्यम से अंतोन चेखव ने किस सामाजिक मानसिकता पर व्यंग्य किया है?</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 5.3</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">‘क्लर्क की मौत’ कहानी का मुख्य संदेश क्या है?</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>यह कहानी सामंती नौकरशाही में छोटे कर्मचारियों की भयग्रस्त और दब्बू मानसिकता पर गहरा व्यंग्य करती है।</li><li>चेर्व्याकोव का अनावश्यक अपराधबोध और उच्च अधिकारी का क्रोध अंततः उसकी जान ले लेता है।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">Example 5.4</span>\n          <span class=\"ncert-ex-tag\">Conceptual / Numerical Example</span>\n        </div>\n        <div class=\"ncert-example-q\">होशेकोर्न पर बटुआ चुराने का झूठा आरोप किसने और क्यों लगाया?</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">Step-by-Step Solution:</div>\n          <ol><li>होशेकोर्न के पुराने विरोधी जीनसाज मलाँदे ने उसे सड़क से रस्सी का टुकड़ा उठाते देखकर द्वेषवश मेयर के सामने बटुआ उठाने की झूठी गवाही दी।</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"5.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT Final Chapter-End Exercise Questions (Chapter 5)</h2>\n    <p class=\"ncert-sec-intro\">Tap any NCERT chapter-end exercise question below to expand its complete board-ready solution:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.1</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">‘क्लर्क की मौत’ कहानी का मुख्य संदेश क्या है?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>यह कहानी सामंती नौकरशाही में छोटे कर्मचारियों की भयग्रस्त और दब्बू मानसिकता पर गहरा व्यंग्य करती है।</li><li>चेर्व्याकोव का अनावश्यक अपराधबोध और उच्च अधिकारी का क्रोध अंततः उसकी जान ले लेता है।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.2</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">होशेकोर्न पर बटुआ चुराने का झूठा आरोप किसने और क्यों लगाया?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>होशेकोर्न के पुराने विरोधी जीनसाज मलाँदे ने उसे सड़क से रस्सी का टुकड़ा उठाते देखकर द्वेषवश मेयर के सामने बटुआ उठाने की झूठी गवाही दी।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.3</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">‘पेशगी’ कहानी में कारमेन ने पेशगी (अग्रिम वेतन) क्यों माँगी थी?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>अपने मृत भाई के अंतिम संस्कार और परिवार की सहायता के लिए।</li><li>यह कहानी औपनिवेशिक समाज में संवेदनशील मानवीय रिश्तों को दर्शाती है।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.4</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">‘क्लर्क की मौत’ कहानी में चेर्व्याकोव जनरल ब्रिजालोव से बार-बार माफी क्यों माँगता रहा?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>नौकरशाही के अत्यधिक भय और हीन-भावना के कारण उसे लगा कि जनरल नाराज हो गए हैं।</li><li>बार-बार सफाई देने के तनाव ने ही उसकी जान ले ली।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.5</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Who falsely accused Hauchecorne of theft and why?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>His enemy Malandain saw him picking up a string and falsely accused him of stealing the wallet.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.6</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Short (2M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Under what circumstances did Chervyakov die?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Terrified after General Brizzhalov shouted at him for repeatedly apologising, he went home and died of shock.</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.7</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">‘रस्सी का टुकड़ा’ कहानी का सारांश लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>गोदरविल बाज़ार जाते समय मितव्ययी किसान होशेकोर्न सड़क से एक रस्सी का टुकड़ा उठाता है; उसका शत्रु मलाँदे इसे देखकर उस पर 500 फ्रैंक का बटुआ चुराने का आरोप लगा देता है।</li><li>अगले दिन असली बटुआ वापस मिल जाने के बावजूद गाँव के लोग होशेकोर्न को चालाक और बेईमान समझते रहते हैं; इस निरंतर अविश्वास और अपमान से टूटकर वह मृत्यु को प्राप्त होता है।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.8</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">‘क्लर्क की मौत’ कहानी के माध्यम से अंतोन चेखव ने किस सामाजिक मानसिकता पर व्यंग्य किया है?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 5.9</span>\n          <span class=\"ncert-ex-marks\">NCERT Exercise · Long (5M)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">Write the summary and theme of \"Rassi Ka Tukda\" OR \"Clerk Ki Maut\".</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ View Complete Solution</summary>\n          <ul class=\"ncert-sol-list\"><li>Complete 5-mark summaries of Rassi Ka Tukda and Clerk Ki Maut.</li></ul>\n        </details>\n      </div>\n  </section>",
-  "ncertTopics": [
-    {
-      "id": "hindi-5-t1",
-      "code": "5.1",
-      "titleEn": "प्रतिपूर्ति 1: रस्सी का टुकड़ा — गाइ डी मोपासाँ",
-      "titleHi": "प्रतिपूर्ति 1: रस्सी का टुकड़ा — गाइ डी मोपासाँ",
-      "subTopics": [
-        {
-          "id": "hindi-5-t1-s1",
-          "code": "5.1.1",
-          "titleEn": "प्रतिपूर्ति 1: रस्सी का टुकड़ा — गाइ डी मोपासाँ",
-          "titleHi": "प्रतिपूर्ति 1: रस्सी का टुकड़ा — गाइ डी मोपासाँ"
-        }
-      ]
-    },
-    {
-      "id": "hindi-5-t2",
-      "code": "5.2",
-      "titleEn": "प्रतिपूर्ति 2: क्लर्क की मौत — अंतोन चेखव",
-      "titleHi": "प्रतिपूर्ति 2: क्लर्क की मौत — अंतोन चेखव",
-      "subTopics": [
-        {
-          "id": "hindi-5-t2-s1",
-          "code": "5.2.1",
-          "titleEn": "प्रतिपूर्ति 2: क्लर्क की मौत — अंतोन चेखव",
-          "titleHi": "प्रतिपूर्ति 2: क्लर्क की मौत — अंतोन चेखव"
-        }
-      ]
-    },
-    {
-      "id": "hindi-5-t3",
-      "code": "5.3",
-      "titleEn": "प्रतिपूर्ति 3: पेशगी — हेनरी लोपेज़",
-      "titleHi": "प्रतिपूर्ति 3: पेशगी — हेनरी लोपेज़",
-      "subTopics": [
-        {
-          "id": "hindi-5-t3-s1",
-          "code": "5.3.1",
-          "titleEn": "प्रतिपूर्ति 3: पेशगी — हेनरी लोपेज़",
-          "titleHi": "प्रतिपूर्ति 3: पेशगी — हेनरी लोपेज़"
-        }
-      ]
-    },
-    {
-      "id": "hindi-5-t4",
-      "code": "5.4",
-      "titleEn": "प्रतिपूर्ति: पात्र-परिचय एवं 100% बोर्ड तुलना तालिका",
-      "titleHi": "प्रतिपूर्ति: पात्र, देश एवं केंद्रीय संवेदना सारणी",
-      "subTopics": [
-        {
-          "id": "hindi-5-t4-s1",
-          "code": "5.4.1",
-          "titleEn": "प्रतिपूर्ति: पात्र-परिचय एवं 100% बोर्ड तुलना तालिका",
-          "titleHi": "प्रतिपूर्ति: पात्र, देश एवं केंद्रीय संवेदना सारणी"
-        }
-      ]
-    }
+  "extras": [],
+  "expected2027": [
+    "Roz (Agyeya) का सारांश एवं प्रश्नोत्तर"
   ]
 }

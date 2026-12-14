@@ -8999,7 +8999,7 @@ export function bootPortalRuntime(shared) {
             <span>${dMode === 'explore' ? `${totalParts} ${t('Parts', 'भाग')}` : (dMode === 'match' ? `${t('Matched', 'मिले')}: <strong style="color:#10b981;">${matchedCnt}/${totalParts}</strong>` : `${t('Score', 'स्कोर')}: <strong style="color:#10b981;">${qz.score}/${totalParts}</strong>`)}</span>
           </div>
           <div class="diagram-picker-strip">
-            ${diagrams.slice(0, 14).map((d, di) => `<button type="button" class="d3-filter-chip ${di === qrDiagramIdx ? 'active' : ''}" data-diag-select="${di}">${d.curated ? '⭐ ' : ''}${esc((useEnQr && d.titleEn ? d.titleEn : d.title).slice(0, 26))}</button>`).join('')}
+            ${diagrams.slice(0, 24).map((d, di) => `<button type="button" class="d3-filter-chip ${di === qrDiagramIdx ? 'active' : ''}" data-diag-select="${di}">${d.curated ? '⭐ ' : ''}${esc((useEnQr && d.titleEn ? d.titleEn : d.title).slice(0, 44))}</button>`).join('')}
           </div>
           <div class="diag-mode-bar" role="tablist">
             <button type="button" class="diag-mode-btn ${dMode === 'explore' ? 'active' : ''}" data-diag-mode="explore">🔍 ${t('Explore Parts', 'भाग जानें')}</button>
@@ -9698,7 +9698,7 @@ export function bootPortalRuntime(shared) {
       });
 
       portalAppRoot.addEventListener('click', (ev) => {
-        const rawTarget = ev.target;
+        const rawTarget = (ev.target && ev.target.nodeType === 3) ? ev.target.parentElement : ev.target;
         if (!rawTarget || typeof rawTarget.closest !== 'function') return;
 
         if (rawTarget.closest('#btnOpenPortalChapterQuiz')) {

@@ -3050,6 +3050,7 @@ export function bootPortalRuntime(shared) {
     if (typeof sheetPicker !== 'undefined' && sheetPicker) sheetPicker = null;
     if (typeof portalMinimizeFaiDrawer === 'function') portalMinimizeFaiDrawer();
   }
+  window.closeAllPortalModals = closeAllPortalModals;
 
   function closeActivePortalOverlay() {
     if (portalViewAsMenuOpen) {
@@ -3244,6 +3245,7 @@ export function bootPortalRuntime(shared) {
   let portalMentorBroadcastStatus = '';
   let portalTesterFlagMsg = '';
   let portalDualOtpTab = 'email';
+  let portalAuthSignInTab = 'email';
   let portalDualOtpEmailVal = '';
   let portalDualOtpPhoneVal = '';
   let portalDualOtpStatus = '';
@@ -5321,8 +5323,7 @@ export function bootPortalRuntime(shared) {
         ${activeTab === 'email' ? `
           <input type="email" id="inpPortalDualOtpEmail" value="${esc(portalDualOtpEmailVal || defaultEmail || '')}" placeholder="you@example.com" style="${inputSm}" />
           <div class="otp-channel-row">
-            <button type="button" class="btn btn-primary btn-sm" id="btnPortalDualSendEmailOtp" style="flex:1;">📧 ${t('Send 6-Digit Email OTP', '6-अंकीय Email OTP भेजें')}</button>
-            <button type="button" class="btn btn-sm" id="btnPortalDualEmailLink">🔗 ${t('Email Link', 'ईमेल लिंक')}</button>
+            <button type="button" class="btn btn-primary btn-sm" id="btnPortalDualSendEmailOtp" style="width:100%;">📧 ${t('Send 6-Digit Email OTP', '6-अंकीय Email OTP भेजें')}</button>
           </div>
           <div class="otp-channel-row">
             <input type="text" inputmode="numeric" maxlength="8" id="inpPortalDualOtpCode" placeholder="${t('Enter 6-digit code', '6-अंकीय कोड')}" style="${inputSm}flex:1;" />
@@ -5414,23 +5415,29 @@ export function bootPortalRuntime(shared) {
       const showGoogle = authCfg.googleAuthEnabled !== false;
       const showEmail = authCfg.emailAuthEnabled !== false || !showGoogle;
       const showSms = authCfg.phoneSmsEnabled !== false;
+      const authTab = (portalAuthSignInTab === 'phone' && showSms)
+        ? 'phone'
+        : (portalAuthSignInTab === 'otp' ? 'otp' : 'email');
       body = `
-        ${showGoogle ? `<button type="button" class="btn btn-primary" id="btnPortalAuthGoogle" style="width:100%;margin-bottom:12px;" ${busy ? 'disabled' : ''}>🔐 ${t('Continue with Google', 'Google से जारी रखें')}</button>` : ''}
-        ${showEmail ? `
-          ${showGoogle ? `<div style="text-align:center;font-size:11px;color:var(--muted);margin-bottom:12px;">— ${t('or with email', 'या ईमेल से')} —</div>` : ''}
+        ${showGoogle ? `<button type="button" class="btn btn-primary" id="btnPortalAuthGoogle" style="width:100%;margin-bottom:10px;" ${busy ? 'disabled' : ''}>🔐 ${t('Continue with Google', 'Google से जारी रखें')}</button>` : ''}
+        <div class="otp-channel-tabs" style="margin-bottom:10px;">
+          ${showEmail ? `<button type="button" class="btn btn-sm otp-channel-tab ${authTab === 'email' ? 'btn-primary' : ''}" data-portal-auth-tab="email">📧 ${t('Email', 'ईमेल')}</button>` : ''}
+          ${showSms ? `<button type="button" class="btn btn-sm otp-channel-tab ${authTab === 'phone' ? 'btn-primary' : ''}" data-portal-auth-tab="phone">📱 ${t('Mobile OTP', 'मोबाइल OTP')}</button>` : ''}
+          <button type="button" class="btn btn-sm otp-channel-tab ${authTab === 'otp' ? 'btn-primary' : ''}" data-portal-auth-tab="otp">🔐 ${t('Quick OTP', 'त्वरित OTP')}</button>
+        </div>
+        ${authTab === 'email' && showEmail ? `
           <label style="${labelStyle}">${t('Email', 'ईमेल')}</label>
           <input type="email" id="portalAuthEmail" value="${esc(portalAuthEmailVal || '')}" placeholder="you@example.com" autocomplete="email" style="${inputStyle}" />
-          <label style="${labelStyle}margin-top:12px;">${t('Password', 'पासवर्ड')}</label>
+          <label style="${labelStyle}margin-top:10px;">${t('Password', 'पासवर्ड')}</label>
           <input type="password" id="portalAuthPassword" placeholder="••••••••" autocomplete="${isSignup ? 'new-password' : 'current-password'}" style="${inputStyle}" />
-          ${portalAuthError ? `<div style="margin-top:12px;padding:9px 11px;border-radius:10px;background:rgba(220,38,38,0.10);border:1px solid rgba(220,38,38,0.35);color:#dc2626;font-size:12px;font-weight:700;">${esc(portalAuthError)}</div>` : ''}
-          <button type="button" class="btn btn-primary" id="btnPortalAuthSubmit" style="width:100%;margin-top:14px;" ${busy ? 'disabled' : ''}>${busy ? t('Please wait…', 'रुकें…') : isSignup ? t('Create Account', 'खाता बनाएं') : t('Sign In with Email', 'ईमेल से साइन इन करें')}</button>
-          <button type="button" class="btn btn-sm" id="btnPortalAuthToggleMode" style="width:100%;margin-top:8px;">${isSignup ? t('Already have an account? Sign in', 'खाता है? साइन इन करें') : t('New here? Create account', 'नए हैं? खाता बनाएं')}</button>
-          <button type="button" class="btn btn-sm" id="btnPortalAuthForgot" style="width:100%;margin-top:8px;" ${busy ? 'disabled' : ''}>🔑 ${t('Forgot Password?', 'पासवर्ड भूल गए?')}</button>
-          <button type="button" class="btn btn-sm" id="btnPortalEmailLink" style="width:100%;margin-top:8px;">📧 ${t('Email me a sign-in link', 'मुझे sign-in link ईमेल करें')}</button>
-        ` : (portalAuthError ? `<div style="margin-top:12px;padding:9px 11px;border-radius:10px;background:rgba(220,38,38,0.10);border:1px solid rgba(220,38,38,0.35);color:#dc2626;font-size:12px;font-weight:700;">${esc(portalAuthError)}</div>` : '')}
-        ${portalAuthNotice ? `<div style="margin-top:12px;padding:9px 11px;border-radius:10px;background:rgba(22,163,74,0.12);border:1px solid rgba(22,163,74,0.40);color:#16a34a;font-size:12px;font-weight:700;">${esc(portalAuthNotice)}</div>` : ''}
-        ${showSms ? `
-          <div style="text-align:center;font-size:11px;color:var(--muted);margin:14px 0 10px;">— ${t('or mobile SMS OTP', 'या मोबाइल SMS OTP')} —</div>
+          ${portalAuthError ? `<div style="margin-top:10px;padding:9px 11px;border-radius:10px;background:rgba(220,38,38,0.10);border:1px solid rgba(220,38,38,0.35);color:#dc2626;font-size:12px;font-weight:700;">${esc(portalAuthError)}</div>` : ''}
+          <button type="button" class="btn btn-primary" id="btnPortalAuthSubmit" style="width:100%;margin-top:12px;" ${busy ? 'disabled' : ''}>${busy ? t('Please wait…', 'रुकें…') : isSignup ? t('Create Account', 'खाता बनाएं') : t('Sign In with Email', 'ईमेल से साइन इन करें')}</button>
+          <div style="display:flex;gap:8px;margin-top:8px;">
+            <button type="button" class="btn btn-sm" id="btnPortalAuthToggleMode" style="flex:1;">${isSignup ? t('Sign In', 'साइन इन') : t('Create Account', 'नया खाता')}</button>
+            <button type="button" class="btn btn-sm" id="btnPortalAuthForgot" style="flex:1;" ${busy ? 'disabled' : ''}>🔑 ${t('Forgot?', 'पासवर्ड भूल गए?')}</button>
+          </div>
+          <button type="button" class="btn btn-sm" id="btnPortalEmailLink" style="width:100%;margin-top:8px;">📧 ${t('Email me a sign-in link (2FA friendly)', 'ईमेल साइन-इन लिंक भेजें')}</button>
+        ` : authTab === 'phone' && showSms ? `
           <label style="${labelStyle}">${t('Mobile number', 'मोबाइल नंबर')}</label>
           <input type="tel" id="portalAuthPhone" value="${esc(portalPhoneNumberVal || '')}" placeholder="+91 98765 43210" autocomplete="tel" style="${inputStyle}" />
           ${portalPhoneStage === 'code' ? `
@@ -5440,17 +5447,20 @@ export function bootPortalRuntime(shared) {
           ` : `
           <button type="button" class="btn btn-primary" id="btnPortalPhoneSend" style="width:100%;margin-top:10px;" ${busy ? 'disabled' : ''}>📱 ${t('Send OTP on Mobile', 'मोबाइल पर OTP भेजें')}</button>
           `}
-        ` : ''}
-        ${renderPortalDualOtpCardHtml(portalAuthEmailVal || '', portalPhoneNumberVal || '')}
-        <div style="margin-top:10px;font-size:11px;color:var(--muted);text-align:center;">${t('Auth channels are synced remotely via app_config/auth_settings (cached offline).', 'Auth चैनल app_config/auth_settings से सिंक होते हैं।')}</div>
+          ${portalAuthError ? `<div style="margin-top:10px;padding:9px 11px;border-radius:10px;background:rgba(220,38,38,0.10);border:1px solid rgba(220,38,38,0.35);color:#dc2626;font-size:12px;font-weight:700;">${esc(portalAuthError)}</div>` : ''}
+        ` : `
+          ${renderPortalDualOtpCardHtml(portalAuthEmailVal || '', portalPhoneNumberVal || '')}
+          ${portalAuthError ? `<div style="margin-top:10px;padding:9px 11px;border-radius:10px;background:rgba(220,38,38,0.10);border:1px solid rgba(220,38,38,0.35);color:#dc2626;font-size:12px;font-weight:700;">${esc(portalAuthError)}</div>` : ''}
+        `}
+        ${portalAuthNotice ? `<div style="margin-top:10px;padding:9px 11px;border-radius:10px;background:rgba(22,163,74,0.12);border:1px solid rgba(22,163,74,0.40);color:#16a34a;font-size:12px;font-weight:700;">${esc(portalAuthNotice)}</div>` : ''}
       `;
     }
     return `
       <div class="onboarding-backdrop" id="portalAuthBackdrop" style="z-index:1700;">
         <div class="onboarding-modal" style="max-width:430px;width:100%;">
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px;">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px;">
             <div style="font-weight:900;font-size:15.5px;color:var(--ink);">🔐 ${t('Account', 'खाता')}</div>
-            ${isPortalAuthGateRequired() ? '' : '<button type="button" class="btn btn-sm" id="btnClosePortalAuth">✕</button>'}
+            <button type="button" class="btn btn-sm" id="btnClosePortalAuth" aria-label="Close">✕</button>
           </div>
           ${body}
         </div>
@@ -5511,9 +5521,16 @@ export function bootPortalRuntime(shared) {
     if (btnClosePortalAuth) btnClosePortalAuth.onclick = function () {
       portalAuthModalOpen = false; portalAuthBusy = false; refreshAuthUi();
     };
+    document.querySelectorAll('[data-portal-auth-tab]').forEach(function (b) {
+      b.onclick = function () {
+        portalAuthSignInTab = b.getAttribute('data-portal-auth-tab') || 'email';
+        portalAuthError = '';
+        refreshAuthUi();
+      };
+    });
     const portalAuthBackdrop = document.getElementById('portalAuthBackdrop');
     if (portalAuthBackdrop) portalAuthBackdrop.onclick = function (e) {
-      if (e.target === portalAuthBackdrop && !isPortalAuthGateRequired()) { portalAuthModalOpen = false; portalAuthBusy = false; refreshAuthUi(); }
+      if (e.target === portalAuthBackdrop) { portalAuthModalOpen = false; portalAuthBusy = false; refreshAuthUi(); }
     };
     const btnPortalAuthGoogle = document.getElementById('btnPortalAuthGoogle');
     if (btnPortalAuthGoogle) btnPortalAuthGoogle.onclick = function () {
@@ -5650,7 +5667,7 @@ export function bootPortalRuntime(shared) {
       sha256HexPortal(email + ':' + code).then(function (hash) {
         savePortalPendingOtp({ identifier: email, channel: 'email', codeHash: hash, expiresAtMs: expiresAtMs, attemptsLeft: 5 });
         portalDualOtpExpiresAt = expiresAtMs;
-        portalDualOtpStatus = `📧 Email OTP ready: ${code} (10 min valid). Opening mail app…`;
+        portalDualOtpStatus = t('📧 6-digit Email OTP prepared (valid 10 min). Opening mail app…', '📧 6-अंकीय Email OTP तैयार है (10 मिनट मान्य)। मेल ऐप खुल रहा है…');
         refreshAuthUi();
         try {
           const sub = encodeURIComponent('Your AbhyasOS verification code');
@@ -5720,12 +5737,12 @@ export function bootPortalRuntime(shared) {
             body: JSON.stringify({ phone: digits, code: token, templateName: authCfg.whatsappTemplateName })
           }).then(function (r) {
             portalDualOtpStatus = r.ok
-              ? `💬 WhatsApp OTP sent via Webhook — enter token ${token} (10m valid).`
-              : `💬 Quick-Verify fallback: send token ${token} via WhatsApp.`;
+              ? t('💬 WhatsApp OTP sent via Webhook (valid 10 min).', '💬 WhatsApp OTP भेज दिया गया है (10 मिनट मान्य)।')
+              : t('💬 Opening WhatsApp Quick-Verify…', '💬 WhatsApp Quick-Verify खुल रहा है…');
             if (!r.ok) try { window.open(deepLink, '_blank'); } catch (_e) {}
             refreshAuthUi();
           }).catch(function () {
-            portalDualOtpStatus = `💬 Quick-Verify fallback: send token ${token} via WhatsApp.`;
+            portalDualOtpStatus = t('💬 Opening WhatsApp Quick-Verify…', '💬 WhatsApp Quick-Verify खुल रहा है…');
             try { window.open(deepLink, '_blank'); } catch (_e) {}
             refreshAuthUi();
           });

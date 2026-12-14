@@ -380,6 +380,10 @@ object GoogleSignInManager {
     private fun friendlyAuthError(ex: Throwable): String {
         val msg = (ex.message ?: "").uppercase()
         return when {
+            ex is com.google.firebase.auth.FirebaseAuthMultiFactorException ||
+                msg.contains("SECOND FACTOR") ||
+                msg.contains("MFA") ->
+                "2-Step Verification (MFA) is active on this account. Please sign in with 'Continue with Google' or 'Email Sign-In Link'."
             msg.contains("OPERATION_NOT_ALLOWED") ->
                 "Email login is not enabled yet. Enable Email/Password provider in Firebase Authentication."
             msg.contains("EMAIL_EXISTS") ->

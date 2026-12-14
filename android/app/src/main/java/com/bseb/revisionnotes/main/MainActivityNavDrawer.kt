@@ -116,6 +116,12 @@ internal fun MainActivity.showNavigationDrawerDialog() {
     val hostActivity = this
     if (isFinishing || isDestroyed) return
     navDrawerDialog?.takeIf { it.isShowing }?.dismiss()
+    if (dashboardWebViewReady) {
+        binding.dashboardWebView.evaluateJavascript(
+            "if (window.closeAllPortalModals) { window.closeAllPortalModals(); if (window.refreshDashboard) window.refreshDashboard(); }",
+            null
+        )
+    }
 
     val isEn = printState.studyMedium == StudyMedium.ENGLISH
     val pal = resolveNoticeDrawerPalette()
@@ -608,7 +614,7 @@ internal fun MainActivity.showNavigationDrawerDialog() {
     themeBox.addView(themeHdr)
 
     val currentNormTheme = AppThemeMode.fromPref(themeKey)
-    val rowStarts = (themeSwatches.indices step 3).toList()
+    val rowStarts = (themeSwatches.indices step 2).toList()
     for ((rIdx, rowStart) in rowStarts.withIndex()) {
         val rowLayout = LinearLayout(this).apply {
             orientation = LinearLayout.HORIZONTAL
@@ -619,12 +625,12 @@ internal fun MainActivity.showNavigationDrawerDialog() {
                 if (rIdx < rowStarts.lastIndex) bottomMargin = (6 * dp).roundToInt()
             }
         }
-        for (colIdx in 0..2) {
+        for (colIdx in 0..1) {
             val sw = themeSwatches.getOrNull(rowStart + colIdx)
             if (sw == null) {
                 rowLayout.addView(View(this).apply {
                     layoutParams = LinearLayout.LayoutParams(0, 1, 1f).apply {
-                        if (colIdx < 2) marginEnd = (6 * dp).roundToInt()
+                        if (colIdx < 1) marginEnd = (6 * dp).roundToInt()
                     }
                 })
                 continue
@@ -633,7 +639,7 @@ internal fun MainActivity.showNavigationDrawerDialog() {
             val pill = LinearLayout(this).apply {
                 orientation = LinearLayout.HORIZONTAL
                 gravity = Gravity.CENTER_VERTICAL
-                setPadding((7 * dp).roundToInt(), (7 * dp).roundToInt(), (7 * dp).roundToInt(), (7 * dp).roundToInt())
+                setPadding((8 * dp).roundToInt(), (8 * dp).roundToInt(), (8 * dp).roundToInt(), (8 * dp).roundToInt())
                 background = GradientDrawable().apply {
                     cornerRadius = 9 * dp
                     setColor(if (isSelected) pal[2] else panelBg)
@@ -643,7 +649,7 @@ internal fun MainActivity.showNavigationDrawerDialog() {
                     )
                 }
                 layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f).apply {
-                    if (colIdx < 2) marginEnd = (6 * dp).roundToInt()
+                    if (colIdx < 1) marginEnd = (6 * dp).roundToInt()
                 }
                 isClickable = true
                 isFocusable = true

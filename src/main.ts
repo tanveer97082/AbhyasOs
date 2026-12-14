@@ -24087,7 +24087,7 @@ function bindEvents(): void {
       return;
     }
     if (res.smsLink) window.location.href = res.smsLink;
-    st.textContent = `📩 SMS/Email OTP ready — code ${res.code}. SMS composer open hua hai; code copy karke email me bhi use kar sakte hain.`;
+    st.textContent = '📩 SMS/Email OTP तैयार है (10 मिनट मान्य)। SMS composer open हुआ है।';
   });
   document.getElementById('btnVerifyPhoneOtp')?.addEventListener('click', async () => {
     const st = otpStatusEl();
@@ -24113,7 +24113,7 @@ function bindEvents(): void {
       return;
     }
     window.location.href = svc.buildEmailOtpLink(email, res.code);
-    st.textContent = `📧 Email OTP ready — code ${res.code} enter karein (10 min valid). Mail app khul gaya hai; chaaho to code copy karke kisi bhi mailbox se bhej sakte ho.`;
+    st.textContent = '📧 Email OTP तैयार है (10 मिनट मान्य)। Mail app खुल गया है।';
   });
   document.getElementById('btnVerifyEmailOtp')?.addEventListener('click', async () => {
     const st = otpStatusEl();
@@ -24148,7 +24148,7 @@ function bindEvents(): void {
       return;
     }
     window.location.href = svc.buildEmailOtpLink(otpEmailValue(), res.code);
-    st.textContent = `📧 Email OTP ready — code ${res.code} enter karein (10 min valid).`;
+    st.textContent = '📧 Email OTP तैयार है (10 मिनट मान्य)।';
   };
   document.getElementById('btnResendEmailOtp')?.addEventListener('click', () => {
     void issueEmailOtpToStatus();

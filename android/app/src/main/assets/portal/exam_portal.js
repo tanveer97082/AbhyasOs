@@ -322,7 +322,7 @@
       const trimmed = inner.trim();
       const chars = [...trimmed];
       return chars.length > 0 && chars.every((c) => MATH_SUB_MAP[c]) ? chars.map((c) => MATH_SUB_MAP[c]).join("") : `_${trimmed}`;
-    }).replace(/<\/?(?:sup|sub)\s*>/gi, "");
+    }).replace(/<\/?span\b[^>]*>/gi, "").replace(/<\/?(?:sup|sub)\s*>/gi, "");
   }
   function restoreSafeSubSupTags(escapedHtml) {
     if (!escapedHtml || !/&lt;\/?(?:sup|sub)\s*&gt;/i.test(escapedHtml)) {
@@ -356,7 +356,10 @@
     while (openStack.length > 0) {
       out += `</${openStack.pop()}>`;
     }
-    return out;
+    return out.replace(
+      /&lt;span\s+class=(?:&quot;|&#39;)math-(vec|frac|num|den)(?:&quot;|&#39;)&gt;([\s\S]*?)&lt;\/span&gt;/gi,
+      '<span class="math-$1">$2</span>'
+    );
   }
   function esc(value) {
     const plain = mapSubSupToPlain(String(value ?? ""));

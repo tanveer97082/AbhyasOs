@@ -231,6 +231,11 @@ internal object PrintMathSanitizer {
         while (supDepth-- > 0) out.append("</sup>")
         while (subDepth-- > 0) out.append("</sub>")
         return out.toString()
+            .replace(
+                Regex("""&lt;span\s+class=(?:&quot;|'|&#39;)math-(vec|frac|num|den)(?:&quot;|'|&#39;)&gt;([\s\S]*?)&lt;/span&gt;""", RegexOption.IGNORE_CASE)
+            ) { m ->
+                "<span class=\"math-${m.groupValues[1].lowercase()}\">${m.groupValues[2]}</span>"
+            }
     }
 
     private fun sanitizeMathRespectingTags(cleaned: String): String {

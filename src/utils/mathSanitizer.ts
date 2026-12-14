@@ -205,6 +205,7 @@ function mapSubSupToPlain(raw: string): string {
         ? chars.map((c) => MATH_SUB_MAP[c]).join('')
         : `_${trimmed}`;
     })
+    .replace(/<\/?span\b[^>]*>/gi, '')
     .replace(/<\/?(?:sup|sub)\s*>/gi, '');
 }
 
@@ -240,7 +241,10 @@ function restoreSafeSubSupTags(escapedHtml: string): string {
   while (openStack.length > 0) {
     out += `</${openStack.pop()}>`;
   }
-  return out;
+  return out.replace(
+    /&lt;span\s+class=(?:&quot;|&#39;)math-(vec|frac|num|den)(?:&quot;|&#39;)&gt;([\s\S]*?)&lt;\/span&gt;/gi,
+    '<span class="math-$1">$2</span>',
+  );
 }
 
 export function esc(value: unknown): string {

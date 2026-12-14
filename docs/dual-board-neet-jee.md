@@ -127,6 +127,41 @@ attempts mein judte hain.
 - **Score prediction (analysis ke andar):** mock batches se mean ± spread
   range, ya practice accuracy ±10 — hamesha "estimate only" disclaimer ke saath.
 
+## Team Test (group exam) — dashboard/tests ke top par
+
+Team Test koi gehra menu nahi hai: **Dashboard ke top par prominent hub card**
+(countdown ke just baad, har track par) aur **Tests tab ke landing par**
+dikhai deta hai. NEET/JEE cards ke mock section se bhi wahi hub milta hai.
+Ek hi merged design hai (alag phases nahi):
+
+- **Online mode (web):** host room banata hai → unique 6-char code
+  (`12N-XXXXXX` format: Class + Exam letter + random) Firestore `exam_rooms`
+  doc mein save hota hai (code collision par naya code banta hai) → dost code
+  daal kar lobby mein aata hai (app **standard verify** karta hai: room ki
+  class/exam uski profile class se match na ho to join block; seat full ya
+  room expire (24h) ho to bhi block) → host Start dabata hai to sabka
+  timer synced (`startAt`) → submit par scores room mein, team total auto.
+- **Offline mode (net nahi / Android portal abhi):** lamba code (config +
+  seed + checksum) banta hai — WhatsApp par text ki tarah bhejo, dost app
+  mein paste kare to checksum + standard verify karke wahin se test ban
+  jata hai (banks bundled hain, seed same = questions same). Result code
+  se host team total jodta hai. Net wapas aaye to pending results room mein
+  sync ho sakte hain.
+- Android portal abhi offline-code mode par chalti hai (native team-room
+  bridge baaki hai — admin bridge students ke liye gated hai, isliye
+  galat tarike se use nahi kiya gaya). Web par online lobby live hai.
+
+## Question Report (har question par 🚩)
+
+Har question card par **🚩 Report** button hai — chapter-wise practice,
+PYQ sets, timed mocks, **board CBT tests** aur **flashcards** sab mein.
+Report form mein: sawal ka snapshot, **reason select** (wrong answer /
+wrong question / out-of-syllabus / typo / diagram / level / other),
+**detail likhne ka box**, sahi jawab kya hona chahiye (optional), naam
+(optional). Report device par queue hoti hai aur Firebase
+`question_reports` mein jati hai; admin dashboard ke Crash & Glitch
+section ke neeche **Question Reports list** mein dikhti hai.
+
 ## Notifications page (apna page, dual-enabled)
 
 Bottom nav mein alag **🔔 Notices** tab/page hai (drawer ke alawa):

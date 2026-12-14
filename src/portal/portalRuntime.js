@@ -64,6 +64,9 @@ export function bootPortalRuntime(shared) {
     recordAttempts: _sharedRecordAttempts,
     mergeAttempts: _sharedMergeAttempts,
     loadExamDates: _sharedLoadExamDates,
+    renderTeamTestHubHtml: _sharedRenderTeamTestHubHtml,
+    renderQuestionReportModalHtml: _sharedRenderQuestionReportModalHtml,
+    bindQuestionReportEvents: _sharedBindQuestionReportEvents,
     classifySyllabusScope: _sharedClassifySyllabusScope,
     ABHYAS_TRACKS: _SHARED_ABHYAS_TRACKS,
     APP_FEATURES_CATALOG: _SHARED_APP_FEATURES_CATALOG,
@@ -530,6 +533,9 @@ export function bootPortalRuntime(shared) {
   }
 
   let quickRev = loadQuickRev();
+  if (_sharedBindQuestionReportEvents) {
+    try { _sharedBindQuestionReportEvents({}); } catch (e) {}
+  }
   let qrMode = 'flashcards'; // flashcards | weak_topics | rapid_sheet | sprint | true_false | fill_blank | autoplay | match | mistakes
   let qrSubjectId = 'biology';
   let qrChapterId = 1;
@@ -4258,7 +4264,7 @@ export function bootPortalRuntime(shared) {
       host.id = 'portalGlobalOverlayHost';
       document.body.appendChild(host);
     }
-    let out = '';
+    let out = _sharedRenderQuestionReportModalHtml ? _sharedRenderQuestionReportModalHtml(studyMedium === 'en') : '';
     if (MODE !== 'dashboard') {
       out += renderPortalAuthModalHtml();
       out += renderPortalUninstallModalHtml();
@@ -9097,6 +9103,7 @@ export function bootPortalRuntime(shared) {
         </div>
       </div>
       <div class="tts-audio-bar">
+        <button type="button" class="btn btn-sm" data-report-btn data-report-subject="${esc(qrSubjectId)}" data-report-qtype="flashcard" style="border:1.5px solid #fecaca;background:#fff1f2;color:#991b1b">🚩 ${t('Report', 'रिपोर्ट')}</button>
         <button type="button" class="btn btn-sm" id="btnQrListenCard" data-rev-action="fc-listen">${isSpeakingCard ? `⏹ ${t('Stop', 'रोकें')}` : `🔊 ${t('Listen / सुनें', 'सुनें')}`}</button>
         ${PORTAL_TTS_SPEEDS.map(sp => `<button type="button" class="tts-speed-btn ${portalTtsRate === sp ? 'active' : ''}" data-rev-action="tts-rate" data-portal-tts-rate="${sp}">${sp}x</button>`).join('')}
         <button type="button" class="btn btn-sm" data-rev-action="fc-flip" style="margin-left:auto;">↻ ${qrCardFlipped ? t('Question', 'प्रश्न') : t('Show Answer', 'उत्तर देखें')}</button>
@@ -9955,6 +9962,32 @@ export function bootPortalRuntime(shared) {
     if (!res.ok) throw new Error(kind + ' feed ' + res.status);
     return await res.json();
   }
+
+  const portalTeamTransport = {
+    userName: function () {
+      try {
+        const fromBridge = window.AndroidBridge && window.AndroidBridge.getStudentName ? String(window.AndroidBridge.getStudentName() || '').trim() : '';
+        return fromBridge || String(portalOnboardingDraft.studentName || '').trim() || 'Student';
+      } catch (e) { return 'Student'; }
+    },
+    userClass: function () { return String(portalOnboardingDraft.classLevel || ''); },
+    userId: function () {
+      try {
+        let id = window.localStorage.getItem('abhyasos_team_uid') || '';
+        if (!id) {
+          id = 'u-' + Date.now().toString(36) + '-' + Math.floor(Math.random() * 1e6).toString(36);
+          window.localStorage.setItem('abhyasos_team_uid', id);
+        }
+        return id;
+      } catch (e) { return 'u-local'; }
+    },
+    // Native team-room bridge is not wired yet (admin bridge is admin-gated),
+    // so portal always falls back to offline codes — which fully work here.
+    createRoom: async function () { return false; },
+    fetchRoom: async function () { return null; },
+    updateRoom: async function () { return false; },
+    submitResult: async function () { return false; },
+  };
 
   function portalNoticeFeedCardHtml(item, kindLabel) {
     const url = String(item.url || '');
@@ -12562,6 +12595,12 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
       </section>
     `;
 
+    // 2A. Team Test hub (prominent, outside deep cards)
+    if (isPortalFeatureActive('exam_packs') && _sharedRenderTeamTestHubHtml) {
+      const portalTeamPreset = portalExamPackTrackId.startsWith('neet') ? 'NEET' : portalExamPackTrackId.startsWith('jee') ? 'JEE' : portalExamPackTrackId === 'board_neet_jee' ? 'board' : 'competitive';
+      html += _sharedRenderTeamTestHubHtml({ isEn: studyMedium === 'en', presetExam: portalTeamPreset });
+    }
+
     // 2B. Exam-Based Track Pack (under-10 exam tracks): Notes + PYQ + Revision + Mock Test
     // JEE track: PYQ archive + official notifications auto-fetch only (for now)
     if (isPortalFeatureActive('exam_packs') && _sharedGetExamTrackPackById && _sharedRenderExamPackHtml) {
@@ -13405,6 +13444,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
           } catch (_e) {}
         },
         onDataChanged: function () { renderDashboard(); },
+        teamTransport: portalTeamTransport,
       });
     }
     const portalNoticesEntryBtn = document.getElementById('btnPortalOpenNoticesPage');
@@ -13479,6 +13519,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
                     (items || []).forEach(function (it) { recordMistakeMcq(it.subjectId, it.chapterId, it, null); });
                   } catch (_e) {}
                 },
+                teamTransport: portalTeamTransport,
               });
             }
           }
@@ -15828,6 +15869,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
       const histList = analytics.history || [];
       const avgHist = histList.length ? Math.round(histList.reduce((a, b) => a + (b.percentage || 0), 0) / histList.length) : 0;
       const verHist = histList.filter(h => (h.focusSwitches || 0) === 0 && !h.autoSubmittedByProctor).length;
+      const portalTeamHubHtml = _sharedRenderTeamTestHubHtml ? _sharedRenderTeamTestHubHtml({ isEn: studyMedium === 'en', presetExam: 'board' }) : '';
       const portalBoardAnalysisHtml = _sharedRenderAnalysisDashboardHtml ? _sharedRenderAnalysisDashboardHtml({
         isEn: studyMedium === 'en',
         scope: 'board',
@@ -15844,6 +15886,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
           </div>
           ${renderSubHeaderQuickActionsHtml()}
         </div>
+        ${portalTeamHubHtml}
         ${portalBoardAnalysisHtml}
         <button type="button" class="th-shortcut-card" id="btnTestsOpenHistoryHub">
           <div class="th-shortcut-left">
@@ -17127,6 +17170,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
             <div style="display:flex;align-items:center;gap:6px;">
               <span class="cbt-q-marks-pill">${activeSection === 'A' ? '1 Mark' : (activeSection === 'B' ? '2 Marks' : '5 Marks')}</span>
               <span class="cbt-q-status-tag st-${tileStatus}">${statusTextMap[tileStatus] || ''}</span>
+              <button type="button" class="btn btn-sm" data-report-btn data-report-subject="${esc(activeTest.subjectId || '')}" data-report-chapter="${esc((curSecList[curIdx] || {}).chapterTitle || '')}" data-report-qtype="${activeSection === 'A' ? 'mcq' : 'subjective'}" data-report-qtext="${esc(encodeURIComponent(String((curSecList[curIdx] || {}).questionEn || (curSecList[curIdx] || {}).question || '')))}" style="border:1.5px solid #fecaca;background:#fff1f2;color:#991b1b">🚩</button>
             </div>
           </div>
           ${questionStageHtml}

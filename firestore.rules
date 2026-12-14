@@ -520,5 +520,20 @@ service cloud.firestore {
         isValidId(reportId) &&
         isAdmin();
     }
+
+    // ==================== 7. TEAM TEST ROOMS (code is the capability) ====================
+    match /exam_rooms/{code} {
+      allow read: if isSignedIn() && isValidId(code);
+      allow create: if isSignedIn() && isValidId(code);
+      allow update: if isSignedIn() && isValidId(code);
+      allow delete: if isAdmin();
+    }
+
+    // ==================== 8. QUESTION REPORTS (students report, admins triage) ====================
+    match /question_reports/{reportId} {
+      allow create: if isSignedIn() && isValidId(reportId);
+      allow read, list: if isAdmin();
+      allow update, delete: if isAdmin();
+    }
   }
 }

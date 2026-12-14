@@ -4860,6 +4860,7 @@
     <p class="ep-qtext">${esc(qText)}</p>
     <div class="ep-opts">${opts}</div>
     <div class="ep-explain" data-ep-explain>${esc(explain)}</div>
+    <div style="text-align:right;margin-top:6px"><button type="button" data-report-btn data-report-subject="${esc(qItem.subject)}" data-report-qtype="mcq" style="border:1.5px solid #fecaca;background:#fff1f2;color:#991b1b;font-weight:800;font-size:11px;border-radius:14px;padding:4px 10px;cursor:pointer">🚩 Report</button></div>
   </div>`;
   }
   function renderExamPackHtml(pack, opts) {
@@ -5432,6 +5433,11 @@
           toggleBtn.setAttribute("aria-expanded", currentlyHidden ? "true" : "false");
           return;
         }
+        const teamScrollBtn = target.closest("[data-team-scroll]");
+        if (teamScrollBtn) {
+          document.querySelector("[data-team-wrap]")?.scrollIntoView({ behavior: "smooth", block: "center" });
+          return;
+        }
         const modeBtn = target.closest("[data-abhyas-mode-btn]");
         if (modeBtn && currentChapter) {
           wrap.dataset.abhyasMode = modeBtn.dataset.abhyasModeBtn || "practice";
@@ -5783,8 +5789,877 @@
   </div>`;
     return wrap(`${kpiHtml}${heatmapHtml}${weakestHtml}${topicsHtml}${quadrantHtml}${errorsHtml}${trendHtml}${predictionHtml}${falseHtml}`);
   }
+  const QUESTION_REPORTS_KEY = "abhyasos_question_reports_v1";
+  function saveQuestionReportLocal(report) {
+    try {
+      const existing = JSON.parse(localStorage.getItem(QUESTION_REPORTS_KEY) || "[]");
+      const next = [report, ...Array.isArray(existing) ? existing : []].slice(0, 100);
+      localStorage.setItem(QUESTION_REPORTS_KEY, JSON.stringify(next));
+    } catch {
+    }
+  }
+  function renderQuestionReportModalHtml(isEn) {
+    const reasonOptions = [
+      { v: "wrong-answer", en: "Wrong answer key (गलत उत्तर)", hi: "गलत उत्तर कुंजी (Wrong answer)" },
+      { v: "wrong-question", en: "Question/statement is wrong (प्रश्न गलत है)", hi: "प्रश्न/कथन गलत है (Wrong question)" },
+      { v: "out-of-syllabus", en: "Out of current syllabus (syllabus से बाहर)", hi: "वर्तमान syllabus से बाहर (Out of syllabus)" },
+      { v: "typo", en: "Typo / spelling / formatting", hi: "टाइपो / वर्तनी / formatting" },
+      { v: "diagram-issue", en: "Diagram issue (चित्र समस्या)", hi: "चित्र समस्या (Diagram issue)" },
+      { v: "difficulty", en: "Level is wrong (too easy/hard)", hi: "Level गलत है (बहुत आसान/कठिन)" },
+      { v: "other", en: "Other (अन्य)", hi: "अन्य (Other)" }
+    ];
+    return `<div data-report-modal style="display:none;position:fixed;inset:0;background:rgba(2,6,23,.55);z-index:9999;align-items:center;justify-content:center;padding:14px" role="dialog" aria-modal="true">
+    <div style="background:#fff;border-radius:16px;max-width:540px;width:100%;max-height:90vh;overflow:auto;padding:16px;color:#0f172a;box-shadow:0 20px 50px rgba(0,0,0,.35)">
+      <h3 style="margin:0 0 8px;font-size:16px">🚩 ${isEn ? "Report this question" : "इस प्रश्न की रिपोर्ट करें"}</h3>
+      <div data-report-snapshot style="background:#f8fafc;border:1px dashed #cbd5e1;border-radius:10px;padding:8px;font-size:12.5px;max-height:110px;overflow:auto;white-space:pre-wrap"></div>
+      <label style="display:block;font-weight:800;font-size:12.5px;margin:12px 0 4px">${isEn ? "Reason (required)" : "कारण चुनें (आवश्यक)"}</label>
+      <select data-report-reason class="ep-select" style="width:100%">
+        <option value="">— ${isEn ? "Select reason" : "कारण चुनें"} —</option>
+        ${reasonOptions.map((o) => `<option value="${o.v}">${esc(isEn ? o.en : o.hi)}</option>`).join("")}
+      </select>
+      <label style="display:block;font-weight:800;font-size:12.5px;margin:12px 0 4px">${isEn ? "What is doubtful? (required)" : "शक क्या है? विस्तार से लिखें (आवश्यक)"}</label>
+      <textarea data-report-details rows="3" style="width:100%;border:1.5px solid #cbd5e1;border-radius:10px;padding:8px;font-size:13px" placeholder="${esc(isEn ? "e.g. Answer key says B, but NCERT line says C..." : "जैसे: उत्तर कुंजी B कहती है, लेकिन NCERT पंक्ति C कहती है...")}"></textarea>
+      <label style="display:block;font-weight:800;font-size:12.5px;margin:12px 0 4px">${isEn ? "Correct answer should be (optional)" : "सही उत्तर क्या होना चाहिए? (optional)"}</label>
+      <input data-report-expected type="text" style="width:100%;border:1.5px solid #cbd5e1;border-radius:10px;padding:8px;font-size:13px" placeholder="${esc(isEn ? "e.g. Option C" : "जैसे: विकल्प C")}">
+      <label style="display:block;font-weight:800;font-size:12.5px;margin:12px 0 4px">${isEn ? "Your name (optional)" : "आपका नाम (optional)"}</label>
+      <input data-report-name type="text" style="width:100%;border:1.5px solid #cbd5e1;border-radius:10px;padding:8px;font-size:13px">
+      <div data-report-status style="font-weight:800;font-size:12.5px;margin-top:8px;min-height:16px"></div>
+      <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:10px">
+        <button type="button" class="btn btn-sm" data-report-cancel>${isEn ? "Cancel" : "रद्द करें"}</button>
+        <button type="button" class="btn btn-primary btn-sm" data-report-submit style="background:#dc2626;border-color:#dc2626">🚩 ${isEn ? "Submit Report" : "Report भेजें"}</button>
+      </div>
+    </div>
+  </div>`;
+  }
+  function openQuestionReportModal(doc, ctx) {
+    const modal = doc.querySelector("[data-report-modal]");
+    if (!modal) return;
+    modal.dataset.reportSubject = ctx.subject || "";
+    modal.dataset.reportSubjectId = ctx.subjectId || "";
+    modal.dataset.reportChapter = ctx.chapter || "";
+    modal.dataset.reportChapterId = ctx.chapterId ? String(ctx.chapterId) : "";
+    modal.dataset.reportQtype = ctx.qtype || "mcq";
+    const snap = modal.querySelector("[data-report-snapshot]");
+    if (snap) snap.textContent = String(ctx.questionText || "").slice(0, 600);
+    const status = modal.querySelector("[data-report-status]");
+    if (status) status.textContent = "";
+    modal.style.display = "flex";
+  }
+  function closeQuestionReportModal(doc) {
+    const modal = doc.querySelector("[data-report-modal]");
+    if (modal) modal.style.display = "none";
+  }
+  function bindQuestionReportEvents(callbacks = {}) {
+    const body = document.body;
+    if (!body || body.dataset.reportBound) return;
+    body.dataset.reportBound = "1";
+    document.addEventListener("click", (ev) => {
+      const target = ev.target;
+      const btn = target.closest("[data-report-btn]");
+      if (btn) {
+        ev.preventDefault();
+        const card = btn.closest("[data-ep-question], [data-fc-card], .fc-swipe-card-shell, .fc-card");
+        const qtext = (btn.dataset.reportQtext ? decodeURIComponent(btn.dataset.reportQtext) : "") || card?.querySelector(".ep-qtext, .fc-body")?.textContent?.trim() || card?.textContent?.trim().slice(0, 300) || "";
+        openQuestionReportModal(document, {
+          subject: btn.dataset.reportSubject || card?.dataset.reportSubject || "",
+          subjectId: btn.dataset.reportSubjectId || "",
+          chapter: btn.dataset.reportChapter || card?.dataset.reportChapter || "",
+          chapterId: Number(btn.dataset.reportChapterId || card?.dataset.reportChapterId || 0) || void 0,
+          qtype: btn.dataset.reportQtype || "mcq",
+          questionText: qtext
+        });
+        return;
+      }
+      if (target.closest("[data-report-cancel]")) {
+        closeQuestionReportModal(document);
+        return;
+      }
+      const submitBtn = target.closest("[data-report-submit]");
+      if (submitBtn) {
+        const modal = submitBtn.closest("[data-report-modal]");
+        if (!modal) return;
+        const reason = modal.querySelector("[data-report-reason]")?.value || "";
+        const details = (modal.querySelector("[data-report-details]")?.value || "").trim();
+        const status = modal.querySelector("[data-report-status]");
+        if (!reason || details.length < 3) {
+          if (status) {
+            status.style.color = "#dc2626";
+            status.textContent = "⚠ Reason chunein aur detail likhein (kam se kam kuch shabd).";
+          }
+          return;
+        }
+        const report = {
+          id: `qr-${Date.now()}-${Math.floor(Math.random() * 1e6)}`,
+          ts: Date.now(),
+          subject: modal.dataset.reportSubject || "",
+          subjectId: modal.dataset.reportSubjectId || void 0,
+          chapter: modal.dataset.reportChapter || "",
+          chapterId: modal.dataset.reportChapterId ? Number(modal.dataset.reportChapterId) : void 0,
+          qtype: modal.dataset.reportQtype || "mcq",
+          questionText: modal.querySelector("[data-report-snapshot]")?.textContent?.trim().slice(0, 600) || "",
+          reason,
+          details,
+          expectedAnswer: (modal.querySelector("[data-report-expected]")?.value || "").trim(),
+          reporterName: (modal.querySelector("[data-report-name]")?.value || "").trim()
+        };
+        saveQuestionReportLocal(report);
+        try {
+          callbacks.onSubmitReport?.(report);
+        } catch {
+        }
+        if (status) {
+          status.style.color = "#16a34a";
+          status.textContent = "✓ Shukriya! Report save ho gayi. Admin team isey dekhegi.";
+        }
+        const det = modal.querySelector("[data-report-details]");
+        if (det) det.value = "";
+        window.setTimeout(() => closeQuestionReportModal(document), 1200);
+      }
+    });
+  }
+  const TEAM_CODE_ALPHABET = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+  function teamMulberry32(seed) {
+    let a = seed >>> 0;
+    return function rand() {
+      a |= 0;
+      a = a + 1831565813 | 0;
+      let t = Math.imul(a ^ a >>> 15, 1 | a);
+      t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+      return ((t ^ t >>> 14) >>> 0) / 4294967296;
+    };
+  }
+  function teamSeededShuffle(arr, rng) {
+    const a = [...arr];
+    for (let i = a.length - 1; i > 0; i -= 1) {
+      const j = Math.floor(rng() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  }
+  function teamChecksum(s) {
+    let h = 5381;
+    for (let i = 0; i < s.length; i += 1) h = (h * 33 ^ s.charCodeAt(i)) >>> 0;
+    return (h % 1296).toString(36).toUpperCase().padStart(2, "0");
+  }
+  function teamB64Encode(text) {
+    return btoa(unescape(encodeURIComponent(text))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+  }
+  function teamB64Decode(s) {
+    const b64 = s.replace(/-/g, "+").replace(/_/g, "/");
+    const pad = (4 - b64.length % 4) % 4;
+    return decodeURIComponent(escape(atob(b64 + "=".repeat(pad))));
+  }
+  function makeTeamShortCode(exam, classLevel) {
+    const examLetter = exam === "NEET" ? "N" : exam === "JEE" ? "J" : exam === "board" ? "B" : "C";
+    const cls = String(classLevel || "").replace(/[^0-9]/g, "") || "12";
+    let suffix = "";
+    const buf = new Uint32Array(6);
+    try {
+      crypto.getRandomValues(buf);
+    } catch {
+      for (let i = 0; i < 6; i += 1) buf[i] = Math.floor(Math.random() * 4294967295);
+    }
+    for (let i = 0; i < 6; i += 1) suffix += TEAM_CODE_ALPHABET[buf[i] % TEAM_CODE_ALPHABET.length];
+    return `${cls}${examLetter}-${suffix}`;
+  }
+  function encodeTeamCode(config) {
+    const payload = teamB64Encode(JSON.stringify(config));
+    return `T1.${payload}.${teamChecksum(payload)}`;
+  }
+  function decodeTeamCode(code) {
+    try {
+      const clean = String(code || "").trim().replace(/\s+/g, "");
+      if (!clean.startsWith("T1.")) return null;
+      const parts = clean.split(".");
+      if (parts.length !== 3) return null;
+      if (teamChecksum(parts[1]) !== parts[2].toUpperCase()) return null;
+      const obj = JSON.parse(teamB64Decode(parts[1]));
+      if (!obj || typeof obj !== "object" || !obj.exam || !obj.classLevel || typeof obj.seed !== "number") return null;
+      return obj;
+    } catch {
+      return null;
+    }
+  }
+  function encodeTeamResultCode(r2) {
+    const payload = teamB64Encode(JSON.stringify(r2));
+    return `R1.${payload}.${teamChecksum(payload)}`;
+  }
+  function decodeTeamResultCode(code) {
+    try {
+      const clean = String(code || "").trim().replace(/\s+/g, "");
+      if (!clean.startsWith("R1.")) return null;
+      const parts = clean.split(".");
+      if (parts.length !== 3 || teamChecksum(parts[1]) !== parts[2].toUpperCase()) return null;
+      const obj = JSON.parse(teamB64Decode(parts[1]));
+      if (!obj || typeof obj.s !== "number") return null;
+      return obj;
+    } catch {
+      return null;
+    }
+  }
+  const TEAM_BOARD_SUBJECTS = ["Physics", "Chemistry", "Mathematics", "Biology", "English", "Hindi"];
+  function teamBoardSubjectId(subjectName, classLevel) {
+    const base = subjectName.toLowerCase();
+    const cls = String(classLevel || "").replace(/[^0-9]/g, "");
+    if (cls === "12") return base;
+    if (cls === "11") return `${base}cb11`;
+    return `${base}${cls || "12"}`;
+  }
+  function teamSubjectOptions(exam, classLevel) {
+    if (exam === "NEET") {
+      return [
+        { value: "ALL", label: "All Subjects (Full Pattern)" },
+        { value: "Physics", label: "Physics" },
+        { value: "Chemistry", label: "Chemistry" },
+        { value: "Biology", label: "Biology" }
+      ];
+    }
+    if (exam === "JEE") {
+      return [
+        { value: "ALL", label: "All Subjects (Full Pattern)" },
+        { value: "Physics", label: "Physics" },
+        { value: "Chemistry", label: "Chemistry" },
+        { value: "Mathematics", label: "Mathematics" }
+      ];
+    }
+    return TEAM_BOARD_SUBJECTS.map((name) => ({ value: teamBoardSubjectId(name, classLevel), label: name }));
+  }
+  function renderTeamTestHubHtml(opts) {
+    const { isEn, presetExam } = opts;
+    const examOpt = (v, en, hi) => `<option value="${v}" ${presetExam === v ? "selected" : ""}>${esc(isEn ? en : hi)}</option>`;
+    const classOpts = [6, 7, 8, 9, 10, 11, 12].map((c) => `<option value="${c}" ${c === 12 ? "selected" : ""}>${isEn ? `Class ${c}` : `कक्षा ${c}`}</option>`).join("");
+    return `<div data-team-wrap data-lang="${isEn ? "en" : "hi"}" style="border:2px solid #7c3aed;background:#faf5ff;border-radius:16px;padding:14px;margin:14px 0;color:#0f172a">
+    <span class="ep-badge" style="background:#7c3aed;color:#fff">👥 TEAM TEST</span>
+    <h3 class="ep-title">${isEn ? "Team Test — give the exam together with your friend" : "Team Test — दोस्त के साथ एक साथ exam दें"}</h3>
+    <p class="ep-pattern">${isEn ? "No link needed: create a test and share the code (text) with your friend. With internet it runs as a live room (lobby + synced start); without internet the offline code does the same job. Works for Board, NEET, JEE and competitive exams." : "Link की ज़रूरत नहीं: test बनाओ और code (text) दोस्त को भेजो। Net है तो live room (lobby + synced start) चलेगा; net नहीं है तो offline code वही काम करेगा। Board, NEET, JEE और competitive सभी में चलेगा।"}</p>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:end">
+      <label style="font-size:12px;font-weight:800">${isEn ? "Exam" : "परीक्षा"}<br>
+        <select class="ep-select" data-team-exam>
+          ${examOpt("board", "Board", "बोर्ड")}
+          ${examOpt("NEET", "NEET (UG)", "NEET (UG)")}
+          ${examOpt("JEE", "JEE (Main)", "JEE (Main)")}
+          ${examOpt("competitive", "Competitive / Foundation", "प्रतियोगी / Foundation")}
+        </select></label>
+      <label style="font-size:12px;font-weight:800">${isEn ? "Class" : "कक्षा"}<br>
+        <select class="ep-select" data-team-class>${classOpts}</select></label>
+      <label style="font-size:12px;font-weight:800">${isEn ? "Subject / Pattern" : "Subject / Pattern"}<br>
+        <select class="ep-select" data-team-subject></select></label>
+      <label style="font-size:12px;font-weight:800">${isEn ? "Level" : "Level"}<br>
+        <select class="ep-select" data-team-level>
+          <option value="all">${isEn ? "All levels" : "सभी levels"}</option>
+          <option value="easy">${isEn ? "Easy" : "आसान"}</option>
+          <option value="normal">${isEn ? "Normal" : "सामान्य"}</option>
+          <option value="hard">${isEn ? "Hard" : "कठिन"}</option>
+        </select></label>
+      <label style="font-size:12px;font-weight:800">${isEn ? "Questions" : "प्रश्न"}<br>
+        <select class="ep-select" data-team-count>
+          <option value="full">${isEn ? "Full pattern" : "Full pattern"}</option>
+          <option value="45">45</option>
+          <option value="30" selected>30</option>
+          <option value="10">10</option>
+        </select></label>
+      <label style="font-size:12px;font-weight:800">${isEn ? "Team size" : "Team size"}<br>
+        <select class="ep-select" data-team-size>
+          <option value="2">2</option>
+          <option value="3">3</option>
+          <option value="4" selected>4</option>
+          <option value="6">6</option>
+        </select></label>
+      <button type="button" class="ep-openbtn" data-team-create style="background:#7c3aed;border-color:#7c3aed">👥 ${isEn ? "Create Team Test" : "Team Test बनाएँ"}</button>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:end;margin-top:10px">
+      <label style="font-size:12px;font-weight:800;flex:1;min-width:220px">${isEn ? "Join with a code" : "Code डालकर join करें"}<br>
+        <input type="text" data-team-join-code class="ep-select" style="width:100%" placeholder="12N-XXXXXX  ${isEn ? "or paste offline code" : "या offline code paste करें"}"></label>
+      <button type="button" class="ep-openbtn" data-team-join style="background:#fff;color:#0f172a">${isEn ? "Join" : "Join करें"}</button>
+    </div>
+    <div data-team-status style="margin-top:10px;font-size:13px;color:#334155"></div>
+    <div data-team-mock-area style="display:none;margin-top:10px">
+      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:space-between">
+        <span class="ep-timer" data-team-timer>0:00</span>
+        <span class="ep-score" data-team-progress></span>
+        <button type="button" class="ep-openbtn" data-team-submit style="background:#dc2626;border-color:#dc2626">${isEn ? "Submit" : "Submit करें"}</button>
+      </div>
+      <div data-team-palette style="display:flex;gap:4px;flex-wrap:wrap;margin:8px 0"></div>
+      <div data-team-question></div>
+      <div style="display:flex;gap:8px;margin-top:8px">
+        <button type="button" class="btn btn-sm" data-team-prev>◀ ${isEn ? "Prev" : "पिछला"}</button>
+        <button type="button" class="btn btn-primary btn-sm" data-team-next>${isEn ? "Next" : "अगला"} ▶</button>
+      </div>
+    </div>
+    <div data-team-result style="display:none;margin-top:10px;border:1.5px solid #7c3aed;background:#fff;border-radius:12px;padding:12px"></div>
+    <div data-team-offline-box style="display:none;margin-top:10px">
+      <label style="font-size:12px;font-weight:800">${isEn ? "Paste a friend’s result code to build the team total" : "दोस्त का result code यहाँ paste करें (team total के लिए)"}</label>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:4px">
+        <input type="text" data-team-result-input class="ep-select" style="flex:1;min-width:220px" placeholder="R1....">
+        <button type="button" class="ep-openbtn" data-team-result-add style="background:#fff;color:#0f172a">${isEn ? "Add result" : "Result जोड़ें"}</button>
+      </div>
+      <div data-team-offline-results style="font-size:12.5px;color:#334155;margin-top:6px"></div>
+    </div>
+  </div>`;
+  }
+  function teamLevelOfBankItem(item) {
+    const l = String(item.level || "").toLowerCase();
+    if (l === "easy" || l === "normal" || l === "hard") return l;
+    const q2 = String(item.questionEn || item.question || "");
+    if (/^which statement about/i.test(q2)) return "easy";
+    const d = String(item.difficulty || "").toLowerCase();
+    const layer = Number(item.layer || 0);
+    if (d === "easy" || layer === 1) return "easy";
+    if (d === "hard" || layer === 4) return "hard";
+    if (d === "vvi" || layer === 3) return "hard";
+    return "normal";
+  }
+  async function buildTeamPool(config) {
+    teamMulberry32(config.seed);
+    const pool = [];
+    if (config.exam === "NEET" || config.exam === "JEE") {
+      const exam = config.exam;
+      const data = await loadAbhyasChapterData(exam);
+      const fullSpec = exam === "NEET" ? { Physics: 45, Chemistry: 45, Biology: 90 } : { Physics: 25, Chemistry: 25, Mathematics: 25 };
+      const subjects = config.subject === "ALL" ? Object.keys(fullSpec) : [config.subject];
+      const totalWanted = config.countMode === "full" ? Object.values(fullSpec).reduce((a, b) => a + b, 0) : config.count;
+      for (const subject of subjects) {
+        const ratio = fullSpec[subject] ? fullSpec[subject] / Object.values(fullSpec).reduce((a, b) => a + b, 0) : 1 / subjects.length;
+        const want = config.subject === "ALL" && config.countMode !== "full" ? Math.max(1, Math.round(totalWanted * ratio)) : config.countMode === "full" ? fullSpec[subject] || totalWanted : totalWanted;
+        const chapters = (data.get(subject) || []).filter((c) => c.status === "current");
+        const flat = [];
+        for (const ch of chapters) {
+          for (const raw of ch.questions) {
+            if (config.level !== "all" && teamLevelOfBankItem(raw) !== config.level) continue;
+            flat.push({ subject, subjectId: ch.subjectId, chapterId: ch.chapterId, chapterLabel: `${ch.classLabel} · ${ch.titleEn}`, raw });
+          }
+        }
+        const seeded2 = teamSeededShuffle(flat, teamMulberry32(config.seed + hashStrForTeam(subject)));
+        pool.push(...seeded2.slice(0, want));
+      }
+      return pool;
+    }
+    const subjectId = config.subjectId || "";
+    if (!subjectId) return pool;
+    let mcqs = [];
+    try {
+      const res = await fetch(`./notes_data/practice_bank/${subjectId}.json`);
+      if (res.ok) {
+        const bank = await res.json();
+        mcqs = Array.isArray(bank.mcqs) ? bank.mcqs : [];
+      }
+    } catch {
+      return pool;
+    }
+    const filtered = mcqs.filter((raw) => config.level === "all" || teamLevelOfBankItem(raw) === config.level);
+    const seeded = teamSeededShuffle(filtered, teamMulberry32(config.seed));
+    for (const raw of seeded.slice(0, config.count)) {
+      pool.push({
+        subject: config.subject,
+        subjectId,
+        chapterId: Number(raw.chapterId || 0),
+        chapterLabel: String(raw.chapterTitleEn || raw.chapterTitle || ""),
+        raw
+      });
+    }
+    return pool;
+  }
+  function hashStrForTeam(s) {
+    let h = 5381;
+    for (let i = 0; i < s.length; i += 1) h = (h * 33 ^ s.charCodeAt(i)) >>> 0;
+    return h;
+  }
+  function initTeamTestHub(doc, callbacks) {
+    doc.querySelectorAll("[data-team-wrap]").forEach((wrap) => {
+      if (wrap.dataset.teamBound) return;
+      wrap.dataset.teamBound = "1";
+      const isEn = wrap.dataset.lang === "en";
+      const transport = callbacks.teamTransport;
+      const examSel = wrap.querySelector("[data-team-exam]");
+      const classSel = wrap.querySelector("[data-team-class]");
+      const subjectSel = wrap.querySelector("[data-team-subject]");
+      const levelSel = wrap.querySelector("[data-team-level]");
+      const countSel = wrap.querySelector("[data-team-count]");
+      const sizeSel = wrap.querySelector("[data-team-size]");
+      const statusEl = wrap.querySelector("[data-team-status]");
+      const mockAreaEl = wrap.querySelector("[data-team-mock-area]");
+      const questionEl = wrap.querySelector("[data-team-question]");
+      const paletteEl = wrap.querySelector("[data-team-palette]");
+      const timerEl = wrap.querySelector("[data-team-timer]");
+      const progressEl = wrap.querySelector("[data-team-progress]");
+      const resultEl = wrap.querySelector("[data-team-result]");
+      const offlineBoxEl = wrap.querySelector("[data-team-offline-box]");
+      const offlineResultsEl = wrap.querySelector("[data-team-offline-results]");
+      if (!examSel || !classSel || !subjectSel || !levelSel || !countSel || !sizeSel || !statusEl || !mockAreaEl || !questionEl || !paletteEl || !timerEl || !progressEl || !resultEl) return;
+      const deviceUid = () => {
+        try {
+          let id = localStorage.getItem("abhyasos_team_uid") || "";
+          if (!id) {
+            id = `u-${Date.now().toString(36)}-${Math.floor(Math.random() * 1e6).toString(36)}`;
+            localStorage.setItem("abhyasos_team_uid", id);
+          }
+          return id;
+        } catch {
+          return `u-${Math.floor(Math.random() * 1e9)}`;
+        }
+      };
+      const myUid = () => transport?.userId?.() || deviceUid();
+      const myName = () => transport?.userName?.() || "Student";
+      const myClassDigits = () => String(transport?.userClass?.() || "").replace(/[^0-9]/g, "");
+      const populateSubjects = () => {
+        const opts = teamSubjectOptions(examSel.value, classSel.value);
+        const prev = subjectSel.value;
+        subjectSel.innerHTML = opts.map((o) => `<option value="${esc(o.value)}" ${o.value === prev ? "selected" : ""}>${esc(o.label)}</option>`).join("");
+        if (!opts.some((o) => o.value === subjectSel.value)) subjectSel.value = opts[0]?.value || "";
+      };
+      populateSubjects();
+      examSel.addEventListener("change", populateSubjects);
+      classSel.addEventListener("change", populateSubjects);
+      let ctx = null;
+      let pool = [];
+      let currentIdx = 0;
+      const answers = /* @__PURE__ */ new Map();
+      const qTimes = /* @__PURE__ */ new Map();
+      let qShownAt = 0;
+      let remainingSec = 0;
+      let timerId;
+      let pollId;
+      let mockStarted = false;
+      let submitted = false;
+      const fmtClock = (secs) => {
+        const h = Math.floor(secs / 3600);
+        const m = Math.floor(secs % 3600 / 60);
+        const sec = secs % 60;
+        return h > 0 ? `${h}:${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}` : `${m}:${String(sec).padStart(2, "0")}`;
+      };
+      const setStatus = (html) => {
+        statusEl.innerHTML = html;
+      };
+      const memberLine = (members) => Object.entries(members || {}).map(([uid, m]) => {
+        const res = m.result;
+        return `<div style="font-size:12.5px;padding:3px 0;border-bottom:1px solid #e2e8f0">👤 <strong>${esc(m.name || uid)}</strong>${m.classLevel ? ` · Class ${esc(m.classLevel)}` : ""}${res ? ` · <strong>${res.score}/${res.total * 4}</strong> (${res.correct}✓ ${res.wrong}✗)` : ` · ${isEn ? "waiting" : "इंतज़ार में"}`}</div>`;
+      }).join("");
+      const renderPalette = () => {
+        paletteEl.innerHTML = pool.map((_, i) => {
+          const answered = answers.has(i);
+          const cur = i === currentIdx;
+          const bg = cur ? "#7c3aed;color:#fff" : answered ? "#dcfce7;color:#166534" : "#f1f5f9;color:#334155";
+          return `<button type="button" data-team-pal="${i}" style="border:1.5px solid #cbd5e1;border-radius:8px;min-width:32px;padding:4px 6px;font-size:11px;font-weight:800;cursor:pointer;${bg}">${i + 1}</button>`;
+        }).join("");
+        progressEl.textContent = `${currentIdx + 1} / ${pool.length} · ${isEn ? "Answered" : "उत्तर दिए"}: ${answers.size}`;
+      };
+      const renderCurrent = () => {
+        const item = pool[currentIdx];
+        if (!item) return;
+        const comp = {
+          exam: ctx?.config.exam === "NEET" ? "NEET" : "JEE",
+          subject: item.subject,
+          chapter: item.chapterLabel,
+          status: "current",
+          qtype: item.raw.qtype,
+          level: item.raw.level === "easy" || item.raw.level === "hard" ? item.raw.level : "normal",
+          qEn: item.raw.questionEn || item.raw.question || "",
+          qHi: item.raw.question || item.raw.questionEn || "",
+          options: (isEn ? item.raw.optionsEn || item.raw.options : item.raw.options || item.raw.optionsEn) || [],
+          answer: Number(item.raw.correctIndex || 0),
+          explainEn: item.raw.explanationEn || item.raw.explanation || "",
+          explainHi: item.raw.explanation || item.raw.explanationEn || ""
+        };
+        questionEl.innerHTML = competitiveQuestionHtml(comp, isEn, currentIdx);
+        const chosen = answers.get(currentIdx);
+        if (chosen !== void 0) {
+          questionEl.querySelectorAll("[data-ep-opt]")[chosen]?.classList.add("ep-chosen");
+        }
+        qShownAt = Date.now();
+        renderPalette();
+      };
+      const submitTeamMock = async (auto = false) => {
+        if (submitted || !ctx) return;
+        submitted = true;
+        if (timerId !== void 0) {
+          window.clearInterval(timerId);
+          timerId = void 0;
+        }
+        let correct = 0;
+        let wrong = 0;
+        const mistakes = [];
+        const batchId = `team-${ctx.code}-${Date.now()}`;
+        const batchAttempts = [];
+        pool.forEach((item, idx) => {
+          const chosen = answers.get(idx);
+          const isCorrect = chosen !== void 0 && chosen === Number(item.raw.correctIndex || 0);
+          if (chosen !== void 0 && isCorrect) correct += 1;
+          else if (chosen !== void 0) {
+            wrong += 1;
+            mistakes.push({
+              subjectId: item.subjectId,
+              chapterId: item.chapterId,
+              question: item.raw.question || item.raw.questionEn || "",
+              questionEn: item.raw.questionEn || item.raw.question || "",
+              options: item.raw.options || item.raw.optionsEn || [],
+              optionsEn: item.raw.optionsEn || item.raw.options || [],
+              correctIndex: Number(item.raw.correctIndex || 0),
+              explanation: item.raw.explanation || "",
+              explanationEn: item.raw.explanationEn || ""
+            });
+          }
+          batchAttempts.push({
+            id: `${batchId}-${idx}`,
+            ts: Date.now(),
+            scope: ctx?.config.exam === "NEET" ? "NEET" : ctx?.config.exam === "JEE" ? "JEE" : "board",
+            source: "mock",
+            subject: item.subject,
+            subjectId: item.subjectId,
+            chapterId: item.chapterId,
+            chapterTitle: item.chapterLabel,
+            correct: isCorrect,
+            attempted: chosen !== void 0,
+            timeSec: qTimes.get(idx),
+            topic: item.raw.topicCode || item.raw.topicId || "",
+            batchId,
+            batchPct: 0
+          });
+        });
+        const score = correct * 4 - wrong;
+        const totalQ = pool.length;
+        const batchPct = totalQ > 0 ? Math.max(0, Math.round(score / (totalQ * 4) * 100)) : 0;
+        for (const ba of batchAttempts) ba.batchPct = batchPct;
+        recordAttempts(batchAttempts);
+        if (mistakes.length) callbacks.onQuestionMistakes?.(mistakes);
+        const myResult = {
+          name: myName(),
+          score,
+          correct,
+          wrong,
+          skipped: totalQ - correct - wrong,
+          total: totalQ,
+          timeSec: Math.max(0, ctx.config.durationSec - remainingSec)
+        };
+        if (ctx.mode === "online" && transport) {
+          try {
+            await transport.submitResult(ctx.code, myUid(), myResult);
+          } catch {
+          }
+        }
+        const resultCode = encodeTeamResultCode({
+          n: myResult.name,
+          s: score,
+          c: correct,
+          w: wrong,
+          t: totalQ,
+          tm: myResult.timeSec
+        });
+        resultEl.style.display = "";
+        resultEl.innerHTML = `<div style="font-weight:900;font-size:15px;color:#5b21b6">${isEn ? "Team Mock Result" : "Team Mock Result"}${auto ? ` (${isEn ? "time over — auto submitted" : "समय समाप्त — auto submit"})` : ""}</div>
+        <div style="font-size:13.5px;margin:4px 0"><strong>${score} / ${totalQ * 4}</strong> · ${isEn ? "Correct" : "सही"}: ${correct} · ${isEn ? "Wrong" : "गलत"}: ${wrong} · ${isEn ? "Skipped" : "छोड़े"}: ${myResult.skipped}</div>
+        <div style="font-size:12px;color:#475569">${isEn ? "Your result code (share it so your host/teammates can add your score):" : "आपका result code (host/दोस्तों को भेजें ताकि वे आपका score जोड़ सकें):"}</div>
+        <textarea readonly data-team-resultcode style="width:100%;border:1.5px solid #cbd5e1;border-radius:10px;padding:8px;font-size:11px;margin-top:4px" rows="2">${esc(resultCode)}</textarea>
+        <button type="button" class="ep-openbtn" data-team-copy-result style="background:#fff;color:#0f172a">${isEn ? "Copy result code" : "Result code copy करें"}</button>
+        <div data-team-online-results style="font-size:12.5px;color:#334155;margin-top:8px"></div>`;
+        if (offlineBoxEl) offlineBoxEl.style.display = "";
+        progressEl.textContent = `${isEn ? "Submitted" : "Submit हो गया"} · ${score}/${totalQ * 4}`;
+      };
+      const startMockLocal = (durationSec) => {
+        if (mockStarted || !ctx) return;
+        mockStarted = true;
+        submitted = false;
+        answers.clear();
+        qTimes.clear();
+        currentIdx = 0;
+        remainingSec = Math.max(10, Math.floor(durationSec));
+        mockAreaEl.style.display = "";
+        resultEl.style.display = "none";
+        renderCurrent();
+        if (timerId !== void 0) window.clearInterval(timerId);
+        timerId = window.setInterval(() => {
+          remainingSec -= 1;
+          timerEl.textContent = fmtClock(Math.max(0, remainingSec));
+          if (remainingSec <= 0) void submitTeamMock(true);
+        }, 1e3);
+        timerEl.textContent = fmtClock(remainingSec);
+      };
+      const renderLobby = (room, longCode) => {
+        const members = room.members || {};
+        const isHost = ctx?.isHost;
+        setStatus(`
+        <div style="background:#fff;border:1.5px dashed #7c3aed;border-radius:12px;padding:10px">
+          <div style="font-size:12px;font-weight:800;color:#5b21b6">${ctx?.mode === "online" ? isEn ? "LIVE ROOM CODE (share this)" : "LIVE ROOM CODE (यह भेजें)" : isEn ? "OFFLINE CODE (share this text)" : "OFFLINE CODE (यह text भेजें)"}</div>
+          <div style="font-size:22px;font-weight:900;letter-spacing:.08em;margin:4px 0">${esc(ctx?.mode === "online" ? room.code : longCode)}</div>
+          <div style="font-size:12px;color:#64748b">${esc(room.exam)} · Class ${esc(room.classLevel)} · ${esc(room.subject)} · ${room.count}Q · ${Math.round(room.durationSec / 60)} min · ${Object.keys(members).length}/${room.maxMembers} ${isEn ? "joined" : "शामिल"}</div>
+          <div style="margin-top:6px">${memberLine(members)}</div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px">
+            ${isHost ? `<button type="button" class="ep-openbtn" data-team-host-start style="background:#7c3aed;border-color:#7c3aed">${isEn ? "▶ Start for everyone" : "▶ सबके लिए शुरू करें"}</button>` : `<button type="button" class="ep-openbtn" data-team-local-start style="background:#7c3aed;border-color:#7c3aed">${isEn ? "▶ Start on my phone" : "▶ अपने फोन पर शुरू करें"}</button>`}
+            <button type="button" class="ep-openbtn" data-team-copy-code style="background:#fff;color:#0f172a">${isEn ? "Copy code" : "Code copy करें"}</button>
+            ${isHost ? `<button type="button" class="ep-openbtn" data-team-host-end style="background:#fff;color:#dc2626;border-color:#dc2626">${isEn ? "End room" : "Room बंद करें"}</button>` : ""}
+          </div>
+          <textarea readonly data-team-codebox style="width:100%;border:1px dashed #cbd5e1;border-radius:8px;padding:6px;font-size:10.5px;margin-top:8px" rows="2">${esc(longCode)}</textarea>
+          <div style="font-size:11px;color:#94a3b8;margin-top:2px">${isEn ? "Tip: with internet your friend joins with the short code above; without internet, send the long code text." : "Tip: net हो तो दोस्त ऊपर वाले short code से join करेगा; net न हो तो लंबा code text भेजें।"}</div>
+        </div>`);
+        if (offlineBoxEl) offlineBoxEl.style.display = "";
+      };
+      const startPolling = () => {
+        if (pollId !== void 0 || !ctx || ctx.mode !== "online" || !transport) return;
+        pollId = window.setInterval(() => {
+          if (!wrap.isConnected) {
+            window.clearInterval(pollId);
+            pollId = void 0;
+            return;
+          }
+          void (async () => {
+            if (!ctx || ctx.mode !== "online") return;
+            const room = await transport.fetchRoom(ctx.code).catch(() => null);
+            if (!room) return;
+            ctx = { ...ctx, config: room };
+            const longCode = encodeTeamCode(room);
+            renderLobby(room, longCode);
+            if (room.status === "live" && room.startAt && !mockStarted) {
+              const remaining = room.durationSec - Math.floor((Date.now() - room.startAt) / 1e3);
+              if (remaining > 0) {
+                void (async () => {
+                  pool = await buildTeamPool(room);
+                  if (pool.length) startMockLocal(remaining);
+                })();
+              }
+            }
+            if (room.status === "finished") {
+              const resEl = wrap.querySelector("[data-team-online-results]");
+              const entries = Object.values(room.members || {}).filter((m) => m.result);
+              if (resEl) {
+                const teamTotal = entries.reduce((a, m) => a + (m.result ? m.result.score : 0), 0);
+                resEl.innerHTML = `<strong>${esc(isEn ? "Team total" : "Team total")}: ${teamTotal}</strong><br>` + entries.map((m) => `${esc(m.name)}: ${m.result ? m.result.score : 0}`).join(" · ");
+              }
+            }
+          })();
+        }, 3e3);
+      };
+      wrap.addEventListener("click", (ev) => {
+        const target = ev.target;
+        const copyBtn = target.closest("[data-team-copy-code], [data-team-copy-result]");
+        if (copyBtn) {
+          const text = copyBtn.hasAttribute("data-team-copy-result") ? wrap.querySelector("[data-team-resultcode]")?.value || "" : wrap.querySelector("[data-team-codebox]")?.value || "";
+          try {
+            void navigator.clipboard?.writeText(text);
+          } catch {
+          }
+          const ta = wrap.querySelector("[data-team-codebox]");
+          if (ta) {
+            ta.focus();
+            ta.select();
+          }
+          return;
+        }
+        const hostStart = target.closest("[data-team-host-start]");
+        if (hostStart && ctx && transport) {
+          void (async () => {
+            const ok = await transport.updateRoom(ctx.code, { status: "live", startAt: Date.now() + 3e3 });
+            if (!ok) setStatus(`<div style="color:#b91c1d;font-size:12.5px">${isEn ? "Could not start online (net/server issue). Share the offline code instead." : "Online शुरू नहीं हुआ (net/server समस्या)। Offline code भेजें।"}</div>`);
+          })();
+          return;
+        }
+        const localStart = target.closest("[data-team-local-start]");
+        if (localStart && ctx) {
+          void (async () => {
+            pool = await buildTeamPool(ctx.config);
+            if (!pool.length) {
+              setStatus(`<div style="color:#b91c1d;font-size:12.5px">${isEn ? "No questions found for this test." : "इस test के प्रश्न नहीं मिले।"}</div>`);
+              return;
+            }
+            startMockLocal(ctx.config.durationSec);
+          })();
+          return;
+        }
+        const hostEnd = target.closest("[data-team-host-end]");
+        if (hostEnd && ctx && transport && ctx.mode === "online") {
+          void transport.updateRoom(ctx.code, { status: "finished" });
+          return;
+        }
+        const submitBtn = target.closest("[data-team-submit]");
+        if (submitBtn) {
+          void submitTeamMock(false);
+          return;
+        }
+        const nextBtn = target.closest("[data-team-next]");
+        if (nextBtn) {
+          if (currentIdx < pool.length - 1) {
+            currentIdx += 1;
+            renderCurrent();
+          }
+          return;
+        }
+        const prevBtn = target.closest("[data-team-prev]");
+        if (prevBtn) {
+          if (currentIdx > 0) {
+            currentIdx -= 1;
+            renderCurrent();
+          }
+          return;
+        }
+        const palBtn = target.closest("[data-team-pal]");
+        if (palBtn) {
+          currentIdx = Number(palBtn.dataset.teamPal || 0);
+          renderCurrent();
+          return;
+        }
+        const optBtn = target.closest("[data-ep-opt]");
+        if (optBtn && mockAreaEl.contains(optBtn) && !submitted) {
+          const qEl = optBtn.closest("[data-ep-question]");
+          if (!qEl) return;
+          const opts = Array.from(qEl.querySelectorAll("[data-ep-opt]"));
+          const idx = opts.indexOf(optBtn);
+          answers.set(currentIdx, idx);
+          qTimes.set(currentIdx, (Date.now() - qShownAt) / 1e3);
+          opts.forEach((o) => o.classList.remove("ep-chosen"));
+          optBtn.classList.add("ep-chosen");
+          qEl.dataset.epSelected = String(idx);
+          renderPalette();
+          return;
+        }
+        const addResultBtn = target.closest("[data-team-result-add]");
+        if (addResultBtn && ctx) {
+          const input = wrap.querySelector("[data-team-result-input]");
+          const decoded = decodeTeamResultCode(input?.value || "");
+          if (!decoded) {
+            if (offlineResultsEl) offlineResultsEl.innerHTML = `<span style="color:#b91c1d">${isEn ? "Invalid result code." : "गलत result code है।"}</span>`;
+            return;
+          }
+          try {
+            const key = `teamResults:${ctx.code}`;
+            const list = JSON.parse(localStorage.getItem(key) || "[]");
+            list.push(decoded);
+            localStorage.setItem(key, JSON.stringify(list.slice(-20)));
+            const total = list.reduce((a, r2) => a + r2.s, 0);
+            if (offlineResultsEl) {
+              offlineResultsEl.innerHTML = list.map((r2) => `👤 ${esc(r2.n)}: <strong>${r2.s}</strong>`).join("<br>") + `<br><strong>${isEn ? "Team total" : "Team total"}: ${total}</strong>`;
+            }
+          } catch {
+          }
+        }
+      });
+      const createBtn = wrap.querySelector("[data-team-create]");
+      if (createBtn) {
+        createBtn.addEventListener("click", () => {
+          void (async () => {
+            const exam = examSel.value;
+            const classLevel = classSel.value;
+            const subjectVal = subjectSel.value;
+            const countMode = countSel.value;
+            const isFull = countMode === "full";
+            const count = isFull ? exam === "NEET" ? 180 : exam === "JEE" ? 75 : 30 : Number(countMode || 30);
+            const durationSec = isFull && (exam === "NEET" || exam === "JEE") ? 180 * 60 : Math.max(60, count * 60);
+            const subjectId = exam === "board" || exam === "competitive" ? subjectVal : void 0;
+            const subjectLabel = subjectSel.options[subjectSel.selectedIndex]?.textContent || subjectVal;
+            const seed = Math.floor(Math.random() * 4294967295);
+            const config = {
+              v: 1,
+              exam,
+              classLevel,
+              subject: exam === "board" || exam === "competitive" ? subjectLabel.split("(")[0].trim() : subjectVal,
+              subjectId,
+              level: levelSel.value,
+              count,
+              countMode,
+              durationSec,
+              seed,
+              maxMembers: Number(sizeSel.value || 4),
+              hostName: myName()
+            };
+            const code = makeTeamShortCode(exam, classLevel);
+            const room = {
+              ...config,
+              code,
+              status: "lobby",
+              createdAt: Date.now(),
+              expiresAt: Date.now() + 24 * 3600 * 1e3,
+              members: { [myUid()]: { name: myName(), classLevel: myClassDigits() || classLevel, joinedAt: Date.now() } }
+            };
+            let online = false;
+            if (transport && navigator.onLine !== false) {
+              try {
+                online = await Promise.race([
+                  transport.createRoom(room),
+                  new Promise((resolve) => window.setTimeout(() => resolve(false), 2500))
+                ]);
+              } catch {
+                online = false;
+              }
+            }
+            ctx = { config, code, mode: online ? "online" : "offline", isHost: true };
+            const longCode = encodeTeamCode(config);
+            renderLobby(room, longCode);
+            if (online) startPolling();
+          })();
+        });
+      }
+      const joinBtn = wrap.querySelector("[data-team-join]");
+      if (joinBtn) {
+        joinBtn.addEventListener("click", () => {
+          void (async () => {
+            const input = wrap.querySelector("[data-team-join-code]");
+            const raw = String(input?.value || "").trim();
+            if (!raw) return;
+            const myCls = myClassDigits();
+            const classMismatch = (cfgClass) => {
+              const digits = String(cfgClass || "").replace(/[^0-9]/g, "");
+              return !!(myCls && digits && digits !== myCls);
+            };
+            if (raw.toUpperCase().startsWith("T1.")) {
+              const cfg = decodeTeamCode(raw);
+              if (!cfg) {
+                setStatus(`<div style="color:#b91c1d;font-size:12.5px">${isEn ? "Invalid offline code. Copy it again carefully (full long code)." : "गलत offline code है। पूरा लंबा code ध्यान से copy करें।"}</div>`);
+                return;
+              }
+              if (classMismatch(cfg.classLevel)) {
+                setStatus(`<div style="color:#b91c1d;font-size:12.5px">${isEn ? `This test is for Class ${cfg.classLevel}, your profile class is different — joining is blocked.` : `यह test Class ${cfg.classLevel} के लिए है, आपकी profile class अलग है — join नहीं होगा।`}</div>`);
+                return;
+              }
+              ctx = { config: cfg, code: "offline", mode: "offline", isHost: false };
+              const room2 = {
+                ...cfg,
+                code: "offline",
+                members: { [myUid()]: { name: myName(), classLevel: myClassDigits(), joinedAt: Date.now() } }
+              };
+              renderLobby(room2, encodeTeamCode(cfg));
+              return;
+            }
+            const code = raw.toUpperCase().replace(/\s+/g, "");
+            if (!transport || navigator.onLine === false) {
+              setStatus(`<div style="color:#b91c1d;font-size:12.5px">${isEn ? "This short code needs internet (live room). Turn on net, or ask your host for the long offline code." : "यह short code live room के लिए है — net चालू करें, या host से offline code लें।"}</div>`);
+              return;
+            }
+            const room = await transport.fetchRoom(code).catch(() => null);
+            if (!room) {
+              setStatus(`<div style="color:#b91c1d;font-size:12.5px">${isEn ? "Room not found. Check the code and try again." : "Room नहीं मिला। Code जाँचकर फिर कोशिश करें।"}</div>`);
+              return;
+            }
+            if (Date.now() > (room.expiresAt || 0)) {
+              setStatus(`<div style="color:#b91c1d;font-size:12.5px">${isEn ? "This room code has expired (24h validity)." : "यह room code expire हो गया है (24 घंटे validity)।"}</div>`);
+              return;
+            }
+            if (room.status !== "lobby") {
+              setStatus(`<div style="color:#b91c1d;font-size:12.5px">${isEn ? "This test has already started or finished." : "यह test शुरू हो चुका है या खत्म हो चुका है।"}</div>`);
+              return;
+            }
+            if (classMismatch(room.classLevel)) {
+              setStatus(`<div style="color:#b91c1d;font-size:12.5px">${isEn ? `This room is for Class ${room.classLevel}, your profile class is different — joining is blocked.` : `यह room Class ${room.classLevel} के लिए है, आपकी profile class अलग है — join नहीं होगा।`}</div>`);
+              return;
+            }
+            const memberCount = Object.keys(room.members || {}).length;
+            const uid = myUid();
+            if (!room.members?.[uid] && memberCount >= (room.maxMembers || 4)) {
+              setStatus(`<div style="color:#b91c1d;font-size:12.5px">${isEn ? "Room is full." : "Room भर गया है।"}</div>`);
+              return;
+            }
+            if (!room.members?.[uid]) {
+              await transport.updateRoom(code, {
+                members: { ...room.members || {}, [uid]: { name: myName(), classLevel: myClassDigits(), joinedAt: Date.now() } }
+              });
+            }
+            ctx = { config: room, code, mode: "online", isHost: false };
+            renderLobby(room, encodeTeamCode(room));
+            startPolling();
+          })();
+        });
+      }
+    });
+  }
   function bindExamPackEvents(root, callbacks = {}) {
     const doc = root.querySelectorAll ? root : document;
+    bindQuestionReportEvents(callbacks);
     doc.querySelectorAll("[data-ep-select]").forEach((sel) => {
       sel.addEventListener("change", () => {
         if (callbacks.onTrackChange && sel.value) callbacks.onTrackChange(sel.value);
@@ -5918,6 +6793,7 @@
     });
     initAbhyasChapterWise(doc, callbacks);
     initTimedMockSection(doc, callbacks);
+    initTeamTestHub(doc, callbacks);
     initDualSyllabus(doc, callbacks);
   }
   function competitiveQuestionHtml(item, isEn, idx) {
@@ -5935,6 +6811,7 @@
     <p class="ep-qtext">${esc(qText)}</p>
     <div class="ep-opts">${opts}</div>
     <div class="ep-explain" data-ep-explain>${esc(explain)}</div>
+    <div style="text-align:right;margin-top:6px"><button type="button" data-report-btn data-report-subject="${esc(item.subject)}" data-report-chapter="${esc(item.chapter)}" data-report-qtype="${esc(item.qtype || "mcq")}" style="border:1.5px solid #fecaca;background:#fff1f2;color:#991b1b;font-weight:800;font-size:11px;border-radius:14px;padding:4px 10px;cursor:pointer">🚩 Report</button></div>
   </div>`;
   }
   function renderCompetitivePyqHtml(exam, isEn) {
@@ -5958,6 +6835,7 @@
     return `<div data-pyq-wrap data-abhyas-wrap data-exam="${exam}" data-lang="${isEn ? "en" : "hi"}" style="margin-top:14px">
     <h4 class="ep-h4">${isEn ? "📚 Chapter-wise Practice — Abhyas pattern" : "📚 Chapter-wise Practice — Abhyas pattern"}</h4>
     <p class="ep-pattern">${isEn ? "Chapter tests the Abhyas way: pick a subject, then a chapter, and practise its questions. Current-syllabus chapters come first; deleted (extra-syllabus) chapters are hidden by default." : "Abhyas की तरह chapter tests: subject चुनें, फिर chapter चुनें, और उसके प्रश्न हल करें। Current syllabus के chapters पहले दिखेंगे; deleted (extra-syllabus) chapters default छिपे रहेंगे।"}</p>
+    <button type="button" class="ep-openbtn" data-team-scroll style="background:#fff;color:#5b21b6;border-color:#7c3aed;margin-bottom:8px">👥 ${isEn ? "Team Test (top of dashboard)" : "Team Test (dashboard ऊपर)"}</button>
     <div data-abhyas-subjects style="display:flex;gap:6px;flex-wrap:wrap;margin:8px 0"></div>
     <div data-abhyas-chapters style="font-size:12.5px;color:#475569">${isEn ? "Loading chapters…" : "Chapters लोड हो रहे हैं…"}</div>
     <div data-abhyas-extra-slot style="margin:6px 0"></div>
@@ -6301,6 +7179,7 @@
   ${renderCompetitivePyqHtml(examId, isEn)}
   ${renderAbhyasChapterWiseHtml(examId, isEn)}
   ${renderTimedMockSectionHtml(examId, isEn)}
+  ${renderTeamTestHubHtml({ isEn, presetExam: examId })}
 </section>`;
     }
     const notifications = Array.isArray(feed.notifications) ? feed.notifications : [];
@@ -6340,6 +7219,7 @@
   ${renderCompetitivePyqHtml(examId, isEn)}
   ${renderAbhyasChapterWiseHtml(examId, isEn)}
   ${renderTimedMockSectionHtml(examId, isEn)}
+  ${renderTeamTestHubHtml({ isEn, presetExam: examId })}
   ${(() => {
       const dstr = analysisOpts?.examDates?.[examId === "NEET" ? "neet" : "jee"];
       const days = dstr ? daysLeftForDate(dstr) : null;
@@ -6806,6 +7686,9 @@
       recordAttempts: _sharedRecordAttempts,
       mergeAttempts: _sharedMergeAttempts,
       loadExamDates: _sharedLoadExamDates,
+      renderTeamTestHubHtml: _sharedRenderTeamTestHubHtml,
+      renderQuestionReportModalHtml: _sharedRenderQuestionReportModalHtml,
+      bindQuestionReportEvents: _sharedBindQuestionReportEvents,
       classifySyllabusScope: _sharedClassifySyllabusScope,
       ABHYAS_TRACKS: _SHARED_ABHYAS_TRACKS,
       APP_FEATURES_CATALOG: _SHARED_APP_FEATURES_CATALOG,
@@ -7249,6 +8132,12 @@
       }
     }
     let quickRev = loadQuickRev();
+    if (_sharedBindQuestionReportEvents) {
+      try {
+        _sharedBindQuestionReportEvents({});
+      } catch (e) {
+      }
+    }
     let qrMode = "flashcards";
     let qrSubjectId = "biology";
     let qrChapterId = 1;
@@ -10790,7 +11679,7 @@ ${found}` : found;
         host.id = "portalGlobalOverlayHost";
         document.body.appendChild(host);
       }
-      let out = "";
+      let out = _sharedRenderQuestionReportModalHtml ? _sharedRenderQuestionReportModalHtml(studyMedium === "en") : "";
       if (MODE !== "dashboard") {
         out += renderPortalAuthModalHtml();
         out += renderPortalUninstallModalHtml();
@@ -15883,6 +16772,7 @@ ${found}` : found;
         </div>
       </div>
       <div class="tts-audio-bar">
+        <button type="button" class="btn btn-sm" data-report-btn data-report-subject="${esc2(qrSubjectId)}" data-report-qtype="flashcard" style="border:1.5px solid #fecaca;background:#fff1f2;color:#991b1b">🚩 ${t("Report", "रिपोर्ट")}</button>
         <button type="button" class="btn btn-sm" id="btnQrListenCard" data-rev-action="fc-listen">${isSpeakingCard ? `⏹ ${t("Stop", "रोकें")}` : `🔊 ${t("Listen / सुनें", "सुनें")}`}</button>
         ${PORTAL_TTS_SPEEDS.map((sp) => `<button type="button" class="tts-speed-btn ${portalTtsRate === sp ? "active" : ""}" data-rev-action="tts-rate" data-portal-tts-rate="${sp}">${sp}x</button>`).join("")}
         <button type="button" class="btn btn-sm" data-rev-action="fc-flip" style="margin-left:auto;">↻ ${qrCardFlipped ? t("Question", "प्रश्न") : t("Show Answer", "उत्तर देखें")}</button>
@@ -16686,6 +17576,45 @@ ${found}` : found;
       if (!res.ok) throw new Error(kind + " feed " + res.status);
       return await res.json();
     }
+    const portalTeamTransport = {
+      userName: function() {
+        try {
+          const fromBridge = window.AndroidBridge && window.AndroidBridge.getStudentName ? String(window.AndroidBridge.getStudentName() || "").trim() : "";
+          return fromBridge || String(portalOnboardingDraft.studentName || "").trim() || "Student";
+        } catch (e) {
+          return "Student";
+        }
+      },
+      userClass: function() {
+        return String(portalOnboardingDraft.classLevel || "");
+      },
+      userId: function() {
+        try {
+          let id = window.localStorage.getItem("abhyasos_team_uid") || "";
+          if (!id) {
+            id = "u-" + Date.now().toString(36) + "-" + Math.floor(Math.random() * 1e6).toString(36);
+            window.localStorage.setItem("abhyasos_team_uid", id);
+          }
+          return id;
+        } catch (e) {
+          return "u-local";
+        }
+      },
+      // Native team-room bridge is not wired yet (admin bridge is admin-gated),
+      // so portal always falls back to offline codes — which fully work here.
+      createRoom: async function() {
+        return false;
+      },
+      fetchRoom: async function() {
+        return null;
+      },
+      updateRoom: async function() {
+        return false;
+      },
+      submitResult: async function() {
+        return false;
+      }
+    };
     function portalNoticeFeedCardHtml(item, kindLabel) {
       const url = String(item.url || "");
       const detailLine = t(
@@ -19268,6 +20197,10 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         </div>
       </section>
     `;
+      if (isPortalFeatureActive("exam_packs") && _sharedRenderTeamTestHubHtml) {
+        const portalTeamPreset = portalExamPackTrackId.startsWith("neet") ? "NEET" : portalExamPackTrackId.startsWith("jee") ? "JEE" : portalExamPackTrackId === "board_neet_jee" ? "board" : "competitive";
+        html += _sharedRenderTeamTestHubHtml({ isEn: studyMedium === "en", presetExam: portalTeamPreset });
+      }
       if (isPortalFeatureActive("exam_packs") && _sharedGetExamTrackPackById && _sharedRenderExamPackHtml) {
         const portalExamPack = _sharedGetExamTrackPackById(portalExamPackTrackId);
         if (portalExamPack) {
@@ -20064,7 +20997,8 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
           },
           onDataChanged: function() {
             renderDashboard();
-          }
+          },
+          teamTransport: portalTeamTransport
         });
       }
       const portalNoticesEntryBtn = document.getElementById("btnPortalOpenNoticesPage");
@@ -20155,7 +21089,8 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
                       });
                     } catch (_e) {
                     }
-                  }
+                  },
+                  teamTransport: portalTeamTransport
                 });
               }
             }
@@ -22582,6 +23517,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         const histList = analytics.history || [];
         const avgHist = histList.length ? Math.round(histList.reduce((a, b) => a + (b.percentage || 0), 0) / histList.length) : 0;
         const verHist = histList.filter((h) => (h.focusSwitches || 0) === 0 && !h.autoSubmittedByProctor).length;
+        const portalTeamHubHtml = _sharedRenderTeamTestHubHtml ? _sharedRenderTeamTestHubHtml({ isEn: studyMedium === "en", presetExam: "board" }) : "";
         const portalBoardAnalysisHtml = _sharedRenderAnalysisDashboardHtml ? _sharedRenderAnalysisDashboardHtml({
           isEn: studyMedium === "en",
           scope: "board",
@@ -22598,6 +23534,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
           </div>
           ${renderSubHeaderQuickActionsHtml()}
         </div>
+        ${portalTeamHubHtml}
         ${portalBoardAnalysisHtml}
         <button type="button" class="th-shortcut-card" id="btnTestsOpenHistoryHub">
           <div class="th-shortcut-left">
@@ -23872,6 +24809,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
             <div style="display:flex;align-items:center;gap:6px;">
               <span class="cbt-q-marks-pill">${activeSection === "A" ? "1 Mark" : activeSection === "B" ? "2 Marks" : "5 Marks"}</span>
               <span class="cbt-q-status-tag st-${tileStatus}">${statusTextMap[tileStatus] || ""}</span>
+              <button type="button" class="btn btn-sm" data-report-btn data-report-subject="${esc2(activeTest.subjectId || "")}" data-report-chapter="${esc2((curSecList[curIdx] || {}).chapterTitle || "")}" data-report-qtype="${activeSection === "A" ? "mcq" : "subjective"}" data-report-qtext="${esc2(encodeURIComponent(String((curSecList[curIdx] || {}).questionEn || (curSecList[curIdx] || {}).question || "")))}" style="border:1.5px solid #fecaca;background:#fff1f2;color:#991b1b">🚩</button>
             </div>
           </div>
           ${questionStageHtml}
@@ -26097,6 +27035,9 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
     recordAttempts,
     mergeAttempts,
     loadExamDates,
+    renderTeamTestHubHtml,
+    renderQuestionReportModalHtml,
+    bindQuestionReportEvents,
     classifySyllabusScope,
     ABHYAS_TRACKS,
     APP_FEATURES_CATALOG,

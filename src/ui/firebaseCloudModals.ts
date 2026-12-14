@@ -733,6 +733,15 @@ function renderAdminCrashReportsPanelHtml(ctx: FirebaseUiContext): string {
           </div>
         `
       }
+      <h4 style="margin:14px 0 6px;font-size:14px;font-weight:900;">🚩 ${escHtml(t(ctx.isEn, 'Question Reports', 'प्रश्न रिपोर्ट्स'))} (${(ctx.adminQuestionReports || []).length})</h4>
+      ${(ctx.adminQuestionReports || []).length === 0
+        ? `<div class="fb-empty-box">${escHtml(t(ctx.isEn, 'No question reports yet. Students can report any doubtful question from the 🚩 button on it.', 'अभी कोई प्रश्न रिपोर्ट नहीं। छात्र किसी भी संदिग्ध प्रश्न पर 🚩 बटन से रिपोर्ट कर सकते हैं।'))}</div>`
+        : `<div class="fb-crash-list">${(ctx.adminQuestionReports || [])
+            .map(
+              (r) =>
+                `<article class="fb-crash-card is-open"><div class="fb-crash-card-head"><div style="min-width:0;flex:1;"><div class="fb-crash-badges"><span class="fb-tag-pill">🚩 ${escHtml(r.reason)}</span><span class="fb-tag-pill">${escHtml(r.subject || '')}${r.chapter ? ' · ' + escHtml(r.chapter) : ''}</span><span class="fb-cell-sub">${escHtml(new Date(r.ts || 0).toLocaleString())}</span></div><h4 class="fb-crash-msg">${escHtml((r.questionText || '').slice(0, 160))}</h4><p class="fb-crash-note">💬 ${escHtml(r.details || '')}${r.expectedAnswer ? ` · ${escHtml(t(ctx.isEn, 'Expected', 'सही उत्तर'))}: ${escHtml(r.expectedAnswer)}` : ''}</p><div class="fb-cell-sub">👤 ${escHtml(r.reporterName || 'Student')}</div></div></div></article>`,
+            )
+            .join('')}</div>`}
     </div>
   `;
 }

@@ -85,6 +85,12 @@ import {
   savePersonalVaultConfigToMaster,
   saveDiagnosticConsentToMaster,
   updateMasterTopperMilestone,
+  createExamRoom,
+  fetchExamRoom,
+  updateExamRoom,
+  submitExamRoomResult,
+  addQuestionReport,
+  fetchQuestionReports,
   type MasterUserProfile,
   type UserRole,
 } from './services/masterFirebase';
@@ -146,7 +152,7 @@ import {
 } from './utils/examUiShared';
 import { getExamTrackPackById } from './data/examTrackPacks';
 import { classifySyllabusScope } from './data/syllabusScope';
-import { renderExamPackHtml, bindExamPackEvents, renderJeeOfficialCardHtml, renderDualDashboardHtml, renderAnalysisDashboardHtml, loadAttempts, recordAttempts, mergeAttempts, loadExamDates, getWeakestChapterGroups, type JeeOfficialFeed, type AttemptRecord, type DualProgressSummary } from './utils/examPackUiShared';
+import { renderExamPackHtml, bindExamPackEvents, renderJeeOfficialCardHtml, renderDualDashboardHtml, renderAnalysisDashboardHtml, renderTeamTestHubHtml, renderQuestionReportModalHtml, openQuestionReportModal, loadAttempts, recordAttempts, mergeAttempts, loadExamDates, getWeakestChapterGroups, type JeeOfficialFeed, type AttemptRecord, type DualProgressSummary, type TeamTransport, type QuestionReport } from './utils/examPackUiShared';
 
 let firebaseCloudModalsCache: typeof import('./ui/firebaseCloudModals') | null = null;
 async function ensureFirebaseCloudModals(): Promise<typeof import('./ui/firebaseCloudModals')> {
@@ -1628,6 +1634,7 @@ const state = {
     adminRoleSavingUid: '',
     adminToast: '',
     adminCrashReports: [] as CrashReportRecord[],
+    adminQuestionReports: [] as QuestionReport[],
     adminCrashLoading: false,
     adminCrashError: '',
     adminCrashExpandedId: '',
@@ -7581,6 +7588,12 @@ function renderDashboardTabHtml(): string {
     </section>
   `;
 
+  // 2A. Team Test hub (prominent, outside deep cards — visible for every track)
+  if (isFeatureActive('practice_tests')) {
+    const teamPreset = state.activeTrackId.startsWith('neet') ? 'NEET' : state.activeTrackId.startsWith('jee') ? 'JEE' : state.activeTrackId === 'board_neet_jee' ? 'board' : 'competitive';
+    html += renderTeamTestHubHtml({ isEn: state.settings.studyMedium === 'en', presetExam: teamPreset });
+  }
+
   // 2B. Exam-Based Track Pack (under-10 exam tracks): Notes + PYQ + Revision + Mock Test
   {
     const examPack = getExamTrackPackById(state.activeTrackId);
@@ -10829,6 +10842,7 @@ function renderActiveCbtFullscreenHtml(t: ActiveTestSession): string {
             ${m.year ? `<span class="yr-tag">[${esc(m.year)}]</span>` : ''}
             ${isOmrLocked ? `<span class="omr-locked-badge">🔒 ${ui('OMR Locked', 'OMR लॉक्ड')}</span>` : ''}
             ${isMarked ? `<span class="cbt-marked-pill">★ ${ui('Marked for Review', 'समीक्षा हेतु चिह्नित')}</span>` : ''}
+            <button type="button" class="btn btn-sm" data-report-cbt="${idx}" style="border:1.5px solid #fecaca;background:#fff1f2;color:#991b1b" title="${ui('Report this question', 'इस प्रश्न की रिपोर्ट करें')}">🚩</button>
           </div>
           ${renderCbtBookmarkBtnHtml('mcq', idx, saved)}
         </div>
@@ -16152,6 +16166,37 @@ function getUnreadNoticesCount(): number {
   return state.notices.filter((n) => !seen.has(n.id)).length;
 }
 
+const mainTeamTransport: TeamTransport = {
+  userName: () => state.fb.profile?.name || 'Student',
+  userClass: () => String((state.onboardingDraft?.classLevel as string | undefined) || ((state.fb.profile as { classLevel?: string } | undefined)?.classLevel) || ''),
+  userId: () => {
+    const uid = state.fb.profile?.uid || '';
+    if (uid) return uid;
+    try {
+      let id = localStorage.getItem('abhyasos_team_uid') || '';
+      if (!id) {
+        id = `u-${Date.now().toString(36)}-${Math.floor(Math.random() * 1e6).toString(36)}`;
+        localStorage.setItem('abhyasos_team_uid', id);
+      }
+      return id;
+    } catch {
+      return `u-${Math.floor(Math.random() * 1e9)}`;
+    }
+  },
+  createRoom: async (room) => {
+    try { return await createExamRoom(room); } catch { return false; }
+  },
+  fetchRoom: async (code) => {
+    try { return await fetchExamRoom(code); } catch { return null; }
+  },
+  updateRoom: async (code, partial) => {
+    try { return await updateExamRoom(code, partial as never); } catch { return false; }
+  },
+  submitResult: async (code, uid, result) => {
+    try { return await submitExamRoomResult(code, uid, result); } catch { return false; }
+  },
+};
+
 async function fetchOfficialFeedJson(kind: 'JEE' | 'NEET'): Promise<JeeOfficialFeed> {
   const file = kind === 'NEET' ? 'neet_official_feed.json' : 'jee_official_feed.json';
   const remoteUrl = `https://raw.githubusercontent.com/tanveer97082/AbhyasOs/main/public/notes_data/${file}`;
@@ -20584,6 +20629,7 @@ function buildFirebaseUiCtx(): FirebaseUiContext {
     adminRoleSavingUid: state.fb.adminRoleSavingUid,
     adminToast: state.fb.adminToast,
     adminCrashReports: state.fb.adminCrashReports,
+    adminQuestionReports: state.fb.adminQuestionReports || [],
     uninstallRequests: state.fb.uninstallRequests,
     customRoles: state.fb.customRoles,
     googleAuthEnabled: state.fb.authSettings ? state.fb.authSettings.googleAuthEnabled !== false : true,
@@ -21089,6 +21135,11 @@ async function loadAdminCrashReports(): Promise<void> {
   const { fetchCrashReportsAsAdmin } = await import('./services/adminInspectorService');
   try {
     state.fb.adminCrashReports = await fetchCrashReportsAsAdmin(state.fb.profile, 50);
+    try {
+      state.fb.adminQuestionReports = await fetchQuestionReports(50);
+    } catch {
+      state.fb.adminQuestionReports = [];
+    }
   } catch (err) {
     state.fb.adminCrashError = err instanceof Error ? err.message : String(err);
   } finally {
@@ -21629,6 +21680,10 @@ function bindFirebaseCloudEvents(): void {
     onDataChanged: () => {
       renderApp();
     },
+    teamTransport: mainTeamTransport,
+    onSubmitReport: (report) => {
+      void addQuestionReport(report);
+    },
   });
   document.querySelectorAll<HTMLElement>('[data-official-feed-card]').forEach((el) => {
     if (el.dataset.jeeFeedLoaded) return;
@@ -21687,6 +21742,10 @@ function bindFirebaseCloudEvents(): void {
             onDataChanged: () => {
               renderApp();
             },
+            teamTransport: mainTeamTransport,
+            onSubmitReport: (report) => {
+              void addQuestionReport(report);
+            },
           });
         }
       } catch {
@@ -21744,6 +21803,23 @@ function bindFirebaseCloudEvents(): void {
     renderApp();
   });
 
+  document.querySelectorAll<HTMLButtonElement>('[data-report-cbt]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const t = state.activeTest;
+      if (!t) return;
+      const idx = Number(btn.dataset.reportCbt || 0);
+      const m = t.mcqs[idx];
+      if (!m) return;
+      openQuestionReportModal(document, {
+        subjectId: t.subjectId,
+        subject: t.subjectHindi || t.subjectId,
+        chapterId: m.chapterId || 1,
+        chapter: m.chapterTitle || '',
+        qtype: 'mcq',
+        questionText: state.settings.studyMedium === 'en' ? m.questionEn || m.question : m.question,
+      });
+    });
+  });
   document.querySelectorAll<HTMLButtonElement>('[data-dual-rev-subject]').forEach((btn) => {
     btn.addEventListener('click', () => {
       const sid = btn.dataset.dualRevSubject || '';
@@ -24698,6 +24774,7 @@ function renderApp(): void {
       ${isLiveExamActive ? '' : renderUnifiedUpdateModalHtml()}
       ${isLiveExamActive ? '' : renderBottomSheetPickerHtml()}
       ${isLiveExamActive ? '' : renderNoticeDrawerHtml()}
+      ${isLiveExamActive ? '' : renderQuestionReportModalHtml(state.settings.studyMedium === 'en')}
       ${isLiveExamActive || !isFeatureActive('bookmarks_notes') ? '' : renderSnapFlashcardModalHtml()}
       ${isLiveExamActive || !isFeatureActive('formula_sheet') ? '' : renderFormulaPocketSheetModalHtml()}
       ${isLiveExamActive || !isFeatureActive('revision_flashcards') ? '' : renderChapterFlashcardsModalHtml()}

@@ -11,6 +11,7 @@ import type { InspectedStudentVaultData } from '../services/adminInspectorServic
 import type { CrashReportRecord } from '../services/crashReporterService';
 import type { FeatureControlsConfig } from '../services/featureControlService';
 import type { SyncedAdminQuestion } from '../services/adminQuestionSyncService';
+import type { QuestionReport } from '../utils/examPackUiShared';
 
 export interface FirebaseUiContext {
   isEn: boolean;
@@ -92,6 +93,7 @@ export interface FirebaseUiContext {
   adminRoleSavingUid: string;
   adminToast: string;
   adminCrashReports: CrashReportRecord[];
+  adminQuestionReports?: QuestionReport[];
   uninstallRequests: Array<Record<string, unknown>>;
   customRoles?: Array<Record<string, unknown>>;
   googleAuthEnabled?: boolean;

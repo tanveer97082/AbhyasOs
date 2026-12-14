@@ -18,15 +18,21 @@ import {
   doc,
   getDoc,
   getDocFromServer,
+  getDocs,
   setDoc,
   updateDoc,
   serverTimestamp,
+  collection,
+  query,
+  orderBy,
+  limit as firestoreLimit,
   CACHE_SIZE_UNLIMITED,
   type Firestore,
   type FirestoreSettings,
   type Timestamp,
 } from 'firebase/firestore';
 import provisionedAppletConfig from '../../firebase-applet-config.json';
+import type { QuestionReport, TeamRoom } from '../utils/examPackUiShared';
 
 export type UserRole = 'admin' | 'mentor' | 'topper' | 'student' | 'tester' | 'tutor';
 export type StorageMode = 'personal_firebase' | 'local_fallback';
@@ -969,4 +975,94 @@ export async function syncTopperShowcaseEntry(
 export async function signOutMaster(): Promise<void> {
   if (!masterAuth) return;
   await signOut(masterAuth);
+}
+
+
+// ==================== TEAM TEST ROOMS (online mode) ====================
+// Room doc id IS the short code (e.g. "12N-7K2P9X"). Rules: signed-in users
+// only; code itself is the capability, rooms expire after 24h (checked in app).
+
+export async function createExamRoom(room: TeamRoom): Promise<boolean> {
+  if (!masterDb || !masterAuth?.currentUser) return false;
+  try {
+    await setDoc(doc(masterDb, 'exam_rooms', room.code), { ...room });
+    return true;
+  } catch (err) {
+    console.warn('createExamRoom failed:', err);
+    return false;
+  }
+}
+
+export async function fetchExamRoom(code: string): Promise<TeamRoom | null> {
+  if (!masterDb || !masterAuth?.currentUser) return null;
+  try {
+    const snap = await getDoc(doc(masterDb, 'exam_rooms', code));
+    if (!snap.exists()) return null;
+    return snap.data() as TeamRoom;
+  } catch (err) {
+    console.warn('fetchExamRoom failed:', err);
+    return null;
+  }
+}
+
+export async function updateExamRoom(code: string, partial: Partial<TeamRoom>): Promise<boolean> {
+  if (!masterDb || !masterAuth?.currentUser) return false;
+  try {
+    await setDoc(doc(masterDb, 'exam_rooms', code), partial as Record<string, unknown>, { merge: true });
+    return true;
+  } catch (err) {
+    console.warn('updateExamRoom failed:', err);
+    return false;
+  }
+}
+
+export async function submitExamRoomResult(
+  code: string,
+  uid: string,
+  result: { name: string; score: number; correct: number; wrong: number; skipped: number; total: number; timeSec: number },
+): Promise<boolean> {
+  if (!masterDb || !masterAuth?.currentUser) return false;
+  try {
+    await updateDoc(doc(masterDb, 'exam_rooms', code), {
+      [`members.${uid}.result`]: result,
+      [`results.${uid}`]: result,
+    });
+    return true;
+  } catch {
+    try {
+      await setDoc(doc(masterDb, 'exam_rooms', code), { results: { [uid]: result } }, { merge: true });
+      return true;
+    } catch (err) {
+      console.warn('submitExamRoomResult failed:', err);
+      return false;
+    }
+  }
+}
+
+// ==================== QUESTION REPORTS (admin triage) ====================
+
+export async function addQuestionReport(report: QuestionReport): Promise<boolean> {
+  if (!masterDb || !masterAuth?.currentUser) return false;
+  try {
+    await setDoc(doc(masterDb, 'question_reports', report.id), {
+      ...report,
+      createdAt: serverTimestamp(),
+    });
+    return true;
+  } catch (err) {
+    console.warn('addQuestionReport failed:', err);
+    return false;
+  }
+}
+
+export async function fetchQuestionReports(maxCount = 50): Promise<QuestionReport[]> {
+  if (!masterDb || !masterAuth?.currentUser) return [];
+  try {
+    const q = query(collection(masterDb, 'question_reports'), orderBy('ts', 'desc'), firestoreLimit(maxCount));
+    const snap = await getDocs(q);
+    return snap.docs.map((d) => ({ id: d.id, ...(d.data() as Record<string, unknown>) }) as QuestionReport);
+  } catch (err) {
+    console.warn('fetchQuestionReports failed:', err);
+    return [];
+  }
 }

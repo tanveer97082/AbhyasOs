@@ -3476,7 +3476,6 @@
     const practiceExtraBank = /* @__PURE__ */ new Map();
     const subjectChapterCache = /* @__PURE__ */ new Map();
     let practiceSetsCatalogCache = null;
-    let analytics = loadAnalytics();
     let studyMedium = window.AndroidBridge && window.AndroidBridge.getStudyMedium && window.AndroidBridge.getStudyMedium() === "en" ? "en" : "hi";
     let activeLanguageSubject = window.AndroidBridge && window.AndroidBridge.getActiveLanguageSubject && window.AndroidBridge.getActiveLanguageSubject() === "urdu" ? "urdu" : "hindi";
     let enabledSubjectsSet = null;
@@ -3488,6 +3487,7 @@
     } catch (e) {
     }
     const configuredPracticeMode = window.AndroidBridge && window.AndroidBridge.getDefaultPracticeMode ? window.AndroidBridge.getDefaultPracticeMode() : "timed";
+    let analytics = loadAnalytics();
     function isSubjectEnabled(subjectId) {
       if (enabledSubjectsSet && enabledSubjectsSet.size > 0) {
         return enabledSubjectsSet.has(subjectId);

@@ -1,0 +1,91 @@
+package com.bseb.revisionnotes
+
+import android.content.Context
+import androidx.test.core.app.ApplicationProvider
+import com.google.android.material.bottomnavigation.BottomNavigationView
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNotNull
+import org.junit.Assert.assertTrue
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.robolectric.Robolectric
+import org.robolectric.RobolectricTestRunner
+import org.robolectric.annotation.Config
+
+/**
+ * Automated JVM + Robolectric launch and offline integrity tests.
+ * Runs in GitHub Actions CI (`./gradlew testDebugUnitTest`) to verify cold-launch
+ * stability, bundled study data availability, and keystore recovery before APK release.
+ */
+@RunWith(RobolectricTestRunner::class)
+@Config(sdk = [33], application = BsebNotesApplication::class)
+class AppLaunchSmokeTest {
+
+    private val context: Context
+        get() = ApplicationProvider.getApplicationContext()
+
+    @Test
+    fun bundledNotesAndSubjectsIndexArePresentOffline() {
+        assertTrue(
+            "Bundled notes_data/subjects_index.json must exist inside the APK assets",
+            OtaBundleManager.hasLocalNotesData(context)
+        )
+        val repo = NotesRepository(context)
+        val subjects = repo.getSubjectSummaries()
+        assertEquals("Expected all 7 Class 12 BSEB subjects", 7, subjects.size)
+        val expectedIds = setOf("biology", "physics", "chemistry", "mathematics", "hindi", "english", "urdu")
+        assertEquals(expectedIds, subjects.map { it.id }.toSet())
+
+        subjects.forEach { summary ->
+            assertTrue("${summary.id} must have units", summary.units.isNotEmpty())
+            assertTrue("${summary.id} must have chapterSummaries", summary.chapterSummaries.isNotEmpty())
+            val firstChId = summary.chapterSummaries.first().id
+            val loaded = repo.getSubjectFull(summary.id, setOf(firstChId))
+            assertEquals("Expected 1 loaded chapter for ${summary.id}", 1, loaded.chapters.size)
+        }
+    }
+
+    @Test
+    fun encryptedPrefsOpensOrRecoversWithoutCrashing() {
+        val prefs = EncryptedAuthPrefs.openEncryptedPrefsSafely(context, "abhyasos_test_safe_prefs")
+        // In Robolectric AndroidKeyStore may be stubbed or backed; either way must not throw
+        assertFalse(GoogleSignInManager.isAdmin(context))
+        assertEquals("student", GoogleSignInManager.getResolvedUserRole(context))
+        // Clean up test prefs if created
+        if (prefs != null) {
+            prefs.edit().clear().apply()
+        }
+    }
+
+    @Test
+    fun mainActivityColdLaunchesAndSwitchesAllTabsCleanly() {
+        val controller = Robolectric.buildActivity(MainActivity::class.java).setup()
+        val activity = controller.get()
+        assertNotNull(activity)
+        assertFalse(activity.isFinishing)
+
+        val bottomNav = activity.findViewById<BottomNavigationView>(R.id.bottomNav)
+        assertNotNull("BottomNavigationView must be present on launch", bottomNav)
+        assertEquals(4, bottomNav.menu.size())
+
+        bottomNav.selectedItemId = R.id.nav_notes
+        bottomNav.selectedItemId = R.id.nav_revision
+        bottomNav.selectedItemId = R.id.nav_tests
+        bottomNav.selectedItemId = R.id.nav_dashboard
+        assertFalse(activity.isFinishing)
+
+        controller.pause().stop().destroy()
+    }
+
+    @Test
+    fun settingsAndCrashActivitiesLaunchCleanly() {
+        val settingsCtrl = Robolectric.buildActivity(SettingsActivity::class.java).setup()
+        assertFalse(settingsCtrl.get().isFinishing)
+        settingsCtrl.pause().stop().destroy()
+
+        val crashCtrl = Robolectric.buildActivity(CrashReportActivity::class.java).setup()
+        assertFalse(crashCtrl.get().isFinishing)
+        crashCtrl.pause().stop().destroy()
+    }
+}

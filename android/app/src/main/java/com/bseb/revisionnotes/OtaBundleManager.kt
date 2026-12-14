@@ -221,8 +221,11 @@ object OtaBundleManager {
             // Version+hash-count alone can false-positive if a bundle file was
             // deleted/corrupted locally — also require every manifest file to exist.
             val allLocalFilesPresent = (0 until totalEntries).all { idx ->
-                val relPath = filesArr.optJSONObject(idx)?.optString("path")?.trim().orEmpty()
-                safeResolveFile(bDir, relPath)?.isFile == true
+                val entry = filesArr.optJSONObject(idx) ?: return@all false
+                val relPath = entry.optString("path").trim()
+                val expectedSha = entry.optString("sha256").trim().lowercase()
+                safeResolveFile(bDir, relPath)?.isFile == true ||
+                    bundledAssetMatchesSha256(context, relPath, expectedSha)
             }
             if (!forceRefresh && installedVer == remoteVersion && localHashes.length() >= totalEntries && totalEntries > 0 && allLocalFilesPresent) {
                 AppPreferences.setOtaLastSyncedMs(context, System.currentTimeMillis())
@@ -261,7 +264,7 @@ object OtaBundleManager {
                     )
                 }
 
-                // Skip re-downloading only if local file exists AND its actual on-disk SHA-256 matches expectedSha
+                // Skip re-downloading if local OTA file OR bundled APK asset already matches expectedSha
                 val existingLocal = safeResolveFile(bDir, relPath)
                 if (existingLocal != null && existingLocal.isFile &&
                     localHashes.optString(relPath).equals(expectedSha, ignoreCase = true) &&
@@ -270,6 +273,12 @@ object OtaBundleManager {
                     nextHashesMap[relPath] = expectedSha
                     val done = completedCount.incrementAndGet()
                     onProgress?.invoke(done, totalEntries, "Verified $relPath")
+                    continue
+                }
+                if (!forceRefresh && bundledAssetMatchesSha256(context, relPath, expectedSha)) {
+                    nextHashesMap[relPath] = expectedSha
+                    val done = completedCount.incrementAndGet()
+                    onProgress?.invoke(done, totalEntries, "Bundled $relPath")
                     continue
                 }
 
@@ -471,6 +480,24 @@ object OtaBundleManager {
             digest.digest().joinToString("") { "%02x".format(it) }
         } catch (_: Exception) {
             ""
+        }
+    }
+
+    private fun bundledAssetMatchesSha256(context: Context, relPath: String, expectedSha: String): Boolean {
+        if (expectedSha.length != 64 || !isSafeRelativePath(relPath)) return false
+        return try {
+            val digest = MessageDigest.getInstance("SHA-256")
+            context.assets.open(relPath).use { input ->
+                val buf = ByteArray(16 * 1024)
+                while (true) {
+                    val n = input.read(buf)
+                    if (n <= 0) break
+                    digest.update(buf, 0, n)
+                }
+            }
+            digest.digest().joinToString("") { "%02x".format(it) }.equals(expectedSha, ignoreCase = true)
+        } catch (_: Exception) {
+            false
         }
     }
 

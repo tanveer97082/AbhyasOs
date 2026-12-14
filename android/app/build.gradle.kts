@@ -187,12 +187,13 @@ android {
         buildConfig = true
     }
 
-    // No ABI splits: one universal APK containing arm64-v8a + armeabi-v7a is built
-    // (see ndk abiFilters in defaultConfig above). Reading material is synced via
-    // OTA on first launch, so per-ABI split APKs are unnecessary.
-
-    androidResources {
-        ignoreAssetsPattern = "notes_data"
+    // Bundle notes_data directly inside the APK (~4.24 MB compressed) so every
+    // fresh install or upgrade launches instantaneously and 100% offline without
+    // blocking startup on 167 network requests. OTA still syncs updates silently.
+    testOptions {
+        unitTests {
+            isIncludeAndroidResources = true
+        }
     }
 
     packaging {
@@ -248,20 +249,26 @@ dependencies {
 
     // Optional on-device Small AI Tutor runtime (weights downloaded on demand to filesDir/ai_models/)
     implementation("com.google.mediapipe:tasks-genai:0.10.22")
+
+    // Automated JVM + Robolectric launch, repository, and lifecycle smoke tests (runs in GitHub CI)
+    testImplementation("junit:junit:4.13.2")
+    testImplementation("org.robolectric:robolectric:4.14.1")
+    testImplementation("androidx.test:core-ktx:1.6.1")
 }
 
 val bundledAssetsRootDir = layout.projectDirectory.dir("src/main/assets").asFile
 
 val verifyBundledWebAssets by tasks.registering {
     group = "verification"
-    description = "Verifies that exam_portal.html, portal assets, and fonts exist before building APK."
+    description = "Verifies that exam_portal.html, portal assets, notes_data, and fonts exist before building APK."
     val assetsRoot = bundledAssetsRootDir
     doLast {
         val requiredFiles = listOf(
             "exam_portal.html",
             "portal/exam_portal.css",
             "portal/exam_portal.js",
-            "fonts/NotoNastaliqUrdu.ttf"
+            "fonts/NotoNastaliqUrdu.ttf",
+            "notes_data/subjects_index.json"
         )
         requiredFiles.forEach { rel ->
             val f = File(assetsRoot, rel)

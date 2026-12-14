@@ -431,20 +431,8 @@ private fun SettingsActivity.isUninstallProtectionActiveLocal(): Boolean = try {
     false
 }
 
-private fun SettingsActivity.uninstallGuardEncryptedPrefs(): SharedPreferences? = try {
-    val masterKey = MasterKey.Builder(this)
-        .setKeyScheme(MasterKey.KeyScheme.AES256_GCM)
-        .build()
-    EncryptedSharedPreferences.create(
-        this,
-        "abhyasos_uninstall_guard",
-        masterKey,
-        EncryptedSharedPreferences.PrefKeyEncryptionScheme.AES256_SIV,
-        EncryptedSharedPreferences.PrefValueEncryptionScheme.AES256_GCM
-    )
-} catch (_: Exception) {
-    null
-}
+private fun SettingsActivity.uninstallGuardEncryptedPrefs(): SharedPreferences? =
+    com.bseb.revisionnotes.EncryptedAuthPrefs.openEncryptedPrefsSafely(this, "abhyasos_uninstall_guard")
 
 private fun uninstallSha256Hex(text: String): String {
     val digest = MessageDigest.getInstance("SHA-256").digest(text.toByteArray(Charsets.UTF_8))

@@ -1,0 +1,249 @@
+#!/usr/bin/env node
+import fs from 'node:fs';
+import path from 'node:path';
+import vm from 'node:vm';
+
+const ROOT = process.cwd();
+const ASSETS_DIR = path.join(ROOT, 'android', 'app', 'src', 'main', 'assets');
+const PORTAL_JS_PATH = path.join(ASSETS_DIR, 'portal', 'exam_portal.js');
+const SUBJECTS_INDEX_PATH = path.join(ASSETS_DIR, 'notes_data', 'subjects_index.json');
+
+function fail(msg) {
+  console.error(`[test-portal-boot] FAIL: ${msg}`);
+  process.exit(1);
+}
+
+if (!fs.existsSync(PORTAL_JS_PATH)) {
+  fail(`Missing compiled portal bundle: ${PORTAL_JS_PATH}. Run npm run build first.`);
+}
+if (!fs.existsSync(SUBJECTS_INDEX_PATH)) {
+  fail(`Missing subjects_index.json: ${SUBJECTS_INDEX_PATH}`);
+}
+
+const portalCode = fs.readFileSync(PORTAL_JS_PATH, 'utf8');
+const idxJson = fs.readFileSync(SUBJECTS_INDEX_PATH, 'utf8');
+const idx = JSON.parse(idxJson);
+if (!Array.isArray(idx) || idx.length < 7) {
+  fail(`Expected at least 7 subjects in subjects_index.json, got ${Array.isArray(idx) ? idx.length : typeof idx}`);
+}
+
+const makeEl = () => ({
+  innerHTML: '',
+  textContent: '',
+  value: '',
+  checked: false,
+  disabled: false,
+  style: { setProperty() {}, removeProperty() {} },
+  className: '',
+  classList: { add() {}, remove() {}, toggle() {}, contains() { return false; } },
+  setAttribute() {},
+  getAttribute() { return ''; },
+  removeAttribute() {},
+  addEventListener() {},
+  removeEventListener() {},
+  querySelector() { return null; },
+  querySelectorAll() { return []; },
+  appendChild() {},
+  insertBefore() {},
+  remove() {},
+  scrollTo() {},
+  scrollIntoView() {},
+  scrollLeft: 0,
+  scrollTop: 0,
+  scrollWidth: 0,
+  clientWidth: 412,
+  dataset: {},
+  focus() {},
+  blur() {},
+  closest() { return null; },
+  matches() { return false; },
+});
+
+const savedAnalyticsFixture = {
+  history: [
+    {
+      id: 'smoke_test_1',
+      subjectId: 'biology',
+      subjectHindi: 'जीव विज्ञान',
+      subjectEnglish: 'Biology',
+      score: 56,
+      maxMarks: 70,
+      accuracyPct: 80,
+      durationSec: 420,
+      createdAt: new Date().toISOString(),
+    },
+  ],
+  subjectStats: {
+    biology: { attempts: 1, bestPct: 80, totalScore: 56, totalMarks: 70 },
+  },
+  chapterStats: {},
+};
+
+for (const mode of ['dashboard', 'revision', 'tests']) {
+  const appEl = makeEl();
+  const docEl = makeEl();
+  const doc = {
+    documentElement: docEl,
+    head: makeEl(),
+    body: makeEl(),
+    activeElement: null,
+    getElementById: (id) => (id === 'app' ? appEl : makeEl()),
+    querySelector: () => null,
+    querySelectorAll: () => [],
+    createElement: () => makeEl(),
+    addEventListener: () => {},
+    removeEventListener: () => {},
+  };
+
+  const ls = new Map();
+  const runtimeErrors = [];
+  let savedAnalyticsCallCount = 0;
+
+  const win = {
+    location: {
+      search: `?mode=${mode}`,
+      href: `file:///android_asset/exam_portal.html?mode=${mode}`,
+    },
+    localStorage: {
+      getItem: (k) => (ls.has(k) ? ls.get(k) : null),
+      setItem: (k, v) => ls.set(k, String(v)),
+      removeItem: (k) => ls.delete(k),
+    },
+    AndroidBridge: {
+      getStudyMedium: () => 'hi',
+      getActiveLanguageSubject: () => 'hindi',
+      getEnabledSubjectsJson: () =>
+        JSON.stringify(['biology', 'physics', 'chemistry', 'mathematics', 'hindi', 'english', 'urdu']),
+      getDefaultPracticeMode: () => 'timed',
+      getSubjectsIndexJson: () => idxJson,
+      getSubjectJson: (sid, chJson) => {
+        const sub = idx.find((s) => (s.id || s.i) === sid);
+        if (!sub) return '{}';
+        let ids = [];
+        try {
+          ids = JSON.parse(chJson || '[]');
+        } catch {
+          ids = [];
+        }
+        const idSet = new Set(Array.isArray(ids) ? ids : []);
+        const chList = Array.isArray(sub.c) ? sub.c : [];
+        const chapters = chList
+          .filter((c) => idSet.size === 0 || idSet.has(c.i))
+          .slice(0, 3)
+          .map((c) => JSON.parse(fs.readFileSync(path.join(ASSETS_DIR, 'notes_data', c.f), 'utf8')));
+        return JSON.stringify({
+          id: sid,
+          nameHindi: sub.h,
+          nameEnglish: sub.e,
+          chapters,
+        });
+      },
+      getPracticeBankJson: (sid) =>
+        fs.readFileSync(path.join(ASSETS_DIR, 'notes_data', 'practice_bank', `${sid}.json`), 'utf8'),
+      getModelPapersJson: () =>
+        fs.readFileSync(path.join(ASSETS_DIR, 'notes_data', 'model_papers', 'index.json'), 'utf8'),
+      getTopicTaxonomyJson: () =>
+        fs.readFileSync(path.join(ASSETS_DIR, 'notes_data', 'topic_taxonomy.json'), 'utf8'),
+      getAnalyticsJson: () => JSON.stringify(savedAnalyticsFixture),
+      saveAnalyticsJson: () => { savedAnalyticsCallCount += 1; },
+      getThemeMode: () => 'abhyas-dark',
+      getGoogleAuthStateJson: () =>
+        JSON.stringify({ configured: true, signedIn: false, isAdmin: false, role: 'student' }),
+      getStudentProfileJson: () =>
+        JSON.stringify({ studentName: 'Student', district: 'Patna', dailyTargetGoal: 3 }),
+      getExamEnvironmentStatusJson: () => JSON.stringify({}),
+      getOfflineAiModelStatusJson: () => JSON.stringify({ ready: false }),
+      getOtaStatusJson: () => JSON.stringify({ bundleVersion: '2026.12.07-124' }),
+      getQuickRevisionJson: () => '{}',
+      getBookmarksJson: () => '[]',
+      getCompletedChaptersJson: () => '{}',
+      getSavedQuestionsJson: () => '[]',
+      syncCompletedTestsCount: () => {},
+      getCommunityStateJson: () => '{}',
+    },
+    addEventListener: () => {},
+    removeEventListener: () => {},
+    setTimeout: () => 1,
+    clearTimeout: () => {},
+    setInterval: () => 1,
+    clearInterval: () => {},
+    requestAnimationFrame: () => 1,
+    matchMedia: () => ({ matches: false, addEventListener() {} }),
+    URLSearchParams,
+    CustomEvent: function () {},
+    dispatchEvent: () => {},
+    innerWidth: 412,
+    innerHeight: 892,
+  };
+  win.window = win;
+  win.self = win;
+  win.document = doc;
+  win.navigator = { userAgent: 'AndroidWebView', onLine: false };
+  win.fetch = () => Promise.reject(new Error('offline'));
+
+  const ctx = vm.createContext({
+    ...win,
+    console: {
+      log() {},
+      warn: (...args) => runtimeErrors.push(`WARN: ${args.map(String).join(' ')}`),
+      error: (...args) => runtimeErrors.push(`ERROR: ${args.map(String).join(' ')}`),
+    },
+    JSON,
+    Math,
+    Date,
+    Array,
+    Object,
+    String,
+    Number,
+    Boolean,
+    RegExp,
+    Error,
+    Map,
+    Set,
+    Promise,
+    URL,
+    URLSearchParams,
+    parseInt,
+    parseFloat,
+    isNaN,
+    isFinite,
+    encodeURIComponent,
+    decodeURIComponent,
+    Intl,
+  });
+
+  vm.runInContext(portalCode, ctx, { filename: `exam_portal.${mode}.js` });
+
+  if (runtimeErrors.length > 0) {
+    fail(`Mode "${mode}" logged runtime errors:\n  ${runtimeErrors.join('\n  ')}`);
+  }
+  if (!appEl.innerHTML || appEl.innerHTML.length < 1000) {
+    fail(`Mode "${mode}" rendered insufficient HTML (${appEl.innerHTML.length} chars)`);
+  }
+  if (mode === 'dashboard') {
+    if (typeof ctx.window.refreshDashboard !== 'function') {
+      fail('window.refreshDashboard missing after dashboard boot');
+    }
+    if (typeof ctx.window.openPortalAccountModal !== 'function') {
+      fail('window.openPortalAccountModal missing after dashboard boot');
+    }
+    if (typeof ctx.window.syncFromNative !== 'function') {
+      fail('window.syncFromNative missing after dashboard boot');
+    }
+    ctx.window.syncFromNative(JSON.stringify({
+      dark: false,
+      themeMode: 'editorial',
+      studyMedium: 'en',
+      activeLanguageSubject: 'urdu',
+      enabledSubjects: ['biology', 'physics', 'chemistry', 'mathematics', 'english', 'urdu'],
+    }));
+    ctx.window.refreshDashboard();
+    ctx.window.openPortalAccountModal();
+    if (runtimeErrors.length > 0) {
+      fail(`Post-boot callbacks logged runtime errors:\n  ${runtimeErrors.join('\n  ')}`);
+    }
+  }
+  console.log(`[test-portal-boot] PASS mode=${mode} (html=${appEl.innerHTML.length} chars, callbacks=${savedAnalyticsCallCount})`);
+}
+
+console.log('[test-portal-boot] ALL PORTAL BOOT & CALLBACK SMOKE TESTS PASSED');

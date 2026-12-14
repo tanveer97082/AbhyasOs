@@ -45,6 +45,7 @@ jobs:
           npm run lint
           npm run build
           node scripts/sync-and-manifest.mjs --check
+          npm run test:portal
           npm run security:check
           npm audit --omit=dev --audit-level=high || echo "::warning::npm audit found high/critical advisories in web-preview dependencies."
 
@@ -202,15 +203,26 @@ jobs:
               "project_id": os.environ["VITE_FIREBASE_PROJECT_ID"],
               "storage_bucket": os.environ["VITE_FIREBASE_STORAGE_BUCKET"],
             },
-            "client": [{
-              "client_info": {
-                "mobilesdk_app_id": os.environ["VITE_FIREBASE_APP_ID"],
-                "android_client_info": {"package_name": "com.abhyasos.prep"},
+            "client": [
+              {
+                "client_info": {
+                  "mobilesdk_app_id": os.environ["VITE_FIREBASE_APP_ID"],
+                  "android_client_info": {"package_name": "com.abhyasos.prep"},
+                },
+                "oauth_client": [{"client_id": os.environ["VITE_GOOGLE_OAUTH_CLIENT_ID"], "client_type": 3}],
+                "api_key": [{"current_key": os.environ["VITE_FIREBASE_API_KEY"]}],
+                "services": {"appinvite_service": {"other_platform_oauth_client": [{"client_id": os.environ["VITE_GOOGLE_OAUTH_CLIENT_ID"], "client_type": 3}]}},
               },
-              "oauth_client": [{"client_id": os.environ["VITE_GOOGLE_OAUTH_CLIENT_ID"], "client_type": 3}],
-              "api_key": [{"current_key": os.environ["VITE_FIREBASE_API_KEY"]}],
-              "services": {"appinvite_service": {"other_platform_oauth_client": [{"client_id": os.environ["VITE_GOOGLE_OAUTH_CLIENT_ID"], "client_type": 3}]}},
-            }],
+              {
+                "client_info": {
+                  "mobilesdk_app_id": os.environ["VITE_FIREBASE_APP_ID"],
+                  "android_client_info": {"package_name": "com.abhyasos.prep.debug"},
+                },
+                "oauth_client": [{"client_id": os.environ["VITE_GOOGLE_OAUTH_CLIENT_ID"], "client_type": 3}],
+                "api_key": [{"current_key": os.environ["VITE_FIREBASE_API_KEY"]}],
+                "services": {"appinvite_service": {"other_platform_oauth_client": [{"client_id": os.environ["VITE_GOOGLE_OAUTH_CLIENT_ID"], "client_type": 3}]}},
+              },
+            ],
             "configuration_version": "1",
           }
           with open(os.environ["GOOGLE_SERVICES_FILE"], "w", encoding="utf-8") as f:
@@ -224,7 +236,7 @@ jobs:
           export KEY_ALIAS="$ANDROID_KEY_ALIAS"
           export KEY_PASSWORD="$ANDROID_KEY_PASSWORD"
 
-          ./gradlew lintRelease assembleRelease --no-daemon --stacktrace
+          ./gradlew testDebugUnitTest lintRelease assembleRelease --no-daemon --stacktrace
 
           shopt -s nullglob
           # Single fat/universal APK only: arm64-v8a + armeabi-v7a in one APK, no ABI splits,
@@ -255,6 +267,15 @@ jobs:
           UNIVERSAL_APK_NAME="AbhyasOS-v${ANDROID_VERSION_NAME}-android-universal-release.apk"
           mv "${APK_FILES[0]}" "app/build/outputs/apk/release/$UNIVERSAL_APK_NAME"
           echo "Universal APK ready: $UNIVERSAL_APK_NAME"
+
+      - name: Upload Android Unit & Launch Test Report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: android-unit-launch-test-report
+          path: android/app/build/reports/tests/testDebugUnitTest/
+          if-no-files-found: ignore
+          retention-days: 14
 
       - name: Upload Android Lint Report
         if: always()

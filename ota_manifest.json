@@ -1,8 +1,8 @@
 {
   "appName": "AbhyasOS",
   "tagline": "Science & Entrance Operating System",
-  "bundleVersion": "2026.12.07-124",
-  "generatedAt": "2026-12-14T09:37:15Z",
+  "bundleVersion": "2026.12.07-125",
+  "generatedAt": "2026-12-14T09:58:34Z",
   "repo": "tanveer97082/AbhyasOs",
   "branch": "main",
   "fileCount": 167,
@@ -1036,7 +1036,7 @@
     {
       "path": "portal/exam_portal.js",
       "sourcePath": "android/app/src/main/assets/portal/exam_portal.js",
-      "sha256": "acba15666620ee4ee71385cd5d6b396e3cf3be49883fad8584fac3f61a72bd12",
+      "sha256": "c948ef06f2736acd38350c1b062f2f782057584810434bb19326e926854dde73",
       "size": 1270923
     }
   ]

@@ -10,6 +10,7 @@
     "build:portal": "node scripts/build-portal.mjs",
     "sync:android": "node scripts/sync-and-manifest.mjs",
     "security:check": "node scripts/security-check.mjs",
+    "test:portal": "node scripts/test-portal-boot.mjs",
     "test": "node firestore.rules.emulator.test.mjs",
     "deploy:rules": "firebase deploy --only firestore:rules",
     "build:all": "npm run build",

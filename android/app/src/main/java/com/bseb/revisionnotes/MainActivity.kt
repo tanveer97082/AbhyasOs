@@ -480,6 +480,7 @@ class MainActivity : AppCompatActivity() {
 
         showNotesLevel(NotesLevel.SUBJECTS)
         switchTab(R.id.nav_dashboard)
+        runUiSafely("Load dashboard portal") { loadDashboardPortal() }
         runUiSafely("Apply app theme") { applyLiveThemeToUi() }
         if (intent?.getBooleanExtra("open_notices_drawer", false) == true) {
             intent.removeExtra("open_notices_drawer")
@@ -1316,17 +1317,8 @@ class MainActivity : AppCompatActivity() {
             bridgeExplainInAasanBhasha(inputText, mediumCode, requestId)
         }
 
-        private fun uninstallGuardPrefs(): android.content.SharedPreferences {
-            val masterKey = androidx.security.crypto.MasterKey.Builder(this@MainActivity)
-                .setKeyScheme(androidx.security.crypto.MasterKey.KeyScheme.AES256_GCM)
-                .build()
-            return androidx.security.crypto.EncryptedSharedPreferences.create(
-                this@MainActivity,
-                "abhyasos_uninstall_guard",
-                masterKey,
-                androidx.security.crypto.EncryptedSharedPreferences.PrefKeyEncryptionScheme.AES256_SIV,
-                androidx.security.crypto.EncryptedSharedPreferences.PrefValueEncryptionScheme.AES256_GCM
-            )
+        private fun uninstallGuardPrefs(): android.content.SharedPreferences? {
+            return EncryptedAuthPrefs.openEncryptedPrefsSafely(this@MainActivity, "abhyasos_uninstall_guard")
         }
 
         private fun uninstallSha256Hex(text: String): String {
@@ -1375,10 +1367,10 @@ class MainActivity : AppCompatActivity() {
             runOnUiThread {
                 if (!isTrustedBridgeWebViewSync(hostWebView)) return@runOnUiThread
                 try {
-                    uninstallGuardPrefs().edit()
-                        .putString("admin_pin_hash", cleanHash)
-                        .putString("approval_uid", cleanUid)
-                        .apply()
+                    uninstallGuardPrefs()?.edit()
+                        ?.putString("admin_pin_hash", cleanHash)
+                        ?.putString("approval_uid", cleanUid)
+                        ?.apply()
                 } catch (_: Exception) {
                     // Encrypted storage unavailable — still launch the admin consent flow.
                 }
@@ -1417,7 +1409,7 @@ class MainActivity : AppCompatActivity() {
             if (entered.isEmpty() || entered.length > 64) return false
 
             val prefs = try {
-                uninstallGuardPrefs()
+                uninstallGuardPrefs() ?: return false
             } catch (_: Exception) {
                 return false
             }

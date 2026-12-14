@@ -11,6 +11,7 @@
     "sync:android": "node scripts/sync-and-manifest.mjs",
     "security:check": "node scripts/security-check.mjs",
     "test:portal": "node scripts/test-portal-boot.mjs",
+    "test:e2e": "playwright test",
     "test": "node firestore.rules.emulator.test.mjs",
     "deploy:rules": "firebase deploy --only firestore:rules",
     "build:all": "npm run build",
@@ -20,6 +21,7 @@
   "devDependencies": {
     "@firebase/eslint-plugin-security-rules": "^0.0.2",
     "@firebase/rules-unit-testing": "^6.0.0",
+    "@playwright/test": "^1.66.0",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "eslint": "^10.16.0",

@@ -69,6 +69,22 @@ jobs:
               sys.exit(1)
           PY
 
+      - name: Run Browser UI & Mobile Glitch Scan (Playwright Chromium)
+        run: |
+          npx playwright install --with-deps chromium
+          npm run test:e2e
+
+      - name: Upload Playwright Glitch Report & Screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-browser-glitch-report
+          path: |
+            playwright-report/
+            playwright-artifacts/
+          if-no-files-found: ignore
+          retention-days: 14
+
       - name: Set up Java 21 (for Firestore emulator)
         uses: actions/setup-java@v4
         with:

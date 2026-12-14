@@ -250,10 +250,11 @@ dependencies {
     // Optional on-device Small AI Tutor runtime (weights downloaded on demand to filesDir/ai_models/)
     implementation("com.google.mediapipe:tasks-genai:0.10.22")
 
-    // Automated JVM + Robolectric launch, repository, and lifecycle smoke tests (runs in GitHub CI)
+    // Automated JVM + Robolectric launch, XML, and UI regression tests (runs in GitHub CI, zero emulator)
     testImplementation("junit:junit:4.13.2")
     testImplementation("org.robolectric:robolectric:4.14.1")
     testImplementation("androidx.test:core-ktx:1.6.1")
+    testImplementation("androidx.test.espresso:espresso-core:3.6.1")
 }
 
 val bundledAssetsRootDir = layout.projectDirectory.dir("src/main/assets").asFile

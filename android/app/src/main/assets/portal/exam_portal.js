@@ -16007,6 +16007,7 @@ ${found}` : found;
       <div class="subhdr-sticky">
         <div class="subhdr-title-wrap">
           <div class="subhdr-title">🔔 ${t("Official Notices", "आधिकारिक सूचनाएँ")}</div>
+          <button type="button" class="btn btn-sm" id="btnPortalNoticesBack">← ${t("Dashboard", "डैशबोर्ड")}</button>
           <div class="subhdr-sub">${t("Board + JEE + NEET — one page", "बोर्ड + JEE + NEET — एक पेज")}</div>
         </div>
         <button type="button" class="btn btn-sm" id="btnPortalNoticesRefresh">🔄 ${t("Refresh / Fetch Now", "Refresh करें")}</button>
@@ -16028,6 +16029,12 @@ ${found}` : found;
           renderNoticesView();
         };
       });
+      const backBtn = document.getElementById("btnPortalNoticesBack");
+      if (backBtn) {
+        backBtn.onclick = function() {
+          renderDashboard();
+        };
+      }
       const refreshBtn = document.getElementById("btnPortalNoticesRefresh");
       if (refreshBtn) {
         refreshBtn.onclick = function() {
@@ -18550,6 +18557,15 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
           });
         }
       }
+      if (isPortalFeatureActive("exam_packs")) {
+        html += `<div style="border:1.5px solid var(--border,#e2e8f0);border-radius:14px;padding:11px;margin:10px 0;background:#fff">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
+          <b style="font-size:14px">🔔 ${t("Official Notices — Board + JEE + NEET", "आधिकारिक सूचनाएँ — बोर्ड + JEE + NEET")}</b>
+          <button type="button" class="btn btn-primary btn-sm" id="btnPortalOpenNoticesPage">${t("Open Notices Page", "सूचना पेज खोलें")} →</button>
+        </div>
+        <div style="font-size:12px;color:#64748b;margin-top:4px">${t("Full details + official PDF source link on every notice. Auto-fetches on open; Refresh button inside.", "हर सूचना में पूरी जानकारी + आधिकारिक PDF source link। खुलने पर auto-fetch; अंदर Refresh button है।")}</div>
+      </div>`;
+      }
       html += `
       <div class="dash-hero-overview">
         <div class="dash-hero-grid-inner">
@@ -19200,6 +19216,12 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
             }
           }
         });
+      }
+      const portalNoticesEntryBtn = document.getElementById("btnPortalOpenNoticesPage");
+      if (portalNoticesEntryBtn) {
+        portalNoticesEntryBtn.onclick = function() {
+          renderNoticesView();
+        };
       }
       document.querySelectorAll("[data-official-feed-card]").forEach(function(el) {
         if (el.dataset.jeeFeedLoaded) return;

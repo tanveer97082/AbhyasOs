@@ -1,11 +1,11 @@
 {
   "appName": "AbhyasOS",
   "tagline": "Science & Entrance Operating System",
-  "bundleVersion": "2026.12.07-139",
-  "generatedAt": "2026-12-14T17:14:47Z",
+  "bundleVersion": "2026.12.07-140",
+  "generatedAt": "2026-12-14T19:08:20Z",
   "repo": "tanveer97082/AbhyasOs",
   "branch": "main",
-  "fileCount": 793,
+  "fileCount": 806,
   "updateRouter": {
     "globalOemRouterEnabled": false,
     "stores": {
@@ -4196,6 +4196,84 @@
       "size": 1697491
     },
     {
+      "path": "notes_data/neet_jee_bank/jee-chemistry11.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/neet_jee_bank/jee-chemistry11.json",
+      "sha256": "4f3f6b607b71f75f676acba08ef58b1baa5ee928203b757bdd9b5d2671c9ff55",
+      "size": 7765418
+    },
+    {
+      "path": "notes_data/neet_jee_bank/jee-chemistry12.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/neet_jee_bank/jee-chemistry12.json",
+      "sha256": "65f99186e075501a16420cd4947c44538e00aa7cb7a4b10fea2d43dd59739440",
+      "size": 6093505
+    },
+    {
+      "path": "notes_data/neet_jee_bank/jee-mathematics11.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/neet_jee_bank/jee-mathematics11.json",
+      "sha256": "ac822efabd0cabd6633971753a8620ccafa2f49945e70b42792980d3b1a5fca3",
+      "size": 6564763
+    },
+    {
+      "path": "notes_data/neet_jee_bank/jee-mathematics12.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/neet_jee_bank/jee-mathematics12.json",
+      "sha256": "51a19a62e66f816a8e88607ba5fabc6e4e82c23e4f4ef5bf14733416861b54a2",
+      "size": 4747586
+    },
+    {
+      "path": "notes_data/neet_jee_bank/jee-physics11.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/neet_jee_bank/jee-physics11.json",
+      "sha256": "4b03b1c1e1ca9c76cf96ddd0a616b6f0c5a120c97a529fd5d4f94dde57e86633",
+      "size": 7032346
+    },
+    {
+      "path": "notes_data/neet_jee_bank/jee-physics12.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/neet_jee_bank/jee-physics12.json",
+      "sha256": "4570f08ac6f1a7d66a7f9b4acadc54885d07587e98d6f9b52234c05d817294c8",
+      "size": 6470923
+    },
+    {
+      "path": "notes_data/neet_jee_bank/neet-biology11.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/neet_jee_bank/neet-biology11.json",
+      "sha256": "fa1b3b6bf14c3921aa24e1c0f50b1464f7b56260bc062350707bc493a3907f2c",
+      "size": 7109742
+    },
+    {
+      "path": "notes_data/neet_jee_bank/neet-biology12.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/neet_jee_bank/neet-biology12.json",
+      "sha256": "98d3cc3b89592f353887baa0e3139fb64387ad4de65ebb5e039b68bc41c16b6a",
+      "size": 8033717
+    },
+    {
+      "path": "notes_data/neet_jee_bank/neet-chemistry11.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/neet_jee_bank/neet-chemistry11.json",
+      "sha256": "a501bc13ea0577e0fb08fb2502a9e58187a966d23cc5715490a1101543a0ef7a",
+      "size": 8069806
+    },
+    {
+      "path": "notes_data/neet_jee_bank/neet-chemistry12.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/neet_jee_bank/neet-chemistry12.json",
+      "sha256": "33cef8d47649d74b3674016c8a9c6775e7fdd20b051893f01f0daad2593dd67b",
+      "size": 6110061
+    },
+    {
+      "path": "notes_data/neet_jee_bank/neet-physics11.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/neet_jee_bank/neet-physics11.json",
+      "sha256": "cdf73e15b6a319046fbc3fcf10ecb3b987ec66030e3fd7241df20ca27595e216",
+      "size": 7321159
+    },
+    {
+      "path": "notes_data/neet_jee_bank/neet-physics12.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/neet_jee_bank/neet-physics12.json",
+      "sha256": "a875c776f0f098d392b8953c7c69d68e83558475d2efd9b05396269d6b248fc6",
+      "size": 6516319
+    },
+    {
+      "path": "notes_data/neet_official_feed.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/neet_official_feed.json",
+      "sha256": "57a3323313dd0206db897f5a9129c47f4cb1e6be71ee65277553e733e04afb88",
+      "size": 34388
+    },
+    {
       "path": "notes_data/official_ebooks.json",
       "sourcePath": "android/app/src/main/assets/notes_data/official_ebooks.json",
       "sha256": "451d074fa3efe768d7b555a075a3fc2c5751a847ac059c4c2ce0b2ee19aafa5d",
@@ -4294,8 +4372,8 @@
     {
       "path": "notes_data/practice_bank/biology.json",
       "sourcePath": "android/app/src/main/assets/notes_data/practice_bank/biology.json",
-      "sha256": "12b3caa8d1e32c6ce2241ca4c82a5322706389d1dfd1df016bf502a57f61c508",
-      "size": 1209690
+      "sha256": "3bc1f9d94e18acb7eb4cc6e3813bdc8c545f788e56c504ce4f69e45c2837ea51",
+      "size": 992335
     },
     {
       "path": "notes_data/practice_bank/biology10.json",
@@ -4342,8 +4420,8 @@
     {
       "path": "notes_data/practice_bank/chemistry.json",
       "sourcePath": "android/app/src/main/assets/notes_data/practice_bank/chemistry.json",
-      "sha256": "a2715dc92e5d52b4f01d34a88e282d4bf6fd51c62c8ca514053204a4e31186e4",
-      "size": 1340353
+      "sha256": "4f3add5134dbe604d8b8b275a1826b3950310ff847f2caec3122fbebed59b295",
+      "size": 1089739
     },
     {
       "path": "notes_data/practice_bank/chemistry10.json",
@@ -4486,8 +4564,8 @@
     {
       "path": "notes_data/practice_bank/mathematics.json",
       "sourcePath": "android/app/src/main/assets/notes_data/practice_bank/mathematics.json",
-      "sha256": "cf8f70d23ec79344cebe8f79c7c088243e4bcdc608b471366a4d067dd6fe96e4",
-      "size": 1098756
+      "sha256": "59825f8cfe323590462cbfac837a3fe0d5cd58ce017702f11100fb7fa3869de6",
+      "size": 868660
     },
     {
       "path": "notes_data/practice_bank/mathematics10.json",
@@ -4534,8 +4612,8 @@
     {
       "path": "notes_data/practice_bank/physics.json",
       "sourcePath": "android/app/src/main/assets/notes_data/practice_bank/physics.json",
-      "sha256": "41c5de86e841a13cfec8cbb676356a4b68c7bfcaef46978a321a167c5b7cba2c",
-      "size": 1467273
+      "sha256": "d10947d09f357246b44a0cefc183c5ff49e747ecaf4e19aece8e60cc682528ea",
+      "size": 1181407
     },
     {
       "path": "notes_data/practice_bank/physics10.json",
@@ -4786,8 +4864,8 @@
     {
       "path": "portal/exam_portal.js",
       "sourcePath": "android/app/src/main/assets/portal/exam_portal.js",
-      "sha256": "8fb2957e93362e20f39109931194d8c014e422845af29312e59e70eabaf89f69",
-      "size": 1434389
+      "sha256": "8faf470641469633f3f337812fce7e8035c5cb0c21e32d65d24c2b1fe9fb5a37",
+      "size": 1508311
     },
     {
       "path": "update_router.json",

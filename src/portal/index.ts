@@ -73,7 +73,7 @@ import {
   renderHistoryAttemptCardHtml,
 } from '../utils/examUiShared';
 import { EXAM_TRACK_PACKS, getExamTrackPackById } from '../data/examTrackPacks';
-import { renderExamPackHtml, bindExamPackEvents, renderJeeOfficialCardHtml, renderDualDashboardHtml, renderAnalysisDashboardHtml, loadAttempts, recordAttempts } from '../utils/examPackUiShared';
+import { renderExamPackHtml, bindExamPackEvents, renderJeeOfficialCardHtml, renderDualDashboardHtml, renderAnalysisDashboardHtml, loadAttempts, recordAttempts, mergeAttempts, loadExamDates } from '../utils/examPackUiShared';
 import { classifySyllabusScope } from '../data/syllabusScope';
 import { ABHYAS_TRACKS } from '../ui/abhyasBrand';
 import {
@@ -157,6 +157,8 @@ export interface PortalSharedDeps {
   renderAnalysisDashboardHtml: typeof renderAnalysisDashboardHtml;
   loadAttempts: typeof loadAttempts;
   recordAttempts: typeof recordAttempts;
+  mergeAttempts: typeof mergeAttempts;
+  loadExamDates: typeof loadExamDates;
   classifySyllabusScope: typeof classifySyllabusScope;
   ABHYAS_TRACKS: typeof ABHYAS_TRACKS;
   APP_FEATURES_CATALOG: typeof APP_FEATURES_CATALOG;
@@ -238,6 +240,8 @@ const sharedDeps: PortalSharedDeps = {
   renderAnalysisDashboardHtml,
   loadAttempts,
   recordAttempts,
+  mergeAttempts,
+  loadExamDates,
   classifySyllabusScope,
   ABHYAS_TRACKS,
   APP_FEATURES_CATALOG,

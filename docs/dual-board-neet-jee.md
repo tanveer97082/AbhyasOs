@@ -108,6 +108,25 @@ Placements: Dual dashboard (scope: all), NEET/JEE official cards
 Android portal dono mein. Board test submit par counted MCQs automatically
 attempts mein judte hain.
 
+## Daily targets, countdowns, mentor access aur attempt sync
+
+- **Daily dual targets (#4):** dashboard checklist — Board chapter (Notes) ·
+  Entrance practice (test/mock) · Revision cards — live daily progress se.
+- **Exam countdowns (#3):** Board/NEET/JEE ke liye apni tareekh set karein
+  (date input, device par save); dashboard par "din bache" chips dikhte hain,
+  NEET/JEE cards par bhi us exam ki countdown chip aati hai.
+- **Mentor auto-access (#4-modified):** student ka dual progress
+  (Board/NEET/JEE % rings + sabse kamzor 3 chapters) har vault sync par
+  automatically `district_roster` summary mein jud jata hai — mentor ko
+  kuch bhejna nahi padta; Mentor Hub ki roster table mein har student ke
+  neeche 🎯 Board/NEET/JEE % aur sabse kamzor chapter dikhta hai.
+- **Attempt sync (#5-optional):** attempt history (last 300) student vault
+  payload mein sync hoti hai aur dusre device par merge ho jati hai
+  (dedupe by id). Android portal mein attempts quickRev JSON ke saath
+  piggyback sync hote hain (`attemptHistory` field, load par merge).
+- **Score prediction (analysis ke andar):** mock batches se mean ± spread
+  range, ya practice accuracy ±10 — hamesha "estimate only" disclaimer ke saath.
+
 ## Notifications page (apna page, dual-enabled)
 
 Bottom nav mein alag **🔔 Notices** tab/page hai (drawer ke alawa):

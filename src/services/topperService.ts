@@ -73,6 +73,14 @@ export interface MentorDistrictStudent {
   completedChapters: number;
   testsCount: number;
   storageMode: string;
+  dualProgress?: {
+    boardPct: number;
+    neetPct: number;
+    jeePct: number;
+    overallPct: number;
+    weakest: Array<{ subject: string; chapter: string; acc: number }>;
+    updatedAt: string;
+  } | null;
 }
 
 const LOCAL_TOPPER_NOTES_KEY = 'bseb_local_topper_public_notes_v1';
@@ -345,6 +353,24 @@ export async function fetchMentorDistrictStudents(params: {
           streakDays: Math.max(1, Number(x.streakDays || 1)),
           completedChapters: Math.max(0, Number(x.completedChapters || 0)),
           testsCount: Math.max(0, Number(x.testsCount || 0)),
+          dualProgress: (() => {
+            const dp = x.dualProgress as Record<string, unknown> | null;
+            if (!dp || typeof dp !== 'object') return null;
+            return {
+              boardPct: Math.max(0, Math.min(100, Math.round(Number(dp.boardPct || 0)))),
+              neetPct: Math.max(0, Math.min(100, Math.round(Number(dp.neetPct || 0)))),
+              jeePct: Math.max(0, Math.min(100, Math.round(Number(dp.jeePct || 0)))),
+              overallPct: Math.max(0, Math.min(100, Math.round(Number(dp.overallPct || dp.boardPct || 0)))),
+              weakest: Array.isArray(dp.weakest)
+                ? (dp.weakest as Array<Record<string, unknown>>).slice(0, 3).map((w) => ({
+                    subject: String(w.subject || ''),
+                    chapter: String(w.chapter || ''),
+                    acc: Math.max(0, Math.min(100, Math.round(Number(w.acc || 0)))),
+                  }))
+                : [],
+              updatedAt: String(dp.updatedAt || ''),
+            };
+          })(),
           storageMode: String(x.storageMode || 'local_fallback'),
         };
       })

@@ -377,7 +377,7 @@ export function renderMentorHubModalHtml(ctx: FirebaseUiContext): string {
                       .map(
                         (st) => `
                       <tr>
-                        <td><strong>${escHtml(st.name)}</strong><div class="fb-cell-sub">📍 ${escHtml(st.district)}</div></td>
+                        <td><strong>${escHtml(st.name)}</strong><div class="fb-cell-sub">📍 ${escHtml(st.district)}</div>${st.dualProgress ? `<div class="fb-cell-sub">🎯 Board ${st.dualProgress.boardPct}% \u00b7 NEET ${st.dualProgress.neetPct}% \u00b7 JEE ${st.dualProgress.jeePct}%${st.dualProgress.weakest && st.dualProgress.weakest[0] ? ` \u00b7 \u26a0 ${escHtml(st.dualProgress.weakest[0].chapter)} ${st.dualProgress.weakest[0].acc}%` : ''}</div>` : ''}</td>
                         <td><span class="fb-role-pill role-${escHtml(st.role)}">${escHtml(st.role.toUpperCase())}</span></td>
                         <td><strong>${st.avgScore}%</strong></td>
                         <td>🔥 ${st.streakDays}d</td>

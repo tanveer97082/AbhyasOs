@@ -833,10 +833,19 @@ export async function updateMasterUserLocation(
   }
 }
 
+export interface DualProgressRosterSummary {
+  boardPct: number;
+  neetPct: number;
+  jeePct: number;
+  overallPct: number;
+  weakest: Array<{ subject: string; chapter: string; acc: number }>;
+  updatedAt: string;
+}
+
 export async function updateMasterTopperMilestone(
   profile: MasterUserProfile,
   nextStats: TopperStats,
-  extras?: { completedChapters?: number; testsCount?: number; notesCount?: number },
+  extras?: { completedChapters?: number; testsCount?: number; notesCount?: number; dualProgress?: DualProgressRosterSummary },
 ): Promise<boolean> {
   if (!masterDb) return false;
   const sanitized: TopperStats = {
@@ -871,6 +880,7 @@ export async function updateMasterTopperMilestone(
     { ...profile, topperStats: sanitized },
     extras?.completedChapters,
     extras?.testsCount,
+    extras?.dualProgress,
   );
 
   if (profile.role === 'topper' || profile.role === 'admin') {
@@ -883,6 +893,7 @@ export async function syncDistrictRosterSummary(
   profile: MasterUserProfile,
   completedChapters = 0,
   testsCount = 0,
+  dualProgress?: DualProgressRosterSummary | null,
 ): Promise<void> {
   if (!masterDb || !masterAuth?.currentUser) return;
   if (masterAuth.currentUser.uid !== profile.uid && !isMasterAdminEmail(masterAuth.currentUser.email)) {
@@ -902,6 +913,22 @@ export async function syncDistrictRosterSummary(
         streakDays: Math.max(1, Math.min(3650, Math.round(profile.topperStats.streakDays || 1))),
         completedChapters: Math.max(0, Math.min(500, Math.round(completedChapters || 0))),
         testsCount: Math.max(0, Math.min(5000, Math.round(testsCount || 0))),
+        ...(dualProgress
+          ? {
+              dualProgress: {
+                boardPct: Math.max(0, Math.min(100, Math.round(dualProgress.boardPct || 0))),
+                neetPct: Math.max(0, Math.min(100, Math.round(dualProgress.neetPct || 0))),
+                jeePct: Math.max(0, Math.min(100, Math.round(dualProgress.jeePct || 0))),
+                overallPct: Math.max(0, Math.min(100, Math.round(dualProgress.overallPct || 0))),
+                weakest: (dualProgress.weakest || []).slice(0, 3).map((w) => ({
+                  subject: String(w.subject || '').slice(0, 24),
+                  chapter: String(w.chapter || '').slice(0, 60),
+                  acc: Math.max(0, Math.min(100, Math.round(Number(w.acc || 0)))),
+                })),
+                updatedAt: String(dualProgress.updatedAt || ''),
+              },
+            }
+          : {}),
         storageMode: profile.storageMode,
         updatedAt: serverTimestamp(),
       },

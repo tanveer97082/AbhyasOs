@@ -62,6 +62,8 @@ export function bootPortalRuntime(shared) {
     renderAnalysisDashboardHtml: _sharedRenderAnalysisDashboardHtml,
     loadAttempts: _sharedLoadAttempts,
     recordAttempts: _sharedRecordAttempts,
+    mergeAttempts: _sharedMergeAttempts,
+    loadExamDates: _sharedLoadExamDates,
     classifySyllabusScope: _sharedClassifySyllabusScope,
     ABHYAS_TRACKS: _SHARED_ABHYAS_TRACKS,
     APP_FEATURES_CATALOG: _SHARED_APP_FEATURES_CATALOG,
@@ -494,7 +496,7 @@ export function bootPortalRuntime(shared) {
       if (!raw) return defaultQuickRev();
       const parsed = JSON.parse(raw);
       if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) return defaultQuickRev();
-      return {
+      const restored = {
         cardMastery: parsed.cardMastery && typeof parsed.cardMastery === 'object' ? parsed.cardMastery : {},
         topicStats: parsed.topicStats && typeof parsed.topicStats === 'object' ? parsed.topicStats : {},
         mistakes: Array.isArray(parsed.mistakes) ? parsed.mistakes.filter(x => x && typeof x === 'object') : [],
@@ -504,13 +506,20 @@ export function bootPortalRuntime(shared) {
           ? parsed.dailyProgress
           : { date: getTodayLocalIsoPortal(), chaptersDone: [], cardsReviewed: 0, testsDone: 0 }
       };
+      try {
+        if (_sharedMergeAttempts && Array.isArray(parsed.attemptHistory)) _sharedMergeAttempts(parsed.attemptHistory);
+      } catch (e) {}
+      return restored;
     } catch (e) {
       return defaultQuickRev();
     }
   }
   function persistQuickRev() {
     try {
-      const serialized = JSON.stringify(quickRev);
+      const payload = Object.assign({}, quickRev, {
+        attemptHistory: _sharedLoadAttempts ? _sharedLoadAttempts().slice(-300) : [],
+      });
+      const serialized = JSON.stringify(payload);
       localStorage.setItem(QUICK_REV_KEY, serialized);
       if (window.AndroidBridge && window.AndroidBridge.saveQuickRevisionJson) {
         window.AndroidBridge.saveQuickRevisionJson(serialized);
@@ -12563,9 +12572,9 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
           selectedTrackId: portalExamPackTrackId,
         });
       } else if (portalExamPackTrackId === 'jee_main_adv' && _sharedRenderJeeOfficialCardHtml) {
-        html += _sharedRenderJeeOfficialCardHtml(portalJeeFeedCache, studyMedium === 'en', 'JEE', { attempts: _sharedLoadAttempts ? _sharedLoadAttempts() : [], completedKeys: Object.keys(completedChaptersMap || {}) });
+        html += _sharedRenderJeeOfficialCardHtml(portalJeeFeedCache, studyMedium === 'en', 'JEE', { attempts: _sharedLoadAttempts ? _sharedLoadAttempts() : [], completedKeys: Object.keys(completedChaptersMap || {}), examDates: _sharedLoadExamDates ? _sharedLoadExamDates() : {} });
       } else if (portalExamPackTrackId === 'neet_ug' && _sharedRenderJeeOfficialCardHtml) {
-        html += _sharedRenderJeeOfficialCardHtml(portalNeetFeedCache, studyMedium === 'en', 'NEET', { attempts: _sharedLoadAttempts ? _sharedLoadAttempts() : [], completedKeys: Object.keys(completedChaptersMap || {}) });
+        html += _sharedRenderJeeOfficialCardHtml(portalNeetFeedCache, studyMedium === 'en', 'NEET', { attempts: _sharedLoadAttempts ? _sharedLoadAttempts() : [], completedKeys: Object.keys(completedChaptersMap || {}), examDates: _sharedLoadExamDates ? _sharedLoadExamDates() : {} });
       } else if (portalExamPackTrackId === 'board_neet_jee' && _sharedRenderDualDashboardHtml) {
         const dualGroups = [
           { subject: 'Physics', neet: true, jee: true, ids: ['physicscb11', 'physics'] },
@@ -12672,6 +12681,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
           dualTargets: dualTargets,
           attempts: _sharedLoadAttempts ? _sharedLoadAttempts() : [],
           completedKeys: Object.keys(completedChaptersMap || {}),
+          examDates: _sharedLoadExamDates ? _sharedLoadExamDates() : {},
         });
       }
     }
@@ -13394,6 +13404,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
             (items || []).forEach(function (it) { recordMistakeMcq(it.subjectId, it.chapterId, it, null); });
           } catch (_e) {}
         },
+        onDataChanged: function () { renderDashboard(); },
       });
     }
     const portalNoticesEntryBtn = document.getElementById('btnPortalOpenNoticesPage');
@@ -13434,7 +13445,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
             else portalJeeFeedCache = feed;
           }
           if (_sharedRenderJeeOfficialCardHtml) {
-            el.outerHTML = _sharedRenderJeeOfficialCardHtml(feed, studyMedium === 'en', kind, { attempts: _sharedLoadAttempts ? _sharedLoadAttempts() : [], completedKeys: Object.keys(loadCompletedChaptersMap()) });
+            el.outerHTML = _sharedRenderJeeOfficialCardHtml(feed, studyMedium === 'en', kind, { attempts: _sharedLoadAttempts ? _sharedLoadAttempts() : [], completedKeys: Object.keys(loadCompletedChaptersMap()), examDates: _sharedLoadExamDates ? _sharedLoadExamDates() : {} });
             const newCard = document.querySelector('[data-official-feed-card]');
             if (newCard && _sharedBindExamPackEvents) {
               _sharedBindExamPackEvents(newCard, {

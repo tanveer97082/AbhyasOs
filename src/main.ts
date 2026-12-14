@@ -146,7 +146,7 @@ import {
 } from './utils/examUiShared';
 import { getExamTrackPackById } from './data/examTrackPacks';
 import { classifySyllabusScope } from './data/syllabusScope';
-import { renderExamPackHtml, bindExamPackEvents, renderJeeOfficialCardHtml, renderDualDashboardHtml, renderAnalysisDashboardHtml, loadAttempts, recordAttempts, type JeeOfficialFeed, type AttemptRecord } from './utils/examPackUiShared';
+import { renderExamPackHtml, bindExamPackEvents, renderJeeOfficialCardHtml, renderDualDashboardHtml, renderAnalysisDashboardHtml, loadAttempts, recordAttempts, mergeAttempts, loadExamDates, getWeakestChapterGroups, type JeeOfficialFeed, type AttemptRecord, type DualProgressSummary } from './utils/examPackUiShared';
 
 let firebaseCloudModalsCache: typeof import('./ui/firebaseCloudModals') | null = null;
 async function ensureFirebaseCloudModals(): Promise<typeof import('./ui/firebaseCloudModals')> {
@@ -7595,13 +7595,13 @@ function renderDashboardTabHtml(): string {
       }
     } else if (state.activeTrackId === 'jee_main_adv') {
       if (isFeatureActive('exam_packs')) {
-        html += renderJeeOfficialCardHtml(jeeOfficialFeedCache, state.settings.studyMedium === 'en', 'JEE', { attempts: loadAttempts(), completedKeys: Object.keys(state.completedChapters) });
+        html += renderJeeOfficialCardHtml(jeeOfficialFeedCache, state.settings.studyMedium === 'en', 'JEE', { attempts: loadAttempts(), completedKeys: Object.keys(state.completedChapters), examDates: loadExamDates() });
       } else {
         html += renderFeatureRestrictedCardHtml('exam_packs');
       }
     } else if (state.activeTrackId === 'neet_ug') {
       if (isFeatureActive('exam_packs')) {
-        html += renderJeeOfficialCardHtml(neetOfficialFeedCache, state.settings.studyMedium === 'en', 'NEET', { attempts: loadAttempts(), completedKeys: Object.keys(state.completedChapters) });
+        html += renderJeeOfficialCardHtml(neetOfficialFeedCache, state.settings.studyMedium === 'en', 'NEET', { attempts: loadAttempts(), completedKeys: Object.keys(state.completedChapters), examDates: loadExamDates() });
       } else {
         html += renderFeatureRestrictedCardHtml('exam_packs');
       }
@@ -7706,6 +7706,7 @@ function renderDashboardTabHtml(): string {
           dualTargets,
           attempts: loadAttempts(),
           completedKeys: Object.keys(state.completedChapters),
+          examDates: loadExamDates(),
         });
       } else {
         html += renderFeatureRestrictedCardHtml('exam_packs');
@@ -20176,6 +20177,57 @@ let applyingRemoteVaultSnapshot = false;
 let activeVaultInspectorCleanup: (() => Promise<void>) | null = null;
 let unsubMasterAuthHandle: (() => void) | null = null;
 
+function computeDualProgressSummary(): DualProgressSummary {
+  const groups: Array<{ subject: string; neet: boolean; jee: boolean; ids: string[] }> = [
+    { subject: 'Physics', neet: true, jee: true, ids: ['physicscb11', 'physics'] },
+    { subject: 'Chemistry', neet: true, jee: true, ids: ['chemistrycb11', 'chemistry'] },
+    { subject: 'Biology', neet: true, jee: false, ids: ['biologycb11', 'biology'] },
+    { subject: 'Mathematics', neet: false, jee: true, ids: ['mathematicscb11', 'mathematics'] },
+  ];
+  const agg: Record<'board' | 'neet' | 'jee', { done: number; total: number }> = {
+    board: { done: 0, total: 0 },
+    neet: { done: 0, total: 0 },
+    jee: { done: 0, total: 0 },
+  };
+  let overallDone = 0;
+  let overallTotal = 0;
+  for (const g of groups) {
+    for (const sid of g.ids) {
+      const summary = state.subjectsIndex.find((x) => x.id === sid);
+      if (!summary) continue;
+      for (const ch of summary.chapterSummaries) {
+        const isDone = isChapterCompleted(sid, ch.id);
+        overallTotal += 1;
+        if (isDone) overallDone += 1;
+        agg.board.total += 1;
+        if (isDone) agg.board.done += 1;
+        const titleEn = ch.titleEnglish || ch.titleHindi || '';
+        if (g.neet && classifySyllabusScope('NEET', g.subject, titleEn) === 'current') {
+          agg.neet.total += 1;
+          if (isDone) agg.neet.done += 1;
+        }
+        if (g.jee && classifySyllabusScope('JEE', g.subject, titleEn) === 'current') {
+          agg.jee.total += 1;
+          if (isDone) agg.jee.done += 1;
+        }
+      }
+    }
+  }
+  const pctOf = (k: 'board' | 'neet' | 'jee'): number =>
+    agg[k].total > 0 ? Math.round((agg[k].done / agg[k].total) * 100) : 0;
+  return {
+    boardPct: pctOf('board'),
+    neetPct: pctOf('neet'),
+    jeePct: pctOf('jee'),
+    overallPct: overallTotal > 0 ? Math.round((overallDone / overallTotal) * 100) : 0,
+    weakest: getWeakestChapterGroups(loadAttempts(), 'all')
+      .filter((g) => g.total >= 3)
+      .slice(0, 3)
+      .map((g) => ({ subject: g.subject, chapter: g.label, acc: g.acc })),
+    updatedAt: new Date().toISOString(),
+  };
+}
+
 function buildCurrentVaultPushPayload(): {
   uid: string;
   storageMode: 'personal_firebase' | 'local_fallback';
@@ -20186,6 +20238,8 @@ function buildCurrentVaultPushPayload(): {
   testHistory: VaultTestHistoryEntry[];
   focusLogs: VaultFocusLogEntry[];
   bookmarks: VaultBookmarkEntry[];
+  attemptHistory: AttemptRecord[];
+  dualProgress: DualProgressSummary;
 } | null {
   if (typeof state === 'undefined' || !state?.fb?.profile) return null;
   const profile = state.fb.profile;
@@ -20239,6 +20293,8 @@ function buildCurrentVaultPushPayload(): {
     testHistory,
     focusLogs,
     bookmarks,
+    attemptHistory: loadAttempts().slice(-300),
+    dualProgress: computeDualProgressSummary(),
   };
 }
 
@@ -20264,6 +20320,7 @@ function queueFirebaseVaultSync(): void {
     {
       completedChapters: Object.keys(payload.completedChapters).length,
       testsCount: payload.testHistory.length,
+      dualProgress: payload.dualProgress,
     },
   )
     .then((changed) => {
@@ -20309,6 +20366,12 @@ function absorbRemoteVaultSnapshotIntoAppState(snap: StudentVaultSnapshot): void
           // ignore
         }
       }
+    }
+
+    // 1b. Merge attempt history from personal Firestore (cross-device)
+    if (Array.isArray(snap.attemptHistory) && snap.attemptHistory.length > 0) {
+      const added = mergeAttempts(snap.attemptHistory);
+      if (added > 0) changed = true;
     }
 
     // 2. Hydrate test history from personal Firestore
@@ -21563,6 +21626,9 @@ function bindFirebaseCloudEvents(): void {
         recordQuickRevMistake(it.subjectId, it.chapterId, it as never);
       }
     },
+    onDataChanged: () => {
+      renderApp();
+    },
   });
   document.querySelectorAll<HTMLElement>('[data-official-feed-card]').forEach((el) => {
     if (el.dataset.jeeFeedLoaded) return;
@@ -21576,7 +21642,7 @@ function bindFirebaseCloudEvents(): void {
           if (kind === 'NEET') neetOfficialFeedCache = feed;
           else jeeOfficialFeedCache = feed;
         }
-        el.outerHTML = renderJeeOfficialCardHtml(feed, state.settings.studyMedium === 'en', kind, { attempts: loadAttempts(), completedKeys: Object.keys(state.completedChapters) });
+        el.outerHTML = renderJeeOfficialCardHtml(feed, state.settings.studyMedium === 'en', kind, { attempts: loadAttempts(), completedKeys: Object.keys(state.completedChapters), examDates: loadExamDates() });
         const newCard = document.querySelector<HTMLElement>('[data-official-feed-card]');
         if (newCard) {
           bindExamPackEvents(newCard, {
@@ -21617,6 +21683,9 @@ function bindFirebaseCloudEvents(): void {
               for (const it of items) {
                 recordQuickRevMistake(it.subjectId, it.chapterId, it as never);
               }
+            },
+            onDataChanged: () => {
+              renderApp();
             },
           });
         }

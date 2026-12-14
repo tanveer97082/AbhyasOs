@@ -75,6 +75,8 @@ export interface VaultBookmarkEntry {
 
 export type VaultAuthStatus = 'ready' | 'vault_auth_required' | 'local_fallback';
 
+import type { AttemptRecord, DualProgressSummary } from '../utils/examPackUiShared';
+
 export interface StudentVaultSnapshot {
   storageMode: StorageMode;
   projectId: string | null;
@@ -89,6 +91,8 @@ export interface StudentVaultSnapshot {
   testHistory: VaultTestHistoryEntry[];
   focusLogs: VaultFocusLogEntry[];
   bookmarks: VaultBookmarkEntry[];
+  attemptHistory?: AttemptRecord[];
+  dualProgress?: DualProgressSummary;
 }
 
 export interface StudentVaultSyncCallbacks {

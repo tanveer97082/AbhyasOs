@@ -5000,6 +5000,7 @@
     <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
       <button type="button" class="ep-openbtn" data-mock-start="full" style="background:#7c3aed;border-color:#7c3aed">${isEn ? isNeet ? "▶ Start Full Mock (180 Q)" : "▶ Start Full Mock (75 Q)" : isNeet ? "▶ Full Mock शुरू करें (180 Q)" : "▶ Full Mock शुरू करें (75 Q)"}</button>
       <button type="button" class="ep-openbtn" data-mock-start="quick" style="background:#fff;color:#5b21b6;border-color:#7c3aed">${isEn ? "⚡ Quick Test (45 Q)" : "⚡ Quick Test (45 Q)"}</button>
+      <button type="button" class="ep-openbtn" data-mock-start="weak" style="background:#fff;color:#5b21b6;border-color:#7c3aed">${isEn ? "🎯 Weak-Chapter Test (30 Q)" : "🎯 Weak-Chapter Test (30 Q)"}</button>
       <span class="ep-timer" data-mock-timer style="display:none">0:00</span>
     </div>
     <div data-mock-area style="display:none;margin-top:10px">
@@ -5181,21 +5182,44 @@
         const target = ev.target;
         const startBtn = target.closest("[data-mock-start]");
         if (startBtn) {
-          const mode = startBtn.dataset.mockStart === "quick" ? "quick" : "full";
+          const modeRaw = startBtn.dataset.mockStart;
+          const mode = modeRaw === "quick" ? "quick" : modeRaw === "weak" ? "weak" : "full";
           void (async () => {
             try {
               const data = await loadAbhyasChapterData(exam);
-              const spec = exam === "NEET" ? mode === "quick" ? { Physics: 15, Chemistry: 15, Biology: 15 } : { Physics: 45, Chemistry: 45, Biology: 90 } : mode === "quick" ? { Physics: 15, Chemistry: 15, Mathematics: 15 } : { Physics: 25, Chemistry: 25, Mathematics: 25 };
               const picked = [];
-              for (const [subject, count] of Object.entries(spec)) {
-                const chapters = (data.get(subject) || []).filter((c) => c.status === "current");
-                const flat = [];
-                for (const ch of chapters) {
-                  for (const raw of ch.questions) {
-                    flat.push({ subject, subjectId: ch.subjectId, chapterId: ch.chapterId, chapterLabel: `${ch.classLabel} · ${isEn ? ch.titleEn : ch.titleHi}`, raw });
-                  }
+              if (mode === "weak") {
+                const weakGroups = getWeakestChapterGroups(loadAttempts(), exam).filter((g) => g.total >= 3).slice(0, 5);
+                if (!weakGroups.length) {
+                  resultEl.style.display = "";
+                  resultEl.innerHTML = `<div style="font-size:13px;color:#5b21b6">${isEn ? "No weak chapter found yet — practise a chapter first, then come back for a weak-chapter test." : "अभी कोई कमज़ोर chapter नहीं मिला — पहले chapter practice करें, फिर weak-chapter test के लिए आएँ।"}</div>`;
+                  return;
                 }
-                picked.push(...shuffle(flat).slice(0, count));
+                const perChapter = Math.ceil(30 / weakGroups.length);
+                for (const g of weakGroups) {
+                  const ch = (data.get(g.subject) || []).find((c) => c.chapterId === g.chapterId);
+                  if (!ch) continue;
+                  const flat = ch.questions.map((raw) => ({
+                    subject: g.subject,
+                    subjectId: ch.subjectId,
+                    chapterId: ch.chapterId,
+                    chapterLabel: `${ch.classLabel} · ${isEn ? ch.titleEn : ch.titleHi}`,
+                    raw
+                  }));
+                  picked.push(...shuffle(flat).slice(0, perChapter));
+                }
+              } else {
+                const spec = exam === "NEET" ? mode === "quick" ? { Physics: 15, Chemistry: 15, Biology: 15 } : { Physics: 45, Chemistry: 45, Biology: 90 } : mode === "quick" ? { Physics: 15, Chemistry: 15, Mathematics: 15 } : { Physics: 25, Chemistry: 25, Mathematics: 25 };
+                for (const [subject, count] of Object.entries(spec)) {
+                  const chapters = (data.get(subject) || []).filter((c) => c.status === "current");
+                  const flat = [];
+                  for (const ch of chapters) {
+                    for (const raw of ch.questions) {
+                      flat.push({ subject, subjectId: ch.subjectId, chapterId: ch.chapterId, chapterLabel: `${ch.classLabel} · ${isEn ? ch.titleEn : ch.titleHi}`, raw });
+                    }
+                  }
+                  picked.push(...shuffle(flat).slice(0, count));
+                }
               }
               if (picked.length === 0) throw new Error("empty pool");
               pool = picked;
@@ -5203,7 +5227,7 @@
               currentIdx = 0;
               submitted = false;
               stopTimer();
-              remainingSec = mode === "quick" ? 45 * 60 : 180 * 60;
+              remainingSec = mode === "weak" ? 30 * 60 : mode === "quick" ? 45 * 60 : 180 * 60;
               mockDurationSec = remainingSec;
               qTimes.clear();
               timerEl.style.display = "";
@@ -5335,7 +5359,21 @@
         const levelChips = ["all", "easy", "normal", "hard"].map(
           (lvl) => `<button type="button" class="ep-tab ${activeLevel === lvl ? "ep-active" : ""}" data-abhyas-level-btn="${lvl}">${lvl === "all" ? isEn ? "All levels" : "सभी levels" : lvl === "easy" ? isEn ? "Easy" : "आसान" : lvl === "normal" ? isEn ? "Normal" : "सामान्य" : isEn ? "Hard" : "कठिन"} (${counts[lvl] || 0})</button>`
         ).join("");
-        questionsEl.innerHTML = `<div style="display:flex;gap:6px;flex-wrap:wrap;margin:8px 0">${levelChips}</div>` + (items.length === 0 ? `<p class="ep-pattern">${isEn ? "No questions at this level in this chapter yet." : "इस chapter में इस level के प्रश्न अभी नहीं हैं।"}</p>` : `<div class="ep-score" data-ep-score>0 / ${items.length} · ${isEn ? "Attempted" : "प्रयास"}: 0</div><div class="ep-note" data-abhyas-time-stats></div>` + items.map((item, i) => competitiveQuestionHtml(item, isEn, i)).join("") + (filtered.length > 25 ? `<p class="ep-note">${isEn ? `Showing first 25 of ${filtered.length} ${activeLevel === "all" ? "" : activeLevel + "-"}questions in this chapter (${chapter.questions.length} total).` : `इस chapter के ${chapter.questions.length} प्रश्नों में से पहले 25 ${activeLevel === "all" ? "" : "(" + activeLevel + ") "}दिखाए गए हैं (कुल filtered: ${filtered.length})।`}</p>` : ""));
+        const activeMode = wrap.dataset.abhyasMode || "practice";
+        const modeChips = `<div style="display:flex;gap:6px;flex-wrap:wrap;margin:8px 0">
+        <button type="button" class="ep-tab ${activeMode === "practice" ? "ep-active" : ""}" data-abhyas-mode-btn="practice">📝 ${isEn ? "Practice" : "Practice"}</button>
+        <button type="button" class="ep-tab ${activeMode === "flashcards" ? "ep-active" : ""}" data-abhyas-mode-btn="flashcards">🃏 ${isEn ? "Flashcards" : "Flashcards"} (${items.length})</button>
+      </div>`;
+        const levelRowHtml = `<div style="display:flex;gap:6px;flex-wrap:wrap;margin:8px 0">${levelChips}</div>`;
+        if (activeMode === "flashcards") {
+          questionsEl.innerHTML = modeChips + levelRowHtml + (items.length === 0 ? `<p class="ep-pattern">${isEn ? "No questions at this level in this chapter yet." : "इस chapter में इस level के प्रश्न अभी नहीं हैं।"}</p>` : items.map((item, i) => {
+            const correctText = item.options[item.answer] || "";
+            const explainText = isEn ? item.explainEn : item.explainHi;
+            return `<div class="ep-q" data-fc-card style="cursor:pointer"><div class="ep-subj">${esc(item.subject)} · ${esc(item.chapter)} · Q${i + 1}</div><p class="ep-qtext">${esc(isEn ? item.qEn : item.qHi)}</p><div class="ep-explain" data-fc-back><strong>${esc(correctText)}</strong>${explainText ? `<div style="margin-top:4px">${esc(explainText)}</div>` : ""}</div><div class="ep-note">${isEn ? "Tap card to flip" : "कार्ड टैप करके उत्तर देखें"}</div></div>`;
+          }).join(""));
+          return;
+        }
+        questionsEl.innerHTML = modeChips + levelRowHtml + (items.length === 0 ? `<p class="ep-pattern">${isEn ? "No questions at this level in this chapter yet." : "इस chapter में इस level के प्रश्न अभी नहीं हैं।"}</p>` : `<div class="ep-score" data-ep-score>0 / ${items.length} · ${isEn ? "Attempted" : "प्रयास"}: 0</div><div class="ep-note" data-abhyas-time-stats></div>` + items.map((item, i) => competitiveQuestionHtml(item, isEn, i)).join("") + (filtered.length > 25 ? `<p class="ep-note">${isEn ? `Showing first 25 of ${filtered.length} ${activeLevel === "all" ? "" : activeLevel + "-"}questions in this chapter (${chapter.questions.length} total).` : `इस chapter के ${chapter.questions.length} प्रश्नों में से पहले 25 ${activeLevel === "all" ? "" : "(" + activeLevel + ") "}दिखाए गए हैं (कुल filtered: ${filtered.length})।`}</p>` : ""));
       };
       const renderChapters = (subject) => {
         if (!dataBySubject) return;
@@ -5392,6 +5430,17 @@
           });
           toggleBtn.textContent = currentlyHidden ? toggleBtn.dataset.hideLabel || toggleBtn.textContent : toggleBtn.dataset.showLabel || toggleBtn.textContent;
           toggleBtn.setAttribute("aria-expanded", currentlyHidden ? "true" : "false");
+          return;
+        }
+        const modeBtn = target.closest("[data-abhyas-mode-btn]");
+        if (modeBtn && currentChapter) {
+          wrap.dataset.abhyasMode = modeBtn.dataset.abhyasModeBtn || "practice";
+          renderQuestions(currentChapter, currentSubjectForLevel);
+          return;
+        }
+        const fcCard = target.closest("[data-fc-card]");
+        if (fcCard) {
+          fcCard.querySelector("[data-fc-back]")?.classList.toggle("ep-show");
           return;
         }
         const levelBtn = target.closest("[data-abhyas-level-btn]");
@@ -5506,6 +5555,75 @@
       localStorage.setItem(ATTEMPT_HISTORY_KEY, JSON.stringify(all));
     } catch {
     }
+  }
+  function getWeakestChapterGroups(attempts, scope) {
+    const filtered = (scope === "all" ? attempts : attempts.filter((a) => a.scope === scope)).filter((a) => a.attempted);
+    const map = /* @__PURE__ */ new Map();
+    for (const a of filtered) {
+      const key = `${a.subjectId || a.subject}|${a.chapterId ?? a.chapterTitle}`;
+      const g = map.get(key) || {
+        subject: a.subject,
+        subjectId: a.subjectId,
+        chapterId: a.chapterId,
+        label: a.chapterTitle,
+        chapterTitle: a.chapterTitle,
+        total: 0,
+        correct: 0,
+        acc: 0
+      };
+      g.total += 1;
+      if (a.correct) g.correct += 1;
+      map.set(key, g);
+    }
+    return [...map.values()].map((g) => ({ ...g, acc: g.total > 0 ? Math.round(g.correct / g.total * 100) : 0 })).sort((x, y) => x.acc - y.acc || y.total - x.total);
+  }
+  function mergeAttempts(remote) {
+    if (!Array.isArray(remote) || remote.length === 0) return 0;
+    const existing = loadAttempts();
+    const byId = new Map(existing.map((a) => [a.id, a]));
+    let added = 0;
+    for (const item of remote) {
+      if (!item || typeof item !== "object" || !item.id || byId.has(item.id)) continue;
+      byId.set(item.id, item);
+      added += 1;
+    }
+    if (added > 0) {
+      const merged = [...byId.values()].sort((a, b) => (a.ts || 0) - (b.ts || 0)).slice(-800);
+      try {
+        localStorage.setItem(ATTEMPT_HISTORY_KEY, JSON.stringify(merged));
+      } catch {
+      }
+    }
+    return added;
+  }
+  const EXAM_DATES_KEY = "abhyasos_exam_dates_v1";
+  function loadExamDates() {
+    try {
+      const parsed = JSON.parse(localStorage.getItem(EXAM_DATES_KEY) || "{}");
+      return {
+        board: typeof parsed.board === "string" ? parsed.board : "",
+        neet: typeof parsed.neet === "string" ? parsed.neet : "",
+        jee: typeof parsed.jee === "string" ? parsed.jee : ""
+      };
+    } catch {
+      return { board: "", neet: "", jee: "" };
+    }
+  }
+  function saveExamDate(key, value) {
+    try {
+      const cur = loadExamDates();
+      cur[key] = value || "";
+      localStorage.setItem(EXAM_DATES_KEY, JSON.stringify(cur));
+    } catch {
+    }
+  }
+  function daysLeftForDate(dateStr) {
+    if (!dateStr) return null;
+    const t = /* @__PURE__ */ new Date(`${dateStr}T00:00:00`);
+    if (Number.isNaN(t.getTime())) return null;
+    const now = /* @__PURE__ */ new Date();
+    now.setHours(0, 0, 0, 0);
+    return Math.round((t.getTime() - now.getTime()) / 864e5);
   }
   function renderAnalysisDashboardHtml(props) {
     const { isEn, scope, attempts, completedKeys } = props;
@@ -5629,6 +5747,22 @@
     } else if (batches.length === 1) {
       trendHtml = `<h4 class="ep-h4">${esc(L("Mock score trend", "Mock score trend"))}</h4><p class="ep-pattern">${esc(L(`1 mock recorded (${batches[0].pct}%). Give 2+ mocks to see your trend line.`, `1 mock दर्ज है (${batches[0].pct}%)। Trend line के लिए 2+ mocks दें।`))}</p>`;
     }
+    let predictionHtml = "";
+    {
+      const rangeText = (lo, hi) => `${Math.max(0, Math.round(lo))}–${Math.min(100, Math.round(hi))}%`;
+      if (batches.length >= 2) {
+        const vals = batches.map((b) => b.pct);
+        const mean = vals.reduce((a, b) => a + b, 0) / vals.length;
+        const sd = Math.sqrt(vals.reduce((a, b) => a + (b - mean) * (b - mean), 0) / vals.length);
+        const spread = Math.max(5, sd);
+        predictionHtml = `<h4 class="ep-h4">${esc(L("🔮 Score prediction (estimate)", "🔮 Score prediction (अनुमान)"))}</h4><div style="font-size:13px;color:#334155">~<strong>${esc(rangeText(mean - spread, mean + spread))}</strong> · ${esc(L(`based on last ${batches.length} mocks (avg ${Math.round(mean)}%)`, `पिछले ${batches.length} mocks पर आधारित (औसत ${Math.round(mean)}%)`))} · ${esc(L("Estimate only — not a guarantee.", "केवल अनुमान — गारंटी नहीं।"))}</div>`;
+      } else if (batches.length === 1) {
+        const pct = batches[0].pct;
+        predictionHtml = `<h4 class="ep-h4">${esc(L("🔮 Score prediction (estimate)", "🔮 Score prediction (अनुमान)"))}</h4><div style="font-size:13px;color:#334155">~<strong>${esc(rangeText(pct - 10, pct + 10))}</strong> · ${esc(L("based on your last mock", "आपके पिछले mock पर आधारित"))} · ${esc(L("Estimate only — not a guarantee.", "केवल अनुमान — गारंटी नहीं।"))}</div>`;
+      } else if (attempted.length >= 10) {
+        predictionHtml = `<h4 class="ep-h4">${esc(L("🔮 Score prediction (estimate)", "🔮 Score prediction (अनुमान)"))}</h4><div style="font-size:13px;color:#334155">~<strong>${esc(rangeText(accuracy - 10, accuracy + 10))}</strong> · ${esc(L("based on practice accuracy — give mocks for a trend-based estimate", "practice accuracy पर आधारित — trend आधारित अनुमान के लिए mocks दें"))} · ${esc(L("Estimate only — not a guarantee.", "केवल अनुमान — गारंटी नहीं।"))}</div>`;
+      }
+    }
     let falseHtml = "";
     if (completedKeys && completedKeys.length) {
       const doneSet = new Set(completedKeys);
@@ -5647,7 +5781,7 @@
     <div style="flex:1;min-width:100px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:9px;text-align:center"><div style="font-size:20px;font-weight:900">${avgTime !== null ? avgTime.toFixed(1) + "s" : "—"}</div><div style="font-size:11px;color:#64748b">${L("avg time/Q", "औसत समय/प्र.)")}</div></div>
     <div style="flex:1;min-width:100px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:9px;text-align:center"><div style="font-size:20px;font-weight:900">${skippedCount}</div><div style="font-size:11px;color:#64748b">${L("skipped", "छोड़े")}</div></div>
   </div>`;
-    return wrap(`${kpiHtml}${heatmapHtml}${weakestHtml}${topicsHtml}${quadrantHtml}${errorsHtml}${trendHtml}${falseHtml}`);
+    return wrap(`${kpiHtml}${heatmapHtml}${weakestHtml}${topicsHtml}${quadrantHtml}${errorsHtml}${trendHtml}${predictionHtml}${falseHtml}`);
   }
   function bindExamPackEvents(root, callbacks = {}) {
     const doc = root.querySelectorAll ? root : document;
@@ -5771,6 +5905,15 @@
         const sid = btn.dataset.analysisRevision || "";
         if (sid && callbacks.onOpenRevision) callbacks.onOpenRevision(sid);
         else callbacks.onOpenTab?.("revision");
+      });
+    });
+    doc.querySelectorAll("[data-dual-date-input]").forEach((inp) => {
+      inp.addEventListener("change", () => {
+        const key = inp.dataset.dualDateInput;
+        if (key === "board" || key === "neet" || key === "jee") {
+          saveExamDate(key, inp.value || "");
+          callbacks.onDataChanged?.();
+        }
       });
     });
     initAbhyasChapterWise(doc, callbacks);
@@ -5920,7 +6063,27 @@
     { subject: "Mathematics", neet: false, jee: true, ids: ["mathematicscb11", "mathematics"] }
   ];
   function renderDualDashboardHtml(props) {
-    const { isEn, overallPct, overallDone, overallTotal, subjects, examProgress, dualTargets, attempts, completedKeys } = props;
+    const { isEn, overallPct, overallDone, overallTotal, subjects, examProgress, dualTargets, attempts, completedKeys, examDates } = props;
+    const countdownHtml = (() => {
+      const rows = [
+        { key: "board", labelEn: "Board Exam", labelHi: "बोर्ड परीक्षा", color: "#2563eb" },
+        { key: "neet", labelEn: "NEET (UG)", labelHi: "NEET (UG)", color: "#16a34a" },
+        { key: "jee", labelEn: "JEE (Main)", labelHi: "JEE (Main)", color: "#7c3aed" }
+      ];
+      return `<div style="margin:10px 0">
+      <h4 class="ep-h4">${esc(isEn ? "📅 Exam countdowns (set your dates)" : "📅 Exam countdowns (अपनी तारीखें सेट करें)")}</h4>
+      ${rows.map((r2) => {
+        const val = examDates?.[r2.key] || "";
+        const days = daysLeftForDate(val);
+        const chip = days === null ? `<span style="font-size:11px;color:#94a3b8">${esc(isEn ? "date not set" : "तारीख सेट नहीं")}</span>` : days < 0 ? `<span style="font-size:11px;font-weight:900;color:#64748b">${esc(isEn ? "date passed" : "तारीख बीत गई")}</span>` : `<span style="font-size:11px;font-weight:900;background:${r2.color};color:#fff;border-radius:12px;padding:2px 8px">${days} ${isEn ? "days left" : "दिन बचे"}</span>`;
+        return `<div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:5px 0;border-bottom:1px solid #e2e8f0">
+            <strong style="font-size:12.5px;min-width:110px">${esc(isEn ? r2.labelEn : r2.labelHi)}</strong>
+            <input type="date" class="ep-select" data-dual-date-input="${r2.key}" value="${esc(val)}" aria-label="${esc(isEn ? r2.labelEn : r2.labelHi)}">
+            ${chip}
+          </div>`;
+      }).join("")}
+    </div>`;
+    })();
     const dualAnalysisHtml = attempts ? renderAnalysisDashboardHtml({ isEn, scope: "all", attempts, completedKeys }) : "";
     const dualTargetsHtml = dualTargets && dualTargets.length ? `<div style="border:1.5px dashed #0f766e;background:#f0fdfa;border-radius:14px;padding:10px;margin:10px 0">
           <div style="font-weight:900;font-size:13px;color:#065f46">🎯 ${isEn ? "Today's Dual Targets" : "आज के Dual Targets"} · ${dualTargets.filter((t) => t.done).length}/${dualTargets.length}</div>
@@ -5976,6 +6139,7 @@
   </div>
   ${examRingsHtml}
   ${dualTargetsHtml}
+  ${countdownHtml}
   ${subjectRows}
   ${dualAnalysisHtml}
   <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">
@@ -6176,6 +6340,11 @@
   ${renderCompetitivePyqHtml(examId, isEn)}
   ${renderAbhyasChapterWiseHtml(examId, isEn)}
   ${renderTimedMockSectionHtml(examId, isEn)}
+  ${(() => {
+      const dstr = analysisOpts?.examDates?.[examId === "NEET" ? "neet" : "jee"];
+      const days = dstr ? daysLeftForDate(dstr) : null;
+      return days !== null && days >= 0 ? `<p class="ep-note">📅 ${esc(examId)}: <strong>${days} ${isEn ? "days left" : "दिन बचे"}</strong> (${esc(dstr || "")})</p>` : "";
+    })()}
   ${analysisOpts?.attempts ? renderAnalysisDashboardHtml({ isEn, scope: examId, attempts: analysisOpts.attempts, completedKeys: analysisOpts.completedKeys }) : ""}
   ${sourceLine ? `<p class="ep-note">Sources: ${sourceLine}</p>` : ""}
 </section>`;
@@ -6635,6 +6804,8 @@
       renderAnalysisDashboardHtml: _sharedRenderAnalysisDashboardHtml,
       loadAttempts: _sharedLoadAttempts,
       recordAttempts: _sharedRecordAttempts,
+      mergeAttempts: _sharedMergeAttempts,
+      loadExamDates: _sharedLoadExamDates,
       classifySyllabusScope: _sharedClassifySyllabusScope,
       ABHYAS_TRACKS: _SHARED_ABHYAS_TRACKS,
       APP_FEATURES_CATALOG: _SHARED_APP_FEATURES_CATALOG,
@@ -7047,7 +7218,7 @@
         if (!raw) return defaultQuickRev();
         const parsed = JSON.parse(raw);
         if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) return defaultQuickRev();
-        return {
+        const restored = {
           cardMastery: parsed.cardMastery && typeof parsed.cardMastery === "object" ? parsed.cardMastery : {},
           topicStats: parsed.topicStats && typeof parsed.topicStats === "object" ? parsed.topicStats : {},
           mistakes: Array.isArray(parsed.mistakes) ? parsed.mistakes.filter((x) => x && typeof x === "object") : [],
@@ -7055,13 +7226,21 @@
           sprintsCompleted: Number(parsed.sprintsCompleted || 0),
           dailyProgress: parsed.dailyProgress && parsed.dailyProgress.date === getTodayLocalIsoPortal() ? parsed.dailyProgress : { date: getTodayLocalIsoPortal(), chaptersDone: [], cardsReviewed: 0, testsDone: 0 }
         };
+        try {
+          if (_sharedMergeAttempts && Array.isArray(parsed.attemptHistory)) _sharedMergeAttempts(parsed.attemptHistory);
+        } catch (e) {
+        }
+        return restored;
       } catch (e) {
         return defaultQuickRev();
       }
     }
     function persistQuickRev() {
       try {
-        const serialized = JSON.stringify(quickRev);
+        const payload = Object.assign({}, quickRev, {
+          attemptHistory: _sharedLoadAttempts ? _sharedLoadAttempts().slice(-300) : []
+        });
+        const serialized = JSON.stringify(payload);
         localStorage.setItem(QUICK_REV_KEY, serialized);
         if (window.AndroidBridge && window.AndroidBridge.saveQuickRevisionJson) {
           window.AndroidBridge.saveQuickRevisionJson(serialized);
@@ -19097,9 +19276,9 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
             selectedTrackId: portalExamPackTrackId
           });
         } else if (portalExamPackTrackId === "jee_main_adv" && _sharedRenderJeeOfficialCardHtml) {
-          html += _sharedRenderJeeOfficialCardHtml(portalJeeFeedCache, studyMedium === "en", "JEE", { attempts: _sharedLoadAttempts ? _sharedLoadAttempts() : [], completedKeys: Object.keys(completedChaptersMap || {}) });
+          html += _sharedRenderJeeOfficialCardHtml(portalJeeFeedCache, studyMedium === "en", "JEE", { attempts: _sharedLoadAttempts ? _sharedLoadAttempts() : [], completedKeys: Object.keys(completedChaptersMap || {}), examDates: _sharedLoadExamDates ? _sharedLoadExamDates() : {} });
         } else if (portalExamPackTrackId === "neet_ug" && _sharedRenderJeeOfficialCardHtml) {
-          html += _sharedRenderJeeOfficialCardHtml(portalNeetFeedCache, studyMedium === "en", "NEET", { attempts: _sharedLoadAttempts ? _sharedLoadAttempts() : [], completedKeys: Object.keys(completedChaptersMap || {}) });
+          html += _sharedRenderJeeOfficialCardHtml(portalNeetFeedCache, studyMedium === "en", "NEET", { attempts: _sharedLoadAttempts ? _sharedLoadAttempts() : [], completedKeys: Object.keys(completedChaptersMap || {}), examDates: _sharedLoadExamDates ? _sharedLoadExamDates() : {} });
         } else if (portalExamPackTrackId === "board_neet_jee" && _sharedRenderDualDashboardHtml) {
           const dualGroups = [
             { subject: "Physics", neet: true, jee: true, ids: ["physicscb11", "physics"] },
@@ -19212,7 +19391,8 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
             examProgress,
             dualTargets,
             attempts: _sharedLoadAttempts ? _sharedLoadAttempts() : [],
-            completedKeys: Object.keys(completedChaptersMap || {})
+            completedKeys: Object.keys(completedChaptersMap || {}),
+            examDates: _sharedLoadExamDates ? _sharedLoadExamDates() : {}
           });
         }
       }
@@ -19881,6 +20061,9 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
               });
             } catch (_e) {
             }
+          },
+          onDataChanged: function() {
+            renderDashboard();
           }
         });
       }
@@ -19933,7 +20116,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
               else portalJeeFeedCache = feed;
             }
             if (_sharedRenderJeeOfficialCardHtml) {
-              el.outerHTML = _sharedRenderJeeOfficialCardHtml(feed, studyMedium === "en", kind, { attempts: _sharedLoadAttempts ? _sharedLoadAttempts() : [], completedKeys: Object.keys(loadCompletedChaptersMap()) });
+              el.outerHTML = _sharedRenderJeeOfficialCardHtml(feed, studyMedium === "en", kind, { attempts: _sharedLoadAttempts ? _sharedLoadAttempts() : [], completedKeys: Object.keys(loadCompletedChaptersMap()), examDates: _sharedLoadExamDates ? _sharedLoadExamDates() : {} });
               const newCard = document.querySelector("[data-official-feed-card]");
               if (newCard && _sharedBindExamPackEvents) {
                 _sharedBindExamPackEvents(newCard, {
@@ -25912,6 +26095,8 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
     renderAnalysisDashboardHtml,
     loadAttempts,
     recordAttempts,
+    mergeAttempts,
+    loadExamDates,
     classifySyllabusScope,
     ABHYAS_TRACKS,
     APP_FEATURES_CATALOG,

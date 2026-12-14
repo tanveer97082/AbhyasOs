@@ -4359,3 +4359,49 @@ html[data-theme="abhyas-dark"] .sb-live-btn, html[data-theme="amoled"] .sb-live-
   font-size: 12px;
   font-weight: 800;
 }
+
+/* === Notes Reader, Sheet & Table Overflow Guards === */
+.fit-stage-frame,
+.a4-sheet,
+.notes-body-source {
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+.table-scroll-wrap {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  box-sizing: border-box;
+}
+
+.table-scroll-wrap table {
+  width: 100%;
+  max-width: 100%;
+  border-collapse: collapse;
+  box-sizing: border-box;
+}
+
+.notes-body-source > table {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  box-sizing: border-box;
+}
+
+.modular-tests-list {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 6px;
+  -webkit-overflow-scrolling: touch;
+}
+
+.modular-tests-list .modular-test-card {
+  margin-top: 0;
+}

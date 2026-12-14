@@ -16,12 +16,12 @@ body {
   -webkit-overflow-scrolling: touch;
 }
 
-/* Consistent container side-padding (14px) and 88px bottom clearance for fixed bottom nav + floating AI bubble */
+/* Consistent container side-padding (14px) and 112px bottom clearance for fixed bottom nav + floating AI bubble */
 .portal-wrap {
   max-width: 1020px;
   width: 100%;
   margin: 0 auto;
-  padding: 14px 14px 88px;
+  padding: 14px 14px calc(112px + env(safe-area-inset-bottom, 0px));
   box-sizing: border-box;
   overflow-x: hidden;
 }
@@ -31,7 +31,7 @@ body {
 }
 
 .notes-stage-wrap {
-  padding-bottom: 88px;
+  padding-bottom: calc(112px + env(safe-area-inset-bottom, 0px));
   max-width: 100%;
 }
 
@@ -1160,7 +1160,7 @@ html[data-theme="high-contrast"] .unit-ch-read-btn {
 /* ==================== 360px - 430px MOBILE VIEWPORT TOUCH TARGETS & OVERFLOW GUARD ==================== */
 @media (max-width: 480px) {
   .portal-wrap {
-    padding: 14px 14px 88px;
+    padding: 14px 14px calc(112px + env(safe-area-inset-bottom, 0px));
   }
 
   .portal-wrap.notes-units-wrap {

@@ -791,8 +791,10 @@ function getSubjectCompletedChaptersCount(subjectId: string): number {
   return summary.chapterSummaries.filter((ch) => isChapterCompleted(subjectId, ch.id)).length;
 }
 
-function getOverallChapterCompletionProgress(): { completed: number; total: number; pct: number } {
-  const subs = getVisibleSubjects();
+function getOverallChapterCompletionProgress(enabledIds?: string[]): { completed: number; total: number; pct: number } {
+  const subs = Array.isArray(enabledIds)
+    ? state.subjectsIndex.filter((s) => enabledIds.includes(s.id))
+    : getVisibleSubjects();
   let total = 0;
   let completed = 0;
   subs.forEach((s) => {
@@ -803,9 +805,8 @@ function getOverallChapterCompletionProgress(): { completed: number; total: numb
   return { completed, total, pct };
 }
 
-const SCIENCE_PCMB_SUBJECT_IDS = ['physics', 'chemistry', 'mathematics', 'biology'] as const;
 const ALL_SUBJECT_IDS = ['physics', 'chemistry', 'mathematics', 'biology', 'english', 'hindi', 'urdu'] as const;
-const DEFAULT_ENABLED_SUBJECTS = ['physics', 'chemistry', 'mathematics', 'biology'];
+const DEFAULT_ENABLED_SUBJECTS = ['physics', 'chemistry', 'mathematics', 'biology', 'english', 'hindi'];
 
 const CUSTOM_FLASHCARDS_KEY = 'bseb_custom_flashcards_v1';
 const PRINT_PREFS_KEY = 'bseb_notes_studio_print_v1';
@@ -852,14 +853,15 @@ function saveCustomSnapFlashcards(cards: CustomSnapFlashcard[]): void {
   }
 }
 
-function sanitizeEnabledSubjects(raw: unknown, _fallbackLang?: ActiveLanguageSubject): string[] {
+function sanitizeEnabledSubjects(raw: unknown, fallbackLang: ActiveLanguageSubject = 'hindi'): string[] {
+  const defaults = ['physics', 'chemistry', 'mathematics', 'biology', 'english', fallbackLang];
   if (!Array.isArray(raw)) {
-    return [...DEFAULT_ENABLED_SUBJECTS];
+    return defaults;
   }
-  const cleanPcmb = Array.from(
-    new Set(raw.map((x) => String(x || '')).filter((id) => (SCIENCE_PCMB_SUBJECT_IDS as readonly string[]).includes(id))),
+  const clean = Array.from(
+    new Set(raw.map((x) => String(x || '')).filter((id) => (ALL_SUBJECT_IDS as readonly string[]).includes(id))),
   );
-  return cleanPcmb.length > 0 ? cleanPcmb : [...DEFAULT_ENABLED_SUBJECTS];
+  return clean.length > 0 ? clean : defaults;
 }
 
 function loadSettings(): StoredSettings {
@@ -2670,6 +2672,37 @@ function getVisibleSubjects(): SubjectSummary[] {
   return state.subjectsIndex.filter((s) => isSubjectEnabled(s.id));
 }
 
+function uiCount(count: number, enSingular: string, enPlural: string, hiLabel: string): string {
+  return `${count} ${ui(count === 1 ? enSingular : enPlural, hiLabel)}`;
+}
+
+function formatUnitHeading(
+  u: { roman: string; titleHindi: string; titleEnglish?: string },
+  isUrdu: boolean,
+  useEn: boolean,
+): string {
+  const rawPrefix = String(u.roman || '').trim();
+  const title = isUrdu ? u.titleHindi : useEn ? u.titleEnglish || u.titleHindi : u.titleHindi;
+  if (!rawPrefix) return title;
+  if (isUrdu) return `${rawPrefix}: ${title}`;
+  if (useEn) {
+    if (/^इकाई\s+/i.test(rawPrefix)) {
+      return `${rawPrefix.replace(/^इकाई\s+/i, 'Unit ')}: ${title}`;
+    }
+    if (/^(?:unit|section|part|module|chapter|इकाई|भाग|खंड|حصہ)\b/i.test(rawPrefix)) {
+      return `${rawPrefix}: ${title}`;
+    }
+    return `Unit ${rawPrefix}: ${title}`;
+  }
+  if (/^unit\s+/i.test(rawPrefix)) {
+    return `${rawPrefix.replace(/^unit\s+/i, 'इकाई ')}: ${title}`;
+  }
+  if (/^(?:unit|section|part|module|chapter|इकाई|भाग|खंड|حصہ)\b/i.test(rawPrefix)) {
+    return `${rawPrefix}: ${title}`;
+  }
+  return `इकाई ${rawPrefix}: ${title}`;
+}
+
 interface ChapterTopicSection {
   index: number;
   title: string;
@@ -3244,11 +3277,7 @@ function buildNotesReaderBarHtml(
         ? `${chPrefix} · ${ui('Topic', 'टॉपिक')} ${topicMeta.currentIdx + 1}/${topicMeta.total} · ${chShort}`
         : `${chPrefix}. ${chShort}`;
   } else if (state.activeScope === 'unit' && activeUnit) {
-    pickerLabel = isUrdu
-      ? `${activeUnit.roman}: ${activeUnit.titleHindi}`
-      : useEn
-        ? `Unit ${activeUnit.roman}: ${activeUnit.titleEnglish || activeUnit.titleHindi}`
-        : `इकाई ${activeUnit.roman}: ${activeUnit.titleHindi}`;
+    pickerLabel = formatUnitHeading(activeUnit, isUrdu, useEn);
   } else {
     pickerLabel = useEn ? sub.nameEnglish : sub.nameHindi;
   }
@@ -3413,7 +3442,7 @@ function renderEbooksSubpageHtml(subjectId: string): string {
         </div>
       </div>
       <div class="notes-units-subtitle">
-        ${esc(mediumText)} · ${chapters.length} ${ui('Chapters', 'अध्याय')}${rationalizedCount > 0 ? ` · +${rationalizedCount} BSEB Archive` : ''}
+        ${esc(mediumText)} · ${uiCount(chapters.length, 'Chapter', 'Chapters', 'अध्याय')}${rationalizedCount > 0 ? ` · +${rationalizedCount} BSEB Archive` : ''}
       </div>
       ${
         chapters.length === 0
@@ -3497,7 +3526,7 @@ function renderNotesTabHtml(): string {
                     </div>
                     <div class="notes-sub-progress-wrap">
                       <div class="notes-sub-meta">
-                        <span>${chList.length} ${ui('Chapters', 'अध्याय')}${rationalizedCount > 0 ? ` · +${rationalizedCount} BSEB` : ''}</span>
+                        <span>${uiCount(chList.length, 'Chapter', 'Chapters', 'अध्याय')}${rationalizedCount > 0 ? ` · +${rationalizedCount} BSEB` : ''}</span>
                         <span style="color:var(--brand);font-weight:800;">›</span>
                       </div>
                     </div>
@@ -3534,7 +3563,7 @@ function renderNotesTabHtml(): string {
                   </div>
                   <div class="notes-sub-progress-wrap">
                     <div class="notes-sub-meta">
-                      <span>${s.units.length} ${ui('Units', 'इकाई')} · ${totalCh} ${ui('Chapters', 'अध्याय')}</span>
+                      <span>${uiCount(s.units.length, 'Unit', 'Units', 'इकाई')} · ${uiCount(totalCh, 'Chapter', 'Chapters', 'अध्याय')}</span>
                       ${
                         doneCh > 0
                           ? `<span class="ch-complete-inline">✓ ${doneCh}/${totalCh} ${ui('Complete', 'पूर्ण')}</span>`
@@ -3597,17 +3626,13 @@ function renderNotesTabHtml(): string {
               const expanded = state.notesExpandedUnits.has(u.id);
               const unitChapters = subSummary.chapterSummaries.filter((ch) => u.chapterIds.includes(ch.id));
               const unitDoneCount = unitChapters.filter((ch) => isChapterCompleted(subSummary.id, ch.id)).length;
-              const unitTitle = isUrdu
-                ? `${u.roman}: ${u.titleHindi}`
-                : useEn
-                  ? `Unit ${u.roman}: ${u.titleEnglish || u.titleHindi}`
-                  : `इकाई ${u.roman}: ${u.titleHindi}`;
+              const unitTitle = formatUnitHeading(u, isUrdu, useEn);
               return `
                 <div class="unit-accordion expanded ${isUrdu ? 'rtl-urdu urdu-text' : ''}" ${isUrdu ? 'dir="rtl" lang="ur"' : ''}>
                   <div class="unit-acc-head">
                     <div class="unit-acc-head-info">
                       <div class="unit-acc-title">${esc(unitTitle)}</div>
-                      <div class="unit-acc-meta">${unitChapters.length} ${ui('Chapters', 'अध्याय')}${u.bsebWeightage ? ` · ${esc(u.bsebWeightage)}` : ''}${unitDoneCount > 0 ? ` · <span class="ch-complete-inline">✓ ${unitDoneCount}/${unitChapters.length} ${isUrdu ? 'مکمل' : ui('Complete', 'पूर्ण')}</span>` : ''}</div>
+                      <div class="unit-acc-meta">${uiCount(unitChapters.length, 'Chapter', 'Chapters', 'अध्याय')}${u.bsebWeightage ? ` · ${esc(u.bsebWeightage)}` : ''}${unitDoneCount > 0 ? ` · <span class="ch-complete-inline">✓ ${unitDoneCount}/${unitChapters.length} ${isUrdu ? 'مکمل' : ui('Complete', 'पूर्ण')}</span>` : ''}</div>
                     </div>
                   </div>
                   <div class="unit-acc-body">
@@ -9808,7 +9833,7 @@ function renderTestsTabHtml(): string {
                   <div class="test-sub-title">${esc(displayTitle)}</div>
                   <div class="test-sub-blueprint">${bp.totalMarks} ${ui('Marks', 'अंक')} · 3h 15m · ${bp.mcqTotal}→${bp.mcqCap} MCQ · ${bp.shortTotal}→${bp.shortCap} (2M) · ${bp.longTotal}→${bp.longCap} (5M)</div>
                   <div class="test-sub-meta">
-                    ${sub.units.length} ${ui('Units', 'इकाइयाँ')} · ${sub.chapterSummaries.length} ${ui('Chapters', 'अध्याय')} · ${subSetsCount} ${ui('Offline Sets', 'ऑफ़लाइन सेट')}${subSavedCount ? ` · ★ ${subSavedCount} ${ui('Saved', 'सहेजे')}` : ''}
+                    ${uiCount(sub.units.length, 'Unit', 'Units', 'इकाइयाँ')} · ${uiCount(sub.chapterSummaries.length, 'Chapter', 'Chapters', 'अध्याय')} · ${subSetsCount} ${ui('Offline Sets', 'ऑफ़लाइन सेट')}${subSavedCount ? ` · ★ ${subSavedCount} ${ui('Saved', 'सहेजे')}` : ''}
                   </div>
                   <div class="sub-progress-wrap" aria-label="${prog.completedCount} of ${prog.totalChapters} chapters tested">
                     <div class="sub-progress-head">
@@ -9909,15 +9934,15 @@ function renderTestsTabHtml(): string {
                 <div class="q-card-top">
                   <div>
                     <div style="font-size:11.2px;color:var(--brand-dark);font-weight:800;">${kindLbl} · Ch ${sq.chapterId}${sq.year ? ` · ${esc(sq.year)}` : ''}</div>
-                    <div style="font-weight:700;font-size:13.2px;margin-top:3px;">${esc(qText)}</div>
+                    <div style="font-weight:700;font-size:13.2px;margin-top:3px;">${escMath(qText)}</div>
                   </div>
                   <button type="button" class="btn btn-sm" data-remove-saved-q="${esc(sq.key)}">✕</button>
                 </div>
                 ${
                   sq.kind === 'mcq' && sq.options && sq.correctIndex !== undefined
-                    ? `<div class="explain-box" style="margin-top:7px;"><strong>${ui('Answer:', 'उत्तर:')}</strong> ${esc((useEn && sq.optionsEn?.[sq.correctIndex]) || sq.options[sq.correctIndex] || '')}${(useEn ? sq.explanationEn : sq.explanation) ? ` — ${esc(useEn ? sq.explanationEn : sq.explanation)}` : ''}</div>`
+                    ? `<div class="explain-box" style="margin-top:7px;"><strong>${ui('Answer:', 'उत्तर:')}</strong> ${escMath((useEn && sq.optionsEn?.[sq.correctIndex]) || sq.options[sq.correctIndex] || '')}${(useEn ? sq.explanationEn : sq.explanation) ? ` — ${escMath(useEn ? sq.explanationEn : sq.explanation)}` : ''}</div>`
                     : (sq.answerPoints || []).length
-                      ? `<div class="explain-box" style="margin-top:7px;">${((useEn && sq.answerPointsEn?.length ? sq.answerPointsEn : sq.answerPoints) || []).map((pt) => `<div>• ${esc(pt)}</div>`).join('')}</div>`
+                      ? `<div class="explain-box" style="margin-top:7px;">${((useEn && sq.answerPointsEn?.length ? sq.answerPointsEn : sq.answerPoints) || []).map((pt) => `<div>• ${escMath(pt)}</div>`).join('')}</div>`
                       : ''
                 }
               </div>
@@ -12587,7 +12612,7 @@ function renderStudentProfileModalHtml(): string {
   const d = state.profileDraft;
   const isEn = state.settings.studyMedium === 'en';
   const kpi = computeDashboardStats();
-  const chProg = getOverallChapterCompletionProgress();
+  const chProg = getOverallChapterCompletionProgress(d.enabledSubjects);
   const streak = Math.max(1, kpi.streak || 1);
   const testsTaken = (state.analytics.history || []).length;
   const savedEmailVerifiedFlag = (() => {
@@ -12879,11 +12904,7 @@ function renderPrintStudioModalHtml(): string {
            ${subSummary.units
              .map((u) => {
                const checked = checkedUnits.has(u.id);
-               const uTitle = isUrdu
-                 ? `${u.roman}: ${u.titleHindi}`
-                 : useEn
-                   ? `Unit ${u.roman}: ${u.titleEnglish || u.titleHindi}`
-                   : `इकाई ${u.roman}: ${u.titleHindi}`;
+               const uTitle = formatUnitHeading(u, isUrdu, useEn);
                return `
                  <label class="pdf-unit-item ${checked ? 'checked' : ''}">
                    <input type="checkbox" data-pdf-unit-check="${esc(u.id)}" ${checked ? 'checked' : ''} />
@@ -12900,7 +12921,7 @@ function renderPrintStudioModalHtml(): string {
     scopeMode === 'custom'
       ? `<div class="pdf-custom-scope-card">
            <div class="pdf-custom-scope-info">
-             <strong>${customChCount} ${ui('Chapters', 'अध्याय')}${customTopicCount > 0 ? ` · ${customTopicCount} ${ui('Topics', 'टॉपिक')}` : ''}</strong>
+             <strong>${uiCount(customChCount, 'Chapter', 'Chapters', 'अध्याय')}${customTopicCount > 0 ? ` · ${uiCount(customTopicCount, 'Topic', 'Topics', 'टॉपिक')}` : ''}</strong>
              <span>${ui('Strictly locked to', 'केवल चयनित विषय:')} ${esc(subLabel)}</span>
            </div>
            <button type="button" class="btn btn-sm" id="btnPdfPickCustomTopics">✏️ ${ui('Select Chapters / Topics', 'अध्याय / टॉपिक चुनें')}</button>
@@ -12915,7 +12936,7 @@ function renderPrintStudioModalHtml(): string {
             <div class="modal-title">📄 ${ui('Custom A4 PDF Builder', 'कस्टम A4 PDF स्टूडियो')}</div>
             <div class="pdf-builder-sub-row">
               ${subSummary ? renderSubjectIndicatorBadgeHtml(subSummary.id, useEn) : ''}
-              <span>${esc(subLabel)} · ${totalBookCh} ${ui('Chapters', 'अध्याय')}</span>
+              <span>${esc(subLabel)} · ${uiCount(totalBookCh, 'Chapter', 'Chapters', 'अध्याय')}</span>
             </div>
           </div>
           <button type="button" class="modal-close" id="btnClosePrintModal" aria-label="${ui('Close', 'बंद करें')}">✕</button>
@@ -13015,7 +13036,7 @@ function openBottomSheet(target: string): void {
     subs.map((s) => ({
       value: s.id,
       label: formatSubjectOptionLabel(s),
-      sublabel: `${s.units.length} ${ui('Units', 'इकाई')} · ${s.chapterSummaries.length} ${ui('Chapters', 'अध्याय')}`,
+      sublabel: `${uiCount(s.units.length, 'Unit', 'Units', 'इकाई')} · ${uiCount(s.chapterSummaries.length, 'Chapter', 'Chapters', 'अध्याय')}`,
     }));
 
   if (target === 'dashBoardSubject') {
@@ -13508,11 +13529,7 @@ function renderBottomSheetPickerHtml(): string {
       }).length;
       const someChecked = activeChInUnit > 0;
       const isExpanded = q ? true : expandedUnitSet.has(u.id);
-      const unitLbl = isUr
-        ? `${u.roman}: ${u.titleHindi}`
-        : useEn
-          ? `Unit ${u.roman}: ${u.titleEnglish || u.titleHindi}`
-          : `इकाई ${u.roman}: ${u.titleHindi}`;
+      const unitLbl = formatUnitHeading(u, isUr, useEn);
 
       return `
         <div class="bs-unit-group ${isUr ? 'rtl-urdu urdu-text' : ''}" ${isUr ? 'dir="rtl" lang="ur"' : ''}>
@@ -13685,10 +13702,10 @@ function renderBottomSheetPickerHtml(): string {
           <input type="text" class="bs-search-input" id="bsSearchInput" placeholder="${ui('Search units, chapters, NCERT topics or sub-topics...', 'इकाई, अध्याय, NCERT टॉपिक या उप-टॉपिक खोजें...')}" value="${esc(sp.searchQuery)}" />
         </div>
         <div class="bs-scope-summary">
-          <span class="scope-count-badge">${counts.unitsCount} ${ui('Units', 'इकाई')}</span>
+          <span class="scope-count-badge">${uiCount(counts.unitsCount, 'Unit', 'Units', 'इकाई')}</span>
           <span class="scope-count-badge">${counts.chaptersCount} ${ui('Ch', 'अध्याय')}</span>
-          <span class="scope-count-badge">${effectiveTopicsCount} ${ui('Topics', 'टॉपिक')}</span>
-          ${counts.subTopicsCount > 0 ? `<span class="scope-count-badge">${counts.subTopicsCount} ${ui('Sub-Topics', 'उप-टॉपिक')}</span>` : ''}
+          <span class="scope-count-badge">${uiCount(effectiveTopicsCount, 'Topic', 'Topics', 'टॉपिक')}</span>
+          ${counts.subTopicsCount > 0 ? `<span class="scope-count-badge">${uiCount(counts.subTopicsCount, 'Sub-Topic', 'Sub-Topics', 'उप-टॉपिक')}</span>` : ''}
         </div>
         <div class="bs-list">
           ${unitsHtml || renderEmptyStateHtml(ui('No matching chapters or topics.', 'कोई अध्याय या टॉपिक नहीं मिला।'), false, 'bs-empty-state')}
@@ -18345,7 +18362,7 @@ function renderFormulaPocketSheetModalHtml(): string {
           ${
             chapterSections.length > 0 && (state.formulaSheetUnitId === 'all' || curated.length === 0)
               ? `
-                ${curated.length > 0 ? `<div class="fp-section-divider"><span>📚 ${ui('NCERT Chapter Quick-Facts & Key Laws', 'NCERT अध्याय मुख्य सूत्र व नियम')}</span><span>${chapterSections.length} ${ui('Chapters', 'अध्याय')}</span></div>` : ''}
+                ${curated.length > 0 ? `<div class="fp-section-divider"><span>📚 ${ui('NCERT Chapter Quick-Facts & Key Laws', 'NCERT अध्याय मुख्य सूत्र व नियम')}</span><span>${uiCount(chapterSections.length, 'Chapter', 'Chapters', 'अध्याय')}</span></div>` : ''}
                 <div class="formula-pocket-grid ${isUrdu ? 'rtl-urdu' : ''}" ${isUrdu ? 'dir="rtl" lang="ur"' : ''}>
                   ${chapterSections
                     .slice(0, curated.length ? 6 : 16)

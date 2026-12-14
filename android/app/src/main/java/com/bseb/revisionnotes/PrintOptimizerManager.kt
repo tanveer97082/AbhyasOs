@@ -395,10 +395,13 @@ object PrintOptimizerManager {
                 ExportScope.CUSTOM -> "منتخب اسباق (${chapters.size} ابواب)"
                 else -> "مکمل حصہ (${chapters.size} ابواب)"
             }
-            useEnglish -> when (scope) {
-                ExportScope.BOOK -> "Complete Book (${chapters.size} Chapters)"
-                ExportScope.CUSTOM -> "Selected Chapters (${chapters.size} Chapters)"
-                else -> "Unit Booklet (${chapters.size} Chapters)"
+            useEnglish -> {
+                val chWord = if (chapters.size == 1) "Chapter" else "Chapters"
+                when (scope) {
+                    ExportScope.BOOK -> "Complete Book (${chapters.size} $chWord)"
+                    ExportScope.CUSTOM -> "Selected Chapters (${chapters.size} $chWord)"
+                    else -> "Unit Booklet (${chapters.size} $chWord)"
+                }
             }
             else -> when (scope) {
                 ExportScope.BOOK -> "संपूर्ण पुस्तक (${chapters.size} अध्याय)"
@@ -481,9 +484,9 @@ object PrintOptimizerManager {
         val expected2027Html = buildExpected2027Html(chapter, isUrdu, useEnglish, state)
         val dirAttr = if (isUrdu) "dir=\"rtl\" lang=\"ur\"" else if (useEnglish) "lang=\"en\"" else ""
         val chTitle = when {
-            isUrdu -> "سبق ${chapter.id}: ${PrintMathSanitizer.escapeHtml(chapter.titleHindi)}"
-            useEnglish -> "Chapter ${chapter.id}: ${PrintMathSanitizer.escapeHtml(chapter.titleEnglish.ifBlank { chapter.titleHindi })}"
-            else -> "अध्याय ${chapter.id}: ${PrintMathSanitizer.escapeHtml(chapter.titleHindi)}"
+            isUrdu -> "سبق ${chapter.id}: ${PrintMathSanitizer.escapeHtml(stripChapterNumberPrefix(chapter.id, chapter.titleHindi))}"
+            useEnglish -> "Chapter ${chapter.id}: ${PrintMathSanitizer.escapeHtml(stripChapterNumberPrefix(chapter.id, chapter.titleEnglish.ifBlank { chapter.titleHindi }))}"
+            else -> "अध्याय ${chapter.id}: ${PrintMathSanitizer.escapeHtml(stripChapterNumberPrefix(chapter.id, chapter.titleHindi))}"
         }
         val subLine = if (useEnglish) {
             "${PrintMathSanitizer.escapeHtml(subject.nameEnglish)} · ${PrintMathSanitizer.escapeHtml(chapter.unitLabelEn.ifBlank { chapter.unitLabel })} · ${PrintMathSanitizer.escapeHtml(chapter.bsebMarksRange)}"

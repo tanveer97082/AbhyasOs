@@ -188,8 +188,64 @@ export function sanitizeMathHtml(html: string): string {
     .join('');
 }
 
+function mapSubSupToPlain(raw: string): string {
+  if (!raw || (!raw.includes('<') && !raw.includes('>'))) return raw;
+  return raw
+    .replace(/<sup>([^<>{}]{1,24})<\/sup>/gi, (_, inner: string) => {
+      const trimmed = inner.trim();
+      const chars = [...trimmed];
+      return chars.length > 0 && chars.every((c) => MATH_SUP_MAP[c])
+        ? chars.map((c) => MATH_SUP_MAP[c]).join('')
+        : `^${trimmed}`;
+    })
+    .replace(/<sub>([^<>{}]{1,24})<\/sub>/gi, (_, inner: string) => {
+      const trimmed = inner.trim();
+      const chars = [...trimmed];
+      return chars.length > 0 && chars.every((c) => MATH_SUB_MAP[c])
+        ? chars.map((c) => MATH_SUB_MAP[c]).join('')
+        : `_${trimmed}`;
+    })
+    .replace(/<\/?(?:sup|sub)\s*>/gi, '');
+}
+
+function restoreSafeSubSupTags(escapedHtml: string): string {
+  if (!escapedHtml || !/&lt;\/?(?:sup|sub)\s*&gt;/i.test(escapedHtml)) {
+    return escapedHtml;
+  }
+  const tagRe = /&lt;(\/?)(sup|sub)\s*&gt;/gi;
+  const openStack: Array<'sup' | 'sub'> = [];
+  let out = '';
+  let last = 0;
+  let m: RegExpExecArray | null;
+  while ((m = tagRe.exec(escapedHtml)) !== null) {
+    out += escapedHtml.slice(last, m.index);
+    const isClose = m[1] === '/';
+    const name = m[2].toLowerCase() as 'sup' | 'sub';
+    if (!isClose) {
+      openStack.push(name);
+      out += `<${name}>`;
+    } else {
+      const idx = openStack.lastIndexOf(name);
+      if (idx !== -1) {
+        while (openStack.length - 1 > idx) {
+          out += `</${openStack.pop()}>`;
+        }
+        openStack.pop();
+        out += `</${name}>`;
+      }
+    }
+    last = tagRe.lastIndex;
+  }
+  out += escapedHtml.slice(last);
+  while (openStack.length > 0) {
+    out += `</${openStack.pop()}>`;
+  }
+  return out;
+}
+
 export function esc(value: unknown): string {
-  const clean = sanitizeMathText(String(value ?? ''), false);
+  const plain = mapSubSupToPlain(String(value ?? ''));
+  const clean = sanitizeMathText(plain, false);
   return clean
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
@@ -205,7 +261,7 @@ export function escMath(value: unknown): string {
     .replace(/>/g, '&gt;')
     .replace(/"/g, '&quot;')
     .replace(/'/g, '&#39;');
-  return sanitizeMathText(escaped, true);
+  return restoreSafeSubSupTags(sanitizeMathText(escaped, true));
 }
 
 /**

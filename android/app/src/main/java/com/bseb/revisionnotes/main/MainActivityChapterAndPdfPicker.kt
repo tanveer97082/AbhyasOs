@@ -197,7 +197,8 @@ internal fun MainActivity.showCustomPdfBuilderDialog(initialScopeMode: String = 
         setTextColor(primaryInk)
     }
     val tvSub = TextView(this).apply {
-        text = "$subName · ${summary.chapterSummaries.size} ${if (isEn) "Chapters" else "अध्याय"}"
+        val chCount = summary.chapterSummaries.size
+        text = "$subName · $chCount ${if (isEn) if (chCount == 1) "Chapter" else "Chapters" else "अध्याय"}"
         setTextSize(TypedValue.COMPLEX_UNIT_SP, 12f)
         setTextColor(secondaryInk)
     }
@@ -373,11 +374,7 @@ internal fun MainActivity.showCustomPdfBuilderDialog(initialScopeMode: String = 
             }
             for (u in summary.units) {
                 val isCheckedU = selectedUnitIds.contains(u.id)
-                val uTitle = when {
-                    isUrdu -> "${u.roman}: ${u.titleHindi}"
-                    useEnSub -> "Unit ${u.roman}: ${u.titleEnglish.ifBlank { u.titleHindi }}"
-                    else -> "इकाई ${u.roman}: ${u.titleHindi}"
-                }
+                val uTitle = formatUnitHeading(u, isUrdu = isUrdu, useEnglish = useEnSub)
                 val uRow = LinearLayout(this).apply {
                     orientation = LinearLayout.HORIZONTAL
                     gravity = Gravity.CENTER_VERTICAL
@@ -418,8 +415,9 @@ internal fun MainActivity.showCustomPdfBuilderDialog(initialScopeMode: String = 
                 ).apply { topMargin = d(8) }
             }
             val infoTv = TextView(this).apply {
-                val topicPart = if (curPickedTopics > 0) " · $curPickedTopics ${if (isEn) "Topics" else "टॉपिक"}" else ""
-                text = "$curPickedCh ${if (isEn) "Chapters" else "अध्याय"}$topicPart\n$subName"
+                val topicPart = if (curPickedTopics > 0) " · $curPickedTopics ${if (isEn) if (curPickedTopics == 1) "Topic" else "Topics" else "टॉपिक"}" else ""
+                val chLabel = if (isEn) if (curPickedCh == 1) "Chapter" else "Chapters" else "अध्याय"
+                text = "$curPickedCh $chLabel$topicPart\n$subName"
                 setTextSize(TypedValue.COMPLEX_UNIT_SP, 12f)
                 setTextColor(primaryInk)
                 layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
@@ -811,11 +809,13 @@ internal fun MainActivity.showSearchableChapterUnitPicker(
             }
         }
         val chText = TextView(this).apply {
-            text = when {
-                isUrdu -> "سبق ${ch.id}. ${ch.titleHindi}"
-                useEnglish -> "Ch ${ch.id}. ${ch.titleEnglish.ifBlank { ch.titleHindi }}"
-                else -> "Ch ${ch.id}. ${ch.titleHindi}"
-            }
+            text = formatChapterTitleLabel(
+                chapterId = ch.id,
+                titleHindi = ch.titleHindi,
+                titleEnglish = ch.titleEnglish,
+                isUrdu = isUrdu,
+                useEnglish = useEnglish
+            )
             layoutDirection = if (isUrdu) View.LAYOUT_DIRECTION_RTL else View.LAYOUT_DIRECTION_LTR
             setTextSize(TypedValue.COMPLEX_UNIT_SP, 13f)
             setTextColor(if (isCheckedNow) brandInk else primaryInk)
@@ -1000,10 +1000,11 @@ internal fun MainActivity.showSearchableChapterUnitPicker(
                 }
 
                 val unitLabel = TextView(this).apply {
-                    text = when {
-                        isUrdu -> "${if (isUnitExpanded) "▾" else "▸"} ${unit.roman}: ${unit.titleHindi} (${unit.bsebWeightage})"
-                        useEnglish -> "${if (isUnitExpanded) "▾" else "▸"} Unit ${unit.roman}: ${unit.titleEnglish.ifBlank { unit.titleHindi }}"
-                        else -> "${if (isUnitExpanded) "▾" else "▸"} इकाई ${unit.roman}: ${unit.titleHindi}"
+                    val heading = formatUnitHeading(unit, isUrdu = isUrdu, useEnglish = useEnglish)
+                    text = if (isUrdu) {
+                        "${if (isUnitExpanded) "▾" else "▸"} $heading (${unit.bsebWeightage})"
+                    } else {
+                        "${if (isUnitExpanded) "▾" else "▸"} $heading"
                     }
                     layoutDirection = if (isUrdu) View.LAYOUT_DIRECTION_RTL else View.LAYOUT_DIRECTION_LTR
                     setTextSize(TypedValue.COMPLEX_UNIT_SP, 12.5f)

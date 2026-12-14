@@ -151,7 +151,6 @@ class MainActivity : AppCompatActivity() {
     internal var activeFocusedTopicsByChapter: Map<Int, List<String>> = emptyMap()
     internal var cachedTopicTaxonomyJson: JSONObject? = null
     internal var activeCompletionPopView: View? = null
-    internal val expandedUnitIds: MutableSet<String> = linkedSetOf()
     internal var notesLevel: NotesLevel = NotesLevel.SUBJECTS
     internal var notesMode: NotesMode = NotesMode.A4_NOTES
     internal var activeEbookSubjectId: String? = null

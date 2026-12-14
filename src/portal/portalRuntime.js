@@ -114,7 +114,7 @@ export function bootPortalRuntime(shared) {
     return studyMedium === 'en' ? s.nameEnglish : s.nameHindi;
   }
 
-  let countdownExamYear = _sharedResolveActiveExamYear();
+  let countdownExamYear = Math.max(2027, _sharedResolveActiveExamYear());
   function getPortalCountdownSlots(year) {
     return _sharedGetExamTimetableForSession(year).map((slot) => ({
       year: slot.year,
@@ -217,6 +217,44 @@ export function bootPortalRuntime(shared) {
     return _sharedGetDiagramPartNote(labelText, subId, useEn);
   }
 
+  function balanceHtmlContainerTags(html) {
+    if (!html) return html;
+    const tagRe = /<\/?(div|section)\b[^>]*>/gi;
+    let divDepth = 0;
+    let secDepth = 0;
+    let out = '';
+    let last = 0;
+    let m;
+    while ((m = tagRe.exec(html)) !== null) {
+      const tag = m[0];
+      const name = m[1].toLowerCase();
+      const isClose = tag.startsWith('</');
+      out += html.slice(last, m.index);
+      if (name === 'div') {
+        if (!isClose) {
+          divDepth++;
+          out += tag;
+        } else if (divDepth > 0) {
+          divDepth--;
+          out += tag;
+        }
+      } else if (name === 'section') {
+        if (!isClose) {
+          secDepth++;
+          out += tag;
+        } else if (secDepth > 0) {
+          secDepth--;
+          out += tag;
+        }
+      }
+      last = tagRe.lastIndex;
+    }
+    out += html.slice(last);
+    while (divDepth-- > 0) out += '</div>';
+    while (secDepth-- > 0) out += '</section>';
+    return out;
+  }
+
   function extractDiagramsPortal(subId, chapters, useEn) {
     const out = [];
     const seen = new Set();
@@ -231,7 +269,7 @@ export function bootPortalRuntime(shared) {
           out.push({ id: `ch_${subId}_${ch.id}_d`, subjectId: subId, chapterId: ch.id, title: `Ch ${ch.id}: ${ch.diagram.title || chTitle}`, titleEn: `Ch ${ch.id}: ${ch.diagram.titleEn || chTitle}`, svgRaw: ch.diagram.svgMarkup });
         }
       }
-      const htmlSrc = (useEn && ch.fullNotesHtmlEn) ? ch.fullNotesHtmlEn : (ch.fullNotesHtml || '');
+      const htmlSrc = balanceHtmlContainerTags((useEn && ch.fullNotesHtmlEn) ? ch.fullNotesHtmlEn : (ch.fullNotesHtml || ''));
       if (htmlSrc && htmlSrc.indexOf('<svg') !== -1) {
         const re = /<svg\b[\s\S]*?<\/svg>/gi;
         let m, cnt = 0;
@@ -1279,8 +1317,8 @@ export function bootPortalRuntime(shared) {
                 ${savedList.slice(0, 6).map(fc => `
                   <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;padding:6px 8px;border:1px solid var(--border);border-radius:8px;margin-bottom:5px;background:var(--bg-soft,#f8fafc);">
                     <div style="min-width:0;flex:1;" ${containsUrduScript(fc.front + fc.back) ? 'dir="rtl" lang="ur"' : ''}>
-                      <div style="font-size:11.8px;font-weight:800;">Ch ${fc.chapterId} · ${esc(fc.front.slice(0, 70))}</div>
-                      <div style="font-size:11.2px;color:var(--muted);">${esc(fc.back.slice(0, 96))}</div>
+                      <div style="font-size:11.8px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Ch ${fc.chapterId} · ${escMath(fc.front)}</div>
+                      <div style="font-size:11.2px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${escMath(fc.back)}</div>
                     </div>
                     <button type="button" class="btn btn-sm" data-del-snap-fc="${esc(fc.id)}">✕</button>
                   </div>`).join('')}
@@ -6385,27 +6423,24 @@ export function bootPortalRuntime(shared) {
           </div>
         </section>
       `;
-    } else {
-      const activeSubObj = subsAll.find(s => s.id === (countdownSubjectId || boardSubId)) || subsAll[0];
-      const subLbl = activeSubObj ? formatSubjectName(activeSubObj) : 'Biology';
+    }
+    if (mods.length > 0) {
       out += `
-        <section class="live-test-dash-card">
-          <div class="live-test-dash-top">
-            <div style="min-width:0;flex:1 1 200px;">
-              <div style="font-size:10.5px;font-weight:900;color:#dc2626;letter-spacing:0.35px;">🔴 ${t('LIVE TEST CENTER', 'लाइव टेस्ट सेंटर')}</div>
-              <div style="font-weight:900;font-size:13.4px;margin-top:2px;">${esc(subLbl)} · ${t('AbhyasOS Board Pattern Live Test', 'AbhyasOS बोर्ड पैटर्न लाइव टेस्ट')}</div>
-              <div style="font-size:11.2px;color:var(--muted);margin-top:2px;">${t('Start an instant timed live mock test or check the complete syllabus included in this test.', 'तुरंत लाइव मॉक टेस्ट शुरू करें या इस टेस्ट का पूरा सिलेबस देखें।')}</div>
-            </div>
-            <div style="display:flex;gap:7px;flex-wrap:wrap;flex-shrink:0;">
-              <button type="button" class="btn btn-sm" id="btnPortalLiveOpenSyllabus">📋 ${t('Test Syllabus', 'टेस्ट सिलेबस')}</button>
-              <button type="button" class="btn btn-primary btn-sm" id="btnPortalQuickLiveTest">🚀 ${t('Start Live Test', 'लाइव टेस्ट शुरू करें')}</button>
-            </div>
+        <section class="modular-tests-strip">
+          <div style="font-weight:900;font-size:12.4px;">📅 ${t('Upcoming & Live Subject Tests', 'आगामी और लाइव विषय टेस्ट')} (${mods.length})</div>
+          <div class="modular-tests-list" style="display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;-webkit-overflow-scrolling:touch;">
+            ${mods.map(m => `
+              <div class="modular-test-card" style="flex:0 0 260px;scroll-snap-align:start;">
+                <div style="min-width:0;flex:1;">
+                  <div style="font-weight:800;font-size:12.4px;">${esc(m.title)}</div>
+                  <div style="font-size:10.8px;color:var(--muted);">${esc(String(m.subject_id || '').toUpperCase())} · ${m.question_count || 35} Qs · ${m.duration_minutes || 45} min</div>
+                </div>
+                <button type="button" class="btn btn-sm btn-primary" data-p-launch-mod="${esc(m.id)}">▶ ${t('Start', 'शुरू')}</button>
+              </div>
+            `).join('')}
           </div>
         </section>
       `;
-    }
-    if (mods.length > 0) {
-      out += `<section class="modular-tests-strip"><div style="font-weight:900;font-size:12.4px;">📅 ${t('Scheduled Modular Tests', 'निर्धारित मॉड्यूलर टेस्ट')} (${mods.length})</div>${mods.slice(0, 4).map(m => `<div class="modular-test-card"><div style="min-width:0;flex:1;"><div style="font-weight:800;font-size:12.4px;">${esc(m.title)}</div><div style="font-size:10.8px;color:var(--muted);">${esc(String(m.subject_id || '').toUpperCase())} · ${m.question_count || 35} Qs · ${m.duration_minutes || 45} min</div></div><button type="button" class="btn btn-sm btn-primary" data-p-launch-mod="${esc(m.id)}">▶ ${t('Start', 'शुरू')}</button></div>`).join('')}</section>`;
     }
     return out;
   }
@@ -11106,7 +11141,11 @@ export function bootPortalRuntime(shared) {
   }
 
   function esc(str) { return _sharedEsc(str); }
-  function escMath(str) { return _sharedEscMath(str); }
+  function escMath(str) {
+    return String(_sharedEscMath(str) || '')
+      .replace(/&lt;(\/?(?:sup|sub))&gt;/gi, '<$1>')
+      .replace(/&lt;span\s+class=(?:&quot;|&#39;)math-(vec|frac|num|den)(?:&quot;|&#39;)&gt;([\s\S]*?)&lt;\/span&gt;/gi, '<span class="math-$1">$2</span>');
+  }
   function sanitizeHttpUrlPortal(raw, fallback) { return _sharedSanitizeHttpUrl(raw, fallback); }
   function safeStorageGetPortal(key, fallback) {
     const v = _sharedSafeStorageGet(key);
@@ -11861,9 +11900,10 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
     if ((!qrSubjectId || !isSubjectEnabled(qrSubjectId)) && subs[0]) {
       qrSubjectId = subs[0].id;
     }
+    if (countdownExamYear < 2027) countdownExamYear = 2027;
     const activeCal = _sharedGetActiveExamCalendar(countdownExamYear);
-    countdownExamYear = activeCal.year;
-    const availYears = _sharedGetAvailableExamYears();
+    countdownExamYear = Math.max(2027, activeCal.year);
+    const availYears = _sharedGetAvailableExamYears().filter(yr => yr >= 2027);
     const sessionSlots = getPortalCountdownSlots(countdownExamYear);
     if (!sessionSlots.some(x => x.subjectId === countdownSubjectId && isSubjectEnabled(x.subjectId))) {
       const firstCd = sessionSlots.find(x => isSubjectEnabled(x.subjectId)) || sessionSlots[0];
@@ -11942,7 +11982,6 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
 
     html += renderPortalOemStoreBannerHtml();
     html += renderPortalCommunityBannersHtml();
-    html += renderPortalPendingSetupCardHtml();
 
     // 1. Live Subject-Wise Dynamic Session Exam Countdown Card
     html += `
@@ -11974,43 +12013,6 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
           ${cdPills.map(item => `
             <button type="button" class="countdown-pill ${item.subjectId === countdownSubjectId ? 'active' : ''}" data-cd-sub="${esc(item.subjectId)}">${esc(studyMedium === 'en' ? item.labelEn : item.labelHi)}</button>
           `).join('')}
-        </div>
-      </section>
-    `;
-
-    // Native Android Focus Panel launch (Digital Wellbeing Focus Mode).
-    // Custom Reels/Shorts accessibility blocker removed — blocking is
-    // handled by Android's built-in Focus, opened via the native bridge.
-    const focusStateNow = getPortalPhoneFocusState();
-    const uninstallActiveNow = isPortalUninstallActive();
-    const focusStatusPill = focusStateNow && focusStateNow.focusOff === false
-      ? `<span style="font-size:10.5px;font-weight:800;color:var(--ok);">● ${t('Focus ON', 'Focus चालू')}</span>`
-      : `<span style="font-size:10.5px;font-weight:800;color:var(--muted);">○ ${t('Focus OFF', 'Focus बंद')}</span>`;
-    html += `
-      <section class="countdown-card" style="margin-bottom:10px;">
-        <div class="countdown-head">
-          <div style="min-width:0;">
-            <div class="countdown-kicker">📱 ${t('Phone Focus Mode Sync', 'फ़ोन फ़ोकस मोड सिंक')} · ${focusStatusPill}</div>
-            <div class="countdown-sub">${t('Distracting apps block karne ke liye phone ke native Focus panel me Focus ON karo.', 'फ़ोन के नेटिव Focus पैनल में Focus ON करें।')}</div>
-          </div>
-          <div style="display:flex;gap:6px;flex-wrap:wrap;">
-            <button type="button" class="btn btn-primary btn-sm" id="btnPortalOpenPhoneFocusPanel">⚙️ ${t('Focus Panel', 'Focus Panel')}</button>
-            <button type="button" class="btn btn-sm" id="btnPortalOpenUninstallGuard">${uninstallActiveNow ? '🛡️ Guard ON' : '🔒 Guard'}</button>
-          </div>
-        </div>
-        <label style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:8px;padding:7px 9px;border-radius:10px;border:1px solid var(--border);background:var(--bg);font-size:11.6px;font-weight:700;cursor:pointer;">
-          <span>🔒 ${t('Require Phone Focus Mode to use AbhyasOS', 'AbhyasOS के लिए Phone Focus Mode आवश्यक करें')}</span>
-          <input type="checkbox" id="chkPortalRequirePhoneFocus" ${portalRequirePhoneFocus ? 'checked' : ''} style="width:16px;height:16px;accent-color:var(--brand);" />
-        </label>
-        ${renderPortalDigitalWellbeingCardHtml()}
-      </section>
-      <section class="countdown-card" style="margin-bottom:10px;">
-        <div class="countdown-head">
-          <div style="min-width:0;">
-            <div class="countdown-kicker">📚 ${t('Official NCERT & BSEB E-Books', 'आधिकारिक NCERT व BSEB ई-बुक')}</div>
-            <div class="countdown-sub">${t('Download & read chapter PDFs inside the built-in Night-mode PDF Viewer.', 'बिल्ट-इन नाइट-मोड PDF व्यूअर में अध्याय PDF डाउनलोड कर पढ़ें।')}</div>
-          </div>
-          <button type="button" class="btn btn-primary btn-sm" id="btnPortalOpenEbooksLibrary">📖 ${t('Open Library', 'ई-बुक खोलें')}</button>
         </div>
       </section>
     `;
@@ -12614,7 +12616,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
     document.querySelectorAll('[data-cd-year]').forEach(btn => {
       btn.onclick = function () {
         const yr = Number(this.getAttribute('data-cd-year'));
-        if (Number.isFinite(yr) && yr >= 2026) {
+        if (Number.isFinite(yr) && yr >= 2027) {
           countdownExamYear = yr;
           renderDashboard();
         }
@@ -15018,14 +15020,14 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
                 <div class="q-card-top">
                   <div>
                     <div style="font-size:11.2px;color:var(--brand-dark);font-weight:800;">${kindLbl} · Ch ${sq.chapterId || 1}${sq.year ? ` · ${esc(sq.year)}` : ''}</div>
-                    <div style="font-weight:700;font-size:13.2px;margin-top:3px;">${esc(qText)}</div>
+                    <div style="font-weight:700;font-size:13.2px;margin-top:3px;">${escMath(qText)}</div>
                   </div>
                   <button type="button" class="btn btn-sm" data-remove-saved-q="${esc(sq.key)}">✕</button>
                 </div>
                 ${sq.kind === 'mcq' && sq.options && sq.correctIndex !== undefined
-                  ? `<div class="explain-box" style="margin-top:7px;"><strong>${t('Answer:', 'उत्तर:')}</strong> ${esc((useEn && sq.optionsEn && sq.optionsEn[sq.correctIndex]) || sq.options[sq.correctIndex] || '')}</div>`
+                  ? `<div class="explain-box" style="margin-top:7px;"><strong>${t('Answer:', 'उत्तर:')}</strong> ${escMath((useEn && sq.optionsEn && sq.optionsEn[sq.correctIndex]) || sq.options[sq.correctIndex] || '')}</div>`
                   : (sq.answerPoints && sq.answerPoints.length)
-                    ? `<div class="explain-box" style="margin-top:7px;">${((useEn && sq.answerPointsEn && sq.answerPointsEn.length) ? sq.answerPointsEn : sq.answerPoints).map(pt => `<div>• ${esc(pt)}</div>`).join('')}</div>`
+                    ? `<div class="explain-box" style="margin-top:7px;">${((useEn && sq.answerPointsEn && sq.answerPointsEn.length) ? sq.answerPointsEn : sq.answerPoints).map(pt => `<div>• ${escMath(pt)}</div>`).join('')}</div>`
                     : ''}
               </div>
             `;

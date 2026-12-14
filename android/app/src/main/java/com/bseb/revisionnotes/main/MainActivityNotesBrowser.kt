@@ -210,9 +210,12 @@ internal fun MainActivity.renderNotesSubjectsLanding() {
                 val unitCount = sub.units.size
                 val chCount = sub.chapterSummaries.size
                 text = if (isEn) {
-                    "$unitCount Units · $chCount Chapters"
+                    val unitWord = if (unitCount == 1) "Unit" else "Units"
+                    val chWord = if (chCount == 1) "Chapter" else "Chapters"
+                    "$unitCount $unitWord · $chCount $chWord"
                 } else {
-                    "$unitCount इकाइयाँ · $chCount अध्याय"
+                    val unitWord = if (unitCount == 1) "इकाई" else "इकाइयाँ"
+                    "$unitCount $unitWord · $chCount अध्याय"
                 }
                 setTextColor(secondaryInk)
                 setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.5f)
@@ -263,12 +266,64 @@ internal fun MainActivity.renderNotesSubjectsLanding() {
 }
 
 
+internal fun formatUnitHeading(unit: UnitModel, isUrdu: Boolean, useEnglish: Boolean): String {
+    val rawRoman = unit.roman.trim()
+    if (isUrdu) {
+        return if (rawRoman.isNotBlank()) "$rawRoman: ${unit.titleHindi}" else unit.titleHindi
+    }
+    if (useEnglish) {
+        val title = unit.titleEnglish.ifBlank { unit.titleHindi }
+        val normalizedRoman = when {
+            rawRoman.isEmpty() -> ""
+            rawRoman.startsWith("इकाई ") -> "Unit ${rawRoman.removePrefix("इकाई ").trim()}"
+            rawRoman.startsWith("इकाई") -> "Unit ${rawRoman.removePrefix("इकाई").trim()}"
+            rawRoman.startsWith("Unit", ignoreCase = true) ||
+                rawRoman.startsWith("Section", ignoreCase = true) ||
+                rawRoman.startsWith("Part", ignoreCase = true) ||
+                rawRoman.startsWith("भाग") ||
+                rawRoman.startsWith("खंड") -> rawRoman
+            else -> "Unit $rawRoman"
+        }
+        return if (normalizedRoman.isNotBlank()) "$normalizedRoman: $title" else title
+    }
+    val normalizedRomanHi = when {
+        rawRoman.isEmpty() -> ""
+        rawRoman.startsWith("इकाई") ||
+            rawRoman.startsWith("भाग") ||
+            rawRoman.startsWith("खंड") ||
+            rawRoman.startsWith("Unit", ignoreCase = true) ||
+            rawRoman.startsWith("Section", ignoreCase = true) -> rawRoman
+        else -> "इकाई $rawRoman"
+    }
+    return if (normalizedRomanHi.isNotBlank()) "$normalizedRomanHi: ${unit.titleHindi}" else unit.titleHindi
+}
+
+
+internal fun stripChapterNumberPrefix(chapterId: Int, title: String): String {
+    val trimmed = title.trim()
+    val prefix = "$chapterId."
+    return if (trimmed.startsWith(prefix)) trimmed.removePrefix(prefix).trimStart() else trimmed
+}
+
+
+internal fun formatChapterTitleLabel(
+    chapterId: Int,
+    titleHindi: String,
+    titleEnglish: String,
+    isUrdu: Boolean,
+    useEnglish: Boolean
+): String = when {
+    isUrdu -> "سبق $chapterId. ${stripChapterNumberPrefix(chapterId, titleHindi)}"
+    useEnglish -> "Ch $chapterId. ${stripChapterNumberPrefix(chapterId, titleEnglish.ifBlank { titleHindi })}"
+    else -> "अध्याय $chapterId. ${stripChapterNumberPrefix(chapterId, titleHindi)}"
+}
+
+
 internal fun MainActivity.openSubjectUnitsBrowser(summary: SubjectSummaryModel) {
     activeSubjectSummary = summary
     if (activeSubject?.id != summary.id) {
         activeSubject = summary.toFullModel(emptyList())
     }
-    expandedUnitIds.clear()
     customSelectedChapterIds.clear()
     selectedNotesTopicIds.clear()
     activeFocusedTopicsByChapter = emptyMap()
@@ -300,15 +355,12 @@ internal fun MainActivity.renderNotesUnitsBrowser() {
     val accentInk = if (dark) Color.parseColor("#5EEAD4") else ContextCompat.getColor(this, R.color.brand_topbar)
     val accentSoftBg = if (dark) Color.parseColor("#072227") else Color.parseColor("#E8F3F6")
     val bodySurfaceBg = if (dark) Color.parseColor("#050608") else Color.parseColor("#F5F7F9")
-    val pillBg = if (dark) Color.parseColor("#111827") else Color.parseColor("#F1F5F9")
-    val brandSolid = if (dark) Color.parseColor("#14B8A6") else ContextCompat.getColor(this, R.color.brand_topbar)
 
     val dp = resources.displayMetrics.density
 
     if (summary.units.isNotEmpty()) {
         for (unit in summary.units) {
             val unitChapters = summary.chapterSummaries.filter { unit.chapterIds.contains(it.id) }
-            val isExpanded = expandedUnitIds.contains(unit.id)
 
             val unitCard = MaterialCardView(this).apply {
                 layoutParams = LinearLayout.LayoutParams(
@@ -319,27 +371,20 @@ internal fun MainActivity.renderNotesUnitsBrowser() {
                 cardElevation = 0f
                 strokeWidth = (1 * dp).roundToInt().coerceAtLeast(1)
                 setCardBackgroundColor(cardBg)
-                strokeColor = if (isExpanded) accentInk else cardStroke
+                strokeColor = cardStroke
             }
 
             val cardBody = LinearLayout(this).apply {
                 orientation = LinearLayout.VERTICAL
             }
 
-            // Unit Header Row (balanced 14dp 16dp padding, tap to expand/collapse)
+            // Unit Header Row (always expanded)
             val headerRow = LinearLayout(this).apply {
                 orientation = LinearLayout.HORIZONTAL
                 gravity = Gravity.CENTER_VERTICAL
                 val padH = (16 * dp).roundToInt()
                 val padV = (14 * dp).roundToInt()
                 setPadding(padH, padV, padH, padV)
-                isClickable = true
-                isFocusable = true
-                setOnClickListener {
-                    if (expandedUnitIds.contains(unit.id)) expandedUnitIds.remove(unit.id)
-                    else expandedUnitIds.add(unit.id)
-                    renderNotesUnitsBrowser()
-                }
             }
 
             val textCol = LinearLayout(this).apply {
@@ -348,11 +393,7 @@ internal fun MainActivity.renderNotesUnitsBrowser() {
             }
 
             val unitTitle = TextView(this).apply {
-                text = when {
-                    isUrdu -> "${unit.roman}: ${unit.titleHindi}"
-                    useEnglish -> "Unit ${unit.roman}: ${unit.titleEnglish.ifBlank { unit.titleHindi }}"
-                    else -> "इकाई ${unit.roman}: ${unit.titleHindi}"
-                }
+                text = formatUnitHeading(unit, isUrdu = isUrdu, useEnglish = useEnglish)
                 layoutDirection = if (isUrdu) View.LAYOUT_DIRECTION_RTL else View.LAYOUT_DIRECTION_LTR
                 setTextColor(primaryInk)
                 setTextSize(TypedValue.COMPLEX_UNIT_SP, 14f)
@@ -369,7 +410,8 @@ internal fun MainActivity.renderNotesUnitsBrowser() {
                     }
                 } else ""
                 text = if (useEnglish) {
-                    "${unitChapters.size} Chapters · ${unit.bsebWeightage}$doneSuffix"
+                    val chWord = if (unitChapters.size == 1) "Chapter" else "Chapters"
+                    "${unitChapters.size} $chWord · ${unit.bsebWeightage}$doneSuffix"
                 } else {
                     "${unitChapters.size} अध्याय · ${unit.bsebWeightage}$doneSuffix"
                 }
@@ -381,333 +423,248 @@ internal fun MainActivity.renderNotesUnitsBrowser() {
             textCol.addView(unitTitle)
             textCol.addView(unitMeta)
 
-            val chevron = TextView(this).apply {
-                text = if (isExpanded) "▴" else "▾"
-                setTextColor(accentInk)
-                setTextSize(TypedValue.COMPLEX_UNIT_SP, 14f)
-                setTypeface(null, Typeface.BOLD)
-                gravity = Gravity.CENTER
-                setBackgroundColor(accentSoftBg)
-                layoutParams = LinearLayout.LayoutParams(
-                    (28 * dp).roundToInt(),
-                    (28 * dp).roundToInt()
-                ).apply { marginStart = (10 * dp).roundToInt() }
-            }
-
             headerRow.addView(textCol)
-            headerRow.addView(chevron)
             cardBody.addView(headerRow)
 
-            if (isExpanded) {
-                val divider = View(this).apply {
+            val divider = View(this).apply {
+                layoutParams = LinearLayout.LayoutParams(
+                    LinearLayout.LayoutParams.MATCH_PARENT,
+                    (1 * dp).roundToInt().coerceAtLeast(1)
+                )
+                setBackgroundColor(dividerCol)
+            }
+            cardBody.addView(divider)
+
+            val expandedBody = LinearLayout(this).apply {
+                orientation = LinearLayout.VERTICAL
+                setBackgroundColor(bodySurfaceBg)
+                val pH = (12 * dp).roundToInt()
+                val pV = (12 * dp).roundToInt()
+                setPadding(pH, pV, pH, pV)
+            }
+
+            // Right-aligned 📖 Full Unit pill inside unit body
+            val fullUnitRow = LinearLayout(this).apply {
+                orientation = LinearLayout.HORIZONTAL
+                gravity = Gravity.END
+                layoutParams = LinearLayout.LayoutParams(
+                    LinearLayout.LayoutParams.MATCH_PARENT,
+                    LinearLayout.LayoutParams.WRAP_CONTENT
+                ).apply { bottomMargin = (10 * dp).roundToInt() }
+            }
+            val btnFullUnit = MaterialButton(this, null, com.google.android.material.R.attr.materialButtonOutlinedStyle).apply {
+                text = if (useEnglish) "📖 Full Unit" else "📖 पूरी इकाई"
+                setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.8f)
+                setTextColor(accentInk)
+                backgroundTintList = ColorStateList.valueOf(accentSoftBg)
+                strokeColor = ColorStateList.valueOf(accentInk)
+                cornerRadius = (20 * dp).roundToInt()
+                insetTop = 0
+                insetBottom = 0
+                minWidth = 0
+                minimumWidth = 0
+                val pH = (13 * dp).roundToInt()
+                setPadding(pH, 0, pH, 0)
+                layoutParams = LinearLayout.LayoutParams(
+                    LinearLayout.LayoutParams.WRAP_CONTENT,
+                    (36 * dp).roundToInt()
+                )
+                setOnClickListener {
+                    runUiSafely("Open unit notes") {
+                        activeScope = ExportScope.UNIT
+                        activeUnitId = unit.id
+                        activeChapterId = unitChapters.firstOrNull()?.id ?: activeChapterId
+                        openNotesReaderForCurrentSelection()
+                    }
+                }
+            }
+            fullUnitRow.addView(btnFullUnit)
+            expandedBody.addView(fullUnitRow)
+
+            val completeInk = if (dark) Color.parseColor("#34D399") else Color.parseColor("#047857")
+            val completeBadgeBg = if (dark) Color.parseColor("#064E3B") else Color.parseColor("#DCFCE7")
+            val completeRowBg = if (dark) Color.parseColor("#041F17") else Color.parseColor("#F0FDF4")
+
+            for ((idx, ch) in unitChapters.withIndex()) {
+                val isChDone = AppPreferences.isChapterCompleted(this, summary.id, ch.id)
+
+                // Clean tappable Chapter Card with smooth staggered enter animation
+                val chCard = MaterialCardView(this).apply {
                     layoutParams = LinearLayout.LayoutParams(
                         LinearLayout.LayoutParams.MATCH_PARENT,
-                        (1 * dp).roundToInt().coerceAtLeast(1)
-                    )
-                    setBackgroundColor(dividerCol)
+                        LinearLayout.LayoutParams.WRAP_CONTENT
+                    ).apply {
+                        if (idx < unitChapters.lastIndex) bottomMargin = (10 * dp).roundToInt()
+                    }
+                    radius = 14 * dp
+                    cardElevation = 0f
+                    strokeWidth = (1 * dp).roundToInt().coerceAtLeast(1)
+                    setCardBackgroundColor(if (isChDone) completeRowBg else cardBg)
+                    strokeColor = if (isChDone) completeInk else cardStroke
+                    isClickable = true
+                    isFocusable = true
+                    setOnClickListener {
+                        runUiSafely("Open chapter notes") {
+                            activeScope = ExportScope.SINGLE
+                            activeUnitId = unit.id
+                            activeChapterId = ch.id
+                            openNotesReaderForCurrentSelection()
+                        }
+                    }
+                    alpha = 0f
+                    translationY = 10 * dp
+                    animate()
+                        .alpha(1f)
+                        .translationY(0f)
+                        .setStartDelay((idx.coerceAtMost(8) * 28L))
+                        .setDuration(220L)
+                        .start()
                 }
-                cardBody.addView(divider)
 
-                val expandedBody = LinearLayout(this).apply {
+                val chCardInner = LinearLayout(this).apply {
                     orientation = LinearLayout.VERTICAL
-                    setBackgroundColor(bodySurfaceBg)
-                    val pH = (12 * dp).roundToInt()
+                    val pH = (13 * dp).roundToInt()
                     val pV = (12 * dp).roundToInt()
                     setPadding(pH, pV, pH, pV)
                 }
 
-                // Right-aligned 📖 Full Unit pill inside expanded body
-                val fullUnitRow = LinearLayout(this).apply {
-                    orientation = LinearLayout.HORIZONTAL
-                    gravity = Gravity.END
-                    layoutParams = LinearLayout.LayoutParams(
-                        LinearLayout.LayoutParams.MATCH_PARENT,
-                        LinearLayout.LayoutParams.WRAP_CONTENT
-                    ).apply { bottomMargin = (10 * dp).roundToInt() }
-                }
-                val btnFullUnit = MaterialButton(this, null, com.google.android.material.R.attr.materialButtonOutlinedStyle).apply {
-                    text = if (useEnglish) "📖 Full Unit" else "📖 पूरी इकाई"
-                    setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.8f)
-                    setTextColor(accentInk)
-                    backgroundTintList = ColorStateList.valueOf(accentSoftBg)
-                    strokeColor = ColorStateList.valueOf(accentInk)
-                    cornerRadius = (20 * dp).roundToInt()
-                    insetTop = 0
-                    insetBottom = 0
-                    minWidth = 0
-                    minimumWidth = 0
-                    val pH = (13 * dp).roundToInt()
-                    setPadding(pH, 0, pH, 0)
-                    layoutParams = LinearLayout.LayoutParams(
-                        LinearLayout.LayoutParams.WRAP_CONTENT,
-                        (36 * dp).roundToInt()
+                // TOP ROW: Full-width, unobstructed chapter title
+                val chTitle = TextView(this).apply {
+                    val prefix = if (isChDone) "✓ " else ""
+                    text = prefix + formatChapterTitleLabel(
+                        chapterId = ch.id,
+                        titleHindi = ch.titleHindi,
+                        titleEnglish = ch.titleEnglish,
+                        isUrdu = isUrdu,
+                        useEnglish = useEnglish
                     )
-                    setOnClickListener {
-                        runUiSafely("Open unit notes") {
-                            activeScope = ExportScope.UNIT
-                            activeUnitId = unit.id
-                            activeChapterId = unitChapters.firstOrNull()?.id ?: activeChapterId
-                            openNotesReaderForCurrentSelection()
-                        }
-                    }
+                    layoutDirection = if (isUrdu) View.LAYOUT_DIRECTION_RTL else View.LAYOUT_DIRECTION_LTR
+                    setTextColor(if (isChDone) completeInk else primaryInk)
+                    setTypeface(null, Typeface.BOLD)
+                    setTextSize(TypedValue.COMPLEX_UNIT_SP, 13.8f)
+                    setLineSpacing(2 * dp, 1.0f)
                 }
-                fullUnitRow.addView(btnFullUnit)
-                expandedBody.addView(fullUnitRow)
+                chCardInner.addView(chTitle)
 
-                val completeInk = if (dark) Color.parseColor("#34D399") else Color.parseColor("#047857")
-                val completeBadgeBg = if (dark) Color.parseColor("#064E3B") else Color.parseColor("#DCFCE7")
-                val completeRowBg = if (dark) Color.parseColor("#041F17") else Color.parseColor("#F0FDF4")
-
-                for ((idx, ch) in unitChapters.withIndex()) {
-                    val isChDone = AppPreferences.isChapterCompleted(this, summary.id, ch.id)
-
-                    // Clean 2-Tier Chapter Card with smooth staggered enter animation
-                    val chCard = MaterialCardView(this).apply {
-                        layoutParams = LinearLayout.LayoutParams(
-                            LinearLayout.LayoutParams.MATCH_PARENT,
-                            LinearLayout.LayoutParams.WRAP_CONTENT
-                        ).apply {
-                            if (idx < unitChapters.lastIndex) bottomMargin = (10 * dp).roundToInt()
-                        }
-                        radius = 14 * dp
-                        cardElevation = 0f
-                        strokeWidth = (1 * dp).roundToInt().coerceAtLeast(1)
-                        setCardBackgroundColor(if (isChDone) completeRowBg else cardBg)
-                        strokeColor = if (isChDone) completeInk else cardStroke
-                        alpha = 0f
-                        translationY = 10 * dp
-                        animate()
-                            .alpha(1f)
-                            .translationY(0f)
-                            .setStartDelay((idx.coerceAtMost(8) * 28L))
-                            .setDuration(220L)
-                            .start()
-                    }
-
-                    val chCardInner = LinearLayout(this).apply {
-                        orientation = LinearLayout.VERTICAL
-                        val pH = (13 * dp).roundToInt()
-                        val pV = (12 * dp).roundToInt()
-                        setPadding(pH, pV, pH, pV)
-                    }
-
-                    // TOP ROW: Full-width, unobstructed chapter title
-                    val chTitle = TextView(this).apply {
-                        val prefix = if (isChDone) "✓ " else ""
+                if (isChDone) {
+                    val badge = TextView(this).apply {
                         text = when {
-                            isUrdu -> "${prefix}سبق ${ch.id}. ${ch.titleHindi}"
-                            useEnglish -> "${prefix}Ch ${ch.id}. ${ch.titleEnglish.ifBlank { ch.titleHindi }}"
-                            else -> "${prefix}अध्याय ${ch.id}. ${ch.titleHindi}"
+                            isUrdu -> "✓ مکمل"
+                            useEnglish -> "✓ Complete"
+                            else -> "✓ पूर्ण"
                         }
-                        layoutDirection = if (isUrdu) View.LAYOUT_DIRECTION_RTL else View.LAYOUT_DIRECTION_LTR
-                        setTextColor(if (isChDone) completeInk else primaryInk)
+                        setTextColor(completeInk)
+                        setBackgroundColor(completeBadgeBg)
+                        setTextSize(TypedValue.COMPLEX_UNIT_SP, 10.5f)
                         setTypeface(null, Typeface.BOLD)
-                        setTextSize(TypedValue.COMPLEX_UNIT_SP, 13.8f)
-                        setLineSpacing(2 * dp, 1.0f)
-                        isClickable = true
-                        isFocusable = true
-                        setOnClickListener {
-                            runUiSafely("Open chapter notes") {
-                                activeScope = ExportScope.SINGLE
-                                activeUnitId = unit.id
-                                activeChapterId = ch.id
-                                openNotesReaderForCurrentSelection()
-                            }
-                        }
-                    }
-                    chCardInner.addView(chTitle)
-
-                    if (isChDone) {
-                        val badge = TextView(this).apply {
-                            text = when {
-                                isUrdu -> "✓ مکمل"
-                                useEnglish -> "✓ Complete"
-                                else -> "✓ पूर्ण"
-                            }
-                            setTextColor(completeInk)
-                            setBackgroundColor(completeBadgeBg)
-                            setTextSize(TypedValue.COMPLEX_UNIT_SP, 10.5f)
-                            setTypeface(null, Typeface.BOLD)
-                            setPadding((8 * dp).roundToInt(), (2 * dp).roundToInt(), (8 * dp).roundToInt(), (2 * dp).roundToInt())
-                            layoutParams = LinearLayout.LayoutParams(
-                                LinearLayout.LayoutParams.WRAP_CONTENT,
-                                LinearLayout.LayoutParams.WRAP_CONTENT
-                            ).apply { topMargin = (6 * dp).roundToInt() }
-                        }
-                        chCardInner.addView(badge)
-                    }
-
-                    // Subtle divider between top row & bottom row
-                    val chDivider = View(this).apply {
-                        layoutParams = LinearLayout.LayoutParams(
-                            LinearLayout.LayoutParams.MATCH_PARENT,
-                            (1 * dp).roundToInt().coerceAtLeast(1)
-                        ).apply {
-                            topMargin = (10 * dp).roundToInt()
-                            bottomMargin = (9 * dp).roundToInt()
-                        }
-                        setBackgroundColor(dividerCol)
-                    }
-                    chCardInner.addView(chDivider)
-
-                    // Subject indicator badge + Marks/weightage metadata row
-                    val metaRow = LinearLayout(this).apply {
-                        orientation = LinearLayout.HORIZONTAL
-                        gravity = Gravity.CENTER_VERTICAL
-                        layoutParams = LinearLayout.LayoutParams(
-                            LinearLayout.LayoutParams.MATCH_PARENT,
-                            LinearLayout.LayoutParams.WRAP_CONTENT
-                        ).apply { bottomMargin = (8 * dp).roundToInt() }
-                    }
-
-                    val (subBadgeLabel, subBadgeBg, subBadgeInk) = when (summary.id.lowercase()) {
-                        "physics" -> Triple(
-                            if (useEnglish) "● PHY" else "● भौतिकी",
-                            Color.parseColor(if (dark) "#0C2D48" else "#E0F2FE"),
-                            Color.parseColor(if (dark) "#7DD3FC" else "#0369A1")
-                        )
-                        "chemistry" -> Triple(
-                            if (useEnglish) "● CHEM" else "● रसायन",
-                            Color.parseColor(if (dark) "#241645" else "#EDE9FE"),
-                            Color.parseColor(if (dark) "#DDD6FE" else "#6D28D9")
-                        )
-                        "biology" -> Triple(
-                            if (useEnglish) "● BIO" else "● जीव",
-                            Color.parseColor(if (dark) "#063529" else "#D1FAE5"),
-                            Color.parseColor(if (dark) "#6EE7B7" else "#047857")
-                        )
-                        "mathematics" -> Triple(
-                            if (useEnglish) "● MATH" else "● गणित",
-                            Color.parseColor(if (dark) "#3B2606" else "#FEF3C7"),
-                            Color.parseColor(if (dark) "#FDE68A" else "#B45309")
-                        )
-                        "english" -> Triple(
-                            "● ENG",
-                            Color.parseColor(if (dark) "#3F0D1D" else "#FFE4E6"),
-                            Color.parseColor(if (dark) "#FECDD3" else "#BE123C")
-                        )
-                        "hindi" -> Triple(
-                            if (useEnglish) "● HIN" else "● हिंदी",
-                            Color.parseColor(if (dark) "#3D1808" else "#FFEDD5"),
-                            Color.parseColor(if (dark) "#FED7AA" else "#C2410C")
-                        )
-                        "urdu" -> Triple(
-                            "● اردو",
-                            Color.parseColor(if (dark) "#062F2C" else "#CCFBF1"),
-                            Color.parseColor(if (dark) "#99F6E4" else "#0F766E")
-                        )
-                        else -> Triple(
-                            "● ${summary.shortCode}",
-                            accentSoftBg,
-                            accentInk
-                        )
-                    }
-
-                    val subBadgeView = TextView(this).apply {
-                        text = subBadgeLabel
-                        setTextColor(subBadgeInk)
-                        background = android.graphics.drawable.GradientDrawable().apply {
-                            setColor(subBadgeBg)
-                            cornerRadius = 6 * dp
-                            setStroke((1 * dp).roundToInt().coerceAtLeast(1), subBadgeInk)
-                        }
-                        setTextSize(TypedValue.COMPLEX_UNIT_SP, 10.4f)
-                        setTypeface(null, Typeface.BOLD)
-                        setPadding((7 * dp).roundToInt(), (2 * dp).roundToInt(), (7 * dp).roundToInt(), (2 * dp).roundToInt())
+                        setPadding((8 * dp).roundToInt(), (2 * dp).roundToInt(), (8 * dp).roundToInt(), (2 * dp).roundToInt())
                         layoutParams = LinearLayout.LayoutParams(
                             LinearLayout.LayoutParams.WRAP_CONTENT,
                             LinearLayout.LayoutParams.WRAP_CONTENT
-                        ).apply { marginEnd = (8 * dp).roundToInt() }
+                        ).apply { topMargin = (6 * dp).roundToInt() }
                     }
-                    metaRow.addView(subBadgeView)
-
-                    val marksText = if (ch.bsebMarksRange.isNotBlank()) "${ch.bsebMarksRange} · NCERT" else "NCERT"
-                    val marksPill = TextView(this).apply {
-                        text = marksText
-                        setTextColor(secondaryInk)
-                        setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.2f)
-                        setTypeface(null, Typeface.BOLD)
-                    }
-                    metaRow.addView(marksPill)
-                    chCardInner.addView(metaRow)
-
-                    // BOTTOM ROW ACTIONS: equal-width ⚡ 10-Q Quiz + 📖 Read → (40dp+ touch targets)
-                    val actionRow = LinearLayout(this).apply {
-                        orientation = LinearLayout.HORIZONTAL
-                        layoutParams = LinearLayout.LayoutParams(
-                            LinearLayout.LayoutParams.MATCH_PARENT,
-                            LinearLayout.LayoutParams.WRAP_CONTENT
-                        )
-                    }
-
-                    val btnQuiz = MaterialButton(this, null, com.google.android.material.R.attr.materialButtonOutlinedStyle).apply {
-                        text = if (useEnglish) "⚡ 10-Q Quiz" else "⚡ 10-Q क्विज़"
-                        setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.8f)
-                        setTextColor(accentInk)
-                        strokeColor = ColorStateList.valueOf(cardStroke)
-                        cornerRadius = (10 * dp).roundToInt()
-                        insetTop = 0
-                        insetBottom = 0
-                        minWidth = 0
-                        minimumWidth = 0
-                        layoutParams = LinearLayout.LayoutParams(0, (40 * dp).roundToInt(), 1f).apply {
-                            marginEnd = (4 * dp).roundToInt()
-                        }
-                        setOnClickListener {
-                            runUiSafely("Start 10-Q chapter quiz") {
-                                val payload = JSONObject()
-                                    .put("type", "custom")
-                                    .put("subjectId", summary.id)
-                                    .put("chapterIds", JSONArray().put(ch.id))
-                                    .put("mcqCount", 10)
-                                    .put("shortCount", 0)
-                                    .put("longCount", 0)
-                                    .put("durationMin", 15)
-                                    .put("practiceMode", "instant")
-                                    .toString()
-                                switchTab(R.id.nav_tests)
-                                if (testsWebViewReady) {
-                                    dispatchTestLaunchJs(payload)
-                                } else {
-                                    pendingTestLaunchPayload = payload
-                                }
-                            }
-                        }
-                    }
-
-                    val btnRead = MaterialButton(this).apply {
-                        text = if (useEnglish) "📖 Read →" else "📖 पढ़ें →"
-                        setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.8f)
-                        setTextColor(Color.WHITE)
-                        backgroundTintList = ColorStateList.valueOf(brandSolid)
-                        cornerRadius = (10 * dp).roundToInt()
-                        insetTop = 0
-                        insetBottom = 0
-                        minWidth = 0
-                        minimumWidth = 0
-                        layoutParams = LinearLayout.LayoutParams(0, (40 * dp).roundToInt(), 1f).apply {
-                            marginStart = (4 * dp).roundToInt()
-                        }
-                        setOnClickListener {
-                            runUiSafely("Open chapter notes") {
-                                activeScope = ExportScope.SINGLE
-                                activeUnitId = unit.id
-                                activeChapterId = ch.id
-                                openNotesReaderForCurrentSelection()
-                            }
-                        }
-                    }
-
-                    actionRow.addView(btnQuiz)
-                    actionRow.addView(btnRead)
-                    chCardInner.addView(actionRow)
-
-                    chCard.addView(chCardInner)
-                    expandedBody.addView(chCard)
+                    chCardInner.addView(badge)
                 }
 
-                cardBody.addView(expandedBody)
+                // Subtle divider between title & metadata row
+                val chDivider = View(this).apply {
+                    layoutParams = LinearLayout.LayoutParams(
+                        LinearLayout.LayoutParams.MATCH_PARENT,
+                        (1 * dp).roundToInt().coerceAtLeast(1)
+                    ).apply {
+                        topMargin = (10 * dp).roundToInt()
+                        bottomMargin = (9 * dp).roundToInt()
+                    }
+                    setBackgroundColor(dividerCol)
+                }
+                chCardInner.addView(chDivider)
+
+                // Subject indicator badge + Marks/weightage metadata row
+                val metaRow = LinearLayout(this).apply {
+                    orientation = LinearLayout.HORIZONTAL
+                    gravity = Gravity.CENTER_VERTICAL
+                    layoutParams = LinearLayout.LayoutParams(
+                        LinearLayout.LayoutParams.MATCH_PARENT,
+                        LinearLayout.LayoutParams.WRAP_CONTENT
+                    )
+                }
+
+                val (subBadgeLabel, subBadgeBg, subBadgeInk) = when (summary.id.lowercase()) {
+                    "physics" -> Triple(
+                        if (useEnglish) "● PHY" else "● भौतिकी",
+                        Color.parseColor(if (dark) "#0C2D48" else "#E0F2FE"),
+                        Color.parseColor(if (dark) "#7DD3FC" else "#0369A1")
+                    )
+                    "chemistry" -> Triple(
+                        if (useEnglish) "● CHEM" else "● रसायन",
+                        Color.parseColor(if (dark) "#241645" else "#EDE9FE"),
+                        Color.parseColor(if (dark) "#DDD6FE" else "#6D28D9")
+                    )
+                    "biology" -> Triple(
+                        if (useEnglish) "● BIO" else "● जीव",
+                        Color.parseColor(if (dark) "#063529" else "#D1FAE5"),
+                        Color.parseColor(if (dark) "#6EE7B7" else "#047857")
+                    )
+                    "mathematics" -> Triple(
+                        if (useEnglish) "● MATH" else "● गणित",
+                        Color.parseColor(if (dark) "#3B2606" else "#FEF3C7"),
+                        Color.parseColor(if (dark) "#FDE68A" else "#B45309")
+                    )
+                    "english" -> Triple(
+                        "● ENG",
+                        Color.parseColor(if (dark) "#3F0D1D" else "#FFE4E6"),
+                        Color.parseColor(if (dark) "#FECDD3" else "#BE123C")
+                    )
+                    "hindi" -> Triple(
+                        if (useEnglish) "● HIN" else "● हिंदी",
+                        Color.parseColor(if (dark) "#3D1808" else "#FFEDD5"),
+                        Color.parseColor(if (dark) "#FED7AA" else "#C2410C")
+                    )
+                    "urdu" -> Triple(
+                        "● اردو",
+                        Color.parseColor(if (dark) "#062F2C" else "#CCFBF1"),
+                        Color.parseColor(if (dark) "#99F6E4" else "#0F766E")
+                    )
+                    else -> Triple(
+                        "● ${summary.shortCode}",
+                        accentSoftBg,
+                        accentInk
+                    )
+                }
+
+                val subBadgeView = TextView(this).apply {
+                    text = subBadgeLabel
+                    setTextColor(subBadgeInk)
+                    background = android.graphics.drawable.GradientDrawable().apply {
+                        setColor(subBadgeBg)
+                        cornerRadius = 6 * dp
+                        setStroke((1 * dp).roundToInt().coerceAtLeast(1), subBadgeInk)
+                    }
+                    setTextSize(TypedValue.COMPLEX_UNIT_SP, 10.4f)
+                    setTypeface(null, Typeface.BOLD)
+                    setPadding((7 * dp).roundToInt(), (2 * dp).roundToInt(), (7 * dp).roundToInt(), (2 * dp).roundToInt())
+                    layoutParams = LinearLayout.LayoutParams(
+                        LinearLayout.LayoutParams.WRAP_CONTENT,
+                        LinearLayout.LayoutParams.WRAP_CONTENT
+                    ).apply { marginEnd = (8 * dp).roundToInt() }
+                }
+                metaRow.addView(subBadgeView)
+
+                val marksText = if (ch.bsebMarksRange.isNotBlank()) "${ch.bsebMarksRange} · NCERT" else "NCERT"
+                val marksPill = TextView(this).apply {
+                    text = marksText
+                    setTextColor(secondaryInk)
+                    setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.2f)
+                    setTypeface(null, Typeface.BOLD)
+                }
+                metaRow.addView(marksPill)
+                chCardInner.addView(metaRow)
+
+                chCard.addView(chCardInner)
+                expandedBody.addView(chCard)
             }
+
+            cardBody.addView(expandedBody)
 
             unitCard.addView(cardBody)
             container.addView(unitCard)
@@ -744,11 +701,14 @@ internal fun MainActivity.renderNotesUnitsBrowser() {
                         else -> "  ✓ पूर्ण"
                     }
                 } else ""
-                text = when {
-                    isUrdu -> "سبق ${ch.id}. ${ch.titleHindi}$doneSuffix"
-                    useEnglish -> "Ch ${ch.id}. ${ch.titleEnglish.ifBlank { ch.titleHindi }}$doneSuffix"
-                    else -> "Ch ${ch.id}. ${ch.titleHindi}$doneSuffix"
-                }
+                val baseTitle = formatChapterTitleLabel(
+                    chapterId = ch.id,
+                    titleHindi = ch.titleHindi,
+                    titleEnglish = ch.titleEnglish,
+                    isUrdu = isUrdu,
+                    useEnglish = useEnglish
+                )
+                text = "$baseTitle$doneSuffix"
                 setTextColor(if (isChDone) completeInk else primaryInk)
                 if (isChDone) setTypeface(null, Typeface.BOLD)
                 setTextSize(TypedValue.COMPLEX_UNIT_SP, 13.5f)
@@ -1040,20 +1000,17 @@ internal fun MainActivity.updateChapterUnitPickerLabel() {
         }
         ExportScope.CUSTOM -> {
             val count = customSelectedChapterIds.size.coerceAtLeast(1)
+            val chWord = if (count == 1) "Chapter" else "Chapters"
             when {
                 isUrdu -> "${summary.nameHindi} · $count منتخب اسباق"
-                useEnglish -> "${summary.nameEnglish} · $count Selected Chapters"
+                useEnglish -> "${summary.nameEnglish} · $count Selected $chWord"
                 else -> "${summary.nameHindi} · $count चयनित अध्याय"
             }
         }
         ExportScope.UNIT -> {
             val u = summary.units.firstOrNull { it.id == activeUnitId } ?: summary.units.firstOrNull()
             if (u != null) {
-                when {
-                    isUrdu -> "${u.roman}: ${u.titleHindi}"
-                    useEnglish -> "Unit ${u.roman}: ${u.titleEnglish.ifBlank { u.titleHindi }}"
-                    else -> "इकाई ${u.roman}: ${u.titleHindi}"
-                }
+                formatUnitHeading(u, isUrdu = isUrdu, useEnglish = useEnglish)
             } else {
                 if (useEnglish) summary.nameEnglish else summary.nameHindi
             }
@@ -1062,11 +1019,13 @@ internal fun MainActivity.updateChapterUnitPickerLabel() {
             val ch = chapterSummaries.firstOrNull { it.id == activeChapterId }
                 ?: chapterSummaries.firstOrNull()
             if (ch != null) {
-                when {
-                    isUrdu -> "سبق ${ch.id}. ${ch.titleHindi}"
-                    useEnglish -> "Ch ${ch.id}. ${ch.titleEnglish.ifBlank { ch.titleHindi }}"
-                    else -> "Ch ${ch.id}. ${ch.titleHindi}"
-                }
+                formatChapterTitleLabel(
+                    chapterId = ch.id,
+                    titleHindi = ch.titleHindi,
+                    titleEnglish = ch.titleEnglish,
+                    isUrdu = isUrdu,
+                    useEnglish = useEnglish
+                )
             } else {
                 if (useEnglish) summary.nameEnglish else summary.nameHindi
             }

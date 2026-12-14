@@ -489,7 +489,7 @@ html[data-theme="amoled"] .formula-pill {
 .floating-ai-bubble {
   position: fixed;
   right: 12px;
-  bottom: calc(84px + env(safe-area-inset-bottom, 0px));
+  bottom: calc(68px + env(safe-area-inset-bottom, 0px));
   z-index: 1200;
   min-height: 44px;
   padding: 0 14px 0 11px;

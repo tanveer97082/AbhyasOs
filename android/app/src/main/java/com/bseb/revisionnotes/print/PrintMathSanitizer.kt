@@ -150,10 +150,90 @@ internal object PrintMathSanitizer {
         return out
     }
 
-    fun sanitizeMathHtml(html: String): String {
-        val cleaned = html
-            .replace(Regex("""<div class="diagram-(?:tools|controls)[^"]*"[^>]*>[\s\S]*?</div>""", RegexOption.IGNORE_CASE), "")
-            .replace(Regex("""<button\b[^>]*>[^<]*(?:Replace with NCERT Photo|Restore SVG)[^<]*</button>""", RegexOption.IGNORE_CASE), "")
+    private val containerTagRegex = Regex("""</?(div|section)\b[^>]*>""", RegexOption.IGNORE_CASE)
+    private val escapedInlineMathTagRegex = Regex("""&lt;(/?)(sup|sub)&gt;""", RegexOption.IGNORE_CASE)
+
+    fun balanceHtmlContainerTags(html: String): String {
+        if (html.isEmpty()) return html
+        var divDepth = 0
+        var secDepth = 0
+        val out = StringBuilder(html.length + 32)
+        var last = 0
+        for (m in containerTagRegex.findAll(html)) {
+            val tag = m.value
+            val name = m.groupValues[1].lowercase()
+            val isClose = tag.startsWith("</")
+            val isSelfClosing = !isClose && tag.endsWith("/>")
+            out.append(html, last, m.range.first)
+            if (!isSelfClosing) {
+                if (name == "div") {
+                    if (!isClose) {
+                        divDepth++
+                        out.append(tag)
+                    } else if (divDepth > 0) {
+                        divDepth--
+                        out.append(tag)
+                    }
+                } else if (name == "section") {
+                    if (!isClose) {
+                        secDepth++
+                        out.append(tag)
+                    } else if (secDepth > 0) {
+                        secDepth--
+                        out.append(tag)
+                    }
+                }
+            } else {
+                out.append(tag)
+            }
+            last = m.range.last + 1
+        }
+        out.append(html, last, html.length)
+        while (divDepth-- > 0) out.append("</div>")
+        while (secDepth-- > 0) out.append("</section>")
+        return out.toString()
+    }
+
+    private fun restoreBalancedInlineMathTags(escaped: String): String {
+        if (!escaped.contains("&lt;", ignoreCase = true)) return escaped
+        var supDepth = 0
+        var subDepth = 0
+        val out = StringBuilder(escaped.length)
+        var last = 0
+        for (m in escapedInlineMathTagRegex.findAll(escaped)) {
+            out.append(escaped, last, m.range.first)
+            val isClose = m.groupValues[1] == "/"
+            val name = m.groupValues[2].lowercase()
+            if (name == "sup") {
+                if (!isClose) {
+                    supDepth++
+                    out.append("<sup>")
+                } else if (supDepth > 0) {
+                    supDepth--
+                    out.append("</sup>")
+                } else {
+                    out.append(m.value)
+                }
+            } else {
+                if (!isClose) {
+                    subDepth++
+                    out.append("<sub>")
+                } else if (subDepth > 0) {
+                    subDepth--
+                    out.append("</sub>")
+                } else {
+                    out.append(m.value)
+                }
+            }
+            last = m.range.last + 1
+        }
+        out.append(escaped, last, escaped.length)
+        while (supDepth-- > 0) out.append("</sup>")
+        while (subDepth-- > 0) out.append("</sub>")
+        return out.toString()
+    }
+
+    private fun sanitizeMathRespectingTags(cleaned: String): String {
         if (!rawLatexDetectRegex.containsMatchIn(cleaned)) return cleaned
         val svgSplitRegex = Regex("""(<svg\b[\s\S]*?</svg>)""", RegexOption.IGNORE_CASE)
         val tagRegex = Regex("""</?[a-zA-Z][a-zA-Z0-9-]*(?:\s+(?:[^"'<>]|"[^"]*"|'[^']*')*)?\s*/?>""")
@@ -194,12 +274,21 @@ internal object PrintMathSanitizer {
         return finalOut.toString()
     }
 
+    fun sanitizeMathHtml(html: String): String {
+        val rawCleaned = html
+            .replace(Regex("""<div class="diagram-(?:tools|controls)[^"]*"[^>]*>[\s\S]*?</div>""", RegexOption.IGNORE_CASE), "")
+            .replace(Regex("""<button\b[^>]*>[^<]*(?:Replace with NCERT Photo|Restore SVG)[^<]*</button>""", RegexOption.IGNORE_CASE), "")
+        val cleaned = balanceHtmlContainerTags(rawCleaned)
+        return sanitizeMathRespectingTags(cleaned)
+    }
+
     fun escapeHtml(text: String): String {
         val escapedRaw = text
             .replace("&", "&amp;")
             .replace("<", "&lt;")
             .replace(">", "&gt;")
             .replace("\"", "&quot;")
-        return sanitizeMathPlain(escapedRaw, true)
+        val withInlineMathTags = restoreBalancedInlineMathTags(escapedRaw)
+        return sanitizeMathRespectingTags(withInlineMathTags)
     }
 }

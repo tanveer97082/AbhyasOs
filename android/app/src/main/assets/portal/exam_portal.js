@@ -312,13 +312,60 @@
     }
     return out.replace(/\u20D7/g, "");
   }
+  function mapSubSupToPlain(raw) {
+    if (!raw || !raw.includes("<") && !raw.includes(">")) return raw;
+    return raw.replace(/<sup>([^<>{}]{1,24})<\/sup>/gi, (_, inner) => {
+      const trimmed = inner.trim();
+      const chars = [...trimmed];
+      return chars.length > 0 && chars.every((c) => MATH_SUP_MAP[c]) ? chars.map((c) => MATH_SUP_MAP[c]).join("") : `^${trimmed}`;
+    }).replace(/<sub>([^<>{}]{1,24})<\/sub>/gi, (_, inner) => {
+      const trimmed = inner.trim();
+      const chars = [...trimmed];
+      return chars.length > 0 && chars.every((c) => MATH_SUB_MAP[c]) ? chars.map((c) => MATH_SUB_MAP[c]).join("") : `_${trimmed}`;
+    }).replace(/<\/?(?:sup|sub)\s*>/gi, "");
+  }
+  function restoreSafeSubSupTags(escapedHtml) {
+    if (!escapedHtml || !/&lt;\/?(?:sup|sub)\s*&gt;/i.test(escapedHtml)) {
+      return escapedHtml;
+    }
+    const tagRe = /&lt;(\/?)(sup|sub)\s*&gt;/gi;
+    const openStack = [];
+    let out = "";
+    let last = 0;
+    let m;
+    while ((m = tagRe.exec(escapedHtml)) !== null) {
+      out += escapedHtml.slice(last, m.index);
+      const isClose = m[1] === "/";
+      const name = m[2].toLowerCase();
+      if (!isClose) {
+        openStack.push(name);
+        out += `<${name}>`;
+      } else {
+        const idx = openStack.lastIndexOf(name);
+        if (idx !== -1) {
+          while (openStack.length - 1 > idx) {
+            out += `</${openStack.pop()}>`;
+          }
+          openStack.pop();
+          out += `</${name}>`;
+        }
+      }
+      last = tagRe.lastIndex;
+    }
+    out += escapedHtml.slice(last);
+    while (openStack.length > 0) {
+      out += `</${openStack.pop()}>`;
+    }
+    return out;
+  }
   function esc(value) {
-    const clean = sanitizeMathText(String(value ?? ""), false);
+    const plain = mapSubSupToPlain(String(value ?? ""));
+    const clean = sanitizeMathText(plain, false);
     return clean.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
   }
   function escMath(value) {
     const escaped = String(value ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
-    return sanitizeMathText(escaped, true);
+    return restoreSafeSubSupTags(sanitizeMathText(escaped, true));
   }
   function sanitizeHttpUrl(raw, fallback = "https://biharboardonline.bihar.gov.in/") {
     const txt = String(raw ?? "").trim();
@@ -3466,7 +3513,7 @@
       if (s.id === "urdu") return studyMedium === "en" ? "Urdu" : "उर्दू";
       return studyMedium === "en" ? s.nameEnglish : s.nameHindi;
     }
-    let countdownExamYear = _sharedResolveActiveExamYear();
+    let countdownExamYear = Math.max(2027, _sharedResolveActiveExamYear());
     function getPortalCountdownSlots(year) {
       return _sharedGetExamTimetableForSession(year).map((slot) => ({
         year: slot.year,
@@ -3561,6 +3608,43 @@
     function getDiagramPartNotePortal(labelText, subId, useEn) {
       return _sharedGetDiagramPartNote(labelText, subId, useEn);
     }
+    function balanceHtmlContainerTags(html) {
+      if (!html) return html;
+      const tagRe = /<\/?(div|section)\b[^>]*>/gi;
+      let divDepth = 0;
+      let secDepth = 0;
+      let out = "";
+      let last = 0;
+      let m;
+      while ((m = tagRe.exec(html)) !== null) {
+        const tag = m[0];
+        const name = m[1].toLowerCase();
+        const isClose = tag.startsWith("</");
+        out += html.slice(last, m.index);
+        if (name === "div") {
+          if (!isClose) {
+            divDepth++;
+            out += tag;
+          } else if (divDepth > 0) {
+            divDepth--;
+            out += tag;
+          }
+        } else if (name === "section") {
+          if (!isClose) {
+            secDepth++;
+            out += tag;
+          } else if (secDepth > 0) {
+            secDepth--;
+            out += tag;
+          }
+        }
+        last = tagRe.lastIndex;
+      }
+      out += html.slice(last);
+      while (divDepth-- > 0) out += "</div>";
+      while (secDepth-- > 0) out += "</section>";
+      return out;
+    }
     function extractDiagramsPortal(subId, chapters, useEn) {
       const out = [];
       const seen = /* @__PURE__ */ new Set();
@@ -3578,7 +3662,7 @@
             out.push({ id: `ch_${subId}_${ch.id}_d`, subjectId: subId, chapterId: ch.id, title: `Ch ${ch.id}: ${ch.diagram.title || chTitle}`, titleEn: `Ch ${ch.id}: ${ch.diagram.titleEn || chTitle}`, svgRaw: ch.diagram.svgMarkup });
           }
         }
-        const htmlSrc = useEn && ch.fullNotesHtmlEn ? ch.fullNotesHtmlEn : ch.fullNotesHtml || "";
+        const htmlSrc = balanceHtmlContainerTags(useEn && ch.fullNotesHtmlEn ? ch.fullNotesHtmlEn : ch.fullNotesHtml || "");
         if (htmlSrc && htmlSrc.indexOf("<svg") !== -1) {
           const re = /<svg\b[\s\S]*?<\/svg>/gi;
           let m, cnt = 0;
@@ -4549,8 +4633,8 @@
                 ${savedList.slice(0, 6).map((fc) => `
                   <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;padding:6px 8px;border:1px solid var(--border);border-radius:8px;margin-bottom:5px;background:var(--bg-soft,#f8fafc);">
                     <div style="min-width:0;flex:1;" ${containsUrduScript(fc.front + fc.back) ? 'dir="rtl" lang="ur"' : ""}>
-                      <div style="font-size:11.8px;font-weight:800;">Ch ${fc.chapterId} · ${esc2(fc.front.slice(0, 70))}</div>
-                      <div style="font-size:11.2px;color:var(--muted);">${esc2(fc.back.slice(0, 96))}</div>
+                      <div style="font-size:11.8px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Ch ${fc.chapterId} · ${escMath2(fc.front)}</div>
+                      <div style="font-size:11.2px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${escMath2(fc.back)}</div>
                     </div>
                     <button type="button" class="btn btn-sm" data-del-snap-fc="${esc2(fc.id)}">✕</button>
                   </div>`).join("")}
@@ -6252,7 +6336,6 @@ ${found}` : found;
     let portalUninstallReleasePopup = null;
     let portalLastUninstallMarker = "";
     let portalUninstallPollTimer = null;
-    let portalPendingSetupExpanded = false;
     let portalRoleViewAs = (function() {
       try {
         const own = localStorage.getItem("abhyasos_view_as_role_v1");
@@ -6729,71 +6812,6 @@ ${found}` : found;
       }
       return result;
     }
-    function renderPortalPendingSetupCardHtml() {
-      refreshPortalGoogleAuthSync();
-      const a = portalGoogleAuth || {};
-      let dist = "";
-      try {
-        if (window.AndroidBridge && window.AndroidBridge.getStudentIdentityJson) {
-          dist = String(JSON.parse(window.AndroidBridge.getStudentIdentityJson() || "{}").district || "").trim();
-        }
-      } catch (_e) {
-      }
-      if (!dist) dist = String(portalOnboardingDraft && portalOnboardingDraft.studentDistrict || "").trim();
-      const focusSt = getPortalPhoneFocusState();
-      const guardOn = isPortalUninstallActive();
-      const items = [
-        {
-          icon: "📍",
-          label: t("Add District for Rank List", "रैंक सूची के लिए ज़िला जोड़ें"),
-          done: !!dist,
-          action: "open-settings",
-          actionLabel: t("Settings", "सेटिंग्स")
-        },
-        {
-          icon: "🔐",
-          label: t("Link Cloud Account / Phone", "क्लाउड अकाउंट / फ़ोन लिंक करें"),
-          done: !!(a.signedIn && (a.email || a.hasPhone)),
-          action: "open-auth",
-          actionLabel: t("Account", "खाता")
-        },
-        {
-          icon: "🎯",
-          label: t("Link Phone Focus Mode", "Phone Focus Mode लिंक करें"),
-          done: !!(focusSt && focusSt.focusOff === false),
-          action: "open-focus",
-          actionLabel: t("Focus Panel", "Focus Panel")
-        },
-        {
-          icon: "🔒",
-          label: t("Enable Uninstall Guard", "Uninstall Guard चालू करें"),
-          done: guardOn,
-          action: "open-guard",
-          actionLabel: t("Set Up Guard", "Guard सेट करें")
-        }
-      ];
-      const remaining = items.filter(function(it) {
-        return !it.done;
-      }).length;
-      if (remaining === 0 && !guardOn) return "";
-      return `<section class="countdown-card" style="margin-bottom:10px;">
-      <div class="countdown-head" style="cursor:pointer;" id="btnPortalTogglePendingSetup">
-        <div style="min-width:0;">
-          <div class="countdown-kicker">⏳ ${t("Setup & Protection Checklist", "सेटअप और सुरक्षा चेकलिस्ट")}</div>
-          <div class="countdown-sub">${remaining > 0 ? `${remaining} ${t("step(s) left", "चरण शेष")}` : t("All setup steps done · Uninstall Guard active", "सभी सेटअप पूर्ण · Uninstall Guard चालू")}</div>
-        </div>
-        <button type="button" class="btn btn-sm" id="btnPortalPendingExpandBtn">${portalPendingSetupExpanded ? "▴" : remaining > 0 ? `${remaining} ▾` : "🛡️ ▾"}</button>
-      </div>
-      ${portalPendingSetupExpanded ? `<div style="margin-top:8px;display:flex;flex-direction:column;gap:6px;">
-        ${items.map(function(it) {
-        return `<div style="display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 9px;border-radius:10px;border:1px solid var(--border);background:var(--bg);">
-            <span style="font-size:12px;font-weight:700;color:var(--ink);">${it.done ? "✅" : it.icon} ${esc2(it.label)}</span>
-            ${it.done && it.action !== "open-guard" ? `<span style="font-size:11px;font-weight:800;color:var(--ok);">Done</span>` : `<button type="button" class="btn btn-sm" data-portal-pending-action="${esc2(it.action)}">${esc2(it.done ? t("Manage", "प्रबंधित करें") : it.actionLabel)}</button>`}
-          </div>`;
-      }).join("")}
-      </div>` : ""}
-    </section>`;
-    }
     const PORTAL_FIRESTORE_BASE = "https://firestore.googleapis.com/v1/projects/gen-lang-client-03527469-7aaf8/databases/(default)/documents";
     function portalToFirestoreFields(obj) {
       const fields = {};
@@ -7017,45 +7035,6 @@ ${found}` : found;
       } catch (_e) {
       }
       return portalDigitalWellbeingReport;
-    }
-    function formatWbDuration(ms) {
-      const val = Number(ms || 0);
-      return val >= 36e5 ? `${(val / 36e5).toFixed(1)}h` : `${Math.max(0, Math.round(val / 6e4))}m`;
-    }
-    function renderPortalDigitalWellbeingCardHtml() {
-      const wb = portalDigitalWellbeingReport || refreshPortalDigitalWellbeing();
-      const wbPct = function(part, total) {
-        return total > 0 ? Math.max(2, Math.round(part / total * 100)) : 0;
-      };
-      const tot24 = wb ? Number(wb.studyMs24h || 0) + Number(wb.distractionMs24h || 0) : 0;
-      const idx24 = wb ? Number(wb.focusIndex24h ?? 50) : 0;
-      const idx7 = wb ? Number(wb.focusIndex7d ?? 50) : 0;
-      const pausedList = wb && Array.isArray(wb.suspendedApps) ? wb.suspendedApps : [];
-      return `
-      <div class="focus-shield-wellbeing">
-        <div class="focus-shield-wellbeing-head">
-          <span>📊 ${t("Digital Wellbeing — 24h vs 7d", "डिजिटल वेलबीइंग — 24घं बनाम 7दिन")}</span>
-          <button type="button" class="btn btn-sm" id="btnPortalRefreshWellbeing">🔄 ${t("Refresh", "रीफ़्रेश")}</button>
-        </div>
-        ${wb ? `
-          <div class="wb-verdict ${idx24 >= 60 ? "is-focused" : idx24 >= 35 ? "is-moderate" : "is-alert"}">
-            ${idx24 >= 60 ? "🟢 Focused Learner" : idx24 >= 35 ? "🟡 Moderate Distraction" : "🔴 High Time-Pass Alert"} · ${t("Focus Index", "Focus Index")} ${idx24}/100
-          </div>
-          <div class="wb-bars">
-            <div class="wb-bar-row"><span>📚 ${t("Study (24h)", "पढ़ाई (24घं)")}</span><div class="wb-bar-track"><div class="wb-bar-study" style="width:${wbPct(Number(wb.studyMs24h || 0), tot24)}%"></div></div><strong>${formatWbDuration(wb.studyMs24h)}</strong></div>
-            <div class="wb-bar-row"><span>🎮 ${t("Time-Pass (24h)", "टाइम-पास (24घं)")}</span><div class="wb-bar-track"><div class="wb-bar-distraction" style="width:${wbPct(Number(wb.distractionMs24h || 0), tot24)}%"></div></div><strong>${formatWbDuration(wb.distractionMs24h)}</strong></div>
-            <div style="font-size:11px;color:var(--muted);line-height:1.4;">${t("7-day Focus Index", "7-दिन Focus Index")}: <strong>${idx7}/100</strong> · ${formatWbDuration(wb.studyMs7d)} study · ${formatWbDuration(wb.distractionMs7d)} time-pass${wb.hasUsageAccess ? "" : " · ⚠ " + t("Grant Usage Access in Android Settings", "Android Settings में Usage Access अनुमति दें")}</div>
-          </div>
-          ${pausedList.length ? `
-            <div class="focus-shield-paused">
-              <div class="focus-shield-paused-title">🚫 ${t("Distracting / Paused Apps", "रुके / विकर्षक ऐप्स")}</div>
-              ${pausedList.slice(0, 6).map(function(a) {
-        return `<div class="focus-shield-paused-row"><span>${esc2(a.label || a.packageName)} <span style="font-size:10px;color:var(--muted);">${esc2(a.packageName || "")}</span></span><span>${formatWbDuration(a.dailyMs)} · ${a.suspended ? "🔒 Paused" : ""}${a.blockedByShield ? " 🛡️ Shield" : ""}</span></div>`;
-      }).join("")}
-            </div>` : `<div style="font-size:11px;color:var(--muted);margin-top:6px;">🚫 ${t("No apps currently paused by Focus Mode.", "अभी कोई ऐप Focus Mode में रुका नहीं है।")}</div>`}
-        ` : `<div style="font-size:11px;color:var(--muted);">${t("Wellbeing report unavailable in browser preview — tap Refresh inside Android APK.", "ब्राउज़र पूर्वावलोकन में उपलब्ध नहीं — Android APK में Refresh दबाएँ।")}</div>`}
-      </div>
-    `;
     }
     function renderPortalPhoneFocusGateHtml() {
       if (!portalRequirePhoneFocus) return "";
@@ -9786,27 +9765,24 @@ ${found}` : found;
           </div>
         </section>
       `;
-      } else {
-        const activeSubObj = subsAll.find((s) => s.id === (countdownSubjectId || boardSubId)) || subsAll[0];
-        const subLbl = activeSubObj ? formatSubjectName(activeSubObj) : "Biology";
+      }
+      if (mods.length > 0) {
         out += `
-        <section class="live-test-dash-card">
-          <div class="live-test-dash-top">
-            <div style="min-width:0;flex:1 1 200px;">
-              <div style="font-size:10.5px;font-weight:900;color:#dc2626;letter-spacing:0.35px;">🔴 ${t("LIVE TEST CENTER", "लाइव टेस्ट सेंटर")}</div>
-              <div style="font-weight:900;font-size:13.4px;margin-top:2px;">${esc2(subLbl)} · ${t("AbhyasOS Board Pattern Live Test", "AbhyasOS बोर्ड पैटर्न लाइव टेस्ट")}</div>
-              <div style="font-size:11.2px;color:var(--muted);margin-top:2px;">${t("Start an instant timed live mock test or check the complete syllabus included in this test.", "तुरंत लाइव मॉक टेस्ट शुरू करें या इस टेस्ट का पूरा सिलेबस देखें।")}</div>
-            </div>
-            <div style="display:flex;gap:7px;flex-wrap:wrap;flex-shrink:0;">
-              <button type="button" class="btn btn-sm" id="btnPortalLiveOpenSyllabus">📋 ${t("Test Syllabus", "टेस्ट सिलेबस")}</button>
-              <button type="button" class="btn btn-primary btn-sm" id="btnPortalQuickLiveTest">🚀 ${t("Start Live Test", "लाइव टेस्ट शुरू करें")}</button>
-            </div>
+        <section class="modular-tests-strip">
+          <div style="font-weight:900;font-size:12.4px;">📅 ${t("Upcoming & Live Subject Tests", "आगामी और लाइव विषय टेस्ट")} (${mods.length})</div>
+          <div class="modular-tests-list" style="display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;-webkit-overflow-scrolling:touch;">
+            ${mods.map((m) => `
+              <div class="modular-test-card" style="flex:0 0 260px;scroll-snap-align:start;">
+                <div style="min-width:0;flex:1;">
+                  <div style="font-weight:800;font-size:12.4px;">${esc2(m.title)}</div>
+                  <div style="font-size:10.8px;color:var(--muted);">${esc2(String(m.subject_id || "").toUpperCase())} · ${m.question_count || 35} Qs · ${m.duration_minutes || 45} min</div>
+                </div>
+                <button type="button" class="btn btn-sm btn-primary" data-p-launch-mod="${esc2(m.id)}">▶ ${t("Start", "शुरू")}</button>
+              </div>
+            `).join("")}
           </div>
         </section>
       `;
-      }
-      if (mods.length > 0) {
-        out += `<section class="modular-tests-strip"><div style="font-weight:900;font-size:12.4px;">📅 ${t("Scheduled Modular Tests", "निर्धारित मॉड्यूलर टेस्ट")} (${mods.length})</div>${mods.slice(0, 4).map((m) => `<div class="modular-test-card"><div style="min-width:0;flex:1;"><div style="font-weight:800;font-size:12.4px;">${esc2(m.title)}</div><div style="font-size:10.8px;color:var(--muted);">${esc2(String(m.subject_id || "").toUpperCase())} · ${m.question_count || 35} Qs · ${m.duration_minutes || 45} min</div></div><button type="button" class="btn btn-sm btn-primary" data-p-launch-mod="${esc2(m.id)}">▶ ${t("Start", "शुरू")}</button></div>`).join("")}</section>`;
       }
       return out;
     }
@@ -10199,7 +10175,6 @@ ${found}` : found;
       };
       const btnPortalTogglePendingSetup = document.getElementById("btnPortalTogglePendingSetup");
       if (btnPortalTogglePendingSetup) btnPortalTogglePendingSetup.onclick = function() {
-        portalPendingSetupExpanded = !portalPendingSetupExpanded;
         if (MODE === "dashboard") renderDashboard();
       };
       document.querySelectorAll("[data-portal-pending-action]").forEach(function(b) {
@@ -14561,7 +14536,7 @@ ${found}` : found;
       return _sharedEsc(str);
     }
     function escMath2(str) {
-      return _sharedEscMath(str);
+      return String(_sharedEscMath(str) || "").replace(/&lt;(\/?(?:sup|sub))&gt;/gi, "<$1>").replace(/&lt;span\s+class=(?:&quot;|&#39;)math-(vec|frac|num|den)(?:&quot;|&#39;)&gt;([\s\S]*?)&lt;\/span&gt;/gi, '<span class="math-$1">$2</span>');
     }
     function subjectSummaryById(id) {
       return loadSubjectsIndex().find((s) => s.id === id) || loadSubjectsIndex()[0];
@@ -15231,9 +15206,10 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       if ((!qrSubjectId || !isSubjectEnabled(qrSubjectId)) && subs[0]) {
         qrSubjectId = subs[0].id;
       }
+      if (countdownExamYear < 2027) countdownExamYear = 2027;
       const activeCal = _sharedGetActiveExamCalendar(countdownExamYear);
-      countdownExamYear = activeCal.year;
-      const availYears = _sharedGetAvailableExamYears();
+      countdownExamYear = Math.max(2027, activeCal.year);
+      const availYears = _sharedGetAvailableExamYears().filter((yr) => yr >= 2027);
       const sessionSlots = getPortalCountdownSlots(countdownExamYear);
       if (!sessionSlots.some((x) => x.subjectId === countdownSubjectId && isSubjectEnabled(x.subjectId))) {
         const firstCd = sessionSlots.find((x) => isSubjectEnabled(x.subjectId)) || sessionSlots[0];
@@ -15319,7 +15295,6 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       }
       html += renderPortalOemStoreBannerHtml();
       html += renderPortalCommunityBannersHtml();
-      html += renderPortalPendingSetupCardHtml();
       html += `
       <section class="countdown-card">
         <div class="countdown-head">
@@ -15349,37 +15324,6 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
           ${cdPills.map((item) => `
             <button type="button" class="countdown-pill ${item.subjectId === countdownSubjectId ? "active" : ""}" data-cd-sub="${esc2(item.subjectId)}">${esc2(studyMedium === "en" ? item.labelEn : item.labelHi)}</button>
           `).join("")}
-        </div>
-      </section>
-    `;
-      const focusStateNow = getPortalPhoneFocusState();
-      const uninstallActiveNow = isPortalUninstallActive();
-      const focusStatusPill = focusStateNow && focusStateNow.focusOff === false ? `<span style="font-size:10.5px;font-weight:800;color:var(--ok);">● ${t("Focus ON", "Focus चालू")}</span>` : `<span style="font-size:10.5px;font-weight:800;color:var(--muted);">○ ${t("Focus OFF", "Focus बंद")}</span>`;
-      html += `
-      <section class="countdown-card" style="margin-bottom:10px;">
-        <div class="countdown-head">
-          <div style="min-width:0;">
-            <div class="countdown-kicker">📱 ${t("Phone Focus Mode Sync", "फ़ोन फ़ोकस मोड सिंक")} · ${focusStatusPill}</div>
-            <div class="countdown-sub">${t("Distracting apps block karne ke liye phone ke native Focus panel me Focus ON karo.", "फ़ोन के नेटिव Focus पैनल में Focus ON करें।")}</div>
-          </div>
-          <div style="display:flex;gap:6px;flex-wrap:wrap;">
-            <button type="button" class="btn btn-primary btn-sm" id="btnPortalOpenPhoneFocusPanel">⚙️ ${t("Focus Panel", "Focus Panel")}</button>
-            <button type="button" class="btn btn-sm" id="btnPortalOpenUninstallGuard">${uninstallActiveNow ? "🛡️ Guard ON" : "🔒 Guard"}</button>
-          </div>
-        </div>
-        <label style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:8px;padding:7px 9px;border-radius:10px;border:1px solid var(--border);background:var(--bg);font-size:11.6px;font-weight:700;cursor:pointer;">
-          <span>🔒 ${t("Require Phone Focus Mode to use AbhyasOS", "AbhyasOS के लिए Phone Focus Mode आवश्यक करें")}</span>
-          <input type="checkbox" id="chkPortalRequirePhoneFocus" ${portalRequirePhoneFocus ? "checked" : ""} style="width:16px;height:16px;accent-color:var(--brand);" />
-        </label>
-        ${renderPortalDigitalWellbeingCardHtml()}
-      </section>
-      <section class="countdown-card" style="margin-bottom:10px;">
-        <div class="countdown-head">
-          <div style="min-width:0;">
-            <div class="countdown-kicker">📚 ${t("Official NCERT & BSEB E-Books", "आधिकारिक NCERT व BSEB ई-बुक")}</div>
-            <div class="countdown-sub">${t("Download & read chapter PDFs inside the built-in Night-mode PDF Viewer.", "बिल्ट-इन नाइट-मोड PDF व्यूअर में अध्याय PDF डाउनलोड कर पढ़ें।")}</div>
-          </div>
-          <button type="button" class="btn btn-primary btn-sm" id="btnPortalOpenEbooksLibrary">📖 ${t("Open Library", "ई-बुक खोलें")}</button>
         </div>
       </section>
     `;
@@ -15922,7 +15866,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       document.querySelectorAll("[data-cd-year]").forEach((btn) => {
         btn.onclick = function() {
           const yr = Number(this.getAttribute("data-cd-year"));
-          if (Number.isFinite(yr) && yr >= 2026) {
+          if (Number.isFinite(yr) && yr >= 2027) {
             countdownExamYear = yr;
             renderDashboard();
           }
@@ -18381,11 +18325,11 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
                 <div class="q-card-top">
                   <div>
                     <div style="font-size:11.2px;color:var(--brand-dark);font-weight:800;">${kindLbl} · Ch ${sq.chapterId || 1}${sq.year ? ` · ${esc2(sq.year)}` : ""}</div>
-                    <div style="font-weight:700;font-size:13.2px;margin-top:3px;">${esc2(qText)}</div>
+                    <div style="font-weight:700;font-size:13.2px;margin-top:3px;">${escMath2(qText)}</div>
                   </div>
                   <button type="button" class="btn btn-sm" data-remove-saved-q="${esc2(sq.key)}">✕</button>
                 </div>
-                ${sq.kind === "mcq" && sq.options && sq.correctIndex !== void 0 ? `<div class="explain-box" style="margin-top:7px;"><strong>${t("Answer:", "उत्तर:")}</strong> ${esc2(useEn && sq.optionsEn && sq.optionsEn[sq.correctIndex] || sq.options[sq.correctIndex] || "")}</div>` : sq.answerPoints && sq.answerPoints.length ? `<div class="explain-box" style="margin-top:7px;">${(useEn && sq.answerPointsEn && sq.answerPointsEn.length ? sq.answerPointsEn : sq.answerPoints).map((pt) => `<div>• ${esc2(pt)}</div>`).join("")}</div>` : ""}
+                ${sq.kind === "mcq" && sq.options && sq.correctIndex !== void 0 ? `<div class="explain-box" style="margin-top:7px;"><strong>${t("Answer:", "उत्तर:")}</strong> ${escMath2(useEn && sq.optionsEn && sq.optionsEn[sq.correctIndex] || sq.options[sq.correctIndex] || "")}</div>` : sq.answerPoints && sq.answerPoints.length ? `<div class="explain-box" style="margin-top:7px;">${(useEn && sq.answerPointsEn && sq.answerPointsEn.length ? sq.answerPointsEn : sq.answerPoints).map((pt) => `<div>• ${escMath2(pt)}</div>`).join("")}</div>` : ""}
               </div>
             `;
           }).join("")}

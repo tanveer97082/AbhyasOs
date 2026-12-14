@@ -109,9 +109,48 @@ export function sanitizeMathText(raw: string, allowHtml = false): string {
   return out.replace(/\u20D7/g, '');
 }
 
+function balanceHtmlContainerTags(html: string): string {
+  if (!html) return html;
+  const tagRe = /<\/?(div|section)\b[^>]*>/gi;
+  let divDepth = 0;
+  let secDepth = 0;
+  let out = '';
+  let last = 0;
+  let m: RegExpExecArray | null;
+  while ((m = tagRe.exec(html)) !== null) {
+    const tag = m[0];
+    const name = m[1].toLowerCase();
+    const isClose = tag.startsWith('</');
+    out += html.slice(last, m.index);
+    if (name === 'div') {
+      if (!isClose) {
+        divDepth++;
+        out += tag;
+      } else if (divDepth > 0) {
+        divDepth--;
+        out += tag;
+      }
+    } else if (name === 'section') {
+      if (!isClose) {
+        secDepth++;
+        out += tag;
+      } else if (secDepth > 0) {
+        secDepth--;
+        out += tag;
+      }
+    }
+    last = tagRe.lastIndex;
+  }
+  out += html.slice(last);
+  while (divDepth-- > 0) out += '</div>';
+  while (secDepth-- > 0) out += '</section>';
+  return out;
+}
+
 export function sanitizeMathHtml(html: string): string {
   if (!html) return html;
-  const cleaned = html.replace(/<div class="diagram-(?:tools|controls)[^"]*"[^>]*>[\s\S]*?<\/div>/gi, '');
+  const rawCleaned = html.replace(/<div class="diagram-(?:tools|controls)[^"]*"[^>]*>[\s\S]*?<\/div>/gi, '');
+  const cleaned = balanceHtmlContainerTags(rawCleaned);
   if (!HAS_RAW_LATEX_RE.test(cleaned) && !cleaned.includes('\u20D7')) return cleaned;
   const tagRe = /<\/?[a-zA-Z][a-zA-Z0-9-]*(?:\s+(?:[^"'<>]|"[^"]*"|'[^']*')*)?\s*\/?>/g;
   return cleaned

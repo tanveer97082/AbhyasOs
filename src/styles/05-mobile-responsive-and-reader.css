@@ -2763,25 +2763,27 @@ html[data-theme] .a4-sheet .notes-quiz-mistake-note {
 
 
 /* === Global Notes Reader Table & Card Overflow Guard === */
-.chapter-view,
-.notes-content,
-.study-card,
-.ch-card,
-.notes-section-card {
+.notes-stage-wrap:not(.real-1to1),
+.notes-stage-wrap:not(.real-1to1) .fit-stage-frame,
+.notes-stage-wrap:not(.real-1to1) .a4-sheet,
+.notes-stage-wrap:not(.real-1to1) .notes-body-source,
+.notes-stage-wrap:not(.real-1to1) .ncert-subtopic,
+.notes-stage-wrap:not(.real-1to1) .ncert-example-card,
+.notes-stage-wrap:not(.real-1to1) .ncert-exercise-card {
   max-width: 100%;
   box-sizing: border-box;
   overflow-x: hidden;
 }
 
-.chapter-view table,
-.notes-content table,
-.study-card table,
-.ch-card table,
-.notes-section-card table {
-  display: block;
+.notes-stage-wrap:not(.real-1to1) .table-scroll-wrap {
   width: 100%;
   max-width: 100%;
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
+  box-sizing: border-box;
+}
+
+.notes-stage-wrap:not(.real-1to1) .notes-body-source table {
+  max-width: 100%;
   box-sizing: border-box;
 }

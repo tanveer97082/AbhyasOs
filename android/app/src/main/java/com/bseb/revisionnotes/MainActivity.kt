@@ -2049,6 +2049,26 @@ class MainActivity : AppCompatActivity() {
             return com.bseb.revisionnotes.AdminPanelManager.getLocalQuestionOverridesJson(this@MainActivity)
         }
 
+        @JavascriptInterface
+        fun getFeatureControlsJson(): String {
+            if (!isTrustedBridgeWebViewSync(hostWebView)) return "{}"
+            return AppPreferences.getFeatureControlsJson(this@MainActivity)
+        }
+
+        @JavascriptInterface
+        fun setFeatureControlsJson(payloadJson: String?) {
+            if (!isTrustedBridgeWebViewSync(hostWebView)) return
+            if (!isValidJsonStructure(payloadJson.orEmpty(), 65_536, expectArray = false)) return
+            AppPreferences.setFeatureControlsJson(this@MainActivity, payloadJson.orEmpty())
+        }
+
+        @JavascriptInterface
+        fun isOfficialNoticeAutofetchEligible(): Boolean {
+            if (!isTrustedBridgeWebViewSync(hostWebView)) return false
+            return AppPreferences.isOfficialNoticeAutofetchEligible(this@MainActivity) &&
+                AppPreferences.isFeatureEnabled(this@MainActivity, "official_notices")
+        }
+
         // ---- Cloud account + vault commands shared by every portal WebView ----
         // exam_portal.js is one shared bundle loaded by the Dashboard, Revision and
         // Tests WebViews (same ?mode= parameter, different host view). Sign-in,

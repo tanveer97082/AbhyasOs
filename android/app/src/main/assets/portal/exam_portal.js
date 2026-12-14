@@ -4284,6 +4284,533 @@
   function getExamTrackPackById(trackId) {
     return packById.get(trackId);
   }
+  const NEET_SCOPE = {
+    exam: "NEET",
+    deletedChapters: {
+      Chemistry: [
+        "States of Matter",
+        "Hydrogen",
+        "s-Block Elements",
+        "Environmental Chemistry",
+        "Solid State",
+        "Surface Chemistry",
+        "General Principles and Processes of Isolation of Elements",
+        "Polymers",
+        "Chemistry in Everyday Life"
+      ],
+      Biology: [
+        "Transport in Plants",
+        "Mineral Nutrition",
+        "Digestion and Absorption",
+        "Reproduction in Organisms",
+        "Strategies for Enhancement in Food Production",
+        "Environmental Issues"
+      ],
+      Physics: []
+    },
+    deletedTopics: [
+      "Communication Systems",
+      "Doppler Effect",
+      "Heat Engine",
+      "Refrigerator",
+      "Forced Oscillation",
+      "Damped Oscillation",
+      "Reynolds Number",
+      "Newton's Law of Cooling",
+      "Stefan’s Law",
+      "Stefan's Law",
+      "Geostationary Satellite",
+      "Potentiometer",
+      "Cyclotron",
+      "Junction Transistor",
+      "Transistor as",
+      "Van de Graaff",
+      "Davisson",
+      "Secondary Growth",
+      "Vernalisation",
+      "Vernalization",
+      "Seed Dormancy",
+      "Sense Organs",
+      "Reflex Action",
+      "Ecological Succession",
+      "Thomson Model",
+      "Rutherford Model"
+    ],
+    sourceNoteEn: "As per NMC NEET (UG) rationalised syllabus (2024/25).",
+    sourceNoteHi: "NMC NEET (UG) rationalised syllabus (2024/25) के अनुसार।"
+  };
+  const JEE_SCOPE = {
+    exam: "JEE",
+    deletedChapters: {
+      Physics: ["Communication Systems"],
+      Chemistry: [
+        "States of Matter",
+        "Surface Chemistry",
+        "Hydrogen",
+        "s-Block Elements",
+        "Environmental Chemistry",
+        "Polymers",
+        "Chemistry in Everyday Life",
+        "General Principles and Processes of Isolation of Metals",
+        "General Principles and Processes of Isolation of Elements"
+      ],
+      Mathematics: ["Mathematical Induction", "Mathematical Reasoning"]
+    },
+    deletedTopics: [
+      "Doppler Effect",
+      "Carnot Engine",
+      "Heat Engine Efficiency",
+      "Potentiometer",
+      "Transistor",
+      "Cyclotron",
+      "Newton's Law of Cooling",
+      "Reynolds Number",
+      "Geostationary Satellite",
+      "Rolle’s Theorem",
+      "Rolle's Theorem",
+      "Lagrange",
+      "Bernoulli Trials",
+      "Binomial Distribution",
+      "Heights and Distance",
+      "Heights and Distances",
+      "Square Root of a Complex Number",
+      "Triangle Inequality",
+      "Thomson Model",
+      "Rutherford Model",
+      "Mathematical Induction",
+      "Mathematical Reasoning"
+    ],
+    sourceNoteEn: "As per NTA JEE (Main) reduced/rationalised syllabus (2024 onwards).",
+    sourceNoteHi: "NTA JEE (Main) reduced/rationalised syllabus (2024 से) के अनुसार।"
+  };
+  const SCOPE_BY_EXAM = {
+    NEET: NEET_SCOPE,
+    JEE: JEE_SCOPE
+  };
+  function normalize(v) {
+    return v.toLowerCase().replace(/[’‘]/g, "'").replace(/\s+/g, " ").trim();
+  }
+  function classifySyllabusScope(exam, subject, chapterOrTopic) {
+    const scope = SCOPE_BY_EXAM[exam];
+    const haystack = normalize(`${subject} ${chapterOrTopic}`);
+    const deletedForSubject = scope.deletedChapters[subject] || [];
+    for (const ch of deletedForSubject) {
+      if (haystack.includes(normalize(ch)) || normalize(chapterOrTopic).includes(normalize(ch))) {
+        return "extra";
+      }
+    }
+    for (const topic of scope.deletedTopics) {
+      if (haystack.includes(normalize(topic))) return "extra";
+    }
+    return "current";
+  }
+  function getSyllabusScope(exam) {
+    return SCOPE_BY_EXAM[exam];
+  }
+  function levelFor(item) {
+    if (item.subject === "Biology") return item.chapter.includes("Principles of Inheritance") ? "normal" : "easy";
+    if (item.subject === "Mathematics") return item.chapter.includes("Mathematical Reasoning") ? "hard" : "normal";
+    if (item.subject === "Physics") return /[0-9]/.test(item.qEn) ? "normal" : "easy";
+    if (/functional group|Bakelite|Ideal gas equation/i.test(item.qEn)) return "easy";
+    return "normal";
+  }
+  function build(raw) {
+    return raw.map((item) => ({
+      ...item,
+      status: classifySyllabusScope(item.exam, item.subject, item.chapter),
+      level: levelFor(item)
+    }));
+  }
+  const NEET_RAW = [
+    // Physics — current
+    {
+      exam: "NEET",
+      subject: "Physics",
+      chapter: "Current Electricity",
+      qEn: "A 9 V battery is connected across a 3 Ω resistor. The current is:",
+      qHi: "9 V बैटरी 3 Ω प्रतिरोधक से जुड़ी है। धारा है:",
+      options: ["1 A", "2 A", "3 A", "6 A"],
+      answer: 2,
+      explainEn: "I = V/R = 9/3 = 3 A.",
+      explainHi: "I = V/R = 9/3 = 3 A।"
+    },
+    {
+      exam: "NEET",
+      subject: "Physics",
+      chapter: "Ray Optics and Optical Instruments",
+      qEn: "Power of a lens is −2 D. Its focal length is:",
+      qHi: "लेंस की क्षमता −2 D है। उसकी focal length है:",
+      options: ["−50 cm", "−20 cm", "+20 cm", "+50 cm"],
+      answer: 0,
+      explainEn: "P = 1/f(m) → f = 1/(−2) = −0.5 m = −50 cm.",
+      explainHi: "P = 1/f(m) → f = 1/(−2) = −0.5 m = −50 cm।"
+    },
+    {
+      exam: "NEET",
+      subject: "Physics",
+      chapter: "Work, Energy and Power",
+      qEn: "If the speed of a body is doubled, its kinetic energy becomes:",
+      qHi: "यदि किसी पिण्ड की चाल दोगुनी कर दी जाए, तो उसकी गतिज ऊर्जा हो जाएगी:",
+      options: ["Two times", "Four times", "Same", "Eight times"],
+      answer: 1,
+      explainEn: "KE = ½mv², so v → 2v gives KE → 4×.",
+      explainHi: "KE = ½mv², इसलिए v → 2v पर KE → 4 गुनी।"
+    },
+    {
+      exam: "NEET",
+      subject: "Physics",
+      chapter: "Ray Optics and Optical Instruments",
+      qEn: "Angle of incidence is 30°. The angle of reflection is:",
+      qHi: "आपतन कोण 30° है। परावर्तन कोण है:",
+      options: ["30°", "60°", "90°", "15°"],
+      answer: 0,
+      explainEn: "By the laws of reflection, angle of reflection = angle of incidence = 30°.",
+      explainHi: "परावर्तन नियम से परावर्तन कोण = आपतन कोण = 30°।"
+    },
+    // Chemistry — current
+    {
+      exam: "NEET",
+      subject: "Chemistry",
+      chapter: "Some Basic Concepts of Chemistry",
+      qEn: "Number of molecules in 2 moles of CO₂ is:",
+      qHi: "CO₂ के 2 mole में अणुओं की संख्या है:",
+      options: ["2 × 6.022×10²³", "1.2044×10²⁴", "6.022×10²³", "3.011×10²³"],
+      answer: 1,
+      explainEn: "2 mol × 6.022×10²³ = 1.2044×10²⁴ molecules.",
+      explainHi: "2 mol × 6.022×10²³ = 1.2044×10²⁴ अणु।"
+    },
+    {
+      exam: "NEET",
+      subject: "Chemistry",
+      chapter: "Ionic Equilibrium",
+      qEn: "pH of 0.001 M HCl solution is approximately:",
+      qHi: "0.001 M HCl विलयन का pH लगभग है:",
+      options: ["1", "2", "3", "4"],
+      answer: 2,
+      explainEn: "pH = −log(10⁻³) = 3.",
+      explainHi: "pH = −log(10⁻³) = 3।"
+    },
+    {
+      exam: "NEET",
+      subject: "Chemistry",
+      chapter: "Atomic Structure",
+      qEn: "Number of electrons in Ca²⁺ ion (Z = 20) is:",
+      qHi: "Ca²⁺ आयन (Z = 20) में इलेक्ट्रॉनों की संख्या है:",
+      options: ["20", "18", "22", "16"],
+      answer: 1,
+      explainEn: "Ca²⁺ has lost 2 electrons: 20 − 2 = 18.",
+      explainHi: "Ca²⁺ ने 2 इलेक्ट्रॉन खोए: 20 − 2 = 18।"
+    },
+    {
+      exam: "NEET",
+      subject: "Chemistry",
+      chapter: "Alcohols, Phenols and Ethers",
+      qEn: "Functional group present in ethanol is:",
+      qHi: "Ethanol में उपस्थित क्रियात्मक समूह है:",
+      options: ["−CHO", "−COOH", "−OH", "−NH₂"],
+      answer: 2,
+      explainEn: "Ethanol is an alcohol; its functional group is −OH.",
+      explainHi: "Ethanol एक alcohol है; उसका क्रियात्मक समूह −OH है।"
+    },
+    // Biology — current
+    {
+      exam: "NEET",
+      subject: "Biology",
+      chapter: "Cell: The Unit of Life",
+      qEn: "Protein synthesis takes place in:",
+      qHi: "प्रोटीन संश्लेषण कहाँ होता है?",
+      options: ["Mitochondria", "Ribosome", "Golgi apparatus", "Nucleus"],
+      answer: 1,
+      explainEn: "Ribosomes are the sites of protein synthesis.",
+      explainHi: "Ribosome प्रोटीन संश्लेषण का स्थान है।"
+    },
+    {
+      exam: "NEET",
+      subject: "Biology",
+      chapter: "Molecular Basis of Inheritance",
+      qEn: "Double-helix model of DNA was proposed by:",
+      qHi: "DNA का double-helix मॉडल किसने प्रस्तावित किया?",
+      options: ["Mendel", "Watson and Crick", "Lamarck", "Darwin"],
+      answer: 1,
+      explainEn: "Watson and Crick proposed the double-helix model in 1953.",
+      explainHi: "Watson और Crick ने 1953 में double-helix मॉडल प्रस्तावित किया।"
+    },
+    {
+      exam: "NEET",
+      subject: "Biology",
+      chapter: "Principles of Inheritance and Variation",
+      qEn: "Phenotypic ratio of a dihybrid cross in F₂ generation is:",
+      qHi: "F₂ पीढ़ी में dihybrid cross का phenotypic अनुपात है:",
+      options: ["3:1", "1:1", "9:3:3:1", "1:2:1"],
+      answer: 2,
+      explainEn: "Dihybrid F₂ ratio is 9:3:3:1.",
+      explainHi: "Dihybrid F₂ अनुपात 9:3:3:1 है।"
+    },
+    {
+      exam: "NEET",
+      subject: "Biology",
+      chapter: "Ecosystem",
+      qEn: "Producers in an ecosystem are:",
+      qHi: "पारिस्थितिकी तंत्र में उत्पादक हैं:",
+      options: ["Decomposers", "Herbivores", "Green plants", "Carnivores"],
+      answer: 2,
+      explainEn: "Green plants produce food by photosynthesis — they are producers.",
+      explainHi: "हरे पौधे प्रकाश संश्लेषण से भोजन बनाते हैं — वे उत्पादक हैं।"
+    },
+    {
+      exam: "NEET",
+      subject: "Biology",
+      chapter: "Human Health and Disease",
+      qEn: "Immunity developed after vaccination is:",
+      qHi: "टीकाकरण (vaccination) के बाद विकसित immunity है:",
+      options: ["Passive immunity", "Active immunity", "Innate immunity", "No immunity"],
+      answer: 1,
+      explainEn: "Vaccines produce active immunity by stimulating antibody formation.",
+      explainHi: "टीके antibody निर्माण उत्तेजित करके active immunity देते हैं।"
+    },
+    // Extra-syllabus (hidden by default in UI)
+    {
+      exam: "NEET",
+      subject: "Chemistry",
+      chapter: "Polymers",
+      qEn: "Bakelite is a:",
+      qHi: "Bakelite है एक:",
+      options: ["Thermoplastic", "Thermosetting polymer", "Elastomer", "Fibre"],
+      answer: 1,
+      explainEn: "Bakelite is a thermosetting polymer that sets permanently on heating.",
+      explainHi: "Bakelite एक thermosetting polymer है जो गर्म करने पर स्थायी रूप से जम जाता है।"
+    },
+    {
+      exam: "NEET",
+      subject: "Chemistry",
+      chapter: "States of Matter",
+      qEn: "Avogadro law states that equal volumes of gases at the same temperature and pressure have:",
+      qHi: "Avogadro नियम कहता है कि समान ताप-दाब पर गैसों के समान आयतन में होते हैं:",
+      options: ["Equal masses", "Equal molecules", "Equal densities", "Equal atomic numbers"],
+      answer: 1,
+      explainEn: "Avogadro law: equal volumes have equal number of molecules at same T and P.",
+      explainHi: "Avogadro नियम: समान T,P पर समान आयतन में अणुओं की संख्या समान होती है।"
+    },
+    {
+      exam: "NEET",
+      subject: "Biology",
+      chapter: "Transport in Plants",
+      qEn: "Transpiration pull helps mainly in:",
+      qHi: "Transpiration pull मुख्यतः सहायता करता है:",
+      options: ["Ascent of sap", "Photosynthesis", "Pollination", "Seed dispersal"],
+      answer: 0,
+      explainEn: "Transpiration pull drives ascent of sap in xylem. (Transport in Plants is deleted from current NEET syllabus.)",
+      explainHi: "Transpiration pull xylem में रस के आरोहण में सहायता करता है। (Transport in Plants=current NEET syllabus से deleted है।)"
+    },
+    {
+      exam: "NEET",
+      subject: "Biology",
+      chapter: "Digestion and Absorption",
+      qEn: "Pepsin, an enzyme in the stomach, digests:",
+      qHi: "आमाशय का एन्ज़ाइम pepsin पचाता है:",
+      options: ["Fats", "Proteins", "Starch", "Nucleic acids"],
+      answer: 1,
+      explainEn: "Pepsin breaks down proteins in the stomach. (Digestion and Absorption is deleted from current NEET syllabus.)",
+      explainHi: "Pepsin आमाशय में प्रोटीन तोड़ता है। (Digestion and Absorption=current NEET syllabus से deleted है।)"
+    }
+  ];
+  const JEE_RAW = [
+    // Physics — current
+    {
+      exam: "JEE",
+      subject: "Physics",
+      chapter: "Laws of Motion",
+      qEn: "Force needed to accelerate a 5 kg body at 2 m/s² is:",
+      qHi: "5 kg पिण्ड को 2 m/s² से त्वरित करने के लिए बल है:",
+      options: ["2.5 N", "10 N", "7 N", "20 N"],
+      answer: 1,
+      explainEn: "F = ma = 5 × 2 = 10 N.",
+      explainHi: "F = ma = 5 × 2 = 10 N।"
+    },
+    {
+      exam: "JEE",
+      subject: "Physics",
+      chapter: "Rotational Motion",
+      qEn: "Linear momentum of a 2 kg body moving at 10 m/s is:",
+      qHi: "10 m/s से गतिमान 2 kg पिण्ड का रैखिक संवेग है:",
+      options: ["5 kg m/s", "20 kg m/s", "2 kg m/s", "12 kg m/s"],
+      answer: 1,
+      explainEn: "p = mv = 2 × 10 = 20 kg m/s.",
+      explainHi: "p = mv = 2 × 10 = 20 kg m/s।"
+    },
+    {
+      exam: "JEE",
+      subject: "Physics",
+      chapter: "Oscillations and Waves",
+      qEn: "Length of a simple pendulum is made four times. Its time period becomes:",
+      qHi: "सरल लोलक की लंबाई चार गुनी कर दी जाए, तो उसका आवर्तकाल हो जाएगा:",
+      options: ["Same", "Two times", "Four times", "Half"],
+      answer: 1,
+      explainEn: "T ∝ √l, so l → 4l gives T → 2T.",
+      explainHi: "T ∝ √l, इसलिए l → 4l पर T → 2T।"
+    },
+    {
+      exam: "JEE",
+      subject: "Physics",
+      chapter: "Ray Optics and Optical Instruments",
+      qEn: "Power of a convex lens of focal length 20 cm is:",
+      qHi: "20 cm focal length वाले उत्तल लेंस की क्षमता है:",
+      options: ["+2 D", "+5 D", "−5 D", "+0.5 D"],
+      answer: 1,
+      explainEn: "P = 100/f(cm) = 100/20 = +5 D.",
+      explainHi: "P = 100/f(cm) = 100/20 = +5 D।"
+    },
+    // Chemistry — current
+    {
+      exam: "JEE",
+      subject: "Chemistry",
+      chapter: "Chemical Bonding and Molecular Structure",
+      qEn: "Hybridisation of carbon in CH₄ is:",
+      qHi: "CH₄ में कार्बन का hybridisation है:",
+      options: ["sp", "sp²", "sp³", "sp³d"],
+      answer: 2,
+      explainEn: "CH₄ has four single bonds — carbon is sp³ hybridised.",
+      explainHi: "CH₄ में चार एकल बंध हैं — कार्बन sp³ hybridised है।"
+    },
+    {
+      exam: "JEE",
+      subject: "Chemistry",
+      chapter: "Ionic Equilibrium",
+      qEn: "pH of 0.01 M HCl solution is approximately:",
+      qHi: "0.01 M HCl विलयन का pH लगभग है:",
+      options: ["1", "2", "4", "12"],
+      answer: 1,
+      explainEn: "pH = −log(0.01) = 2.",
+      explainHi: "pH = −log(0.01) = 2।"
+    },
+    {
+      exam: "JEE",
+      subject: "Chemistry",
+      chapter: "Some Basic Concepts of Chemistry",
+      qEn: "Number of moles in 44 g of CO₂ (molar mass 44 g/mol) is:",
+      qHi: "44 g CO₂ (मोलर द्रव्यमान 44 g/mol) में mole की संख्या है:",
+      options: ["0.5 mol", "1 mol", "2 mol", "44 mol"],
+      answer: 1,
+      explainEn: "Moles = 44/44 = 1 mol.",
+      explainHi: "Moles = 44/44 = 1 mol।"
+    },
+    {
+      exam: "JEE",
+      subject: "Chemistry",
+      chapter: "Classification of Elements and Periodicity in Properties",
+      qEn: "On moving down a group in the periodic table, atomic size generally:",
+      qHi: "आवर्त सारणी में समूह में नीचे जाने पर परमाणु आकार सामान्यतः:",
+      options: ["Decreases", "Increases", "Remains same", "First increases then decreases"],
+      answer: 1,
+      explainEn: "A new shell is added down a group, so atomic size increases.",
+      explainHi: "समूह में नीचे नया shell जुड़ता है, इसलिए परमाणु आकार बढ़ता है।"
+    },
+    // Mathematics — current
+    {
+      exam: "JEE",
+      subject: "Mathematics",
+      chapter: "Quadratic Equations",
+      qEn: "Sum of roots of x² − 5x + 6 = 0 is:",
+      qHi: "x² − 5x + 6 = 0 के मूलों का योग है:",
+      options: ["6", "5", "−5", "1"],
+      answer: 1,
+      explainEn: "Sum of roots = −b/a = 5.",
+      explainHi: "मूलों का योग = −b/a = 5।"
+    },
+    {
+      exam: "JEE",
+      subject: "Mathematics",
+      chapter: "Limits and Derivatives",
+      qEn: "Derivative of x³ at x = 2 is:",
+      qHi: "x = 2 पर x³ का derivative है:",
+      options: ["6", "8", "12", "24"],
+      answer: 2,
+      explainEn: "d/dx(x³) = 3x²; at x=2 → 3×4 = 12.",
+      explainHi: "d/dx(x³) = 3x²; x=2 पर → 3×4 = 12।"
+    },
+    {
+      exam: "JEE",
+      subject: "Mathematics",
+      chapter: "Integral Calculus",
+      qEn: "Value of ∫₀¹ x dx is:",
+      qHi: "∫₀¹ x dx का मान है:",
+      options: ["1", "½", "2", "0"],
+      answer: 1,
+      explainEn: "∫₀¹ x dx = [x²/2]₀¹ = ½.",
+      explainHi: "∫₀¹ x dx = [x²/2]₀¹ = ½।"
+    },
+    {
+      exam: "JEE",
+      subject: "Mathematics",
+      chapter: "Probability",
+      qEn: "A die is thrown once. Probability of getting an even number is:",
+      qHi: "एक पासा एक बार फेंका जाता है। सम संख्या आने की probability है:",
+      options: ["1/3", "1/2", "2/3", "1/6"],
+      answer: 1,
+      explainEn: "Even outcomes {2,4,6} out of 6 → 3/6 = ½.",
+      explainHi: "सम परिणाम {2,4,6} कुल 6 में से → 3/6 = ½।"
+    },
+    // Extra-syllabus (hidden by default in UI)
+    {
+      exam: "JEE",
+      subject: "Physics",
+      chapter: "Communication Systems",
+      qEn: "Modulation is needed mainly because:",
+      qHi: "Modulation मुख्यतः आवश्यक है क्योंकि:",
+      options: ["Low-frequency signals cannot be transmitted efficiently over long distances", "It increases the speed of light", "It removes noise completely", "It converts AC to DC"],
+      answer: 0,
+      explainEn: "Modulation superimposes the message signal on a carrier for efficient long-distance transmission. (Communication Systems is deleted from current JEE Main syllabus.)",
+      explainHi: "Modulation message signal को carrier पर अध्यारोपित करता है ताकि लंबी दूरी तक कुशल संचरण हो सके। (Communication Systems=current JEE Main syllabus से deleted है।)"
+    },
+    {
+      exam: "JEE",
+      subject: "Chemistry",
+      chapter: "Polymers",
+      qEn: "Nylon-6,6 is formed by:",
+      qHi: "Nylon-6,6 बनता है:",
+      options: ["Addition polymerisation", "Condensation polymerisation", "Copolymerisation of alkenes only", "Free-radical polymerisation"],
+      answer: 1,
+      explainEn: "Nylon-6,6 forms by condensation polymerisation. (Polymers is deleted from current JEE Main & NEET syllabus.)",
+      explainHi: "Nylon-6,6 condensation polymerisation से बनता है। (Polymers=current JEE Main व NEET syllabus से deleted है।)"
+    },
+    {
+      exam: "JEE",
+      subject: "Chemistry",
+      chapter: "States of Matter",
+      qEn: "Ideal gas equation is:",
+      qHi: "आदर्श गैस समीकरण है:",
+      options: ["PV = nRT", "P = nRT/V²", "V = nRT/P²", "PV = RT/n"],
+      answer: 0,
+      explainEn: "Ideal gas equation: PV = nRT. (States of Matter is deleted from current JEE Main & NEET syllabus.)",
+      explainHi: "आदर्श गैस समीकरण: PV = nRT। (States of Matter=current JEE Main व NEET syllabus से deleted है।)"
+    },
+    {
+      exam: "JEE",
+      subject: "Mathematics",
+      chapter: "Mathematical Reasoning",
+      qEn: 'Contrapositive of "If p then q" is:',
+      qHi: '"If p then q" का contrapositive है:',
+      options: ["If q then p", "If not p then not q", "If not q then not p", "If p then not q"],
+      answer: 2,
+      explainEn: "Contrapositive swaps and negates both statements. (Mathematical Reasoning is deleted from current JEE Main syllabus.)",
+      explainHi: "Contrapositive दोनों कथनों को बदलकर negate करता है। (Mathematical Reasoning=current JEE Main syllabus से deleted है।)"
+    }
+  ];
+  const NEET_PYQ_SET = build(NEET_RAW);
+  const JEE_PYQ_SET = build(JEE_RAW);
+  function getCompetitivePyqSet(exam) {
+    return exam === "NEET" ? NEET_PYQ_SET : JEE_PYQ_SET;
+  }
+  function countBySyllabusStatus(items) {
+    return items.reduce(
+      (acc, item) => {
+        if (item.status === "extra") acc.extra += 1;
+        else acc.current += 1;
+        return acc;
+      },
+      { current: 0, extra: 0 }
+    );
+  }
   const STYLE = `<style>
 .ep-card{background:#fff;border:2px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;color:#0f172a;box-shadow:0 6px 20px rgba(15,23,42,.12)}
 .ep-card.ep-foundation{border-color:#2563eb}
@@ -4429,7 +4956,11 @@
         if (chosenBtn && chosenBtn.dataset.correct === "1") correct += 1;
       }
     });
-    const total = quizEl.querySelectorAll("[data-ep-question]").length;
+    let total = 0;
+    quizEl.querySelectorAll("[data-ep-question]").forEach((qEl) => {
+      const extraWrap = qEl.closest("[data-syllabus-extra]");
+      if (!extraWrap || extraWrap.style.display !== "none") total += 1;
+    });
     scoreEl.textContent = `${correct} / ${total} · Attempted: ${attempted}`;
   }
   function submitEpTest(quizEl, root) {
@@ -4459,6 +4990,158 @@
       resultEl.classList.add("ep-show");
     }
   }
+  function initAbhyasChapterWise(doc) {
+    doc.querySelectorAll("[data-abhyas-wrap]").forEach((wrap) => {
+      if (wrap.dataset.abhyasBound) return;
+      wrap.dataset.abhyasBound = "1";
+      const exam = wrap.dataset.exam === "NEET" ? "NEET" : "JEE";
+      const isEn = wrap.dataset.lang === "en";
+      const subjectsEl = wrap.querySelector("[data-abhyas-subjects]");
+      const chaptersEl = wrap.querySelector("[data-abhyas-chapters]");
+      const extraSlotEl = wrap.querySelector("[data-abhyas-extra-slot]");
+      const questionsEl = wrap.querySelector("[data-abhyas-questions]");
+      if (!subjectsEl || !chaptersEl || !extraSlotEl || !questionsEl) return;
+      let dataBySubject = null;
+      let activeSubject = "";
+      const updateAbhyasScore = () => {
+        const scoreEl = questionsEl.querySelector("[data-ep-score]");
+        if (!scoreEl) return;
+        let correct = 0;
+        let attempted = 0;
+        let total = 0;
+        questionsEl.querySelectorAll("[data-ep-question]").forEach((qEl) => {
+          total += 1;
+          const sel = qEl.dataset.epSelected;
+          if (sel !== void 0 && sel !== "") {
+            attempted += 1;
+            const chosen = qEl.querySelectorAll("[data-ep-opt]")[Number(sel)];
+            if (chosen && chosen.dataset.correct === "1") correct += 1;
+          }
+        });
+        scoreEl.textContent = `${correct} / ${total} · ${isEn ? "Attempted" : "प्रयास"}: ${attempted}`;
+      };
+      let currentChapter = null;
+      let currentSubjectForLevel = "";
+      const levelOf = (item) => {
+        const l = item.level;
+        return l === "easy" || l === "hard" || l === "normal" ? l : "normal";
+      };
+      const renderQuestions = (chapter, subject) => {
+        currentChapter = chapter;
+        currentSubjectForLevel = subject;
+        const activeLevel = wrap.dataset.abhyasLevel || "all";
+        const counts = { all: chapter.questions.length, easy: 0, normal: 0, hard: 0 };
+        for (const item of chapter.questions) counts[levelOf(item)] = (counts[levelOf(item)] || 0) + 1;
+        const filtered = activeLevel === "all" ? chapter.questions : chapter.questions.filter((item) => levelOf(item) === activeLevel);
+        const capped = filtered.slice(0, 25);
+        const items = capped.map((item) => ({
+          exam,
+          subject,
+          chapter: `${chapter.classLabel} · ${isEn ? chapter.titleEn : chapter.titleHi}`,
+          status: chapter.status,
+          qtype: item.qtype,
+          level: levelOf(item),
+          qEn: item.questionEn || item.question || "",
+          qHi: item.question || item.questionEn || "",
+          options: (isEn ? item.optionsEn || item.options : item.options || item.optionsEn) || [],
+          answer: Number(item.correctIndex || 0),
+          explainEn: item.explanationEn || item.explanation || "",
+          explainHi: item.explanation || item.explanationEn || ""
+        }));
+        const levelChips = ["all", "easy", "normal", "hard"].map(
+          (lvl) => `<button type="button" class="ep-tab ${activeLevel === lvl ? "ep-active" : ""}" data-abhyas-level-btn="${lvl}">${lvl === "all" ? isEn ? "All levels" : "सभी levels" : lvl === "easy" ? isEn ? "Easy" : "आसान" : lvl === "normal" ? isEn ? "Normal" : "सामान्य" : isEn ? "Hard" : "कठिन"} (${counts[lvl] || 0})</button>`
+        ).join("");
+        questionsEl.innerHTML = `<div style="display:flex;gap:6px;flex-wrap:wrap;margin:8px 0">${levelChips}</div>` + (items.length === 0 ? `<p class="ep-pattern">${isEn ? "No questions at this level in this chapter yet." : "इस chapter में इस level के प्रश्न अभी नहीं हैं।"}</p>` : `<div class="ep-score" data-ep-score>0 / ${items.length} · ${isEn ? "Attempted" : "प्रयास"}: 0</div>` + items.map((item, i) => competitiveQuestionHtml(item, isEn, i)).join("") + (filtered.length > 25 ? `<p class="ep-note">${isEn ? `Showing first 25 of ${filtered.length} ${activeLevel === "all" ? "" : activeLevel + "-"}questions in this chapter (${chapter.questions.length} total).` : `इस chapter के ${chapter.questions.length} प्रश्नों में से पहले 25 ${activeLevel === "all" ? "" : "(" + activeLevel + ") "}दिखाए गए हैं (कुल filtered: ${filtered.length})।`}</p>` : ""));
+      };
+      const renderChapters = (subject) => {
+        if (!dataBySubject) return;
+        const chapters = dataBySubject.get(subject) || [];
+        const chip = (c, idx) => `<button type="button" class="ep-tab" data-abhyas-chapter-idx="${idx}">${esc(c.classLabel)} · ${esc(isEn ? c.titleEn : c.titleHi)} (${c.questions.length})</button>`;
+        const currentIdxs = chapters.map((c, i) => ({ c, i })).filter(({ c }) => c.status === "current");
+        const extraIdxs = chapters.map((c, i) => ({ c, i })).filter(({ c }) => c.status === "extra");
+        chaptersEl.innerHTML = `<div style="display:flex;gap:6px;flex-wrap:wrap">${currentIdxs.map(({ c, i }) => chip(c, i)).join("")}` + (extraIdxs.length ? `<span data-abhyas-extra-chapters style="display:none">${extraIdxs.map(({ c, i }) => chip(c, i)).join("")}</span>` : "") + `</div>`;
+        const showLabel = isEn ? `Show extra-syllabus chapters (${extraIdxs.length} hidden)` : `Extra-syllabus chapters दिखाएँ (${extraIdxs.length} छिपे हैं)`;
+        const hideLabel = isEn ? `Hide extra-syllabus chapters (${extraIdxs.length})` : `Extra-syllabus chapters छिपाएँ (${extraIdxs.length})`;
+        extraSlotEl.innerHTML = extraIdxs.length > 0 ? `<button type="button" class="ep-openbtn" data-pyq-toggle data-show-label="${esc(showLabel)}" data-hide-label="${esc(hideLabel)}" aria-expanded="false" style="background:#fff;color:#0f172a">${esc(showLabel)}</button>` : "";
+        const first = currentIdxs[0];
+        if (first) {
+          const firstBtn = chaptersEl.querySelector(`[data-abhyas-chapter-idx="${first.i}"]`);
+          if (firstBtn) firstBtn.classList.add("ep-active");
+          renderQuestions(first.c, subject);
+        } else {
+          questionsEl.innerHTML = `<p class="ep-pattern">${isEn ? "No current-syllabus questions in this subject." : "इस subject में current syllabus के प्रश्न नहीं हैं।"}</p>`;
+        }
+      };
+      const renderSubjects = () => {
+        if (!dataBySubject) return;
+        const subjects = [...dataBySubject.keys()];
+        subjectsEl.innerHTML = subjects.map(
+          (s, i) => `<button type="button" class="ep-tab ${i === 0 ? "ep-active" : ""}" data-abhyas-subject-btn="${esc(s)}">${esc(s)}</button>`
+        ).join("");
+        activeSubject = subjects[0] || "";
+        if (activeSubject) renderChapters(activeSubject);
+      };
+      wrap.addEventListener("click", (ev) => {
+        const target = ev.target;
+        const toggleBtn = target.closest("[data-pyq-toggle]");
+        if (toggleBtn && wrap.contains(toggleBtn)) {
+          const extras = Array.from(wrap.querySelectorAll("[data-abhyas-extra-chapters]"));
+          const currentlyHidden = extras.length > 0 && extras[0].style.display === "none";
+          extras.forEach((el) => {
+            el.style.display = currentlyHidden ? "" : "none";
+          });
+          toggleBtn.textContent = currentlyHidden ? toggleBtn.dataset.hideLabel || toggleBtn.textContent : toggleBtn.dataset.showLabel || toggleBtn.textContent;
+          toggleBtn.setAttribute("aria-expanded", currentlyHidden ? "true" : "false");
+          return;
+        }
+        const levelBtn = target.closest("[data-abhyas-level-btn]");
+        if (levelBtn && currentChapter) {
+          wrap.dataset.abhyasLevel = levelBtn.dataset.abhyasLevelBtn || "all";
+          renderQuestions(currentChapter, currentSubjectForLevel);
+          return;
+        }
+        const subjectBtn = target.closest("[data-abhyas-subject-btn]");
+        if (subjectBtn && dataBySubject) {
+          subjectsEl.querySelectorAll("[data-abhyas-subject-btn]").forEach((b) => b.classList.toggle("ep-active", b === subjectBtn));
+          activeSubject = subjectBtn.dataset.abhyasSubjectBtn || "";
+          if (activeSubject) renderChapters(activeSubject);
+          return;
+        }
+        const chapterBtn = target.closest("[data-abhyas-chapter-idx]");
+        if (chapterBtn && dataBySubject && activeSubject) {
+          const idx = Number(chapterBtn.dataset.abhyasChapterIdx || 0);
+          const chapter = (dataBySubject.get(activeSubject) || [])[idx];
+          if (!chapter) return;
+          chaptersEl.querySelectorAll("[data-abhyas-chapter-idx]").forEach((b) => b.classList.toggle("ep-active", b === chapterBtn));
+          renderQuestions(chapter, activeSubject);
+          return;
+        }
+        const optBtn = target.closest("[data-ep-opt]");
+        if (optBtn && questionsEl.contains(optBtn)) {
+          const qEl = optBtn.closest("[data-ep-question]");
+          if (!qEl) return;
+          const opts = Array.from(qEl.querySelectorAll("[data-ep-opt]"));
+          const idx = opts.indexOf(optBtn);
+          qEl.dataset.epSelected = String(idx);
+          opts.forEach((o) => o.classList.remove("ep-chosen", "ep-correct", "ep-wrong"));
+          opts.forEach((o) => {
+            if (o.dataset.correct === "1") o.classList.add("ep-correct");
+          });
+          if (optBtn.dataset.correct !== "1") optBtn.classList.add("ep-wrong");
+          qEl.querySelector("[data-ep-explain]")?.classList.add("ep-show");
+          updateAbhyasScore();
+        }
+      });
+      void (async () => {
+        try {
+          dataBySubject = await loadAbhyasChapterData(exam);
+          renderSubjects();
+        } catch {
+          chaptersEl.textContent = isEn ? "Could not load chapters." : "Chapters लोड नहीं हुए।";
+        }
+      })();
+    });
+  }
   function bindExamPackEvents(root, callbacks = {}) {
     const doc = root.querySelectorAll ? root : document;
     doc.querySelectorAll("[data-ep-select]").forEach((sel) => {
@@ -4475,6 +5158,19 @@
         card.querySelectorAll("[data-ep-panel]").forEach((panel) => {
           panel.classList.toggle("ep-hidden", panel.dataset.epPanel !== target);
         });
+      });
+    });
+    doc.querySelectorAll("[data-pyq-toggle]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const wrap = btn.closest("[data-pyq-wrap]");
+        if (!wrap) return;
+        const extras = Array.from(wrap.querySelectorAll("[data-syllabus-extra]"));
+        const currentlyHidden = extras.length > 0 && extras[0].style.display === "none";
+        extras.forEach((el) => {
+          el.style.display = currentlyHidden ? "" : "none";
+        });
+        btn.textContent = currentlyHidden ? btn.dataset.hideLabel || btn.textContent : btn.dataset.showLabel || btn.textContent;
+        btn.setAttribute("aria-expanded", currentlyHidden ? "true" : "false");
       });
     });
     doc.querySelectorAll("[data-ep-open-tab]").forEach((btn) => {
@@ -4549,6 +5245,764 @@
         submitEpTest(quizEl, card);
       });
     });
+    doc.querySelectorAll("[data-dual-open-revision]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const sid = btn.dataset.dualOpenRevision || "";
+        if (sid && callbacks.onOpenRevision) callbacks.onOpenRevision(sid);
+        else callbacks.onOpenTab?.("revision");
+      });
+    });
+    initAbhyasChapterWise(doc);
+    initDualSyllabus(doc, callbacks);
+  }
+  function competitiveQuestionHtml(item, isEn, idx) {
+    const qText = isEn ? item.qEn : item.qHi;
+    const explain = isEn ? item.explainEn : item.explainHi;
+    const opts = item.options.map(
+      (op, oi) => `<button type="button" class="ep-opt" data-ep-opt data-correct="${oi === item.answer ? "1" : "0"}">${String.fromCharCode(65 + oi)}. ${esc(op)}</button>`
+    ).join("");
+    const extraTag = item.status === "extra" ? ` · <span style="color:#b91c1c;font-weight:900">${isEn ? "EXTRA SYLLABUS (hidden section)" : "EXTRA SYLLABUS (छिपा हुआ भाग)"}</span>` : "";
+    const typeTag = item.qtype ? ` · <span style="background:#e0e7ff;color:#3730a3;border-radius:8px;padding:1px 6px">${esc(item.qtype.toUpperCase())}</span>` : "";
+    const lvl = item.level === "easy" || item.level === "hard" ? item.level : item.level === "normal" ? "normal" : "";
+    const lvlTag = lvl ? ` · <span style="background:${lvl === "easy" ? "#dcfce7;color:#166534" : lvl === "hard" ? "#fee2e2;color:#991b1b" : "#fef3c7;color:#92400e"};border-radius:8px;padding:1px 6px;font-weight:900">${esc(lvl.toUpperCase())}</span>` : "";
+    return `<div class="ep-q" data-ep-question>
+    <div class="ep-subj">${esc(item.subject)} · ${esc(item.chapter)} · Q${idx + 1}${typeTag}${lvlTag}${extraTag}</div>
+    <p class="ep-qtext">${esc(qText)}</p>
+    <div class="ep-opts">${opts}</div>
+    <div class="ep-explain" data-ep-explain>${esc(explain)}</div>
+  </div>`;
+  }
+  function renderCompetitivePyqHtml(exam, isEn) {
+    const items = getCompetitivePyqSet(exam);
+    const counts = countBySyllabusStatus(items);
+    const scope = getSyllabusScope(exam);
+    const showLabel = isEn ? `Show extra-syllabus PYQs (${counts.extra} hidden)` : `Extra-syllabus PYQs दिखाएँ (${counts.extra} छिपे हैं)`;
+    const hideLabel = isEn ? `Hide extra-syllabus PYQs (${counts.extra})` : `Extra-syllabus PYQs छिपाएँ (${counts.extra})`;
+    const currentHtml = items.map((item, i) => ({ item, i })).filter(({ item }) => item.status === "current").map(({ item, i }) => competitiveQuestionHtml(item, isEn, i)).join("");
+    const extraHtml = items.map((item, i) => ({ item, i })).filter(({ item }) => item.status === "extra").map(({ item, i }) => `<div data-syllabus-extra style="display:none">${competitiveQuestionHtml(item, isEn, i)}</div>`).join("");
+    return `<div data-ep-quiz="competitive" data-pyq-wrap>
+    <h4 class="ep-h4">${isEn ? "🎯 PYQ Practice — current syllabus only" : "🎯 PYQ अभ्यास — केवल वर्तमान syllabus"}</h4>
+    <p class="ep-pattern">${esc(isEn ? scope.sourceNoteEn : scope.sourceNoteHi)} ${isEn ? `${counts.current} current-syllabus questions shown · ${counts.extra} extra-syllabus hidden.` : `${counts.current} वर्तमान syllabus प्रश्न दिख रहे हैं · ${counts.extra} extra-syllabus छिपे हैं।`}</p>
+    <div class="ep-score" data-ep-score>0 / ${counts.current} · ${isEn ? "Attempted: 0" : "प्रयास: 0"}</div>
+    ${currentHtml}
+    ${extraHtml}
+    ${counts.extra > 0 ? `<button type="button" class="ep-openbtn" data-pyq-toggle data-show-label="${esc(showLabel)}" data-hide-label="${esc(hideLabel)}" aria-expanded="false" style="background:#fff;color:#0f172a">${esc(showLabel)}</button>` : ""}
+  </div>`;
+  }
+  function renderAbhyasChapterWiseHtml(exam, isEn) {
+    return `<div data-pyq-wrap data-abhyas-wrap data-exam="${exam}" data-lang="${isEn ? "en" : "hi"}" style="margin-top:14px">
+    <h4 class="ep-h4">${isEn ? "📚 Chapter-wise Practice — Abhyas pattern" : "📚 Chapter-wise Practice — Abhyas pattern"}</h4>
+    <p class="ep-pattern">${isEn ? "Chapter tests the Abhyas way: pick a subject, then a chapter, and practise its questions. Current-syllabus chapters come first; deleted (extra-syllabus) chapters are hidden by default." : "Abhyas की तरह chapter tests: subject चुनें, फिर chapter चुनें, और उसके प्रश्न हल करें। Current syllabus के chapters पहले दिखेंगे; deleted (extra-syllabus) chapters default छिपे रहेंगे।"}</p>
+    <div data-abhyas-subjects style="display:flex;gap:6px;flex-wrap:wrap;margin:8px 0"></div>
+    <div data-abhyas-chapters style="font-size:12.5px;color:#475569">${isEn ? "Loading chapters…" : "Chapters लोड हो रहे हैं…"}</div>
+    <div data-abhyas-extra-slot style="margin:6px 0"></div>
+    <div data-ep-quiz="abhyas" data-abhyas-questions></div>
+  </div>`;
+  }
+  const ABHYAS_SUBJECT_BANKS = {
+    NEET: [
+      { subject: "Physics", banks: [{ indexId: "physicscb11", file: "neet-physics11" }, { indexId: "physics", file: "neet-physics12" }] },
+      { subject: "Chemistry", banks: [{ indexId: "chemistrycb11", file: "neet-chemistry11" }, { indexId: "chemistry", file: "neet-chemistry12" }] },
+      { subject: "Biology", banks: [{ indexId: "biologycb11", file: "neet-biology11" }, { indexId: "biology", file: "neet-biology12" }] }
+    ],
+    JEE: [
+      { subject: "Physics", banks: [{ indexId: "physicscb11", file: "jee-physics11" }, { indexId: "physics", file: "jee-physics12" }] },
+      { subject: "Chemistry", banks: [{ indexId: "chemistrycb11", file: "jee-chemistry11" }, { indexId: "chemistry", file: "jee-chemistry12" }] },
+      { subject: "Mathematics", banks: [{ indexId: "mathematicscb11", file: "jee-mathematics11" }, { indexId: "mathematics", file: "jee-mathematics12" }] }
+    ]
+  };
+  const abhyasDataCache = /* @__PURE__ */ new Map();
+  function loadAbhyasChapterData(exam) {
+    const cached = abhyasDataCache.get(exam);
+    if (cached) return cached;
+    const promise = (async () => {
+      const result = /* @__PURE__ */ new Map();
+      let indexById = /* @__PURE__ */ new Map();
+      try {
+        const idxRes = await fetch("./notes_data/subjects_index.json");
+        if (idxRes.ok) {
+          const idx = await idxRes.json();
+          const subs = Array.isArray(idx) ? idx : idx.subjects || [];
+          for (const s of subs) {
+            const sid = s.i || s.id || "";
+            if (sid && Array.isArray(s.c)) indexById.set(sid, s.c);
+          }
+        }
+      } catch {
+      }
+      for (const { subject, banks } of ABHYAS_SUBJECT_BANKS[exam]) {
+        const chapters = [];
+        for (const { indexId, file } of banks) {
+          let mcqs = [];
+          try {
+            let res = await fetch(`./notes_data/neet_jee_bank/${file}.json`).catch(() => null);
+            if (!res || !res.ok) res = await fetch(`./notes_data/practice_bank/${indexId}.json`);
+            if (!res.ok) continue;
+            const bank = await res.json();
+            mcqs = Array.isArray(bank.mcqs) ? bank.mcqs : [];
+          } catch {
+            continue;
+          }
+          const titleList = indexById.get(indexId) || [];
+          const titleById = new Map(titleList.map((c) => [c.i, c]));
+          const byChapter = /* @__PURE__ */ new Map();
+          for (const item of mcqs) {
+            const cid = Number(item.chapterId || 0);
+            const arr = byChapter.get(cid) || [];
+            arr.push(item);
+            byChapter.set(cid, arr);
+          }
+          const orderedIds = [...titleList.map((c) => c.i), ...[...byChapter.keys()].filter((cid) => !titleById.has(cid))];
+          for (const cid of orderedIds) {
+            const qs = byChapter.get(cid) || [];
+            if (qs.length === 0) continue;
+            const meta = titleById.get(cid);
+            const titleEn = meta?.e || `Chapter ${cid}`;
+            chapters.push({
+              classLabel: indexId.includes("cb11") ? "Class 11" : "Class 12",
+              titleEn,
+              titleHi: meta?.h || titleEn,
+              status: classifySyllabusScope(exam, subject, titleEn),
+              questions: qs
+            });
+          }
+        }
+        result.set(subject, chapters);
+      }
+      return result;
+    })();
+    abhyasDataCache.set(exam, promise);
+    return promise;
+  }
+  const DUAL_GROUPS = [
+    { subject: "Physics", neet: true, jee: true, ids: ["physicscb11", "physics"] },
+    { subject: "Chemistry", neet: true, jee: true, ids: ["chemistrycb11", "chemistry"] },
+    { subject: "Biology", neet: true, jee: false, ids: ["biologycb11", "biology"] },
+    { subject: "Mathematics", neet: false, jee: true, ids: ["mathematicscb11", "mathematics"] }
+  ];
+  function renderDualDashboardHtml(props) {
+    const { isEn, overallPct, overallDone, overallTotal, subjects } = props;
+    const bar = (pct) => `<div style="height:9px;background:#e2e8f0;border-radius:20px;overflow:hidden"><div style="height:100%;width:${Math.max(0, Math.min(100, pct))}%;background:linear-gradient(90deg,#0ea5e9,#22c55e)"></div></div>`;
+    const subjectRows = subjects.map((s) => {
+      const tags = [
+        `<span style="font-size:10px;font-weight:900;background:#0f172a;color:#fff;border-radius:12px;padding:2px 7px">BOARD</span>`,
+        s.neet ? `<span style="font-size:10px;font-weight:900;background:#16a34a;color:#fff;border-radius:12px;padding:2px 7px">NEET</span>` : "",
+        s.jee ? `<span style="font-size:10px;font-weight:900;background:#7c3aed;color:#fff;border-radius:12px;padding:2px 7px">JEE</span>` : ""
+      ].join(" ");
+      return `<div style="padding:8px 0;border-bottom:1px solid #e2e8f0">
+        <div style="display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap">
+          <b style="font-size:13.5px">${esc(s.subject)}</b><span>${tags}</span>
+          <span style="font-size:12px;color:#475569">${s.done}/${s.total} · ${s.pct}%</span>
+        </div>
+        <div style="margin:5px 0">${bar(s.pct)}</div>
+        <button type="button" class="ep-openbtn" data-dual-open-revision="${esc(s.defaultSubjectId)}" style="background:#fff;color:#0f172a;padding:5px 10px">${isEn ? "🔁 Revise this subject" : "🔁 इस subject की revision करें"}</button>
+      </div>`;
+    }).join("");
+    const planRows = [
+      isEn ? "Daily: 1 Board chapter (Notes + Diagrams) → same chapter PYQ practice" : "रोज़: 1 बोर्ड chapter (Notes + Diagrams) → उसी chapter की PYQ practice",
+      isEn ? "Alternate days: NEET Biology / JEE Maths chapter test (weak chapter first)" : "एक-एक दिन छोड़कर: NEET Biology / JEE Maths chapter test (कमज़ोर chapter पहले)",
+      isEn ? "Sunday: full timed mock (Board pattern or NEET/JEE pattern), then mistake revision" : "रविवार: पूरा timed mock (Board pattern या NEET/JEE pattern), फिर गलतियों की revision",
+      isEn ? "Last 30 days: only NCERT line-by-line revision + previous-year papers, no new books" : "आख़िरी 30 दिन: केवल NCERT line-by-line revision + पिछले वर्षों के papers, कोई नई किताब नहीं"
+    ].map((line) => `<li>${esc(line)}</li>`).join("");
+    return `${STYLE}
+<section class="ep-card" data-dual-card aria-label="${isEn ? "Board + NEET/JEE merged dashboard" : "Board + NEET/JEE संयुक्त dashboard"}">
+  <span class="ep-badge" style="background:#0f766e;color:#fff">🔀 DUAL · BOARD + NEET/JEE</span>
+  <h3 class="ep-title">${isEn ? "Merged Dashboard — Board + NEET/JEE (Appearing Students)" : "संयुक्त Dashboard — बोर्ड + NEET/JEE (Appearing Students)"}</h3>
+  <p class="ep-pattern">${isEn ? "One NCERT base for three exams: Class 11–12 notes you already have serve Board, NEET and JEE together. Track common progress below, then open any chapter from the merged syllabus." : "तीन परीक्षाओं के लिए एक ही NCERT आधार: आपके पास मौजूद कक्षा 11–12 notes बोर्ड, NEET और JEE तीनों के काम आते हैं। नीचे संयुक्त progress देखें, फिर merged syllabus से कोई भी chapter खोलें।"}</p>
+  <div style="margin:10px 0">
+    <div style="display:flex;justify-content:space-between;font-size:13px;font-weight:800"><span>${isEn ? "Common NCERT completion (11–12)" : "सामान्य NCERT पूर्णता (11–12)"}</span><span>${overallDone}/${overallTotal} · ${Math.max(0, Math.min(100, overallPct))}%</span></div>
+    ${bar(overallPct)}
+  </div>
+  ${subjectRows}
+  <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">
+    <button type="button" class="ep-openbtn" data-ep-open-tab="notes">${isEn ? "📚 Open Notes" : "📚 Notes खोलें"}</button>
+    <button type="button" class="ep-openbtn" data-ep-open-tab="revision" style="background:#fff;color:#0f172a">${isEn ? "🔁 Quick Revision" : "🔁 Quick Revision"}</button>
+    <button type="button" class="ep-openbtn" data-ep-open-tab="tests" style="background:#fff;color:#0f172a">${isEn ? "⏱️ Tests / PYQ" : "⏱️ Tests / PYQ"}</button>
+  </div>
+
+  <h4 class="ep-h4">${isEn ? "🗓️ Dual revision plan (Board + Entrance together)" : "🗓️ संयुक्त revision plan (बोर्ड + प्रवेश परीक्षा साथ में)"}</h4>
+  <ul class="ep-ul">${planRows}</ul>
+
+  <div data-pyq-wrap data-dual-wrap data-lang="${isEn ? "en" : "hi"}">
+    <h4 class="ep-h4">${isEn ? "🧭 Merged Syllabus — Board ✓ · NEET ✓/✗ · JEE ✓/✗ (chapter-wise, Notes linked)" : "🧭 संयुक्त Syllabus — बोर्ड ✓ · NEET ✓/✗ · JEE ✓/✗ (chapter-wise, Notes जुड़े)"}</h4>
+    <p class="ep-pattern">${isEn ? "Built from the app Class 11 (CBSE) + Class 12 NCERT notes. Extra-syllabus chapters (deleted for NEET/JEE) are hidden by default. Every row opens that chapter in Notes (topics, subtopics and official NCERT diagrams included there)." : "ऐप के कक्षा 11 (CBSE) + कक्षा 12 NCERT notes से बना है। Extra-syllabus chapters (NEET/JEE से deleted) default छिपे हैं। हर row उसी chapter को Notes में खोलती है (वहाँ topics, subtopics और आधिकारिक NCERT diagrams शामिल हैं)।"}</p>
+    <div data-dual-syllabus style="font-size:12.5px;color:#475569">${isEn ? "Loading merged syllabus…" : "संयुक्त syllabus लोड हो रहा है…"}</div>
+    <div data-dual-extra-slot style="margin:8px 0"></div>
+  </div>
+</section>`;
+  }
+  let dualIndexCache = null;
+  function loadSubjectsIndexForDual() {
+    if (!dualIndexCache) {
+      dualIndexCache = (async () => {
+        const res = await fetch("./notes_data/subjects_index.json");
+        if (!res.ok) throw new Error(`subjects_index ${res.status}`);
+        const idx = await res.json();
+        const subs = Array.isArray(idx) ? idx : idx.subjects || [];
+        return subs.map((s) => ({ i: s.i || s.id || "", e: s.e || "", c: Array.isArray(s.c) ? s.c : [] }));
+      })();
+    }
+    return dualIndexCache;
+  }
+  function initDualSyllabus(doc, callbacks) {
+    doc.querySelectorAll("[data-dual-wrap]").forEach((wrap) => {
+      if (wrap.dataset.dualBound) return;
+      wrap.dataset.dualBound = "1";
+      const isEn = wrap.dataset.lang === "en";
+      const syllabusEl = wrap.querySelector("[data-dual-syllabus]");
+      const extraSlotEl = wrap.querySelector("[data-dual-extra-slot]");
+      if (!syllabusEl || !extraSlotEl) return;
+      wrap.addEventListener("click", (ev) => {
+        const target = ev.target;
+        const notesBtn = target.closest("[data-dual-open-notes]");
+        if (notesBtn) {
+          const sid = notesBtn.dataset.dualOpenNotes || "";
+          const chId = Number(notesBtn.dataset.dualChapterId || 1);
+          if (sid && callbacks.onOpenNotes) callbacks.onOpenNotes(sid, chId);
+          else if (sid && callbacks.onOpenTab) callbacks.onOpenTab("notes");
+          return;
+        }
+        const revBtn = target.closest("[data-dual-open-revision]");
+        if (revBtn) {
+          const sid = revBtn.dataset.dualOpenRevision || "";
+          if (sid && callbacks.onOpenRevision) callbacks.onOpenRevision(sid);
+          else if (callbacks.onOpenTab) callbacks.onOpenTab("revision");
+          return;
+        }
+        const toggleBtn = target.closest("[data-pyq-toggle]");
+        if (toggleBtn) {
+          const extras = Array.from(wrap.querySelectorAll("[data-syllabus-extra]"));
+          const currentlyHidden = extras.length > 0 && extras[0].style.display === "none";
+          extras.forEach((el) => {
+            el.style.display = currentlyHidden ? "" : "none";
+          });
+          toggleBtn.textContent = currentlyHidden ? toggleBtn.dataset.hideLabel || toggleBtn.textContent : toggleBtn.dataset.showLabel || toggleBtn.textContent;
+          toggleBtn.setAttribute("aria-expanded", currentlyHidden ? "true" : "false");
+        }
+      });
+      void (async () => {
+        try {
+          const index = await loadSubjectsIndexForDual();
+          const byId = new Map(index.map((s) => [s.i, s]));
+          let extraCount = 0;
+          const tick = (ok, na) => na ? '<span style="color:#94a3b8">—</span>' : ok ? '<span style="color:#16a34a;font-weight:900">✓</span>' : '<span style="color:#dc2626;font-weight:900">✗</span>';
+          const sections = DUAL_GROUPS.map((group) => {
+            const rows = [];
+            const extraRows = [];
+            for (const sid of group.ids) {
+              const sub = byId.get(sid);
+              if (!sub) continue;
+              const classLabel = sid.includes("cb11") ? "Class 11" : "Class 12";
+              for (const ch of sub.c) {
+                const titleEn = ch.e || `Chapter ${ch.i}`;
+                const neetExtra = group.neet && classifySyllabusScope("NEET", group.subject, titleEn) === "extra";
+                const jeeExtra = group.jee && classifySyllabusScope("JEE", group.subject, titleEn) === "extra";
+                const applicable = [group.neet ? !neetExtra : null, group.jee ? !jeeExtra : null].filter((v) => v !== null);
+                const hideRow = applicable.length > 0 && applicable.every((v) => v === false);
+                const row = `<div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:6px 8px;border:1px solid #e2e8f0;border-radius:10px;margin:4px 0;background:#fff">
+                <span style="font-size:10px;font-weight:900;color:#64748b">${esc(classLabel)}</span>
+                <span style="flex:1;min-width:160px;font-size:12.5px;font-weight:700;color:#0f172a">${esc(isEn ? titleEn : ch.h || titleEn)}</span>
+                <span title="Board">B ${tick(true, false)}</span>
+                <span title="NEET">N ${tick(!neetExtra, !group.neet)}</span>
+                <span title="JEE">J ${tick(!jeeExtra, !group.jee)}</span>
+                <button type="button" class="ep-openbtn" data-dual-open-notes="${esc(sid)}" data-dual-chapter-id="${ch.i}" style="padding:4px 9px;font-size:11.5px">📚 ${isEn ? "Notes" : "Notes"}</button>
+                <button type="button" class="ep-openbtn" data-dual-open-revision="${esc(sid)}" style="background:#fff;color:#0f172a;padding:4px 9px;font-size:11.5px">🔁 ${isEn ? "Revise" : "Revision"}</button>
+              </div>`;
+                if (hideRow) {
+                  extraRows.push(row);
+                  extraCount += 1;
+                } else {
+                  rows.push(row);
+                }
+              }
+            }
+            return { group, rows, extraRows };
+          });
+          let hiddenHtml = "";
+          for (const sec of sections) {
+            if (sec.extraRows.length) hiddenHtml += sec.extraRows.join("");
+          }
+          syllabusEl.innerHTML = sections.map(
+            (sec) => `<details open style="border:1px solid #e2e8f0;border-radius:12px;padding:8px 10px;margin:8px 0;background:#f8fafc"><summary style="font-weight:900;font-size:13.5px;cursor:pointer">${esc(sec.group.subject)} <span style="font-weight:700;color:#64748b">(${sec.group.neet ? "Board + NEET" : "Board"}${sec.group.jee ? sec.group.neet ? " + JEE" : " + JEE" : ""})</span></summary>${sec.rows.join("") || `<p class="ep-pattern">${isEn ? "No current chapters." : "कोई current chapter नहीं।"}</p>`}</details>`
+          ).join("") + (hiddenHtml ? `<div data-syllabus-extra style="display:none">${hiddenHtml}</div>` : "");
+          if (extraCount > 0) {
+            const showLabel = isEn ? `Show extra-syllabus chapters (${extraCount} hidden)` : `Extra-syllabus chapters दिखाएँ (${extraCount} छिपे हैं)`;
+            const hideLabel = isEn ? `Hide extra-syllabus chapters (${extraCount})` : `Extra-syllabus chapters छिपाएँ (${extraCount})`;
+            extraSlotEl.innerHTML = `<button type="button" class="ep-openbtn" data-pyq-toggle data-show-label="${esc(showLabel)}" data-hide-label="${esc(hideLabel)}" aria-expanded="false" style="background:#fff;color:#0f172a">${esc(showLabel)}</button>`;
+          }
+        } catch {
+          syllabusEl.textContent = isEn ? "Could not load merged syllabus." : "संयुक्त syllabus लोड नहीं हुआ।";
+        }
+      })();
+    });
+  }
+  const JEE_OFFICIAL_LINKS = [
+    { en: "JEE Main — NTA official site", hi: "JEE Main — NTA आधिकारिक साइट", url: "https://jeemain.nta.nic.in/" },
+    { en: "JEE Advanced — official archive (2007–present)", hi: "JEE Advanced — आधिकारिक archive (2007–अभी)", url: "https://jeeadv.ac.in/archive.html" },
+    { en: "NTA official site", hi: "NTA आधिकारिक साइट", url: "https://nta.ac.in/" }
+  ];
+  function jeeLinkChip(label, url) {
+    return `<a href="${esc(url)}" target="_blank" rel="noopener" style="display:inline-block;border:1.5px solid #cbd5e1;background:#fff;color:#0f172a;font-weight:700;font-size:12px;border-radius:20px;padding:5px 10px;margin:2px;text-decoration:none">${esc(label)}</a>`;
+  }
+  function groupPapersByYear(papers) {
+    const map = /* @__PURE__ */ new Map();
+    for (const p of papers) {
+      const arr = map.get(p.year) || [];
+      arr.push(p);
+      map.set(p.year, arr);
+    }
+    return [...map.entries()].sort((a, b) => b[0] - a[0]).map(([year, items]) => ({ year, items }));
+  }
+  function renderJeeOfficialCardHtml(feed, isEn, kind = "JEE") {
+    const examId = kind === "NEET" ? "NEET" : "JEE";
+    const badgeLabel = examId === "NEET" ? "NEET (UG) · PYQ + OFFICIAL NOTICES" : "JEE · PYQ + OFFICIAL NOTICES";
+    const cardTitle = isEn ? examId === "NEET" ? "NEET (UG) — PYQ Archive & Notifications" : "JEE Main + Advanced — PYQ Archive & Notifications" : examId === "NEET" ? "NEET (UG) — PYQ Archive व सूचनाएँ" : "JEE Main + Advanced — PYQ Archive व सूचनाएँ";
+    const historyLine = examId === "NEET" ? isEn ? "History: AIPMT (CBSE, from late 1980s) → NEET-UG first held 2013 (CBSE 2013–2018, except 2014–15 AIPMT) → NTA conducts NEET since 2019. Official online archive currently publishes QP sets (2020) plus latest notices/keys; older CBSE/AIPMT papers have no official online archive." : "इतिहास: AIPMT (CBSE, late 1980s से) → NEET-UG पहली बार 2013 में (CBSE 2013–2018, 2014–15 AIPMT को छोड़कर) → 2019 से NTA NEET कराता है। आधिकारिक online archive में फिलहाल QP sets (2020) व नवीनतम सूचनाएँ/keys हैं; पुराने CBSE/AIPMT papers का official online archive नहीं है।" : isEn ? "History: AIEEE (2002–2012) → JEE (Main) from 2013 · IIT-JEE first held 1961 → JEE (Advanced) from 2013. Official online Advanced archive runs 2007–present; Main papers shown are those currently published by NTA." : "इतिहास: AIEEE (2002–2012) → JEE (Main) 2013 से · IIT-JEE पहली बार 1961 में → JEE (Advanced) 2013 से। Advanced का आधिकारिक online archive 2007–अभी है; Main papers में वही हैं जो NTA ने वर्तमान में प्रकाशित किए हैं।";
+    if (!feed) {
+      const links = examId === "NEET" ? [
+        jeeLinkChip(isEn ? "NEET (UG) — NTA official site" : "NEET (UG) — NTA आधिकारिक साइट", "https://neet.nta.nic.in/"),
+        jeeLinkChip(isEn ? "NTA official site" : "NTA आधिकारिक साइट", "https://nta.ac.in/")
+      ].join("") : JEE_OFFICIAL_LINKS.map((l) => jeeLinkChip(isEn ? l.en : l.hi, l.url)).join("");
+      return `${STYLE}
+<section class="ep-card" data-jee-feed-card data-official-feed-card data-kind="${examId}" aria-label="${examId} Official">
+  <span class="ep-badge">${esc(badgeLabel)}</span>
+  <h3 class="ep-title">${esc(cardTitle)}</h3>
+  <p class="ep-pattern">${esc(historyLine)}</p>
+  <p class="ep-pattern" data-jee-feed-loading>${isEn ? "Loading latest official notifications…" : "नवीनतम आधिकारिक सूचनाएँ लोड हो रही हैं…"}</p>
+  <div>${links}</div>
+  ${renderCompetitivePyqHtml(examId, isEn)}
+  ${renderAbhyasChapterWiseHtml(examId, isEn)}
+</section>`;
+    }
+    const notifications = Array.isArray(feed.notifications) ? feed.notifications : [];
+    const advYears = groupPapersByYear(Array.isArray(feed.advancedPapers) ? feed.advancedPapers : []);
+    const mainYears = groupPapersByYear(Array.isArray(feed.mainPapers) ? feed.mainPapers : []);
+    const generatedLabel = feed.generatedAt ? `${isEn ? "Auto-fetched" : "Auto-fetch"}: ${esc(feed.generatedAt.slice(0, 16).replace("T", " "))} UTC` : "";
+    const notifHtml = notifications.length === 0 ? `<p class="ep-pattern">${isEn ? "No notification fetched right now — the sync runs daily from the official NTA site." : "अभी कोई सूचना fetch नहीं हुई — sync रोज़ आधिकारिक NTA साइट से चलता है।"}</p>` : notifications.slice(0, 10).map(
+      (nItem) => `<div style="padding:6px 0;border-bottom:1px solid #e2e8f0"><a href="${esc(nItem.url)}" target="_blank" rel="noopener" style="color:#1d4ed8;font-weight:700;font-size:13px;text-decoration:none">${esc(nItem.title)}</a>${nItem.year ? ` <span class="ep-subj">${esc(String(nItem.year))}</span>` : ""}</div>`
+    ).join("");
+    const advHtml = advYears.map(
+      (g, gi) => `<details ${gi === 0 ? "open" : ""} style="border:1px solid #e2e8f0;border-radius:10px;padding:6px 10px;margin:6px 0;background:#f8fafc"><summary style="font-weight:800;font-size:13px;cursor:pointer">JEE Advanced ${g.year} (${g.items.length} ${isEn ? "papers" : "पेपर"})</summary><div>${g.items.map((p) => jeeLinkChip(`${p.label || "Paper"}${p.language ? " · " + p.language : ""}`, p.url)).join("")}</div></details>`
+    ).join("");
+    const mainHtml = mainYears.length === 0 ? `<p class="ep-pattern">${isEn ? "Main papers will appear here after the next official sync." : "Main papers अगली official sync के बाद यहाँ दिखेंगे।"}</p>` : mainYears.map(
+      (g, gi) => `<details ${gi === 0 ? "open" : ""} style="border:1px solid #e2e8f0;border-radius:10px;padding:6px 10px;margin:6px 0;background:#f8fafc"><summary style="font-weight:800;font-size:13px;cursor:pointer">JEE Main ${g.year} (${g.items.length} ${isEn ? "papers" : "पेपर"})</summary><div>${g.items.map((p) => jeeLinkChip(p.title || "Paper", p.url)).join("")}</div></details>`
+    ).join("");
+    const sourceLine = (Array.isArray(feed.sources) ? feed.sources : []).map((s) => `${esc(s.name)}: ${esc(s.status)}`).join(" · ");
+    const neetYears = groupPapersByYear(Array.isArray(feed.papers) ? feed.papers : []);
+    const papersHtml = examId === "NEET" ? neetYears.length === 0 ? `<p class="ep-pattern">${isEn ? "NEET papers will appear here after the next official sync." : "NEET papers अगली official sync के बाद यहाँ दिखेंगे।"}</p>` : neetYears.map(
+      (g, gi) => `<details ${gi === 0 ? "open" : ""} style="border:1px solid #e2e8f0;border-radius:10px;padding:6px 10px;margin:6px 0;background:#f8fafc"><summary style="font-weight:800;font-size:13px;cursor:pointer">NEET QP ${g.year} (${g.items.length} ${isEn ? "sets/papers" : "sets/पेपर"})</summary><div>${g.items.map((p) => jeeLinkChip(p.title || "Paper", p.url)).join("")}</div></details>`
+    ).join("") : `<h4 class="ep-h4">${isEn ? "📄 JEE Advanced PYQs — official papers 2007–present" : "📄 JEE Advanced PYQs — आधिकारिक पेपर 2007–अभी"}</h4>
+  ${advHtml || `<p class="ep-pattern">${isEn ? "Archive will appear after sync." : "Archive sync के बाद दिखेगा।"}</p>`}
+  <h4 class="ep-h4">${isEn ? "📄 JEE Main PYQs — official papers (NTA)" : "📄 JEE Main PYQs — आधिकारिक पेपर (NTA)"}</h4>
+  ${mainHtml}`;
+    return `${STYLE}
+<section class="ep-card" data-jee-feed-card data-official-feed-card data-kind="${examId}" aria-label="${examId} Official">
+  <span class="ep-badge">${esc(badgeLabel)}</span>
+  <h3 class="ep-title">${esc(cardTitle)}</h3>
+  <p class="ep-pattern">${esc(historyLine)}</p>
+  ${generatedLabel ? `<p class="ep-note">${generatedLabel}</p>` : ""}
+
+  <h4 class="ep-h4">${isEn ? "🔔 Latest official notifications (auto-fetched)" : "🔔 नवीनतम आधिकारिक सूचनाएँ (auto-fetched)"}</h4>
+  ${notifHtml}
+
+  ${papersHtml}
+  <p class="ep-note">${isEn ? "Tap a paper to open the official PDF, then practise it as a timed test. For chapter-wise MCQ practice use the full Test Engine (Class 11–12 PCMB)." : "किसी पेपर को tap करके आधिकारिक PDF खोलें और timed practice करें। अध्याय-वार MCQ practice के लिए पूरा Test Engine (कक्षा 11–12 PCMB) खोलें।"}</p>
+  <button type="button" class="ep-openbtn" data-ep-open-tab="tests">${isEn ? "Open full Test Engine →" : "पूरा Test Engine खोलें →"}</button>
+  ${renderCompetitivePyqHtml(examId, isEn)}
+  ${renderAbhyasChapterWiseHtml(examId, isEn)}
+  ${sourceLine ? `<p class="ep-note">Sources: ${sourceLine}</p>` : ""}
+</section>`;
+  }
+  const ABHYAS_TRACKS = [
+    // ⭐ Top Level — Under-10 National Exams (Class 6–10)
+    {
+      id: "navodaya_jnvst",
+      category: "top_level_under10",
+      name: "Navodaya JNVST",
+      shortName: "JNVST",
+      badge: "🏫",
+      focusEn: "JNVST Class 6 & 9 — Mental Ability, Maths & Language",
+      focusHi: "JNVST कक्षा 6 व 9 — मानसिक योग्यता, गणित व भाषा",
+      recommendedSubjects: ["mathematics", "physics", "chemistry", "biology"]
+    },
+    {
+      id: "sainik_school",
+      category: "top_level_under10",
+      name: "Sainik School (AISSEE)",
+      shortName: "AISSEE",
+      badge: "🛡️",
+      focusEn: "AISSEE Class 6 & 9 Maths, Science & Intelligence",
+      focusHi: "सैनिक स्कूल AISSEE कक्षा 6 व 9 गणित, साइंस व इंटेलिजेंस",
+      recommendedSubjects: ["mathematics", "physics", "chemistry", "biology"]
+    },
+    {
+      id: "rms_cet",
+      category: "top_level_under10",
+      name: "Rashtriya Military School",
+      shortName: "RMS CET",
+      badge: "🎖️",
+      focusEn: "RMS CET Class 6 & 9 — English, Intelligence, Maths, GK & Science",
+      focusHi: "RMS CET कक्षा 6 व 9 — अंग्रेज़ी, इंटेलिजेंस, गणित, GK व साइंस",
+      recommendedSubjects: ["mathematics", "physics", "chemistry", "biology"]
+    },
+    {
+      id: "nmms_scholarship",
+      category: "top_level_under10",
+      name: "NMMS Scholarship",
+      shortName: "NMMS",
+      badge: "🏅",
+      focusEn: "NMMS Class 8 — MAT & SAT, ₹12,000/year for Class 9–12",
+      focusHi: "NMMS कक्षा 8 — MAT व SAT, कक्षा 9–12 के लिए ₹12,000/साल",
+      recommendedSubjects: ["mathematics", "physics", "chemistry", "biology"]
+    },
+    {
+      id: "junior_olympiads",
+      category: "top_level_under10",
+      name: "NSEJS → IJSO (Junior Science)",
+      shortName: "NSEJS / IJSO",
+      badge: "🌟",
+      focusEn: "NSEJS Class 8–10 (CBSE Class 10 level) → INJSO → IJSO pathway",
+      focusHi: "NSEJS कक्षा 8–10 → INJSO → IJSO जूनियर साइंस ओलंपियाड",
+      recommendedSubjects: ["physics", "chemistry", "mathematics", "biology"]
+    },
+    {
+      id: "ioqm_imo",
+      category: "top_level_under10",
+      name: "IOQM → INMO (Maths Olympiad)",
+      shortName: "IOQM / INMO",
+      badge: "🧮",
+      focusEn: "IOQM Class 8–12 eligible → RMO → INMO → IMO pathway",
+      focusHi: "IOQM कक्षा 8–12 → RMO → INMO → IMO गणित ओलंपियाड",
+      recommendedSubjects: ["mathematics"]
+    },
+    // Class 6–10 Foundation, State & School Olympiads
+    {
+      id: "simultala",
+      category: "foundation_6_10",
+      name: "Simultala",
+      shortName: "Simultala",
+      badge: "🏛️",
+      focusEn: "Simultala Awasiya Vidyalaya Entrance (Maths & Science)",
+      focusHi: "सिमुलतला आवासीय विद्यालय प्रवेश परीक्षा",
+      recommendedSubjects: ["mathematics", "physics", "chemistry", "biology"]
+    },
+    {
+      id: "amu_entrance",
+      category: "foundation_6_10",
+      name: "AMU Entrance",
+      shortName: "AMU",
+      badge: "🎓",
+      focusEn: "AMU Class 6 / 9 / 11 Science & Maths",
+      focusHi: "AMU कक्षा 6 / 9 / 11 साइंस व गणित",
+      recommendedSubjects: ["physics", "chemistry", "mathematics", "biology"]
+    },
+    {
+      id: "jmi_entrance",
+      category: "foundation_6_10",
+      name: "JMI Entrance",
+      shortName: "JMI",
+      badge: "📘",
+      focusEn: "Jamia Millia Islamia School Science Track",
+      focusHi: "जामिया मिलिया इस्लामिया साइंस ट्रैक",
+      recommendedSubjects: ["physics", "chemistry", "mathematics", "biology"]
+    },
+    {
+      id: "emrs_selection",
+      category: "foundation_6_10",
+      name: "EMRS Selection Test",
+      shortName: "EMRS",
+      badge: "🌿",
+      focusEn: "Eklavya Model Residential School Class 6 & 9 selection (ST students)",
+      focusHi: "एकलव्य मॉडल आवासीय विद्यालय कक्षा 6 व 9 चयन परीक्षा",
+      recommendedSubjects: ["mathematics", "physics", "chemistry", "biology"]
+    },
+    {
+      id: "private_school_olympiads",
+      category: "foundation_6_10",
+      name: "School Olympiads (SOF etc.)",
+      shortName: "SOF / SilverZone",
+      badge: "🥇",
+      focusEn: "SOF IMO/NSO/IEO/IGKO, SilverZone, Unified Council NSTSE, Kangaroo & Bebras (Class 1–10)",
+      focusHi: "SOF, SilverZone, Unified Council, Kangaroo व Bebras स्कूल ओलंपियाड",
+      recommendedSubjects: ["physics", "chemistry", "mathematics", "biology"]
+    },
+    // Class 10–12 Science Boards (PCMB)
+    {
+      id: "bseb_science",
+      category: "boards_10_12",
+      name: "BSEB Science (PCMB)",
+      shortName: "BSEB",
+      badge: "⚡",
+      focusEn: "Bihar Board Class 10–12 NCERT PCMB + 2011–2026 PYQs",
+      focusHi: "बिहार बोर्ड कक्षा 10–12 NCERT PCMB व PYQ",
+      recommendedSubjects: ["physics", "chemistry", "mathematics", "biology"]
+    },
+    {
+      id: "cbse_science",
+      category: "boards_10_12",
+      name: "CBSE Science (PCMB)",
+      shortName: "CBSE",
+      badge: "📗",
+      focusEn: "CBSE Class 10–12 NCERT Concepts, Derivations & Case Studies",
+      focusHi: "CBSE कक्षा 10–12 NCERT कॉन्सेप्ट व केस स्टडी",
+      recommendedSubjects: ["physics", "chemistry", "mathematics", "biology"]
+    },
+    {
+      id: "icse_science",
+      category: "boards_10_12",
+      name: "ICSE / ISC Science",
+      shortName: "ICSE",
+      badge: "📐",
+      focusEn: "ICSE / ISC Rigorous Physics, Chemistry, Maths & Bio",
+      focusHi: "ICSE / ISC भौतिकी, रसायन, गणित व जीव विज्ञान",
+      recommendedSubjects: ["physics", "chemistry", "mathematics", "biology"]
+    },
+    {
+      id: "state_boards_science",
+      category: "boards_10_12",
+      name: "State Boards (PCMB)",
+      shortName: "State Board",
+      badge: "🗺️",
+      focusEn: "UP, MP, RBSE, JAC & State NCERT Science Boards",
+      focusHi: "राज्य बोर्ड NCERT साइंस (PCMB)",
+      recommendedSubjects: ["physics", "chemistry", "mathematics", "biology"]
+    },
+    // Competitive Science Entrances
+    {
+      id: "neet_ug",
+      category: "competitive_entrances",
+      name: "NEET UG",
+      shortName: "NEET",
+      badge: "🧬",
+      focusEn: "NCERT Line-by-Line Biology, Chemistry & Physics Drills",
+      focusHi: "NCERT बायोलॉजी, केमिस्ट्री व फ़िज़िक्स NEET अभ्यास",
+      recommendedSubjects: ["biology", "chemistry", "physics"]
+    },
+    {
+      id: "jee_main_adv",
+      category: "competitive_entrances",
+      name: "JEE Main & Adv",
+      shortName: "JEE",
+      badge: "⚛️",
+      focusEn: "High-Speed Physics, Chemistry & Mathematics Problem Sets",
+      focusHi: "फ़िज़िक्स, केमिस्ट्री व मैथ्स JEE प्रैक्टिस",
+      recommendedSubjects: ["physics", "chemistry", "mathematics"]
+    },
+    {
+      id: "iiser_iat",
+      category: "competitive_entrances",
+      name: "IISER IAT",
+      shortName: "IISER IAT",
+      badge: "🔬",
+      focusEn: "IISER Aptitude Test Pure PCMB Research-Grade Concepts",
+      focusHi: "IISER एप्टीट्यूड टेस्ट शुद्ध PCMB तैयारी",
+      recommendedSubjects: ["physics", "chemistry", "mathematics", "biology"]
+    },
+    {
+      id: "senior_olympiads",
+      category: "competitive_entrances",
+      name: "Senior Olympiads",
+      shortName: "NSEP / NSEC / NSEB",
+      badge: "🏆",
+      focusEn: "NSEP, NSEC, NSEB, INPhO, INChO & INBO Deep Practice",
+      focusHi: "NSEP, NSEC, NSEB व सीनियर साइंस ओलंपियाड",
+      recommendedSubjects: ["physics", "chemistry", "mathematics", "biology"]
+    },
+    {
+      id: "board_neet_jee",
+      category: "competitive_entrances",
+      name: "Board + NEET/JEE (Dual)",
+      shortName: "BOARD+NEET/JEE",
+      badge: "🔀",
+      focusEn: "Appearing students: Board (11–12) + NEET/JEE merged dashboard, syllabus, notes & revision",
+      focusHi: "Appearing students: बोर्ड (11–12) + NEET/JEE संयुक्त dashboard, syllabus, notes व revision",
+      recommendedSubjects: ["physics", "chemistry", "mathematics", "biology"]
+    }
+  ];
+  const PROFILE_CLASSES = ["6", "7", "8", "9", "10", "11", "12"];
+  const PROFILE_BOARDS = ["BSEB", "CBSE", "ICSE", "State Board"];
+  const COMPETITION_TRACK_IDS = new Set(
+    ABHYAS_TRACKS.filter(
+      (t) => t.category === "top_level_under10" || t.category === "foundation_6_10" || t.category === "competitive_entrances"
+    ).map((t) => t.id)
+  );
+  function normalizeProfileClassLevel(raw) {
+    const s = String(raw ?? "12").trim().replace(/th$/i, "");
+    if (s === "6" || s === "7" || s === "8" || s === "9" || s === "10" || s === "11" || s === "12") {
+      return s;
+    }
+    return "12";
+  }
+  function normalizeProfileBoard(raw) {
+    const s = String(raw ?? "BSEB").trim().toUpperCase();
+    if (s === "CBSE") return "CBSE";
+    if (s === "ICSE") return "ICSE";
+    if (s === "STATE BOARD" || s === "STATE") return "State Board";
+    if (s === "NCERT") return "CBSE";
+    return "BSEB";
+  }
+  function normalizeProfileGoalCategory(raw) {
+    const s = String(raw ?? "board").trim().toLowerCase();
+    if (s === "entrance" || s === "top_level_under10" || s === "foundation_6_10") return "entrance";
+    if (s === "competitive" || s === "competitive_entrances") return "competitive";
+    return "board";
+  }
+  function normalizeProfileStream(raw) {
+    const s = String(raw ?? "pcmb").trim().toLowerCase();
+    if (s === "pcm" || s === "pcb" || s === "pcmb" || s === "custom") return s;
+    return "pcmb";
+  }
+  function baseSubjectOfId(subjectId) {
+    const m = String(subjectId || "").match(
+      /^(physics|chemistry|mathematics|biology|english|hindi|urdu)(10|[6-9]|(cb|bseb)?11)$/
+    );
+    return m ? m[1] : String(subjectId || "");
+  }
+  function classBoardSuffix(classLevel, board) {
+    const lvl = normalizeProfileClassLevel(classLevel);
+    if (lvl === "6" || lvl === "7" || lvl === "8" || lvl === "9" || lvl === "10") return lvl;
+    if (lvl === "11") {
+      return normalizeProfileBoard(board) === "BSEB" ? "bseb11" : "cb11";
+    }
+    return "";
+  }
+  function mapSubjectsToClassBoard(subjectIds, classLevel, board) {
+    const sfx = classBoardSuffix(classLevel, board);
+    const out = [];
+    const seen = /* @__PURE__ */ new Set();
+    for (const rawId of subjectIds) {
+      const base = baseSubjectOfId(rawId);
+      if (!base) continue;
+      const mapped = `${base}${sfx}`;
+      if (!seen.has(mapped)) {
+        seen.add(mapped);
+        out.push(mapped);
+      }
+    }
+    return out;
+  }
+  function resolveSubjectsForStream(options) {
+    const lang = options.activeLanguage === "urdu" ? "urdu" : "hindi";
+    if (options.stream === "custom" && Array.isArray(options.customSubjects) && options.customSubjects.length > 0) {
+      return mapSubjectsToClassBoard(options.customSubjects, options.classLevel, options.board);
+    }
+    const baseList = options.stream === "pcm" ? ["physics", "chemistry", "mathematics", "english", lang] : options.stream === "pcb" ? ["biology", "physics", "chemistry", "english", lang] : ["biology", "physics", "chemistry", "mathematics", "english", lang];
+    return mapSubjectsToClassBoard(baseList, options.classLevel, options.board);
+  }
+  function getTracksForProfile(goalCategory, classLevel, board) {
+    if (goalCategory === "entrance") {
+      return ABHYAS_TRACKS.filter(
+        (t) => t.category === "top_level_under10" || t.category === "foundation_6_10"
+      );
+    }
+    if (goalCategory === "competitive") {
+      return ABHYAS_TRACKS.filter((t) => t.category === "competitive_entrances");
+    }
+    const prioritizedCategories = Number(classLevel) <= 9 ? ["foundation_6_10", "boards_10_12"] : ["boards_10_12", "competitive_entrances"];
+    const list = ABHYAS_TRACKS.filter((t) => prioritizedCategories.includes(t.category));
+    const boardNeedle = board.toLowerCase();
+    return [...list].sort((a, b) => {
+      const aMatch = a.id.includes(boardNeedle) || a.name.toLowerCase().includes(boardNeedle) ? 0 : 1;
+      const bMatch = b.id.includes(boardNeedle) || b.name.toLowerCase().includes(boardNeedle) ? 0 : 1;
+      return aMatch - bMatch;
+    });
+  }
+  function pickDefaultTrackForProfile(goalCategory, board, classLevel) {
+    if (goalCategory === "entrance") {
+      return Number(classLevel) >= 8 ? "junior_olympiads" : "navodaya_jnvst";
+    }
+    if (goalCategory === "competitive") {
+      return "neet_ug";
+    }
+    if (board === "CBSE") return "cbse_science";
+    if (board === "ICSE") return "icse_science";
+    if (board === "State Board") return "state_boards_science";
+    return "bseb_science";
+  }
+  function isOfficialNoticeAutofetchEligible(profile) {
+    const cls = normalizeProfileClassLevel(profile.classLevel);
+    if (cls === "9" || cls === "10" || cls === "11" || cls === "12") {
+      return true;
+    }
+    const goal = normalizeProfileGoalCategory(profile.goalCategory);
+    if (goal === "competitive" || goal === "entrance") {
+      return true;
+    }
+    const tid = String(profile.targetTrackId || "").trim();
+    if (tid && COMPETITION_TRACK_IDS.has(tid)) {
+      return true;
+    }
+    return false;
+  }
+  function resolveFeatureRestrictionScopes(profile) {
+    const cls = normalizeProfileClassLevel(profile.classLevel);
+    const board = normalizeProfileBoard(profile.board);
+    const goal = normalizeProfileGoalCategory(profile.goalCategory);
+    const tid = String(profile.targetTrackId || "").trim();
+    const scopes = [`class_${cls}`];
+    if (board === "BSEB") scopes.push("board_bseb");
+    else if (board === "CBSE") scopes.push("board_cbse");
+    else if (board === "ICSE") scopes.push("board_icse");
+    else scopes.push("board_state");
+    const trackMeta = ABHYAS_TRACKS.find((t) => t.id === tid);
+    if (goal === "entrance" || trackMeta?.category === "top_level_under10" || trackMeta?.category === "foundation_6_10") {
+      scopes.push("comp_under10");
+    }
+    if (goal === "competitive" || trackMeta?.category === "competitive_entrances") {
+      scopes.push("comp_senior");
+    }
+    return scopes;
+  }
+  const APP_FEATURES_CATALOG = [
+    { id: "notes_reader", icon: "📖", labelEn: "Notes Reader & NCERT Topics", labelHi: "नोट्स रीडर व NCERT टॉपिक", group: "study" },
+    { id: "ebooks_pdf", icon: "📚", labelEn: "Official E-Books & PDF Viewer", labelHi: "आधिकारिक ई-बुक व PDF व्यूअर", group: "study" },
+    { id: "print_export", icon: "🖨️", labelEn: "A4 Print & PDF Export Studio", labelHi: "प्रिंट व PDF एक्सपोर्ट स्टूडियो", group: "tools" },
+    { id: "revision_flashcards", icon: "⚡", labelEn: "Quick Revision & Flashcards", labelHi: "क्विक रिवीज़न व फ़्लैशकार्ड", group: "study" },
+    { id: "diagram_lab", icon: "🔬", labelEn: "Interactive Diagram Lab", labelHi: "इंटरैक्टिव डायग्राम लैब", group: "study" },
+    { id: "formula_sheet", icon: "📐", labelEn: "Formula Pocket Sheet", labelHi: "फ़ॉर्मूला पॉकेट शीट", group: "study" },
+    { id: "practice_tests", icon: "📝", labelEn: "Chapter MCQ, Sprint & Builder", labelHi: "अध्याय MCQ, स्प्रिंट व बिल्डर", group: "practice" },
+    { id: "cbt_model_papers", icon: "🖥️", labelEn: "Full CBT Mock & Model Papers", labelHi: "पूर्ण CBT मॉक व मॉडल पेपर", group: "practice" },
+    { id: "live_mega_test", icon: "🔴", labelEn: "Simultaneous Live Mega Tests", labelHi: "लाइव मेगा टेस्ट", group: "practice" },
+    { id: "exam_packs", icon: "🏅", labelEn: "Competition / Under-10 Exam Packs", labelHi: "प्रतियोगी / अंडर-10 परीक्षा पैक", group: "practice" },
+    { id: "ai_tutor", icon: "🤖", labelEn: "Floating & Offline AI Tutor", labelHi: "फ़्लोटिंग व ऑफ़लाइन AI ट्यूटर", group: "tools" },
+    { id: "official_notices", icon: "🔔", labelEn: "Official Notices Auto-Fetch", labelHi: "आधिकारिक सूचना ऑटो-फ़ेच", group: "community" },
+    { id: "leaderboard", icon: "🏆", labelEn: "District & All-India Leaderboard", labelHi: "ज़िला व ऑल-इंडिया लीडरबोर्ड", group: "community" },
+    { id: "focus_shield", icon: "🛡️", labelEn: "Focus Shield & Reels Blocker", labelHi: "फ़ोकस शील्ड व रील्स ब्लॉकर", group: "tools" },
+    { id: "voice_tts", icon: "🔊", labelEn: "Read Aloud / Audio Revision", labelHi: "ऑडियो रिवीज़न (TTS)", group: "tools" },
+    { id: "bookmarks_notes", icon: "🔖", labelEn: "Bookmarks, Pinned & Snap Cards", labelHi: "बुकमार्क, पिन व स्नैप कार्ड", group: "tools" }
+  ];
+  const FEATURE_CONTROL_SCOPES = [
+    { id: "class_6", labelEn: "Class 6", labelHi: "कक्षा 6", group: "class" },
+    { id: "class_7", labelEn: "Class 7", labelHi: "कक्षा 7", group: "class" },
+    { id: "class_8", labelEn: "Class 8", labelHi: "कक्षा 8", group: "class" },
+    { id: "class_9", labelEn: "Class 9", labelHi: "कक्षा 9", group: "class" },
+    { id: "class_10", labelEn: "Class 10", labelHi: "कक्षा 10", group: "class" },
+    { id: "class_11", labelEn: "Class 11", labelHi: "कक्षा 11", group: "class" },
+    { id: "class_12", labelEn: "Class 12", labelHi: "कक्षा 12", group: "class" },
+    { id: "board_cbse", labelEn: "CBSE Board", labelHi: "CBSE बोर्ड", group: "board" },
+    { id: "board_bseb", labelEn: "BSEB Board", labelHi: "BSEB बोर्ड", group: "board" },
+    { id: "board_icse", labelEn: "ICSE Board", labelHi: "ICSE बोर्ड", group: "board" },
+    { id: "board_state", labelEn: "State Board", labelHi: "राज्य बोर्ड", group: "board" },
+    { id: "comp_under10", labelEn: "Competition: Under-10 / School Entrances", labelHi: "प्रतियोगी: अंडर-10 प्रवेश परीक्षाएँ", group: "competition" },
+    { id: "comp_senior", labelEn: "Competition: NEET / JEE / IAT / Olympiad", labelHi: "प्रतियोगी: NEET / JEE / IAT / ओलंपियाड", group: "competition" }
+  ];
+  const DEFAULT_FEATURE_CONTROLS = {
+    version: 1,
+    updatedAtIso: "",
+    restrictionMessageEn: "This feature is currently restricted for your selected Class / Competition level by Admin.",
+    restrictionMessageHi: "यह फ़ीचर अभी एडमिन द्वारा आपकी चयनित कक्षा / प्रतियोगी स्तर के लिए प्रतिबंधित है।",
+    scopes: {}
+  };
+  function checkFeatureEnabledForProfile(featureId, profile, cfg) {
+    const scopes = resolveFeatureRestrictionScopes(profile);
+    const scopeMap = cfg?.scopes || {};
+    for (const scopeId of scopes) {
+      const map = scopeMap[scopeId];
+      if (map && map[featureId] === false) {
+        return { enabled: false, restrictedByScope: scopeId };
+      }
+    }
+    return { enabled: true, restrictedByScope: null };
   }
   function bootPortalRuntime(shared) {
     const {
@@ -4608,7 +6062,25 @@
       EXAM_TRACK_PACKS: _SHARED_EXAM_TRACK_PACKS,
       getExamTrackPackById: _sharedGetExamTrackPackById,
       renderExamPackHtml: _sharedRenderExamPackHtml,
-      bindExamPackEvents: _sharedBindExamPackEvents
+      bindExamPackEvents: _sharedBindExamPackEvents,
+      renderJeeOfficialCardHtml: _sharedRenderJeeOfficialCardHtml,
+      renderDualDashboardHtml: _sharedRenderDualDashboardHtml,
+      classifySyllabusScope: _sharedClassifySyllabusScope,
+      ABHYAS_TRACKS: _SHARED_ABHYAS_TRACKS,
+      APP_FEATURES_CATALOG: _SHARED_APP_FEATURES_CATALOG,
+      FEATURE_CONTROL_SCOPES: _SHARED_FEATURE_CONTROL_SCOPES,
+      DEFAULT_FEATURE_CONTROLS: _SHARED_DEFAULT_FEATURE_CONTROLS,
+      PROFILE_BOARDS: _SHARED_PROFILE_BOARDS,
+      PROFILE_CLASSES: _SHARED_PROFILE_CLASSES,
+      getTracksForProfile: _sharedGetTracksForProfile,
+      pickDefaultTrackForProfile: _sharedPickDefaultTrackForProfile,
+      resolveSubjectsForStream: _sharedResolveSubjectsForStream,
+      normalizeProfileBoard: _sharedNormalizeProfileBoard,
+      normalizeProfileClassLevel: _sharedNormalizeProfileClassLevel,
+      normalizeProfileGoalCategory: _sharedNormalizeProfileGoalCategory,
+      normalizeProfileStream: _sharedNormalizeProfileStream,
+      isOfficialNoticeAutofetchEligible: _sharedIsOfficialNoticeAutofetchEligible,
+      checkFeatureEnabledForProfile: _sharedCheckFeatureEnabledForProfile
     } = shared;
     const params = new URLSearchParams(window.location.search);
     const MODE = params.get("mode") || "dashboard";
@@ -4625,6 +6097,9 @@
       if (savedEp) portalExamPackTrackId = savedEp;
     } catch (_e) {
     }
+    let portalJeeFeedCache = null;
+    let portalNeetFeedCache = null;
+    let portalNoticesFilter = "all";
     let studyMedium = window.AndroidBridge && window.AndroidBridge.getStudyMedium && window.AndroidBridge.getStudyMedium() === "en" ? "en" : "hi";
     let activeLanguageSubject = window.AndroidBridge && window.AndroidBridge.getActiveLanguageSubject && window.AndroidBridge.getActiveLanguageSubject() === "urdu" ? "urdu" : "hindi";
     let enabledSubjectsSet = null;
@@ -5087,6 +6562,8 @@
         else renderTestsView();
       } else if (MODE === "revision") {
         renderRevisionView();
+      } else if (MODE === "notices") {
+        renderNoticesView();
       } else {
         renderDashboard();
       }
@@ -9159,11 +10636,46 @@ ${found}` : found;
     let portalAdminSearch = "";
     let portalAdminVault = null;
     let portalAdminQSub = "biology";
+    let portalAdminQClass = "all";
     let portalAdminQUnit = "all";
-    let portalAdminQCh = "1";
+    let portalAdminQCh = "all";
     let portalAdminQTopic = "all";
     let portalAdminQSearch = "";
+    let portalAdminQPage = 0;
     let portalAdminEditQ = null;
+    let portalFeatureControls = (function() {
+      try {
+        if (window.AndroidBridge && typeof window.AndroidBridge.getFeatureControlsJson === "function") {
+          const raw = window.AndroidBridge.getFeatureControlsJson();
+          if (raw && raw.trim().startsWith("{")) return JSON.parse(raw);
+        }
+        const lsRaw = localStorage.getItem("abhyasos.featureControls.v1");
+        if (lsRaw) return JSON.parse(lsRaw);
+      } catch (_e) {
+      }
+      return _SHARED_DEFAULT_FEATURE_CONTROLS || { version: 1, updatedAtIso: "", restrictionMessageEn: "", restrictionMessageHi: "", scopes: {} };
+    })();
+    let portalAdminFeatureScopeId = "class_6";
+    let portalAdminFeatureStatus = "";
+    function getPortalActiveProfileScope() {
+      let savedMeta = {};
+      try {
+        const raw = localStorage.getItem("bseb_onboarding_profile_v1");
+        if (raw) savedMeta = JSON.parse(raw) || {};
+      } catch (_e) {
+      }
+      return {
+        classLevel: activePortalClassLevel(),
+        board: savedMeta.board || (activePortalBoard11() === "BSEB" ? "BSEB" : "CBSE"),
+        goalCategory: savedMeta.goalCategory || "board",
+        targetTrackId: savedMeta.targetTrackId || portalExamPackTrackId || "bseb_science"
+      };
+    }
+    function isPortalFeatureActive(featureId) {
+      if (portalGoogleAuth && portalGoogleAuth.isAdmin && !portalViewAsRole) return true;
+      const res = _sharedCheckFeatureEnabledForProfile(featureId, getPortalActiveProfileScope(), portalFeatureControls);
+      return res.enabled;
+    }
     let portalStudioCollection = "users";
     let portalStudioDocs = [];
     let portalStudioSearch = "";
@@ -9222,6 +10734,18 @@ ${found}` : found;
           localStorage.setItem(PORTAL_RULES_META_CACHE_KEY, JSON.stringify(payloadObj));
         } catch (_e) {
         }
+      } else if (docId === "feature_controls") {
+        portalFeatureControls = payloadObj;
+        try {
+          localStorage.setItem("abhyasos.featureControls.v1", JSON.stringify(payloadObj));
+        } catch (_e) {
+        }
+        if (window.AndroidBridge && typeof window.AndroidBridge.setFeatureControlsJson === "function") {
+          try {
+            window.AndroidBridge.setFeatureControlsJson(JSON.stringify(payloadObj));
+          } catch (_e) {
+          }
+        }
       }
     }
     function fetchPortalRemoteConfigsOnStartup() {
@@ -9241,6 +10765,10 @@ ${found}` : found;
         }
         try {
           window.AndroidBridge.fetchAppConfigJson("update_router", "portal_router_cfg");
+        } catch (_e) {
+        }
+        try {
+          window.AndroidBridge.fetchAppConfigJson("feature_controls", "portal_feature_cfg");
         } catch (_e) {
         }
       }
@@ -10436,6 +11964,24 @@ ${found}` : found;
       };
     }
     function getAdminQuestionsList(subId, unitId, chId, topicFilter) {
+      if (String(subId || "").startsWith("pack_")) {
+        const tid = String(subId).replace(/^pack_/, "");
+        const pack = _sharedGetExamTrackPackById ? _sharedGetExamTrackPackById(tid) : null;
+        const packItems = pack && Array.isArray(pack.pyq) ? pack.pyq.map(function(pq, idx) {
+          return {
+            id: "PACK-" + tid.toUpperCase() + "-Q" + String(idx + 1).padStart(2, "0"),
+            chapterId: 1,
+            question: pq.qEn || pq.qHi || "",
+            options: pq.options || ["", "", "", ""],
+            correctIndex: Number(pq.answer || 0),
+            explanation: pq.explainEn || pq.explainHi || "",
+            _unitLabel: "Exam Pack",
+            _topicKey: pq.subject || "General",
+            _topicLabel: pq.subject || "Exam Pack"
+          };
+        }) : [];
+        return { summary: { id: subId, nameEnglish: pack ? pack.titleEn : subId }, units: [], chSums: [], unitChIds: [], topicsMap: {}, items: packItems };
+      }
       const summary = loadSubjectsIndex().find(function(s) {
         return s.id === subId;
       }) || {};
@@ -10446,12 +11992,12 @@ ${found}` : found;
       }) || {}).chapterIds || [] : chSums.map(function(c) {
         return Number(c.id);
       });
-      const targetChIds = chId && chId !== "all" ? [Number(chId)] : unitChIds.slice(0, 6);
+      const targetChIds = chId && chId !== "all" ? [Number(chId)] : unitChIds;
       const full = getSubjectFull(subId, targetChIds) || { chapters: [] };
       const chapters = Array.isArray(full.chapters) ? full.chapters : [];
       const topicsMap = {};
       const out = [];
-      const subPrefix = subId.slice(0, 3).toUpperCase();
+      const subPrefix = subId.slice(0, 4).toUpperCase();
       chapters.forEach(function(ch) {
         const chNum = Number(ch.id || 1);
         const unitObj = units.find(function(u) {
@@ -10532,6 +12078,23 @@ ${found}` : found;
       `;
       } else if (portalAdminTab === "questions") {
         const inputSm = "width:100%;padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12px;";
+        const allIndexSubs = loadSubjectsIndex();
+        const packOptions = (_SHARED_EXAM_TRACK_PACKS || []).map(function(p) {
+          return { id: "pack_" + p.trackId, label: "🏅 " + p.titleEn + " (Pack)", classTag: "Exam Pack" };
+        });
+        const subPool = allIndexSubs.map(function(s) {
+          const lvl = portalClassLevelOf(s.id);
+          const brd = lvl === "11" ? " " + portalBoardOf11(s.id) : "";
+          return { id: s.id, label: (s.nameEnglish || s.nameHindi || s.id) + " (Cl " + lvl + brd + ")", classTag: lvl };
+        }).concat(packOptions);
+        const classFilteredSubs = portalAdminQClass === "all" ? subPool : subPool.filter(function(s) {
+          return s.classTag === portalAdminQClass;
+        });
+        if (classFilteredSubs.length > 0 && !classFilteredSubs.some(function(s) {
+          return s.id === portalAdminQSub;
+        })) {
+          portalAdminQSub = classFilteredSubs[0].id;
+        }
         const qData = getAdminQuestionsList(portalAdminQSub, portalAdminQUnit, portalAdminQCh, portalAdminQTopic);
         const visibleChs = qData.chSums.filter(function(c) {
           return portalAdminQUnit === "all" || qData.unitChIds.indexOf(Number(c.id)) >= 0;
@@ -10542,7 +12105,11 @@ ${found}` : found;
         const filteredQs = qq ? allMcqs.filter(function(m) {
           return String(m.id || "").toLowerCase().includes(qq) || String(m.question || m.q || "").toLowerCase().includes(qq) || String(m._topicLabel || "").toLowerCase().includes(qq);
         }) : allMcqs;
-        const shownQs = filteredQs.slice(0, 40);
+        const pageSize = 25;
+        const totalQPages = Math.max(1, Math.ceil(filteredQs.length / pageSize));
+        const curQPage = Math.max(0, Math.min(totalQPages - 1, portalAdminQPage || 0));
+        portalAdminQPage = curQPage;
+        const shownQs = filteredQs.slice(curQPage * pageSize, (curQPage + 1) * pageSize);
         const editForm = portalAdminEditQ ? `
         <div style="padding:10px;border-radius:12px;border:1.5px solid #2563EB;background:rgba(37,99,235,0.06);margin-bottom:10px;">
           <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
@@ -10571,10 +12138,15 @@ ${found}` : found;
         </div>
       ` : "";
         tabBody = `
+        <div style="display:flex;gap:4px;flex-wrap:wrap;margin-bottom:6px;">
+          ${["all", "6", "7", "8", "9", "10", "11", "12", "Exam Pack"].map(function(ct) {
+          return `<button type="button" class="btn btn-sm ${portalAdminQClass === ct ? "btn-primary" : ""}" data-portal-admin-q-class="${esc2(ct)}">${ct === "all" ? "All" : ct === "Exam Pack" ? "Packs" : "Cl " + ct}</button>`;
+        }).join("")}
+        </div>
         <div style="display:flex;gap:6px;margin-bottom:6px;">
           <select id="adminQSubSelect" style="${inputSm}flex:1;">
-            ${["biology", "physics", "chemistry", "mathematics", "hindi", "english", "urdu"].map(function(sid) {
-          return `<option value="${sid}" ${portalAdminQSub === sid ? "selected" : ""}>${sid.toUpperCase()}</option>`;
+            ${classFilteredSubs.map(function(s) {
+          return `<option value="${esc2(s.id)}" ${portalAdminQSub === s.id ? "selected" : ""}>${esc2(s.label)}</option>`;
         }).join("")}
           </select>
           <select id="adminQUnitSelect" style="${inputSm}flex:1;">
@@ -10603,7 +12175,13 @@ ${found}` : found;
           <button type="button" class="btn btn-primary btn-sm" id="btnAdminAddNewQ">➕ ${t("New Q", "नया")}</button>
         </div>
         ${editForm}
-        <div style="font-size:11px;color:var(--muted);margin-bottom:6px;">${filteredQs.length} ${t("questions", "प्रश्न")} (${t("showing", "दिख रहे हैं")} ${shownQs.length})</div>
+        <div style="display:flex;justify-content:space-between;align-items:center;font-size:11px;color:var(--muted);margin-bottom:6px;">
+          <span>${filteredQs.length} ${t("synced questions", "सिंक प्रश्न")} · ${t("Page", "पृष्ठ")} ${curQPage + 1}/${totalQPages}</span>
+          <div style="display:flex;gap:4px;">
+            <button type="button" class="btn btn-sm" id="btnPortalAdminQPrev" ${curQPage <= 0 ? "disabled" : ""}>←</button>
+            <button type="button" class="btn btn-sm" id="btnPortalAdminQNext" ${curQPage >= totalQPages - 1 ? "disabled" : ""}>→</button>
+          </div>
+        </div>
         <div style="max-height:220px;overflow-y:auto;display:flex;flex-direction:column;gap:6px;">
           ${shownQs.map(function(m) {
           const qid = m.id;
@@ -10622,6 +12200,32 @@ ${found}` : found;
               <button type="button" class="btn btn-sm" data-admin-edit-qid="${esc2(qid)}">✏️</button>
             </div>`;
         }).join("") || `<div style="padding:12px;text-align:center;color:var(--muted);font-size:12px;">${t("No questions found.", "कोई प्रश्न नहीं मिला।")}</div>`}
+        </div>
+      `;
+      } else if (portalAdminTab === "features") {
+        const inputSm = "width:100%;padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12px;";
+        const curScopes = portalFeatureControls && portalFeatureControls.scopes || {};
+        const curFlags = curScopes[portalAdminFeatureScopeId] || {};
+        tabBody = `
+        <div style="font-size:11.5px;color:var(--muted);margin-bottom:6px;">🎛️ ${t("Enable or restrict every feature per Class / Board / Competition Level.", "कक्षा, बोर्ड और प्रतियोगी स्तर के अनुसार हर फ़ीचर चालू या बंद करें।")}</div>
+        <select id="selPortalFeatureScope" style="${inputSm}margin-bottom:8px;">
+          ${(_SHARED_FEATURE_CONTROL_SCOPES || []).map(function(sc) {
+          return `<option value="${esc2(sc.id)}" ${portalAdminFeatureScopeId === sc.id ? "selected" : ""}>${esc2(sc.labelEn)}</option>`;
+        }).join("")}
+        </select>
+        <div style="max-height:210px;overflow-y:auto;display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:8px;">
+          ${(_SHARED_APP_FEATURES_CATALOG || []).map(function(ft) {
+          const on = curFlags[ft.id] !== false;
+          return `<label style="padding:6px 8px;border-radius:8px;border:1px solid ${on ? "var(--border)" : "#EF4444"};font-size:11.5px;display:flex;align-items:center;justify-content:space-between;gap:6px;">
+              <span>${ft.icon} ${esc2(ft.labelEn)}</span>
+              <input type="checkbox" data-portal-feat-toggle="${esc2(ft.id)}" ${on ? "checked" : ""} />
+            </label>`;
+        }).join("")}
+        </div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+          <button type="button" class="btn btn-primary btn-sm" id="btnPortalSaveFeatures">💾 ${t("Save & Sync Features", "फ़ीचर नियंत्रण सेव करें")}</button>
+          <button type="button" class="btn btn-sm" id="btnPortalEnableScopeFeatures">✅ ${t("Enable All", "सब चालू")}</button>
+          ${portalAdminFeatureStatus ? `<span style="font-size:11px;color:var(--brand);font-weight:700;">${esc2(portalAdminFeatureStatus)}</span>` : ""}
         </div>
       `;
       } else if (portalAdminTab === "tests") {
@@ -10971,6 +12575,7 @@ ${found}` : found;
           <div class="admin-tabs-strip">
             <button type="button" class="btn btn-sm ${portalAdminTab === "users" ? "btn-primary" : ""}" id="btnAdminTab_users">👥 ${t("Users", "यूज़र्स")} (${users.length})</button>
             <button type="button" class="btn btn-sm ${portalAdminTab === "questions" ? "btn-primary" : ""}" id="btnAdminTab_questions">📚 ${t("Questions", "प्रश्न")}</button>
+            <button type="button" class="btn btn-sm ${portalAdminTab === "features" ? "btn-primary" : ""}" id="btnAdminTab_features">🎛️ ${t("Features", "फ़ीचर्स")}</button>
             <button type="button" class="btn btn-sm ${portalAdminTab === "tests" ? "btn-primary" : ""}" id="btnAdminTab_tests">🔴 ${t("Live", "लाइव")}</button>
             <button type="button" class="btn btn-sm ${portalAdminTab === "studio" ? "btn-primary" : ""}" id="btnAdminTab_studio">🔥 ${t("Studio", "स्टूडियो")}</button>
             <button type="button" class="btn btn-sm ${portalAdminTab === "roles" ? "btn-primary" : ""}" id="btnAdminTab_roles">🎭 ${t("Roles", "रोल्स")}</button>
@@ -11518,13 +13123,18 @@ ${found}` : found;
       };
       const btnPortalAdminRefresh = document.getElementById("btnPortalAdminRefresh");
       if (btnPortalAdminRefresh) btnPortalAdminRefresh.onclick = openPortalAdminPanel;
-      ["users", "questions", "tests", "studio", "roles", "auth", "updates", "uninstall", "crashes"].forEach(function(tabId) {
+      ["users", "questions", "features", "tests", "studio", "roles", "auth", "updates", "uninstall", "crashes"].forEach(function(tabId) {
         const tabBtn = document.getElementById("btnAdminTab_" + tabId);
         if (tabBtn) tabBtn.onclick = function() {
           portalAdminTab = tabId;
           portalAdminVault = null;
           portalAdminEditQ = null;
-          if (tabId === "studio" && window.AndroidBridge) {
+          if (tabId === "features" && window.AndroidBridge && typeof window.AndroidBridge.fetchAppConfigJson === "function") {
+            try {
+              window.AndroidBridge.fetchAppConfigJson("feature_controls", "portal_feature_cfg");
+            } catch (_e) {
+            }
+          } else if (tabId === "studio" && window.AndroidBridge) {
             if (typeof window.AndroidBridge.fetchAppConfigJson === "function") {
               try {
                 window.AndroidBridge.fetchAppConfigJson("firebase_rules_meta", "studio_rules_meta");
@@ -11909,12 +13519,94 @@ ${found}` : found;
           resolveUninstallRow(this.getAttribute("data-admin-uninstall-reject") || "", false);
         };
       });
+      document.querySelectorAll("[data-portal-admin-q-class]").forEach(function(btn) {
+        btn.onclick = function() {
+          portalAdminQClass = btn.getAttribute("data-portal-admin-q-class") || "all";
+          portalAdminQUnit = "all";
+          portalAdminQCh = "all";
+          portalAdminQTopic = "all";
+          portalAdminQPage = 0;
+          portalAdminEditQ = null;
+          if (MODE === "dashboard") renderDashboard();
+        };
+      });
+      const btnPortalAdminQPrev = document.getElementById("btnPortalAdminQPrev");
+      if (btnPortalAdminQPrev) btnPortalAdminQPrev.onclick = function() {
+        if (portalAdminQPage > 0) {
+          portalAdminQPage--;
+          if (MODE === "dashboard") renderDashboard();
+        }
+      };
+      const btnPortalAdminQNext = document.getElementById("btnPortalAdminQNext");
+      if (btnPortalAdminQNext) btnPortalAdminQNext.onclick = function() {
+        portalAdminQPage++;
+        if (MODE === "dashboard") renderDashboard();
+      };
+      const selPortalFeatureScope = document.getElementById("selPortalFeatureScope");
+      if (selPortalFeatureScope) selPortalFeatureScope.onchange = function() {
+        portalAdminFeatureScopeId = String(selPortalFeatureScope.value || "class_6");
+        portalAdminFeatureStatus = "";
+        if (MODE === "dashboard") renderDashboard();
+      };
+      document.querySelectorAll("[data-portal-feat-toggle]").forEach(function(cb) {
+        cb.onchange = function() {
+          const fid = cb.getAttribute("data-portal-feat-toggle");
+          if (!fid) return;
+          const scopes = Object.assign({}, portalFeatureControls && portalFeatureControls.scopes || {});
+          const sMap = Object.assign({}, scopes[portalAdminFeatureScopeId] || {});
+          if (cb.checked) delete sMap[fid];
+          else sMap[fid] = false;
+          if (Object.keys(sMap).length === 0) delete scopes[portalAdminFeatureScopeId];
+          else scopes[portalAdminFeatureScopeId] = sMap;
+          portalFeatureControls = Object.assign({}, portalFeatureControls, { scopes });
+          try {
+            localStorage.setItem("abhyasos.featureControls.v1", JSON.stringify(portalFeatureControls));
+          } catch (_e) {
+          }
+          if (MODE === "dashboard") renderDashboard();
+        };
+      });
+      const btnPortalEnableScopeFeatures = document.getElementById("btnPortalEnableScopeFeatures");
+      if (btnPortalEnableScopeFeatures) btnPortalEnableScopeFeatures.onclick = function() {
+        const scopes = Object.assign({}, portalFeatureControls && portalFeatureControls.scopes || {});
+        delete scopes[portalAdminFeatureScopeId];
+        portalFeatureControls = Object.assign({}, portalFeatureControls, { scopes });
+        try {
+          localStorage.setItem("abhyasos.featureControls.v1", JSON.stringify(portalFeatureControls));
+        } catch (_e) {
+        }
+        if (MODE === "dashboard") renderDashboard();
+      };
+      const btnPortalSaveFeatures = document.getElementById("btnPortalSaveFeatures");
+      if (btnPortalSaveFeatures) btnPortalSaveFeatures.onclick = function() {
+        portalFeatureControls = Object.assign({}, portalFeatureControls, { version: 1, updatedAtIso: (/* @__PURE__ */ new Date()).toISOString() });
+        const rawJson = JSON.stringify(portalFeatureControls);
+        try {
+          localStorage.setItem("abhyasos.featureControls.v1", rawJson);
+        } catch (_e) {
+        }
+        if (window.AndroidBridge && typeof window.AndroidBridge.setFeatureControlsJson === "function") {
+          try {
+            window.AndroidBridge.setFeatureControlsJson(rawJson);
+          } catch (_e) {
+          }
+        }
+        if (window.AndroidBridge && typeof window.AndroidBridge.adminUpsertDoc === "function") {
+          try {
+            window.AndroidBridge.adminUpsertDoc("app_config/feature_controls", rawJson, "portal_save_features");
+          } catch (_e) {
+          }
+        }
+        portalAdminFeatureStatus = t("✓ Saved & synced!", "✓ सेव व सिंक हो गया!");
+        if (MODE === "dashboard") renderDashboard();
+      };
       const adminQSubSelect = document.getElementById("adminQSubSelect");
       if (adminQSubSelect) adminQSubSelect.onchange = function() {
         portalAdminQSub = String(adminQSubSelect.value || "biology");
         portalAdminQUnit = "all";
-        portalAdminQCh = "1";
+        portalAdminQCh = "all";
         portalAdminQTopic = "all";
+        portalAdminQPage = 0;
         portalAdminEditQ = null;
         if (MODE === "dashboard") renderDashboard();
       };
@@ -12341,9 +14033,57 @@ ${found}` : found;
       dailyTargetGoal: targetDailyGoal || 10,
       cardsGoal: portalTargetPlan.cardsGoal || 5,
       chaptersGoal: portalTargetPlan.chaptersGoal || 1,
-      goalCategory: "board_12",
-      board: "BSEB",
-      classLevel: "12th",
+      goalCategory: (function() {
+        try {
+          if (window.AndroidBridge && window.AndroidBridge.getStudentIdentityJson) {
+            const parsed = JSON.parse(window.AndroidBridge.getStudentIdentityJson());
+            return parsed.goalCategory || "board";
+          }
+        } catch (_e) {
+        }
+        return "board";
+      })(),
+      board: (function() {
+        try {
+          if (window.AndroidBridge && window.AndroidBridge.getStudentIdentityJson) {
+            const parsed = JSON.parse(window.AndroidBridge.getStudentIdentityJson());
+            return parsed.board || "BSEB";
+          }
+        } catch (_e) {
+        }
+        return "BSEB";
+      })(),
+      classLevel: (function() {
+        try {
+          if (window.AndroidBridge && window.AndroidBridge.getStudentIdentityJson) {
+            const parsed = JSON.parse(window.AndroidBridge.getStudentIdentityJson());
+            return parsed.classLevel || "12th";
+          }
+        } catch (_e) {
+        }
+        return "12th";
+      })(),
+      stream: (function() {
+        try {
+          if (window.AndroidBridge && window.AndroidBridge.getStudentIdentityJson) {
+            const parsed = JSON.parse(window.AndroidBridge.getStudentIdentityJson());
+            return parsed.stream || "pcmb";
+          }
+        } catch (_e) {
+        }
+        return "pcmb";
+      })(),
+      targetTrackId: (function() {
+        try {
+          if (window.AndroidBridge && window.AndroidBridge.getStudentIdentityJson) {
+            const parsed = JSON.parse(window.AndroidBridge.getStudentIdentityJson());
+            return parsed.targetTrackId || "";
+          }
+        } catch (_e) {
+        }
+        return "";
+      })(),
+      languageSubject: activeLanguageSubject === "urdu" ? "urdu" : "hindi",
       aiModelTier: portalAiModelStatus.modelTier
     };
     refreshPortalAiModelStatusFromBridge();
@@ -13461,6 +15201,36 @@ ${found}` : found;
         <span>🎯 <strong>${esc2(qrTopicFilter)}</strong></span>
         <button type="button" class="btn btn-sm" id="btnClearQrTopicFilter" data-rev-action="clear-topic-filter">✕ ${t("All Topics", "सभी विषय")}</button>
       </div>` : "";
+      const portalDualRevBannerHtml = (() => {
+        if (portalExamPackTrackId !== "board_neet_jee") return "";
+        const dualGroups = [
+          { subject: "Physics", neet: true, jee: true, ids: ["physicscb11", "physics"] },
+          { subject: "Chemistry", neet: true, jee: true, ids: ["chemistrycb11", "chemistry"] },
+          { subject: "Biology", neet: true, jee: false, ids: ["biologycb11", "biology"] },
+          { subject: "Mathematics", neet: false, jee: true, ids: ["mathematicscb11", "mathematics"] }
+        ];
+        const groupOf = dualGroups.find((g) => g.ids.includes(qrSubjectId));
+        const baseSubject = groupOf ? groupOf.subject : qrSubjectId;
+        const tick = (ok, na) => na ? '<span style="color:#94a3b8">—</span>' : ok ? '<span style="color:#16a34a;font-weight:900">✓</span>' : '<span style="color:#dc2626;font-weight:900">✗</span>';
+        let neetTick = false;
+        let jeeTick = false;
+        if (activeChSum && _sharedClassifySyllabusScope) {
+          const titleEn = activeChSum.titleEnglish || activeChSum.titleHindi || "";
+          try {
+            neetTick = groupOf && groupOf.neet ? _sharedClassifySyllabusScope("NEET", baseSubject, titleEn) === "current" : false;
+            jeeTick = groupOf && groupOf.jee ? _sharedClassifySyllabusScope("JEE", baseSubject, titleEn) === "current" : false;
+          } catch (e) {
+          }
+        }
+        const chips = dualGroups.map((g) => g.ids.map(
+          (sid) => `<button type="button" class="btn btn-sm ${qrSubjectId === sid ? "btn-primary" : ""}" data-dual-rev-subject="${esc2(sid)}">${sid.includes("cb11") ? "11" : "12"} · ${esc2(g.subject)}</button>`
+        ).join("")).join("");
+        return `<div style="border:2px solid #0f766e;background:#ecfdf5;border-radius:14px;padding:10px;margin-bottom:10px">
+        <div style="font-weight:900;font-size:13px;color:#065f46">🔀 ${t("Dual Revision — Board + NEET/JEE (Class 11 + 12)", "Dual Revision — बोर्ड + NEET/JEE (कक्षा 11 + 12)")}</div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin:8px 0">${chips}</div>
+        ${activeChSum ? `<div style="font-size:12.5px;color:#334155">${t("Current chapter", "वर्तमान अध्याय")}: <strong>${esc2(chapterDisplayTitle(activeChSum, useEnQr))}</strong> · Board ${tick(true, false)} · NEET ${tick(neetTick, !(groupOf && groupOf.neet))} · JEE ${tick(jeeTick, !(groupOf && groupOf.jee))}</div>` : ""}
+      </div>`;
+      })();
       let bodyHtml = "";
       if (qrMode === "chapter_quiz") {
         const activeQuizCh = activeChapters[0];
@@ -14108,6 +15878,7 @@ ${found}` : found;
         scopeTriggerAttr: 'data-open-sheet="qrChapter"',
         marginBottomPx: 10
       })}
+      ${portalDualRevBannerHtml}
       <div class="rev-quick-tools-row">
         <button type="button" class="btn btn-primary btn-sm" id="btnOpenPortalChapterQuiz">✓ ${t("10-Q Chapter Quiz", "10-Q अध्याय क्विज़")}</button>
         <button type="button" class="btn btn-sm" id="btnOpenPortalSnapFc">📷 ${t("Snap-to-Flashcard", "फ़ोटो से फ़्लैशकार्ड")}</button>
@@ -14137,6 +15908,16 @@ ${found}` : found;
       const prevHorizontalRails = appEl ? _sharedCaptureHorizontalScrolls(appEl) : [];
       if (appEl) appEl.innerHTML = html;
       bindRevisionEvents();
+      document.querySelectorAll("[data-dual-rev-subject]").forEach(function(btn) {
+        btn.onclick = function() {
+          const sid = this.getAttribute("data-dual-rev-subject");
+          if (!sid) return;
+          qrSubjectId = sid;
+          qrChapterId = 1;
+          qrCardIdx = 0;
+          renderRevisionView();
+        };
+      });
       bindBottomSheetEvents();
       bindPortalExtraModalEvents();
       if (stayInRevision) {
@@ -14144,6 +15925,118 @@ ${found}` : found;
         if (prevWinScrollY > 0) window.scrollTo(0, prevWinScrollY);
       }
       if (appEl) _sharedRestoreHorizontalScrolls(prevHorizontalRails, appEl);
+    }
+    async function portalFetchOfficialFeed(kind) {
+      const file = kind === "NEET" ? "neet_official_feed.json" : "jee_official_feed.json";
+      try {
+        const remote = await fetch("https://raw.githubusercontent.com/tanveer97082/AbhyasOs/main/public/notes_data/" + file);
+        if (remote.ok) return await remote.json();
+      } catch (e) {
+      }
+      const res = await fetch("./notes_data/" + file);
+      if (!res.ok) throw new Error(kind + " feed " + res.status);
+      return await res.json();
+    }
+    function portalNoticeFeedCardHtml(item, kindLabel) {
+      const url = String(item.url || "");
+      const detailLine = t(
+        `Auto-fetched from the official ${kindLabel} portal${item.year ? " · Year " + item.year : ""}. Open the source PDF below for the complete official notice.`,
+        `आधिकारिक ${kindLabel} portal से auto-fetched${item.year ? " · वर्ष " + item.year : ""}। पूरी आधिकारिक सूचना के लिए नीचे PDF खोलें।`
+      );
+      return `<article style="border:1px solid var(--border,#e2e8f0);border-radius:14px;padding:12px;margin:10px 0;background:#fff">
+      <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:space-between;font-size:11px;color:#64748b;font-weight:700">
+        <span><span style="background:${kindLabel === "NEET" ? "#16a34a" : "#7c3aed"};color:#fff;border-radius:10px;padding:2px 8px">${esc2(kindLabel)}</span> ${esc2(item.source || kindLabel)}</span>
+        <span>${item.year ? esc2(String(item.year)) : ""}</span>
+      </div>
+      <div style="font-weight:800;font-size:14.5px;margin:6px 0 3px;color:#0f172a">${esc2(item.title || "")}</div>
+      <div style="font-size:13px;color:#334155;line-height:1.55">${esc2(detailLine)}</div>
+      <div style="border-top:1px dashed #cbd5e1;margin-top:9px;padding-top:8px;font-size:12px">
+        📄 <strong>${t("Source (Official PDF)", "स्रोत (आधिकारिक PDF)")}: ${esc2(item.source || kindLabel)}</strong><br>
+        <a href="${esc2(url)}" target="_blank" rel="noopener" style="color:#1d4ed8;word-break:break-all">${esc2(url)}</a>
+      </div>
+    </article>`;
+    }
+    async function fillPortalNoticesList() {
+      const listEl = document.querySelector("[data-portal-notices-list]");
+      if (!listEl) return;
+      try {
+        const [jeeRes, neetRes] = await Promise.allSettled([
+          portalJeeFeedCache ? Promise.resolve(portalJeeFeedCache) : portalFetchOfficialFeed("JEE"),
+          portalNeetFeedCache ? Promise.resolve(portalNeetFeedCache) : portalFetchOfficialFeed("NEET")
+        ]);
+        if (jeeRes.status === "fulfilled") portalJeeFeedCache = jeeRes.value;
+        if (neetRes.status === "fulfilled") portalNeetFeedCache = neetRes.value;
+      } catch (e) {
+      }
+      const f = portalNoticesFilter;
+      const parts = [];
+      if (f === "all" || f === "board") {
+        parts.push(`<article style="border:1px solid var(--border,#e2e8f0);border-radius:14px;padding:12px;margin:10px 0;background:#fff">
+        <div style="font-weight:800;font-size:14px;color:#0f172a">📋 ${t("Board Notices (BSEB / CBSE)", "बोर्ड सूचनाएँ (BSEB / CBSE)")}</div>
+        <div style="font-size:13px;color:#334155;line-height:1.55;margin:5px 0">${t("Board circulars with full details and PDF source are shown in the official board notices drawer.", "पूरी जानकारी और PDF source के साथ बोर्ड परिपत्र आधिकारिक बोर्ड notices drawer में दिखते हैं।")}</div>
+        <button type="button" class="btn btn-primary btn-sm" id="btnPortalOpenBoardNotices">${t("Open Board Notices", "बोर्ड सूचनाएँ खोलें")}</button>
+      </article>`);
+      }
+      if (f === "all" || f === "jee") {
+        const items = portalJeeFeedCache && Array.isArray(portalJeeFeedCache.notifications) ? portalJeeFeedCache.notifications : [];
+        parts.push(...items.slice(0, 15).map((it) => portalNoticeFeedCardHtml(it, "JEE")));
+      }
+      if (f === "all" || f === "neet") {
+        const items = portalNeetFeedCache && Array.isArray(portalNeetFeedCache.notifications) ? portalNeetFeedCache.notifications : [];
+        parts.push(...items.slice(0, 15).map((it) => portalNoticeFeedCardHtml(it, "NEET")));
+      }
+      listEl.innerHTML = parts.length ? parts.join("") : `<div style="padding:18px;text-align:center;color:#64748b">${t("No notices in this section yet. Tap Refresh to fetch again.", "इस भाग में अभी कोई सूचना नहीं है। फिर fetch करने के लिए Refresh दबाएँ।")}</div>`;
+      const boardBtn = document.getElementById("btnPortalOpenBoardNotices");
+      if (boardBtn) {
+        boardBtn.onclick = function() {
+          try {
+            if (window.AndroidBridge && window.AndroidBridge.openNotices) window.AndroidBridge.openNotices();
+          } catch (e) {
+          }
+        };
+      }
+    }
+    function renderNoticesView() {
+      const chips = [
+        { key: "all", en: "All", hi: "सभी" },
+        { key: "board", en: "Board", hi: "बोर्ड" },
+        { key: "jee", en: "JEE", hi: "JEE" },
+        { key: "neet", en: "NEET", hi: "NEET" }
+      ];
+      const html = `<div class="portal-wrap">
+      <div class="subhdr-sticky">
+        <div class="subhdr-title-wrap">
+          <div class="subhdr-title">🔔 ${t("Official Notices", "आधिकारिक सूचनाएँ")}</div>
+          <div class="subhdr-sub">${t("Board + JEE + NEET — one page", "बोर्ड + JEE + NEET — एक पेज")}</div>
+        </div>
+        <button type="button" class="btn btn-sm" id="btnPortalNoticesRefresh">🔄 ${t("Refresh / Fetch Now", "Refresh करें")}</button>
+      </div>
+      <p style="font-size:12.5px;color:#475569;line-height:1.55;margin:8px 2px">${t(
+        "This page auto-fetches on open from official sources (daily sync). Tap Refresh anytime to fetch again right now. Every notice shows full details with the official PDF source link at the bottom.",
+        "यह पेज खुलने पर आधिकारिक स्रोतों से auto-fetch करता है (रोज़ sync)। कभी भी Refresh दबाकर अभी फिर fetch कर सकते हैं। हर सूचना में पूरी जानकारी और नीचे आधिकारिक PDF source link दिखता है।"
+      )}</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin:8px 0">
+        ${chips.map((c) => `<button type="button" class="btn btn-sm ${portalNoticesFilter === c.key ? "btn-primary" : ""}" data-portal-notices-filter="${c.key}">${esc2(studyMedium === "en" ? c.en : c.hi)}</button>`).join("")}
+      </div>
+      <div data-portal-notices-list>${t("Loading notices…", "सूचनाएँ लोड हो रही हैं…")}</div>
+    </div>`;
+      const appEl = document.getElementById("app");
+      if (appEl) appEl.innerHTML = html;
+      document.querySelectorAll("[data-portal-notices-filter]").forEach((btn) => {
+        btn.onclick = function() {
+          portalNoticesFilter = this.getAttribute("data-portal-notices-filter") || "all";
+          renderNoticesView();
+        };
+      });
+      const refreshBtn = document.getElementById("btnPortalNoticesRefresh");
+      if (refreshBtn) {
+        refreshBtn.onclick = function() {
+          portalJeeFeedCache = null;
+          portalNeetFeedCache = null;
+          fillPortalNoticesList();
+        };
+      }
+      fillPortalNoticesList();
     }
     function bindRevisionEvents() {
       bindSubHeaderQuickActions();
@@ -16603,12 +18496,57 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         </div>
       </section>
     `;
-      if (_sharedGetExamTrackPackById && _sharedRenderExamPackHtml) {
+      if (isPortalFeatureActive("exam_packs") && _sharedGetExamTrackPackById && _sharedRenderExamPackHtml) {
         const portalExamPack = _sharedGetExamTrackPackById(portalExamPackTrackId);
         if (portalExamPack) {
           html += _sharedRenderExamPackHtml(portalExamPack, {
             isEn: studyMedium === "en",
             selectedTrackId: portalExamPackTrackId
+          });
+        } else if (portalExamPackTrackId === "jee_main_adv" && _sharedRenderJeeOfficialCardHtml) {
+          html += _sharedRenderJeeOfficialCardHtml(portalJeeFeedCache, studyMedium === "en", "JEE");
+        } else if (portalExamPackTrackId === "neet_ug" && _sharedRenderJeeOfficialCardHtml) {
+          html += _sharedRenderJeeOfficialCardHtml(portalNeetFeedCache, studyMedium === "en", "NEET");
+        } else if (portalExamPackTrackId === "board_neet_jee" && _sharedRenderDualDashboardHtml) {
+          const dualGroups = [
+            { subject: "Physics", neet: true, jee: true, ids: ["physicscb11", "physics"] },
+            { subject: "Chemistry", neet: true, jee: true, ids: ["chemistrycb11", "chemistry"] },
+            { subject: "Biology", neet: true, jee: false, ids: ["biologycb11", "biology"] },
+            { subject: "Mathematics", neet: false, jee: true, ids: ["mathematicscb11", "mathematics"] }
+          ];
+          let dualDoneAll = 0;
+          let dualTotalAll = 0;
+          const dualSubjects = dualGroups.map(function(g) {
+            let done = 0;
+            let total = 0;
+            g.ids.forEach(function(sid) {
+              const sub = subs.find(function(s) {
+                return s.id === sid;
+              });
+              if (!sub || !Array.isArray(sub.chapterSummaries)) return;
+              total += sub.chapterSummaries.length;
+              sub.chapterSummaries.forEach(function(ch) {
+                if (completedChaptersMap[sid + ":" + ch.id]) done += 1;
+              });
+            });
+            dualDoneAll += done;
+            dualTotalAll += total;
+            return {
+              subject: g.subject,
+              neet: g.neet,
+              jee: g.jee,
+              pct: total > 0 ? Math.round(done / total * 100) : 0,
+              done,
+              total,
+              defaultSubjectId: g.ids[0]
+            };
+          });
+          html += _sharedRenderDualDashboardHtml({
+            isEn: studyMedium === "en",
+            overallPct: dualTotalAll > 0 ? Math.round(dualDoneAll / dualTotalAll * 100) : 0,
+            overallDone: dualDoneAll,
+            overallTotal: dualTotalAll,
+            subjects: dualSubjects
           });
         }
       }
@@ -16940,6 +18878,34 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       </div>
     `;
     }
+    function portalSyncOnboardingSubjects(draftObj) {
+      if (!draftObj) return;
+      if (_sharedResolveSubjectsForStream) {
+        draftObj.enabledSubjects = _sharedResolveSubjectsForStream(
+          draftObj.classLevel || "12th",
+          draftObj.board || "BSEB",
+          draftObj.stream || "pcmb",
+          draftObj.languageSubject || "hindi",
+          draftObj.enabledSubjects || []
+        );
+      } else {
+        const sfx = portalClassSuffix(draftObj.classLevel, draftObj.board);
+        const mapped = Array.from(new Set((draftObj.enabledSubjects || []).map(function(id) {
+          return baseSubjectIdPortal(id) + sfx;
+        })));
+        draftObj.enabledSubjects = mapped.length > 0 ? mapped : ["biology", "physics", "chemistry", "mathematics", "english", "hindi"].map(function(id) {
+          return id + sfx;
+        });
+      }
+      if (_sharedPickDefaultTrackForProfile && _sharedGetTracksForProfile) {
+        const validTracks = _sharedGetTracksForProfile(draftObj.classLevel || "12th", draftObj.board || "BSEB", draftObj.goalCategory || "board");
+        if (!validTracks.some(function(tr) {
+          return tr.id === draftObj.targetTrackId;
+        })) {
+          draftObj.targetTrackId = _sharedPickDefaultTrackForProfile(draftObj.classLevel || "12th", draftObj.board || "BSEB", draftObj.goalCategory || "board");
+        }
+      }
+    }
     function renderPortalOnboardingWizardHtml() {
       if (!portalOnboardingOpen) return "";
       if (isPortalAuthGateRequired()) return "";
@@ -16949,7 +18915,15 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       const totalSteps = 3;
       const progressPct = Math.round(step / totalSteps * 100);
       const obSfx = portalClassSuffix(d.classLevel, d.board);
-      const subOpts = [
+      const isUnder10Ob = d.classLevel === "6th" || d.classLevel === "7th" || d.classLevel === "8th" || d.classLevel === "9th" || d.classLevel === "10th";
+      const subOpts = isUnder10Ob ? [
+        { id: `science${obSfx}`, lbl: obT("🔬 Science", "🔬 विज्ञान") },
+        { id: `mathematics${obSfx}`, lbl: obT("📐 Mathematics", "📐 गणित") },
+        { id: `social_science${obSfx}`, lbl: obT("🌍 Social Science", "🌍 सामाजिक विज्ञान") },
+        { id: `english${obSfx}`, lbl: obT("📘 English", "📘 अंग्रेज़ी") },
+        { id: `hindi${obSfx}`, lbl: obT("📙 Hindi", "📙 हिंदी") },
+        { id: `urdu${obSfx}`, lbl: obT("📗 Urdu (اردو)", "📗 उर्दू (اردو)") }
+      ] : [
         { id: `biology${obSfx}`, lbl: obT("🧬 Biology", "🧬 जीव विज्ञान") },
         { id: `mathematics${obSfx}`, lbl: obT("📐 Mathematics", "📐 गणित") },
         { id: `physics${obSfx}`, lbl: obT("⚡ Physics", "⚡ भौतिकी") },
@@ -16959,12 +18933,21 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         { id: `urdu${obSfx}`, lbl: obT("📗 Urdu (اردو)", "📗 उर्दू (اردو)") }
       ];
       const goalOpts = [
-        { id: "board_12", title: obT("🏫 School Boards (Class 10–12)", "🏫 स्कूल बोर्ड (कक्षा 10–12)"), sub: "BSEB · CBSE · NCERT" },
-        { id: "competitive", title: obT("🔬 Competitive: NEET / JEE / IAT", "🔬 प्रतियोगी: NEET / JEE / IAT"), sub: obT("All-India entrance pathways", "प्रवेश परीक्षा तैयारी") },
-        { id: "foundation", title: obT("🏛️ Foundation (Class 10–11)", "🏛️ फ़ाउंडेशन (कक्षा 10–11)"), sub: obT("Strong NCERT concepts & Olympiads", "मज़बूत NCERT आधार") }
+        { id: "board", title: obT("🏫 School Boards (Class 6–12)", "🏫 स्कूल बोर्ड (कक्षा 6–12)"), sub: "BSEB · CBSE · ICSE · State Board" },
+        { id: "entrance", title: obT("🔬 Entrance: NEET / JEE / IAT / CUET", "🔬 प्रवेश परीक्षा: NEET / JEE / IAT / CUET"), sub: obT("Class 11–12+ Competitive Entrance", "कक्षा 11–12+ प्रवेश तैयारी") },
+        { id: "competitive", title: obT("🏆 Competitive: Olympiads / JNVST / NTSE", "🏆 प्रतियोगी: ओलंपियाड / JNVST / NTSE"), sub: obT("Class 6–10 Scholarship & Exam Tracks", "छात्रवृत्ति एवं प्रतियोगी परीक्षा") }
       ];
-      const boardOpts = ["BSEB", "CBSE", "NCERT"];
+      const boardOpts = ["BSEB", "CBSE", "ICSE", "State Board"];
       const classOpts = ["12th", "11th", "10th", "9th", "8th", "7th", "6th"];
+      const streamOpts = isUnder10Ob ? [] : [
+        { id: "pcmb", lbl: "PCMB" },
+        { id: "pcm", lbl: "PCM" },
+        { id: "pcb", lbl: "PCB" },
+        { id: "custom", lbl: obT("Custom", "कस्टम") }
+      ];
+      const obTracks = _sharedGetTracksForProfile ? _sharedGetTracksForProfile(d.classLevel || "12th", d.board || "BSEB", d.goalCategory || "board") : [];
+      const obAutoFetchOn = _sharedIsOfficialNoticeAutofetchEligible ? _sharedIsOfficialNoticeAutofetchEligible({ classLevel: d.classLevel || "12th", board: d.board || "BSEB", goalCategory: d.goalCategory || "board", targetTrackId: d.targetTrackId || "" }) : true;
+      const obDistricts = ["Patna", "Gaya", "Muzaffarpur", "Bhagalpur", "Darbhanga", "Purnia", "Samastipur", "Begusarai", "Saran", "Nalanda", "Vaishali", "Rohtas", "Munger", "East Champaran", "West Champaran", "Madhubani", "Siwan", "Gopalganj", "Saharsa", "Katihar", "Bhojpur", "Aurangabad", "New Delhi", "Bengaluru", "Kota", "Prayagraj", "Other / India"];
       const qGoal = Math.max(10, Math.min(60, Number(d.dailyTargetGoal) || 10));
       const cGoal = Math.max(5, Math.min(40, Number(d.cardsGoal) || 5));
       const chGoal = Math.max(1, Math.min(3, Number(d.chaptersGoal) || 1));
@@ -16976,12 +18959,22 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px;">
           ${renderPortalAvatarSvg(d.studentAvatar || "scholar")}
           <div style="min-width:0;">
-            <div class="onboarding-title" style="margin-bottom:2px;">${obT("Welcome to AbhyasOS! Set up your profile", "AbhyasOS में स्वागत है! प्रोफ़ाइल बनाएँ")}</div>
-            <div class="onboarding-sub" style="margin-bottom:0;">${obT("Enter your name and choose your study medium.", "अपना नाम लिखें और अध्ययन माध्यम चुनें।")}</div>
+            <div class="onboarding-title" style="margin-bottom:2px;">${obT("Welcome to AbhyasOS! Build Your Profile", "AbhyasOS में स्वागत है! प्रोफ़ाइल बनाएँ")}</div>
+            <div class="onboarding-sub" style="margin-bottom:0;">${obT("Enter your name, city/district, and study medium.", "अपना नाम, ज़िला/शहर और अध्ययन माध्यम चुनें।")}</div>
           </div>
         </div>
-        <label style="display:block;font-size:11px;font-weight:800;color:var(--muted);margin-bottom:5px;">${obT("Full Name", "पूरा नाम")}</label>
-        <input type="text" id="inputPortalObName" maxlength="48" value="${esc2(d.studentName)}" placeholder="${obT("Your full name", "आपका पूरा नाम")}" style="width:100%;min-height:42px;padding:9px 11px;border-radius:11px;border:1.5px solid var(--brand);background:var(--bg);color:var(--ink);font:inherit;font-size:15px;font-weight:700;" />
+        <div style="display:grid;grid-template-columns:1.2fr 0.8fr;gap:8px;">
+          <div>
+            <label style="display:block;font-size:11px;font-weight:800;color:var(--muted);margin-bottom:4px;">${obT("Full Name", "पूरा नाम")}</label>
+            <input type="text" id="inputPortalObName" maxlength="48" value="${esc2(d.studentName)}" placeholder="${obT("Your full name", "आपका पूरा नाम")}" style="width:100%;min-height:40px;padding:8px 10px;border-radius:11px;border:1.5px solid var(--brand);background:var(--bg);color:var(--ink);font:inherit;font-size:14px;font-weight:700;" />
+          </div>
+          <div>
+            <label style="display:block;font-size:11px;font-weight:800;color:var(--muted);margin-bottom:4px;">${obT("District / City", "ज़िला / शहर")}</label>
+            <select id="selectPortalObDistrict" style="width:100%;min-height:40px;padding:8px 8px;border-radius:11px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:13px;font-weight:700;">
+              ${obDistricts.map((dist) => `<option value="${esc2(dist)}" ${(d.studentDistrict || "Patna") === dist ? "selected" : ""}>${esc2(dist)}</option>`).join("")}
+            </select>
+          </div>
+        </div>
         <div style="font-size:11px;font-weight:800;color:var(--muted);margin-top:10px;">${obT("Study Medium", "अध्ययन माध्यम")}</div>
         <div class="onboarding-choice-grid">
           <button type="button" class="onboarding-choice-btn ${d.studyMedium === "en" ? "active" : ""}" data-p-ob-med="en"><strong>English Medium</strong><span style="display:block;font-size:10.8px;color:var(--muted);margin-top:2px;">NCERT Science, PYQs &amp; Entrance Notes</span></button>
@@ -16990,14 +18983,14 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       `;
       } else if (step === 2) {
         body = `
-        <div class="onboarding-title">🎯 ${obT("Goal, Board & Class", "लक्ष्य, बोर्ड और कक्षा")}</div>
-        <div class="onboarding-sub">${obT("Choose your goal category, board, class & subjects.", "अपना लक्ष्य वर्ग, बोर्ड, कक्षा और विषय चुनें।")}</div>
-        <div style="display:flex;flex-direction:column;gap:6px;margin-bottom:10px;">
+        <div class="onboarding-title">🎯 ${obT("Goal, Board, Class & Exam Track", "लक्ष्य, बोर्ड, कक्षा और परीक्षा ट्रैक")}</div>
+        <div class="onboarding-sub">${obT("Select your pathway, class (6–12), exam track & subjects.", "अपना लक्ष्य वर्ग, कक्षा (6–12), परीक्षा ट्रैक और विषय चुनें।")}</div>
+        <div style="display:flex;flex-direction:column;gap:6px;margin-bottom:8px;">
           ${goalOpts.map(function(g) {
           return `<button type="button" class="onboarding-choice-btn ${d.goalCategory === g.id ? "active" : ""}" data-p-ob-goal="${g.id}"><strong>${esc2(g.title)}</strong><span style="display:block;font-size:10.6px;color:var(--muted);margin-top:2px;">${esc2(g.sub)}</span></button>`;
         }).join("")}
         </div>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px;">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px;">
           <div>
             <div style="font-size:11px;font-weight:800;color:var(--muted);margin-bottom:4px;">${obT("Board", "बोर्ड")}</div>
             <div style="display:flex;gap:4px;flex-wrap:wrap;">
@@ -17015,9 +19008,28 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
             </div>
           </div>
         </div>
-        <div style="font-size:11px;font-weight:800;color:var(--muted);margin-bottom:5px;">⚛️ ${obT("Active Subjects (PCMB & Languages)", "सक्रिय विषय (PCMB और भाषा)")}</div>
+        ${obTracks.length > 0 ? `
+          <div style="margin-bottom:8px;">
+            <div style="font-size:11px;font-weight:800;color:var(--muted);margin-bottom:4px;">🧭 ${obT("Target Exam Track", "लक्ष्य परीक्षा ट्रैक")}</div>
+            <div style="display:flex;gap:5px;flex-wrap:wrap;">
+              ${obTracks.map((tr) => `<button type="button" class="btn btn-sm ${d.targetTrackId === tr.id ? "btn-primary" : ""}" data-p-ob-track="${esc2(tr.id)}">${esc2(obT(tr.labelEn, tr.labelHi))}</button>`).join("")}
+            </div>
+          </div>
+        ` : ""}
+        ${streamOpts.length > 0 ? `
+          <div style="margin-bottom:8px;">
+            <div style="font-size:11px;font-weight:800;color:var(--muted);margin-bottom:4px;">🧪 ${obT("Stream", "संकाय")}</div>
+            <div style="display:flex;gap:5px;flex-wrap:wrap;">
+              ${streamOpts.map((st) => `<button type="button" class="btn btn-sm ${(d.stream || "pcmb") === st.id ? "btn-primary" : ""}" data-p-ob-stream="${st.id}">${esc2(st.lbl)}</button>`).join("")}
+            </div>
+          </div>
+        ` : ""}
+        <div style="font-size:11px;font-weight:800;color:var(--muted);margin-bottom:4px;">⚛️ ${obT("Active Subjects", "सक्रिय विषय")}</div>
         <div class="onboarding-choice-grid">
           ${subOpts.map((s) => `<button type="button" class="onboarding-choice-btn ${d.enabledSubjects.includes(s.id) ? "active" : ""}" data-p-ob-sub="${s.id}"><strong>${d.enabledSubjects.includes(s.id) ? "✓ " : ""}${esc2(s.lbl)}</strong></button>`).join("")}
+        </div>
+        <div style="margin-top:8px;padding:7px 10px;border-radius:10px;font-size:11px;font-weight:700;background:${obAutoFetchOn ? "rgba(16,185,129,0.10)" : "rgba(100,116,139,0.12)"};color:${obAutoFetchOn ? "#10b981" : "var(--muted)"};">
+          ${obAutoFetchOn ? obT("🔔 Official Board/Exam Notices Auto-Fetch: ACTIVE (Class 9–12 / CBSE / BSEB / Competition)", "🔔 आधिकारिक बोर्ड/परीक्षा सूचना ऑटो-फ़ेच: सक्रिय (कक्षा 9–12 / CBSE / BSEB / प्रतियोगी)") : obT("🔕 Official Notice Auto-Fetch: OFF for regular Class 6–8 school tracks (switch to Competition to enable)", "🔕 आधिकारिक सूचना ऑटो-फ़ेच: सामान्य कक्षा 6–8 के लिए बंद (सक्रिय करने हेतु प्रतियोगी चुनें)")}
         </div>
       `;
       } else {
@@ -17172,9 +19184,61 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
               }
             } catch (_e) {
             }
+          },
+          onOpenNotes: function(subjectId, chapterId) {
+            try {
+              const bridge = window.AndroidBridge;
+              if (bridge && bridge.openChapterNotes) bridge.openChapterNotes(subjectId, chapterId);
+            } catch (_e) {
+            }
+          },
+          onOpenRevision: function(subjectId) {
+            try {
+              const bridge = window.AndroidBridge;
+              if (bridge && bridge.openRevisionTab) bridge.openRevisionTab(subjectId, 1);
+            } catch (_e) {
+            }
           }
         });
       }
+      document.querySelectorAll("[data-official-feed-card]").forEach(function(el) {
+        if (el.dataset.jeeFeedLoaded) return;
+        el.dataset.jeeFeedLoaded = "1";
+        const kind = el.dataset.kind === "NEET" ? "NEET" : "JEE";
+        (async function() {
+          try {
+            let feed = kind === "NEET" ? portalNeetFeedCache : portalJeeFeedCache;
+            if (!feed) {
+              feed = await portalFetchOfficialFeed(kind);
+              if (kind === "NEET") portalNeetFeedCache = feed;
+              else portalJeeFeedCache = feed;
+            }
+            if (_sharedRenderJeeOfficialCardHtml) {
+              el.outerHTML = _sharedRenderJeeOfficialCardHtml(feed, studyMedium === "en", kind);
+              const newCard = document.querySelector("[data-official-feed-card]");
+              if (newCard && _sharedBindExamPackEvents) {
+                _sharedBindExamPackEvents(newCard, {
+                  onOpenTab: function(tab) {
+                    try {
+                      const bridge = window.AndroidBridge;
+                      if (tab === "notes" && bridge && bridge.openChapterNotes) {
+                        bridge.openChapterNotes(qrSubjectId || "biology", 1);
+                      } else if (tab === "revision" && bridge && bridge.openRevisionTab) {
+                        bridge.openRevisionTab(qrSubjectId || "biology", 1);
+                      } else if (tab === "tests") {
+                        const quickTestBtn = document.getElementById("btnPortalQuickLiveTest");
+                        if (quickTestBtn) quickTestBtn.click();
+                      }
+                    } catch (_e) {
+                    }
+                  }
+                });
+              }
+            }
+          } catch (_e) {
+          }
+        })();
+      });
       document.querySelectorAll("[data-cd-year]").forEach((btn) => {
         btn.onclick = function() {
           const yr = Number(this.getAttribute("data-cd-year"));
@@ -17378,6 +19442,10 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       if (obNameEl) obNameEl.oninput = function() {
         portalOnboardingDraft.studentName = this.value.slice(0, 48);
       };
+      const obDistEl = document.getElementById("selectPortalObDistrict");
+      if (obDistEl) obDistEl.onchange = function() {
+        portalOnboardingDraft.studentDistrict = this.value || "Patna";
+      };
       bindPortalCommunityEvents();
       document.querySelectorAll("[data-p-ob-med]").forEach((b) => {
         b.onclick = function() {
@@ -17387,35 +19455,35 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       });
       document.querySelectorAll("[data-p-ob-goal]").forEach((b) => {
         b.onclick = function() {
-          portalOnboardingDraft.goalCategory = this.getAttribute("data-p-ob-goal") || "board_12";
+          portalOnboardingDraft.goalCategory = this.getAttribute("data-p-ob-goal") || "board";
+          portalSyncOnboardingSubjects(portalOnboardingDraft);
           renderDashboard();
         };
       });
       document.querySelectorAll("[data-p-ob-board]").forEach((b) => {
         b.onclick = function() {
           portalOnboardingDraft.board = this.getAttribute("data-p-ob-board") || "BSEB";
-          if (portalOnboardingDraft.classLevel === "11th") {
-            const sfx = portalClassSuffix("11th", portalOnboardingDraft.board);
-            const mapped = Array.from(new Set((portalOnboardingDraft.enabledSubjects || []).map(function(id) {
-              return baseSubjectIdPortal(id) + sfx;
-            })));
-            portalOnboardingDraft.enabledSubjects = mapped.length > 0 ? mapped : ["biology", "physics", "chemistry", "mathematics", "english", "hindi"].map(function(id) {
-              return id + sfx;
-            });
-          }
+          portalSyncOnboardingSubjects(portalOnboardingDraft);
           renderDashboard();
         };
       });
       document.querySelectorAll("[data-p-ob-class]").forEach((b) => {
         b.onclick = function() {
           portalOnboardingDraft.classLevel = this.getAttribute("data-p-ob-class") || "12th";
-          const sfx = portalClassSuffix(portalOnboardingDraft.classLevel, portalOnboardingDraft.board);
-          const mapped = Array.from(new Set((portalOnboardingDraft.enabledSubjects || []).map(function(id) {
-            return baseSubjectIdPortal(id) + sfx;
-          })));
-          portalOnboardingDraft.enabledSubjects = mapped.length > 0 ? mapped : ["biology", "physics", "chemistry", "mathematics", "english", "hindi"].map(function(id) {
-            return id + sfx;
-          });
+          portalSyncOnboardingSubjects(portalOnboardingDraft);
+          renderDashboard();
+        };
+      });
+      document.querySelectorAll("[data-p-ob-track]").forEach((b) => {
+        b.onclick = function() {
+          portalOnboardingDraft.targetTrackId = this.getAttribute("data-p-ob-track") || "";
+          renderDashboard();
+        };
+      });
+      document.querySelectorAll("[data-p-ob-stream]").forEach((b) => {
+        b.onclick = function() {
+          portalOnboardingDraft.stream = this.getAttribute("data-p-ob-stream") || "pcmb";
+          portalSyncOnboardingSubjects(portalOnboardingDraft);
           renderDashboard();
         };
       });
@@ -17429,6 +19497,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
             set.add(sid);
           }
           portalOnboardingDraft.enabledSubjects = Array.from(set);
+          portalOnboardingDraft.stream = "custom";
           renderDashboard();
         };
       });
@@ -17509,16 +19578,13 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         };
       }
       const finishPortalOnboarding = function() {
-        if (portalOnboardingDraft.classLevel === "6th" || portalOnboardingDraft.classLevel === "7th" || portalOnboardingDraft.classLevel === "8th" || portalOnboardingDraft.classLevel === "9th" || portalOnboardingDraft.classLevel === "10th" || portalOnboardingDraft.classLevel === "11th" || portalOnboardingDraft.classLevel === "12th") {
-          const sfx = portalClassSuffix(portalOnboardingDraft.classLevel, portalOnboardingDraft.board);
-          portalOnboardingDraft.enabledSubjects = Array.from(new Set((portalOnboardingDraft.enabledSubjects || []).map(function(id) {
-            return baseSubjectIdPortal(id) + sfx;
-          })));
-          enabledSubjectsSet = new Set(portalOnboardingDraft.enabledSubjects);
-          modelPapers = [];
-          practiceSetsCatalogCache = null;
-          rawSubjectsIndex = [];
-        }
+        portalSyncOnboardingSubjects(portalOnboardingDraft);
+        enabledSubjectsSet = new Set(portalOnboardingDraft.enabledSubjects);
+        studyMedium = portalOnboardingDraft.studyMedium === "en" ? "en" : "hi";
+        modelPapers = [];
+        practiceSetsCatalogCache = null;
+        rawSubjectsIndex = [];
+        if (portalOnboardingDraft.targetTrackId) portalExamPackTrackId = portalOnboardingDraft.targetTrackId;
         portalOnboardingOpen = false;
         portalStudentAvatar = portalOnboardingDraft.studentAvatar || "scholar";
         const chosenTheme = normalizePortalThemeId(
@@ -17539,7 +19605,10 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
           localStorage.setItem("bseb_onboarding_profile_v1", JSON.stringify({
             goalCategory: portalOnboardingDraft.goalCategory,
             board: portalOnboardingDraft.board,
-            classLevel: portalOnboardingDraft.classLevel
+            classLevel: portalOnboardingDraft.classLevel,
+            stream: portalOnboardingDraft.stream || "pcmb",
+            targetTrackId: portalOnboardingDraft.targetTrackId || "",
+            district: portalOnboardingDraft.studentDistrict || "Patna"
           }));
         } catch (_e) {
         }
@@ -21536,6 +23605,29 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
           testHubSubjectId = null;
           changed = true;
         }
+        if (data.goalCategory) portalOnboardingDraft.goalCategory = String(data.goalCategory);
+        if (data.board) portalOnboardingDraft.board = String(data.board);
+        if (data.classLevel) portalOnboardingDraft.classLevel = String(data.classLevel);
+        if (data.stream) portalOnboardingDraft.stream = String(data.stream);
+        if (data.targetTrackId) {
+          portalOnboardingDraft.targetTrackId = String(data.targetTrackId);
+          portalExamPackTrackId = String(data.targetTrackId);
+          changed = true;
+        }
+        if (typeof data.featureControlsJson === "string" && data.featureControlsJson) {
+          try {
+            const parsedFc = JSON.parse(data.featureControlsJson);
+            if (parsedFc && typeof parsedFc === "object") {
+              portalFeatureControls = parsedFc;
+              try {
+                localStorage.setItem(PORTAL_FEATURE_CONTROLS_KEY, JSON.stringify(parsedFc));
+              } catch (_e) {
+              }
+              changed = true;
+            }
+          } catch (_e) {
+          }
+        }
         if (typeof data.floatingAiBubbleEnabled === "boolean" && typeof window.setPortalFloatingAiEnabled === "function") {
           window.setPortalFloatingAiEnabled(data.floatingAiBubbleEnabled);
         }
@@ -23024,7 +25116,25 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
     EXAM_TRACK_PACKS,
     getExamTrackPackById,
     renderExamPackHtml,
-    bindExamPackEvents
+    bindExamPackEvents,
+    renderJeeOfficialCardHtml,
+    renderDualDashboardHtml,
+    classifySyllabusScope,
+    ABHYAS_TRACKS,
+    APP_FEATURES_CATALOG,
+    FEATURE_CONTROL_SCOPES,
+    DEFAULT_FEATURE_CONTROLS,
+    PROFILE_BOARDS,
+    PROFILE_CLASSES,
+    getTracksForProfile,
+    pickDefaultTrackForProfile,
+    resolveSubjectsForStream,
+    normalizeProfileBoard,
+    normalizeProfileClassLevel,
+    normalizeProfileGoalCategory,
+    normalizeProfileStream,
+    isOfficialNoticeAutofetchEligible,
+    checkFeatureEnabledForProfile
   };
   bootPortalRuntime(sharedDeps);
 })();

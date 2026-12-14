@@ -508,7 +508,7 @@ export interface PrintState {
   realPhysicalScale: boolean;
 }
 
-export type ActiveTab = 'dashboard' | 'notes' | 'revision' | 'tests';
+export type ActiveTab = 'dashboard' | 'notes' | 'revision' | 'tests' | 'notices';
 export type ExportScope = 'single' | 'unit' | 'custom' | 'book';
 export type ThemeMode =
   | 'abhyas-dark'
@@ -698,6 +698,10 @@ export interface StoredSettings {
   uiScale: number;
   classLevel: '6' | '7' | '8' | '9' | '10' | '11' | '12';
   board11: 'CBSE' | 'BSEB';
+  goalCategory?: 'board' | 'entrance' | 'competitive';
+  board?: 'BSEB' | 'CBSE' | 'ICSE' | 'State Board';
+  stream?: 'pcmb' | 'pcm' | 'pcb' | 'custom';
+  targetTrackId?: string;
   enabledSubjects: string[];
   defaultSubjectId: string;
   defaultPrintPreset: PresetPref;

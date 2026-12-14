@@ -1,0 +1,38 @@
+name: JEE + NEET Official Feed Sync
+
+# Auto-fetch official JEE & NEET notifications + paper links daily.
+# Scripts only talk to official sites (jeemain.nta.nic.in, jeeadv.ac.in, neet.nta.nic.in)
+# and WRITE public/notes_data/jee_official_feed.json + neet_official_feed.json
+# (never wipe data on failure).
+
+on:
+  schedule:
+    - cron: '17 3 * * *' # daily 08:47 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Fetch official JEE + NEET feeds
+        run: |
+          node scripts/fetch-jee-official.mjs
+          node scripts/fetch-neet-official.mjs
+      - name: Commit updated feed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add public/notes_data/jee_official_feed.json android/app/src/main/assets/notes_data/jee_official_feed.json public/notes_data/neet_official_feed.json android/app/src/main/assets/notes_data/neet_official_feed.json
+          if git diff --cached --quiet; then
+            echo "No JEE feed changes."
+          else
+            git commit -m "chore: JEE+NEET official feed auto-sync [skip ci]"
+            git push
+          fi

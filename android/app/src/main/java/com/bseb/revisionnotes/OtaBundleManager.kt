@@ -125,6 +125,7 @@ object OtaBundleManager {
         val safeMode = when (mode) {
             "tests" -> "tests"
             "revision" -> "revision"
+            "notices" -> "notices"
             else -> "dashboard"
         }
         val installedOtaVersion = AppPreferences.getOtaBundleVersion(context)

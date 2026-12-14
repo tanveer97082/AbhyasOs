@@ -1,11 +1,11 @@
 {
   "appName": "AbhyasOS",
   "tagline": "Science & Entrance Operating System",
-  "bundleVersion": "2026.12.07-138",
-  "generatedAt": "2026-12-14T16:42:15Z",
+  "bundleVersion": "2026.12.07-139",
+  "generatedAt": "2026-12-14T17:14:47Z",
   "repo": "tanveer97082/AbhyasOs",
   "branch": "main",
-  "fileCount": 792,
+  "fileCount": 793,
   "updateRouter": {
     "globalOemRouterEnabled": false,
     "stores": {
@@ -142,8 +142,8 @@
     {
       "path": "notes_data/bseb_2027_notices.json",
       "sourcePath": "android/app/src/main/assets/notes_data/bseb_2027_notices.json",
-      "sha256": "d5d8d58b8921046d43d755ee04ee45b0b0710f000034c4ba3730e7e33c86d0b1",
-      "size": 9830
+      "sha256": "5354c2d4c0902a4e9518d6c41548d70e696dfbb98debbbeb5c0e7318bdb0ce78",
+      "size": 14329
     },
     {
       "path": "notes_data/chemistry/ch01.json",
@@ -4064,6 +4064,12 @@
       "size": 4424
     },
     {
+      "path": "notes_data/jee_official_feed.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/jee_official_feed.json",
+      "sha256": "97c792abafdc76c1137d07ccc497cdac4b39a55fb21649a6249d0a2a6561155b",
+      "size": 23891
+    },
+    {
       "path": "notes_data/mathematics/ch01.json",
       "sourcePath": "android/app/src/main/assets/notes_data/mathematics/ch01.json",
       "sha256": "3584ba9f173d543d7432fc4d6bbc1ccb5b2a52910d91cb777407c4e2c850d51b",
@@ -4780,8 +4786,8 @@
     {
       "path": "portal/exam_portal.js",
       "sourcePath": "android/app/src/main/assets/portal/exam_portal.js",
-      "sha256": "014c6912c1c793c2439ac820fd8f8629f322624f99792520f12f718489007ef5",
-      "size": 1384215
+      "sha256": "8fb2957e93362e20f39109931194d8c014e422845af29312e59e70eabaf89f69",
+      "size": 1434389
     },
     {
       "path": "update_router.json",

@@ -280,6 +280,16 @@ export const ABHYAS_TRACKS: AbhyasTrackMeta[] = [
     focusHi: 'NSEP, NSEC, NSEB व सीनियर साइंस ओलंपियाड',
     recommendedSubjects: ['physics', 'chemistry', 'mathematics', 'biology'],
   },
+  {
+    id: 'board_neet_jee',
+    category: 'competitive_entrances',
+    name: 'Board + NEET/JEE (Dual)',
+    shortName: 'BOARD+NEET/JEE',
+    badge: '🔀',
+    focusEn: 'Appearing students: Board (11–12) + NEET/JEE merged dashboard, syllabus, notes & revision',
+    focusHi: 'Appearing students: बोर्ड (11–12) + NEET/JEE संयुक्त dashboard, syllabus, notes व revision',
+    recommendedSubjects: ['physics', 'chemistry', 'mathematics', 'biology'],
+  },
 ];
 
 const ABHYAS_TRACK_KEY = 'abhyasos_target_track_v1';

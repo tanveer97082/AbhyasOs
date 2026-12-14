@@ -154,14 +154,32 @@ internal fun MainActivity.isOfficialBsebDomain(rawUrl: String): Boolean {
         val uri = Uri.parse(clean)
         val scheme = uri.scheme?.lowercase(Locale.US).orEmpty()
         val host = uri.host?.lowercase(Locale.US).orEmpty()
-        scheme == "https" && (
-            host == "biharboardonline.bihar.gov.in" ||
-                host == "seniorsecondary.biharboardonline.com" ||
-                host == "secondary.biharboardonline.com" ||
-                host == "biharboardonline.com" ||
-                host.endsWith(".biharboardonline.com") ||
-                host.endsWith(".bihar.gov.in")
-            )
+        val exactOrSub = listOf(
+            "biharboardonline.bihar.gov.in",
+            "seniorsecondary.biharboardonline.com",
+            "secondary.biharboardonline.com",
+            "biharboardonline.com",
+            "bihar.gov.in",
+            "cbse.gov.in",
+            "www.cbse.gov.in",
+            "cbseacademic.nic.in",
+            "cbseresults.nic.in",
+            "ncert.nic.in",
+            "nta.ac.in",
+            "exams.nta.ac.in",
+            "neet.nta.nic.in",
+            "jeemain.nta.nic.in",
+            "navodaya.gov.in",
+            "olympiads.hbcse.tifr.res.in",
+            "iiseradmission.in",
+            "sainikschool.ncog.gov.in",
+            "amucontrollerexams.com",
+            "jmicoe.in",
+            "emrs.tribal.gov.in",
+            "education.gov.in",
+            "scholarships.gov.in"
+        )
+        scheme == "https" && exactOrSub.any { host == it || host.endsWith(".$it") }
     }.getOrDefault(false)
 }
 
@@ -175,10 +193,14 @@ internal fun MainActivity.filterSep2026OnwardNotices(rawJson: String): JSONArray
     }.getOrNull() ?: return out
 
     val relevanceTokens = listOf(
-        "2026", "2027", "2028", "2025–27", "2025-27", "2026–28", "2026-28",
-        "inter", "intermediate", "class 12", "इंटर", "कक्षा 12",
-        "sent-up", "सेंट-अप", "admit", "एडमिट", "model", "मॉडल", "practical", "प्रैक्टिकल",
-        "registration", "पंजीयन", "परीक्षा फॉर्म", "timetable", "date sheet"
+        "2026", "2027", "2028", "2025–27", "2025-27", "2026–28", "2026-28", "2026–27", "2026-27",
+        "inter", "intermediate", "matric", "secondary", "cbse", "bseb", "ncert",
+        "class 9", "class 10", "class 11", "class 12",
+        "कक्षा 9", "कक्षा 10", "कक्षा 11", "कक्षा 12", "इंटर", "मैट्रिक",
+        "neet", "jee", "iiser", "iat", "jnvst", "navodaya", "aissee", "sainik",
+        "rms", "nmms", "nsejs", "ioqm", "olympiad", "simultala", "amu", "jmi", "emrs",
+        "sent-up", "सेंट-अप", "admit", "एडमिट", "model", "मॉडल", "sample paper", "practical", "प्रैक्टिकल", "प्रायोगिक",
+        "registration", "पंजीयन", "परीक्षा फॉर्म", "timetable", "date sheet", "datesheet", "circular"
     )
     val spamTokens = listOf("rumor", "unofficial", "leaked", "viral paper", "clickbait", "2024 result", "2025 result")
 
@@ -328,9 +350,20 @@ internal fun MainActivity.updateNoticeBadgeFromPrefs(arr: JSONArray) {
 
 
 internal fun MainActivity.refreshOfficialNoticesBadgeAsync() {
+    if (!AppPreferences.isOfficialNoticeAutofetchEligible(this) ||
+        !AppPreferences.isFeatureEnabled(this, "official_notices")
+    ) {
+        cachedNoticesJson = JSONArray()
+        runOnUiThread {
+            if (!isFinishing && !isDestroyed) {
+                binding.topAppBar.tvNoticeBadge.visibility = View.GONE
+            }
+        }
+        return
+    }
     lifecycleScope.launch(Dispatchers.IO) {
         val raw = fetchOrFallbackBsebNoticesJson()
-        val arr = filterSep2026OnwardNotices(raw)
+        val arr = filterNoticesForProfile(filterSep2026OnwardNotices(raw))
         cachedNoticesJson = arr
         maybePostNewNoticeNotification(arr)
         withContext(Dispatchers.Main) {
@@ -338,6 +371,57 @@ internal fun MainActivity.refreshOfficialNoticesBadgeAsync() {
             updateNoticeBadgeFromPrefs(arr)
         }
     }
+}
+
+internal fun MainActivity.filterNoticesForProfile(allNotices: JSONArray): JSONArray {
+    if (!AppPreferences.isOfficialNoticeAutofetchEligible(this)) return JSONArray()
+    val cls = AppPreferences.getClassLevel(this)
+    val board = AppPreferences.getStudentBoard(this)
+    val goal = AppPreferences.getGoalCategory(this)
+    val tid = AppPreferences.getTargetTrackId(this)
+    val out = JSONArray()
+    for (i in 0 until allNotices.length()) {
+        val item = allNotices.optJSONObject(i) ?: continue
+        val scope = item.optString("scope", "").trim().lowercase(Locale.US).ifBlank {
+            val src = (item.optString("officialSource") + " " + item.optString("url")).lowercase(Locale.US)
+            when {
+                src.contains("cbse") -> "cbse"
+                src.contains("nta") || src.contains("iiser") -> "competitive"
+                src.contains("navodaya") || src.contains("olympiad") || src.contains("sainik") -> "under10_entrance"
+                else -> "bseb"
+            }
+        }
+        val tracksArr = item.optJSONArray("trackIds")
+        var trackMatch = false
+        if (tracksArr != null) {
+            for (j in 0 until tracksArr.length()) {
+                if (tracksArr.optString(j) == tid) {
+                    trackMatch = true
+                    break
+                }
+            }
+        }
+        val classesArr = item.optJSONArray("classes")
+        var classMatch = (classesArr == null || classesArr.length() == 0)
+        if (!classMatch && classesArr != null) {
+            for (j in 0 until classesArr.length()) {
+                if (classesArr.optString(j) == cls) {
+                    classMatch = true
+                    break
+                }
+            }
+        }
+        val include = when {
+            scope == "all" || trackMatch -> true
+            goal == "competitive" -> scope == "competitive" || (classMatch && scope == if (board == "CBSE") "cbse" else "bseb")
+            goal == "entrance" -> scope == "under10_entrance" || ((cls == "9" || cls == "10") && classMatch && scope == if (board == "CBSE") "cbse" else "bseb")
+            board == "CBSE" -> scope == "cbse" && classMatch
+            board == "BSEB" -> scope == "bseb" && classMatch
+            else -> (scope == "cbse" || scope == "bseb") && classMatch
+        }
+        if (include) out.put(item)
+    }
+    return out
 }
 
 
@@ -458,13 +542,14 @@ internal fun MainActivity.showOfficialBsebNoticesDrawer() {
         layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
     }
     val tvDrawerTitle = TextView(this).apply {
-        text = if (isEn) "🔔 Notifications & Updates" else "🔔 सूचनाएँ व अपडेट्स"
+        text = if (isEn) "🔔 Official Board & Exam Notices" else "🔔 आधिकारिक बोर्ड व परीक्षा सूचनाएँ"
         setTextColor(primaryInk)
         setTextSize(TypedValue.COMPLEX_UNIT_SP, 15.5f)
         setTypeface(null, Typeface.BOLD)
     }
     val tvDrawerSub = TextView(this).apply {
-        text = if (isEn) "AbhyasOS · Official Circulars & System Releases" else "AbhyasOS · आधिकारिक परिपत्र व सिस्टम अपडेट्स"
+        val clsLbl = "Class ${AppPreferences.getClassLevel(hostActivity)} · ${AppPreferences.getStudentBoard(hostActivity)}"
+        text = if (isEn) "AbhyasOS · $clsLbl · Official Circulars" else "AbhyasOS · $clsLbl · आधिकारिक परिपत्र"
         setTextColor(secondaryInk)
         setTextSize(TypedValue.COMPLEX_UNIT_SP, 11f)
     }
@@ -501,48 +586,10 @@ internal fun MainActivity.showOfficialBsebNoticesDrawer() {
     })
     root.addView(header)
 
-    // Two Clean Top Tabs: BSEB Board Notices | System & Feature Updates
-    var activeNotifTab = "notices"
-    val topTabsRow = LinearLayout(this).apply {
-        orientation = LinearLayout.HORIZONTAL
-        setPadding((4 * dp).roundToInt(), (4 * dp).roundToInt(), (4 * dp).roundToInt(), (4 * dp).roundToInt())
-        background = GradientDrawable().apply {
-            cornerRadius = 11 * dp
-            setColor(cardBg)
-            setStroke((1 * dp).roundToInt().coerceAtLeast(1), borderCol)
-        }
-        layoutParams = LinearLayout.LayoutParams(
-            LinearLayout.LayoutParams.MATCH_PARENT,
-            LinearLayout.LayoutParams.WRAP_CONTENT
-        ).apply { topMargin = (8 * dp).roundToInt() }
-    }
-    val btnTabNotices = MaterialButton(this).apply {
-        text = if (isEn) "📋 BSEB Board Notices" else "📋 BSEB बोर्ड सूचनाएँ"
-        setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.5f)
-        isAllCaps = false
-        cornerRadius = (8 * dp).roundToInt()
-        insetTop = 0
-        insetBottom = 0
-        minHeight = (36 * dp).roundToInt()
-        layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f).apply {
-            marginEnd = (4 * dp).roundToInt()
-        }
-    }
-    val btnTabSystem = MaterialButton(this).apply {
-        text = if (isEn) "🚀 System & Updates" else "🚀 सिस्टम व अपडेट्स"
-        setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.5f)
-        isAllCaps = false
-        cornerRadius = (8 * dp).roundToInt()
-        insetTop = 0
-        insetBottom = 0
-        minHeight = (36 * dp).roundToInt()
-        layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
-    }
-    topTabsRow.addView(btnTabNotices)
-    topTabsRow.addView(btnTabSystem)
-    root.addView(topTabsRow)
+    val isEligibleAutofetch = AppPreferences.isOfficialNoticeAutofetchEligible(hostActivity)
+    val isNoticeFeatureAllowed = AppPreferences.isFeatureEnabled(hostActivity, "official_notices")
 
-    // Category Filter Bar (visible on BSEB Board Notices tab)
+    // Category Filter Bar
     val categories = listOf(
         "all" to if (isEn) "All Notices" else "सभी सूचनाएँ",
         "exam_form" to if (isEn) "Exam Form & Registration" else "परीक्षा फॉर्म व पंजीयन",
@@ -551,10 +598,11 @@ internal fun MainActivity.showOfficialBsebNoticesDrawer() {
         "model_datesheet" to if (isEn) "Model Paper & Date Sheet" else "मॉडल पेपर व डेट शीट"
     )
     var selectedCat = "all"
-    var latestArr = cachedNoticesJson ?: JSONArray()
+    var latestArr = if (isEligibleAutofetch && isNoticeFeatureAllowed) (cachedNoticesJson ?: JSONArray()) else JSONArray()
 
     val filterScroll = HorizontalScrollView(this).apply {
         isHorizontalScrollBarEnabled = false
+        visibility = if (isEligibleAutofetch && isNoticeFeatureAllowed) View.VISIBLE else View.GONE
         layoutParams = LinearLayout.LayoutParams(
             LinearLayout.LayoutParams.MATCH_PARENT,
             LinearLayout.LayoutParams.WRAP_CONTENT
@@ -569,178 +617,35 @@ internal fun MainActivity.showOfficialBsebNoticesDrawer() {
     val scroll = ScrollView(this).apply {
         layoutParams = LinearLayout.LayoutParams(
             LinearLayout.LayoutParams.MATCH_PARENT,
-            (410 * dp).roundToInt()
+            (430 * dp).roundToInt()
         ).apply { topMargin = (8 * dp).roundToInt() }
     }
     val listLayout = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
     scroll.addView(listLayout)
     root.addView(scroll)
 
-    fun styleNotifTopTabs() {
-        val noticesOn = activeNotifTab == "notices"
-        btnTabNotices.backgroundTintList = ColorStateList.valueOf(if (noticesOn) accentInk else Color.TRANSPARENT)
-        btnTabNotices.setTextColor(if (noticesOn) accentBtnText else secondaryInk)
-        btnTabSystem.backgroundTintList = ColorStateList.valueOf(if (!noticesOn) accentInk else Color.TRANSPARENT)
-        btnTabSystem.setTextColor(if (!noticesOn) accentBtnText else secondaryInk)
-        filterScroll.visibility = if (noticesOn) View.VISIBLE else View.GONE
-        btnMarkAll.visibility = if (noticesOn) View.VISIBLE else View.GONE
-        btnRefresh.visibility = if (noticesOn) View.VISIBLE else View.GONE
-    }
-
-    fun renderSystemUpdatesTab() {
-        listLayout.removeAllViews()
-        val appVer = InstalledAppVersion.versionName(hostActivity)
-        val otaVer = OtaBundleManager.getInstalledBundleVersion(hostActivity)
-
-        val verCard = MaterialCardView(hostActivity).apply {
-            layoutParams = LinearLayout.LayoutParams(
-                LinearLayout.LayoutParams.MATCH_PARENT,
-                LinearLayout.LayoutParams.WRAP_CONTENT
-            ).apply { bottomMargin = (10 * dp).roundToInt() }
-            radius = 12 * dp
-            cardElevation = 0f
-            strokeWidth = (1 * dp).roundToInt()
-            strokeColor = accentInk
-            setCardBackgroundColor(unreadBg)
-        }
-        val verBody = LinearLayout(hostActivity).apply {
-            orientation = LinearLayout.VERTICAL
-            val p = (12 * dp).roundToInt()
-            setPadding(p, p, p, p)
-        }
-        verBody.addView(TextView(hostActivity).apply {
-            text = if (isEn) "🚀 Installed Version & Live OTA Status" else "🚀 इंस्टॉल वर्ज़न व लाइव OTA स्थिति"
-            setTextColor(accentInk)
-            setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.5f)
-            setTypeface(null, Typeface.BOLD)
-        })
-        verBody.addView(TextView(hostActivity).apply {
-            text = "App APK: v$appVer  ·  OTA: $otaVer"
-            setTextColor(primaryInk)
-            setTextSize(TypedValue.COMPLEX_UNIT_SP, 13.5f)
-            setTypeface(null, Typeface.BOLD)
-            setPadding(0, (4 * dp).roundToInt(), 0, (4 * dp).roundToInt())
-        })
-        val tvOtaMsg = TextView(hostActivity).apply {
-            text = if (isEn) "Tap below to check GitHub ota_manifest.json and apply silent content & UI updates."
-            else "नए नोट्स, मॉडल पेपर और UI अपडेट तुरंत पाने के लिए नीचे बटन दबाएँ।"
-            setTextColor(secondaryInk)
-            setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.8f)
-        }
-        verBody.addView(tvOtaMsg)
-
-        val otaProgress = ProgressBar(hostActivity, null, android.R.attr.progressBarStyleHorizontal).apply {
-            max = 100
-            visibility = View.GONE
-            layoutParams = LinearLayout.LayoutParams(
-                LinearLayout.LayoutParams.MATCH_PARENT,
-                (7 * dp).roundToInt()
-            ).apply { topMargin = (8 * dp).roundToInt() }
-        }
-        verBody.addView(otaProgress)
-
-        val btnCheckOta = MaterialButton(hostActivity).apply {
-            text = if (isEn) "🔄 Check & Apply OTA Update" else "🔄 OTA अपडेट जाँचें व लागू करें"
-            isAllCaps = false
-            cornerRadius = (10 * dp).roundToInt()
-            backgroundTintList = ColorStateList.valueOf(accentInk)
-            setTextColor(accentBtnText)
-            layoutParams = LinearLayout.LayoutParams(
-                LinearLayout.LayoutParams.MATCH_PARENT,
-                LinearLayout.LayoutParams.WRAP_CONTENT
-            ).apply { topMargin = (10 * dp).roundToInt() }
-        }
-        btnCheckOta.setOnClickListener {
-            btnCheckOta.isEnabled = false
-            btnCheckOta.text = if (isEn) "⏳ Checking ota_manifest.json..." else "⏳ OTA अपडेट जाँच हो रही..."
-            otaProgress.visibility = View.VISIBLE
-            otaProgress.isIndeterminate = true
-            lifecycleScope.launch(Dispatchers.IO) {
-                val res = OtaBundleManager.checkAndSyncOtaBundle(hostActivity, forceRefresh = true) { done, total, label ->
-                    runOnUiThread {
-                        if (!isFinishing && !isDestroyed) {
-                            otaProgress.isIndeterminate = false
-                            otaProgress.progress = if (total > 0) ((done * 100) / total).coerceIn(5, 100) else 25
-                            tvOtaMsg.text = label
-                        }
-                    }
-                }
-                withContext(Dispatchers.Main) {
-                    if (isFinishing || isDestroyed) return@withContext
-                    btnCheckOta.isEnabled = true
-                    btnCheckOta.text = if (isEn) "🔄 Check & Apply OTA Update" else "🔄 OTA अपडेट जाँचें व लागू करें"
-                    otaProgress.isIndeterminate = false
-                    otaProgress.progress = if (res.status == OtaSyncResult.Status.FAILED) 0 else 100
-                    tvOtaMsg.text = res.message
-                    if (res.status == OtaSyncResult.Status.UPDATED) {
-                        reloadAllPortalsAfterOtaUpdate(res.bundleVersion, res.message)
-                    } else {
-                        Toast.makeText(hostActivity, res.message, Toast.LENGTH_SHORT).show()
-                    }
-                }
-            }
-        }
-        verBody.addView(btnCheckOta)
-        verCard.addView(verBody)
-        listLayout.addView(verCard)
-
-        val releases = listOf(
-            Triple(
-                if (isEn) "v2027.5 · Student Profile, Focus Shield & Countdown Widget" else "v2027.5 · प्रोफ़ाइल, फोकस शील्ड और होम स्क्रीन विजेट",
-                "New Release",
-                listOf(
-                    if (isEn) "👤 Dedicated Student Profile section with Target Board Score, Avatar, Lifetime Badges & Streak summary" else "👤 अलग विद्यार्थी प्रोफ़ाइल सेक्शन: लक्ष्य बोर्ड स्कोर, अवतार, बैज व स्ट्रीक",
-                    if (isEn) "⚡ Ultra-Fast Lite On-Device AI Model (~180 MB) + Standard (~350 MB) downloader right inside Setup Wizard" else "⚡ सेटअप विज़ार्ड में अल्ट्रा-फ़ास्ट लाइट AI मॉडल (~180 MB) और स्टैंडर्ड (~350 MB) डाउनलोडर",
-                    if (isEn) "📌 Native Android Home Screen AbhyasOS Exam Countdown Widget with live Days/Hours/Mins & 3-Step Target" else "📌 Android होम स्क्रीन AbhyasOS काउंटडाउन विजेट (दिन/घंटे/मिनट व 3-स्टेप लक्ष्य)",
-                    if (isEn) "🛡️ Focus Shield: Instagram Reels & YouTube Shorts Blocker + 1-Tap Quick Settings Control Panel Tile" else "🛡️ फोकस शील्ड: Instagram Reels व YouTube Shorts ब्लॉकर + क्विक सेटिंग्स टाइल"
-                )
-            ),
-            Triple(
-                if (isEn) "v2027.4 · Interactive NCERT Diagram Lab & Smart Test Builder" else "v2027.4 · इंटरैक्टिव NCERT डायग्राम लैब व स्मार्ट टेस्ट बिल्डर",
-                "Installed",
-                listOf(
-                    if (isEn) "🧬 3-Mode NCERT Diagram Lab (Explore Parts, Match Labels & Diagram Quiz) with instant color feedback" else "🧬 3-मोड NCERT डायग्राम लैब (भाग खोजें, मिलान व डायग्राम क्विज़)",
-                    if (isEn) "🎯 Decluttered Tests Hub with Smart Presets, 4-Layer Difficulty Blend & Unseen Question Counter" else "🎯 स्मार्ट टेस्ट बिल्डर, 4-स्तरीय कठिनाई ब्लेंड और नए प्रश्नों की गिनती"
-                )
-            )
-        )
-        releases.forEach { (title, tag, notes) ->
-            val relCard = MaterialCardView(hostActivity).apply {
-                layoutParams = LinearLayout.LayoutParams(
-                    LinearLayout.LayoutParams.MATCH_PARENT,
-                    LinearLayout.LayoutParams.WRAP_CONTENT
-                ).apply { bottomMargin = (8 * dp).roundToInt() }
-                radius = 12 * dp
-                cardElevation = 0f
-                strokeWidth = (1 * dp).roundToInt()
-                strokeColor = borderCol
-                setCardBackgroundColor(cardBg)
-            }
-            val relBody = LinearLayout(hostActivity).apply {
-                orientation = LinearLayout.VERTICAL
-                val p = (12 * dp).roundToInt()
-                setPadding(p, p, p, p)
-            }
-            relBody.addView(TextView(hostActivity).apply {
-                text = "$tag · $title"
-                setTextColor(primaryInk)
-                setTextSize(TypedValue.COMPLEX_UNIT_SP, 13f)
-                setTypeface(null, Typeface.BOLD)
-            })
-            notes.forEach { bullet ->
-                relBody.addView(TextView(hostActivity).apply {
-                    text = "• $bullet"
-                    setTextColor(secondaryInk)
-                    setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.8f)
-                    setPadding(0, (4 * dp).roundToInt(), 0, 0)
-                })
-            }
-            relCard.addView(relBody)
-            listLayout.addView(relCard)
-        }
-    }
-
     fun renderList() {
+        listLayout.removeAllViews()
+        if (!isNoticeFeatureAllowed) {
+            listLayout.addView(TextView(hostActivity).apply {
+                text = if (isEn) "🔒 Official Notice alerts are currently restricted by Admin for your Class / Competition level."
+                else "🔒 आधिकारिक सूचना अलर्ट अभी एडमिन द्वारा आपकी कक्षा / प्रतियोगी स्तर के लिए प्रतिबंधित हैं।"
+                setTextColor(secondaryInk)
+                setTextSize(TypedValue.COMPLEX_UNIT_SP, 12.5f)
+                setPadding((10 * dp).roundToInt(), (18 * dp).roundToInt(), (10 * dp).roundToInt(), (18 * dp).roundToInt())
+            })
+            return
+        }
+        if (!isEligibleAutofetch) {
+            listLayout.addView(TextView(hostActivity).apply {
+                text = if (isEn) "ℹ️ Official notification auto-fetch is enabled only for Class 9–12 (CBSE/BSEB/Boards) and Competition Exam tracks. Switch your profile in Profile Builder to receive live circulars."
+                else "ℹ️ आधिकारिक सूचना ऑटो-फ़ेच केवल कक्षा 9–12 (CBSE/BSEB/बोर्ड) और प्रतियोगी परीक्षा ट्रैक के लिए सक्रिय है। लाइव परिपत्र पाने के लिए प्रोफ़ाइल बिल्डर से अपना लक्ष्य चुनें।"
+                setTextColor(secondaryInk)
+                setTextSize(TypedValue.COMPLEX_UNIT_SP, 12.5f)
+                setPadding((10 * dp).roundToInt(), (18 * dp).roundToInt(), (10 * dp).roundToInt(), (18 * dp).roundToInt())
+            })
+            return
+        }
         val readIds = HashSet(prefs.getStringSet("read_ids", emptySet()) ?: emptySet())
         filterRow.removeAllViews()
         categories.forEach { (catKey, catLabel) ->
@@ -775,7 +680,6 @@ internal fun MainActivity.showOfficialBsebNoticesDrawer() {
             filterRow.addView(btn)
         }
 
-        listLayout.removeAllViews()
         var shown = 0
         for (i in 0 until latestArr.length()) {
             val item = latestArr.optJSONObject(i) ?: continue
@@ -901,11 +805,16 @@ internal fun MainActivity.showOfficialBsebNoticesDrawer() {
     }
 
     fun syncNow() {
+        if (!isEligibleAutofetch || !isNoticeFeatureAllowed) {
+            latestArr = JSONArray()
+            renderList()
+            return
+        }
         btnRefresh.isEnabled = false
         btnRefresh.text = "⏳"
         lifecycleScope.launch(Dispatchers.IO) {
             val raw = fetchOrFallbackBsebNoticesJson()
-            val arr = filterSep2026OnwardNotices(raw)
+            val arr = filterNoticesForProfile(filterSep2026OnwardNotices(raw))
             cachedNoticesJson = arr
             maybePostNewNoticeNotification(arr)
             withContext(Dispatchers.Main) {
@@ -919,16 +828,6 @@ internal fun MainActivity.showOfficialBsebNoticesDrawer() {
         }
     }
 
-    btnTabNotices.setOnClickListener {
-        activeNotifTab = "notices"
-        styleNotifTopTabs()
-        renderList()
-    }
-    btnTabSystem.setOnClickListener {
-        activeNotifTab = "system"
-        styleNotifTopTabs()
-        renderSystemUpdatesTab()
-    }
     btnMarkAll.setOnClickListener {
         val readIds = HashSet(prefs.getStringSet("read_ids", emptySet()) ?: emptySet())
         for (i in 0 until latestArr.length()) {
@@ -940,12 +839,15 @@ internal fun MainActivity.showOfficialBsebNoticesDrawer() {
         renderList()
     }
     btnRefresh.setOnClickListener { syncNow() }
+    if (!isEligibleAutofetch || !isNoticeFeatureAllowed) {
+        btnMarkAll.visibility = View.GONE
+        btnRefresh.visibility = View.GONE
+    }
 
     dialog.setContentView(root)
-    styleNotifTopTabs()
     renderList()
     dialog.show()
-    syncNow()
+    if (isEligibleAutofetch && isNoticeFeatureAllowed) syncNow()
 }
 
 /**
@@ -1028,6 +930,61 @@ internal fun MainActivity.fetchOrFallbackBsebNoticesJson(): String {
                                 put("titleHi", text)
                                 put("summaryEn", "Fetched live from the official Bihar School Examination Board portal.")
                                 put("summaryHi", "बिहार विद्यालय परीक्षा समिति के आधिकारिक पोर्टल से लाइव प्राप्त सूचना।")
+                                put("url", fullUrl)
+                                put("pdfUrl", fullUrl)
+                            })
+                            found++
+                        }
+                    }
+                }
+            }
+        } finally {
+            conn.disconnect()
+        }
+    }
+
+    // 2b. Check official CBSE portal headlines for Class 9-12 circulars
+    runCatching {
+        val cbseUrl = "https://www.cbse.gov.in/cbsenew/cbse.html"
+        val conn = openHttpsWithAllowlistRedirects(
+            startUrl = cbseUrl,
+            connectTimeoutMs = 3500,
+            readTimeoutMs = 4000,
+            isAllowed = ::isOfficialBsebDomain
+        )
+        try {
+            if (conn.responseCode in 200..299 && isOfficialBsebDomain(conn.url.toString())) {
+                val html = readBoundedUtf8Text(conn, 90_000)
+                val anchorRegex = Regex("<a[^>]+href=[\"']([^\"']+)[\"'][^>]*>([^<]{18,220})</a>", RegexOption.IGNORE_CASE)
+                var found = 0
+                for (m in anchorRegex.findAll(html)) {
+                    if (found >= 4) break
+                    val href = m.groupValues[1].trim()
+                    val text = m.groupValues[2].replace(Regex("\\s+"), " ").trim()
+                    val low = text.lowercase(Locale.US)
+                    if ((low.contains("2026") || low.contains("2027")) &&
+                        (low.contains("class x") || low.contains("class xii") || low.contains("class ix") || low.contains("class xi") || low.contains("date sheet") || low.contains("sample") || low.contains("practical") || low.contains("circular"))
+                    ) {
+                        val fullUrl = when {
+                            href.startsWith("https://") -> href
+                            href.startsWith("http://") -> "https://" + href.removePrefix("http://")
+                            href.startsWith("/") -> "https://www.cbse.gov.in$href"
+                            else -> "https://www.cbse.gov.in/cbsenew/$href"
+                        }
+                        if (isOfficialBsebDomain(fullUrl)) {
+                            val todayIso = java.text.SimpleDateFormat("yyyy-MM-dd", Locale.US).format(java.util.Date())
+                            combined.put(JSONObject().apply {
+                                put("id", "cbse-live-${text.hashCode()}")
+                                put("issuedDate", if (todayIso >= "2026-09-01") todayIso else "2026-12-08")
+                                put("scope", "cbse")
+                                put("classes", JSONArray(listOf("9", "10", "11", "12")))
+                                put("circularNo", "CBSE-LIVE/2026-27")
+                                put("category", "Official CBSE Notice")
+                                put("officialSource", "cbse.gov.in")
+                                put("titleEn", text)
+                                put("titleHi", text)
+                                put("summaryEn", "Fetched live from the official CBSE Academic & Exam portal.")
+                                put("summaryHi", "केंद्रीय माध्यमिक शिक्षा बोर्ड (CBSE) के आधिकारिक पोर्टल से लाइव प्राप्त सूचना।")
                                 put("url", fullUrl)
                                 put("pdfUrl", fullUrl)
                             })

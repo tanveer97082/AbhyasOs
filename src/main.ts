@@ -20,8 +20,37 @@ import {
 import {
   noticeSyncManager,
   normalizeNoticeCategory,
+  filterNoticesForStudentProfile,
   type NoticeCategoryFilter,
 } from './data/noticeSyncManager';
+import {
+  PROFILE_CLASSES,
+  PROFILE_BOARDS,
+  normalizeProfileBoard,
+  normalizeProfileClassLevel,
+  normalizeProfileGoalCategory,
+  normalizeProfileStream,
+  resolveSubjectsForStream,
+  getTracksForProfile,
+  pickDefaultTrackForProfile,
+  inferStreamFromSubjects,
+  isOfficialNoticeAutofetchEligible,
+  type ProfileGoalCategory,
+  type ProfileBoardId,
+  type ProfileStreamId,
+} from './utils/profileBuilderShared';
+import {
+  APP_FEATURES_CATALOG,
+  FEATURE_CONTROL_SCOPES,
+  DEFAULT_FEATURE_CONTROLS,
+  readCachedFeatureControls,
+  writeCachedFeatureControls,
+  isFeatureEnabledForProfile,
+  getFeatureRestrictionReason,
+  type AppFeatureId,
+  type FeatureControlsConfig,
+} from './services/featureControlService';
+import type { CompactSubjectSummary, SyncedAdminQuestion } from './services/adminQuestionSyncService';
 import {
   BIHAR_DISTRICTS,
   getOrCreateLocalDeviceUuid,
@@ -116,7 +145,8 @@ import {
   renderHistoryAttemptCardHtml,
 } from './utils/examUiShared';
 import { getExamTrackPackById } from './data/examTrackPacks';
-import { renderExamPackHtml, bindExamPackEvents } from './utils/examPackUiShared';
+import { classifySyllabusScope } from './data/syllabusScope';
+import { renderExamPackHtml, bindExamPackEvents, renderJeeOfficialCardHtml, renderDualDashboardHtml, type JeeOfficialFeed } from './utils/examPackUiShared';
 
 let firebaseCloudModalsCache: typeof import('./ui/firebaseCloudModals') | null = null;
 async function ensureFirebaseCloudModals(): Promise<typeof import('./ui/firebaseCloudModals')> {
@@ -912,6 +942,10 @@ function loadSettings(): StoredSettings {
     uiScale: 1,
     classLevel: '12',
     board11: 'CBSE',
+    goalCategory: 'board',
+    board: 'BSEB',
+    stream: 'pcmb',
+    targetTrackId: 'bseb_science',
     enabledSubjects: [...DEFAULT_ENABLED_SUBJECTS],
     defaultSubjectId: 'physics',
     defaultPrintPreset: 'exam',
@@ -963,6 +997,10 @@ function loadSettings(): StoredSettings {
       uiScale,
       classLevel: normalizeClassLevel(parsed.classLevel),
       board11: parsed.board11 === 'BSEB' || (Array.isArray(parsed.enabledSubjects) && parsed.enabledSubjects.some((x) => String(x).endsWith('bseb11'))) ? 'BSEB' : 'CBSE',
+      goalCategory: normalizeProfileGoalCategory(parsed.goalCategory),
+      board: normalizeProfileBoard(parsed.board || (parsed.board11 === 'BSEB' ? 'BSEB' : 'BSEB')),
+      stream: normalizeProfileStream(parsed.stream),
+      targetTrackId: typeof parsed.targetTrackId === 'string' && parsed.targetTrackId.trim() ? parsed.targetTrackId.trim() : defaults.targetTrackId,
       activeLanguageSubject: lang,
       subjectiveEvaluator: evalMode,
       floatingAiBubbleEnabled: parsed.floatingAiBubbleEnabled !== false,
@@ -1364,11 +1402,17 @@ const state = {
   profileToastText: '',
   profileDraft: {
     studentName: initialSettings.studentName || '',
+    studentDistrict: getLocalStudentDistrict(),
     studentAvatar: initialSettings.studentAvatar || 'scholar',
     targetBoardScore: initialSettings.targetBoardScore || 90,
     studyMedium: initialSettings.studyMedium as StudyMedium,
+    activeLanguageSubject: (initialSettings.activeLanguageSubject || 'hindi') as ActiveLanguageSubject,
+    goalCategory: normalizeProfileGoalCategory(initialSettings.goalCategory),
+    board: normalizeProfileBoard(initialSettings.board || (initialSettings.board11 === 'BSEB' ? 'BSEB' : 'BSEB')),
     classLevel: normalizeClassLevel(initialSettings.classLevel),
     board11: (initialSettings.board11 || 'CBSE') as 'CBSE' | 'BSEB',
+    stream: normalizeProfileStream(initialSettings.stream || inferStreamFromSubjects(initialSettings.enabledSubjects)),
+    targetTrackId: initialSettings.targetTrackId || loadSelectedTrackId(),
     enabledSubjects: [...initialSettings.enabledSubjects],
     dailyTargetGoal: initialSettings.dailyTargetGoal || 25,
   },
@@ -1463,15 +1507,18 @@ const state = {
     studentDistrict: getLocalStudentDistrict(),
     studentAvatar: initialSettings.studentAvatar || 'scholar',
     studyMedium: initialSettings.studyMedium as StudyMedium,
-    targetTrackId: loadSelectedTrackId(),
+    activeLanguageSubject: (initialSettings.activeLanguageSubject || 'hindi') as ActiveLanguageSubject,
+    targetTrackId: initialSettings.targetTrackId || loadSelectedTrackId(),
     enabledSubjects: [...initialSettings.enabledSubjects],
     themeMode: initialSettings.themeMode as ThemeMode,
     dailyTargetGoal: initialSettings.dailyTargetGoal || 10,
     cardsGoal: 5,
     chaptersGoal: 1,
-    goalCategory: 'board' as 'board' | 'entrance' | 'competitive',
-    board: 'BSEB',
+    goalCategory: normalizeProfileGoalCategory(initialSettings.goalCategory),
+    board: normalizeProfileBoard(initialSettings.board || 'BSEB'),
     classLevel: (initialSettings.classLevel || '12') as string,
+    stream: normalizeProfileStream(initialSettings.stream || inferStreamFromSubjects(initialSettings.enabledSubjects)),
+    targetBoardScore: initialSettings.targetBoardScore || 90,
     aiModelTier: initialSettings.aiModelTier as 'lite' | 'standard',
   },
   leaderboardModalOpen: false,
@@ -1526,8 +1573,33 @@ const state = {
     mentorStudents: [] as MentorDistrictStudent[],
     mentorError: '',
     adminModalOpen: false,
-    adminTab: 'users' as 'users' | 'questions' | 'megatest' | 'alerts' | 'aigen' | 'uninstall' | 'cloudotp' | 'studio' | 'roles' | 'crashes',
+    adminTab: 'users' as 'users' | 'questions' | 'features' | 'megatest' | 'alerts' | 'aigen' | 'uninstall' | 'cloudotp' | 'studio' | 'roles' | 'crashes',
     adminLoading: false,
+    adminQSyncing: false,
+    adminQSyncStatus: '',
+    adminQSubjects: [] as CompactSubjectSummary[],
+    adminQItems: [] as SyncedAdminQuestion[],
+    adminQClassFilter: 'all',
+    adminQSubjectFilter: 'all',
+    adminQChapterFilter: 'all',
+    adminQSourceFilter: 'all',
+    adminQSearch: '',
+    adminQPage: 0,
+    adminQEditItem: null as {
+      subjectId: string;
+      id: string;
+      chapterId: number;
+      question: string;
+      options: string[];
+      correctIndex: number;
+      explanation: string;
+      isCustom: boolean;
+    } | null,
+    adminQCountsByClass: {} as Record<string, number>,
+    adminFeatureControls: readCachedFeatureControls() as FeatureControlsConfig,
+    adminFeatureScopeId: 'class_6',
+    adminFeatureSaving: false,
+    adminFeatureStatus: '',
     adminUsersLoaded: false,
     adminUsersAttempted: false,
     adminError: '',
@@ -1744,8 +1816,9 @@ const state = {
   streakFreezeInfo: syncStreakFreezeShield(loadActiveStudyDates()) as StreakFreezeSyncResult,
   notices: noticeSyncManager.loadCachedNotices() as BsebOfficialNotice[],
   noticesDrawerOpen: false,
-  noticesActiveTab: 'notices' as 'notices' | 'updates',
   noticesCategoryFilter: 'all' as NoticeCategoryFilter,
+  noticesPageFilter: 'all' as 'all' | 'board' | 'jee' | 'neet',
+  featureControls: readCachedFeatureControls() as FeatureControlsConfig,
   noticesSeenIds: loadSeenNoticeIds(),
   noticesLoading: false,
   noticesLastSynced: '',
@@ -3636,25 +3709,33 @@ function renderEbooksSubpageHtml(subjectId: string): string {
 }
 
 function renderNotesTabHtml(): string {
+  if (!isFeatureActive('notes_reader') && state.notesTopMode !== 'ebooks') {
+    if (!isFeatureActive('ebooks_pdf')) return renderFeatureRestrictedCardHtml('notes_reader');
+    state.notesTopMode = 'ebooks';
+  }
   const subs = getVisibleSubjects();
 
   // E-BOOKS CLEAN FULL-SCREEN SUB-PAGE (When a subject is picked in E-Books mode)
   if (state.notesTopMode === 'ebooks' && state.ebookSelectedSubjectId) {
+    if (!isFeatureActive('ebooks_pdf')) return renderFeatureRestrictedCardHtml('ebooks_pdf');
     return renderEbooksSubpageHtml(state.ebookSelectedSubjectId);
   }
 
   // LEVEL 1: NOTES & E-BOOKS MODE TOGGLE + SUBJECT CARDS
   if (state.notesViewMode === 'subjects') {
+    const canNotes = isFeatureActive('notes_reader');
+    const canEbooks = isFeatureActive('ebooks_pdf');
     const modeSwitchHtml = `
       <div class="notes-mode-switch-row">
         <div class="notes-mode-switch" role="tablist">
-          <button type="button" class="notes-mode-btn ${state.notesTopMode === 'notes' ? 'active' : ''}" data-notes-top-mode="notes">📝 ${ui('A4 Chapter Notes', 'A4 चैप्टर नोट्स')}</button>
-          <button type="button" class="notes-mode-btn ${state.notesTopMode === 'ebooks' ? 'active' : ''}" data-notes-top-mode="ebooks">📚 ${ui('NCERT / BSEB E-Books', 'NCERT / BSEB ई-बुक')}</button>
+          ${canNotes ? `<button type="button" class="notes-mode-btn ${state.notesTopMode === 'notes' ? 'active' : ''}" data-notes-top-mode="notes">📝 ${ui('A4 Chapter Notes', 'A4 चैप्टर नोट्स')}</button>` : ''}
+          ${canEbooks ? `<button type="button" class="notes-mode-btn ${state.notesTopMode === 'ebooks' ? 'active' : ''}" data-notes-top-mode="ebooks">📚 ${ui('NCERT / BSEB E-Books', 'NCERT / BSEB ई-बुक')}</button>` : ''}
         </div>
       </div>
     `;
 
     if (state.notesTopMode === 'ebooks') {
+      if (!canEbooks) return renderFeatureRestrictedCardHtml('ebooks_pdf');
       const isEn = state.settings.studyMedium === 'en';
       return `
         <div class="portal-wrap">
@@ -4979,6 +5060,10 @@ function setTtsSpeechRate(rate: number): void {
 }
 
 function speakTextOffline(rawText: string, langHint = '', sourceId = 'general'): void {
+  if (!isFeatureActive('voice_tts')) {
+    stopSpeechReadAloud();
+    return;
+  }
   const cleaned = sanitizeMathText(String(rawText || ''), false)
     .replace(/[\uD83C-\uDBFF\uDC00-\uDFFF]+/g, ' ')
     .replace(/[•▪▸★☆✓✕⚡📌🎯💡🪜🏠📐📷🔊🤖]+/g, ' ')
@@ -5581,6 +5666,12 @@ function renderWebQrFlashcardDeckHtml(
 }
 
 function renderRevisionTabHtml(): string {
+  if (!isFeatureActive('revision_flashcards')) {
+    return renderFeatureRestrictedCardHtml('revision_flashcards');
+  }
+  if (state.qrMode === 'diagram_quiz' && !isFeatureActive('diagram_lab')) {
+    return renderFeatureRestrictedCardHtml('diagram_lab');
+  }
   const subs = getVisibleSubjects();
   if ((!state.qrSubjectId || !isSubjectEnabled(state.qrSubjectId)) && subs[0]) {
     state.qrSubjectId = subs[0].id;
@@ -6808,6 +6899,40 @@ function renderRevisionTabHtml(): string {
     `;
   }
 
+  const dualRevBannerHtml = (() => {
+    if (state.activeTrackId !== 'board_neet_jee') return '';
+    const dualGroups: Array<{ subject: string; neet: boolean; jee: boolean; ids: string[] }> = [
+      { subject: 'Physics', neet: true, jee: true, ids: ['physicscb11', 'physics'] },
+      { subject: 'Chemistry', neet: true, jee: true, ids: ['chemistrycb11', 'chemistry'] },
+      { subject: 'Biology', neet: true, jee: false, ids: ['biologycb11', 'biology'] },
+      { subject: 'Mathematics', neet: false, jee: true, ids: ['mathematicscb11', 'mathematics'] },
+    ];
+    const baseOf = (sid: string): string => {
+      const hit = dualGroups.find((g) => g.ids.includes(sid));
+      return hit ? hit.subject : sid.replace(/(cb11|bseb11|11|10|9|8|7|6)$/i, '').replace(/^\w/, (c) => c.toUpperCase());
+    };
+    const groupOf = dualGroups.find((g) => g.subject === baseOf(state.qrSubjectId));
+    const activeSummary = chSummaries.find((c) => c.id === state.qrChapterId) || chSummaries[0];
+    const activeTitleEn = activeSummary?.titleEnglish || activeSummary?.titleHindi || '';
+    const tick = (ok: boolean, na: boolean): string =>
+      na ? '<span style="color:#94a3b8">—</span>' : ok ? '<span style="color:#16a34a;font-weight:900">✓</span>' : '<span style="color:#dc2626;font-weight:900">✗</span>';
+    const neetTick = groupOf?.neet ? classifySyllabusScope('NEET', baseOf(state.qrSubjectId), activeTitleEn) === 'current' : false;
+    const jeeTick = groupOf?.jee ? classifySyllabusScope('JEE', baseOf(state.qrSubjectId), activeTitleEn) === 'current' : false;
+    const chips = dualGroups
+      .flatMap((g) =>
+        g.ids.map(
+          (sid) =>
+            `<button type="button" class="btn btn-sm ${state.qrSubjectId === sid ? 'btn-primary' : ''}" data-dual-rev-subject="${esc(sid)}">${esc(sid.includes('cb11') ? '11' : '12')} · ${esc(g.subject)}</button>`,
+        ),
+      )
+      .join('');
+    return `<div style="border:2px solid #0f766e;background:#ecfdf5;border-radius:14px;padding:10px;margin-bottom:10px">
+      <div style="font-weight:900;font-size:13px;color:#065f46">🔀 ${ui('Dual Revision — Board + NEET/JEE (Class 11 + 12)', 'Dual Revision — बोर्ड + NEET/JEE (कक्षा 11 + 12)')}</div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin:8px 0">${chips}</div>
+      ${activeSummary ? `<div style="font-size:12.5px;color:#334155">${ui('Current chapter', 'वर्तमान अध्याय')}: <strong>${esc(useEnQr ? activeSummary.titleEnglish || activeSummary.titleHindi : activeSummary.titleHindi)}</strong> · Board ${tick(true, false)} · NEET ${tick(neetTick, !groupOf?.neet)} · JEE ${tick(jeeTick, !groupOf?.jee)}${!neetTick && !jeeTick && groupOf ? ` · <span style="color:#b91c1c;font-weight:700">${ui('Extra-syllabus for entrance — revise only if your board needs it', 'Entrance के लिए extra-syllabus — केवल बोर्ड के लिए revision करें')}</span>` : ''}</div>` : ''}
+    </div>`;
+  })();
+
   return `
     <div class="portal-wrap">
       <div class="subhdr-sticky">
@@ -6824,6 +6949,7 @@ function renderRevisionTabHtml(): string {
         scopeTriggerAttr: 'id="btnOpenQrHierarchyPicker"',
         marginBottomPx: 8,
       })}
+      ${dualRevBannerHtml}
       <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:9px;">
         <button type="button" class="btn btn-primary btn-sm" id="btnOpenFormulaSheetQr">📐 ${ui('All-Formula Pocket Sheet', 'ऑल-फ़ॉर्मूला पॉकेट शीट')}</button>
         <button type="button" class="btn btn-sm" id="btnOpenSnapFlashcardQrTop">📷 ${ui('Snap-to-Flashcard', 'स्नैप-टू-फ्लैशकार्ड')} (${state.customFlashcards.filter((c) => c.subjectId === state.qrSubjectId).length})</button>
@@ -7373,6 +7499,9 @@ function renderRoleFrontPageHtml(role: string): string {
   return `<div class="portal-wrap dash-ambient-canvas"><section class="countdown-card" style="margin-bottom:12px;"><div class="countdown-head"><div><div class="countdown-title">${esc(titles[role] || 'Dashboard')}</div>${acctMeta}</div></div></section>${body}</div>`;
 }
 
+let jeeOfficialFeedCache: JeeOfficialFeed | null = null;
+let neetOfficialFeedCache: JeeOfficialFeed | null = null;
+
 function renderDashboardTabHtml(): string {
   const frontRole = getFrontPageRole();
   if (frontRole !== 'student' && frontRole !== 'topper') {
@@ -7456,10 +7585,67 @@ function renderDashboardTabHtml(): string {
   {
     const examPack = getExamTrackPackById(state.activeTrackId);
     if (examPack) {
-      html += renderExamPackHtml(examPack, {
-        isEn: state.settings.studyMedium === 'en',
-        selectedTrackId: state.activeTrackId,
-      });
+      if (isFeatureActive('exam_packs')) {
+        html += renderExamPackHtml(examPack, {
+          isEn: state.settings.studyMedium === 'en',
+          selectedTrackId: state.activeTrackId,
+        });
+      } else {
+        html += renderFeatureRestrictedCardHtml('exam_packs');
+      }
+    } else if (state.activeTrackId === 'jee_main_adv') {
+      if (isFeatureActive('exam_packs')) {
+        html += renderJeeOfficialCardHtml(jeeOfficialFeedCache, state.settings.studyMedium === 'en', 'JEE');
+      } else {
+        html += renderFeatureRestrictedCardHtml('exam_packs');
+      }
+    } else if (state.activeTrackId === 'neet_ug') {
+      if (isFeatureActive('exam_packs')) {
+        html += renderJeeOfficialCardHtml(neetOfficialFeedCache, state.settings.studyMedium === 'en', 'NEET');
+      } else {
+        html += renderFeatureRestrictedCardHtml('exam_packs');
+      }
+    } else if (state.activeTrackId === 'board_neet_jee') {
+      if (isFeatureActive('exam_packs')) {
+        const dualGroups: Array<{ subject: string; neet: boolean; jee: boolean; ids: string[] }> = [
+          { subject: 'Physics', neet: true, jee: true, ids: ['physicscb11', 'physics'] },
+          { subject: 'Chemistry', neet: true, jee: true, ids: ['chemistrycb11', 'chemistry'] },
+          { subject: 'Biology', neet: true, jee: false, ids: ['biologycb11', 'biology'] },
+          { subject: 'Mathematics', neet: false, jee: true, ids: ['mathematicscb11', 'mathematics'] },
+        ];
+        let dualDone = 0;
+        let dualTotal = 0;
+        const dualSubjects = dualGroups.map((g) => {
+          let done = 0;
+          let total = 0;
+          for (const sid of g.ids) {
+            const summary = state.subjectsIndex.find((s) => s.id === sid);
+            if (!summary) continue;
+            total += summary.chapterSummaries.length;
+            done += getSubjectCompletedChaptersCount(sid);
+          }
+          dualDone += done;
+          dualTotal += total;
+          return {
+            subject: g.subject,
+            neet: g.neet,
+            jee: g.jee,
+            pct: total > 0 ? Math.round((done / total) * 100) : 0,
+            done,
+            total,
+            defaultSubjectId: g.ids[0],
+          };
+        });
+        html += renderDualDashboardHtml({
+          isEn: state.settings.studyMedium === 'en',
+          overallPct: dualTotal > 0 ? Math.round((dualDone / dualTotal) * 100) : 0,
+          overallDone: dualDone,
+          overallTotal: dualTotal,
+          subjects: dualSubjects,
+        });
+      } else {
+        html += renderFeatureRestrictedCardHtml('exam_packs');
+      }
     }
   }
 
@@ -9802,6 +9988,9 @@ function getSubjectChapterProgress(sub: SubjectSummary): {
 }
 
 function renderTestsTabHtml(): string {
+  if (!isFeatureActive('practice_tests')) {
+    return renderFeatureRestrictedCardHtml('practice_tests');
+  }
   if (state.activeTest) return renderLiveCbtHtml(state.activeTest);
 
   const subs = getVisibleSubjects();
@@ -12692,6 +12881,78 @@ async function startCustomRolesListener(): Promise<void> {
 
 let updateRouterListenerStarted = false;
 let unsubUpdateRouter: (() => void) | null = null;
+let featureControlsListenerStarted = false;
+let unsubFeatureControls: (() => void) | null = null;
+
+function getActiveStudentProfileScope() {
+  const board = state.settings.board || (state.settings.classLevel === '11' ? state.settings.board11 : 'BSEB');
+  return {
+    classLevel: state.settings.classLevel || '12',
+    board,
+    goalCategory: state.settings.goalCategory || 'board',
+    targetTrackId: state.activeTrackId || state.settings.targetTrackId || 'bseb_science',
+  };
+}
+
+function isFeatureActive(featureId: AppFeatureId): boolean {
+  if (state.fb.profile?.role === 'admin' && !state.fb.viewAsRole) {
+    return true;
+  }
+  return isFeatureEnabledForProfile(featureId, getActiveStudentProfileScope(), state.featureControls);
+}
+
+function isNoticeAutofetchActive(): boolean {
+  return isOfficialNoticeAutofetchEligible(getActiveStudentProfileScope()) && isFeatureActive('official_notices');
+}
+
+function renderFeatureRestrictedCardHtml(featureId: AppFeatureId): string {
+  const meta = APP_FEATURES_CATALOG.find((f) => f.id === featureId);
+  const { restrictedByScope } = getFeatureRestrictionReason(featureId, getActiveStudentProfileScope(), state.featureControls);
+  const scopeLabel = FEATURE_CONTROL_SCOPES.find((s) => s.id === restrictedByScope)?.labelEn || restrictedByScope || 'this level';
+  const msg =
+    state.settings.studyMedium === 'en'
+      ? state.featureControls.restrictionMessageEn
+      : state.featureControls.restrictionMessageHi;
+  return `
+    <div class="portal-wrap">
+      <div class="settings-card" style="text-align:center;padding:24px 18px;border:1.5px solid #EF4444;">
+        <div style="font-size:32px;margin-bottom:8px;">🔒</div>
+        <h3 style="margin:0 0 6px;">${esc(meta ? (state.settings.studyMedium === 'en' ? meta.labelEn : meta.labelHi) : 'Feature Restricted')}</h3>
+        <p style="font-size:13px;color:var(--muted);margin:0 0 8px;">${esc(msg)}</p>
+        <span class="fb-tag-pill">Scope: ${esc(scopeLabel)}</span>
+      </div>
+    </div>
+  `;
+}
+
+async function startFeatureControlsListener(): Promise<void> {
+  if (featureControlsListenerStarted || !state.fb.profile?.uid) return;
+  featureControlsListenerStarted = true;
+  try {
+    const bridge = getNativeBridge() as { getFeatureControlsJson?: () => string } | undefined;
+    const raw = bridge?.getFeatureControlsJson?.();
+    if (raw && raw.trim().startsWith('{')) {
+      const parsed = JSON.parse(raw) as FeatureControlsConfig;
+      state.featureControls = parsed;
+      state.fb.adminFeatureControls = parsed;
+    }
+  } catch {
+    // ignore native read errors
+  }
+  const svc = await import('./services/featureControlService');
+  unsubFeatureControls = svc.listenFeatureControls((cfg) => {
+    const prevSig = JSON.stringify(state.featureControls.scopes || {});
+    state.featureControls = cfg;
+    state.fb.adminFeatureControls = cfg;
+    if (prevSig !== JSON.stringify(cfg.scopes || {})) {
+      if (!isNoticeAutofetchActive()) {
+        noticeSyncManager.stopBackgroundPolling();
+        state.notices = [];
+      }
+      renderApp();
+    }
+  });
+}
 
 async function startUpdateRouterListener(): Promise<void> {
   if (updateRouterListenerStarted || !state.fb.profile?.uid) return;
@@ -12719,6 +12980,7 @@ function stopAuthenticatedCloudListeners(): void {
   authSettingsListenerStarted = false;
   customRolesListenerStarted = false;
   updateRouterListenerStarted = false;
+  featureControlsListenerStarted = false;
   lastHandledUninstallMarker = '';
   lastCustomRolesSignature = '';
   try { unsubOwnUninstallLock?.(); } catch { /* ignore */ }
@@ -12726,11 +12988,13 @@ function stopAuthenticatedCloudListeners(): void {
   try { unsubAuthSettings?.(); } catch { /* ignore */ }
   try { unsubCustomRoles?.(); } catch { /* ignore */ }
   try { unsubUpdateRouter?.(); } catch { /* ignore */ }
+  try { unsubFeatureControls?.(); } catch { /* ignore */ }
   unsubOwnUninstallLock = null;
   unsubAdminUninstallQueue = null;
   unsubAuthSettings = null;
   unsubCustomRoles = null;
   unsubUpdateRouter = null;
+  unsubFeatureControls = null;
 }
 
 function resolveVisibleOemStoreLocal(): {
@@ -12771,13 +13035,23 @@ function openStudentProfileModal(): void {
     }
   }
   closeAllOverlays();
+  const resolvedClass = normalizeClassLevel(state.settings.classLevel);
+  const resolvedBoard = normalizeProfileBoard(
+    state.settings.board || (state.settings.board11 === 'BSEB' ? 'BSEB' : 'CBSE'),
+  );
   state.profileDraft = {
     studentName: state.settings.studentName || '',
+    studentDistrict: getLocalStudentDistrict(),
     studentAvatar: state.settings.studentAvatar || 'scholar',
     targetBoardScore: state.settings.targetBoardScore || 90,
     studyMedium: state.settings.studyMedium,
-    classLevel: state.settings.classLevel || '12',
-    board11: (state.settings.board11 || 'CBSE') as 'CBSE' | 'BSEB',
+    activeLanguageSubject: state.settings.activeLanguageSubject || 'hindi',
+    goalCategory: normalizeProfileGoalCategory(state.settings.goalCategory),
+    board: resolvedBoard,
+    classLevel: resolvedClass,
+    board11: resolvedBoard === 'BSEB' ? 'BSEB' : 'CBSE',
+    stream: normalizeProfileStream(state.settings.stream || inferStreamFromSubjects(state.settings.enabledSubjects)),
+    targetTrackId: state.activeTrackId || state.settings.targetTrackId || 'bseb_science',
     enabledSubjects: [...state.settings.enabledSubjects],
     dailyTargetGoal: state.settings.dailyTargetGoal || 25,
   };
@@ -12897,7 +13171,7 @@ function renderStudentProfileModalHtml(): string {
   ];
   const goalChoices = [15, 25, 40, 60];
 
-  const profSfx = classSubjectSuffix(d.classLevel, d.board11);
+  const profSfx = classSubjectSuffix(d.classLevel, d.board === 'BSEB' ? 'BSEB' : 'CBSE');
   const subjectChoices = [
     { id: `biology${profSfx}`, label: ui('🧬 Biology', '🧬 जीव विज्ञान') },
     { id: `physics${profSfx}`, label: ui('⚡ Physics', '⚡ भौतिकी') },
@@ -12907,26 +13181,29 @@ function renderStudentProfileModalHtml(): string {
     { id: `hindi${profSfx}`, label: ui('📙 Hindi', '📙 हिंदी') },
     { id: `urdu${profSfx}`, label: ui('📗 Urdu', '📗 उर्दू') },
   ];
+  const filteredTracks = getTracksForProfile(
+    normalizeProfileGoalCategory(d.goalCategory),
+    normalizeProfileClassLevel(d.classLevel),
+    normalizeProfileBoard(d.board),
+  );
+  const activeTrackMeta = getTrackMetaById(d.targetTrackId || state.activeTrackId);
+  const noticeAutofetchOn = isOfficialNoticeAutofetchEligible({
+    classLevel: d.classLevel,
+    board: d.board,
+    goalCategory: d.goalCategory,
+    targetTrackId: d.targetTrackId,
+  });
 
   return `
     <div class="modal-backdrop open no-print" id="studentProfileBackdrop">
-      <div class="settings-modal profile-modal" role="dialog" aria-modal="true" aria-label="${ui('Student Profile', 'विद्यार्थी प्रोफ़ाइल')}">
+      <div class="settings-modal profile-modal" role="dialog" aria-modal="true" aria-label="${ui('Student Profile Builder', 'विद्यार्थी प्रोफ़ाइल बिल्डर')}">
         <div class="modal-head" style="margin-bottom:8px;">
-          <div class="modal-title">👤 ${ui('Student Profile', 'विद्यार्थी प्रोफ़ाइल')}</div>
+          <div class="modal-title">👤 ${ui('Student Profile Builder', 'विद्यार्थी प्रोफ़ाइल बिल्डर')}</div>
           <button type="button" class="modal-close" id="btnCloseStudentProfile" aria-label="${ui('Close', 'बंद करें')}">✕</button>
         </div>
         ${state.fb.profile?.role === 'admin' ? `<div class="settings-card" style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px;"><span>👁️ ${ui('You are previewing the Student View as Admin/Owner.', 'आप एडमिन/ओनर के रूप में स्टूडेंट व्यू देख रहे हैं।')}</span><button type="button" class="btn btn-sm" id="btnProfileSwitchAdminView">👑 ${ui('Switch to Admin View', 'एडमिन व्यू देखें')}</button></div>` : ''}
 
         ${state.profileToastText ? `<div class="settings-toast">${esc(state.profileToastText)}</div>` : ''}
-
-        <div class="settings-card">
-          <h3 style="margin:0 0 8px;">⏳ ${ui('Pending Setup', 'Pending Setup')} ${pendingSetupItems.some((i) => !i.done) ? `<span class="fb-tag-pill">${pendingSetupItems.filter((i) => !i.done).length} ${ui('left', 'बाकी')}</span>` : ''}</h3>
-          ${pendingSetupItems.map((item) => `
-          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;padding:7px 0;border-top:1px solid var(--border-subtle,var(--border));">
-            <span style="font-size:12.5px;">${item.done ? '✅' : item.icon} ${esc(item.label)}</span>
-            ${item.done ? `<span class="focus-shield-pill is-ok">${ui('Done', 'हो गया')}</span>` : `<button type="button" class="btn btn-sm" data-pending-action="${esc(item.actionId)}">${esc(item.actionLabel)}</button>`}
-          </div>`).join('')}
-        </div>
 
         <!-- Profile Hero + Lifetime Streak Summary -->
         <div class="profile-hero-card">
@@ -12935,7 +13212,7 @@ function renderStudentProfileModalHtml(): string {
             <div style="min-width:0;flex:1;">
               <div class="profile-hero-name">${esc(d.studentName.trim() || 'Student')}</div>
               <div class="profile-hero-meta">
-                AbhyasOS · Class 12 (${resolveActiveExamYear()}) · ${d.studyMedium === 'en' ? 'English Medium' : 'हिंदी माध्यम'} · 🎯 ${d.targetBoardScore}%+
+                AbhyasOS · Class ${esc(d.classLevel)} · ${esc(d.board)} · ${esc(activeTrackMeta.shortName)} (${resolveActiveExamYear()}) · ${d.studyMedium === 'en' ? 'English' : 'हिंदी'} · 🎯 ${d.targetBoardScore}%+
               </div>
               <div class="profile-hero-stats tabular-nums">
                 <span>🔥 ${streak}d ${ui('Streak', 'स्ट्रीक')}</span>
@@ -12962,19 +13239,24 @@ function renderStudentProfileModalHtml(): string {
           </div>
         </div>
 
-        <!-- Edit Name & Avatar -->
+        <!-- Edit Name, District & Study Avatar -->
         <div class="settings-card">
           <div class="settings-card-head">
-            <h3>✏️ ${ui('Name & Study Avatar', 'नाम व स्टडी अवतार')}</h3>
+            <h3>✏️ ${ui('Identity, District & Study Avatar', 'नाम, ज़िला व स्टडी अवतार')}</h3>
           </div>
-          <input
-            type="text"
-            id="inputProfileStudentName"
-            maxlength="48"
-            value="${esc(d.studentName)}"
-            placeholder="${ui('Enter your name (e.g., Student)', 'अपना नाम लिखें (जैसे: Student)')}"
-            style="width:100%;min-height:42px;padding:8px 12px;border-radius:10px;border:1.5px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:14px;font-weight:700;margin-bottom:10px;"
-          />
+          <div class="settings-grid-2" style="margin-bottom:10px;">
+            <input
+              type="text"
+              id="inputProfileStudentName"
+              maxlength="48"
+              value="${esc(d.studentName)}"
+              placeholder="${ui('Enter your full name', 'अपना पूरा नाम लिखें')}"
+              style="width:100%;min-height:42px;padding:8px 12px;border-radius:10px;border:1.5px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:14px;font-weight:700;"
+            />
+            <select id="selectProfileDistrict" style="width:100%;min-height:42px;padding:8px 10px;border-radius:10px;border:1.5px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:13.5px;font-weight:700;">
+              ${BIHAR_DISTRICTS.map((dist) => `<option value="${esc(dist)}" ${(d.studentDistrict || 'Patna') === dist ? 'selected' : ''}>📍 ${esc(dist)}</option>`).join('')}
+            </select>
+          </div>
           <div class="avatar-picker-grid" role="radiogroup" aria-label="${ui('Choose Avatar', 'अवतार चुनें')}">
             ${STUDENT_AVATARS.map((av) => {
               const on = (d.studentAvatar || 'scholar') === av.id;
@@ -12988,10 +13270,52 @@ function renderStudentProfileModalHtml(): string {
           </div>
         </div>
 
-        <!-- Target Board Score & Study Medium -->
+        <!-- Academic Goal, Board, Class, Stream & Competition Track -->
         <div class="settings-card">
           <div class="settings-card-head">
-            <h3>🏆 ${ui(`Target Board Score (${resolveActiveExamYear()})`, `बोर्ड परीक्षा लक्ष्य (${resolveActiveExamYear()})`)}</h3>
+            <h3>🎯 ${ui('Goal, Class, Board & Competition Track', 'लक्ष्य, कक्षा, बोर्ड व प्रतियोगी ट्रैक')}</h3>
+          </div>
+          <div class="settings-grid-2" style="grid-template-columns:repeat(3,1fr);margin-bottom:10px;">
+            <button type="button" class="profile-choice-btn ${d.goalCategory === 'board' ? 'active' : ''}" data-profile-goalcat="board">
+              <span class="profile-choice-main">🏫 ${ui('School Board', 'स्कूल बोर्ड')}</span>
+              <span class="profile-choice-sub">Class 6–12</span>
+            </button>
+            <button type="button" class="profile-choice-btn ${d.goalCategory === 'entrance' ? 'active' : ''}" data-profile-goalcat="entrance">
+              <span class="profile-choice-main">🏛️ ${ui('Under-10 Exam', 'अंडर-10 परीक्षा')}</span>
+              <span class="profile-choice-sub">JNVST · Sainik · Olympiad</span>
+            </button>
+            <button type="button" class="profile-choice-btn ${d.goalCategory === 'competitive' ? 'active' : ''}" data-profile-goalcat="competitive">
+              <span class="profile-choice-main">🔬 ${ui('NEET / JEE', 'NEET / JEE')}</span>
+              <span class="profile-choice-sub">NTA · IAT · Olympiad</span>
+            </button>
+          </div>
+
+          <div class="settings-grid-2" style="grid-template-columns:repeat(4,1fr);margin-bottom:10px;">
+            ${PROFILE_BOARDS.map((b) => `<button type="button" class="profile-choice-btn ${d.board === b ? 'active' : ''}" data-profile-board="${esc(b)}"><span class="profile-choice-main">${esc(b === 'State Board' ? 'State' : b)}</span></button>`).join('')}
+          </div>
+
+          <div class="settings-grid-2" style="grid-template-columns:repeat(4,1fr);margin-bottom:10px;">
+            ${PROFILE_CLASSES.map((c) => `<button type="button" class="profile-choice-btn ${d.classLevel === c ? 'active' : ''}" data-profile-class="${c}"><span class="profile-choice-main">${ui(`Class ${c}`, `कक्षा ${c}`)}</span></button>`).join('')}
+          </div>
+
+          <div class="settings-card-head" style="margin-top:4px;">
+            <h3>⚡ ${ui('Target Exam / Board Track', 'लक्ष्य परीक्षा / बोर्ड ट्रैक')}</h3>
+          </div>
+          <select id="selectProfileTrack" style="width:100%;min-height:42px;padding:8px 10px;border-radius:10px;border:1.5px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:13.5px;font-weight:700;margin-bottom:8px;">
+            ${filteredTracks.map((tr) => `<option value="${esc(tr.id)}" ${d.targetTrackId === tr.id ? 'selected' : ''}>${esc(tr.badge)} ${esc(tr.name)} — ${esc(isEn ? tr.focusEn : tr.focusHi)}</option>`).join('')}
+          </select>
+
+          <div class="fb-inline-ok" style="margin-bottom:8px;font-size:11.8px;">
+            ${noticeAutofetchOn
+              ? `🔔 ${ui('Official Notices Auto-Fetch: ON (Active for Class 9–12, CBSE, BSEB & Competition Exams)', 'आधिकारिक सूचना ऑटो-फ़ेच: चालू (कक्षा 9–12, CBSE, BSEB व प्रतियोगी परीक्षाओं के लिए)')}`
+              : `🔕 ${ui('Official Notices Auto-Fetch: OFF for regular Class 6–8 (Select Class 9–12 or any Competition Track to enable)', 'नियमित कक्षा 6–8 के लिए आधिकारिक सूचना ऑटो-फ़ेच बंद है (चालू करने के लिए कक्षा 9–12 या प्रतियोगी ट्रैक चुनें)')}`}
+          </div>
+        </div>
+
+        <!-- Target Score, Medium & Language -->
+        <div class="settings-card">
+          <div class="settings-card-head">
+            <h3>🏆 ${ui(`Target Score (${resolveActiveExamYear()})`, `परीक्षा लक्ष्य (${resolveActiveExamYear()})`)}</h3>
           </div>
           <div class="profile-score-grid">
             ${scoreChoices
@@ -13007,66 +13331,41 @@ function renderStudentProfileModalHtml(): string {
           </div>
 
           <div class="settings-card-head" style="margin-top:12px;">
-            <h3>🌐 ${ui('Study Medium', 'अध्ययन माध्यम')}</h3>
+            <h3>🌐 ${ui('Study Medium & Regional Language', 'अध्ययन माध्यम व भाषा')}</h3>
           </div>
           <div class="settings-grid-2">
             <button type="button" class="profile-choice-btn ${d.studyMedium === 'hi' ? 'active' : ''}" data-profile-medium="hi">
               <span class="profile-choice-main">हिंदी माध्यम</span>
-              <span class="profile-choice-sub">BSEB Hindi</span>
+              <span class="profile-choice-sub">BSEB / NCERT Hindi</span>
             </button>
             <button type="button" class="profile-choice-btn ${d.studyMedium === 'en' ? 'active' : ''}" data-profile-medium="en">
               <span class="profile-choice-main">English Medium</span>
               <span class="profile-choice-sub">NCERT English</span>
             </button>
+            <button type="button" class="profile-choice-btn ${d.activeLanguageSubject !== 'urdu' ? 'active' : ''}" data-profile-lang="hindi">
+              <span class="profile-choice-main">📙 Hindi (हिंदी)</span>
+              <span class="profile-choice-sub">${ui('Compulsory Language', 'मुख्य भाषा')}</span>
+            </button>
+            <button type="button" class="profile-choice-btn ${d.activeLanguageSubject === 'urdu' ? 'active' : ''}" data-profile-lang="urdu">
+              <span class="profile-choice-main">📗 Urdu (اردو)</span>
+              <span class="profile-choice-sub">${ui('Compulsory Language', 'मुख्य भाषा')}</span>
+            </button>
           </div>
         </div>
 
-        <!-- Active Subjects & Daily Goal -->
+        <!-- Stream & Active Subjects & Daily Goal -->
         <div class="settings-card">
           <div class="settings-card-head">
-            <h3>📚 ${ui('Active Subjects', 'सक्रिय विषय')}</h3>
+            <h3>📚 ${ui(`Stream & Class ${d.classLevel} (${d.board}) Subjects`, `स्ट्रीम व कक्षा ${d.classLevel} (${d.board}) विषय`)}</h3>
             <span class="settings-inline-status">${d.enabledSubjects.length} ${ui('selected', 'चयनित')}</span>
           </div>
-          <div class="settings-grid-2" style="grid-template-columns:repeat(3,1fr);margin-bottom:10px;">
-            <button type="button" class="profile-choice-btn ${d.classLevel === '6' ? 'active' : ''}" data-profile-class="6">
-              <span class="profile-choice-main">${ui('Class 6', 'कक्षा 6')}</span>
-              <span class="profile-choice-sub">NCERT · Foundation</span>
-            </button>
-            <button type="button" class="profile-choice-btn ${d.classLevel === '7' ? 'active' : ''}" data-profile-class="7">
-              <span class="profile-choice-main">${ui('Class 7', 'कक्षा 7')}</span>
-              <span class="profile-choice-sub">NCERT · Foundation</span>
-            </button>
-            <button type="button" class="profile-choice-btn ${d.classLevel === '8' ? 'active' : ''}" data-profile-class="8">
-              <span class="profile-choice-main">${ui('Class 8', 'कक्षा 8')}</span>
-              <span class="profile-choice-sub">NCERT · BSEB</span>
-            </button>
-            <button type="button" class="profile-choice-btn ${d.classLevel === '9' ? 'active' : ''}" data-profile-class="9">
-              <span class="profile-choice-main">${ui('Class 9', 'कक्षा 9')}</span>
-              <span class="profile-choice-sub">NCERT · BSEB/CBSE</span>
-            </button>
-            <button type="button" class="profile-choice-btn ${d.classLevel === '10' ? 'active' : ''}" data-profile-class="10">
-              <span class="profile-choice-main">${ui('Class 10', 'कक्षा 10')}</span>
-              <span class="profile-choice-sub">NCERT · BSEB Matric</span>
-            </button>
-            <button type="button" class="profile-choice-btn ${d.classLevel === '11' ? 'active' : ''}" data-profile-class="11">
-              <span class="profile-choice-main">${ui('Class 11', 'कक्षा 11')}</span>
-              <span class="profile-choice-sub">NCERT Rationalised · BSEB/CBSE</span>
-            </button>
-            <button type="button" class="profile-choice-btn ${d.classLevel === '12' ? 'active' : ''}" data-profile-class="12">
-              <span class="profile-choice-main">${ui('Class 12', 'कक्षा 12')}</span>
-              <span class="profile-choice-sub">BSEB Intermediate</span>
-            </button>
+          <div class="scale-seg-4" style="margin-bottom:10px;">
+            ${(['pcmb', 'pcm', 'pcb', 'custom'] as const)
+              .map(
+                (st) => `<button type="button" class="scale-seg-btn ${d.stream === st ? 'active' : ''}" data-profile-stream="${st}">${st.toUpperCase()}</button>`,
+              )
+              .join('')}
           </div>
-          ${d.classLevel === '11' ? `<div class="settings-grid-2" style="margin-bottom:10px;">
-            <button type="button" class="profile-choice-btn ${d.board11 !== 'BSEB' ? 'active' : ''}" data-profile-board11="CBSE">
-              <span class="profile-choice-main">${ui('CBSE Class 11', 'CBSE कक्षा 11')}</span>
-              <span class="profile-choice-sub">NCERT Books</span>
-            </button>
-            <button type="button" class="profile-choice-btn ${d.board11 === 'BSEB' ? 'active' : ''}" data-profile-board11="BSEB">
-              <span class="profile-choice-main">${ui('BSEB Class 11', 'BSEB कक्षा 11')}</span>
-              <span class="profile-choice-sub">Bihar Board Books</span>
-            </button>
-          </div>` : ''}
           <div class="profile-subject-grid">
             ${subjectChoices
               .map((sc) => {
@@ -13091,12 +13390,22 @@ function renderStudentProfileModalHtml(): string {
 
         <!-- Home Screen Countdown Widget & Save Actions -->
         <div class="settings-card">
+          <details style="margin-bottom:8px;">
+            <summary style="cursor:pointer;font-weight:800;font-size:12.5px;">⏳ ${ui('Account & Focus Setup Status', 'खाता व फ़ोकस सेटअप स्थिति')} (${pendingSetupItems.filter((i) => !i.done).length} ${ui('pending', 'बाकी')})</summary>
+            <div style="margin-top:6px;">
+              ${pendingSetupItems.map((item) => `
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;padding:7px 0;border-top:1px solid var(--border-subtle,var(--border));">
+                <span style="font-size:12.5px;">${item.done ? '✅' : item.icon} ${esc(item.label)}</span>
+                ${item.done ? `<span class="focus-shield-pill is-ok">${ui('Done', 'हो गया')}</span>` : `<button type="button" class="btn btn-sm" data-pending-action="${esc(item.actionId)}">${esc(item.actionLabel)}</button>`}
+              </div>`).join('')}
+            </div>
+          </details>
           <div class="settings-grid-2">
             <button type="button" class="btn btn-sm" id="btnProfilePinWidget">📌 ${ui('Add Countdown Widget', 'काउंटडाउन विजेट जोड़ें')}</button>
             <button type="button" class="btn btn-sm" id="btnProfileOpenSettings">⚙ ${ui('App Settings', 'ऐप सेटिंग्स')}</button>
           </div>
           <button type="button" class="btn btn-primary" id="btnSaveStudentProfile" style="width:100%;margin-top:8px;min-height:44px;font-weight:800;">
-            ✓ ${ui('Save Student Profile', 'विद्यार्थी प्रोफ़ाइल सहेजें')}
+            ✓ ${ui('Save Profile Builder Settings', 'प्रोफ़ाइल सेटिंग्स सहेजें')}
           </button>
         </div>
       </div>
@@ -14366,6 +14675,10 @@ interface NativeAndroidBridge {
   fetchLiveCommunityState?: (callbackId: string) => void;
   publishSectionLiveTest?: (payloadJson: string) => void;
   closeActiveLiveTest?: () => void;
+  applyOnboardingWizardJson?: (wizardJson: string) => void;
+  getFeatureControlsJson?: () => string;
+  setFeatureControlsJson?: (json: string) => void;
+  isOfficialNoticeAutofetchEligible?: () => boolean;
 }
 
 function getNativeBridge(): NativeAndroidBridge | undefined {
@@ -15168,7 +15481,46 @@ function registerNativeAiCallbacks(): void {
         state.practiceSetsCatalogCache = null;
       }
       if (Array.isArray(payload.enabledSubjects)) {
-        state.settings.enabledSubjects = sanitizeEnabledSubjects(payload.enabledSubjects, 'hindi', state.settings.classLevel || '12', state.settings.board11 || 'CBSE');
+        const clsLvl = normalizeProfileClassLevel(payload.classLevel || state.settings.classLevel);
+        const brd = normalizeProfileBoard(payload.board || state.settings.board || state.settings.board11);
+        state.settings.classLevel = clsLvl;
+        state.settings.board = brd;
+        state.settings.board11 = brd === 'BSEB' ? 'BSEB' : 'CBSE';
+        state.settings.enabledSubjects = sanitizeEnabledSubjects(payload.enabledSubjects, state.settings.activeLanguageSubject, clsLvl, state.settings.board11);
+      }
+      if (typeof payload.goalCategory === 'string') {
+        state.settings.goalCategory = normalizeProfileGoalCategory(payload.goalCategory);
+      }
+      if (typeof payload.board === 'string' && payload.board.trim()) {
+        const brd = normalizeProfileBoard(payload.board);
+        state.settings.board = brd;
+        state.settings.board11 = brd === 'BSEB' ? 'BSEB' : 'CBSE';
+      }
+      if (typeof payload.classLevel === 'string' && payload.classLevel.trim()) {
+        state.settings.classLevel = normalizeProfileClassLevel(payload.classLevel);
+      }
+      if (typeof payload.stream === 'string' && payload.stream.trim()) {
+        state.settings.stream = normalizeProfileStream(payload.stream);
+      }
+      if (typeof payload.targetTrackId === 'string' && payload.targetTrackId.trim()) {
+        state.settings.targetTrackId = payload.targetTrackId.trim();
+        state.activeTrackId = saveSelectedTrackId(payload.targetTrackId.trim());
+      }
+      if (typeof payload.targetBoardScore === 'number' && [75, 85, 90, 95].includes(payload.targetBoardScore)) {
+        state.settings.targetBoardScore = payload.targetBoardScore;
+      }
+      if (typeof payload.dailyTargetGoal === 'number' && payload.dailyTargetGoal >= 10) {
+        state.settings.dailyTargetGoal = payload.dailyTargetGoal;
+      }
+      if (typeof payload.featureControlsJson === 'string' && payload.featureControlsJson.trim().startsWith('{')) {
+        try {
+          const parsedFc = JSON.parse(payload.featureControlsJson) as FeatureControlsConfig;
+          state.featureControls = parsedFc;
+          state.fb.adminFeatureControls = parsedFc;
+          writeCachedFeatureControls(parsedFc);
+        } catch {
+          // ignore malformed featureControlsJson
+        }
       }
       if (typeof payload.floatingAiBubbleEnabled === 'boolean') {
         state.settings.floatingAiBubbleEnabled = payload.floatingAiBubbleEnabled;
@@ -15632,6 +15984,14 @@ function registerNativeAiCallbacks(): void {
 }
 
 async function loadOfficialNotices(forceSync = false): Promise<void> {
+  const scope = getActiveStudentProfileScope();
+  if (!isNoticeAutofetchActive()) {
+    state.notices = [];
+    state.noticesLoading = false;
+    noticeSyncManager.stopBackgroundPolling();
+    if (state.noticesDrawerOpen) renderApp();
+    return;
+  }
   state.noticesLoading = true;
   if (forceSync) renderApp();
   const bridge = getNativeBridge();
@@ -15643,13 +16003,14 @@ async function loadOfficialNotices(forceSync = false): Promise<void> {
   const res = await noticeSyncManager.syncNotices({
     forceRemote: forceSync,
     nativeFetcher,
+    eligibilityProfile: scope,
   });
 
-  state.notices = res.notices;
+  state.notices = filterNoticesForStudentProfile(res.notices, scope);
   state.noticesSyncSource = res.source;
   state.noticesLastSynced = res.syncedAtIso;
   state.noticesLoading = false;
-  if (forceSync || state.noticesDrawerOpen || state.tab === 'dashboard') {
+  if (forceSync || state.noticesDrawerOpen || state.tab === 'dashboard' || state.tab === 'notices') {
     renderApp();
   }
 }
@@ -15674,16 +16035,140 @@ async function loadOfficialEbooksCatalog(): Promise<OfficialEbooksCatalog | null
 }
 
 function getUnreadNoticesCount(): number {
+  if (!isNoticeAutofetchActive()) return 0;
   const seen = new Set(state.noticesSeenIds);
   return state.notices.filter((n) => !seen.has(n.id)).length;
+}
+
+async function fetchOfficialFeedJson(kind: 'JEE' | 'NEET'): Promise<JeeOfficialFeed> {
+  const file = kind === 'NEET' ? 'neet_official_feed.json' : 'jee_official_feed.json';
+  const remoteUrl = `https://raw.githubusercontent.com/tanveer97082/AbhyasOs/main/public/notes_data/${file}`;
+  try {
+    const remoteRes = await fetch(remoteUrl);
+    if (remoteRes.ok) return (await remoteRes.json()) as JeeOfficialFeed;
+  } catch {
+    // fall through to bundled feed
+  }
+  const res = await fetch(`./notes_data/${file}`);
+  if (!res.ok) throw new Error(`${kind} feed ${res.status}`);
+  return (await res.json()) as JeeOfficialFeed;
+}
+
+function renderNoticesPageBoardCardHtml(n: BsebOfficialNotice, isEn: boolean, seenSet: Set<string>): string {
+  const isUnread = !seenSet.has(n.id);
+  const targetUrl = n.pdfUrl || n.url || 'https://biharboardonline.bihar.gov.in/';
+  const safeUrl = sanitizeHttpUrl(targetUrl, 'https://biharboardonline.bihar.gov.in/');
+  const sourceHost = n.officialSource || 'biharboardonline.bihar.gov.in';
+  return `<article class="notice-item ${isUnread ? 'unread' : ''}" data-notice-read="${esc(n.id)}" style="border:1px solid #e2e8f0;border-radius:14px;padding:12px;margin:10px 0;background:#fff">
+    <div class="notice-meta" style="display:flex;gap:8px;flex-wrap:wrap;justify-content:space-between;font-size:11px;color:#64748b;font-weight:700">
+      <span><span style="background:#0f172a;color:#fff;border-radius:10px;padding:2px 8px">BOARD</span> ${esc(n.circularNo)} · ${esc(n.category)}${isUnread ? ` · <span data-notice-new style="color:#dc2626">${ui('NEW', 'नया')}</span>` : ''}</span>
+      <span class="tabular-nums">${esc(n.issuedDate)}</span>
+    </div>
+    <div class="notice-title" style="font-weight:800;font-size:14.5px;margin:6px 0 3px;color:#0f172a">${esc(isEn ? n.titleEn : n.titleHi)}</div>
+    <div class="notice-summary" style="font-size:13px;color:#334155;line-height:1.55">${esc(isEn ? n.summaryEn : n.summaryHi)}</div>
+    <details style="margin-top:6px;font-size:12.5px;color:#475569">
+      <summary style="cursor:pointer;font-weight:700">${ui('Full details (other language)', 'पूरी जानकारी (दूसरी भाषा)')}</summary>
+      <div style="margin-top:5px"><strong>${esc(isEn ? n.titleHi : n.titleEn)}</strong></div>
+      <div style="margin-top:3px;line-height:1.55">${esc(isEn ? n.summaryHi : n.summaryEn)}</div>
+      <div style="margin-top:4px">${ui('Circular No', 'परिपत्र संख्या')}: ${esc(n.circularNo)} · ${ui('Category', 'श्रेणी')}: ${esc(n.category)} · ${ui('Issued', 'जारी')}: ${esc(n.issuedDate)}</div>
+    </details>
+    <div style="border-top:1px dashed #cbd5e1;margin-top:9px;padding-top:8px;font-size:12px">
+      📄 <strong>${ui('Source (Official PDF)', 'स्रोत (आधिकारिक PDF)')}: ${esc(sourceHost)}</strong><br>
+      <a href="${esc(safeUrl)}" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;word-break:break-all">${esc(safeUrl)}</a>
+    </div>
+  </article>`;
+}
+
+function renderNoticesPageFeedCardHtml(
+  item: { title: string; url: string; year?: number | null; source?: string },
+  kindLabel: string,
+  isEn: boolean,
+): string {
+  const safeUrl = sanitizeHttpUrl(item.url, 'https://nta.ac.in/');
+  const sourceText = item.source || kindLabel;
+  const detailLine = isEn
+    ? `Auto-fetched from the official ${kindLabel} portal${item.year ? ` · Year ${item.year}` : ''}. Open the source PDF below for the complete official notice.`
+    : `आधिकारिक ${kindLabel} portal से auto-fetched${item.year ? ` · वर्ष ${item.year}` : ''}। पूरी आधिकारिक सूचना के लिए नीचे PDF खोलें।`;
+  return `<article class="notice-item" style="border:1px solid #e2e8f0;border-radius:14px;padding:12px;margin:10px 0;background:#fff">
+    <div class="notice-meta" style="display:flex;gap:8px;flex-wrap:wrap;justify-content:space-between;font-size:11px;color:#64748b;font-weight:700">
+      <span><span style="background:${kindLabel === 'NEET' ? '#16a34a' : '#7c3aed'};color:#fff;border-radius:10px;padding:2px 8px">${esc(kindLabel)}</span> ${esc(sourceText)}</span>
+      <span class="tabular-nums">${item.year ? esc(String(item.year)) : ''}</span>
+    </div>
+    <div class="notice-title" style="font-weight:800;font-size:14.5px;margin:6px 0 3px;color:#0f172a">${esc(item.title)}</div>
+    <div class="notice-summary" style="font-size:13px;color:#334155;line-height:1.55">${esc(detailLine)}</div>
+    <details style="margin-top:6px;font-size:12.5px;color:#475569">
+      <summary style="cursor:pointer;font-weight:700">${ui('Full details', 'पूरी जानकारी')}</summary>
+      <div style="margin-top:5px;line-height:1.55">${esc(detailLine)} ${ui('This entry is synced daily from the official website by the auto-fetch script (see Sources line at the bottom of this page).', 'यह entry रोज़ auto-fetch script द्वारा आधिकारिक वेबसाइट से sync होती है (इस पेज के नीचे Sources देखें)।')}</div>
+    </details>
+    <div style="border-top:1px dashed #cbd5e1;margin-top:9px;padding-top:8px;font-size:12px">
+      📄 <strong>${ui('Source (Official PDF)', 'स्रोत (आधिकारिक PDF)')}: ${esc(sourceText)}</strong><br>
+      <a href="${esc(safeUrl)}" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;word-break:break-all">${esc(safeUrl)}</a>
+    </div>
+  </article>`;
+}
+
+function renderNoticesPageListHtml(): string {
+  const isEn = state.settings.studyMedium === 'en';
+  const filter = state.noticesPageFilter;
+  const seenSet = new Set(state.noticesSeenIds);
+  const parts: string[] = [];
+  if (filter === 'all' || filter === 'board') {
+    parts.push(...state.notices.map((n) => renderNoticesPageBoardCardHtml(n, isEn, seenSet)));
+  }
+  if (filter === 'all' || filter === 'jee') {
+    const items = Array.isArray(jeeOfficialFeedCache?.notifications) ? jeeOfficialFeedCache.notifications : [];
+    parts.push(...items.slice(0, 15).map((item) => renderNoticesPageFeedCardHtml(item, 'JEE', isEn)));
+  }
+  if (filter === 'all' || filter === 'neet') {
+    const items = Array.isArray(neetOfficialFeedCache?.notifications) ? neetOfficialFeedCache.notifications : [];
+    parts.push(...items.slice(0, 15).map((item) => renderNoticesPageFeedCardHtml(item, 'NEET', isEn)));
+  }
+  if (parts.length === 0) {
+    return `<div class="notice-empty-state" style="padding:18px;text-align:center;color:#64748b">${ui('No notices in this section yet. Tap Refresh to fetch the latest from official sources.', 'इस भाग में अभी कोई सूचना नहीं है। नवीनतम पाने के लिए Refresh दबाएँ।')}</div>`;
+  }
+  return parts.join('');
+}
+
+function renderNoticesPageHtml(): string {
+  const isEn = state.settings.studyMedium === 'en';
+  if (!isFeatureActive('official_notices')) {
+    return renderFeatureRestrictedCardHtml('official_notices');
+  }
+  const filter = state.noticesPageFilter;
+  const chips: Array<{ key: 'all' | 'board' | 'jee' | 'neet'; en: string; hi: string; count: string }> = [
+    { key: 'all', en: 'All', hi: 'सभी', count: '' },
+    { key: 'board', en: 'Board', hi: 'बोर्ड', count: ` (${state.notices.length})` },
+    { key: 'jee', en: 'JEE', hi: 'JEE', count: jeeOfficialFeedCache?.notifications ? ` (${jeeOfficialFeedCache.notifications.length})` : '' },
+    { key: 'neet', en: 'NEET', hi: 'NEET', count: neetOfficialFeedCache?.notifications ? ` (${neetOfficialFeedCache.notifications.length})` : '' },
+  ];
+  const syncedLabel = state.noticesLastSynced ? state.noticesLastSynced.slice(0, 16).replace('T', ' ') : '';
+  return `<div class="portal-wrap">
+    <div class="subhdr-sticky">
+      <div class="subhdr-title-wrap">
+        <div class="subhdr-title">🔔 ${ui('Official Notices', 'आधिकारिक सूचनाएँ')}</div>
+        <div class="subhdr-sub">${syncedLabel ? `${ui('Board synced', 'बोर्ड सिंक')}: ${esc(syncedLabel)}` : ui('Board + JEE + NEET — one page', 'बोर्ड + JEE + NEET — एक पेज')}</div>
+      </div>
+      <button type="button" class="btn btn-sm" id="btnRefreshNoticesPage">${state.noticesLoading ? '⏳' : '🔄'} ${ui('Refresh / Fetch Now', 'Refresh करें')}</button>
+    </div>
+    <p style="font-size:12.5px;color:#475569;line-height:1.55;margin:8px 2px">${ui(
+      'This page auto-fetches on open: Board notices sync from the official feed, and JEE/NEET notices come from the daily auto-fetch of official NTA/IIT sites. Tap Refresh anytime to fetch again right now. Every notice shows its full details with the official PDF source link at the bottom.',
+      'यह पेज खुलने पर auto-fetch करता है: बोर्ड सूचनाएँ आधिकारिक feed से sync होती हैं, और JEE/NEET सूचनाएँ रोज़ आधिकारिक NTA/IIT साइटों से auto-fetch होती हैं। कभी भी Refresh दबाकर अभी फिर fetch कर सकते हैं। हर सूचना में पूरी जानकारी और नीचे आधिकारिक PDF source link दिखता है।',
+    )}</p>
+    <div style="display:flex;gap:6px;flex-wrap:wrap;margin:8px 0" role="tablist" aria-label="${ui('Filter notices', 'सूचनाएँ फ़िल्टर करें')}">
+      ${chips.map((c) => `<button type="button" role="tab" aria-selected="${filter === c.key}" class="notice-filter-btn ${filter === c.key ? 'active' : ''}" data-notices-page-filter="${c.key}">${esc(isEn ? c.en : c.hi)}${esc(c.count)}</button>`).join('')}
+    </div>
+    <div data-notices-page-list>${renderNoticesPageListHtml()}</div>
+  </div>`;
 }
 
 function renderNoticeDrawerHtml(): string {
   if (!state.noticesDrawerOpen) return '';
   const isEn = state.settings.studyMedium === 'en';
+  const scope = getActiveStudentProfileScope();
+  const autofetchEligible = isOfficialNoticeAutofetchEligible(scope);
+  const featureAllowed = isFeatureActive('official_notices');
   const seenSet = new Set(state.noticesSeenIds);
-  const unreadTotal = state.notices.filter((n) => !seenSet.has(n.id)).length;
-  const activeTab = state.noticesActiveTab || 'notices';
+  const unreadTotal = autofetchEligible && featureAllowed ? state.notices.filter((n) => !seenSet.has(n.id)).length : 0;
 
   const categories: Array<{ key: NoticeCategoryFilter; labelEn: string; labelHi: string }> = [
     { key: 'all', labelEn: 'All Notices', labelHi: 'सभी सूचनाएँ' },
@@ -15707,94 +16192,41 @@ function renderNoticeDrawerHtml(): string {
     ? state.noticesLastSynced.slice(0, 10)
     : '2026-12-09';
 
-  const appVerDisplay = state.appVersion.versionName
-    ? `v${state.appVersion.versionName.replace(/^[vV]/, '')}${state.appVersion.versionCode ? ` (Build ${state.appVersion.versionCode})` : ''}`
-    : 'v2027.3';
-  const otaVerDisplay = state.appVersion.otaBundleVersion || '2027.03-offline';
-  const otaFilesCount = state.appVersion.otaFileCount || 42;
-
-  const releaseHighlights: Array<{ icon: string; titleEn: string; titleHi: string; descEn: string; descHi: string; tag: string }> = [
-    {
-      icon: '👤',
-      titleEn: 'Dedicated Student Profile Section',
-      titleHi: 'समर्पित विद्यार्थी प्रोफ़ाइल सेक्शन',
-      descEn: 'Separated from Settings — customize your Name, Avatar, Target Board Score (90%+), Active Subjects, Daily Goal & Lifetime Study Badges.',
-      descHi: 'सेटिंग्स से अलग स्वच्छ प्रोफ़ाइल — अपना नाम, अवतार, बोर्ड लक्ष्य (90%+), सक्रिय विषय, दैनिक लक्ष्य और स्टडी बैज देखें व संपादित करें।',
-      tag: 'NEW',
-    },
-    {
-      icon: '⚡',
-      titleEn: 'Ultra-Fast Lite AI Model (~180 MB) in Setup Wizard',
-      titleHi: 'सेटअप विज़ार्ड में अल्ट्रा-फ़ास्ट लाइट AI मॉडल (~180 MB)',
-      descEn: 'Download the recommended ~180 MB quantized fast-inference AI tutor (or ~350 MB Standard) right during setup with Pause/Resume or Skip for Now.',
-      descHi: 'पहली बार सेटअप में ही अनुशंसित ~180 MB लाइट AI ट्यूटर (या ~350 MB स्टैंडर्ड) डाउनलोड करें — पॉज़/रिज़्यूम और Skip विकल्प के साथ।',
-      tag: 'AI',
-    },
-    {
-      icon: '📌',
-      titleEn: 'Android Home Screen Exam Countdown Widget',
-      titleHi: 'Android होम स्क्रीन परीक्षा काउंटडाउन विजेट',
-      descEn: `Pin live AbhyasOS Exam ${resolveActiveExamYear()} Countdown (Days · Hours · Mins), next exam date & Today's 3-Step Target (X/3) straight to your home screen.`,
-      descHi: `अपने फ़ोन के होम स्क्रीन पर लाइव AbhyasOS ${resolveActiveExamYear()} काउंटडाउन (दिन · घंटे · मिनट), अगली परीक्षा तिथि और आज का 3-चरणीय लक्ष्य (X/3) पिन करें।`,
-      tag: 'WIDGET',
-    },
-    {
-      icon: '🛡️',
-      titleEn: 'Focus Shield (Insta Reels & YT Shorts Blocker + Quick Tile)',
-      titleHi: 'फ़ोकस शील्ड (इंस्टा रील्स व YT शॉर्ट्स ब्लॉकर + क्विक टाइल)',
-      descEn: 'Block distracting Instagram Reels and YouTube Shorts while keeping regular YouTube study lectures accessible, with a 1-tap Android Quick Settings Tile.',
-      descHi: 'इंस्टाग्राम रील्स और यूट्यूब शॉर्ट्स ब्लॉक करें जबकि सामान्य यूट्यूब पढ़ाई वीडियो चलते रहें — फ़ोन के क्विक पैनल से 1-टैप नियंत्रण।',
-      tag: 'FOCUS',
-    },
-    {
-      icon: '🔬',
-      titleEn: 'Interactive NCERT Diagram Lab & Clean Math Engine',
-      titleHi: 'इंटरैक्टिव NCERT डायग्राम लैब व स्वच्छ गणित समीकरण',
-      descEn: 'Explore parts, Match Labels with emerald/rose instant feedback, Diagram Quiz mode, and textbook-grade vector & subscript rendering.',
-      descHi: 'डायग्राम भाग पहचानें, रंग-कोडित लेबल मैचिंग, डायग्राम क्विज़ और साफ़ NCERT पुस्तक-स्तरीय सूत्र।',
-      tag: 'CORE',
-    },
-  ];
-
   return `
     <div class="notice-drawer-backdrop no-print" id="noticeDrawerBackdrop">
-      <div class="notice-drawer-card" role="dialog" aria-modal="true" aria-label="${ui('Notifications & Updates', 'सूचनाएँ एवं अपडेट')}">
+      <div class="notice-drawer-card" role="dialog" aria-modal="true" aria-label="${ui('Official Board & Exam Notices', 'आधिकारिक बोर्ड व परीक्षा सूचनाएँ')}">
         <div class="notice-drawer-head">
           <div style="min-width:0;flex:1;">
-            <div class="notice-drawer-title">🔔 ${ui('Notifications & Updates', 'सूचनाएँ एवं सिस्टम अपडेट')}</div>
+            <div class="notice-drawer-title">🔔 ${ui('Official Board & Exam Notices', 'आधिकारिक बोर्ड व परीक्षा सूचनाएँ')}</div>
             <div class="notice-drawer-sub">${ui(
-              `AbhyasOS · Session ${resolveActiveExamYear()} · App ${appVerDisplay} · Synced ${syncedLabel}`,
-              `AbhyasOS · सत्र ${resolveActiveExamYear()} · ऐप ${appVerDisplay} · सिंक ${syncedLabel}`,
+              `Class ${scope.classLevel} · ${scope.board} · Session ${resolveActiveExamYear()} · Synced ${syncedLabel}`,
+              `कक्षा ${scope.classLevel} · ${scope.board} · सत्र ${resolveActiveExamYear()} · सिंक ${syncedLabel}`,
             )}</div>
           </div>
           <div class="notice-head-actions">
             ${
-              activeTab === 'notices' && unreadTotal > 0
+              autofetchEligible && featureAllowed && unreadTotal > 0
                 ? `<button type="button" class="btn btn-sm" id="btnMarkAllNoticesRead">✓ ${ui('Mark Read', 'पढ़ा मानें')}</button>`
                 : ''
             }
             ${
-              activeTab === 'notices'
-                ? `<button type="button" class="btn btn-sm" id="btnRefreshNotices" title="${ui('Sync Official BSEB Circulars', 'आधिकारिक BSEB सूचना सिंक करें')}" ${state.noticesLoading ? 'disabled' : ''}>${state.noticesLoading ? '⏳' : '🔄'}</button>`
+              autofetchEligible && featureAllowed
+                ? `<button type="button" class="btn btn-sm" id="btnRefreshNotices" title="${ui('Sync Official Board & Exam Circulars', 'आधिकारिक सूचना सिंक करें')}" ${state.noticesLoading ? 'disabled' : ''}>${state.noticesLoading ? '⏳' : '🔄'}</button>`
                 : ''
             }
             <button type="button" class="modal-close" id="btnCloseNoticeDrawer" aria-label="${ui('Close', 'बंद करें')}">✕</button>
           </div>
         </div>
 
-        <!-- 2-Tab Segmented Switcher: BSEB Board Notices | System & Feature Updates -->
-        <div class="notice-top-tabs" role="tablist" aria-label="${ui('Notification Sections', 'सूचना अनुभाग')}">
-          <button type="button" role="tab" aria-selected="${activeTab === 'notices'}" class="notice-top-tab ${activeTab === 'notices' ? 'active' : ''}" data-notice-tab="notices">
-            📋 ${ui('BSEB Board Notices', 'BSEB बोर्ड सूचनाएँ')}${unreadTotal > 0 ? ` (${unreadTotal})` : ''}
-          </button>
-          <button type="button" role="tab" aria-selected="${activeTab === 'updates'}" class="notice-top-tab ${activeTab === 'updates' ? 'active' : ''}" data-notice-tab="updates">
-            🚀 ${ui('System & Feature Updates', 'सिस्टम व नए फ़ीचर्स')}
-          </button>
-        </div>
-
         ${
-          activeTab === 'notices'
-            ? `
+          !featureAllowed
+            ? `<div class="notice-drawer-body"><div class="notice-empty-state">🔒 ${ui('Official Notice alerts are currently restricted by Admin for your Class / Competition level.', 'आधिकारिक सूचना अलर्ट अभी एडमिन द्वारा आपकी कक्षा / प्रतियोगी स्तर के लिए प्रतिबंधित हैं।')}</div></div>`
+            : !autofetchEligible
+              ? `<div class="notice-drawer-body"><div class="notice-empty-state">ℹ️ ${ui(
+                  'Official notification auto-fetch is enabled only for Class 9–12 (CBSE / BSEB / Boards) and Competition Exam tracks. Update your profile in Student Profile Builder to enable live circulars.',
+                  'आधिकारिक सूचना ऑटो-फ़ेच केवल कक्षा 9–12 (CBSE / BSEB / बोर्ड) और प्रतियोगी परीक्षा ट्रैक के लिए सक्रिय है। लाइव परिपत्र पाने के लिए प्रोफ़ाइल बिल्डर से अपना लक्ष्य चुनें।',
+                )}</div></div>`
+              : `
               <div class="notice-filter-bar" role="tablist" aria-label="${ui('Filter official notices by category', 'श्रेणी के अनुसार सूचनाएँ फ़िल्टर करें')}">
                 ${categories
                   .map((c) => {
@@ -15808,8 +16240,8 @@ function renderNoticeDrawerHtml(): string {
                 ${
                   visibleNotices.length === 0
                     ? `<div class="notice-empty-state">${ui(
-                        'No official board circulars in this category yet. Tap 🔄 to refresh.',
-                        'इस श्रेणी में अभी कोई आधिकारिक बोर्ड परिपत्र नहीं है। ताज़ा करने के लिए 🔄 दबाएँ।',
+                        'No official board or exam circulars in this category yet. Tap 🔄 to refresh.',
+                        'इस श्रेणी में अभी कोई आधिकारिक बोर्ड या परीक्षा परिपत्र नहीं है। ताज़ा करने के लिए 🔄 दबाएँ।',
                       )}</div>`
                     : visibleNotices
                         .map((n) => {
@@ -15833,49 +16265,6 @@ function renderNoticeDrawerHtml(): string {
                         })
                         .join('')
                 }
-              </div>
-            `
-            : `
-              <div class="notice-drawer-body">
-                <div class="updates-version-hero">
-                  <div class="updates-ver-top">
-                    <div>
-                      <div class="updates-ver-label">${ui('Installed Version & OTA Bundle', 'इंस्टॉल वर्ज़न व OTA बंडल')}</div>
-                      <div class="updates-ver-val tabular-nums">${esc(appVerDisplay)} · OTA ${esc(otaVerDisplay)}</div>
-                      <div class="updates-ver-meta">${otaFilesCount} ${ui('verified offline study assets synced', 'सत्यापित ऑफ़लाइन अध्ययन फ़ाइलें तैयार')}</div>
-                    </div>
-                  </div>
-                  ${
-                    state.otaChecking || state.otaProgress > 0
-                      ? `<div class="ota-progress-track" style="margin-top:10px;"><div class="ota-progress-fill" style="width:${Math.min(100, Math.max(8, state.otaProgress))}%;"></div></div>`
-                      : ''
-                  }
-                  ${
-                    state.otaStatusText
-                      ? `<div class="updates-ota-status">${esc(state.otaStatusText)}</div>`
-                      : ''
-                  }
-                  <button type="button" class="btn btn-primary" id="btnNoticesCheckOta" style="width:100%;margin-top:10px;min-height:42px;font-weight:800;" ${state.otaChecking ? 'disabled' : ''}>
-                    ${state.otaChecking ? `⏳ ${ui('Checking & Applying OTA Update...', 'OTA अपडेट जांचा व लागू किया जा रहा...')}` : `🔄 ${ui('Check & Apply OTA Update', 'OTA अपडेट जांचें और लागू करें')}`}
-                  </button>
-                </div>
-
-                <div class="updates-section-title">${ui("What's New in This Release", 'इस अपडेट में क्या नया है')}</div>
-                <div class="updates-release-list">
-                  ${releaseHighlights
-                    .map(
-                      (item) => `
-                        <article class="update-release-card">
-                          <div class="update-release-head">
-                            <span class="update-release-title">${item.icon} ${esc(isEn ? item.titleEn : item.titleHi)}</span>
-                            <span class="update-release-tag">${esc(item.tag)}</span>
-                          </div>
-                          <p class="update-release-desc">${esc(isEn ? item.descEn : item.descHi)}</p>
-                        </article>
-                      `,
-                    )
-                    .join('')}
-                </div>
               </div>
             `
         }
@@ -16623,14 +17012,14 @@ function renderNavDrawerHtml(): string {
           <button type="button" class="nav-drawer-item" id="btnNavDrawerNotices">
             <span class="nav-drawer-item-left">
               <span class="nav-drawer-ico">🔔</span>
-              <span>${ui('Notices & Feature Updates', 'सूचनाएँ व सिस्टम अपडेट')}</span>
+              <span>${ui('Official Board & Exam Notices', 'आधिकारिक बोर्ड व परीक्षा सूचनाएँ')}</span>
             </span>
             <span class="nav-drawer-item-meta ${unreadNotices > 0 ? 'alert' : ''}">
-              ${unreadNotices > 0 ? `${unreadNotices} ${ui('new', 'नई')}` : ui('Updates', 'अपडेट')}
+              ${unreadNotices > 0 ? `${unreadNotices} ${ui('new', 'नई')}` : isNoticeAutofetchActive() ? ui('Live', 'लाइव') : ui('9–12 / Exam', '9–12 / परीक्षा')}
             </span>
           </button>
 
-          <div class="nav-drawer-row-toggle">
+          ${isFeatureActive('ai_tutor') ? `<div class="nav-drawer-row-toggle">
             <button type="button" id="btnNavDrawerOpenTutor" class="nav-drawer-ai-open-btn">
               <span class="nav-drawer-ico nav-drawer-ai-ico">${renderCleanAiIconSvg(16)}</span>
               <span class="nav-drawer-ai-open-label">${ui('Floating AI Tutor', 'फ़्लोटिंग AI ट्यूटर')}</span>
@@ -16639,7 +17028,7 @@ function renderNavDrawerHtml(): string {
               <input type="checkbox" role="switch" id="switchNavDrawerFloatingAi" aria-label="${ui('Enable Floating AI Tutor Bubble', 'फ़्लोटिंग AI ट्यूटर चालू/बंद करें')}" aria-checked="${state.settings.floatingAiBubbleEnabled || state.floatingAiOpen ? 'true' : 'false'}" ${state.settings.floatingAiBubbleEnabled || state.floatingAiOpen ? 'checked' : ''} />
               <span class="toggle-slider" aria-hidden="true"></span>
             </label>
-          </div>
+          </div>` : ''}
 
           <button type="button" class="nav-drawer-item" id="btnNavDrawerTestHistory">
             <span class="nav-drawer-item-left">
@@ -16649,13 +17038,13 @@ function renderNavDrawerHtml(): string {
             <span class="nav-drawer-item-meta">${(state.analytics.history || []).length} ${ui('Tests', 'टेस्ट')}</span>
           </button>
 
-          <button type="button" class="nav-drawer-item" id="btnNavDrawerToggleBookmarks" aria-expanded="${state.navDrawerBookmarksOpen ? 'true' : 'false'}">
+          ${isFeatureActive('bookmarks_notes') ? `<button type="button" class="nav-drawer-item" id="btnNavDrawerToggleBookmarks" aria-expanded="${state.navDrawerBookmarksOpen ? 'true' : 'false'}">
             <span class="nav-drawer-item-left">
               <span class="nav-drawer-ico">🔖</span>
               <span>${ui('Saved Bookmarks & Pinned Topics', 'सहेजे बुकमार्क व पिन टॉपिक')}</span>
             </span>
             <span class="nav-drawer-item-meta">${visibleBookmarks.length + state.pinnedTopics.filter((pt) => isSubjectEnabled(pt.subjectId)).length} ${state.navDrawerBookmarksOpen ? '▴' : '▾'}</span>
-          </button>
+          </button>` : ''}
 
           ${
             state.navDrawerBookmarksOpen
@@ -19983,6 +20372,22 @@ function buildFirebaseUiCtx(): FirebaseUiContext {
     adminModalOpen: state.fb.adminModalOpen,
     adminTab: state.fb.adminTab,
     adminLoading: state.fb.adminLoading,
+    adminQSyncing: state.fb.adminQSyncing,
+    adminQSyncStatus: state.fb.adminQSyncStatus,
+    adminQSubjects: state.fb.adminQSubjects,
+    adminQItems: state.fb.adminQItems,
+    adminQClassFilter: state.fb.adminQClassFilter,
+    adminQSubjectFilter: state.fb.adminQSubjectFilter,
+    adminQChapterFilter: state.fb.adminQChapterFilter,
+    adminQSourceFilter: state.fb.adminQSourceFilter,
+    adminQSearch: state.fb.adminQSearch,
+    adminQPage: state.fb.adminQPage,
+    adminQEditItem: state.fb.adminQEditItem,
+    adminQCountsByClass: state.fb.adminQCountsByClass,
+    adminFeatureControls: state.fb.adminFeatureControls,
+    adminFeatureScopeId: state.fb.adminFeatureScopeId,
+    adminFeatureSaving: state.fb.adminFeatureSaving,
+    adminFeatureStatus: state.fb.adminFeatureStatus,
     adminError: state.fb.adminError,
     adminEmailFilter: state.fb.adminEmailFilter,
     adminDistrictFilter: state.fb.adminDistrictFilter,
@@ -20203,11 +20608,17 @@ function clearUserLocalDataOnSignOut(): void {
   applyDocumentTheme(state.settings.themeMode, state.settings.accentColor, state.settings.uiScale);
   state.profileDraft = {
     studentName: state.settings.studentName,
+    studentDistrict: 'Patna',
     studentAvatar: state.settings.studentAvatar,
     targetBoardScore: state.settings.targetBoardScore,
     studyMedium: state.settings.studyMedium,
+    activeLanguageSubject: (state.settings.activeLanguageSubject || 'hindi') as ActiveLanguageSubject,
+    goalCategory: 'board',
+    board: 'BSEB',
     classLevel: state.settings.classLevel || '12',
     board11: (state.settings.board11 || 'CBSE') as 'CBSE' | 'BSEB',
+    stream: 'pcmb',
+    targetTrackId: loadSelectedTrackId(),
     enabledSubjects: [...state.settings.enabledSubjects],
     dailyTargetGoal: state.settings.dailyTargetGoal,
   };
@@ -20216,15 +20627,18 @@ function clearUserLocalDataOnSignOut(): void {
     studentDistrict: 'Patna',
     studentAvatar: state.settings.studentAvatar,
     studyMedium: state.settings.studyMedium,
+    activeLanguageSubject: (state.settings.activeLanguageSubject || 'hindi') as ActiveLanguageSubject,
     targetTrackId: loadSelectedTrackId(),
     enabledSubjects: [...state.settings.enabledSubjects],
     themeMode: state.settings.themeMode,
     dailyTargetGoal: state.settings.dailyTargetGoal,
     cardsGoal: 5,
     chaptersGoal: 1,
-    goalCategory: 'board' as 'board' | 'entrance' | 'competitive',
+    goalCategory: 'board',
     board: 'BSEB',
     classLevel: state.settings.classLevel || '12',
+    stream: 'pcmb',
+    targetBoardScore: state.settings.targetBoardScore,
     aiModelTier: state.settings.aiModelTier,
   };
 
@@ -20327,8 +20741,8 @@ function schedulePostAuthDeferredWarmup(): void {
   noticeSyncManager.startBackgroundPolling(
     15 * 60 * 1000,
     (res) => {
-      if (!state.fb.profile) return;
-      state.notices = res.notices;
+      if (!state.fb.profile || !isNoticeAutofetchActive()) return;
+      state.notices = filterNoticesForStudentProfile(res.notices, getActiveStudentProfileScope());
       state.noticesLastSynced = res.syncedAtIso;
       state.noticesSyncSource = res.source;
       if (!isAnyModalOrInteractiveOverlayOpen() && (state.tab === 'dashboard' || state.noticesDrawerOpen)) {
@@ -20338,6 +20752,7 @@ function schedulePostAuthDeferredWarmup(): void {
     bridgeForPoll && typeof bridgeForPoll.fetchOfficialBsebNotices === 'function'
       ? () => bridgeForPoll.fetchOfficialBsebNotices!()
       : undefined,
+    () => Boolean(state.fb.profile) && isNoticeAutofetchActive(),
   );
   // Defer non-critical metadata fetches so authenticated dashboard paints first, and NEVER preload
   // heavy study banks/chapters/taxonomy on Owner/Admin/Tutor/Mentor dashboards until needed.
@@ -20345,7 +20760,7 @@ function schedulePostAuthDeferredWarmup(): void {
     if (!state.fb.profile) return;
     void loadAppVersionInfo();
     const role = getFrontPageRole();
-    if (role === 'student' || role === 'topper') {
+    if ((role === 'student' || role === 'topper') && isNoticeAutofetchActive()) {
       void loadOfficialNotices(false);
     }
     if (isOnboardingDone()) {
@@ -20389,6 +20804,7 @@ function startMasterFirebaseAuthListener(): void {
         void startAuthSettingsListener();
         void startCustomRolesListener();
         void startUpdateRouterListener();
+        void startFeatureControlsListener();
         await mountStudentVaultForProfile(profile, { interactive: false });
         requestCommunityStateRefresh(false);
         renderApp();
@@ -20991,6 +21407,125 @@ function bindFirebaseCloudEvents(): void {
       renderApp();
       window.scrollTo({ top: 0 });
     },
+    onOpenNotes: (subjectId, chapterId) => {
+      void (async () => {
+        state.tab = 'notes';
+        state.notesTopMode = 'notes';
+        state.activeSubjectId = subjectId;
+        state.qrSubjectId = subjectId;
+        state.activeScope = 'single';
+        state.activeChapterId = chapterId;
+        state.activeSelectedChapterIds = new Set([chapterId]);
+        try {
+          const loaded = await ensureSubjectLoaded(subjectId);
+          const foundCh = loaded.chapters.find((c) => c.id === chapterId);
+          if (foundCh) state.activeUnitId = foundCh.unitId;
+        } catch {
+          // notes view will load on render
+        }
+        state.notesViewMode = 'reader';
+        renderApp();
+        document.getElementById('mainViewport')?.scrollTo(0, 0);
+      })();
+    },
+    onOpenRevision: (subjectId) => {
+      state.qrSubjectId = subjectId;
+      state.activeSubjectId = subjectId;
+      state.tab = 'revision';
+      renderApp();
+      window.scrollTo({ top: 0 });
+    },
+  });
+  document.querySelectorAll<HTMLElement>('[data-official-feed-card]').forEach((el) => {
+    if (el.dataset.jeeFeedLoaded) return;
+    el.dataset.jeeFeedLoaded = '1';
+    const kind = el.dataset.kind === 'NEET' ? 'NEET' : 'JEE';
+    void (async () => {
+      try {
+        let feed = kind === 'NEET' ? neetOfficialFeedCache : jeeOfficialFeedCache;
+        if (!feed) {
+          feed = await fetchOfficialFeedJson(kind);
+          if (kind === 'NEET') neetOfficialFeedCache = feed;
+          else jeeOfficialFeedCache = feed;
+        }
+        el.outerHTML = renderJeeOfficialCardHtml(feed, state.settings.studyMedium === 'en', kind);
+        const newCard = document.querySelector<HTMLElement>('[data-official-feed-card]');
+        if (newCard) {
+          bindExamPackEvents(newCard, {
+            onOpenTab: (tab) => {
+              state.tab = tab === 'tests' ? 'tests' : tab === 'revision' ? 'revision' : 'notes';
+              renderApp();
+              window.scrollTo({ top: 0 });
+            },
+          });
+        }
+      } catch {
+        // Keep the shell card with official source links.
+      }
+    })();
+  });
+
+  // Notices page: auto-fetch feeds on open + manual Refresh (both work; no admin needed)
+  document.querySelectorAll<HTMLElement>('[data-notices-page-list]').forEach((listEl) => {
+    if (listEl.dataset.noticesLoaded) return;
+    listEl.dataset.noticesLoaded = '1';
+    void (async () => {
+      try {
+        const [jeeRes, neetRes] = await Promise.allSettled([fetchOfficialFeedJson('JEE'), fetchOfficialFeedJson('NEET')]);
+        if (jeeRes.status === 'fulfilled') jeeOfficialFeedCache = jeeRes.value;
+        if (neetRes.status === 'fulfilled') neetOfficialFeedCache = neetRes.value;
+      } catch {
+        // keep whatever is cached/bundled
+      }
+      listEl.innerHTML = renderNoticesPageListHtml();
+      listEl.querySelectorAll<HTMLElement>('[data-notice-read]').forEach((card) => {
+        card.addEventListener('click', () => {
+          const id = card.dataset.noticeRead;
+          if (id && !state.noticesSeenIds.includes(id)) {
+            state.noticesSeenIds = [...state.noticesSeenIds, id];
+            saveSeenNoticeIds(state.noticesSeenIds);
+            card.classList.remove('unread');
+            card.querySelector('[data-notice-new]')?.remove();
+          }
+        });
+      });
+    })();
+  });
+  document.querySelectorAll<HTMLButtonElement>('[data-notices-page-filter]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const f = btn.dataset.noticesPageFilter;
+      if (f === 'all' || f === 'board' || f === 'jee' || f === 'neet') {
+        state.noticesPageFilter = f;
+        renderApp();
+      }
+    });
+  });
+  document.getElementById('btnRefreshNoticesPage')?.addEventListener('click', () => {
+    jeeOfficialFeedCache = null;
+    neetOfficialFeedCache = null;
+    void loadOfficialNotices(true);
+    renderApp();
+  });
+
+  document.querySelectorAll<HTMLButtonElement>('[data-dual-rev-subject]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const sid = btn.dataset.dualRevSubject || '';
+      if (!sid) return;
+      void (async () => {
+        state.qrSubjectId = sid;
+        state.activeSubjectId = sid;
+        state.qrSelectedChapters.clear();
+        state.qrSelectedTopic = '';
+        try {
+          const loaded = await ensureSubjectLoaded(sid);
+          state.qrChapterId = loaded.chapters[0]?.id || 1;
+        } catch {
+          state.qrChapterId = 1;
+        }
+        state.qrCardIdx = 0;
+        renderApp();
+      })();
+    });
   });
 
   // BYOB Onboarding Progress Modal
@@ -22010,10 +22545,38 @@ function bindFirebaseCloudEvents(): void {
     void closeVaultInspectorCleanly().then(() => renderApp()).catch(() => renderApp());
   });
 
-  // Admin Console Tab Switcher & Crash Reports Triage Actions
+  // Admin Console Tab Switcher, Full Question Sync, Feature Controls & Crash Reports Triage Actions
+  const runAdminFullQuestionSync = async () => {
+    if (state.fb.adminQSyncing) return;
+    state.fb.adminQSyncing = true;
+    state.fb.adminQSyncStatus = ui('Syncing all Class 6–12 subjects, practice banks, exam packs & cloud overrides...', 'कक्षा 6–12, प्रैक्टिस बैंक व क्लाउड प्रश्न सिंक हो रहे हैं...');
+    renderApp();
+    try {
+      const svc = await import('./services/adminQuestionSyncService');
+      const res = await svc.syncAllQuestionBanks({
+        onProgress: (_done, _total, label) => {
+          state.fb.adminQSyncStatus = label;
+        },
+      });
+      state.fb.adminQSubjects = res.subjects;
+      state.fb.adminQItems = res.questions;
+      state.fb.adminQCountsByClass = res.countsByClass;
+      state.fb.adminQPage = 0;
+      state.fb.adminQSyncStatus = ui(
+        `✓ Synced ${res.questions.length} questions across ${res.subjects.length} subjects + Exam Packs (${res.overridesCount} cloud overrides).`,
+        `✓ कुल ${res.questions.length} प्रश्न (${res.subjects.length} विषय + Exam Packs + ${res.overridesCount} क्लाउड ओवरराइड) सिंक हुए।`,
+      );
+    } catch (err) {
+      state.fb.adminQSyncStatus = `Sync error: ${err instanceof Error ? err.message : String(err)}`;
+    } finally {
+      state.fb.adminQSyncing = false;
+      renderApp();
+    }
+  };
+
   document.querySelectorAll<HTMLButtonElement>('[data-admin-tab]').forEach((btn) => {
     btn.addEventListener('click', () => {
-      const validTabs = ['users', 'questions', 'megatest', 'alerts', 'aigen', 'uninstall', 'cloudotp', 'studio', 'roles', 'crashes'];
+      const validTabs = ['users', 'questions', 'features', 'megatest', 'alerts', 'aigen', 'uninstall', 'cloudotp', 'studio', 'roles', 'crashes'];
       const nextTab = (
         validTabs.includes(btn.dataset.adminTab || '') ? btn.dataset.adminTab : 'users'
       ) as typeof state.fb.adminTab;
@@ -22023,7 +22586,231 @@ function bindFirebaseCloudEvents(): void {
       if (nextTab === 'crashes' && state.fb.adminCrashReports.length === 0 && !state.fb.adminCrashLoading) {
         void loadAdminCrashReports();
       }
+      if (nextTab === 'questions' && (!state.fb.adminQItems || state.fb.adminQItems.length === 0) && !state.fb.adminQSyncing) {
+        void runAdminFullQuestionSync();
+      }
+      if (nextTab === 'features') {
+        void import('./services/featureControlService').then((svc) => svc.loadFeatureControls()).then((cfg) => {
+          state.featureControls = cfg;
+          state.fb.adminFeatureControls = cfg;
+          renderApp();
+        }).catch(() => undefined);
+      }
     });
+  });
+
+  document.getElementById('btnAdminSyncFullBank')?.addEventListener('click', () => {
+    void runAdminFullQuestionSync();
+  });
+  document.querySelectorAll<HTMLButtonElement>('[data-admin-q-class]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      state.fb.adminQClassFilter = btn.dataset.adminQClass || 'all';
+      state.fb.adminQSubjectFilter = 'all';
+      state.fb.adminQChapterFilter = 'all';
+      state.fb.adminQPage = 0;
+      renderApp();
+    });
+  });
+  document.getElementById('selAdminQSubject')?.addEventListener('change', (ev) => {
+    state.fb.adminQSubjectFilter = (ev.currentTarget as HTMLSelectElement).value || 'all';
+    state.fb.adminQChapterFilter = 'all';
+    state.fb.adminQPage = 0;
+    renderApp();
+  });
+  document.getElementById('selAdminQChapter')?.addEventListener('change', (ev) => {
+    state.fb.adminQChapterFilter = (ev.currentTarget as HTMLSelectElement).value || 'all';
+    state.fb.adminQPage = 0;
+    renderApp();
+  });
+  document.getElementById('selAdminQSource')?.addEventListener('change', (ev) => {
+    state.fb.adminQSourceFilter = (ev.currentTarget as HTMLSelectElement).value || 'all';
+    state.fb.adminQPage = 0;
+    renderApp();
+  });
+  document.getElementById('inpAdminQSearch')?.addEventListener('input', (ev) => {
+    state.fb.adminQSearch = (ev.currentTarget as HTMLInputElement).value || '';
+    state.fb.adminQPage = 0;
+    renderApp();
+  });
+  document.getElementById('btnAdminQPrevPage')?.addEventListener('click', () => {
+    if ((state.fb.adminQPage || 0) > 0) {
+      state.fb.adminQPage = (state.fb.adminQPage || 0) - 1;
+      renderApp();
+    }
+  });
+  document.getElementById('btnAdminQNextPage')?.addEventListener('click', () => {
+    state.fb.adminQPage = (state.fb.adminQPage || 0) + 1;
+    renderApp();
+  });
+  document.getElementById('btnAdminNewQOpen')?.addEventListener('click', () => {
+    const defSub = state.fb.adminQSubjectFilter && state.fb.adminQSubjectFilter !== 'all' ? state.fb.adminQSubjectFilter : 'biology';
+    state.fb.adminQEditItem = {
+      subjectId: defSub,
+      id: `custom-${Date.now()}`,
+      chapterId: Number(state.fb.adminQChapterFilter) || 1,
+      question: '',
+      options: ['', '', '', ''],
+      correctIndex: 0,
+      explanation: '',
+      isCustom: true,
+    };
+    renderApp();
+  });
+  document.querySelectorAll<HTMLButtonElement>('[data-admin-q-edit-uid]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const uid = btn.dataset.adminQEditUid || '';
+      const found = (state.fb.adminQItems || []).find((q) => q.uid === uid);
+      if (!found) return;
+      state.fb.adminQEditItem = {
+        subjectId: found.subjectId,
+        id: found.id,
+        chapterId: found.chapterId,
+        question: found.question,
+        options: [...found.options],
+        correctIndex: found.correctIndex,
+        explanation: found.explanation,
+        isCustom: Boolean(found.isCustom),
+      };
+      renderApp();
+    });
+  });
+  document.getElementById('btnAdminQEditCancel')?.addEventListener('click', () => {
+    state.fb.adminQEditItem = null;
+    renderApp();
+  });
+  document.getElementById('btnAdminQEditSave')?.addEventListener('click', async () => {
+    const subId = ((document.getElementById('inpAdminQEditSub') as HTMLInputElement | null)?.value || '').trim();
+    const qId = ((document.getElementById('inpAdminQEditId') as HTMLInputElement | null)?.value || '').trim();
+    const chId = Number((document.getElementById('inpAdminQEditCh') as HTMLInputElement | null)?.value || 1) || 1;
+    const ans = Number((document.getElementById('selAdminQEditAns') as HTMLSelectElement | null)?.value || 0) || 0;
+    const qText = ((document.getElementById('txtAdminQEditText') as HTMLTextAreaElement | null)?.value || '').trim();
+    const opts = [0, 1, 2, 3].map((i) => ((document.getElementById(`inpAdminQEditOpt_${i}`) as HTMLInputElement | null)?.value || '').trim());
+    const exp = ((document.getElementById('inpAdminQEditExp') as HTMLInputElement | null)?.value || '').trim();
+    if (!subId || !qId || !qText) {
+      state.fb.adminQSyncStatus = 'Subject ID, Question ID, and question text are required.';
+      renderApp();
+      return;
+    }
+    try {
+      const svc = await import('./services/adminQuestionSyncService');
+      await svc.saveAdminQuestionOverride(state.fb.profile, {
+        subjectId: subId,
+        questionId: qId,
+        chapterId: chId,
+        question: qText,
+        options: opts,
+        correctIndex: ans,
+        explanation: exp,
+        isCustom: Boolean(state.fb.adminQEditItem?.isCustom),
+      });
+      state.fb.adminQEditItem = null;
+      state.fb.adminQSyncStatus = ui(`✓ Saved & synced ${qId} to Cloud & App.`, `✓ ${qId} क्लाउड व ऐप में सेव हो गया।`);
+      await runAdminFullQuestionSync();
+    } catch (err) {
+      state.fb.adminQSyncStatus = `Save failed: ${err instanceof Error ? err.message : String(err)}`;
+      renderApp();
+    }
+  });
+
+  // Feature Controls Matrix handlers
+  document.getElementById('selAdminFeatureScope')?.addEventListener('change', (ev) => {
+    state.fb.adminFeatureScopeId = (ev.currentTarget as HTMLSelectElement).value || 'class_6';
+    state.fb.adminFeatureStatus = '';
+    renderApp();
+  });
+  document.querySelectorAll<HTMLInputElement>('[data-feature-toggle]').forEach((cb) => {
+    cb.addEventListener('change', () => {
+      const featId = cb.dataset.featureToggle as AppFeatureId | undefined;
+      if (!featId) return;
+      const scopeId = state.fb.adminFeatureScopeId || 'class_6';
+      const nextCfg: FeatureControlsConfig = {
+        ...state.fb.adminFeatureControls,
+        scopes: { ...state.fb.adminFeatureControls.scopes },
+      };
+      const curScope = { ...(nextCfg.scopes[scopeId] || {}) };
+      if (cb.checked) {
+        delete curScope[featId];
+      } else {
+        curScope[featId] = false;
+      }
+      if (Object.keys(curScope).length === 0) delete nextCfg.scopes[scopeId];
+      else nextCfg.scopes[scopeId] = curScope;
+      state.fb.adminFeatureControls = nextCfg;
+      state.featureControls = nextCfg;
+      writeCachedFeatureControls(nextCfg);
+      renderApp();
+    });
+  });
+  document.getElementById('btnFeatureEnableAllScope')?.addEventListener('click', () => {
+    const scopeId = state.fb.adminFeatureScopeId || 'class_6';
+    const nextCfg: FeatureControlsConfig = {
+      ...state.fb.adminFeatureControls,
+      scopes: { ...state.fb.adminFeatureControls.scopes },
+    };
+    delete nextCfg.scopes[scopeId];
+    state.fb.adminFeatureControls = nextCfg;
+    state.featureControls = nextCfg;
+    writeCachedFeatureControls(nextCfg);
+    renderApp();
+  });
+  document.getElementById('btnFeatureRestrictAllScope')?.addEventListener('click', () => {
+    const scopeId = state.fb.adminFeatureScopeId || 'class_6';
+    const nextCfg: FeatureControlsConfig = {
+      ...state.fb.adminFeatureControls,
+      scopes: { ...state.fb.adminFeatureControls.scopes },
+    };
+    const restrictedMap: Partial<Record<AppFeatureId, boolean>> = {};
+    for (const f of APP_FEATURES_CATALOG) {
+      if (f.id !== 'notes_reader' && f.id !== 'revision_flashcards' && f.id !== 'practice_tests') {
+        restrictedMap[f.id] = false;
+      }
+    }
+    nextCfg.scopes[scopeId] = restrictedMap;
+    state.fb.adminFeatureControls = nextCfg;
+    state.featureControls = nextCfg;
+    writeCachedFeatureControls(nextCfg);
+    renderApp();
+  });
+  document.getElementById('btnSaveFeatureControls')?.addEventListener('click', async () => {
+    const msgEn = (document.getElementById('inpFeatureMsgEn') as HTMLInputElement | null)?.value?.trim();
+    const msgHi = (document.getElementById('inpFeatureMsgHi') as HTMLInputElement | null)?.value?.trim();
+    const nextCfg: FeatureControlsConfig = {
+      ...state.fb.adminFeatureControls,
+      restrictionMessageEn: msgEn || DEFAULT_FEATURE_CONTROLS.restrictionMessageEn,
+      restrictionMessageHi: msgHi || DEFAULT_FEATURE_CONTROLS.restrictionMessageHi,
+    };
+    state.fb.adminFeatureSaving = true;
+    state.fb.adminFeatureStatus = '';
+    renderApp();
+    try {
+      const svc = await import('./services/featureControlService');
+      const saved = await svc.saveFeatureControls(state.fb.profile, nextCfg);
+      state.fb.adminFeatureControls = saved;
+      state.featureControls = saved;
+      state.fb.adminFeatureStatus = ui(
+        '✓ Saved & synced to app_config/feature_controls for all student devices!',
+        '✓ सभी डिवाइस के लिए फ़ीचर नियंत्रण सेव व सिंक हो गया!',
+      );
+    } catch (err) {
+      state.fb.adminFeatureStatus = `Saved locally (Cloud sync error: ${err instanceof Error ? err.message : String(err)})`;
+    } finally {
+      state.fb.adminFeatureSaving = false;
+      renderApp();
+    }
+  });
+  document.getElementById('btnResetAllFeatureControls')?.addEventListener('click', async () => {
+    const resetCfg: FeatureControlsConfig = { ...DEFAULT_FEATURE_CONTROLS, scopes: {} };
+    state.fb.adminFeatureControls = resetCfg;
+    state.featureControls = resetCfg;
+    writeCachedFeatureControls(resetCfg);
+    try {
+      const svc = await import('./services/featureControlService');
+      await svc.saveFeatureControls(state.fb.profile, resetCfg);
+      state.fb.adminFeatureStatus = ui('✓ All features unlocked across all classes & exams.', '✓ सभी स्तरों पर सभी फ़ीचर अनलॉक हो गए।');
+    } catch {
+      state.fb.adminFeatureStatus = ui('✓ Reset locally.', '✓ लोकल स्तर पर रीसेट हो गया।');
+    }
+    renderApp();
   });
   document.getElementById('btnAdminRefreshCrashes')?.addEventListener('click', () => {
     void loadAdminCrashReports();
@@ -23022,16 +23809,26 @@ function renderOnboardingWizardModalHtml(): string {
   const progressPct = Math.round((step / totalSteps) * 100);
   const stageDirCls = state.onboardingStepDir === 'prev' ? 'dir-prev' : 'dir-next';
 
-  const obSfx = classSubjectSuffix(draft.classLevel, draft.board === 'BSEB' ? 'BSEB' : 'CBSE');
+  const normGoal = normalizeProfileGoalCategory(draft.goalCategory);
+  const normBoard = normalizeProfileBoard(draft.board);
+  const normClass = normalizeProfileClassLevel(draft.classLevel);
+  const obSfx = classSubjectSuffix(normClass, normBoard === 'BSEB' ? 'BSEB' : 'CBSE');
   const subjectOptions = [
-    { id: `physics${obSfx}`, label: t('⚛️ Physics', '⚛️ भौतिकी'), sub: 'PCMB · NCERT + Entrance' },
-    { id: `chemistry${obSfx}`, label: t('⚗️ Chemistry', '⚗️ रसायन विज्ञान'), sub: 'PCMB · NCERT + Entrance' },
-    { id: `mathematics${obSfx}`, label: t('📐 Mathematics', '📐 गणित'), sub: 'PCMB · Boards + JEE / Olympiads' },
-    { id: `biology${obSfx}`, label: t('🧬 Biology', '🧬 जीव विज्ञान'), sub: 'PCMB · Boards + NEET / IAT' },
+    { id: `physics${obSfx}`, label: t('⚛️ Physics', '⚛️ भौतिकी'), sub: 'PCMB' },
+    { id: `chemistry${obSfx}`, label: t('⚗️ Chemistry', '⚗️ रसायन विज्ञान'), sub: 'PCMB' },
+    { id: `mathematics${obSfx}`, label: t('📐 Mathematics', '📐 गणित'), sub: 'Maths' },
+    { id: `biology${obSfx}`, label: t('🧬 Biology', '🧬 जीव विज्ञान'), sub: 'Bio' },
+    { id: `english${obSfx}`, label: t('📘 English', '📘 अंग्रेज़ी'), sub: 'Lang' },
+    { id: `hindi${obSfx}`, label: t('📙 Hindi', '📙 हिंदी'), sub: 'Lang' },
+    { id: `urdu${obSfx}`, label: t('📗 Urdu (اردو)', '📗 उर्दू (اردو)'), sub: 'Lang' },
   ];
-
-  const showSubjects =
-    draft.goalCategory === 'board' && (draft.classLevel === '6' || draft.classLevel === '7' || draft.classLevel === '8' || draft.classLevel === '9' || draft.classLevel === '10' || draft.classLevel === '11' || draft.classLevel === '12');
+  const filteredTracks = getTracksForProfile(normGoal, normClass, normBoard);
+  const noticeAutofetchOn = isOfficialNoticeAutofetchEligible({
+    classLevel: normClass,
+    board: normBoard,
+    goalCategory: normGoal,
+    targetTrackId: draft.targetTrackId,
+  });
 
   const qGoal = Math.max(10, Math.min(60, draft.dailyTargetGoal || 10));
   const cGoal = Math.max(5, Math.min(40, draft.cardsGoal || 5));
@@ -23052,85 +23849,116 @@ function renderOnboardingWizardModalHtml(): string {
       <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px;">
         ${renderStudentAvatarSvg(draft.studentAvatar || 'scholar')}
         <div style="min-width:0;">
-          <div class="onboarding-title" style="margin-bottom:2px;">${t('Welcome to AbhyasOS! Set up your profile', 'AbhyasOS में स्वागत है! प्रोफ़ाइल बनाएँ')}</div>
-          <div class="onboarding-sub" style="margin-bottom:0;">${t('Enter your name and choose your study medium.', 'अपना नाम लिखें और अध्ययन माध्यम चुनें।')}</div>
+          <div class="onboarding-title" style="margin-bottom:2px;">${t('Welcome to AbhyasOS! Profile Builder', 'AbhyasOS में स्वागत है! प्रोफ़ाइल बनाएँ')}</div>
+          <div class="onboarding-sub" style="margin-bottom:0;">${t('Set your name, district, study medium & language.', 'अपना नाम, ज़िला, अध्ययन माध्यम व भाषा चुनें।')}</div>
         </div>
       </div>
-      <label style="display:block;font-size:11.6px;font-weight:800;color:var(--muted);margin-bottom:5px;">${t('Full Name', 'पूरा नाम')}</label>
-      <input
-        type="text"
-        id="inputOnboardingName"
-        maxlength="48"
-        value="${esc(draft.studentName)}"
-        placeholder="${t('Your full name', 'आपका पूरा नाम')}"
-        style="width:100%;min-height:42px;padding:9px 12px;border-radius:10px;border:1.5px solid var(--brand);background:var(--bg);color:var(--ink);font:inherit;font-size:14.5px;font-weight:700;margin-bottom:12px;"
-      />
-      <div style="font-size:11.6px;font-weight:800;color:var(--muted);margin-bottom:5px;">${t('Study Medium', 'अध्ययन माध्यम')}</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px;">
+        <div>
+          <label style="display:block;font-size:11.2px;font-weight:800;color:var(--muted);margin-bottom:4px;">${t('Full Name', 'पूरा नाम')}</label>
+          <input
+            type="text"
+            id="inputOnboardingName"
+            maxlength="48"
+            value="${esc(draft.studentName)}"
+            placeholder="${t('Your full name', 'आपका पूरा नाम')}"
+            style="width:100%;min-height:40px;padding:8px 10px;border-radius:10px;border:1.5px solid var(--brand);background:var(--bg);color:var(--ink);font:inherit;font-size:14px;font-weight:700;"
+          />
+        </div>
+        <div>
+          <label style="display:block;font-size:11.2px;font-weight:800;color:var(--muted);margin-bottom:4px;">${t('District (Leaderboard)', 'ज़िला (रैंक सूची)')}</label>
+          <select id="selectOnboardingDistrict" style="width:100%;min-height:40px;padding:8px 8px;border-radius:10px;border:1.5px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:13px;font-weight:700;">
+            ${BIHAR_DISTRICTS.map((dist) => `<option value="${esc(dist)}" ${(draft.studentDistrict || 'Patna') === dist ? 'selected' : ''}>📍 ${esc(dist)}</option>`).join('')}
+          </select>
+        </div>
+      </div>
+      <div style="font-size:11.2px;font-weight:800;color:var(--muted);margin-bottom:4px;">${t('Study Medium & Language', 'अध्ययन माध्यम व भाषा')}</div>
       <div class="onboarding-choice-grid">
         <button type="button" class="onboarding-choice-btn ${draft.studyMedium === 'en' ? 'active' : ''}" data-ob-medium="en">
-          <div style="font-size:14px;font-weight:900;">English Medium</div>
-          <div style="font-size:10.8px;color:var(--muted);margin-top:2px;">NCERT Science, PYQs &amp; Entrance Notes</div>
+          <div style="font-size:13.5px;font-weight:900;">English Medium</div>
+          <div style="font-size:10.5px;color:var(--muted);margin-top:2px;">NCERT Science &amp; Entrance Notes</div>
         </button>
         <button type="button" class="onboarding-choice-btn ${draft.studyMedium === 'hi' ? 'active' : ''}" data-ob-medium="hi">
-          <div style="font-size:14px;font-weight:900;">हिंदी माध्यम</div>
-          <div style="font-size:10.8px;color:var(--muted);margin-top:2px;">हिंदी साइंस नोट्स, PYQ व व्याख्या</div>
+          <div style="font-size:13.5px;font-weight:900;">हिंदी माध्यम</div>
+          <div style="font-size:10.5px;color:var(--muted);margin-top:2px;">हिंदी साइंस नोट्स व PYQ</div>
+        </button>
+        <button type="button" class="onboarding-choice-btn ${draft.activeLanguageSubject !== 'urdu' ? 'active' : ''}" data-ob-lang="hindi">
+          <div style="font-size:13px;font-weight:800;">📙 Hindi (हिंदी)</div>
+        </button>
+        <button type="button" class="onboarding-choice-btn ${draft.activeLanguageSubject === 'urdu' ? 'active' : ''}" data-ob-lang="urdu">
+          <div style="font-size:13px;font-weight:800;">📗 Urdu (اردو)</div>
         </button>
       </div>
     `;
   } else if (step === 2) {
     stepContent = `
-      <div class="onboarding-title">🎯 ${t('Goal, Board & Class', 'लक्ष्य, बोर्ड और कक्षा')}</div>
-      <div class="onboarding-sub">${t('First choose your goal category, then board and class.', 'पहले अपना लक्ष्य वर्ग चुनें, फिर बोर्ड और कक्षा।')}</div>
-      <div style="display:flex;flex-direction:column;gap:8px;margin-bottom:12px;">
-        <button type="button" class="onboarding-choice-btn ${draft.goalCategory === 'board' ? 'active' : ''}" data-ob-goal-category="board">
-          <div style="font-size:14px;font-weight:900;">🏫 ${t('School Boards (Class 10–12)', 'स्कूल बोर्ड (कक्षा 10–12)')}</div>
-          <div style="font-size:10.8px;color:var(--muted);margin-top:2px;">CBSE · ICSE · BSEB · State Board</div>
+      <div class="onboarding-title">🎯 ${t('Class, Board, Track & Stream', 'कक्षा, बोर्ड, ट्रैक व स्ट्रीम')}</div>
+      <div class="onboarding-sub">${t('Tailors subjects, tests & official notices to your exact level.', 'आपकी कक्षा, बोर्ड और प्रतियोगी परीक्षा के अनुसार पूरा ऐप सेट होता है।')}</div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:10px;">
+        <button type="button" class="onboarding-choice-btn ${normGoal === 'board' ? 'active' : ''}" data-ob-goal-category="board">
+          <div style="font-size:12.5px;font-weight:900;">🏫 ${t('School Board', 'स्कूल बोर्ड')}</div>
+          <div style="font-size:10px;color:var(--muted);">Class 6–12</div>
         </button>
-        <button type="button" class="onboarding-choice-btn ${draft.goalCategory === 'entrance' ? 'active' : ''}" data-ob-goal-category="entrance">
-          <div style="font-size:14px;font-weight:900;">🏛️ ${t('Under-12th School Entrances', '12वीं से पहले प्रवेश परीक्षाएँ')}</div>
-          <div style="font-size:10.8px;color:var(--muted);margin-top:2px;">Navodaya JNVST · Simultala · AMU · JMI · Sainik</div>
+        <button type="button" class="onboarding-choice-btn ${normGoal === 'entrance' ? 'active' : ''}" data-ob-goal-category="entrance">
+          <div style="font-size:12.5px;font-weight:900;">🏛️ ${t('Under-10 Exam', 'अंडर-10 परीक्षा')}</div>
+          <div style="font-size:10px;color:var(--muted);">JNVST · Sainik · NMMS</div>
         </button>
-        <button type="button" class="onboarding-choice-btn ${draft.goalCategory === 'competitive' ? 'active' : ''}" data-ob-goal-category="competitive">
-          <div style="font-size:14px;font-weight:900;">🔬 ${t('Competitive: NEET / JEE / IISER IAT / Olympiad', 'प्रतियोगी: NEET / JEE / IISER / Olympiad')}</div>
-          <div style="font-size:10.8px;color:var(--muted);margin-top:2px;">All-India rank pathways</div>
+        <button type="button" class="onboarding-choice-btn ${normGoal === 'competitive' ? 'active' : ''}" data-ob-goal-category="competitive">
+          <div style="font-size:12.5px;font-weight:900;">🔬 ${t('NEET / JEE', 'NEET / JEE')}</div>
+          <div style="font-size:10px;color:var(--muted);">NTA · IAT · Olympiad</div>
         </button>
       </div>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px;">
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-bottom:8px;">
         <label style="display:block;">
-          <span style="display:block;font-size:11.6px;font-weight:800;color:var(--muted);margin-bottom:5px;">${t('Board', 'बोर्ड')}</span>
-          <select id="selObBoard" style="width:100%;min-height:42px;padding:8px 10px;border-radius:10px;border:1.5px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:13.5px;font-weight:700;">
-            ${['CBSE', 'ICSE', 'BSEB', 'State Board'].map((b) => `<option value="${esc(b)}" ${draft.board === b ? 'selected' : ''}>${esc(b)}</option>`).join('')}
+          <span style="display:block;font-size:11px;font-weight:800;color:var(--muted);margin-bottom:4px;">${t('Board', 'बोर्ड')}</span>
+          <select id="selObBoard" style="width:100%;min-height:38px;padding:6px 8px;border-radius:9px;border:1.5px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12.5px;font-weight:700;">
+            ${PROFILE_BOARDS.map((b) => `<option value="${esc(b)}" ${normBoard === b ? 'selected' : ''}>${esc(b)}</option>`).join('')}
           </select>
         </label>
         <label style="display:block;">
-          <span style="display:block;font-size:11.6px;font-weight:800;color:var(--muted);margin-bottom:5px;">${t('Class', 'कक्षा')}</span>
-          <select id="selObClass" style="width:100%;min-height:42px;padding:8px 10px;border-radius:10px;border:1.5px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:13.5px;font-weight:700;">
-            ${[6, 7, 8, 9, 10, 11, 12].map((c) => `<option value="${c}" ${draft.classLevel === String(c) ? 'selected' : ''}>Class ${c}</option>`).join('')}
+          <span style="display:block;font-size:11px;font-weight:800;color:var(--muted);margin-bottom:4px;">${t('Class', 'कक्षा')}</span>
+          <select id="selObClass" style="width:100%;min-height:38px;padding:6px 8px;border-radius:9px;border:1.5px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12.5px;font-weight:700;">
+            ${PROFILE_CLASSES.map((c) => `<option value="${c}" ${normClass === c ? 'selected' : ''}>Class ${c}</option>`).join('')}
+          </select>
+        </label>
+        <label style="display:block;">
+          <span style="display:block;font-size:11px;font-weight:800;color:var(--muted);margin-bottom:4px;">${t('Stream', 'स्ट्रीम')}</span>
+          <select id="selObStream" style="width:100%;min-height:38px;padding:6px 8px;border-radius:9px;border:1.5px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12.5px;font-weight:700;">
+            ${(['pcmb', 'pcm', 'pcb', 'custom'] as const).map((st) => `<option value="${st}" ${draft.stream === st ? 'selected' : ''}>${st.toUpperCase()}</option>`).join('')}
           </select>
         </label>
       </div>
-      ${
-        showSubjects
-          ? `<div style="font-size:11.6px;font-weight:800;color:var(--muted);margin-bottom:5px;">⚛️ ${t('Select Your Science (PCMB) Subjects', 'अपने साइंस (PCMB) विषय चुनें')}</div>
-             <div class="onboarding-choice-grid">
-               ${subjectOptions
-                 .map((so) => {
-                   const on = draft.enabledSubjects.includes(so.id);
-                   return `
-                     <button type="button" class="onboarding-choice-btn ${on ? 'active' : ''}" data-ob-sub="${so.id}">
-                       <div style="font-weight:800;font-size:13px;">${on ? '✓ ' : ''}${esc(so.label)}</div>
-                       <div style="font-size:10.6px;color:var(--muted);margin-top:2px;">${esc(so.sub)}</div>
-                     </button>`;
-                 })
-                 .join('')}
-             </div>`
-          : `<div class="fb-cell-sub">⚛️ ${t('Subject selection Class 10–12 Board ke liye step me dikhega — abhi track ke recommended subjects auto-set hain. Use baad me Settings se badal sakte ho.', 'विषय चयन Class 10–12 Board के लिए दिखेगा — अभी track के subjects auto-set हैं।')}</div>`
-      }
+      <label style="display:block;margin-bottom:8px;">
+        <span style="display:block;font-size:11px;font-weight:800;color:var(--muted);margin-bottom:4px;">${t('Target Exam Track', 'लक्ष्य परीक्षा ट्रैक')}</span>
+        <select id="selObTrack" style="width:100%;min-height:38px;padding:6px 8px;border-radius:9px;border:1.5px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12.5px;font-weight:700;">
+          ${filteredTracks.map((tr) => `<option value="${esc(tr.id)}" ${draft.targetTrackId === tr.id ? 'selected' : ''}>${esc(tr.badge)} ${esc(tr.name)} — ${esc(isEn ? tr.focusEn : tr.focusHi)}</option>`).join('')}
+        </select>
+      </label>
+      <div style="font-size:11px;font-weight:800;color:var(--muted);margin-bottom:4px;">⚛️ ${t(`Class ${normClass} (${normBoard}) Active Subjects`, `कक्षा ${normClass} (${normBoard}) सक्रिय विषय`)}</div>
+      <div class="onboarding-choice-grid" style="grid-template-columns:repeat(auto-fill,minmax(125px,1fr));margin-bottom:8px;">
+        ${subjectOptions
+          .map((so) => {
+            const on = draft.enabledSubjects.includes(so.id);
+            return `
+              <button type="button" class="onboarding-choice-btn ${on ? 'active' : ''}" data-ob-sub="${so.id}" style="padding:7px 8px;">
+                <div style="font-weight:800;font-size:12px;">${on ? '✓ ' : ''}${esc(so.label)}</div>
+              </button>`;
+          })
+          .join('')}
+      </div>
+      <div style="font-size:11px;padding:6px 9px;border-radius:8px;border:1px solid var(--border);color:${noticeAutofetchOn ? 'var(--brand)' : 'var(--muted)'};">
+        ${noticeAutofetchOn
+          ? `🔔 ${t('Official Notices Auto-Fetch ON (Class 9–12, CBSE, BSEB & Competition)', 'आधिकारिक सूचना ऑटो-फ़ेच चालू (कक्षा 9–12, CBSE, BSEB व प्रतियोगी)')}`
+          : `🔕 ${t('Official Notices Auto-Fetch OFF for regular Class 6–8', 'नियमित कक्षा 6–8 के लिए आधिकारिक सूचना ऑटो-फ़ेच बंद')}`}
+      </div>
     `;
   } else {
     stepContent = `
-      <div class="onboarding-title">🌱 ${t('Your Lightweight Starter Goal', 'आपका हल्का स्टार्टर लक्ष्य')}</div>
-      <div class="onboarding-sub">${t('Chhoti shuruaat, roz consistency. Theme AbhyasOS Obsidian Dark rahega — Settings se Studio Light ya koi bhi theme badal sakte ho.', 'छोटी शुरुआत, रोज़ consistency। Theme AbhyasOS Obsidian Dark रहेगा — Settings से Studio Light या अन्य थीम चुनें।')}</div>
+      <div class="onboarding-title">🌱 ${t('Target Score & Daily Goal', 'परीक्षा लक्ष्य व दैनिक अभ्यास')}</div>
+      <div class="onboarding-sub">${t('Pick your target exam percentage and daily study pace.', 'अपना लक्ष्य प्रतिशत और दैनिक अध्ययन गति चुनें।')}</div>
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:10px;">
+        ${[75, 85, 90, 95].map((sc) => `<button type="button" class="btn btn-sm ${draft.targetBoardScore === sc ? 'btn-primary' : ''}" data-ob-score="${sc}">${sc}%+</button>`).join('')}
+      </div>
       <div class="ob-slider-card">
         <div class="ob-tier-banner" id="obTierBanner">
           <span id="obTierLabel">${esc(tierLabel)}</span>
@@ -23497,7 +24325,9 @@ function renderApp(): void {
           ? renderNotesTabHtml()
           : state.tab === 'revision'
             ? renderRevisionTabHtml()
-            : renderTestsTabHtml();
+            : state.tab === 'notices'
+              ? renderNoticesPageHtml()
+              : renderTestsTabHtml();
 
   const fullScreenCls = state.tab === 'notes' && state.notesViewMode === 'reader' && state.notesFullScreen ? ' notes-fullscreen' : '';
   const printFriendlyCls = state.tab === 'notes' && state.notesViewMode === 'reader' && state.notesPrintFriendly ? ' notes-print-friendly' : '';
@@ -23561,9 +24391,9 @@ function renderApp(): void {
           <button type="button" class="topbar-xp-btn" id="btnTopBarXp" aria-label="${ui('Study XP Points Breakdown', 'स्टडी XP पॉइंट्स विवरण')}" title="${ui('Tap to see exact Study XP breakdown by source', 'किस हिस्से से कितने XP मिले देखने के लिए टैप करें')}">
             <span>⭐</span><span>${topBarXp.totalXp} XP</span>
           </button>
-          <button type="button" class="topbar-leaderboard-btn" id="btnTopBarLeaderboard" aria-label="${ui('All-India Leaderboard', 'ऑल-इंडिया लीडरबोर्ड')}" title="${ui('AbhyasOS Topper Leaderboard', 'AbhyasOS टॉपर लीडरबोर्ड')}">
+          ${isFeatureActive('leaderboard') ? `<button type="button" class="topbar-leaderboard-btn" id="btnTopBarLeaderboard" aria-label="${ui('All-India Leaderboard', 'ऑल-इंडिया लीडरबोर्ड')}" title="${ui('AbhyasOS Topper Leaderboard', 'AbhyasOS टॉपर लीडरबोर्ड')}">
             <span>🏆</span>
-          </button>` : renderViewAsPillHtml('inline')}
+          </button>` : ''}` : renderViewAsPillHtml('inline')}
           ${state.fb.profile?.role === 'admin' ? `<button type="button" class="topbar-admin-btn" id="btnTopBarAdminConsole" aria-label="${ui('Admin Console', 'एडमिन कंसोल')}" title="${ui('Admin Console', 'एडमिन कंसोल')}">🛡️</button>` : ''}
         </div>
       </header>
@@ -23614,39 +24444,43 @@ function renderApp(): void {
                 <span class="tab-ico">📝</span>
                 <span>${ui('Tests', 'टेस्ट व सेट्स')}</span>
               </button>
+              <button type="button" class="bottom-tab ${state.tab === 'notices' ? 'active' : ''}" data-tab="notices">
+                <span class="tab-ico">🔔</span>
+                <span>${ui('Notices', 'सूचनाएँ')}${unreadNotices > 0 ? ` (${unreadNotices > 9 ? '9+' : unreadNotices})` : ''}</span>
+              </button>
             </nav>`
       }
 
       ${isLiveExamActive ? '' : renderNavDrawerHtml()}
       ${isLiveExamActive ? '' : renderPreExamIntegrityModalHtml()}
       ${isLiveExamActive ? '' : renderTestHistoryAnalyticsModalHtml()}
-      ${isLiveExamActive ? '' : renderPrintStudioModalHtml()}
+      ${isLiveExamActive || !isFeatureActive('print_export') ? '' : renderPrintStudioModalHtml()}
       ${isLiveExamActive ? '' : renderSettingsModalHtml()}
       ${isLiveExamActive ? '' : renderStudentProfileModalHtml()}
       ${isLiveExamActive ? '' : renderShareApkModalHtml()}
       ${isLiveExamActive ? '' : renderUnifiedUpdateModalHtml()}
       ${isLiveExamActive ? '' : renderBottomSheetPickerHtml()}
       ${isLiveExamActive ? '' : renderNoticeDrawerHtml()}
-      ${isLiveExamActive ? '' : renderSnapFlashcardModalHtml()}
-      ${isLiveExamActive ? '' : renderFormulaPocketSheetModalHtml()}
-      ${isLiveExamActive ? '' : renderChapterFlashcardsModalHtml()}
-      ${isLiveExamActive ? '' : renderChapterQuizModalHtml()}
+      ${isLiveExamActive || !isFeatureActive('bookmarks_notes') ? '' : renderSnapFlashcardModalHtml()}
+      ${isLiveExamActive || !isFeatureActive('formula_sheet') ? '' : renderFormulaPocketSheetModalHtml()}
+      ${isLiveExamActive || !isFeatureActive('revision_flashcards') ? '' : renderChapterFlashcardsModalHtml()}
+      ${isLiveExamActive || !isFeatureActive('practice_tests') ? '' : renderChapterQuizModalHtml()}
       ${isLiveExamActive ? '' : renderTopicRecallGateModalHtml()}
       ${isLiveExamActive ? '' : renderStreakBreakdownModalHtml()}
       ${isLiveExamActive ? '' : renderXpBreakdownModalHtml()}
-      ${isLiveExamActive ? '' : renderLeaderboardModalHtml()}
-      ${isLiveExamActive ? '' : renderLiveTestPopupModalHtml()}
-      ${isLiveExamActive ? '' : renderLiveTestSyllabusModalHtml()}
+      ${isLiveExamActive || !isFeatureActive('leaderboard') ? '' : renderLeaderboardModalHtml()}
+      ${isLiveExamActive || !isFeatureActive('live_mega_test') ? '' : renderLiveTestPopupModalHtml()}
+      ${isLiveExamActive || !isFeatureActive('live_mega_test') ? '' : renderLiveTestSyllabusModalHtml()}
       ${isLiveExamActive ? '' : renderTargetSetupModalHtml()}
       ${isLiveExamActive ? '' : renderOnboardingWizardModalHtml()}
       ${isLiveExamActive || !firebaseCloudModalsCache ? '' : firebaseCloudModalsCache.renderByobOnboardingModalHtml(buildFirebaseUiCtx())}
       ${isLiveExamActive || !firebaseCloudModalsCache ? '' : firebaseCloudModalsCache.renderTopperLoungeModalHtml(buildFirebaseUiCtx())}
       ${isLiveExamActive || !firebaseCloudModalsCache ? '' : firebaseCloudModalsCache.renderMentorHubModalHtml(buildFirebaseUiCtx())}
       ${isLiveExamActive || !firebaseCloudModalsCache ? '' : firebaseCloudModalsCache.renderAdminDashboardModalHtml(buildFirebaseUiCtx())}
-      ${isLiveExamActive ? '' : renderFloatingAiTutorHtml()}
+      ${isLiveExamActive || !isFeatureActive('ai_tutor') ? '' : renderFloatingAiTutorHtml()}
       ${isLiveExamActive ? '' : renderScreenCropOverlayHtml()}
-      ${isLiveExamActive ? '' : renderInAppPdfModalHtml()}
-      ${isLiveExamActive ? '' : renderSavedBookmarksDrawerHtml()}
+      ${isLiveExamActive || !isFeatureActive('ebooks_pdf') ? '' : renderInAppPdfModalHtml()}
+      ${isLiveExamActive || !isFeatureActive('bookmarks_notes') ? '' : renderSavedBookmarksDrawerHtml()}
       ${renderCrashReporterUiHtml()}
       <input type="file" id="hiddenDiagramPicker" accept="image/*" style="display:none;" />
     </div>
@@ -24613,22 +25447,89 @@ function bindEvents(): void {
       renderApp();
     });
   });
+  const profDistSel = document.getElementById('selectProfileDistrict') as HTMLSelectElement | null;
+  if (profDistSel) {
+    profDistSel.addEventListener('change', () => {
+      state.profileDraft.studentDistrict = profDistSel.value || 'Patna';
+    });
+  }
+  document.querySelectorAll<HTMLButtonElement>('[data-profile-goalcat]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const goal = normalizeProfileGoalCategory(btn.dataset.profileGoalcat);
+      state.profileDraft.goalCategory = goal;
+      state.profileDraft.targetTrackId = pickDefaultTrackForProfile(
+        goal,
+        normalizeProfileBoard(state.profileDraft.board),
+        normalizeProfileClassLevel(state.profileDraft.classLevel),
+      );
+      renderApp();
+    });
+  });
+  document.querySelectorAll<HTMLButtonElement>('[data-profile-board]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const nextBoard = normalizeProfileBoard(btn.dataset.profileBoard);
+      state.profileDraft.board = nextBoard;
+      state.profileDraft.board11 = nextBoard === 'BSEB' ? 'BSEB' : 'CBSE';
+      state.profileDraft.enabledSubjects = resolveSubjectsForStream({
+        classLevel: state.profileDraft.classLevel,
+        board: nextBoard,
+        stream: normalizeProfileStream(state.profileDraft.stream),
+        activeLanguage: state.profileDraft.activeLanguageSubject,
+        customSubjects: state.profileDraft.enabledSubjects,
+      });
+      if (state.profileDraft.goalCategory === 'board') {
+        state.profileDraft.targetTrackId = pickDefaultTrackForProfile(
+          'board',
+          nextBoard,
+          normalizeProfileClassLevel(state.profileDraft.classLevel),
+        );
+      }
+      renderApp();
+    });
+  });
+  document.getElementById('selectProfileTrack')?.addEventListener('change', (ev) => {
+    state.profileDraft.targetTrackId = (ev.currentTarget as HTMLSelectElement).value || 'bseb_science';
+    renderApp();
+  });
+  document.querySelectorAll<HTMLButtonElement>('[data-profile-lang]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const lang: ActiveLanguageSubject = btn.dataset.profileLang === 'urdu' ? 'urdu' : 'hindi';
+      state.profileDraft.activeLanguageSubject = lang;
+      state.profileDraft.enabledSubjects = resolveSubjectsForStream({
+        classLevel: state.profileDraft.classLevel,
+        board: state.profileDraft.board,
+        stream: normalizeProfileStream(state.profileDraft.stream),
+        activeLanguage: lang,
+        customSubjects: state.profileDraft.enabledSubjects,
+      });
+      renderApp();
+    });
+  });
+  document.querySelectorAll<HTMLButtonElement>('[data-profile-stream]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const st = normalizeProfileStream(btn.dataset.profileStream);
+      state.profileDraft.stream = st;
+      state.profileDraft.enabledSubjects = resolveSubjectsForStream({
+        classLevel: state.profileDraft.classLevel,
+        board: state.profileDraft.board,
+        stream: st,
+        activeLanguage: state.profileDraft.activeLanguageSubject,
+        customSubjects: state.profileDraft.enabledSubjects,
+      });
+      renderApp();
+    });
+  });
   document.querySelectorAll<HTMLButtonElement>('[data-profile-class]').forEach((btn) => {
     btn.addEventListener('click', () => {
       const nextClass = normalizeClassLevel(btn.dataset.profileClass);
       state.profileDraft.classLevel = nextClass;
-      const sfx = classSubjectSuffix(nextClass, state.profileDraft.board11);
-      const mapped = Array.from(new Set(state.profileDraft.enabledSubjects.map((id) => `${baseSubjectIdOf(id)}${sfx}`)));
-      state.profileDraft.enabledSubjects = mapped.length > 0 ? mapped : [...DEFAULT_ENABLED_SUBJECTS.map((id) => `${id}${sfx}`)];
-      renderApp();
-    });
-  });
-  document.querySelectorAll<HTMLButtonElement>('[data-profile-board11]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      state.profileDraft.board11 = btn.dataset.profileBoard11 === 'BSEB' ? 'BSEB' : 'CBSE';
-      const sfx = classSubjectSuffix('11', state.profileDraft.board11);
-      const mapped = Array.from(new Set(state.profileDraft.enabledSubjects.map((id) => `${baseSubjectIdOf(id)}${sfx}`)));
-      state.profileDraft.enabledSubjects = mapped.length > 0 ? mapped : [...DEFAULT_ENABLED_SUBJECTS.map((id) => `${id}${sfx}`)];
+      state.profileDraft.enabledSubjects = resolveSubjectsForStream({
+        classLevel: nextClass,
+        board: state.profileDraft.board,
+        stream: normalizeProfileStream(state.profileDraft.stream),
+        activeLanguage: state.profileDraft.activeLanguageSubject,
+        customSubjects: state.profileDraft.enabledSubjects,
+      });
       renderApp();
     });
   });
@@ -24642,6 +25543,7 @@ function bindEvents(): void {
       } else {
         cur.add(sid);
       }
+      state.profileDraft.stream = 'custom';
       state.profileDraft.enabledSubjects = Array.from(cur);
       renderApp();
     });
@@ -24667,9 +25569,19 @@ function bindEvents(): void {
   document.getElementById('btnSaveStudentProfile')?.addEventListener('click', () => {
     const d = state.profileDraft;
     const cleanName = d.studentName.trim().slice(0, 48) || 'Student';
-    const langSub: ActiveLanguageSubject = d.enabledSubjects.some((id) => isUrduSubjectId(id)) && !d.enabledSubjects.some((id) => baseSubjectIdOf(id) === 'hindi') ? 'urdu' : 'hindi';
-    state.settings.classLevel = normalizeClassLevel(d.classLevel);
-    state.settings.board11 = d.board11 === 'BSEB' ? 'BSEB' : 'CBSE';
+    const cleanDist = (d.studentDistrict || 'Patna').trim();
+    const langSub: ActiveLanguageSubject = d.activeLanguageSubject === 'urdu' ? 'urdu' : 'hindi';
+    const normCls = normalizeClassLevel(d.classLevel);
+    const normBrd = normalizeProfileBoard(d.board);
+    const normGoal = normalizeProfileGoalCategory(d.goalCategory);
+    const normStream = normalizeProfileStream(d.stream);
+    state.settings.classLevel = normCls;
+    state.settings.board = normBrd;
+    state.settings.board11 = normBrd === 'BSEB' ? 'BSEB' : 'CBSE';
+    state.settings.goalCategory = normGoal;
+    state.settings.stream = normStream;
+    state.settings.targetTrackId = d.targetTrackId || state.activeTrackId;
+    state.activeTrackId = saveSelectedTrackId(state.settings.targetTrackId);
     const enabled = sanitizeEnabledSubjects(d.enabledSubjects, langSub, state.settings.classLevel, state.settings.board11);
     state.settings.studentName = cleanName;
     state.settings.studentAvatar = d.studentAvatar || 'scholar';
@@ -24695,15 +25607,53 @@ function bindEvents(): void {
       state.testHubSubjectId = state.activeSubjectId;
     }
     saveSettings(state.settings);
+    saveStudentIdentity(cleanName, cleanDist);
+    try {
+      localStorage.setItem(
+        'abhyasos.onboardingBoardClass.v1',
+        JSON.stringify({
+          goalCategory: normGoal,
+          board: normBrd,
+          classLevel: normCls,
+          stream: normStream,
+          targetTrackId: state.activeTrackId,
+        }),
+      );
+    } catch {
+      // ignore storage error
+    }
     const bridge = getNativeBridge();
     try {
       bridge?.setStudentName?.(cleanName);
       bridge?.setTargetBoardScore?.(state.settings.targetBoardScore);
+      bridge?.applyOnboardingWizardJson?.(
+        JSON.stringify({
+          studentName: cleanName,
+          studentDistrict: cleanDist,
+          studentAvatar: state.settings.studentAvatar,
+          studyMedium: state.settings.studyMedium,
+          activeLanguageSubject: langSub,
+          goalCategory: normGoal,
+          board: normBrd,
+          classLevel: normCls,
+          stream: normStream,
+          targetTrackId: state.activeTrackId,
+          targetBoardScore: state.settings.targetBoardScore,
+          dailyTargetGoal: state.settings.dailyTargetGoal,
+          enabledSubjects: enabled,
+        }),
+      );
     } catch {
       // ignore bridge error
     }
+    if (isNoticeAutofetchActive()) {
+      void loadOfficialNotices(false);
+    } else {
+      state.notices = [];
+      noticeSyncManager.stopBackgroundPolling();
+    }
     state.profileModalOpen = false;
-    triggerCompletionPop(ui(`✓ Profile saved — Aiming ${state.settings.targetBoardScore}%+!`, `✓ प्रोफ़ाइल सहेजी गई — लक्ष्य ${state.settings.targetBoardScore}%+!`));
+    triggerCompletionPop(ui(`✓ Profile saved (Class ${normCls} · ${normBrd})!`, `✓ प्रोफ़ाइल सहेजी गई (कक्षा ${normCls} · ${normBrd})!`));
     renderApp();
   });
 
@@ -25136,14 +26086,6 @@ function bindEvents(): void {
   bindBackdropClose('noticeDrawerBackdrop', () => {
     state.noticesDrawerOpen = false;
     renderApp();
-  });
-
-  document.querySelectorAll<HTMLButtonElement>('[data-notice-tab]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const t = btn.dataset.noticeTab === 'updates' ? 'updates' : 'notices';
-      state.noticesActiveTab = t;
-      renderApp();
-    });
   });
 
   document.getElementById('btnRefreshNotices')?.addEventListener('click', () => {
@@ -30465,15 +31407,18 @@ function bindEvents(): void {
       studentDistrict: getLocalStudentDistrict(),
       studentAvatar: state.settings.studentAvatar || 'scholar',
       studyMedium: state.settings.studyMedium,
-      targetTrackId: state.activeTrackId,
+      activeLanguageSubject: (state.settings.activeLanguageSubject || 'hindi') as ActiveLanguageSubject,
+      targetTrackId: state.settings.targetTrackId || state.activeTrackId,
       enabledSubjects: [...state.settings.enabledSubjects],
       themeMode: (state.settings.themeMode || 'abhyas-dark') as ThemeMode,
       dailyTargetGoal: state.settings.dailyTargetGoal || 10,
       cardsGoal: state.targetPlan.cardsGoal || 5,
       chaptersGoal: state.targetPlan.chaptersGoal || 1,
-      goalCategory: 'board' as 'board' | 'entrance' | 'competitive',
-      board: 'BSEB',
+      goalCategory: normalizeProfileGoalCategory(state.settings.goalCategory),
+      board: normalizeProfileBoard(state.settings.board || 'BSEB'),
       classLevel: state.settings.classLevel || '12',
+      stream: normalizeProfileStream(state.settings.stream || inferStreamFromSubjects(state.settings.enabledSubjects)),
+      targetBoardScore: state.settings.targetBoardScore || 90,
       aiModelTier: state.settings.aiModelTier || 'lite',
     };
     state.onboardingOpen = true;
@@ -30637,18 +31582,32 @@ function bindEvents(): void {
   const finishOnboardingSetup = () => {
     const d = state.onboardingDraft;
     const cleanName = d.studentName.trim().slice(0, 48) || 'Student';
-    if (d.classLevel === '6' || d.classLevel === '7' || d.classLevel === '8' || d.classLevel === '9' || d.classLevel === '10' || d.classLevel === '11' || d.classLevel === '12') {
-      state.settings.classLevel = normalizeClassLevel(d.classLevel);
-      if (state.settings.classLevel === '11') state.settings.board11 = d.board === 'BSEB' ? 'BSEB' : 'CBSE';
-      const sfx = classSubjectSuffix(d.classLevel, state.settings.board11);
-      d.enabledSubjects = Array.from(new Set(d.enabledSubjects.map((id) => `${baseSubjectIdOf(id)}${sfx}`)));
-    }
-    const enabled = sanitizeEnabledSubjects(d.enabledSubjects, 'hindi', state.settings.classLevel, state.settings.board11);
-    state.activeTrackId = saveSelectedTrackId(d.targetTrackId || state.activeTrackId);
+    const normCls = normalizeProfileClassLevel(d.classLevel);
+    const normBrd = normalizeProfileBoard(d.board);
+    const normGoal = normalizeProfileGoalCategory(d.goalCategory);
+    const normStream = normalizeProfileStream(d.stream);
+    const langSub: ActiveLanguageSubject = d.activeLanguageSubject === 'urdu' ? 'urdu' : 'hindi';
+    state.settings.classLevel = normCls;
+    state.settings.board = normBrd;
+    state.settings.board11 = normBrd === 'BSEB' ? 'BSEB' : 'CBSE';
+    state.settings.goalCategory = normGoal;
+    state.settings.stream = normStream;
+    state.settings.targetTrackId = d.targetTrackId || state.activeTrackId;
+    const mappedSubjects = resolveSubjectsForStream({
+      classLevel: normCls,
+      board: normBrd,
+      stream: normStream,
+      activeLanguage: langSub,
+      customSubjects: d.enabledSubjects,
+    });
+    const enabled = sanitizeEnabledSubjects(mappedSubjects, langSub, normCls, state.settings.board11);
+    state.activeTrackId = saveSelectedTrackId(state.settings.targetTrackId);
     state.settings.studentName = cleanName;
     state.settings.studentAvatar = d.studentAvatar || 'scholar';
     state.settings.studyMedium = d.studyMedium;
+    state.settings.activeLanguageSubject = langSub;
     state.settings.enabledSubjects = enabled;
+    state.settings.targetBoardScore = d.targetBoardScore || 90;
     state.settings.themeMode =
       d.themeMode && d.themeMode !== 'system'
         ? d.themeMode
@@ -30662,9 +31621,11 @@ function bindEvents(): void {
       localStorage.setItem(
         'abhyasos.onboardingBoardClass.v1',
         JSON.stringify({
-          goalCategory: d.goalCategory,
-          board: d.board,
-          classLevel: d.classLevel,
+          goalCategory: normGoal,
+          board: normBrd,
+          classLevel: normCls,
+          stream: normStream,
+          targetTrackId: state.activeTrackId,
         })
       );
     } catch {
@@ -30689,53 +31650,122 @@ function bindEvents(): void {
     saveSettings(state.settings);
     saveStudentIdentity(cleanName, d.studentDistrict || getLocalStudentDistrict());
     try {
-      getNativeBridge()?.setStudentName?.(cleanName);
+      const bridge = getNativeBridge();
+      bridge?.setStudentName?.(cleanName);
+      bridge?.applyOnboardingWizardJson?.(
+        JSON.stringify({
+          studentName: cleanName,
+          studentDistrict: d.studentDistrict || getLocalStudentDistrict(),
+          studentAvatar: state.settings.studentAvatar,
+          studyMedium: state.settings.studyMedium,
+          activeLanguageSubject: langSub,
+          goalCategory: normGoal,
+          board: normBrd,
+          classLevel: normCls,
+          stream: normStream,
+          targetTrackId: state.activeTrackId,
+          targetBoardScore: state.settings.targetBoardScore,
+          dailyTargetGoal: state.settings.dailyTargetGoal,
+          enabledSubjects: enabled,
+        }),
+      );
     } catch {
       // ignore bridge error
     }
     applyDocumentTheme(state.settings.themeMode, state.settings.accentColor, state.settings.uiScale);
     markOnboardingDone();
     state.onboardingOpen = false;
+    if (isNoticeAutofetchActive()) {
+      void loadOfficialNotices(false);
+    } else {
+      state.notices = [];
+      noticeSyncManager.stopBackgroundPolling();
+    }
     triggerCompletionPop(ui(`Welcome to AbhyasOS, ${cleanName}!`, `AbhyasOS में स्वागत है, ${cleanName}!`));
     renderApp();
     void runSilentPostSetupOtaSync();
   };
   document.getElementById('btnOnboardingFinish')?.addEventListener('click', finishOnboardingSetup);
+  document.querySelectorAll<HTMLButtonElement>('[data-ob-lang]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const lang: ActiveLanguageSubject = btn.dataset.obLang === 'urdu' ? 'urdu' : 'hindi';
+      state.onboardingDraft.activeLanguageSubject = lang;
+      state.onboardingDraft.enabledSubjects = resolveSubjectsForStream({
+        classLevel: state.onboardingDraft.classLevel,
+        board: state.onboardingDraft.board,
+        stream: normalizeProfileStream(state.onboardingDraft.stream),
+        activeLanguage: lang,
+        customSubjects: state.onboardingDraft.enabledSubjects,
+      });
+      renderApp();
+    });
+  });
+  document.querySelectorAll<HTMLButtonElement>('[data-ob-score]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const sc = Number(btn.dataset.obScore || 90);
+      if ([75, 85, 90, 95].includes(sc)) {
+        state.onboardingDraft.targetBoardScore = sc;
+        renderApp();
+      }
+    });
+  });
   document.querySelectorAll<HTMLButtonElement>('[data-ob-goal-category]').forEach((btn) => {
     btn.addEventListener('click', () => {
-      const category = (btn.dataset.obGoalCategory || 'board') as
-        | 'board'
-        | 'entrance'
-        | 'competitive';
+      const category = normalizeProfileGoalCategory(btn.dataset.obGoalCategory);
       state.onboardingDraft.goalCategory = category;
-      const categoryId =
-        category === 'board'
-          ? 'boards_10_12'
-          : category === 'entrance'
-            ? 'top_level_under10'
-            : 'competitive_entrances';
-      const firstTrack = ABHYAS_TRACKS.find((tr) => tr.category === categoryId);
-      if (firstTrack) state.onboardingDraft.targetTrackId = firstTrack.id;
+      state.onboardingDraft.targetTrackId = pickDefaultTrackForProfile(
+        category,
+        normalizeProfileBoard(state.onboardingDraft.board),
+        normalizeProfileClassLevel(state.onboardingDraft.classLevel),
+      );
       renderApp();
     });
   });
   document.getElementById('selObBoard')?.addEventListener('change', (ev) => {
-    state.onboardingDraft.board = (ev.currentTarget as HTMLSelectElement).value;
-    if (state.onboardingDraft.classLevel === '11') {
-      const sfx = classSubjectSuffix('11', state.onboardingDraft.board === 'BSEB' ? 'BSEB' : 'CBSE');
-      const mapped = Array.from(new Set(state.onboardingDraft.enabledSubjects.map((id) => `${baseSubjectIdOf(id)}${sfx}`)));
-      state.onboardingDraft.enabledSubjects = mapped.length > 0 ? mapped : [...DEFAULT_ENABLED_SUBJECTS.map((id) => `${id}${sfx}`)];
+    const nextBoard = normalizeProfileBoard((ev.currentTarget as HTMLSelectElement).value);
+    state.onboardingDraft.board = nextBoard;
+    state.onboardingDraft.enabledSubjects = resolveSubjectsForStream({
+      classLevel: state.onboardingDraft.classLevel,
+      board: nextBoard,
+      stream: normalizeProfileStream(state.onboardingDraft.stream),
+      activeLanguage: state.onboardingDraft.activeLanguageSubject,
+      customSubjects: state.onboardingDraft.enabledSubjects,
+    });
+    if (state.onboardingDraft.goalCategory === 'board') {
+      state.onboardingDraft.targetTrackId = pickDefaultTrackForProfile(
+        'board',
+        nextBoard,
+        normalizeProfileClassLevel(state.onboardingDraft.classLevel),
+      );
     }
     renderApp();
   });
   document.getElementById('selObClass')?.addEventListener('change', (ev) => {
-    const nextClass = (ev.currentTarget as HTMLSelectElement).value;
+    const nextClass = normalizeProfileClassLevel((ev.currentTarget as HTMLSelectElement).value);
     state.onboardingDraft.classLevel = nextClass;
-    if (nextClass === '6' || nextClass === '7' || nextClass === '8' || nextClass === '9' || nextClass === '10' || nextClass === '11' || nextClass === '12') {
-      const sfx = classSubjectSuffix(nextClass, state.onboardingDraft.board === 'BSEB' ? 'BSEB' : 'CBSE');
-      const mapped = Array.from(new Set(state.onboardingDraft.enabledSubjects.map((id) => `${baseSubjectIdOf(id)}${sfx}`)));
-      state.onboardingDraft.enabledSubjects = mapped.length > 0 ? mapped : [...DEFAULT_ENABLED_SUBJECTS.map((id) => `${id}${sfx}`)];
-    }
+    state.onboardingDraft.enabledSubjects = resolveSubjectsForStream({
+      classLevel: nextClass,
+      board: state.onboardingDraft.board,
+      stream: normalizeProfileStream(state.onboardingDraft.stream),
+      activeLanguage: state.onboardingDraft.activeLanguageSubject,
+      customSubjects: state.onboardingDraft.enabledSubjects,
+    });
+    renderApp();
+  });
+  document.getElementById('selObStream')?.addEventListener('change', (ev) => {
+    const st = normalizeProfileStream((ev.currentTarget as HTMLSelectElement).value);
+    state.onboardingDraft.stream = st;
+    state.onboardingDraft.enabledSubjects = resolveSubjectsForStream({
+      classLevel: state.onboardingDraft.classLevel,
+      board: state.onboardingDraft.board,
+      stream: st,
+      activeLanguage: state.onboardingDraft.activeLanguageSubject,
+      customSubjects: state.onboardingDraft.enabledSubjects,
+    });
+    renderApp();
+  });
+  document.getElementById('selObTrack')?.addEventListener('change', (ev) => {
+    state.onboardingDraft.targetTrackId = (ev.currentTarget as HTMLSelectElement).value || 'bseb_science';
     renderApp();
   });
   document.getElementById('btnOnboardingAiSkipFinish')?.addEventListener('click', finishOnboardingSetup);

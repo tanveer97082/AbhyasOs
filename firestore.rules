@@ -285,9 +285,19 @@ service cloud.firestore {
     // allowed for known public config IDs (onboarding before sign-in), admin-only write.
     // Secrets never live here (tokens live in admin-only system_config).
     match /app_config/{configId} {
-      allow get: if isValidId(configId) && configId in ['auth_settings', 'update_router', 'view_as_policy'];
+      allow get: if isValidId(configId) && configId in ['auth_settings', 'update_router', 'view_as_policy', 'feature_controls'];
       allow list: if false;
-      allow write: if isValidId(configId) && configId in ['auth_settings', 'update_router', 'view_as_policy'] && isAdmin();
+      allow write: if isValidId(configId) && configId in ['auth_settings', 'update_router', 'view_as_policy', 'feature_controls'] && isAdmin();
+    }
+
+    match /question_overrides/{overrideId} {
+      allow read: if isSignedIn();
+      allow write: if isValidId(overrideId) && isVerified() && isAdmin();
+    }
+
+    match /question_bank/{questionId} {
+      allow read: if isSignedIn();
+      allow write: if isValidId(questionId) && isVerified() && isAdmin();
     }
 
     match /system_config/{configId} {

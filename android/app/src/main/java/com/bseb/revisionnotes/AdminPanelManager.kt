@@ -29,7 +29,8 @@ object AdminPanelManager {
         "auth_settings",
         "update_router",
         "view_as_policy",
-        "firebase_rules_meta"
+        "firebase_rules_meta",
+        "feature_controls"
     )
 
     fun getLocalQuestionOverridesJson(context: Context): String {
@@ -107,8 +108,11 @@ object AdminPanelManager {
             val crashes = fetchCollection("${baseUrl()}/crash_reports", token, 30)
             val activeLiveEvent = fetchDoc("${baseUrl()}/community_config/active_live_event", token)
             val broadcastNotice = fetchDoc("${baseUrl()}/community_config/broadcast_notice", token)
-            val overrides = fetchCollection("${baseUrl()}/question_overrides", token, 200)
+            val overrides = fetchCollection("${baseUrl()}/question_overrides", token, 2000)
             cacheOverridesLocally(context, overrides)
+            val questionBankDocs = runCatching {
+                fetchCollection("${baseUrl()}/question_bank", token, 2000)
+            }.getOrDefault(emptyList())
             val uninstallRequests = runCatching {
                 fetchCollection("${baseUrl()}/uninstall_requests", token, 50)
             }.getOrDefault(emptyList())
@@ -124,6 +128,12 @@ object AdminPanelManager {
             val viewAsPolicy = runCatching {
                 fetchDoc("${baseUrl()}/app_config/view_as_policy", token)
             }.getOrNull()
+            val featureControls = runCatching {
+                fetchDoc("${baseUrl()}/app_config/feature_controls", token)
+            }.getOrNull()
+            if (featureControls != null && featureControls.length() > 0) {
+                AppPreferences.setFeatureControlsJson(context, featureControls.toString())
+            }
             val updateRouter = runCatching {
                 fetchDoc("${baseUrl()}/app_config/update_router", token)
             }.getOrNull()
@@ -141,12 +151,14 @@ object AdminPanelManager {
                 put("crashReports", JSONArray(crashes))
                 put("liveTests", JSONArray(liveTests))
                 put("questionOverrides", JSONObject(getLocalQuestionOverridesJson(context)))
+                put("questionBankDocs", JSONArray(questionBankDocs))
                 put("activeLiveEvent", activeLiveEvent ?: JSONObject.NULL)
                 put("broadcastNotice", broadcastNotice ?: JSONObject.NULL)
                 put("uninstallRequests", JSONArray(uninstallRequests))
                 put("customRoles", JSONArray(customRoles))
                 put("authSettings", authSettings ?: JSONObject.NULL)
                 put("viewAsPolicy", viewAsPolicy ?: JSONObject.NULL)
+                put("featureControls", featureControls ?: JSONObject.NULL)
                 put("updateRouter", updateRouter ?: JSONObject.NULL)
                 put("fetchedAt", System.currentTimeMillis())
             }.toString()
@@ -440,6 +452,7 @@ object AdminPanelManager {
             when (cleanPath) {
                 "app_config/update_router" -> AppPreferences.setUpdateRouterJson(context, data.toString())
                 "app_config/auth_settings" -> cacheAuthSettingsLocally(context, data)
+                "app_config/feature_controls" -> AppPreferences.setFeatureControlsJson(context, data.toString())
             }
             val out = JSONObject()
                 .put("ok", true)

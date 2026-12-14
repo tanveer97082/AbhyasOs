@@ -255,16 +255,131 @@ internal fun SettingsActivity.showMasterOwnerControlPanel() {
         isAllCaps = false
         setOnClickListener { showLeaderboardModerationDialog() }
     }
+    val btnFeatureControls = MaterialButton(this).apply {
+        text = "🎛️ Feature Controls (Class / Competition Restrictions)"
+        isAllCaps = false
+        setOnClickListener { showNativeFeatureControlsDialog() }
+    }
     root.addView(etBcTitle)
     root.addView(etBcMsg)
     root.addView(btnPushBc)
     root.addView(btnClearBc)
     root.addView(btnModerateLb)
+    root.addView(btnFeatureControls)
 
     MaterialAlertDialogBuilder(this)
         .setTitle("👑 Master Owner Control Panel")
         .setView(scroll)
         .setPositiveButton("Done", null)
+        .show()
+}
+
+
+@SuppressLint("SetTextI18n")
+internal fun SettingsActivity.showNativeFeatureControlsDialog() {
+    val hostActivity = this
+    val dp = resources.displayMetrics.density
+    val root = android.widget.LinearLayout(this).apply {
+        orientation = android.widget.LinearLayout.VERTICAL
+        val p = (14 * dp).toInt()
+        setPadding(p, p, p, p)
+    }
+    val scopes = listOf(
+        "class_6" to "Class 6",
+        "class_7" to "Class 7",
+        "class_8" to "Class 8",
+        "class_9" to "Class 9",
+        "class_10" to "Class 10",
+        "class_11" to "Class 11",
+        "class_12" to "Class 12",
+        "board_cbse" to "CBSE Board",
+        "board_bseb" to "BSEB Board",
+        "comp_under10" to "Competition: Under-10 / Entrances",
+        "comp_senior" to "Competition: NEET / JEE / IAT"
+    )
+    val features = listOf(
+        "notes_reader" to "Notes Reader & NCERT",
+        "ebooks_pdf" to "Official E-Books & PDF",
+        "print_export" to "A4 Print / PDF Export",
+        "revision_flashcards" to "Quick Revision & Flashcards",
+        "diagram_lab" to "Interactive Diagram Lab",
+        "formula_sheet" to "Formula Pocket Sheet",
+        "practice_tests" to "Chapter MCQ & Builder Tests",
+        "cbt_model_papers" to "Full CBT Mock & Model Papers",
+        "live_mega_test" to "Live Mega Tests",
+        "exam_packs" to "Competition / Under-10 Exam Packs",
+        "ai_tutor" to "Floating & Offline AI Tutor",
+        "official_notices" to "Official Notices Auto-Fetch",
+        "leaderboard" to "District & All-India Leaderboard",
+        "focus_shield" to "Focus Shield & Reels Blocker",
+        "voice_tts" to "Read Aloud TTS",
+        "bookmarks_notes" to "Bookmarks & Snap Cards"
+    )
+    val rawCfg = AppPreferences.getFeatureControlsJson(this)
+    val cfgObj = runCatching { org.json.JSONObject(rawCfg) }.getOrElse { org.json.JSONObject() }
+    val scopesObj = cfgObj.optJSONObject("scopes") ?: org.json.JSONObject()
+    cfgObj.put("scopes", scopesObj)
+
+    val spScope = android.widget.Spinner(this).apply {
+        adapter = android.widget.ArrayAdapter(hostActivity, android.R.layout.simple_spinner_dropdown_item, scopes.map { it.second })
+    }
+    root.addView(spScope)
+
+    val listScroll = android.widget.ScrollView(this).apply {
+        layoutParams = android.widget.LinearLayout.LayoutParams(
+            android.widget.LinearLayout.LayoutParams.MATCH_PARENT,
+            (320 * dp).toInt()
+        )
+    }
+    val cbList = android.widget.LinearLayout(this).apply {
+        orientation = android.widget.LinearLayout.VERTICAL
+    }
+    listScroll.addView(cbList)
+    root.addView(listScroll)
+
+    fun renderChecksFor(scopeId: String) {
+        cbList.removeAllViews()
+        val sMap = scopesObj.optJSONObject(scopeId) ?: org.json.JSONObject()
+        features.forEach { (featId, featLabel) ->
+            val cb = android.widget.CheckBox(hostActivity).apply {
+                text = featLabel
+                isChecked = !sMap.has(featId) || sMap.optBoolean(featId, true)
+                setOnCheckedChangeListener { _, checked ->
+                    val target = scopesObj.optJSONObject(scopeId) ?: org.json.JSONObject()
+                    if (checked) target.remove(featId) else target.put(featId, false)
+                    if (target.length() == 0) scopesObj.remove(scopeId) else scopesObj.put(scopeId, target)
+                }
+            }
+            cbList.addView(cb)
+        }
+    }
+
+    spScope.onItemSelectedListener = object : android.widget.AdapterView.OnItemSelectedListener {
+        override fun onItemSelected(parent: android.widget.AdapterView<*>?, view: View?, pos: Int, id: Long) {
+            renderChecksFor(scopes[pos].first)
+        }
+        override fun onNothingSelected(parent: android.widget.AdapterView<*>?) {}
+    }
+    renderChecksFor(scopes.first().first)
+
+    MaterialAlertDialogBuilder(this)
+        .setTitle("🎛️ Class / Competition Feature Controls")
+        .setView(root)
+        .setNegativeButton("Cancel", null)
+        .setPositiveButton("💾 Save & Sync") { _, _ ->
+            cfgObj.put("version", 1)
+            cfgObj.put("updatedAtIso", java.text.SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss'Z'", java.util.Locale.US).format(java.util.Date()))
+            val json = cfgObj.toString()
+            AppPreferences.setFeatureControlsJson(hostActivity, json)
+            lifecycleScope.launch {
+                val res = AdminPanelManager.upsertDoc(hostActivity, "app_config/feature_controls", json)
+                Toast.makeText(
+                    hostActivity,
+                    if (res.isSuccess) "✓ Feature controls saved & synced!" else "Saved locally (Cloud: ${res.exceptionOrNull()?.message})",
+                    Toast.LENGTH_LONG
+                ).show()
+            }
+        }
         .show()
 }
 

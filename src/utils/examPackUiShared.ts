@@ -1,5 +1,7 @@
 import { esc } from './mathSanitizer';
 import { EXAM_TRACK_PACKS, type ExamTrackPack, type ExamPackQuestion } from '../data/examTrackPacks';
+import { getCompetitivePyqSet, countBySyllabusStatus, type CompetitivePyq } from '../data/competitivePyqSets';
+import { getSyllabusScope, classifySyllabusScope, type CompetitiveExamId } from '../data/syllabusScope';
 
 // Shared Exam-Pack card used by both runtimes (web main.ts + Android portalRuntime.js).
 // Self-contained styles (ep- prefix) so it renders identically in both builds.
@@ -166,6 +168,8 @@ export function renderExamPackHtml(pack: ExamTrackPack, opts: ExamPackRenderOpti
 export interface ExamPackBindCallbacks {
   onTrackChange?: (trackId: string) => void;
   onOpenTab?: (tab: 'notes' | 'revision' | 'tests') => void;
+  onOpenNotes?: (subjectId: string, chapterId: number) => void;
+  onOpenRevision?: (subjectId: string) => void;
 }
 
 let activeEpTimer: number | undefined;
@@ -190,7 +194,11 @@ function updatePyqScore(quizEl: Element): void {
       if (chosenBtn && chosenBtn.dataset.correct === '1') correct += 1;
     }
   });
-  const total = quizEl.querySelectorAll('[data-ep-question]').length;
+  let total = 0;
+  quizEl.querySelectorAll<HTMLElement>('[data-ep-question]').forEach((qEl) => {
+    const extraWrap = qEl.closest<HTMLElement>('[data-syllabus-extra]');
+    if (!extraWrap || extraWrap.style.display !== 'none') total += 1;
+  });
   scoreEl.textContent = `${correct} / ${total} · Attempted: ${attempted}`;
 }
 
@@ -222,6 +230,198 @@ function submitEpTest(quizEl: Element, root: ParentNode): void {
   }
 }
 
+function initAbhyasChapterWise(doc: ParentNode): void {
+  doc.querySelectorAll<HTMLElement>('[data-abhyas-wrap]').forEach((wrap) => {
+    if (wrap.dataset.abhyasBound) return;
+    wrap.dataset.abhyasBound = '1';
+    const exam: CompetitiveExamId = wrap.dataset.exam === 'NEET' ? 'NEET' : 'JEE';
+    const isEn = wrap.dataset.lang === 'en';
+    const subjectsEl = wrap.querySelector<HTMLElement>('[data-abhyas-subjects]');
+    const chaptersEl = wrap.querySelector<HTMLElement>('[data-abhyas-chapters]');
+    const extraSlotEl = wrap.querySelector<HTMLElement>('[data-abhyas-extra-slot]');
+    const questionsEl = wrap.querySelector<HTMLElement>('[data-abhyas-questions]');
+    if (!subjectsEl || !chaptersEl || !extraSlotEl || !questionsEl) return;
+
+    let dataBySubject: Map<string, AbhyasChapterData[]> | null = null;
+    let activeSubject = '';
+
+    const updateAbhyasScore = (): void => {
+      const scoreEl = questionsEl.querySelector('[data-ep-score]');
+      if (!scoreEl) return;
+      let correct = 0;
+      let attempted = 0;
+      let total = 0;
+      questionsEl.querySelectorAll<HTMLElement>('[data-ep-question]').forEach((qEl) => {
+        total += 1;
+        const sel = qEl.dataset.epSelected;
+        if (sel !== undefined && sel !== '') {
+          attempted += 1;
+          const chosen = qEl.querySelectorAll<HTMLButtonElement>('[data-ep-opt]')[Number(sel)];
+          if (chosen && chosen.dataset.correct === '1') correct += 1;
+        }
+      });
+      scoreEl.textContent = `${correct} / ${total} · ${isEn ? 'Attempted' : 'प्रयास'}: ${attempted}`;
+    };
+
+    let currentChapter: AbhyasChapterData | null = null;
+    let currentSubjectForLevel = '';
+    const levelOf = (item: AbhyasBankQuestion): 'easy' | 'normal' | 'hard' => {
+      const l = item.level;
+      return l === 'easy' || l === 'hard' || l === 'normal' ? l : 'normal';
+    };
+    const renderQuestions = (chapter: AbhyasChapterData, subject: string): void => {
+      currentChapter = chapter;
+      currentSubjectForLevel = subject;
+      const activeLevel = wrap.dataset.abhyasLevel || 'all';
+      const counts: Record<string, number> = { all: chapter.questions.length, easy: 0, normal: 0, hard: 0 };
+      for (const item of chapter.questions) counts[levelOf(item)] = (counts[levelOf(item)] || 0) + 1;
+      const filtered =
+        activeLevel === 'all'
+          ? chapter.questions
+          : chapter.questions.filter((item) => levelOf(item) === activeLevel);
+      const capped = filtered.slice(0, 25);
+      const items: CompetitivePyq[] = capped.map((item) => ({
+        exam,
+        subject,
+        chapter: `${chapter.classLabel} · ${isEn ? chapter.titleEn : chapter.titleHi}`,
+        status: chapter.status,
+        qtype: item.qtype,
+        level: levelOf(item),
+        qEn: item.questionEn || item.question || '',
+        qHi: item.question || item.questionEn || '',
+        options: (isEn ? item.optionsEn || item.options : item.options || item.optionsEn) || [],
+        answer: Number(item.correctIndex || 0),
+        explainEn: item.explanationEn || item.explanation || '',
+        explainHi: item.explanation || item.explanationEn || '',
+      }));
+      const levelChips = (['all', 'easy', 'normal', 'hard'] as const)
+        .map(
+          (lvl) =>
+            `<button type="button" class="ep-tab ${activeLevel === lvl ? 'ep-active' : ''}" data-abhyas-level-btn="${lvl}">${lvl === 'all' ? (isEn ? 'All levels' : 'सभी levels') : lvl === 'easy' ? (isEn ? 'Easy' : 'आसान') : lvl === 'normal' ? (isEn ? 'Normal' : 'सामान्य') : isEn ? 'Hard' : 'कठिन'} (${counts[lvl] || 0})</button>`,
+        )
+        .join('');
+      questionsEl.innerHTML =
+        `<div style="display:flex;gap:6px;flex-wrap:wrap;margin:8px 0">${levelChips}</div>` +
+        (items.length === 0
+          ? `<p class="ep-pattern">${isEn ? 'No questions at this level in this chapter yet.' : 'इस chapter में इस level के प्रश्न अभी नहीं हैं।'}</p>`
+          : `<div class="ep-score" data-ep-score>0 / ${items.length} · ${isEn ? 'Attempted' : 'प्रयास'}: 0</div>` +
+            items.map((item, i) => competitiveQuestionHtml(item, isEn, i)).join('') +
+            (filtered.length > 25
+              ? `<p class="ep-note">${isEn ? `Showing first 25 of ${filtered.length} ${activeLevel === 'all' ? '' : activeLevel + '-'}questions in this chapter (${chapter.questions.length} total).` : `इस chapter के ${chapter.questions.length} प्रश्नों में से पहले 25 ${activeLevel === 'all' ? '' : '(' + activeLevel + ') '}दिखाए गए हैं (कुल filtered: ${filtered.length})।`}</p>`
+              : ''));
+    };
+
+    const renderChapters = (subject: string): void => {
+      if (!dataBySubject) return;
+      const chapters = dataBySubject.get(subject) || [];
+      const chip = (c: AbhyasChapterData, idx: number): string =>
+        `<button type="button" class="ep-tab" data-abhyas-chapter-idx="${idx}">${esc(c.classLabel)} · ${esc(isEn ? c.titleEn : c.titleHi)} (${c.questions.length})</button>`;
+      const currentIdxs = chapters.map((c, i) => ({ c, i })).filter(({ c }) => c.status === 'current');
+      const extraIdxs = chapters.map((c, i) => ({ c, i })).filter(({ c }) => c.status === 'extra');
+      chaptersEl.innerHTML =
+        `<div style="display:flex;gap:6px;flex-wrap:wrap">${currentIdxs.map(({ c, i }) => chip(c, i)).join('')}` +
+        (extraIdxs.length
+          ? `<span data-abhyas-extra-chapters style="display:none">${extraIdxs.map(({ c, i }) => chip(c, i)).join('')}</span>`
+          : '') +
+        `</div>`;
+      const showLabel = isEn
+        ? `Show extra-syllabus chapters (${extraIdxs.length} hidden)`
+        : `Extra-syllabus chapters दिखाएँ (${extraIdxs.length} छिपे हैं)`;
+      const hideLabel = isEn
+        ? `Hide extra-syllabus chapters (${extraIdxs.length})`
+        : `Extra-syllabus chapters छिपाएँ (${extraIdxs.length})`;
+      extraSlotEl.innerHTML =
+        extraIdxs.length > 0
+          ? `<button type="button" class="ep-openbtn" data-pyq-toggle data-show-label="${esc(showLabel)}" data-hide-label="${esc(hideLabel)}" aria-expanded="false" style="background:#fff;color:#0f172a">${esc(showLabel)}</button>`
+          : '';
+      const first = currentIdxs[0];
+      if (first) {
+        const firstBtn = chaptersEl.querySelector<HTMLButtonElement>(`[data-abhyas-chapter-idx="${first.i}"]`);
+        if (firstBtn) firstBtn.classList.add('ep-active');
+        renderQuestions(first.c, subject);
+      } else {
+        questionsEl.innerHTML = `<p class="ep-pattern">${isEn ? 'No current-syllabus questions in this subject.' : 'इस subject में current syllabus के प्रश्न नहीं हैं।'}</p>`;
+      }
+    };
+
+    const renderSubjects = (): void => {
+      if (!dataBySubject) return;
+      const subjects = [...dataBySubject.keys()];
+      subjectsEl.innerHTML = subjects
+        .map(
+          (s, i) =>
+            `<button type="button" class="ep-tab ${i === 0 ? 'ep-active' : ''}" data-abhyas-subject-btn="${esc(s)}">${esc(s)}</button>`,
+        )
+        .join('');
+      activeSubject = subjects[0] || '';
+      if (activeSubject) renderChapters(activeSubject);
+    };
+
+    wrap.addEventListener('click', (ev) => {
+      const target = ev.target as HTMLElement;
+      const toggleBtn = target.closest<HTMLButtonElement>('[data-pyq-toggle]');
+      if (toggleBtn && wrap.contains(toggleBtn)) {
+        const extras = Array.from(wrap.querySelectorAll<HTMLElement>('[data-abhyas-extra-chapters]'));
+        const currentlyHidden = extras.length > 0 && extras[0].style.display === 'none';
+        extras.forEach((el) => {
+          el.style.display = currentlyHidden ? '' : 'none';
+        });
+        toggleBtn.textContent = currentlyHidden
+          ? toggleBtn.dataset.hideLabel || toggleBtn.textContent
+          : toggleBtn.dataset.showLabel || toggleBtn.textContent;
+        toggleBtn.setAttribute('aria-expanded', currentlyHidden ? 'true' : 'false');
+        return;
+      }
+      const levelBtn = target.closest<HTMLElement>('[data-abhyas-level-btn]');
+      if (levelBtn && currentChapter) {
+        wrap.dataset.abhyasLevel = levelBtn.dataset.abhyasLevelBtn || 'all';
+        renderQuestions(currentChapter, currentSubjectForLevel);
+        return;
+      }
+      const subjectBtn = target.closest<HTMLElement>('[data-abhyas-subject-btn]');
+      if (subjectBtn && dataBySubject) {
+        subjectsEl.querySelectorAll('[data-abhyas-subject-btn]').forEach((b) => b.classList.toggle('ep-active', b === subjectBtn));
+        activeSubject = subjectBtn.dataset.abhyasSubjectBtn || '';
+        if (activeSubject) renderChapters(activeSubject);
+        return;
+      }
+      const chapterBtn = target.closest<HTMLElement>('[data-abhyas-chapter-idx]');
+      if (chapterBtn && dataBySubject && activeSubject) {
+        const idx = Number(chapterBtn.dataset.abhyasChapterIdx || 0);
+        const chapter = (dataBySubject.get(activeSubject) || [])[idx];
+        if (!chapter) return;
+        chaptersEl.querySelectorAll('[data-abhyas-chapter-idx]').forEach((b) => b.classList.toggle('ep-active', b === chapterBtn));
+        renderQuestions(chapter, activeSubject);
+        return;
+      }
+      const optBtn = target.closest<HTMLButtonElement>('[data-ep-opt]');
+      if (optBtn && questionsEl.contains(optBtn)) {
+        const qEl = optBtn.closest<HTMLElement>('[data-ep-question]');
+        if (!qEl) return;
+        const opts = Array.from(qEl.querySelectorAll<HTMLButtonElement>('[data-ep-opt]'));
+        const idx = opts.indexOf(optBtn);
+        qEl.dataset.epSelected = String(idx);
+        opts.forEach((o) => o.classList.remove('ep-chosen', 'ep-correct', 'ep-wrong'));
+        opts.forEach((o) => {
+          if (o.dataset.correct === '1') o.classList.add('ep-correct');
+        });
+        if (optBtn.dataset.correct !== '1') optBtn.classList.add('ep-wrong');
+        qEl.querySelector('[data-ep-explain]')?.classList.add('ep-show');
+        updateAbhyasScore();
+      }
+    });
+
+    void (async () => {
+      try {
+        dataBySubject = await loadAbhyasChapterData(exam);
+        renderSubjects();
+      } catch {
+        chaptersEl.textContent = isEn ? 'Could not load chapters.' : 'Chapters लोड नहीं हुए।';
+      }
+    })();
+  });
+}
+
 /**
  * Bind all Exam-Pack interactions inside root. Call after every render
  * (elements are recreated each render, like the rest of the app binders).
@@ -244,6 +444,20 @@ export function bindExamPackEvents(root: ParentNode, callbacks: ExamPackBindCall
       card.querySelectorAll<HTMLElement>('[data-ep-panel]').forEach((panel) => {
         panel.classList.toggle('ep-hidden', panel.dataset.epPanel !== target);
       });
+    });
+  });
+
+  doc.querySelectorAll<HTMLButtonElement>('[data-pyq-toggle]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const wrap = btn.closest<HTMLElement>('[data-pyq-wrap]');
+      if (!wrap) return;
+      const extras = Array.from(wrap.querySelectorAll<HTMLElement>('[data-syllabus-extra]'));
+      const currentlyHidden = extras.length > 0 && extras[0].style.display === 'none';
+      extras.forEach((el) => {
+        el.style.display = currentlyHidden ? '' : 'none';
+      });
+      btn.textContent = currentlyHidden ? btn.dataset.hideLabel || btn.textContent : btn.dataset.showLabel || btn.textContent;
+      btn.setAttribute('aria-expanded', currentlyHidden ? 'true' : 'false');
     });
   });
 
@@ -322,4 +536,603 @@ export function bindExamPackEvents(root: ParentNode, callbacks: ExamPackBindCall
       submitEpTest(quizEl, card);
     });
   });
+
+  doc.querySelectorAll<HTMLButtonElement>('[data-dual-open-revision]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const sid = btn.dataset.dualOpenRevision || '';
+      if (sid && callbacks.onOpenRevision) callbacks.onOpenRevision(sid);
+      else callbacks.onOpenTab?.('revision');
+    });
+  });
+
+  initAbhyasChapterWise(doc);
+  initDualSyllabus(doc, callbacks);
+}
+
+// ---------------------------------------------------------------------------
+// JEE Official Feed (notifications auto-fetch + PYQ paper archive)
+// Feed is generated by scripts/fetch-jee-official.mjs from official sites:
+//   - https://jeemain.nta.nic.in/          (NTA)
+//   - https://jeeadv.ac.in/archive.html    (IIT JEE Advanced archive)
+// ---------------------------------------------------------------------------
+
+export interface JeeFeedNotification {
+  title: string;
+  url: string;
+  year?: number;
+  source?: string;
+}
+
+export interface JeeFeedPaper {
+  year: number;
+  title?: string;
+  label?: string;
+  language?: string;
+  url: string;
+}
+
+export interface JeeOfficialFeed {
+  generatedAt?: string;
+  notifications?: JeeFeedNotification[];
+  advancedPapers?: JeeFeedPaper[];
+  mainPapers?: JeeFeedPaper[];
+  papers?: JeeFeedPaper[];
+  history?: { jeeMain?: string; jeeAdvanced?: string; neet?: string; coverageNote?: string };
+  sources?: Array<{ name: string; url: string; status: string; error?: string }>;
+}
+
+function competitiveQuestionHtml(item: CompetitivePyq, isEn: boolean, idx: number): string {
+  const qText = isEn ? item.qEn : item.qHi;
+  const explain = isEn ? item.explainEn : item.explainHi;
+  const opts = item.options
+    .map(
+      (op, oi) =>
+        `<button type="button" class="ep-opt" data-ep-opt data-correct="${oi === item.answer ? '1' : '0'}">${String.fromCharCode(65 + oi)}. ${esc(op)}</button>`,
+    )
+    .join('');
+  const extraTag =
+    item.status === 'extra'
+      ? ` · <span style="color:#b91c1c;font-weight:900">${isEn ? 'EXTRA SYLLABUS (hidden section)' : 'EXTRA SYLLABUS (छिपा हुआ भाग)'}</span>`
+      : '';
+  const typeTag = item.qtype ? ` · <span style="background:#e0e7ff;color:#3730a3;border-radius:8px;padding:1px 6px">${esc(item.qtype.toUpperCase())}</span>` : '';
+  const lvl = item.level === 'easy' || item.level === 'hard' ? item.level : item.level === 'normal' ? 'normal' : '';
+  const lvlTag = lvl
+    ? ` · <span style="background:${lvl === 'easy' ? '#dcfce7;color:#166534' : lvl === 'hard' ? '#fee2e2;color:#991b1b' : '#fef3c7;color:#92400e'};border-radius:8px;padding:1px 6px;font-weight:900">${esc(lvl.toUpperCase())}</span>`
+    : '';
+  return `<div class="ep-q" data-ep-question>
+    <div class="ep-subj">${esc(item.subject)} · ${esc(item.chapter)} · Q${idx + 1}${typeTag}${lvlTag}${extraTag}</div>
+    <p class="ep-qtext">${esc(qText)}</p>
+    <div class="ep-opts">${opts}</div>
+    <div class="ep-explain" data-ep-explain>${esc(explain)}</div>
+  </div>`;
+}
+
+/**
+ * NEET/JEE chapter-tagged PYQ practice with current-syllabus filter:
+ * extra-syllabus (deleted chapter/topic) questions are hidden by default.
+ */
+export function renderCompetitivePyqHtml(exam: CompetitiveExamId, isEn: boolean): string {
+  const items = getCompetitivePyqSet(exam);
+  const counts = countBySyllabusStatus(items);
+  const scope = getSyllabusScope(exam);
+  const showLabel = isEn
+    ? `Show extra-syllabus PYQs (${counts.extra} hidden)`
+    : `Extra-syllabus PYQs दिखाएँ (${counts.extra} छिपे हैं)`;
+  const hideLabel = isEn
+    ? `Hide extra-syllabus PYQs (${counts.extra})`
+    : `Extra-syllabus PYQs छिपाएँ (${counts.extra})`;
+  const currentHtml = items
+    .map((item, i) => ({ item, i }))
+    .filter(({ item }) => item.status === 'current')
+    .map(({ item, i }) => competitiveQuestionHtml(item, isEn, i))
+    .join('');
+  const extraHtml = items
+    .map((item, i) => ({ item, i }))
+    .filter(({ item }) => item.status === 'extra')
+    .map(({ item, i }) => `<div data-syllabus-extra style="display:none">${competitiveQuestionHtml(item, isEn, i)}</div>`)
+    .join('');
+  return `<div data-ep-quiz="competitive" data-pyq-wrap>
+    <h4 class="ep-h4">${isEn ? '🎯 PYQ Practice — current syllabus only' : '🎯 PYQ अभ्यास — केवल वर्तमान syllabus'}</h4>
+    <p class="ep-pattern">${esc(isEn ? scope.sourceNoteEn : scope.sourceNoteHi)} ${isEn ? `${counts.current} current-syllabus questions shown · ${counts.extra} extra-syllabus hidden.` : `${counts.current} वर्तमान syllabus प्रश्न दिख रहे हैं · ${counts.extra} extra-syllabus छिपे हैं।`}</p>
+    <div class="ep-score" data-ep-score>0 / ${counts.current} · ${isEn ? 'Attempted: 0' : 'प्रयास: 0'}</div>
+    ${currentHtml}
+    ${extraHtml}
+    ${
+      counts.extra > 0
+        ? `<button type="button" class="ep-openbtn" data-pyq-toggle data-show-label="${esc(showLabel)}" data-hide-label="${esc(hideLabel)}" aria-expanded="false" style="background:#fff;color:#0f172a">${esc(showLabel)}</button>`
+        : ''
+    }
+  </div>`;
+}
+
+/**
+ * Chapter-wise practice in the NTA Abhyas pattern (one chapter test per chapter,
+ * like Abhyas/ExamPrepKaro chapter tests), built from this app's own verified
+ * practice bank (Class 11 cb11 + Class 12 banks). Current-syllabus chapters are
+ * shown first; deleted (extra-syllabus) chapters stay hidden behind a toggle.
+ * NOTE: NTA Abhyas's own questions sit behind sign-in in the official app, so
+ * they are not copied here — this section provides equivalent chapter-wise
+ * practice inside the app, with no external links.
+ */
+export function renderAbhyasChapterWiseHtml(exam: CompetitiveExamId, isEn: boolean): string {
+  return `<div data-pyq-wrap data-abhyas-wrap data-exam="${exam}" data-lang="${isEn ? 'en' : 'hi'}" style="margin-top:14px">
+    <h4 class="ep-h4">${isEn ? '📚 Chapter-wise Practice — Abhyas pattern' : '📚 Chapter-wise Practice — Abhyas pattern'}</h4>
+    <p class="ep-pattern">${isEn
+      ? 'Chapter tests the Abhyas way: pick a subject, then a chapter, and practise its questions. Current-syllabus chapters come first; deleted (extra-syllabus) chapters are hidden by default.'
+      : 'Abhyas की तरह chapter tests: subject चुनें, फिर chapter चुनें, और उसके प्रश्न हल करें। Current syllabus के chapters पहले दिखेंगे; deleted (extra-syllabus) chapters default छिपे रहेंगे।'}</p>
+    <div data-abhyas-subjects style="display:flex;gap:6px;flex-wrap:wrap;margin:8px 0"></div>
+    <div data-abhyas-chapters style="font-size:12.5px;color:#475569">${isEn ? 'Loading chapters…' : 'Chapters लोड हो रहे हैं…'}</div>
+    <div data-abhyas-extra-slot style="margin:6px 0"></div>
+    <div data-ep-quiz="abhyas" data-abhyas-questions></div>
+  </div>`;
+}
+
+interface AbhyasBankQuestion {
+  question?: string;
+  questionEn?: string;
+  options?: string[];
+  optionsEn?: string[];
+  correctIndex?: number;
+  explanation?: string;
+  explanationEn?: string;
+  chapterId?: number;
+  qtype?: string;
+  level?: string;
+}
+
+interface AbhyasChapterData {
+  classLabel: string;
+  titleEn: string;
+  titleHi: string;
+  status: 'current' | 'extra';
+  questions: AbhyasBankQuestion[];
+}
+
+// NEET/JEE-only banks (notes_data/neet_jee_bank/<file>.json, generated by
+// scripts/generate-pcm-alltypes.mjs --neet-jee with >=3000 questions per
+// subject-level). indexId is only used for chapter titles from subjects_index.
+const ABHYAS_SUBJECT_BANKS: Record<
+  CompetitiveExamId,
+  Array<{ subject: string; banks: Array<{ indexId: string; file: string }> }>
+> = {
+  NEET: [
+    { subject: 'Physics', banks: [{ indexId: 'physicscb11', file: 'neet-physics11' }, { indexId: 'physics', file: 'neet-physics12' }] },
+    { subject: 'Chemistry', banks: [{ indexId: 'chemistrycb11', file: 'neet-chemistry11' }, { indexId: 'chemistry', file: 'neet-chemistry12' }] },
+    { subject: 'Biology', banks: [{ indexId: 'biologycb11', file: 'neet-biology11' }, { indexId: 'biology', file: 'neet-biology12' }] },
+  ],
+  JEE: [
+    { subject: 'Physics', banks: [{ indexId: 'physicscb11', file: 'jee-physics11' }, { indexId: 'physics', file: 'jee-physics12' }] },
+    { subject: 'Chemistry', banks: [{ indexId: 'chemistrycb11', file: 'jee-chemistry11' }, { indexId: 'chemistry', file: 'jee-chemistry12' }] },
+    { subject: 'Mathematics', banks: [{ indexId: 'mathematicscb11', file: 'jee-mathematics11' }, { indexId: 'mathematics', file: 'jee-mathematics12' }] },
+  ],
+};
+
+const abhyasDataCache = new Map<CompetitiveExamId, Promise<Map<string, AbhyasChapterData[]>>>();
+
+function loadAbhyasChapterData(exam: CompetitiveExamId): Promise<Map<string, AbhyasChapterData[]>> {
+  const cached = abhyasDataCache.get(exam);
+  if (cached) return cached;
+  const promise = (async () => {
+    const result = new Map<string, AbhyasChapterData[]>();
+    let indexById = new Map<string, Array<{ i: number; e: string; h: string }>>();
+    try {
+      const idxRes = await fetch('./notes_data/subjects_index.json');
+      if (idxRes.ok) {
+        const idx = (await idxRes.json()) as unknown;
+        const subs = (Array.isArray(idx) ? idx : ((idx as { subjects?: unknown[] }).subjects || [])) as Array<{
+          i?: string;
+          id?: string;
+          c?: Array<{ i: number; e: string; h: string }>;
+        }>;
+        for (const s of subs) {
+          const sid = s.i || s.id || '';
+          if (sid && Array.isArray(s.c)) indexById.set(sid, s.c);
+        }
+      }
+    } catch {
+      /* chapter titles fall back to generic names */
+    }
+    for (const { subject, banks } of ABHYAS_SUBJECT_BANKS[exam]) {
+      const chapters: AbhyasChapterData[] = [];
+      for (const { indexId, file } of banks) {
+        let mcqs: AbhyasBankQuestion[] = [];
+        try {
+          let res = await fetch(`./notes_data/neet_jee_bank/${file}.json`).catch(() => null);
+          if (!res || !res.ok) res = await fetch(`./notes_data/practice_bank/${indexId}.json`);
+          if (!res.ok) continue;
+          const bank = (await res.json()) as { mcqs?: AbhyasBankQuestion[] };
+          mcqs = Array.isArray(bank.mcqs) ? bank.mcqs : [];
+        } catch {
+          continue;
+        }
+        const titleList = indexById.get(indexId) || [];
+        const titleById = new Map(titleList.map((c) => [c.i, c]));
+        const byChapter = new Map<number, AbhyasBankQuestion[]>();
+        for (const item of mcqs) {
+          const cid = Number(item.chapterId || 0);
+          const arr = byChapter.get(cid) || [];
+          arr.push(item);
+          byChapter.set(cid, arr);
+        }
+        const orderedIds = [...titleList.map((c) => c.i), ...[...byChapter.keys()].filter((cid) => !titleById.has(cid))];
+        for (const cid of orderedIds) {
+          const qs = byChapter.get(cid) || [];
+          if (qs.length === 0) continue;
+          const meta = titleById.get(cid);
+          const titleEn = meta?.e || `Chapter ${cid}`;
+          chapters.push({
+            classLabel: indexId.includes('cb11') ? 'Class 11' : 'Class 12',
+            titleEn,
+            titleHi: meta?.h || titleEn,
+            status: classifySyllabusScope(exam, subject, titleEn),
+            questions: qs,
+          });
+        }
+      }
+      result.set(subject, chapters);
+    }
+    return result;
+  })();
+  abhyasDataCache.set(exam, promise);
+  return promise;
+}
+
+// ---------------------------------------------------------------------------
+// Dual Dashboard (Board + NEET/JEE appearing students)
+// Merged syllabus is built at runtime from subjects_index.json (Class 11 CBSE
+// rationalised + Class 12 notes already in the app). Every chapter row links
+// straight into the existing Notes reader (with its NCERT diagrams/topic
+// sections) and Quick Revision for that subject.
+// ---------------------------------------------------------------------------
+
+export interface DualSubjectProgress {
+  subject: string;
+  neet: boolean;
+  jee: boolean;
+  pct: number;
+  done: number;
+  total: number;
+  defaultSubjectId: string;
+}
+
+export interface DualDashboardProps {
+  isEn: boolean;
+  overallPct: number;
+  overallDone: number;
+  overallTotal: number;
+  subjects: DualSubjectProgress[];
+}
+
+const DUAL_GROUPS: Array<{ subject: string; neet: boolean; jee: boolean; ids: string[] }> = [
+  { subject: 'Physics', neet: true, jee: true, ids: ['physicscb11', 'physics'] },
+  { subject: 'Chemistry', neet: true, jee: true, ids: ['chemistrycb11', 'chemistry'] },
+  { subject: 'Biology', neet: true, jee: false, ids: ['biologycb11', 'biology'] },
+  { subject: 'Mathematics', neet: false, jee: true, ids: ['mathematicscb11', 'mathematics'] },
+];
+
+export function renderDualDashboardHtml(props: DualDashboardProps): string {
+  const { isEn, overallPct, overallDone, overallTotal, subjects } = props;
+  const bar = (pct: number): string =>
+    `<div style="height:9px;background:#e2e8f0;border-radius:20px;overflow:hidden"><div style="height:100%;width:${Math.max(0, Math.min(100, pct))}%;background:linear-gradient(90deg,#0ea5e9,#22c55e)"></div></div>`;
+  const subjectRows = subjects
+    .map((s) => {
+      const tags = [
+        `<span style="font-size:10px;font-weight:900;background:#0f172a;color:#fff;border-radius:12px;padding:2px 7px">BOARD</span>`,
+        s.neet ? `<span style="font-size:10px;font-weight:900;background:#16a34a;color:#fff;border-radius:12px;padding:2px 7px">NEET</span>` : '',
+        s.jee ? `<span style="font-size:10px;font-weight:900;background:#7c3aed;color:#fff;border-radius:12px;padding:2px 7px">JEE</span>` : '',
+      ].join(' ');
+      return `<div style="padding:8px 0;border-bottom:1px solid #e2e8f0">
+        <div style="display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap">
+          <b style="font-size:13.5px">${esc(s.subject)}</b><span>${tags}</span>
+          <span style="font-size:12px;color:#475569">${s.done}/${s.total} · ${s.pct}%</span>
+        </div>
+        <div style="margin:5px 0">${bar(s.pct)}</div>
+        <button type="button" class="ep-openbtn" data-dual-open-revision="${esc(s.defaultSubjectId)}" style="background:#fff;color:#0f172a;padding:5px 10px">${isEn ? '🔁 Revise this subject' : '🔁 इस subject की revision करें'}</button>
+      </div>`;
+    })
+    .join('');
+
+  const planRows = [
+    isEn ? 'Daily: 1 Board chapter (Notes + Diagrams) → same chapter PYQ practice' : 'रोज़: 1 बोर्ड chapter (Notes + Diagrams) → उसी chapter की PYQ practice',
+    isEn ? 'Alternate days: NEET Biology / JEE Maths chapter test (weak chapter first)' : 'एक-एक दिन छोड़कर: NEET Biology / JEE Maths chapter test (कमज़ोर chapter पहले)',
+    isEn ? 'Sunday: full timed mock (Board pattern or NEET/JEE pattern), then mistake revision' : 'रविवार: पूरा timed mock (Board pattern या NEET/JEE pattern), फिर गलतियों की revision',
+    isEn ? 'Last 30 days: only NCERT line-by-line revision + previous-year papers, no new books' : 'आख़िरी 30 दिन: केवल NCERT line-by-line revision + पिछले वर्षों के papers, कोई नई किताब नहीं',
+  ]
+    .map((line) => `<li>${esc(line)}</li>`)
+    .join('');
+
+  return `${STYLE}
+<section class="ep-card" data-dual-card aria-label="${isEn ? 'Board + NEET/JEE merged dashboard' : 'Board + NEET/JEE संयुक्त dashboard'}">
+  <span class="ep-badge" style="background:#0f766e;color:#fff">🔀 DUAL · BOARD + NEET/JEE</span>
+  <h3 class="ep-title">${isEn ? 'Merged Dashboard — Board + NEET/JEE (Appearing Students)' : 'संयुक्त Dashboard — बोर्ड + NEET/JEE (Appearing Students)'}</h3>
+  <p class="ep-pattern">${isEn
+    ? 'One NCERT base for three exams: Class 11–12 notes you already have serve Board, NEET and JEE together. Track common progress below, then open any chapter from the merged syllabus.'
+    : 'तीन परीक्षाओं के लिए एक ही NCERT आधार: आपके पास मौजूद कक्षा 11–12 notes बोर्ड, NEET और JEE तीनों के काम आते हैं। नीचे संयुक्त progress देखें, फिर merged syllabus से कोई भी chapter खोलें।'}</p>
+  <div style="margin:10px 0">
+    <div style="display:flex;justify-content:space-between;font-size:13px;font-weight:800"><span>${isEn ? 'Common NCERT completion (11–12)' : 'सामान्य NCERT पूर्णता (11–12)'}</span><span>${overallDone}/${overallTotal} · ${Math.max(0, Math.min(100, overallPct))}%</span></div>
+    ${bar(overallPct)}
+  </div>
+  ${subjectRows}
+  <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">
+    <button type="button" class="ep-openbtn" data-ep-open-tab="notes">${isEn ? '📚 Open Notes' : '📚 Notes खोलें'}</button>
+    <button type="button" class="ep-openbtn" data-ep-open-tab="revision" style="background:#fff;color:#0f172a">${isEn ? '🔁 Quick Revision' : '🔁 Quick Revision'}</button>
+    <button type="button" class="ep-openbtn" data-ep-open-tab="tests" style="background:#fff;color:#0f172a">${isEn ? '⏱️ Tests / PYQ' : '⏱️ Tests / PYQ'}</button>
+  </div>
+
+  <h4 class="ep-h4">${isEn ? '🗓️ Dual revision plan (Board + Entrance together)' : '🗓️ संयुक्त revision plan (बोर्ड + प्रवेश परीक्षा साथ में)'}</h4>
+  <ul class="ep-ul">${planRows}</ul>
+
+  <div data-pyq-wrap data-dual-wrap data-lang="${isEn ? 'en' : 'hi'}">
+    <h4 class="ep-h4">${isEn ? '🧭 Merged Syllabus — Board ✓ · NEET ✓/✗ · JEE ✓/✗ (chapter-wise, Notes linked)' : '🧭 संयुक्त Syllabus — बोर्ड ✓ · NEET ✓/✗ · JEE ✓/✗ (chapter-wise, Notes जुड़े)'}</h4>
+    <p class="ep-pattern">${isEn
+      ? 'Built from the app Class 11 (CBSE) + Class 12 NCERT notes. Extra-syllabus chapters (deleted for NEET/JEE) are hidden by default. Every row opens that chapter in Notes (topics, subtopics and official NCERT diagrams included there).'
+      : 'ऐप के कक्षा 11 (CBSE) + कक्षा 12 NCERT notes से बना है। Extra-syllabus chapters (NEET/JEE से deleted) default छिपे हैं। हर row उसी chapter को Notes में खोलती है (वहाँ topics, subtopics और आधिकारिक NCERT diagrams शामिल हैं)।'}</p>
+    <div data-dual-syllabus style="font-size:12.5px;color:#475569">${isEn ? 'Loading merged syllabus…' : 'संयुक्त syllabus लोड हो रहा है…'}</div>
+    <div data-dual-extra-slot style="margin:8px 0"></div>
+  </div>
+</section>`;
+}
+
+let dualIndexCache: Promise<Array<{ i: string; e: string; c: Array<{ i: number; e: string; h: string }> }>> | null = null;
+
+function loadSubjectsIndexForDual(): Promise<Array<{ i: string; e: string; c: Array<{ i: number; e: string; h: string }> }>> {
+  if (!dualIndexCache) {
+    dualIndexCache = (async () => {
+      const res = await fetch('./notes_data/subjects_index.json');
+      if (!res.ok) throw new Error(`subjects_index ${res.status}`);
+      const idx = (await res.json()) as unknown;
+      const subs = (Array.isArray(idx) ? idx : ((idx as { subjects?: unknown[] }).subjects || [])) as Array<{
+        i?: string;
+        id?: string;
+        e?: string;
+        c?: Array<{ i: number; e: string; h: string }>;
+      }>;
+      return subs.map((s) => ({ i: s.i || s.id || '', e: s.e || '', c: Array.isArray(s.c) ? s.c : [] }));
+    })();
+  }
+  return dualIndexCache;
+}
+
+function initDualSyllabus(doc: ParentNode, callbacks: ExamPackBindCallbacks): void {
+  doc.querySelectorAll<HTMLElement>('[data-dual-wrap]').forEach((wrap) => {
+    if (wrap.dataset.dualBound) return;
+    wrap.dataset.dualBound = '1';
+    const isEn = wrap.dataset.lang === 'en';
+    const syllabusEl = wrap.querySelector<HTMLElement>('[data-dual-syllabus]');
+    const extraSlotEl = wrap.querySelector<HTMLElement>('[data-dual-extra-slot]');
+    if (!syllabusEl || !extraSlotEl) return;
+
+    wrap.addEventListener('click', (ev) => {
+      const target = ev.target as HTMLElement;
+      const notesBtn = target.closest<HTMLElement>('[data-dual-open-notes]');
+      if (notesBtn) {
+        const sid = notesBtn.dataset.dualOpenNotes || '';
+        const chId = Number(notesBtn.dataset.dualChapterId || 1);
+        if (sid && callbacks.onOpenNotes) callbacks.onOpenNotes(sid, chId);
+        else if (sid && callbacks.onOpenTab) callbacks.onOpenTab('notes');
+        return;
+      }
+      const revBtn = target.closest<HTMLElement>('[data-dual-open-revision]');
+      if (revBtn) {
+        const sid = revBtn.dataset.dualOpenRevision || '';
+        if (sid && callbacks.onOpenRevision) callbacks.onOpenRevision(sid);
+        else if (callbacks.onOpenTab) callbacks.onOpenTab('revision');
+        return;
+      }
+      const toggleBtn = target.closest<HTMLButtonElement>('[data-pyq-toggle]');
+      if (toggleBtn) {
+        const extras = Array.from(wrap.querySelectorAll<HTMLElement>('[data-syllabus-extra]'));
+        const currentlyHidden = extras.length > 0 && extras[0].style.display === 'none';
+        extras.forEach((el) => {
+          el.style.display = currentlyHidden ? '' : 'none';
+        });
+        toggleBtn.textContent = currentlyHidden
+          ? toggleBtn.dataset.hideLabel || toggleBtn.textContent
+          : toggleBtn.dataset.showLabel || toggleBtn.textContent;
+        toggleBtn.setAttribute('aria-expanded', currentlyHidden ? 'true' : 'false');
+      }
+    });
+
+    void (async () => {
+      try {
+        const index = await loadSubjectsIndexForDual();
+        const byId = new Map(index.map((s) => [s.i, s]));
+        let extraCount = 0;
+        const tick = (ok: boolean, na: boolean): string =>
+          na ? '<span style="color:#94a3b8">—</span>' : ok ? '<span style="color:#16a34a;font-weight:900">✓</span>' : '<span style="color:#dc2626;font-weight:900">✗</span>';
+        const sections = DUAL_GROUPS.map((group) => {
+          const rows: string[] = [];
+          const extraRows: string[] = [];
+          for (const sid of group.ids) {
+            const sub = byId.get(sid);
+            if (!sub) continue;
+            const classLabel = sid.includes('cb11') ? 'Class 11' : 'Class 12';
+            for (const ch of sub.c) {
+              const titleEn = ch.e || `Chapter ${ch.i}`;
+              const neetExtra = group.neet && classifySyllabusScope('NEET', group.subject, titleEn) === 'extra';
+              const jeeExtra = group.jee && classifySyllabusScope('JEE', group.subject, titleEn) === 'extra';
+              const applicable = [group.neet ? !neetExtra : null, group.jee ? !jeeExtra : null].filter((v) => v !== null) as boolean[];
+              const hideRow = applicable.length > 0 && applicable.every((v) => v === false);
+              const row = `<div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:6px 8px;border:1px solid #e2e8f0;border-radius:10px;margin:4px 0;background:#fff">
+                <span style="font-size:10px;font-weight:900;color:#64748b">${esc(classLabel)}</span>
+                <span style="flex:1;min-width:160px;font-size:12.5px;font-weight:700;color:#0f172a">${esc(isEn ? titleEn : ch.h || titleEn)}</span>
+                <span title="Board">B ${tick(true, false)}</span>
+                <span title="NEET">N ${tick(!neetExtra, !group.neet)}</span>
+                <span title="JEE">J ${tick(!jeeExtra, !group.jee)}</span>
+                <button type="button" class="ep-openbtn" data-dual-open-notes="${esc(sid)}" data-dual-chapter-id="${ch.i}" style="padding:4px 9px;font-size:11.5px">📚 ${isEn ? 'Notes' : 'Notes'}</button>
+                <button type="button" class="ep-openbtn" data-dual-open-revision="${esc(sid)}" style="background:#fff;color:#0f172a;padding:4px 9px;font-size:11.5px">🔁 ${isEn ? 'Revise' : 'Revision'}</button>
+              </div>`;
+              if (hideRow) {
+                extraRows.push(row);
+                extraCount += 1;
+              } else {
+                rows.push(row);
+              }
+            }
+          }
+          return { group, rows, extraRows };
+        });
+        let hiddenHtml = '';
+        for (const sec of sections) {
+          if (sec.extraRows.length) hiddenHtml += sec.extraRows.join('');
+        }
+        syllabusEl.innerHTML =
+          sections
+            .map(
+              (sec) =>
+                `<details open style="border:1px solid #e2e8f0;border-radius:12px;padding:8px 10px;margin:8px 0;background:#f8fafc"><summary style="font-weight:900;font-size:13.5px;cursor:pointer">${esc(sec.group.subject)} <span style="font-weight:700;color:#64748b">(${sec.group.neet ? 'Board + NEET' : 'Board'}${sec.group.jee ? (sec.group.neet ? ' + JEE' : ' + JEE') : ''})</span></summary>${sec.rows.join('') || `<p class="ep-pattern">${isEn ? 'No current chapters.' : 'कोई current chapter नहीं।'}</p>`}</details>`,
+            )
+            .join('') +
+          (hiddenHtml ? `<div data-syllabus-extra style="display:none">${hiddenHtml}</div>` : '');
+        if (extraCount > 0) {
+          const showLabel = isEn
+            ? `Show extra-syllabus chapters (${extraCount} hidden)`
+            : `Extra-syllabus chapters दिखाएँ (${extraCount} छिपे हैं)`;
+          const hideLabel = isEn
+            ? `Hide extra-syllabus chapters (${extraCount})`
+            : `Extra-syllabus chapters छिपाएँ (${extraCount})`;
+          extraSlotEl.innerHTML = `<button type="button" class="ep-openbtn" data-pyq-toggle data-show-label="${esc(showLabel)}" data-hide-label="${esc(hideLabel)}" aria-expanded="false" style="background:#fff;color:#0f172a">${esc(showLabel)}</button>`;
+        }
+      } catch {
+        syllabusEl.textContent = isEn ? 'Could not load merged syllabus.' : 'संयुक्त syllabus लोड नहीं हुआ।';
+      }
+    })();
+  });
+}
+
+const JEE_OFFICIAL_LINKS: Array<{ en: string; hi: string; url: string }> = [
+  { en: 'JEE Main — NTA official site', hi: 'JEE Main — NTA आधिकारिक साइट', url: 'https://jeemain.nta.nic.in/' },
+  { en: 'JEE Advanced — official archive (2007–present)', hi: 'JEE Advanced — आधिकारिक archive (2007–अभी)', url: 'https://jeeadv.ac.in/archive.html' },
+  { en: 'NTA official site', hi: 'NTA आधिकारिक साइट', url: 'https://nta.ac.in/' },
+];
+
+function jeeLinkChip(label: string, url: string): string {
+  return `<a href="${esc(url)}" target="_blank" rel="noopener" style="display:inline-block;border:1.5px solid #cbd5e1;background:#fff;color:#0f172a;font-weight:700;font-size:12px;border-radius:20px;padding:5px 10px;margin:2px;text-decoration:none">${esc(label)}</a>`;
+}
+
+function groupPapersByYear(papers: JeeFeedPaper[]): Array<{ year: number; items: JeeFeedPaper[] }> {
+  const map = new Map<number, JeeFeedPaper[]>();
+  for (const p of papers) {
+    const arr = map.get(p.year) || [];
+    arr.push(p);
+    map.set(p.year, arr);
+  }
+  return [...map.entries()].sort((a, b) => b[0] - a[0]).map(([year, items]) => ({ year, items }));
+}
+
+export function renderJeeOfficialCardHtml(
+  feed: JeeOfficialFeed | null,
+  isEn: boolean,
+  kind: CompetitiveExamId = 'JEE',
+): string {
+  const examId: CompetitiveExamId = kind === 'NEET' ? 'NEET' : 'JEE';
+  const badgeLabel = examId === 'NEET' ? 'NEET (UG) · PYQ + OFFICIAL NOTICES' : 'JEE · PYQ + OFFICIAL NOTICES';
+  const cardTitle = isEn
+    ? examId === 'NEET'
+      ? 'NEET (UG) — PYQ Archive & Notifications'
+      : 'JEE Main + Advanced — PYQ Archive & Notifications'
+    : examId === 'NEET'
+      ? 'NEET (UG) — PYQ Archive व सूचनाएँ'
+      : 'JEE Main + Advanced — PYQ Archive व सूचनाएँ';
+  const historyLine =
+    examId === 'NEET'
+      ? isEn
+        ? 'History: AIPMT (CBSE, from late 1980s) → NEET-UG first held 2013 (CBSE 2013–2018, except 2014–15 AIPMT) → NTA conducts NEET since 2019. Official online archive currently publishes QP sets (2020) plus latest notices/keys; older CBSE/AIPMT papers have no official online archive.'
+        : 'इतिहास: AIPMT (CBSE, late 1980s से) → NEET-UG पहली बार 2013 में (CBSE 2013–2018, 2014–15 AIPMT को छोड़कर) → 2019 से NTA NEET कराता है। आधिकारिक online archive में फिलहाल QP sets (2020) व नवीनतम सूचनाएँ/keys हैं; पुराने CBSE/AIPMT papers का official online archive नहीं है।'
+      : isEn
+        ? 'History: AIEEE (2002–2012) → JEE (Main) from 2013 · IIT-JEE first held 1961 → JEE (Advanced) from 2013. Official online Advanced archive runs 2007–present; Main papers shown are those currently published by NTA.'
+        : 'इतिहास: AIEEE (2002–2012) → JEE (Main) 2013 से · IIT-JEE पहली बार 1961 में → JEE (Advanced) 2013 से। Advanced का आधिकारिक online archive 2007–अभी है; Main papers में वही हैं जो NTA ने वर्तमान में प्रकाशित किए हैं।';
+
+  if (!feed) {
+    const links =
+      examId === 'NEET'
+        ? [
+            jeeLinkChip(isEn ? 'NEET (UG) — NTA official site' : 'NEET (UG) — NTA आधिकारिक साइट', 'https://neet.nta.nic.in/'),
+            jeeLinkChip(isEn ? 'NTA official site' : 'NTA आधिकारिक साइट', 'https://nta.ac.in/'),
+          ].join('')
+        : JEE_OFFICIAL_LINKS.map((l) => jeeLinkChip(isEn ? l.en : l.hi, l.url)).join('');
+    return `${STYLE}
+<section class="ep-card" data-jee-feed-card data-official-feed-card data-kind="${examId}" aria-label="${examId} Official">
+  <span class="ep-badge">${esc(badgeLabel)}</span>
+  <h3 class="ep-title">${esc(cardTitle)}</h3>
+  <p class="ep-pattern">${esc(historyLine)}</p>
+  <p class="ep-pattern" data-jee-feed-loading>${isEn ? 'Loading latest official notifications…' : 'नवीनतम आधिकारिक सूचनाएँ लोड हो रही हैं…'}</p>
+  <div>${links}</div>
+  ${renderCompetitivePyqHtml(examId, isEn)}
+  ${renderAbhyasChapterWiseHtml(examId, isEn)}
+</section>`;
+  }
+
+  const notifications = Array.isArray(feed.notifications) ? feed.notifications : [];
+  const advYears = groupPapersByYear(Array.isArray(feed.advancedPapers) ? feed.advancedPapers : []);
+  const mainYears = groupPapersByYear(Array.isArray(feed.mainPapers) ? feed.mainPapers : []);
+  const generatedLabel = feed.generatedAt
+    ? `${isEn ? 'Auto-fetched' : 'Auto-fetch'}: ${esc(feed.generatedAt.slice(0, 16).replace('T', ' '))} UTC`
+    : '';
+
+  const notifHtml =
+    notifications.length === 0
+      ? `<p class="ep-pattern">${isEn ? 'No notification fetched right now — the sync runs daily from the official NTA site.' : 'अभी कोई सूचना fetch नहीं हुई — sync रोज़ आधिकारिक NTA साइट से चलता है।'}</p>`
+      : notifications
+          .slice(0, 10)
+          .map(
+            (nItem) =>
+              `<div style="padding:6px 0;border-bottom:1px solid #e2e8f0"><a href="${esc(nItem.url)}" target="_blank" rel="noopener" style="color:#1d4ed8;font-weight:700;font-size:13px;text-decoration:none">${esc(nItem.title)}</a>${nItem.year ? ` <span class="ep-subj">${esc(String(nItem.year))}</span>` : ''}</div>`,
+          )
+          .join('');
+
+  const advHtml = advYears
+    .map(
+      (g, gi) =>
+        `<details ${gi === 0 ? 'open' : ''} style="border:1px solid #e2e8f0;border-radius:10px;padding:6px 10px;margin:6px 0;background:#f8fafc"><summary style="font-weight:800;font-size:13px;cursor:pointer">JEE Advanced ${g.year} (${g.items.length} ${isEn ? 'papers' : 'पेपर'})</summary><div>${g.items.map((p) => jeeLinkChip(`${p.label || 'Paper'}${p.language ? ' · ' + p.language : ''}`, p.url)).join('')}</div></details>`,
+    )
+    .join('');
+
+  const mainHtml =
+    mainYears.length === 0
+      ? `<p class="ep-pattern">${isEn ? 'Main papers will appear here after the next official sync.' : 'Main papers अगली official sync के बाद यहाँ दिखेंगे।'}</p>`
+      : mainYears
+          .map(
+            (g, gi) =>
+              `<details ${gi === 0 ? 'open' : ''} style="border:1px solid #e2e8f0;border-radius:10px;padding:6px 10px;margin:6px 0;background:#f8fafc"><summary style="font-weight:800;font-size:13px;cursor:pointer">JEE Main ${g.year} (${g.items.length} ${isEn ? 'papers' : 'पेपर'})</summary><div>${g.items.map((p) => jeeLinkChip(p.title || 'Paper', p.url)).join('')}</div></details>`,
+          )
+          .join('');
+
+  const sourceLine = (Array.isArray(feed.sources) ? feed.sources : [])
+    .map((s) => `${esc(s.name)}: ${esc(s.status)}`)
+    .join(' · ');
+
+  const neetYears = groupPapersByYear(Array.isArray(feed.papers) ? feed.papers : []);
+  const papersHtml =
+    examId === 'NEET'
+      ? neetYears.length === 0
+        ? `<p class="ep-pattern">${isEn ? 'NEET papers will appear here after the next official sync.' : 'NEET papers अगली official sync के बाद यहाँ दिखेंगे।'}</p>`
+        : neetYears
+            .map(
+              (g, gi) =>
+                `<details ${gi === 0 ? 'open' : ''} style="border:1px solid #e2e8f0;border-radius:10px;padding:6px 10px;margin:6px 0;background:#f8fafc"><summary style="font-weight:800;font-size:13px;cursor:pointer">NEET QP ${g.year} (${g.items.length} ${isEn ? 'sets/papers' : 'sets/पेपर'})</summary><div>${g.items.map((p) => jeeLinkChip(p.title || 'Paper', p.url)).join('')}</div></details>`,
+            )
+            .join('')
+      : `<h4 class="ep-h4">${isEn ? '📄 JEE Advanced PYQs — official papers 2007–present' : '📄 JEE Advanced PYQs — आधिकारिक पेपर 2007–अभी'}</h4>
+  ${advHtml || `<p class="ep-pattern">${isEn ? 'Archive will appear after sync.' : 'Archive sync के बाद दिखेगा।'}</p>`}
+  <h4 class="ep-h4">${isEn ? '📄 JEE Main PYQs — official papers (NTA)' : '📄 JEE Main PYQs — आधिकारिक पेपर (NTA)'}</h4>
+  ${mainHtml}`;
+
+  return `${STYLE}
+<section class="ep-card" data-jee-feed-card data-official-feed-card data-kind="${examId}" aria-label="${examId} Official">
+  <span class="ep-badge">${esc(badgeLabel)}</span>
+  <h3 class="ep-title">${esc(cardTitle)}</h3>
+  <p class="ep-pattern">${esc(historyLine)}</p>
+  ${generatedLabel ? `<p class="ep-note">${generatedLabel}</p>` : ''}
+
+  <h4 class="ep-h4">${isEn ? '🔔 Latest official notifications (auto-fetched)' : '🔔 नवीनतम आधिकारिक सूचनाएँ (auto-fetched)'}</h4>
+  ${notifHtml}
+
+  ${papersHtml}
+  <p class="ep-note">${isEn ? 'Tap a paper to open the official PDF, then practise it as a timed test. For chapter-wise MCQ practice use the full Test Engine (Class 11–12 PCMB).' : 'किसी पेपर को tap करके आधिकारिक PDF खोलें और timed practice करें। अध्याय-वार MCQ practice के लिए पूरा Test Engine (कक्षा 11–12 PCMB) खोलें।'}</p>
+  <button type="button" class="ep-openbtn" data-ep-open-tab="tests">${isEn ? 'Open full Test Engine →' : 'पूरा Test Engine खोलें →'}</button>
+  ${renderCompetitivePyqHtml(examId, isEn)}
+  ${renderAbhyasChapterWiseHtml(examId, isEn)}
+  ${sourceLine ? `<p class="ep-note">Sources: ${sourceLine}</p>` : ''}
+</section>`;
 }

@@ -57,6 +57,24 @@ export function bootPortalRuntime(shared) {
     getExamTrackPackById: _sharedGetExamTrackPackById,
     renderExamPackHtml: _sharedRenderExamPackHtml,
     bindExamPackEvents: _sharedBindExamPackEvents,
+    renderJeeOfficialCardHtml: _sharedRenderJeeOfficialCardHtml,
+    renderDualDashboardHtml: _sharedRenderDualDashboardHtml,
+    classifySyllabusScope: _sharedClassifySyllabusScope,
+    ABHYAS_TRACKS: _SHARED_ABHYAS_TRACKS,
+    APP_FEATURES_CATALOG: _SHARED_APP_FEATURES_CATALOG,
+    FEATURE_CONTROL_SCOPES: _SHARED_FEATURE_CONTROL_SCOPES,
+    DEFAULT_FEATURE_CONTROLS: _SHARED_DEFAULT_FEATURE_CONTROLS,
+    PROFILE_BOARDS: _SHARED_PROFILE_BOARDS,
+    PROFILE_CLASSES: _SHARED_PROFILE_CLASSES,
+    getTracksForProfile: _sharedGetTracksForProfile,
+    pickDefaultTrackForProfile: _sharedPickDefaultTrackForProfile,
+    resolveSubjectsForStream: _sharedResolveSubjectsForStream,
+    normalizeProfileBoard: _sharedNormalizeProfileBoard,
+    normalizeProfileClassLevel: _sharedNormalizeProfileClassLevel,
+    normalizeProfileGoalCategory: _sharedNormalizeProfileGoalCategory,
+    normalizeProfileStream: _sharedNormalizeProfileStream,
+    isOfficialNoticeAutofetchEligible: _sharedIsOfficialNoticeAutofetchEligible,
+    checkFeatureEnabledForProfile: _sharedCheckFeatureEnabledForProfile,
   } = shared;
 
   const params = new URLSearchParams(window.location.search);
@@ -74,6 +92,9 @@ export function bootPortalRuntime(shared) {
     const savedEp = window.localStorage.getItem('abhyasos_exam_pack_track_v1');
     if (savedEp) portalExamPackTrackId = savedEp;
   } catch (_e) {}
+  let portalJeeFeedCache = null;
+  let portalNeetFeedCache = null;
+  let portalNoticesFilter = 'all';
 
   let studyMedium = (window.AndroidBridge && window.AndroidBridge.getStudyMedium && window.AndroidBridge.getStudyMedium() === 'en') ? 'en' : 'hi';
   let activeLanguageSubject = (window.AndroidBridge && window.AndroidBridge.getActiveLanguageSubject && window.AndroidBridge.getActiveLanguageSubject() === 'urdu') ? 'urdu' : 'hindi';
@@ -560,6 +581,8 @@ export function bootPortalRuntime(shared) {
       else renderTestsView();
     } else if (MODE === 'revision') {
       renderRevisionView();
+    } else if (MODE === 'notices') {
+      renderNoticesView();
     } else {
       renderDashboard();
     }
@@ -4791,11 +4814,46 @@ export function bootPortalRuntime(shared) {
   let portalAdminSearch = '';
   let portalAdminVault = null;
   let portalAdminQSub = 'biology';
+  let portalAdminQClass = 'all';
   let portalAdminQUnit = 'all';
-  let portalAdminQCh = '1';
+  let portalAdminQCh = 'all';
   let portalAdminQTopic = 'all';
   let portalAdminQSearch = '';
+  let portalAdminQPage = 0;
   let portalAdminEditQ = null;
+  let portalFeatureControls = (function () {
+    try {
+      if (window.AndroidBridge && typeof window.AndroidBridge.getFeatureControlsJson === 'function') {
+        const raw = window.AndroidBridge.getFeatureControlsJson();
+        if (raw && raw.trim().startsWith('{')) return JSON.parse(raw);
+      }
+      const lsRaw = localStorage.getItem('abhyasos.featureControls.v1');
+      if (lsRaw) return JSON.parse(lsRaw);
+    } catch (_e) {}
+    return _SHARED_DEFAULT_FEATURE_CONTROLS || { version: 1, updatedAtIso: '', restrictionMessageEn: '', restrictionMessageHi: '', scopes: {} };
+  })();
+  let portalAdminFeatureScopeId = 'class_6';
+  let portalAdminFeatureStatus = '';
+
+  function getPortalActiveProfileScope() {
+    let savedMeta = {};
+    try {
+      const raw = localStorage.getItem('bseb_onboarding_profile_v1');
+      if (raw) savedMeta = JSON.parse(raw) || {};
+    } catch (_e) {}
+    return {
+      classLevel: activePortalClassLevel(),
+      board: savedMeta.board || (activePortalBoard11() === 'BSEB' ? 'BSEB' : 'CBSE'),
+      goalCategory: savedMeta.goalCategory || 'board',
+      targetTrackId: savedMeta.targetTrackId || portalExamPackTrackId || 'bseb_science',
+    };
+  }
+
+  function isPortalFeatureActive(featureId) {
+    if (portalGoogleAuth && portalGoogleAuth.isAdmin && !portalViewAsRole) return true;
+    const res = _sharedCheckFeatureEnabledForProfile(featureId, getPortalActiveProfileScope(), portalFeatureControls);
+    return res.enabled;
+  }
   let portalStudioCollection = 'users';
   let portalStudioDocs = [];
   let portalStudioSearch = '';
@@ -4852,6 +4910,12 @@ export function bootPortalRuntime(shared) {
       if (payloadObj.rulesText) portalStudioRulesText = String(payloadObj.rulesText);
       if (payloadObj.note != null) portalStudioRulesNote = String(payloadObj.note);
       try { localStorage.setItem(PORTAL_RULES_META_CACHE_KEY, JSON.stringify(payloadObj)); } catch (_e) {}
+    } else if (docId === 'feature_controls') {
+      portalFeatureControls = payloadObj;
+      try { localStorage.setItem('abhyasos.featureControls.v1', JSON.stringify(payloadObj)); } catch (_e) {}
+      if (window.AndroidBridge && typeof window.AndroidBridge.setFeatureControlsJson === 'function') {
+        try { window.AndroidBridge.setFeatureControlsJson(JSON.stringify(payloadObj)); } catch (_e) {}
+      }
     }
   }
 
@@ -4864,6 +4928,7 @@ export function bootPortalRuntime(shared) {
       try { window.AndroidBridge.fetchAppConfigJson('auth_settings', 'portal_auth_cfg'); } catch (_e) {}
       try { window.AndroidBridge.fetchAppConfigJson('view_as_policy', 'portal_policy_cfg'); } catch (_e) {}
       try { window.AndroidBridge.fetchAppConfigJson('update_router', 'portal_router_cfg'); } catch (_e) {}
+      try { window.AndroidBridge.fetchAppConfigJson('feature_controls', 'portal_feature_cfg'); } catch (_e) {}
     }
     refreshPortalGoogleAuthSync();
     if (portalGoogleAuth && portalGoogleAuth.isAdmin && window.AndroidBridge && typeof window.AndroidBridge.adminFetchCustomRoles === 'function') {
@@ -5937,6 +6002,26 @@ export function bootPortalRuntime(shared) {
 
 
   function getAdminQuestionsList(subId, unitId, chId, topicFilter) {
+    if (String(subId || '').startsWith('pack_')) {
+      const tid = String(subId).replace(/^pack_/, '');
+      const pack = _sharedGetExamTrackPackById ? _sharedGetExamTrackPackById(tid) : null;
+      const packItems = pack && Array.isArray(pack.pyq)
+        ? pack.pyq.map(function (pq, idx) {
+            return {
+              id: 'PACK-' + tid.toUpperCase() + '-Q' + String(idx + 1).padStart(2, '0'),
+              chapterId: 1,
+              question: pq.qEn || pq.qHi || '',
+              options: pq.options || ['', '', '', ''],
+              correctIndex: Number(pq.answer || 0),
+              explanation: pq.explainEn || pq.explainHi || '',
+              _unitLabel: 'Exam Pack',
+              _topicKey: pq.subject || 'General',
+              _topicLabel: pq.subject || 'Exam Pack',
+            };
+          })
+        : [];
+      return { summary: { id: subId, nameEnglish: pack ? pack.titleEn : subId }, units: [], chSums: [], unitChIds: [], topicsMap: {}, items: packItems };
+    }
     const summary = loadSubjectsIndex().find(function (s) { return s.id === subId; }) || {};
     const units = Array.isArray(summary.units) ? summary.units : [];
     const chSums = Array.isArray(summary.chapterSummaries) ? summary.chapterSummaries : [];
@@ -5945,12 +6030,12 @@ export function bootPortalRuntime(shared) {
       : chSums.map(function (c) { return Number(c.id); });
     const targetChIds = chId && chId !== 'all'
       ? [Number(chId)]
-      : unitChIds.slice(0, 6);
+      : unitChIds;
     const full = getSubjectFull(subId, targetChIds) || { chapters: [] };
     const chapters = Array.isArray(full.chapters) ? full.chapters : [];
     const topicsMap = {};
     const out = [];
-    const subPrefix = subId.slice(0, 3).toUpperCase();
+    const subPrefix = subId.slice(0, 4).toUpperCase();
     chapters.forEach(function (ch) {
       const chNum = Number(ch.id || 1);
       const unitObj = units.find(function (u) { return (u.chapterIds || []).indexOf(chNum) >= 0; });
@@ -6037,6 +6122,21 @@ export function bootPortalRuntime(shared) {
       `;
     } else if (portalAdminTab === 'questions') {
       const inputSm = 'width:100%;padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12px;';
+      const allIndexSubs = loadSubjectsIndex();
+      const packOptions = (_SHARED_EXAM_TRACK_PACKS || []).map(function (p) {
+        return { id: 'pack_' + p.trackId, label: '🏅 ' + p.titleEn + ' (Pack)', classTag: 'Exam Pack' };
+      });
+      const subPool = allIndexSubs.map(function (s) {
+        const lvl = portalClassLevelOf(s.id);
+        const brd = lvl === '11' ? (' ' + portalBoardOf11(s.id)) : '';
+        return { id: s.id, label: (s.nameEnglish || s.nameHindi || s.id) + ' (Cl ' + lvl + brd + ')', classTag: lvl };
+      }).concat(packOptions);
+      const classFilteredSubs = portalAdminQClass === 'all'
+        ? subPool
+        : subPool.filter(function (s) { return s.classTag === portalAdminQClass; });
+      if (classFilteredSubs.length > 0 && !classFilteredSubs.some(function (s) { return s.id === portalAdminQSub; })) {
+        portalAdminQSub = classFilteredSubs[0].id;
+      }
       const qData = getAdminQuestionsList(portalAdminQSub, portalAdminQUnit, portalAdminQCh, portalAdminQTopic);
       const visibleChs = qData.chSums.filter(function (c) {
         return portalAdminQUnit === 'all' || qData.unitChIds.indexOf(Number(c.id)) >= 0;
@@ -6051,7 +6151,11 @@ export function bootPortalRuntime(shared) {
               String(m._topicLabel || '').toLowerCase().includes(qq);
           })
         : allMcqs;
-      const shownQs = filteredQs.slice(0, 40);
+      const pageSize = 25;
+      const totalQPages = Math.max(1, Math.ceil(filteredQs.length / pageSize));
+      const curQPage = Math.max(0, Math.min(totalQPages - 1, portalAdminQPage || 0));
+      portalAdminQPage = curQPage;
+      const shownQs = filteredQs.slice(curQPage * pageSize, (curQPage + 1) * pageSize);
       const editForm = portalAdminEditQ ? `
         <div style="padding:10px;border-radius:12px;border:1.5px solid #2563EB;background:rgba(37,99,235,0.06);margin-bottom:10px;">
           <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
@@ -6080,10 +6184,15 @@ export function bootPortalRuntime(shared) {
         </div>
       ` : '';
       tabBody = `
+        <div style="display:flex;gap:4px;flex-wrap:wrap;margin-bottom:6px;">
+          ${['all', '6', '7', '8', '9', '10', '11', '12', 'Exam Pack'].map(function (ct) {
+            return `<button type="button" class="btn btn-sm ${portalAdminQClass === ct ? 'btn-primary' : ''}" data-portal-admin-q-class="${esc(ct)}">${ct === 'all' ? 'All' : ct === 'Exam Pack' ? 'Packs' : 'Cl ' + ct}</button>`;
+          }).join('')}
+        </div>
         <div style="display:flex;gap:6px;margin-bottom:6px;">
           <select id="adminQSubSelect" style="${inputSm}flex:1;">
-            ${['biology', 'physics', 'chemistry', 'mathematics', 'hindi', 'english', 'urdu'].map(function (sid) {
-              return `<option value="${sid}" ${portalAdminQSub === sid ? 'selected' : ''}>${sid.toUpperCase()}</option>`;
+            ${classFilteredSubs.map(function (s) {
+              return `<option value="${esc(s.id)}" ${portalAdminQSub === s.id ? 'selected' : ''}>${esc(s.label)}</option>`;
             }).join('')}
           </select>
           <select id="adminQUnitSelect" style="${inputSm}flex:1;">
@@ -6112,7 +6221,13 @@ export function bootPortalRuntime(shared) {
           <button type="button" class="btn btn-primary btn-sm" id="btnAdminAddNewQ">➕ ${t('New Q', 'नया')}</button>
         </div>
         ${editForm}
-        <div style="font-size:11px;color:var(--muted);margin-bottom:6px;">${filteredQs.length} ${t('questions', 'प्रश्न')} (${t('showing', 'दिख रहे हैं')} ${shownQs.length})</div>
+        <div style="display:flex;justify-content:space-between;align-items:center;font-size:11px;color:var(--muted);margin-bottom:6px;">
+          <span>${filteredQs.length} ${t('synced questions', 'सिंक प्रश्न')} · ${t('Page', 'पृष्ठ')} ${curQPage + 1}/${totalQPages}</span>
+          <div style="display:flex;gap:4px;">
+            <button type="button" class="btn btn-sm" id="btnPortalAdminQPrev" ${curQPage <= 0 ? 'disabled' : ''}>←</button>
+            <button type="button" class="btn btn-sm" id="btnPortalAdminQNext" ${curQPage >= totalQPages - 1 ? 'disabled' : ''}>→</button>
+          </div>
+        </div>
         <div style="max-height:220px;overflow-y:auto;display:flex;flex-direction:column;gap:6px;">
           ${shownQs.map(function (m) {
             const qid = m.id;
@@ -6131,6 +6246,32 @@ export function bootPortalRuntime(shared) {
               <button type="button" class="btn btn-sm" data-admin-edit-qid="${esc(qid)}">✏️</button>
             </div>`;
           }).join('') || `<div style="padding:12px;text-align:center;color:var(--muted);font-size:12px;">${t('No questions found.', 'कोई प्रश्न नहीं मिला।')}</div>`}
+        </div>
+      `;
+    } else if (portalAdminTab === 'features') {
+      const inputSm = 'width:100%;padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12px;';
+      const curScopes = (portalFeatureControls && portalFeatureControls.scopes) || {};
+      const curFlags = curScopes[portalAdminFeatureScopeId] || {};
+      tabBody = `
+        <div style="font-size:11.5px;color:var(--muted);margin-bottom:6px;">🎛️ ${t('Enable or restrict every feature per Class / Board / Competition Level.', 'कक्षा, बोर्ड और प्रतियोगी स्तर के अनुसार हर फ़ीचर चालू या बंद करें।')}</div>
+        <select id="selPortalFeatureScope" style="${inputSm}margin-bottom:8px;">
+          ${(_SHARED_FEATURE_CONTROL_SCOPES || []).map(function (sc) {
+            return `<option value="${esc(sc.id)}" ${portalAdminFeatureScopeId === sc.id ? 'selected' : ''}>${esc(sc.labelEn)}</option>`;
+          }).join('')}
+        </select>
+        <div style="max-height:210px;overflow-y:auto;display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:8px;">
+          ${(_SHARED_APP_FEATURES_CATALOG || []).map(function (ft) {
+            const on = curFlags[ft.id] !== false;
+            return `<label style="padding:6px 8px;border-radius:8px;border:1px solid ${on ? 'var(--border)' : '#EF4444'};font-size:11.5px;display:flex;align-items:center;justify-content:space-between;gap:6px;">
+              <span>${ft.icon} ${esc(ft.labelEn)}</span>
+              <input type="checkbox" data-portal-feat-toggle="${esc(ft.id)}" ${on ? 'checked' : ''} />
+            </label>`;
+          }).join('')}
+        </div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+          <button type="button" class="btn btn-primary btn-sm" id="btnPortalSaveFeatures">💾 ${t('Save & Sync Features', 'फ़ीचर नियंत्रण सेव करें')}</button>
+          <button type="button" class="btn btn-sm" id="btnPortalEnableScopeFeatures">✅ ${t('Enable All', 'सब चालू')}</button>
+          ${portalAdminFeatureStatus ? `<span style="font-size:11px;color:var(--brand);font-weight:700;">${esc(portalAdminFeatureStatus)}</span>` : ''}
         </div>
       `;
     } else if (portalAdminTab === 'tests') {
@@ -6475,6 +6616,7 @@ export function bootPortalRuntime(shared) {
           <div class="admin-tabs-strip">
             <button type="button" class="btn btn-sm ${portalAdminTab === 'users' ? 'btn-primary' : ''}" id="btnAdminTab_users">👥 ${t('Users', 'यूज़र्स')} (${users.length})</button>
             <button type="button" class="btn btn-sm ${portalAdminTab === 'questions' ? 'btn-primary' : ''}" id="btnAdminTab_questions">📚 ${t('Questions', 'प्रश्न')}</button>
+            <button type="button" class="btn btn-sm ${portalAdminTab === 'features' ? 'btn-primary' : ''}" id="btnAdminTab_features">🎛️ ${t('Features', 'फ़ीचर्स')}</button>
             <button type="button" class="btn btn-sm ${portalAdminTab === 'tests' ? 'btn-primary' : ''}" id="btnAdminTab_tests">🔴 ${t('Live', 'लाइव')}</button>
             <button type="button" class="btn btn-sm ${portalAdminTab === 'studio' ? 'btn-primary' : ''}" id="btnAdminTab_studio">🔥 ${t('Studio', 'स्टूडियो')}</button>
             <button type="button" class="btn btn-sm ${portalAdminTab === 'roles' ? 'btn-primary' : ''}" id="btnAdminTab_roles">🎭 ${t('Roles', 'रोल्स')}</button>
@@ -6995,13 +7137,15 @@ export function bootPortalRuntime(shared) {
     };
     const btnPortalAdminRefresh = document.getElementById('btnPortalAdminRefresh');
     if (btnPortalAdminRefresh) btnPortalAdminRefresh.onclick = openPortalAdminPanel;
-    ['users', 'questions', 'tests', 'studio', 'roles', 'auth', 'updates', 'uninstall', 'crashes'].forEach(function (tabId) {
+    ['users', 'questions', 'features', 'tests', 'studio', 'roles', 'auth', 'updates', 'uninstall', 'crashes'].forEach(function (tabId) {
       const tabBtn = document.getElementById('btnAdminTab_' + tabId);
       if (tabBtn) tabBtn.onclick = function () {
         portalAdminTab = tabId;
         portalAdminVault = null;
         portalAdminEditQ = null;
-        if (tabId === 'studio' && window.AndroidBridge) {
+        if (tabId === 'features' && window.AndroidBridge && typeof window.AndroidBridge.fetchAppConfigJson === 'function') {
+          try { window.AndroidBridge.fetchAppConfigJson('feature_controls', 'portal_feature_cfg'); } catch (_e) {}
+        } else if (tabId === 'studio' && window.AndroidBridge) {
           if (typeof window.AndroidBridge.fetchAppConfigJson === 'function') {
             try { window.AndroidBridge.fetchAppConfigJson('firebase_rules_meta', 'studio_rules_meta'); } catch (_e) {}
           }
@@ -7338,12 +7482,74 @@ export function bootPortalRuntime(shared) {
     document.querySelectorAll('[data-admin-uninstall-reject]').forEach(function (btn) {
       btn.onclick = function () { resolveUninstallRow(this.getAttribute('data-admin-uninstall-reject') || '', false); };
     });
+    document.querySelectorAll('[data-portal-admin-q-class]').forEach(function (btn) {
+      btn.onclick = function () {
+        portalAdminQClass = btn.getAttribute('data-portal-admin-q-class') || 'all';
+        portalAdminQUnit = 'all';
+        portalAdminQCh = 'all';
+        portalAdminQTopic = 'all';
+        portalAdminQPage = 0;
+        portalAdminEditQ = null;
+        if (MODE === 'dashboard') renderDashboard();
+      };
+    });
+    const btnPortalAdminQPrev = document.getElementById('btnPortalAdminQPrev');
+    if (btnPortalAdminQPrev) btnPortalAdminQPrev.onclick = function () {
+      if (portalAdminQPage > 0) { portalAdminQPage--; if (MODE === 'dashboard') renderDashboard(); }
+    };
+    const btnPortalAdminQNext = document.getElementById('btnPortalAdminQNext');
+    if (btnPortalAdminQNext) btnPortalAdminQNext.onclick = function () {
+      portalAdminQPage++;
+      if (MODE === 'dashboard') renderDashboard();
+    };
+    const selPortalFeatureScope = document.getElementById('selPortalFeatureScope');
+    if (selPortalFeatureScope) selPortalFeatureScope.onchange = function () {
+      portalAdminFeatureScopeId = String(selPortalFeatureScope.value || 'class_6');
+      portalAdminFeatureStatus = '';
+      if (MODE === 'dashboard') renderDashboard();
+    };
+    document.querySelectorAll('[data-portal-feat-toggle]').forEach(function (cb) {
+      cb.onchange = function () {
+        const fid = cb.getAttribute('data-portal-feat-toggle');
+        if (!fid) return;
+        const scopes = Object.assign({}, (portalFeatureControls && portalFeatureControls.scopes) || {});
+        const sMap = Object.assign({}, scopes[portalAdminFeatureScopeId] || {});
+        if (cb.checked) delete sMap[fid]; else sMap[fid] = false;
+        if (Object.keys(sMap).length === 0) delete scopes[portalAdminFeatureScopeId]; else scopes[portalAdminFeatureScopeId] = sMap;
+        portalFeatureControls = Object.assign({}, portalFeatureControls, { scopes: scopes });
+        try { localStorage.setItem('abhyasos.featureControls.v1', JSON.stringify(portalFeatureControls)); } catch (_e) {}
+        if (MODE === 'dashboard') renderDashboard();
+      };
+    });
+    const btnPortalEnableScopeFeatures = document.getElementById('btnPortalEnableScopeFeatures');
+    if (btnPortalEnableScopeFeatures) btnPortalEnableScopeFeatures.onclick = function () {
+      const scopes = Object.assign({}, (portalFeatureControls && portalFeatureControls.scopes) || {});
+      delete scopes[portalAdminFeatureScopeId];
+      portalFeatureControls = Object.assign({}, portalFeatureControls, { scopes: scopes });
+      try { localStorage.setItem('abhyasos.featureControls.v1', JSON.stringify(portalFeatureControls)); } catch (_e) {}
+      if (MODE === 'dashboard') renderDashboard();
+    };
+    const btnPortalSaveFeatures = document.getElementById('btnPortalSaveFeatures');
+    if (btnPortalSaveFeatures) btnPortalSaveFeatures.onclick = function () {
+      portalFeatureControls = Object.assign({}, portalFeatureControls, { version: 1, updatedAtIso: new Date().toISOString() });
+      const rawJson = JSON.stringify(portalFeatureControls);
+      try { localStorage.setItem('abhyasos.featureControls.v1', rawJson); } catch (_e) {}
+      if (window.AndroidBridge && typeof window.AndroidBridge.setFeatureControlsJson === 'function') {
+        try { window.AndroidBridge.setFeatureControlsJson(rawJson); } catch (_e) {}
+      }
+      if (window.AndroidBridge && typeof window.AndroidBridge.adminUpsertDoc === 'function') {
+        try { window.AndroidBridge.adminUpsertDoc('app_config/feature_controls', rawJson, 'portal_save_features'); } catch (_e) {}
+      }
+      portalAdminFeatureStatus = t('✓ Saved & synced!', '✓ सेव व सिंक हो गया!');
+      if (MODE === 'dashboard') renderDashboard();
+    };
     const adminQSubSelect = document.getElementById('adminQSubSelect');
     if (adminQSubSelect) adminQSubSelect.onchange = function () {
       portalAdminQSub = String(adminQSubSelect.value || 'biology');
       portalAdminQUnit = 'all';
-      portalAdminQCh = '1';
+      portalAdminQCh = 'all';
       portalAdminQTopic = 'all';
+      portalAdminQPage = 0;
       portalAdminEditQ = null;
       if (MODE === 'dashboard') renderDashboard();
     };
@@ -7724,9 +7930,52 @@ export function bootPortalRuntime(shared) {
     dailyTargetGoal: targetDailyGoal || 10,
     cardsGoal: portalTargetPlan.cardsGoal || 5,
     chaptersGoal: portalTargetPlan.chaptersGoal || 1,
-    goalCategory: 'board_12',
-    board: 'BSEB',
-    classLevel: '12th',
+    goalCategory: (function () {
+      try {
+        if (window.AndroidBridge && window.AndroidBridge.getStudentIdentityJson) {
+          const parsed = JSON.parse(window.AndroidBridge.getStudentIdentityJson());
+          return parsed.goalCategory || 'board';
+        }
+      } catch (_e) {}
+      return 'board';
+    })(),
+    board: (function () {
+      try {
+        if (window.AndroidBridge && window.AndroidBridge.getStudentIdentityJson) {
+          const parsed = JSON.parse(window.AndroidBridge.getStudentIdentityJson());
+          return parsed.board || 'BSEB';
+        }
+      } catch (_e) {}
+      return 'BSEB';
+    })(),
+    classLevel: (function () {
+      try {
+        if (window.AndroidBridge && window.AndroidBridge.getStudentIdentityJson) {
+          const parsed = JSON.parse(window.AndroidBridge.getStudentIdentityJson());
+          return parsed.classLevel || '12th';
+        }
+      } catch (_e) {}
+      return '12th';
+    })(),
+    stream: (function () {
+      try {
+        if (window.AndroidBridge && window.AndroidBridge.getStudentIdentityJson) {
+          const parsed = JSON.parse(window.AndroidBridge.getStudentIdentityJson());
+          return parsed.stream || 'pcmb';
+        }
+      } catch (_e) {}
+      return 'pcmb';
+    })(),
+    targetTrackId: (function () {
+      try {
+        if (window.AndroidBridge && window.AndroidBridge.getStudentIdentityJson) {
+          const parsed = JSON.parse(window.AndroidBridge.getStudentIdentityJson());
+          return parsed.targetTrackId || '';
+        }
+      } catch (_e) {}
+      return '';
+    })(),
+    languageSubject: activeLanguageSubject === 'urdu' ? 'urdu' : 'hindi',
     aiModelTier: portalAiModelStatus.modelTier
   };
   refreshPortalAiModelStatusFromBridge();
@@ -8917,6 +9166,36 @@ export function bootPortalRuntime(shared) {
         <button type="button" class="btn btn-sm" id="btnClearQrTopicFilter" data-rev-action="clear-topic-filter">✕ ${t('All Topics', 'सभी विषय')}</button>
       </div>` : '';
 
+    const portalDualRevBannerHtml = (() => {
+      if (portalExamPackTrackId !== 'board_neet_jee') return '';
+      const dualGroups = [
+        { subject: 'Physics', neet: true, jee: true, ids: ['physicscb11', 'physics'] },
+        { subject: 'Chemistry', neet: true, jee: true, ids: ['chemistrycb11', 'chemistry'] },
+        { subject: 'Biology', neet: true, jee: false, ids: ['biologycb11', 'biology'] },
+        { subject: 'Mathematics', neet: false, jee: true, ids: ['mathematicscb11', 'mathematics'] },
+      ];
+      const groupOf = dualGroups.find(g => g.ids.includes(qrSubjectId));
+      const baseSubject = groupOf ? groupOf.subject : qrSubjectId;
+      const tick = (ok, na) => na ? '<span style="color:#94a3b8">—</span>' : ok ? '<span style="color:#16a34a;font-weight:900">✓</span>' : '<span style="color:#dc2626;font-weight:900">✗</span>';
+      let neetTick = false;
+      let jeeTick = false;
+      if (activeChSum && _sharedClassifySyllabusScope) {
+        const titleEn = activeChSum.titleEnglish || activeChSum.titleHindi || '';
+        try {
+          neetTick = groupOf && groupOf.neet ? _sharedClassifySyllabusScope('NEET', baseSubject, titleEn) === 'current' : false;
+          jeeTick = groupOf && groupOf.jee ? _sharedClassifySyllabusScope('JEE', baseSubject, titleEn) === 'current' : false;
+        } catch (e) {}
+      }
+      const chips = dualGroups.map(g => g.ids.map(sid =>
+        `<button type="button" class="btn btn-sm ${qrSubjectId === sid ? 'btn-primary' : ''}" data-dual-rev-subject="${esc(sid)}">${sid.includes('cb11') ? '11' : '12'} · ${esc(g.subject)}</button>`
+      ).join('')).join('');
+      return `<div style="border:2px solid #0f766e;background:#ecfdf5;border-radius:14px;padding:10px;margin-bottom:10px">
+        <div style="font-weight:900;font-size:13px;color:#065f46">🔀 ${t('Dual Revision — Board + NEET/JEE (Class 11 + 12)', 'Dual Revision — बोर्ड + NEET/JEE (कक्षा 11 + 12)')}</div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin:8px 0">${chips}</div>
+        ${activeChSum ? `<div style="font-size:12.5px;color:#334155">${t('Current chapter', 'वर्तमान अध्याय')}: <strong>${esc(chapterDisplayTitle(activeChSum, useEnQr))}</strong> · Board ${tick(true, false)} · NEET ${tick(neetTick, !(groupOf && groupOf.neet))} · JEE ${tick(jeeTick, !(groupOf && groupOf.jee))}</div>` : ''}
+      </div>`;
+    })();
+
     let bodyHtml = '';
     if (qrMode === 'chapter_quiz') {
       const activeQuizCh = activeChapters[0];
@@ -9604,6 +9883,7 @@ export function bootPortalRuntime(shared) {
         scopeTriggerAttr: 'data-open-sheet="qrChapter"',
         marginBottomPx: 10
       })}
+      ${portalDualRevBannerHtml}
       <div class="rev-quick-tools-row">
         <button type="button" class="btn btn-primary btn-sm" id="btnOpenPortalChapterQuiz">✓ ${t('10-Q Chapter Quiz', '10-Q अध्याय क्विज़')}</button>
         <button type="button" class="btn btn-sm" id="btnOpenPortalSnapFc">📷 ${t('Snap-to-Flashcard', 'फ़ोटो से फ़्लैशकार्ड')}</button>
@@ -9634,6 +9914,16 @@ export function bootPortalRuntime(shared) {
     const prevHorizontalRails = appEl ? _sharedCaptureHorizontalScrolls(appEl) : [];
     if (appEl) appEl.innerHTML = html;
     bindRevisionEvents();
+    document.querySelectorAll('[data-dual-rev-subject]').forEach(function (btn) {
+      btn.onclick = function () {
+        const sid = this.getAttribute('data-dual-rev-subject');
+        if (!sid) return;
+        qrSubjectId = sid;
+        qrChapterId = 1;
+        qrCardIdx = 0;
+        renderRevisionView();
+      };
+    });
     bindBottomSheetEvents();
     bindPortalExtraModalEvents();
     if (stayInRevision) {
@@ -9641,6 +9931,121 @@ export function bootPortalRuntime(shared) {
       if (prevWinScrollY > 0) window.scrollTo(0, prevWinScrollY);
     }
     if (appEl) _sharedRestoreHorizontalScrolls(prevHorizontalRails, appEl);
+  }
+
+  async function portalFetchOfficialFeed(kind) {
+    const file = kind === 'NEET' ? 'neet_official_feed.json' : 'jee_official_feed.json';
+    try {
+      const remote = await fetch('https://raw.githubusercontent.com/tanveer97082/AbhyasOs/main/public/notes_data/' + file);
+      if (remote.ok) return await remote.json();
+    } catch (e) {}
+    const res = await fetch('./notes_data/' + file);
+    if (!res.ok) throw new Error(kind + ' feed ' + res.status);
+    return await res.json();
+  }
+
+  function portalNoticeFeedCardHtml(item, kindLabel) {
+    const url = String(item.url || '');
+    const detailLine = t(
+      `Auto-fetched from the official ${kindLabel} portal${item.year ? ' · Year ' + item.year : ''}. Open the source PDF below for the complete official notice.`,
+      `आधिकारिक ${kindLabel} portal से auto-fetched${item.year ? ' · वर्ष ' + item.year : ''}। पूरी आधिकारिक सूचना के लिए नीचे PDF खोलें।`
+    );
+    return `<article style="border:1px solid var(--border,#e2e8f0);border-radius:14px;padding:12px;margin:10px 0;background:#fff">
+      <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:space-between;font-size:11px;color:#64748b;font-weight:700">
+        <span><span style="background:${kindLabel === 'NEET' ? '#16a34a' : '#7c3aed'};color:#fff;border-radius:10px;padding:2px 8px">${esc(kindLabel)}</span> ${esc(item.source || kindLabel)}</span>
+        <span>${item.year ? esc(String(item.year)) : ''}</span>
+      </div>
+      <div style="font-weight:800;font-size:14.5px;margin:6px 0 3px;color:#0f172a">${esc(item.title || '')}</div>
+      <div style="font-size:13px;color:#334155;line-height:1.55">${esc(detailLine)}</div>
+      <div style="border-top:1px dashed #cbd5e1;margin-top:9px;padding-top:8px;font-size:12px">
+        📄 <strong>${t('Source (Official PDF)', 'स्रोत (आधिकारिक PDF)')}: ${esc(item.source || kindLabel)}</strong><br>
+        <a href="${esc(url)}" target="_blank" rel="noopener" style="color:#1d4ed8;word-break:break-all">${esc(url)}</a>
+      </div>
+    </article>`;
+  }
+
+  async function fillPortalNoticesList() {
+    const listEl = document.querySelector('[data-portal-notices-list]');
+    if (!listEl) return;
+    try {
+      const [jeeRes, neetRes] = await Promise.allSettled([
+        portalJeeFeedCache ? Promise.resolve(portalJeeFeedCache) : portalFetchOfficialFeed('JEE'),
+        portalNeetFeedCache ? Promise.resolve(portalNeetFeedCache) : portalFetchOfficialFeed('NEET'),
+      ]);
+      if (jeeRes.status === 'fulfilled') portalJeeFeedCache = jeeRes.value;
+      if (neetRes.status === 'fulfilled') portalNeetFeedCache = neetRes.value;
+    } catch (e) {}
+    const f = portalNoticesFilter;
+    const parts = [];
+    if (f === 'all' || f === 'board') {
+      parts.push(`<article style="border:1px solid var(--border,#e2e8f0);border-radius:14px;padding:12px;margin:10px 0;background:#fff">
+        <div style="font-weight:800;font-size:14px;color:#0f172a">📋 ${t('Board Notices (BSEB / CBSE)', 'बोर्ड सूचनाएँ (BSEB / CBSE)')}</div>
+        <div style="font-size:13px;color:#334155;line-height:1.55;margin:5px 0">${t('Board circulars with full details and PDF source are shown in the official board notices drawer.', 'पूरी जानकारी और PDF source के साथ बोर्ड परिपत्र आधिकारिक बोर्ड notices drawer में दिखते हैं।')}</div>
+        <button type="button" class="btn btn-primary btn-sm" id="btnPortalOpenBoardNotices">${t('Open Board Notices', 'बोर्ड सूचनाएँ खोलें')}</button>
+      </article>`);
+    }
+    if (f === 'all' || f === 'jee') {
+      const items = portalJeeFeedCache && Array.isArray(portalJeeFeedCache.notifications) ? portalJeeFeedCache.notifications : [];
+      parts.push(...items.slice(0, 15).map(it => portalNoticeFeedCardHtml(it, 'JEE')));
+    }
+    if (f === 'all' || f === 'neet') {
+      const items = portalNeetFeedCache && Array.isArray(portalNeetFeedCache.notifications) ? portalNeetFeedCache.notifications : [];
+      parts.push(...items.slice(0, 15).map(it => portalNoticeFeedCardHtml(it, 'NEET')));
+    }
+    listEl.innerHTML = parts.length
+      ? parts.join('')
+      : `<div style="padding:18px;text-align:center;color:#64748b">${t('No notices in this section yet. Tap Refresh to fetch again.', 'इस भाग में अभी कोई सूचना नहीं है। फिर fetch करने के लिए Refresh दबाएँ।')}</div>`;
+    const boardBtn = document.getElementById('btnPortalOpenBoardNotices');
+    if (boardBtn) {
+      boardBtn.onclick = function () {
+        try {
+          if (window.AndroidBridge && window.AndroidBridge.openNotices) window.AndroidBridge.openNotices();
+        } catch (e) {}
+      };
+    }
+  }
+
+  function renderNoticesView() {
+    const chips = [
+      { key: 'all', en: 'All', hi: 'सभी' },
+      { key: 'board', en: 'Board', hi: 'बोर्ड' },
+      { key: 'jee', en: 'JEE', hi: 'JEE' },
+      { key: 'neet', en: 'NEET', hi: 'NEET' },
+    ];
+    const html = `<div class="portal-wrap">
+      <div class="subhdr-sticky">
+        <div class="subhdr-title-wrap">
+          <div class="subhdr-title">🔔 ${t('Official Notices', 'आधिकारिक सूचनाएँ')}</div>
+          <div class="subhdr-sub">${t('Board + JEE + NEET — one page', 'बोर्ड + JEE + NEET — एक पेज')}</div>
+        </div>
+        <button type="button" class="btn btn-sm" id="btnPortalNoticesRefresh">🔄 ${t('Refresh / Fetch Now', 'Refresh करें')}</button>
+      </div>
+      <p style="font-size:12.5px;color:#475569;line-height:1.55;margin:8px 2px">${t(
+        'This page auto-fetches on open from official sources (daily sync). Tap Refresh anytime to fetch again right now. Every notice shows full details with the official PDF source link at the bottom.',
+        'यह पेज खुलने पर आधिकारिक स्रोतों से auto-fetch करता है (रोज़ sync)। कभी भी Refresh दबाकर अभी फिर fetch कर सकते हैं। हर सूचना में पूरी जानकारी और नीचे आधिकारिक PDF source link दिखता है।'
+      )}</p>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin:8px 0">
+        ${chips.map(c => `<button type="button" class="btn btn-sm ${portalNoticesFilter === c.key ? 'btn-primary' : ''}" data-portal-notices-filter="${c.key}">${esc(studyMedium === 'en' ? c.en : c.hi)}</button>`).join('')}
+      </div>
+      <div data-portal-notices-list>${t('Loading notices…', 'सूचनाएँ लोड हो रही हैं…')}</div>
+    </div>`;
+    const appEl = document.getElementById('app');
+    if (appEl) appEl.innerHTML = html;
+    document.querySelectorAll('[data-portal-notices-filter]').forEach(btn => {
+      btn.onclick = function () {
+        portalNoticesFilter = this.getAttribute('data-portal-notices-filter') || 'all';
+        renderNoticesView();
+      };
+    });
+    const refreshBtn = document.getElementById('btnPortalNoticesRefresh');
+    if (refreshBtn) {
+      refreshBtn.onclick = function () {
+        portalJeeFeedCache = null;
+        portalNeetFeedCache = null;
+        fillPortalNoticesList();
+      };
+    }
+    fillPortalNoticesList();
   }
 
   function bindRevisionEvents() {
@@ -12133,12 +12538,56 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
     `;
 
     // 2B. Exam-Based Track Pack (under-10 exam tracks): Notes + PYQ + Revision + Mock Test
-    if (_sharedGetExamTrackPackById && _sharedRenderExamPackHtml) {
+    // JEE track: PYQ archive + official notifications auto-fetch only (for now)
+    if (isPortalFeatureActive('exam_packs') && _sharedGetExamTrackPackById && _sharedRenderExamPackHtml) {
       const portalExamPack = _sharedGetExamTrackPackById(portalExamPackTrackId);
       if (portalExamPack) {
         html += _sharedRenderExamPackHtml(portalExamPack, {
           isEn: studyMedium === 'en',
           selectedTrackId: portalExamPackTrackId,
+        });
+      } else if (portalExamPackTrackId === 'jee_main_adv' && _sharedRenderJeeOfficialCardHtml) {
+        html += _sharedRenderJeeOfficialCardHtml(portalJeeFeedCache, studyMedium === 'en', 'JEE');
+      } else if (portalExamPackTrackId === 'neet_ug' && _sharedRenderJeeOfficialCardHtml) {
+        html += _sharedRenderJeeOfficialCardHtml(portalNeetFeedCache, studyMedium === 'en', 'NEET');
+      } else if (portalExamPackTrackId === 'board_neet_jee' && _sharedRenderDualDashboardHtml) {
+        const dualGroups = [
+          { subject: 'Physics', neet: true, jee: true, ids: ['physicscb11', 'physics'] },
+          { subject: 'Chemistry', neet: true, jee: true, ids: ['chemistrycb11', 'chemistry'] },
+          { subject: 'Biology', neet: true, jee: false, ids: ['biologycb11', 'biology'] },
+          { subject: 'Mathematics', neet: false, jee: true, ids: ['mathematicscb11', 'mathematics'] },
+        ];
+        let dualDoneAll = 0;
+        let dualTotalAll = 0;
+        const dualSubjects = dualGroups.map(function (g) {
+          let done = 0;
+          let total = 0;
+          g.ids.forEach(function (sid) {
+            const sub = subs.find(function (s) { return s.id === sid; });
+            if (!sub || !Array.isArray(sub.chapterSummaries)) return;
+            total += sub.chapterSummaries.length;
+            sub.chapterSummaries.forEach(function (ch) {
+              if (completedChaptersMap[sid + ':' + ch.id]) done += 1;
+            });
+          });
+          dualDoneAll += done;
+          dualTotalAll += total;
+          return {
+            subject: g.subject,
+            neet: g.neet,
+            jee: g.jee,
+            pct: total > 0 ? Math.round((done / total) * 100) : 0,
+            done: done,
+            total: total,
+            defaultSubjectId: g.ids[0],
+          };
+        });
+        html += _sharedRenderDualDashboardHtml({
+          isEn: studyMedium === 'en',
+          overallPct: dualTotalAll > 0 ? Math.round((dualDoneAll / dualTotalAll) * 100) : 0,
+          overallDone: dualDoneAll,
+          overallTotal: dualTotalAll,
+          subjects: dualSubjects,
         });
       }
     }
@@ -12492,6 +12941,29 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
     `;
   }
 
+  function portalSyncOnboardingSubjects(draftObj) {
+    if (!draftObj) return;
+    if (_sharedResolveSubjectsForStream) {
+      draftObj.enabledSubjects = _sharedResolveSubjectsForStream(
+        draftObj.classLevel || '12th',
+        draftObj.board || 'BSEB',
+        draftObj.stream || 'pcmb',
+        draftObj.languageSubject || 'hindi',
+        draftObj.enabledSubjects || []
+      );
+    } else {
+      const sfx = portalClassSuffix(draftObj.classLevel, draftObj.board);
+      const mapped = Array.from(new Set((draftObj.enabledSubjects || []).map(function (id) { return baseSubjectIdPortal(id) + sfx; })));
+      draftObj.enabledSubjects = mapped.length > 0 ? mapped : ['biology', 'physics', 'chemistry', 'mathematics', 'english', 'hindi'].map(function (id) { return id + sfx; });
+    }
+    if (_sharedPickDefaultTrackForProfile && _sharedGetTracksForProfile) {
+      const validTracks = _sharedGetTracksForProfile(draftObj.classLevel || '12th', draftObj.board || 'BSEB', draftObj.goalCategory || 'board');
+      if (!validTracks.some(function (tr) { return tr.id === draftObj.targetTrackId; })) {
+        draftObj.targetTrackId = _sharedPickDefaultTrackForProfile(draftObj.classLevel || '12th', draftObj.board || 'BSEB', draftObj.goalCategory || 'board');
+      }
+    }
+  }
+
   function renderPortalOnboardingWizardHtml() {
     if (!portalOnboardingOpen) return '';
     if (isPortalAuthGateRequired()) return '';
@@ -12501,7 +12973,15 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
     const totalSteps = 3;
     const progressPct = Math.round((step / totalSteps) * 100);
     const obSfx = portalClassSuffix(d.classLevel, d.board);
-    const subOpts = [
+    const isUnder10Ob = d.classLevel === '6th' || d.classLevel === '7th' || d.classLevel === '8th' || d.classLevel === '9th' || d.classLevel === '10th';
+    const subOpts = isUnder10Ob ? [
+      { id: `science${obSfx}`, lbl: obT('🔬 Science', '🔬 विज्ञान') },
+      { id: `mathematics${obSfx}`, lbl: obT('📐 Mathematics', '📐 गणित') },
+      { id: `social_science${obSfx}`, lbl: obT('🌍 Social Science', '🌍 सामाजिक विज्ञान') },
+      { id: `english${obSfx}`, lbl: obT('📘 English', '📘 अंग्रेज़ी') },
+      { id: `hindi${obSfx}`, lbl: obT('📙 Hindi', '📙 हिंदी') },
+      { id: `urdu${obSfx}`, lbl: obT('📗 Urdu (اردو)', '📗 उर्दू (اردو)') }
+    ] : [
       { id: `biology${obSfx}`, lbl: obT('🧬 Biology', '🧬 जीव विज्ञान') },
       { id: `mathematics${obSfx}`, lbl: obT('📐 Mathematics', '📐 गणित') },
       { id: `physics${obSfx}`, lbl: obT('⚡ Physics', '⚡ भौतिकी') },
@@ -12511,12 +12991,23 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
       { id: `urdu${obSfx}`, lbl: obT('📗 Urdu (اردو)', '📗 उर्दू (اردو)') }
     ];
     const goalOpts = [
-      { id: 'board_12', title: obT('🏫 School Boards (Class 10–12)', '🏫 स्कूल बोर्ड (कक्षा 10–12)'), sub: 'BSEB · CBSE · NCERT' },
-      { id: 'competitive', title: obT('🔬 Competitive: NEET / JEE / IAT', '🔬 प्रतियोगी: NEET / JEE / IAT'), sub: obT('All-India entrance pathways', 'प्रवेश परीक्षा तैयारी') },
-      { id: 'foundation', title: obT('🏛️ Foundation (Class 10–11)', '🏛️ फ़ाउंडेशन (कक्षा 10–11)'), sub: obT('Strong NCERT concepts & Olympiads', 'मज़बूत NCERT आधार') }
+      { id: 'board', title: obT('🏫 School Boards (Class 6–12)', '🏫 स्कूल बोर्ड (कक्षा 6–12)'), sub: 'BSEB · CBSE · ICSE · State Board' },
+      { id: 'entrance', title: obT('🔬 Entrance: NEET / JEE / IAT / CUET', '🔬 प्रवेश परीक्षा: NEET / JEE / IAT / CUET'), sub: obT('Class 11–12+ Competitive Entrance', 'कक्षा 11–12+ प्रवेश तैयारी') },
+      { id: 'competitive', title: obT('🏆 Competitive: Olympiads / JNVST / NTSE', '🏆 प्रतियोगी: ओलंपियाड / JNVST / NTSE'), sub: obT('Class 6–10 Scholarship & Exam Tracks', 'छात्रवृत्ति एवं प्रतियोगी परीक्षा') }
     ];
-    const boardOpts = ['BSEB', 'CBSE', 'NCERT'];
+    const boardOpts = ['BSEB', 'CBSE', 'ICSE', 'State Board'];
     const classOpts = ['12th', '11th', '10th', '9th', '8th', '7th', '6th'];
+    const streamOpts = isUnder10Ob ? [] : [
+      { id: 'pcmb', lbl: 'PCMB' },
+      { id: 'pcm', lbl: 'PCM' },
+      { id: 'pcb', lbl: 'PCB' },
+      { id: 'custom', lbl: obT('Custom', 'कस्टम') }
+    ];
+    const obTracks = _sharedGetTracksForProfile ? _sharedGetTracksForProfile(d.classLevel || '12th', d.board || 'BSEB', d.goalCategory || 'board') : [];
+    const obAutoFetchOn = _sharedIsOfficialNoticeAutofetchEligible
+      ? _sharedIsOfficialNoticeAutofetchEligible({ classLevel: d.classLevel || '12th', board: d.board || 'BSEB', goalCategory: d.goalCategory || 'board', targetTrackId: d.targetTrackId || '' })
+      : true;
+    const obDistricts = ['Patna', 'Gaya', 'Muzaffarpur', 'Bhagalpur', 'Darbhanga', 'Purnia', 'Samastipur', 'Begusarai', 'Saran', 'Nalanda', 'Vaishali', 'Rohtas', 'Munger', 'East Champaran', 'West Champaran', 'Madhubani', 'Siwan', 'Gopalganj', 'Saharsa', 'Katihar', 'Bhojpur', 'Aurangabad', 'New Delhi', 'Bengaluru', 'Kota', 'Prayagraj', 'Other / India'];
     const qGoal = Math.max(10, Math.min(60, Number(d.dailyTargetGoal) || 10));
     const cGoal = Math.max(5, Math.min(40, Number(d.cardsGoal) || 5));
     const chGoal = Math.max(1, Math.min(3, Number(d.chaptersGoal) || 1));
@@ -12532,12 +13023,22 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
         <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px;">
           ${renderPortalAvatarSvg(d.studentAvatar || 'scholar')}
           <div style="min-width:0;">
-            <div class="onboarding-title" style="margin-bottom:2px;">${obT('Welcome to AbhyasOS! Set up your profile', 'AbhyasOS में स्वागत है! प्रोफ़ाइल बनाएँ')}</div>
-            <div class="onboarding-sub" style="margin-bottom:0;">${obT('Enter your name and choose your study medium.', 'अपना नाम लिखें और अध्ययन माध्यम चुनें।')}</div>
+            <div class="onboarding-title" style="margin-bottom:2px;">${obT('Welcome to AbhyasOS! Build Your Profile', 'AbhyasOS में स्वागत है! प्रोफ़ाइल बनाएँ')}</div>
+            <div class="onboarding-sub" style="margin-bottom:0;">${obT('Enter your name, city/district, and study medium.', 'अपना नाम, ज़िला/शहर और अध्ययन माध्यम चुनें।')}</div>
           </div>
         </div>
-        <label style="display:block;font-size:11px;font-weight:800;color:var(--muted);margin-bottom:5px;">${obT('Full Name', 'पूरा नाम')}</label>
-        <input type="text" id="inputPortalObName" maxlength="48" value="${esc(d.studentName)}" placeholder="${obT('Your full name', 'आपका पूरा नाम')}" style="width:100%;min-height:42px;padding:9px 11px;border-radius:11px;border:1.5px solid var(--brand);background:var(--bg);color:var(--ink);font:inherit;font-size:15px;font-weight:700;" />
+        <div style="display:grid;grid-template-columns:1.2fr 0.8fr;gap:8px;">
+          <div>
+            <label style="display:block;font-size:11px;font-weight:800;color:var(--muted);margin-bottom:4px;">${obT('Full Name', 'पूरा नाम')}</label>
+            <input type="text" id="inputPortalObName" maxlength="48" value="${esc(d.studentName)}" placeholder="${obT('Your full name', 'आपका पूरा नाम')}" style="width:100%;min-height:40px;padding:8px 10px;border-radius:11px;border:1.5px solid var(--brand);background:var(--bg);color:var(--ink);font:inherit;font-size:14px;font-weight:700;" />
+          </div>
+          <div>
+            <label style="display:block;font-size:11px;font-weight:800;color:var(--muted);margin-bottom:4px;">${obT('District / City', 'ज़िला / शहर')}</label>
+            <select id="selectPortalObDistrict" style="width:100%;min-height:40px;padding:8px 8px;border-radius:11px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:13px;font-weight:700;">
+              ${obDistricts.map(dist => `<option value="${esc(dist)}" ${(d.studentDistrict || 'Patna') === dist ? 'selected' : ''}>${esc(dist)}</option>`).join('')}
+            </select>
+          </div>
+        </div>
         <div style="font-size:11px;font-weight:800;color:var(--muted);margin-top:10px;">${obT('Study Medium', 'अध्ययन माध्यम')}</div>
         <div class="onboarding-choice-grid">
           <button type="button" class="onboarding-choice-btn ${d.studyMedium === 'en' ? 'active' : ''}" data-p-ob-med="en"><strong>English Medium</strong><span style="display:block;font-size:10.8px;color:var(--muted);margin-top:2px;">NCERT Science, PYQs &amp; Entrance Notes</span></button>
@@ -12546,14 +13047,14 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
       `;
     } else if (step === 2) {
       body = `
-        <div class="onboarding-title">🎯 ${obT('Goal, Board & Class', 'लक्ष्य, बोर्ड और कक्षा')}</div>
-        <div class="onboarding-sub">${obT('Choose your goal category, board, class & subjects.', 'अपना लक्ष्य वर्ग, बोर्ड, कक्षा और विषय चुनें।')}</div>
-        <div style="display:flex;flex-direction:column;gap:6px;margin-bottom:10px;">
+        <div class="onboarding-title">🎯 ${obT('Goal, Board, Class & Exam Track', 'लक्ष्य, बोर्ड, कक्षा और परीक्षा ट्रैक')}</div>
+        <div class="onboarding-sub">${obT('Select your pathway, class (6–12), exam track & subjects.', 'अपना लक्ष्य वर्ग, कक्षा (6–12), परीक्षा ट्रैक और विषय चुनें।')}</div>
+        <div style="display:flex;flex-direction:column;gap:6px;margin-bottom:8px;">
           ${goalOpts.map(function (g) {
             return `<button type="button" class="onboarding-choice-btn ${d.goalCategory === g.id ? 'active' : ''}" data-p-ob-goal="${g.id}"><strong>${esc(g.title)}</strong><span style="display:block;font-size:10.6px;color:var(--muted);margin-top:2px;">${esc(g.sub)}</span></button>`;
           }).join('')}
         </div>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px;">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px;">
           <div>
             <div style="font-size:11px;font-weight:800;color:var(--muted);margin-bottom:4px;">${obT('Board', 'बोर्ड')}</div>
             <div style="display:flex;gap:4px;flex-wrap:wrap;">
@@ -12571,9 +13072,30 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
             </div>
           </div>
         </div>
-        <div style="font-size:11px;font-weight:800;color:var(--muted);margin-bottom:5px;">⚛️ ${obT('Active Subjects (PCMB & Languages)', 'सक्रिय विषय (PCMB और भाषा)')}</div>
+        ${obTracks.length > 0 ? `
+          <div style="margin-bottom:8px;">
+            <div style="font-size:11px;font-weight:800;color:var(--muted);margin-bottom:4px;">🧭 ${obT('Target Exam Track', 'लक्ष्य परीक्षा ट्रैक')}</div>
+            <div style="display:flex;gap:5px;flex-wrap:wrap;">
+              ${obTracks.map(tr => `<button type="button" class="btn btn-sm ${d.targetTrackId === tr.id ? 'btn-primary' : ''}" data-p-ob-track="${esc(tr.id)}">${esc(obT(tr.labelEn, tr.labelHi))}</button>`).join('')}
+            </div>
+          </div>
+        ` : ''}
+        ${streamOpts.length > 0 ? `
+          <div style="margin-bottom:8px;">
+            <div style="font-size:11px;font-weight:800;color:var(--muted);margin-bottom:4px;">🧪 ${obT('Stream', 'संकाय')}</div>
+            <div style="display:flex;gap:5px;flex-wrap:wrap;">
+              ${streamOpts.map(st => `<button type="button" class="btn btn-sm ${(d.stream || 'pcmb') === st.id ? 'btn-primary' : ''}" data-p-ob-stream="${st.id}">${esc(st.lbl)}</button>`).join('')}
+            </div>
+          </div>
+        ` : ''}
+        <div style="font-size:11px;font-weight:800;color:var(--muted);margin-bottom:4px;">⚛️ ${obT('Active Subjects', 'सक्रिय विषय')}</div>
         <div class="onboarding-choice-grid">
           ${subOpts.map(s => `<button type="button" class="onboarding-choice-btn ${d.enabledSubjects.includes(s.id) ? 'active' : ''}" data-p-ob-sub="${s.id}"><strong>${d.enabledSubjects.includes(s.id) ? '✓ ' : ''}${esc(s.lbl)}</strong></button>`).join('')}
+        </div>
+        <div style="margin-top:8px;padding:7px 10px;border-radius:10px;font-size:11px;font-weight:700;background:${obAutoFetchOn ? 'rgba(16,185,129,0.10)' : 'rgba(100,116,139,0.12)'};color:${obAutoFetchOn ? '#10b981' : 'var(--muted)'};">
+          ${obAutoFetchOn
+            ? obT('🔔 Official Board/Exam Notices Auto-Fetch: ACTIVE (Class 9–12 / CBSE / BSEB / Competition)', '🔔 आधिकारिक बोर्ड/परीक्षा सूचना ऑटो-फ़ेच: सक्रिय (कक्षा 9–12 / CBSE / BSEB / प्रतियोगी)')
+            : obT('🔕 Official Notice Auto-Fetch: OFF for regular Class 6–8 school tracks (switch to Competition to enable)', '🔕 आधिकारिक सूचना ऑटो-फ़ेच: सामान्य कक्षा 6–8 के लिए बंद (सक्रिय करने हेतु प्रतियोगी चुनें)')}
         </div>
       `;
     } else {
@@ -12760,8 +13282,58 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
             }
           } catch (_e) {}
         },
+        onOpenNotes: function (subjectId, chapterId) {
+          try {
+            const bridge = window.AndroidBridge;
+            if (bridge && bridge.openChapterNotes) bridge.openChapterNotes(subjectId, chapterId);
+          } catch (_e) {}
+        },
+        onOpenRevision: function (subjectId) {
+          try {
+            const bridge = window.AndroidBridge;
+            if (bridge && bridge.openRevisionTab) bridge.openRevisionTab(subjectId, 1);
+          } catch (_e) {}
+        },
       });
     }
+    document.querySelectorAll('[data-official-feed-card]').forEach(function (el) {
+      if (el.dataset.jeeFeedLoaded) return;
+      el.dataset.jeeFeedLoaded = '1';
+      const kind = el.dataset.kind === 'NEET' ? 'NEET' : 'JEE';
+      (async function () {
+        try {
+          let feed = kind === 'NEET' ? portalNeetFeedCache : portalJeeFeedCache;
+          if (!feed) {
+            feed = await portalFetchOfficialFeed(kind);
+            if (kind === 'NEET') portalNeetFeedCache = feed;
+            else portalJeeFeedCache = feed;
+          }
+          if (_sharedRenderJeeOfficialCardHtml) {
+            el.outerHTML = _sharedRenderJeeOfficialCardHtml(feed, studyMedium === 'en', kind);
+            const newCard = document.querySelector('[data-official-feed-card]');
+            if (newCard && _sharedBindExamPackEvents) {
+              _sharedBindExamPackEvents(newCard, {
+                onOpenTab: function (tab) {
+                  try {
+                    const bridge = window.AndroidBridge;
+                    if (tab === 'notes' && bridge && bridge.openChapterNotes) {
+                      bridge.openChapterNotes(qrSubjectId || 'biology', 1);
+                    } else if (tab === 'revision' && bridge && bridge.openRevisionTab) {
+                      bridge.openRevisionTab(qrSubjectId || 'biology', 1);
+                    } else if (tab === 'tests') {
+                      const quickTestBtn = document.getElementById('btnPortalQuickLiveTest');
+                      if (quickTestBtn) quickTestBtn.click();
+                    }
+                  } catch (_e) {}
+                },
+              });
+            }
+          }
+        } catch (_e) {
+          // Keep the shell card with official source links.
+        }
+      })();
+    });
     document.querySelectorAll('[data-cd-year]').forEach(btn => {
       btn.onclick = function () {
         const yr = Number(this.getAttribute('data-cd-year'));
@@ -12897,17 +13469,28 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
     });
     const obNameEl = document.getElementById('inputPortalObName');
     if (obNameEl) obNameEl.oninput = function () { portalOnboardingDraft.studentName = this.value.slice(0, 48); };
+    const obDistEl = document.getElementById('selectPortalObDistrict');
+    if (obDistEl) obDistEl.onchange = function () { portalOnboardingDraft.studentDistrict = this.value || 'Patna'; };
     bindPortalCommunityEvents();
     document.querySelectorAll('[data-p-ob-med]').forEach(b => { b.onclick = function () { portalOnboardingDraft.studyMedium = this.getAttribute('data-p-ob-med') === 'en' ? 'en' : 'hi'; renderDashboard(); }; });
-    document.querySelectorAll('[data-p-ob-goal]').forEach(b => { b.onclick = function () { portalOnboardingDraft.goalCategory = this.getAttribute('data-p-ob-goal') || 'board_12'; renderDashboard(); }; });
-    document.querySelectorAll('[data-p-ob-board]').forEach(b => { b.onclick = function () { portalOnboardingDraft.board = this.getAttribute('data-p-ob-board') || 'BSEB'; if (portalOnboardingDraft.classLevel === '11th') { const sfx = portalClassSuffix('11th', portalOnboardingDraft.board); const mapped = Array.from(new Set((portalOnboardingDraft.enabledSubjects || []).map(function (id) { return baseSubjectIdPortal(id) + sfx; }))); portalOnboardingDraft.enabledSubjects = mapped.length > 0 ? mapped : ['biology', 'physics', 'chemistry', 'mathematics', 'english', 'hindi'].map(function (id) { return id + sfx; }); } renderDashboard(); }; });
-    document.querySelectorAll('[data-p-ob-class]').forEach(b => { b.onclick = function () { portalOnboardingDraft.classLevel = this.getAttribute('data-p-ob-class') || '12th'; const sfx = portalClassSuffix(portalOnboardingDraft.classLevel, portalOnboardingDraft.board); const mapped = Array.from(new Set((portalOnboardingDraft.enabledSubjects || []).map(function (id) { return baseSubjectIdPortal(id) + sfx; }))); portalOnboardingDraft.enabledSubjects = mapped.length > 0 ? mapped : ['biology', 'physics', 'chemistry', 'mathematics', 'english', 'hindi'].map(function (id) { return id + sfx; }); renderDashboard(); }; });
+    document.querySelectorAll('[data-p-ob-goal]').forEach(b => { b.onclick = function () { portalOnboardingDraft.goalCategory = this.getAttribute('data-p-ob-goal') || 'board'; portalSyncOnboardingSubjects(portalOnboardingDraft); renderDashboard(); }; });
+    document.querySelectorAll('[data-p-ob-board]').forEach(b => { b.onclick = function () { portalOnboardingDraft.board = this.getAttribute('data-p-ob-board') || 'BSEB'; portalSyncOnboardingSubjects(portalOnboardingDraft); renderDashboard(); }; });
+    document.querySelectorAll('[data-p-ob-class]').forEach(b => { b.onclick = function () { portalOnboardingDraft.classLevel = this.getAttribute('data-p-ob-class') || '12th'; portalSyncOnboardingSubjects(portalOnboardingDraft); renderDashboard(); }; });
+    document.querySelectorAll('[data-p-ob-track]').forEach(b => { b.onclick = function () { portalOnboardingDraft.targetTrackId = this.getAttribute('data-p-ob-track') || ''; renderDashboard(); }; });
+    document.querySelectorAll('[data-p-ob-stream]').forEach(b => {
+      b.onclick = function () {
+        portalOnboardingDraft.stream = this.getAttribute('data-p-ob-stream') || 'pcmb';
+        portalSyncOnboardingSubjects(portalOnboardingDraft);
+        renderDashboard();
+      };
+    });
     document.querySelectorAll('[data-p-ob-sub]').forEach(b => {
       b.onclick = function () {
         const sid = this.getAttribute('data-p-ob-sub');
         const set = new Set(portalOnboardingDraft.enabledSubjects);
         if (set.has(sid)) { if (set.size > 1) set.delete(sid); } else { set.add(sid); }
         portalOnboardingDraft.enabledSubjects = Array.from(set);
+        portalOnboardingDraft.stream = 'custom';
         renderDashboard();
       };
     });
@@ -12967,14 +13550,13 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
       };
     }
     const finishPortalOnboarding = function () {
-      if (portalOnboardingDraft.classLevel === '6th' || portalOnboardingDraft.classLevel === '7th' || portalOnboardingDraft.classLevel === '8th' || portalOnboardingDraft.classLevel === '9th' || portalOnboardingDraft.classLevel === '10th' || portalOnboardingDraft.classLevel === '11th' || portalOnboardingDraft.classLevel === '12th') {
-        const sfx = portalClassSuffix(portalOnboardingDraft.classLevel, portalOnboardingDraft.board);
-        portalOnboardingDraft.enabledSubjects = Array.from(new Set((portalOnboardingDraft.enabledSubjects || []).map(function (id) { return baseSubjectIdPortal(id) + sfx; })));
-        enabledSubjectsSet = new Set(portalOnboardingDraft.enabledSubjects);
-        modelPapers = [];
-        practiceSetsCatalogCache = null;
-        rawSubjectsIndex = [];
-      }
+      portalSyncOnboardingSubjects(portalOnboardingDraft);
+      enabledSubjectsSet = new Set(portalOnboardingDraft.enabledSubjects);
+      studyMedium = portalOnboardingDraft.studyMedium === 'en' ? 'en' : 'hi';
+      modelPapers = [];
+      practiceSetsCatalogCache = null;
+      rawSubjectsIndex = [];
+      if (portalOnboardingDraft.targetTrackId) portalExamPackTrackId = portalOnboardingDraft.targetTrackId;
       portalOnboardingOpen = false;
       portalStudentAvatar = portalOnboardingDraft.studentAvatar || 'scholar';
       const chosenTheme = normalizePortalThemeId(
@@ -12997,7 +13579,10 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
         localStorage.setItem('bseb_onboarding_profile_v1', JSON.stringify({
           goalCategory: portalOnboardingDraft.goalCategory,
           board: portalOnboardingDraft.board,
-          classLevel: portalOnboardingDraft.classLevel
+          classLevel: portalOnboardingDraft.classLevel,
+          stream: portalOnboardingDraft.stream || 'pcmb',
+          targetTrackId: portalOnboardingDraft.targetTrackId || '',
+          district: portalOnboardingDraft.studentDistrict || 'Patna'
         }));
       } catch (_e) {}
       if (window.AndroidBridge && window.AndroidBridge.applyOnboardingWizardJson) {
@@ -17018,6 +17603,25 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
       if (testHubSubjectId && !isSubjectEnabled(testHubSubjectId)) {
         testHubSubjectId = null;
         changed = true;
+      }
+      if (data.goalCategory) portalOnboardingDraft.goalCategory = String(data.goalCategory);
+      if (data.board) portalOnboardingDraft.board = String(data.board);
+      if (data.classLevel) portalOnboardingDraft.classLevel = String(data.classLevel);
+      if (data.stream) portalOnboardingDraft.stream = String(data.stream);
+      if (data.targetTrackId) {
+        portalOnboardingDraft.targetTrackId = String(data.targetTrackId);
+        portalExamPackTrackId = String(data.targetTrackId);
+        changed = true;
+      }
+      if (typeof data.featureControlsJson === 'string' && data.featureControlsJson) {
+        try {
+          const parsedFc = JSON.parse(data.featureControlsJson);
+          if (parsedFc && typeof parsedFc === 'object') {
+            portalFeatureControls = parsedFc;
+            try { localStorage.setItem(PORTAL_FEATURE_CONTROLS_KEY, JSON.stringify(parsedFc)); } catch (_e) {}
+            changed = true;
+          }
+        } catch (_e) {}
       }
       if (typeof data.floatingAiBubbleEnabled === 'boolean' && typeof window.setPortalFloatingAiEnabled === 'function') {
         window.setPortalFloatingAiEnabled(data.floatingAiBubbleEnabled);

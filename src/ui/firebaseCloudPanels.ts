@@ -9,6 +9,8 @@ import type {
 } from '../services/topperService';
 import type { InspectedStudentVaultData } from '../services/adminInspectorService';
 import type { CrashReportRecord } from '../services/crashReporterService';
+import type { FeatureControlsConfig } from '../services/featureControlService';
+import type { SyncedAdminQuestion } from '../services/adminQuestionSyncService';
 
 export interface FirebaseUiContext {
   isEn: boolean;
@@ -53,8 +55,33 @@ export interface FirebaseUiContext {
 
   // Admin Dashboard & Live Student Vault Inspector
   adminModalOpen: boolean;
-  adminTab: 'users' | 'questions' | 'megatest' | 'alerts' | 'aigen' | 'uninstall' | 'cloudotp' | 'studio' | 'roles' | 'crashes';
+  adminTab: 'users' | 'questions' | 'features' | 'megatest' | 'alerts' | 'aigen' | 'uninstall' | 'cloudotp' | 'studio' | 'roles' | 'crashes';
   adminLoading: boolean;
+  adminQSyncing?: boolean;
+  adminQSyncStatus?: string;
+  adminQSubjects?: Array<{ id: string; nameEnglish: string; classTag: string; boardTag: string; chapters: Array<{ id: number; title: string }> }>;
+  adminQItems?: SyncedAdminQuestion[];
+  adminQClassFilter?: string;
+  adminQSubjectFilter?: string;
+  adminQChapterFilter?: string;
+  adminQSourceFilter?: string;
+  adminQSearch?: string;
+  adminQPage?: number;
+  adminQEditItem?: {
+    subjectId: string;
+    id: string;
+    chapterId: number;
+    question: string;
+    options: string[];
+    correctIndex: number;
+    explanation: string;
+    isCustom: boolean;
+  } | null;
+  adminQCountsByClass?: Record<string, number>;
+  adminFeatureControls?: FeatureControlsConfig;
+  adminFeatureScopeId?: string;
+  adminFeatureSaving?: boolean;
+  adminFeatureStatus?: string;
   adminError: string;
   adminEmailFilter: string;
   adminDistrictFilter: string;

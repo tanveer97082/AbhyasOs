@@ -73,7 +73,25 @@ import {
   renderHistoryAttemptCardHtml,
 } from '../utils/examUiShared';
 import { EXAM_TRACK_PACKS, getExamTrackPackById } from '../data/examTrackPacks';
-import { renderExamPackHtml, bindExamPackEvents } from '../utils/examPackUiShared';
+import { renderExamPackHtml, bindExamPackEvents, renderJeeOfficialCardHtml, renderDualDashboardHtml } from '../utils/examPackUiShared';
+import { classifySyllabusScope } from '../data/syllabusScope';
+import { ABHYAS_TRACKS } from '../ui/abhyasBrand';
+import {
+  APP_FEATURES_CATALOG,
+  FEATURE_CONTROL_SCOPES,
+  DEFAULT_FEATURE_CONTROLS,
+  PROFILE_BOARDS,
+  PROFILE_CLASSES,
+  getTracksForProfile,
+  pickDefaultTrackForProfile,
+  resolveSubjectsForStream,
+  normalizeProfileBoard,
+  normalizeProfileClassLevel,
+  normalizeProfileGoalCategory,
+  normalizeProfileStream,
+  isOfficialNoticeAutofetchEligible,
+  checkFeatureEnabledForProfile,
+} from '../utils/profileBuilderShared';
 import { bootPortalRuntime } from './portalRuntime';
 
 export interface PortalSharedDeps {
@@ -134,6 +152,24 @@ export interface PortalSharedDeps {
   getExamTrackPackById: typeof getExamTrackPackById;
   renderExamPackHtml: typeof renderExamPackHtml;
   bindExamPackEvents: typeof bindExamPackEvents;
+  renderJeeOfficialCardHtml: typeof renderJeeOfficialCardHtml;
+  renderDualDashboardHtml: typeof renderDualDashboardHtml;
+  classifySyllabusScope: typeof classifySyllabusScope;
+  ABHYAS_TRACKS: typeof ABHYAS_TRACKS;
+  APP_FEATURES_CATALOG: typeof APP_FEATURES_CATALOG;
+  FEATURE_CONTROL_SCOPES: typeof FEATURE_CONTROL_SCOPES;
+  DEFAULT_FEATURE_CONTROLS: typeof DEFAULT_FEATURE_CONTROLS;
+  PROFILE_BOARDS: typeof PROFILE_BOARDS;
+  PROFILE_CLASSES: typeof PROFILE_CLASSES;
+  getTracksForProfile: typeof getTracksForProfile;
+  pickDefaultTrackForProfile: typeof pickDefaultTrackForProfile;
+  resolveSubjectsForStream: typeof resolveSubjectsForStream;
+  normalizeProfileBoard: typeof normalizeProfileBoard;
+  normalizeProfileClassLevel: typeof normalizeProfileClassLevel;
+  normalizeProfileGoalCategory: typeof normalizeProfileGoalCategory;
+  normalizeProfileStream: typeof normalizeProfileStream;
+  isOfficialNoticeAutofetchEligible: typeof isOfficialNoticeAutofetchEligible;
+  checkFeatureEnabledForProfile: typeof checkFeatureEnabledForProfile;
 }
 
 const sharedDeps: PortalSharedDeps = {
@@ -194,6 +230,24 @@ const sharedDeps: PortalSharedDeps = {
   getExamTrackPackById,
   renderExamPackHtml,
   bindExamPackEvents,
+  renderJeeOfficialCardHtml,
+  renderDualDashboardHtml,
+  classifySyllabusScope,
+  ABHYAS_TRACKS,
+  APP_FEATURES_CATALOG,
+  FEATURE_CONTROL_SCOPES,
+  DEFAULT_FEATURE_CONTROLS,
+  PROFILE_BOARDS,
+  PROFILE_CLASSES,
+  getTracksForProfile,
+  pickDefaultTrackForProfile,
+  resolveSubjectsForStream,
+  normalizeProfileBoard,
+  normalizeProfileClassLevel,
+  normalizeProfileGoalCategory,
+  normalizeProfileStream,
+  isOfficialNoticeAutofetchEligible,
+  checkFeatureEnabledForProfile,
 };
 
 bootPortalRuntime(sharedDeps);

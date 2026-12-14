@@ -1,116 +1,61 @@
 package com.bseb.revisionnotes
 
-import android.Manifest
 import android.annotation.SuppressLint
-import android.app.Dialog
-import android.app.DownloadManager
-import android.app.NotificationChannel
-import android.app.NotificationManager
-import android.app.PendingIntent
-import android.content.BroadcastReceiver
-import android.content.ContentValues
-import android.content.Context
-import android.content.Intent
-import android.content.IntentFilter
-import android.content.pm.PackageManager
 import android.content.res.ColorStateList
-import android.content.res.Configuration
-import android.graphics.Bitmap
-import android.graphics.Canvas
 import android.graphics.Color
-import android.graphics.ColorMatrix
-import android.graphics.ColorMatrixColorFilter
-import android.graphics.Paint
-import android.graphics.RectF
 import android.graphics.Typeface
-import android.graphics.drawable.ColorDrawable
 import android.graphics.drawable.GradientDrawable
-import android.graphics.pdf.PdfRenderer
-import android.app.ActivityManager
-import android.appwidget.AppWidgetManager
-import android.content.ComponentName
-import android.graphics.BitmapFactory
-import java.io.ByteArrayOutputStream
-import android.net.ConnectivityManager
-import android.net.NetworkCapabilities
-import android.net.Uri
-import android.os.Build
-import android.os.Bundle
-import android.os.Environment
-import android.os.ParcelFileDescriptor
-import android.provider.MediaStore
-import android.provider.Settings
-import android.speech.RecognitionListener
-import android.speech.RecognizerIntent
-import android.speech.SpeechRecognizer
-import android.text.Editable
-import android.text.InputType
-import android.text.TextWatcher
-import android.util.Base64
-import android.util.Log
 import android.util.TypedValue
 import android.view.Gravity
-import android.view.HapticFeedbackConstants
-import android.view.MotionEvent
 import android.view.View
-import android.view.ViewGroup
-import android.view.Window
-import android.view.WindowManager
-import android.view.animation.OvershootInterpolator
-import android.webkit.JavascriptInterface
-import android.webkit.WebResourceRequest
-import android.webkit.WebResourceResponse
-import android.webkit.WebSettings
-import android.webkit.WebView
-import android.webkit.WebViewClient
+import android.widget.AdapterView
 import android.widget.CheckBox
-import android.widget.CompoundButton
 import android.widget.EditText
-import android.widget.FrameLayout
-import android.widget.HorizontalScrollView
-import android.widget.ImageView
 import android.widget.LinearLayout
-import android.widget.ProgressBar
 import android.widget.ScrollView
-import android.widget.SeekBar
+import android.widget.Spinner
 import android.widget.TextView
 import android.widget.Toast
-import androidx.activity.OnBackPressedCallback
-import androidx.activity.result.contract.ActivityResultContracts
-import androidx.appcompat.app.AppCompatActivity
-import androidx.core.app.NotificationCompat
-import androidx.core.app.NotificationManagerCompat
-import androidx.core.content.ContextCompat
-import androidx.core.content.FileProvider
-import androidx.core.view.WindowInsetsCompat
-import androidx.core.view.WindowInsetsControllerCompat
-import androidx.lifecycle.lifecycleScope
-import androidx.webkit.WebSettingsCompat
-import androidx.webkit.WebViewFeature
-import com.bseb.revisionnotes.databinding.DialogPrintStudioBinding
-import com.bseb.revisionnotes.databinding.DialogSearchablePickerBinding
 import com.google.android.material.bottomsheet.BottomSheetDialog
 import com.google.android.material.button.MaterialButton
-import com.google.android.material.button.MaterialButtonToggleGroup
 import com.google.android.material.card.MaterialCardView
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
-import com.google.android.material.switchmaterial.SwitchMaterial
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.Job
-import kotlinx.coroutines.launch
-import kotlinx.coroutines.runBlocking
-import kotlinx.coroutines.withContext
-import org.json.JSONArray
 import org.json.JSONObject
-import java.io.BufferedInputStream
-import java.io.ByteArrayInputStream
-import java.io.File
-import java.io.FileOutputStream
-import java.net.HttpURLConnection
-import java.net.URL
-import java.util.Locale
 import kotlin.math.roundToInt
 
+private data class NativeTrackOption(
+    val id: String,
+    val label: String,
+    val goalCategory: String
+)
+
+private val NATIVE_TRACK_CATALOG = listOf(
+    NativeTrackOption("bseb_science", "⚡ BSEB Science (Class 10–12)", "board"),
+    NativeTrackOption("cbse_science", "📗 CBSE Science (Class 10–12)", "board"),
+    NativeTrackOption("icse_science", "📐 ICSE / ISC Science", "board"),
+    NativeTrackOption("state_boards_science", "🗺️ State Boards NCERT", "board"),
+    NativeTrackOption("navodaya_jnvst", "🏫 Navodaya JNVST (Class 6 & 9)", "entrance"),
+    NativeTrackOption("sainik_school", "🛡️ Sainik School AISSEE (Class 6 & 9)", "entrance"),
+    NativeTrackOption("rms_cet", "🎖️ Rashtriya Military School CET", "entrance"),
+    NativeTrackOption("nmms_scholarship", "🏅 NMMS Scholarship (Class 8)", "entrance"),
+    NativeTrackOption("junior_olympiads", "🌟 NSEJS → IJSO (Junior Science)", "entrance"),
+    NativeTrackOption("ioqm_imo", "🧮 IOQM → INMO (Maths Olympiad)", "entrance"),
+    NativeTrackOption("simultala", "🏛️ Simultala Awasiya Entrance", "entrance"),
+    NativeTrackOption("amu_entrance", "🎓 AMU School Entrance (6/9/11)", "entrance"),
+    NativeTrackOption("jmi_entrance", "📘 JMI School Entrance", "entrance"),
+    NativeTrackOption("emrs_selection", "🌿 EMRS Selection Test", "entrance"),
+    NativeTrackOption("private_school_olympiads", "🥇 School Olympiads (SOF / SilverZone)", "entrance"),
+    NativeTrackOption("neet_ug", "🧬 NEET UG Medical", "competitive"),
+    NativeTrackOption("jee_main_adv", "🚀 JEE Main & Advanced", "competitive"),
+    NativeTrackOption("iiser_iat", "🔬 IISER IAT Research", "competitive"),
+    NativeTrackOption("olympiad_pcmb", "🏆 Senior PCMB Olympiad", "competitive")
+)
+
+private fun nativeClassBoardSuffix(classLevel: String, board: String): String = when (classLevel) {
+    "6", "7", "8", "9", "10" -> classLevel
+    "11" -> if (board == "BSEB") "bseb11" else "cb11"
+    else -> ""
+}
 
 @SuppressLint("SetTextI18n")
 internal fun MainActivity.showStudentProfileDialog() {
@@ -143,7 +88,7 @@ internal fun MainActivity.showStudentProfileDialog() {
         gravity = Gravity.CENTER_VERTICAL
     }
     topRow.addView(TextView(this).apply {
-        text = if (isEn) "👤 Student Profile" else "👤 विद्यार्थी प्रोफ़ाइल"
+        text = if (isEn) "👤 AbhyasOS Profile Builder" else "👤 AbhyasOS प्रोफ़ाइल बिल्डर"
         setTextColor(primaryInk)
         setTextSize(TypedValue.COMPLEX_UNIT_SP, 17f)
         setTypeface(null, Typeface.BOLD)
@@ -161,23 +106,28 @@ internal fun MainActivity.showStudentProfileDialog() {
     val scroll = ScrollView(this).apply {
         layoutParams = LinearLayout.LayoutParams(
             LinearLayout.LayoutParams.MATCH_PARENT,
-            (470 * dp).roundToInt()
-        ).apply { topMargin = (10 * dp).roundToInt() }
+            (510 * dp).roundToInt()
+        ).apply { topMargin = (8 * dp).roundToInt() }
     }
     val body = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
     scroll.addView(body)
     root.addView(scroll)
 
-    // Editable Student Name
-    body.addView(TextView(this).apply {
-        text = if (isEn) "Student Name" else "विद्यार्थी का नाम"
-        setTextColor(secondaryInk)
-        setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.5f)
-        setTypeface(null, Typeface.BOLD)
-    })
+    fun sectionLabel(title: String) {
+        body.addView(TextView(this).apply {
+            text = title
+            setTextColor(secondaryInk)
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.5f)
+            setTypeface(null, Typeface.BOLD)
+            setPadding(0, (4 * dp).roundToInt(), 0, (4 * dp).roundToInt())
+        })
+    }
+
+    // 1. Name
+    sectionLabel(if (isEn) "Student Name" else "विद्यार्थी का नाम")
     val etName = EditText(this).apply {
         setText(AppPreferences.getStudentName(hostActivity))
-        hint = if (isEn) "Enter your name (e.g., Student)" else "अपना नाम लिखें (जैसे: Student)"
+        hint = if (isEn) "Enter your full name" else "अपना पूरा नाम लिखें"
         setTextColor(primaryInk)
         setHintTextColor(secondaryInk)
         background = GradientDrawable().apply {
@@ -189,23 +139,15 @@ internal fun MainActivity.showStudentProfileDialog() {
         layoutParams = LinearLayout.LayoutParams(
             LinearLayout.LayoutParams.MATCH_PARENT,
             LinearLayout.LayoutParams.WRAP_CONTENT
-        ).apply {
-            topMargin = (4 * dp).roundToInt()
-            bottomMargin = (12 * dp).roundToInt()
-        }
+        ).apply { bottomMargin = (10 * dp).roundToInt() }
     }
     body.addView(etName)
 
-    // Bihar District (for Leaderboard Rank)
+    // 2. District
     val districts = AppPreferences.BIHAR_DISTRICTS
     val currentDist = AppPreferences.getStudentDistrict(this)
-    body.addView(TextView(this).apply {
-        text = if (isEn) "Bihar District (for Leaderboard Rank)" else "बिहार जिला (लीडरबोर्ड रैंक के लिए)"
-        setTextColor(secondaryInk)
-        setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.5f)
-        setTypeface(null, Typeface.BOLD)
-    })
-    val spDistrict = android.widget.Spinner(this).apply {
+    sectionLabel(if (isEn) "District (for Leaderboard Rank)" else "ज़िला (लीडरबोर्ड रैंक के लिए)")
+    val spDistrict = Spinner(this).apply {
         adapter = android.widget.ArrayAdapter(
             hostActivity,
             android.R.layout.simple_spinner_dropdown_item,
@@ -220,30 +162,329 @@ internal fun MainActivity.showStudentProfileDialog() {
         layoutParams = LinearLayout.LayoutParams(
             LinearLayout.LayoutParams.MATCH_PARENT,
             LinearLayout.LayoutParams.WRAP_CONTENT
-        ).apply {
-            topMargin = (4 * dp).roundToInt()
-            bottomMargin = (12 * dp).roundToInt()
-        }
+        ).apply { bottomMargin = (10 * dp).roundToInt() }
     }
     body.addView(spDistrict)
 
-    // Target Board Score (75% / 85% / 90%+ / 95%+)
+    // State variables for cascading profile builder
+    var selectedGoal = AppPreferences.getGoalCategory(this)
+    var selectedBoard = AppPreferences.getStudentBoard(this)
+    var selectedClass = AppPreferences.getClassLevel(this)
+    var selectedStream = AppPreferences.getStudentStream(this)
+    var selectedTrackId = AppPreferences.getTargetTrackId(this)
     var selectedTargetScore = AppPreferences.getTargetBoardScore(this)
-    body.addView(TextView(this).apply {
-        text = if (isEn) "Target Board Exam Score" else "लक्ष्य बोर्ड परीक्षा स्कोर"
+    var selectedMedium = AppPreferences.getStudyMedium(this)
+    var selectedDailyGoal = AppPreferences.getDailyTargetGoal(this)
+    val selectedBaseSubs = AppPreferences.getEnabledSubjects(this)
+        .map { AppPreferences.baseSubjectIdOf(it) }
+        .toMutableSet()
+    if (selectedBaseSubs.isEmpty()) selectedBaseSubs.addAll(listOf("biology", "physics", "chemistry", "mathematics", "english", "hindi"))
+
+    val tvAutofetchStatus = TextView(this).apply {
+        setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.2f)
+        setPadding((10 * dp).roundToInt(), (7 * dp).roundToInt(), (10 * dp).roundToInt(), (7 * dp).roundToInt())
+        background = GradientDrawable().apply {
+            cornerRadius = 9 * dp
+            setColor(unreadBg)
+            setStroke((1 * dp).roundToInt().coerceAtLeast(1), accentInk)
+        }
+        layoutParams = LinearLayout.LayoutParams(
+            LinearLayout.LayoutParams.MATCH_PARENT,
+            LinearLayout.LayoutParams.WRAP_CONTENT
+        ).apply { bottomMargin = (10 * dp).roundToInt() }
+    }
+
+    fun updateAutofetchPill() {
+        val eligible = selectedClass in setOf("9", "10", "11", "12") ||
+            selectedGoal == "entrance" || selectedGoal == "competitive"
+        tvAutofetchStatus.text = if (eligible) {
+            if (isEn) "🔔 Official Notices Auto-Fetch: ON (Active for Class $selectedClass · $selectedBoard · Track)"
+            else "🔔 आधिकारिक सूचना ऑटो-फ़ेच: चालू (कक्षा $selectedClass · $selectedBoard / प्रतियोगी ट्रैक)"
+        } else {
+            if (isEn) "🔕 Official Notices Auto-Fetch: OFF (Enabled only for Class 9–12, CBSE/BSEB Boards & Competition Exams)"
+            else "🔕 आधिकारिक सूचना ऑटो-फ़ेच: बंद (केवल कक्षा 9–12, CBSE/BSEB और प्रतियोगी परीक्षाओं के लिए)"
+        }
+        tvAutofetchStatus.setTextColor(if (eligible) accentInk else secondaryInk)
+    }
+
+    // 3. Goal Category
+    sectionLabel(if (isEn) "1. Goal Category" else "1. लक्ष्य वर्ग चुनें")
+    val goalCatRow = LinearLayout(this).apply {
+        orientation = LinearLayout.HORIZONTAL
+        layoutParams = LinearLayout.LayoutParams(
+            LinearLayout.LayoutParams.MATCH_PARENT,
+            LinearLayout.LayoutParams.WRAP_CONTENT
+        ).apply { bottomMargin = (10 * dp).roundToInt() }
+    }
+    val goalChoices = listOf(
+        "board" to if (isEn) "🏫 School Board" else "🏫 स्कूल बोर्ड",
+        "entrance" to if (isEn) "🏛️ Under-10 Exam" else "🏛️ अंडर-10 परीक्षा",
+        "competitive" to if (isEn) "🔬 NEET / JEE" else "🔬 NEET / JEE"
+    )
+    val goalBtns = mutableListOf<Pair<String, MaterialButton>>()
+
+    // Track Spinner & Subject Checkboxes refs populated below
+    val spTrack = Spinner(this).apply {
+        background = GradientDrawable().apply {
+            cornerRadius = 10 * dp
+            setColor(cardBg)
+            setStroke((1 * dp).roundToInt().coerceAtLeast(1), borderCol)
+        }
+        layoutParams = LinearLayout.LayoutParams(
+            LinearLayout.LayoutParams.MATCH_PARENT,
+            LinearLayout.LayoutParams.WRAP_CONTENT
+        ).apply { bottomMargin = (10 * dp).roundToInt() }
+    }
+    var currentTrackList = NATIVE_TRACK_CATALOG
+
+    fun refreshTrackSpinner() {
+        currentTrackList = when (selectedGoal) {
+            "entrance" -> NATIVE_TRACK_CATALOG.filter { it.goalCategory == "entrance" }
+            "competitive" -> NATIVE_TRACK_CATALOG.filter { it.goalCategory == "competitive" }
+            else -> NATIVE_TRACK_CATALOG.filter { it.goalCategory == "board" }
+        }
+        spTrack.adapter = android.widget.ArrayAdapter(
+            hostActivity,
+            android.R.layout.simple_spinner_dropdown_item,
+            currentTrackList.map { it.label }
+        )
+        val idx = currentTrackList.indexOfFirst { it.id == selectedTrackId }.takeIf { it >= 0 } ?: 0
+        spTrack.setSelection(idx)
+        selectedTrackId = currentTrackList.getOrNull(idx)?.id ?: selectedTrackId
+    }
+
+    val subTitleTv = TextView(this).apply {
         setTextColor(secondaryInk)
         setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.5f)
         setTypeface(null, Typeface.BOLD)
-    })
+    }
+    val subjectCbs = mutableListOf<Pair<String, CheckBox>>()
+
+    fun syncSubjectsFromStream() {
+        val lang = if ("urdu" in selectedBaseSubs && "hindi" !in selectedBaseSubs) "urdu" else "hindi"
+        when (selectedStream) {
+            "pcm" -> {
+                selectedBaseSubs.clear()
+                selectedBaseSubs.addAll(listOf("physics", "chemistry", "mathematics", "english", lang))
+            }
+            "pcb" -> {
+                selectedBaseSubs.clear()
+                selectedBaseSubs.addAll(listOf("biology", "physics", "chemistry", "english", lang))
+            }
+            "pcmb" -> {
+                selectedBaseSubs.clear()
+                selectedBaseSubs.addAll(listOf("biology", "physics", "chemistry", "mathematics", "english", lang))
+            }
+        }
+        subjectCbs.forEach { (baseId, cb) -> cb.isChecked = baseId in selectedBaseSubs }
+    }
+
+    fun updateSubjectHeading() {
+        subTitleTv.text = if (isEn) {
+            "Active Class $selectedClass ($selectedBoard) Subjects"
+        } else {
+            "सक्रिय कक्षा $selectedClass ($selectedBoard) विषय"
+        }
+    }
+
+    fun styleGoalCatBtns() {
+        goalBtns.forEach { (id, btn) ->
+            val active = id == selectedGoal
+            btn.backgroundTintList = ColorStateList.valueOf(if (active) accentInk else cardBg)
+            btn.setTextColor(if (active) accentBtnText else primaryInk)
+            btn.strokeColor = ColorStateList.valueOf(if (active) accentInk else borderCol)
+        }
+    }
+
+    goalChoices.forEachIndexed { idx, (gid, lbl) ->
+        val b = MaterialButton(this).apply {
+            text = lbl
+            isAllCaps = false
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 11f)
+            cornerRadius = (9 * dp).roundToInt()
+            strokeWidth = (1 * dp).roundToInt()
+            insetTop = 0
+            insetBottom = 0
+            minHeight = (38 * dp).roundToInt()
+            layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f).apply {
+                marginEnd = if (idx < goalChoices.lastIndex) (4 * dp).roundToInt() else 0
+            }
+            setOnClickListener {
+                selectedGoal = gid
+                selectedTrackId = when (gid) {
+                    "entrance" -> if ((selectedClass.toIntOrNull() ?: 12) >= 8) "junior_olympiads" else "navodaya_jnvst"
+                    "competitive" -> "neet_ug"
+                    else -> if (selectedBoard == "CBSE") "cbse_science" else "bseb_science"
+                }
+                styleGoalCatBtns()
+                refreshTrackSpinner()
+                updateAutofetchPill()
+            }
+        }
+        goalBtns.add(gid to b)
+        goalCatRow.addView(b)
+    }
+    styleGoalCatBtns()
+    body.addView(goalCatRow)
+
+    // 4. Class (6–12) + Board (BSEB / CBSE / ICSE / State Board)
+    sectionLabel(if (isEn) "2. Class (6th – 12th)" else "2. कक्षा चुनें (6th – 12th)")
+    val classRow = LinearLayout(this).apply {
+        orientation = LinearLayout.HORIZONTAL
+        layoutParams = LinearLayout.LayoutParams(
+            LinearLayout.LayoutParams.MATCH_PARENT,
+            LinearLayout.LayoutParams.WRAP_CONTENT
+        ).apply { bottomMargin = (10 * dp).roundToInt() }
+    }
+    val classBtns = mutableListOf<Pair<String, MaterialButton>>()
+    fun styleClassBtns() {
+        classBtns.forEach { (cls, btn) ->
+            val active = cls == selectedClass
+            btn.backgroundTintList = ColorStateList.valueOf(if (active) accentInk else cardBg)
+            btn.setTextColor(if (active) accentBtnText else primaryInk)
+            btn.strokeColor = ColorStateList.valueOf(if (active) accentInk else borderCol)
+        }
+    }
+    listOf("6", "7", "8", "9", "10", "11", "12").forEachIndexed { idx, cls ->
+        val b = MaterialButton(this).apply {
+            text = cls
+            isAllCaps = false
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.5f)
+            cornerRadius = (8 * dp).roundToInt()
+            strokeWidth = (1 * dp).roundToInt()
+            insetTop = 0
+            insetBottom = 0
+            minWidth = 0
+            minimumWidth = 0
+            minHeight = (36 * dp).roundToInt()
+            layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f).apply {
+                marginEnd = if (idx < 6) (4 * dp).roundToInt() else 0
+            }
+            setOnClickListener {
+                selectedClass = cls
+                styleClassBtns()
+                updateSubjectHeading()
+                updateAutofetchPill()
+            }
+        }
+        classBtns.add(cls to b)
+        classRow.addView(b)
+    }
+    styleClassBtns()
+    body.addView(classRow)
+
+    sectionLabel(if (isEn) "3. Education Board" else "3. शिक्षा बोर्ड")
+    val boardRow = LinearLayout(this).apply {
+        orientation = LinearLayout.HORIZONTAL
+        layoutParams = LinearLayout.LayoutParams(
+            LinearLayout.LayoutParams.MATCH_PARENT,
+            LinearLayout.LayoutParams.WRAP_CONTENT
+        ).apply { bottomMargin = (10 * dp).roundToInt() }
+    }
+    val boardBtns = mutableListOf<Pair<String, MaterialButton>>()
+    fun styleBoardBtns() {
+        boardBtns.forEach { (brd, btn) ->
+            val active = brd == selectedBoard
+            btn.backgroundTintList = ColorStateList.valueOf(if (active) accentInk else cardBg)
+            btn.setTextColor(if (active) accentBtnText else primaryInk)
+            btn.strokeColor = ColorStateList.valueOf(if (active) accentInk else borderCol)
+        }
+    }
+    listOf("BSEB", "CBSE", "ICSE", "State Board").forEachIndexed { idx, brd ->
+        val b = MaterialButton(this).apply {
+            text = if (brd == "State Board") "State" else brd
+            isAllCaps = false
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.5f)
+            cornerRadius = (8 * dp).roundToInt()
+            strokeWidth = (1 * dp).roundToInt()
+            insetTop = 0
+            insetBottom = 0
+            minWidth = 0
+            minimumWidth = 0
+            minHeight = (36 * dp).roundToInt()
+            layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f).apply {
+                marginEnd = if (idx < 3) (4 * dp).roundToInt() else 0
+            }
+            setOnClickListener {
+                selectedBoard = brd
+                styleBoardBtns()
+                updateSubjectHeading()
+                updateAutofetchPill()
+            }
+        }
+        boardBtns.add(brd to b)
+        boardRow.addView(b)
+    }
+    styleBoardBtns()
+    body.addView(boardRow)
+
+    // 5. Target Exam Track
+    sectionLabel(if (isEn) "4. Target Competition / Board Track" else "4. लक्ष्य परीक्षा / बोर्ड ट्रैक")
+    refreshTrackSpinner()
+    spTrack.onItemSelectedListener = object : AdapterView.OnItemSelectedListener {
+        override fun onItemSelected(parent: AdapterView<*>?, view: View?, position: Int, id: Long) {
+            selectedTrackId = currentTrackList.getOrNull(position)?.id ?: selectedTrackId
+            updateAutofetchPill()
+        }
+        override fun onNothingSelected(parent: AdapterView<*>?) {}
+    }
+    body.addView(spTrack)
+
+    // Auto-fetch info pill
+    updateAutofetchPill()
+    body.addView(tvAutofetchStatus)
+
+    // 6. Stream Preset (PCMB / PCM / PCB / Custom)
+    sectionLabel(if (isEn) "5. Subject Stream" else "5. विषय स्ट्रीम")
+    val streamRow = LinearLayout(this).apply {
+        orientation = LinearLayout.HORIZONTAL
+        layoutParams = LinearLayout.LayoutParams(
+            LinearLayout.LayoutParams.MATCH_PARENT,
+            LinearLayout.LayoutParams.WRAP_CONTENT
+        ).apply { bottomMargin = (10 * dp).roundToInt() }
+    }
+    val streamBtns = mutableListOf<Pair<String, MaterialButton>>()
+    fun styleStreamBtns() {
+        streamBtns.forEach { (st, btn) ->
+            val active = st == selectedStream
+            btn.backgroundTintList = ColorStateList.valueOf(if (active) accentInk else cardBg)
+            btn.setTextColor(if (active) accentBtnText else primaryInk)
+            btn.strokeColor = ColorStateList.valueOf(if (active) accentInk else borderCol)
+        }
+    }
+    listOf("pcmb" to "PCMB", "pcm" to "PCM", "pcb" to "PCB", "custom" to "Custom").forEachIndexed { idx, (st, lbl) ->
+        val b = MaterialButton(this).apply {
+            text = lbl
+            isAllCaps = false
+            setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.5f)
+            cornerRadius = (8 * dp).roundToInt()
+            strokeWidth = (1 * dp).roundToInt()
+            insetTop = 0
+            insetBottom = 0
+            minHeight = (36 * dp).roundToInt()
+            layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f).apply {
+                marginEnd = if (idx < 3) (4 * dp).roundToInt() else 0
+            }
+            setOnClickListener {
+                selectedStream = st
+                styleStreamBtns()
+                syncSubjectsFromStream()
+            }
+        }
+        streamBtns.add(st to b)
+        streamRow.addView(b)
+    }
+    styleStreamBtns()
+    body.addView(streamRow)
+
+    // 7. Target Score
+    sectionLabel(if (isEn) "Target Exam Score" else "लक्ष्य परीक्षा स्कोर")
     val scoreRow = LinearLayout(this).apply {
         orientation = LinearLayout.HORIZONTAL
         layoutParams = LinearLayout.LayoutParams(
             LinearLayout.LayoutParams.MATCH_PARENT,
             LinearLayout.LayoutParams.WRAP_CONTENT
-        ).apply {
-            topMargin = (5 * dp).roundToInt()
-            bottomMargin = (12 * dp).roundToInt()
-        }
+        ).apply { bottomMargin = (10 * dp).roundToInt() }
     }
     val scoreBtns = mutableListOf<Pair<Int, MaterialButton>>()
     fun styleScoreBtns() {
@@ -263,7 +504,7 @@ internal fun MainActivity.showStudentProfileDialog() {
             strokeWidth = (1 * dp).roundToInt()
             insetTop = 0
             insetBottom = 0
-            minHeight = (38 * dp).roundToInt()
+            minHeight = (36 * dp).roundToInt()
             layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f).apply {
                 marginEnd = if (sc != 95) (5 * dp).roundToInt() else 0
             }
@@ -278,23 +519,14 @@ internal fun MainActivity.showStudentProfileDialog() {
     styleScoreBtns()
     body.addView(scoreRow)
 
-    // Study Medium Selector
-    var selectedMedium = AppPreferences.getStudyMedium(this)
-    body.addView(TextView(this).apply {
-        text = if (isEn) "Study Medium" else "अध्ययन माध्यम"
-        setTextColor(secondaryInk)
-        setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.5f)
-        setTypeface(null, Typeface.BOLD)
-    })
+    // 8. Study Medium Selector
+    sectionLabel(if (isEn) "Study Medium" else "अध्ययन माध्यम")
     val medRow = LinearLayout(this).apply {
         orientation = LinearLayout.HORIZONTAL
         layoutParams = LinearLayout.LayoutParams(
             LinearLayout.LayoutParams.MATCH_PARENT,
             LinearLayout.LayoutParams.WRAP_CONTENT
-        ).apply {
-            topMargin = (5 * dp).roundToInt()
-            bottomMargin = (12 * dp).roundToInt()
-        }
+        ).apply { bottomMargin = (10 * dp).roundToInt() }
     }
     val btnMedHi = MaterialButton(this).apply {
         text = "हिंदी माध्यम"
@@ -332,23 +564,14 @@ internal fun MainActivity.showStudentProfileDialog() {
     medRow.addView(btnMedEn)
     body.addView(medRow)
 
-    // Daily Study Goal (Questions / day)
-    var selectedDailyGoal = AppPreferences.getDailyTargetGoal(this)
-    body.addView(TextView(this).apply {
-        text = if (isEn) "Daily Practice Goal (Questions / Day)" else "दैनिक अभ्यास लक्ष्य (प्रश्न / दिन)"
-        setTextColor(secondaryInk)
-        setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.5f)
-        setTypeface(null, Typeface.BOLD)
-    })
+    // 9. Daily Study Goal
+    sectionLabel(if (isEn) "Daily Practice Goal (Questions / Day)" else "दैनिक अभ्यास लक्ष्य (प्रश्न / दिन)")
     val goalRow = LinearLayout(this).apply {
         orientation = LinearLayout.HORIZONTAL
         layoutParams = LinearLayout.LayoutParams(
             LinearLayout.LayoutParams.MATCH_PARENT,
             LinearLayout.LayoutParams.WRAP_CONTENT
-        ).apply {
-            topMargin = (5 * dp).roundToInt()
-            bottomMargin = (12 * dp).roundToInt()
-        }
+        ).apply { bottomMargin = (10 * dp).roundToInt() }
     }
     val goalBtns = mutableListOf<Pair<Int, MaterialButton>>()
     fun styleGoalBtns() {
@@ -368,7 +591,7 @@ internal fun MainActivity.showStudentProfileDialog() {
             strokeWidth = (1 * dp).roundToInt()
             insetTop = 0
             insetBottom = 0
-            minHeight = (38 * dp).roundToInt()
+            minHeight = (36 * dp).roundToInt()
             layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f).apply {
                 marginEnd = if (g != 60) (5 * dp).roundToInt() else 0
             }
@@ -380,14 +603,9 @@ internal fun MainActivity.showStudentProfileDialog() {
     styleGoalBtns()
     body.addView(goalRow)
 
-    // Active Subjects multi-select checkboxes
-    val selectedSubs = AppPreferences.getEnabledSubjects(this).toMutableSet()
-    body.addView(TextView(this).apply {
-        text = if (isEn) "Active Class 12 Subjects" else "सक्रिय कक्षा 12 विषय"
-        setTextColor(secondaryInk)
-        setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.5f)
-        setTypeface(null, Typeface.BOLD)
-    })
+    // 10. Dynamic Class/Board Subjects checkboxes
+    updateSubjectHeading()
+    body.addView(subTitleTv)
     val subBox = LinearLayout(this).apply {
         orientation = LinearLayout.VERTICAL
         setPadding((10 * dp).roundToInt(), (6 * dp).roundToInt(), (10 * dp).roundToInt(), (6 * dp).roundToInt())
@@ -413,22 +631,25 @@ internal fun MainActivity.showStudentProfileDialog() {
         "hindi" to if (isEn) "Hindi (हिंदी)" else "हिंदी (Hindi)",
         "urdu" to if (isEn) "Urdu (उर्दू)" else "उर्दू (Urdu)"
     )
-    subjectChoices.forEach { (sid, lbl) ->
+    subjectChoices.forEach { (baseSid, lbl) ->
         val cb = CheckBox(this).apply {
             text = lbl
-            isChecked = sid in selectedSubs
+            isChecked = baseSid in selectedBaseSubs
             setTextColor(primaryInk)
             buttonTintList = ColorStateList.valueOf(accentInk)
             setOnCheckedChangeListener { _, checked ->
                 if (checked) {
-                    selectedSubs.add(sid)
-                } else if (selectedSubs.size > 1) {
-                    selectedSubs.remove(sid)
+                    selectedBaseSubs.add(baseSid)
+                } else if (selectedBaseSubs.size > 1) {
+                    selectedBaseSubs.remove(baseSid)
                 } else {
                     isChecked = true
                 }
+                selectedStream = "custom"
+                styleStreamBtns()
             }
         }
+        subjectCbs.add(baseSid to cb)
         subBox.addView(cb)
     }
     body.addView(subBox)
@@ -511,7 +732,7 @@ internal fun MainActivity.showStudentProfileDialog() {
 
     // Save Profile Button
     val btnSaveProfile = MaterialButton(this).apply {
-        text = if (isEn) "✓ Save Student Profile" else "✓ प्रोफ़ाइल सहेजें"
+        text = if (isEn) "✓ Save Profile & Sync App" else "✓ प्रोफ़ाइल सहेजें व सिंक करें"
         isAllCaps = false
         cornerRadius = (10 * dp).roundToInt()
         backgroundTintList = ColorStateList.valueOf(accentInk)
@@ -523,20 +744,30 @@ internal fun MainActivity.showStudentProfileDialog() {
         setOnClickListener {
             val cleanName = etName.text?.toString()?.trim().orEmpty().take(36).ifBlank { "Student" }
             val pickedDistrict = districts.getOrElse(spDistrict.selectedItemPosition) { "Patna" }
+            val suffix = nativeClassBoardSuffix(selectedClass, selectedBoard)
+            val resolvedSubjects = selectedBaseSubs.map { "${it}$suffix" }.toSet()
             AppPreferences.setStudentName(hostActivity, cleanName)
             AppPreferences.setStudentDistrict(hostActivity, pickedDistrict)
+            AppPreferences.setGoalCategory(hostActivity, selectedGoal)
+            AppPreferences.setStudentBoard(hostActivity, selectedBoard)
+            AppPreferences.setClassLevel(hostActivity, selectedClass)
+            AppPreferences.setStudentStream(hostActivity, selectedStream)
+            AppPreferences.setTargetTrackId(hostActivity, selectedTrackId)
             AppPreferences.setTargetBoardScore(hostActivity, selectedTargetScore)
             AppPreferences.setStudyMedium(hostActivity, selectedMedium)
             printState = printState.copy(studyMedium = selectedMedium)
             AppPreferences.setDailyTargetGoal(hostActivity, selectedDailyGoal)
-            AppPreferences.setEnabledSubjects(hostActivity, selectedSubs)
+            AppPreferences.setEnabledSubjects(hostActivity, resolvedSubjects)
             ExamCountdownWidgetProvider.updateAllWidgets(hostActivity)
             applyMediumLocalizationToChrome()
+            refreshOfficialNoticesBadgeAsync()
+            renderNotesSubjectsLanding()
             pushNativeStateToWebViews()
             dialog.dismiss()
             Toast.makeText(
                 hostActivity,
-                if (selectedMedium == StudyMedium.ENGLISH) "✓ Student Profile saved!" else "✓ विद्यार्थी प्रोफ़ाइल सहेजी गई!",
+                if (selectedMedium == StudyMedium.ENGLISH) "✓ Profile updated (Class $selectedClass · $selectedBoard)!"
+                else "✓ प्रोफ़ाइल सहेजी गई (कक्षा $selectedClass · $selectedBoard)!",
                 Toast.LENGTH_SHORT
             ).show()
         }
@@ -546,5 +777,3 @@ internal fun MainActivity.showStudentProfileDialog() {
     dialog.setContentView(root)
     dialog.show()
 }
-
-

@@ -152,6 +152,12 @@ object AppPreferences {
     internal const val KEY_WIDGET_EXAM_DATE = "widget_countdown_exam_date"
     internal const val KEY_DEVICE_UUID = "zero_login_device_uuid"
     internal const val KEY_STUDENT_DISTRICT = "student_bihar_district"
+    internal const val KEY_GOAL_CATEGORY = "student_profile_goal_category"
+    internal const val KEY_STUDENT_BOARD = "student_profile_board"
+    internal const val KEY_CLASS_LEVEL = "student_profile_class_level"
+    internal const val KEY_STREAM = "student_profile_stream"
+    internal const val KEY_TARGET_TRACK_ID = "student_profile_target_track_id"
+    internal const val KEY_FEATURE_CONTROLS_JSON = "app_feature_controls_json_v1"
     internal const val KEY_PENDING_LEADERBOARD_QUEUE = "pending_leaderboard_queue_v1"
     internal const val KEY_CACHED_LEADERBOARD_JSON = "cached_leaderboard_v1"
     internal const val KEY_CACHED_LIVE_EVENT_JSON = "cached_live_event_v1"
@@ -763,6 +769,146 @@ object AppPreferences {
         } catch (_: Exception) {
             // Ignore malformed JSON array
         }
+    }
+
+    fun getGoalCategory(context: Context): String {
+        val raw = prefs(context).getString(KEY_GOAL_CATEGORY, "board").orEmpty().trim().lowercase()
+        return when (raw) {
+            "entrance", "top_level_under10", "foundation_6_10" -> "entrance"
+            "competitive", "competitive_entrances" -> "competitive"
+            else -> "board"
+        }
+    }
+
+    fun setGoalCategory(context: Context, goalCategory: String) {
+        val norm = when (goalCategory.trim().lowercase()) {
+            "entrance", "top_level_under10", "foundation_6_10" -> "entrance"
+            "competitive", "competitive_entrances" -> "competitive"
+            else -> "board"
+        }
+        prefs(context).edit().putString(KEY_GOAL_CATEGORY, norm).apply()
+    }
+
+    fun getStudentBoard(context: Context): String {
+        val raw = prefs(context).getString(KEY_STUDENT_BOARD, "BSEB").orEmpty().trim()
+        return when (raw.uppercase()) {
+            "CBSE", "NCERT" -> "CBSE"
+            "ICSE" -> "ICSE"
+            "STATE BOARD", "STATE" -> "State Board"
+            else -> "BSEB"
+        }
+    }
+
+    fun setStudentBoard(context: Context, board: String) {
+        val norm = when (board.trim().uppercase()) {
+            "CBSE", "NCERT" -> "CBSE"
+            "ICSE" -> "ICSE"
+            "STATE BOARD", "STATE" -> "State Board"
+            else -> "BSEB"
+        }
+        prefs(context).edit().putString(KEY_STUDENT_BOARD, norm).apply()
+    }
+
+    fun getClassLevel(context: Context): String {
+        val raw = prefs(context).getString(KEY_CLASS_LEVEL, "").orEmpty().trim().removeSuffix("th")
+        if (raw in setOf("6", "7", "8", "9", "10", "11", "12")) return raw
+        val subs = getEnabledSubjects(context)
+        val firstSuffix = subs.firstNotNullOfOrNull { classSuffixOf(it).takeIf { s -> s.isNotEmpty() } } ?: ""
+        return when {
+            firstSuffix in setOf("6", "7", "8", "9", "10") -> firstSuffix
+            firstSuffix == "cb11" || firstSuffix == "bseb11" || firstSuffix == "11" -> "11"
+            else -> "12"
+        }
+    }
+
+    fun setClassLevel(context: Context, classLevel: String) {
+        val clean = classLevel.trim().removeSuffix("th")
+        val norm = if (clean in setOf("6", "7", "8", "9", "10", "11", "12")) clean else "12"
+        prefs(context).edit().putString(KEY_CLASS_LEVEL, norm).apply()
+    }
+
+    fun getStudentStream(context: Context): String {
+        val raw = prefs(context).getString(KEY_STREAM, "pcmb").orEmpty().trim().lowercase()
+        return if (raw in setOf("pcmb", "pcm", "pcb", "custom")) raw else "pcmb"
+    }
+
+    fun setStudentStream(context: Context, stream: String) {
+        val clean = stream.trim().lowercase()
+        val norm = if (clean in setOf("pcmb", "pcm", "pcb", "custom")) clean else "pcmb"
+        prefs(context).edit().putString(KEY_STREAM, norm).apply()
+    }
+
+    fun getTargetTrackId(context: Context): String =
+        prefs(context).getString(KEY_TARGET_TRACK_ID, "bseb_science").orEmpty().trim().ifBlank { "bseb_science" }
+
+    fun setTargetTrackId(context: Context, trackId: String) {
+        val clean = trackId.trim().take(64).ifBlank { "bseb_science" }
+        prefs(context).edit().putString(KEY_TARGET_TRACK_ID, clean).apply()
+    }
+
+    fun getFeatureControlsJson(context: Context): String {
+        val raw = prefs(context).getString(KEY_FEATURE_CONTROLS_JSON, "{}").orEmpty()
+        return if (raw.isBlank()) "{}" else raw
+    }
+
+    fun setFeatureControlsJson(context: Context, json: String) {
+        runCatching {
+            val obj = JSONObject(json.ifBlank { "{}" })
+            prefs(context).edit().putString(KEY_FEATURE_CONTROLS_JSON, obj.toString()).apply()
+        }
+    }
+
+    private val COMPETITION_TRACK_IDS = setOf(
+        "navodaya_jnvst", "sainik_school", "rms_cet", "nmms_scholarship",
+        "junior_olympiads", "ioqm_imo", "simultala", "amu_entrance",
+        "jmi_entrance", "emrs_selection", "private_school_olympiads",
+        "neet_ug", "jee_main_adv", "iiser_iat", "olympiad_pcmb"
+    )
+
+    fun isOfficialNoticeAutofetchEligible(context: Context): Boolean {
+        val cls = getClassLevel(context)
+        if (cls in setOf("9", "10", "11", "12")) return true
+        val goal = getGoalCategory(context)
+        if (goal == "competitive" || goal == "entrance") return true
+        val tid = getTargetTrackId(context)
+        return tid in COMPETITION_TRACK_IDS
+    }
+
+    fun isFeatureEnabled(context: Context, featureId: String): Boolean {
+        val raw = getFeatureControlsJson(context)
+        val obj = runCatching { JSONObject(raw) }.getOrNull() ?: return true
+        val scopesObj = obj.optJSONObject("scopes") ?: return true
+        val cls = getClassLevel(context)
+        val board = getStudentBoard(context)
+        val goal = getGoalCategory(context)
+        val tid = getTargetTrackId(context)
+        val matchingScopes = mutableListOf("class_$cls")
+        matchingScopes.add(
+            when (board) {
+                "BSEB" -> "board_bseb"
+                "CBSE" -> "board_cbse"
+                "ICSE" -> "board_icse"
+                else -> "board_state"
+            }
+        )
+        if (goal == "entrance" || tid in setOf(
+                "navodaya_jnvst", "sainik_school", "rms_cet", "nmms_scholarship",
+                "junior_olympiads", "ioqm_imo", "simultala", "amu_entrance",
+                "jmi_entrance", "emrs_selection", "private_school_olympiads"
+            )
+        ) {
+            matchingScopes.add("comp_under10")
+        }
+        if (goal == "competitive" || tid in setOf("neet_ug", "jee_main_adv", "iiser_iat", "olympiad_pcmb")) {
+            matchingScopes.add("comp_senior")
+        }
+        for (scopeId in matchingScopes) {
+            val sObj = scopesObj.optJSONObject(scopeId) ?: continue
+            if (sObj.has(featureId) && !sObj.optBoolean(featureId, true)) {
+                return false
+            }
+        }
+        return true
     }
 
 }

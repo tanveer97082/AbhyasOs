@@ -3,6 +3,12 @@ import type { CrashReportRecord } from '../services/crashReporterService';
 import type { UserRole } from '../services/masterFirebase';
 import { BIHAR_DISTRICTS } from '../data/communitySync';
 import {
+  APP_FEATURES_CATALOG,
+  DEFAULT_FEATURE_CONTROLS,
+  FEATURE_CONTROL_SCOPES,
+  type AppFeatureId,
+} from '../services/featureControlService';
+import {
   BANK_SUBJECTS,
   BANK_TRACKS,
   loadImportedQuestions,
@@ -459,7 +465,10 @@ export function renderAdminDashboardModalHtml(ctx: FirebaseUiContext): string {
               👥 ${escHtml(t(ctx.isEn, 'User Directory & Roles', 'उपयोगकर्ता व भूमिकाएँ'))}
             </button>
             <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'questions' ? 'active' : ''}" data-admin-tab="questions">
-              📚 ${escHtml(t(ctx.isEn, 'Question Manager', 'प्रश्न मैनेजर'))}
+              📚 ${escHtml(t(ctx.isEn, 'Question Sync & Bank', 'पूर्ण प्रश्न सिंक व बैंक'))}
+            </button>
+            <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'features' ? 'active' : ''}" data-admin-tab="features">
+              🎛️ ${escHtml(t(ctx.isEn, 'Feature Controls', 'फ़ीचर नियंत्रण'))}
             </button>
             <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'megatest' ? 'active' : ''}" data-admin-tab="megatest">
               🧪 ${escHtml(t(ctx.isEn, 'Mega Test Configurator', 'मेगा टेस्ट कॉन्फ़िगरेटर'))}
@@ -493,7 +502,9 @@ export function renderAdminDashboardModalHtml(ctx: FirebaseUiContext): string {
               ? renderAdminCrashReportsPanelHtml(ctx)
               : ctx.adminTab === 'questions'
                 ? renderAdminQuestionsPanelHtml(ctx)
-                : ctx.adminTab === 'megatest'
+                : ctx.adminTab === 'features'
+                  ? renderAdminFeaturesPanelHtml(ctx)
+                  : ctx.adminTab === 'megatest'
                   ? renderAdminMegaTestPanelHtml(ctx)
                   : ctx.adminTab === 'alerts'
                     ? renderAdminAlertsPanelHtml(ctx)
@@ -773,29 +784,287 @@ print('Generated', len(questions), 'questions -> abhyas_questions.json / abhyas_
 
 function renderAdminQuestionsPanelHtml(ctx: FirebaseUiContext): string {
   const importedCount = loadImportedQuestions().length;
+  const allItems = ctx.adminQItems || [];
+  const allSubjects = ctx.adminQSubjects || [];
+  const clsFilter = ctx.adminQClassFilter || 'all';
+  const subFilter = ctx.adminQSubjectFilter || 'all';
+  const chFilter = ctx.adminQChapterFilter || 'all';
+  const srcFilter = ctx.adminQSourceFilter || 'all';
+  const qSearch = (ctx.adminQSearch || '').trim().toLowerCase();
+  const pageSize = 25;
+
+  const visibleSubjects =
+    clsFilter === 'all'
+      ? allSubjects
+      : allSubjects.filter((s) => s.classTag === clsFilter);
+  const selectedSubMeta = visibleSubjects.find((s) => s.id === subFilter) || null;
+  const visibleChapters = selectedSubMeta ? selectedSubMeta.chapters : [];
+
+  const filtered = allItems.filter((item) => {
+    if (clsFilter !== 'all' && item.classTag !== clsFilter) return false;
+    if (subFilter !== 'all' && item.subjectId !== subFilter) return false;
+    if (chFilter !== 'all' && String(item.chapterId) !== chFilter) return false;
+    if (srcFilter !== 'all' && item.source !== srcFilter) return false;
+    if (qSearch) {
+      const hay = `${item.id} ${item.question} ${item.chapterTitle} ${item.subjectLabel} ${item.explanation}`.toLowerCase();
+      if (!hay.includes(qSearch)) return false;
+    }
+    return true;
+  });
+
+  const totalPages = Math.max(1, Math.ceil(filtered.length / pageSize));
+  const curPage = Math.max(0, Math.min(totalPages - 1, ctx.adminQPage || 0));
+  const pageItems = filtered.slice(curPage * pageSize, (curPage + 1) * pageSize);
+  const countsByClass = ctx.adminQCountsByClass || {};
+  const classTagsOrder = ['6', '7', '8', '9', '10', '11', '12', 'Exam Pack'];
+  const editQ = ctx.adminQEditItem || null;
+
   return `
     <div class="fb-modal-body">
-      <div class="fb-filter-bar">
-        <select id="selQbTrack" class="fb-input">
-          <option value="All">${escHtml(t(ctx.isEn, 'All Tracks', 'सभी ट्रैक'))}</option>
-          ${BANK_TRACKS.map((tr) => `<option value="${escHtml(tr)}">${escHtml(tr)}</option>`).join('')}
-        </select>
-        <select id="selQbSubject" class="fb-input">
-          <option value="All">${escHtml(t(ctx.isEn, 'All Subjects', 'सभी विषय'))}</option>
-          ${BANK_SUBJECTS.map((s) => `<option value="${escHtml(s)}">${escHtml(s)}</option>`).join('')}
-        </select>
-        <button type="button" class="btn btn-sm" id="btnQbSampleJson">⬇ ${escHtml(t(ctx.isEn, 'Download Sample JSON', 'सैंपल JSON'))}</button>
-        <button type="button" class="btn btn-sm" id="btnQbSampleCsv">⬇ ${escHtml(t(ctx.isEn, 'Download Sample CSV', 'सैंपल CSV'))}</button>
-        <button type="button" class="btn btn-primary btn-sm" id="btnQbExport">⬇ ${escHtml(t(ctx.isEn, 'Export Filtered Bank', 'बैंक एक्सपोर्ट'))}</button>
+      <div class="fb-filter-bar" style="justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">
+        <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+          <span class="fb-tag-pill">📚 ${escHtml(t(ctx.isEn, `Total Synced: ${allItems.length} Qs`, `कुल सिंक प्रश्न: ${allItems.length}`))}</span>
+          <span class="fb-tag-pill">🗂️ ${allSubjects.length} ${escHtml(t(ctx.isEn, 'Subjects', 'विषय'))}</span>
+          <span class="fb-tag-pill">📥 ${importedCount} ${escHtml(t(ctx.isEn, 'Imported', 'इंपोर्टेड'))}</span>
+        </div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;">
+          <button type="button" class="btn btn-primary btn-sm" id="btnAdminSyncFullBank" ${ctx.adminQSyncing ? 'disabled' : ''}>
+            ${ctx.adminQSyncing ? '⏳ ' + escHtml(t(ctx.isEn, 'Syncing All Banks...', 'सभी प्रश्न सिंक हो रहे...')) : '🔄 ' + escHtml(t(ctx.isEn, 'Sync All Questions (6–12 + Packs + Cloud)', 'पूरा प्रश्न बैंक सिंक करें'))}
+          </button>
+          <button type="button" class="btn btn-sm" id="btnAdminNewQOpen">➕ ${escHtml(t(ctx.isEn, 'Add Question', 'नया प्रश्न'))}</button>
+        </div>
       </div>
-      <div class="fb-inline-ok" style="margin:8px 0;">📚 ${escHtml(t(ctx.isEn, `Imported bank: ${importedCount} question(s) (Class 6-12, CBSE/ICSE/BSEB/Entrance). Schema: question, options[4], answer (0-3 or A-D), subject, track, class, chapter, explanation.`, `इंपोर्टेड बैंक: ${importedCount} प्रश्न (कक्षा 6-12, CBSE/ICSE/BSEB/Entrance)। स्कीमा: question, options[4], answer (0-3 या A-D), subject, track, class, chapter, explanation.`))}</div>
-      <textarea id="txtQbImport" class="fb-input fb-admin-module-textarea" placeholder="Paste JSON ([{...}]) or CSV here, or upload a file below..."></textarea>
-      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px;">
-        <input type="file" id="fileQbImport" accept=".json,.csv,text/csv,application/json" class="fb-input" />
-        <button type="button" class="btn btn-sm" id="btnQbValidate">✓ ${escHtml(t(ctx.isEn, 'Validate Import', 'इंपोर्ट जाँचें'))}</button>
-        <button type="button" class="btn btn-primary btn-sm" id="btnQbPublish" disabled>🚀 ${escHtml(t(ctx.isEn, 'Publish Validated Questions', 'जाँचे प्रश्न प्रकाशित करें'))}</button>
+
+      ${ctx.adminQSyncStatus ? `<div class="fb-inline-ok" style="margin:6px 0;">${escHtml(ctx.adminQSyncStatus)}</div>` : ''}
+
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin:6px 0;">
+        <button type="button" class="btn btn-sm ${clsFilter === 'all' ? 'btn-primary' : ''}" data-admin-q-class="all">All (${allItems.length})</button>
+        ${classTagsOrder
+          .map((ct) => {
+            const cnt = countsByClass[ct] || 0;
+            const lbl = ct === 'Exam Pack' ? 'Exam Packs' : `Class ${ct}`;
+            return `<button type="button" class="btn btn-sm ${clsFilter === ct ? 'btn-primary' : ''}" data-admin-q-class="${escHtml(ct)}">${escHtml(lbl)} (${cnt})</button>`;
+          })
+          .join('')}
       </div>
-      <div id="qbImportStatus" class="fb-cell-sub" style="margin-top:8px;" role="status"></div>
+
+      <div class="fb-filter-bar" style="gap:6px;flex-wrap:wrap;">
+        <select id="selAdminQSubject" class="fb-input" style="min-width:170px;">
+          <option value="all">${escHtml(t(ctx.isEn, `All Subjects (${visibleSubjects.length})`, `सभी विषय (${visibleSubjects.length})`))}</option>
+          ${visibleSubjects
+            .map(
+              (s) =>
+                `<option value="${escHtml(s.id)}" ${subFilter === s.id ? 'selected' : ''}>${escHtml(s.nameEnglish)} (Cl ${escHtml(s.classTag)} ${escHtml(s.boardTag)})</option>`,
+            )
+            .join('')}
+        </select>
+        <select id="selAdminQChapter" class="fb-input" style="min-width:150px;">
+          <option value="all">${escHtml(t(ctx.isEn, 'All Chapters', 'सभी अध्याय'))}</option>
+          ${visibleChapters
+            .map(
+              (c) =>
+                `<option value="${escHtml(String(c.id))}" ${chFilter === String(c.id) ? 'selected' : ''}>Ch ${c.id}: ${escHtml(c.title.slice(0, 32))}</option>`,
+            )
+            .join('')}
+        </select>
+        <select id="selAdminQSource" class="fb-input">
+          <option value="all" ${srcFilter === 'all' ? 'selected' : ''}>${escHtml(t(ctx.isEn, 'All Sources', 'सभी स्रोत'))}</option>
+          <option value="chapter_mcq" ${srcFilter === 'chapter_mcq' ? 'selected' : ''}>Chapter MCQs</option>
+          <option value="expected_2027" ${srcFilter === 'expected_2027' ? 'selected' : ''}>Expected / VVI</option>
+          <option value="practice_bank" ${srcFilter === 'practice_bank' ? 'selected' : ''}>Practice Extra Bank</option>
+          <option value="exam_pack" ${srcFilter === 'exam_pack' ? 'selected' : ''}>Competition Exam Packs</option>
+          <option value="imported_local" ${srcFilter === 'imported_local' ? 'selected' : ''}>Imported Bank</option>
+          <option value="cloud_bank" ${srcFilter === 'cloud_bank' ? 'selected' : ''}>Cloud / Edited</option>
+        </select>
+        <input type="search" id="inpAdminQSearch" class="fb-input" style="flex:1;min-width:180px;" value="${escHtml(ctx.adminQSearch || '')}" placeholder="${escHtml(t(ctx.isEn, 'Search ID, question, topic...', 'ID, प्रश्न या अध्याय खोजें...'))}" />
+      </div>
+
+      ${
+        editQ
+          ? `
+        <div class="fb-crash-card is-open" style="margin:8px 0;border-color:#2563EB;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+            <strong>✏️ ${escHtml(editQ.isCustom ? t(ctx.isEn, 'Add New Question', 'नया प्रश्न जोड़ें') : t(ctx.isEn, 'Edit & Sync Question', 'प्रश्न संपादित व सिंक करें'))}</strong>
+            <button type="button" class="btn btn-sm" id="btnAdminQEditCancel">✕</button>
+          </div>
+          <div class="fb-admin-module-grid" style="margin-bottom:6px;">
+            <label>Subject ID<input type="text" id="inpAdminQEditSub" class="fb-input" style="width:100%;" value="${escHtml(editQ.subjectId)}" ${editQ.isCustom ? '' : 'readonly'} /></label>
+            <label>Question ID<input type="text" id="inpAdminQEditId" class="fb-input" style="width:100%;" value="${escHtml(editQ.id)}" ${editQ.isCustom ? '' : 'readonly'} /></label>
+            <label>Chapter #<input type="number" id="inpAdminQEditCh" class="fb-input" style="width:100%;" min="1" value="${escHtml(String(editQ.chapterId || 1))}" /></label>
+            <label>Correct Option<select id="selAdminQEditAns" class="fb-input" style="width:100%;">${[0, 1, 2, 3].map((i) => `<option value="${i}" ${editQ.correctIndex === i ? 'selected' : ''}>Option ${String.fromCharCode(65 + i)}</option>`).join('')}</select></label>
+          </div>
+          <textarea id="txtAdminQEditText" class="fb-input fb-admin-module-textarea" rows="2" placeholder="Question text...">${escHtml(editQ.question)}</textarea>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px;">
+            ${[0, 1, 2, 3]
+              .map(
+                (i) =>
+                  `<input type="text" id="inpAdminQEditOpt_${i}" class="fb-input" value="${escHtml(editQ.options[i] || '')}" placeholder="Option ${String.fromCharCode(65 + i)}" />`,
+              )
+              .join('')}
+          </div>
+          <input type="text" id="inpAdminQEditExp" class="fb-input" style="width:100%;margin-top:6px;" value="${escHtml(editQ.explanation || '')}" placeholder="Explanation..." />
+          <div style="margin-top:8px;display:flex;gap:8px;align-items:center;">
+            <button type="button" class="btn btn-primary btn-sm" id="btnAdminQEditSave">💾 ${escHtml(t(ctx.isEn, 'Save & Sync to Firestore + App', 'Firestore व ऐप में सेव करें'))}</button>
+          </div>
+        </div>
+      `
+          : ''
+      }
+
+      ${
+        allItems.length === 0
+          ? `<div class="fb-empty-box">${escHtml(t(ctx.isEn, 'Click "Sync All Questions" above to load all Class 6–12 subjects, practice banks, competition exam packs & cloud overrides.', 'कक्षा 6–12, प्रैक्टिस बैंक और प्रतियोगी परीक्षा के सभी प्रश्न देखने के लिए ऊपर "पूरा प्रश्न बैंक सिंक करें" दबाएँ।'))}</div>`
+          : `
+        <div style="display:flex;justify-content:space-between;align-items:center;margin:6px 0;font-size:12px;">
+          <span><strong>${filtered.length}</strong> ${escHtml(t(ctx.isEn, 'matching questions', 'मिलते प्रश्न'))} · ${escHtml(t(ctx.isEn, `Page ${curPage + 1} of ${totalPages}`, `पृष्ठ ${curPage + 1} / ${totalPages}`))}</span>
+          <div style="display:flex;gap:6px;">
+            <button type="button" class="btn btn-sm" id="btnAdminQPrevPage" ${curPage <= 0 ? 'disabled' : ''}>← Prev</button>
+            <button type="button" class="btn btn-sm" id="btnAdminQNextPage" ${curPage >= totalPages - 1 ? 'disabled' : ''}>Next →</button>
+          </div>
+        </div>
+        <div style="max-height:280px;overflow-y:auto;display:flex;flex-direction:column;gap:6px;">
+          ${pageItems
+            .map(
+              (q) => `
+            <div class="fb-crash-card" style="padding:8px 10px;">
+              <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;">
+                <div style="min-width:0;flex:1;">
+                  <div class="fb-crash-badges">
+                    <span class="fb-tag-pill">${escHtml(q.id)}</span>
+                    <span class="fb-tag-pill">${escHtml(q.subjectLabel)}</span>
+                    <span class="fb-tag-pill">Ch ${q.chapterId} · ${escHtml(q.source)}</span>
+                    ${q.isEdited ? `<span class="fb-crash-status-pill resolved">✓ Cloud/Edited</span>` : ''}
+                  </div>
+                  <div style="font-size:12.5px;font-weight:700;margin-top:4px;line-height:1.35;">${escHtml(q.question.slice(0, 180))}${q.question.length > 180 ? '…' : ''}</div>
+                  <div class="fb-cell-sub" style="margin-top:3px;">✓ ${escHtml(String.fromCharCode(65 + Math.max(0, Math.min(3, q.correctIndex))))}: ${escHtml((q.options[q.correctIndex] || '').slice(0, 80))}</div>
+                </div>
+                <button type="button" class="btn btn-sm" data-admin-q-edit-uid="${escHtml(q.uid)}">✏️ ${escHtml(t(ctx.isEn, 'Edit', 'संपादित'))}</button>
+              </div>
+            </div>
+          `,
+            )
+            .join('') || `<div class="fb-empty-box">${escHtml(t(ctx.isEn, 'No questions match the current filters.', 'चयनित फ़िल्टर से कोई प्रश्न नहीं मिला।'))}</div>`}
+        </div>
+      `
+      }
+
+      <hr style="margin:12px 0;opacity:.22;" />
+      <details>
+        <summary style="cursor:pointer;font-weight:800;font-size:12.5px;margin-bottom:8px;">📥 ${escHtml(t(ctx.isEn, 'Bulk Import / Sample JSON & CSV / Export Tools', 'बल्क इंपोर्ट / सैंपल JSON व CSV / एक्सपोर्ट'))}</summary>
+        <div class="fb-filter-bar">
+          <select id="selQbTrack" class="fb-input">
+            <option value="All">${escHtml(t(ctx.isEn, 'All Tracks', 'सभी ट्रैक'))}</option>
+            ${BANK_TRACKS.map((tr) => `<option value="${escHtml(tr)}">${escHtml(tr)}</option>`).join('')}
+          </select>
+          <select id="selQbSubject" class="fb-input">
+            <option value="All">${escHtml(t(ctx.isEn, 'All Subjects', 'सभी विषय'))}</option>
+            ${BANK_SUBJECTS.map((s) => `<option value="${escHtml(s)}">${escHtml(s)}</option>`).join('')}
+          </select>
+          <button type="button" class="btn btn-sm" id="btnQbSampleJson">⬇ ${escHtml(t(ctx.isEn, 'Sample JSON', 'सैंपल JSON'))}</button>
+          <button type="button" class="btn btn-sm" id="btnQbSampleCsv">⬇ ${escHtml(t(ctx.isEn, 'Sample CSV', 'सैंपल CSV'))}</button>
+          <button type="button" class="btn btn-primary btn-sm" id="btnQbExport">⬇ ${escHtml(t(ctx.isEn, 'Export Imported', 'इंपोर्टेड एक्सपोर्ट'))}</button>
+        </div>
+        <textarea id="txtQbImport" class="fb-input fb-admin-module-textarea" placeholder="Paste JSON ([{...}]) or CSV here, or upload a file below..."></textarea>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px;">
+          <input type="file" id="fileQbImport" accept=".json,.csv,text/csv,application/json" class="fb-input" />
+          <button type="button" class="btn btn-sm" id="btnQbValidate">✓ ${escHtml(t(ctx.isEn, 'Validate Import', 'इंपोर्ट जाँचें'))}</button>
+          <button type="button" class="btn btn-primary btn-sm" id="btnQbPublish" disabled>🚀 ${escHtml(t(ctx.isEn, 'Publish & Sync', 'प्रकाशित व सिंक करें'))}</button>
+        </div>
+        <div id="qbImportStatus" class="fb-cell-sub" style="margin-top:8px;" role="status"></div>
+      </details>
+    </div>
+  `;
+}
+
+function renderAdminFeaturesPanelHtml(ctx: FirebaseUiContext): string {
+  const cfg = ctx.adminFeatureControls || DEFAULT_FEATURE_CONTROLS;
+  const activeScopeId = ctx.adminFeatureScopeId || 'class_6';
+  const activeScopeMeta = FEATURE_CONTROL_SCOPES.find((s) => s.id === activeScopeId) || FEATURE_CONTROL_SCOPES[0];
+  const scopeFlags = cfg.scopes[activeScopeId] || {};
+
+  const restrictedSummary = Object.entries(cfg.scopes)
+    .map(([sid, map]) => {
+      const disabledIds = Object.entries(map)
+        .filter(([, v]) => v === false)
+        .map(([k]) => k);
+      if (disabledIds.length === 0) return null;
+      const sLabel = FEATURE_CONTROL_SCOPES.find((s) => s.id === sid)?.labelEn || sid;
+      return `${sLabel}: ${disabledIds.length} restricted`;
+    })
+    .filter(Boolean);
+
+  return `
+    <div class="fb-modal-body">
+      <div class="fb-inline-ok" style="margin-bottom:8px;">
+        🎛️ ${escHtml(t(
+          ctx.isEn,
+          'Enable or restrict ANY app feature per Class (6–12), Board (CBSE/BSEB/ICSE/State), or Competition Level (Under-10 / NEET-JEE-IAT). Changes sync live to all student devices via app_config/feature_controls.',
+          'प्रत्येक कक्षा (6–12), बोर्ड (CBSE/BSEB/ICSE/State) और प्रतियोगी परीक्षा स्तर के अनुसार ऐप के हर फ़ीचर को चालू या प्रतिबंधित करें। बदलाव सभी डिवाइस पर लाइव सिंक होते हैं।'
+        ))}
+      </div>
+
+      <div class="fb-filter-bar" style="align-items:center;gap:8px;flex-wrap:wrap;">
+        <label style="font-size:12px;font-weight:800;">
+          ${escHtml(t(ctx.isEn, 'Target Class / Level Scope:', 'लक्ष्य कक्षा / स्तर चुनें:'))}
+          <select id="selAdminFeatureScope" class="fb-input" style="min-width:250px;margin-left:6px;">
+            <optgroup label="School Classes">
+              ${FEATURE_CONTROL_SCOPES.filter((s) => s.group === 'class')
+                .map((s) => `<option value="${escHtml(s.id)}" ${activeScopeId === s.id ? 'selected' : ''}>${escHtml(ctx.isEn ? s.labelEn : s.labelHi)}</option>`)
+                .join('')}
+            </optgroup>
+            <optgroup label="Boards">
+              ${FEATURE_CONTROL_SCOPES.filter((s) => s.group === 'board')
+                .map((s) => `<option value="${escHtml(s.id)}" ${activeScopeId === s.id ? 'selected' : ''}>${escHtml(ctx.isEn ? s.labelEn : s.labelHi)}</option>`)
+                .join('')}
+            </optgroup>
+            <optgroup label="Competition Exam Levels">
+              ${FEATURE_CONTROL_SCOPES.filter((s) => s.group === 'competition')
+                .map((s) => `<option value="${escHtml(s.id)}" ${activeScopeId === s.id ? 'selected' : ''}>${escHtml(ctx.isEn ? s.labelEn : s.labelHi)}</option>`)
+                .join('')}
+            </optgroup>
+          </select>
+        </label>
+        <button type="button" class="btn btn-sm" id="btnFeatureEnableAllScope">✅ ${escHtml(t(ctx.isEn, 'Enable All Here', 'सभी चालू करें'))}</button>
+        <button type="button" class="btn btn-sm" id="btnFeatureRestrictAllScope">🔒 ${escHtml(t(ctx.isEn, 'Restrict Non-Core Here', 'गैर-मुख्य प्रतिबंधित करें'))}</button>
+      </div>
+
+      <div style="font-size:12px;font-weight:800;margin:8px 0 6px;">
+        ${escHtml(ctx.isEn ? `Feature Toggles for: ${activeScopeMeta.labelEn}` : `${activeScopeMeta.labelHi} के लिए फ़ीचर नियंत्रण`)}
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px;margin-bottom:10px;">
+        ${APP_FEATURES_CATALOG.map((feat) => {
+          const isEnabled = scopeFlags[feat.id as AppFeatureId] !== false;
+          return `
+            <label class="fb-crash-card" style="display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px;cursor:pointer;border-color:${isEnabled ? 'var(--border)' : '#EF4444'};background:${isEnabled ? 'var(--bg)' : 'rgba(239,68,68,0.06)'};">
+              <span style="font-size:12px;font-weight:700;">${feat.icon} ${escHtml(ctx.isEn ? feat.labelEn : feat.labelHi)}</span>
+              <input type="checkbox" data-feature-toggle="${escHtml(feat.id)}" ${isEnabled ? 'checked' : ''} />
+            </label>
+          `;
+        }).join('')}
+      </div>
+
+      <div class="fb-admin-module-grid" style="margin-bottom:10px;">
+        <label>${escHtml(t(ctx.isEn, 'Restriction Banner Message (EN)', 'प्रतिबंध संदेश (EN)'))}
+          <input type="text" id="inpFeatureMsgEn" class="fb-input" style="width:100%;" value="${escHtml(cfg.restrictionMessageEn)}" />
+        </label>
+        <label>${escHtml(t(ctx.isEn, 'Restriction Banner Message (HI)', 'प्रतिबंध संदेश (HI)'))}
+          <input type="text" id="inpFeatureMsgHi" class="fb-input" style="width:100%;" value="${escHtml(cfg.restrictionMessageHi)}" />
+        </label>
+      </div>
+
+      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+        <button type="button" class="btn btn-primary btn-sm" id="btnSaveFeatureControls" ${ctx.adminFeatureSaving ? 'disabled' : ''}>
+          ${ctx.adminFeatureSaving ? '⏳ Saving...' : '💾 ' + escHtml(t(ctx.isEn, 'Save & Sync Feature Controls to All Devices', 'फ़ीचर नियंत्रण सेव व सिंक करें'))}
+        </button>
+        <button type="button" class="btn btn-sm" id="btnResetAllFeatureControls">↺ ${escHtml(t(ctx.isEn, 'Reset All Levels to Unlocked', 'सभी स्तर अनलॉक करें'))}</button>
+        ${ctx.adminFeatureStatus ? `<span class="fb-cell-sub" role="status">${escHtml(ctx.adminFeatureStatus)}</span>` : ''}
+      </div>
+
+      <div class="fb-cell-sub" style="margin-top:10px;">
+        <strong>${escHtml(t(ctx.isEn, 'Active Restrictions Overview:', 'सक्रिय प्रतिबंध सारांश:'))}</strong>
+        ${restrictedSummary.length === 0 ? escHtml(t(ctx.isEn, 'All features are enabled across all classes & competition tracks.', 'अभी सभी कक्षाओं व प्रतियोगी ट्रैक पर सभी फ़ीचर चालू हैं।')) : escHtml(restrictedSummary.join(' · '))}
+      </div>
     </div>
   `;
 }

@@ -207,6 +207,8 @@ export function getActiveExamCalendar(year?: number, referenceDate: Date = new D
 /** Dynamic default timetable resolved for the current active session */
 export const ACTIVE_EXAM_TIMETABLE: ExamSlot[] = getExamTimetableForSession();
 
+export type OfficialNoticeScope = 'bseb' | 'cbse' | 'competitive' | 'under10_entrance' | 'all';
+
 export interface BsebOfficialNotice {
   id: string;
   issuedDate: string;
@@ -214,6 +216,9 @@ export interface BsebOfficialNotice {
   category: string;
   circularNo: string;
   officialSource?: string;
+  scope?: OfficialNoticeScope;
+  classes?: string[];
+  trackIds?: string[];
   titleHi: string;
   titleEn: string;
   summaryHi: string;

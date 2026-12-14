@@ -185,6 +185,23 @@ internal fun MainActivity.bridgeApplyOnboardingWizardJson(payloadJson: String?) 
         }
         val goal = obj.optInt("dailyTargetGoal", 25)
         AppPreferences.setDailyTargetGoal(host, goal)
+        if (obj.has("targetBoardScore")) {
+            AppPreferences.setTargetBoardScore(host, obj.optInt("targetBoardScore", 90))
+        }
+        val goalCat = obj.optString("goalCategory", "").trim()
+        if (goalCat.isNotBlank()) AppPreferences.setGoalCategory(host, goalCat)
+        val board = obj.optString("board", "").trim()
+        if (board.isNotBlank()) AppPreferences.setStudentBoard(host, board)
+        val clsLvl = obj.optString("classLevel", "").trim()
+        if (clsLvl.isNotBlank()) AppPreferences.setClassLevel(host, clsLvl)
+        val stream = obj.optString("stream", "").trim()
+        if (stream.isNotBlank()) AppPreferences.setStudentStream(host, stream)
+        val trackId = obj.optString("targetTrackId", "").trim()
+        if (trackId.isNotBlank()) AppPreferences.setTargetTrackId(host, trackId)
+        val activeLang = obj.optString("activeLanguageSubject", "").trim()
+        if (activeLang.isNotBlank()) {
+            AppPreferences.setActiveLanguageSubject(host, ActiveLanguageSubject.fromPref(activeLang))
+        }
         val subsArr = obj.optJSONArray("enabledSubjects")
         if (subsArr != null && subsArr.length() > 0) {
             val set = LinkedHashSet<String>()
@@ -199,6 +216,7 @@ internal fun MainActivity.bridgeApplyOnboardingWizardJson(payloadJson: String?) 
             if (!isFinishing && !isDestroyed) {
                 applyMediumLocalizationToChrome()
                 applyLiveThemeToUi()
+                refreshOfficialNoticesBadgeAsync()
             }
         }
     } catch (_: Exception) {
@@ -224,6 +242,13 @@ internal fun MainActivity.bridgeGetAppVersionInfo(): String {
             put("urduOcrModelReady", UrduOcrHelper.isUrduModelReady(host))
             put("studentName", AppPreferences.getStudentName(host))
             put("studentDistrict", AppPreferences.getStudentDistrict(host))
+            put("goalCategory", AppPreferences.getGoalCategory(host))
+            put("board", AppPreferences.getStudentBoard(host))
+            put("classLevel", AppPreferences.getClassLevel(host))
+            put("stream", AppPreferences.getStudentStream(host))
+            put("targetTrackId", AppPreferences.getTargetTrackId(host))
+            put("officialNoticeAutofetchEligible", AppPreferences.isOfficialNoticeAutofetchEligible(host))
+            put("featureControlsJson", AppPreferences.getFeatureControlsJson(host))
             put("deviceUuid", AppPreferences.getOrCreateDeviceUuid(host))
             put("isAndroidApp", true)
         }.toString()

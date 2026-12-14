@@ -2070,6 +2070,7 @@
     let countdownSubjectId = "biology";
     let qrDiagramIdx = 0;
     let qrDiagramMode = "explore";
+    const qrDiagramRevealed = {};
     const qrDiagramActivePin = {};
     const qrDiagramMatchSelectedPin = {};
     const qrDiagramMatchSelectedLabel = {};
@@ -2648,6 +2649,51 @@
       }
       qrAutoPlayRunning = false;
     }
+    function clearPortalObjKeys(obj) {
+      if (!obj || typeof obj !== "object") return;
+      Object.keys(obj).forEach((k) => {
+        delete obj[k];
+      });
+    }
+    function resetQrScopeState(clearAnswers) {
+      stopQrAutoPlay();
+      stopSpeechReadAloud();
+      stopQrSprintTimer();
+      if (portalDiagWrongTimer) {
+        clearTimeout(portalDiagWrongTimer);
+        portalDiagWrongTimer = null;
+      }
+      if (portalMatchWrongTimer) {
+        clearTimeout(portalMatchWrongTimer);
+        portalMatchWrongTimer = null;
+      }
+      qrTopicFilter = "";
+      qrCardIdx = 0;
+      qrCardFlipped = false;
+      qrDueIdx = 0;
+      qrDueFlipped = false;
+      qrAutoPlayIdx = 0;
+      qrDiagramIdx = 0;
+      qrTfIdx = 0;
+      qrFillIdx = 0;
+      qrSprint = null;
+      qrMatch = null;
+      portalChapterQuiz = null;
+      {
+        qrTfAnswers = {};
+        qrFillAnswers = {};
+        qrFillRevealed = {};
+        qrFillGraded = {};
+        clearPortalObjKeys(qrDiagramRevealed);
+        clearPortalObjKeys(qrDiagramMatchMatched);
+        clearPortalObjKeys(qrDiagramMatchSelectedPin);
+        clearPortalObjKeys(qrDiagramMatchSelectedLabel);
+        clearPortalObjKeys(qrDiagramMatchLastMatched);
+        clearPortalObjKeys(qrDiagramMatchWrong);
+        clearPortalObjKeys(qrDiagramMatchMistakes);
+        clearPortalObjKeys(qrDiagramQuizState);
+      }
+    }
     function recordMistakeMcq(subjectId, chapterId, m, meta) {
       if (!m || !m.question) return;
       const cid = chapterId || m.chapterId || 1;
@@ -3158,14 +3204,14 @@
       const lang = subjectId === "urdu" ? "ur" : useEnglishFor(subjectId) ? "en" : "hi";
       speakPortalOffline(text, lang, "autoplay");
     }
-    const PORTAL_CUSTOM_FC_KEY = "bseb_custom_snap_flashcards_v1";
+    const PORTAL_CUSTOM_FC_KEY = "bseb_custom_flashcards_v1";
     function loadCustomFlashcardsPortal() {
       try {
         let raw = "";
         if (window.AndroidBridge && typeof window.AndroidBridge.getCustomFlashcardsJson === "function") {
           raw = String(window.AndroidBridge.getCustomFlashcardsJson() || "");
         }
-        if (!raw) raw = localStorage.getItem(PORTAL_CUSTOM_FC_KEY) || "[]";
+        if (!raw) raw = localStorage.getItem(PORTAL_CUSTOM_FC_KEY) || localStorage.getItem("bseb_custom_snap_flashcards_v1") || "[]";
         const arr = JSON.parse(raw);
         if (!Array.isArray(arr)) return [];
         return arr.filter((x) => x && x.id && x.subjectId && x.front && x.back);
@@ -5056,12 +5102,35 @@ ${found}` : found;
     let portalPendingSetupExpanded = false;
     let portalRoleViewAs = (function() {
       try {
-        return localStorage.getItem("abhyasos_view_as_role_v1") || "";
+        const own = localStorage.getItem("abhyasos_view_as_role_v1");
+        if (own) return own;
+        const spaRaw = localStorage.getItem("abhyasos.viewAsPerspective.v1");
+        if (spaRaw) {
+          const parsed = JSON.parse(spaRaw);
+          if (parsed && typeof parsed.id === "string") return parsed.id;
+        }
+        return "";
       } catch (_e) {
         return "";
       }
     })();
     let portalViewAsMenuOpen = false;
+    function closeAllPortalModals() {
+      snapModalOpen = false;
+      portalLiveSyllabusModalOpen = false;
+      portalStreakModalOpen = false;
+      portalTargetModalOpen = false;
+      portalLeaderboardOpen = false;
+      portalXpModalOpen = false;
+      portalAuthModalOpen = false;
+      portalUninstallModalOpen = false;
+      portalViewAsMenuOpen = false;
+      portalEbooksModalOpen = false;
+      portalAdminModalOpen = false;
+      portalLivePopupOpen = false;
+      if (typeof sheetPicker !== "undefined" && sheetPicker) sheetPicker = null;
+      if (typeof faiState !== "undefined" && faiState) faiState.open = false;
+    }
     const PORTAL_AUTH_SETTINGS_CACHE_KEY = "abhyasos_auth_settings_v1";
     const PORTAL_VIEW_AS_POLICY_CACHE_KEY = "abhyasos_view_as_policy_v1";
     const PORTAL_CUSTOM_ROLES_CACHE_KEY = "abhyasos_custom_roles_v1";
@@ -6297,13 +6366,27 @@ ${found}` : found;
       });
       return out;
     }
+    function getPortalEffectiveRole() {
+      const base = getPortalBaseRole();
+      if (!portalRoleViewAs) return base;
+      return getPortalAllowedViewAsRoles().some(function(x) {
+        return x.id === portalRoleViewAs;
+      }) ? portalRoleViewAs : base;
+    }
     function applyPortalViewAsRole(nextRole) {
-      const clean = String(nextRole || "").trim();
+      let clean = String(nextRole || "").trim();
+      if (clean && !getPortalAllowedViewAsRoles().some(function(x) {
+        return x.id === clean;
+      })) {
+        clean = "";
+      }
       portalRoleViewAs = clean;
       portalViewAsMenuOpen = false;
       try {
         if (clean) localStorage.setItem("abhyasos_view_as_role_v1", clean);
         else localStorage.removeItem("abhyasos_view_as_role_v1");
+        if (clean) localStorage.setItem("abhyasos.viewAsPerspective.v1", JSON.stringify({ id: clean, role: clean === "owner" ? null : clean, track: null, at: Date.now() }));
+        else localStorage.removeItem("abhyasos.viewAsPerspective.v1");
       } catch (_e) {
       }
       if (clean && clean !== "admin" && clean !== "owner") {
@@ -6548,7 +6631,7 @@ ${found}` : found;
         if (!localStorage.getItem(PORTAL_DEMO_BACKUP_KEY)) {
           localStorage.setItem(PORTAL_DEMO_BACKUP_KEY, JSON.stringify({
             analyticsJson: JSON.stringify(analytics),
-            completedChaptersRaw: localStorage.getItem("bseb_completed_chapters_v1") || "{}",
+            completedChaptersRaw: localStorage.getItem(COMPLETED_CHAPTERS_STORAGE_KEY) || "{}",
             activeDatesRaw: localStorage.getItem(ACTIVE_STUDY_DATES_KEY) || "[]"
           }));
         }
@@ -6570,7 +6653,7 @@ ${found}` : found;
         });
       });
       try {
-        localStorage.setItem("bseb_completed_chapters_v1", JSON.stringify(chMap));
+        localStorage.setItem(COMPLETED_CHAPTERS_STORAGE_KEY, JSON.stringify(chMap));
       } catch (_e) {
       }
       const dates = [];
@@ -6638,7 +6721,7 @@ ${found}` : found;
             persistAnalytics();
           }
           if (b.completedChaptersRaw != null) {
-            localStorage.setItem("bseb_completed_chapters_v1", b.completedChaptersRaw);
+            localStorage.setItem(COMPLETED_CHAPTERS_STORAGE_KEY, b.completedChaptersRaw);
           }
           if (b.activeDatesRaw != null) {
             localStorage.setItem(ACTIVE_STUDY_DATES_KEY, b.activeDatesRaw);
@@ -6659,7 +6742,7 @@ ${found}` : found;
       if (!a.signedIn) return "";
       const baseRole = getPortalBaseRole();
       if (baseRole === "student" || baseRole === "topper") return "";
-      const activeRole = portalRoleViewAs || baseRole;
+      const activeRole = getPortalEffectiveRole();
       const demoBanner = portalDemoStudent && portalDemoStudent.active ? `
       <div class="demo-builder-banner">
         <span>🎭 ${t("Demo Student Active:", "डेमो छात्र सक्रिय:")} <strong>${esc2(portalDemoStudent.name)}</strong> · ${esc2(portalDemoStudent.track)} · 🔥 ${portalDemoStudent.streakDays}d</span>
@@ -7132,6 +7215,7 @@ ${found}` : found;
     };
     function openPortalAdminPanel() {
       if (!portalGoogleAuth || !portalGoogleAuth.isAdmin) return;
+      closeAllPortalModals();
       portalAdminModalOpen = true;
       portalAdminLoading = true;
       portalAdminAttempted = true;
@@ -7201,7 +7285,7 @@ ${found}` : found;
             }
           });
           if (changed) {
-            localStorage.setItem("bseb_completed_chapters_v1", JSON.stringify(cur));
+            localStorage.setItem(COMPLETED_CHAPTERS_STORAGE_KEY, JSON.stringify(cur));
           }
         }
         if (snap && Array.isArray(snap.testHistory) && analytics && Array.isArray(analytics.history)) {
@@ -7219,7 +7303,7 @@ ${found}` : found;
           });
           if (added) {
             try {
-              localStorage.setItem("bseb_notes_studio_analytics_v1", JSON.stringify(analytics));
+              localStorage.setItem(STORAGE_KEY, JSON.stringify(analytics));
             } catch (_e) {
             }
           }
@@ -7437,6 +7521,7 @@ ${found}` : found;
     function openPortalLeaderboard(scope, eventId) {
       if (scope) portalLeaderboardScope = scope;
       portalLeaderboardEventId = eventId || "";
+      closeAllPortalModals();
       portalLeaderboardOpen = true;
       syncPortalStudyXp(false);
       requestPortalLeaderboard();
@@ -7447,6 +7532,7 @@ ${found}` : found;
       openPortalLeaderboard(portalActiveLiveEventId ? "mega" : "all", portalActiveLiveEventId || "");
     };
     window.openXpBreakdownModal = function() {
+      closeAllPortalModals();
       portalXpModalOpen = true;
       if (MODE === "dashboard") renderDashboard();
     };
@@ -9152,10 +9238,12 @@ ${found}` : found;
       };
       const btnPortalOpenEbooksLibrary = document.getElementById("btnPortalOpenEbooksLibrary");
       if (btnPortalOpenEbooksLibrary) btnPortalOpenEbooksLibrary.onclick = function() {
+        closeAllPortalModals();
         portalEbooksModalOpen = true;
         renderPortalGlobalOverlays();
         loadPortalEbooksCatalog().then(function() {
           renderPortalGlobalOverlays();
+        }).catch(function() {
         });
       };
       const btnClosePortalAdmin = document.getElementById("btnClosePortalAdmin");
@@ -9725,6 +9813,7 @@ ${found}` : found;
       });
       const btnPortalOpenAuth = document.getElementById("btnPortalOpenAuth");
       if (btnPortalOpenAuth) btnPortalOpenAuth.onclick = function() {
+        closeAllPortalModals();
         portalAuthModalOpen = true;
         portalAuthError = "";
         if (window.AndroidBridge && typeof window.AndroidBridge.fetchAppConfigJson === "function") {
@@ -9738,6 +9827,7 @@ ${found}` : found;
       };
       bindPortalAuthModalEvents();
       const openPortalLiveSylModal = function() {
+        closeAllPortalModals();
         portalLiveSyllabusModalOpen = true;
         if (MODE === "dashboard") renderDashboard();
       };
@@ -10312,7 +10402,12 @@ ${found}` : found;
           return;
         }
         qrAutoPlayIdx = (qrAutoPlayIdx + 1) % totalItems;
-        renderRevisionView();
+        const stageEl = document.getElementById("qrAutoPlayStage");
+        if (stageEl && Array.isArray(streamRef) && streamRef.length) {
+          stageEl.innerHTML = renderQrAutoPlayStageHtml(streamRef, qrSubjectId === "urdu");
+        } else {
+          renderRevisionView();
+        }
         if (qrAutoPlayAudio && streamRef && streamRef[qrAutoPlayIdx]) {
           speakAutoPlayItem(streamRef[qrAutoPlayIdx], qrSubjectId);
         }
@@ -10323,17 +10418,24 @@ ${found}` : found;
       if (!chapters.length) return [];
       const useEn = useEnglishFor(subjectId);
       const pairs = [];
-      const seen = /* @__PURE__ */ new Set();
+      const seenLeft = /* @__PURE__ */ new Set();
+      const seenRight = /* @__PURE__ */ new Set();
       const addPair = (id, left, right) => {
         const normId = String(id == null ? "" : id).trim();
         const l = String(left || "").trim();
         const r = String(right || "").trim();
-        if (!normId || !l || !r || l === r || seen.has(l.toLowerCase())) return;
-        seen.add(l.toLowerCase());
+        if (!normId || !l || !r || l.toLowerCase() === r.toLowerCase()) return;
+        const dispL = l.length > 72 ? l.slice(0, 69) + "…" : l;
+        const dispR = r.length > 78 ? r.slice(0, 75) + "…" : r;
+        const keyL = dispL.toLowerCase();
+        const keyR = dispR.toLowerCase();
+        if (seenLeft.has(keyL) || seenRight.has(keyR)) return;
+        seenLeft.add(keyL);
+        seenRight.add(keyR);
         pairs.push({
           id: normId,
-          left: l.length > 72 ? l.slice(0, 69) + "…" : l,
-          right: r.length > 78 ? r.slice(0, 75) + "…" : r
+          left: dispL,
+          right: dispR
         });
       };
       chapters.forEach((chapter) => {
@@ -10542,9 +10644,6 @@ ${found}` : found;
         builderLongCount = bp.longTotal;
         builderDurationMin = bp.durationMin;
       } else if (target === "qrSubject") {
-        stopQrAutoPlay();
-        stopSpeechReadAloud();
-        stopQrSprintTimer();
         qrSubjectId = val;
         const sub = subjectSummaryById(qrSubjectId);
         qrChapterId = sub && sub.chapterSummaries && sub.chapterSummaries[0] ? sub.chapterSummaries[0].id : 1;
@@ -10554,32 +10653,13 @@ ${found}` : found;
         qrExpandedUnits.clear();
         qrExpandedChapters.clear();
         qrExpandedTopics.clear();
-        qrTopicFilter = "";
-        qrCardIdx = 0;
-        qrCardFlipped = false;
-        qrAutoPlayIdx = 0;
-        qrTfIdx = 0;
-        qrTfAnswers = {};
-        qrFillIdx = 0;
-        qrFillAnswers = {};
-        qrFillRevealed = {};
-        qrFillGraded = {};
-        qrSprint = null;
-        qrMatch = null;
+        resetQrScopeState();
       } else if (target === "qrChapter") {
-        stopQrAutoPlay();
-        stopSpeechReadAloud();
         qrChapterId = Number(val || 1);
         qrSelectedChapters = /* @__PURE__ */ new Set([qrChapterId]);
         qrSelectedTopicIds.clear();
         qrSelectedSubTopicIds.clear();
-        qrTopicFilter = "";
-        qrCardIdx = 0;
-        qrCardFlipped = false;
-        qrAutoPlayIdx = 0;
-        qrTfIdx = 0;
-        qrFillIdx = 0;
-        qrMatch = null;
+        resetQrScopeState();
       } else if (target === "filterSubSel") {
         filterSubject = val;
       } else if (target === "filterYearSel") {
@@ -10931,8 +11011,6 @@ ${found}` : found;
             renderActivePortalMode();
             return;
           }
-          stopQrAutoPlay();
-          stopSpeechReadAloud();
           qrSelectedChapters = new Set(arr.length ? arr : [qrChapterId]);
           qrChapterId = arr[0] || qrChapterId;
           qrSelectedTopicIds = tSet;
@@ -10940,17 +11018,7 @@ ${found}` : found;
           if (sheetPicker.expandedUnits) qrExpandedUnits = new Set(sheetPicker.expandedUnits);
           if (sheetPicker.expandedChapters) qrExpandedChapters = new Set(sheetPicker.expandedChapters);
           if (sheetPicker.expandedTopics) qrExpandedTopics = new Set(sheetPicker.expandedTopics);
-          qrTopicFilter = "";
-          qrCardIdx = 0;
-          qrCardFlipped = false;
-          qrAutoPlayIdx = 0;
-          qrTfIdx = 0;
-          qrTfAnswers = {};
-          qrFillIdx = 0;
-          qrFillAnswers = {};
-          qrFillRevealed = {};
-          qrFillGraded = {};
-          qrMatch = null;
+          resetQrScopeState();
           sheetPicker = null;
           renderActivePortalMode();
         };
@@ -11029,6 +11097,89 @@ ${found}` : found;
         };
       });
     }
+    function renderQrFlashcardDeckHtml(cards, knownCount, reviseCount, isUrQr) {
+      const fcScope = `fc_${qrSubjectId}`;
+      const unseenFcCount = cards.filter((c) => getSeenTsPortal(fcScope, c.id) === 0).length;
+      const masteredPct = cards.length > 0 ? Math.round(knownCount / cards.length * 100) : 0;
+      const metaHtml = `
+      <div class="anti-rep-bar">
+        <span>🛡️ ${t("Anti-Repeat:", "एंटी-रिपीट:")} <strong>${unseenFcCount}/${cards.length}</strong> ${t("fresh cards", "नए कार्ड")}</span>
+        ${unseenFcCount < cards.length ? `<button type="button" class="btn btn-sm" id="btnQrResetSeen" data-rev-action="fc-reset-seen" style="padding:2px 8px;min-height:24px;font-size:10.5px;">↺ ${t("Reset", "रीसेट")}</button>` : ""}
+      </div>
+      <div class="bio-fc-progress-track"><div class="bio-fc-progress-fill" style="width:${masteredPct}%;"></div></div>
+    `;
+      if (cards.length === 0) {
+        return `${metaHtml}<div class="weak-meta">${t("No flashcards match this filter.", "इस फ़िल्टर के लिए कोई फ्लैशकार्ड नहीं मिला।")}</div>`;
+      }
+      if (qrCardIdx >= cards.length) qrCardIdx = 0;
+      const card = cards[qrCardIdx] || cards[0];
+      const isCardUrdu = isUrQr || containsUrduScript(`${card.front} ${card.back}`);
+      const mState = quickRev.cardMastery[card.id];
+      const statusLbl = mState ? mState.status === "known" ? t("✓ Mastered", "✓ याद है") : t("↻ Revise Queue", "↻ दोहराएं") : t("New Card", "नया कार्ड");
+      const isSpeakingCard = portalTtsPlaying && portalTtsSource === "flashcard";
+      return `
+      ${metaHtml}
+      <div class="qr-stat-strip">
+        <span>${t("Card", "कार्ड")} <strong>${qrCardIdx + 1}/${cards.length}</strong> · ${statusLbl}</span>
+        <span>${t("Known", "याद")}: <strong style="color:var(--ok);">${knownCount}</strong> · ${t("Revise", "दोहराएं")}: <strong style="color:var(--warn);">${reviseCount}</strong></span>
+      </div>
+      <div class="fc-swipe-gesture-hint" aria-hidden="true">
+        <span class="hint-left">← ${t("Swipe Left: Hard", "बाएँ स्वाइप: कठिन")}</span>
+        <span>${t("Tap Card: Flip", "टैप: पलटें")}</span>
+        <span class="hint-right">${t("Swipe Right: Easy", "दाएँ स्वाइप: आसान")} →</span>
+      </div>
+      <div class="fc-swipe-wrap">
+        <div class="fc-swipe-card-shell" id="qrSwipeShell">
+          <div class="fc-swipe-stamp stamp-right">✓ ${t("Easy", "आसान")}</div>
+          <div class="fc-swipe-stamp stamp-left">↻ ${t("Hard", "कठिन")}</div>
+          <div class="fc-scene ${isCardUrdu ? "rtl-urdu urdu-text" : ""}" ${isCardUrdu ? 'dir="rtl" lang="ur"' : ""}>
+            <div class="fc-card ${qrCardFlipped ? "flipped" : ""}" id="qrFlipCard" data-rev-action="fc-flip" data-card-id="${esc2(card.id)}" role="button" tabindex="0">
+              <div class="fc-face fc-front">
+                <div class="fc-tag">${esc2(card.tag)}${card.topic ? " · " + esc2(card.topic.slice(0, 32)) : ""}</div>
+                <div class="fc-body">${escMath2(card.front)}</div>
+                <div class="fc-hint"><span>${isCardUrdu ? "جواب دیکھنے کے لیے ٹیپ یا سوائپ کریں" : t("Tap to flip · Swipe left/right to rate", "पलटने हेतु टैप · रेट हेतु स्वाइप करें")}</span><span>↻</span></div>
+              </div>
+              <div class="fc-face fc-back">
+                <div class="fc-tag">${isCardUrdu ? "درست جواب / وضاحت" : card.isBioDef ? t("🧬 NCERT Official Definition", "🧬 NCERT आधिकारिक परिभाषा") : t("Answer / Board Key", "उत्तर / बोर्ड कुंजी")}</div>
+                <div class="fc-body">${escMath2(card.back)}</div>
+                <div class="fc-hint"><span>${isCardUrdu ? "دائیں سوائپ: یاد · بائیں سوائپ: دوبارہ" : t("Rate below: Hard / Good / Easy", "नीचे रेट करें: कठिन / ठीक / आसान")}</span><span>✓</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tts-audio-bar">
+        <button type="button" class="btn btn-sm" id="btnQrListenCard" data-rev-action="fc-listen">${isSpeakingCard ? `⏹ ${t("Stop", "रोकें")}` : `🔊 ${t("Listen / सुनें", "सुनें")}`}</button>
+        ${PORTAL_TTS_SPEEDS.map((sp) => `<button type="button" class="tts-speed-btn ${portalTtsRate === sp ? "active" : ""}" data-rev-action="tts-rate" data-portal-tts-rate="${sp}">${sp}x</button>`).join("")}
+        <button type="button" class="btn btn-sm" data-rev-action="fc-flip" style="margin-left:auto;">↻ ${qrCardFlipped ? t("Question", "प्रश्न") : t("Show Answer", "उत्तर देखें")}</button>
+      </div>
+      <div class="fc-rate-row">
+        <button type="button" class="fc-rate-btn is-hard" data-rev-action="fc-rate" data-qr-rate="hard" data-qr-card="${esc2(card.id)}" data-qr-ch="${card.chapterId || qrChapterId}" data-qr-topic="${esc2(card.topic || "")}">↻ ${t("Hard", "कठिन")}</button>
+        <button type="button" class="fc-rate-btn is-good" data-rev-action="fc-rate" data-qr-rate="good" data-qr-card="${esc2(card.id)}" data-qr-ch="${card.chapterId || qrChapterId}" data-qr-topic="${esc2(card.topic || "")}">👍 ${t("Good", "ठीक")}</button>
+        <button type="button" class="fc-rate-btn is-easy" data-rev-action="fc-rate" data-qr-rate="easy" data-qr-card="${esc2(card.id)}" data-qr-ch="${card.chapterId || qrChapterId}" data-qr-topic="${esc2(card.topic || "")}">✓ ${t("Easy", "आसान")}</button>
+      </div>
+      <div class="fc-actions" style="margin-top:8px;">
+        <button type="button" class="btn btn-sm" data-rev-action="fc-nav" data-qr-nav="-1">◀ ${t("Prev", "पिछला")}</button>
+        <button type="button" class="btn btn-sm" data-rev-action="fc-nav" data-qr-nav="1">${t("Next", "अगला")} ▶</button>
+      </div>
+    `;
+    }
+    function renderQrAutoPlayStageHtml(stream, isUrQr) {
+      if (qrAutoPlayIdx >= stream.length) qrAutoPlayIdx = 0;
+      const item = stream[qrAutoPlayIdx];
+      const pct = Math.round((qrAutoPlayIdx + 1) / stream.length * 100);
+      return `
+      <div class="qr-stat-strip">
+        <span><strong>${qrAutoPlayIdx + 1} / ${stream.length}</strong> · ${esc2(item.tag)}</span>
+        <span style="font-size:11.2px;color:var(--brand);font-weight:800;">${qrAutoPlayRunning ? t("▶ Playing", "▶ चालू") : t("⏸ Paused", "⏸ रुका")}</span>
+      </div>
+      <div class="sprint-progress-track"><div class="sprint-progress-fill" style="width:${pct}%;"></div></div>
+      <div class="autoplay-card ${isUrQr ? "rtl-urdu" : ""}" ${isUrQr ? 'dir="rtl" lang="ur"' : ""}>
+        <div class="autoplay-text">${escMath2(item.lead)}</div>
+        <div class="autoplay-sub">${escMath2(item.detail)}</div>
+      </div>
+    `;
+    }
     function renderRevisionView() {
       const subs = loadSubjectsIndex();
       if ((!qrSubjectId || !isSubjectEnabled(qrSubjectId)) && subs[0]) qrSubjectId = subs[0].id;
@@ -11072,9 +11223,6 @@ ${found}` : found;
         }
         bodyHtml = portalChapterQuiz ? renderPortalChapterQuizHtml(portalChapterQuiz) : `<div class="weak-meta">${t("Select a chapter to start the 10-question NCERT quiz.", "10-प्रश्न NCERT क्विज़ के लिए अध्याय चुनें।")}</div>`;
       } else if (qrMode === "flashcards") {
-        const fcScope = `fc_${qrSubjectId}`;
-        const unseenFcCount = cards.filter((c) => getSeenTsPortal(fcScope, c.id) === 0).length;
-        const masteredPct = cards.length > 0 ? Math.round(knownCount / cards.length * 100) : 0;
         const bioDeckBar = qrSubjectId === "biology" ? `<div class="bio-fc-deck-bar">
              <button type="button" class="bio-fc-seg ${!qrBioDefsOnly ? "active" : ""}" data-rev-action="fc-deck" data-qr-deck-mode="all">🃏 ${t("All Cards", "सभी कार्ड")}</button>
              <button type="button" class="bio-fc-seg ${qrBioDefsOnly ? "active" : ""}" data-rev-action="fc-deck" data-qr-deck-mode="bio_defs">🧬 ${t("Bio NCERT Terms", "NCERT परिभाषाएँ")}</button>
@@ -11088,69 +11236,13 @@ ${found}` : found;
           <button type="button" class="btn btn-sm ${qrFcFilter === "known" ? "btn-primary" : ""}" data-rev-action="fc-filter" data-qr-fc-filter="known">${t("Known", "याद")}</button>
           <button type="button" class="btn btn-sm" id="btnQrFcShuffle" data-rev-action="fc-shuffle">🔀</button>
         </div>
-        <div class="anti-rep-bar">
-          <span>🛡️ ${t("Anti-Repeat:", "एंटी-रिपीट:")} <strong>${unseenFcCount}/${cards.length}</strong> ${t("fresh cards", "नए कार्ड")}</span>
-          ${unseenFcCount < cards.length ? `<button type="button" class="btn btn-sm" id="btnQrResetSeen" data-rev-action="fc-reset-seen" style="padding:2px 8px;min-height:24px;font-size:10.5px;">↺ ${t("Reset", "रीसेट")}</button>` : ""}
-        </div>
-        <div class="bio-fc-progress-track"><div class="bio-fc-progress-fill" style="width:${masteredPct}%;"></div></div>
       `;
-        if (cards.length === 0) {
-          bodyHtml = `${topicBannerHtml}${bioDeckBar}${filterBar}<div class="weak-meta">${t("No flashcards match this filter.", "इस फ़िल्टर के लिए कोई फ्लैशकार्ड नहीं मिला।")}</div>`;
-        } else {
-          const card = cards[qrCardIdx] || cards[0];
-          const isCardUrdu = isUrQr || containsUrduScript(`${card.front} ${card.back}`);
-          const mState = quickRev.cardMastery[card.id];
-          const statusLbl = mState ? mState.status === "known" ? t("✓ Mastered", "✓ याद है") : t("↻ Revise Queue", "↻ दोहराएं") : t("New Card", "नया कार्ड");
-          const isSpeakingCard = portalTtsPlaying && portalTtsSource === "flashcard";
-          bodyHtml = `
-          ${topicBannerHtml}
-          ${bioDeckBar}
-          ${filterBar}
-          <div class="qr-stat-strip">
-            <span>${t("Card", "कार्ड")} <strong>${qrCardIdx + 1}/${cards.length}</strong> · ${statusLbl}</span>
-            <span>${t("Known", "याद")}: <strong style="color:var(--ok);">${knownCount}</strong> · ${t("Revise", "दोहराएं")}: <strong style="color:var(--warn);">${reviseCount}</strong></span>
-          </div>
-          <div class="fc-swipe-gesture-hint" aria-hidden="true">
-            <span class="hint-left">← ${t("Swipe Left: Hard", "बाएँ स्वाइप: कठिन")}</span>
-            <span>${t("Tap Card: Flip", "टैप: पलटें")}</span>
-            <span class="hint-right">${t("Swipe Right: Easy", "दाएँ स्वाइप: आसान")} →</span>
-          </div>
-          <div class="fc-swipe-wrap">
-            <div class="fc-swipe-card-shell" id="qrSwipeShell">
-              <div class="fc-swipe-stamp stamp-right">✓ ${t("Easy", "आसान")}</div>
-              <div class="fc-swipe-stamp stamp-left">↻ ${t("Hard", "कठिन")}</div>
-              <div class="fc-scene ${isCardUrdu ? "rtl-urdu urdu-text" : ""}" ${isCardUrdu ? 'dir="rtl" lang="ur"' : ""}>
-                <div class="fc-card ${qrCardFlipped ? "flipped" : ""}" id="qrFlipCard" data-rev-action="fc-flip" data-card-id="${esc2(card.id)}" role="button" tabindex="0">
-                  <div class="fc-face fc-front">
-                    <div class="fc-tag">${esc2(card.tag)}${card.topic ? " · " + esc2(card.topic.slice(0, 32)) : ""}</div>
-                    <div class="fc-body">${escMath2(card.front)}</div>
-                    <div class="fc-hint"><span>${isCardUrdu ? "جواب دیکھنے کے لیے ٹیپ یا سوائپ کریں" : t("Tap to flip · Swipe left/right to rate", "पलटने हेतु टैप · रेट हेतु स्वाइप करें")}</span><span>↻</span></div>
-                  </div>
-                  <div class="fc-face fc-back">
-                    <div class="fc-tag">${isCardUrdu ? "درست جواب / وضاحت" : card.isBioDef ? t("🧬 NCERT Official Definition", "🧬 NCERT आधिकारिक परिभाषा") : t("Answer / Board Key", "उत्तर / बोर्ड कुंजी")}</div>
-                    <div class="fc-body">${escMath2(card.back)}</div>
-                    <div class="fc-hint"><span>${isCardUrdu ? "دائیں سوائپ: یاد · بائیں سوائپ: دوبارہ" : t("Rate below: Hard / Good / Easy", "नीचे रेट करें: कठिन / ठीक / आसान")}</span><span>✓</span></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="tts-audio-bar">
-            <button type="button" class="btn btn-sm" id="btnQrListenCard" data-rev-action="fc-listen">${isSpeakingCard ? `⏹ ${t("Stop", "रोकें")}` : `🔊 ${t("Listen / सुनें", "सुनें")}`}</button>
-            ${PORTAL_TTS_SPEEDS.map((sp) => `<button type="button" class="tts-speed-btn ${portalTtsRate === sp ? "active" : ""}" data-rev-action="tts-rate" data-portal-tts-rate="${sp}">${sp}x</button>`).join("")}
-            <button type="button" class="btn btn-sm" data-rev-action="fc-flip" style="margin-left:auto;">↻ ${qrCardFlipped ? t("Question", "प्रश्न") : t("Show Answer", "उत्तर देखें")}</button>
-          </div>
-          <div class="fc-rate-row">
-            <button type="button" class="fc-rate-btn is-hard" data-rev-action="fc-rate" data-qr-rate="hard" data-qr-card="${esc2(card.id)}" data-qr-ch="${card.chapterId || qrChapterId}" data-qr-topic="${esc2(card.topic || "")}">↻ ${t("Hard", "कठिन")}</button>
-            <button type="button" class="fc-rate-btn is-good" data-rev-action="fc-rate" data-qr-rate="good" data-qr-card="${esc2(card.id)}" data-qr-ch="${card.chapterId || qrChapterId}" data-qr-topic="${esc2(card.topic || "")}">👍 ${t("Good", "ठीक")}</button>
-            <button type="button" class="fc-rate-btn is-easy" data-rev-action="fc-rate" data-qr-rate="easy" data-qr-card="${esc2(card.id)}" data-qr-ch="${card.chapterId || qrChapterId}" data-qr-topic="${esc2(card.topic || "")}">✓ ${t("Easy", "आसान")}</button>
-          </div>
-          <div class="fc-actions" style="margin-top:8px;">
-            <button type="button" class="btn btn-sm" data-rev-action="fc-nav" data-qr-nav="-1">◀ ${t("Prev", "पिछला")}</button>
-            <button type="button" class="btn btn-sm" data-rev-action="fc-nav" data-qr-nav="1">${t("Next", "अगला")} ▶</button>
-          </div>
-        `;
-        }
+        bodyHtml = `
+        ${topicBannerHtml}
+        ${bioDeckBar}
+        ${filterBar}
+        <div id="qrFcDeckArea">${renderQrFlashcardDeckHtml(cards, knownCount, reviseCount, isUrQr)}</div>
+      `;
       } else if (qrMode === "due_today") {
         if (dueQueue.length === 0) {
           bodyHtml = `
@@ -11637,19 +11729,8 @@ ${found}` : found;
         if (stream.length === 0) {
           bodyHtml = `<div class="weak-meta">${t("No one-liners available for this selection.", "इस चयन के लिए वन-लाइनर उपलब्ध नहीं हैं।")}</div>`;
         } else {
-          if (qrAutoPlayIdx >= stream.length) qrAutoPlayIdx = 0;
-          const item = stream[qrAutoPlayIdx];
-          const pct = Math.round((qrAutoPlayIdx + 1) / stream.length * 100);
           bodyHtml = `
-          <div class="qr-stat-strip">
-            <span><strong>${qrAutoPlayIdx + 1} / ${stream.length}</strong> · ${esc2(item.tag)}</span>
-            <span style="font-size:11.2px;color:var(--brand);font-weight:800;">${qrAutoPlayRunning ? t("▶ Playing", "▶ चालू") : t("⏸ Paused", "⏸ रुका")}</span>
-          </div>
-          <div class="sprint-progress-track"><div class="sprint-progress-fill" style="width:${pct}%;"></div></div>
-          <div class="autoplay-card ${isUrQr ? "rtl-urdu" : ""}" ${isUrQr ? 'dir="rtl" lang="ur"' : ""}>
-            <div class="autoplay-text">${escMath2(item.lead)}</div>
-            <div class="autoplay-sub">${escMath2(item.detail)}</div>
-          </div>
+          <div id="qrAutoPlayStage">${renderQrAutoPlayStageHtml(stream, isUrQr)}</div>
           <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:10px;">
             <div style="display:flex;gap:6px;flex-wrap:wrap;">
               <button type="button" class="btn btn-sm" data-rev-action="autoplay-nav" data-autoplay-nav="-1">◀</button>
@@ -11814,10 +11895,18 @@ ${found}` : found;
       ${renderBottomSheetHtml()}
       ${renderPortalExtraModalsHtml()}
     `;
-      document.getElementById("app").innerHTML = html;
+      const appEl = document.getElementById("app");
+      const stayInRevision = !!(appEl && appEl.querySelector(".rev-mode-strip"));
+      const prevAppScrollTop = appEl ? appEl.scrollTop : 0;
+      const prevWinScrollY = window.scrollY || (document.documentElement ? document.documentElement.scrollTop : 0) || 0;
+      if (appEl) appEl.innerHTML = html;
       bindRevisionEvents();
       bindBottomSheetEvents();
       bindPortalExtraModalEvents();
+      if (stayInRevision) {
+        if (appEl && prevAppScrollTop > 0) appEl.scrollTop = prevAppScrollTop;
+        if (prevWinScrollY > 0) window.scrollTo(0, prevWinScrollY);
+      }
     }
     function bindRevisionEvents() {
       bindSubHeaderQuickActions();
@@ -11840,6 +11929,7 @@ ${found}` : found;
             clearTimeout(portalDiagWrongTimer);
             portalDiagWrongTimer = null;
           }
+          qrDiagramRevealed[diagId] = {};
           qrDiagramMatchMatched[diagId] = {};
           qrDiagramMatchSelectedPin[diagId] = null;
           qrDiagramMatchSelectedLabel[diagId] = null;
@@ -11921,7 +12011,10 @@ ${found}` : found;
               portalMatchWrongTimer = null;
               if (qrMatch && qrMatch.wrongPair && String(qrMatch.wrongPair.left).trim() === normLeft && String(qrMatch.wrongPair.right).trim() === normRight) {
                 qrMatch.wrongPair = null;
-                renderRevisionView();
+                document.querySelectorAll(".match-item.wrong").forEach((btn) => {
+                  btn.classList.remove("wrong");
+                  btn.removeAttribute("style");
+                });
               }
             }, 600);
           }
@@ -11991,7 +12084,14 @@ ${found}` : found;
           if (status === "known") triggerCompletionPop(t("Review Complete!", "रिवीज़न पूर्ण!"));
           if (topic) recordTopicAttempt(subId, chNum, topic, status === "known");
           qrDueFlipped = false;
-          if (status === "revise") qrDueIdx++;
+          const nextTotal = buildDueQueuePortal().length;
+          if (nextTotal === 0) {
+            qrDueIdx = 0;
+          } else if (status === "revise") {
+            qrDueIdx = (qrDueIdx + 1) % nextTotal;
+          } else if (qrDueIdx >= nextTotal) {
+            qrDueIdx = 0;
+          }
           renderRevisionView();
         };
         portalAppRoot.addEventListener("keydown", (ev) => {
@@ -12689,7 +12789,7 @@ ${found}` : found;
             setTimeout(() => {
               if (right) onSwipeRight();
               else onSwipeLeft();
-            }, 180);
+            }, 265);
             return;
           }
           const wasTap = !cancelled && !dragging && !vlock && Math.abs(dx) < 12 && Math.abs(dy) < 12;
@@ -12702,36 +12802,50 @@ ${found}` : found;
         shellEl.addEventListener("pointerup", (ev) => endSwipe(ev, false));
         shellEl.addEventListener("pointercancel", (ev) => endSwipe(ev, true));
       };
-      attachPortalSwipeCard(
-        document.getElementById("qrSwipeShell"),
-        () => {
-          const flipCard = document.getElementById("qrFlipCard");
-          if (!flipCard) return;
-          qrCardFlipped = !qrCardFlipped;
-          flipCard.classList.toggle("flipped", qrCardFlipped);
-          const cid = flipCard.getAttribute("data-card-id") || "";
-          if (cid && qrCardFlipped) recordSeenPortal(`fc_${qrSubjectId}`, cid);
-        },
-        () => {
-          const b = document.querySelector('[data-qr-rate="hard"]');
-          if (b) b.click();
-        },
-        () => {
-          const b = document.querySelector('[data-qr-rate="easy"]');
-          if (b) b.click();
-        }
-      );
+      const bindQrFlashcardSwipe = () => {
+        attachPortalSwipeCard(
+          document.getElementById("qrSwipeShell"),
+          () => {
+            const flipCard = document.getElementById("qrFlipCard");
+            if (!flipCard) return;
+            qrCardFlipped = !qrCardFlipped;
+            flipCard.classList.toggle("flipped", qrCardFlipped);
+            const cid = flipCard.getAttribute("data-card-id") || "";
+            if (cid && qrCardFlipped) recordSeenPortal(`fc_${qrSubjectId}`, cid);
+          },
+          () => {
+            const b = document.querySelector('[data-qr-rate="hard"]');
+            if (b) b.click();
+          },
+          () => {
+            const b = document.querySelector('[data-qr-rate="easy"]');
+            if (b) b.click();
+          }
+        );
+      };
+      bindQrFlashcardSwipe();
       const fcSearchEl = document.getElementById("inputQrFcSearch");
       if (fcSearchEl) {
         fcSearchEl.oninput = function() {
           qrFcSearch = this.value;
           qrCardIdx = 0;
           qrCardFlipped = false;
-          renderRevisionView();
-          const ref = document.getElementById("inputQrFcSearch");
-          if (ref) {
-            ref.focus();
-            ref.setSelectionRange(ref.value.length, ref.value.length);
+          const deckArea = document.getElementById("qrFcDeckArea");
+          if (deckArea) {
+            const subSum = subjectSummaryById(qrSubjectId) || loadSubjectsIndex()[0];
+            const actChs = getQrActiveChapters(qrSubjectId, subSum);
+            const nextCards = buildMultiChapterFlashcards(qrSubjectId, actChs, qrTopicFilter);
+            const nextKnown = nextCards.filter((c) => quickRev.cardMastery[c.id] && quickRev.cardMastery[c.id].status === "known").length;
+            const nextRevise = nextCards.filter((c) => quickRev.cardMastery[c.id] && quickRev.cardMastery[c.id].status === "revise").length;
+            deckArea.innerHTML = renderQrFlashcardDeckHtml(nextCards, nextKnown, nextRevise, qrSubjectId === "urdu");
+            bindQrFlashcardSwipe();
+          } else {
+            renderRevisionView();
+            const ref = document.getElementById("inputQrFcSearch");
+            if (ref) {
+              ref.focus();
+              ref.setSelectionRange(ref.value.length, ref.value.length);
+            }
           }
         };
       }
@@ -14259,6 +14373,19 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       }
       let html = '<div class="dash-ambient-canvas">';
       html += renderPortalRoleFrontPageHtml();
+      const portalEffectiveRole = getPortalEffectiveRole();
+      const portalStudentFacing = !!(portalDemoStudent && portalDemoStudent.active) || portalEffectiveRole === "student" || portalEffectiveRole === "topper";
+      if (!portalStudentFacing) {
+        html += "</div>";
+        html += renderPortalAdminModalHtml();
+        html += renderPortalAuthModalHtml();
+        html += renderPortalUninstallModalHtml();
+        document.getElementById("app").innerHTML = html;
+        bindDashboardEvents();
+        bindBottomSheetEvents();
+        renderPortalGlobalOverlays();
+        return;
+      }
       html += renderPortalOemStoreBannerHtml();
       html += renderPortalCommunityBannersHtml();
       html += renderPortalPendingSetupCardHtml();
@@ -14867,10 +14994,12 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
     `;
     }
     window.openStreakBreakdownModal = function() {
+      closeAllPortalModals();
       portalStreakModalOpen = true;
       if (MODE === "dashboard") renderDashboard();
     };
     window.openTargetSetupModal = function() {
+      closeAllPortalModals();
       portalTargetModalOpen = true;
       if (MODE === "dashboard") renderDashboard();
     };
@@ -14934,6 +15063,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       });
       const heroStreakBtn = document.getElementById("btnPortalHeroStreak");
       if (heroStreakBtn) heroStreakBtn.onclick = function() {
+        closeAllPortalModals();
         portalStreakModalOpen = true;
         renderDashboard();
       };
@@ -14967,6 +15097,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       }
       const kpiTargetBtn = document.getElementById("btnPortalKpiTarget");
       if (kpiTargetBtn) kpiTargetBtn.onclick = function() {
+        closeAllPortalModals();
         portalTargetModalOpen = true;
         renderDashboard();
       };
@@ -19900,11 +20031,13 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         box.addEventListener("pointercancel", function() {
           mode = "";
         });
-        ov.querySelector("#pCropCancel").onclick = function() {
+        const cropCancelBtn = ov.querySelector("#pCropCancel");
+        const cropConfirmBtn = ov.querySelector("#pCropConfirm");
+        if (cropCancelBtn) cropCancelBtn.onclick = function() {
           ov.remove();
           renderFai();
         };
-        ov.querySelector("#pCropConfirm").onclick = function() {
+        if (cropConfirmBtn) cropConfirmBtn.onclick = function() {
           const curVw = Math.max(1, window.innerWidth || 360);
           const curVh = Math.max(1, window.innerHeight || 640);
           const extracted = extractPortalRectText(crop);
@@ -20379,6 +20512,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         if (MODE === "revision") renderRevisionView();
       };
       window.openUninstallApprovalDialog = function() {
+        closeAllPortalModals();
         portalUninstallStatus = "";
         portalUninstallModalOpen = true;
         renderPortalGlobalOverlays();
@@ -20392,6 +20526,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
           } catch (_e) {
           }
         }
+        closeAllPortalModals();
         portalAuthModalOpen = true;
         portalAuthError = "";
         portalAuthNotice = "";
@@ -20453,6 +20588,10 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         portalRoleViewAs = "";
         try {
           localStorage.removeItem("abhyasos_view_as_role_v1");
+          localStorage.removeItem("abhyasos.viewAsPerspective.v1");
+          localStorage.removeItem("abhyasos.viewAsTrack.v1");
+          localStorage.removeItem("abhyasos.emailVerified.v1");
+          localStorage.removeItem("abhyasos.verifiedPhone.v1");
         } catch (_e) {
         }
         portalLastUninstallMarker = "";

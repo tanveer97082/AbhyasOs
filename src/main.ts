@@ -6835,7 +6835,7 @@ function getFrontPageRole(): string {
   if (state.demoStudentMode && state.demoStudentProfile) return 'student';
   const real = state.fb.profile?.role;
   if (!real) return 'student';
-  if ((real === 'admin' || real === 'tester' || real === 'tutor') && state.fb.viewAsRole) {
+  if ((real === 'admin' || real === 'tester') && state.fb.viewAsRole) {
     return state.fb.viewAsRole;
   }
   if (real === 'admin') return isOwnerFrontProfile() ? 'owner' : 'admin';
@@ -11704,6 +11704,18 @@ function closeAllTopBarSheets(): void {
   state.leaderboardModalOpen = false;
   state.profileModalOpen = false;
   state.settingsModalOpen = false;
+  state.navDrawerOpen = false;
+  state.noticesDrawerOpen = false;
+  state.printModalOpen = false;
+  state.shareApkModalOpen = false;
+  state.unifiedUpdateModalOpen = false;
+  state.chapterPickerOpen = false;
+  state.notesToolsDrawerOpen = false;
+  state.livePopupOpen = false;
+  state.liveTestSyllabusModalOpen = false;
+  state.crashModalOpen = false;
+  state.bookmarksDrawerOpen = false;
+  if (state.floatingAiOpen) state.floatingAiMinimized = true;
   state.fb.adminModalOpen = false;
   state.fb.byobModalOpen = false;
   state.fb.topperModalOpen = false;
@@ -11790,6 +11802,8 @@ function applyViewAsPerspective(id: string): void {
     );
     if (perspective.track) localStorage.setItem('abhyasos.viewAsTrack.v1', perspective.track);
     else localStorage.removeItem('abhyasos.viewAsTrack.v1');
+    // Mirror to the portal runtime's plain role key so View As survives SPA <-> portal switches.
+    localStorage.setItem('abhyasos_view_as_role_v1', perspective.id);
   } catch {
     // storage unavailable — perspective still applies for this session
   }
@@ -11797,6 +11811,42 @@ function applyViewAsPerspective(id: string): void {
     state.fb.adminModalOpen = false;
   }
   renderApp();
+}
+
+/** Restore the persisted View As perspective into state (admin/tester only). */
+function rehydrateViewAsRoleFromStorage(): void {
+  if (state.fb.viewAsRole) return;
+  const real = state.fb.profile?.role;
+  if (real !== 'admin' && real !== 'tester') return;
+  try {
+    const savedId = readViewAsPerspectiveId();
+    if (savedId) {
+      const saved = VIEW_AS_PERSPECTIVES.find((p) => p.id === savedId);
+      if (saved) {
+        state.fb.viewAsRole = saved.role;
+        return;
+      }
+      if (savedId.startsWith('custom:')) {
+        state.fb.viewAsRole = savedId as unknown as UserRole;
+        return;
+      }
+    }
+    // Fallback: portal runtime's plain role key (same WebView localStorage).
+    const portalRole = (localStorage.getItem('abhyasos_view_as_role_v1') || '').trim();
+    if (!portalRole) return;
+    if (portalRole.startsWith('custom:')) {
+      state.fb.viewAsRole = portalRole as unknown as UserRole;
+      return;
+    }
+    const byId = VIEW_AS_PERSPECTIVES.find((p) => p.id === portalRole);
+    if (byId) {
+      state.fb.viewAsRole = byId.role;
+    } else if (['mentor', 'topper', 'student', 'tester', 'tutor'].includes(portalRole)) {
+      state.fb.viewAsRole = portalRole as UserRole;
+    }
+  } catch {
+    // storage unavailable — no perspective to restore
+  }
 }
 
 function renderViewAsPillHtml(placement: 'inline' | 'floating' = 'floating'): string {
@@ -12914,7 +12964,7 @@ function openNotesHierarchySheet(opts?: { lockedSubject?: boolean; returnToPdfBu
       if (state.sheetPicker && state.sheetPicker.subjectId === subSummary.id) {
         rerenderPreservingScroll('.bs-list');
       }
-    });
+    }).catch(() => undefined);
   }
 }
 
@@ -14644,7 +14694,7 @@ function registerNativeAiCallbacks(): void {
     state.qrMatch = null;
     renderApp();
     if (!state.subjectCache.has(cleanSub)) {
-      void ensureSubjectLoaded(cleanSub).then(() => renderApp());
+      void ensureSubjectLoaded(cleanSub).then(() => renderApp()).catch(() => undefined);
     }
   };
   win.startConfiguredTest = (configJson: string | Record<string, unknown>) => {
@@ -19135,6 +19185,9 @@ function requestLeaderboardRefresh(): void {
       state.leaderboardData = snap;
       state.leaderboardLoading = false;
       if (state.leaderboardModalOpen) renderApp();
+    }).catch(() => {
+      state.leaderboardLoading = false;
+      if (state.leaderboardModalOpen) renderApp();
     });
   } else {
     state.leaderboardLoading = false;
@@ -19198,7 +19251,7 @@ function requestCommunityStateRefresh(forcePopup = false): void {
       if ((changed && state.tab === 'dashboard') || (forcePopup && state.livePopupOpen)) {
         renderApp();
       }
-    });
+    }).catch(() => undefined);
   } else {
     const local = loadCachedCommunityState();
     state.communityState = local;
@@ -19685,6 +19738,16 @@ const USER_SCOPED_LOCAL_STORAGE_KEYS: readonly string[] = [
   'bseb_saarthi_pending_crash_queue_v1', // Encrypted pending crash reports
   'bseb_student_district_v1', // Student district identity
   'abhyasos_target_track_v1', // Selected study track
+  'bseb_daily_target_goal_v1', // Portal daily-goal mirror
+  'bseb_student_avatar_v1', // Portal avatar choice
+  'bseb_onboarding_profile_v1', // Portal onboarding board/class profile
+  'bseb_completed_chapters_v1', // Legacy portal completed-chapters key
+  'bseb_notes_studio_analytics_v1', // Legacy portal analytics key
+  BOOKMARKS_KEY, // Notes studio bookmarks
+  'bseb_custom_snap_flashcards_v1', // Portal snap-to-flashcard deck
+  'abhyasos_tutor_custom_qs_v1', // Tutor custom question bank
+  'abhyasos.emailVerified.v1', // Per-account email OTP verification flag
+  'abhyasos.verifiedPhone.v1', // Per-account phone OTP verification
 ];
 
 /**
@@ -19705,6 +19768,12 @@ function clearUserLocalDataOnSignOut(): void {
   try {
     clearEncryptedByobConfigLocally();
     USER_SCOPED_LOCAL_STORAGE_KEYS.forEach((key) => localStorage.removeItem(key));
+    // Simulated-role/demo state must not carry over to the next signed-in user.
+    localStorage.removeItem('abhyasos.viewAsPerspective.v1');
+    localStorage.removeItem('abhyasos.viewAsTrack.v1');
+    localStorage.removeItem('abhyasos_view_as_role_v1');
+    localStorage.removeItem('abhyasos.demoStudentMode.v1');
+    localStorage.removeItem('abhyasos.demoStudentProfile.v1');
     for (let i = localStorage.length - 1; i >= 0; i--) {
       const key = localStorage.key(i);
       if (key && key.startsWith(ENCRYPTED_VAULT_PREFIX)) localStorage.removeItem(key);
@@ -19797,6 +19866,8 @@ function clearUserLocalDataOnSignOut(): void {
   state.fb.profile = null;
   state.fb.lastOauthAccessToken = null;
   state.fb.viewAsRole = null;
+  state.demoStudentMode = false;
+  state.demoStudentProfile = null;
   state.fb.authError = '';
   state.fb.adminModalOpen = false;
   state.fb.mentorModalOpen = false;
@@ -19862,6 +19933,7 @@ function startMasterFirebaseAuthListener(): void {
       .then(async ({ profile, createdNew }) => {
         state.fb.authReady = true;
         state.fb.profile = profile;
+        rehydrateViewAsRoleFromStorage();
         if (createdNew && !isOnboardingDone()) {
           state.onboardingDraft.studentName = profile.name || '';
           state.onboardingStep = 1;
@@ -19980,6 +20052,7 @@ async function loadAdminCrashReports(): Promise<void> {
 
 async function openAdminDashboardModal(): Promise<void> {
   if (!state.fb.profile || state.fb.profile.role !== 'admin') return;
+  closeAllTopBarSheets();
   state.fb.adminModalOpen = true;
   state.fb.adminPageIndex = 0;
   state.fb.adminCursorStack = [null];
@@ -20043,7 +20116,7 @@ function bindFirebaseCloudEvents(): void {
   });
 
   document.getElementById('btnNavOpenVaultSettings')?.addEventListener('click', () => {
-    state.navDrawerOpen = false;
+    closeAllTopBarSheets();
     state.settingsModalOpen = true;
     renderApp();
   });
@@ -20086,6 +20159,15 @@ function bindFirebaseCloudEvents(): void {
         if (!customExists) return;
         state.fb.viewAsRole = role as unknown as UserRole;
         state.fb.adminModalOpen = false;
+        try {
+          localStorage.setItem(
+            'abhyasos.viewAsPerspective.v1',
+            JSON.stringify({ id: role, role, track: null, at: Date.now() })
+          );
+          localStorage.setItem('abhyasos_view_as_role_v1', role);
+        } catch {
+          // storage unavailable — perspective still applies for this session
+        }
         renderApp();
         return;
       }
@@ -20093,6 +20175,15 @@ function bindFirebaseCloudEvents(): void {
       state.fb.viewAsRole = role === 'admin' ? null : role;
       if (role !== 'admin') {
         state.fb.adminModalOpen = false;
+      }
+      try {
+        localStorage.setItem(
+          'abhyasos.viewAsPerspective.v1',
+          JSON.stringify({ id: role, role: state.fb.viewAsRole, track: null, at: Date.now() })
+        );
+        localStorage.setItem('abhyasos_view_as_role_v1', role);
+      } catch {
+        // storage unavailable — perspective still applies for this session
       }
       renderApp();
     });
@@ -20103,6 +20194,7 @@ function bindFirebaseCloudEvents(): void {
     try {
       localStorage.removeItem('abhyasos.viewAsPerspective.v1');
       localStorage.removeItem('abhyasos.viewAsTrack.v1');
+      localStorage.removeItem('abhyasos_view_as_role_v1');
     } catch {
       // storage unavailable
     }
@@ -20201,6 +20293,7 @@ function bindFirebaseCloudEvents(): void {
           const cachedProfile = getCachedMasterProfile();
           if (cachedProfile && !state.fb.profile) {
             state.fb.profile = cachedProfile;
+            rehydrateViewAsRoleFromStorage();
             renderApp();
           }
         } catch {
@@ -21445,7 +21538,7 @@ function bindFirebaseCloudEvents(): void {
     });
   });
   document.getElementById('btnCloseVaultInspector')?.addEventListener('click', () => {
-    void closeVaultInspectorCleanly().then(() => renderApp());
+    void closeVaultInspectorCleanly().then(() => renderApp()).catch(() => renderApp());
   });
 
   // Admin Console Tab Switcher & Crash Reports Triage Actions
@@ -23184,7 +23277,7 @@ function mountDashboardD3Charts(): void {
       state.tab = 'notes';
       void ensureSubjectLoaded(subjectId).then(() => {
         renderApp();
-      });
+      }).catch(() => undefined);
     },
     onStartFirstTest: () => {
       state.tab = 'tests';
@@ -23354,7 +23447,7 @@ function triggerPrintExport(): void {
     ensureSubjectLoaded(state.activeSubjectId).then(() => {
       renderApp();
       doPrint();
-    });
+    }).catch(() => undefined);
   } else {
     doPrint();
   }
@@ -23744,7 +23837,7 @@ function bindEvents(): void {
     });
   });
   document.getElementById('btnNavDrawerSettings')?.addEventListener('click', () => {
-    state.navDrawerOpen = false;
+    closeAllTopBarSheets();
     syncFocusShieldConfigWithNative(false);
     state.settingsModalOpen = true;
     renderApp();
@@ -24056,7 +24149,7 @@ function bindEvents(): void {
     triggerPinCountdownWidget('profile');
   });
   document.getElementById('btnProfileOpenSettings')?.addEventListener('click', () => {
-    state.profileModalOpen = false;
+    closeAllTopBarSheets();
     syncFocusShieldConfigWithNative(false);
     state.settingsModalOpen = true;
     renderApp();
@@ -27040,7 +27133,7 @@ function bindEvents(): void {
     state.qrMode = rev.mode as typeof state.qrMode;
     state.qrCardIdx = rev.currentIdx;
     state.tab = 'revision';
-    void ensureSubjectLoaded(rev.subjectId).then(() => renderApp());
+    void ensureSubjectLoaded(rev.subjectId).then(() => renderApp()).catch(() => undefined);
     renderApp();
   });
   document.getElementById('btnDismissMidwayRev')?.addEventListener('click', () => {
@@ -27059,7 +27152,7 @@ function bindEvents(): void {
     state.notesTopMode = 'notes';
     state.notesViewMode = 'reader';
     state.tab = 'notes';
-    void ensureSubjectLoaded(subId).then(() => renderApp());
+    void ensureSubjectLoaded(subId).then(() => renderApp()).catch(() => undefined);
     renderApp();
   });
   document.getElementById('btnDailyStep2')?.addEventListener('click', (e) => {
@@ -27070,7 +27163,7 @@ function bindEvents(): void {
     state.qrSubjectId = subId;
     state.qrMode = dueCnt > 0 ? 'due_today' : 'flashcards';
     state.tab = 'revision';
-    void ensureSubjectLoaded(subId).then(() => renderApp());
+    void ensureSubjectLoaded(subId).then(() => renderApp()).catch(() => undefined);
     renderApp();
   });
   document.getElementById('btnDailyStep3')?.addEventListener('click', (e) => {
@@ -27793,7 +27886,7 @@ function bindEvents(): void {
         state.qrMode = next;
         renderApp();
         if (!state.subjectCache.has(state.qrSubjectId)) {
-          void ensureSubjectLoaded(state.qrSubjectId).then(() => renderApp());
+          void ensureSubjectLoaded(state.qrSubjectId).then(() => renderApp()).catch(() => undefined);
         }
         return;
       }
@@ -27809,7 +27902,7 @@ function bindEvents(): void {
         state.qrDiagramWholeSubject = false;
         renderApp();
         if (!state.subjectCache.has(nextSub)) {
-          void ensureSubjectLoaded(nextSub).then(() => renderApp());
+          void ensureSubjectLoaded(nextSub).then(() => renderApp()).catch(() => undefined);
         }
         return;
       }
@@ -30570,7 +30663,7 @@ async function init(): Promise<void> {
       unsubMasterAuthHandle?.();
       void disconnectStudentVault();
       if (state.fb.inspectorOpen || activeVaultInspectorCleanup) {
-        void import('./services/adminInspectorService').then((m) => m.closeActiveStudentVaultInspector());
+        void import('./services/adminInspectorService').then((m) => m.closeActiveStudentVaultInspector()).catch(() => undefined);
       }
       window.clearInterval(communityPollHandle);
       window.clearInterval(examCountdownHandle);

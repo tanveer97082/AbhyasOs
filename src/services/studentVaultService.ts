@@ -1157,10 +1157,10 @@ export async function saveEncryptedByobConfigLocally(
   if (!cleanUid) return;
   try {
     const bridge = (window as unknown as {
-      AndroidBridge?: { saveByobVaultConfig?: (u: string, json: string) => void; clearByobVaultConfig?: () => void };
+      AndroidBridge?: { saveByobVaultConfig?: (configJson?: string) => boolean; clearByobVaultConfig?: () => boolean };
     }).AndroidBridge;
     if (config && isValidPersonalConfig(config)) {
-      bridge?.saveByobVaultConfig?.(cleanUid, JSON.stringify(config));
+      bridge?.saveByobVaultConfig?.(JSON.stringify(config));
     } else {
       bridge?.clearByobVaultConfig?.();
     }
@@ -1188,9 +1188,9 @@ export async function loadEncryptedByobConfigLocally(uid: string): Promise<Perso
   if (!cleanUid) return null;
   try {
     const bridge = (window as unknown as {
-      AndroidBridge?: { getByobVaultConfigJson?: (u: string) => string };
+      AndroidBridge?: { getByobVaultConfigJson?: () => string };
     }).AndroidBridge;
-    const nativeRaw = bridge?.getByobVaultConfigJson?.(cleanUid);
+    const nativeRaw = bridge?.getByobVaultConfigJson?.();
     if (nativeRaw && nativeRaw.trim().startsWith('{')) {
       const parsed = JSON.parse(nativeRaw) as unknown;
       if (isValidPersonalConfig(parsed)) return parsed;
@@ -1214,7 +1214,7 @@ export async function loadEncryptedByobConfigLocally(uid: string): Promise<Perso
 export function clearEncryptedByobConfigLocally(uid?: string): void {
   try {
     const bridge = (window as unknown as {
-      AndroidBridge?: { clearByobVaultConfig?: () => void };
+      AndroidBridge?: { clearByobVaultConfig?: () => boolean };
     }).AndroidBridge;
     bridge?.clearByobVaultConfig?.();
   } catch {

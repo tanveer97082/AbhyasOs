@@ -785,19 +785,19 @@ html[data-theme="dark"] .cbt-nav-mark {
 .integrity-badge.verified {
   background: rgba(16, 185, 129, 0.13);
   border-color: rgba(16, 185, 129, 0.42);
-  color: #047857;
+  color: var(--ok-ink);
 }
 
 .integrity-badge.warn {
   background: rgba(245, 158, 11, 0.14);
   border-color: rgba(217, 119, 6, 0.45);
-  color: #b45309;
+  color: var(--warn-ink);
 }
 
 .integrity-badge.danger {
   background: rgba(239, 68, 68, 0.14);
   border-color: rgba(220, 38, 38, 0.45);
-  color: #b91c1c;
+  color: var(--danger-ink);
 }
 
 /* ==================== TEST HISTORY & PERFORMANCE ANALYTICS (FULLSCREEN SINGLE-PAGE VIEW) ==================== */
@@ -872,7 +872,7 @@ html[data-theme="dark"] .cbt-nav-mark {
 .th-fullscreen-page {
   position: fixed;
   inset: 0;
-  width: 100vw;
+  width: 100%;
   height: 100dvh;
   background: var(--bg);
   color: var(--ink);
@@ -1561,12 +1561,14 @@ html[data-theme="dark"] .cbt-nav-mark {
   }
 }
 
+html[data-theme="abhyas-dark"] .exam-precheck-modal,
 html[data-theme="dark"] .exam-precheck-modal,
 html[data-theme="amoled"] .exam-precheck-modal,
 html[data-theme="midnight"] .exam-precheck-modal,
 html[data-theme="cyber"] .exam-precheck-modal,
 html[data-theme="navy"] .exam-precheck-modal,
 html[data-theme="forest"] .exam-precheck-modal,
+html[data-theme="eye-shield"] .exam-precheck-modal,
 html[data-theme="high-contrast"] .exam-precheck-modal {
   box-shadow: 0 24px 56px rgba(0, 0, 0, 0.72);
 }
@@ -1576,105 +1578,7 @@ html[data-theme="amoled"] .exam-precheck-modal {
   border-color: #1f1f23;
 }
 
-html[data-theme="dark"] .precheck-tile-ico-badge.ready,
-html[data-theme="amoled"] .precheck-tile-ico-badge.ready,
-html[data-theme="midnight"] .precheck-tile-ico-badge.ready,
-html[data-theme="cyber"] .precheck-tile-ico-badge.ready,
-html[data-theme="navy"] .precheck-tile-ico-badge.ready,
-html[data-theme="forest"] .precheck-tile-ico-badge.ready,
-html[data-theme="high-contrast"] .precheck-tile-ico-badge.ready,
-html[data-theme="dark"] .integrity-badge.verified,
-html[data-theme="amoled"] .integrity-badge.verified,
-html[data-theme="midnight"] .integrity-badge.verified,
-html[data-theme="cyber"] .integrity-badge.verified,
-html[data-theme="navy"] .integrity-badge.verified,
-html[data-theme="forest"] .integrity-badge.verified,
-html[data-theme="high-contrast"] .integrity-badge.verified,
-html[data-theme="dark"] .th-score-chip.high,
-html[data-theme="amoled"] .th-score-chip.high,
-html[data-theme="midnight"] .th-score-chip.high,
-html[data-theme="cyber"] .th-score-chip.high,
-html[data-theme="navy"] .th-score-chip.high,
-html[data-theme="forest"] .th-score-chip.high,
-html[data-theme="high-contrast"] .th-score-chip.high,
-html[data-theme="dark"] .th-integrity-inline.verified,
-html[data-theme="amoled"] .th-integrity-inline.verified,
-html[data-theme="midnight"] .th-integrity-inline.verified,
-html[data-theme="cyber"] .th-integrity-inline.verified,
-html[data-theme="navy"] .th-integrity-inline.verified,
-html[data-theme="forest"] .th-integrity-inline.verified,
-html[data-theme="high-contrast"] .th-integrity-inline.verified,
-html[data-theme="dark"] .precheck-tile-state.ready,
-html[data-theme="amoled"] .precheck-tile-state.ready,
-html[data-theme="midnight"] .precheck-tile-state.ready,
-html[data-theme="cyber"] .precheck-tile-state.ready,
-html[data-theme="navy"] .precheck-tile-state.ready,
-html[data-theme="forest"] .precheck-tile-state.ready,
-html[data-theme="high-contrast"] .precheck-tile-state.ready {
-  color: #34d399;
-}
-
-html[data-theme="dark"] .precheck-tile-ico-badge.pending,
-html[data-theme="amoled"] .precheck-tile-ico-badge.pending,
-html[data-theme="midnight"] .precheck-tile-ico-badge.pending,
-html[data-theme="cyber"] .precheck-tile-ico-badge.pending,
-html[data-theme="navy"] .precheck-tile-ico-badge.pending,
-html[data-theme="forest"] .precheck-tile-ico-badge.pending,
-html[data-theme="high-contrast"] .precheck-tile-ico-badge.pending,
-html[data-theme="dark"] .integrity-badge.warn,
-html[data-theme="amoled"] .integrity-badge.warn,
-html[data-theme="midnight"] .integrity-badge.warn,
-html[data-theme="cyber"] .integrity-badge.warn,
-html[data-theme="navy"] .integrity-badge.warn,
-html[data-theme="forest"] .integrity-badge.warn,
-html[data-theme="high-contrast"] .integrity-badge.warn,
-html[data-theme="dark"] .th-score-chip.mid,
-html[data-theme="amoled"] .th-score-chip.mid,
-html[data-theme="midnight"] .th-score-chip.mid,
-html[data-theme="cyber"] .th-score-chip.mid,
-html[data-theme="navy"] .th-score-chip.mid,
-html[data-theme="forest"] .th-score-chip.mid,
-html[data-theme="high-contrast"] .th-score-chip.mid,
-html[data-theme="dark"] .th-integrity-inline.warn,
-html[data-theme="amoled"] .th-integrity-inline.warn,
-html[data-theme="midnight"] .th-integrity-inline.warn,
-html[data-theme="cyber"] .th-integrity-inline.warn,
-html[data-theme="navy"] .th-integrity-inline.warn,
-html[data-theme="forest"] .th-integrity-inline.warn,
-html[data-theme="high-contrast"] .th-integrity-inline.warn,
-html[data-theme="dark"] .precheck-tile-state.pending,
-html[data-theme="amoled"] .precheck-tile-state.pending,
-html[data-theme="midnight"] .precheck-tile-state.pending,
-html[data-theme="cyber"] .precheck-tile-state.pending,
-html[data-theme="navy"] .precheck-tile-state.pending,
-html[data-theme="forest"] .precheck-tile-state.pending,
-html[data-theme="high-contrast"] .precheck-tile-state.pending {
-  color: #fbbf24;
-}
-
-html[data-theme="dark"] .integrity-badge.danger,
-html[data-theme="amoled"] .integrity-badge.danger,
-html[data-theme="midnight"] .integrity-badge.danger,
-html[data-theme="cyber"] .integrity-badge.danger,
-html[data-theme="navy"] .integrity-badge.danger,
-html[data-theme="forest"] .integrity-badge.danger,
-html[data-theme="high-contrast"] .integrity-badge.danger,
-html[data-theme="dark"] .th-score-chip.low,
-html[data-theme="amoled"] .th-score-chip.low,
-html[data-theme="midnight"] .th-score-chip.low,
-html[data-theme="cyber"] .th-score-chip.low,
-html[data-theme="navy"] .th-score-chip.low,
-html[data-theme="forest"] .th-score-chip.low,
-html[data-theme="high-contrast"] .th-score-chip.low,
-html[data-theme="dark"] .th-integrity-inline.danger,
-html[data-theme="amoled"] .th-integrity-inline.danger,
-html[data-theme="midnight"] .th-integrity-inline.danger,
-html[data-theme="cyber"] .th-integrity-inline.danger,
-html[data-theme="navy"] .th-integrity-inline.danger,
-html[data-theme="forest"] .th-integrity-inline.danger,
-html[data-theme="high-contrast"] .th-integrity-inline.danger {
-  color: #f87171;
-}
+/* .precheck-tile-ico-badge.*, .integrity-badge.*, .th-score-chip.*, .th-integrity-inline.*, .precheck-tile-state.* dark theme ink unified via --ok-ink/--warn-ink/--danger-ink in 00-tokens-and-themes.css */
 
 
 

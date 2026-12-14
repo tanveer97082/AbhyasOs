@@ -226,6 +226,7 @@ test.describe('AbhyasOS Browser Glitch & UI Verification', () => {
         if (await onePageBtn.count()) {
           await onePageBtn.click();
           await page.waitForTimeout(250);
+          await page.locator('.rev-mode-strip').scrollIntoViewIfNeeded();
           await assertNoHorizontalOverflow(page, 'Portal Revision 1-Page Sheet (412px)');
           await assertNoRawMathOrHtmlTagsVisible(page, 'Portal Revision 1-Page Sheet');
           await page.screenshot({ path: path.join(SCREENSHOTS_DIR, 'portal-revision-onepage-412.png') });
@@ -237,6 +238,7 @@ test.describe('AbhyasOS Browser Glitch & UI Verification', () => {
           await subPicker.click();
           await page.locator('[data-bs-opt="urdu"]').click();
           await page.waitForTimeout(250);
+          await page.locator('.rev-mode-strip').scrollIntoViewIfNeeded();
           await assertNoHorizontalOverflow(page, 'Portal Urdu RTL Revision (412px)');
           await assertNoRawMathOrHtmlTagsVisible(page, 'Portal Urdu RTL Revision');
           await page.screenshot({ path: path.join(SCREENSHOTS_DIR, 'portal-urdu-rtl-412.png') });
@@ -303,10 +305,10 @@ test.describe('AbhyasOS Browser Glitch & UI Verification', () => {
             if (typeof window.onNativeAdminData === 'function') {
               window.onNativeAdminData(JSON.stringify({
                 users: [
-                  { uid: 'ci_admin_1', email: 'tanveer25022@gmail.com', displayName: 'Tanveer Alam', role: 'admin', district: 'Patna' },
-                  { uid: 'ci_stu_2', email: 'ayesha@bseb.test', displayName: 'Ayesha Khan', role: 'student', district: 'Gaya' },
-                  { uid: 'ci_stu_3', email: 'rohan@bseb.test', displayName: 'Rohan Kumar', role: 'student', district: 'Muzaffarpur' },
-                  { uid: 'ci_tutor_4', email: 'fatima@bseb.test', displayName: 'Fatima Begum', role: 'tutor', district: 'Bhagalpur' },
+                  { uid: 'ci_admin_1', email: 'tanveer25022@gmail.com', name: 'Tanveer Alam', role: 'admin', district: 'Patna' },
+                  { uid: 'ci_stu_2', email: 'ayesha@bseb.test', name: 'Ayesha Khan', role: 'student', district: 'Gaya' },
+                  { uid: 'ci_stu_3', email: 'rohan@bseb.test', name: 'Rohan Kumar', role: 'student', district: 'Muzaffarpur' },
+                  { uid: 'ci_tutor_4', email: 'fatima@bseb.test', name: 'Fatima Begum', role: 'tutor', district: 'Bhagalpur' },
                 ],
                 crashReports: [],
                 liveTests: [],

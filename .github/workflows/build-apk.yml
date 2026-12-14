@@ -147,27 +147,27 @@ jobs:
           test -s "$KEYSTORE_FILE"
 
           python3 - <<'PY'
-import json, os
-cfg = {
-  "project_info": {
-    "project_number": os.environ["VITE_FIREBASE_MESSAGING_SENDER_ID"],
-    "project_id": os.environ["VITE_FIREBASE_PROJECT_ID"],
-    "storage_bucket": os.environ["VITE_FIREBASE_STORAGE_BUCKET"],
-  },
-  "client": [{
-    "client_info": {
-      "mobilesdk_app_id": os.environ["VITE_FIREBASE_APP_ID"],
-      "android_client_info": {"package_name": "com.abhyasos.prep"},
-    },
-    "oauth_client": [{"client_id": os.environ["VITE_GOOGLE_OAUTH_CLIENT_ID"], "client_type": 3}],
-    "api_key": [{"current_key": os.environ["VITE_FIREBASE_API_KEY"]}],
-    "services": {"appinvite_service": {"other_platform_oauth_client": [{"client_id": os.environ["VITE_GOOGLE_OAUTH_CLIENT_ID"], "client_type": 3}]}},
-  }],
-  "configuration_version": "1",
-}
-with open(os.environ["GOOGLE_SERVICES_FILE"], "w", encoding="utf-8") as f:
-  json.dump(cfg, f)
-PY
+          import json, os
+          cfg = {
+            "project_info": {
+              "project_number": os.environ["VITE_FIREBASE_MESSAGING_SENDER_ID"],
+              "project_id": os.environ["VITE_FIREBASE_PROJECT_ID"],
+              "storage_bucket": os.environ["VITE_FIREBASE_STORAGE_BUCKET"],
+            },
+            "client": [{
+              "client_info": {
+                "mobilesdk_app_id": os.environ["VITE_FIREBASE_APP_ID"],
+                "android_client_info": {"package_name": "com.abhyasos.prep"},
+              },
+              "oauth_client": [{"client_id": os.environ["VITE_GOOGLE_OAUTH_CLIENT_ID"], "client_type": 3}],
+              "api_key": [{"current_key": os.environ["VITE_FIREBASE_API_KEY"]}],
+              "services": {"appinvite_service": {"other_platform_oauth_client": [{"client_id": os.environ["VITE_GOOGLE_OAUTH_CLIENT_ID"], "client_type": 3}]}},
+            }],
+            "configuration_version": "1",
+          }
+          with open(os.environ["GOOGLE_SERVICES_FILE"], "w", encoding="utf-8") as f:
+            json.dump(cfg, f)
+          PY
           chmod 600 "$GOOGLE_SERVICES_FILE"
 
           keytool -list -keystore "$KEYSTORE_FILE" -storepass "$ANDROID_KEYSTORE_PASSWORD" -alias "$ANDROID_KEY_ALIAS" >/dev/null

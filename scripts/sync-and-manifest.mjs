@@ -11,7 +11,10 @@ const ANDROID_NOTES_DIR = path.join(ASSETS_DIR, 'notes_data');
 const PUBLIC_NOTES_DIR = path.join(ROOT, 'public', 'notes_data');
 const MANIFEST_PATH = path.join(ROOT, 'ota_manifest.json');
 const PUBLIC_MANIFEST_PATH = path.join(ROOT, 'public', 'ota_manifest.json');
+const ANDROID_MANIFEST_PATH = path.join(ASSETS_DIR, 'ota_manifest.json');
 const UPDATE_ROUTER_PATH = path.join(ROOT, 'update_router.json');
+const PUBLIC_UPDATE_ROUTER_PATH = path.join(ROOT, 'public', 'update_router.json');
+const ANDROID_UPDATE_ROUTER_PATH = path.join(ASSETS_DIR, 'update_router.json');
 const CHECK_ONLY = process.argv.includes('--check');
 
 const SUBJECT_IDS = ['biology', 'physics', 'chemistry', 'mathematics', 'hindi', 'english', 'urdu'];
@@ -254,6 +257,7 @@ function verifyPortalParity() {
     'setAppTheme',
     'syncFromNative',
     'onNativeGoogleAuthResult',
+    'completeEmailLinkSignIn',
     'onNativeCloudVaultSynced',
     'openPortalAccountModal',
     'openUninstallApprovalDialog',
@@ -307,11 +311,46 @@ function syncOrCheckPublicNotes() {
     }
   }
 
+  // Ensure portal/ contains only expected compiled bundle files (no stale/orphaned files)
+  const portalFiles = walkFiles(path.join(ASSETS_DIR, 'portal'));
+  const expectedPortalFiles = new Set(['exam_portal.css', 'exam_portal.js']);
+  for (const rel of portalFiles) {
+    if (!expectedPortalFiles.has(rel)) {
+      if (CHECK_ONLY) {
+        fail(`Stale file android/app/src/main/assets/portal/${rel}. Run: npm run build`);
+      }
+      fs.unlinkSync(path.join(ASSETS_DIR, 'portal', rel));
+    }
+  }
+
   return { total: androidFiles.length, copied, removed };
+}
+
+function syncOrCheckUpdateRouter() {
+  if (!fs.existsSync(UPDATE_ROUTER_PATH)) {
+    if (CHECK_ONLY) fail('Missing update_router.json');
+    fs.writeFileSync(UPDATE_ROUTER_PATH, `${JSON.stringify(DEFAULT_UPDATE_ROUTER, null, 2)}\n`, 'utf8');
+  }
+  const rootSha = sha256File(UPDATE_ROUTER_PATH).sha256;
+  for (const [label, targetPath] of [
+    ['public/update_router.json', PUBLIC_UPDATE_ROUTER_PATH],
+    ['android/app/src/main/assets/update_router.json', ANDROID_UPDATE_ROUTER_PATH],
+  ]) {
+    if (!fs.existsSync(targetPath) || sha256File(targetPath).sha256 !== rootSha) {
+      if (CHECK_ONLY) {
+        fail(`${label} is missing or out of sync with update_router.json. Run: npm run sync:android`);
+      }
+      fs.mkdirSync(path.dirname(targetPath), { recursive: true });
+      fs.copyFileSync(UPDATE_ROUTER_PATH, targetPath);
+    }
+  }
 }
 
 function buildManifestFiles() {
   const candidates = ['exam_portal.html'];
+  if (fs.existsSync(ANDROID_UPDATE_ROUTER_PATH)) {
+    candidates.push('update_router.json');
+  }
   for (const rel of walkFiles(path.join(ASSETS_DIR, 'portal'))) {
     candidates.push(`portal/${rel}`);
   }
@@ -388,6 +427,9 @@ function syncOrCheckOtaManifest() {
     if (!fs.existsSync(PUBLIC_MANIFEST_PATH) || sha256File(PUBLIC_MANIFEST_PATH).sha256 !== sha256File(MANIFEST_PATH).sha256) {
       fail('public/ota_manifest.json is missing or out of sync with ota_manifest.json. Run: npm run sync:android');
     }
+    if (!fs.existsSync(ANDROID_MANIFEST_PATH) || sha256File(ANDROID_MANIFEST_PATH).sha256 !== sha256File(MANIFEST_PATH).sha256) {
+      fail('android/app/src/main/assets/ota_manifest.json is missing or out of sync with ota_manifest.json. Run: npm run sync:android');
+    }
     return { bundleVersion: existing.bundleVersion, fileCount: freshFiles.length, changed: false };
   }
 
@@ -425,9 +467,12 @@ function syncOrCheckOtaManifest() {
   // would churn ota_manifest.json on every standalone sync and instantly
   // stale the dist/ copy produced by the preceding `vite build`.
   if (!changed && existing && Array.isArray(existing.files) && existing.bundleVersion) {
-    if (!fs.existsSync(PUBLIC_MANIFEST_PATH) || sha256File(PUBLIC_MANIFEST_PATH).sha256 !== sha256File(MANIFEST_PATH).sha256) {
-      fs.mkdirSync(path.dirname(PUBLIC_MANIFEST_PATH), { recursive: true });
-      fs.copyFileSync(MANIFEST_PATH, PUBLIC_MANIFEST_PATH);
+    const rootManifestSha = sha256File(MANIFEST_PATH).sha256;
+    for (const targetPath of [PUBLIC_MANIFEST_PATH, ANDROID_MANIFEST_PATH]) {
+      if (!fs.existsSync(targetPath) || sha256File(targetPath).sha256 !== rootManifestSha) {
+        fs.mkdirSync(path.dirname(targetPath), { recursive: true });
+        fs.copyFileSync(MANIFEST_PATH, targetPath);
+      }
     }
     return { bundleVersion: existing.bundleVersion, fileCount: freshFiles.length, changed: false };
   }
@@ -448,24 +493,46 @@ function syncOrCheckOtaManifest() {
   fs.writeFileSync(MANIFEST_PATH, serialized, 'utf8');
   fs.mkdirSync(path.dirname(PUBLIC_MANIFEST_PATH), { recursive: true });
   fs.writeFileSync(PUBLIC_MANIFEST_PATH, serialized, 'utf8');
+  fs.mkdirSync(path.dirname(ANDROID_MANIFEST_PATH), { recursive: true });
+  fs.writeFileSync(ANDROID_MANIFEST_PATH, serialized, 'utf8');
   return { bundleVersion: nextVersion, fileCount: freshFiles.length, changed };
 }
 
 // Web-preview parity guard (check mode only): dist/ must carry the exact
-// ota_manifest.json and notes_data/ that were just synced into public/.
-// `vite build` copies public/ -> dist/, so a dist/ built before the latest
-// sync (or never rebuilt after portal/notes changes) is stale and would
-// serve the old UI on web while Android serves the new portal bundle.
-// Non-check sync runs before `vite build` inside `npm run build`, so it
-// must not fail on the not-yet-rebuilt dist/; the trailing --check does.
+// ota_manifest.json, update_router.json, compiled JS/CSS assets, and notes_data/
+// that were just synced into public/.
 function verifyDistParity() {
   const distIndexPath = path.join(DIST_DIR, 'index.html');
   if (!fs.existsSync(distIndexPath)) {
     fail('dist/index.html is missing. Run: npm run build');
   }
+  const distIndexHtml = fs.readFileSync(distIndexPath, 'utf8');
+  const distRefs = [
+    ...[...distIndexHtml.matchAll(/<link[^>]+href\s*=\s*["']([^"']+)["']/gi)].map((m) => m[1]),
+    ...[...distIndexHtml.matchAll(/<script[^>]+src\s*=\s*["']([^"']+)["']/gi)].map((m) => m[1]),
+  ];
+  let hasJsBundle = false;
+  let hasCssBundle = false;
+  for (const ref of distRefs) {
+    const cleanRef = ref.split(/[?#]/)[0].trim().replace(/^\.\//, '');
+    if (!cleanRef || /^(?:https?:)?\/\//i.test(cleanRef)) continue;
+    const resolved = path.resolve(DIST_DIR, cleanRef);
+    if (!resolved.startsWith(DIST_DIR + path.sep) || !fs.existsSync(resolved)) {
+      fail(`dist/index.html references missing asset: ${ref}`);
+    }
+    if (cleanRef.endsWith('.js')) hasJsBundle = true;
+    if (cleanRef.endsWith('.css')) hasCssBundle = true;
+  }
+  if (!hasJsBundle || !hasCssBundle) {
+    fail('dist/index.html is missing compiled JS or CSS asset references. Run: npm run build');
+  }
   const distManifestPath = path.join(DIST_DIR, 'ota_manifest.json');
   if (!fs.existsSync(distManifestPath) || sha256File(distManifestPath).sha256 !== sha256File(MANIFEST_PATH).sha256) {
     fail('dist/ota_manifest.json is stale vs ota_manifest.json. Run: npm run build');
+  }
+  const distRouterPath = path.join(DIST_DIR, 'update_router.json');
+  if (!fs.existsSync(distRouterPath) || sha256File(distRouterPath).sha256 !== sha256File(UPDATE_ROUTER_PATH).sha256) {
+    fail('dist/update_router.json is missing or stale vs update_router.json. Run: npm run build');
   }
   const distNotesDir = path.join(DIST_DIR, 'notes_data');
   const publicFiles = walkFiles(PUBLIC_NOTES_DIR);
@@ -483,6 +550,7 @@ function verifyDistParity() {
 
 verifyCoreAssets();
 verifyPortalParity();
+syncOrCheckUpdateRouter();
 const syncStats = syncOrCheckPublicNotes();
 const manifestStats = syncOrCheckOtaManifest();
 if (CHECK_ONLY) verifyDistParity();

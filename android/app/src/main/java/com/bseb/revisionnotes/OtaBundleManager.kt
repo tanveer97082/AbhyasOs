@@ -57,10 +57,12 @@ object OtaBundleManager {
     private val ALLOWED_EXTENSIONS = setOf(".json", ".html", ".js", ".css", ".woff2", ".ttf")
     private const val MAX_FILE_BYTES = 15L * 1024L * 1024L // 15 MB hard cap per OTA asset
     private const val BUNDLE_DIR_NAME = "ota_bundle"
+    private const val LEGACY_ACTIVE_DIR_NAME = "ota_active"
     private const val STAGING_DIR_NAME = "ota_staging"
     private const val LOCAL_HASHES_FILE = ".ota_hashes.json"
 
     private fun bundleDir(context: Context): File = File(context.filesDir, BUNDLE_DIR_NAME)
+    private fun legacyActiveDir(context: Context): File = File(context.filesDir, LEGACY_ACTIVE_DIR_NAME)
     private fun stagingDir(context: Context): File = File(context.filesDir, STAGING_DIR_NAME)
 
     fun getInstalledBundleVersion(context: Context): String {
@@ -96,12 +98,15 @@ object OtaBundleManager {
         // on-disk bundle can only have come from an older, untracked APK, so
         // treat its presence as stale too. A fresh install has no bundle and
         // this is a no-op.
-        val hasStaleBundle = bundleDir(context).exists() || stagingDir(context).exists() ||
+        val hasStaleBundle = bundleDir(context).exists() ||
+            legacyActiveDir(context).exists() ||
+            stagingDir(context).exists() ||
             AppPreferences.getOtaBundleVersion(context).isNotBlank()
         if (!isUpgrade && !(savedVersionCode == 0 && hasStaleBundle)) return false
         if (!hasStaleBundle) return false
         try {
             bundleDir(context).deleteRecursively()
+            legacyActiveDir(context).deleteRecursively()
             stagingDir(context).deleteRecursively()
         } catch (_: Exception) {
             // Fall through: still reset the recorded OTA version below.
@@ -164,6 +169,7 @@ object OtaBundleManager {
     fun clearOtaBundle(context: Context) {
         try {
             bundleDir(context).deleteRecursively()
+            legacyActiveDir(context).deleteRecursively()
             stagingDir(context).deleteRecursively()
             AppPreferences.setOtaBundleVersion(context, "")
         } catch (_: Exception) {

@@ -5090,6 +5090,36 @@ export function bootPortalRuntime(shared) {
     }
     if (MODE === 'dashboard') renderDashboard();
   };
+  window.completeEmailLinkSignIn = function (url) {
+    const cleanUrl = String(url || '').trim();
+    if (!cleanUrl) return;
+    try {
+      if (window.AndroidBridge && typeof window.AndroidBridge.getGoogleAuthStateJson === 'function') {
+        const fresh = JSON.parse(window.AndroidBridge.getGoogleAuthStateJson() || '{}');
+        if (fresh && typeof fresh === 'object') {
+          portalGoogleAuth = fresh;
+        }
+      }
+    } catch (_e) {}
+    portalAuthBusy = false;
+    if (portalGoogleAuth && portalGoogleAuth.signedIn) {
+      portalAuthModalOpen = false;
+      portalAuthError = '';
+      portalAuthNotice = t('Signed in via email link!', 'ईमेल लिंक से साइन-इन हो गया!');
+      triggerCloudVaultSync(true);
+      startPortalUninstallLockListener();
+    } else {
+      portalAuthModalOpen = true;
+      portalAuthNotice = '';
+      if (!portalAuthError) {
+        portalAuthError = t(
+          'Email link received. Please request a fresh sign-in link on this device to verify.',
+          'ईमेल लिंक प्राप्त हुआ। सत्यापित करने के लिए इसी डिवाइस से नया साइन-इन लिंक भेजें।'
+        );
+      }
+    }
+    if (MODE === 'dashboard') renderDashboard();
+  };
   window.onNativePasswordResetResult = function (ok, message) {
     portalAuthBusy = false;
     if (ok) {

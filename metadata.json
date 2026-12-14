@@ -1,6 +1,6 @@
 {
-  "name": "Bihar Topper Studio 3",
-  "description": "Generate print-ready Hindi revision notes, diagrams, and PYQs for BSEB Class 12 Biology across all 16 NCERT chapters.",
+  "name": "AbhyasOS",
+  "description": "AbhyasOS — Science & Entrance Operating System: Pure PCMB Science notes, A4 print-ready revision sheets, Quick Revision studio, PYQs, and timed CBT mocks for Boards, NEET, JEE, IISER & Foundation Entrances.",
   "requestFramePermissions": [],
   "majorCapabilities": [
     "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"

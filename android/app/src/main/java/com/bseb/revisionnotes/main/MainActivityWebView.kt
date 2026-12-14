@@ -358,6 +358,27 @@ internal fun MainActivity.configureWebViews() {
             recordTrustedWebViewUrl(view, url)
             dashboardWebViewReady = true
             pushNativeStateToWebView(view)
+            val pendingAuthPayload = pendingEmailLinkAuthPayload
+            val pendingLinkUrl = pendingEmailLinkUrl
+            if (pendingAuthPayload != null || pendingLinkUrl != null) {
+                pendingEmailLinkAuthPayload = null
+                pendingEmailLinkUrl = null
+                val script = buildString {
+                    if (pendingAuthPayload != null) {
+                        append("if (window.onNativeGoogleAuthResult) window.onNativeGoogleAuthResult(")
+                        append(JSONObject.quote(pendingAuthPayload))
+                        append("); ")
+                    }
+                    if (pendingLinkUrl != null) {
+                        append("if (typeof window.completeEmailLinkSignIn === 'function') window.completeEmailLinkSignIn(")
+                        append(JSONObject.quote(pendingLinkUrl))
+                        append(");")
+                    }
+                }
+                if (script.isNotBlank()) {
+                    view?.evaluateJavascript(script, null)
+                }
+            }
         }
 
         override fun onReceivedError(

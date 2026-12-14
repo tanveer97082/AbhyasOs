@@ -20,33 +20,35 @@ internal fun MainActivity.bridgeSyncAppTheme(themeId: String?, statusBarHex: Str
     }.getOrNull()
     runOnUiThread {
         if (isFinishing || isDestroyed) return@runOnUiThread
-        if (rawId.isEmpty()) {
-            liveExamStatusBarOverride = parsedColor ?: if (isLightTheme) Color.WHITE else Color.BLACK
-            liveExamLightBarsOverride = isLightTheme
-            @Suppress("DEPRECATION")
-            run {
-                window.statusBarColor = liveExamStatusBarOverride!!
-                window.navigationBarColor = liveExamStatusBarOverride!!
-            }
-            WindowInsetsControllerCompat(window, binding.rootContainer).apply {
-                isAppearanceLightStatusBars = isLightTheme
-                isAppearanceLightNavigationBars = isLightTheme
-            }
-        } else {
-            val chosen = AppThemeMode.fromPref(rawId)
-            if (AppPreferences.getThemeMode(host) != chosen) {
-                AppPreferences.setThemeMode(host, chosen)
-            }
-            applyLiveThemeToUi(pushToWebViews = false)
-            if (parsedColor != null) {
+        runCatching {
+            if (rawId.isEmpty()) {
+                liveExamStatusBarOverride = parsedColor ?: if (isLightTheme) Color.WHITE else Color.BLACK
+                liveExamLightBarsOverride = isLightTheme
                 @Suppress("DEPRECATION")
                 run {
-                    window.statusBarColor = parsedColor
-                    window.navigationBarColor = parsedColor
+                    window.statusBarColor = liveExamStatusBarOverride!!
+                    window.navigationBarColor = liveExamStatusBarOverride!!
                 }
                 WindowInsetsControllerCompat(window, binding.rootContainer).apply {
                     isAppearanceLightStatusBars = isLightTheme
                     isAppearanceLightNavigationBars = isLightTheme
+                }
+            } else {
+                val chosen = AppThemeMode.fromPref(rawId)
+                if (AppPreferences.getThemeMode(host) != chosen) {
+                    AppPreferences.setThemeMode(host, chosen)
+                }
+                applyLiveThemeToUi(pushToWebViews = false)
+                if (parsedColor != null) {
+                    @Suppress("DEPRECATION")
+                    run {
+                        window.statusBarColor = parsedColor
+                        window.navigationBarColor = parsedColor
+                    }
+                    WindowInsetsControllerCompat(window, binding.rootContainer).apply {
+                        isAppearanceLightStatusBars = isLightTheme
+                        isAppearanceLightNavigationBars = isLightTheme
+                    }
                 }
             }
         }

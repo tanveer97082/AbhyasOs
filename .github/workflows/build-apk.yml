@@ -42,7 +42,7 @@ jobs:
           else
             npm install --no-audit --no-fund
           fi
-          npm run lint
+          npx tsc --noEmit
           npm run build
           node scripts/sync-and-manifest.mjs --check
           npm run test:portal
@@ -55,9 +55,9 @@ jobs:
           # runner only. If the committed copies differ, the APK job (fresh
           # checkout) and OTA clients would ship the old UI while the web
           # preview (built from src/) shows the new one — fail here instead.
-          if ! git diff --exit-code -- android/app/src/main/assets/portal android/app/src/main/assets/notes_data public/notes_data; then
-            echo "::error::Android WebView assets are stale vs src/. Run 'npm run build' locally and commit the regenerated portal/notes_data assets."
-            git diff --stat -- android/app/src/main/assets/portal android/app/src/main/assets/notes_data public/notes_data
+          if ! git diff --exit-code -- android/app/src/main/assets/portal android/app/src/main/assets/notes_data android/app/src/main/assets/update_router.json android/app/src/main/assets/ota_manifest.json public/notes_data public/update_router.json public/ota_manifest.json; then
+            echo "::error::Android WebView assets are stale vs src/. Run 'npm run build' locally and commit the regenerated portal/notes_data/manifest assets."
+            git diff --stat -- android/app/src/main/assets/portal android/app/src/main/assets/notes_data android/app/src/main/assets/update_router.json android/app/src/main/assets/ota_manifest.json public/notes_data public/update_router.json public/ota_manifest.json
             exit 1
           fi
           python3 - <<'PY'
@@ -85,11 +85,11 @@ jobs:
           if-no-files-found: ignore
           retention-days: 14
 
-      - name: Set up Java 21 (for Firestore emulator)
+      - name: Set up Java 17 (for Firestore emulator)
         uses: actions/setup-java@v4
         with:
           distribution: 'temurin'
-          java-version: '21'
+          java-version: '17'
 
       - name: Run Firestore security rules emulator tests (SEC-22)
         run: |
@@ -132,11 +132,11 @@ jobs:
             exit 1
           fi
 
-      - name: Set up Java 21 (Temurin)
+      - name: Set up Java 17 (Temurin)
         uses: actions/setup-java@v4
         with:
           distribution: 'temurin'
-          java-version: '21'
+          java-version: '17'
 
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
@@ -187,7 +187,9 @@ jobs:
           else
             npm install --no-audit --no-fund
           fi
+          npx tsc --noEmit
           npm run build
+          node scripts/sync-and-manifest.mjs --check
 
       - name: Lint & Build Signed Native Release APK
         working-directory: android
@@ -309,6 +311,13 @@ jobs:
           path: android/app/build/outputs/apk/release/AbhyasOS-*.apk
           retention-days: 30
 
+      - name: Upload OTA Manifest Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: abhyasos-ota-manifest
+          path: ota_manifest.json
+          retention-days: 30
+
   publish_release:
     name: Publish GitHub Release
     needs: build_native_android_apk
@@ -323,6 +332,12 @@ jobs:
           name: abhyasos-release-apk
           path: release-artifacts
 
+      - name: Download OTA Manifest Artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: abhyasos-ota-manifest
+          path: release-artifacts
+
       - name: Publish GitHub Release with Downloadable APK
         uses: softprops/action-gh-release@v2
         with:
@@ -334,5 +349,7 @@ jobs:
             - Compact mobile-first Test Dashboard, Quick Revision Studio, Pure-White Print Optimizer Studio, Direct APK Sharing, and Live OTA Push Updates with instant reload.
             - Single universal APK for real phones only: `arm64-v8a` + `armeabi-v7a` together in one APK (no `x86`/`x86_64` emulator payloads, no per-ABI split APKs).
             - Reading material syncs via OTA on first launch (a few seconds with progress), and manual refresh is available anytime via Settings → OTA Sync / Check & Apply OTA Update.
-          files: 'release-artifacts/AbhyasOS-v${{ needs.build_native_android_apk.outputs.version_name }}-android-universal-release.apk'
+          files: |
+            release-artifacts/AbhyasOS-v${{ needs.build_native_android_apk.outputs.version_name }}-android-universal-release.apk
+            release-artifacts/ota_manifest.json
           make_latest: true

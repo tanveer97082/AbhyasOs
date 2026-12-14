@@ -209,6 +209,7 @@ export function parseAndFilterOfficialNotices(payload: unknown): BsebOfficialNot
 export class NoticeSyncManager {
   private bgTimer: number | null = null;
   private syncing = false;
+  private inFlightSync: Promise<NoticeSyncResult> | null = null;
 
   loadCachedNotices(): BsebOfficialNotice[] {
     try {
@@ -229,6 +230,23 @@ export class NoticeSyncManager {
   }
 
   async syncNotices(options?: {
+    forceRemote?: boolean;
+    nativeFetcher?: () => string;
+  }): Promise<NoticeSyncResult> {
+    if (!options?.forceRemote && this.inFlightSync) {
+      return this.inFlightSync;
+    }
+    const run = this.performSyncNotices(options);
+    if (!options?.forceRemote) {
+      this.inFlightSync = run;
+      void run.finally(() => {
+        if (this.inFlightSync === run) this.inFlightSync = null;
+      });
+    }
+    return run;
+  }
+
+  private async performSyncNotices(options?: {
     forceRemote?: boolean;
     nativeFetcher?: () => string;
   }): Promise<NoticeSyncResult> {

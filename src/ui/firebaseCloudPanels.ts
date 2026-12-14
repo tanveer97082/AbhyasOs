@@ -17,6 +17,7 @@ export interface FirebaseUiContext {
   authError: string;
   profile: MasterUserProfile | null;
   viewAsRole: UserRole | null;
+  viewAsPerspectiveId?: string;
   vaultSnapshot: StudentVaultSnapshot;
   vaultSyncToast: string;
   manualConfigOpen: boolean;
@@ -109,18 +110,29 @@ export function renderViewAsRoleBannerHtml(ctx: FirebaseUiContext): string {
     return '';
   }
   const rb = roleBadgeMeta(ctx.viewAsRole);
+  const perspId = ctx.viewAsPerspectiveId || '';
+  const activePerspectiveLabel =
+    perspId === 'entrance'
+      ? t(ctx.isEn, 'Entrance 6–10', 'प्रवेश 6–10')
+      : perspId === 'neet-jee'
+        ? 'NEET/JEE'
+        : t(ctx.isEn, rb.labelEn, rb.labelHi);
   const roles: UserRole[] = ['admin', 'mentor', 'topper', 'student', 'tester', 'tutor'];
   return `
     <div class="abhyas-viewas-banner no-print" id="abhyasViewAsBanner" role="status">
-      <span>👁️ ${escHtml(t(ctx.isEn, `Admin Preview Mode · Viewing as ${rb.labelEn}`, `एडमिन प्रीव्यू मोड · ${rb.labelHi} के रूप में देख रहे हैं`))}</span>
+      <span>👁️ ${escHtml(t(ctx.isEn, `Admin Preview Mode · Viewing as ${activePerspectiveLabel}`, `एडमिन प्रीव्यू मोड · ${activePerspectiveLabel} के रूप में देख रहे हैं`))}</span>
       <div class="abhyas-viewas-controls">
         ${roles
           .map((r) => {
             const m = roleBadgeMeta(r);
-            const active = ctx.viewAsRole === r;
+            const active = r === 'student'
+              ? ctx.viewAsRole === 'student' && perspId !== 'entrance' && perspId !== 'neet-jee'
+              : ctx.viewAsRole === r;
             return `<button type="button" class="abhyas-viewas-chip ${active ? 'active' : ''}" data-set-view-as-role="${r}">${m.icon} ${escHtml(m.labelEn)}</button>`;
           })
           .join('')}
+        <button type="button" class="abhyas-viewas-chip ${perspId === 'entrance' ? 'active' : ''}" data-set-view-as-perspective="entrance">🏫 ${escHtml(t(ctx.isEn, 'Entrance 6–10', 'प्रवेश 6–10'))}</button>
+        <button type="button" class="abhyas-viewas-chip ${perspId === 'neet-jee' ? 'active' : ''}" data-set-view-as-perspective="neet-jee">🔬 NEET/JEE</button>
         <button type="button" class="abhyas-viewas-chip" id="btnExitViewAsRole">✕ ${escHtml(t(ctx.isEn, 'Restore Admin', 'एडमिन वापस'))}</button>
       </div>
     </div>

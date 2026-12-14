@@ -67,14 +67,22 @@
 /* --- View As switcher: inline in role topbar, or bottom-left floating on student/other tabs --- */
 .viewas-pill-wrap.is-inline {
   position: relative;
+  top: auto;
+  right: auto;
+  bottom: auto;
+  left: auto;
   z-index: 55;
   display: inline-flex;
+  flex-direction: row;
   align-items: center;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .viewas-pill-wrap.is-inline .viewas-pill {
   min-height: 34px;
   height: 34px;
+  max-width: min(210px, calc(100vw - 228px));
   padding: 0 10px;
   border-radius: 10px;
   border: 1px solid var(--topbar-chip-border, var(--border-subtle));
@@ -84,6 +92,40 @@
   box-shadow: none;
   backdrop-filter: none;
   -webkit-backdrop-filter: none;
+  overflow: hidden;
+  flex-shrink: 1;
+}
+
+.viewas-pill-wrap.is-inline .viewas-pill-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  min-width: 0;
+}
+
+@media (max-width: 460px) {
+  .top-bar-left .abhyas-brand-lockup.compact {
+    flex-shrink: 1;
+    overflow: hidden;
+  }
+  .topbar-right-actions {
+    min-width: 0;
+  }
+  .topbar-admin-btn {
+    min-width: 34px;
+    height: 34px;
+    padding: 0 6px;
+    font-size: 15px;
+    border-radius: 10px;
+    flex-shrink: 0;
+  }
+  .viewas-pill-wrap.is-inline .viewas-pill {
+    min-height: 32px;
+    height: 32px;
+    padding: 0 8px;
+    font-size: 11px;
+    gap: 4px;
+  }
 }
 
 .viewas-pill-wrap.is-inline .viewas-pill-menu {

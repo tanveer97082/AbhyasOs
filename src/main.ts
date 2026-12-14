@@ -2014,36 +2014,121 @@ async function fetchJson<T>(url: string): Promise<T> {
   }
 }
 
+const subjectInFlight = new Map<string, Promise<SubjectFull>>();
+let modelPapersInFlight: Promise<ModelPaper[]> | null = null;
+const modelPaperBankInFlight = new Map<string, Promise<ModelPaper[]>>();
+const practiceExtraBankInFlight = new Map<string, Promise<PracticeExtraSubjectBank>>();
+let ebooksCatalogLoaded = false;
+let ebooksCatalogInFlight: Promise<OfficialEbooksCatalog | null> | null = null;
+let topicTaxonomyLoaded = false;
+let topicTaxonomyInFlight: Promise<TopicTaxonomyMap> | null = null;
+let appVersionManifestLoaded = false;
+let appVersionInfoInFlight: Promise<void> | null = null;
+let postAuthWarmupScheduled = false;
+
+async function ensureTopicTaxonomyLoaded(): Promise<TopicTaxonomyMap> {
+  if (topicTaxonomyLoaded) return state.topicTaxonomy;
+  if (topicTaxonomyInFlight) return topicTaxonomyInFlight;
+  topicTaxonomyInFlight = (async () => {
+    try {
+      const tax = await fetchJson<TopicTaxonomyMap>('./notes_data/topic_taxonomy.json');
+      state.topicTaxonomy = tax || {};
+      topicTaxonomyLoaded = true;
+      return state.topicTaxonomy;
+    } catch {
+      state.topicTaxonomy = {};
+      return state.topicTaxonomy;
+    } finally {
+      topicTaxonomyInFlight = null;
+    }
+  })();
+  return topicTaxonomyInFlight;
+}
+
+function warmTopicTaxonomyIfNeeded(): void {
+  if (topicTaxonomyLoaded) return;
+  void ensureTopicTaxonomyLoaded().then(() => {
+    if (state.sheetPicker) {
+      rerenderPreservingScroll('.bs-list');
+    } else if (
+      (state.tab === 'notes' || state.tab === 'revision' || state.tab === 'tests') &&
+      (!state.activeTest || state.activeTest.submitted)
+    ) {
+      renderApp();
+    }
+  });
+}
+
+function warmRevisionAssets(subjectId: string): void {
+  warmTopicTaxonomyIfNeeded();
+  if (!state.practiceExtraBank[subjectId]) {
+    void ensurePracticeExtraBankLoaded(subjectId)
+      .then(() => {
+        if (state.tab === 'revision') renderApp();
+      })
+      .catch(() => undefined);
+  }
+}
+
 async function ensureSubjectLoaded(subjectId: string): Promise<SubjectFull> {
   const cached = state.subjectCache.get(subjectId);
   if (cached) return cached;
+  const inFlight = subjectInFlight.get(subjectId);
+  if (inFlight) return inFlight;
   const summary = state.subjectsIndex.find((subject) => subject.id === subjectId);
   if (!summary) throw new Error(`Subject '${subjectId}' is missing from the offline notes index.`);
-  const chapters = await Promise.all(
-    summary.chapterSummaries.map((chapter) =>
-      fetchJson<ChapterModel>(
-        `./notes_data/${chapter.file || `${subjectId}/ch${String(chapter.id).padStart(2, '0')}.json`}`,
-      ),
-    ),
-  );
-  const data: SubjectFull = { ...summary, chapters };
-  state.subjectCache.set(subjectId, data);
-  void ensurePracticeExtraBankLoaded(subjectId);
-  return data;
+  const promise = (async () => {
+    try {
+      const chapters = await Promise.all(
+        summary.chapterSummaries.map((chapter) =>
+          fetchJson<ChapterModel>(
+            `./notes_data/${chapter.file || `${subjectId}/ch${String(chapter.id).padStart(2, '0')}.json`}`,
+          ),
+        ),
+      );
+      const data: SubjectFull = { ...summary, chapters };
+      state.subjectCache.set(subjectId, data);
+      return data;
+    } finally {
+      subjectInFlight.delete(subjectId);
+    }
+  })();
+  subjectInFlight.set(subjectId, promise);
+  return promise;
 }
 
 async function ensureModelPapersLoaded(): Promise<ModelPaper[]> {
   if (state.modelPapers.length > 0) return state.modelPapers;
-  state.modelPapers = await fetchJson<ModelPaper[]>('./notes_data/model_papers/index.json');
-  state.practiceSetsCatalogCache = null;
-  return state.modelPapers;
+  if (modelPapersInFlight) return modelPapersInFlight;
+  modelPapersInFlight = (async () => {
+    try {
+      state.modelPapers = await fetchJson<ModelPaper[]>('./notes_data/model_papers/index.json');
+      state.practiceSetsCatalogCache = null;
+      return state.modelPapers;
+    } finally {
+      modelPapersInFlight = null;
+    }
+  })();
+  return modelPapersInFlight;
 }
 
 async function ensureModelPaperLoaded(subjectId: string, paperId: string): Promise<ModelPaper> {
   let papers = state.modelPaperBanks.get(subjectId);
   if (!papers) {
-    papers = await fetchJson<ModelPaper[]>(`./notes_data/model_papers/${subjectId}.json`);
-    state.modelPaperBanks.set(subjectId, papers);
+    let inFlight = modelPaperBankInFlight.get(subjectId);
+    if (!inFlight) {
+      inFlight = (async () => {
+        try {
+          const loaded = await fetchJson<ModelPaper[]>(`./notes_data/model_papers/${subjectId}.json`);
+          state.modelPaperBanks.set(subjectId, loaded);
+          return loaded;
+        } finally {
+          modelPaperBankInFlight.delete(subjectId);
+        }
+      })();
+      modelPaperBankInFlight.set(subjectId, inFlight);
+    }
+    papers = await inFlight;
   }
   const paper = papers.find((item) => item.id === paperId);
   if (!paper) throw new Error(`Model paper '${paperId}' was not found in the ${subjectId} asset.`);
@@ -2055,11 +2140,21 @@ async function ensurePracticeExtraBankLoaded(
 ): Promise<PracticeExtraSubjectBank> {
   const cached = state.practiceExtraBank[subjectId];
   if (cached) return cached;
-  const bank = await fetchJson<PracticeExtraSubjectBank>(
-    `./notes_data/practice_bank/${subjectId}.json`,
-  );
-  state.practiceExtraBank[subjectId] = bank;
-  return bank;
+  const inFlight = practiceExtraBankInFlight.get(subjectId);
+  if (inFlight) return inFlight;
+  const promise = (async () => {
+    try {
+      const bank = await fetchJson<PracticeExtraSubjectBank>(
+        `./notes_data/practice_bank/${subjectId}.json`,
+      );
+      state.practiceExtraBank[subjectId] = bank;
+      return bank;
+    } finally {
+      practiceExtraBankInFlight.delete(subjectId);
+    }
+  })();
+  practiceExtraBankInFlight.set(subjectId, promise);
+  return promise;
 }
 
 function getSelectedChapters(sub: SubjectFull): ChapterModel[] {
@@ -2684,12 +2779,15 @@ function formatUnitHeading(
   const rawPrefix = String(u.roman || '').trim();
   const title = isUrdu ? u.titleHindi : useEn ? u.titleEnglish || u.titleHindi : u.titleHindi;
   if (!rawPrefix) return title;
-  if (isUrdu) return `${rawPrefix}: ${title}`;
+  const hasExplicitUnitWord = /^(?:unit|section|part|module|chapter|इकाई|भाग|खंड|حصہ|باب|یونٹ)(?=\s|[:\-–—]|$)/i;
+  if (isUrdu) {
+    return hasExplicitUnitWord.test(rawPrefix) ? `${rawPrefix}: ${title}` : `حصہ ${rawPrefix}: ${title}`;
+  }
   if (useEn) {
     if (/^इकाई\s+/i.test(rawPrefix)) {
       return `${rawPrefix.replace(/^इकाई\s+/i, 'Unit ')}: ${title}`;
     }
-    if (/^(?:unit|section|part|module|chapter|इकाई|भाग|खंड|حصہ)\b/i.test(rawPrefix)) {
+    if (hasExplicitUnitWord.test(rawPrefix)) {
       return `${rawPrefix}: ${title}`;
     }
     return `Unit ${rawPrefix}: ${title}`;
@@ -2697,7 +2795,7 @@ function formatUnitHeading(
   if (/^unit\s+/i.test(rawPrefix)) {
     return `${rawPrefix.replace(/^unit\s+/i, 'इकाई ')}: ${title}`;
   }
-  if (/^(?:unit|section|part|module|chapter|इकाई|भाग|खंड|حصہ)\b/i.test(rawPrefix)) {
+  if (hasExplicitUnitWord.test(rawPrefix)) {
     return `${rawPrefix}: ${title}`;
   }
   return `इकाई ${rawPrefix}: ${title}`;
@@ -8084,6 +8182,7 @@ async function buildQuestionPoolSession(
   const [sub, extraBank] = await Promise.all([
     ensureSubjectLoaded(subjectId),
     ensurePracticeExtraBankLoaded(subjectId),
+    ensureTopicTaxonomyLoaded(),
   ]);
   const extra = extraBank;
   const chMap: Record<number, string> = {};
@@ -12120,6 +12219,9 @@ function applyViewAsPerspective(id: string): void {
   if (perspective.role && perspective.role !== 'admin') {
     state.fb.adminModalOpen = false;
   }
+  if (perspective.role !== 'student' && perspective.role !== 'topper') {
+    state.tab = 'dashboard';
+  }
   renderApp();
 }
 
@@ -12178,7 +12280,7 @@ function renderViewAsPillHtml(placement: 'inline' | 'floating' = 'floating'): st
         : '🧪 QA Tester';
   return `
     <div class="viewas-pill-wrap ${placement === 'inline' ? 'is-inline' : 'is-floating'} no-print" id="viewAsPillWrap">
-      <button type="button" class="viewas-pill" id="btnViewAsPill" aria-expanded="false" aria-haspopup="true" title="${ui('Switch simulated View As role (test only — real profile untouched)', 'सिम्युलेटेड रोल बदलें (टेस्ट मात्र)')}">👁️ ${ui('View As:', 'देखें:')} ${esc(activeLabel)} <span aria-hidden="true">▾</span></button>
+      <button type="button" class="viewas-pill" id="btnViewAsPill" aria-expanded="false" aria-haspopup="true" title="${ui('Switch simulated View As role (test only — real profile untouched)', 'सिम्युलेटेड रोल बदलें (टेस्ट मात्र)')}"><span class="viewas-pill-label">👁️ ${ui('View As:', 'देखें:')} ${esc(activeLabel)}</span> <span aria-hidden="true">▾</span></button>
       <div class="viewas-pill-menu" id="viewAsPillMenu" hidden role="menu">
         ${VIEW_AS_PERSPECTIVES.map(
           (p) => `<button type="button" role="menuitem" class="viewas-pill-item ${p.id === activeId ? 'active' : ''}" data-set-view-as-perspective="${esc(p.id)}">${esc(p.labelEn)}</button>`
@@ -13267,6 +13369,7 @@ function openNotesHierarchySheet(opts?: { lockedSubject?: boolean; returnToPdfBu
     expandedTopicIds: [],
   };
   renderApp();
+  warmTopicTaxonomyIfNeeded();
   if (!state.subjectCache.has(subSummary.id)) {
     void ensureSubjectLoaded(subSummary.id).then(() => {
       if (state.sheetPicker && state.sheetPicker.subjectId === subSummary.id) {
@@ -13314,6 +13417,7 @@ function openQrHierarchySheet(): void {
     expandedTopicIds: [],
   };
   renderApp();
+  warmTopicTaxonomyIfNeeded();
 }
 
 function openTestsHierarchySheet(): void {
@@ -13354,6 +13458,7 @@ function openTestsHierarchySheet(): void {
     expandedTopicIds: [],
   };
   renderApp();
+  warmTopicTaxonomyIfNeeded();
 }
 
 async function applyBottomSheetSingleChoice(target: string, val: string): Promise<void> {
@@ -13370,6 +13475,7 @@ async function applyBottomSheetSingleChoice(target: string, val: string): Promis
     stopQrAutoPlay();
     stopQrSprintTimer();
     state.qrSubjectId = val;
+    warmRevisionAssets(val);
     const loaded = await ensureSubjectLoaded(val);
     state.qrChapterId = loaded.chapters[0]?.id || 1;
     state.qrSelectedChapters = new Set([state.qrChapterId]);
@@ -14057,6 +14163,7 @@ interface NativeAndroidBridge {
   getNativeFocusReport?: () => string;
   getPhoneFocusState?: () => string;
   openPhoneFocusSettings?: () => void;
+  openPhoneFocusPanel?: () => void;
   isUninstallProtectionActive?: () => boolean;
   enableUninstallProtection?: (adminPinHash: string, approvalUid?: string) => void;
   requestAdminUninstallApproval?: (enteredPinOrToken: string) => boolean;
@@ -14084,6 +14191,8 @@ interface NativeAndroidBridge {
   closeEbookPdfSession?: () => boolean;
   fetchOfficialBsebNotices?: () => string;
   applyOtaUpdate?: () => void;
+  shareInstalledApk?: () => void;
+  shareOfflineApk?: () => void;
   saveSilentPdf?: (html?: string, fileName?: string) => void;
   exportPdfReport?: (title?: string) => void;
   printActiveWebView?: (title?: string) => void;
@@ -14105,6 +14214,7 @@ interface NativeAndroidBridge {
   stopVoiceDictation?: () => void;
   getStudentIdentityJson?: () => string;
   setStudentIdentity?: (name: string, district: string) => void;
+  getGoogleAuthStateJson?: () => string;
   submitLeaderboardResult?: (resultJson: string) => void;
   fetchLeaderboard?: (callbackId: string, scope: string, district: string, eventId: string) => void;
   fetchLiveCommunityState?: (callbackId: string) => void;
@@ -14686,6 +14796,8 @@ function registerNativeAiCallbacks(): void {
     onNativeExamEnvStatus?: (payloadJson: string) => void;
     onNativeBridgeEvent?: (eventType: string, payloadJson?: string) => void;
     onNativeSignedOut?: () => void;
+    onNativeGoogleAuthResult?: (payloadJson: string) => void;
+    completeEmailLinkSignIn?: (url: string) => void;
     openTestHistoryHub?: () => void;
     openLeaderboardModal?: () => void;
     openXpBreakdownModal?: () => void;
@@ -14770,6 +14882,7 @@ function registerNativeAiCallbacks(): void {
     state.qrSelectedTopic = '';
     state.qrMatch = null;
     renderApp();
+    warmRevisionAssets(cleanSub);
     if (!state.subjectCache.has(cleanSub)) {
       void ensureSubjectLoaded(cleanSub).then(() => renderApp()).catch(() => undefined);
     }
@@ -14967,6 +15080,38 @@ function registerNativeAiCallbacks(): void {
     void handleGoogleMasterSignOut().finally(() => {
       nativeSignOutInFlight = false;
     });
+  };
+  win.onNativeGoogleAuthResult = (payloadJson: string) => {
+    try {
+      const parsed = JSON.parse(String(payloadJson || '{}')) as { signedIn?: boolean; error?: string };
+      if (parsed?.signedIn) {
+        state.settingsModalOpen = false;
+        renderApp();
+      } else if (parsed?.error) {
+        openModal('account');
+      }
+    } catch {
+      // ignore malformed auth payload
+    }
+  };
+  win.completeEmailLinkSignIn = (url: string) => {
+    const cleanUrl = String(url || '').trim();
+    if (!cleanUrl) return;
+    try {
+      const bridge = getNativeBridge();
+      const rawAuth = bridge?.getGoogleAuthStateJson?.();
+      if (rawAuth) {
+        const parsed = JSON.parse(rawAuth) as { signedIn?: boolean };
+        if (parsed?.signedIn) {
+          state.settingsModalOpen = false;
+          renderApp();
+          return;
+        }
+      }
+    } catch {
+      // fall through to auth modal
+    }
+    openModal('account');
   };
   win.onNativeBridgeEvent = (eventType: string, payloadJson?: string) => {
     const type = String(eventType || '').trim().toUpperCase();
@@ -15363,12 +15508,23 @@ async function loadOfficialNotices(forceSync = false): Promise<void> {
   }
 }
 
-async function loadOfficialEbooksCatalog(): Promise<void> {
-  try {
-    state.ebooksCatalog = await fetchJson<OfficialEbooksCatalog>('./notes_data/official_ebooks.json');
-  } catch {
-    state.ebooksCatalog = null;
-  }
+async function loadOfficialEbooksCatalog(): Promise<OfficialEbooksCatalog | null> {
+  if (ebooksCatalogLoaded && state.ebooksCatalog) return state.ebooksCatalog;
+  if (ebooksCatalogInFlight) return ebooksCatalogInFlight;
+  ebooksCatalogInFlight = (async () => {
+    try {
+      const catalog = await fetchJson<OfficialEbooksCatalog>('./notes_data/official_ebooks.json');
+      state.ebooksCatalog = catalog;
+      ebooksCatalogLoaded = true;
+      return catalog;
+    } catch {
+      state.ebooksCatalog = null;
+      return null;
+    } finally {
+      ebooksCatalogInFlight = null;
+    }
+  })();
+  return ebooksCatalogInFlight;
 }
 
 function getUnreadNoticesCount(): number {
@@ -19630,6 +19786,7 @@ function buildFirebaseUiCtx(): FirebaseUiContext {
     authError: state.fb.authError,
     profile: state.fb.profile,
     viewAsRole: state.fb.viewAsRole,
+    viewAsPerspectiveId: readViewAsPerspectiveId(),
     vaultSnapshot: state.fb.vaultSnapshot,
     vaultSyncToast: state.fb.vaultSyncToast,
     manualConfigOpen: state.fb.manualConfigOpen,
@@ -19744,6 +19901,7 @@ async function handleGoogleMasterSignIn(triggerByobRetry = false): Promise<void>
     saveStudentIdentity(res.profile.name, res.profile.district);
     state.fb.authBusy = false;
     renderApp();
+    schedulePostAuthDeferredWarmup();
 
     if (res.isFirstTimeSetup && !isOnboardingDone()) {
       state.onboardingDraft.studentName = res.profile.name || '';
@@ -19991,11 +20149,47 @@ async function handleGoogleMasterSignOut(): Promise<void> {
   renderApp();
 }
 
+function schedulePostAuthDeferredWarmup(): void {
+  if (postAuthWarmupScheduled || !state.fb.profile) return;
+  postAuthWarmupScheduled = true;
+  const bridgeForPoll = getNativeBridge();
+  noticeSyncManager.startBackgroundPolling(
+    15 * 60 * 1000,
+    (res) => {
+      if (!state.fb.profile) return;
+      state.notices = res.notices;
+      state.noticesLastSynced = res.syncedAtIso;
+      state.noticesSyncSource = res.source;
+      if (!isAnyModalOrInteractiveOverlayOpen() && (state.tab === 'dashboard' || state.noticesDrawerOpen)) {
+        renderApp();
+      }
+    },
+    bridgeForPoll && typeof bridgeForPoll.fetchOfficialBsebNotices === 'function'
+      ? () => bridgeForPoll.fetchOfficialBsebNotices!()
+      : undefined,
+  );
+  // Defer non-critical metadata fetches so authenticated dashboard paints first, and NEVER preload
+  // heavy study banks/chapters/taxonomy on Owner/Admin/Tutor/Mentor dashboards until needed.
+  window.setTimeout(() => {
+    if (!state.fb.profile) return;
+    void loadAppVersionInfo();
+    const role = getFrontPageRole();
+    if (role === 'student' || role === 'topper') {
+      void loadOfficialNotices(false);
+    }
+    if (isOnboardingDone()) {
+      void runSilentPostSetupOtaSync();
+    }
+  }, 400);
+}
+
 function startMasterFirebaseAuthListener(): void {
   if (unsubMasterAuthHandle) return;
   unsubMasterAuthHandle = subscribeMasterAuth((user) => {
     if (!user) {
       stopAuthenticatedCloudListeners();
+      noticeSyncManager.stopBackgroundPolling();
+      postAuthWarmupScheduled = false;
       state.fb.authReady = true;
       state.fb.profile = null;
       void disconnectStudentVault();
@@ -20025,6 +20219,7 @@ function startMasterFirebaseAuthListener(): void {
         await mountStudentVaultForProfile(profile, { interactive: false });
         requestCommunityStateRefresh(false);
         renderApp();
+        schedulePostAuthDeferredWarmup();
       })
       .catch((err) => {
         state.fb.authReady = true;
@@ -20236,11 +20431,13 @@ function bindFirebaseCloudEvents(): void {
         if (!customExists) return;
         state.fb.viewAsRole = role as unknown as UserRole;
         state.fb.adminModalOpen = false;
+        state.tab = 'dashboard';
         try {
           localStorage.setItem(
             'abhyasos.viewAsPerspective.v1',
             JSON.stringify({ id: role, role, track: null, at: Date.now() })
           );
+          localStorage.removeItem('abhyasos.viewAsTrack.v1');
           localStorage.setItem('abhyasos_view_as_role_v1', role);
         } catch {
           // storage unavailable — perspective still applies for this session
@@ -20253,11 +20450,15 @@ function bindFirebaseCloudEvents(): void {
       if (role !== 'admin') {
         state.fb.adminModalOpen = false;
       }
+      if (role !== 'student' && role !== 'topper') {
+        state.tab = 'dashboard';
+      }
       try {
         localStorage.setItem(
           'abhyasos.viewAsPerspective.v1',
           JSON.stringify({ id: role, role: state.fb.viewAsRole, track: null, at: Date.now() })
         );
+        localStorage.removeItem('abhyasos.viewAsTrack.v1');
         localStorage.setItem('abhyasos_view_as_role_v1', role);
       } catch {
         // storage unavailable — perspective still applies for this session
@@ -20268,6 +20469,7 @@ function bindFirebaseCloudEvents(): void {
   document.getElementById('btnExitViewAsRole')?.addEventListener('click', () => {
     if (state.fb.profile?.role !== 'admin' && state.fb.profile?.role !== 'tester') return;
     state.fb.viewAsRole = null;
+    state.tab = 'dashboard';
     try {
       localStorage.removeItem('abhyasos.viewAsPerspective.v1');
       localStorage.removeItem('abhyasos.viewAsTrack.v1');
@@ -22479,6 +22681,10 @@ function isAuthGateRequired(): boolean {
   return state.fb.authReady && !state.fb.profile;
 }
 
+function renderAuthCheckingSplashHtml(): string {
+  return `<div style="position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#09090B;color:#FAFAFA;font-family:system-ui,sans-serif;text-align:center;padding:24px;"><div style="font-size:22px;font-weight:800;letter-spacing:.02em;">AbhyasOS</div><div style="width:38px;height:38px;border-radius:50%;border:4px solid #27272A;border-top-color:#2DD4BF;animation:abhyasos-spin 0.8s linear infinite;"></div><style>@keyframes abhyasos-spin{to{transform:rotate(360deg)}}</style><div style="font-size:14px;color:#A1A1AA;">Checking session… / सत्र जांचा जा रहा है…</div></div>`;
+}
+
 function renderAuthGateHtml(): string {
   const whatsappEnabled = state.fb.authSettings?.whatsappOtpEnabled === true;
   return `
@@ -22804,6 +23010,7 @@ async function launchLayeredTargetPractice(
   const [sub, extraBank] = await Promise.all([
     ensureSubjectLoaded(subjectId),
     ensurePracticeExtraBankLoaded(subjectId),
+    ensureTopicTaxonomyLoaded(),
   ]);
   const chMap: Record<number, string> = {};
   sub.chapters.forEach((c) => {
@@ -23058,6 +23265,12 @@ function renderApp(): void {
   const prevDrawerScrollTop = document.querySelector<HTMLElement>('.nav-drawer-body')?.scrollTop ?? 0;
   const prevHorizontalRails = captureHorizontalScrolls(root);
 
+  const frontRoleHeader = getFrontPageRole();
+  const isStudentFacingHeader = frontRoleHeader === 'student' || frontRoleHeader === 'topper';
+  if (!isStudentFacingHeader && state.tab !== 'dashboard') {
+    state.tab = 'dashboard';
+  }
+
   const isDirectExam = Boolean(state.activeTest?.directFromDashboard);
   const isLiveExamActive =
     Boolean(state.activeTest && !state.activeTest.submitted) && (state.tab === 'tests' || isDirectExam);
@@ -23071,6 +23284,17 @@ function renderApp(): void {
     } catch {
       // ignore web preview
     }
+  }
+
+  if (!state.fb.authReady) {
+    root.innerHTML = renderAuthCheckingSplashHtml();
+    return;
+  }
+
+  if (isAuthGateRequired()) {
+    root.innerHTML = renderAuthGateHtml();
+    bindAuthGateEvents();
+    return;
   }
 
   const viewportHtml =
@@ -23099,8 +23323,6 @@ function renderApp(): void {
   }
   const unreadNotices = getUnreadNoticesCount();
 
-  const frontRoleHeader = getFrontPageRole();
-  const isStudentFacingHeader = frontRoleHeader === 'student' || frontRoleHeader === 'topper';
   const dashKpiForHeader = isStudentFacingHeader ? computeDashboardStats() : null;
   const streakCountHeader = dashKpiForHeader ? Math.max(1, dashKpiForHeader.streak || 1) : 1;
   const topBarXp = isStudentFacingHeader ? computeWebStudyXp() : { totalXp: 0 };
@@ -23157,16 +23379,13 @@ function renderApp(): void {
       `
       : '';
 
-  if (isAuthGateRequired()) {
-    root.innerHTML = renderAuthGateHtml();
-    bindAuthGateEvents();
-    return;
-  }
+  const viewAsBannerHtml = isLiveExamActive ? '' : renderViewAsRoleBannerHtml(buildFirebaseUiCtx());
+
   root.innerHTML = `
     <div class="app-shell${fullScreenCls}${printFriendlyCls}${examFullscreenCls}">
       ${topBarHtml}
-      ${isLiveExamActive ? '' : renderViewAsRoleBannerHtml(buildFirebaseUiCtx())}
-      ${isLiveExamActive || showRoleTopBarInlineViewAs ? '' : renderViewAsPillHtml('floating')}
+      ${viewAsBannerHtml}
+      ${isLiveExamActive || showRoleTopBarInlineViewAs || Boolean(viewAsBannerHtml) ? '' : renderViewAsPillHtml('floating')}
       ${renderPhoneFocusGateHtml()}
       ${renderFocusWarmupHtml()}
       ${renderUninstallReleasePopupHtml()}
@@ -24675,6 +24894,16 @@ function bindEvents(): void {
       state.floatingAiOpen = false;
     }
     renderApp();
+    if (state.floatingAiOpen && !state.floatingAiMinimized) {
+      const ctx = getActiveFloatingAiContext();
+      if (!state.subjectCache.has(ctx.subjectId)) {
+        void ensureSubjectLoaded(ctx.subjectId)
+          .then(() => {
+            if (state.floatingAiOpen) renderApp();
+          })
+          .catch(() => undefined);
+      }
+    }
   };
 
   document.getElementById('btnOpenNoticeDrawer')?.addEventListener('click', () => {
@@ -24760,6 +24989,11 @@ function bindEvents(): void {
       state.notesTopMode = m;
       state.ebookSelectedSubjectId = null;
       renderApp();
+      if (m === 'ebooks' && !ebooksCatalogLoaded) {
+        void loadOfficialEbooksCatalog().then(() => {
+          if (state.tab === 'notes' && state.notesTopMode === 'ebooks') renderApp();
+        });
+      }
     });
   });
 
@@ -24769,6 +25003,11 @@ function bindEvents(): void {
       if (sid) {
         state.ebookSelectedSubjectId = sid;
         renderApp();
+        if (!ebooksCatalogLoaded) {
+          void loadOfficialEbooksCatalog().then(() => {
+            if (state.tab === 'notes' && state.notesTopMode === 'ebooks') renderApp();
+          });
+        }
       }
     });
   });
@@ -25640,13 +25879,23 @@ function bindEvents(): void {
       state.tab = target;
       state.sheetPicker = null;
       try {
-        if (target === 'notes' && state.notesViewMode === 'reader') {
-          await ensureSubjectLoaded(state.activeSubjectId);
+        if (target === 'notes') {
+          warmTopicTaxonomyIfNeeded();
+          if (state.notesTopMode === 'ebooks' && !ebooksCatalogLoaded) {
+            void loadOfficialEbooksCatalog().then(() => {
+              if (state.tab === 'notes' && state.notesTopMode === 'ebooks') renderApp();
+            });
+          }
+          if (state.notesViewMode === 'reader') {
+            await ensureSubjectLoaded(state.activeSubjectId);
+          }
         }
         if (target === 'revision') {
+          warmRevisionAssets(state.qrSubjectId);
           await ensureSubjectLoaded(state.qrSubjectId);
         }
         if (target === 'tests') {
+          warmTopicTaxonomyIfNeeded();
           await ensureModelPapersLoaded();
         }
       } catch {
@@ -26435,6 +26684,7 @@ function bindEvents(): void {
       state.qrSelectedChapters = new Set([ch.id]);
       state.qrMode = 'chapter_quiz';
       state.tab = 'revision';
+      warmRevisionAssets(subjectId);
     }
     renderApp();
   };
@@ -26969,6 +27219,7 @@ function bindEvents(): void {
     state.qrMode = rev.mode as typeof state.qrMode;
     state.qrCardIdx = rev.currentIdx;
     state.tab = 'revision';
+    warmRevisionAssets(rev.subjectId);
     void ensureSubjectLoaded(rev.subjectId).then(() => renderApp()).catch(() => undefined);
     renderApp();
   });
@@ -26999,6 +27250,7 @@ function bindEvents(): void {
     state.qrSubjectId = subId;
     state.qrMode = dueCnt > 0 ? 'due_today' : 'flashcards';
     state.tab = 'revision';
+    warmRevisionAssets(subId);
     void ensureSubjectLoaded(subId).then(() => renderApp()).catch(() => undefined);
     renderApp();
   });
@@ -27478,6 +27730,7 @@ function bindEvents(): void {
   // Compact Dashboard Segmented Tabs, Quick Revision Shortcut & Collapsible Builder
   document.getElementById('btnDashJumpRevision')?.addEventListener('click', async () => {
     state.tab = 'revision';
+    warmRevisionAssets(state.qrSubjectId);
     await ensureSubjectLoaded(state.qrSubjectId);
     renderApp();
   });
@@ -27726,6 +27979,7 @@ function bindEvents(): void {
         if (state.qrMode === 'autoplay' && next !== 'autoplay') stopQrAutoPlay();
         state.qrMode = next;
         renderApp();
+        warmRevisionAssets(state.qrSubjectId);
         if (!state.subjectCache.has(state.qrSubjectId)) {
           void ensureSubjectLoaded(state.qrSubjectId).then(() => renderApp()).catch(() => undefined);
         }
@@ -27742,6 +27996,7 @@ function bindEvents(): void {
         state.qrSelectedTopic = '';
         state.qrDiagramWholeSubject = false;
         renderApp();
+        warmRevisionAssets(nextSub);
         if (!state.subjectCache.has(nextSub)) {
           void ensureSubjectLoaded(nextSub).then(() => renderApp()).catch(() => undefined);
         }
@@ -28570,6 +28825,7 @@ function bindEvents(): void {
       state.qrChapterId = chId;
       state.qrMode = 'rapid_sheet';
       state.activeTest = null;
+      warmRevisionAssets(subId);
       await ensureSubjectLoaded(subId);
       state.tab = 'revision';
       renderApp();
@@ -28614,6 +28870,7 @@ function bindEvents(): void {
         ensureModelPapersLoaded(),
         ensureSubjectLoaded(subId),
         ensurePracticeExtraBankLoaded(subId),
+        ensureTopicTaxonomyLoaded(),
       ]);
       renderApp();
     });
@@ -29442,6 +29699,7 @@ function bindEvents(): void {
     state.qrSubjectId = subId;
     state.qrMode = 'weak_topics';
     state.tab = 'revision';
+    warmRevisionAssets(subId);
     await ensureSubjectLoaded(subId);
     renderApp();
   });
@@ -29451,6 +29709,7 @@ function bindEvents(): void {
     state.qrSubjectId = subId;
     state.qrMode = 'mistakes';
     state.tab = 'revision';
+    warmRevisionAssets(subId);
     await ensureSubjectLoaded(subId);
     renderApp();
   });
@@ -30301,7 +30560,7 @@ async function runSilentPostSetupOtaSync(): Promise<void> {
   }
 }
 
-async function loadAppVersionInfo(): Promise<void> {
+function syncNativeAppVersionInfo(): void {
   registerNativeAiCallbacks();
   try {
     const bridge = getNativeBridge();
@@ -30328,29 +30587,41 @@ async function loadAppVersionInfo(): Promise<void> {
   } catch {
     // ignore AndroidBridge errors on web preview
   }
-  try {
-    const resp = await fetch('./ota_manifest.json', { cache: 'no-store' });
-    if (resp.ok) {
-      const manifest = (await resp.json()) as {
-        bundleVersion?: string;
-        version?: string;
-        generatedAt?: string;
-        fileCount?: number;
-      };
-      const ver = manifest.bundleVersion || manifest.version || '';
-      if (ver && !state.appVersion.otaBundleVersion) state.appVersion.otaBundleVersion = ver;
-      if (manifest.generatedAt) state.appVersion.otaGeneratedAt = manifest.generatedAt;
-      if (typeof manifest.fileCount === 'number') state.appVersion.otaFileCount = manifest.fileCount;
+}
+
+async function loadAppVersionInfo(): Promise<void> {
+  syncNativeAppVersionInfo();
+  if (appVersionManifestLoaded) return;
+  if (appVersionInfoInFlight) return appVersionInfoInFlight;
+  appVersionInfoInFlight = (async () => {
+    try {
+      const resp = await fetch('./ota_manifest.json', { cache: 'no-store' });
+      if (resp.ok) {
+        const manifest = (await resp.json()) as {
+          bundleVersion?: string;
+          version?: string;
+          generatedAt?: string;
+          fileCount?: number;
+        };
+        const ver = manifest.bundleVersion || manifest.version || '';
+        if (ver && !state.appVersion.otaBundleVersion) state.appVersion.otaBundleVersion = ver;
+        if (manifest.generatedAt) state.appVersion.otaGeneratedAt = manifest.generatedAt;
+        if (typeof manifest.fileCount === 'number') state.appVersion.otaFileCount = manifest.fileCount;
+        appVersionManifestLoaded = true;
+      }
+    } catch {
+      // ignore offline manifest fetch failure
+    } finally {
+      appVersionInfoInFlight = null;
     }
-  } catch {
-    // ignore offline manifest fetch failure
-  }
+  })();
+  return appVersionInfoInFlight;
 }
 
 async function init(): Promise<void> {
   const rootEl = document.getElementById('app');
   if (rootEl) {
-    rootEl.innerHTML = `<div style="position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#09090B;color:#FAFAFA;font-family:system-ui,sans-serif;text-align:center;padding:24px;"><div style="font-size:22px;font-weight:800;letter-spacing:.02em;">AbhyasOS</div><div style="width:38px;height:38px;border-radius:50%;border:4px solid #27272A;border-top-color:#2DD4BF;animation:abhyasos-spin 0.8s linear infinite;"></div><style>@keyframes abhyasos-spin{to{transform:rotate(360deg)}}</style><div style="font-size:14px;color:#A1A1AA;">Loading study notes… / नोट्स लोड हो रहे हैं…</div></div>`;
+    rootEl.innerHTML = `<div style="position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#09090B;color:#FAFAFA;font-family:system-ui,sans-serif;text-align:center;padding:24px;"><div style="font-size:22px;font-weight:800;letter-spacing:.02em;">AbhyasOS</div><div style="width:38px;height:38px;border-radius:50%;border:4px solid #27272A;border-top-color:#2DD4BF;animation:abhyasos-spin 0.8s linear infinite;"></div><style>@keyframes abhyasos-spin{to{transform:rotate(360deg)}}</style><div style="font-size:14px;color:#A1A1AA;">Loading AbhyasOS… / लोड हो रहा है…</div></div>`;
   }
   try {
     state.subjectsIndex = normalizeSubjectsIndex(
@@ -30373,20 +30644,7 @@ async function init(): Promise<void> {
         }
       });
     }
-    await Promise.all([
-      ensureSubjectLoaded(validSub),
-      ensurePracticeExtraBankLoaded(validSub),
-      ensureModelPapersLoaded(),
-      loadAppVersionInfo(),
-      loadOfficialEbooksCatalog(),
-      fetchJson<TopicTaxonomyMap>('./notes_data/topic_taxonomy.json')
-        .then((tax) => {
-          state.topicTaxonomy = tax || {};
-        })
-        .catch(() => {
-          state.topicTaxonomy = {};
-        }),
-    ]);
+    syncNativeAppVersionInfo();
     // Keyboard shortcuts for Flashcard 3D flip (Space) & swipe/navigation (ArrowLeft / ArrowRight / Escape)
     window.addEventListener('keydown', (e) => {
       const tag = ((e.target as HTMLElement | null)?.tagName || '').toUpperCase();
@@ -30434,7 +30692,6 @@ async function init(): Promise<void> {
     syncNativeCompletedTestsCount();
     getOrCreateLocalDeviceUuid();
     startMasterFirebaseAuthListener();
-    requestCommunityStateRefresh(false);
     // Global delegated click & submit guard: zero accidental page reloads or hash jumps
     document.addEventListener(
       'click',
@@ -30505,21 +30762,6 @@ async function init(): Promise<void> {
     };
     window.addEventListener('online', refreshEnvOnNetChange);
     window.addEventListener('offline', refreshEnvOnNetChange);
-    const bridgeForPoll = getNativeBridge();
-    noticeSyncManager.startBackgroundPolling(
-      15 * 60 * 1000,
-      (res) => {
-        state.notices = res.notices;
-        state.noticesLastSynced = res.syncedAtIso;
-        state.noticesSyncSource = res.source;
-        if (!isAnyModalOrInteractiveOverlayOpen() && (state.tab === 'dashboard' || state.noticesDrawerOpen)) {
-          renderApp();
-        }
-      },
-      bridgeForPoll && typeof bridgeForPoll.fetchOfficialBsebNotices === 'function'
-        ? () => bridgeForPoll.fetchOfficialBsebNotices!()
-        : undefined,
-    );
     installGlobalCrashCapture({
       getActiveScreen: () => `${state.tab}/${state.activeSubjectId || 'home'}`,
       onCrashCaptured: (draft) => {
@@ -30528,14 +30770,8 @@ async function init(): Promise<void> {
       },
     });
     renderApp();
-    void loadOfficialNotices(false);
-    if (isOnboardingDone()) {
-      window.setTimeout(() => {
-        void runSilentPostSetupOtaSync();
-      }, 2200);
-    }
     const communityPollHandle = window.setInterval(() => {
-      if (document.hidden || state.activeTest || isAnyModalOrInteractiveOverlayOpen()) return;
+      if (document.hidden || state.activeTest || !state.fb.profile || isAnyModalOrInteractiveOverlayOpen()) return;
       if (state.tab === 'dashboard') requestCommunityStateRefresh(false);
     }, 45000);
     // Decoupled 1-second Exam Countdown Timer: updates ONLY text nodes via textContent (ZERO renderApp() calls)

@@ -297,6 +297,8 @@ class MainActivity : AppCompatActivity() {
     internal var inAppTutorBadge: TextView? = null
     internal var navDrawerDialog: Dialog? = null
     internal var screenCropDialog: Dialog? = null
+    internal var pendingEmailLinkAuthPayload: String? = null
+    internal var pendingEmailLinkUrl: String? = null
 
     internal fun visibleSubjectSummaries(): List<SubjectSummaryModel> {
         return subjectSummaries.filter { AppPreferences.isSubjectEnabled(this, it.id) }
@@ -420,18 +422,45 @@ class MainActivity : AppCompatActivity() {
     private fun tryCompleteEmailLinkIntent(intent: Intent?) {
         val data = intent?.data ?: return
         val url = data.toString()
-        if (!url.contains("mode=signIn")) return
+        if (!url.contains("mode=signIn") && !url.contains("oobCode=")) return
         lifecycleScope.launch {
             val result = GoogleSignInManager.completeEmailLinkSignIn(this@MainActivity, url)
+            val obj = runCatching { JSONObject(GoogleSignInManager.authStateJson(this@MainActivity)) }
+                .getOrDefault(JSONObject())
             if (result.isSuccess) {
                 refreshGoogleAuthTopBarChip()
                 pushNativeStateToWebViews()
-                val payload = GoogleSignInManager.authStateJson(this@MainActivity)
-                broadcastJsEvent(
-                    "if (window.onNativeGoogleAuthResult) " +
-                        "window.onNativeGoogleAuthResult(${JSONObject.quote(payload)});"
-                )
+                val payload = obj.toString()
+                if (dashboardWebViewReady) {
+                    broadcastJsEvent(
+                        "if (window.onNativeGoogleAuthResult) " +
+                            "window.onNativeGoogleAuthResult(${JSONObject.quote(payload)}); " +
+                            "if (typeof window.completeEmailLinkSignIn === 'function') " +
+                            "window.completeEmailLinkSignIn(${JSONObject.quote(url)});"
+                    )
+                } else {
+                    pendingEmailLinkAuthPayload = payload
+                    pendingEmailLinkUrl = url
+                }
                 showActionError("Signed in! Welcome back.")
+                switchTab(R.id.nav_dashboard)
+            } else {
+                val errMsg = result.exceptionOrNull()?.message ?: "Email sign-in link could not be completed."
+                obj.put("error", errMsg)
+                obj.put("emailLinkUrl", url)
+                val payload = obj.toString()
+                if (dashboardWebViewReady) {
+                    broadcastJsEvent(
+                        "if (window.onNativeGoogleAuthResult) " +
+                            "window.onNativeGoogleAuthResult(${JSONObject.quote(payload)}); " +
+                            "if (typeof window.completeEmailLinkSignIn === 'function') " +
+                            "window.completeEmailLinkSignIn(${JSONObject.quote(url)});"
+                    )
+                } else {
+                    pendingEmailLinkAuthPayload = payload
+                    pendingEmailLinkUrl = url
+                }
+                showActionError(errMsg)
                 switchTab(R.id.nav_dashboard)
             }
         }
@@ -1135,6 +1164,9 @@ class MainActivity : AppCompatActivity() {
         }
 
         @JavascriptInterface
+        fun exportPdfReport() = exportPdfReport("AbhyasOS_Report")
+
+        @JavascriptInterface
         fun exportPdfReport(title: String?) = printActiveWebView(title)
 
         @JavascriptInterface
@@ -1222,6 +1254,9 @@ class MainActivity : AppCompatActivity() {
         }
 
         @JavascriptInterface
+        fun capturePhotoOcr() = capturePhotoOcr("answer_ocr", "")
+
+        @JavascriptInterface
         fun capturePhotoOcr(lang: String?) = capturePhotoOcr("answer_ocr", lang)
 
         @JavascriptInterface
@@ -1262,6 +1297,9 @@ class MainActivity : AppCompatActivity() {
                 }
             }
         }
+
+        @JavascriptInterface
+        fun startVoiceDictation() = startVoiceDictation("voice_subj", "hi-IN")
 
         @JavascriptInterface
         fun startVoiceDictation(langCode: String?) = startVoiceDictation("voice_subj", langCode)
@@ -1497,38 +1535,39 @@ class MainActivity : AppCompatActivity() {
             if (!isTrustedBridgeWebViewSync(hostWebView)) return
             runOnUiThread {
                 if (!isTrustedBridgeWebViewSync(hostWebView)) return@runOnUiThread
-                val dpm = uninstallDevicePolicyManager()
-                val component = uninstallAdminComponent()
-                val wasActive = try {
-                    dpm.isAdminActive(component)
-                } catch (_: Exception) {
-                    false
-                }
-                if (wasActive) {
-                    try {
-                        dpm.removeActiveAdmin(component)
-                    } catch (_: Exception) {
-                        // Admin removal failed — popup still informs the student.
+                runCatching {
+                    val dpm = uninstallDevicePolicyManager()
+                    val component = uninstallAdminComponent()
+                    val wasActive = runCatching { dpm.isAdminActive(component) }.getOrDefault(false)
+                    if (wasActive) {
+                        runCatching { dpm.removeActiveAdmin(component) }
                     }
+                    showUninstallReleasedNotification()
+                    val envJson = buildExamEnvironmentStatusJson()
+                    dispatchNativeBridgeEvent("PROTECTION_STATE_CHANGED", envJson)
+                    broadcastJsEvent("if (typeof window.refreshDashboard === 'function') window.refreshDashboard();")
                 }
-                showUninstallReleasedNotification()
             }
         }
 
         @JavascriptInterface
         fun getDigitalWellbeingReport(): String {
             if (!isTrustedBridgeWebViewSync(hostWebView)) return "{}"
-            val shieldBlocked = buildSet {
-                if (AppPreferences.isBlockInstaReelsEnabled(this@MainActivity)) {
-                    add("com.instagram.android")
+            return try {
+                val shieldBlocked = buildSet {
+                    if (AppPreferences.isBlockInstaReelsEnabled(this@MainActivity)) {
+                        add("com.instagram.android")
+                    }
+                    if (AppPreferences.isBlockYtShortsEnabled(this@MainActivity) ||
+                        AppPreferences.isBlockYtEntertainmentEnabled(this@MainActivity)
+                    ) {
+                        add("com.google.android.youtube")
+                    }
                 }
-                if (AppPreferences.isBlockYtShortsEnabled(this@MainActivity) ||
-                    AppPreferences.isBlockYtEntertainmentEnabled(this@MainActivity)
-                ) {
-                    add("com.google.android.youtube")
-                }
+                DigitalWellbeingAnalyzer.buildReportJson(this@MainActivity, shieldBlocked)
+            } catch (_: Exception) {
+                "{}"
             }
-            return DigitalWellbeingAnalyzer.buildReportJson(this@MainActivity, shieldBlocked)
         }
 
         @JavascriptInterface
@@ -1537,42 +1576,46 @@ class MainActivity : AppCompatActivity() {
         @JavascriptInterface
         fun getDeviceOemInfo(): String {
             if (!isTrustedBridgeWebViewSync(hostWebView)) return "{}"
-            val manufacturer = android.os.Build.MANUFACTURER ?: ""
-            val brand = android.os.Build.BRAND ?: ""
-            val model = android.os.Build.MODEL ?: ""
-            val haystack = (manufacturer + " " + brand + " " + model).lowercase()
-            val pm = packageManager
-            fun storeInstalled(pkg: String): Boolean = try {
-                pm.getPackageInfo(pkg, 0); true
+            return try {
+                val manufacturer = android.os.Build.MANUFACTURER ?: ""
+                val brand = android.os.Build.BRAND ?: ""
+                val model = android.os.Build.MODEL ?: ""
+                val haystack = (manufacturer + " " + brand + " " + model).lowercase()
+                val pm = packageManager
+                fun storeInstalled(pkg: String): Boolean = try {
+                    pm.getPackageInfo(pkg, 0); true
+                } catch (_: Exception) {
+                    false
+                }
+                val (oemKey, storeName, storePackage) = when {
+                    haystack.contains("iqoo") || haystack.contains("vivo") ->
+                        Triple("vivo", "Vivo V-Appstore", "com.bbk.appstore")
+                    haystack.contains("xiaomi") || haystack.contains("redmi") || haystack.contains("poco") ->
+                        Triple("xiaomi", "Xiaomi GetApps", "com.xiaomi.mipicks")
+                    haystack.contains("samsung") ->
+                        Triple("samsung", "Samsung Galaxy Store", "com.sec.android.app.samsungapps")
+                    haystack.contains("oppo") || haystack.contains("realme") ||
+                        haystack.contains("oneplus") || haystack.contains("one plus") ->
+                        Triple(
+                            "oppo_realme_oneplus",
+                            "Oppo / Realme App Market",
+                            if (storeInstalled("com.heytap.market")) "com.heytap.market" else "com.oppo.market"
+                        )
+                    else -> Triple("indus", "Indus Appstore", "com.indus.appstore")
+                }
+                org.json.JSONObject().apply {
+                    put("manufacturer", manufacturer)
+                    put("brand", brand)
+                    put("model", model)
+                    put("oemKey", oemKey)
+                    put("storeName", storeName)
+                    put("storePackage", storePackage)
+                    put("storeInstalled", storeInstalled(storePackage))
+                    put("deepLink", "market://details?id=com.abhyasos.prep")
+                }.toString()
             } catch (_: Exception) {
-                false
+                "{}"
             }
-            val (oemKey, storeName, storePackage) = when {
-                haystack.contains("iqoo") || haystack.contains("vivo") ->
-                    Triple("vivo", "Vivo V-Appstore", "com.bbk.appstore")
-                haystack.contains("xiaomi") || haystack.contains("redmi") || haystack.contains("poco") ->
-                    Triple("xiaomi", "Xiaomi GetApps", "com.xiaomi.mipicks")
-                haystack.contains("samsung") ->
-                    Triple("samsung", "Samsung Galaxy Store", "com.sec.android.app.samsungapps")
-                haystack.contains("oppo") || haystack.contains("realme") ||
-                    haystack.contains("oneplus") || haystack.contains("one plus") ->
-                    Triple(
-                        "oppo_realme_oneplus",
-                        "Oppo / Realme App Market",
-                        if (storeInstalled("com.heytap.market")) "com.heytap.market" else "com.oppo.market"
-                    )
-                else -> Triple("indus", "Indus Appstore", "com.indus.appstore")
-            }
-            return org.json.JSONObject().apply {
-                put("manufacturer", manufacturer)
-                put("brand", brand)
-                put("model", model)
-                put("oemKey", oemKey)
-                put("storeName", storeName)
-                put("storePackage", storePackage)
-                put("storeInstalled", storeInstalled(storePackage))
-                put("deepLink", "market://details?id=com.abhyasos.prep")
-            }.toString()
         }
 
         @JavascriptInterface
@@ -1594,7 +1637,15 @@ class MainActivity : AppCompatActivity() {
             val host = parsedUri?.host?.lowercase(Locale.US).orEmpty()
             val safeLink = when {
                 scheme == "market" && rawLink.startsWith("market://details?id=com.abhyasos", ignoreCase = true) -> rawLink
-                scheme == "https" && host in setOf("play.google.com", "github.com", "apps.samsung.com", "appstore.indusos.com", "galaxystore.samsung.com") -> rawLink
+                scheme == "https" && host in setOf(
+                    "play.google.com",
+                    "github.com",
+                    "apps.samsung.com",
+                    "appstore.indusos.com",
+                    "www.indusappstore.com",
+                    "indusappstore.com",
+                    "galaxystore.samsung.com"
+                ) -> rawLink
                 else -> "https://github.com/tanveer97082/AbhyasOs/releases"
             }
             runOnUiThread {
@@ -1636,8 +1687,15 @@ class MainActivity : AppCompatActivity() {
         @JavascriptInterface
         fun getPhoneFocusState(): String {
             if (!isTrustedBridgeWebViewSync(hostWebView)) return "{}"
-            return DigitalWellbeingAnalyzer.buildPhoneFocusStateJson(this@MainActivity)
+            return try {
+                DigitalWellbeingAnalyzer.buildPhoneFocusStateJson(this@MainActivity)
+            } catch (_: Exception) {
+                "{}"
+            }
         }
+
+        @JavascriptInterface
+        fun openPhoneFocusPanel() = openPhoneFocusSettings()
 
         @JavascriptInterface
         fun openPhoneFocusSettings() {
@@ -1872,7 +1930,11 @@ class MainActivity : AppCompatActivity() {
         @JavascriptInterface
         fun getUpdateRouterConfigJson(): String {
             if (!isTrustedBridgeWebViewSync(hostWebView)) return "{}"
-            return AppPreferences.getUpdateRouterJson(this@MainActivity).ifBlank { "{}" }
+            val saved = AppPreferences.getUpdateRouterJson(this@MainActivity)
+            if (saved.isNotBlank()) return saved
+            return runCatching {
+                OtaBundleManager.readTextFromOtaOrAssets(this@MainActivity, "update_router.json")
+            }.getOrDefault("{}")
         }
 
         @JavascriptInterface
@@ -2336,6 +2398,9 @@ class MainActivity : AppCompatActivity() {
             if (!isTrustedBridgeWebViewSync(hostWebView, requiredTabId = R.id.nav_dashboard)) return
             bridgeSetActiveLanguageSubject(langCode)
         }
+
+        @JavascriptInterface
+        fun shareOfflineApk() = shareInstalledApk()
 
         @JavascriptInterface
         fun shareInstalledApk() {

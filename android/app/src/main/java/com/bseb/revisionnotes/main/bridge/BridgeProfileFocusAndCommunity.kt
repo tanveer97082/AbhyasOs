@@ -335,6 +335,8 @@ internal fun MainActivity.bridgeRequestGoogleSignIn() {
         result.exceptionOrNull()?.let { obj.put("error", it.message ?: "Google sign-in failed") }
         val payload = obj.toString()
         if (!host.isFinishing && !host.isDestroyed) {
+            host.portalStudentChromeOverride = null
+            host.updateTopBarVisibility()
             host.applyMediumLocalizationToChrome()
             host.refreshGoogleAuthTopBarChip()
             host.pushNativeStateToWebViews()
@@ -363,6 +365,8 @@ internal fun MainActivity.bridgeRequestGoogleSignOut() {
         GoogleSignInManager.signOut(host)
         val payload = GoogleSignInManager.authStateJson(host)
         if (!host.isFinishing && !host.isDestroyed) {
+            host.portalStudentChromeOverride = null
+            host.updateTopBarVisibility()
             host.applyMediumLocalizationToChrome()
             host.refreshGoogleAuthTopBarChip()
             host.pushNativeStateToWebViews()
@@ -396,6 +400,8 @@ private fun MainActivity.bridgeEmailPasswordAuth(email: String?, password: Strin
         result.exceptionOrNull()?.let { obj.put("error", it.message ?: "Email sign-in failed") }
         val payload = obj.toString()
         if (!host.isFinishing && !host.isDestroyed) {
+            host.portalStudentChromeOverride = null
+            host.updateTopBarVisibility()
             host.applyMediumLocalizationToChrome()
             host.refreshGoogleAuthTopBarChip()
             host.pushNativeStateToWebViews()
@@ -448,6 +454,8 @@ internal fun MainActivity.bridgeRequestPhoneVerifyCode(code: String?) {
         result.exceptionOrNull()?.let { obj.put("error", it.message ?: "OTP verify fail hua") }
         val payload = obj.toString()
         if (!host.isFinishing && !host.isDestroyed) {
+            host.portalStudentChromeOverride = null
+            host.updateTopBarVisibility()
             host.applyMediumLocalizationToChrome()
             host.refreshGoogleAuthTopBarChip()
             host.pushNativeStateToWebViews()
@@ -508,6 +516,8 @@ internal fun MainActivity.bridgeLinkEmailPassword(email: String?, password: Stri
         result.exceptionOrNull()?.let { obj.put("error", it.message ?: "Email/password link fail hua") }
         val payload = obj.toString()
         if (!host.isFinishing && !host.isDestroyed) {
+            host.portalStudentChromeOverride = null
+            host.updateTopBarVisibility()
             host.applyMediumLocalizationToChrome()
             host.refreshGoogleAuthTopBarChip()
             host.pushNativeStateToWebViews()
@@ -601,6 +611,8 @@ internal fun MainActivity.bridgeVerifyPhoneLinkCode(code: String?) {
         result.exceptionOrNull()?.let { obj.put("error", it.message ?: "Phone OTP verify fail hua") }
         val payload = obj.toString()
         if (!host.isFinishing && !host.isDestroyed) {
+            host.portalStudentChromeOverride = null
+            host.updateTopBarVisibility()
             host.applyMediumLocalizationToChrome()
             host.refreshGoogleAuthTopBarChip()
             host.pushNativeStateToWebViews()
@@ -625,6 +637,8 @@ internal fun MainActivity.bridgeUnlinkProvider(providerId: String?) {
         result.exceptionOrNull()?.let { obj.put("error", it.message ?: "Unlink fail hua") }
         val payload = obj.toString()
         if (!host.isFinishing && !host.isDestroyed) {
+            host.portalStudentChromeOverride = null
+            host.updateTopBarVisibility()
             host.applyMediumLocalizationToChrome()
             host.refreshGoogleAuthTopBarChip()
             host.pushNativeStateToWebViews()

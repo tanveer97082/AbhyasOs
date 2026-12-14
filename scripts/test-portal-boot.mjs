@@ -97,7 +97,9 @@ for (const mode of ['dashboard', 'revision', 'tests']) {
 
   const ls = new Map();
   const runtimeErrors = [];
+  const roleChromeCalls = [];
   let savedAnalyticsCallCount = 0;
+  let mockAuthState = { configured: true, signedIn: false, isAdmin: false, role: 'student' };
 
   const win = {
     location: {
@@ -147,8 +149,8 @@ for (const mode of ['dashboard', 'revision', 'tests']) {
       getAnalyticsJson: () => JSON.stringify(savedAnalyticsFixture),
       saveAnalyticsJson: () => { savedAnalyticsCallCount += 1; },
       getThemeMode: () => 'abhyas-dark',
-      getGoogleAuthStateJson: () =>
-        JSON.stringify({ configured: true, signedIn: false, isAdmin: false, role: 'student' }),
+      getGoogleAuthStateJson: () => JSON.stringify(mockAuthState),
+      syncRoleChrome: (effRole, demoActive) => { roleChromeCalls.push([String(effRole || ''), Boolean(demoActive)]); },
       getStudentProfileJson: () =>
         JSON.stringify({ studentName: 'Student', district: 'Patna', dailyTargetGoal: 3 }),
       getExamEnvironmentStatusJson: () => JSON.stringify({}),
@@ -239,6 +241,25 @@ for (const mode of ['dashboard', 'revision', 'tests']) {
     }));
     ctx.window.refreshDashboard();
     ctx.window.openPortalAccountModal();
+    if (typeof ctx.window.onNativeGoogleAuthResult === 'function') {
+      mockAuthState = {
+        configured: true,
+        signedIn: true,
+        isAdmin: true,
+        role: 'admin',
+        uid: 'admin_test_uid',
+        email: 'tanveer25022@gmail.com',
+        displayName: 'Tanveer Alam',
+      };
+      ctx.window.onNativeGoogleAuthResult(JSON.stringify(mockAuthState));
+      if (!appEl.innerHTML.includes('Admin Command Dashboard')) {
+        fail('Admin Command Dashboard did not render for admin role');
+      }
+      const lastCall = roleChromeCalls[roleChromeCalls.length - 1];
+      if (!lastCall || lastCall[0] !== 'admin' || lastCall[1] !== false) {
+        fail(`Expected syncRoleChrome('admin', false), got ${JSON.stringify(lastCall)}`);
+      }
+    }
     if (runtimeErrors.length > 0) {
       fail(`Post-boot callbacks logged runtime errors:\n  ${runtimeErrors.join('\n  ')}`);
     }

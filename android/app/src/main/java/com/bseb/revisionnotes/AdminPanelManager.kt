@@ -622,31 +622,48 @@ object AdminPanelManager {
     }
 
     private fun fetchCollection(urlStr: String, idToken: String, pageSize: Int): List<JSONObject> {
-        val conn = (URL("$urlStr?pageSize=$pageSize").openConnection() as HttpURLConnection).apply {
-            requestMethod = "GET"
-            setRequestProperty("Authorization", "Bearer $idToken")
-            connectTimeout = 10000
-            readTimeout = 10000
-        }
-        return try {
-            val code = conn.responseCode
-            if (code !in 200..299) return emptyList()
-            val text = conn.inputStream?.let { BufferedReader(InputStreamReader(it)).use { r -> r.readText() } }.orEmpty()
-            val docs = JSONObject(text).optJSONArray("documents") ?: return emptyList()
-            val out = ArrayList<JSONObject>(docs.length())
-            for (i in 0 until docs.length()) {
-                val doc = docs.optJSONObject(i) ?: continue
-                val obj = decodeFields(doc.optJSONObject("fields") ?: JSONObject())
-                val name = doc.optString("name")
-                if (name.contains("/")) {
-                    obj.put("_docId", name.substringAfterLast("/"))
-                }
-                out.add(obj)
+        val out = ArrayList<JSONObject>()
+        var pageToken = ""
+        for (page in 0 until 10) {
+            val pageQuery = if (pageToken.isBlank()) {
+                "$urlStr?pageSize=$pageSize"
+            } else {
+                "$urlStr?pageSize=$pageSize&pageToken=${URLEncoder.encode(pageToken, "UTF-8")}"
             }
-            out
-        } finally {
-            conn.disconnect()
+            val conn = (URL(pageQuery).openConnection() as HttpURLConnection).apply {
+                requestMethod = "GET"
+                setRequestProperty("Authorization", "Bearer $idToken")
+                connectTimeout = 10000
+                readTimeout = 10000
+            }
+            val responseJson = try {
+                val code = conn.responseCode
+                if (code !in 200..299) {
+                    val err = conn.errorStream?.let { BufferedReader(InputStreamReader(it)).use { r -> r.readText() } }.orEmpty()
+                    Log.w(TAG, "fetchCollection $urlStr failed ($code): ${err.take(200)}")
+                    break
+                }
+                val text = conn.inputStream?.let { BufferedReader(InputStreamReader(it)).use { r -> r.readText() } }.orEmpty()
+                JSONObject(text)
+            } finally {
+                conn.disconnect()
+            }
+            val docs = responseJson.optJSONArray("documents")
+            if (docs != null) {
+                for (i in 0 until docs.length()) {
+                    val doc = docs.optJSONObject(i) ?: continue
+                    val obj = decodeFields(doc.optJSONObject("fields") ?: JSONObject())
+                    val name = doc.optString("name")
+                    if (name.contains("/")) {
+                        obj.put("_docId", name.substringAfterLast("/"))
+                    }
+                    out.add(obj)
+                }
+            }
+            pageToken = responseJson.optString("nextPageToken", "").trim()
+            if (pageToken.isBlank()) break
         }
+        return out
     }
 
     private fun commitDoc(

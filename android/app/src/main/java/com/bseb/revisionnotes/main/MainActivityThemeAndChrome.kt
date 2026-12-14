@@ -547,7 +547,22 @@ internal fun MainActivity.applyMediumLocalizationToChrome() {
             else -> "शुभ संध्या"
         }
     }
-    binding.topAppBar.tvTopBarTitle.text = "$greeting, $firstName"
+    val studentChrome = isStudentChromeVisible()
+    val roleLabelPrefix = if (!studentChrome) {
+        when (GoogleSignInManager.getResolvedUserRole(this).trim().lowercase(Locale.US)) {
+            "owner" -> "👑 Owner"
+            "admin" -> "🛡️ Admin"
+            "tutor" -> "👨‍🏫 Tutor"
+            "mentor" -> "🧭 Mentor"
+            "tester" -> "🧪 QA"
+            else -> "🛡️ Staff"
+        }
+    } else ""
+    binding.topAppBar.tvTopBarTitle.text = if (roleLabelPrefix.isNotBlank()) {
+        "$roleLabelPrefix · $firstName"
+    } else {
+        "$greeting, $firstName"
+    }
     binding.bottomNav.menu.findItem(R.id.nav_dashboard)?.title = if (isEn) "Dashboard" else "डैशबोर्ड"
     binding.bottomNav.menu.findItem(R.id.nav_notes)?.title = if (isEn) "Notes & E-Books" else "नोट्स व ई-बुक"
     binding.bottomNav.menu.findItem(R.id.nav_revision)?.title = if (isEn) "Revision" else "रिवीज़न"
@@ -650,9 +665,24 @@ internal fun MainActivity.showNotesLevel(level: NotesLevel) {
 }
 
 
+internal fun MainActivity.isStudentChromeVisible(): Boolean {
+    portalStudentChromeOverride?.let { return it }
+    val user = GoogleSignInManager.currentUser(this) ?: return true
+    val role = GoogleSignInManager.getResolvedUserRole(this).trim().lowercase(Locale.US)
+    return role == "student" || role == "topper"
+}
+
+
 internal fun MainActivity.updateTopBarVisibility() {
+    val studentChrome = isStudentChromeVisible()
     val showTopBar = activeTabId == R.id.nav_dashboard && !isFullScreenReading && !isExamModeActive
     binding.topAppBar.root.visibility = if (showTopBar) View.VISIBLE else View.GONE
+    val studentBadgesVis = if (showTopBar && studentChrome) View.VISIBLE else View.GONE
+    binding.topAppBar.btnTopBarTarget.visibility = studentBadgesVis
+    binding.topAppBar.btnTopBarStreak.visibility = studentBadgesVis
+    binding.topAppBar.btnTopBarXp.visibility = studentBadgesVis
+    binding.topAppBar.btnTopBarLeaderboard.visibility = studentBadgesVis
+    binding.bottomNav.visibility = if (isExamModeActive || isFullScreenReading || !studentChrome) View.GONE else View.VISIBLE
     val minExamTopPad = if (isExamModeActive) (8 * resources.displayMetrics.density).roundToInt() else 0
     val topPad = if (showTopBar || isFullScreenReading) 0 else maxOf(lastStatusBarTopInset, minExamTopPad)
     binding.tabContentContainer.setPadding(0, topPad, 0, 0)
@@ -819,7 +849,7 @@ internal fun MainActivity.stopNativeVoiceDictation(notifyJs: Boolean = true) {
 internal fun MainActivity.toggleFullScreenReadingMode(enabled: Boolean) {
     isFullScreenReading = enabled
     updateTopBarVisibility()
-    binding.bottomNav.visibility = if (enabled || isExamModeActive) View.GONE else View.VISIBLE
+    binding.bottomNav.visibility = if (enabled || isExamModeActive || !isStudentChromeVisible()) View.GONE else View.VISIBLE
     binding.notesReaderStage.notesReaderControlBar.visibility = if (enabled) View.GONE else View.VISIBLE
     binding.notesReaderStage.notesControlDivider.visibility = if (enabled) View.GONE else View.VISIBLE
     binding.notesReaderStage.btnExitFullScreen.visibility = if (enabled) View.VISIBLE else View.GONE

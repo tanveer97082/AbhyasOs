@@ -236,7 +236,7 @@ internal fun MainActivity.exitNativeExamLockMode() {
 internal fun MainActivity.applyExamModeUi(active: Boolean) {
     isExamModeActive = active
     updateTopBarVisibility()
-    binding.bottomNav.visibility = if (active || isFullScreenReading) View.GONE else View.VISIBLE
+    binding.bottomNav.visibility = if (active || isFullScreenReading || !isStudentChromeVisible()) View.GONE else View.VISIBLE
     if (active) {
         window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
         window.addFlags(WindowManager.LayoutParams.FLAG_SECURE)

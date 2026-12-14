@@ -4707,7 +4707,10 @@ export function bootPortalRuntime(shared) {
           <div class="countdown-kicker">${esc(title)}</div>
           <div class="countdown-sub">${esc(name)} · ${esc(activeRole)}</div>
         </div>
-        ${a.isAdmin ? `<button type="button" class="btn btn-primary btn-sm" id="btnPortalOpenAdmin">👑 ${t('Admin Panel', 'एडमिन पैनल')}</button>` : ''}
+        <div style="display:flex;gap:6px;align-items:center;flex-shrink:0;">
+          ${a.isAdmin && window.AndroidBridge && typeof window.AndroidBridge.adminFetchDashboard === 'function' ? `<button type="button" class="btn btn-sm" id="btnPortalRoleRefreshAdmin" title="${t('Refresh users & live data', 'उपयोगकर्ता व लाइव डेटा रीफ़्रेश करें')}">${portalAdminLoading ? '⏳' : '🔄'}</button>` : ''}
+          ${a.isAdmin ? `<button type="button" class="btn btn-primary btn-sm" id="btnPortalOpenAdmin">👑 ${t('Admin Panel', 'एडमिन पैनल')}</button>` : ''}
+        </div>
       </div>
       ${kpiGrid}
       ${extraControls}
@@ -6700,6 +6703,15 @@ export function bootPortalRuntime(shared) {
     };
     const btnPortalOpenAdmin = document.getElementById('btnPortalOpenAdmin');
     if (btnPortalOpenAdmin) btnPortalOpenAdmin.onclick = openPortalAdminPanel;
+    const btnPortalRoleRefreshAdmin = document.getElementById('btnPortalRoleRefreshAdmin');
+    if (btnPortalRoleRefreshAdmin) btnPortalRoleRefreshAdmin.onclick = function () {
+      if (window.AndroidBridge && typeof window.AndroidBridge.adminFetchDashboard === 'function') {
+        portalAdminLoading = true;
+        portalAdminAttempted = true;
+        renderDashboard();
+        try { window.AndroidBridge.adminFetchDashboard(); } catch (_e) { portalAdminLoading = false; renderDashboard(); }
+      }
+    };
     document.querySelectorAll('[data-portal-role-admin-tab]').forEach(function (b) {
       b.onclick = function () {
         portalAdminTab = this.getAttribute('data-portal-role-admin-tab') || 'users';
@@ -11926,6 +11938,14 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
     const portalEffectiveRole = getPortalEffectiveRole();
     const portalStudentFacing = !!(portalDemoStudent && portalDemoStudent.active)
       || portalEffectiveRole === 'student' || portalEffectiveRole === 'topper';
+    if (window.AndroidBridge && typeof window.AndroidBridge.syncRoleChrome === 'function') {
+      try {
+        window.AndroidBridge.syncRoleChrome(
+          portalEffectiveRole,
+          !!(portalDemoStudent && portalDemoStudent.active)
+        );
+      } catch (_e) {}
+    }
     if (portalStudentFacing) {
       if (window.AndroidBridge && window.AndroidBridge.updateTopBarTargetBadge) {
         try { window.AndroidBridge.updateTopBarTargetBadge(stepsDone, 3); } catch (_e) {}
@@ -18165,6 +18185,9 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
       } catch (_e) {}
       portalLastUninstallMarker = '';
       stopPortalUninstallLockListener();
+      if (window.AndroidBridge && typeof window.AndroidBridge.syncRoleChrome === 'function') {
+        try { window.AndroidBridge.syncRoleChrome('student', false); } catch (_e) {}
+      }
       renderPortalGlobalOverlays();
       renderActivePortalMode();
     };

@@ -290,6 +290,7 @@ class MainActivity : AppCompatActivity() {
     internal var lastOcrImageDataUrl: String = ""
     internal var lastExamFocusLostMs: Long = 0L
     internal var pendingFloatingTutorText: String = ""
+    internal var portalStudentChromeOverride: Boolean? = null
     internal var inAppTutorDialog: BottomSheetDialog? = null
     internal var inAppTutorInput: EditText? = null
     internal var inAppTutorOutput: TextView? = null
@@ -865,6 +866,25 @@ class MainActivity : AppCompatActivity() {
         fun getStudyMedium(): String {
             if (!isTrustedBridgeWebViewSync(hostWebView)) return "hi"
             return AppPreferences.getStudyMedium(this@MainActivity).prefValue
+        }
+
+        @JavascriptInterface
+        fun syncRoleChrome(effectiveRole: String?, demoStudentActive: Boolean) {
+            if (!isTrustedBridgeWebViewSync(hostWebView)) return
+            val cleanRole = effectiveRole?.trim()?.lowercase(Locale.US).orEmpty()
+            val showStudent = demoStudentActive || cleanRole == "student" || cleanRole == "topper" || cleanRole.isBlank()
+            runOnUiThread {
+                if (!isTrustedBridgeWebViewSync(hostWebView)) return@runOnUiThread
+                if (portalStudentChromeOverride != showStudent) {
+                    portalStudentChromeOverride = showStudent
+                    if (!showStudent && activeTabId != R.id.nav_dashboard) {
+                        switchTab(R.id.nav_dashboard)
+                    } else {
+                        updateTopBarVisibility()
+                        applyMediumLocalizationToChrome()
+                    }
+                }
+            }
         }
 
         @JavascriptInterface

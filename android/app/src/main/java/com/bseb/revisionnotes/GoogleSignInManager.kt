@@ -184,8 +184,16 @@ object GoogleSignInManager {
         val appCtx = context.applicationContext
         val user = currentUser(appCtx) ?: return@withContext null
         val idToken = ensureFreshIdToken(appCtx) ?: return@withContext null
-        val fetched = fetchUserDocRoleBestEffort(user.uid, idToken)
-        if (!fetched.isNullOrBlank()) {
+        val (exists, fetched) = fetchUserDocStatusBestEffort(user.uid, idToken)
+        if (!exists) {
+            val isAdm = user.email.isNotBlank() && adminEmails().any { it.equals(user.email, ignoreCase = true) }
+            upsertUserDocBestEffort(appCtx, user.uid, user.email, user.displayName, user.phoneNumber, isAdm, idToken)
+            val (_, refetched) = fetchUserDocStatusBestEffort(user.uid, idToken)
+            if (!refetched.isNullOrBlank()) {
+                setCachedUserRole(appCtx, user.uid, refetched)
+                return@withContext getResolvedUserRole(appCtx)
+            }
+        } else if (!fetched.isNullOrBlank()) {
             setCachedUserRole(appCtx, user.uid, fetched)
             return@withContext getResolvedUserRole(appCtx)
         }
@@ -544,10 +552,10 @@ object GoogleSignInManager {
         return GoogleUser(fu.uid, resolvedEmail, resolvedName, photoUrl, resolvedPhone)
     }
 
-    private fun fetchUserDocRoleBestEffort(uid: String, idToken: String): String? {
+    private fun fetchUserDocStatusBestEffort(uid: String, idToken: String): Pair<Boolean, String?> {
         return try {
             val projectId = BuildConfig.FIREBASE_PROJECT_ID.trim()
-            if (projectId.isBlank() || uid.isBlank() || idToken.isBlank()) return null
+            if (projectId.isBlank() || uid.isBlank() || idToken.isBlank()) return false to null
             val urlStr = "https://firestore.googleapis.com/v1/projects/$projectId/databases/(default)/documents/users/$uid"
             val conn = (URL(urlStr).openConnection() as HttpURLConnection).apply {
                 requestMethod = "GET"
@@ -556,7 +564,9 @@ object GoogleSignInManager {
                 readTimeout = 8000
             }
             try {
-                if (conn.responseCode !in 200..299) return null
+                val code = conn.responseCode
+                if (code == 404) return false to null
+                if (code !in 200..299) return true to null
                 val text = conn.inputStream?.let { s ->
                     BufferedReader(InputStreamReader(s, Charsets.UTF_8)).use { it.readText() }
                 }.orEmpty()
@@ -566,14 +576,17 @@ object GoogleSignInManager {
                     ?.optString("stringValue")
                     ?.trim()
                     .orEmpty()
-                if (rawRole.isBlank()) null else sanitizeUserRole(rawRole)
+                true to (if (rawRole.isBlank()) null else sanitizeUserRole(rawRole))
             } finally {
                 conn.disconnect()
             }
         } catch (_: Exception) {
-            null
+            false to null
         }
     }
+
+    private fun fetchUserDocRoleBestEffort(uid: String, idToken: String): String? =
+        fetchUserDocStatusBestEffort(uid, idToken).second
 
     private fun upsertUserDocBestEffort(
         context: Context,
@@ -586,39 +599,72 @@ object GoogleSignInManager {
     ) {
         try {
             val projectId = BuildConfig.FIREBASE_PROJECT_ID.trim()
-            if (projectId.isBlank() || uid.isBlank()) return
-            val existingRole = fetchUserDocRoleBestEffort(uid, idToken)
+            if (projectId.isBlank() || uid.isBlank() || idToken.isBlank()) return
+            val (exists, existingRole) = fetchUserDocStatusBestEffort(uid, idToken)
+            val tokenVerified = isIdTokenEmailVerified(idToken)
+            val tokenEmail = decodeIdTokenPayload(idToken)?.optString("email", "").orEmpty().trim().lowercase()
+            val effectiveEmail = tokenEmail.ifBlank { email.trim().lowercase() }.take(140)
             val resolvedRole = when {
                 existingRole == "owner" -> "owner"
-                isAdminUser && (existingRole.isNullOrBlank() || existingRole == "student") -> "admin"
+                isAdminUser && tokenVerified && (existingRole.isNullOrBlank() || existingRole == "student") -> "admin"
                 !existingRole.isNullOrBlank() -> existingRole
-                isAdminUser -> "admin"
+                isAdminUser && tokenVerified -> "admin"
                 else -> "student"
             }
             setCachedUserRole(context, uid, resolvedRole)
 
-            val shouldWriteRole = existingRole.isNullOrBlank() || (isAdminUser && existingRole == "student")
-            val updateMask = StringBuilder(
-                "?updateMask.fieldPaths=uid&updateMask.fieldPaths=email&updateMask.fieldPaths=name" +
-                    "&updateMask.fieldPaths=phoneNumber&updateMask.fieldPaths=updatedAt"
-            )
-            if (shouldWriteRole) {
-                updateMask.append("&updateMask.fieldPaths=role")
+            if (effectiveEmail.length < 3) {
+                Log.w(TAG, "Skipping users/$uid directory sync: no email claim in token (phone-only account).")
+                return
             }
-            val urlStr = "https://firestore.googleapis.com/v1/projects/$projectId/databases/(default)/documents/users/$uid$updateMask"
-            val fields = JSONObject().apply {
-                put("uid", JSONObject().put("stringValue", uid))
-                put("email", JSONObject().put("stringValue", email))
-                put("name", JSONObject().put("stringValue", name.ifBlank { "Student" }))
-                put("phoneNumber", JSONObject().put("stringValue", phone))
-                if (shouldWriteRole) {
-                    put("role", JSONObject().put("stringValue", resolvedRole))
+
+            val cleanName = name.trim().ifBlank { effectiveEmail.substringBefore('@') }.ifBlank { "Student" }.take(64)
+            val cleanDistrict = AppPreferences.getStudentDistrict(context).trim().ifBlank { "Patna" }.take(48)
+            val docName = "projects/$projectId/databases/(default)/documents/users/$uid"
+            val fields = JSONObject()
+            val maskPaths = org.json.JSONArray()
+            val transforms = org.json.JSONArray()
+
+            if (!exists) {
+                // New users/{uid} document — must include all required fields and server timestamps to satisfy firestore.rules
+                val createRole = if (isAdminUser && tokenVerified) "admin" else "student"
+                val topperStatsFields = JSONObject().apply {
+                    put("avgScore", JSONObject().put("integerValue", "0"))
+                    put("streakDays", JSONObject().put("integerValue", "1"))
+                    put("badgeUnlocked", JSONObject().put("booleanValue", false))
                 }
-                put("updatedAt", JSONObject().put("integerValue", System.currentTimeMillis().toString()))
+                fields.apply {
+                    put("uid", JSONObject().put("stringValue", uid))
+                    put("email", JSONObject().put("stringValue", effectiveEmail))
+                    put("name", JSONObject().put("stringValue", cleanName))
+                    put("district", JSONObject().put("stringValue", cleanDistrict))
+                    put("state", JSONObject().put("stringValue", "Bihar"))
+                    put("role", JSONObject().put("stringValue", createRole))
+                    put("storageMode", JSONObject().put("stringValue", "local_fallback"))
+                    put("topperStats", JSONObject().put("mapValue", JSONObject().put("fields", topperStatsFields)))
+                }
+                listOf("uid", "email", "name", "district", "state", "role", "storageMode", "topperStats")
+                    .forEach { maskPaths.put(it) }
+                transforms.put(JSONObject().put("fieldPath", "createdAt").put("setToServerValue", "REQUEST_TIME"))
+                transforms.put(JSONObject().put("fieldPath", "updatedAt").put("setToServerValue", "REQUEST_TIME"))
+            } else if (isAdminUser && tokenVerified && existingRole != "admin" && existingRole != "owner") {
+                fields.put("role", JSONObject().put("stringValue", "admin"))
+                maskPaths.put("role")
+                transforms.put(JSONObject().put("fieldPath", "updatedAt").put("setToServerValue", "REQUEST_TIME"))
+            } else {
+                fields.put("name", JSONObject().put("stringValue", cleanName))
+                maskPaths.put("name")
+                transforms.put(JSONObject().put("fieldPath", "updatedAt").put("setToServerValue", "REQUEST_TIME"))
             }
-            val body = JSONObject().put("fields", fields).toString()
-            val conn = (URL(urlStr).openConnection() as HttpURLConnection).apply {
-                requestMethod = "PATCH"
+
+            val writeObj = JSONObject()
+                .put("update", JSONObject().put("name", docName).put("fields", fields))
+                .put("updateMask", JSONObject().put("fieldPaths", maskPaths))
+                .put("updateTransforms", transforms)
+            val commitBody = JSONObject().put("writes", org.json.JSONArray().put(writeObj)).toString()
+            val commitUrl = "https://firestore.googleapis.com/v1/projects/$projectId/databases/(default)/documents:commit"
+            val conn = (URL(commitUrl).openConnection() as HttpURLConnection).apply {
+                requestMethod = "POST"
                 setRequestProperty("Authorization", "Bearer $idToken")
                 setRequestProperty("Content-Type", "application/json; charset=UTF-8")
                 connectTimeout = 8000
@@ -626,12 +672,19 @@ object GoogleSignInManager {
                 doOutput = true
             }
             try {
-                OutputStreamWriter(conn.outputStream, Charsets.UTF_8).use { it.write(body) }
-                conn.responseCode
+                OutputStreamWriter(conn.outputStream, Charsets.UTF_8).use { it.write(commitBody) }
+                val code = conn.responseCode
+                if (code !in 200..299) {
+                    val errText = conn.errorStream?.let { s ->
+                        BufferedReader(InputStreamReader(s, Charsets.UTF_8)).use { r -> r.readText() }
+                    }.orEmpty()
+                    Log.w(TAG, "users/$uid directory upsert failed ($code): ${errText.take(240)}")
+                }
             } finally {
                 conn.disconnect()
             }
-        } catch (_: Exception) {
+        } catch (ex: Exception) {
+            Log.w(TAG, "users/$uid directory upsert error: ${ex.message}")
         }
     }
 

@@ -346,6 +346,8 @@ internal fun MainActivity.showNavigationDrawerDialog() {
                 hostActivity.lifecycleScope.launch {
                     if (googleUser != null) {
                         GoogleSignInManager.signOut(hostActivity)
+                        hostActivity.portalStudentChromeOverride = null
+                        hostActivity.updateTopBarVisibility()
                         hostActivity.applyMediumLocalizationToChrome()
                         hostActivity.refreshGoogleAuthTopBarChip()
                         hostActivity.pushNativeStateToWebViews()
@@ -357,6 +359,8 @@ internal fun MainActivity.showNavigationDrawerDialog() {
                         ).show()
                     } else {
                         val res = GoogleSignInManager.signIn(hostActivity)
+                        hostActivity.portalStudentChromeOverride = null
+                        hostActivity.updateTopBarVisibility()
                         hostActivity.applyMediumLocalizationToChrome()
                         hostActivity.refreshGoogleAuthTopBarChip()
                         hostActivity.pushNativeStateToWebViews()

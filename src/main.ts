@@ -23185,7 +23185,7 @@ function renderApp(): void {
       </main>
 
       ${
-        isLiveExamActive
+        isLiveExamActive || !isStudentFacingHeader
           ? ''
           : `<nav class="bottom-nav no-print" aria-label="Primary Tabs">
               <button type="button" class="bottom-tab ${state.tab === 'dashboard' ? 'active' : ''}" data-tab="dashboard">

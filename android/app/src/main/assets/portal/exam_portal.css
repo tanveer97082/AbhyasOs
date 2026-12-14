@@ -668,7 +668,7 @@ html[data-theme="amoled"] .fc-face.fc-back { background: #072227; border-color: 
 
 @font-face {
   font-family: 'Noto Nastaliq Urdu';
-  src: url('file:///android_asset/fonts/NotoNastaliqUrdu.ttf') format('truetype');
+  src: url('../fonts/NotoNastaliqUrdu.ttf') format('truetype');
   font-weight: 400 700;
   font-style: normal;
   font-display: swap;

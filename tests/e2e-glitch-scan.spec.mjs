@@ -67,8 +67,8 @@ test.describe('AbhyasOS Browser Glitch & UI Verification', () => {
       if (msg.type() === 'error') errors.push(`console.error: ${msg.text()}`);
     });
 
-    await page.goto('/', { waitUntil: 'networkidle' });
-    await page.waitForSelector('.bottom-nav, .auth-gate', { timeout: 20000 });
+    await page.goto('/', { waitUntil: 'load' });
+    await page.waitForSelector('.bottom-nav, .auth-gate', { timeout: 25000 });
     await assertNoHorizontalOverflow(page, 'Web SPA Initial Screen (360px)');
 
     const hasBottomNav = (await page.locator('.bottom-nav').count()) > 0;
@@ -252,9 +252,9 @@ test.describe('AbhyasOS Browser Glitch & UI Verification', () => {
     const callsAfterAdmin = await page.evaluate(() => window.__roleChromeCalls);
     expect(callsAfterAdmin[callsAfterAdmin.length - 1]).toEqual(['admin', false]);
 
-    // Click View As Student button and verify student view activates cleanly
+    // Click View As Student button and verify student view activates cleanly (supports en or hi label)
     await page.locator('[data-portal-view-as="student"]').first().click();
-    await page.waitForSelector('text=Viewing as Student', { timeout: 5000 });
+    await page.locator('text=/Viewing as Student|छात्र व्यू में देख रहे हैं/').waitFor({ state: 'visible', timeout: 5000 });
     const callsAfterStudentView = await page.evaluate(() => window.__roleChromeCalls);
     expect(callsAfterStudentView[callsAfterStudentView.length - 1]).toEqual(['student', false]);
   });

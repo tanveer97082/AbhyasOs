@@ -87,6 +87,7 @@ export const JEE_SCOPE: SyllabusScope = {
     Physics: ['Communication Systems'],
     Chemistry: [
       'States of Matter',
+      'Solid State',
       'Surface Chemistry',
       'Hydrogen',
       's-Block Elements',

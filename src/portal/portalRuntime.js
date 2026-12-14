@@ -9992,6 +9992,14 @@ export function bootPortalRuntime(shared) {
       const items = portalNeetFeedCache && Array.isArray(portalNeetFeedCache.notifications) ? portalNeetFeedCache.notifications : [];
       parts.push(...items.slice(0, 15).map(it => portalNoticeFeedCardHtml(it, 'NEET')));
     }
+    try {
+      const seenSet = new Set();
+      try { JSON.parse(window.localStorage.getItem('abhyasos_feed_notices_seen_v1') || '[]').forEach(function (u) { seenSet.add(u); }); } catch (e) {}
+      [portalJeeFeedCache, portalNeetFeedCache].forEach(function (feed) {
+        ((feed && feed.notifications) || []).forEach(function (n) { if (n && n.url) seenSet.add(n.url); });
+      });
+      window.localStorage.setItem('abhyasos_feed_notices_seen_v1', JSON.stringify([...seenSet].slice(-500)));
+    } catch (e) {}
     listEl.innerHTML = parts.length
       ? parts.join('')
       : `<div style="padding:18px;text-align:center;color:#64748b">${t('No notices in this section yet. Tap Refresh to fetch again.', 'इस भाग में अभी कोई सूचना नहीं है। फिर fetch करने के लिए Refresh दबाएँ।')}</div>`;
@@ -12564,6 +12572,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
         ];
         let dualDoneAll = 0;
         let dualTotalAll = 0;
+        const examAgg = { board: { done: 0, total: 0 }, neet: { done: 0, total: 0 }, jee: { done: 0, total: 0 } };
         const dualSubjects = dualGroups.map(function (g) {
           let done = 0;
           let total = 0;
@@ -12572,7 +12581,27 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
             if (!sub || !Array.isArray(sub.chapterSummaries)) return;
             total += sub.chapterSummaries.length;
             sub.chapterSummaries.forEach(function (ch) {
-              if (completedChaptersMap[sid + ':' + ch.id]) done += 1;
+              const isDone = !!completedChaptersMap[sid + ':' + ch.id];
+              if (isDone) done += 1;
+              examAgg.board.total += 1;
+              if (isDone) examAgg.board.done += 1;
+              const titleEn = ch.titleEnglish || ch.titleHindi || '';
+              let neetCurrent = true;
+              let jeeCurrent = true;
+              try {
+                if (_sharedClassifySyllabusScope) {
+                  neetCurrent = _sharedClassifySyllabusScope('NEET', g.subject, titleEn) === 'current';
+                  jeeCurrent = _sharedClassifySyllabusScope('JEE', g.subject, titleEn) === 'current';
+                }
+              } catch (e) {}
+              if (g.neet && neetCurrent) {
+                examAgg.neet.total += 1;
+                if (isDone) examAgg.neet.done += 1;
+              }
+              if (g.jee && jeeCurrent) {
+                examAgg.jee.total += 1;
+                if (isDone) examAgg.jee.done += 1;
+              }
             });
           });
           dualDoneAll += done;
@@ -12587,12 +12616,57 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
             defaultSubjectId: g.ids[0],
           };
         });
+        const examProgress = [
+          { key: 'board', labelEn: 'Board', labelHi: 'बोर्ड', color: '#2563eb' },
+          { key: 'neet', labelEn: 'NEET', labelHi: 'NEET', color: '#16a34a' },
+          { key: 'jee', labelEn: 'JEE', labelHi: 'JEE', color: '#7c3aed' },
+        ].map(function (e) {
+          const agg = examAgg[e.key];
+          return {
+            key: e.key,
+            labelEn: e.labelEn,
+            labelHi: e.labelHi,
+            color: e.color,
+            pct: agg.total > 0 ? Math.round((agg.done / agg.total) * 100) : 0,
+            done: agg.done,
+            total: agg.total,
+          };
+        });
+        const dualIdsFlat = dualGroups.reduce(function (acc, g) { return acc.concat(g.ids); }, []);
+        const chaptersTodayDual = ((dpToday && dpToday.chaptersDone) || []).filter(function (k) {
+          return dualIdsFlat.some(function (id) { return String(k).startsWith(id + ':'); });
+        }).length;
+        const dualTargets = [
+          {
+            labelEn: 'Board chapter (Notes)',
+            labelHi: 'बोर्ड chapter (Notes)',
+            done: chaptersTodayDual >= 1,
+            detailEn: chaptersTodayDual + ' done today',
+            detailHi: 'आज ' + chaptersTodayDual + ' पूर्ण',
+          },
+          {
+            labelEn: 'Entrance practice (test / mock)',
+            labelHi: 'प्रवेश अभ्यास (test / mock)',
+            done: !!dpToday && (dpToday.testsDone || 0) >= 1,
+            detailEn: ((dpToday && dpToday.testsDone) || 0) + ' test(s) today',
+            detailHi: 'आज ' + ((dpToday && dpToday.testsDone) || 0) + ' test',
+          },
+          {
+            labelEn: 'Revision cards',
+            labelHi: 'Revision cards',
+            done: !!dpToday && (dpToday.cardsReviewed || 0) >= (portalTargetPlan.cardsGoal || 10),
+            detailEn: ((dpToday && dpToday.cardsReviewed) || 0) + '/' + (portalTargetPlan.cardsGoal || 10) + ' cards',
+            detailHi: ((dpToday && dpToday.cardsReviewed) || 0) + '/' + (portalTargetPlan.cardsGoal || 10) + ' cards',
+          },
+        ];
         html += _sharedRenderDualDashboardHtml({
           isEn: studyMedium === 'en',
           overallPct: dualTotalAll > 0 ? Math.round((dualDoneAll / dualTotalAll) * 100) : 0,
           overallDone: dualDoneAll,
           overallTotal: dualTotalAll,
           subjects: dualSubjects,
+          examProgress: examProgress,
+          dualTargets: dualTargets,
         });
       }
     }
@@ -12602,7 +12676,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
       html += `<div style="border:1.5px solid var(--border,#e2e8f0);border-radius:14px;padding:11px;margin:10px 0;background:#fff">
         <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
           <b style="font-size:14px">🔔 ${t('Official Notices — Board + JEE + NEET', 'आधिकारिक सूचनाएँ — बोर्ड + JEE + NEET')}</b>
-          <button type="button" class="btn btn-primary btn-sm" id="btnPortalOpenNoticesPage">${t('Open Notices Page', 'सूचना पेज खोलें')} →</button>
+          <button type="button" class="btn btn-primary btn-sm" id="btnPortalOpenNoticesPage">${t('Open Notices Page', 'सूचना पेज खोलें')}<span data-portal-notices-badge></span> →</button>
         </div>
         <div style="font-size:12px;color:#64748b;margin-top:4px">${t('Full details + official PDF source link on every notice. Auto-fetches on open; Refresh button inside.', 'हर सूचना में पूरी जानकारी + आधिकारिक PDF source link। खुलने पर auto-fetch; अंदर Refresh button है।')}</div>
       </div>`;
@@ -13321,6 +13395,27 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
     if (portalNoticesEntryBtn) {
       portalNoticesEntryBtn.onclick = function () { renderNoticesView(); };
     }
+    void (async function () {
+      try {
+        const badgeEl = document.querySelector('[data-portal-notices-badge]');
+        if (!badgeEl) return;
+        let total = 0;
+        try {
+          if (window.AndroidBridge && window.AndroidBridge.getUnreadNoticesCount) total += Number(window.AndroidBridge.getUnreadNoticesCount() || 0);
+        } catch (e) {}
+        const seen = new Set();
+        try { JSON.parse(window.localStorage.getItem('abhyasos_feed_notices_seen_v1') || '[]').forEach(function (u) { seen.add(u); }); } catch (e) {}
+        const feeds = await Promise.allSettled([
+          portalJeeFeedCache ? Promise.resolve(portalJeeFeedCache) : portalFetchOfficialFeed('JEE'),
+          portalNeetFeedCache ? Promise.resolve(portalNeetFeedCache) : portalFetchOfficialFeed('NEET'),
+        ]);
+        feeds.forEach(function (r) {
+          if (r.status !== 'fulfilled') return;
+          ((r.value && r.value.notifications) || []).forEach(function (n) { if (!seen.has(n.url)) total += 1; });
+        });
+        badgeEl.textContent = total > 0 ? ' (' + (total > 9 ? '9+' : total) + ')' : '';
+      } catch (e) {}
+    })();
     document.querySelectorAll('[data-official-feed-card]').forEach(function (el) {
       if (el.dataset.jeeFeedLoaded) return;
       el.dataset.jeeFeedLoaded = '1';

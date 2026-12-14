@@ -9,6 +9,11 @@ web (`src/main.ts`) aur Android portal (`src/portal/portalRuntime.js`) dono mein
 1. **Common NCERT progress** — Class 11+12 ke Physics/Chemistry/Maths/Biology
    chapters (app ke completed-chapters data se, subject-wise bars ke saath:
    Physics/Chemistry = Board+NEET+JEE, Biology = Board+NEET, Maths = Board+JEE).
+   Uske neeche **per-exam progress rings**: Board % (116 chapters), NEET %
+   (80 current-syllabus chapters), JEE % (75 current-syllabus chapters) —
+   har ring sirf usi exam ke current chapters par calculate hota hai
+   (deleted chapters us exam ke denominator se bahar), completed chapters
+   wahi existing completion data se gine jate hain (`classifySyllabusScope`).
 2. **Quick actions** — Notes, Quick Revision, Tests/PYQ tabs.
 3. **Dual revision plan** — Board chapter ke saath usi chapter ki PYQ/revision
    ka simple weekly rhythm (static guidance, personalised plan nahi).
@@ -39,6 +44,34 @@ isliye koi naya notes content duplicate nahi kiya gaya. Har chapter row par:
    → NEET/JEE track par PYQ practice (current-syllabus filter ke saath).
 4. Board exam pattern ke liye existing Board tracks/model papers waise hi
    available hain; Dual dashboard common base par nazar rakhta hai.
+
+## Daily dual targets (#4)
+
+Dual dashboard par **Today's Dual Targets** checklist hai (live daily progress
+se: aaj ke completed PCMB chapters, aaj ke tests/mocks, aaj ke revision cards
+vs `targetPlan.cardsGoal`). Web aur portal dono compute karte hain.
+
+## Chapter-wise practice speed (#5)
+
+NEET/JEE chapter-wise section ab **lazy per-subject** load karta hai:
+subjects index pehle, subject select karne par sirf us subject ki 2 bank
+files fetch hoti hain (`loadAbhyasSubject` cache; full load sirf mock start
+par hota hai). Pehle saari 6 files (~40MB) ek saath load hoti thi.
+
+## Time-per-question analysis (#6)
+
+- Chapter-wise practice: har answer ka samay record hota hai — score ke
+  neeche live **avg/fastest/slowest** line.
+- Timed mock result: avg time/question (ideal ke saath), aur Abhyas-style
+  categories — **Correct in-time / Correct overtime / Wrong in-time /
+  Wrong overtime / Skipped** (overtime = ideal time ke 1.5× se zyada).
+
+## Notices unread badge (#7)
+
+🔔 tab/entry par total unread = Board unseen + JEE feed unseen + NEET feed
+unseen. Feed notices dekhne par seen mark ho jate hain (localStorage set).
+Web topbar/menu badge bhi yahi total use karta hai; portal dashboard entry
+button par bridge board-count + feed count mila kar badge dikhta hai.
 
 ## Revision section bhi dual-enabled hai
 

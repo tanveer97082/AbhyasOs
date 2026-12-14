@@ -304,6 +304,9 @@ function initTimedMockSection(doc: ParentNode, callbacks: ExamPackBindCallbacks 
     let remainingSec = 0;
     let timerId: number | undefined;
     let submitted = false;
+    let mockDurationSec = 0;
+    let qShownAt = 0;
+    const qTimes = new Map<number, number>();
 
     const fmtTime = (secs: number): string => {
       const h = Math.floor(secs / 3600);
@@ -358,6 +361,7 @@ function initTimedMockSection(doc: ParentNode, callbacks: ExamPackBindCallbacks 
         const opts = questionEl.querySelectorAll<HTMLButtonElement>('[data-ep-opt]');
         opts[chosen]?.classList.add('ep-chosen');
       }
+      qShownAt = Date.now();
       renderPalette();
     };
 
@@ -396,6 +400,24 @@ function initTimedMockSection(doc: ParentNode, callbacks: ExamPackBindCallbacks 
       });
       const score = correct * 4 - wrong;
       const maxScore = pool.length * 4;
+      const idealSec = pool.length > 0 ? mockDurationSec / pool.length : 60;
+      let correctInTime = 0;
+      let correctOvertime = 0;
+      let wrongInTime = 0;
+      let wrongOvertime = 0;
+      pool.forEach((item, idx) => {
+        const chosen = answers.get(idx);
+        if (chosen === undefined) return;
+        const t = qTimes.get(idx);
+        const overtime = t !== undefined && t > idealSec * 1.5;
+        const isCorrect = chosen === Number(item.raw.correctIndex || 0);
+        if (isCorrect && overtime) correctOvertime += 1;
+        else if (isCorrect) correctInTime += 1;
+        else if (overtime) wrongOvertime += 1;
+        else wrongInTime += 1;
+      });
+      const timeVals = [...qTimes.values()];
+      const avgTime = timeVals.length ? timeVals.reduce((a, b) => a + b, 0) / timeVals.length : 0;
       if (mistakes.length && callbacks.onQuestionMistakes) callbacks.onQuestionMistakes(mistakes);
       const subjLines = [...perSubject.entries()]
         .map(([subj, st]) => `${esc(subj)}: ${st.c * 4 - st.w} (${st.c}✓ ${st.w}✗ ${st.s}—)`)
@@ -404,6 +426,7 @@ function initTimedMockSection(doc: ParentNode, callbacks: ExamPackBindCallbacks 
       resultEl.innerHTML = `<div style="font-weight:900;font-size:16px;color:#5b21b6">${isEn ? 'Mock Result' : 'Mock Result'}${auto ? ` (${isEn ? 'time over — auto submitted' : 'समय समाप्त — auto submit'})` : ''}</div>
         <div style="font-size:14px;margin:4px 0"><strong>${score} / ${maxScore}</strong> · ${isEn ? 'Correct' : 'सही'}: ${correct} · ${isEn ? 'Wrong (−1)' : 'गलत (−1)'}: ${wrong} · ${isEn ? 'Skipped' : 'छोड़े'}: ${pool.length - correct - wrong}</div>
         <div style="font-size:12.5px;color:#475569">${subjLines}</div>
+        <div style="font-size:12.5px;color:#475569;margin-top:4px">\u23f1 ${isEn ? 'Avg time/question' : 'औसत समय/प्रश्न'}: <strong>${avgTime.toFixed(1)}s</strong> (${isEn ? 'ideal' : 'आदर्श'} ${Math.round(idealSec)}s) \u00b7 ${isEn ? 'Correct in-time' : 'सही (समय में)'}: ${correctInTime} \u00b7 ${isEn ? 'Correct overtime' : 'सही (देर से)'}: ${correctOvertime} \u00b7 ${isEn ? 'Wrong in-time' : 'गलत (समय में)'}: ${wrongInTime} \u00b7 ${isEn ? 'Wrong overtime' : 'गलत (देर से)'}: ${wrongOvertime}</div>
         <div style="font-size:12.5px;color:#475569;margin-top:4px">${isEn ? `${wrong} wrong questions were added to your Revision Mistake Book automatically.` : `${wrong} गलत प्रश्न अपने आप आपकी Revision Mistake Book में जुड़ गए।`}</div>`;
       progressEl.textContent = `${isEn ? 'Submitted' : 'Submit हो गया'} · ${score}/${maxScore}`;
     };
@@ -438,6 +461,8 @@ function initTimedMockSection(doc: ParentNode, callbacks: ExamPackBindCallbacks 
             submitted = false;
             stopTimer();
             remainingSec = mode === 'quick' ? 45 * 60 : 180 * 60;
+            mockDurationSec = remainingSec;
+            qTimes.clear();
             timerEl.style.display = '';
             timerEl.textContent = fmtTime(remainingSec);
             resultEl.style.display = 'none';
@@ -472,6 +497,7 @@ function initTimedMockSection(doc: ParentNode, callbacks: ExamPackBindCallbacks 
         const opts = Array.from(qEl.querySelectorAll<HTMLButtonElement>('[data-ep-opt]'));
         const idx = opts.indexOf(optBtn);
         answers.set(currentIdx, idx);
+        qTimes.set(currentIdx, (Date.now() - qShownAt) / 1000);
         opts.forEach((o) => o.classList.remove('ep-chosen'));
         optBtn.classList.add('ep-chosen');
         qEl.dataset.epSelected = String(idx);
@@ -493,7 +519,7 @@ function initAbhyasChapterWise(doc: ParentNode, callbacks: ExamPackBindCallbacks
     const questionsEl = wrap.querySelector<HTMLElement>('[data-abhyas-questions]');
     if (!subjectsEl || !chaptersEl || !extraSlotEl || !questionsEl) return;
 
-    let dataBySubject: Map<string, AbhyasChapterData[]> | null = null;
+    const dataBySubject = new Map<string, AbhyasChapterData[]>();
     let activeSubject = '';
 
     const updateAbhyasScore = (): void => {
@@ -517,12 +543,16 @@ function initAbhyasChapterWise(doc: ParentNode, callbacks: ExamPackBindCallbacks
     let currentChapter: AbhyasChapterData | null = null;
     let currentSubjectForLevel = '';
     let currentBankItems: AbhyasBankQuestion[] = [];
+    let questionsShownAt = 0;
+    const attemptTimes = new Map<number, number>();
     const levelOf = (item: AbhyasBankQuestion): 'easy' | 'normal' | 'hard' => {
       const l = item.level;
       return l === 'easy' || l === 'hard' || l === 'normal' ? l : 'normal';
     };
     const renderQuestions = (chapter: AbhyasChapterData, subject: string): void => {
       currentChapter = chapter;
+      questionsShownAt = Date.now();
+      attemptTimes.clear();
       currentSubjectForLevel = subject;
       const activeLevel = wrap.dataset.abhyasLevel || 'all';
       const counts: Record<string, number> = { all: chapter.questions.length, easy: 0, normal: 0, hard: 0 };
@@ -557,7 +587,7 @@ function initAbhyasChapterWise(doc: ParentNode, callbacks: ExamPackBindCallbacks
         `<div style="display:flex;gap:6px;flex-wrap:wrap;margin:8px 0">${levelChips}</div>` +
         (items.length === 0
           ? `<p class="ep-pattern">${isEn ? 'No questions at this level in this chapter yet.' : 'इस chapter में इस level के प्रश्न अभी नहीं हैं।'}</p>`
-          : `<div class="ep-score" data-ep-score>0 / ${items.length} · ${isEn ? 'Attempted' : 'प्रयास'}: 0</div>` +
+          : `<div class="ep-score" data-ep-score>0 / ${items.length} · ${isEn ? 'Attempted' : 'प्रयास'}: 0</div><div class="ep-note" data-abhyas-time-stats></div>` +
             items.map((item, i) => competitiveQuestionHtml(item, isEn, i)).join('') +
             (filtered.length > 25
               ? `<p class="ep-note">${isEn ? `Showing first 25 of ${filtered.length} ${activeLevel === 'all' ? '' : activeLevel + '-'}questions in this chapter (${chapter.questions.length} total).` : `इस chapter के ${chapter.questions.length} प्रश्नों में से पहले 25 ${activeLevel === 'all' ? '' : '(' + activeLevel + ') '}दिखाए गए हैं (कुल filtered: ${filtered.length})।`}</p>`
@@ -597,17 +627,34 @@ function initAbhyasChapterWise(doc: ParentNode, callbacks: ExamPackBindCallbacks
       }
     };
 
+    const ensureSubjectChapters = async (subject: string): Promise<void> => {
+      if (dataBySubject.has(subject)) {
+        renderChapters(subject);
+        return;
+      }
+      chaptersEl.textContent = isEn ? 'Loading chapters…' : 'Chapters लोड हो रहे हैं…';
+      questionsEl.innerHTML = '';
+      const entry = ABHYAS_SUBJECT_BANKS[exam].find((e) => e.subject === subject);
+      if (!entry) return;
+      try {
+        const chapters = await loadAbhyasSubject(exam, entry);
+        dataBySubject.set(subject, chapters);
+        if (activeSubject === subject) renderChapters(subject);
+      } catch {
+        chaptersEl.textContent = isEn ? 'Could not load chapters.' : 'Chapters लोड नहीं हुए।';
+      }
+    };
+
     const renderSubjects = (): void => {
-      if (!dataBySubject) return;
-      const subjects = [...dataBySubject.keys()];
-      subjectsEl.innerHTML = subjects
+      const entries = ABHYAS_SUBJECT_BANKS[exam];
+      subjectsEl.innerHTML = entries
         .map(
-          (s, i) =>
-            `<button type="button" class="ep-tab ${i === 0 ? 'ep-active' : ''}" data-abhyas-subject-btn="${esc(s)}">${esc(s)}</button>`,
+          (e, i) =>
+            `<button type="button" class="ep-tab ${i === 0 ? 'ep-active' : ''}" data-abhyas-subject-btn="${esc(e.subject)}">${esc(e.subject)}</button>`,
         )
         .join('');
-      activeSubject = subjects[0] || '';
-      if (activeSubject) renderChapters(activeSubject);
+      activeSubject = entries[0]?.subject || '';
+      if (activeSubject) void ensureSubjectChapters(activeSubject);
     };
 
     wrap.addEventListener('click', (ev) => {
@@ -632,10 +679,10 @@ function initAbhyasChapterWise(doc: ParentNode, callbacks: ExamPackBindCallbacks
         return;
       }
       const subjectBtn = target.closest<HTMLElement>('[data-abhyas-subject-btn]');
-      if (subjectBtn && dataBySubject) {
+      if (subjectBtn) {
         subjectsEl.querySelectorAll('[data-abhyas-subject-btn]').forEach((b) => b.classList.toggle('ep-active', b === subjectBtn));
         activeSubject = subjectBtn.dataset.abhyasSubjectBtn || '';
-        if (activeSubject) renderChapters(activeSubject);
+        if (activeSubject) void ensureSubjectChapters(activeSubject);
         return;
       }
       const chapterBtn = target.closest<HTMLElement>('[data-abhyas-chapter-idx]');
@@ -654,6 +701,20 @@ function initAbhyasChapterWise(doc: ParentNode, callbacks: ExamPackBindCallbacks
         const opts = Array.from(qEl.querySelectorAll<HTMLButtonElement>('[data-ep-opt]'));
         const idx = opts.indexOf(optBtn);
         qEl.dataset.epSelected = String(idx);
+        {
+          const qIndex0 = Array.from(questionsEl.querySelectorAll('[data-ep-question]')).indexOf(qEl);
+          if (qIndex0 >= 0 && !attemptTimes.has(qIndex0)) {
+            attemptTimes.set(qIndex0, (Date.now() - questionsShownAt) / 1000);
+            const statsEl = questionsEl.querySelector<HTMLElement>('[data-abhyas-time-stats]');
+            if (statsEl) {
+              const vals = [...attemptTimes.values()];
+              const avg = vals.reduce((a, b) => a + b, 0) / vals.length;
+              statsEl.textContent = isEn
+                ? `\u23f1 Avg time/Q: ${avg.toFixed(1)}s \u00b7 Fastest: ${Math.min(...vals).toFixed(1)}s \u00b7 Slowest: ${Math.max(...vals).toFixed(1)}s`
+                : `\u23f1 औसत समय/प्रश्न: ${avg.toFixed(1)}s \u00b7 सबसे तेज़: ${Math.min(...vals).toFixed(1)}s \u00b7 सबसे धीमा: ${Math.max(...vals).toFixed(1)}s`;
+            }
+          }
+        }
         opts.forEach((o) => o.classList.remove('ep-chosen', 'ep-correct', 'ep-wrong'));
         opts.forEach((o) => {
           if (o.dataset.correct === '1') o.classList.add('ep-correct');
@@ -688,14 +749,7 @@ function initAbhyasChapterWise(doc: ParentNode, callbacks: ExamPackBindCallbacks
       }
     });
 
-    void (async () => {
-      try {
-        dataBySubject = await loadAbhyasChapterData(exam);
-        renderSubjects();
-      } catch {
-        chaptersEl.textContent = isEn ? 'Could not load chapters.' : 'Chapters लोड नहीं हुए।';
-      }
-    })();
+    renderSubjects();
   });
 }
 
@@ -987,76 +1041,98 @@ const ABHYAS_SUBJECT_BANKS: Record<
   ],
 };
 
-const abhyasDataCache = new Map<CompetitiveExamId, Promise<Map<string, AbhyasChapterData[]>>>();
+const abhyasSubjectCache = new Map<string, Promise<AbhyasChapterData[]>>();
+let abhyasIndexCache: Promise<Map<string, Array<{ i: number; e: string; h: string }>>> | null = null;
 
-function loadAbhyasChapterData(exam: CompetitiveExamId): Promise<Map<string, AbhyasChapterData[]>> {
-  const cached = abhyasDataCache.get(exam);
+function loadAbhyasIndexMap(): Promise<Map<string, Array<{ i: number; e: string; h: string }>>> {
+  if (!abhyasIndexCache) {
+    abhyasIndexCache = (async () => {
+      const indexById = new Map<string, Array<{ i: number; e: string; h: string }>>();
+      try {
+        const idxRes = await fetch('./notes_data/subjects_index.json');
+        if (idxRes.ok) {
+          const idx = (await idxRes.json()) as unknown;
+          const subs = (Array.isArray(idx) ? idx : ((idx as { subjects?: unknown[] }).subjects || [])) as Array<{
+            i?: string;
+            id?: string;
+            c?: Array<{ i: number; e: string; h: string }>;
+          }>;
+          for (const sub of subs) {
+            const sid = sub.i || sub.id || '';
+            if (sid && Array.isArray(sub.c)) indexById.set(sid, sub.c);
+          }
+        }
+      } catch {
+        /* chapter titles fall back to generic names */
+      }
+      return indexById;
+    })();
+  }
+  return abhyasIndexCache;
+}
+
+// Loads ONE subject's banks (2 files) on demand — chapter-wise section stays fast.
+function loadAbhyasSubject(
+  exam: CompetitiveExamId,
+  entry: { subject: string; banks: Array<{ indexId: string; file: string }> },
+): Promise<AbhyasChapterData[]> {
+  const key = `${exam}:${entry.subject}`;
+  const cached = abhyasSubjectCache.get(key);
   if (cached) return cached;
   const promise = (async () => {
-    const result = new Map<string, AbhyasChapterData[]>();
-    let indexById = new Map<string, Array<{ i: number; e: string; h: string }>>();
-    try {
-      const idxRes = await fetch('./notes_data/subjects_index.json');
-      if (idxRes.ok) {
-        const idx = (await idxRes.json()) as unknown;
-        const subs = (Array.isArray(idx) ? idx : ((idx as { subjects?: unknown[] }).subjects || [])) as Array<{
-          i?: string;
-          id?: string;
-          c?: Array<{ i: number; e: string; h: string }>;
-        }>;
-        for (const s of subs) {
-          const sid = s.i || s.id || '';
-          if (sid && Array.isArray(s.c)) indexById.set(sid, s.c);
-        }
+    const indexById = await loadAbhyasIndexMap().catch(() => new Map<string, Array<{ i: number; e: string; h: string }>>());
+    const chapters: AbhyasChapterData[] = [];
+    for (const { indexId, file } of entry.banks) {
+      let mcqs: AbhyasBankQuestion[] = [];
+      try {
+        let res = await fetch(`./notes_data/neet_jee_bank/${file}.json`).catch(() => null);
+        if (!res || !res.ok) res = await fetch(`./notes_data/practice_bank/${indexId}.json`);
+        if (!res.ok) continue;
+        const bank = (await res.json()) as { mcqs?: AbhyasBankQuestion[] };
+        mcqs = Array.isArray(bank.mcqs) ? bank.mcqs : [];
+      } catch {
+        continue;
       }
-    } catch {
-      /* chapter titles fall back to generic names */
-    }
-    for (const { subject, banks } of ABHYAS_SUBJECT_BANKS[exam]) {
-      const chapters: AbhyasChapterData[] = [];
-      for (const { indexId, file } of banks) {
-        let mcqs: AbhyasBankQuestion[] = [];
-        try {
-          let res = await fetch(`./notes_data/neet_jee_bank/${file}.json`).catch(() => null);
-          if (!res || !res.ok) res = await fetch(`./notes_data/practice_bank/${indexId}.json`);
-          if (!res.ok) continue;
-          const bank = (await res.json()) as { mcqs?: AbhyasBankQuestion[] };
-          mcqs = Array.isArray(bank.mcqs) ? bank.mcqs : [];
-        } catch {
-          continue;
-        }
-        const titleList = indexById.get(indexId) || [];
-        const titleById = new Map(titleList.map((c) => [c.i, c]));
-        const byChapter = new Map<number, AbhyasBankQuestion[]>();
-        for (const item of mcqs) {
-          const cid = Number(item.chapterId || 0);
-          const arr = byChapter.get(cid) || [];
-          arr.push(item);
-          byChapter.set(cid, arr);
-        }
-        const orderedIds = [...titleList.map((c) => c.i), ...[...byChapter.keys()].filter((cid) => !titleById.has(cid))];
-        for (const cid of orderedIds) {
-          const qs = byChapter.get(cid) || [];
-          if (qs.length === 0) continue;
-          const meta = titleById.get(cid);
-          const titleEn = meta?.e || `Chapter ${cid}`;
-          chapters.push({
-            subjectId: indexId,
-            chapterId: cid,
-            classLabel: indexId.includes('cb11') ? 'Class 11' : 'Class 12',
-            titleEn,
-            titleHi: meta?.h || titleEn,
-            status: classifySyllabusScope(exam, subject, titleEn),
-            questions: qs,
-          });
-        }
+      const titleList = indexById.get(indexId) || [];
+      const titleById = new Map(titleList.map((c) => [c.i, c]));
+      const byChapter = new Map<number, AbhyasBankQuestion[]>();
+      for (const item of mcqs) {
+        const cid = Number(item.chapterId || 0);
+        const arr = byChapter.get(cid) || [];
+        arr.push(item);
+        byChapter.set(cid, arr);
       }
-      result.set(subject, chapters);
+      const orderedIds = [...titleList.map((c) => c.i), ...[...byChapter.keys()].filter((cid) => !titleById.has(cid))];
+      for (const cid of orderedIds) {
+        const qs = byChapter.get(cid) || [];
+        if (qs.length === 0) continue;
+        const meta = titleById.get(cid);
+        const titleEn = meta?.e || `Chapter ${cid}`;
+        chapters.push({
+          subjectId: indexId,
+          chapterId: cid,
+          classLabel: indexId.includes('cb11') ? 'Class 11' : 'Class 12',
+          titleEn,
+          titleHi: meta?.h || titleEn,
+          status: classifySyllabusScope(exam, entry.subject, titleEn),
+          questions: qs,
+        });
+      }
     }
-    return result;
+    return chapters;
   })();
-  abhyasDataCache.set(exam, promise);
+  abhyasSubjectCache.set(key, promise);
   return promise;
+}
+
+// Full load (all subjects) — used by the timed mock pool builder.
+function loadAbhyasChapterData(exam: CompetitiveExamId): Promise<Map<string, AbhyasChapterData[]>> {
+  const result = new Map<string, AbhyasChapterData[]>();
+  return Promise.all(
+    ABHYAS_SUBJECT_BANKS[exam].map(async (entry) => {
+      result.set(entry.subject, await loadAbhyasSubject(exam, entry));
+    }),
+  ).then(() => result);
 }
 
 // ---------------------------------------------------------------------------
@@ -1077,12 +1153,32 @@ export interface DualSubjectProgress {
   defaultSubjectId: string;
 }
 
+export interface DualExamProgress {
+  key: 'board' | 'neet' | 'jee';
+  labelEn: string;
+  labelHi: string;
+  pct: number;
+  done: number;
+  total: number;
+  color: string;
+}
+
+export interface DualTargetItem {
+  labelEn: string;
+  labelHi: string;
+  done: boolean;
+  detailEn: string;
+  detailHi: string;
+}
+
 export interface DualDashboardProps {
   isEn: boolean;
   overallPct: number;
   overallDone: number;
   overallTotal: number;
   subjects: DualSubjectProgress[];
+  examProgress?: DualExamProgress[];
+  dualTargets?: DualTargetItem[];
 }
 
 const DUAL_GROUPS: Array<{ subject: string; neet: boolean; jee: boolean; ids: string[] }> = [
@@ -1093,7 +1189,39 @@ const DUAL_GROUPS: Array<{ subject: string; neet: boolean; jee: boolean; ids: st
 ];
 
 export function renderDualDashboardHtml(props: DualDashboardProps): string {
-  const { isEn, overallPct, overallDone, overallTotal, subjects } = props;
+  const { isEn, overallPct, overallDone, overallTotal, subjects, examProgress, dualTargets } = props;
+  const dualTargetsHtml =
+    dualTargets && dualTargets.length
+      ? `<div style="border:1.5px dashed #0f766e;background:#f0fdfa;border-radius:14px;padding:10px;margin:10px 0">
+          <div style="font-weight:900;font-size:13px;color:#065f46">🎯 ${isEn ? "Today's Dual Targets" : 'आज के Dual Targets'} · ${dualTargets.filter((t) => t.done).length}/${dualTargets.length}</div>
+          ${dualTargets
+            .map(
+              (t) =>
+                `<div style="display:flex;justify-content:space-between;gap:8px;font-size:12.5px;padding:4px 0;border-bottom:1px solid #ccfbf1"><span>${t.done ? '✅' : '○'} <strong>${esc(isEn ? t.labelEn : t.labelHi)}</strong></span><span style="color:#475569">${esc(isEn ? t.detailEn : t.detailHi)}</span></div>`,
+            )
+            .join('')}
+        </div>`
+      : '';
+  const examRingsHtml =
+    examProgress && examProgress.length
+      ? `<div style="display:flex;gap:10px;flex-wrap:wrap;margin:12px 0">${examProgress
+          .map((e) => {
+            const pct = Math.max(0, Math.min(100, e.pct || 0));
+            const r = 26;
+            const circ = 2 * Math.PI * r;
+            return `<div style="text-align:center;flex:1;min-width:100px">
+              <svg width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="${esc(isEn ? e.labelEn : e.labelHi)} ${pct}%">
+                <circle cx="32" cy="32" r="${r}" fill="none" stroke="#e2e8f0" stroke-width="6"></circle>
+                <circle cx="32" cy="32" r="${r}" fill="none" stroke="${esc(e.color)}" stroke-width="6" stroke-linecap="round" stroke-dasharray="${circ}" stroke-dashoffset="${circ - (circ * pct) / 100}" transform="rotate(-90 32 32)"></circle>
+                <text x="32" y="37" text-anchor="middle" font-size="13" font-weight="900" fill="#0f172a">${pct}%</text>
+              </svg>
+              <div style="font-weight:900;font-size:12.5px;color:#0f172a">${esc(isEn ? e.labelEn : e.labelHi)}</div>
+              <div style="font-size:11px;color:#64748b">${e.done}/${e.total} ${isEn ? 'chapters' : 'अध्याय'}</div>
+            </div>`;
+          })
+          .join('')}</div>
+        <p class="ep-note">${isEn ? 'Each ring counts only that exam’s current-syllabus chapters (deleted chapters are excluded from that exam’s total).' : 'हर ring सिर्फ़ उसी परीक्षा के current syllabus chapters गिनता है (deleted chapters उस परीक्षा के कुल से बाहर हैं)।'}</p>`
+      : '';
   const bar = (pct: number): string =>
     `<div style="height:9px;background:#e2e8f0;border-radius:20px;overflow:hidden"><div style="height:100%;width:${Math.max(0, Math.min(100, pct))}%;background:linear-gradient(90deg,#0ea5e9,#22c55e)"></div></div>`;
   const subjectRows = subjects
@@ -1134,6 +1262,8 @@ export function renderDualDashboardHtml(props: DualDashboardProps): string {
     <div style="display:flex;justify-content:space-between;font-size:13px;font-weight:800"><span>${isEn ? 'Common NCERT completion (11–12)' : 'सामान्य NCERT पूर्णता (11–12)'}</span><span>${overallDone}/${overallTotal} · ${Math.max(0, Math.min(100, overallPct))}%</span></div>
     ${bar(overallPct)}
   </div>
+  ${examRingsHtml}
+  ${dualTargetsHtml}
   ${subjectRows}
   <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">
     <button type="button" class="ep-openbtn" data-ep-open-tab="notes">${isEn ? '📚 Open Notes' : '📚 Notes खोलें'}</button>

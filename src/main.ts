@@ -7615,6 +7615,11 @@ function renderDashboardTabHtml(): string {
         ];
         let dualDone = 0;
         let dualTotal = 0;
+        const examAgg: Record<'board' | 'neet' | 'jee', { done: number; total: number }> = {
+          board: { done: 0, total: 0 },
+          neet: { done: 0, total: 0 },
+          jee: { done: 0, total: 0 },
+        };
         const dualSubjects = dualGroups.map((g) => {
           let done = 0;
           let total = 0;
@@ -7623,6 +7628,20 @@ function renderDashboardTabHtml(): string {
             if (!summary) continue;
             total += summary.chapterSummaries.length;
             done += getSubjectCompletedChaptersCount(sid);
+            for (const ch of summary.chapterSummaries) {
+              const isDone = isChapterCompleted(sid, ch.id);
+              examAgg.board.total += 1;
+              if (isDone) examAgg.board.done += 1;
+              const titleEn = ch.titleEnglish || ch.titleHindi || '';
+              if (g.neet && classifySyllabusScope('NEET', g.subject, titleEn) === 'current') {
+                examAgg.neet.total += 1;
+                if (isDone) examAgg.neet.done += 1;
+              }
+              if (g.jee && classifySyllabusScope('JEE', g.subject, titleEn) === 'current') {
+                examAgg.jee.total += 1;
+                if (isDone) examAgg.jee.done += 1;
+              }
+            }
           }
           dualDone += done;
           dualTotal += total;
@@ -7636,12 +7655,55 @@ function renderDashboardTabHtml(): string {
             defaultSubjectId: g.ids[0],
           };
         });
+        const examProgress = (
+          [
+            { key: 'board', labelEn: 'Board', labelHi: 'बोर्ड', color: '#2563eb' },
+            { key: 'neet', labelEn: 'NEET', labelHi: 'NEET', color: '#16a34a' },
+            { key: 'jee', labelEn: 'JEE', labelHi: 'JEE', color: '#7c3aed' },
+          ] as const
+        ).map((e) => ({
+          key: e.key,
+          labelEn: e.labelEn,
+          labelHi: e.labelHi,
+          color: e.color,
+          pct: examAgg[e.key].total > 0 ? Math.round((examAgg[e.key].done / examAgg[e.key].total) * 100) : 0,
+          done: examAgg[e.key].done,
+          total: examAgg[e.key].total,
+        }));
+        const todayProg = getDailyProgressToday();
+        const dualIdsFlat = dualGroups.flatMap((g) => g.ids);
+        const chaptersToday = todayProg.chaptersDone.filter((k) => dualIdsFlat.some((id) => k.startsWith(id + ':'))).length;
+        const dualTargets = [
+          {
+            labelEn: 'Board chapter (Notes)',
+            labelHi: 'बोर्ड chapter (Notes)',
+            done: chaptersToday >= 1,
+            detailEn: `${chaptersToday} done today`,
+            detailHi: `आज ${chaptersToday} पूर्ण`,
+          },
+          {
+            labelEn: 'Entrance practice (test / mock)',
+            labelHi: 'प्रवेश अभ्यास (test / mock)',
+            done: todayProg.testsDone >= 1,
+            detailEn: `${todayProg.testsDone} test(s) today`,
+            detailHi: `आज ${todayProg.testsDone} test`,
+          },
+          {
+            labelEn: 'Revision cards',
+            labelHi: 'Revision cards',
+            done: todayProg.cardsReviewed >= state.targetPlan.cardsGoal,
+            detailEn: `${todayProg.cardsReviewed}/${state.targetPlan.cardsGoal} cards`,
+            detailHi: `${todayProg.cardsReviewed}/${state.targetPlan.cardsGoal} cards`,
+          },
+        ];
         html += renderDualDashboardHtml({
           isEn: state.settings.studyMedium === 'en',
           overallPct: dualTotal > 0 ? Math.round((dualDone / dualTotal) * 100) : 0,
           overallDone: dualDone,
           overallTotal: dualTotal,
           subjects: dualSubjects,
+          examProgress,
+          dualTargets,
         });
       } else {
         html += renderFeatureRestrictedCardHtml('exam_packs');
@@ -16034,6 +16096,35 @@ async function loadOfficialEbooksCatalog(): Promise<OfficialEbooksCatalog | null
   return ebooksCatalogInFlight;
 }
 
+const FEED_NOTICES_SEEN_KEY = 'abhyasos_feed_notices_seen_v1';
+
+function loadFeedNoticesSeen(): Set<string> {
+  try {
+    return new Set(JSON.parse(localStorage.getItem(FEED_NOTICES_SEEN_KEY) || '[]') as string[]);
+  } catch {
+    return new Set();
+  }
+}
+
+function saveFeedNoticesSeen(seen: Set<string>): void {
+  try {
+    localStorage.setItem(FEED_NOTICES_SEEN_KEY, JSON.stringify([...seen].slice(-500)));
+  } catch {
+    // ignore storage errors
+  }
+}
+
+function getTotalUnreadNoticesCount(): number {
+  let total = getUnreadNoticesCount();
+  const seen = loadFeedNoticesSeen();
+  for (const feed of [jeeOfficialFeedCache, neetOfficialFeedCache]) {
+    for (const n of feed?.notifications || []) {
+      if (!seen.has(n.url)) total += 1;
+    }
+  }
+  return total;
+}
+
 function getUnreadNoticesCount(): number {
   if (!isNoticeAutofetchActive()) return 0;
   const seen = new Set(state.noticesSeenIds);
@@ -16984,7 +17075,7 @@ function renderCleanAiIconSvg(size = 18): string {
 
 function renderNavDrawerHtml(): string {
   const studentDisplay = getDisplayStudentName();
-  const unreadNotices = getUnreadNoticesCount();
+  const unreadNotices = getTotalUnreadNoticesCount();
   const visibleBookmarks = state.bookmarks.filter((bm) => isSubjectEnabled(bm.subjectId));
   const themeMeta = getQuickThemeToggleMeta();
   const mediumText = state.settings.studyMedium === 'en' ? `Target ${state.settings.targetBoardScore || 90}%+ · English Medium` : `लक्ष्य ${state.settings.targetBoardScore || 90}%+ · हिंदी माध्यम`;
@@ -21488,6 +21579,13 @@ function bindFirebaseCloudEvents(): void {
         // keep whatever is cached/bundled
       }
       listEl.innerHTML = renderNoticesPageListHtml();
+      {
+        const seen = loadFeedNoticesSeen();
+        for (const feed of [jeeOfficialFeedCache, neetOfficialFeedCache]) {
+          for (const n of feed?.notifications || []) seen.add(n.url);
+        }
+        saveFeedNoticesSeen(seen);
+      }
       listEl.querySelectorAll<HTMLElement>('[data-notice-read]').forEach((card) => {
         card.addEventListener('click', () => {
           const id = card.dataset.noticeRead;

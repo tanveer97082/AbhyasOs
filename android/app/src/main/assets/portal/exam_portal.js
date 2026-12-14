@@ -257,8 +257,8 @@
     ).replace(COMBINING_VEC_TOKEN_RE, (m) => {
       const base = m.slice(0, -1);
       return allowHtml ? `<span class="math-vec">${base}</span>` : base;
-    }).replace(/\u20D7/g, "").replace(/\\hat\{([^{}]+)\}/g, (_, v) => ({ i: "î", j: "ĵ", k: "k̂", n: "n̂", r: "r̂" })[v.trim()] || `${v.trim()}̂`).replace(/\\(?:bar|overline)\{([^{}]+)\}/g, (_, v) => `${v.trim()}̄`).replace(/\\(?:d|t)?frac\{([^{}]+)\}\{([^{}]+)\}/g, (_, n, d) => {
-      const nt = n.trim();
+    }).replace(/\u20D7/g, "").replace(/\\hat\{([^{}]+)\}/g, (_, v) => ({ i: "î", j: "ĵ", k: "k̂", n: "n̂", r: "r̂" })[v.trim()] || `${v.trim()}̂`).replace(/\\(?:bar|overline)\{([^{}]+)\}/g, (_, v) => `${v.trim()}̄`).replace(/\\(?:d|t)?frac\{([^{}]+)\}\{([^{}]+)\}/g, (_, n2, d) => {
+      const nt = n2.trim();
       const dt = d.trim();
       const k = `${nt}/${dt}`;
       if (k === "1/2") return "½";
@@ -564,9 +564,9 @@
   const MIN_SUPPORTED_EXAM_YEAR = 2026;
   const MAX_SUPPORTED_EXAM_YEAR = 2099;
   function normalizeSessionYear(year) {
-    const n = Math.trunc(Number(year));
-    if (!Number.isFinite(n)) return MIN_SUPPORTED_EXAM_YEAR;
-    return Math.max(MIN_SUPPORTED_EXAM_YEAR, Math.min(MAX_SUPPORTED_EXAM_YEAR, n));
+    const n2 = Math.trunc(Number(year));
+    if (!Number.isFinite(n2)) return MIN_SUPPORTED_EXAM_YEAR;
+    return Math.max(MIN_SUPPORTED_EXAM_YEAR, Math.min(MAX_SUPPORTED_EXAM_YEAR, n2));
   }
   function computeFebExamDays(year) {
     const verified = VERIFIED_FEB_DAYS_BY_YEAR[year];
@@ -606,9 +606,9 @@
   }
   function resolveActiveExamYear(referenceDate = /* @__PURE__ */ new Date(), preferredYear) {
     if (typeof preferredYear === "number" && Number.isFinite(preferredYear)) {
-      const n = Math.trunc(preferredYear);
-      if (n >= MIN_SUPPORTED_EXAM_YEAR && n <= MAX_SUPPORTED_EXAM_YEAR) {
-        return n;
+      const n2 = Math.trunc(preferredYear);
+      if (n2 >= MIN_SUPPORTED_EXAM_YEAR && n2 <= MAX_SUPPORTED_EXAM_YEAR) {
+        return n2;
       }
     }
     const nowMs = referenceDate.getTime();
@@ -834,7 +834,7 @@
     };
   }
   function evaluateBsebChoiceRule(answeredMap, choiceCap) {
-    const attemptedIndices = Object.keys(answeredMap || {}).map((k) => Number(k)).filter((n) => Number.isFinite(n) && answeredMap[n] !== void 0 && answeredMap[n] !== null).sort((a, b) => a - b);
+    const attemptedIndices = Object.keys(answeredMap || {}).map((k) => Number(k)).filter((n2) => Number.isFinite(n2) && answeredMap[n2] !== void 0 && answeredMap[n2] !== null).sort((a, b) => a - b);
     const countedSet = /* @__PURE__ */ new Set();
     const ignoredSet = /* @__PURE__ */ new Set();
     const rankByIndex = {};
@@ -1721,12 +1721,12 @@
           el.setAttribute("data-diagram-pin", String(currentPin));
           if (opts.diagId) el.setAttribute("data-diag-id", opts.diagId);
         };
-        const appendHitArea = (cx, cy, r = 25) => {
+        const appendHitArea = (cx, cy, r2 = 25) => {
           const hit = doc.createElementNS(svgNS, "circle");
           hit.setAttribute("class", "diag-hit-area");
           hit.setAttribute("cx", String(cx));
           hit.setAttribute("cy", String(cy));
-          hit.setAttribute("r", String(r));
+          hit.setAttribute("r", String(r2));
           hit.setAttribute("fill", "transparent");
           hit.setAttribute("stroke", "none");
           hit.setAttribute("pointer-events", "all");
@@ -2020,8 +2020,8 @@
       }
       const tbl = useEn && ch.tableEn || ch.table;
       if (items.length < 4 && tbl && tbl.rows?.length) {
-        tbl.rows.slice(0, 2).forEach((r) => {
-          if (r.length >= 2) pushUnique(`${r[0]} → ${r.slice(1).join(" | ")}`);
+        tbl.rows.slice(0, 2).forEach((r2) => {
+          if (r2.length >= 2) pushUnique(`${r2[0]} → ${r2.slice(1).join(" | ")}`);
         });
       }
       return { chapterId: ch.id, title, items: items.slice(0, 4) };
@@ -3362,13 +3362,13 @@
       </thead>
       <tbody>
         ${rows.map(
-      (r) => `
+      (r2) => `
           <tr>
-            <td><strong>${esc(r.label)}</strong><div class="cbt-sum-cap">${esc(r.capText)}</div></td>
-            <td class="cbt-sum-green">${r.answered}</td>
-            <td class="cbt-sum-red">${r.unanswered}</td>
-            <td class="cbt-sum-purple">${r.marked}</td>
-            <td class="cbt-sum-grey">${r.notVisited}</td>
+            <td><strong>${esc(r2.label)}</strong><div class="cbt-sum-cap">${esc(r2.capText)}</div></td>
+            <td class="cbt-sum-green">${r2.answered}</td>
+            <td class="cbt-sum-red">${r2.unanswered}</td>
+            <td class="cbt-sum-purple">${r2.marked}</td>
+            <td class="cbt-sum-grey">${r2.notVisited}</td>
           </tr>`
     ).join("")}
       </tbody>
@@ -3415,6 +3415,1140 @@
       </div>
     </article>
   `;
+  }
+  const q = (qEn, qHi, options, answer, subject, explainEn, explainHi) => ({ qEn, qHi, options, answer, subject, explainEn, explainHi });
+  const n = (titleEn, titleHi, bulletsEn, bulletsHi) => ({
+    titleEn,
+    titleHi,
+    bulletsEn,
+    bulletsHi
+  });
+  const r = (titleEn, titleHi, factEn, factHi) => ({
+    titleEn,
+    titleHi,
+    factEn,
+    factHi
+  });
+  const EXAM_TRACK_PACKS = [
+    // ---------------- ⭐ TOP LEVEL ----------------
+    {
+      trackId: "navodaya_jnvst",
+      level: "top",
+      titleEn: "Navodaya JNVST",
+      titleHi: "नवोदय JNVST",
+      patternEn: "Class 6: 80 questions, 100 marks, 2 hours — Mental Ability 40Q/50M, Arithmetic 20Q/25M, Language 20Q/25M. Class 9 lateral-entry pattern is different; always check the latest NVS bulletin.",
+      patternHi: "कक्षा 6: 80 प्रश्न, 100 अंक, 2 घंटे — मानसिक योग्यता 40 प्रश्न/50 अंक, अंकगणित 20/25, भाषा 20/25। कक्षा 9 का पैटर्न अलग होता है; नवीनतम NVS बुलेटिन ज़रूर देखें।",
+      testDurationMinutes: 10,
+      notes: [
+        n(
+          "Mental Ability (biggest section)",
+          "मानसिक योग्यता (सबसे बड़ा भाग)",
+          [
+            "Practice odd-one-out, series, pattern completion, mirror/water image and coding-decoding daily.",
+            "For figure questions, eliminate options one by one instead of guessing first.",
+            "Number/letter series usually follow +difference, ×n or square/cube patterns.",
+            "Use the app Class 5–6 Maths reasoning practice alongside these notes."
+          ],
+          [
+            "रोज़ odd-one-out, series, pattern completion, mirror/water image और coding-decoding का अभ्यास करें।",
+            "आकृति वाले प्रश्नों में पहले अनुमान न लगाएँ, विकल्प एक-एक करके हटाएँ।",
+            "संख्या/अक्षर series आमतौर पर +अंतर, ×n या वर्ग/घन पैटर्न पर होते हैं।",
+            "इन notes के साथ ऐप की कक्षा 5–6 गणित reasoning practice भी करें।"
+          ]
+        ),
+        n(
+          "Arithmetic",
+          "अंकगणित",
+          [
+            "Master fractions, decimals, percentages, LCM-HCF, profit-loss and money calculations.",
+            "Speed matters: learn tables up to 20 and squares up to 20 by heart.",
+            "For perimeter/area/volume, write the formula first, then substitute values.",
+            "Check units before marking the answer (cm, m, litre)."
+          ],
+          [
+            "भिन्न, दशमलव, प्रतिशत, LCM-HCF, लाभ-हानि और पैसे की गणना पक्की करें।",
+            "Speed ज़रूरी है: पहाड़े 20 तक और वर्ग 20 तक रट लें।",
+            "Perimeter/area/volume में पहले सूत्र लिखें, फिर मान रखें।",
+            "उत्तर चुनने से पहले unit (cm, m, litre) ज़रूर जाँचें।"
+          ]
+        ),
+        n(
+          "Language",
+          "भाषा",
+          [
+            "Read the passage question first, then scan the passage for the answer line.",
+            "Revise synonyms, antonyms, gender, plural, tense and one-word substitutions.",
+            "Grammar questions are scoring — a daily 10-minute drill is enough.",
+            "Attempt the paper in your school medium language section first if you are comfortable."
+          ],
+          [
+            "पहले प्रश्न पढ़ें, फिर passage में उत्तर वाली पंक्ति खोजें।",
+            "पर्यायवाची, विलोम, लिंग, वचन, tense और one-word substitution दोहराएँ।",
+            "Grammar के प्रश्न scoring होते हैं — रोज़ 10 मिनट practice काफी है।",
+            "जिस भाषा में आप सहज हों, उसी section से paper शुरू करें।"
+          ]
+        )
+      ],
+      revision: [
+        r("Squares 1–20", "वर्ग 1–20", "Squares end in 0,1,4,5,6,9 — check the last digit first.", "वर्गों का अंतिम अंक 0,1,4,5,6,9 होता है — पहले अंतिम अंक जाँचें।"),
+        r("Fraction ↔ %", "भिन्न ↔ %", "1/2 = 50%, 1/4 = 25%, 3/4 = 75%, 1/5 = 20%, 1/10 = 10%.", "1/2 = 50%, 1/4 = 25%, 3/4 = 75%, 1/5 = 20%, 1/10 = 10%।"),
+        r("LCM trick", "LCM ट्रिक", "LCM × HCF = product of the two numbers.", "LCM × HCF = दोनों संख्याओं का गुणनफल।"),
+        r("Series check", "Series जाँच", "In series questions, write differences below the numbers first.", "Series में संख्याओं के नीचे पहले अंतर लिखें।"),
+        r("Odd one out", "Odd one out", "Find the one item that differs in kind, not just in looks.", "वह वस्तु खोजें जो प्रकार में अलग है, सिर्फ़ दिखने में नहीं।"),
+        r("Perimeter vs Area", "Perimeter बनाम Area", "Perimeter is the boundary length; area is the space inside.", "Perimeter सीमा की लंबाई है; area अंदर का स्थान है।")
+      ],
+      pyq: [
+        q("Odd one out: Apple, Mango, Banana, Potato", "विषम चुनें: सेब, आम, केला, आलू", ["Apple", "Mango", "Banana", "Potato"], 3, "Mental Ability", "Potato is a vegetable; the rest are fruits.", "आलू सब्ज़ी है; बाकी फल हैं।"),
+        q("Next number: 2, 6, 12, 20, 30, ?", "अगली संख्या: 2, 6, 12, 20, 30, ?", ["38", "42", "40", "44"], 1, "Series", "Differences increase by 2: 4, 6, 8, 10, next 12 → 30+12 = 42.", "अंतर 2-2 बढ़ते हैं: 4, 6, 8, 10, अगला 12 → 30+12 = 42।"),
+        q("If 5×5 = 25 and 6×6 = 36, then 7×7 = ?", "यदि 5×5 = 25 और 6×6 = 36, तो 7×7 = ?", ["47", "49", "42", "56"], 1, "Mental Ability", "It is a square pattern: 7² = 49.", "यह वर्ग पैटर्न है: 7² = 49।"),
+        q("LCM of 12 and 18 is:", "12 और 18 का LCM है:", ["36", "24", "72", "18"], 0, "Arithmetic", "36 is divisible by both 12 and 18 and is the smallest such number.", "36 दोनों से विभाज्य है और सबसे छोटी ऐसी संख्या है।"),
+        q("3/4 of 96 is:", "96 का 3/4 है:", ["64", "72", "80", "48"], 1, "Arithmetic", "96 ÷ 4 = 24; 24 × 3 = 72.", "96 ÷ 4 = 24; 24 × 3 = 72।"),
+        q("Synonym of 'rapid' is:", "'rapid' का पर्यायवाची है:", ["Slow", "Late", "Fast", "Weak"], 2, "Language", "Rapid means fast.", "Rapid का अर्थ है तेज़।"),
+        q("Odd one out: 121, 144, 190, 169", "विषम चुनें: 121, 144, 190, 169", ["121", "144", "190", "169"], 2, "Mental Ability", "121, 144 and 169 are perfect squares (11², 12², 13²); 190 is not.", "121, 144, 169 पूर्ण वर्ग हैं (11², 12², 13²); 190 नहीं है।"),
+        q("Perimeter of a square of side 9 cm is:", "9 cm भुजा वाले वर्ग का perimeter है:", ["18 cm", "27 cm", "36 cm", "81 cm"], 2, "Arithmetic", "Perimeter = 4 × 9 = 36 cm.", "Perimeter = 4 × 9 = 36 cm।")
+      ]
+    },
+    {
+      trackId: "sainik_school",
+      level: "top",
+      titleEn: "Sainik School (AISSEE)",
+      titleHi: "सैनिक स्कूल (AISSEE)",
+      patternEn: "Admission to Class 6 and Class 9 through AISSEE (NTA). Papers cover Maths, Science/General Science, Intelligence/Language and reasoning at the previous-class level. Check the latest NTA bulletin for exact marks and age limits.",
+      patternHi: "AISSEE (NTA) द्वारा कक्षा 6 और 9 में प्रवेश। पेपर में गणित, विज्ञान, इंटेलिजेंस/भाषा और reasoning पिछली कक्षा के स्तर पर आते हैं। सटीक अंक व आयु सीमा के लिए नवीनतम NTA बुलेटिन देखें।",
+      testDurationMinutes: 10,
+      notes: [
+        n(
+          "Mathematics",
+          "गणित",
+          [
+            "Revise fractions, decimals, percentages, ratio, average and simple interest with speed drills.",
+            "For Class 9: strengthen linear equations, lines/angles and profit-loss from NCERT Class 8.",
+            "Write the formula and rough work — AISSEE has no negative-marking pressure like JEE, accuracy first.",
+            "Memorise squares, cubes and tables; they save time in every paper."
+          ],
+          [
+            "भिन्न, दशमलव, प्रतिशत, अनुपात, औसत और साधारण ब्याज speed practice से पक्का करें।",
+            "कक्षा 9 के लिए: NCERT कक्षा 8 के रैखिक समीकरण, रेखा/कोण और लाभ-हानि मज़बूत करें।",
+            "सूत्र और rough work लिखें — सटीकता पहले, speed बाद में।",
+            "वर्ग, घन और पहाड़े रट लें; हर पेपर में समय बचता है।"
+          ]
+        ),
+        n(
+          "Science",
+          "विज्ञान",
+          [
+            "Class 6/8 level: living/non-living, states of matter, light, force and environment.",
+            "Learn SI units with instruments: Newton–force, Joule–work, Thermometer–temperature.",
+            "Diagrams: label the cell, leaf and water cycle correctly.",
+            "One-line facts (formula of water, largest planet) are asked directly."
+          ],
+          [
+            "कक्षा 6/8 स्तर: सजीव/निर्जीव, पदार्थ की अवस्थाएँ, प्रकाश, बल और पर्यावरण।",
+            "SI मात्रक उपकरणों सहित याद करें: Newton–बल, Joule–कार्य, Thermometer–तापमान।",
+            "चित्रों में cell, पत्ती और जल चक्र की labeling सही करें।",
+            "One-line facts (पानी का सूत्र, सबसे बड़ा ग्रह) सीधे पूछे जाते हैं।"
+          ]
+        ),
+        n(
+          "Intelligence & Language",
+          "इंटेलिजेंस व भाषा",
+          [
+            "Series, coding-decoding, blood relations and seating arrangement practice daily.",
+            "English: comprehension first, then grammar (tense, articles, prepositions).",
+            "Hindi section: पर्यायवाची, विलोम, संधि और मुहावरे habitually revise.",
+            "Attempt easy questions first; AISSEE merit is decided by small score differences."
+          ],
+          [
+            "रोज़ series, coding-decoding, रक्त संबंध और बैठक व्यवस्था का अभ्यास करें।",
+            "English: पहले comprehension, फिर grammar (tense, articles, prepositions)।",
+            "Hindi भाग: पर्यायवाची, विलोम, संधि और मुहावरे नियमित दोहराएँ।",
+            "पहले आसान प्रश्न करें; AISSEE में छोटे अंतर से merit बनती है।"
+          ]
+        )
+      ],
+      revision: [
+        r("SI units", "SI मात्रक", "Force–Newton, Work–Joule, Power–Watt, Temperature–Kelvin/Celsius.", "बल–Newton, कार्य–Joule, शक्ति–Watt, तापमान–Kelvin/Celsius।"),
+        r("Squares", "वर्ग", "12²=144, 15²=225, 20²=400, 25²=625.", "12²=144, 15²=225, 20²=400, 25²=625।"),
+        r("Water formula", "पानी का सूत्र", "Chemical formula of water is H₂O.", "पानी का रासायनिक सूत्र H₂O है।"),
+        r("Angles", "कोण", "Complementary angles add to 90°; supplementary add to 180°.", "पूरक कोणों का योग 90°; संपूरक कोणों का योग 180° होता है।"),
+        r("Vocabulary", "शब्दावली", "Obscure = unclear; Rapid = fast; Ancient = old.", "Obscure = अस्पष्ट; Rapid = तेज़; Ancient = प्राचीन।"),
+        r("Planets order", "ग्रहों का क्रम", "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune.", "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune।")
+      ],
+      pyq: [
+        q("Square root of 144 is:", "144 का वर्गमूल है:", ["14", "12", "16", "24"], 1, "Maths", "12 × 12 = 144.", "12 × 12 = 144।"),
+        q("HCF of 24 and 36 is:", "24 और 36 का HCF है:", ["6", "18", "12", "24"], 2, "Maths", "Common factors of 24 and 36: 1,2,3,4,6,12 — HCF is 12.", "24 और 36 के उभय गुणनखंड: 1,2,3,4,6,12 — HCF 12 है।"),
+        q("Chemical formula of water is:", "पानी का रासायनिक सूत्र है:", ["CO₂", "O₂", "H₂", "H₂O"], 3, "Science", "Water is H₂O — two hydrogen atoms and one oxygen atom.", "पानी H₂O है — दो हाइड्रोजन और एक ऑक्सीजन परमाणु।"),
+        q("SI unit of force is:", "बल का SI मात्रक है:", ["Joule", "Newton", "Watt", "Pascal"], 1, "Science", "Force is measured in Newton (N).", "बल Newton (N) में मापा जाता है।"),
+        q("Largest planet in the Solar System is:", "सौरमंडल का सबसे बड़ा ग्रह है:", ["Mars", "Venus", "Jupiter", "Saturn"], 2, "Science", "Jupiter is the largest planet.", "Jupiter सबसे बड़ा ग्रह है।"),
+        q("The complementary angle of 35° is:", "35° का पूरक कोण है:", ["55°", "65°", "45°", "125°"], 0, "Maths", "Complementary angles sum to 90°: 90 − 35 = 55°.", "पूरक कोणों का योग 90° होता है: 90 − 35 = 55°।"),
+        q("Synonym of 'obscure' is:", "'obscure' का पर्यायवाची है:", ["Clear", "Unclear", "Bright", "Simple"], 1, "English", "Obscure means unclear or hard to understand.", "Obscure का अर्थ है अस्पष्ट।"),
+        q("Odd one out: Triangle, Square, Rectangle, Circle", "विषम चुनें: त्रिभुज, वर्ग, आयत, वृत्त", ["Triangle", "Square", "Rectangle", "Circle"], 3, "Intelligence", "Circle has no straight sides; the rest are polygons.", "वृत्त की कोई सीधी भुजा नहीं होती; बाकी बहुभुज हैं।")
+      ]
+    },
+    {
+      trackId: "rms_cet",
+      level: "top",
+      titleEn: "Rashtriya Military School (RMS CET)",
+      titleHi: "राष्ट्रीय मिलिट्री स्कूल (RMS CET)",
+      patternEn: "RMS CET for Class 6: English 50, Intelligence 50, Maths 50, GK & Current Affairs 50 (+ interview). Class 9: Paper 1 English/Hindi/Social Science, Paper 2 Maths & Science (+ interview). Written test is at Class 5 (for VI) and Class 8 (for IX) level.",
+      patternHi: "RMS CET कक्षा 6: English 50, Intelligence 50, Maths 50, GK 50 (+ interview)। कक्षा 9: Paper 1 English/Hindi/Social Science, Paper 2 Maths व Science (+ interview)। लिखित परीक्षा कक्षा 5 / कक्षा 8 स्तर की होती है।",
+      testDurationMinutes: 10,
+      notes: [
+        n(
+          "Intelligence Test",
+          "इंटेलिजेंस टेस्ट",
+          [
+            "Daily practice: odd-one-out, cubes/squares series, coding, direction sense.",
+            "Check whether the series is based on squares, cubes or differences before jumping.",
+            "Blood-relation and seating questions: draw a quick diagram.",
+            "Interview stage rewards confidence and spoken English/Hindi — practise speaking answers aloud."
+          ],
+          [
+            "रोज़ अभ्यास: odd-one-out, वर्ग/घन series, coding, दिशा ज्ञान।",
+            "कूदने से पहले देखें कि series वर्ग, घन या अंतर पर आधारित है या नहीं।",
+            "रक्त संबंध और बैठक प्रश्नों में छोटा diagram बनाएँ।",
+            "Interview में आत्मविश्वास और बोलचाल महत्वपूर्ण है — उत्तर बोलकर अभ्यास करें।"
+          ]
+        ),
+        n(
+          "Mathematics",
+          "गणित",
+          [
+            "Class 6: fractions, decimals, percentage, LCM-HCF, measurement and money at Class 5 level.",
+            "Class 9: linear equations, squares/cubes, profit-loss, mensuration at Class 8 level.",
+            "English (Class 6) is qualifying in nature — do not neglect grammar.",
+            "Mental maths: 15% of 200-type questions should take under 10 seconds."
+          ],
+          [
+            "कक्षा 6: भिन्न, दशमलव, प्रतिशत, LCM-HCF, मापन और पैसे — कक्षा 5 स्तर पर।",
+            "कक्षा 9: रैखिक समीकरण, वर्ग/घन, लाभ-हानि, क्षेत्रमिति — कक्षा 8 स्तर पर।",
+            "English (कक्षा 6) qualifying प्रकृति का है — grammar न भूलें।",
+            "Mental maths: 15% of 200 जैसे प्रश्न 10 सेकंड से कम में होने चाहिए।"
+          ]
+        ),
+        n(
+          "GK, Science & English",
+          "GK, विज्ञान व English",
+          [
+            "Capitals, currencies, firsts in India and current-affairs one-liners.",
+            "Science: photosynthesis, units, states of matter, simple machines.",
+            "Class 9 Social Science: map work and NCERT Class 8 history/civics facts.",
+            "Read one GK page daily instead of cramming the night before."
+          ],
+          [
+            "राजधानियाँ, मुद्राएँ, भारत में प्रथम और current-affairs one-liners।",
+            "विज्ञान: प्रकाश संश्लेषण, मात्रक, पदार्थ की अवस्थाएँ, सरल मशीनें।",
+            "कक्षा 9 Social Science: map work और NCERT कक्षा 8 इतिहास/नागरिक तथ्य।",
+            "आख़िरी रात रटने की बजाय रोज़ एक GK पेज पढ़ें।"
+          ]
+        )
+      ],
+      revision: [
+        r("Cubes", "घन", "2³=8, 3³=27, 4³=64, 5³=125 — 100 is not a cube.", "2³=8, 3³=27, 4³=64, 5³=125 — 100 घन नहीं है।"),
+        r("Decimals", "दशमलव", "7/8 = 0.875 because 7 ÷ 8 = 0.875.", "7/8 = 0.875 क्योंकि 7 ÷ 8 = 0.875।"),
+        r("Prime numbers", "अभाज्य संख्याएँ", "Prime after 29 is 31; prime after 50 is 53.", "29 के बाद अभाज्य 31 है; 50 के बाद 53।"),
+        r("Capitals", "राजधानियाँ", "Japan–Tokyo, Canada–Ottawa, Australia–Canberra.", "Japan–Tokyo, Canada–Ottawa, Australia–Canberra।"),
+        r("Photosynthesis", "प्रकाश संश्लेषण", "Plants make food using sunlight, water and CO₂.", "पौधे सूर्य के प्रकाश, पानी और CO₂ से भोजन बनाते हैं।"),
+        r("Antonyms", "विलोम शब्द", "Ancient ↔ Modern, Permanent ↔ Temporary.", "Ancient ↔ Modern, Permanent ↔ Temporary।")
+      ],
+      pyq: [
+        q("Odd one out: 8, 27, 64, 100", "विषम चुनें: 8, 27, 64, 100", ["8", "27", "64", "100"], 3, "Intelligence", "8, 27, 64 are cubes (2³, 3³, 4³); 100 is not.", "8, 27, 64 घन हैं (2³, 3³, 4³); 100 नहीं है।"),
+        q("15% of 200 is:", "200 का 15% है:", ["25", "30", "35", "40"], 1, "Maths", "200 × 15/100 = 30.", "200 × 15/100 = 30।"),
+        q("Capital of Japan is:", "Japan की राजधानी है:", ["Seoul", "Beijing", "Tokyo", "Bangkok"], 2, "GK", "Tokyo is the capital of Japan.", "Tokyo Japan की राजधानी है।"),
+        q("Plants make food by which process?", "पौधे किस प्रक्रिया से भोजन बनाते हैं?", ["Respiration", "Photosynthesis", "Digestion", "Evaporation"], 1, "Science", "Photosynthesis converts sunlight, water and CO₂ into food.", "प्रकाश संश्लेषण सूर्य प्रकाश, पानी और CO₂ को भोजन में बदलता है।"),
+        q("7/8 as a decimal is:", "7/8 दशमलव में है:", ["0.78", "0.87", "0.875", "0.8"], 2, "Maths", "7 ÷ 8 = 0.875.", "7 ÷ 8 = 0.875।"),
+        q("Antonym of 'ancient' is:", "'ancient' का विलोम है:", ["Old", "Modern", "Antique", "Early"], 1, "English", "Ancient means old; its opposite is modern.", "Ancient का अर्थ प्राचीन; विलोम modern है।"),
+        q("First prime number after 29 is:", "29 के बाद पहली अभाज्य संख्या है:", ["30", "31", "37", "39"], 1, "Maths", "30 is even, 31 is prime.", "30 सम है, 31 अभाज्य है।"),
+        q("SI unit of area is:", "क्षेत्रफल का SI मात्रक है:", ["Metre", "Square metre", "Kilogram", "Second"], 1, "Science", "Area is measured in square metre (m²).", "क्षेत्रफल वर्ग मीटर (m²) में मापा जाता है।")
+      ]
+    },
+    {
+      trackId: "nmms_scholarship",
+      level: "top",
+      titleEn: "NMMS Scholarship",
+      titleHi: "NMMS छात्रवृत्ति",
+      patternEn: "Class 8 students of Govt/Govt-aided/local-body schools (family income up to ₹3.5 lakh, 55%+ in Class 7). Two papers: MAT (Mental Ability) and SAT (Maths & Science based on Class 7–8). Selected students get ₹12,000/year from Class 9 to 12. Syllabus is state-conducted.",
+      patternHi: "कक्षा 8 के Govt/Govt-aided/local-body स्कूल के छात्र (पारिवारिक आय ₹3.5 लाख तक, कक्षा 7 में 55%+)। दो पेपर: MAT (मानसिक योग्यता) और SAT (कक्षा 7–8 गणित व विज्ञान)। चयनित छात्रों को कक्षा 9–12 तक ₹12,000/साल मिलता है।",
+      testDurationMinutes: 10,
+      notes: [
+        n(
+          "MAT — Mental Ability",
+          "MAT — मानसिक योग्यता",
+          [
+            "Practice analogy, classification, series, coding and blood relations with a timer.",
+            "MAT carries equal importance to SAT — do not prepare only Science/Maths.",
+            "For coding questions, write A=1, B=2 … positions quickly on rough sheet.",
+            "State NMMS papers follow the NTSE-style MAT/SAT pattern — use old papers for format."
+          ],
+          [
+            "analogy, classification, series, coding और रक्त संबंध का timer के साथ अभ्यास करें।",
+            "MAT का महत्व SAT जितना ही है — सिर्फ़ Science/Maths न पढ़ें।",
+            "Coding प्रश्नों में rough sheet पर A=1, B=2 … स्थितियाँ जल्दी लिखें।",
+            "राज्य NMMS पेपर NTSE-style MAT/SAT पैटर्न पर होते हैं — format के लिए पुराने पेपर देखें।"
+          ]
+        ),
+        n(
+          "SAT — Maths",
+          "SAT — गणित",
+          [
+            "Revise Class 7–8: rational numbers, linear equations, percentage, profit-loss, triangles.",
+            "Speed techniques: unit digit, squares/cubes and percentage equivalents memorised.",
+            "Work on word problems slowly — NMMS maths questions are usually one-step.",
+            "Use the app Class 8 Maths notes and practice bank for drills."
+          ],
+          [
+            "कक्षा 7–8 दोहराएँ: परिमेय संख्याएँ, रैखिक समीकरण, प्रतिशत, लाभ-हानि, त्रिभुज।",
+            "Speed तकनीक: इकाई अंक, वर्ग/घन और प्रतिशत समतुल्य रट लें।",
+            "शब्द प्रश्नों पर धीरे काम करें — NMMS गणित प्रश्न आमतौर पर एक चरण के होते हैं।",
+            "ऐप के कक्षा 8 Maths notes और practice bank से अभ्यास करें।"
+          ]
+        ),
+        n(
+          "SAT — Science & SST",
+          "SAT — विज्ञान व सामाजिक",
+          [
+            "Science: light, force, friction, sound, cell and nutrition at Class 7–8 level.",
+            "SST: Indian Constitution basics, maps, resources and freedom movement one-liners.",
+            "pH scale, units and simple instruments are repeatedly asked.",
+            "Eligibility documents (income certificate, Class 7 marks) keep ready before the form."
+          ],
+          [
+            "विज्ञान: प्रकाश, बल, घर्षण, ध्वनि, कोशिका और पोषण — कक्षा 7–8 स्तर पर।",
+            "SST: संविधान की मूल बातें, मानचित्र, संसाधन और स्वतंत्रता आंदोलन के तथ्य।",
+            "pH scale, मात्रक और साधारण उपकरण बार-बार पूछे जाते हैं।",
+            "form से पहले eligibility दस्तावेज़ (आय प्रमाण-पत्र, कक्षा 7 अंक) तैयार रखें।"
+          ]
+        )
+      ],
+      revision: [
+        r("Coding A=1", "Coding A=1", "DOG = 4+15+7 = 26 in the A=1,Z=26 code.", "DOG = 4+15+7 = 26 (A=1, Z=26 code में)।"),
+        r("Speed", "चाल", "Speed = Distance ÷ Time. 60 km in 1.5 h = 40 km/h.", "चाल = दूरी ÷ समय। 60 km / 1.5 h = 40 km/h।"),
+        r("pH scale", "pH पैमाना", "pH < 7 acidic, pH = 7 neutral, pH > 7 basic.", "pH < 7 अम्लीय, pH = 7 उदासीन, pH > 7 क्षारीय।"),
+        r("Light year", "प्रकाश वर्ष", "Light year measures distance, not time.", "प्रकाश वर्ष दूरी मापता है, समय नहीं।"),
+        r("Discount", "छूट", "20% off ₹500 → pay ₹400 (discount ₹100).", "₹500 पर 20% छूट → ₹400 दें (छूट ₹100)।"),
+        r("Median", "माध्यिका", "Median of 3,5,7,9,11 (sorted) is the middle value 7.", "3,5,7,9,11 (क्रमित) की माध्यिका बीच का मान 7 है।")
+      ],
+      pyq: [
+        q("In code A=1, B=2, …, code of 'DOG' is:", "A=1, B=2,… code में 'DOG' का code है:", ["24", "26", "28", "30"], 1, "MAT", "D=4, O=15, G=7 → 4+15+7 = 26.", "D=4, O=15, G=7 → 4+15+7 = 26।"),
+        q("A bus covers 60 km in 1.5 hours. Its speed is:", "बस 60 km दूरी 1.5 घंटे में तय करती है। चाल है:", ["30 km/h", "45 km/h", "40 km/h", "90 km/h"], 2, "SAT Maths", "Speed = 60 ÷ 1.5 = 40 km/h.", "चाल = 60 ÷ 1.5 = 40 km/h।"),
+        q("A solution with pH less than 7 is:", "pH मान 7 से कम वाला विलयन है:", ["Basic", "Neutral", "Acidic", "Pure water"], 2, "SAT Science", "pH < 7 means acidic.", "pH < 7 का अर्थ अम्लीय है।"),
+        q("Light year is a unit of:", "प्रकाश वर्ष किसका मात्रक है?", ["Time", "Distance", "Speed", "Brightness"], 1, "SAT Science", "Light year = distance light travels in one year.", "प्रकाश वर्ष = एक वर्ष में प्रकाश द्वारा तय दूरी।"),
+        q("Price after 20% discount on ₹500 is:", "₹500 पर 20% छूट के बाद कीमत है:", ["₹350", "₹400", "₹450", "₹300"], 1, "SAT Maths", "Discount = ₹100, so price = ₹400.", "छूट = ₹100, इसलिए कीमत = ₹400।"),
+        q("SI unit of electric current is:", "विद्युत धारा का SI मात्रक है:", ["Volt", "Ohm", "Ampere", "Watt"], 2, "SAT Science", "Current is measured in Ampere (A).", "धारा Ampere (A) में मापी जाती है।"),
+        q("First President of India was:", "भारत के प्रथम राष्ट्रपति थे:", ["Jawaharlal Nehru", "Dr. Rajendra Prasad", "Sardar Patel", "Subhas Chandra Bose"], 1, "SAT SST", "Dr. Rajendra Prasad became the first President in 1950.", "Dr. राजेंद्र प्रसाद 1950 में प्रथम राष्ट्रपति बने।"),
+        q("Median of 3, 5, 9, 11, 7 is:", "3, 5, 9, 11, 7 की माध्यिका है:", ["9", "5", "7", "11"], 2, "SAT Maths", "Sorted: 3,5,7,9,11 — middle value is 7.", "क्रमित: 3,5,7,9,11 — बीच का मान 7 है।")
+      ]
+    },
+    {
+      trackId: "junior_olympiads",
+      level: "top",
+      titleEn: "NSEJS → IJSO (Junior Science Olympiad)",
+      titleHi: "NSEJS → IJSO (जूनियर साइंस ओलंपियाड)",
+      patternEn: "NSEJS by IAPT for Class 8, 9, 10 (age window applies each cycle; syllabus at CBSE Class 10 level — Physics, Chemistry, Biology with Maths as tool). Top scorers go to INJSO, then IJSO. This is different from private SOF NSO.",
+      patternHi: "NSEJS (IAPT) कक्षा 8, 9, 10 के लिए (आयु सीमा हर cycle में लागू होती है; syllabus CBSE कक्षा 10 स्तर — Physics, Chemistry, Biology, Maths सहायक)। Top scorer INJSO → IJSO तक जाते हैं। यह private SOF NSO से अलग है।",
+      testDurationMinutes: 15,
+      notes: [
+        n(
+          "Physics — Class 10 concepts, olympiad depth",
+          "Physics — कक्षा 10 अवधारणाएँ, olympiad गहराई",
+          [
+            "Light (lens/mirror), electricity (Ohm law, circuits) and magnetism are the core.",
+            "Olympiad questions twist textbook facts into 2-step reasoning — practise derivations.",
+            "Units and formulas: V=IR, P=VI, lens formula practice daily.",
+            "Use app Class 10 Physics notes, then attempt numericals without seeing solutions."
+          ],
+          [
+            "प्रकाश (lens/mirror), विद्युत (Ohm नियम, परिपथ) और चुंबकत्व मुख्य भाग हैं।",
+            "Olympiad प्रश्न textbook तथ्यों को 2-चरण reasoning में बदलते हैं — derivation अभ्यास करें।",
+            "मात्रक व सूत्र: V=IR, P=VI, lens सूत्र रोज़ अभ्यास करें।",
+            "ऐप के कक्षा 10 Physics notes पढ़ें, फिर बिना solution देखे numericals करें।"
+          ]
+        ),
+        n(
+          "Chemistry",
+          "रसायन विज्ञान",
+          [
+            "Acids-bases-salts, metals/non-metals and carbon compounds at Class 10 level.",
+            "pH, reactivity series and balanced equations are favourite olympiad areas.",
+            "Learn metal activity order: K Na Ca Mg Al Zn Fe Cu Ag Au.",
+            "Every equation must be balanced — count atoms on both sides."
+          ],
+          [
+            "अम्ल-क्षार-लवण, धातु/अधातु और कार्बन यौगिक — कक्षा 10 स्तर पर।",
+            "pH, क्रियाशीलता श्रेणी और संतुलित समीकरण olympiad के पसंदीदा क्षेत्र हैं।",
+            "धातु क्रियाशीलता क्रम याद करें: K Na Ca Mg Al Zn Fe Cu Ag Au।",
+            "हर समीकरण संतुलित हो — दोनों तरफ परमाणु गिनें।"
+          ]
+        ),
+        n(
+          "Biology + Maths tool",
+          "जीव विज्ञान + गणित सहायक",
+          [
+            "Cell, life processes, heredity basics and ecosystem at Class 10 level.",
+            "DNA double helix (Watson & Crick) and Mendel experiments are high-value facts.",
+            "Maths needed: ratio, percentage, graphs and simple algebra — not Class 11 maths.",
+            "Read questions twice: NSEJS options often differ by one word (only/except)."
+          ],
+          [
+            "कोशिका, जीवन प्रक्रियाएँ, आनुवंशिकी की मूल बातें और पारिस्थितिकी — कक्षा 10 स्तर पर।",
+            "DNA double helix (Watson व Crick) और Mendel प्रयोग high-value तथ्य हैं।",
+            "गणित आवश्यकता: अनुपात, प्रतिशत, ग्राफ़ और साधारण बीजगणित — कक्षा 11 का गणित नहीं।",
+            "प्रश्न दो बार पढ़ें: NSEJS विकल्प अक्सर एक शब्द (only/except) से बदलते हैं।"
+          ]
+        )
+      ],
+      revision: [
+        r("Ohm law", "Ohm नियम", "V = IR. 12 V across 6 Ω gives 2 A current.", "V = IR। 6 Ω पर 12 V से 2 A धारा मिलती है।"),
+        r("Power", "शक्ति", "Power = Work ÷ Time. 100 J in 20 s = 5 W.", "शक्ति = कार्य ÷ समय। 100 J / 20 s = 5 W।"),
+        r("pH of dilute HCl", "तनु HCl का pH", "0.01 M HCl has pH = 2.", "0.01 M HCl का pH = 2 होता है।"),
+        r("Litmus test", "Litmus परीक्षण", "Acid turns blue litmus red; base turns red litmus blue.", "अम्ल नीले litmus को लाल करता है; क्षार लाल को नीला।"),
+        r("DNA model", "DNA मॉडल", "Watson & Crick proposed the double-helix model of DNA.", "Watson व Crick ने DNA का double-helix मॉडल दिया।"),
+        r("Photosynthesis site", "प्रकाश संश्लेषण स्थान", "Photosynthesis takes place in chloroplasts.", "प्रकाश संश्लेषण chloroplast में होता है।")
+      ],
+      pyq: [
+        q("An object is placed at the focus of a convex lens. The image is formed:", "उत्तल लेंस के focus पर वस्तु रखी है। प्रतिबिंब बनेगा:", ["At the focus", "At infinity", "Halfway between", "At the same point"], 1, "Physics", "Rays become parallel, so the image is at infinity.", "किरणें समांतर हो जाती हैं, इसलिए प्रतिबिंब अनंत पर बनता है।"),
+        q("Current through a 6 Ω resistor connected to 12 V battery is:", "12 V बैटरी से जुड़े 6 Ω प्रतिरोधक में धारा है:", ["1 A", "2 A", "3 A", "6 A"], 1, "Physics", "I = V/R = 12/6 = 2 A.", "I = V/R = 12/6 = 2 A।"),
+        q("pH of 0.01 M HCl solution is approximately:", "0.01 M HCl विलयन का pH लगभग है:", ["1", "4", "2", "13"], 2, "Chemistry", "pH = −log(0.01) = 2.", "pH = −log(0.01) = 2।"),
+        q("Which metal reacts vigorously with cold water?", "ठंडे पानी से तेज़ अभिक्रिया कौन-सी धातु करती है?", ["Copper", "Iron", "Sodium", "Gold"], 2, "Chemistry", "Sodium reacts vigorously with cold water.", "Sodium ठंडे पानी से तेज़ अभिक्रिया करता है।"),
+        q("100 J of work done in 20 s. Power is:", "20 s में 100 J कार्य हुआ। शक्ति है:", ["2 W", "5 W", "20 W", "100 W"], 1, "Physics", "Power = 100/20 = 5 W.", "शक्ति = 100/20 = 5 W।"),
+        q("DNA structure is described as a:", "DNA संरचना को कहा जाता है:", ["Single helix", "Double helix", "Triple helix", "Flat sheet"], 1, "Biology", "Watson & Crick described DNA as a double helix.", "Watson व Crick ने DNA को double helix बताया।"),
+        q("Acid turns blue litmus:", "अम्ल नीले litmus को करता है:", ["No change", "Turns red", "Turns green", "Turns yellow"], 1, "Chemistry", "Acids turn blue litmus red.", "अम्ल नीले litmus को लाल कर देते हैं।"),
+        q("Photosynthesis takes place in:", "प्रकाश संश्लेषण कहाँ होता है?", ["Mitochondria", "Nucleus", "Chloroplast", "Ribosome"], 2, "Biology", "Chloroplasts contain chlorophyll and carry out photosynthesis.", "Chloroplast में chlorophyll होता है और वही प्रकाश संश्लेषण करता है।")
+      ]
+    },
+    {
+      trackId: "ioqm_imo",
+      level: "top",
+      titleEn: "IOQM → INMO (Maths Olympiad)",
+      titleHi: "IOQM → INMO (गणित ओलंपियाड)",
+      patternEn: "IOQM is open to Class 8–12 students (with age/DOB window each cycle). It is the first stage of the Maths Olympiad pathway: IOQM → RMO → INMO → IMO/EGMO/APMO camps. Questions test reasoning and proof-style thinking, not school-board formulas.",
+      patternHi: "IOQM कक्षा 8–12 के छात्रों के लिए है (हर cycle में आयु/DOB सीमा लागू)। यह Maths Olympiad pathway का पहला चरण है: IOQM → RMO → INMO → IMO/EGMO/APMO camps। प्रश्न reasoning और proof-शैली की सोच परखते हैं, board सूत्रों पर नहीं।",
+      testDurationMinutes: 15,
+      notes: [
+        n(
+          "Number theory essentials",
+          "संख्या सिद्धांत मूल बातें",
+          [
+            "Primes, divisibility, GCD/LCM and remainders — the backbone of IOQM.",
+            "Trailing zeros in n! = count of factors of 5 (Legendre idea at beginner level).",
+            "Modular arithmetic: only the remainder matters; reduce big powers first.",
+            "Practice previous IOQM/PRMO style questions with full reasoning, not options guessing."
+          ],
+          [
+            "अभाज्य, विभाज्यता, GCD/LCM और शेषफल — IOQM की रीढ़ हैं।",
+            "n! में trailing zeros = 5 के गुणनखंडों की संख्या (शुरुआती स्तर पर Legendre विचार)।",
+            "Modular अंकगणित: सिर्फ़ शेषफल मायने रखता है; बड़ी घातों को पहले घटाएँ।",
+            "पुराने IOQM/PRMO-शैली प्रश्न पूर्ण reasoning के साथ हल करें, विकल्प-अनुमान नहीं।"
+          ]
+        ),
+        n(
+          "Algebra & series thinking",
+          "बीजगणित व series सोच",
+          [
+            "Sum of first n naturals = n(n+1)/2 — derive it, do not just memorise.",
+            "Powers of 2, squares and cubes up to 20 should be instant recall.",
+            "Symmetry and pairing tricks solve most summation questions quickly.",
+            "When stuck, try small cases (n=1,2,3) and look for the pattern."
+          ],
+          [
+            "प्रथम n प्राकृत संख्याओं का योग = n(n+1)/2 — रटें नहीं, derive करें।",
+            "2 की घातें, वर्ग और घन 20 तक तुरंत याद होने चाहिए।",
+            "समरूपता और pairing ट्रिक अधिकांश योग प्रश्न जल्दी हल करती है।",
+            "अटकने पर छोटे case (n=1,2,3) आज़माएँ और पैटर्न खोजें।"
+          ]
+        ),
+        n(
+          "Geometry & contest habits",
+          "ज्यामिति व contest आदतें",
+          [
+            "Triangle angle sum 180° and basic congruence/similarity ideas are enough to start.",
+            "Draw the figure roughly before calculating — olympiad geometry is visual.",
+            "Never rush: IOQM ranking is relative; a few correct hard questions beat many rushed ones.",
+            "Keep a mistake notebook: record why each wrong attempt failed."
+          ],
+          [
+            "त्रिभुज कोण योग 180° और congruence/similarity की मूल समझ शुरुआत के लिए काफी है।",
+            "गणना से पहले आकृति रफ़ से बनाएँ — olympiad ज्यामिति दृश्य होती है।",
+            "जल्दी न करें: IOQM ranking सापेक्ष है; कुछ कठिन सही प्रश्न कई जल्दबाज़ी वाले प्रश्नों से बेहतर हैं।",
+            "गलती notebook रखें: हर गलत प्रयास क्यों असफल हुआ, लिखें।"
+          ]
+        )
+      ],
+      revision: [
+        r("Sum 1..n", "योग 1..n", "1+2+…+n = n(n+1)/2. For n=100, sum = 5050.", "1+2+…+n = n(n+1)/2। n=100 पर योग = 5050।"),
+        r("Trailing zeros", "Trailing zeros", "Zeros in 10! = floor(10/5) = 2.", "10! में zeros = floor(10/5) = 2।"),
+        r("Powers of 2", "2 की घातें", "2^10 = 1024 — a number every olympiad student must know.", "2^10 = 1024 — हर olympiad छात्र को यह जानना चाहिए।"),
+        r("Remainders", "शेषफल", "17² = 289, and 289 mod 5 = 4.", "17² = 289, और 289 mod 5 = 4।"),
+        r("GCD", "GCD/HCF", "GCD(48,180) = 12 by Euclid division.", "GCD(48,180) = 12 (Euclid division से)।"),
+        r("Triangle angles", "त्रिभुज कोण", "Angles of a triangle always add up to 180°.", "त्रिभुज के कोणों का योग हमेशा 180° होता है।")
+      ],
+      pyq: [
+        q("Sum of first 10 natural numbers is:", "पहली 10 प्राकृत संख्याओं का योग है:", ["45", "50", "55", "60"], 2, "Algebra", "10×11/2 = 55.", "10×11/2 = 55।"),
+        q("Number of trailing zeros in 10! is:", "10! में trailing zeros की संख्या है:", ["1", "2", "3", "5"], 1, "Number Theory", "Zeros = factors of 5 in 10! = 2.", "Zeros = 10! में 5 के गुणनखंड = 2।"),
+        q("Value of 2^10 is:", "2^10 का मान है:", ["512", "1000", "1024", "2048"], 2, "Number Theory", "2^10 = 1024.", "2^10 = 1024।"),
+        q("Sum of first 100 natural numbers is:", "पहली 100 प्राकृत संख्याओं का योग है:", ["5000", "5050", "5100", "10000"], 1, "Algebra", "100×101/2 = 5050.", "100×101/2 = 5050।"),
+        q("GCD of 48 and 180 is:", "48 और 180 का GCD है:", ["6", "12", "18", "24"], 1, "Number Theory", "180 = 48×3+36; 48=36+12; 36=12×3 → GCD 12.", "180 = 48×3+36; 48=36+12; 36=12×3 → GCD 12।"),
+        q("Remainder when 17² is divided by 5 is:", "17² को 5 से भाग देने पर शेषफल है:", ["1", "2", "3", "4"], 3, "Number Theory", "17²=289; 289 = 5×57+4, remainder 4.", "17²=289; 289 = 5×57+4, शेषफल 4।"),
+        q("Two angles of a triangle are 90° and 45°. The third angle is:", "त्रिभुज के दो कोण 90° और 45° हैं। तीसरा कोण है:", ["35°", "45°", "55°", "90°"], 1, "Geometry", "180 − 90 − 45 = 45°.", "180 − 90 − 45 = 45°।"),
+        q("Smallest prime number greater than 50 is:", "50 से बड़ी सबसे छोटी अभाज्य संख्या है:", ["51", "52", "53", "59"], 2, "Number Theory", "51=3×17, 52 even, 53 is prime.", "51=3×17, 52 सम है, 53 अभाज्य है।")
+      ]
+    },
+    // ---------------- FOUNDATION / STATE / SCHOOL ----------------
+    {
+      trackId: "simultala",
+      level: "foundation",
+      titleEn: "Simultala (Bihar)",
+      titleHi: "सिमुलतला (बिहार)",
+      patternEn: "Entrance for admission to Simultala Awasiya Vidyalaya (Class 6 level, Bihar). Paper broadly tests Maths, Science, English/Hindi language and mental ability/GK at Class 5 level. Check the latest Bihar School Examination Board notice for dates and pattern.",
+      patternHi: "सिमुलतला आवासीय विद्यालय (कक्षा 6, बिहार) में प्रवेश हेतु entrance। पेपर में मुख्यतः गणित, विज्ञान, English/Hindi भाषा और मानसिक योग्यता/GK कक्षा 5 स्तर पर आते हैं। तिथियों व पैटर्न हेतु नवीनतम BSEB सूचना देखें।",
+      testDurationMinutes: 10,
+      notes: [
+        n(
+          "Maths at Class 5 level",
+          "कक्षा 5 स्तर का गणित",
+          [
+            "Number system, fractions/decimals, LCM-HCF, perimeter-area and money.",
+            "Word problems: read twice, underline numbers, then calculate.",
+            "Tables up to 20 and squares up to 15 for speed.",
+            "App Class 6 Maths notes cover the base needed for this entrance."
+          ],
+          [
+            "संख्या प्रणाली, भिन्न/दशमलव, LCM-HCF, perimeter-area और पैसे।",
+            "शब्द प्रश्न: दो बार पढ़ें, संख्याएँ underline करें, फिर गणना करें।",
+            "पहाड़े 20 तक और वर्ग 15 तक speed के लिए।",
+            "ऐप के कक्षा 6 Maths notes इस entrance के लिए आधार देते हैं।"
+          ]
+        ),
+        n(
+          "Science & GK",
+          "विज्ञान व GK",
+          [
+            "Living beings, plants (chlorophyll), water cycle and simple machines.",
+            "Earth facts: Moon is the only natural satellite; Earth is the third planet.",
+            "Instruments and units one-liners are scoring.",
+            "Bihar GK: districts, rivers (Ganga, Kosi) and freedom fighters from state books."
+          ],
+          [
+            "सजीव, पौधे (chlorophyll), जल चक्र और सरल मशीनें।",
+            "पृथ्वी तथ्य: Moon एकमात्र प्राकृतिक उपग्रह है; Earth तीसरा ग्रह है।",
+            "उपकरण व मात्रक one-liners scoring होते हैं।",
+            "बिहार GK: ज़िले, नदियाँ (गंगा, कोसी) और राज्य पुस्तकों के स्वतंत्रता सेनानी।"
+          ]
+        ),
+        n(
+          "Language & Accuracy",
+          "भाषा व सटीकता",
+          [
+            "Hindi: पर्यायवाची, विलोम, मुहावरे, संज्ञा/सर्वनाम पहचान।",
+            "English: plural forms (child→children), tense and comprehension.",
+            "Practice OMR bubbling at home — filled circles must be complete and dark.",
+            "Attempt 100% questions; there is usually no heavy negative marking stress."
+          ],
+          [
+            "Hindi: पर्यायवाची, विलोम, मुहावरे, संज्ञा/सर्वनाम पहचान।",
+            "English: बहुवचन (child→children), tense और comprehension।",
+            "घर पर OMR भरने का अभ्यास करें — गोले पूरी तरह काले होने चाहिए।",
+            "सभी प्रश्न प्रयास करें; आमतौर पर भारी negative marking का दबाव नहीं होता।"
+          ]
+        )
+      ],
+      revision: [
+        r("Largest 3-digit", "सबसे बड़ी 3-अंकीय", "999 is the largest 3-digit natural number.", "999 सबसे बड़ी 3-अंकीय प्राकृत संख्या है।"),
+        r("Decimal to fraction", "दशमलव से भिन्न", "0.5 = 1/2, 0.25 = 1/4, 0.75 = 3/4.", "0.5 = 1/2, 0.25 = 1/4, 0.75 = 3/4।"),
+        r("Chlorophyll", "Chlorophyll", "Green pigment in leaves is chlorophyll.", "पत्तियों का हरा वर्णक chlorophyll है।"),
+        r("Plurals", "बहुवचन", "Child → Children; Mouse → Mice; Man → Men.", "Child → Children; Mouse → Mice; Man → Men।"),
+        r("Moon", "चन्द्रमा", "Moon is Earth’s only natural satellite.", "Moon पृथ्वी का एकमात्र प्राकृतिक उपग्रह है।"),
+        r("Area", "क्षेत्रफल", "Area of rectangle = length × breadth (8×5=40).", "आयत का क्षेत्रफल = लंबाई × चौड़ाई (8×5=40)।")
+      ],
+      pyq: [
+        q("Largest 3-digit natural number is:", "सबसे बड़ी 3-अंकीय प्राकृत संख्या है:", ["999", "900", "1000", "990"], 0, "Maths", "999 is just below 1000.", "1000 से ठीक नीचे 999 है।"),
+        q("0.5 as a fraction is:", "0.5 भिन्न में है:", ["1/4", "1/2", "2/3", "3/4"], 1, "Maths", "0.5 = 5/10 = 1/2.", "0.5 = 5/10 = 1/2।"),
+        q("Green pigment in leaves is:", "पत्तियों का हरा वर्णक है:", ["Chlorophyll", "Haemoglobin", "Melanin", "Carotene"], 0, "Science", "Chlorophyll gives leaves their green colour.", "Chlorophyll पत्तियों को हरा रंग देता है।"),
+        q("Odd one out: Iron, Copper, Aluminium, Wood", "विषम चुनें: लोहा, ताँबा, एल्यूमीनियम, लकड़ी", ["Iron", "Copper", "Aluminium", "Wood"], 3, "Science", "Wood is not a metal; the rest are metals.", "लकड़ी धातु नहीं है; बाकी धातुएँ हैं।"),
+        q("Area of a rectangle 8 units × 5 units is:", "8 इकाई × 5 इकाई आयत का क्षेत्रफल है:", ["13 sq units", "40 sq units", "26 sq units", "48 sq units"], 1, "Maths", "Area = 8 × 5 = 40 sq units.", "क्षेत्रफल = 8 × 5 = 40 वर्ग इकाई।"),
+        q('Plural of "child" is:', '"child" का बहुवचन है:', ["Childs", "Childes", "Children", "Childrens"], 2, "English", "Child → Children (special plural).", "Child → Children (विशेष बहुवचन)।"),
+        q("Next number: 5, 10, 20, 40, ?", "अगली संख्या: 5, 10, 20, 40, ?", ["60", "50", "80", "100"], 2, "Mental Ability", "Each number doubles: 40×2 = 80.", "हर संख्या दोगुनी होती है: 40×2 = 80।"),
+        q("Natural satellite of Earth is:", "पृथ्वी का प्राकृतिक उपग्रह है:", ["Sun", "Moon", "Mars", "Venus"], 1, "Science", "The Moon is Earth’s only natural satellite.", "Moon पृथ्वी का एकमात्र प्राकृतिक उपग्रह है।")
+      ]
+    },
+    {
+      trackId: "amu_entrance",
+      level: "foundation",
+      titleEn: "AMU Entrance",
+      titleHi: "AMU प्रवेश परीक्षा",
+      patternEn: "AMU school entrance for Class 6, 9 and 11 (separate papers per class). Generally English/Urdu/Hindi language, Maths, Science and GK/reasoning at the previous-class level. Always follow the latest AMU admission bulletin for syllabus and dates.",
+      patternHi: "AMU school entrance कक्षा 6, 9 और 11 के लिए (हर कक्षा का अलग पेपर)। सामान्यतः English/Urdu/Hindi भाषा, गणित, विज्ञान और GK/reasoning पिछली कक्षा के स्तर पर। syllabus व तिथियों हेतु नवीनतम AMU admission bulletin देखें।",
+      testDurationMinutes: 10,
+      notes: [
+        n(
+          "Language (English/Urdu/Hindi)",
+          "भाषा (English/Urdu/Hindi)",
+          [
+            "Grammar drills: tense, articles, prepositions, voice and narration basics.",
+            "Vocabulary: synonyms/antonyms and one-word substitutions are scoring.",
+            "Urdu/Hindi medium candidates: revise कठिन शब्द and मुहावरे list.",
+            "Comprehension passage: answer only from the passage, do not use outside knowledge."
+          ],
+          [
+            "Grammar अभ्यास: tense, articles, prepositions, voice और narration की मूल बातें।",
+            "शब्दावली: पर्यायवाची/विलोम और one-word substitution scoring होते हैं।",
+            "Urdu/Hindi माध्यम छात्र: कठिन शब्द और मुहावरे सूची दोहराएँ।",
+            "Comprehension passage: उत्तर केवल passage से दें, बाहरी ज्ञान न लगाएँ।"
+          ]
+        ),
+        n(
+          "Maths & Science",
+          "गणित व विज्ञान",
+          [
+            "Percentages, profit-loss, averages and basic algebra at previous-class level.",
+            "Science one-liners: vitamins, acids, instruments and SI units.",
+            "Chemical names/formulas: H₂SO₄ sulphuric acid, H₂O water.",
+            "Use app Class 6–9 Maths/Science notes for topic revision."
+          ],
+          [
+            "प्रतिशत, लाभ-हानि, औसत और मूल बीजगणित — पिछली कक्षा के स्तर पर।",
+            "विज्ञान one-liners: विटामिन, अम्ल, उपकरण और SI मात्रक।",
+            "रासायनिक नाम/सूत्र: H₂SO₄ सल्फ्यूरिक अम्ल, H₂O पानी।",
+            "topic revision के लिए ऐप के कक्षा 6–9 Maths/Science notes देखें।"
+          ]
+        ),
+        n(
+          "GK & Exam form",
+          "GK व परीक्षा स्वरूप",
+          [
+            "Indian geography/history one-liners and Aligarh/AMU-related general awareness.",
+            "Previous years show balanced weightage — do not skip any subject.",
+            "Fill the form carefully: class, centre and category errors are common.",
+            "Keep admit card and ID ready; reach the centre 30 minutes early."
+          ],
+          [
+            "भारतीय भूगोल/इतिहास one-liners और अलीगढ़/AMU संबंधित सामान्य जागरूकता।",
+            "पिछले वर्षों में संतुलित वज़न दिखता है — कोई विषय न छोड़ें।",
+            "form ध्यान से भरें: कक्षा, केंद्र और वर्ग में गलती आम है।",
+            "Admit card और ID तैयार रखें; केंद्र पर 30 मिनट पहले पहुँचें।"
+          ]
+        )
+      ],
+      revision: [
+        r("Percentages", "प्रतिशत", "45% of 300 = 135 (300×45/100).", "300 का 45% = 135 (300×45/100)।"),
+        r("Vitamin D", "विटामिन D", "Vitamin D is formed in skin with sunlight.", "विटामिन D त्वचा में सूर्य प्रकाश से बनता है।"),
+        r("Sulphuric acid", "सल्फ्यूरिक अम्ल", "H₂SO₄ is sulphuric acid, used in car batteries.", "H₂SO₄ सल्फ्यूरिक अम्ल है, car battery में प्रयुक्त।"),
+        r("Irregular plurals", "अनियमित बहुवचन", "Mouse→Mice, Child→Children, Goose→Geese.", "Mouse→Mice, Child→Children, Goose→Geese।"),
+        r("Thermometer", "Thermometer", "Temperature is measured with a thermometer.", "तापमान thermometer से मापा जाता है।"),
+        r("Taj Mahal", "ताज महल", "Taj Mahal is in Agra, Uttar Pradesh.", "ताज महल आगरा, उत्तर प्रदेश में है।")
+      ],
+      pyq: [
+        q("45% of 300 is:", "300 का 45% है:", ["120", "135", "150", "105"], 1, "Maths", "300 × 45/100 = 135.", "300 × 45/100 = 135।"),
+        q("Which vitamin is formed in the skin by sunlight?", "सूर्य प्रकाश से त्वचा में कौन-सा विटामिन बनता है?", ["Vitamin A", "Vitamin C", "Vitamin D", "Vitamin B12"], 2, "Science", "Sunlight helps the skin make Vitamin D.", "सूर्य प्रकाश त्वचा से विटामिन D बनवाता है।"),
+        q("H₂SO₄ is:", "H₂SO₄ है:", ["Hydrochloric acid", "Sulphuric acid", "Nitric acid", "Acetic acid"], 1, "Science", "H₂SO₄ is sulphuric acid.", "H₂SO₄ सल्फ्यूरिक अम्ल है।"),
+        q('Past tense of "go" is:', '"go" का past tense है:', ["Goes", "Went", "Gone", "Going"], 1, "English", "Go → Went → Gone.", "Go → Went → Gone।"),
+        q("Taj Mahal is located in:", "ताज महल स्थित है:", ["Delhi", "Jaipur", "Agra", "Lucknow"], 2, "GK", "Taj Mahal stands in Agra, UP.", "ताज महल आगरा, UP में है।"),
+        q("Square root of 81 is:", "81 का वर्गमूल है:", ["7", "8", "9", "11"], 2, "Maths", "9 × 9 = 81.", "9 × 9 = 81।"),
+        q("Which instrument measures temperature?", "तापमान कौन-सा उपकरण मापता है?", ["Barometer", "Thermometer", "Ammeter", "Speedometer"], 1, "Science", "Thermometer measures temperature.", "Thermometer तापमान मापता है।"),
+        q('Plural of "mouse" is:', '"mouse" का बहुवचन है:', ["Mouses", "Mice", "Mousees", "Mousies"], 1, "English", "Mouse → Mice is the correct plural.", "Mouse → Mice सही बहुवचन है।")
+      ]
+    },
+    {
+      trackId: "jmi_entrance",
+      level: "foundation",
+      titleEn: "JMI Entrance",
+      titleHi: "JMI प्रवेश परीक्षा",
+      patternEn: "Jamia Millia Islamia school-level entrance (separate papers by class). Generally language, Maths, Science and GK/reasoning at the previous-class level. Follow the latest JMI admission prospectus for the exact class-wise pattern.",
+      patternHi: "Jamia Millia Islamia school-level entrance (कक्षा अनुसार अलग पेपर)। सामान्यतः भाषा, गणित, विज्ञान और GK/reasoning पिछली कक्षा के स्तर पर। सटीक कक्षा-वार पैटर्न हेतु नवीनतम JMI admission prospectus देखें।",
+      testDurationMinutes: 10,
+      notes: [
+        n(
+          "Maths basics",
+          "गणित की मूल बातें",
+          [
+            "Fractions of quantities (3/5 of 250), percentage and perimeter-area are frequent.",
+            'Always convert "of" into multiplication in fraction questions.',
+            "Perimeter = 2(length+breath); area = length × breath — do not mix them.",
+            "App Class 6–9 Maths notes give complete topic coverage."
+          ],
+          [
+            "मात्रा के भिन्न (250 का 3/5), प्रतिशत और perimeter-area बार-बार आते हैं।",
+            'भिन्न प्रश्नों में "का/of" को हमेशा गुणन में बदलें।',
+            "Perimeter = 2(लंबाई+चौड़ाई); area = लंबाई × चौड़ाई — इन्हें न मिलाएँ।",
+            "ऐप के कक्षा 6–9 Maths notes पूरा topic coverage देते हैं।"
+          ]
+        ),
+        n(
+          "Science & GK",
+          "विज्ञान व GK",
+          [
+            "Energy sources: solar is renewable and pollution-free.",
+            "Metals: mercury is liquid at room temperature — a favourite one-liner.",
+            "World GK: capitals (Canada–Ottawa) and currencies repeat every year.",
+            "State/UT capitals and national symbols revise from one page daily."
+          ],
+          [
+            "ऊर्जा स्रोत: solar नवीकरणीय और प्रदूषण-मुक्त है।",
+            "धातुएँ: mercury कमरे के तापमान पर द्रव है — पसंदीदा one-liner।",
+            "विश्व GK: राजधानियाँ (Canada–Ottawa) और मुद्राएँ हर साल दोहराई जाती हैं।",
+            "राज्य राजधानियाँ और राष्ट्रीय प्रतीक रोज़ एक पेज से दोहराएँ।"
+          ]
+        ),
+        n(
+          "Language",
+          "भाषा",
+          [
+            "Verb identification and sentence correction are regular questions.",
+            "Synonyms/antonyms list of 200 common words covers most options.",
+            "Hindi/Urdu section: पर्यायवाची, विलोम और मुहावरे नियमित पढ़ें।",
+            "Comprehension: underline keywords in the question before reading."
+          ],
+          [
+            "Verb पहचान और वाक्य शुद्धि नियमित प्रश्न हैं।",
+            "200 सामान्य शब्दों की पर्यायवाची/विलोम सूची अधिकांश विकल्प कवर करती है।",
+            "Hindi/Urdu भाग: पर्यायवाची, विलोम और मुहावरे नियमित पढ़ें।",
+            "Comprehension: पढ़ने से पहले प्रश्न में मुख्य शब्द underline करें।"
+          ]
+        )
+      ],
+      revision: [
+        r('"Of" means ×', '"का" मतलब ×', "3/5 of 250 = 3/5 × 250 = 150.", "250 का 3/5 = 3/5 × 250 = 150।"),
+        r("Perimeter", "Perimeter", "Perimeter of 12×8 rectangle = 2(12+8) = 40 units.", "12×8 आयत का perimeter = 2(12+8) = 40 इकाई।"),
+        r("Liquid metal", "द्रव धातु", "Mercury is liquid at room temperature.", "Mercury कमरे के तापमान पर द्रव है।"),
+        r("Solar energy", "सौर ऊर्जा", "Sunlight gives clean, renewable solar energy.", "सूर्य प्रकाश स्वच्छ, नवीकरणीय सौर ऊर्जा देता है।"),
+        r("Capitals", "राजधानियाँ", "Canada–Ottawa, Japan–Tokyo, Australia–Canberra.", "Canada–Ottawa, Japan–Tokyo, Australia–Canberra।"),
+        r("Units", "मात्रक", "1000 m = 1 km; 100 cm = 1 m; 60 s = 1 min.", "1000 m = 1 km; 100 cm = 1 m; 60 s = 1 min।")
+      ],
+      pyq: [
+        q("3/5 of 250 is:", "250 का 3/5 है:", ["125", "150", "175", "100"], 1, "Maths", "250 × 3/5 = 150.", "250 × 3/5 = 150।"),
+        q("Capital of Canada is:", "Canada की राजधानी है:", ["Toronto", "Ottawa", "Vancouver", "Montreal"], 1, "GK", "Ottawa is Canada’s capital.", "Ottawa Canada की राजधानी है।"),
+        q("Energy obtained from the Sun is called:", "सूर्य से प्राप्त ऊर्जा कहलाती है:", ["Solar energy", "Wind energy", "Hydro energy", "Coal energy"], 0, "Science", "Energy from the Sun is solar energy.", "सूर्य से प्राप्त ऊर्जा सौर ऊर्जा है।"),
+        q('Verb in the sentence "Ram runs fast" is:', '"Ram runs fast" वाक्य में verb है:', ["Ram", "runs", "fast", "daily"], 1, "English", '"Runs" shows the action — it is the verb.', '"Runs" क्रिया दिखाता है — यही verb है।'),
+        q("Perimeter of a rectangle 12 cm × 8 cm is:", "12 cm × 8 cm आयत का perimeter है:", ["40 cm", "20 cm", "96 cm", "24 cm"], 0, "Maths", "Perimeter = 2(12+8) = 40 cm.", "Perimeter = 2(12+8) = 40 cm।"),
+        q("Which metal is liquid at room temperature?", "कमरे के तापमान पर द्रव धातु कौन-सी है?", ["Iron", "Mercury", "Copper", "Aluminium"], 1, "Science", "Mercury is liquid at room temperature.", "Mercury कमरे के तापमान पर द्रव है।"),
+        q("Synonym of 'happy' is:", "'happy' का पर्यायवाची है:", ["Sad", "Joyful", "Angry", "Tired"], 1, "English", "Happy means joyful.", "Happy का अर्थ joyful है।"),
+        q("1000 metres is equal to:", "1000 मीटर बराबर है:", ["10 km", "1 km", "100 km", "0.1 km"], 1, "Maths", "1000 m = 1 km.", "1000 m = 1 km।")
+      ]
+    },
+    {
+      trackId: "emrs_selection",
+      level: "foundation",
+      titleEn: "EMRS Selection Test",
+      titleHi: "EMRS चयन परीक्षा",
+      patternEn: "Eklavya Model Residential Schools (EMRS) selection for Class 6, 9 and 11, primarily for ST students. Paper generally covers Maths, Science, English/Hindi language and GK/reasoning at the previous-class level. Check the latest NESTS/EMRS notification for eligibility and pattern.",
+      patternHi: "एकलव्य मॉडल आवासीय विद्यालय (EMRS) चयन कक्षा 6, 9 और 11 के लिए, मुख्यतः ST छात्रों हेतु। पेपर में सामान्यतः गणित, विज्ञान, English/Hindi भाषा और GK/reasoning पिछली कक्षा के स्तर पर आते हैं। पात्रता व पैटर्न हेतु नवीनतम NESTS/EMRS सूचना देखें।",
+      testDurationMinutes: 10,
+      notes: [
+        n(
+          "Maths foundation",
+          "गणित आधार",
+          [
+            "Percentages, HCF-LCM, fractions and averages at Class 5/8 level are the core.",
+            "Roman numerals and measurement conversions appear every year.",
+            "Word problems on money and measurement need careful unit checks.",
+            "App Class 6–9 Maths notes + practice bank cover this syllabus."
+          ],
+          [
+            "प्रतिशत, HCF-LCM, भिन्न और औसत — कक्षा 5/8 स्तर पर मुख्य भाग हैं।",
+            "Roman अंक और मापन रूपांतरण हर साल आते हैं।",
+            "पैसे और मापन के शब्द प्रश्नों में unit जाँच ज़रूरी है।",
+            "ऐप के कक्षा 6–9 Maths notes + practice bank यह syllabus कवर करते हैं।"
+          ]
+        ),
+        n(
+          "Science & Environment",
+          "विज्ञान व पर्यावरण",
+          [
+            "Air, water, living beings and simple machines — NCERT Class 6–8 level.",
+            "Oxygen supports burning; CO₂ is used by plants in photosynthesis.",
+            "Largest mammal (blue whale) and largest bird facts are frequently asked.",
+            "Environment days and sanitation topics are part of EMRS awareness."
+          ],
+          [
+            "वायु, जल, सजीव और सरल मशीनें — NCERT कक्षा 6–8 स्तर पर।",
+            "Oxygen जलने में सहायक है; CO₂ पौधे प्रकाश संश्लेषण में उपयोग करते हैं।",
+            "सबसे बड़ा स्तनधारी (blue whale) और सबसे बड़ी चिड़िया के तथ्य अक्सर पूछे जाते हैं।",
+            "पर्यावरण दिवस और स्वच्छता विषय EMRS जागरूकता का भाग हैं।"
+          ]
+        ),
+        n(
+          "Language & GK",
+          "भाषा व GK",
+          [
+            "Antonyms/synonyms and comprehension in Hindi/English both matter.",
+            "Tribal culture, local heroes and state GK appear in EMRS papers.",
+            "Continents, oceans and Indian states one-liners revise weekly.",
+            "Read the question paper medium carefully — bilingual options are common."
+          ],
+          [
+            "Hindi/English दोनों में विलोम/पर्यायवाची और comprehension महत्वपूर्ण है।",
+            "EMRS पेपर में आदिवासी संस्कृति, स्थानीय नायक और राज्य GK आते हैं।",
+            "महाद्वीप, महासागर और भारतीय राज्य one-liners साप्ताहिक दोहराएँ।",
+            "प्रश्न-पत्र का माध्यम ध्यान से पढ़ें — द्विभाषी विकल्प आम हैं।"
+          ]
+        )
+      ],
+      revision: [
+        r("Percentage", "प्रतिशत", "25% of 160 = 40 (160/4).", "160 का 25% = 40 (160/4)।"),
+        r("Burning needs O₂", "जलने को O₂ चाहिए", "Oxygen supports burning; CO₂ extinguishes fire.", "Oxygen जलने में सहायक है; CO₂ आग बुझाता है।"),
+        r("Blue whale", "Blue whale", "Blue whale is the largest mammal on Earth.", "Blue whale पृथ्वी का सबसे बड़ा स्तनधारी है।"),
+        r("Barometer", "Barometer", "Barometer measures atmospheric pressure.", "Barometer वायुदाब मापता है।"),
+        r("Continents", "महाद्वीप", "There are 7 continents on Earth.", "पृथ्वी पर 7 महाद्वीप हैं।"),
+        r("Antonyms", "विलोम", "Permanent ↔ Temporary; Ancient ↔ Modern.", "Permanent ↔ Temporary; Ancient ↔ Modern।")
+      ],
+      pyq: [
+        q("25% of 160 is:", "160 का 25% है:", ["30", "40", "50", "20"], 1, "Maths", "25% = 1/4, and 160/4 = 40.", "25% = 1/4, और 160/4 = 40।"),
+        q("Which gas is needed for burning?", "जलने के लिए कौन-सी गैस आवश्यक है?", ["Carbon dioxide", "Oxygen", "Nitrogen", "Hydrogen"], 1, "Science", "Oxygen supports burning.", "Oxygen जलने में सहायक है।"),
+        q("Largest mammal in the world is:", "विश्व का सबसे बड़ा स्तनधारी है:", ["Elephant", "Blue whale", "Giraffe", "Horse"], 1, "Science", "The blue whale is the largest mammal.", "Blue whale सबसे बड़ा स्तनधारी है।"),
+        q("Antonym of 'permanent' is:", "'permanent' का विलोम है:", ["Temporary", "Lasting", "Stable", "Fixed"], 0, "English", "Permanent means lasting; opposite is temporary.", "Permanent का अर्थ स्थायी; विलोम temporary है।"),
+        q("HCF of 18 and 24 is:", "18 और 24 का HCF है:", ["8", "6", "12", "4"], 1, "Maths", "Common factors: 1,2,3,6 — HCF is 6.", "उभय गुणनखंड: 1,2,3,6 — HCF 6 है।"),
+        q("Barometer measures:", "Barometer मापता है:", ["Temperature", "Pressure", "Speed", "Weight"], 1, "Science", "Barometer measures atmospheric pressure.", "Barometer वायुदाब मापता है।"),
+        q("Roman numeral for 5 is:", "5 का Roman अंक है:", ["V", "X", "L", "D"], 0, "Maths", "5 = V, 10 = X, 50 = L, 500 = D.", "5 = V, 10 = X, 50 = L, 500 = D।"),
+        q("Number of continents on Earth is:", "पृथ्वी पर महाद्वीपों की संख्या है:", ["5", "6", "7", "8"], 2, "GK", "There are 7 continents.", "7 महाद्वीप हैं।")
+      ]
+    },
+    {
+      trackId: "private_school_olympiads",
+      level: "foundation",
+      titleEn: "School Olympiads (SOF, SilverZone, Unified Council, Kangaroo, Bebras)",
+      titleHi: "स्कूल ओलंपियाड (SOF, SilverZone, Unified Council, Kangaroo, Bebras)",
+      patternEn: "School-level olympiads for Class 1–10 run by private organisers (SOF IMO/NSO/IEO/IGKO, SilverZone iOM/iOS/iOEL, Unified Council NSTSE/UIMO/UIEO/UICO, Math Kangaroo and Bebras Challenge). Registration is through school or the organiser; papers are class-specific MCQ of about 60 minutes.",
+      patternHi: "कक्षा 1–10 के लिए private organisers द्वारा स्कूल-स्तरीय ओलंपियाड (SOF IMO/NSO/IEO/IGKO, SilverZone iOM/iOS/iOEL, Unified Council NSTSE/UIMO/UIEO/UICO, Math Kangaroo और Bebras Challenge)। पंजीकरण स्कूल/आयोजक द्वारा होता है; पेपर कक्षा-अनुसार MCQ लगभग 60 मिनट के होते हैं।",
+      testDurationMinutes: 10,
+      notes: [
+        n(
+          "How school olympiads differ",
+          "स्कूल ओलंपियाड कैसे अलग हैं",
+          [
+            "Questions stay close to the school syllabus plus reasoning/HOTS sections.",
+            "IMO/NSO top-performer sections (achievers) need deeper topic clarity.",
+            "IEO/IGKO test expression and current awareness, not just grammar rules.",
+            "These certificates help in school records — they do not replace JNVST/AISSEE/NSEJS."
+          ],
+          [
+            "प्रश्न स्कूल syllabus के निकट रहते हैं, साथ में reasoning/HOTS भाग होता है।",
+            "IMO/NSO के achievers भाग के लिए topic की गहरी समझ चाहिए।",
+            "IEO/IGKO अभिव्यक्ति और जागरूकता परखते हैं, सिर्फ़ grammar नियम नहीं।",
+            "ये प्रमाणपत्र स्कूल records में काम आते हैं — JNVST/AISSEE/NSEJS का विकल्प नहीं हैं।"
+          ]
+        ),
+        n(
+          "Subject strategy",
+          "विषय रणनीति",
+          [
+            "Maths: squares, tables and mental maths give free marks in IMO/UIMO.",
+            "Science: diagrams and one-line facts (boiling point, organ functions).",
+            "English: sentence correction and comprehension carry high weightage.",
+            "Computer (ICSO/NCO/Bebras): basics of hardware, internet and logical thinking."
+          ],
+          [
+            "गणित: वर्ग, पहाड़े और mental maths IMO/UIMO में मुफ़्त अंक देते हैं।",
+            "विज्ञान: चित्र और one-line facts (क्वथनांक, अंगों के कार्य)।",
+            "English: वाक्य शुद्धि और comprehension का वज़न अधिक होता है।",
+            "Computer (ICSO/NCO/Bebras): hardware, internet और तार्किक सोच की मूल बातें।"
+          ]
+        ),
+        n(
+          "Registration & preparation",
+          "पंजीकरण व तैयारी",
+          [
+            "Register only through your school or the organiser official website.",
+            "Download/sample papers of your class from the organiser before the exam.",
+            "Revise the full school syllabus first week, then achievers/HOTS in the second.",
+            "Keep Olympiad dates in diary — SOF/NSTSE exams usually run Sep–Jan."
+          ],
+          [
+            "पंजीकरण केवल अपने स्कूल या आयोजक की official website से करें।",
+            "परीक्षा से पहले आयोजक से अपनी कक्षा के sample papers लें।",
+            "पहले सप्ताह पूरा स्कूल syllabus, दूसरे सप्ताह achievers/HOTS दोहराएँ।",
+            "Olympiad तिथियाँ diary में रखें — SOF/NSTSE परीक्षाएँ आमतौर पर Sep–Jan होती हैं।"
+          ]
+        )
+      ],
+      revision: [
+        r("Fibonacci", "Fibonacci", "1, 1, 2, 3, 5, 8, 13 — each term is sum of previous two.", "1, 1, 2, 3, 5, 8, 13 — हर पद पिछले दो का योग है।"),
+        r("Boiling point", "क्वथनांक", "Water boils at 100°C at sea level.", "पानी समुद्र तल पर 100°C पर उबलता है।"),
+        r("Heart", "हृदय", "The heart pumps blood to the whole body.", "हृदय पूरे शरीर में रक्त पंप करता है।"),
+        r("CPU", "CPU", "CPU is called the brain of the computer.", "CPU को कंप्यूटर का मस्तिष्क कहा जाता है।"),
+        r("Sahara", "Sahara", "Sahara is the largest hot desert of the world.", "Sahara विश्व का सबसे बड़ा गर्म मरुस्थल है।"),
+        r("Yen", "Yen", "Currency of Japan is the Yen (¥).", "Japan की मुद्रा Yen (¥) है।")
+      ],
+      pyq: [
+        q("Next number in series: 1, 1, 2, 3, 5, 8, ?", "श्रेणी की अगली संख्या: 1, 1, 2, 3, 5, 8, ?", ["11", "12", "13", "10"], 2, "Maths (IMO)", "Fibonacci series: 5+8 = 13.", "Fibonacci श्रेणी: 5+8 = 13।"),
+        q("Which organ pumps blood in the body?", "शरीर में रक्त पंप करने वाला अंग है:", ["Liver", "Heart", "Lung", "Kidney"], 1, "Science (NSO)", "The heart pumps blood through the body.", "हृदय शरीर में रक्त पंप करता है।"),
+        q("Choose the correct sentence:", "सही वाक्य चुनें:", ["She go to school daily.", "She goes to school daily.", "She going school daily.", "She goes school daily yesterday."], 1, "English (IEO)", '"She goes" is correct because the subject is third person singular.', '"She goes" सही है क्योंकि subject third person singular है।'),
+        q("Largest hot desert in the world is:", "विश्व का सबसे बड़ा गर्म मरुस्थल है:", ["Gobi", "Sahara", "Thar", "Kalahari"], 1, "GK (IGKO)", "The Sahara is the largest hot desert.", "Sahara सबसे बड़ा गर्म मरुस्थल है।"),
+        q("CPU is called the:", "CPU को कहा जाता है:", ["Brain of computer", "Storage of computer", "Input of computer", "Output of computer"], 0, "Computer", "CPU processes instructions — the brain of the computer.", "CPU निर्देशों को संसाधित करता है — कंप्यूटर का मस्तिष्क।"),
+        q("12 × 12 equals:", "12 × 12 बराबर है:", ["124", "144", "114", "121"], 1, "Maths", "12 × 12 = 144 (12²).", "12 × 12 = 144 (12²)।"),
+        q("Boiling point of water at sea level is:", "समुद्र तल पर पानी का क्वथनांक है:", ["80°C", "90°C", "100°C", "120°C"], 2, "Science", "Water boils at 100°C at sea level.", "पानी समुद्र तल पर 100°C पर उबलता है।"),
+        q("Currency of Japan is:", "Japan की मुद्रा है:", ["Won", "Yuan", "Yen", "Ringgit"], 2, "GK", "Japan uses the Yen.", "Japan Yen मुद्रा उपयोग करता है।")
+      ]
+    }
+  ];
+  const packById = new Map(EXAM_TRACK_PACKS.map((p) => [p.trackId, p]));
+  function getExamTrackPackById(trackId) {
+    return packById.get(trackId);
+  }
+  const STYLE = `<style>
+.ep-card{background:#fff;border:2px solid #f59e0b;border-radius:16px;padding:14px;margin:14px 0;color:#0f172a;box-shadow:0 6px 20px rgba(15,23,42,.12)}
+.ep-card.ep-foundation{border-color:#2563eb}
+.ep-head{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.ep-title{font-size:17px;font-weight:900;margin:0}
+.ep-badge{display:inline-block;font-size:11px;font-weight:900;border-radius:20px;padding:3px 10px;background:#f59e0b;color:#221a02}
+.ep-foundation .ep-badge{background:#2563eb;color:#fff}
+.ep-pattern{font-size:12.5px;color:#475569;margin:8px 0 4px;line-height:1.5}
+.ep-note{font-size:11.5px;color:#94a3b8;margin:0 0 10px}
+.ep-select{font-size:13px;padding:7px 9px;border-radius:10px;border:1.5px solid #cbd5e1;background:#f8fafc;max-width:100%}
+.ep-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.ep-tab{border:1.5px solid #cbd5e1;background:#f8fafc;color:#334155;font-weight:700;font-size:13px;border-radius:20px;padding:7px 13px;cursor:pointer}
+.ep-tab.ep-active{background:#0f172a;color:#fff;border-color:#0f172a}
+.ep-panel{display:block}
+.ep-panel.ep-hidden{display:none}
+.ep-h4{font-size:14px;margin:12px 0 4px;color:#0f172a}
+.ep-ul{margin:4px 0 8px;padding-left:18px;font-size:13px;line-height:1.6;color:#334155}
+.ep-openbtn{border:1.5px solid #0f172a;background:#0f172a;color:#fff;font-weight:700;font-size:12.5px;border-radius:10px;padding:8px 12px;cursor:pointer;margin-top:6px}
+.ep-q{background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:11px;margin:9px 0}
+.ep-qtext{font-weight:700;font-size:13.5px;margin:0 0 8px}
+.ep-subj{font-size:10.5px;font-weight:900;color:#b45309;text-transform:uppercase;letter-spacing:.04em}
+.ep-opts{display:grid;gap:6px}
+.ep-opt{text-align:left;border:1.5px solid #cbd5e1;background:#fff;border-radius:10px;padding:8px 10px;font-size:13px;cursor:pointer;color:#0f172a}
+.ep-opt.ep-correct{background:#dcfce7;border-color:#16a34a;color:#14532d;font-weight:700}
+.ep-opt.ep-wrong{background:#fee2e2;border-color:#dc2626;color:#7f1d1d;font-weight:700}
+.ep-opt.ep-chosen{border-color:#0f172a;background:#e2e8f0;font-weight:700}
+.ep-explain{display:none;font-size:12.5px;color:#334155;background:#fff;border:1px dashed #94a3b8;border-radius:10px;padding:8px 10px;margin-top:8px;line-height:1.5}
+.ep-explain.ep-show{display:block}
+.ep-score{font-size:13px;font-weight:800;color:#0f172a;margin:4px 0}
+.ep-rev{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:9px;margin-top:8px}
+.ep-revcard{background:#fffbeb;border:1px solid #fde68a;border-radius:12px;padding:10px}
+.ep-revcard b{display:block;font-size:12.5px;color:#92400e;margin-bottom:4px}
+.ep-revcard span{font-size:12.5px;color:#334155;line-height:1.5}
+.ep-timer{font-size:15px;font-weight:900;color:#b91c1c}
+.ep-result{display:none;background:#eff6ff;border:1.5px solid #2563eb;border-radius:12px;padding:10px;font-weight:800;font-size:14px;margin:10px 0}
+.ep-result.ep-show{display:block}
+</style>`;
+  function questionHtml(qItem, isEn, idx) {
+    const qText = isEn ? qItem.qEn : qItem.qHi;
+    const explain = isEn ? qItem.explainEn : qItem.explainHi;
+    const opts = qItem.options.map(
+      (op, oi) => `<button type="button" class="ep-opt" data-ep-opt data-correct="${oi === qItem.answer ? "1" : "0"}">${String.fromCharCode(65 + oi)}. ${esc(op)}</button>`
+    ).join("");
+    return `<div class="ep-q" data-ep-question>
+    <div class="ep-subj">${esc(qItem.subject)} · Q${idx + 1}</div>
+    <p class="ep-qtext">${esc(qText)}</p>
+    <div class="ep-opts">${opts}</div>
+    <div class="ep-explain" data-ep-explain>${esc(explain)}</div>
+  </div>`;
+  }
+  function renderExamPackHtml(pack, opts) {
+    const { isEn, selectedTrackId } = opts;
+    const isTop = pack.level === "top";
+    const title = isEn ? pack.titleEn : pack.titleHi;
+    const pattern = isEn ? pack.patternEn : pack.patternHi;
+    const groupLabel = (lvl) => {
+      const packs = EXAM_TRACK_PACKS.filter((p) => p.level === lvl);
+      const label = lvl === "top" ? isEn ? "⭐ Top Level — Under-10 National Exams" : "⭐ टॉप लेवल — 10वीं से नीचे राष्ट्रीय परीक्षाएँ" : isEn ? "Foundation / State / School Olympiads" : "Foundation / राज्य / स्कूल ओलंपियाड";
+      const options = packs.map((p) => `<option value="${esc(p.trackId)}" ${p.trackId === selectedTrackId ? "selected" : ""}>${esc(isEn ? p.titleEn : p.titleHi)}</option>`).join("");
+      return `<optgroup label="${esc(label)}">${options}</optgroup>`;
+    };
+    const tabs = [
+      { id: "notes", en: "📚 Notes", hi: "📚 Notes" },
+      { id: "pyq", en: "📝 PYQ Practice", hi: "📝 PYQ अभ्यास" },
+      { id: "revision", en: "🔁 Revision", hi: "🔁 Revision" },
+      { id: "test", en: "⏱️ Mock Test", hi: "⏱️ Mock Test" }
+    ];
+    const notesHtml = pack.notes.map((note) => {
+      const bullets = (isEn ? note.bulletsEn : note.bulletsHi).map((b) => `<li>${esc(b)}</li>`).join("");
+      return `<h4 class="ep-h4">${esc(isEn ? note.titleEn : note.titleHi)}</h4><ul class="ep-ul">${bullets}</ul>`;
+    }).join("");
+    const pyqHtml = pack.pyq.map((item, i) => questionHtml(item, isEn, i)).join("");
+    const testHtml = pack.pyq.map((item, i) => questionHtml(item, isEn, i)).join("");
+    const revisionHtml = pack.revision.map(
+      (card) => `<div class="ep-revcard"><b>${esc(isEn ? card.titleEn : card.titleHi)}</b><span>${esc(isEn ? card.factEn : card.factHi)}</span></div>`
+    ).join("");
+    return `${STYLE}
+<section class="ep-card ${isTop ? "" : "ep-foundation"}" aria-label="${esc(title)}">
+  <div class="ep-head">
+    <div>
+      <span class="ep-badge">${isTop ? isEn ? "⭐ TOP LEVEL" : "⭐ टॉप लेवल" : isEn ? "FOUNDATION" : "FOUNDATION"}</span>
+      <h3 class="ep-title">${esc(title)} — ${isEn ? "Exam Pack" : "Exam Pack"}</h3>
+    </div>
+    <select class="ep-select" data-ep-select aria-label="${isEn ? "Select exam track" : "परीक्षा ट्रैक चुनें"}">
+      ${groupLabel("top")}
+      ${groupLabel("foundation")}
+    </select>
+  </div>
+  <p class="ep-pattern">${esc(pattern)}</p>
+  <p class="ep-note">${isEn ? "PYQ section = previous-year pattern practice questions made for this app (not official paper copies). Mock Test is the same pattern, timed." : "PYQ भाग = पिछले वर्ष के pattern पर इस ऐप के लिए बने practice प्रश्न (official paper की copy नहीं)। Mock Test उसी pattern का timed version है।"}</p>
+  <div class="ep-tabs" role="tablist">
+    ${tabs.map((tb, i) => `<button type="button" class="ep-tab ${i === 0 ? "ep-active" : ""}" data-ep-tab="${tb.id}">${esc(isEn ? tb.en : tb.hi)}</button>`).join("")}
+  </div>
+
+  <div class="ep-panel" data-ep-panel="notes">
+    ${notesHtml}
+    <button type="button" class="ep-openbtn" data-ep-open-tab="notes">${isEn ? "Open full class notes →" : "पूरे कक्षा notes खोलें →"}</button>
+  </div>
+
+  <div class="ep-panel ep-hidden" data-ep-panel="pyq" data-ep-quiz="pyq">
+    <div class="ep-score" data-ep-score>0 / ${pack.pyq.length} · ${isEn ? "Attempted: 0" : "प्रयास: 0"}</div>
+    ${pyqHtml}
+    <button type="button" class="ep-openbtn" data-ep-open-tab="revision">${isEn ? "Now revise these topics →" : "अब इन topics की revision करें →"}</button>
+  </div>
+
+  <div class="ep-panel ep-hidden" data-ep-panel="revision">
+    <div class="ep-rev">${revisionHtml}</div>
+    <button type="button" class="ep-openbtn" data-ep-open-tab="revision">${isEn ? "Open Quick Revision mode →" : "Quick Revision mode खोलें →"}</button>
+  </div>
+
+  <div class="ep-panel ep-hidden" data-ep-panel="test">
+    <p class="ep-pattern">
+      ${isEn ? `Mock Test: ${pack.pyq.length} questions · ${pack.testDurationMinutes} minutes · 1 mark each. Select one option per question, then Submit.` : `Mock Test: ${pack.pyq.length} प्रश्न · ${pack.testDurationMinutes} मिनट · हर प्रश्न 1 अंक। हर प्रश्न में एक विकल्प चुनें, फिर Submit करें।`}
+    </p>
+    <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+      <button type="button" class="ep-openbtn" data-ep-start-test>${isEn ? "▶ Start Test" : "▶ Test शुरू करें"}</button>
+      <button type="button" class="ep-openbtn" data-ep-submit-test style="background:#fff;color:#0f172a">${isEn ? "Submit Test" : "Test Submit करें"}</button>
+      <span class="ep-timer" data-ep-timer>${String(pack.testDurationMinutes).padStart(2, "0")}:00</span>
+    </div>
+    <div class="ep-result" data-ep-result></div>
+    <div data-ep-quiz="test" data-duration-sec="${pack.testDurationMinutes * 60}">${testHtml}</div>
+    <button type="button" class="ep-openbtn" data-ep-open-tab="tests">${isEn ? "Open full Test Engine →" : "पूरा Test Engine खोलें →"}</button>
+  </div>
+</section>`;
+  }
+  let activeEpTimer;
+  function stopEpTimer() {
+    if (activeEpTimer !== void 0) {
+      window.clearInterval(activeEpTimer);
+      activeEpTimer = void 0;
+    }
+  }
+  function updatePyqScore(quizEl) {
+    const scoreEl = quizEl.querySelector("[data-ep-score]");
+    if (!scoreEl) return;
+    let correct = 0;
+    let attempted = 0;
+    quizEl.querySelectorAll("[data-ep-question]").forEach((qEl) => {
+      const sel = qEl.dataset.epSelected;
+      if (sel !== void 0 && sel !== "") {
+        attempted += 1;
+        const chosenBtn = qEl.querySelectorAll("[data-ep-opt]")[Number(sel)];
+        if (chosenBtn && chosenBtn.dataset.correct === "1") correct += 1;
+      }
+    });
+    const total = quizEl.querySelectorAll("[data-ep-question]").length;
+    scoreEl.textContent = `${correct} / ${total} · Attempted: ${attempted}`;
+  }
+  function submitEpTest(quizEl, root) {
+    stopEpTimer();
+    let correct = 0;
+    let attempted = 0;
+    quizEl.querySelectorAll("[data-ep-question]").forEach((qEl) => {
+      const sel = qEl.dataset.epSelected;
+      const opts = Array.from(qEl.querySelectorAll("[data-ep-opt]"));
+      opts.forEach((btn) => {
+        btn.classList.remove("ep-chosen");
+        if (btn.dataset.correct === "1") btn.classList.add("ep-correct");
+      });
+      if (sel !== void 0 && sel !== "") {
+        attempted += 1;
+        const chosenBtn = opts[Number(sel)];
+        if (chosenBtn && chosenBtn.dataset.correct === "1") correct += 1;
+        else if (chosenBtn) chosenBtn.classList.add("ep-wrong");
+      }
+      const explain = qEl.querySelector("[data-ep-explain]");
+      if (explain) explain.classList.add("ep-show");
+    });
+    const total = quizEl.querySelectorAll("[data-ep-question]").length;
+    const resultEl = root.querySelector("[data-ep-result]");
+    if (resultEl) {
+      resultEl.textContent = `Score: ${correct} / ${total} · Attempted: ${attempted} · ${Math.round(correct / Math.max(1, total) * 100)}%`;
+      resultEl.classList.add("ep-show");
+    }
+  }
+  function bindExamPackEvents(root, callbacks = {}) {
+    const doc = root.querySelectorAll ? root : document;
+    doc.querySelectorAll("[data-ep-select]").forEach((sel) => {
+      sel.addEventListener("change", () => {
+        if (callbacks.onTrackChange && sel.value) callbacks.onTrackChange(sel.value);
+      });
+    });
+    doc.querySelectorAll("[data-ep-tab]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const card = btn.closest(".ep-card");
+        if (!card) return;
+        const target = btn.dataset.epTab;
+        card.querySelectorAll("[data-ep-tab]").forEach((b) => b.classList.toggle("ep-active", b === btn));
+        card.querySelectorAll("[data-ep-panel]").forEach((panel) => {
+          panel.classList.toggle("ep-hidden", panel.dataset.epPanel !== target);
+        });
+      });
+    });
+    doc.querySelectorAll("[data-ep-open-tab]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const tab = btn.dataset.epOpenTab;
+        if (tab === "notes" || tab === "revision" || tab === "tests") callbacks.onOpenTab?.(tab);
+      });
+    });
+    doc.querySelectorAll("[data-ep-opt]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const qEl = btn.closest("[data-ep-question]");
+        const quizEl = btn.closest("[data-ep-quiz]");
+        if (!qEl || !quizEl) return;
+        const opts = Array.from(qEl.querySelectorAll("[data-ep-opt]"));
+        const idx = opts.indexOf(btn);
+        qEl.dataset.epSelected = String(idx);
+        const isTest = quizEl.dataset.epQuiz === "test";
+        const submitted = quizEl.dataset.epSubmitted === "1";
+        opts.forEach((o) => o.classList.remove("ep-chosen", "ep-correct", "ep-wrong"));
+        if (isTest && !submitted) {
+          btn.classList.add("ep-chosen");
+        } else {
+          opts.forEach((o) => {
+            if (o.dataset.correct === "1") o.classList.add("ep-correct");
+          });
+          if (btn.dataset.correct !== "1") btn.classList.add("ep-wrong");
+          const explain = qEl.querySelector("[data-ep-explain]");
+          if (explain) explain.classList.add("ep-show");
+          updatePyqScore(quizEl);
+        }
+      });
+    });
+    doc.querySelectorAll("[data-ep-start-test]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const card = btn.closest(".ep-card");
+        const quizEl = card?.querySelector('[data-ep-quiz="test"]');
+        const timerEl = card?.querySelector("[data-ep-timer]");
+        if (!card || !quizEl || !timerEl) return;
+        stopEpTimer();
+        quizEl.dataset.epSubmitted = "";
+        quizEl.querySelectorAll("[data-ep-question]").forEach((qEl) => {
+          qEl.dataset.epSelected = "";
+          qEl.querySelectorAll("[data-ep-opt]").forEach((o) => o.classList.remove("ep-chosen", "ep-correct", "ep-wrong"));
+          qEl.querySelector("[data-ep-explain]")?.classList.remove("ep-show");
+        });
+        const resultEl = card.querySelector("[data-ep-result]");
+        resultEl?.classList.remove("ep-show");
+        let remaining = Number(quizEl.dataset.durationSec || 600);
+        const renderTimer = () => {
+          const mm = String(Math.floor(remaining / 60)).padStart(2, "0");
+          const ss = String(remaining % 60).padStart(2, "0");
+          timerEl.textContent = `${mm}:${ss}`;
+        };
+        renderTimer();
+        activeEpTimer = window.setInterval(() => {
+          remaining -= 1;
+          if (remaining <= 0) {
+            quizEl.dataset.epSubmitted = "1";
+            submitEpTest(quizEl, card);
+            return;
+          }
+          renderTimer();
+        }, 1e3);
+      });
+    });
+    doc.querySelectorAll("[data-ep-submit-test]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const card = btn.closest(".ep-card");
+        const quizEl = card?.querySelector('[data-ep-quiz="test"]');
+        if (!card || !quizEl) return;
+        quizEl.dataset.epSubmitted = "1";
+        submitEpTest(quizEl, card);
+      });
+    });
   }
   function bootPortalRuntime(shared) {
     const {
@@ -3470,7 +4604,11 @@
       renderQuestionStatusBadgeHtml: _sharedRenderQuestionStatusBadgeHtml,
       renderCbtPaletteLegendHtml: _sharedRenderCbtPaletteLegendHtml,
       renderCbtSubmitSummaryTableHtml: _sharedRenderCbtSubmitSummaryTableHtml,
-      renderHistoryAttemptCardHtml: _sharedRenderHistoryAttemptCardHtml
+      renderHistoryAttemptCardHtml: _sharedRenderHistoryAttemptCardHtml,
+      EXAM_TRACK_PACKS: _SHARED_EXAM_TRACK_PACKS,
+      getExamTrackPackById: _sharedGetExamTrackPackById,
+      renderExamPackHtml: _sharedRenderExamPackHtml,
+      bindExamPackEvents: _sharedBindExamPackEvents
     } = shared;
     const params = new URLSearchParams(window.location.search);
     const MODE = params.get("mode") || "dashboard";
@@ -3481,6 +4619,12 @@
     const practiceExtraBank = /* @__PURE__ */ new Map();
     const subjectChapterCache = /* @__PURE__ */ new Map();
     let practiceSetsCatalogCache = null;
+    let portalExamPackTrackId = "navodaya_jnvst";
+    try {
+      const savedEp = window.localStorage.getItem("abhyasos_exam_pack_track_v1");
+      if (savedEp) portalExamPackTrackId = savedEp;
+    } catch (_e) {
+    }
     let studyMedium = window.AndroidBridge && window.AndroidBridge.getStudyMedium && window.AndroidBridge.getStudyMedium() === "en" ? "en" : "hi";
     let activeLanguageSubject = window.AndroidBridge && window.AndroidBridge.getActiveLanguageSubject && window.AndroidBridge.getActiveLanguageSubject() === "urdu" ? "urdu" : "hindi";
     let enabledSubjectsSet = null;
@@ -3906,7 +5050,7 @@
           }
         }
         if (typeof fetch === "function") {
-          fetch("./notes_data/topic_taxonomy.json").then((r) => r.ok ? r.json() : {}).then((data) => {
+          fetch("./notes_data/topic_taxonomy.json").then((r2) => r2.ok ? r2.json() : {}).then((data) => {
             if (data && typeof data === "object") portalTopicTaxonomy = data;
           }).catch(() => {
           });
@@ -4044,23 +5188,23 @@
       quickRev.mistakes = quickRev.mistakes.slice(0, 80);
       persistQuickRev();
     }
-    function recordSubjectiveMistakePortal(subjectId, chapterId, q, kind, graded, meta) {
-      if (!q || !q.question) return;
+    function recordSubjectiveMistakePortal(subjectId, chapterId, q2, kind, graded, meta) {
+      if (!q2 || !q2.question) return;
       const cid = chapterId;
-      const id = `subj_${kind}_${subjectId}_${cid}_${hashStr2(String(q.question).slice(0, 80))}`;
+      const id = `subj_${kind}_${subjectId}_${cid}_${hashStr2(String(q2.question).slice(0, 80))}`;
       const existingIdx = quickRev.mistakes.findIndex((x) => x.id === id);
-      const resolved = meta && meta.subTopicLabel ? meta : resolveQuestionSubTopicPortal(subjectId, cid, `${q.question || ""} ${q.questionEn || ""}`, useEnglishFor(subjectId));
+      const resolved = meta && meta.subTopicLabel ? meta : resolveQuestionSubTopicPortal(subjectId, cid, `${q2.question || ""} ${q2.questionEn || ""}`, useEnglishFor(subjectId));
       const entry = {
         id,
         subjectId,
         chapterId: cid,
         kind,
-        question: q.question || "",
-        questionEn: q.questionEn || "",
+        question: q2.question || "",
+        questionEn: q2.questionEn || "",
         options: [],
         correctIndex: -1,
-        modelPoints: subjPointsList(q, false),
-        modelPointsEn: subjPointsList(q, true),
+        modelPoints: subjPointsList(q2, false),
+        modelPointsEn: subjPointsList(q2, true),
         missedPoints: graded && Array.isArray(graded.missedPoints) ? graded.missedPoints.slice(0, 6) : [],
         awardedScore: graded ? graded.score : 0,
         maxMarks: graded ? graded.maxMarks : kind === "long" ? 5 : 2,
@@ -4068,7 +5212,7 @@
         subTopicCode: resolved.subTopicCode || "",
         subTopicLabel: resolved.subTopicLabel || "",
         unitLabel: resolved.unitLabel || "",
-        year: q.year || "",
+        year: q2.year || "",
         missedAt: Date.now()
       };
       if (existingIdx >= 0) quickRev.mistakes.splice(existingIdx, 1);
@@ -4393,13 +5537,13 @@
       });
       const expMcqs = ch.expected2027 && Array.isArray(ch.expected2027.mcqs) && ch.expected2027.mcqs.length ? ch.expected2027.mcqs : Array.isArray(ch.mcqs) ? ch.mcqs : [];
       expMcqs.slice(0, 6).forEach(function(m, idx) {
-        const q = mcqQuestionText(m, useEn);
+        const q2 = mcqQuestionText(m, useEn);
         const opts = mcqOptionsList(m, useEn);
         const ans = opts[Number(m.correctIndex) || 0] || "";
-        if (q && ans) {
+        if (q2 && ans) {
           items.push({
             label: t(`Board VVI Q${idx + 1}`, `बोर्ड VVI प्रश्न ${idx + 1}`),
-            text: `${q}. ${useEn ? "Correct answer:" : isUr ? "درست جواب:" : "सही उत्तर:"} ${ans}`,
+            text: `${q2}. ${useEn ? "Correct answer:" : isUr ? "درست جواب:" : "सही उत्तर:"} ${ans}`,
             lang
           });
         }
@@ -4615,8 +5759,8 @@
       });
       const tbl = useEn && ch.tableEn ? ch.tableEn : ch.table;
       if (tbl && Array.isArray(tbl.rows)) {
-        tbl.rows.slice(0, 4).forEach((r) => {
-          if (Array.isArray(r) && r.length >= 2) push(`${r[0]} → ${r.slice(1).join(" | ")}`);
+        tbl.rows.slice(0, 4).forEach((r2) => {
+          if (Array.isArray(r2) && r2.length >= 2) push(`${r2[0]} → ${r2.slice(1).join(" | ")}`);
         });
       }
       return out.slice(0, 6);
@@ -5107,15 +6251,15 @@ ${found}` : found;
         const pairs = [];
         const tbl = useEn && chapter.tableEn ? chapter.tableEn : chapter.table;
         if (tbl && Array.isArray(tbl.rows)) {
-          tbl.rows.forEach((r) => {
-            if (Array.isArray(r) && r.length >= 2) {
-              const l = String(r[0] || "").trim();
-              const v = String(r[1] || "").trim();
+          tbl.rows.forEach((r2) => {
+            if (Array.isArray(r2) && r2.length >= 2) {
+              const l = String(r2[0] || "").trim();
+              const v = String(r2[1] || "").trim();
               if (l.length >= 2 && v.length >= 2 && l !== v) {
                 pairs.push({
                   prompt: useEn ? `What corresponds to "${l}" in this chapter?` : isUrdu ? `"${l}" کا درست تعلق کس سے ہے؟` : `इस अध्याय में "${l}" का सही संबंध किससे है?`,
                   answer: v,
-                  detail: `${l}: ${r.slice(1).join(" · ")}`
+                  detail: `${l}: ${r2.slice(1).join(" · ")}`
                 });
               }
             }
@@ -5197,8 +6341,8 @@ ${found}` : found;
       session.finishedAt = Date.now();
       const total = Math.max(1, session.questions.length);
       let score = 0;
-      session.questions.forEach((q, i) => {
-        if (session.answers[i] === q.correctIndex) score++;
+      session.questions.forEach((q2, i) => {
+        if (session.answers[i] === q2.correctIndex) score++;
       });
       savePortalChapterQuizScore(session.subjectId, session.chapterId, score, total);
       recordTodayStudyDatePortal();
@@ -5207,14 +6351,14 @@ ${found}` : found;
       triggerCompletionPop(t(`Chapter Quiz: ${score}/${total} (${pct}%)`, `अध्याय क्विज़: ${score}/${total} (${pct}%)`));
     }
     function evaluatePortalChapterQuizPick(session, qIdx, optIdx) {
-      const q = session && session.questions[qIdx];
-      if (!q || session.answers[qIdx] !== void 0 || session.finished) return;
+      const q2 = session && session.questions[qIdx];
+      if (!q2 || session.answers[qIdx] !== void 0 || session.finished) return;
       session.answers[qIdx] = optIdx;
-      const ok = optIdx === q.correctIndex;
-      recordTopicAttempt(session.subjectId, session.chapterId, q.subTopicLabel, ok, Object.assign({}, q.subTopicMeta || {}, { lastSource: "mcq" }));
-      const mkId = `${session.subjectId}_${session.chapterId}_${hashStr2(String(q.rawMcq && q.rawMcq.question || q.question).slice(0, 80))}`;
+      const ok = optIdx === q2.correctIndex;
+      recordTopicAttempt(session.subjectId, session.chapterId, q2.subTopicLabel, ok, Object.assign({}, q2.subTopicMeta || {}, { lastSource: "mcq" }));
+      const mkId = `${session.subjectId}_${session.chapterId}_${hashStr2(String(q2.rawMcq && q2.rawMcq.question || q2.question).slice(0, 80))}`;
       if (ok) clearMistakeById(mkId);
-      else recordMistakeMcq(session.subjectId, session.chapterId, q.rawMcq, q.subTopicMeta);
+      else recordMistakeMcq(session.subjectId, session.chapterId, q2.rawMcq, q2.subTopicMeta);
       if (Object.keys(session.answers).length >= session.questions.length) {
         finalizePortalChapterQuiz(session);
       }
@@ -5254,7 +6398,7 @@ ${found}` : found;
         const sec = Math.max(1, Math.round(((session.finishedAt || Date.now()) - session.startedAt) / 1e3));
         const timeStr = sec >= 60 ? `${Math.floor(sec / 60)}m ${sec % 60}s` : `${sec}s`;
         const standing = pct >= 90 ? t("Board Ready", "बोर्ड तैयार") : pct >= 70 ? t("Proficient", "अच्छा प्रदर्शन") : pct >= 50 ? t("Developing", "अभ्यास जारी रखें") : t("Needs Revision", "पुनरावृत्ति आवश्यक");
-        const reviewRows = session.questions.map((q, i) => ({ q, i, picked: session.answers[i], ok: session.answers[i] === q.correctIndex })).filter((r) => session.reviewFilter === "missed" ? !r.ok : true);
+        const reviewRows = session.questions.map((q2, i) => ({ q: q2, i, picked: session.answers[i], ok: session.answers[i] === q2.correctIndex })).filter((r2) => session.reviewFilter === "missed" ? !r2.ok : true);
         return `
         ${header}
         <div class="cq-summary-metrics">
@@ -5271,19 +6415,19 @@ ${found}` : found;
           </div>
         </div>
         <div class="cq-review-list ${session.isUrdu ? "rtl-urdu" : ""}" ${session.isUrdu ? 'dir="rtl" lang="ur"' : ""}>
-          ${reviewRows.length === 0 ? `<div style="font-size:12.4px;color:var(--ok);font-weight:700;padding:8px 0;">✓ ${t("Perfect score! Zero missed questions.", "शानदार! कोई भी प्रश्न गलत नहीं हुआ।")}</div>` : reviewRows.map((r) => {
-          const pTxt = typeof r.picked === "number" && r.q.options[r.picked] ? `${letters[r.picked]}. ${r.q.options[r.picked]}` : t("Skipped", "छोड़ा गया");
-          const cTxt = `${letters[r.q.correctIndex] || "A"}. ${r.q.options[r.q.correctIndex] || ""}`;
+          ${reviewRows.length === 0 ? `<div style="font-size:12.4px;color:var(--ok);font-weight:700;padding:8px 0;">✓ ${t("Perfect score! Zero missed questions.", "शानदार! कोई भी प्रश्न गलत नहीं हुआ।")}</div>` : reviewRows.map((r2) => {
+          const pTxt = typeof r2.picked === "number" && r2.q.options[r2.picked] ? `${letters[r2.picked]}. ${r2.q.options[r2.picked]}` : t("Skipped", "छोड़ा गया");
+          const cTxt = `${letters[r2.q.correctIndex] || "A"}. ${r2.q.options[r2.q.correctIndex] || ""}`;
           return `<div class="cq-review-item">
                   <div class="cq-review-head" style="direction:ltr;">
-                    <span style="color:var(--muted);">Q${r.i + 1} · ${esc2(r.q.subTopicLabel)}</span>
-                    <span style="color:${r.ok ? "var(--ok)" : "var(--danger)"};">${r.ok ? `✓ ${t("Correct", "सही")}` : `✕ ${t("Incorrect", "गलत")}`}</span>
+                    <span style="color:var(--muted);">Q${r2.i + 1} · ${esc2(r2.q.subTopicLabel)}</span>
+                    <span style="color:${r2.ok ? "var(--ok)" : "var(--danger)"};">${r2.ok ? `✓ ${t("Correct", "सही")}` : `✕ ${t("Incorrect", "गलत")}`}</span>
                   </div>
-                  <div class="cq-review-q">${escMath2(r.q.question)}</div>
+                  <div class="cq-review-q">${escMath2(r2.q.question)}</div>
                   <div class="cq-review-ans">
-                    ${!r.ok ? `<div style="color:var(--danger);"><strong>${t("Your Answer:", "आपका उत्तर:")}</strong> ${escMath2(pTxt)}</div>` : ""}
+                    ${!r2.ok ? `<div style="color:var(--danger);"><strong>${t("Your Answer:", "आपका उत्तर:")}</strong> ${escMath2(pTxt)}</div>` : ""}
                     <div style="color:var(--ok);"><strong>${t("Correct NCERT Key:", "सही NCERT उत्तर:")}</strong> ${escMath2(cTxt)}</div>
-                    <div>${escMath2(r.q.explanation)}</div>
+                    <div>${escMath2(r2.q.explanation)}</div>
                   </div>
                 </div>`;
         }).join("")}
@@ -5304,10 +6448,10 @@ ${found}` : found;
       ${header}
       <div class="cq-progress-track"><div class="cq-progress-fill" style="transform:scaleX(${ratio});"></div></div>
       <div class="cq-num-strip">
-        ${session.questions.map((q, i) => {
+        ${session.questions.map((q2, i) => {
         const a = session.answers[i];
-        const cls = i === curIdx ? a === void 0 ? "current" : a === q.correctIndex ? "correct current" : "wrong current" : a === void 0 ? "" : a === q.correctIndex ? "correct" : "wrong";
-        const mk = a === void 0 ? "" : a === q.correctIndex ? "✓" : "✕";
+        const cls = i === curIdx ? a === void 0 ? "current" : a === q2.correctIndex ? "correct current" : "wrong current" : a === void 0 ? "" : a === q2.correctIndex ? "correct" : "wrong";
+        const mk = a === void 0 ? "" : a === q2.correctIndex ? "✓" : "✕";
         return `<button type="button" class="cq-num-btn ${cls}" data-rev-action="cq-jump" data-portal-cq-jump="${i}">${i + 1}${mk ? `<span>${mk}</span>` : ""}</button>`;
       }).join("")}
       </div>
@@ -5402,8 +6546,8 @@ ${found}` : found;
     function formatPortalFocusClock(sec) {
       const s = Math.max(0, Math.floor(sec));
       const m = Math.floor(s / 60);
-      const r = s % 60;
-      return `${String(m).padStart(2, "0")}:${String(r).padStart(2, "0")}`;
+      const r2 = s % 60;
+      return `${String(m).padStart(2, "0")}:${String(r2).padStart(2, "0")}`;
     }
     function playPortalFocusChime() {
       try {
@@ -5818,7 +6962,7 @@ ${found}` : found;
       return { matched: matched.map((m) => m.item), others };
     }
     function expandHierarchyDraftPortal(subjectId, chIds, tIds, stIds) {
-      const chSet = new Set(Array.from(chIds || []).map(Number).filter((n) => n > 0));
+      const chSet = new Set(Array.from(chIds || []).map(Number).filter((n2) => n2 > 0));
       const tSet = new Set(Array.from(tIds || []));
       const sSet = new Set(Array.from(stIds || []));
       const sub = subjectSummaryById(subjectId);
@@ -6729,8 +7873,8 @@ ${found}` : found;
     }
     function loadPortalEbooksCatalog() {
       if (portalEbooksCatalog) return Promise.resolve(portalEbooksCatalog);
-      return fetch("./notes_data/official_ebooks.json", { cache: "no-cache" }).then(function(r) {
-        return r.ok ? r.json() : null;
+      return fetch("./notes_data/official_ebooks.json", { cache: "no-cache" }).then(function(r2) {
+        return r2.ok ? r2.json() : null;
       }).then(function(data) {
         if (data && data.subjects) portalEbooksCatalog = data;
         return portalEbooksCatalog;
@@ -6976,8 +8120,8 @@ ${found}` : found;
       const token = getPortalFirebaseIdToken();
       if (!token) return;
       const headers = { Authorization: "Bearer " + token };
-      fetch(`${PORTAL_FIRESTORE_BASE}/users/${encodeURIComponent(uid)}/security_control/uninstall_lock`, { headers }).then(function(r) {
-        return r.ok ? r.json() : null;
+      fetch(`${PORTAL_FIRESTORE_BASE}/users/${encodeURIComponent(uid)}/security_control/uninstall_lock`, { headers }).then(function(r2) {
+        return r2.ok ? r2.json() : null;
       }).then(function(docJson) {
         if (docJson && docJson.fields) {
           handlePortalUninstallLockDoc(portalFromFirestoreFields(docJson));
@@ -7065,8 +8209,8 @@ ${found}` : found;
         fetch(`${PORTAL_FIRESTORE_BASE}/users/${encodeURIComponent(uid)}/security_control/uninstall_lock`, { method: "PATCH", headers, body }),
         fetch(`${PORTAL_FIRESTORE_BASE}/uninstall_requests/${encodeURIComponent(uid)}`, { method: "PATCH", headers, body })
       ]).then(function(resps) {
-        if (resps.every(function(r) {
-          return r.ok;
+        if (resps.every(function(r2) {
+          return r2.ok;
         })) {
           portalUninstallStatus = t("✓ Request admin queue me bhej di gayi. Admin approve karega to popup + unlock hoga.", "✓ अनुरोध एडमिन कतार में भेज दिया गया है।");
           showPortalToast(t("✓ Uninstall approval request submitted", "✓ अनइंस्टॉल अनुरोध भेजा गया"), "ok");
@@ -7074,8 +8218,8 @@ ${found}` : found;
           if (MODE === "dashboard") renderDashboard();
           return true;
         }
-        throw new Error("HTTP " + resps.map(function(r) {
-          return r.status;
+        throw new Error("HTTP " + resps.map(function(r2) {
+          return r2.status;
         }).join("/"));
       }).catch(function() {
         portalUninstallStatus = t("Request nahi ja payi (network/sign-in check karo).", "अनुरोध नहीं जा सका (नेटवर्क/साइन-इन जांचें)।");
@@ -7322,8 +8466,8 @@ ${found}` : found;
     }
     function findPortalCustomRole(roleKey) {
       const slug = String(roleKey || "").indexOf("custom:") === 0 ? String(roleKey).slice(7) : String(roleKey || "");
-      return (portalCustomRoles || []).find(function(r) {
-        return String(r.roleId || r.id || r._docId || "") === slug;
+      return (portalCustomRoles || []).find(function(r2) {
+        return String(r2.roleId || r2.id || r2._docId || "") === slug;
       }) || null;
     }
     function getPortalAllowedViewAsRoles() {
@@ -7334,9 +8478,9 @@ ${found}` : found;
       const customDoc = base.indexOf("custom:") === 0 ? findPortalCustomRole(base) : null;
       const customCanSwitch = Boolean(customDoc && customDoc.permissions && customDoc.permissions.canUseViewAsSwitcher);
       if (base !== "owner" && base !== "admin" && base !== "tester" && !customCanSwitch) return [];
-      const customs = (portalCustomRoles || []).map(function(r) {
-        const slug = String(r.roleId || r.id || r._docId || "");
-        return { id: "custom:" + slug, label: `${String(r.icon || "🎭")} ${String(r.label || r.name || slug)}` };
+      const customs = (portalCustomRoles || []).map(function(r2) {
+        const slug = String(r2.roleId || r2.id || r2._docId || "");
+        return { id: "custom:" + slug, label: `${String(r2.icon || "🎭")} ${String(r2.label || r2.name || slug)}` };
       });
       const builtIns = [
         { id: "owner", label: "👑 Owner" },
@@ -8124,8 +9268,8 @@ ${found}` : found;
     };
     window.onNativeCustomRolesResult = function(callbackId, payloadJson) {
       try {
-        const rows = normalizePortalCollectionRows(payloadJson).map(function(r) {
-          return Object.assign({ roleId: r.id }, r.data || {});
+        const rows = normalizePortalCollectionRows(payloadJson).map(function(r2) {
+          return Object.assign({ roleId: r2.id }, r2.data || {});
         });
         portalCustomRoles = rows;
         try {
@@ -8146,8 +9290,8 @@ ${found}` : found;
         } else {
           const rows = normalizePortalCollectionRows(parsed);
           if (String(callbackId || "") === "admin_uninstall_list" || String(collectionName || "") === "uninstall_requests") {
-            portalAdminData.uninstallRequests = rows.map(function(r) {
-              return Object.assign({ uid: r.id, _docId: r.id }, r.data || {});
+            portalAdminData.uninstallRequests = rows.map(function(r2) {
+              return Object.assign({ uid: r2.id, _docId: r2.id }, r2.data || {});
             });
             portalAdminUninstallStatus = `✓ ${rows.length} request(s) loaded.`;
           }
@@ -8636,7 +9780,7 @@ ${found}` : found;
         modeTag: "mega",
         modeLabel: "Live Mega Test",
         subjectId: sid,
-        chapterIds: String(ev.chapters_csv || "").split(",").map((x) => Number(x.trim())).filter((n) => n > 0),
+        chapterIds: String(ev.chapters_csv || "").split(",").map((x) => Number(x.trim())).filter((n2) => n2 > 0),
         mcqCount,
         shortCount: 0,
         longCount: 0,
@@ -9214,9 +10358,9 @@ ${found}` : found;
               method: "POST",
               headers: { "Content-Type": "application/json" },
               body: JSON.stringify({ phone: digits, code: token, templateName: authCfg.whatsappTemplateName })
-            }).then(function(r) {
-              portalDualOtpStatus = r.ok ? t("💬 WhatsApp OTP sent via Webhook (valid 10 min).", "💬 WhatsApp OTP भेज दिया गया है (10 मिनट मान्य)।") : t("💬 Opening WhatsApp Quick-Verify…", "💬 WhatsApp Quick-Verify खुल रहा है…");
-              if (!r.ok) try {
+            }).then(function(r2) {
+              portalDualOtpStatus = r2.ok ? t("💬 WhatsApp OTP sent via Webhook (valid 10 min).", "💬 WhatsApp OTP भेज दिया गया है (10 मिनट मान्य)।") : t("💬 Opening WhatsApp Quick-Verify…", "💬 WhatsApp Quick-Verify खुल रहा है…");
+              if (!r2.ok) try {
                 window.open(deepLink, "_blank");
               } catch (_e) {
               }
@@ -9245,9 +10389,9 @@ ${found}` : found;
                   components: [{ type: "body", parameters: [{ type: "text", text: token }] }]
                 }
               })
-            }).then(function(r) {
-              portalDualOtpStatus = r.ok ? `💬 WhatsApp Cloud API sent token ${token} (10m valid).` : `💬 Quick-Verify fallback: send token ${token} via WhatsApp.`;
-              if (!r.ok) try {
+            }).then(function(r2) {
+              portalDualOtpStatus = r2.ok ? `💬 WhatsApp Cloud API sent token ${token} (10m valid).` : `💬 Quick-Verify fallback: send token ${token} via WhatsApp.`;
+              if (!r2.ok) try {
                 window.open(deepLink, "_blank");
               } catch (_e) {
               }
@@ -9342,9 +10486,9 @@ ${found}` : found;
       const users = portalAdminData.users || [];
       const crashes = portalAdminData.crashReports || [];
       const tests = portalAdminData.liveTests || [];
-      const q = (portalAdminSearch || "").trim().toLowerCase();
-      const filteredUsers = q ? users.filter(function(u) {
-        return String(u.email || "").toLowerCase().includes(q) || String(u.name || "").toLowerCase().includes(q) || String(u._docId || "").toLowerCase().includes(q);
+      const q2 = (portalAdminSearch || "").trim().toLowerCase();
+      const filteredUsers = q2 ? users.filter(function(u) {
+        return String(u.email || "").toLowerCase().includes(q2) || String(u.name || "").toLowerCase().includes(q2) || String(u._docId || "").toLowerCase().includes(q2);
       }) : users;
       let tabBody = "";
       if (portalAdminLoading) {
@@ -9376,8 +10520,8 @@ ${found}` : found;
               </div>
               <div style="display:flex;gap:6px;align-items:center;">
                 <select data-admin-role-uid="${esc2(uid)}" style="padding:4px 6px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font-size:11.5px;">
-                  ${roleChoices.map(function(r) {
-            return `<option value="${esc2(r)}" ${role === r ? "selected" : ""}>${esc2(r)}</option>`;
+                  ${roleChoices.map(function(r2) {
+            return `<option value="${esc2(r2)}" ${role === r2 ? "selected" : ""}>${esc2(r2)}</option>`;
           }).join("")}
                 </select>
                 <button type="button" class="btn btn-sm" data-admin-inspect="${esc2(uid)}">🔍</button>
@@ -9594,9 +10738,9 @@ ${found}` : found;
           { id: "tester", label: "🧪 QA Tester" },
           { id: "student", label: "🎓 Student" },
           { id: "topper", label: "⭐ Topper" }
-        ].concat((portalCustomRoles || []).map(function(r) {
-          const sl = String(r.roleId || r.id || r._docId || "");
-          return { id: "custom:" + sl, label: `${String(r.icon || "🎭")} ${String(r.label || r.name || sl)}` };
+        ].concat((portalCustomRoles || []).map(function(r2) {
+          const sl = String(r2.roleId || r2.id || r2._docId || "");
+          return { id: "custom:" + sl, label: `${String(r2.icon || "🎭")} ${String(r2.label || r2.name || sl)}` };
         }));
         const polAdmin = new Set(portalViewAsPolicy.adminAllowedViewAs || []);
         const polTester = new Set(portalViewAsPolicy.testerAllowedViewAs || []);
@@ -9637,12 +10781,12 @@ ${found}` : found;
         </div>
         <div class="admin-card-box">
           <div style="font-weight:900;font-size:12px;margin-bottom:6px;">📋 ${t("Saved Custom Roles", "कस्टम रोल्स")} (${(portalCustomRoles || []).length})</div>
-          ${(portalCustomRoles || []).map(function(r) {
-          const slug = String(r.roleId || r.id || r._docId || "");
+          ${(portalCustomRoles || []).map(function(r2) {
+          const slug = String(r2.roleId || r2.id || r2._docId || "");
           return `<div class="admin-studio-doc-row" style="margin-bottom:5px;">
               <div class="admin-studio-doc-meta">
-                <div style="font-weight:800;font-size:12px;">${esc2(String(r.icon || "🎭"))} ${esc2(String(r.label || r.name || slug))} <span style="font-size:10.5px;color:var(--muted);">custom:${esc2(slug)}</span></div>
-                <div class="admin-studio-doc-preview">${esc2(String(r.frontPageMode || "custom_dashboard"))} · ${esc2(String(r.trackScope || "All"))}</div>
+                <div style="font-weight:800;font-size:12px;">${esc2(String(r2.icon || "🎭"))} ${esc2(String(r2.label || r2.name || slug))} <span style="font-size:10.5px;color:var(--muted);">custom:${esc2(slug)}</span></div>
+                <div class="admin-studio-doc-preview">${esc2(String(r2.frontPageMode || "custom_dashboard"))} · ${esc2(String(r2.trackScope || "All"))}</div>
               </div>
               <div style="display:flex;gap:4px;">
                 <button type="button" class="btn btn-sm" data-portal-edit-role="${esc2(slug)}">✏️</button>
@@ -9766,16 +10910,16 @@ ${found}` : found;
           </div>
           ${portalAdminUninstallStatus ? `<div class="admin-studio-status" style="margin-bottom:6px;">${esc2(portalAdminUninstallStatus)}</div>` : ""}
           <div style="max-height:280px;overflow-y:auto;display:flex;flex-direction:column;gap:8px;">
-            ${reqs.map(function(r) {
-          const uid = String(r.uid || r._docId || "");
-          const st = String(r.status || "requested");
+            ${reqs.map(function(r2) {
+          const uid = String(r2.uid || r2._docId || "");
+          const st = String(r2.status || "requested");
           return `<div class="admin-studio-doc-row" style="flex-direction:column;align-items:stretch;">
                 <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;">
-                  <strong style="font-size:12.5px;">${esc2(r.studentName || uid)}</strong>
+                  <strong style="font-size:12.5px;">${esc2(r2.studentName || uid)}</strong>
                   <span class="role-badge-pill">${esc2(st)}</span>
                 </div>
-                <div style="font-size:11px;color:var(--muted);">${esc2(uid)} · ${esc2(r.email || "")} · ${esc2(r.examTrack || "")} · ${esc2(String(r.progressPercent != null ? r.progressPercent : "—"))}%</div>
-                ${r.reason ? `<div style="font-size:11.5px;color:var(--ink);">💬 ${esc2(r.reason)}</div>` : ""}
+                <div style="font-size:11px;color:var(--muted);">${esc2(uid)} · ${esc2(r2.email || "")} · ${esc2(r2.examTrack || "")} · ${esc2(String(r2.progressPercent != null ? r2.progressPercent : "—"))}%</div>
+                ${r2.reason ? `<div style="font-size:11.5px;color:var(--ink);">💬 ${esc2(r2.reason)}</div>` : ""}
                 <div class="role-actions-row" style="margin-top:4px;">
                   <button type="button" class="btn btn-primary btn-sm" data-admin-uninstall-approve="${esc2(uid)}">✅ ${t("Approve Release", "स्वीकृत करें")}</button>
                   <button type="button" class="btn btn-sm" data-admin-uninstall-reject="${esc2(uid)}">❌ ${t("Reject", "अस्वीकार करें")}</button>
@@ -9832,8 +10976,8 @@ ${found}` : found;
             <button type="button" class="btn btn-sm ${portalAdminTab === "roles" ? "btn-primary" : ""}" id="btnAdminTab_roles">🎭 ${t("Roles", "रोल्स")}</button>
             <button type="button" class="btn btn-sm ${portalAdminTab === "auth" ? "btn-primary" : ""}" id="btnAdminTab_auth">🔐 ${t("Auth & OTP", "Auth & OTP")}</button>
             <button type="button" class="btn btn-sm ${portalAdminTab === "updates" ? "btn-primary" : ""}" id="btnAdminTab_updates">🏪 ${t("Updates", "अपडेट्स")}</button>
-            <button type="button" class="btn btn-sm ${portalAdminTab === "uninstall" ? "btn-primary" : ""}" id="btnAdminTab_uninstall">🔒 ${t("Uninstall", "अनइंस्टॉल")} (${(portalAdminData.uninstallRequests || []).filter(function(r) {
-        return String(r.status || "requested") === "requested";
+            <button type="button" class="btn btn-sm ${portalAdminTab === "uninstall" ? "btn-primary" : ""}" id="btnAdminTab_uninstall">🔒 ${t("Uninstall", "अनइंस्टॉल")} (${(portalAdminData.uninstallRequests || []).filter(function(r2) {
+        return String(r2.status || "requested") === "requested";
       }).length})</button>
             <button type="button" class="btn btn-sm ${portalAdminTab === "crashes" ? "btn-primary" : ""}" id="btnAdminTab_crashes">🔔 ${t("Alerts", "अलर्ट")} (${crashes.length})</button>
           </div>
@@ -9856,7 +11000,7 @@ ${found}` : found;
         const evSubId = ev.subject_id || "biology";
         const evSubObj = subsAll.find((s) => s.id === evSubId) || subjectSummaryById(evSubId);
         const evSubLbl = evSubObj ? formatSubjectName(evSubObj) : String(evSubId).toUpperCase();
-        const rawEvChs = String(ev.chapters_csv || "").split(",").map((x) => Number(x.trim())).filter((n) => Number.isFinite(n) && n > 0);
+        const rawEvChs = String(ev.chapters_csv || "").split(",").map((x) => Number(x.trim())).filter((n2) => Number.isFinite(n2) && n2 > 0);
         const evTotChs = rawEvChs.length > 0 ? rawEvChs.length : (evSubObj && evSubObj.chapterSummaries || []).length;
         out += `
         <section class="live-mega-banner">
@@ -9903,7 +11047,7 @@ ${found}` : found;
       const subId = isLive && ev.subject_id || countdownSubjectId || boardSubId || "biology";
       const subObj = subsAll.find((s) => s.id === subId) || subsAll[0];
       const subLbl = subObj ? formatSubjectName(subObj) : String(subId).toUpperCase();
-      const rawEvChs = isLive && ev.chapters_csv ? String(ev.chapters_csv).split(",").map((x) => Number(x.trim())).filter((n) => Number.isFinite(n) && n > 0) : [];
+      const rawEvChs = isLive && ev.chapters_csv ? String(ev.chapters_csv).split(",").map((x) => Number(x.trim())).filter((n2) => Number.isFinite(n2) && n2 > 0) : [];
       const allChSums = subObj && subObj.chapterSummaries || [];
       const includedSet = new Set(rawEvChs.length > 0 ? rawEvChs : allChSums.map((c) => c.id));
       const chDoneMap = loadCompletedChaptersMap();
@@ -10044,19 +11188,19 @@ ${found}` : found;
             <div class="bar-track" style="margin:0;"><div class="bar-fill ${pctTotal >= 70 ? "high" : "mid"}" style="width:${pctTotal}%;"></div></div>
           </div>
           <div class="xp-source-list">
-            ${rows.map((r) => {
-        const rPct = Math.min(100, Math.round(r.earned / Math.max(1, r.cap) * 100));
+            ${rows.map((r2) => {
+        const rPct = Math.min(100, Math.round(r2.earned / Math.max(1, r2.cap) * 100));
         return `
                 <div class="xp-source-row">
                   <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;">
                     <div style="min-width:0;flex:1;">
-                      <div style="font-size:12.6px;font-weight:900;color:var(--ink);">${r.ico} ${esc2(r.title)}</div>
-                      <div style="font-size:11px;color:var(--muted);margin-top:1px;">${esc2(r.sub)}</div>
-                      <div style="font-size:10.4px;color:var(--brand);font-weight:700;margin-top:2px;">${esc2(r.formula)}</div>
+                      <div style="font-size:12.6px;font-weight:900;color:var(--ink);">${r2.ico} ${esc2(r2.title)}</div>
+                      <div style="font-size:11px;color:var(--muted);margin-top:1px;">${esc2(r2.sub)}</div>
+                      <div style="font-size:10.4px;color:var(--brand);font-weight:700;margin-top:2px;">${esc2(r2.formula)}</div>
                     </div>
                     <div style="text-align:right;flex-shrink:0;">
-                      <span class="xp-source-val">+${r.earned} XP</span>
-                      <div style="font-size:10.4px;color:var(--muted);font-variant-numeric:tabular-nums;">/ ${r.cap}</div>
+                      <span class="xp-source-val">+${r2.earned} XP</span>
+                      <div style="font-size:10.4px;color:var(--muted);font-variant-numeric:tabular-nums;">/ ${r2.cap}</div>
                     </div>
                   </div>
                   <div class="bar-track" style="margin:6px 0 0;height:5px;"><div class="bar-fill ${rPct >= 70 ? "high" : "mid"}" style="width:${rPct}%;"></div></div>
@@ -10598,8 +11742,8 @@ ${found}` : found;
           permissions,
           updatedAt: (/* @__PURE__ */ new Date()).toISOString()
         };
-        const idx = (portalCustomRoles || []).findIndex(function(r) {
-          return String(r.roleId || r.id || r._docId || "") === cleanSlug;
+        const idx = (portalCustomRoles || []).findIndex(function(r2) {
+          return String(r2.roleId || r2.id || r2._docId || "") === cleanSlug;
         });
         if (idx >= 0) portalCustomRoles[idx] = roleDoc;
         else portalCustomRoles.push(roleDoc);
@@ -10750,8 +11894,8 @@ ${found}` : found;
         } else {
           portalAdminUninstallStatus = "WebAppBridge.adminResolveUninstallRequest unavailable.";
         }
-        (portalAdminData.uninstallRequests || []).forEach(function(r) {
-          if (String(r.uid || r._docId || "") === uid) r.status = approve ? "approved" : "disapproved";
+        (portalAdminData.uninstallRequests || []).forEach(function(r2) {
+          if (String(r2.uid || r2._docId || "") === uid) r2.status = approve ? "approved" : "disapproved";
         });
         renderDashboard();
       };
@@ -11142,7 +12286,7 @@ ${found}` : found;
             modeTag: "practice",
             modeLabel: "Modular Test",
             subjectId: mod.subject_id || "biology",
-            chapterIds: String(mod.chapters_csv || "").split(",").map((x) => Number(x.trim())).filter((n) => n > 0),
+            chapterIds: String(mod.chapters_csv || "").split(",").map((x) => Number(x.trim())).filter((n2) => n2 > 0),
             mcqCount: Number(mod.question_count || 35),
             shortCount: 0,
             longCount: 0,
@@ -11384,20 +12528,20 @@ ${found}` : found;
       const items = [];
       (chapters || []).forEach((ch) => {
         (ch.mcqs || []).slice(0, 10).forEach((m, i) => {
-          const q = mcqQuestionText(m, useEn);
+          const q2 = mcqQuestionText(m, useEn);
           const opts = mcqOptionsList(m, useEn);
           const ci = Number(m.correctIndex) || 0;
           const correctOpt = opts[ci] || "";
-          if (!q || !correctOpt) return;
+          if (!q2 || !correctOpt) return;
           const makeTrue = (i + ch.id) % 2 === 0;
           const wrongOpt = opts.find((_, idx) => idx !== ci) || correctOpt;
           const shownOpt = makeTrue ? correctOpt : wrongOpt;
-          const topic = inferTopicForText(ch, q, useEn);
+          const topic = inferTopicForText(ch, q2, useEn);
           items.push({
             id: `tf_${subjectId}_${ch.id}_${i}`,
             chapterId: ch.id,
             topic,
-            statement: `${q} → ${shownOpt}`,
+            statement: `${q2} → ${shownOpt}`,
             isTrue: makeTrue || shownOpt === correctOpt,
             answerText: correctOpt,
             explanation: mcqExplanationText(m, useEn)
@@ -11479,20 +12623,20 @@ ${found}` : found;
           });
         });
         (ch.mcqs || []).slice(0, 6).forEach((m, i) => {
-          const q = mcqQuestionText(m, useEn);
+          const q2 = mcqQuestionText(m, useEn);
           const opts = mcqOptionsList(m, useEn);
           const ans = opts[Number(m.correctIndex) || 0] || "";
-          if (!q || !ans) return;
-          const tp = inferTopicForText(ch, q, useEn);
+          if (!q2 || !ans) return;
+          const tp = inferTopicForText(ch, q2, useEn);
           items.push({
             id: `fb_${subjectId}_${ch.id}_m${i}`,
             chapterId: ch.id,
             topic: tp,
-            prompt: `${q} → ________`,
+            prompt: `${q2} → ________`,
             answer: ans,
             choices: makeChoices(ans, ch.id * 113 + i * 29 + 13, opts),
             hint: mcqExplanationText(m, useEn) || `NCERT Ch ${ch.id} · ${tp}`,
-            fullText: `${q} → ${ans}`
+            fullText: `${q2} → ${ans}`
           });
         });
       });
@@ -11535,10 +12679,10 @@ ${found}` : found;
       const addPair = (id, left, right) => {
         const normId = String(id == null ? "" : id).trim();
         const l = String(left || "").trim();
-        const r = String(right || "").trim();
-        if (!normId || !l || !r || l.toLowerCase() === r.toLowerCase()) return;
+        const r2 = String(right || "").trim();
+        if (!normId || !l || !r2 || l.toLowerCase() === r2.toLowerCase()) return;
         const dispL = l.length > 72 ? l.slice(0, 69) + "…" : l;
-        const dispR = r.length > 78 ? r.slice(0, 75) + "…" : r;
+        const dispR = r2.length > 78 ? r2.slice(0, 75) + "…" : r2;
         const keyL = dispL.toLowerCase();
         const keyR = dispR.toLowerCase();
         if (seenLeft.has(keyL) || seenRight.has(keyR)) return;
@@ -11922,9 +13066,9 @@ ${found}` : found;
         `
         );
       }
-      const q = (sheetPicker.searchQuery || "").trim().toLowerCase();
+      const q2 = (sheetPicker.searchQuery || "").trim().toLowerCase();
       const filtered = (sheetPicker.options || []).filter(
-        (o) => !q || (o.label || "").toLowerCase().includes(q) || (o.sublabel || "").toLowerCase().includes(q)
+        (o) => !q2 || (o.label || "").toLowerCase().includes(q2) || (o.sublabel || "").toLowerCase().includes(q2)
       );
       return renderPortalBottomSheetShellHtml(
         sheetPicker.title,
@@ -12580,8 +13724,8 @@ ${found}` : found;
           if (a.status === "weak" && b.status === "weak" && b.errors !== a.errors) return b.errors - a.errors;
           return a.pct - b.pct;
         });
-        const weakCnt = rows.filter((r) => r.status === "weak").length;
-        const strongCnt = rows.filter((r) => r.status === "strong").length;
+        const weakCnt = rows.filter((r2) => r2.status === "weak").length;
+        const strongCnt = rows.filter((r2) => r2.status === "strong").length;
         bodyHtml = `
         <div class="qr-stat-strip">
           <span>🎯 <strong>${t("NCERT Sub-Topic Weakness Tracker", "NCERT उप-टॉपिक कमज़ोरी ट्रैकर")}</strong> (${rows.length})</span>
@@ -12589,18 +13733,18 @@ ${found}` : found;
         </div>
         <div style="font-size:11.2px;color:var(--muted);margin-bottom:7px;">${t("Auto-updates from wrong MCQs, <60% 2M/5M subjective scores, and Quick Revision drills.", "गलत MCQ व 60% से कम अंक वाले 2M/5M उत्तरों से संबंधित NCERT उप-टॉपिक स्वतः कमज़ोर चिह्नित होते हैं।")}</div>
         <div class="weak-topic-list ${isUrQr ? "rtl-urdu" : ""}" ${isUrQr ? 'dir="rtl" lang="ur"' : ""}>
-          ${rows.slice(0, 30).map((r) => {
-          const errStr = r.errors > 0 ? ` · ${r.errors} ${t("err", "त्रुटि")}` : "";
-          const statusTxt = r.pct < 0 ? t("Unrevised · Practice now", "अपठित · अभी अभ्यास करें") : r.status === "weak" ? `${r.pct}% (${r.correct}/${r.total}${errStr}) · ${t("Weak Topic", "कमज़ोर टॉपिक")}` : r.status === "strong" ? `${r.pct}% (${r.correct}/${r.total}) · ${t("Strong", "मज़बूत")}` : `${r.pct}% (${r.correct}/${r.total})`;
+          ${rows.slice(0, 30).map((r2) => {
+          const errStr = r2.errors > 0 ? ` · ${r2.errors} ${t("err", "त्रुटि")}` : "";
+          const statusTxt = r2.pct < 0 ? t("Unrevised · Practice now", "अपठित · अभी अभ्यास करें") : r2.status === "weak" ? `${r2.pct}% (${r2.correct}/${r2.total}${errStr}) · ${t("Weak Topic", "कमज़ोर टॉपिक")}` : r2.status === "strong" ? `${r2.pct}% (${r2.correct}/${r2.total}) · ${t("Strong", "मज़बूत")}` : `${r2.pct}% (${r2.correct}/${r2.total})`;
           return `
-              <div class="weak-topic-row ${r.status}">
+              <div class="weak-topic-row ${r2.status}">
                 <div style="min-width:0;flex:1;">
-                  <div class="weak-topic-title">${esc2(r.topic)}</div>
-                  <div class="weak-topic-meta">${esc2(r.chPath)} · ${esc2(statusTxt)}</div>
+                  <div class="weak-topic-title">${esc2(r2.topic)}</div>
+                  <div class="weak-topic-meta">${esc2(r2.chPath)} · ${esc2(statusTxt)}</div>
                 </div>
                 <div style="display:flex;gap:6px;direction:ltr;">
-                  <button type="button" class="btn btn-sm" data-rev-action="drill-topic-fc" data-drill-topic-fc="${esc2(r.topic)}">🃏 ${t("Cards", "कार्ड")}</button>
-                  <button type="button" class="btn btn-primary btn-sm" data-rev-action="drill-topic-tf" data-drill-topic-tf="${esc2(r.topic)}">✓/✕ ${t("Drill", "ड्रिल")}</button>
+                  <button type="button" class="btn btn-sm" data-rev-action="drill-topic-fc" data-drill-topic-fc="${esc2(r2.topic)}">🃏 ${t("Cards", "कार्ड")}</button>
+                  <button type="button" class="btn btn-primary btn-sm" data-rev-action="drill-topic-tf" data-drill-topic-tf="${esc2(r2.topic)}">✓/✕ ${t("Drill", "ड्रिल")}</button>
                 </div>
               </div>`;
         }).join("")}
@@ -12627,7 +13771,7 @@ ${found}` : found;
               <div style="overflow-x:auto;">
                 <table class="rapid-sheet-table">
                   <thead><tr>${tbl.headers.map((h) => `<th>${escMath2(h)}</th>`).join("")}</tr></thead>
-                  <tbody>${(tbl.rows || []).slice(0, 4).map((r) => `<tr>${r.map((c) => `<td>${escMath2(c)}</td>`).join("")}</tr>`).join("")}</tbody>
+                  <tbody>${(tbl.rows || []).slice(0, 4).map((r2) => `<tr>${r2.map((c) => `<td>${escMath2(c)}</td>`).join("")}</tr>`).join("")}</tbody>
                 </table>
               </div>` : ""}
             ${expMcqs.length || expShorts.length ? `
@@ -12893,10 +14037,10 @@ ${found}` : found;
         }
       } else {
         const tbl = activeCh ? useEnQr && activeCh.tableEn ? activeCh.tableEn : activeCh.table : null;
-        const drillRows = tbl && Array.isArray(tbl.rows) && tbl.rows.length ? tbl.rows.slice(0, 4).map((r, ri) => ({
+        const drillRows = tbl && Array.isArray(tbl.rows) && tbl.rows.length ? tbl.rows.slice(0, 4).map((r2, ri) => ({
           id: `tbl_${qrSubjectId}_${qrChapterId}_${ri}`,
-          prompt: `${tbl.headers[0] || t("Topic", "विषय")}: ${r[0] || ""}`,
-          answer: tbl.headers.slice(1).map((h, hi) => `${h}: ${r[hi + 1] || ""}`).join(" | ")
+          prompt: `${tbl.headers[0] || t("Topic", "विषय")}: ${r2[0] || ""}`,
+          answer: tbl.headers.slice(1).map((h, hi) => `${h}: ${r2[hi + 1] || ""}`).join(" | ")
         })) : (useEnQr && activeCh && activeCh.importantFactsEn ? activeCh.importantFactsEn : activeCh && activeCh.importantFacts || []).slice(0, 4).map((f, fi) => ({
           id: `fact_${qrSubjectId}_${qrChapterId}_${fi}`,
           prompt: t(`Recall Key Formula / Fact #${fi + 1}`, `मुख्य सूत्र / तथ्य #${fi + 1} याद करें`),
@@ -13453,10 +14597,10 @@ ${found}` : found;
               return;
             }
             if (!portalChapterQuiz) return;
-            const q = portalChapterQuiz.questions[portalChapterQuiz.idx];
-            if (!q) return;
+            const q2 = portalChapterQuiz.questions[portalChapterQuiz.idx];
+            if (!q2) return;
             const ans = portalChapterQuiz.answers[portalChapterQuiz.idx] !== void 0;
-            const speech = ans ? `${q.question}. ${q.explanation}` : `${q.question}. ${q.options.join(". ")}`;
+            const speech = ans ? `${q2.question}. ${q2.explanation}` : `${q2.question}. ${q2.options.join(". ")}`;
             const lang = portalChapterQuiz.isUrdu ? "ur" : useEnglishFor(portalChapterQuiz.subjectId) ? "en" : "hi";
             speakPortalOffline(speech, lang, "portal_cq");
             renderRevisionView();
@@ -14091,17 +15235,17 @@ ${found}` : found;
       }
     }
     function formatHalfMarkPortal(v) {
-      const n = Number(v || 0);
-      return Number.isInteger(n) ? String(n) : n.toFixed(1);
+      const n2 = Number(v || 0);
+      return Number.isInteger(n2) ? String(n2) : n2.toFixed(1);
     }
     function formatDurationShortPortal(sec) {
       const s = Math.max(0, Math.floor(Number(sec) || 0));
       const h = Math.floor(s / 3600);
       const m = Math.floor(s % 3600 / 60);
-      const r = s % 60;
-      if (h > 0) return `${h}h ${m}m ${r}s`;
-      if (m > 0) return `${m}m ${r}s`;
-      return `${r}s`;
+      const r2 = s % 60;
+      if (h > 0) return `${h}h ${m}m ${r2}s`;
+      if (m > 0) return `${m}m ${r2}s`;
+      return `${r2}s`;
     }
     function countAnswerWordsPortal(text) {
       const clean = String(text || "").trim();
@@ -15147,11 +16291,11 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
             seed: hashStr2(`ncert-${sub.id}-${th.key}`)
           });
         });
-        for (let n = 1; n <= 10; n++) {
-          const isRapid = n >= 6;
-          const title = isRapid ? isUr ? `۱۵ منٹ تیز رفتار مشق (Rapid Drill) — سیٹ ${n} · ${sub.nameHindi}` : `15-Minute Rapid Drill — Set ${n} (${sub.nameHindi})` : isUr ? `بورڈ VVI گیس پیپر — سیٹ ${n} · ${sub.nameHindi}` : `Board VVI Guess Paper — Set ${n} (${sub.nameHindi})`;
+        for (let n2 = 1; n2 <= 10; n2++) {
+          const isRapid = n2 >= 6;
+          const title = isRapid ? isUr ? `۱۵ منٹ تیز رفتار مشق (Rapid Drill) — سیٹ ${n2} · ${sub.nameHindi}` : `15-Minute Rapid Drill — Set ${n2} (${sub.nameHindi})` : isUr ? `بورڈ VVI گیس پیپر — سیٹ ${n2} · ${sub.nameHindi}` : `Board VVI Guess Paper — Set ${n2} (${sub.nameHindi})`;
           catalog.push({
-            id: `vvi-${sub.id}-set${n}`,
+            id: `vvi-${sub.id}-set${n2}`,
             category: "vvi",
             categoryLabel: isRapid ? "15-Min Rapid Drill" : "Board VVI Guess Set",
             subjectId: sub.id,
@@ -15168,7 +16312,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
             sourceType: "generated",
             difficulty: "vvi",
             officialPattern: false,
-            seed: hashStr2(`vvi-${sub.id}-set${n}`)
+            seed: hashStr2(`vvi-${sub.id}-set${n2}`)
           });
         }
       });
@@ -15459,6 +16603,15 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         </div>
       </section>
     `;
+      if (_sharedGetExamTrackPackById && _sharedRenderExamPackHtml) {
+        const portalExamPack = _sharedGetExamTrackPackById(portalExamPackTrackId);
+        if (portalExamPack) {
+          html += _sharedRenderExamPackHtml(portalExamPack, {
+            isEn: studyMedium === "en",
+            selectedTrackId: portalExamPackTrackId
+          });
+        }
+      }
       html += `
       <div class="dash-hero-overview">
         <div class="dash-hero-grid-inner">
@@ -15996,6 +17149,32 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       if (MODE === "dashboard") renderDashboard();
     };
     function bindDashboardEvents() {
+      if (_sharedBindExamPackEvents) {
+        _sharedBindExamPackEvents(document, {
+          onTrackChange: function(tid) {
+            portalExamPackTrackId = tid;
+            try {
+              window.localStorage.setItem("abhyasos_exam_pack_track_v1", tid);
+            } catch (_e) {
+            }
+            renderDashboard();
+          },
+          onOpenTab: function(tab) {
+            try {
+              const bridge = window.AndroidBridge;
+              if (tab === "notes" && bridge && bridge.openChapterNotes) {
+                bridge.openChapterNotes(qrSubjectId || "biology", 1);
+              } else if (tab === "revision" && bridge && bridge.openRevisionTab) {
+                bridge.openRevisionTab(qrSubjectId || "biology", 1);
+              } else if (tab === "tests") {
+                const quickTestBtn = document.getElementById("btnPortalQuickLiveTest");
+                if (quickTestBtn) quickTestBtn.click();
+              }
+            } catch (_e) {
+            }
+          }
+        });
+      }
       document.querySelectorAll("[data-cd-year]").forEach((btn) => {
         btn.onclick = function() {
           const yr = Number(this.getAttribute("data-cd-year"));
@@ -16048,7 +17227,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         btn.onclick = function(e) {
           if (e) e.stopPropagation();
           const sid = this.getAttribute("data-portal-unit-quiz") || "biology";
-          const chIds = String(this.getAttribute("data-portal-unit-chs") || "").split(",").map((x) => Number(x.trim())).filter((n) => n > 0);
+          const chIds = String(this.getAttribute("data-portal-unit-chs") || "").split(",").map((x) => Number(x.trim())).filter((n2) => n2 > 0);
           const qCnt = Math.min(35, Math.max(15, chIds.length * 6));
           launchInTestsTab({ type: "custom", subjectId: sid, chapterIds: chIds, mcqCount: qCnt, shortCount: 0, longCount: 0, durationMin: Math.max(15, qCnt), difficulty: "board", practiceMode: "instant" });
         };
@@ -16733,9 +17912,9 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       const s = Math.max(0, sec | 0);
       const h = Math.floor(s / 3600);
       const m = Math.floor(s % 3600 / 60);
-      const r = s % 60;
-      const pad = (n) => n < 10 ? "0" + n : "" + n;
-      return h > 0 ? `${h}:${pad(m)}:${pad(r)}` : `${pad(m)}:${pad(r)}`;
+      const r2 = s % 60;
+      const pad = (n2) => n2 < 10 ? "0" + n2 : "" + n2;
+      return h > 0 ? `${h}:${pad(m)}:${pad(r2)}` : `${pad(m)}:${pad(r2)}`;
     }
     let pendingExamPortal = null;
     let examLockPinningPortal = true;
@@ -17099,14 +18278,14 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
           }
         });
       }
-      const chRows = Object.values(chMap).map((r) => Object.assign({}, r, { pct: Math.round(r.ok / Math.max(1, r.tot) * 100) })).sort((a, b) => a.pct - b.pct);
+      const chRows = Object.values(chMap).map((r2) => Object.assign({}, r2, { pct: Math.round(r2.ok / Math.max(1, r2.tot) * 100) })).sort((a, b) => a.pct - b.pct);
       const fallbackWeak = Array.isArray(entry.weakChapters) ? entry.weakChapters : [];
       const chapterCardHtml = chRows.length > 0 ? `<div style="margin-top:12px;border:1px solid #CBD5E1;border-radius:10px;padding:10px 12px;">
            <div style="font-size:11px;font-weight:800;color:#0F172A;letter-spacing:0.4px;margin-bottom:6px;">CHAPTER-WISE ACCURACY BREAKDOWN</div>
            <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;">
-             ${chRows.slice(0, 8).map((r) => `<div style="font-size:10.5px;">
-               <div style="display:flex;justify-content:space-between;font-weight:700;margin-bottom:2px;"><span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:74%;">Ch ${r.chapterId}: ${esc2(r.title)}</span><span style="color:${r.pct >= 75 ? "#15803D" : r.pct >= 50 ? "#B45309" : "#DC2626"};">${r.ok}/${r.tot} (${r.pct}%)</span></div>
-               <div style="height:5px;background:#E2E8F0;border-radius:99px;overflow:hidden;"><div style="height:100%;width:${r.pct}%;background:${r.pct >= 75 ? "#10B981" : r.pct >= 50 ? "#F59E0B" : "#EF4444"};"></div></div>
+             ${chRows.slice(0, 8).map((r2) => `<div style="font-size:10.5px;">
+               <div style="display:flex;justify-content:space-between;font-weight:700;margin-bottom:2px;"><span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:74%;">Ch ${r2.chapterId}: ${esc2(r2.title)}</span><span style="color:${r2.pct >= 75 ? "#15803D" : r2.pct >= 50 ? "#B45309" : "#DC2626"};">${r2.ok}/${r2.tot} (${r2.pct}%)</span></div>
+               <div style="height:5px;background:#E2E8F0;border-radius:99px;overflow:hidden;"><div style="height:100%;width:${r2.pct}%;background:${r2.pct >= 75 ? "#10B981" : r2.pct >= 50 ? "#F59E0B" : "#EF4444"};"></div></div>
              </div>`).join("")}
            </div>
          </div>` : fallbackWeak.length > 0 ? `<div style="margin-top:12px;border:1px solid #CBD5E1;border-radius:10px;padding:10px 12px;">
@@ -17488,7 +18667,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
               const drafts = kind === "short" ? snap.shortDrafts || {} : snap.longDrafts || {};
               const scores = kind === "short" ? snap.shortScores || {} : snap.longScores || {};
               const maxMarks = kind === "short" ? 2 : 5;
-              list.forEach((q, idx) => {
+              list.forEach((q2, idx) => {
                 const dr = String(drafts[idx] || "").trim();
                 const att = dr.length > 0 || scores[idx] !== void 0;
                 const sc = typeof scores[idx] === "number" ? scores[idx] : 0;
@@ -17497,13 +18676,13 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
                 if (historyReviewFilterPortal === "correct" && !(att && p >= 60)) return;
                 if (historyReviewFilterPortal === "unattempted" && att) return;
                 const aiDet = snap.autoGradeDetails ? snap.autoGradeDetails[`${kind}_${idx}`] : null;
-                const pts = subjPointsList(q, useEn);
+                const pts = subjPointsList(q2, useEn);
                 const subjBadge = _sharedRenderQuestionStatusBadgeHtml(!att ? "skipped" : p >= 60 ? "correct" : "wrong", {
                   label: att ? `${formatHalfMarkPortal(sc)}/${maxMarks} (${p}%)` : "○ Skipped"
                 });
                 cards.push(`<div class="cbt-review-q-card ${isUr ? "rtl-urdu" : ""}" ${isUr ? 'dir="rtl" lang="ur"' : ""}>
                 <div class="cbt-review-badges" style="direction:ltr;margin-bottom:4px;"><span class="cbt-review-sec-tag">${kind === "short" ? "Sec B (2M)" : "Sec C (5M)"} · Q${idx + 1}</span>${subjBadge}</div>
-                <div class="q-head">${escMath2(subjQuestionText(q, useEn))}</div>
+                <div class="q-head">${escMath2(subjQuestionText(q2, useEn))}</div>
                 ${dr ? `<div style="margin:6px 0;padding:8px 10px;border-radius:8px;border:1px solid var(--border);background:var(--bg);font-size:12.2px;"><strong>${t("Your Answer:", "आपका उत्तर:")}</strong> ${esc2(dr)}</div>` : ""}
                 ${aiDet ? `<div style="margin:6px 0;padding:8px 10px;border-radius:8px;background:var(--brand-soft);font-size:12px;"><strong style="display:inline-flex;align-items:center;gap:5px;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2.4L14.42 9.08L21.1 11.5L14.42 13.92L12 20.6L9.58 13.92L2.9 11.5L9.58 9.08L12 2.4Z" fill="currentColor"/><path d="M18.9 3.4L19.78 5.62L22 6.5L19.78 7.38L18.9 9.6L18.02 7.38L15.8 6.5L18.02 5.62L18.9 3.4Z" fill="currentColor" opacity="0.88"/></svg> ${esc2(aiDet.engine || "AI Evaluator")}:</strong> ${esc2(aiDet.feedback || "")}</div>` : ""}
                 <div class="rubric-box"><ul class="rubric-points">${pts.map((pt) => `<li>${escMath2(pt)}</li>`).join("")}</ul></div>
@@ -17606,7 +18785,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
             const att = items.length || (st ? st.attempts : 0);
             const avg = items.length ? Math.round(items.reduce((a, b) => a + (b.percentage || 0), 0) / items.length) : Math.round(st ? st.avgPct : 0);
             return { sub: s, att, avg };
-          }).filter((r) => r.att > 0).sort((a, b) => b.avg - a.avg);
+          }).filter((r2) => r2.att > 0).sort((a, b) => b.avg - a.avg);
           const weakRows = Object.values(analytics.chapterStats || {}).filter((st) => st.total > 0 && isSubjectEnabled(st.subjectId)).map((st) => Object.assign({}, st, { pct: Math.round(st.correct / Math.max(1, st.total) * 100) })).sort((a, b) => a.pct - b.pct).slice(0, 6);
           bodyHtml = `
           ${_sharedRenderExamKpiGridHtml([
@@ -17622,9 +18801,9 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
           <div class="th-analytics-cols">
             <section class="th-section-card">
               <div class="th-sec-head"><strong>📚 ${t("Subject Accuracy", "विषय-वार सटीकता")}</strong></div>
-              ${subRows.length ? subRows.map((r) => {
-            const tm = scoreTierPortal(r.avg);
-            return `<div><div class="th-mastery-head"><strong>${esc2(r.sub.nameHindi)} (${esc2(r.sub.nameEnglish)})</strong><span>${r.avg}% · ${r.att} ${t("tests", "टेस्ट")}</span></div><div class="th-bar-track"><div class="th-bar-fill ${tm.cls}" style="width:${r.avg}%;"></div></div></div>`;
+              ${subRows.length ? subRows.map((r2) => {
+            const tm = scoreTierPortal(r2.avg);
+            return `<div><div class="th-mastery-head"><strong>${esc2(r2.sub.nameHindi)} (${esc2(r2.sub.nameEnglish)})</strong><span>${r2.avg}% · ${r2.att} ${t("tests", "टेस्ट")}</span></div><div class="th-bar-track"><div class="th-bar-fill ${tm.cls}" style="width:${r2.avg}%;"></div></div></div>`;
           }).join("") : `<div style="font-size:12.4px;color:var(--muted);">${t("Subject accuracy bars appear once you complete a test.", "टेस्ट पूरा करने पर विषय-वार प्रगति दिखेगी।")}</div>`}
             </section>
             <section class="th-section-card">
@@ -17893,14 +19072,14 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
     }
     function evaluateSingleSubjectivePortal(kind, idx, useEnSubj, autoRouteWeak) {
       if (!activeTest) return null;
-      const q = kind === "short" ? activeTest.shortQuestions[idx] : activeTest.longQuestions[idx];
-      if (!q) return null;
+      const q2 = kind === "short" ? activeTest.shortQuestions[idx] : activeTest.longQuestions[idx];
+      if (!q2) return null;
       const maxMarks = kind === "short" ? 2 : 5;
       const cbId = `${kind}_${idx}`;
       const draft = String(((kind === "short" ? activeTest.shortDrafts : activeTest.longDrafts) || {})[idx] || "").trim();
       const hasPhoto = Boolean(webOcrPreviews[cbId]);
-      const pts = subjPointsList(q, useEnSubj);
-      const qText = subjQuestionText(q, useEnSubj);
+      const pts = subjPointsList(q2, useEnSubj);
+      const qText = subjQuestionText(q2, useEnSubj);
       const g = autoGradeSubjectivePortal(draft, pts, maxMarks, qText);
       if (!draft && hasPhoto) {
         g.score = Math.min(maxMarks, 0.5);
@@ -17910,8 +19089,8 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
           "हस्तलिखित उत्तर फ़ोटो सबमिट हुई (OCR टेक्स्ट नहीं निकला — आधार अंक दिए गए; NCERT अंकन बिंदुओं से मिलान करें)।"
         );
       }
-      const cid = q.chapterId || 1;
-      const subTopic = resolveQuestionSubTopicPortal(activeTest.subjectId, cid, `${q.question || ""} ${q.questionEn || ""}`, useEnSubj);
+      const cid = q2.chapterId || 1;
+      const subTopic = resolveQuestionSubTopicPortal(activeTest.subjectId, cid, `${q2.question || ""} ${q2.questionEn || ""}`, useEnSubj);
       let smallAiActive = false;
       try {
         if (window.AndroidBridge && typeof window.AndroidBridge.getOfflineAiModelStatus === "function") {
@@ -17941,10 +19120,10 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       });
       autoGradeFeedback[cbId] = `[${engineLabel}] ${formatHalfMarkPortal(effScore)}/${maxMarks} (${effPct}%) · ${g.feedback}`;
       if (autoRouteWeak && attempted) {
-        const subjMistakeId = `subj_${kind}_${activeTest.subjectId}_${cid}_${hashStr2(String(q.question || "").slice(0, 80))}`;
+        const subjMistakeId = `subj_${kind}_${activeTest.subjectId}_${cid}_${hashStr2(String(q2.question || "").slice(0, 80))}`;
         if (effPct < 60) {
           recordTopicAttempt(activeTest.subjectId, cid, subTopic.subTopicLabel, false, Object.assign({}, subTopic, { lastSource: kind }));
-          recordSubjectiveMistakePortal(activeTest.subjectId, cid, q, kind, Object.assign({}, g, { score: effScore, percentage: effPct }), subTopic);
+          recordSubjectiveMistakePortal(activeTest.subjectId, cid, q2, kind, Object.assign({}, g, { score: effScore, percentage: effPct }), subTopic);
         } else {
           recordTopicAttempt(activeTest.subjectId, cid, subTopic.subTopicLabel, true, Object.assign({}, subTopic, { lastSource: kind }));
           clearMistakeById(subjMistakeId);
@@ -18384,7 +19563,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         return;
       }
       if (!testHubSubjectId || !isSubjectEnabled(testHubSubjectId)) {
-        const savedTotal = savedQuestions.filter((q) => isSubjectEnabled(q.subjectId)).length;
+        const savedTotal = savedQuestions.filter((q2) => isSubjectEnabled(q2.subjectId)).length;
         const histList = analytics.history || [];
         const avgHist = histList.length ? Math.round(histList.reduce((a, b) => a + (b.percentage || 0), 0) / histList.length) : 0;
         const verHist = histList.filter((h) => (h.focusSwitches || 0) === 0 && !h.autoSubmittedByProctor).length;
@@ -18412,7 +19591,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
           const isUr2 = isUrduSubjectPortal(sub2.id);
           const bp2 = getBoardBlueprint2(sub2.id);
           const subSetsCount = catalog.filter((c) => c.subjectId === sub2.id).length;
-          const subSavedCount = savedQuestions.filter((q) => q.subjectId === sub2.id).length;
+          const subSavedCount = savedQuestions.filter((q2) => q2.subjectId === sub2.id).length;
           const prog2 = getSubjectChapterProgress(sub2);
           const displayTitle = isUr2 ? subjectShortLabel(sub2) : `${sub2.nameHindi} (${sub2.nameEnglish})`;
           html2 += `
@@ -18454,7 +19633,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       const bp = getBoardBlueprint2(sub.id);
       const prog = getSubjectChapterProgress(sub);
       const subCatalog = catalog.filter((c) => c.subjectId === sub.id);
-      const subSaved = savedQuestions.filter((q) => q.subjectId === sub.id);
+      const subSaved = savedQuestions.filter((q2) => q2.subjectId === sub.id);
       const selectedChCount = testHubSelectedChapters.size;
       const testScopeBadges = getSelectedTopicBadgesPortal(sub.id, testHubSelectedTopicIds, testHubSelectedSubTopicIds, useEn);
       const scopeLabel = (selectedChCount === 0 ? t(`Full Syllabus (${(sub.chapterSummaries || []).length} Chapters)`, `पूर्ण पाठ्यक्रम (${(sub.chapterSummaries || []).length} अध्याय)`) : t(`${selectedChCount} Selected Chapter${selectedChCount > 1 ? "s" : ""}`, `${selectedChCount} चयनित अध्याय`)) + (testScopeBadges.length > 0 ? ` · 🎯 ${testScopeBadges.length} ${t("Topics/Sub-Topics", "टॉपिक/सब-टॉपिक")}` : "");
@@ -18729,7 +19908,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       bindBottomSheetEvents();
     }
     function launchSavedQuestionsQuiz(subjectFilter) {
-      const list = savedQuestions.filter((q) => isSubjectEnabled(q.subjectId) && (!subjectFilter || q.subjectId === subjectFilter));
+      const list = savedQuestions.filter((q2) => isSubjectEnabled(q2.subjectId) && (!subjectFilter || q2.subjectId === subjectFilter));
       if (!list.length) return;
       const primarySubId = subjectFilter || list[0].subjectId;
       const subObj = subjectSummaryById(primarySubId);
@@ -19251,13 +20430,13 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
           <div style="font-size:15.5px;font-weight:900;">✓ ${t("Submit Exam for AI Evaluation?", "AI मूल्यांकन के लिए परीक्षा सबमिट करें?")}</div>
           <div style="font-size:12px;color:var(--muted);margin-top:4px;">${t("All MCQ and written/scanned/dictated subjective answers will be automatically graded against NCERT marking keys.", "सभी वस्तुनिष्ठ और लिखित/स्कैन/बोलकर लिखे दीर्घ उत्तरों का NCERT अंकन कुंजी से स्वतः मूल्यांकन होगा।")}</div>
           ${_sharedRenderCbtSubmitSummaryTableHtml(
-        rows.map((r) => ({
-          label: r.label,
-          capText: `max ${r.c.cap}`,
-          answered: r.c.totalAttempted,
-          unanswered: r.c.notAnswered,
-          marked: r.c.marked + r.c.answeredMarked,
-          notVisited: r.c.notVisited
+        rows.map((r2) => ({
+          label: r2.label,
+          capText: `max ${r2.c.cap}`,
+          answered: r2.c.totalAttempted,
+          unanswered: r2.c.notAnswered,
+          marked: r2.c.marked + r2.c.answeredMarked,
+          notVisited: r2.c.notVisited
         })),
         {
           section: t("Section", "खंड"),
@@ -19279,10 +20458,10 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
     `;
     }
     function renderPostSubmitAnalyticsHtmlPortal(cur, useEnCbt, showBothCbt, enPrimary, isUrdu) {
-      const r = cur.resultSummary || {};
-      const sortedBreakdown = (r.chapterBreakdown || []).slice().sort((a, b) => a.correct / Math.max(1, a.total) - b.correct / Math.max(1, b.total));
+      const r2 = cur.resultSummary || {};
+      const sortedBreakdown = (r2.chapterBreakdown || []).slice().sort((a, b) => a.correct / Math.max(1, a.total) - b.correct / Math.max(1, b.total));
       const weakChapterIds = sortedBreakdown.filter((cb) => Math.round(cb.correct / Math.max(1, cb.total) * 100) < 75).map((cb) => cb.chapterId);
-      const secTimes = r.sectionTimeSec || { A: 0, B: 0, C: 0 };
+      const secTimes = r2.sectionTimeSec || { A: 0, B: 0, C: 0 };
       const labels = isUrdu ? ["الف", "ب", "ج", "د"] : ["A", "B", "C", "D"];
       const mcqEvalP = evaluateBsebChoicePortal(cur.mcqAnswers, cur.mcqChoiceCap);
       const reviewItems = [];
@@ -19341,35 +20520,35 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
             <div style="font-size:15.5px;font-weight:900;">${t("Official Scorecard & Performance", "आधिकारिक स्कोरकार्ड व प्रदर्शन")}</div>
             <div style="font-size:11.8px;color:var(--muted);margin-top:2px;">${t("MCQ + Automated On-Device Subjective Grading", "वस्तुनिष्ठ + स्वतः AI दीर्घ मूल्यांकन")}</div>
             <div class="integrity-shield-row">
-              ${(r.focusSwitches || 0) === 0 && !r.autoSubmittedByProctor ? `<span class="integrity-badge verified">🔒 ${r.wasOffline ? t("100% Verified Offline · 0 Focus Switches", "100% ऑफ़लाइन सत्यापित · 0 स्विच") : t("Exam Integrity Verified · 0 Focus Switches", "परीक्षा निष्ठा सत्यापित · 0 स्विच")}</span>` : r.autoSubmittedByProctor ? `<span class="integrity-badge danger">🚨 ${t(`Auto-Submitted by Proctor (${r.focusSwitches || 3}/3)`, `प्रॉक्टर द्वारा स्वतः सबमिट (${r.focusSwitches || 3}/3)`)}</span>` : `<span class="integrity-badge warn">⚠️ ${t(`${r.focusSwitches} Focus Switch${(r.focusSwitches || 0) > 1 ? "es" : ""} Detected`, `${r.focusSwitches} बार स्क्रीन छोड़ी गई`)}</span>`}
+              ${(r2.focusSwitches || 0) === 0 && !r2.autoSubmittedByProctor ? `<span class="integrity-badge verified">🔒 ${r2.wasOffline ? t("100% Verified Offline · 0 Focus Switches", "100% ऑफ़लाइन सत्यापित · 0 स्विच") : t("Exam Integrity Verified · 0 Focus Switches", "परीक्षा निष्ठा सत्यापित · 0 स्विच")}</span>` : r2.autoSubmittedByProctor ? `<span class="integrity-badge danger">🚨 ${t(`Auto-Submitted by Proctor (${r2.focusSwitches || 3}/3)`, `प्रॉक्टर द्वारा स्वतः सबमिट (${r2.focusSwitches || 3}/3)`)}</span>` : `<span class="integrity-badge warn">⚠️ ${t(`${r2.focusSwitches} Focus Switch${(r2.focusSwitches || 0) > 1 ? "es" : ""} Detected`, `${r2.focusSwitches} बार स्क्रीन छोड़ी गई`)}</span>`}
             </div>
           </div>
-          <div class="cbt-score-big">${formatHalfMarkPortal(r.totalEarned)} / ${r.totalMax} <span style="font-size:14px;">(${r.percentage || 0}%)</span></div>
+          <div class="cbt-score-big">${formatHalfMarkPortal(r2.totalEarned)} / ${r2.totalMax} <span style="font-size:14px;">(${r2.percentage || 0}%)</span></div>
         </div>
         ${_sharedRenderExamKpiGridHtml([
-        { label: t("Overall Score", "कुल स्कोर"), value: `${r.percentage || 0}%` },
-        { label: t("Accuracy", "सटीकता"), value: `${r.accuracyPct || 0}%` },
-        { label: t("Total Time", "कुल समय"), value: formatDurationShortPortal(r.totalTimeSec || 0) },
-        { label: t("Mistakes Logged", "मिस्टेक बुक"), value: String(r.mistakesAddedCount || 0), valueStyle: `color:${(r.mistakesAddedCount || 0) > 0 ? "var(--danger)" : "var(--ok)"};` }
+        { label: t("Overall Score", "कुल स्कोर"), value: `${r2.percentage || 0}%` },
+        { label: t("Accuracy", "सटीकता"), value: `${r2.accuracyPct || 0}%` },
+        { label: t("Total Time", "कुल समय"), value: formatDurationShortPortal(r2.totalTimeSec || 0) },
+        { label: t("Mistakes Logged", "मिस्टेक बुक"), value: String(r2.mistakesAddedCount || 0), valueStyle: `color:${(r2.mistakesAddedCount || 0) > 0 ? "var(--danger)" : "var(--ok)"};` }
       ], "cbt-portal")}
         <div class="cbt-sec-time-grid">
-          ${cur.mcqs.length ? `<div class="cbt-sec-time-card"><span><strong>Sec A (MCQ)</strong><br><span style="color:var(--muted);font-size:11px;">✓${r.mcqCorrectCount || 0} · ✗${r.mcqWrongCount || 0} · ⏱ ${formatDurationShortPortal(secTimes.A)}</span></span><strong>${r.mcqEarned}/${r.mcqMax}</strong></div>` : ""}
-          ${cur.shortQuestions.length ? `<div class="cbt-sec-time-card"><span><strong>Sec B (2M)</strong><br><span style="color:var(--muted);font-size:11px;">${t("Attempted", "प्रयास")}: ${r.shortAttemptedCount || 0} · ⏱ ${formatDurationShortPortal(secTimes.B)}</span></span><strong>${formatHalfMarkPortal(r.shortEarned)}/${r.shortMax}</strong></div>` : ""}
-          ${cur.longQuestions.length ? `<div class="cbt-sec-time-card"><span><strong>Sec C (5M)</strong><br><span style="color:var(--muted);font-size:11px;">${t("Attempted", "प्रयास")}: ${r.longAttemptedCount || 0} · ⏱ ${formatDurationShortPortal(secTimes.C)}</span></span><strong>${formatHalfMarkPortal(r.longEarned)}/${r.longMax}</strong></div>` : ""}
+          ${cur.mcqs.length ? `<div class="cbt-sec-time-card"><span><strong>Sec A (MCQ)</strong><br><span style="color:var(--muted);font-size:11px;">✓${r2.mcqCorrectCount || 0} · ✗${r2.mcqWrongCount || 0} · ⏱ ${formatDurationShortPortal(secTimes.A)}</span></span><strong>${r2.mcqEarned}/${r2.mcqMax}</strong></div>` : ""}
+          ${cur.shortQuestions.length ? `<div class="cbt-sec-time-card"><span><strong>Sec B (2M)</strong><br><span style="color:var(--muted);font-size:11px;">${t("Attempted", "प्रयास")}: ${r2.shortAttemptedCount || 0} · ⏱ ${formatDurationShortPortal(secTimes.B)}</span></span><strong>${formatHalfMarkPortal(r2.shortEarned)}/${r2.shortMax}</strong></div>` : ""}
+          ${cur.longQuestions.length ? `<div class="cbt-sec-time-card"><span><strong>Sec C (5M)</strong><br><span style="color:var(--muted);font-size:11px;">${t("Attempted", "प्रयास")}: ${r2.longAttemptedCount || 0} · ⏱ ${formatDurationShortPortal(secTimes.C)}</span></span><strong>${formatHalfMarkPortal(r2.longEarned)}/${r2.longMax}</strong></div>` : ""}
         </div>
-        ${(r.mcqIgnoredExtra || 0) > 0 || (r.shortIgnoredExtra || 0) > 0 || (r.longIgnoredExtra || 0) > 0 ? `
+        ${(r2.mcqIgnoredExtra || 0) > 0 || (r2.shortIgnoredExtra || 0) > 0 || (r2.longIgnoredExtra || 0) > 0 ? `
           <div class="bseb-excess-alert" style="margin-top:8px;">
             <strong>📋 ${t("BSEB 50% Rule Applied:", "BSEB 50% नियम लागू:")}</strong>
-            ${(r.mcqIgnoredExtra || 0) > 0 ? `<span>Sec A: ${r.mcqIgnoredExtra} ${t("extra ignored", "अतिरिक्त अमान्य")}</span>` : ""}
-            ${(r.shortIgnoredExtra || 0) > 0 ? `<span> · Sec B: ${r.shortIgnoredExtra} ${t("extra ignored", "अतिरिक्त अमान्य")}</span>` : ""}
-            ${(r.longIgnoredExtra || 0) > 0 ? `<span> · Sec C: ${r.longIgnoredExtra} ${t("extra ignored", "अतिरिक्त अमान्य")}</span>` : ""}
+            ${(r2.mcqIgnoredExtra || 0) > 0 ? `<span>Sec A: ${r2.mcqIgnoredExtra} ${t("extra ignored", "अतिरिक्त अमान्य")}</span>` : ""}
+            ${(r2.shortIgnoredExtra || 0) > 0 ? `<span> · Sec B: ${r2.shortIgnoredExtra} ${t("extra ignored", "अतिरिक्त अमान्य")}</span>` : ""}
+            ${(r2.longIgnoredExtra || 0) > 0 ? `<span> · Sec C: ${r2.longIgnoredExtra} ${t("extra ignored", "अतिरिक्त अमान्य")}</span>` : ""}
           </div>
         ` : ""}
-        ${Array.isArray(r.weakSubTopics) && r.weakSubTopics.length ? `
+        ${Array.isArray(r2.weakSubTopics) && r2.weakSubTopics.length ? `
           <div style="margin-top:10px;padding:9px 11px;border-radius:10px;border:1px solid rgba(220,38,38,.28);background:rgba(220,38,38,.06);">
-            <div style="font-size:12.2px;font-weight:800;color:var(--danger);margin-bottom:5px;">🎯 ${t("Weak NCERT Sub-Topics Added to Mistake Book", "कमज़ोर NCERT उप-टॉपिक (मिस्टेक बुक में जुड़े)")} (${r.weakSubTopics.length})</div>
+            <div style="font-size:12.2px;font-weight:800;color:var(--danger);margin-bottom:5px;">🎯 ${t("Weak NCERT Sub-Topics Added to Mistake Book", "कमज़ोर NCERT उप-टॉपिक (मिस्टेक बुक में जुड़े)")} (${r2.weakSubTopics.length})</div>
             <div style="display:flex;flex-wrap:wrap;gap:5px;">
-              ${r.weakSubTopics.slice(0, 10).map((wt) => `<span class="rubric-dim-chip"><strong>${wt.source === "mcq" ? "MCQ" : wt.source === "short" ? "2M" : "5M"}</strong> · Ch ${wt.chapterId}: ${esc2(wt.subTopicLabel)} (${esc2(wt.scoreText)})</span>`).join("")}
+              ${r2.weakSubTopics.slice(0, 10).map((wt) => `<span class="rubric-dim-chip"><strong>${wt.source === "mcq" ? "MCQ" : wt.source === "short" ? "2M" : "5M"}</strong> · Ch ${wt.chapterId}: ${esc2(wt.subTopicLabel)} (${esc2(wt.scoreText)})</span>`).join("")}
             </div>
           </div>
         ` : ""}
@@ -19444,14 +20623,14 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
             </div>
           `;
           } else {
-            const q = entry.item;
+            const q2 = entry.item;
             const cbId = `${entry.kind}_${entry.idx}`;
-            const qHi = q.question || "";
-            const qEn = q.questionEn && q.questionEn !== qHi ? q.questionEn : "";
-            const qMain = showBothCbt ? enPrimary && qEn ? qEn : qHi : subjQuestionText(q, useEnCbt);
+            const qHi = q2.question || "";
+            const qEn = q2.questionEn && q2.questionEn !== qHi ? q2.questionEn : "";
+            const qMain = showBothCbt ? enPrimary && qEn ? qEn : qHi : subjQuestionText(q2, useEnCbt);
             const qAlt = showBothCbt ? enPrimary && qEn ? qHi : qEn : "";
-            const ptsMain = subjPointsList(q, useEnCbt);
-            const saved = isQuestionSaved(cur.subjectId, entry.kind, q.question);
+            const ptsMain = subjPointsList(q2, useEnCbt);
+            const saved = isQuestionSaved(cur.subjectId, entry.kind, q2.question);
             const photoThumb = webOcrPreviews[cbId];
             const isUrDraft = isUrdu || containsUrduScript(entry.draft || "");
             html += `
@@ -19570,14 +20749,14 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       `;
       } else if (activeSection === "B" && cur.shortQuestions[curIdx] || activeSection === "C" && cur.longQuestions[curIdx]) {
         const kind = activeSection === "B" ? "short" : "long";
-        const q = kind === "short" ? cur.shortQuestions[curIdx] : cur.longQuestions[curIdx];
+        const q2 = kind === "short" ? cur.shortQuestions[curIdx] : cur.longQuestions[curIdx];
         const maxMarks = kind === "short" ? 2 : 5;
         const cbId = `${kind}_${curIdx}`;
         const draft = String(((kind === "short" ? cur.shortDrafts : cur.longDrafts) || {})[curIdx] || "");
         const photoThumb = webOcrPreviews[cbId];
-        const qHi = q.question || "";
-        const qEn = q.questionEn && q.questionEn !== qHi ? q.questionEn : "";
-        const qMain = showBothCbt ? enPrimary && qEn ? qEn : qHi : subjQuestionText(q, useEnCbt);
+        const qHi = q2.question || "";
+        const qEn = q2.questionEn && q2.questionEn !== qHi ? q2.questionEn : "";
+        const qMain = showBothCbt ? enPrimary && qEn ? qEn : qHi : subjQuestionText(q2, useEnCbt);
         const qAlt = showBothCbt ? enPrimary && qEn ? qHi : qEn : "";
         const isUrEditor = isUrdu || containsUrduScript(draft);
         const isListening = cbtVoiceActiveKey === cbId;
@@ -19585,7 +20764,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         const targetWords = kind === "short" ? "30–50" : "100–150";
         questionStageHtml = `
         <div class="cbt-q-card ${isUrdu ? "rtl-urdu" : ""}" ${isUrdu ? 'dir="rtl" lang="ur"' : ""}>
-          <div class="cbt-q-stem">${escMath2(qMain)}${q.year ? ` <span class="q-year">[${esc2(q.year)}]</span>` : ""}</div>
+          <div class="cbt-q-stem">${escMath2(qMain)}${q2.year ? ` <span class="q-year">[${esc2(q2.year)}]</span>` : ""}</div>
           ${qAlt && qAlt !== qMain ? `<div class="cbt-q-stem-sub">${escMath2(qAlt)}</div>` : ""}
           <div class="cbt-subj-toolbar">
             <button type="button" class="cbt-tool-btn" data-cbt-photo="${cbId}">📷 ${t("Photo / Scan Answer", "फ़ोटो / उत्तर स्कैन")}</button>
@@ -20243,10 +21422,10 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         root.style.setProperty("--accent-primary", cleanHex);
         root.style.setProperty("--brand", cleanHex);
         root.style.setProperty("--brand-dark", cleanHex);
-        const r = parseInt(cleanHex.slice(1, 3), 16);
+        const r2 = parseInt(cleanHex.slice(1, 3), 16);
         const g = parseInt(cleanHex.slice(3, 5), 16);
         const b = parseInt(cleanHex.slice(5, 7), 16);
-        const lum = 0.299 * r + 0.587 * g + 0.114 * b;
+        const lum = 0.299 * r2 + 0.587 * g + 0.114 * b;
         root.style.setProperty("--brand-ink", lum > 165 ? "#0F172A" : "#FFFFFF");
       } else {
         root.style.removeProperty("--accent-primary");
@@ -20617,7 +21796,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       }
       function simplifyOfflinePortal(text, modeTag, ctx) {
         const clean = String(text || "").replace(/\s+/g, " ").trim();
-        const q = clean.toLowerCase();
+        const q2 = clean.toLowerCase();
         const isEn = studyMedium === "en" && !(ctx && ctx.isUrdu);
         const isUr = ctx && ctx.isUrdu || containsUrduScript(clean);
         const ch = ctx && ctx.chapterObj;
@@ -20720,18 +21899,18 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
           const urPrev = clean.length > 130 ? clean.slice(0, 130) + "…" : clean;
           return '### 💡 آسان اردو وضاحت\n"' + urPrev + '"\n\n1. سوال میں دیے گئے کلیدی نکات یا فارمولا کی علامتیں الگ لکھیں۔\n2. مرکزی NCERT اصول کو 1–2 آسان جملوں میں بیان کریں۔\n3. روزمرہ مثال کے ساتھ آخری نتیجہ نمایاں کریں۔\n\n**🎯 BSEB بورڈ ٹپ:** صاف خط اور کلیدی الفاظ کے نیچے لکیر کھینچیں۔';
         }
-        if (q.includes("coulomb") || q.includes("कूलॉम") || q.includes("कूलंब")) {
+        if (q2.includes("coulomb") || q2.includes("कूलॉम") || q2.includes("कूलंब")) {
           return isEn ? "### 💡 Coulomb’s Law Made Simple\nTwo point charges attract or repel with **F = (1/4πε₀)(q₁q₂/r²)** (vector form: `\\vec{F}`).\n- Bigger charges → stronger force.\n- Double the distance → 1/4 the force.\n- **🎯 BSEB Tip:** Write ε₀ unit (`C² N⁻¹ m⁻²`) clearly." : "### 💡 कूलॉम का नियम (आसान भाषा में)\nदो बिंदु आवेशों के बीच बल **F = (1/4πε₀)(q₁q₂/r²)** होता है (सदिश रूप: `\\vec{F}`)।\n- आवेश बढ़ने पर बल बढ़ता है।\n- दूरी दोगुनी होने पर बल 1/4 हो जाता है।\n- **🎯 BSEB टिप:** ε₀ का मात्रक (`C² N⁻¹ m⁻²`) ज़रूर लिखें।";
         }
-        if (q.includes("ohm") || q.includes("ओम") || q.includes("kirchhoff") || q.includes("किरचॉफ")) {
+        if (q2.includes("ohm") || q2.includes("ओम") || q2.includes("kirchhoff") || q2.includes("किरचॉफ")) {
           return isEn ? "### 💡 Ohm & Kirchhoff Laws\n**V = I × R** — Voltage pushes current, Resistance slows it.\n- **KCL:** Conservation of Charge.\n- **KVL:** Conservation of Energy.\n- **🎯 BSEB Tip:** KCL/KVL conservation laws are top 1-mark MCQs." : "### 💡 ओम व किरचॉफ के नियम\n**V = I × R** — वोल्टेज धारा को धक्का देता है और प्रतिरोध रोकता है।\n- **KCL:** आवेश संरक्षण सिद्धांत।\n- **KVL:** ऊर्जा संरक्षण सिद्धांत।\n- **🎯 BSEB टिप:** KCL/KVL संरक्षण नियम हर साल MCQ में आता है।";
         }
-        if (q.includes("dna") || q.includes("rna") || q.includes("अनुलेखन") || q.includes("प्रतिकृति")) {
+        if (q2.includes("dna") || q2.includes("rna") || q2.includes("अनुलेखन") || q2.includes("प्रतिकृति")) {
           return isEn ? "### 💡 Central Dogma (DNA → RNA → Protein)\n1. **Replication:** Semi-conservative DNA copy (5′→3′).\n2. **Transcription:** DNA → mRNA.\n3. **Translation:** mRNA → Protein (Start codon **AUG**)." : "### 💡 सेंट्रल डोग्मा (DNA → RNA → प्रोटीन)\n1. **प्रतिकृति:** DNA की अर्ध-संरक्षी कॉपी (5′→3′)।\n2. **अनुलेखन:** DNA से mRNA बनना।\n3. **अनुवादन:** राइबोसोम पर प्रोटीन बनना (**AUG** प्रारंभ कोडॉन)।";
         }
         if (ch && defs.length) {
           const matched = defs.find(function(d) {
-            return d.term && q.includes(d.term.toLowerCase()) || d.englishTerm && q.includes(d.englishTerm.toLowerCase());
+            return d.term && q2.includes(d.term.toLowerCase()) || d.englishTerm && q2.includes(d.englishTerm.toLowerCase());
           });
           if (matched) {
             return "### 💡 " + (isEn ? matched.englishTerm || matched.term : matched.term) + "\n" + matched.definition + "\n\n**🎯 BSEB Tip:** " + (isEn ? "Add 1 formula or example for full marks." : "पूर्ण अंकों के लिए 1 उदाहरण या सूत्र जोड़ें।");
@@ -20806,9 +21985,9 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
           rec.onresult = function(ev) {
             let fin = "", inter = "";
             for (let i = ev.resultIndex; i < ev.results.length; i++) {
-              const r = ev.results[i];
-              const seg = r && r[0] && r[0].transcript || "";
-              if (r.isFinal) fin += seg + " ";
+              const r2 = ev.results[i];
+              const seg = r2 && r2[0] && r2[0].transcript || "";
+              if (r2.isFinal) fin += seg + " ";
               else inter += seg;
             }
             if (fin.trim()) {
@@ -20843,13 +22022,13 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         const ctx = getPortalAiContext();
         const trimmed = String(rawQuery || "").trim();
         const chLabel = ctx.chapterTitle || ctx.subjectName;
-        const q = trimmed || (modeTag === "explain" ? isEn ? "Explain " + chLabel + " simply" : chLabel + " को आसान भाषा में समझाओ" : modeTag === "two_mark" ? isEn ? "Write a 2-mark board answer from " + chLabel : chLabel + " से 2-अंक का बोर्ड उत्तर लिखो" : modeTag === "five_mark" ? isEn ? "Write a 5-mark board format answer from " + chLabel : chLabel + " से 5-अंक का बोर्ड उत्तर फॉर्मेट लिखो" : modeTag === "trick" ? isEn ? "Give a memory trick for " + chLabel : chLabel + " की याद रखने की ट्रिक बताओ" : modeTag === "mcqs" ? isEn ? "Ask 3 practice MCQs on " + chLabel : chLabel + " पर 3 अभ्यास MCQ पूछो" : "");
-        if (!q) return;
-        const isUr = ctx.isUrdu || containsUrduScript(q);
+        const q2 = trimmed || (modeTag === "explain" ? isEn ? "Explain " + chLabel + " simply" : chLabel + " को आसान भाषा में समझाओ" : modeTag === "two_mark" ? isEn ? "Write a 2-mark board answer from " + chLabel : chLabel + " से 2-अंक का बोर्ड उत्तर लिखो" : modeTag === "five_mark" ? isEn ? "Write a 5-mark board format answer from " + chLabel : chLabel + " से 5-अंक का बोर्ड उत्तर फॉर्मेट लिखो" : modeTag === "trick" ? isEn ? "Give a memory trick for " + chLabel : chLabel + " की याद रखने की ट्रिक बताओ" : modeTag === "mcqs" ? isEn ? "Ask 3 practice MCQs on " + chLabel : chLabel + " पर 3 अभ्यास MCQ पूछो" : "");
+        if (!q2) return;
+        const isUr = ctx.isUrdu || containsUrduScript(q2);
         fai.messages.push({
           id: "u_" + Date.now() + "_" + Math.random().toString(36).slice(2, 5),
           role: "user",
-          text: modeTag === "ocr" ? "📷 " + q : q,
+          text: modeTag === "ocr" ? "📷 " + q2 : q2,
           isUrdu: isUr
         });
         if (fai.messages.length > 40) fai.messages = fai.messages.slice(-40);
@@ -20862,14 +22041,14 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
           renderFai();
           scrollFaiFeed();
           try {
-            const ctxPrompt = ctx.chapterTitle ? "[" + ctx.subjectName + " - " + ctx.chapterTitle + "] " + q : q;
+            const ctxPrompt = ctx.chapterTitle ? "[" + ctx.subjectName + " - " + ctx.chapterTitle + "] " + q2 : q2;
             window.AndroidBridge.explainInAasanBhasha(ctxPrompt, isUr ? "ur" : studyMedium, "portal_" + Date.now());
             return;
           } catch (_e) {
             fai.busy = false;
           }
         }
-        const reply = sanitizePortalAasanReply(simplifyOfflinePortal(q, modeTag, ctx));
+        const reply = sanitizePortalAasanReply(simplifyOfflinePortal(q2, modeTag, ctx));
         fai.busy = false;
         fai.messages.push({
           id: "ai_" + Date.now() + "_" + Math.random().toString(36).slice(2, 6),
@@ -20886,11 +22065,11 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         bubbleEl.addEventListener("pointerdown", function(ev) {
           dragging = true;
           moved = false;
-          const r = bubbleEl.getBoundingClientRect();
+          const r2 = bubbleEl.getBoundingClientRect();
           sx = ev.clientX;
           sy = ev.clientY;
-          ox = r.left;
-          oy = r.top;
+          ox = r2.left;
+          oy = r2.top;
           bubbleEl.classList.remove("is-snapping");
           try {
             bubbleEl.setPointerCapture(ev.pointerId);
@@ -20920,10 +22099,10 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
             scrollFaiFeed();
             return;
           }
-          const r = bubbleEl.getBoundingClientRect();
-          const side = r.left + r.width / 2 < window.innerWidth / 2 ? "left" : "right";
-          const targetLeft = side === "left" ? 10 : Math.max(10, window.innerWidth - r.width - 10);
-          const clampedY = Math.min(Math.max(14, r.top), Math.max(14, window.innerHeight - r.height - 16));
+          const r2 = bubbleEl.getBoundingClientRect();
+          const side = r2.left + r2.width / 2 < window.innerWidth / 2 ? "left" : "right";
+          const targetLeft = side === "left" ? 10 : Math.max(10, window.innerWidth - r2.width - 10);
+          const clampedY = Math.min(Math.max(14, r2.top), Math.max(14, window.innerHeight - r2.height - 16));
           bubbleEl.classList.add("is-snapping");
           bubbleEl.classList.toggle("docked-left", side === "left");
           bubbleEl.classList.toggle("docked-right", side === "right");
@@ -20939,12 +22118,12 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       }
       function extractPortalRectText(rect) {
         const left = rect.x, top = rect.y, right = rect.x + rect.w, bottom = rect.y + rect.h;
-        function hits(r) {
-          if (!r || r.width <= 0 || r.height <= 0) return false;
-          const ow = Math.min(right, r.right) - Math.max(left, r.left);
-          const oh = Math.min(bottom, r.bottom) - Math.max(top, r.top);
+        function hits(r2) {
+          if (!r2 || r2.width <= 0 || r2.height <= 0) return false;
+          const ow = Math.min(right, r2.right) - Math.max(left, r2.left);
+          const oh = Math.min(bottom, r2.bottom) - Math.max(top, r2.top);
           if (ow <= 0 || oh <= 0) return false;
-          const minA = Math.max(1, Math.min(r.width * r.height, rect.w * rect.h));
+          const minA = Math.max(1, Math.min(r2.width * r2.height, rect.w * rect.h));
           return ow * oh >= minA * 0.25 || ow >= 6 && oh >= 6;
         }
         const frags = [];
@@ -21841,7 +23020,11 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
     renderQuestionStatusBadgeHtml,
     renderCbtPaletteLegendHtml,
     renderCbtSubmitSummaryTableHtml,
-    renderHistoryAttemptCardHtml
+    renderHistoryAttemptCardHtml,
+    EXAM_TRACK_PACKS,
+    getExamTrackPackById,
+    renderExamPackHtml,
+    bindExamPackEvents
   };
   bootPortalRuntime(sharedDeps);
 })();

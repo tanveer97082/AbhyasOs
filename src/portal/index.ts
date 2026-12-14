@@ -72,6 +72,8 @@ import {
   renderCbtSubmitSummaryTableHtml,
   renderHistoryAttemptCardHtml,
 } from '../utils/examUiShared';
+import { EXAM_TRACK_PACKS, getExamTrackPackById } from '../data/examTrackPacks';
+import { renderExamPackHtml, bindExamPackEvents } from '../utils/examPackUiShared';
 import { bootPortalRuntime } from './portalRuntime';
 
 export interface PortalSharedDeps {
@@ -128,6 +130,10 @@ export interface PortalSharedDeps {
   renderCbtPaletteLegendHtml: typeof renderCbtPaletteLegendHtml;
   renderCbtSubmitSummaryTableHtml: typeof renderCbtSubmitSummaryTableHtml;
   renderHistoryAttemptCardHtml: typeof renderHistoryAttemptCardHtml;
+  EXAM_TRACK_PACKS: typeof EXAM_TRACK_PACKS;
+  getExamTrackPackById: typeof getExamTrackPackById;
+  renderExamPackHtml: typeof renderExamPackHtml;
+  bindExamPackEvents: typeof bindExamPackEvents;
 }
 
 const sharedDeps: PortalSharedDeps = {
@@ -184,6 +190,10 @@ const sharedDeps: PortalSharedDeps = {
   renderCbtPaletteLegendHtml,
   renderCbtSubmitSummaryTableHtml,
   renderHistoryAttemptCardHtml,
+  EXAM_TRACK_PACKS,
+  getExamTrackPackById,
+  renderExamPackHtml,
+  bindExamPackEvents,
 };
 
 bootPortalRuntime(sharedDeps);

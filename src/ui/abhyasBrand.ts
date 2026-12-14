@@ -37,7 +37,7 @@ export function renderAbhyasOsLogoHtml(options: AbhyasLogoOptions = {}): string 
   `.trim();
 }
 
-export type TrackCategoryId = 'foundation_6_10' | 'boards_10_12' | 'competitive_entrances';
+export type TrackCategoryId = 'top_level_under10' | 'foundation_6_10' | 'boards_10_12' | 'competitive_entrances';
 
 export interface AbhyasTrackMeta {
   id: string;
@@ -57,9 +57,15 @@ export const ABHYAS_TRACK_CATEGORIES: Array<{
   gradeTag: string;
 }> = [
   {
+    id: 'top_level_under10',
+    labelEn: '⭐ Top Level — Under-10 National Exams',
+    labelHi: '⭐ टॉप लेवल — 10वीं से नीचे राष्ट्रीय परीक्षाएँ',
+    gradeTag: 'Class 6–10',
+  },
+  {
     id: 'foundation_6_10',
-    labelEn: 'Class 6–10 Foundation & Entrances',
-    labelHi: 'कक्षा 6–10 फाउंडेशन व प्रवेश परीक्षाएँ',
+    labelEn: 'Class 6–10 Foundation, State & School Olympiads',
+    labelHi: 'कक्षा 6–10 फाउंडेशन, राज्य व स्कूल ओलंपियाड',
     gradeTag: 'Class 6–10',
   },
   {
@@ -77,17 +83,69 @@ export const ABHYAS_TRACK_CATEGORIES: Array<{
 ];
 
 export const ABHYAS_TRACKS: AbhyasTrackMeta[] = [
-  // Class 6–10 Foundation & Entrances
+  // ⭐ Top Level — Under-10 National Exams (Class 6–10)
   {
     id: 'navodaya_jnvst',
-    category: 'foundation_6_10',
+    category: 'top_level_under10',
     name: 'Navodaya JNVST',
     shortName: 'JNVST',
     badge: '🏫',
-    focusEn: 'Mental Ability, Maths & Foundation Science',
-    focusHi: 'मानसिक योग्यता, गणित व फाउंडेशन साइंस',
+    focusEn: 'JNVST Class 6 & 9 — Mental Ability, Maths & Language',
+    focusHi: 'JNVST कक्षा 6 व 9 — मानसिक योग्यता, गणित व भाषा',
     recommendedSubjects: ['mathematics', 'physics', 'chemistry', 'biology'],
   },
+  {
+    id: 'sainik_school',
+    category: 'top_level_under10',
+    name: 'Sainik School (AISSEE)',
+    shortName: 'AISSEE',
+    badge: '🛡️',
+    focusEn: 'AISSEE Class 6 & 9 Maths, Science & Intelligence',
+    focusHi: 'सैनिक स्कूल AISSEE कक्षा 6 व 9 गणित, साइंस व इंटेलिजेंस',
+    recommendedSubjects: ['mathematics', 'physics', 'chemistry', 'biology'],
+  },
+  {
+    id: 'rms_cet',
+    category: 'top_level_under10',
+    name: 'Rashtriya Military School',
+    shortName: 'RMS CET',
+    badge: '🎖️',
+    focusEn: 'RMS CET Class 6 & 9 — English, Intelligence, Maths, GK & Science',
+    focusHi: 'RMS CET कक्षा 6 व 9 — अंग्रेज़ी, इंटेलिजेंस, गणित, GK व साइंस',
+    recommendedSubjects: ['mathematics', 'physics', 'chemistry', 'biology'],
+  },
+  {
+    id: 'nmms_scholarship',
+    category: 'top_level_under10',
+    name: 'NMMS Scholarship',
+    shortName: 'NMMS',
+    badge: '🏅',
+    focusEn: 'NMMS Class 8 — MAT & SAT, ₹12,000/year for Class 9–12',
+    focusHi: 'NMMS कक्षा 8 — MAT व SAT, कक्षा 9–12 के लिए ₹12,000/साल',
+    recommendedSubjects: ['mathematics', 'physics', 'chemistry', 'biology'],
+  },
+  {
+    id: 'junior_olympiads',
+    category: 'top_level_under10',
+    name: 'NSEJS → IJSO (Junior Science)',
+    shortName: 'NSEJS / IJSO',
+    badge: '🌟',
+    focusEn: 'NSEJS Class 8–10 (CBSE Class 10 level) → INJSO → IJSO pathway',
+    focusHi: 'NSEJS कक्षा 8–10 → INJSO → IJSO जूनियर साइंस ओलंपियाड',
+    recommendedSubjects: ['physics', 'chemistry', 'mathematics', 'biology'],
+  },
+  {
+    id: 'ioqm_imo',
+    category: 'top_level_under10',
+    name: 'IOQM → INMO (Maths Olympiad)',
+    shortName: 'IOQM / INMO',
+    badge: '🧮',
+    focusEn: 'IOQM Class 8–12 eligible → RMO → INMO → IMO pathway',
+    focusHi: 'IOQM कक्षा 8–12 → RMO → INMO → IMO गणित ओलंपियाड',
+    recommendedSubjects: ['mathematics'],
+  },
+
+  // Class 6–10 Foundation, State & School Olympiads
   {
     id: 'simultala',
     category: 'foundation_6_10',
@@ -119,23 +177,23 @@ export const ABHYAS_TRACKS: AbhyasTrackMeta[] = [
     recommendedSubjects: ['physics', 'chemistry', 'mathematics', 'biology'],
   },
   {
-    id: 'sainik_school',
+    id: 'emrs_selection',
     category: 'foundation_6_10',
-    name: 'Sainik School',
-    shortName: 'AISSEE',
-    badge: '🛡️',
-    focusEn: 'AISSEE Class 6 & 9 Maths, Science & Intelligence',
-    focusHi: 'सैनिक स्कूल AISSEE गणित व साइंस',
+    name: 'EMRS Selection Test',
+    shortName: 'EMRS',
+    badge: '🌿',
+    focusEn: 'Eklavya Model Residential School Class 6 & 9 selection (ST students)',
+    focusHi: 'एकलव्य मॉडल आवासीय विद्यालय कक्षा 6 व 9 चयन परीक्षा',
     recommendedSubjects: ['mathematics', 'physics', 'chemistry', 'biology'],
   },
   {
-    id: 'junior_olympiads',
+    id: 'private_school_olympiads',
     category: 'foundation_6_10',
-    name: 'Junior Olympiads',
-    shortName: 'IJSO / IOQM',
-    badge: '🌟',
-    focusEn: 'NSEJS, IJSO, IOQM & NSO Science Foundation',
-    focusHi: 'NSEJS, IJSO, IOQM व जूनियर ओलंपियाड',
+    name: 'School Olympiads (SOF etc.)',
+    shortName: 'SOF / SilverZone',
+    badge: '🥇',
+    focusEn: 'SOF IMO/NSO/IEO/IGKO, SilverZone, Unified Council NSTSE, Kangaroo & Bebras (Class 1–10)',
+    focusHi: 'SOF, SilverZone, Unified Council, Kangaroo व Bebras स्कूल ओलंपियाड',
     recommendedSubjects: ['physics', 'chemistry', 'mathematics', 'biology'],
   },
 

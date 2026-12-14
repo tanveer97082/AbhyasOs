@@ -115,6 +115,8 @@ import {
   renderCbtSubmitSummaryTableHtml,
   renderHistoryAttemptCardHtml,
 } from './utils/examUiShared';
+import { getExamTrackPackById } from './data/examTrackPacks';
+import { renderExamPackHtml, bindExamPackEvents } from './utils/examPackUiShared';
 
 let firebaseCloudModalsCache: typeof import('./ui/firebaseCloudModals') | null = null;
 async function ensureFirebaseCloudModals(): Promise<typeof import('./ui/firebaseCloudModals')> {
@@ -7449,6 +7451,17 @@ function renderDashboardTabHtml(): string {
       </div>
     </section>
   `;
+
+  // 2B. Exam-Based Track Pack (under-10 exam tracks): Notes + PYQ + Revision + Mock Test
+  {
+    const examPack = getExamTrackPackById(state.activeTrackId);
+    if (examPack) {
+      html += renderExamPackHtml(examPack, {
+        isEn: state.settings.studyMedium === 'en',
+        selectedTrackId: state.activeTrackId,
+      });
+    }
+  }
 
   // 3. Glassmorphic Board Readiness Ring + 4 Tabular KPIs Overview
   html += `
@@ -20967,6 +20980,18 @@ function bindFirebaseCloudEvents(): void {
       renderApp();
     });
   });
+  bindExamPackEvents(document, {
+    onTrackChange: (tid) => {
+      state.activeTrackId = saveSelectedTrackId(tid);
+      state.onboardingDraft.targetTrackId = state.activeTrackId;
+      renderApp();
+    },
+    onOpenTab: (tab) => {
+      state.tab = tab === 'tests' ? 'tests' : tab === 'revision' ? 'revision' : 'notes';
+      renderApp();
+      window.scrollTo({ top: 0 });
+    },
+  });
 
   // BYOB Onboarding Progress Modal
   document.getElementById('btnCloseByobModal')?.addEventListener('click', () => {
@@ -30687,7 +30712,7 @@ function bindEvents(): void {
         category === 'board'
           ? 'boards_10_12'
           : category === 'entrance'
-            ? 'foundation_6_10'
+            ? 'top_level_under10'
             : 'competitive_entrances';
       const firstTrack = ABHYAS_TRACKS.find((tr) => tr.category === categoryId);
       if (firstTrack) state.onboardingDraft.targetTrackId = firstTrack.id;

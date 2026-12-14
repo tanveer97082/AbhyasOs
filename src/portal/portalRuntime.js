@@ -53,6 +53,10 @@ export function bootPortalRuntime(shared) {
     renderCbtPaletteLegendHtml: _sharedRenderCbtPaletteLegendHtml,
     renderCbtSubmitSummaryTableHtml: _sharedRenderCbtSubmitSummaryTableHtml,
     renderHistoryAttemptCardHtml: _sharedRenderHistoryAttemptCardHtml,
+    EXAM_TRACK_PACKS: _SHARED_EXAM_TRACK_PACKS,
+    getExamTrackPackById: _sharedGetExamTrackPackById,
+    renderExamPackHtml: _sharedRenderExamPackHtml,
+    bindExamPackEvents: _sharedBindExamPackEvents,
   } = shared;
 
   const params = new URLSearchParams(window.location.search);
@@ -65,6 +69,11 @@ export function bootPortalRuntime(shared) {
   const practiceExtraBank = new Map();
   const subjectChapterCache = new Map();
   let practiceSetsCatalogCache = null;
+  let portalExamPackTrackId = 'navodaya_jnvst';
+  try {
+    const savedEp = window.localStorage.getItem('abhyasos_exam_pack_track_v1');
+    if (savedEp) portalExamPackTrackId = savedEp;
+  } catch (_e) {}
 
   let studyMedium = (window.AndroidBridge && window.AndroidBridge.getStudyMedium && window.AndroidBridge.getStudyMedium() === 'en') ? 'en' : 'hi';
   let activeLanguageSubject = (window.AndroidBridge && window.AndroidBridge.getActiveLanguageSubject && window.AndroidBridge.getActiveLanguageSubject() === 'urdu') ? 'urdu' : 'hindi';
@@ -12123,6 +12132,17 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
       </section>
     `;
 
+    // 2B. Exam-Based Track Pack (under-10 exam tracks): Notes + PYQ + Revision + Mock Test
+    if (_sharedGetExamTrackPackById && _sharedRenderExamPackHtml) {
+      const portalExamPack = _sharedGetExamTrackPackById(portalExamPackTrackId);
+      if (portalExamPack) {
+        html += _sharedRenderExamPackHtml(portalExamPack, {
+          isEn: studyMedium === 'en',
+          selectedTrackId: portalExamPackTrackId,
+        });
+      }
+    }
+
     // 3. Glassmorphic Board Readiness Ring + 4-Metric Overview
     html += `
       <div class="dash-hero-overview">
@@ -12720,6 +12740,28 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
   };
 
   function bindDashboardEvents() {
+    if (_sharedBindExamPackEvents) {
+      _sharedBindExamPackEvents(document, {
+        onTrackChange: function (tid) {
+          portalExamPackTrackId = tid;
+          try { window.localStorage.setItem('abhyasos_exam_pack_track_v1', tid); } catch (_e) {}
+          renderDashboard();
+        },
+        onOpenTab: function (tab) {
+          try {
+            const bridge = window.AndroidBridge;
+            if (tab === 'notes' && bridge && bridge.openChapterNotes) {
+              bridge.openChapterNotes(qrSubjectId || 'biology', 1);
+            } else if (tab === 'revision' && bridge && bridge.openRevisionTab) {
+              bridge.openRevisionTab(qrSubjectId || 'biology', 1);
+            } else if (tab === 'tests') {
+              const quickTestBtn = document.getElementById('btnPortalQuickLiveTest');
+              if (quickTestBtn) quickTestBtn.click();
+            }
+          } catch (_e) {}
+        },
+      });
+    }
     document.querySelectorAll('[data-cd-year]').forEach(btn => {
       btn.onclick = function () {
         const yr = Number(this.getAttribute('data-cd-year'));

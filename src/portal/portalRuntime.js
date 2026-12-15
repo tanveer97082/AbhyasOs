@@ -6137,6 +6137,28 @@ export function bootPortalRuntime(shared) {
         }));
       });
     });
+    // Chapter subjective questions (short 2M / long 5M) — complete coverage
+    chapters.forEach(function (ch) {
+      const chNum = Number(ch.id || 1);
+      [['shortQuestions', 'Short 2M', 'S'], ['longQuestions', 'Long 5M', 'L']].forEach(function (cfg) {
+        const arr = Array.isArray(ch[cfg[0]]) ? ch[cfg[0]] : [];
+        arr.forEach(function (m, idx) {
+          const qText = String(m.questionEn || m.question || '').trim();
+          if (!qText) return;
+          out.push(Object.assign({}, m, {
+            id: m.id || (subPrefix + '-CH' + String(chNum).padStart(2, '0') + '-' + cfg[2] + String(idx + 1).padStart(2, '0')),
+            chapterId: chNum,
+            question: qText,
+            options: [],
+            correctIndex: -1,
+            explanation: ((m.answerPointsEn || m.answerPoints || [])).join(' '),
+            _unitLabel: cfg[1],
+            _topicKey: m.topicCode || m.topicId || '',
+            _topicLabel: m.topicCode || m.topicId || cfg[1],
+          }));
+        });
+      });
+    });
     // expected2027 MCQs from chapter payloads (complete coverage, no skips)
     chapters.forEach(function (ch) {
       const expMcqs = ch && ch.expected2027 && Array.isArray(ch.expected2027.mcqs) ? ch.expected2027.mcqs : [];
@@ -16044,7 +16066,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
       const histList = analytics.history || [];
       const avgHist = histList.length ? Math.round(histList.reduce((a, b) => a + (b.percentage || 0), 0) / histList.length) : 0;
       const verHist = histList.filter(h => (h.focusSwitches || 0) === 0 && !h.autoSubmittedByProctor).length;
-      const portalTeamHubHtml = _sharedRenderTeamTestHubHtml ? _sharedRenderTeamTestHubHtml({ isEn: studyMedium === 'en', presetExam: 'board' }) : '';
+      const portalTeamHubHtml = (isPortalFeatureActive('practice_tests') || isPortalFeatureActive('exam_packs')) && _sharedRenderTeamTestHubHtml ? _sharedRenderTeamTestHubHtml({ isEn: studyMedium === 'en', presetExam: 'board' }) : '';
       const portalBoardAnalysisHtml = _sharedRenderAnalysisDashboardHtml ? _sharedRenderAnalysisDashboardHtml({
         isEn: studyMedium === 'en',
         scope: 'board',

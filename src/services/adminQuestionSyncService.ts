@@ -37,6 +37,7 @@ export interface SyncedAdminQuestion {
   correctIndex: number;
   explanation: string;
   source: QuestionSourceTag;
+  qtype?: string;
   isEdited?: boolean;
   isCustom?: boolean;
 }
@@ -375,6 +376,31 @@ export async function syncAllQuestionBanks(options?: {
               correctIndex: Number(m.correctIndex ?? 0),
               explanation: String(m.explanationEn || m.explanation || ''),
               source: 'chapter_mcq',
+            });
+          });
+          (['shortQuestions', 'longQuestions'] as const).forEach((field, fi) => {
+            const arr = Array.isArray(chData[field]) ? (chData[field] as unknown[]) : [];
+            arr.forEach((rawQ, qIdx) => {
+              const sq = (rawQ || {}) as Record<string, unknown>;
+              const qText = String(sq.questionEn || sq.question || '').trim();
+              if (!qText) return;
+              const qid = String(sq.id || `${subPrefix}-CH${String(chNum).padStart(2, '0')}-${fi === 0 ? 'S' : 'L'}${String(qIdx + 1).padStart(2, '0')}`);
+              pushUnique({
+                uid: `${sub.id}::${qid}`,
+                id: qid,
+                subjectId: sub.id,
+                subjectLabel: subLabel,
+                classTag: sub.classTag,
+                boardTag: sub.boardTag,
+                chapterId: chNum,
+                chapterTitle: chTitle,
+                question: qText,
+                options: [],
+                correctIndex: -1,
+                explanation: [...((sq.answerPointsEn as string[]) || (sq.answerPoints as string[]) || (sq.answer ? [String(sq.answer)] : []))].join(' '),
+                source: 'chapter_mcq',
+                qtype: fi === 0 ? 'short' : 'long',
+              });
             });
           });
           const exp = chData.expected2027 as { mcqs?: unknown[] } | undefined;

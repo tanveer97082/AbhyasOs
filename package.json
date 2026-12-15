@@ -20,12 +20,14 @@
     "deploy:rules": "firebase deploy --only firestore:rules",
     "build:all": "npm run build",
     "lint": "tsc --noEmit",
+    "lint:eslint": "eslint src",
     "preview": "vite preview --port=3000 --host=0.0.0.0"
   },
   "devDependencies": {
     "@firebase/eslint-plugin-security-rules": "^0.0.2",
     "@firebase/rules-unit-testing": "^6.0.0",
     "@playwright/test": "^1.66.0",
+    "@typescript-eslint/parser": "^8.75.0",
     "eslint": "^10.16.0",
     "typescript": "^5.7.2",
     "vite": "^6.2.0"

@@ -43,6 +43,7 @@ jobs:
             npm install --no-audit --no-fund
           fi
           npx tsc --noEmit
+          npx eslint src
           npm run build
           node scripts/sync-and-manifest.mjs --check
           npm run test:portal

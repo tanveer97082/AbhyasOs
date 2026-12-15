@@ -27,6 +27,7 @@ const MATH_CMD_MAP: ReadonlyArray<readonly [RegExp, string]> = [
   [/\\(?:left|right)(?![A-Za-z])/g, ''], [/\\[,;: ]/g, ' '], [/\\!/g, ''],
 ];
 
+// eslint-disable-next-line no-misleading-character-class -- combining enclosing arrow (U+20D7) is intentional vector notation
 const HAS_RAW_LATEX_RE = /\u20D7|\$[^$\n]{1,260}\$|\\(?:frac|dfrac|tfrac|vec|hat|bar|overline|sqrt|text|mathrm|mathbf|operatorname|mathbb|xrightarrow|varepsilon|epsilon|alpha|beta|gamma|Delta|delta|rho|Sigma|sigma|Omega|omega|Theta|theta|phi|varphi|Phi|lambda|Lambda|mu|nu|tau|eta|pi|chi|kappa|oint|int|sum|infty|times|cdot|pm|leq|le|geq|ge|neq|ne|approx|propto|Rightarrow|Leftarrow|Leftrightarrow|iff|leftrightarrow|rightarrow|leftarrow|to|rightleftharpoons|circ|AA|cap|cup|in|notin|forall|exists|dots|ldots|uparrow|downarrow|gg|sin|cos|tan|cot|sec|csc|log|ln|lim|exp|left|right)(?![A-Za-z])|\*\*[^*\n]{1,220}\*\*|[A-Za-zΦΔεμλσρθωΩαβγτΛχ°\u0302\u0304]_(?:\{[^{}]{1,16}\}|1\/2|[A-Za-z0-9+-]{1,12}(?![A-Za-z0-9_]))|[A-Za-z0-9)\]}₀-₉\u0302\u0304]\^(?:\{[^{}]{1,14}\}|[-+]?[A-Za-z0-9]{1,8}(?![A-Za-z0-9]))/;
 const COMBINING_VEC_TOKEN_RE = /(?:d[A-Za-z]|Δ[A-Za-z]|[A-Za-zΦΔεμλσρθωΩαβγτΛχ])\u20D7/g;
 
@@ -66,6 +67,7 @@ export function convertLatexInline(expr: string, allowHtml: boolean): string {
     })
     .replace(/\\sqrt\{([^{}]+)\}/g, (_, v: string) => (/^[a-zA-Z0-9πλμ]+$/.test(v.trim()) ? `√${v.trim()}` : `√(${v.trim()})`));
   s = s.replace(/\*\*([^*\n]{1,220}?)\*\*/g, allowHtml ? '<strong>$1</strong>' : '$1');
+  // eslint-disable-next-line no-misleading-character-class -- combining diacritics (U+0302/U+0304) are intentional math marks
   s = s.replace(/(<span class="math-vec">[^<]+<\/span>|[A-Za-z0-9)\]}₀-₉\u0302\u0304])\^(?:\{([^{}]{1,14})\}|([-+]?[A-Za-z0-9°]{1,8})(?![A-Za-z0-9]))/g, (_, base: string, grp?: string, ch?: string) => {
     const val = (grp ?? ch ?? '').trim();
     if (val === '°') return `${base}°`;
@@ -76,6 +78,7 @@ export function convertLatexInline(expr: string, allowHtml: boolean): string {
     if (allowHtml) return `${base}<sup>${val}</sup>`;
     return `${base}${chars.every((c) => MATH_SUP_MAP[c]) ? chars.map((c) => MATH_SUP_MAP[c]).join('') : `^${val}`}`;
   });
+  // eslint-disable-next-line no-misleading-character-class -- combining diacritics (U+0302/U+0304) are intentional math marks
   s = s.replace(/(<span class="math-vec">[^<]+<\/span>|[A-Za-zΦΔεμλσρθωΩαβγτΛχ°\u0302\u0304])_(?:\{([^{}]{1,16})\}|(1\/2|[A-Za-z0-9+-]{1,12})(?![A-Za-z0-9_]))/g, (_, base: string, grp?: string, ch?: string) => {
     const val = (grp ?? ch ?? '').trim();
     if (val === '1/2') return allowHtml ? `${base}<sub>1/2</sub>` : `${base}₁/₂`;

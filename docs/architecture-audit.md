@@ -113,11 +113,13 @@ below, not by reading alone.
 | Gate | Result |
 |---|---|
 | `tsc --noEmit` (strict) | ✅ 0 errors |
+| `eslint src` (core error rules, CI-gated) | ✅ 0 errors (240 unused-var warnings, non-blocking) |
 | `vite build` (via node; sandbox lacks `/usr/bin/env`) | ✅ |
 | `build-portal` + boot test (dashboard/revision/tests/notices) | ✅ |
 | `sync-and-manifest` + `--check` (802 files, OTA v2026.12.07-150) | ✅ |
 | `security:check` | ✅ |
-| Firestore rules emulator (`firestore.rules.emulator.test.mjs`) | ✅ 93 passed, 0 failed |
+| Firestore rules emulator (`firestore.rules.emulator.test.mjs`) | ✅ 95 passed, 0 failed |
+| Rules deployed to project `gen-lang-client-03527469-7aaf8` | ✅ (twice: team rooms/reports, then crash hardening) |
 | Bank data validation (12 files, levels, numericals ≥605/file) | ✅ |
 | Playwright e2e | CI only (no browsers in sandbox) |
 | APK release build | CI only (signed, needs secrets) |
@@ -129,17 +131,16 @@ below, not by reading alone.
    closure) are the main drift/merge risk. Extract incrementally into
    shared TS modules (the DI-shim pattern in `src/portal/index.ts` already
    shows the way); do not big-bang rewrite.
-2. **Lint**: `npm run lint` is `tsc` only; ESLint config covers just the
-   Firebase rules plugin. Add typescript-eslint scoped to `src/**/*.ts`.
-3. **Data weight**: `notes_data` (~138MB) is committed twice in git
+2. **Data weight**: `notes_data` (~138MB) is committed twice in git
    (`public/` + android assets). Consider LFS/object storage; OTA manifest
    hashing already supports external hosting.
-4. **Web bundle**: index chunk ~1.5MB (424KB gzip). Admin/cloud code is
-   already lazy-imported; push more (AI tutor, print studio) behind
-   dynamic imports.
-5. **`crash_reports` create** stays permissive by spec (emulator tests
-   assert it). Future hardening: `uid == auth.uid` + `isValidCrashReport`
-   on create, after checking the portal native crash path.
-6. **Deploy updated rules**: `npm run deploy:rules`. Until deployed, new
-   clients degrade gracefully (old rules are permissive; after deploy,
-   pre-`hostUid` clients fall back to offline team codes).
+3. **Web bundle**: index chunk ~1.5MB (420KB gzip). Admin/cloud code and
+   now d3 dashboard charts are lazy-imported; push more (AI tutor, print
+   studio) behind dynamic imports incrementally.
+
+Done in the follow-up round (same day): ESLint wired for `src/**/*.ts`
+(parser + core error rules, CI step added, intentional Indic/emoji/control
+regexes carry targeted disables); `crash_reports` create hardened to
+own-uid + `isValidCrashReport` after verifying every writer (web submit
+is signed-in-only with sanitized shape, portal native drafts flow through
+the same path); updated rules deployed to the master project twice.

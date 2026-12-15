@@ -230,6 +230,7 @@ function buildSafeReportId(uid: string): string {
 
 function sanitizeText(raw: unknown, maxLen: number): string {
   return String(raw ?? '')
+    // eslint-disable-next-line no-control-regex -- stripping NUL bytes is the point
     .replace(/\u0000/g, '')
     .trim()
     .slice(0, maxLen);

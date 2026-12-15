@@ -287,10 +287,15 @@ await testEnv.withSecurityRulesDisabled(async (ctx) => {
     status: 'open', createdAt: serverTimestamp(), updatedAt: serverTimestamp(),
   };
   await check('owner creates own crash report', setDoc(doc(studentA.firestore(), 'crash_reports', 'report1'), report), true);
-  // Spec-finalized rules: any signed-in user may create a crash report
-  // (validation happens client-side in crashReporterService); triage stays admin-only.
-  await check('signed-in user creates crash report (spec create rule)', setDoc(doc(studentA.firestore(), 'crash_reports', 'report2'), { ...report, id: 'report2', uid: 'studentB' }), true);
-  await check('signed-in user creates crash report with any email field', setDoc(doc(studentA.firestore(), 'crash_reports', 'report3'), { ...report, id: 'report3', userEmail: 'victim@example.com' }), true);
+  // Hardened create: own-uid + schema-valid reports only (crashReporterService
+  // always sends authUser.uid and the sanitized isValidCrashReport shape);
+  // the email field stays free-form for triage context.
+  await check('crash report with spoofed uid denied', setDoc(doc(studentA.firestore(), 'crash_reports', 'report2'), { ...report, id: 'report2', uid: 'studentB' }), false);
+  await check('crash report with invalid status denied', setDoc(doc(studentA.firestore(), 'crash_reports', 'report4'), { ...report, id: 'report4', status: 'pending' }), false);
+  const incompleteReport = { ...report, id: 'report5' };
+  delete incompleteReport.stackTrace;
+  await check('crash report missing required field denied', setDoc(doc(studentA.firestore(), 'crash_reports', 'report5'), incompleteReport), false);
+  await check('own crash report with free-form email field allowed', setDoc(doc(studentA.firestore(), 'crash_reports', 'report3'), { ...report, id: 'report3', userEmail: 'victim@example.com' }), true);
   await check('student cannot read crash reports (admin triage)', getDoc(doc(studentA.firestore(), 'crash_reports', 'report1')), false);
   await check('admin reads crash report', getDoc(doc(admin1.firestore(), 'crash_reports', 'report1')), true);
   const snap = await getDoc(doc(admin1.firestore(), 'crash_reports', 'report1'));

@@ -1,8 +1,4 @@
-import {
-  renderD3ChapterCompletionChart,
-  renderD3PerformanceTrendChart,
-  type DashboardChartsOptions,
-} from './charts/dashboardCharts';
+import type { DashboardChartsOptions } from './charts/dashboardCharts';
 import {
   getAvailableExamYears,
   resolveActiveExamYear,
@@ -5075,8 +5071,10 @@ function speakTextOffline(rawText: string, langHint = '', sourceId = 'general'):
     return;
   }
   const cleaned = sanitizeMathText(String(rawText || ''), false)
+    /* eslint-disable no-misleading-character-class -- emoji/surrogate ranges are matched as UTF-16 code units by design */
     .replace(/[\uD83C-\uDBFF\uDC00-\uDFFF]+/g, ' ')
     .replace(/[•▪▸★☆✓✕⚡📌🎯💡🪜🏠📐📷🔊🤖]+/g, ' ')
+    /* eslint-enable no-misleading-character-class */
     .replace(/\s+/g, ' ')
     .trim();
   if (!cleaned) {
@@ -24939,8 +24937,14 @@ function mountDashboardD3Charts(): void {
     },
   };
 
-  if (chHost) renderD3ChapterCompletionChart(chHost, chartOpts);
-  if (trendHost) renderD3PerformanceTrendChart(trendHost, chartOpts);
+  // Charts (d3) load lazily on first dashboard mount — keeps the initial
+  // bundle free of the charting library; re-renders are module-cached.
+  if (chHost || trendHost) {
+    void import('./charts/dashboardCharts').then((m) => {
+      if (chHost?.isConnected) m.renderD3ChapterCompletionChart(chHost, chartOpts);
+      if (trendHost?.isConnected) m.renderD3PerformanceTrendChart(trendHost, chartOpts);
+    }).catch(() => undefined);
+  }
 
   if (!dashChartsResizeBound) {
     dashChartsResizeBound = true;

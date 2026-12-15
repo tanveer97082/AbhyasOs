@@ -586,7 +586,10 @@ service cloud.firestore {
       allow get: if isVerified() && isValidId(reportId) && isAdmin();
       allow list: if isVerified() && isAdmin();
 
-      allow create: if isSignedIn() && isValidId(reportId);
+      allow create: if isSignedIn() && isValidId(reportId) &&
+        incoming().id == reportId &&
+        incoming().uid == request.auth.uid &&
+        isValidCrashReport(incoming());
 
       allow update: if isVerified() &&
         isValidId(reportId) &&

@@ -6562,6 +6562,7 @@
             const room = {
               ...config,
               code,
+              hostUid: myUid(),
               status: "lobby",
               createdAt: Date.now(),
               expiresAt: Date.now() + 24 * 3600 * 1e3,
@@ -12554,6 +12555,7 @@ ${found}` : found;
       if (MODE === "dashboard") renderDashboard();
       else if (MODE === "tests") renderTestsView();
       else if (MODE === "revision") renderRevisionView();
+      else if (MODE === "notices") renderNoticesView();
     };
     window.onNativeAdminData = function(payloadJson) {
       portalAdminLoading = false;
@@ -25503,6 +25505,8 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         requestPortalCommunitySync();
       } else if (MODE === "revision") {
         renderRevisionView();
+      } else if (MODE === "notices") {
+        renderNoticesView();
       }
     };
     window.openRevisionContext = function(subjectId, chapterId) {
@@ -25791,6 +25795,8 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       renderTestsView();
     } else if (MODE === "revision") {
       renderRevisionView();
+    } else if (MODE === "notices") {
+      renderNoticesView();
     } else {
       renderDashboard();
       const portalCountdownHandle = setInterval(function() {

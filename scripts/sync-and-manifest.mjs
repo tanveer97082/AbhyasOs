@@ -274,6 +274,33 @@ function verifyPortalParity() {
   requireIn('portal/exam_portal.js', portalJs, 'podcast-player-card');
   requireIn('portal/exam_portal.js', portalJs, 'viewas-pill');
   requireIn('portal/exam_portal.js', portalJs, 'auth_settings');
+
+  // 9. Shared exam-pack features compiled into BOTH runtimes from
+  // src/utils/examPackUiShared.ts (Team Test online rooms, question reports,
+  // dual dashboard, performance analysis, attempt history/sync). Guard the
+  // shared source, the compiled portal bundle and the web-side imports so a
+  // one-sided edit to src/main.ts or src/portal/portalRuntime.js fails here
+  // instead of silently shipping on only one platform.
+  const sharedSrc = fs.readFileSync(path.join(ROOT, 'src', 'utils', 'examPackUiShared.ts'), 'utf8');
+  requireIn('src/utils/examPackUiShared.ts', sharedSrc, 'renderTeamTestHubHtml');
+  requireIn('src/utils/examPackUiShared.ts', sharedSrc, 'abhyasos_attempt_history_v1');
+  requireIn('src/utils/examPackUiShared.ts', sharedSrc, 'abhyasos_question_reports_v1');
+  requireIn('src/utils/examPackUiShared.ts', sharedSrc, 'hostUid');
+  requireIn('portal/exam_portal.js', portalJs, 'data-team-host-end');
+  requireIn('portal/exam_portal.js', portalJs, 'hostUid');
+  requireIn('portal/exam_portal.js', portalJs, 'abhyasos_attempt_history_v1');
+  requireIn('portal/exam_portal.js', portalJs, 'renderDualDashboardHtml');
+  requireIn('portal/exam_portal.js', portalJs, 'renderAnalysisDashboardHtml');
+  requireIn('portal/exam_portal.js', portalJs, 'question_reports');
+  requireIn('src/main.ts', srcMain, 'renderTeamTestHubHtml');
+  requireIn('src/main.ts', srcMain, 'renderDualDashboardHtml');
+  requireIn('src/main.ts', srcMain, 'renderAnalysisDashboardHtml');
+  requireIn('src/main.ts', srcMain, 'createExamRoom');
+
+  // 10. Notices own page (Board + JEE + NEET, full details + PDF source link)
+  // exists as a first-class mode in both runtimes, not just a dropdown.
+  requireIn('portal/exam_portal.js', portalJs, 'btnPortalNoticesRefresh');
+  requireIn('src/main.ts', srcMain, 'renderNoticesPageListHtml');
 }
 
 function syncOrCheckPublicNotes() {

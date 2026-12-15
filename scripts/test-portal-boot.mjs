@@ -79,7 +79,7 @@ const savedAnalyticsFixture = {
   chapterStats: {},
 };
 
-for (const mode of ['dashboard', 'revision', 'tests']) {
+for (const mode of ['dashboard', 'revision', 'tests', 'notices']) {
   const appEl = makeEl();
   const docEl = makeEl();
   const doc = {
@@ -263,6 +263,9 @@ for (const mode of ['dashboard', 'revision', 'tests']) {
     if (runtimeErrors.length > 0) {
       fail(`Post-boot callbacks logged runtime errors:\n  ${runtimeErrors.join('\n  ')}`);
     }
+  }
+  if (mode === 'notices' && !appEl.innerHTML.includes('btnPortalNoticesRefresh')) {
+    fail('Notices mode did not render the notices page (refresh button missing)');
   }
   console.log(`[test-portal-boot] PASS mode=${mode} (html=${appEl.innerHTML.length} chars, callbacks=${savedAnalyticsCallCount})`);
 }

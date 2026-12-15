@@ -1030,8 +1030,14 @@ export async function submitExamRoomResult(
     });
     return true;
   } catch {
+    // Fallback: member entry may not exist yet (dot-path update fails on a
+    // missing map key). Merge-write both views; on a missing room doc this
+    // is a create and is rejected by rules validation (no stub rooms).
     try {
-      await setDoc(doc(masterDb, 'exam_rooms', code), { results: { [uid]: result } }, { merge: true });
+      await setDoc(doc(masterDb, 'exam_rooms', code), {
+        members: { [uid]: { result } },
+        results: { [uid]: result },
+      }, { merge: true });
       return true;
     } catch (err) {
       console.warn('submitExamRoomResult failed:', err);

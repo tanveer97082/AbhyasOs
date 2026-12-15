@@ -224,6 +224,88 @@ service cloud.firestore {
         data.updatedAt is timestamp;
     }
 
+    // Team Test room (exam_rooms): the short code is the capability for `get`,
+    // but writes are role-aware — hostUid (recorded at create) controls
+    // lifecycle/config, members may only join once and submit their own result.
+    function isValidExamRoom(data, code) {
+      return data.keys().hasAll([
+          'v', 'exam', 'classLevel', 'subject', 'level', 'count', 'countMode',
+          'durationSec', 'seed', 'maxMembers', 'hostName', 'hostUid', 'code',
+          'status', 'createdAt', 'expiresAt', 'members'
+        ]) &&
+        data.keys().hasOnly([
+          'v', 'exam', 'classLevel', 'subject', 'subjectId', 'level', 'count', 'countMode',
+          'durationSec', 'seed', 'maxMembers', 'hostName', 'hostUid', 'code', 'status',
+          'startAt', 'createdAt', 'expiresAt', 'members', 'results'
+        ]) &&
+        data.v == 1 &&
+        data.exam in ['board', 'NEET', 'JEE', 'competitive'] &&
+        data.classLevel is string && data.classLevel.size() >= 1 && data.classLevel.size() <= 16 &&
+        data.subject is string && data.subject.size() >= 1 && data.subject.size() <= 64 &&
+        (!('subjectId' in data) || (data.subjectId is string && data.subjectId.size() <= 64)) &&
+        data.level is string && data.level.size() <= 16 &&
+        data.count is number && data.count >= 1 && data.count <= 500 &&
+        data.countMode is string && data.countMode.size() <= 16 &&
+        data.durationSec is number && data.durationSec >= 0 && data.durationSec <= 86400 &&
+        data.seed is number &&
+        data.maxMembers is number && data.maxMembers >= 2 && data.maxMembers <= 50 &&
+        data.hostName is string && data.hostName.size() <= 64 &&
+        data.hostUid is string && data.hostUid.size() >= 1 && data.hostUid.size() <= 128 &&
+        data.code == code &&
+        data.status in ['lobby', 'live', 'finished'] &&
+        data.createdAt is number && data.expiresAt is number &&
+        data.expiresAt > data.createdAt &&
+        data.expiresAt - data.createdAt <= 172800000 &&
+        data.members is map &&
+        data.members.keys().size() >= 1 &&
+        data.members.keys().size() <= 50 &&
+        (!('startAt' in data) || data.startAt is number) &&
+        (!('results' in data) || data.results is map);
+    }
+
+    function isValidQuestionReport(data) {
+      return data.keys().hasAll([
+          'id', 'ts', 'subject', 'chapter', 'qtype', 'questionText', 'reason',
+          'details', 'expectedAnswer', 'reporterName'
+        ]) &&
+        data.keys().hasOnly([
+          'id', 'ts', 'subject', 'subjectId', 'chapter', 'chapterId', 'qtype',
+          'questionText', 'reason', 'details', 'expectedAnswer', 'reporterName', 'createdAt'
+        ]) &&
+        isValidId(data.id) &&
+        data.ts is number && data.ts >= 0 &&
+        data.subject is string && data.subject.size() <= 80 &&
+        (!('subjectId' in data) || (data.subjectId is string && data.subjectId.size() <= 64)) &&
+        data.chapter is string && data.chapter.size() <= 160 &&
+        (!('chapterId' in data) ||
+          data.chapterId is number ||
+          (data.chapterId is string && data.chapterId.size() <= 32)) &&
+        data.qtype is string && data.qtype.size() <= 48 &&
+        data.questionText is string && data.questionText.size() <= 4000 &&
+        data.reason in ['wrong-answer', 'wrong-question', 'out-of-syllabus', 'typo', 'diagram-issue', 'difficulty', 'other'] &&
+        data.details is string && data.details.size() >= 1 && data.details.size() <= 3000 &&
+        data.expectedAnswer is string && data.expectedAnswer.size() <= 1500 &&
+        data.reporterName is string && data.reporterName.size() <= 80 &&
+        (!('createdAt' in data) || data.createdAt is timestamp);
+    }
+
+    // Member-safe exam_room update: join at most once (membership grows by
+    // exactly the caller's own key) and submit only their own result.
+    function roomMemberUpdateOk() {
+      return incoming().diff(existing()).affectedKeys().hasOnly(['members', 'results']) &&
+        incoming().members is map &&
+        (incoming().members.keys().size() == existing().get('members', {}).keys().size() ||
+          (incoming().members.keys().size() == existing().get('members', {}).keys().size() + 1 &&
+            (request.auth.uid in incoming().members) &&
+            !(request.auth.uid in existing().get('members', {})))) &&
+        (!('results' in incoming()) ||
+          (incoming().results is map &&
+            (incoming().results.keys().size() == existing().get('results', {}).keys().size() ||
+              (incoming().results.keys().size() == existing().get('results', {}).keys().size() + 1 &&
+                (request.auth.uid in incoming().results) &&
+                !(request.auth.uid in existing().get('results', {}))))));
+    }
+
     // ==================== 1. MASTER USER DIRECTORY (PII ISOLATED) ====================
     match /users/{uid} {
       // Signed-in owner may read their own profile even before email_verified flips true
@@ -523,15 +605,49 @@ service cloud.firestore {
 
     // ==================== 7. TEAM TEST ROOMS (code is the capability) ====================
     match /exam_rooms/{code} {
-      allow read: if isSignedIn() && isValidId(code);
-      allow create: if isSignedIn() && isValidId(code);
-      allow update: if isSignedIn() && isValidId(code);
+      // Get by code: any signed-in participant (code knowledge = capability).
+      // List: admin only (Admin → Team Rooms tab). Students must never be
+      // able to enumerate live room codes.
+      allow get: if isSignedIn() && isValidId(code);
+      allow list: if isAdmin();
+      allow create: if isSignedIn() && isValidId(code) &&
+        isValidExamRoom(incoming(), code) &&
+        incoming().hostUid == request.auth.uid;
+      allow update: if isSignedIn() && isValidId(code) &&
+        incoming().code == code &&
+        incoming().createdAt == existing().createdAt &&
+        incoming().expiresAt == existing().expiresAt &&
+        incoming().seed == existing().seed &&
+        incoming().v == existing().v &&
+        incoming().keys().hasOnly([
+          'v', 'exam', 'classLevel', 'subject', 'subjectId', 'level', 'count', 'countMode',
+          'durationSec', 'seed', 'maxMembers', 'hostName', 'hostUid', 'code', 'status',
+          'startAt', 'createdAt', 'expiresAt', 'members', 'results'
+        ]) &&
+        incoming().status in ['lobby', 'live', 'finished'] &&
+        (!('members' in incoming()) || incoming().members is map) &&
+        (!('results' in incoming()) || incoming().results is map) &&
+        (isAdmin() ||
+          // Host (hostUid recorded at create) controls lifecycle + config;
+          // hostUid itself is immutable because it must stay == caller.
+          ((existing().get('hostUid', '') == request.auth.uid) &&
+            (incoming().get('hostUid', '') == request.auth.uid)) ||
+          // Legacy rooms created before hostUid existed (24h TTL only):
+          // lifecycle transitions allowed, config guard above still applies.
+          (!('hostUid' in existing()) &&
+            incoming().diff(existing()).affectedKeys().hasOnly(['members', 'results', 'status', 'startAt'])) ||
+          // Members: join at most once and submit only their own result.
+          // Config, status, seed and host can never change on this path.
+          roomMemberUpdateOk()
+        );
       allow delete: if isAdmin();
     }
 
     // ==================== 8. QUESTION REPORTS (students report, admins triage) ====================
     match /question_reports/{reportId} {
-      allow create: if isSignedIn() && isValidId(reportId);
+      allow create: if isSignedIn() && isValidId(reportId) &&
+        incoming().id == reportId &&
+        isValidQuestionReport(incoming());
       allow read, list: if isAdmin();
       allow update, delete: if isAdmin();
     }

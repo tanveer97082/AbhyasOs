@@ -20,7 +20,7 @@ import {
   assertFails,
 } from '@firebase/rules-unit-testing';
 import {
-  doc, setDoc, getDoc, getDocs, deleteDoc, collection, query, where,
+  doc, setDoc, getDoc, getDocs, deleteDoc, collection, query, where, updateDoc,
   serverTimestamp, Timestamp,
 } from 'firebase/firestore';
 
@@ -330,6 +330,82 @@ await testEnv.withSecurityRulesDisabled(async (ctx) => {
   await check('unauthenticated write auth_settings denied', setDoc(doc(unauth.firestore(), 'app_config', 'auth_settings'), { whatsappOtpEnabled: true }), false);
   await check('non-admin verified write auth_settings denied', setDoc(doc(studentA.firestore(), 'app_config', 'auth_settings'), { whatsappOtpEnabled: true }), false);
   await check('admin write auth_settings allowed', setDoc(doc(admin1.firestore(), 'app_config', 'auth_settings'), { whatsappOtpEnabled: true }), true);
+}
+
+// ---------- exam_rooms: host/member/stranger contract ----------
+// Mirrors the real client flows: web createExamRoom (setDoc), join +
+// host start/finish (setDoc merge partials), submitExamRoomResult
+// (updateDoc dot-paths, setDoc-merge fallback), portal bridge
+// (SetOptions.merge partials). Students get-by-code only; listing is admin.
+console.log('exam_rooms (team test):');
+{
+  const dbA = studentA.firestore(), dbB = studentB.firestore(), dbAdm = admin1.firestore();
+  const roomPayload = (over = {}) => ({
+    v: 1, exam: 'NEET', classLevel: '12', subject: 'ALL', level: 'all', count: 45,
+    countMode: '45', durationSec: 2700, seed: 12345, maxMembers: 4, hostName: 'Student A',
+    hostUid: 'studentA', code: '12N-ABC234', status: 'lobby',
+    createdAt: 1700000000000, expiresAt: 1700000000000 + 3600000,
+    members: { studentA: { name: 'Student A', classLevel: '12', joinedAt: 1700000000000 } },
+    ...over,
+  });
+  const memberA = { name: 'Student A', classLevel: '12', joinedAt: 1700000000000 };
+  const memberB = { name: 'Student B', classLevel: '12', joinedAt: 1700000001000 };
+
+  await check('host creates valid room', setDoc(doc(dbA, 'exam_rooms', '12N-ABC234'), roomPayload()), true);
+  await check('create with someone else hostUid denied', setDoc(doc(dbB, 'exam_rooms', '12N-DEF345'), roomPayload({ hostUid: 'studentA', code: '12N-DEF345' })), false);
+  await check('create with code field != doc id denied', setDoc(doc(dbA, 'exam_rooms', '12N-GHI456'), roomPayload({ code: '12N-OTHER1' })), false);
+  await check('create with >48h expiry denied', setDoc(doc(dbA, 'exam_rooms', '12N-JKL567'), roomPayload({ code: '12N-JKL567', expiresAt: 1700000000000 + 72 * 3600000 })), false);
+  await check('create with oversized members map denied', setDoc(doc(dbA, 'exam_rooms', '12N-MNO789'), roomPayload({ code: '12N-MNO789', members: Object.fromEntries(Array.from({ length: 51 }, (_, i) => [`u${i}`, memberA])) })), false);
+  await check('participant gets room by code', getDoc(doc(dbB, 'exam_rooms', '12N-ABC234')), true);
+  await check('student cannot list all rooms', getDocs(collection(dbB, 'exam_rooms')), false);
+  await check('admin lists rooms (Team Rooms tab)', getDocs(collection(dbAdm, 'exam_rooms')), true);
+  await check('participant joins (adds own member)', setDoc(doc(dbB, 'exam_rooms', '12N-ABC234'), { members: { studentA: memberA, studentB: memberB } }, { merge: true }), true);
+  await check('participant cannot start test (status)', setDoc(doc(dbB, 'exam_rooms', '12N-ABC234'), { status: 'live', startAt: 1700000002000 }, { merge: true }), false);
+  await check('participant cannot change seed', setDoc(doc(dbB, 'exam_rooms', '12N-ABC234'), { seed: 999 }, { merge: true }), false);
+  await check('participant cannot add fake member', setDoc(doc(dbB, 'exam_rooms', '12N-ABC234'), { members: { studentA: memberA, studentB: memberB, mallory: { name: 'Mallory', joinedAt: 1700000002000 } } }, { merge: true }), false);
+  await check('host starts test', setDoc(doc(dbA, 'exam_rooms', '12N-ABC234'), { status: 'live', startAt: 1700000002000 }, { merge: true }), true);
+  const result = { name: 'Student B', score: 100, correct: 25, wrong: 5, skipped: 15, total: 45, timeSec: 1200 };
+  await check('participant submits own result (dot-path)', updateDoc(doc(dbB, 'exam_rooms', '12N-ABC234'), { 'members.studentB.result': result, 'results.studentB': result }), true);
+  await check('participant cannot forge another member result', updateDoc(doc(dbB, 'exam_rooms', '12N-ABC234'), { 'results.studentA': result }), false);
+  await check('hostUid immutable for non-host', setDoc(doc(dbB, 'exam_rooms', '12N-ABC234'), { hostUid: 'studentB' }, { merge: true }), false);
+  await check('host finishes test', setDoc(doc(dbA, 'exam_rooms', '12N-ABC234'), { status: 'finished' }, { merge: true }), true);
+  await check('non-admin cannot delete room', deleteDoc(doc(dbA, 'exam_rooms', '12N-ABC234')), false);
+  await check('admin deletes room', deleteDoc(doc(dbAdm, 'exam_rooms', '12N-ABC234')), true);
+
+  // Legacy room (created before hostUid existed): 24h TTL, seed/expiry stay
+  // immutable but lifecycle transitions keep working until it expires.
+  await testEnv.withSecurityRulesDisabled(async (ctx) => {
+    const db = ctx.firestore();
+    const legacy = roomPayload({ code: '11J-LEGACY' });
+    delete legacy.hostUid;
+    await setDoc(doc(db, 'exam_rooms', '11J-LEGACY'), legacy);
+  });
+  await check('legacy room: lifecycle transition allowed', setDoc(doc(dbB, 'exam_rooms', '11J-LEGACY'), { status: 'live', startAt: 1700000002000 }, { merge: true }), true);
+  await check('legacy room: seed tamper denied', setDoc(doc(dbB, 'exam_rooms', '11J-LEGACY'), { seed: 777 }, { merge: true }), false);
+  await check('unauthenticated cannot get room', getDoc(doc(unauth.firestore(), 'exam_rooms', '11J-LEGACY')), false);
+}
+
+// ---------- question_reports: validated create, admin triage ----------
+console.log('question_reports:');
+{
+  const dbA = studentA.firestore(), dbB = studentB.firestore(), dbAdm = admin1.firestore();
+  const rep = (over = {}) => ({
+    id: 'qr-1700000000000-123456', ts: 1700000000000, subject: 'Physics', subjectId: 'physics',
+    chapter: 'Chapter 1', chapterId: 1, qtype: 'mcq', questionText: 'Which statement is correct?',
+    reason: 'wrong-answer', details: 'Option B galat hai kyunki NCERT line ke hisaab se sahi jawab C hai.',
+    expectedAnswer: 'C', reporterName: 'Student A', createdAt: serverTimestamp(), ...over,
+  });
+  await check('signed-in student files valid report', setDoc(doc(dbA, 'question_reports', 'qr-1700000000000-123456'), rep()), true);
+  const portalStyle = rep({ id: 'qr-1700000000001-654321' });
+  delete portalStyle.createdAt;
+  await check('portal-style report without createdAt allowed', setDoc(doc(dbB, 'question_reports', 'qr-1700000000001-654321'), portalStyle), true);
+  await check('report with bad reason denied', setDoc(doc(dbA, 'question_reports', 'qr-1700000000002-1'), rep({ id: 'qr-1700000000002-1', reason: 'spam' })), false);
+  await check('oversized report details denied', setDoc(doc(dbA, 'question_reports', 'qr-1700000000003-2'), rep({ id: 'qr-1700000000003-2', details: 'x'.repeat(3001) })), false);
+  await check('report id mismatch denied', setDoc(doc(dbA, 'question_reports', 'qr-1700000000004-3'), rep({ id: 'qr-other' })), false);
+  await check('report with unknown extra field denied', setDoc(doc(dbA, 'question_reports', 'qr-1700000000005-4'), rep({ id: 'qr-1700000000005-4', adminNote: 'pwned' })), false);
+  await check('student cannot read reports', getDoc(doc(dbA, 'question_reports', 'qr-1700000000000-123456')), false);
+  await check('student cannot list reports', getDocs(collection(dbA, 'question_reports')), false);
+  await check('admin reads reports', getDoc(doc(dbAdm, 'question_reports', 'qr-1700000000000-123456')), true);
 }
 
 await testEnv.cleanup();

@@ -1434,6 +1434,10 @@ export interface TeamTestConfig {
 
 export interface TeamRoom extends TeamTestConfig {
   code: string;
+  /** Auth uid of the host who created the room (rules: only host controls lifecycle/config). Legacy rooms may lack it. */
+  hostUid?: string;
+  /** Per-member submitted results mirrored at top level for the leaderboard view. */
+  results?: Record<string, TeamRoomMember['result']>;
   status: 'lobby' | 'live' | 'finished';
   startAt?: number;
   createdAt: number;
@@ -2113,6 +2117,7 @@ function initTeamTestHub(doc: ParentNode, callbacks: ExamPackBindCallbacks): voi
           const room: TeamRoom = {
             ...config,
             code,
+            hostUid: myUid(),
             status: 'lobby',
             createdAt: Date.now(),
             expiresAt: Date.now() + 24 * 3600 * 1000,

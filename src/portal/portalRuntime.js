@@ -5075,6 +5075,7 @@ export function bootPortalRuntime(shared) {
     if (MODE === 'dashboard') renderDashboard();
     else if (MODE === 'tests') renderTestsView();
     else if (MODE === 'revision') renderRevisionView();
+    else if (MODE === 'notices') renderNoticesView();
   };
 
   window.onNativeAdminData = function (payloadJson) {
@@ -17807,6 +17808,8 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
       requestPortalCommunitySync();
     } else if (MODE === 'revision') {
       renderRevisionView();
+    } else if (MODE === 'notices') {
+      renderNoticesView();
     }
   };
 
@@ -18114,6 +18117,8 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
     renderTestsView();
   } else if (MODE === 'revision') {
     renderRevisionView();
+  } else if (MODE === 'notices') {
+    renderNoticesView();
   } else {
     renderDashboard();
     const portalCountdownHandle = setInterval(function () {

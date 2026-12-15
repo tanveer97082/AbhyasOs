@@ -20,12 +20,6 @@ export default defineConfig({
           if (id.includes('node_modules/d3')) {
             return 'vendor-d3';
           }
-          if (id.includes('node_modules/jspdf') || id.includes('node_modules/html2canvas-pro')) {
-            return 'vendor-pdf';
-          }
-          if (id.includes('node_modules/lucide-react') || id.includes('node_modules/react')) {
-            return 'vendor-ui';
-          }
         },
       },
     },

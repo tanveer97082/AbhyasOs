@@ -30,6 +30,44 @@ function loadPortalFixtures() {
 
 const FIXTURES = loadPortalFixtures();
 
+// Hermetic edge-content stub: the portal is remote-first for official feeds and
+// NEET/JEE banks. Without this, the test hits the real Cloudflare Worker and dies
+// on CORS. Serve the bundled notes_data files for any CDN path instead.
+async function routeEdgeContent(page) {
+  await page.route('https://abhyasos.dpdns.org/**', async (route) => {
+    const url = new URL(route.request().url());
+    const rel = url.pathname.replace(/^\/(?:api\/content|r2)\//, '');
+    const file = path.join(NOTES_DIR, rel);
+    if (fs.existsSync(file)) {
+      await route.fulfill({ status: 200, contentType: 'application/json', body: fs.readFileSync(file) });
+    } else {
+      await route.fulfill({ status: 404, contentType: 'application/json', body: '{}' });
+    }
+  });
+}
+
+// Offline-first cached profile: the app seeds state.fb.profile from this key when
+// Firebase has no session yet, which skips the sign-in gate in a plain browser.
+async function seedCachedStudentProfile(page) {
+  await page.addInitScript(() => {
+    localStorage.setItem('bseb_onboarding_done', '1');
+    localStorage.setItem(
+      'abhyasos.cachedMasterProfile.v1',
+      JSON.stringify({
+        uid: 'ci_student_1',
+        email: 'student@abhyasos.test',
+        name: 'CI Student',
+        role: 'student',
+        district: 'Patna',
+        storageMode: 'local_fallback',
+        topperStats: {},
+        createdAt: null,
+        updatedAt: null,
+      }),
+    );
+  });
+}
+
 async function assertNoHorizontalOverflow(page, label) {
   const metrics = await page.evaluate(() => ({
     scrollWidth: document.documentElement.scrollWidth,
@@ -171,6 +209,7 @@ test.describe('AbhyasOS Browser Glitch & UI Verification', () => {
         };
       }, FIXTURES);
 
+      await routeEdgeContent(page);
       await page.goto(`/android-portal/exam_portal.html?mode=${mode}`, { waitUntil: 'load' });
       await page.waitForTimeout(400);
 
@@ -320,6 +359,7 @@ test.describe('AbhyasOS Browser Glitch & UI Verification', () => {
       };
     }, FIXTURES);
 
+    await routeEdgeContent(page);
     await page.goto('/android-portal/exam_portal.html?mode=dashboard', { waitUntil: 'load' });
     await page.waitForSelector('text=Admin Command Dashboard', { timeout: 10000 });
     await page.waitForSelector('text=4', { timeout: 5000 });
@@ -367,8 +407,8 @@ test.describe('AbhyasOS Browser Glitch & UI Verification', () => {
       });
     });
 
+    await seedCachedStudentProfile(page);
     await page.addInitScript(() => {
-      localStorage.setItem('bseb_onboarding_done', '1');
       window.__downloadedAnchors = [];
       const origClick = HTMLAnchorElement.prototype.click;
       HTMLAnchorElement.prototype.click = function () {
@@ -406,12 +446,10 @@ test.describe('AbhyasOS Browser Glitch & UI Verification', () => {
   });
 
   test('Web Print Studio lazy modal opens and renders when triggered', async ({ page }) => {
-    await page.addInitScript(() => {
-      localStorage.setItem('bseb_onboarding_done', '1');
-    });
+    await seedCachedStudentProfile(page);
     await page.goto('/', { waitUntil: 'domcontentloaded' });
     await page.locator('[data-tab="notes"]').first().click();
-    const openBtn = page.locator('#btnNotesPrintStudio');
+    const openBtn = page.locator('#btnOpenNotesPdfBuilder');
     await openBtn.waitFor({ state: 'visible', timeout: 10000 });
     await openBtn.click();
     await page.locator('#printModalBackdrop.open').waitFor({ state: 'visible', timeout: 10000 });
@@ -437,8 +475,8 @@ test.describe('AbhyasOS Browser Glitch & UI Verification', () => {
         }),
       });
     });
+    await seedCachedStudentProfile(page);
     await page.addInitScript(() => {
-      localStorage.setItem('bseb_onboarding_done', '1');
       window.__downloadedAnchors = [];
       HTMLAnchorElement.prototype.click = function () {
         if (this.download && this.href) window.__downloadedAnchors.push({ href: this.href, download: this.download });

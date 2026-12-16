@@ -27745,10 +27745,6 @@ function bindEvents(): void {
     state.inlinePrintBarOpen = !state.inlinePrintBarOpen;
     renderApp();
   });
-  document.getElementById('btnNotesPrintStudio')?.addEventListener('click', () => {
-    state.printModalOpen = true;
-    renderApp();
-  });
   const openChapterFlashcardsDeck = () => {
     state.chapterFlashcardsOpen = true;
     state.chapterFlashcardsIdx = 0;

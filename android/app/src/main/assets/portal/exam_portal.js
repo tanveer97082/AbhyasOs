@@ -15943,6 +15943,7 @@ ${found}` : found;
       </div>
     `;
     }
+    let portalViewAsDelegationBound = false;
     function bindPortalCommunityEvents() {
       const btnPortalGoogleSignIn = document.getElementById("btnPortalGoogleSignIn");
       if (btnPortalGoogleSignIn) btnPortalGoogleSignIn.onclick = function() {
@@ -16026,11 +16027,14 @@ ${found}` : found;
           openPortalAdminPanel();
         };
       });
-      document.querySelectorAll("[data-portal-view-as]").forEach(function(b) {
-        b.onclick = function() {
-          applyPortalViewAsRole(this.getAttribute("data-portal-view-as") || "");
-        };
-      });
+      if (!portalViewAsDelegationBound) {
+        portalViewAsDelegationBound = true;
+        document.addEventListener("click", function(ev) {
+          var b = ev.target && ev.target.closest ? ev.target.closest("[data-portal-view-as]") : null;
+          if (!b) return;
+          applyPortalViewAsRole(b.getAttribute("data-portal-view-as") || "");
+        });
+      }
       const btnToggleDemo = document.getElementById("btnPortalToggleDemoBuilder");
       if (btnToggleDemo) btnToggleDemo.onclick = function() {
         portalDemoBuilderOpen = !portalDemoBuilderOpen;

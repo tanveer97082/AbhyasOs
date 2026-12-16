@@ -416,7 +416,7 @@ console.log('question_reports:');
 // ---------- leaderboard_config, guest topper_showcase, public_notes ----------
 console.log('leaderboard_config & public topper_showcase:');
 {
-  const dbAnon = anon.firestore(), dbA = studentA.firestore(), dbAdm = admin1.firestore();
+  const dbAnon = unauth.firestore(), dbA = studentA.firestore(), dbAdm = admin1.firestore();
   await check('admin writes leaderboard_config', setDoc(doc(dbAdm, 'app_config', 'leaderboard_config'), { enabled: true, allowGuestView: true, maxEntries: 25 }), true);
   await check('student cannot write leaderboard_config', setDoc(doc(dbA, 'app_config', 'leaderboard_config'), { enabled: false }), false);
   await check('guest reads leaderboard_config', getDoc(doc(dbAnon, 'app_config', 'leaderboard_config')), true);

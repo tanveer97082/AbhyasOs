@@ -38,4 +38,17 @@ for (const [label, args, env] of steps) {
   }
 }
 
+// Lazy UI chunks must stay split out of the main bundle (behavioural proof for
+// the modals whose e2e can only run in a signed-in shell).
+const distAssets = path.join(ROOT, 'dist', 'assets');
+const requiredLazyChunks = ['printStudioModal', 'floatingAiTutorModal', 'noticesDrawerModal'];
+for (const chunk of requiredLazyChunks) {
+  const found = fs.existsSync(distAssets) && fs.readdirSync(distAssets).some((f) => f.startsWith(chunk) && f.endsWith('.js'));
+  if (!found) {
+    console.error(`[verify] FAILED: lazy chunk "${chunk}" missing from dist/assets (it was inlined or not emitted).`);
+    process.exit(1);
+  }
+}
+console.log('[verify] lazy chunks present: ' + requiredLazyChunks.join(', '));
+
 console.log('\n[verify] ALL 9 LOCAL GATES PASSED');

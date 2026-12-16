@@ -1,0 +1,74 @@
+name: Mobile Agent Testers (Android AI QA)
+
+on:
+  workflow_dispatch:
+    inputs:
+      personas:
+        description: 'Comma-separated mobile-agent-testers personas (e.g. anna,malik)'
+        required: false
+        default: 'anna,malik'
+      tester_repo:
+        description: 'Your mobile-agent-testers repository (owner/repo) created from pierridotite/mobile-agent-testers'
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+  actions: write
+
+jobs:
+  build_debug_apk_for_agents:
+    name: Build Debug APK for Mobile Agent Testers
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Java 17 (Temurin)
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Set up Gradle 8.13
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: 8.13
+
+      - name: Build Debug APK
+        working-directory: android
+        run: gradle assembleDebug --no-daemon
+
+      - name: Upload Debug APK for Agent Testers
+        uses: actions/upload-artifact@v4
+        with:
+          name: abhyasos-debug-apk
+          path: android/app/build/outputs/apk/debug/app-debug.apk
+          retention-days: 7
+
+  dispatch_mobile_agent_testers:
+    name: Dispatch pierridotite/mobile-agent-testers
+    needs: build_debug_apk_for_agents
+    runs-on: ubuntu-latest
+    steps:
+      - name: Validate Mobile Agent Testers configuration
+        env:
+          TESTER_REPO: ${{ inputs.tester_repo }}
+          GH_PAT: ${{ secrets.MOBILE_AGENT_TESTERS_PAT }}
+        run: |
+          if [ -z "$TESTER_REPO" ]; then
+            echo "::notice::No tester_repo input provided. Debug APK is ready in artifacts; create your tester repo from pierridotite/mobile-agent-testers and pass tester_repo=<owner/repo> (with secret MOBILE_AGENT_TESTERS_PAT) to trigger parallel AI emulator QA."
+            exit 0
+          fi
+          if [ -z "$GH_PAT" ]; then
+            echo "::error::Missing MOBILE_AGENT_TESTERS_PAT secret required to dispatch agent-testers.yml in $TESTER_REPO."
+            exit 1
+          fi
+          gh workflow run agent-testers.yml \
+            --repo "$TESTER_REPO" \
+            -f source_repo="${{ github.repository }}" \
+            -f app_id="com.abhyasos.prep" \
+            -f android_personas="${{ inputs.personas }}"

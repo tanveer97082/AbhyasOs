@@ -8206,6 +8206,9 @@
         <li><strong>Account Data:</strong> When you sign in with Google, only your name, email, UID, and selected study profile (class/board/district) are used for vault sync.</li>
         <li><strong>Zero-PII Leaderboard:</strong> The public Topper Showcase displays only display name, district/state, accuracy %, and streak days — never email, phone, or private vault keys.</li>
         <li><strong>Permissions:</strong> Camera/Gallery is used only if you trigger OCR/diagram capture; Accessibility Focus Shield is strictly opt-in.</li>
+        <li><strong>Third-Party SDKs (Zero Ads):</strong> Uses Firebase (Auth/Firestore/AppCheck) for cloud sync and on-device ML Kit/Tesseract/Pdfium. No advertising or tracking SDKs.</li>
+        <li><strong>Student Age Consent:</strong> Students under 18 should use cloud sync with parent/guardian permission; offline study requires no account.</li>
+        <li><strong>Data Deletion:</strong> Request full cloud/account deletion anytime at <a href="mailto:admin.abhyasos@gmail.com">admin.abhyasos@gmail.com</a> or clear local data from Settings.</li>
       </ul>
     `,
       bodyHtmlHi: `
@@ -8214,6 +8217,7 @@
       <ul>
         <li><strong>खाता डेटा:</strong> Google साइन-इन करने पर केवल नाम, ईमेल, UID और चुना गया कोर्स/कक्षा क्लाउड सिंक के लिए उपयोग होता है।</li>
         <li><strong>Zero-PII लीडरबोर्ड:</strong> पब्लिक टॉपर लीडरबोर्ड में केवल नाम, ज़िला/राज्य, प्रतिशत व स्ट्रीक दिखती है — ईमेल या फ़ोन नंबर कभी नहीं।</li>
+        <li><strong>आयु सहमति व डेटा विलोपन:</strong> 18 वर्ष से कम उम्र के छात्र अभिभावक की अनुमति से ही क्लाउड सिंक का उपयोग करें। डेटा हटाने के लिए <a href="mailto:admin.abhyasos@gmail.com">admin.abhyasos@gmail.com</a> पर ईमेल करें।</li>
       </ul>
     `
     },
@@ -8257,6 +8261,27 @@
     `
     },
     {
+      id: "cookies",
+      labelEn: "Cookies & Refund",
+      labelHi: "कुकी व रिफंड",
+      icon: "🍪",
+      bodyHtmlEn: `
+      <h3>Cookie, Storage &amp; Refund Policy</h3>
+      <ul>
+        <li><strong>Essential Storage Only:</strong> AbhyasOS uses browser <code>localStorage</code> / <code>IndexedDB</code> strictly to save study progress, theme preferences, and sign-in sessions. No ad or cross-site tracking cookies are used.</li>
+        <li><strong>100% Free &amp; No Hidden Fees:</strong> AbhyasOS has no paid subscriptions, in-app purchases, or hidden fees, so no payment charges or refunds apply.</li>
+        <li><strong>No Marketing Emails:</strong> We do not send promotional newsletters; transactional OTP/auth emails are sent only when requested by you.</li>
+      </ul>
+    `,
+      bodyHtmlHi: `
+      <h3>कुकी, स्टोरेज व रिफंड नीति</h3>
+      <ul>
+        <li><strong>केवल आवश्यक स्टोरेज:</strong> अध्ययन प्रगति और थीम सहेजने के लिए केवल आवश्यक <code>localStorage</code> का उपयोग होता है — कोई विज्ञापन ट्रैकिंग कुकी नहीं।</li>
+        <li><strong>100% निःशुल्क:</strong> कोई छिपा शुल्क या पेड सब्सक्रिप्शन नहीं है, इसलिए कोई भुगतान या रिफंड लागू नहीं होता।</li>
+      </ul>
+    `
+    },
+    {
       id: "robots",
       labelEn: "robots.txt & Sitemap",
       labelHi: "robots.txt व नीति",
@@ -8290,12 +8315,16 @@ Disallow: /notes_data/practice_bank/</pre>
       labelHi: "संपर्क व सहायता",
       icon: "💬",
       bodyHtmlEn: `
-      <h3>Support &amp; Feedback</h3>
-      <p>For syllabus corrections, account deletion requests, or bug reports, use the in-app Help / Crash Diagnostics or reach out via the official AbhyasOS support channel listed in Play Store / App Settings.</p>
+      <h3>Support, Publisher &amp; Data Deletion</h3>
+      <p><strong>Publisher:</strong> AbhyasOS Education · Bihar, India</p>
+      <p><strong>Email:</strong> <a href="mailto:admin.abhyasos@gmail.com">admin.abhyasos@gmail.com</a></p>
+      <p>For syllabus corrections, account/data deletion requests, or bug reports, email us or use the in-app Help / Crash Diagnostics in Settings.</p>
     `,
       bodyHtmlHi: `
-      <h3>संपर्क व सहायता</h3>
-      <p>नोट्स में सुधार, खाता हटाने या तकनीकी सहायता के लिए ऐप सेटिंग्स में मौजूद सहायता विकल्प का उपयोग करें।</p>
+      <h3>संपर्क, प्रकाशक व डेटा विलोपन</h3>
+      <p><strong>प्रकाशक:</strong> AbhyasOS Education · बिहार, भारत</p>
+      <p><strong>ईमेल:</strong> <a href="mailto:admin.abhyasos@gmail.com">admin.abhyasos@gmail.com</a></p>
+      <p>नोट्स में सुधार, खाता हटाने या तकनीकी सहायता के लिए ईमेल करें या ऐप सेटिंग्स में मौजूद सहायता विकल्प का उपयोग करें।</p>
     `
     }
   ];
@@ -13526,7 +13555,7 @@ ${found}` : found;
       };
     }
     function isPortalFeatureActive(featureId) {
-      if (portalGoogleAuth && portalGoogleAuth.isAdmin && !portalViewAsRole) return true;
+      if (portalGoogleAuth && portalGoogleAuth.isAdmin && !portalRoleViewAs) return true;
       const res = _sharedCheckFeatureEnabledForProfile(featureId, getPortalActiveProfileScope(), portalFeatureControls);
       return res.enabled;
     }

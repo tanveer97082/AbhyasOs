@@ -4851,7 +4851,7 @@ export function bootPortalRuntime(shared) {
   }
 
   function isPortalFeatureActive(featureId) {
-    if (portalGoogleAuth && portalGoogleAuth.isAdmin && !portalViewAsRole) return true;
+    if (portalGoogleAuth && portalGoogleAuth.isAdmin && !portalRoleViewAs) return true;
     const res = _sharedCheckFeatureEnabledForProfile(featureId, getPortalActiveProfileScope(), portalFeatureControls);
     return res.enabled;
   }

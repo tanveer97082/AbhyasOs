@@ -674,6 +674,10 @@ html[data-theme="amoled"] .fc-face.fc-back { background: #072227; border-color: 
   font-display: swap;
 }
 * { box-sizing: border-box; }
+:focus-visible {
+  outline: 2px solid var(--brand-topbar, #0ea5e9);
+  outline-offset: 2px;
+}
 html, body {
   margin: 0;
   padding: 0;

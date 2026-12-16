@@ -1,13 +1,13 @@
 {
   "appName": "AbhyasOS",
   "tagline": "Science & Entrance Operating System",
-  "bundleVersion": "2026.12.16-12",
-  "generatedAt": "2026-12-16T18:43:30Z",
+  "bundleVersion": "2026.12.16-13",
+  "generatedAt": "2026-12-16T19:00:24Z",
   "repo": "tanveer97082/AbhyasOs",
   "branch": "main",
   "fileCount": 809,
   "signatureAlg": "SHA256withECDSA",
-  "signature": "MEQCIF8VoF0kM9Avgz9jiKl0FmEGlfwT21/qhwFtVMRIQDF6AiBgQ7RTS/llcr2wrSLBLZ2zCRTC9fxY8uTHZGO0EhEYNQ==",
+  "signature": "MEUCIGKSf4xrmBHHGv0dWO5Z1+6tBgzq+mkDVZXvW+HEXwPRAiEAzJABZyKocsDRdm/3PUx4Hq8qy9CD+iikbGhz0h/86tk=",
   "updateRouter": {
     "globalOemRouterEnabled": false,
     "stores": {
@@ -4878,14 +4878,14 @@
     {
       "path": "portal/exam_portal.css",
       "sourcePath": "android/app/src/main/assets/portal/exam_portal.css",
-      "sha256": "2311fa45ecd52ebb56b53f81a299fa4cc44288151c595ffdc43d1754586ddfda",
-      "size": 282125
+      "sha256": "52de27f7d141cde28f4e907b7250b4c0d7df3103db3d36962e638c1afdbfe852",
+      "size": 282218
     },
     {
       "path": "portal/exam_portal.js",
       "sourcePath": "android/app/src/main/assets/portal/exam_portal.js",
-      "sha256": "7631d19f97059cb20c386f1c5bbde67c204f03f30ef5920d8374b95a9acfd110",
-      "size": 1707611
+      "sha256": "70f74502d53c4d29754432b1337973434ebb03205135c06e02b175a4255946da",
+      "size": 1710669
     },
     {
       "path": "update_router.json",

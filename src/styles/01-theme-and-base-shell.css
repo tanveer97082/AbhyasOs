@@ -1,5 +1,10 @@
 /* Theme color variables & editorial serif rules live in ./00-tokens-and-themes.css */
 
+:focus-visible {
+  outline: 2px solid var(--brand-topbar, #0ea5e9);
+  outline-offset: 2px;
+}
+
 html[data-theme="midnight"] .top-bar,
 html[data-theme="navy"] .top-bar,
 html[data-theme="midnight"] .bottom-nav,

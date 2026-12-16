@@ -23737,6 +23737,7 @@ function renderAuthGateHtml(): string {
   const whatsappEnabled = state.fb.authSettings?.whatsappOtpEnabled === true;
   return `
     <div class="auth-gate no-print">
+      ${renderGetAndroidAppCardHtml()}
       <div class="auth-gate-card">
         ${renderAbhyasOsLogoHtml({ size: 48, showWordmark: true, showTagline: true })}
         <p class="auth-gate-sub">${ui('Sign in to continue your study streak, rank list aur personal cloud vault.', 'अपनी स्टडी स्ट्रीक, रैंक सूची और क्लाउड वॉल्ट के लिए साइन इन करें।')}</p>
@@ -23765,8 +23766,36 @@ function renderAuthGateHtml(): string {
             : ''
         }
         <div id="gateAuthStatus" class="fb-cell-sub" role="status" style="text-align:center;"></div>
+        <p class="fb-cell-sub" style="text-align:center;margin:8px 0 0;font-size:11.5px;line-height:1.45;">
+          ${ui(
+            'By signing in, you agree to our <a href="./privacy-policy.html" target="_blank" rel="noopener noreferrer">Privacy Policy</a> &amp; <a href="./terms.html" target="_blank" rel="noopener noreferrer">Terms</a>. Students under 18 should use cloud sync with parent/guardian permission.',
+            'साइन इन करके आप हमारी <a href="./privacy-policy.html" target="_blank" rel="noopener noreferrer">गोपनीयता नीति</a> और <a href="./terms.html" target="_blank" rel="noopener noreferrer">शर्तों</a> से सहमत होते हैं। 18 वर्ष से कम उम्र के छात्र अभिभावक की अनुमति से क्लाउड सिंक उपयोग करें।',
+          )}
+        </p>
       </div>
     </div>
+  `;
+}
+
+const COOKIE_CONSENT_KEY = 'abhyasos.cookieConsent.v1';
+
+function renderCookieConsentBannerHtml(): string {
+  if (typeof window !== 'undefined' && (window as unknown as { AndroidBridge?: unknown }).AndroidBridge) return '';
+  try {
+    if (localStorage.getItem(COOKIE_CONSENT_KEY) === '1') return '';
+  } catch {
+    return '';
+  }
+  return `
+    <aside id="cookieConsentBanner" class="no-print" role="region" aria-label="${ui('Essential storage notice', 'आवश्यक स्टोरेज सूचना')}" style="position:fixed;left:12px;right:12px;bottom:76px;z-index:1200;max-width:560px;margin:0 auto;padding:12px 14px;border-radius:14px;background:var(--surface,#0f172a);color:var(--text-primary,#f8fafc);border:1px solid var(--border-subtle,#334155);box-shadow:0 12px 32px rgba(2,6,23,0.35);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;font-size:12.5px;line-height:1.45;">
+      <div style="flex:1 1 240px;">
+        <strong>🍪 ${ui('Essential Storage Only', 'केवल आवश्यक स्टोरेज')}</strong> — ${ui('AbhyasOS uses localStorage for offline notes, progress &amp; sign-in. Zero ad trackers.', 'AbhyasOS ऑफ़लाइन नोट्स व प्रगति सहेजने के लिए localStorage उपयोग करता है — कोई विज्ञापन ट्रैकर नहीं।')}
+      </div>
+      <div style="display:flex;gap:8px;align-items:center;">
+        <button type="button" class="btn btn-sm" id="btnOpenCookiePolicy">${ui('Cookie Policy', 'कुकी नीति')}</button>
+        <button type="button" class="btn btn-primary btn-sm" id="btnAcceptCookieConsent">${ui('Accept Essential', 'स्वीकार करें')}</button>
+      </div>
+    </aside>
   `;
 }
 
@@ -24563,6 +24592,7 @@ function renderApp(): void {
       ${isLiveExamActive || !firebaseCloudModalsCache ? '' : firebaseCloudModalsCache.renderMentorHubModalHtml(buildFirebaseUiCtx())}
       ${isLiveExamActive || !firebaseCloudModalsCache ? '' : firebaseCloudModalsCache.renderAdminDashboardModalHtml(buildFirebaseUiCtx())}
       ${isLiveExamActive || !isFeatureActive('ai_tutor') ? '' : renderFloatingAiTutorHtml()}
+      ${isLiveExamActive ? '' : renderCookieConsentBannerHtml()}
       ${isLiveExamActive ? '' : renderScreenCropOverlayHtml()}
       ${isLiveExamActive || !isFeatureActive('ebooks_pdf') ? '' : renderInAppPdfModalHtml()}
       ${isLiveExamActive || !isFeatureActive('bookmarks_notes') ? '' : renderSavedBookmarksDrawerHtml()}
@@ -25279,6 +25309,19 @@ function bindEvents(): void {
       state.infoPagesModalOpen = false;
       renderApp();
     }
+  });
+  document.getElementById('btnAcceptCookieConsent')?.addEventListener('click', () => {
+    try {
+      localStorage.setItem(COOKIE_CONSENT_KEY, '1');
+    } catch {
+      /* ignore */
+    }
+    document.getElementById('cookieConsentBanner')?.remove();
+  });
+  document.getElementById('btnOpenCookiePolicy')?.addEventListener('click', () => {
+    state.infoPageActive = 'cookies';
+    state.infoPagesModalOpen = true;
+    renderApp();
   });
   document.querySelectorAll<HTMLButtonElement>('[data-course-toggle-all]').forEach((btn) => {
     btn.addEventListener('click', () => {

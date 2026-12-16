@@ -30,3 +30,7 @@ playwright-artifacts/
 cdn_content/
 cloudflare_r2_content/
 
+# Python bytecode (colab-tpu-coding-agent/)
+__pycache__/
+*.pyc
+

@@ -100,3 +100,22 @@ Run these on a desktop/CI machine with JDK 21+, Android SDK 35, Playwright brows
 - **Drift caught & fixed:** `isValidCommunityConfig()` in [firestore.rules#L190-L195](file:///data/user/0/ai.antigem/files/home/AbhyasOs/firestore.rules#L190-L195) requires `is_active` and `subject_id` (snake_case) via `hasOnly(...)`. Updated [FirebaseCommunityStore.kt](file:///data/user/0/ai.antigem/files/home/AbhyasOs/android/app/src/main/java/com/bseb/revisionnotes/FirebaseCommunityStore.kt) and [firestore.rules.emulator.test.mjs#L448-L460](file:///data/user/0/ai.antigem/files/home/AbhyasOs/firestore.rules.emulator.test.mjs#L448-L460) to use `is_active` and `subject_id` (removed invalid `isActive`/`subjectId` keys).
 - **Status:** `node --check firestore.rules.emulator.test.mjs` → `SYNTAX_OK`. **NOT-RUN** in Termux (JDK 17 vs JDK 21+ required by `firebase-tools 15.40.0`); run via `firebase emulators:exec --only firestore --project demo-abhyasos "npm test"`.
 
+
+---
+
+## Round-8 Addendum: First Fully Green CI + Production Deploy (2026-12-17)
+
+- **CI run 49890525229: ALL THREE JOBS PASSED** (Security & Asset Parity Checks ·
+  Lint & Build Signed Release APK · Publish GitHub Release). This was the first
+  complete green pipeline after the e2e/rules/Kotlin/Java fixes.
+- **GitHub Release published:** `v2026.12.17.012806-221` with
+  `AbhyasOS-v2026.12.17.012806-android-universal-release.apk` (50.4 MB) and the
+  signed `ota_manifest.json`.
+- **firestore.rules deployed to production** (project `gen-lang-client-03527469-7aaf8`)
+  via `firebase deploy --only firestore:rules` on 2026-12-17. The first deploy
+  surfaced a real bug: `isStr()` was called by the `public_notes` rule but never
+  defined (compiler warning "Invalid function name"), so every public-notes write
+  was denied. `isStr(v, minLen, maxLen)` was added and the rules redeployed cleanly.
+- `.gitignore` now ignores `__pycache__/` and `*.pyc` (colab-tpu-coding-agent/).
+- Android `getPracticeBankJson` untrusted-bridge fallback aligned from `"[]"` to
+  `"{}"` (matches the error path and the practice-bank object schema).

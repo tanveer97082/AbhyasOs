@@ -80,6 +80,11 @@ service cloud.firestore {
       return mode is string && mode in ['personal_firebase', 'local_fallback', 'cloud_sync'];
     }
 
+    // Bounded string helper used by public_notes validation.
+    function isStr(v, minLen, maxLen) {
+      return v is string && v.size() >= minLen && v.size() <= maxLen;
+    }
+
     function isValidPersonalConfig(cfg) {
       return cfg == null || (
         cfg is map &&

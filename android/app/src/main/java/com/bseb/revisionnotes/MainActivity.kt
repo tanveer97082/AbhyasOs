@@ -1039,7 +1039,7 @@ class MainActivity : AppCompatActivity() {
 
         @JavascriptInterface
         fun getPracticeBankJson(subjectId: String): String {
-            if (!isTrustedBridgeWebViewSync(hostWebView)) return "[]"
+            if (!isTrustedBridgeWebViewSync(hostWebView)) return "{}"
             return bridgeGetPracticeBankJson(subjectId.trim().take(48))
         }
 

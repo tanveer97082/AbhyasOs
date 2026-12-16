@@ -320,6 +320,10 @@ internal fun formatChapterTitleLabel(
 
 
 internal fun MainActivity.openSubjectUnitsBrowser(summary: SubjectSummaryModel) {
+    if (activeSubjectSummary?.id != summary.id || notesUnitBodyCacheSubjectId != summary.id) {
+        notesUnitBodyCache.clear()
+        notesUnitBodyCacheSubjectId = summary.id
+    }
     activeSubjectSummary = summary
     if (activeSubject?.id != summary.id) {
         activeSubject = summary.toFullModel(emptyList())
@@ -333,6 +337,11 @@ internal fun MainActivity.openSubjectUnitsBrowser(summary: SubjectSummaryModel) 
 
 internal fun MainActivity.renderNotesUnitsBrowser() {
     val summary = activeSubjectSummary ?: return
+    if (notesUnitBodyCacheSubjectId != summary.id) {
+        notesUnitBodyCache.clear()
+        notesUnitBodyCacheSubjectId = summary.id
+    }
+    notesBrowserDebugViewBuildCount = 0
     val container = binding.notesUnitsBrowser.notesUnitsContainer
     container.removeAllViews()
 
@@ -359,6 +368,10 @@ internal fun MainActivity.renderNotesUnitsBrowser() {
     val dp = resources.displayMetrics.density
 
     if (summary.units.isNotEmpty()) {
+        // Unit Header Row (toggleable accordion; defaults to first unit expanded)
+        val savedExpanded = AppPreferences.getExpandedNotesUnits(this, summary.id)
+        val expandedUnitIds = (savedExpanded ?: setOfNotNull(summary.units.firstOrNull()?.id)).toMutableSet()
+
         for (unit in summary.units) {
             val unitChapters = summary.chapterSummaries.filter { unit.chapterIds.contains(it.id) }
 
@@ -378,10 +391,13 @@ internal fun MainActivity.renderNotesUnitsBrowser() {
                 orientation = LinearLayout.VERTICAL
             }
 
-            // Unit Header Row (always expanded)
+            var isExpanded = expandedUnitIds.contains(unit.id)
+
             val headerRow = LinearLayout(this).apply {
                 orientation = LinearLayout.HORIZONTAL
                 gravity = Gravity.CENTER_VERTICAL
+                isClickable = true
+                isFocusable = true
                 val padH = (16 * dp).roundToInt()
                 val padV = (14 * dp).roundToInt()
                 setPadding(padH, padV, padH, padV)
@@ -401,19 +417,18 @@ internal fun MainActivity.renderNotesUnitsBrowser() {
             }
 
             val unitDoneCount = unitChapters.count { AppPreferences.isChapterCompleted(this, summary.id, it.id) }
+            val unitPct = if (unitChapters.isNotEmpty()) ((unitDoneCount * 100) / unitChapters.size) else 0
             val unitMeta = TextView(this).apply {
-                val doneSuffix = if (unitDoneCount > 0) {
-                    when {
-                        isUrdu -> " · ✓ $unitDoneCount/${unitChapters.size} مکمل"
-                        useEnglish -> " · ✓ $unitDoneCount/${unitChapters.size} Complete"
-                        else -> " · ✓ $unitDoneCount/${unitChapters.size} पूर्ण"
-                    }
-                } else ""
+                val progTag = when {
+                    isUrdu -> " · ✓ $unitDoneCount/${unitChapters.size} ($unitPct%)"
+                    useEnglish -> " · $unitDoneCount/${unitChapters.size} done ($unitPct%)"
+                    else -> " · $unitDoneCount/${unitChapters.size} पूर्ण ($unitPct%)"
+                }
                 text = if (useEnglish) {
                     val chWord = if (unitChapters.size == 1) "Chapter" else "Chapters"
-                    "${unitChapters.size} $chWord · ${unit.bsebWeightage}$doneSuffix"
+                    "${unitChapters.size} $chWord · ${unit.bsebWeightage}$progTag"
                 } else {
-                    "${unitChapters.size} अध्याय · ${unit.bsebWeightage}$doneSuffix"
+                    "${unitChapters.size} अध्याय · ${unit.bsebWeightage}$progTag"
                 }
                 setTextColor(secondaryInk)
                 setTextSize(TypedValue.COMPLEX_UNIT_SP, 11.6f)
@@ -423,7 +438,16 @@ internal fun MainActivity.renderNotesUnitsBrowser() {
             textCol.addView(unitTitle)
             textCol.addView(unitMeta)
 
+            val chevronView = TextView(this).apply {
+                text = if (isExpanded) "▲" else "▼"
+                setTextColor(secondaryInk)
+                setTextSize(TypedValue.COMPLEX_UNIT_SP, 13f)
+                setTypeface(null, Typeface.BOLD)
+                setPadding((10 * dp).roundToInt(), 0, 0, 0)
+            }
+
             headerRow.addView(textCol)
+            headerRow.addView(chevronView)
             cardBody.addView(headerRow)
 
             val divider = View(this).apply {
@@ -432,16 +456,34 @@ internal fun MainActivity.renderNotesUnitsBrowser() {
                     (1 * dp).roundToInt().coerceAtLeast(1)
                 )
                 setBackgroundColor(dividerCol)
+                visibility = if (isExpanded) View.VISIBLE else View.GONE
             }
             cardBody.addView(divider)
 
-            val expandedBody = LinearLayout(this).apply {
-                orientation = LinearLayout.VERTICAL
-                setBackgroundColor(bodySurfaceBg)
-                val pH = (12 * dp).roundToInt()
-                val pV = (12 * dp).roundToInt()
-                setPadding(pH, pV, pH, pV)
+            val cachedBody = notesUnitBodyCache[unit.id]
+            val expandedBody = if (cachedBody != null) {
+                (cachedBody.parent as? android.view.ViewGroup)?.removeView(cachedBody)
+                cachedBody.apply {
+                    visibility = if (isExpanded) View.VISIBLE else View.GONE
+                }
+            } else {
+                LinearLayout(this).apply {
+                    orientation = LinearLayout.VERTICAL
+                    setBackgroundColor(bodySurfaceBg)
+                    val pH = (12 * dp).roundToInt()
+                    val pV = (12 * dp).roundToInt()
+                    setPadding(pH, pV, pH, pV)
+                    visibility = if (isExpanded) View.VISIBLE else View.GONE
+                }
             }
+            notesBrowserDebugViewBuildCount += if (cachedBody != null) 8 else 9
+
+            var bodyBuilt = cachedBody != null
+            fun ensureExpandedBodyBuilt() {
+                if (bodyBuilt) return
+                bodyBuilt = true
+                notesUnitBodyCache[unit.id] = expandedBody
+                notesBrowserDebugViewBuildCount += 2 // fullUnitRow + btnFullUnit
 
             // Right-aligned 📖 Full Unit pill inside unit body
             val fullUnitRow = LinearLayout(this).apply {
@@ -487,6 +529,7 @@ internal fun MainActivity.renderNotesUnitsBrowser() {
 
             for ((idx, ch) in unitChapters.withIndex()) {
                 val isChDone = AppPreferences.isChapterCompleted(this, summary.id, ch.id)
+                notesBrowserDebugViewBuildCount += if (isChDone) 8 else 7
 
                 // Clean tappable Chapter Card with smooth staggered enter animation
                 val chCard = MaterialCardView(this).apply {
@@ -663,12 +706,37 @@ internal fun MainActivity.renderNotesUnitsBrowser() {
                 chCard.addView(chCardInner)
                 expandedBody.addView(chCard)
             }
+            android.util.Log.d(
+                "NotesBrowserPerf",
+                "unitBuild subject=${summary.id} unit=${unit.id} chapters=${unitChapters.size} totalViewsBuilt=$notesBrowserDebugViewBuildCount"
+            )
+            } // end ensureExpandedBodyBuilt
+
+            if (isExpanded) ensureExpandedBodyBuilt()
+            headerRow.setOnClickListener {
+                isExpanded = !isExpanded
+                val nextIds = (AppPreferences.getExpandedNotesUnits(this, summary.id) ?: expandedUnitIds).toMutableSet()
+                if (isExpanded) {
+                    nextIds.add(unit.id)
+                    ensureExpandedBodyBuilt()
+                } else {
+                    nextIds.remove(unit.id)
+                }
+                AppPreferences.setExpandedNotesUnits(this, summary.id, nextIds)
+                chevronView.text = if (isExpanded) "▲" else "▼"
+                divider.visibility = if (isExpanded) View.VISIBLE else View.GONE
+                expandedBody.visibility = if (isExpanded) View.VISIBLE else View.GONE
+            }
 
             cardBody.addView(expandedBody)
 
             unitCard.addView(cardBody)
             container.addView(unitCard)
         }
+        android.util.Log.d(
+            "NotesBrowserPerf",
+            "renderNotesUnitsBrowser subject=${summary.id} units=${summary.units.size} totalChapters=${summary.chapterSummaries.size} initialViewsBuilt=$notesBrowserDebugViewBuildCount"
+        )
     } else {
         val completeInk = if (dark) Color.parseColor("#34D399") else Color.parseColor("#047857")
         val completeRowBg = if (dark) Color.parseColor("#041F17") else Color.parseColor("#F0FDF4")

@@ -432,19 +432,31 @@ internal object PrintScriptBuilder {
 
               var initialTopics = [];
               var fullChapterBodyHtml = '';
+              function adoptBalancedHtml(rawHtml) {
+                var box = document.createElement('div');
+                box.innerHTML = rawHtml || '';
+                Array.from(box.querySelectorAll('table')).forEach(function(tbl) {
+                  if (tbl.parentElement && tbl.parentElement.classList && tbl.parentElement.classList.contains('tm-table-scroll')) return;
+                  var wrap = document.createElement('div');
+                  wrap.className = 'tm-table-scroll';
+                  tbl.parentNode.insertBefore(wrap, tbl);
+                  wrap.appendChild(tbl);
+                });
+                return box.innerHTML;
+              }
               (function captureTopicsBeforePaginate() {
                 var sheet = document.querySelector('.a4-sheet');
                 if (!sheet) return;
                 var src = sheet.querySelector('.notes-body-source');
                 if (!src) return;
-                fullChapterBodyHtml = src.innerHTML;
+                fullChapterBodyHtml = adoptBalancedHtml(src.innerHTML);
                 var ncertSecs = Array.from(src.querySelectorAll('section.ncert-subtopic'));
                 if (ncertSecs.length > 0) {
                   var pyqHtmlParts = [];
                   ncertSecs.forEach(function(sec, sIdx) {
                     var h = sec.querySelector('h2, h3');
                     var ttl = (h ? h.textContent : ('Topic ' + (sIdx + 1))).replace(/\s+/g, ' ').trim().slice(0, 76);
-                    initialTopics.push({ title: ttl, html: sec.outerHTML });
+                    initialTopics.push({ title: ttl, html: adoptBalancedHtml(sec.outerHTML) });
                   });
                   Array.from(src.children).forEach(function(el) {
                     if (el.matches && (el.matches('section.ncert-subtopic') || el.querySelector('section.ncert-subtopic'))) return;
@@ -457,7 +469,8 @@ internal object PrintScriptBuilder {
                   if (pyqHtmlParts.length > 0) {
                     initialTopics.push({
                       title: meta.isUrdu ? '⚡ انٹرایکٹو MCQ کوئز اور بورڈ PYQs' : (meta.useEnglish ? '⚡ Interactive MCQ Quiz & Board PYQs' : '⚡ इंटरएक्टिव MCQ क्विज़ एवं बोर्ड PYQ'),
-                      html: pyqHtmlParts.join('')
+                      html: adoptBalancedHtml(pyqHtmlParts.join('')),
+                      isPyq: true
                     });
                   }
                 } else {
@@ -469,11 +482,11 @@ internal object PrintScriptBuilder {
                     var isHeading = tag === 'H2' || (el.classList && (el.classList.contains('sec-banner') || el.classList.contains('pyq-banner')));
                     var nestedH2 = (!isHeading && el.querySelector) ? el.querySelector(':scope > h2, :scope > h3') : null;
                     if (isHeading) {
-                      if (current && current.html.trim()) initialTopics.push(current);
+                      if (current && current.html.trim()) { current.html = adoptBalancedHtml(current.html); initialTopics.push(current); }
                       idx += 1;
-                      current = { title: (el.textContent || ('Topic ' + idx)).trim().slice(0, 72), html: el.outerHTML };
+                      current = { title: (el.textContent || ('Topic ' + idx)).trim().slice(0, 72), html: el.outerHTML, isPyq: !!(el.classList && el.classList.contains('pyq-banner')) };
                     } else if (nestedH2 && tag === 'SECTION') {
-                      if (current && current.html.trim()) initialTopics.push(current);
+                      if (current && current.html.trim()) { current.html = adoptBalancedHtml(current.html); initialTopics.push(current); }
                       idx += 1;
                       current = { title: (nestedH2.textContent || ('Topic ' + idx)).trim().slice(0, 72), html: el.outerHTML };
                     } else {
@@ -484,7 +497,7 @@ internal object PrintScriptBuilder {
                       current.html += el.outerHTML;
                     }
                   });
-                  if (current && current.html.trim()) initialTopics.push(current);
+                  if (current && current.html.trim()) { current.html = adoptBalancedHtml(current.html); initialTopics.push(current); }
                 }
                 if (initialTopics.length < 2 && fullChapterBodyHtml.trim()) {
                   initialTopics = [{ title: meta.useEnglish ? 'Complete Chapter' : 'संपूर्ण अध्याय', html: fullChapterBodyHtml }];
@@ -541,6 +554,8 @@ internal object PrintScriptBuilder {
                   topicMode: initialTopics.length > 1,
                   activeIdx: 0,
                   passed: {},
+                  usedQ: {},
+                  quizAnswers: {},
                   gate: null,
                   timer: null
                 };
@@ -549,26 +564,66 @@ internal object PrintScriptBuilder {
                   if (state.timer) { clearInterval(state.timer); state.timer = null; }
                 }
 
+                function questionKey(m) {
+                  var s = String((m && m.q) || '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim().toLowerCase();
+                  var h = 2166136261;
+                  for (var i = 0; i < s.length; i++) {
+                    h ^= s.charCodeAt(i);
+                    h = Math.imul(h, 16777619);
+                  }
+                  return (h >>> 0).toString(36) + ':' + s.length;
+                }
+
                 function pickQuestionsForTopic(topicObj, tIdx) {
-                  var pool = Array.isArray(meta.mcqs) ? meta.mcqs : [];
+                  if (topicObj && topicObj.isPyq) return [];
+                  var rawPool = Array.isArray(meta.mcqs) ? meta.mcqs : [];
+                  var pool = rawPool.filter(function(m) { return m && Array.isArray(m.opts) && m.opts.length > 0; });
                   if (!pool.length) return [];
                   var words = (topicObj.title || '').toLowerCase().replace(/[^a-z0-9\u0900-\u097f\u0600-\u06ff]+/g, ' ').split(/\s+/).filter(function(w) { return w.length > 3; });
                   var scored = pool.map(function(m, i) {
                     var hay = ((m.q || '') + ' ' + (m.expl || '')).toLowerCase();
                     var s = 0;
                     words.forEach(function(w) { if (hay.indexOf(w) !== -1) s += 3; });
-                    return { m: m, s: s, i: i };
-                  }).sort(function(a, b) { return b.s - a.s; });
+                    var qk = questionKey(m);
+                    var seen = !!state.usedQ[qk];
+                    return { m: m, s: s, i: i, qk: qk, seen: seen };
+                  }).sort(function(a, b) {
+                    if (a.seen !== b.seen) return a.seen ? 1 : -1;
+                    return b.s - a.s;
+                  });
+                  var picked = [];
+                  var pickedKeys = {};
+                  // 1. Prefer unseen keyword-matched questions
+                  for (var a = 0; a < scored.length && picked.length < 3; a++) {
+                    if (!scored[a].seen && scored[a].s > 0 && !pickedKeys[scored[a].qk]) {
+                      picked.push(scored[a]);
+                      pickedKeys[scored[a].qk] = true;
+                    }
+                  }
+                  // 2. Fill remaining slots with unseen questions from rotated offset
                   var sliceStart = (tIdx * 2) % pool.length;
-                  var picked = scored.filter(function(x) { return x.s > 0; }).slice(0, 3).map(function(x) { return x.m; });
                   for (var k = 0; picked.length < Math.min(3, pool.length) && k < pool.length; k++) {
                     var cand = pool[(sliceStart + k) % pool.length];
-                    if (picked.indexOf(cand) === -1) picked.push(cand);
+                    var cKey = questionKey(cand);
+                    if (!state.usedQ[cKey] && !pickedKeys[cKey]) {
+                      picked.push({ m: cand, qk: cKey });
+                      pickedKeys[cKey] = true;
+                    }
                   }
-                  return picked.slice(0, 3).map(function(m) {
+                  // 3. Only reuse previously seen questions if unseen pool is exhausted
+                  for (var r = 0; picked.length < Math.min(3, pool.length) && r < scored.length; r++) {
+                    if (!pickedKeys[scored[r].qk]) {
+                      picked.push(scored[r]);
+                      pickedKeys[scored[r].qk] = true;
+                    }
+                  }
+                  return picked.slice(0, 3).map(function(entry) {
+                    var m = entry.m;
+                    state.usedQ[entry.qk] = true;
                     var lvl = classifyLevel(m);
+                    var ansIdx = (typeof m.ans === 'number' && Number.isFinite(m.ans) && m.ans >= 0 && m.ans < m.opts.length) ? m.ans : 0;
                     return {
-                      q: m.q, opts: m.opts || [], ans: m.ans || 0, expl: m.expl || '',
+                      q: m.q, opts: m.opts, ans: ansIdx, expl: m.expl || '',
                       level: lvl, sec: getRecallSeconds(meta.subjectId, lvl)
                     };
                   });
@@ -577,9 +632,10 @@ internal object PrintScriptBuilder {
                 function startGateTimer() {
                   stopTimer();
                   if (!state.gate || state.gate.answered) return;
+                  if (!state.gate.deadline) state.gate.deadline = Date.now() + (state.gate.rem * 1000);
                   state.timer = setInterval(function() {
                     if (!state.gate || state.gate.answered) { stopTimer(); return; }
-                    state.gate.rem = Math.max(0, state.gate.rem - 1);
+                    state.gate.rem = Math.max(0, Math.ceil((state.gate.deadline - Date.now()) / 1000));
                     if (state.gate.rem <= 0) {
                       state.gate.answered = true;
                       state.gate.timedOut = true;
@@ -622,6 +678,7 @@ internal object PrintScriptBuilder {
                     qIdx: 0,
                     rem: qs[0].sec,
                     tot: qs[0].sec,
+                    deadline: Date.now() + (qs[0].sec * 1000),
                     answered: false,
                     timedOut: false,
                     picked: -1
@@ -663,6 +720,11 @@ internal object PrintScriptBuilder {
                     }
                     html += '</div>';
                     html += '<div class="tm-sheet">' + fullChapterBodyHtml + '</div>';
+                    if (total <= 1) {
+                      html += '<div class="tm-bottom-nav">';
+                      html += '<button type="button" class="tm-next-btn" id="tmSingleChapterRecall">' + (useEn ? '🎯 Complete Chapter Recall →' : '🎯 अध्याय रिकॉल पूरा करें →') + '</button>';
+                      html += '</div>';
+                    }
                   }
 
                   if (state.gate) {
@@ -723,7 +785,8 @@ internal object PrintScriptBuilder {
                     function updateScoreBar() {
                       var attempted = 0, correct = 0;
                       pyqItems.forEach(function(item, qIdx) {
-                        var chosen = state.quizAnswers[qIdx];
+                        var ansKey = state.activeIdx + ':' + qIdx;
+                        var chosen = state.quizAnswers[ansKey];
                         var ansIdx = parseInt(item.getAttribute('data-correct-idx') || '0', 10);
                         if (typeof chosen === 'number') {
                           attempted++;
@@ -743,7 +806,10 @@ internal object PrintScriptBuilder {
                       var rstBtn = scoreBar.querySelector('#tmQuizResetBtn');
                       if (rstBtn) {
                         rstBtn.onclick = function() {
-                          state.quizAnswers = {};
+                          var prefix = state.activeIdx + ':';
+                          Object.keys(state.quizAnswers).forEach(function(k) {
+                            if (k.indexOf(prefix) === 0) delete state.quizAnswers[k];
+                          });
                           var sy = window.scrollY;
                           render();
                           window.scrollTo(0, sy);
@@ -752,13 +818,14 @@ internal object PrintScriptBuilder {
                     }
 
                     pyqItems.forEach(function(item, qIdx) {
+                      var ansKey = state.activeIdx + ':' + qIdx;
                       var qEl = item.querySelector('.pyq-q');
                       var optsSpans = Array.from(item.querySelectorAll('.pyq-opts > span'));
                       var ansEl = item.querySelector('.pyq-direct-ans');
                       var ansIdx = parseInt(item.getAttribute('data-correct-idx') || '0', 10);
                       if (isNaN(ansIdx) || ansIdx < 0) ansIdx = 0;
                       var explHtml = ansEl ? ansEl.innerHTML : '';
-                      var chosen = state.quizAnswers[qIdx];
+                      var chosen = state.quizAnswers[ansKey];
                       var isAnswered = typeof chosen === 'number';
                       var isRight = isAnswered && chosen === ansIdx;
 
@@ -793,7 +860,7 @@ internal object PrintScriptBuilder {
                         btn.innerHTML = '<span class="tm-quiz-letter">' + (labels[oi] || String.fromCharCode(65 + oi)) + '</span><span style="flex:1;min-width:0;">' + rawHtml + '</span>' + statusTag;
                         if (!isAnswered) {
                           btn.onclick = function() {
-                            state.quizAnswers[qIdx] = oi;
+                            state.quizAnswers[ansKey] = oi;
                             if (oi !== ansIdx) {
                               try {
                                 var qTxtPlain = (qEl ? qEl.textContent : '').trim();
@@ -857,6 +924,8 @@ internal object PrintScriptBuilder {
                     var targetIdx = state.activeIdx + 1 < initialTopics.length ? state.activeIdx + 1 : state.activeIdx;
                     openGate(targetIdx);
                   };
+                  var singleRecall = shell.querySelector('#tmSingleChapterRecall');
+                  if (singleRecall) singleRecall.onclick = function() { openGate(0); };
                   shell.querySelectorAll('[data-tm-opt]').forEach(function(btn) {
                     btn.onclick = function() {
                       if (!state.gate || state.gate.answered) return;
@@ -885,6 +954,7 @@ internal object PrintScriptBuilder {
                       var nq = state.gate.qs[state.gate.qIdx];
                       state.gate.rem = nq.sec;
                       state.gate.tot = nq.sec;
+                      state.gate.deadline = Date.now() + (nq.sec * 1000);
                       state.gate.answered = false;
                       state.gate.timedOut = false;
                       state.gate.picked = -1;

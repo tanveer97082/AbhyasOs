@@ -868,7 +868,7 @@ internal object PrintCssBuilder {
                 width: 100%;
                 max-width: 100%;
                 margin: 0 auto;
-                padding: 10px 10px 88px;
+                padding: 10px 10px 24px;
                 background: #f4f7f9;
                 color: #0f172a;
                 font-size: 16.5px;
@@ -904,17 +904,39 @@ internal object PrintCssBuilder {
               .tm-pill.active { background: #0f4c5c; border-color: #0f4c5c; color: #ffffff; font-weight: 800; }
               .tm-pill.passed:not(.active) { background: #ecfdf5; border-color: #10b981; color: #047857; }
               .tm-sheet {
+                box-sizing: border-box; width: 100%; max-width: 100%;
                 background: #ffffff; border: 1px solid #dbe4ea; border-radius: 14px;
-                padding: 16px 16px 24px; font-size: 16.5px; line-height: 1.72; color: #111827;
+                padding: 16px 14px 20px; font-size: 16.5px; line-height: 1.72; color: #111827;
                 box-shadow: 0 2px 10px rgba(15, 23, 42, 0.06); overflow-x: hidden;
               }
+              .tm-sheet, .tm-sheet > * {
+                min-height: 0 !important;
+                page-break-before: auto !important;
+                page-break-after: auto !important;
+                break-before: auto !important;
+                break-after: auto !important;
+              }
+              .tm-sheet * { box-sizing: border-box; max-width: 100%; overflow-wrap: anywhere; }
               .tm-sheet h2, .tm-sheet h3 { color: #0f4c5c; font-size: 1.16em; line-height: 1.38; margin: 14px 0 8px; border-bottom: 1.5px solid #cbd5e1; padding-bottom: 4px; }
               .tm-sheet h2:first-child { margin-top: 0; border-bottom-color: #0f4c5c; }
               .tm-sheet p, .tm-sheet li { margin: 7px 0; }
               .tm-sheet ul, .tm-sheet ol { padding-inline-start: 20px; }
-              .tm-sheet table { display: block; width: 100%; overflow-x: auto; border-collapse: collapse; margin: 10px 0; font-size: 0.9em; }
-              .tm-sheet th, .tm-sheet td { border: 1px solid #94a3b8; padding: 6px 8px; }
+              .tm-sheet .tm-table-scroll {
+                display: block; width: 100%; max-width: 100%; overflow-x: auto;
+                -webkit-overflow-scrolling: touch; margin: 10px 0; border-radius: 8px;
+              }
+              .tm-sheet table { display: table; width: 100%; max-width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 0.88em; }
+              .tm-sheet .tm-table-scroll > table { width: max-content; min-width: 100%; max-width: none; margin: 0; }
+              .tm-sheet th, .tm-sheet td { border: 1px solid #94a3b8; padding: 6px 8px; max-width: none; overflow-wrap: normal; }
               .tm-sheet th { background: #eef6f8; color: #0f4c5c; }
+              .tm-sheet .pyq-banner,
+              .tm-sheet .expected-2027-banner,
+              .tm-sheet .sec-banner,
+              .tm-sheet .header-banner {
+                width: 100% !important; max-width: 100% !important;
+                margin: 10px 0 !important; border-radius: 10px !important;
+                padding: 10px 12px !important; box-sizing: border-box !important;
+              }
               .tm-sheet svg, .tm-sheet img { max-width: 100% !important; height: auto !important; }
               .tm-sheet .ncert-intext-box { margin: 12px 0; padding: 11px 13px; border-radius: 11px; border: 1px solid #cbd5e1; background: #eef6f8; }
               .tm-sheet .ncert-intext-head { font-size: 0.9em; font-weight: 800; color: #0f4c5c; margin-bottom: 5px; }
@@ -988,7 +1010,7 @@ internal object PrintCssBuilder {
               .tm-foot { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding-top: 6px; border-top: 1px solid #e2e8f0; }
               .tm-skip { border: none; background: transparent; color: #64748b; text-decoration: underline; font-size: 12px; font-weight: 700; cursor: pointer; }
             }
-            body.pdf-export-capture .topic-mobile-shell,
+            body.pdf-export-capture .topic-mobile-shell { display: none !important; }
             @media print { .topic-mobile-shell { display: none !important; } }
             .smart-reference-box {
               box-sizing: border-box;

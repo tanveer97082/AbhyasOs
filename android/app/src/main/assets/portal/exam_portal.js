@@ -8411,6 +8411,267 @@ Disallow: /notes_data/practice_bank/</pre>
       return `<button type="button" role="tab" aria-selected="${active}" class="${cls}" ${dataAttr}="${esc(c.key)}">${esc(useEn ? c.en : c.hi)}${c.count ? esc(c.count) : ""}</button>`;
     }).join("");
   }
+  const STOP_WORDS = /* @__PURE__ */ new Set([
+    "the",
+    "and",
+    "for",
+    "with",
+    "from",
+    "into",
+    "that",
+    "this",
+    "their",
+    "about",
+    "between",
+    "based",
+    "basic",
+    "part",
+    "unit",
+    "chapter",
+    "ncert",
+    "bseb",
+    "class",
+    "एवं",
+    "और",
+    "के",
+    "का",
+    "की",
+    "में",
+    "पर",
+    "से",
+    "को",
+    "द्वारा",
+    "एक",
+    "तथा",
+    "व"
+  ]);
+  function getChapterNcertTopics(taxonomy, subjectId, chapterId, chapterObj) {
+    if (chapterObj && Array.isArray(chapterObj.ncertTopics) && chapterObj.ncertTopics.length > 0) {
+      return chapterObj.ncertTopics;
+    }
+    const fromMap = taxonomy?.[subjectId]?.[String(chapterId)];
+    if (Array.isArray(fromMap) && fromMap.length > 0) {
+      return fromMap;
+    }
+    if (chapterObj) {
+      const groups = chapterObj.keyPointGroupsEn?.length ? chapterObj.keyPointGroupsEn : chapterObj.keyPointGroups || [];
+      if (groups.length > 0) {
+        return groups.slice(0, 6).map((g, idx) => ({
+          id: `${subjectId}-${chapterId}-t${idx + 1}`,
+          code: `${chapterId}.${idx + 1}`,
+          titleEn: g.heading,
+          titleHi: chapterObj.keyPointGroups?.[idx]?.heading || g.heading,
+          subTopics: []
+        }));
+      }
+    }
+    return [];
+  }
+  function tokenizeTopicText(raw) {
+    return String(raw || "").toLowerCase().replace(/[()[\]{}.,;:!?—–\-/'"+=<>•·|]/g, " ").split(/\s+/).map((w) => w.trim()).filter((w) => w.length >= 3 && !STOP_WORDS.has(w));
+  }
+  function getFlatNcertSubTopics(taxonomy, subjectId, chapterId, useEn, chapterObj) {
+    const topics = getChapterNcertTopics(taxonomy, subjectId, chapterId, chapterObj);
+    const out = [];
+    topics.forEach((t) => {
+      const subs = Array.isArray(t.subTopics) ? t.subTopics : [];
+      if (subs.length > 0) {
+        subs.forEach((st) => {
+          const display = useEn ? st.titleEn : st.titleHi || st.titleEn;
+          out.push({
+            id: st.id,
+            code: st.code,
+            parentCode: t.code,
+            titleEn: st.titleEn,
+            titleHi: st.titleHi,
+            label: `${st.code} ${display}`,
+            chapterId,
+            subjectId
+          });
+        });
+      } else {
+        const display = useEn ? t.titleEn : t.titleHi || t.titleEn;
+        out.push({
+          id: t.id,
+          code: t.code,
+          parentCode: t.code,
+          titleEn: t.titleEn,
+          titleHi: t.titleHi,
+          label: `${t.code} ${display}`,
+          chapterId,
+          subjectId
+        });
+      }
+    });
+    return out;
+  }
+  function matchExactNcertSubTopic(taxonomy, subjectId, chapterId, questionText, useEn, chapterObj) {
+    const candidates = getFlatNcertSubTopics(taxonomy, subjectId, chapterId, useEn, chapterObj);
+    if (candidates.length === 0) return null;
+    const hay = String(questionText || "").toLowerCase();
+    if (!hay.trim()) return candidates[0];
+    const parentTopics = getChapterNcertTopics(taxonomy, subjectId, chapterId, chapterObj);
+    const parentTextByCode = /* @__PURE__ */ new Map();
+    parentTopics.forEach((t) => parentTextByCode.set(t.code, `${t.titleEn} ${t.titleHi}`.toLowerCase()));
+    let best = candidates[0];
+    let bestScore = -1;
+    for (const cand of candidates) {
+      let score = 0;
+      const subTokens = tokenizeTopicText(`${cand.titleEn} ${cand.titleHi}`);
+      const parentTokens = tokenizeTopicText(parentTextByCode.get(cand.parentCode) || "");
+      for (const w of subTokens) {
+        if (hay.includes(w)) score += w.length >= 6 ? 4 : 2;
+      }
+      for (const pw of parentTokens) {
+        if (hay.includes(pw)) score += 1;
+      }
+      if (score > bestScore) {
+        bestScore = score;
+        best = cand;
+      }
+    }
+    return best;
+  }
+  function defaultChapterDisplayTitle(chapter, useEn) {
+    if (!chapter) return "";
+    return (useEn ? chapter.titleEnglish || chapter.titleHindi : chapter.titleHindi) || "";
+  }
+  function formatSubTopicLabel(code, display, includeCode) {
+    const cleanDisplay = String(display || "").trim();
+    if (!includeCode || !code) return cleanDisplay;
+    if (cleanDisplay.startsWith(`${code} `) || cleanDisplay === code) return cleanDisplay;
+    return `${code} ${cleanDisplay}`.trim();
+  }
+  function getChapterTopicListShared(chapter, useEn, topicTaxonomy, subjectId, deps = {}, options = {}) {
+    if (!chapter) return [];
+    const includeCode = options.includeCode !== false;
+    const sanitizeHeadings = Boolean(options.sanitizeHeadings);
+    const effectiveChapter = options.ncertTopicsOverride && options.ncertTopicsOverride.length > 0 && !chapter.ncertTopics?.length ? { ...chapter, ncertTopics: options.ncertTopicsOverride } : chapter;
+    const flatSubs = getFlatNcertSubTopics(topicTaxonomy, subjectId, effectiveChapter.id, useEn, effectiveChapter);
+    if (flatSubs.length > 0) {
+      return flatSubs.map((st) => {
+        const display = useEn ? st.titleEn : st.titleHi || st.titleEn;
+        return includeCode ? st.label.trim() : String(display || "").trim();
+      });
+    }
+    const seen = /* @__PURE__ */ new Set();
+    const out = [];
+    const pushTopic = (raw) => {
+      const rawStr = String(raw || "");
+      if (sanitizeHeadings) {
+        const cleanBase = deps.sanitizeMathText ? deps.sanitizeMathText(rawStr, false) : rawStr;
+        const clean2 = cleanBase.replace(/^\d+[\.)]\s*/, "").trim();
+        if (!clean2 || clean2.length < 3) return;
+        const short = clean2.length > 64 ? `${clean2.slice(0, 61)}…` : clean2;
+        const key2 = short.toLowerCase();
+        if (seen.has(key2)) return;
+        seen.add(key2);
+        out.push(short);
+        return;
+      }
+      const clean = rawStr.trim();
+      if (!clean) return;
+      const key = clean.toLowerCase();
+      if (seen.has(key)) return;
+      seen.add(key);
+      out.push(clean);
+    };
+    const ncertTopics = getChapterNcertTopics(topicTaxonomy, subjectId, effectiveChapter.id, effectiveChapter);
+    if (ncertTopics.length > 0) {
+      ncertTopics.forEach((t) => {
+        const display = useEn ? t.titleEn : t.titleHi || t.titleEn;
+        pushTopic(formatSubTopicLabel(t.code, display, includeCode));
+      });
+      if (out.length > 0) return out;
+    }
+    const groups = useEn && Array.isArray(effectiveChapter.keyPointGroupsEn) && effectiveChapter.keyPointGroupsEn.length ? effectiveChapter.keyPointGroupsEn : effectiveChapter.keyPointGroups || [];
+    groups.forEach((g) => pushTopic(g?.heading));
+    if (out.length === 0) {
+      const fallbackTitle = deps.chapterDisplayTitle ? deps.chapterDisplayTitle(effectiveChapter, useEn) : defaultChapterDisplayTitle(effectiveChapter, useEn);
+      pushTopic(fallbackTitle);
+    }
+    return out;
+  }
+  function inferTopicForTextShared(chapter, text, useEn, ctx, deps = {}, options = {}) {
+    const includeCode = options.includeCode !== false;
+    const fallbackIdx = typeof ctx.fallbackIdx === "number" ? ctx.fallbackIdx : 0;
+    const effectiveChapter = chapter && ctx.ncertTopicsOverride && ctx.ncertTopicsOverride.length > 0 && !chapter.ncertTopics?.length ? { ...chapter, ncertTopics: ctx.ncertTopicsOverride } : chapter;
+    if (effectiveChapter) {
+      const matched = matchExactNcertSubTopic(
+        ctx.topicTaxonomy,
+        ctx.subjectId,
+        effectiveChapter.id,
+        text,
+        useEn,
+        effectiveChapter
+      );
+      if (matched) {
+        const display = useEn ? matched.titleEn : matched.titleHi || matched.titleEn;
+        return includeCode ? matched.label.trim() : String(display || "").trim();
+      }
+    }
+    const topics = getChapterTopicListShared(effectiveChapter, useEn, ctx.topicTaxonomy, ctx.subjectId, deps, {
+      ...options,
+      ncertTopicsOverride: ctx.ncertTopicsOverride
+    });
+    if (!topics.length) {
+      const fallbackTitle = effectiveChapter ? deps.chapterDisplayTitle ? deps.chapterDisplayTitle(effectiveChapter, useEn) : defaultChapterDisplayTitle(effectiveChapter, useEn) : "";
+      return fallbackTitle || options.emptyFallback || "";
+    }
+    return topics[fallbackIdx % topics.length];
+  }
+  const CLASS6_SUBJECT_IDS = ["physics6", "chemistry6", "mathematics6", "biology6", "english6", "hindi6", "urdu6"];
+  const CLASS7_SUBJECT_IDS = ["physics7", "chemistry7", "mathematics7", "biology7", "english7", "hindi7", "urdu7"];
+  const CLASS8_SUBJECT_IDS = ["physics8", "chemistry8", "mathematics8", "biology8", "english8", "hindi8", "urdu8"];
+  const CLASS9_SUBJECT_IDS = ["physics9", "chemistry9", "mathematics9", "biology9", "english9", "hindi9", "urdu9"];
+  const CLASS10_SUBJECT_IDS = ["physics10", "chemistry10", "mathematics10", "biology10", "english10", "hindi10", "urdu10"];
+  const CLASS11_CBSE_IDS = ["physicscb11", "chemistrycb11", "mathematicscb11", "biologycb11", "englishcb11", "hindicb11", "urducb11"];
+  const CLASS11_BSEB_IDS = ["physicsbseb11", "chemistrybseb11", "mathematicsbseb11", "biologybseb11", "englishbseb11", "hindibseb11", "urdubseb11"];
+  const LEGACY_CLASS11_IDS = ["physics11", "chemistry11", "mathematics11", "biology11", "english11", "hindi11", "urdu11"];
+  const CLASS11_SUBJECT_IDS = [...CLASS11_CBSE_IDS, ...CLASS11_BSEB_IDS, ...LEGACY_CLASS11_IDS];
+  [
+    "physics",
+    "chemistry",
+    "mathematics",
+    "biology",
+    "english",
+    "hindi",
+    "urdu",
+    ...CLASS6_SUBJECT_IDS,
+    ...CLASS7_SUBJECT_IDS,
+    ...CLASS8_SUBJECT_IDS,
+    ...CLASS9_SUBJECT_IDS,
+    ...CLASS10_SUBJECT_IDS,
+    ...CLASS11_CBSE_IDS,
+    ...CLASS11_BSEB_IDS
+  ];
+  function subjectClassLevelOf(subjectId) {
+    if (CLASS6_SUBJECT_IDS.includes(subjectId)) return "6";
+    if (CLASS7_SUBJECT_IDS.includes(subjectId)) return "7";
+    if (CLASS8_SUBJECT_IDS.includes(subjectId)) return "8";
+    if (CLASS9_SUBJECT_IDS.includes(subjectId)) return "9";
+    if (CLASS10_SUBJECT_IDS.includes(subjectId)) return "10";
+    return CLASS11_SUBJECT_IDS.includes(subjectId) ? "11" : "12";
+  }
+  function subjectBoardOf11(subjectId) {
+    return CLASS11_BSEB_IDS.includes(subjectId) ? "BSEB" : "CBSE";
+  }
+  function isUrduSubjectId(subjectId) {
+    return baseSubjectIdOf(String(subjectId || "")) === "urdu";
+  }
+  function isSubjectEnabledForScope(subjectId, ctx) {
+    const lvl = subjectClassLevelOf(subjectId);
+    if (lvl !== (ctx.classLevel || "12")) return false;
+    if (lvl === "11" && subjectBoardOf11(subjectId) !== (ctx.board11 || "CBSE")) return false;
+    const enabled = ctx.enabledSubjects;
+    if (Array.isArray(enabled) && enabled.length > 0) {
+      return enabled.includes(subjectId);
+    }
+    const base = baseSubjectIdOf(subjectId);
+    if (base === "hindi") return ctx.activeLanguageSubject === "hindi";
+    if (base === "urdu") return isUrduSubjectId(String(ctx.activeLanguageSubject || ""));
+    return true;
+  }
   const PROFILE_CLASSES = ["6", "7", "8", "9", "10", "11", "12"];
   const PROFILE_BOARDS = ["BSEB", "CBSE", "ICSE", "State Board"];
   const COMPETITION_TRACK_IDS = new Set(
@@ -8613,6 +8874,13 @@ Disallow: /notes_data/practice_bank/</pre>
       getBoardBlueprint: _sharedGetBoardBlueprint,
       seededShuffle: _sharedSeededShuffle,
       hashStr: _sharedHashStr,
+      subjectClassLevelOf: _sharedSubjectClassLevelOf,
+      subjectBoardOf11: _sharedSubjectBoardOf11,
+      isUrduSubjectId: _sharedIsUrduSubjectId,
+      isSubjectEnabledForScope: _sharedIsSubjectEnabledForScope,
+      CLASS11_BSEB_IDS: _SHARED_CLASS11_BSEB_IDS,
+      CLASS11_CBSE_IDS: _SHARED_CLASS11_CBSE_IDS,
+      LEGACY_CLASS11_IDS: _SHARED_LEGACY_CLASS11_IDS,
       BIHAR_DISTRICTS: _SHARED_BIHAR_DISTRICTS,
       getAvailableExamYears: _sharedGetAvailableExamYears,
       resolveActiveExamYear: _sharedResolveActiveExamYear,
@@ -8624,6 +8892,9 @@ Disallow: /notes_data/practice_bank/</pre>
       renderBoardNoticeItemHtml: _sharedRenderBoardNoticeItemHtml,
       renderNoticeFeedCardHtml: _sharedRenderNoticeFeedCardHtml,
       renderNoticesFilterChipsHtml: _sharedRenderNoticesFilterChipsHtml,
+      matchExactNcertSubTopic: _sharedMatchExactNcertSubTopic,
+      getChapterTopicListShared: _sharedGetChapterTopicListShared,
+      inferTopicForTextShared: _sharedInferTopicForTextShared,
       autoGradeSubjectiveAnswer: _sharedAutoGradeSubjectiveAnswer,
       evaluateBsebChoiceRule: _sharedEvaluateBsebChoiceRule,
       scheduleSpacedCard: _sharedScheduleSpacedCard,
@@ -8723,14 +8994,6 @@ Disallow: /notes_data/practice_bank/</pre>
       }
     } catch (e) {
     }
-    const PORTAL_CLASS6_IDS = /* @__PURE__ */ new Set(["physics6", "chemistry6", "mathematics6", "biology6", "english6", "hindi6", "urdu6"]);
-    const PORTAL_CLASS7_IDS = /* @__PURE__ */ new Set(["physics7", "chemistry7", "mathematics7", "biology7", "english7", "hindi7", "urdu7"]);
-    const PORTAL_CLASS8_IDS = /* @__PURE__ */ new Set(["physics8", "chemistry8", "mathematics8", "biology8", "english8", "hindi8", "urdu8"]);
-    const PORTAL_CLASS9_IDS = /* @__PURE__ */ new Set(["physics9", "chemistry9", "mathematics9", "biology9", "english9", "hindi9", "urdu9"]);
-    const PORTAL_CLASS10_IDS = /* @__PURE__ */ new Set(["physics10", "chemistry10", "mathematics10", "biology10", "english10", "hindi10", "urdu10"]);
-    const PORTAL_CLASS11_IDS = /* @__PURE__ */ new Set(["physics11", "chemistry11", "mathematics11", "biology11", "english11", "hindi11", "urdu11"]);
-    const PORTAL_CLASS11_CBSE_IDS = /* @__PURE__ */ new Set(["physicscb11", "chemistrycb11", "mathematicscb11", "biologycb11", "englishcb11", "hindicb11", "urducb11"]);
-    const PORTAL_CLASS11_BSEB_IDS = /* @__PURE__ */ new Set(["physicsbseb11", "chemistrybseb11", "mathematicsbseb11", "biologybseb11", "englishbseb11", "hindibseb11", "urdubseb11"]);
     const configuredPracticeMode = window.AndroidBridge && window.AndroidBridge.getDefaultPracticeMode ? window.AndroidBridge.getDefaultPracticeMode() : "timed";
     let analytics = loadAnalytics();
     function baseSubjectIdPortal(subjectId) {
@@ -8745,29 +9008,24 @@ Disallow: /notes_data/practice_bank/</pre>
       return "";
     }
     function portalBoardOf11(subjectId) {
-      return PORTAL_CLASS11_BSEB_IDS.has(subjectId) ? "BSEB" : "CBSE";
+      return _sharedSubjectBoardOf11(subjectId);
     }
     function activePortalBoard11() {
       if (enabledSubjectsSet && enabledSubjectsSet.size > 0) {
         var bseb = 0, cbse = 0;
         enabledSubjectsSet.forEach(function(id) {
-          if (PORTAL_CLASS11_BSEB_IDS.has(id)) bseb++;
-          else if (PORTAL_CLASS11_CBSE_IDS.has(id) || PORTAL_CLASS11_IDS.has(id)) cbse++;
+          if (_SHARED_CLASS11_BSEB_IDS.indexOf(id) >= 0) bseb++;
+          else if (_SHARED_CLASS11_CBSE_IDS.indexOf(id) >= 0 || _SHARED_LEGACY_CLASS11_IDS.indexOf(id) >= 0) cbse++;
         });
         return bseb > cbse ? "BSEB" : "CBSE";
       }
       return "CBSE";
     }
     function isUrduSubjectPortal(subjectId) {
-      return baseSubjectIdPortal(subjectId) === "urdu";
+      return _sharedIsUrduSubjectId(subjectId);
     }
     function portalClassLevelOf(subjectId) {
-      if (PORTAL_CLASS6_IDS.has(subjectId)) return "6";
-      if (PORTAL_CLASS7_IDS.has(subjectId)) return "7";
-      if (PORTAL_CLASS8_IDS.has(subjectId)) return "8";
-      if (PORTAL_CLASS9_IDS.has(subjectId)) return "9";
-      if (PORTAL_CLASS10_IDS.has(subjectId)) return "10";
-      return PORTAL_CLASS11_IDS.has(subjectId) || PORTAL_CLASS11_CBSE_IDS.has(subjectId) || PORTAL_CLASS11_BSEB_IDS.has(subjectId) ? "11" : "12";
+      return _sharedSubjectClassLevelOf(subjectId);
     }
     function activePortalClassLevel() {
       if (enabledSubjectsSet && enabledSubjectsSet.size > 0) {
@@ -8788,16 +9046,12 @@ Disallow: /notes_data/practice_bank/</pre>
       return "12";
     }
     function isSubjectEnabled(subjectId) {
-      var lvl = portalClassLevelOf(subjectId);
-      if (lvl !== activePortalClassLevel()) return false;
-      if (lvl === "11" && portalBoardOf11(subjectId) !== activePortalBoard11()) return false;
-      if (enabledSubjectsSet && enabledSubjectsSet.size > 0) {
-        return enabledSubjectsSet.has(subjectId);
-      }
-      const base = baseSubjectIdPortal(subjectId);
-      if (base === "hindi") return activeLanguageSubject === "hindi";
-      if (isUrduSubjectPortal(base)) return isUrduSubjectPortal(activeLanguageSubject);
-      return true;
+      return _sharedIsSubjectEnabledForScope(subjectId, {
+        classLevel: activePortalClassLevel(),
+        board11: activePortalBoard11(),
+        enabledSubjects: enabledSubjectsSet ? Array.from(enabledSubjectsSet) : null,
+        activeLanguageSubject
+      });
     }
     function t(en, hi) {
       return studyMedium === "en" ? en : hi;
@@ -11276,75 +11530,20 @@ ${found}` : found;
       });
       return badges;
     }
-    function getFlatNcertSubTopicsPortal(subjectId, chapterId, useEn, chapterObj) {
-      const topics = getChapterNcertTopicsPortal(subjectId, chapterId, chapterObj);
-      const out = [];
-      topics.forEach((tp) => {
-        const parentTitle = useEn ? tp.titleEn : tp.titleHi || tp.titleEn;
-        const subs = Array.isArray(tp.subTopics) ? tp.subTopics : [];
-        if (subs.length > 0) {
-          subs.forEach((st) => {
-            const title = useEn ? st.titleEn : st.titleHi || st.titleEn;
-            out.push({
-              topicId: tp.id,
-              topicCode: tp.code,
-              topicTitle: parentTitle,
-              subTopicId: st.id,
-              code: st.code,
-              label: title,
-              keywords: Array.isArray(st.keywords) ? st.keywords : Array.isArray(tp.keywords) ? tp.keywords : []
-            });
-          });
-        } else {
-          out.push({
-            topicId: tp.id,
-            topicCode: tp.code,
-            topicTitle: parentTitle,
-            subTopicId: tp.id,
-            code: tp.code,
-            label: parentTitle,
-            keywords: Array.isArray(tp.keywords) ? tp.keywords : []
-          });
-        }
-      });
-      return out;
-    }
-    function matchExactNcertSubTopicPortal(subjectId, chapterId, text, useEn, chapterObj) {
-      const flat = getFlatNcertSubTopicsPortal(subjectId, chapterId, useEn, chapterObj);
-      if (!flat.length) return null;
-      const hay = String(text || "").toLowerCase();
-      if (!hay.trim()) return flat[0];
-      let best = flat[0];
-      let bestScore = -1;
-      flat.forEach((item) => {
-        let score = 0;
-        (item.keywords || []).forEach((kw) => {
-          const k = String(kw || "").toLowerCase().trim();
-          if (k.length >= 2 && hay.indexOf(k) !== -1) score += k.length >= 5 ? 3 : 2;
-        });
-        const words = `${item.label} ${item.topicTitle}`.toLowerCase().split(/[\s,:/()\-–—]+/).filter((w) => w.length >= 3);
-        words.forEach((w) => {
-          if (hay.indexOf(w) !== -1) score += 1;
-        });
-        if (score > bestScore) {
-          bestScore = score;
-          best = item;
-        }
-      });
-      return best;
-    }
     function resolveQuestionSubTopicPortal(subjectId, chapterId, questionText, useEn) {
       const cid = chapterId || 1;
       const subObj = subjectSummaryById(subjectId);
       const chSum = subObj && Array.isArray(subObj.chapterSummaries) ? subObj.chapterSummaries.find((c) => Number(c.id) === Number(cid)) : null;
       const unitLabel = chSum && chSum.unitLabel ? chSum.unitLabel : "";
       const chapterTitle = chSum && (useEn ? chSum.titleEnglish || chSum.titleHindi : chSum.titleHindi) || "Chapter " + cid;
-      const matched = matchExactNcertSubTopicPortal(subjectId, cid, questionText, useEn, null);
+      const cachedTopics = getChapterNcertTopicsPortal(subjectId, cid, null);
+      const chStub = cachedTopics.length ? { id: cid, ncertTopics: cachedTopics } : null;
+      const matched = _sharedMatchExactNcertSubTopic(portalTopicTaxonomy, subjectId, cid, questionText, useEn, chStub);
       if (matched) {
         return {
-          subTopicId: matched.subTopicId,
+          subTopicId: matched.id,
           subTopicCode: matched.code,
-          subTopicLabel: `${matched.code} ${matched.label}`.trim(),
+          subTopicLabel: String(matched.label || "").trim(),
           unitLabel,
           chapterTitle
         };
@@ -11360,39 +11559,27 @@ ${found}` : found;
     function getChapterTopicList(chapter, useEn, subjectIdOverride) {
       if (!chapter) return [];
       const sid = subjectIdOverride || qrSubjectId;
-      const flat = getFlatNcertSubTopicsPortal(sid, chapter.id, useEn, chapter);
-      if (flat.length > 0) {
-        return flat.map((st) => `${st.code} ${st.label}`.trim());
-      }
-      const ncertList = getChapterNcertTopicsPortal(sid, chapter.id, chapter);
-      if (ncertList.length > 0) {
-        return ncertList.map((tp) => `${tp.code} ${useEn ? tp.titleEn : tp.titleHi || tp.titleEn}`);
-      }
-      const groups = useEn && Array.isArray(chapter.keyPointGroupsEn) && chapter.keyPointGroupsEn.length ? chapter.keyPointGroupsEn : Array.isArray(chapter.keyPointGroups) ? chapter.keyPointGroups : [];
-      const topics = [];
-      const seen = /* @__PURE__ */ new Set();
-      groups.forEach((g) => {
-        const h = String(g && g.heading || "").trim();
-        if (h && !seen.has(h.toLowerCase())) {
-          seen.add(h.toLowerCase());
-          topics.push(h);
-        }
-      });
-      if (!topics.length) {
-        const title = chapterDisplayTitle(chapter, useEn);
-        if (title) topics.push(title);
-      }
-      return topics;
+      const ncertTopicsOverride = getChapterNcertTopicsPortal(sid, chapter.id, chapter);
+      return _sharedGetChapterTopicListShared(
+        chapter,
+        useEn,
+        portalTopicTaxonomy,
+        sid,
+        { chapterDisplayTitle },
+        { includeCode: true, sanitizeHeadings: false, ncertTopicsOverride }
+      );
     }
     function inferTopicForText(chapter, text, useEn, subjectIdOverride) {
       const sid = qrSubjectId;
-      if (chapter) {
-        const matched = matchExactNcertSubTopicPortal(sid, chapter.id, text, useEn, chapter);
-        if (matched) return `${matched.code} ${matched.label}`.trim();
-      }
-      const topics = getChapterTopicList(chapter, useEn, sid);
-      if (!topics.length) return chapterDisplayTitle(chapter, useEn) || "Core Concept";
-      return topics[0];
+      const ncertTopicsOverride = chapter ? getChapterNcertTopicsPortal(sid, chapter.id, chapter) : [];
+      return _sharedInferTopicForTextShared(
+        chapter,
+        text,
+        useEn,
+        { topicTaxonomy: portalTopicTaxonomy, subjectId: sid, fallbackIdx: 0, ncertTopicsOverride },
+        { chapterDisplayTitle },
+        { includeCode: true, sanitizeHeadings: false, emptyFallback: "Core Concept" }
+      );
     }
     function recordTopicAttempt(subjectId, chapterId, topicTitle, isCorrect, meta) {
       const cleanTopic = String(topicTitle || "").trim();
@@ -28693,10 +28880,20 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
     renderCourseProfileChangerHtml,
     renderInfoPagesModalHtml,
     renderCountdownCardHtml,
+    subjectClassLevelOf,
+    subjectBoardOf11,
+    isUrduSubjectId,
+    isSubjectEnabledForScope,
+    CLASS11_BSEB_IDS,
+    CLASS11_CBSE_IDS,
+    LEGACY_CLASS11_IDS,
     updateCountdownDom,
     renderBoardNoticeItemHtml,
     renderNoticeFeedCardHtml,
-    renderNoticesFilterChipsHtml
+    renderNoticesFilterChipsHtml,
+    matchExactNcertSubTopic,
+    getChapterTopicListShared,
+    inferTopicForTextShared
   };
   bootPortalRuntime(sharedDeps);
 })();

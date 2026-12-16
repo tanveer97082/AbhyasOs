@@ -153,6 +153,9 @@ class MainActivity : AppCompatActivity() {
     internal val selectedNotesTopicIds: MutableSet<String> = linkedSetOf()
     internal var activeFocusedTopicsByChapter: Map<Int, List<String>> = emptyMap()
     internal var cachedTopicTaxonomyJson: JSONObject? = null
+    internal val notesUnitBodyCache: MutableMap<String, android.widget.LinearLayout> = HashMap()
+    internal var notesUnitBodyCacheSubjectId: String? = null
+    internal var notesBrowserDebugViewBuildCount: Int = 0
     internal var activeCompletionPopView: View? = null
     internal var notesLevel: NotesLevel = NotesLevel.SUBJECTS
     internal var notesMode: NotesMode = NotesMode.A4_NOTES

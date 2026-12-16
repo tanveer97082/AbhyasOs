@@ -298,3 +298,14 @@ fun AppPreferences.setLastKnownRemoteTag(context: Context, tag: String) {
     prefs(context).edit().putString(KEY_LAST_KNOWN_REMOTE_TAG, tag).apply()
 }
 
+fun AppPreferences.getExpandedNotesUnits(context: Context, subjectId: String): Set<String>? {
+    val key = "notes_expanded_units_${subjectId.trim().lowercase(Locale.US)}"
+    if (!prefs(context).contains(key)) return null
+    return prefs(context).getStringSet(key, emptySet())?.toSet() ?: emptySet()
+}
+
+fun AppPreferences.setExpandedNotesUnits(context: Context, subjectId: String, unitIds: Set<String>) {
+    val key = "notes_expanded_units_${subjectId.trim().lowercase(Locale.US)}"
+    prefs(context).edit().putStringSet(key, unitIds.toSet()).apply()
+}
+

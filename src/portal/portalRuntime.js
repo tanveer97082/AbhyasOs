@@ -15,6 +15,13 @@ export function bootPortalRuntime(shared) {
     getBoardBlueprint: _sharedGetBoardBlueprint,
     seededShuffle: _sharedSeededShuffle,
     hashStr: _sharedHashStr,
+    subjectClassLevelOf: _sharedSubjectClassLevelOf,
+    subjectBoardOf11: _sharedSubjectBoardOf11,
+    isUrduSubjectId: _sharedIsUrduSubjectId,
+    isSubjectEnabledForScope: _sharedIsSubjectEnabledForScope,
+    CLASS11_BSEB_IDS: _SHARED_CLASS11_BSEB_IDS,
+    CLASS11_CBSE_IDS: _SHARED_CLASS11_CBSE_IDS,
+    LEGACY_CLASS11_IDS: _SHARED_LEGACY_CLASS11_IDS,
     BIHAR_DISTRICTS: _SHARED_BIHAR_DISTRICTS,
     getAvailableExamYears: _sharedGetAvailableExamYears,
     resolveActiveExamYear: _sharedResolveActiveExamYear,
@@ -26,6 +33,9 @@ export function bootPortalRuntime(shared) {
     renderBoardNoticeItemHtml: _sharedRenderBoardNoticeItemHtml,
     renderNoticeFeedCardHtml: _sharedRenderNoticeFeedCardHtml,
     renderNoticesFilterChipsHtml: _sharedRenderNoticesFilterChipsHtml,
+    matchExactNcertSubTopic: _sharedMatchExactNcertSubTopic,
+    getChapterTopicListShared: _sharedGetChapterTopicListShared,
+    inferTopicForTextShared: _sharedInferTopicForTextShared,
     autoGradeSubjectiveAnswer: _sharedAutoGradeSubjectiveAnswer,
     evaluateBsebChoiceRule: _sharedEvaluateBsebChoiceRule,
     scheduleSpacedCard: _sharedScheduleSpacedCard,
@@ -127,14 +137,6 @@ export function bootPortalRuntime(shared) {
       if (Array.isArray(parsedSubs) && parsedSubs.length > 0) enabledSubjectsSet = new Set(parsedSubs);
     }
   } catch (e) {}
-  const PORTAL_CLASS6_IDS = new Set(['physics6', 'chemistry6', 'mathematics6', 'biology6', 'english6', 'hindi6', 'urdu6']);
-  const PORTAL_CLASS7_IDS = new Set(['physics7', 'chemistry7', 'mathematics7', 'biology7', 'english7', 'hindi7', 'urdu7']);
-  const PORTAL_CLASS8_IDS = new Set(['physics8', 'chemistry8', 'mathematics8', 'biology8', 'english8', 'hindi8', 'urdu8']);
-  const PORTAL_CLASS9_IDS = new Set(['physics9', 'chemistry9', 'mathematics9', 'biology9', 'english9', 'hindi9', 'urdu9']);
-  const PORTAL_CLASS10_IDS = new Set(['physics10', 'chemistry10', 'mathematics10', 'biology10', 'english10', 'hindi10', 'urdu10']);
-  const PORTAL_CLASS11_IDS = new Set(['physics11', 'chemistry11', 'mathematics11', 'biology11', 'english11', 'hindi11', 'urdu11']);
-  const PORTAL_CLASS11_CBSE_IDS = new Set(['physicscb11', 'chemistrycb11', 'mathematicscb11', 'biologycb11', 'englishcb11', 'hindicb11', 'urducb11']);
-  const PORTAL_CLASS11_BSEB_IDS = new Set(['physicsbseb11', 'chemistrybseb11', 'mathematicsbseb11', 'biologybseb11', 'englishbseb11', 'hindibseb11', 'urdubseb11']);
   const configuredPracticeMode = window.AndroidBridge && window.AndroidBridge.getDefaultPracticeMode
     ? window.AndroidBridge.getDefaultPracticeMode()
     : 'timed';
@@ -152,26 +154,24 @@ export function bootPortalRuntime(shared) {
     return '';
   }
   function portalBoardOf11(subjectId) {
-    return PORTAL_CLASS11_BSEB_IDS.has(subjectId) ? 'BSEB' : 'CBSE';
+    return _sharedSubjectBoardOf11(subjectId);
   }
   function activePortalBoard11() {
     if (enabledSubjectsSet && enabledSubjectsSet.size > 0) {
       var bseb = 0, cbse = 0;
-      enabledSubjectsSet.forEach(function (id) { if (PORTAL_CLASS11_BSEB_IDS.has(id)) bseb++; else if (PORTAL_CLASS11_CBSE_IDS.has(id) || PORTAL_CLASS11_IDS.has(id)) cbse++; });
+      enabledSubjectsSet.forEach(function (id) {
+        if (_SHARED_CLASS11_BSEB_IDS.indexOf(id) >= 0) bseb++;
+        else if (_SHARED_CLASS11_CBSE_IDS.indexOf(id) >= 0 || _SHARED_LEGACY_CLASS11_IDS.indexOf(id) >= 0) cbse++;
+      });
       return bseb > cbse ? 'BSEB' : 'CBSE';
     }
     return 'CBSE';
   }
   function isUrduSubjectPortal(subjectId) {
-    return baseSubjectIdPortal(subjectId) === 'urdu';
+    return _sharedIsUrduSubjectId(subjectId);
   }
   function portalClassLevelOf(subjectId) {
-    if (PORTAL_CLASS6_IDS.has(subjectId)) return '6';
-    if (PORTAL_CLASS7_IDS.has(subjectId)) return '7';
-    if (PORTAL_CLASS8_IDS.has(subjectId)) return '8';
-    if (PORTAL_CLASS9_IDS.has(subjectId)) return '9';
-    if (PORTAL_CLASS10_IDS.has(subjectId)) return '10';
-    return (PORTAL_CLASS11_IDS.has(subjectId) || PORTAL_CLASS11_CBSE_IDS.has(subjectId) || PORTAL_CLASS11_BSEB_IDS.has(subjectId)) ? '11' : '12';
+    return _sharedSubjectClassLevelOf(subjectId);
   }
   function activePortalClassLevel() {
     if (enabledSubjectsSet && enabledSubjectsSet.size > 0) {
@@ -184,16 +184,12 @@ export function bootPortalRuntime(shared) {
     return '12';
   }
   function isSubjectEnabled(subjectId) {
-    var lvl = portalClassLevelOf(subjectId);
-    if (lvl !== activePortalClassLevel()) return false;
-    if (lvl === '11' && portalBoardOf11(subjectId) !== activePortalBoard11()) return false;
-    if (enabledSubjectsSet && enabledSubjectsSet.size > 0) {
-      return enabledSubjectsSet.has(subjectId);
-    }
-    const base = baseSubjectIdPortal(subjectId);
-    if (base === 'hindi') return activeLanguageSubject === 'hindi';
-    if (isUrduSubjectPortal(base)) return isUrduSubjectPortal(activeLanguageSubject);
-    return true;
+    return _sharedIsSubjectEnabledForScope(subjectId, {
+      classLevel: activePortalClassLevel(),
+      board11: activePortalBoard11(),
+      enabledSubjects: enabledSubjectsSet ? Array.from(enabledSubjectsSet) : null,
+      activeLanguageSubject: activeLanguageSubject,
+    });
   }
 
   function t(en, hi) {
@@ -2748,60 +2744,6 @@ export function bootPortalRuntime(shared) {
     return badges;
   }
 
-  function getFlatNcertSubTopicsPortal(subjectId, chapterId, useEn, chapterObj) {
-    const topics = getChapterNcertTopicsPortal(subjectId, chapterId, chapterObj);
-    const out = [];
-    topics.forEach(tp => {
-      const parentTitle = useEn ? tp.titleEn : (tp.titleHi || tp.titleEn);
-      const subs = Array.isArray(tp.subTopics) ? tp.subTopics : [];
-      if (subs.length > 0) {
-        subs.forEach(st => {
-          const title = useEn ? st.titleEn : (st.titleHi || st.titleEn);
-          out.push({
-            topicId: tp.id,
-            topicCode: tp.code,
-            topicTitle: parentTitle,
-            subTopicId: st.id,
-            code: st.code,
-            label: title,
-            keywords: Array.isArray(st.keywords) ? st.keywords : (Array.isArray(tp.keywords) ? tp.keywords : [])
-          });
-        });
-      } else {
-        out.push({
-          topicId: tp.id,
-          topicCode: tp.code,
-          topicTitle: parentTitle,
-          subTopicId: tp.id,
-          code: tp.code,
-          label: parentTitle,
-          keywords: Array.isArray(tp.keywords) ? tp.keywords : []
-        });
-      }
-    });
-    return out;
-  }
-
-  function matchExactNcertSubTopicPortal(subjectId, chapterId, text, useEn, chapterObj) {
-    const flat = getFlatNcertSubTopicsPortal(subjectId, chapterId, useEn, chapterObj);
-    if (!flat.length) return null;
-    const hay = String(text || '').toLowerCase();
-    if (!hay.trim()) return flat[0];
-    let best = flat[0];
-    let bestScore = -1;
-    flat.forEach(item => {
-      let score = 0;
-      (item.keywords || []).forEach(kw => {
-        const k = String(kw || '').toLowerCase().trim();
-        if (k.length >= 2 && hay.indexOf(k) !== -1) score += k.length >= 5 ? 3 : 2;
-      });
-      const words = `${item.label} ${item.topicTitle}`.toLowerCase().split(/[\s,:/()\-–—]+/).filter(w => w.length >= 3);
-      words.forEach(w => { if (hay.indexOf(w) !== -1) score += 1; });
-      if (score > bestScore) { bestScore = score; best = item; }
-    });
-    return best;
-  }
-
   function resolveQuestionSubTopicPortal(subjectId, chapterId, questionText, useEn) {
     const cid = chapterId || 1;
     const subObj = subjectSummaryById(subjectId);
@@ -2810,12 +2752,14 @@ export function bootPortalRuntime(shared) {
       : null;
     const unitLabel = (chSum && chSum.unitLabel) ? chSum.unitLabel : '';
     const chapterTitle = (chSum && (useEn ? (chSum.titleEnglish || chSum.titleHindi) : chSum.titleHindi)) || ('Chapter ' + cid);
-    const matched = matchExactNcertSubTopicPortal(subjectId, cid, questionText, useEn, null);
+    const cachedTopics = getChapterNcertTopicsPortal(subjectId, cid, null);
+    const chStub = cachedTopics.length ? { id: cid, ncertTopics: cachedTopics } : null;
+    const matched = _sharedMatchExactNcertSubTopic(portalTopicTaxonomy, subjectId, cid, questionText, useEn, chStub);
     if (matched) {
       return {
-        subTopicId: matched.subTopicId,
+        subTopicId: matched.id,
         subTopicCode: matched.code,
-        subTopicLabel: `${matched.code} ${matched.label}`.trim(),
+        subTopicLabel: String(matched.label || '').trim(),
         unitLabel: unitLabel,
         chapterTitle: chapterTitle
       };
@@ -2832,42 +2776,28 @@ export function bootPortalRuntime(shared) {
   function getChapterTopicList(chapter, useEn, subjectIdOverride) {
     if (!chapter) return [];
     const sid = subjectIdOverride || qrSubjectId;
-    const flat = getFlatNcertSubTopicsPortal(sid, chapter.id, useEn, chapter);
-    if (flat.length > 0) {
-      return flat.map(st => `${st.code} ${st.label}`.trim());
-    }
-    const ncertList = getChapterNcertTopicsPortal(sid, chapter.id, chapter);
-    if (ncertList.length > 0) {
-      return ncertList.map(tp => `${tp.code} ${useEn ? tp.titleEn : (tp.titleHi || tp.titleEn)}`);
-    }
-    const groups = (useEn && Array.isArray(chapter.keyPointGroupsEn) && chapter.keyPointGroupsEn.length)
-      ? chapter.keyPointGroupsEn
-      : (Array.isArray(chapter.keyPointGroups) ? chapter.keyPointGroups : []);
-    const topics = [];
-    const seen = new Set();
-    groups.forEach(g => {
-      const h = String((g && g.heading) || '').trim();
-      if (h && !seen.has(h.toLowerCase())) {
-        seen.add(h.toLowerCase());
-        topics.push(h);
-      }
-    });
-    if (!topics.length) {
-      const title = chapterDisplayTitle(chapter, useEn);
-      if (title) topics.push(title);
-    }
-    return topics;
+    const ncertTopicsOverride = getChapterNcertTopicsPortal(sid, chapter.id, chapter);
+    return _sharedGetChapterTopicListShared(
+      chapter,
+      useEn,
+      portalTopicTaxonomy,
+      sid,
+      { chapterDisplayTitle },
+      { includeCode: true, sanitizeHeadings: false, ncertTopicsOverride }
+    );
   }
 
   function inferTopicForText(chapter, text, useEn, subjectIdOverride) {
     const sid = subjectIdOverride || qrSubjectId;
-    if (chapter) {
-      const matched = matchExactNcertSubTopicPortal(sid, chapter.id, text, useEn, chapter);
-      if (matched) return `${matched.code} ${matched.label}`.trim();
-    }
-    const topics = getChapterTopicList(chapter, useEn, sid);
-    if (!topics.length) return chapterDisplayTitle(chapter, useEn) || 'Core Concept';
-    return topics[0];
+    const ncertTopicsOverride = chapter ? getChapterNcertTopicsPortal(sid, chapter.id, chapter) : [];
+    return _sharedInferTopicForTextShared(
+      chapter,
+      text,
+      useEn,
+      { topicTaxonomy: portalTopicTaxonomy, subjectId: sid, fallbackIdx: 0, ncertTopicsOverride },
+      { chapterDisplayTitle },
+      { includeCode: true, sanitizeHeadings: false, emptyFallback: 'Core Concept' }
+    );
   }
 
   function recordTopicAttempt(subjectId, chapterId, topicTitle, isCorrect, meta) {

@@ -205,7 +205,6 @@ import {
 import {
   type TopicTaxonomyMap,
   getChapterNcertTopics,
-  getFlatNcertSubTopics,
   matchExactNcertSubTopic,
   filterItemsByTopicScope,
   prioritizeItemsByTopicScope,
@@ -216,6 +215,10 @@ import {
   toggleHierarchyNodeSelection,
   compactHierarchySelectionForApply,
 } from './data/topicTaxonomyTools';
+import {
+  getChapterTopicListShared,
+  inferTopicForTextShared,
+} from './utils/topicInferenceShared';
 import {
   CURATED_FORMULA_BANK,
   FORMULA_SUBJECT_TABS,
@@ -299,6 +302,25 @@ import {
   escMath,
   sanitizeHttpUrl,
 } from './utils/mathSanitizer';
+import {
+  CLASS6_SUBJECT_IDS,
+  CLASS7_SUBJECT_IDS,
+  CLASS8_SUBJECT_IDS,
+  CLASS9_SUBJECT_IDS,
+  CLASS10_SUBJECT_IDS,
+  CLASS11_CBSE_IDS,
+  CLASS11_BSEB_IDS,
+  LEGACY_CLASS11_IDS,
+  CLASS11_SUBJECT_IDS,
+  ALL_SUBJECT_IDS,
+  DEFAULT_ENABLED_SUBJECTS,
+  subjectClassLevelOf,
+  subjectBoardOf11,
+  classSubjectSuffix,
+  normalizeClassLevel,
+  isUrduSubjectId,
+  isSubjectEnabledForScope,
+} from './utils/subjectScopeShared';
 import {
   classifyMcqLayer,
   baseSubjectIdOf,
@@ -863,45 +885,7 @@ function getOverallChapterCompletionProgress(enabledIds?: string[]): { completed
   return { completed, total, pct };
 }
 
-const CLASS6_SUBJECT_IDS = ['physics6', 'chemistry6', 'mathematics6', 'biology6', 'english6', 'hindi6', 'urdu6'] as const;
-const CLASS7_SUBJECT_IDS = ['physics7', 'chemistry7', 'mathematics7', 'biology7', 'english7', 'hindi7', 'urdu7'] as const;
-const CLASS8_SUBJECT_IDS = ['physics8', 'chemistry8', 'mathematics8', 'biology8', 'english8', 'hindi8', 'urdu8'] as const;
-const CLASS9_SUBJECT_IDS = ['physics9', 'chemistry9', 'mathematics9', 'biology9', 'english9', 'hindi9', 'urdu9'] as const;
-const CLASS10_SUBJECT_IDS = ['physics10', 'chemistry10', 'mathematics10', 'biology10', 'english10', 'hindi10', 'urdu10'] as const;
-const CLASS11_CBSE_IDS = ['physicscb11', 'chemistrycb11', 'mathematicscb11', 'biologycb11', 'englishcb11', 'hindicb11', 'urducb11'] as const;
-const CLASS11_BSEB_IDS = ['physicsbseb11', 'chemistrybseb11', 'mathematicsbseb11', 'biologybseb11', 'englishbseb11', 'hindibseb11', 'urdubseb11'] as const;
-const LEGACY_CLASS11_IDS = ['physics11', 'chemistry11', 'mathematics11', 'biology11', 'english11', 'hindi11', 'urdu11'] as const;
-const CLASS11_SUBJECT_IDS = [...CLASS11_CBSE_IDS, ...CLASS11_BSEB_IDS, ...LEGACY_CLASS11_IDS] as const;
-const ALL_SUBJECT_IDS = [
-  'physics', 'chemistry', 'mathematics', 'biology', 'english', 'hindi', 'urdu',
-  ...CLASS6_SUBJECT_IDS, ...CLASS7_SUBJECT_IDS, ...CLASS8_SUBJECT_IDS, ...CLASS9_SUBJECT_IDS,
-  ...CLASS10_SUBJECT_IDS, ...CLASS11_CBSE_IDS, ...CLASS11_BSEB_IDS,
-] as const;
-const DEFAULT_ENABLED_SUBJECTS = ['physics', 'chemistry', 'mathematics', 'biology', 'english', 'hindi'];
 
-function subjectClassLevelOf(subjectId: string): '6' | '7' | '8' | '9' | '10' | '11' | '12' {
-  if ((CLASS6_SUBJECT_IDS as readonly string[]).includes(subjectId)) return '6';
-  if ((CLASS7_SUBJECT_IDS as readonly string[]).includes(subjectId)) return '7';
-  if ((CLASS8_SUBJECT_IDS as readonly string[]).includes(subjectId)) return '8';
-  if ((CLASS9_SUBJECT_IDS as readonly string[]).includes(subjectId)) return '9';
-  if ((CLASS10_SUBJECT_IDS as readonly string[]).includes(subjectId)) return '10';
-  return (CLASS11_SUBJECT_IDS as readonly string[]).includes(subjectId) ? '11' : '12';
-}
-function subjectBoardOf11(subjectId: string): 'CBSE' | 'BSEB' {
-  return (CLASS11_BSEB_IDS as readonly string[]).includes(subjectId) ? 'BSEB' : 'CBSE';
-}
-function classSubjectSuffix(level: string, board11?: string): string {
-  if (level === '6' || level === '7' || level === '8' || level === '9') return level;
-  if (level === '10') return '10';
-  if (level === '11') return board11 === 'BSEB' ? 'bseb11' : 'cb11';
-  return '';
-}
-function normalizeClassLevel(level: unknown): '6' | '7' | '8' | '9' | '10' | '11' | '12' {
-  return level === '6' || level === '7' || level === '8' || level === '9' || level === '10' || level === '11' ? level : '12';
-}
-function isUrduSubjectId(subjectId: string): boolean {
-  return baseSubjectIdOf(subjectId) === 'urdu';
-}
 
 const CUSTOM_FLASHCARDS_KEY = 'bseb_custom_flashcards_v1';
 const PRINT_PREFS_KEY = 'bseb_notes_studio_print_v1';
@@ -2889,17 +2873,12 @@ function buildStructuredNotesHtml(chapter: ChapterModel, isUrdu = false, useEn =
 }
 
 function isSubjectEnabled(subjectId: string): boolean {
-  const lvl = subjectClassLevelOf(subjectId);
-  if (lvl !== (state.settings.classLevel || '12')) return false;
-  if (lvl === '11' && subjectBoardOf11(subjectId) !== (state.settings.board11 || 'CBSE')) return false;
-  const enabled = state.settings.enabledSubjects;
-  if (Array.isArray(enabled) && enabled.length > 0) {
-    return enabled.includes(subjectId);
-  }
-  const base = baseSubjectIdOf(subjectId);
-  if (base === 'hindi') return state.settings.activeLanguageSubject === 'hindi';
-  if (isUrduSubjectId(base)) return isUrduSubjectId(state.settings.activeLanguageSubject);
-  return true;
+  return isSubjectEnabledForScope(subjectId, {
+    classLevel: state.settings.classLevel || '12',
+    board11: state.settings.board11 || 'CBSE',
+    enabledSubjects: state.settings.enabledSubjects,
+    activeLanguageSubject: state.settings.activeLanguageSubject,
+  });
 }
 
 function getVisibleSubjects(): SubjectSummary[] {
@@ -4464,34 +4443,14 @@ function getDiagramEntriesForCurrentScope(useEn: boolean): DiagramQuizEntry[] {
 
 function getChapterTopicList(chapter: ChapterModel, useEn: boolean, subjectIdOverride?: string): string[] {
   const sid = subjectIdOverride || state.qrSubjectId;
-  const flatSubs = getFlatNcertSubTopics(state.topicTaxonomy, sid, chapter.id, useEn, chapter);
-  if (flatSubs.length > 0) {
-    return flatSubs.map((st) => st.label);
-  }
-  const seen = new Set<string>();
-  const out: string[] = [];
-  const pushTopic = (raw?: string) => {
-    const clean = sanitizeMathText(String(raw || ''), false)
-      .replace(/^\d+[\.)]\s*/, '')
-      .trim();
-    if (!clean || clean.length < 3) return;
-    const short = clean.length > 64 ? `${clean.slice(0, 61)}…` : clean;
-    const key = short.toLowerCase();
-    if (seen.has(key)) return;
-    seen.add(key);
-    out.push(short);
-  };
-  const ncertTopics = getChapterNcertTopics(state.topicTaxonomy, sid, chapter.id, chapter);
-  if (ncertTopics.length > 0) {
-    ncertTopics.forEach((t) => pushTopic(`${t.code} ${useEn ? t.titleEn : t.titleHi || t.titleEn}`));
-    if (out.length > 0) return out;
-  }
-  const groups = useEn && chapter.keyPointGroupsEn?.length ? chapter.keyPointGroupsEn : chapter.keyPointGroups || [];
-  groups.forEach((g) => pushTopic(g.heading));
-  if (out.length === 0) {
-    pushTopic(useEn ? chapter.titleEnglish || chapter.titleHindi : chapter.titleHindi);
-  }
-  return out;
+  return getChapterTopicListShared(
+    chapter,
+    useEn,
+    state.topicTaxonomy,
+    sid,
+    { sanitizeMathText },
+    { includeCode: true, sanitizeHeadings: true },
+  );
 }
 
 function inferTopicForText(
@@ -4502,11 +4461,14 @@ function inferTopicForText(
   subjectIdOverride?: string,
 ): string {
   const sid = subjectIdOverride || state.qrSubjectId;
-  const matched = matchExactNcertSubTopic(state.topicTaxonomy, sid, chapter.id, text, useEn, chapter);
-  if (matched) return matched.label;
-  const topics = getChapterTopicList(chapter, useEn, sid);
-  if (!topics.length) return useEn ? chapter.titleEnglish || chapter.titleHindi : chapter.titleHindi;
-  return topics[fallbackIdx % topics.length];
+  return inferTopicForTextShared(
+    chapter,
+    text,
+    useEn,
+    { topicTaxonomy: state.topicTaxonomy, subjectId: sid, fallbackIdx },
+    { sanitizeMathText },
+    { includeCode: true, sanitizeHeadings: true },
+  );
 }
 
 function topicStatKey(subjectId: string, chapterId: number, topic: string): string {

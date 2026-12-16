@@ -91,6 +91,20 @@ import {
   renderNoticeFeedCardHtml,
   renderNoticesFilterChipsHtml,
 } from '../utils/noticesUiShared';
+import { matchExactNcertSubTopic } from '../data/topicTaxonomyTools';
+import {
+  getChapterTopicListShared,
+  inferTopicForTextShared,
+} from '../utils/topicInferenceShared';
+import {
+  subjectClassLevelOf,
+  subjectBoardOf11,
+  isUrduSubjectId,
+  isSubjectEnabledForScope,
+  CLASS11_BSEB_IDS,
+  CLASS11_CBSE_IDS,
+  LEGACY_CLASS11_IDS,
+} from '../utils/subjectScopeShared';
 import {
   APP_FEATURES_CATALOG,
   FEATURE_CONTROL_SCOPES,
@@ -198,10 +212,20 @@ export interface PortalSharedDeps {
   renderCourseProfileChangerHtml: typeof renderCourseProfileChangerHtml;
   renderInfoPagesModalHtml: typeof renderInfoPagesModalHtml;
   renderCountdownCardHtml: typeof renderCountdownCardHtml;
+  subjectClassLevelOf: typeof subjectClassLevelOf;
+  subjectBoardOf11: typeof subjectBoardOf11;
+  isUrduSubjectId: typeof isUrduSubjectId;
+  isSubjectEnabledForScope: typeof isSubjectEnabledForScope;
+  CLASS11_BSEB_IDS: typeof CLASS11_BSEB_IDS;
+  CLASS11_CBSE_IDS: typeof CLASS11_CBSE_IDS;
+  LEGACY_CLASS11_IDS: typeof LEGACY_CLASS11_IDS;
   updateCountdownDom: typeof updateCountdownDom;
   renderBoardNoticeItemHtml: typeof renderBoardNoticeItemHtml;
   renderNoticeFeedCardHtml: typeof renderNoticeFeedCardHtml;
   renderNoticesFilterChipsHtml: typeof renderNoticesFilterChipsHtml;
+  matchExactNcertSubTopic: typeof matchExactNcertSubTopic;
+  getChapterTopicListShared: typeof getChapterTopicListShared;
+  inferTopicForTextShared: typeof inferTopicForTextShared;
 }
 
 const sharedDeps: PortalSharedDeps = {
@@ -293,10 +317,20 @@ const sharedDeps: PortalSharedDeps = {
   renderCourseProfileChangerHtml,
   renderInfoPagesModalHtml,
   renderCountdownCardHtml,
+  subjectClassLevelOf,
+  subjectBoardOf11,
+  isUrduSubjectId,
+  isSubjectEnabledForScope,
+  CLASS11_BSEB_IDS,
+  CLASS11_CBSE_IDS,
+  LEGACY_CLASS11_IDS,
   updateCountdownDom,
   renderBoardNoticeItemHtml,
   renderNoticeFeedCardHtml,
   renderNoticesFilterChipsHtml,
+  matchExactNcertSubTopic,
+  getChapterTopicListShared,
+  inferTopicForTextShared,
 };
 
 bootPortalRuntime(sharedDeps);

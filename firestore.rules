@@ -77,7 +77,7 @@ service cloud.firestore {
     }
 
     function isValidStorageMode(mode) {
-      return mode is string && mode in ['personal_firebase', 'local_fallback'];
+      return mode is string && mode in ['personal_firebase', 'local_fallback', 'cloud_sync'];
     }
 
     function isValidPersonalConfig(cfg) {
@@ -475,7 +475,7 @@ service cloud.firestore {
       allow get: if isValidId(uid) &&
         (
           (isSignedIn() && (isAdmin() || isOwner(uid))) ||
-          (!('publicNotesConfig' in resource.data) && resource.data.badgeUnlocked == true)
+          (resource.data.publicNotesConfig == null && resource.data.badgeUnlocked == true)
         );
       // List must be provable from query constraints (SEC-15): clients must query
       // where('badgeUnlocked','==',true) AND where('publicNotesConfig','==',null).

@@ -437,7 +437,7 @@ console.log('community sync (leaderboard + live-test lifecycle):');
   const dbA = studentA.firestore(), dbB = studentB.firestore(), dbAdm = admin1.firestore();
   await check('client A (roster) submits leaderboard score', setDoc(doc(dbA, 'district_roster', 'studentA'), {
     uid: 'studentA', name: 'Student A', district: 'Patna', state: 'Bihar', role: 'student',
-    avgScore: 88, streakDays: 5, completedChapters: 12, testsCount: 4, storageMode: 'master_firebase',
+    avgScore: 88, streakDays: 5, completedChapters: 12, testsCount: 4, storageMode: 'cloud_sync',
     updatedAt: serverTimestamp(),
   }), true);
   await check('admin publishes topper_showcase row for client A', setDoc(doc(dbAdm, 'topper_showcase', 'studentA'), {

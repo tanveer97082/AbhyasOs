@@ -322,7 +322,7 @@ object FirebaseCommunityStore {
                             "streakDays" to streakDays,
                             "completedChapters" to input.optInt("completedChapters", 0).coerceAtLeast(0),
                             "testsCount" to input.optInt("testsCount", 1).coerceAtLeast(0),
-                            "storageMode" to "master_firebase",
+                            "storageMode" to "cloud_sync",
                         ),
                     )
                 }.getOrDefault(false)

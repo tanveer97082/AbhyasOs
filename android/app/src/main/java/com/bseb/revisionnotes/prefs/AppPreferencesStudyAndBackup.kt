@@ -2,6 +2,7 @@ package com.bseb.revisionnotes
 
 import android.content.Context
 import org.json.JSONObject
+import java.util.Locale
 
 fun AppPreferences.getAnalyticsJson(context: Context): String {
     return prefs(context).getString(KEY_ANALYTICS_JSON, "") ?: ""

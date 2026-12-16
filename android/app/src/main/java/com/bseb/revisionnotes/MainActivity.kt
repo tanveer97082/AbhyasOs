@@ -660,7 +660,7 @@ class MainActivity : AppCompatActivity() {
             binding.dashboardWebView,
             binding.revisionWebView,
             binding.testsWebView,
-            binding.notesWebView,
+            binding.notesReaderStage.notesWebView,
         ).forEach { wv ->
             runCatching {
                 (wv.parent as? ViewGroup)?.removeView(wv)
@@ -1548,7 +1548,9 @@ class MainActivity : AppCompatActivity() {
             if (!uid.matches(Regex("^[a-zA-Z0-9_-]{1,128}$"))) return false
             val projectId = BuildConfig.FIREBASE_PROJECT_ID.trim()
             if (projectId.isBlank()) return false
-            val idToken = GoogleSignInManager.ensureFreshIdToken(this@MainActivity) ?: return false
+            // Called from a background thread (releaseUninstallProtectionNatively);
+            // bridge the suspend token refresh with runBlocking on that worker thread.
+            val idToken = kotlinx.coroutines.runBlocking { GoogleSignInManager.ensureFreshIdToken(this@MainActivity) } ?: return false
             val urlStr = "https://firestore.googleapis.com/v1/projects/$projectId/databases/(default)/documents/users/$uid/security_control/uninstall_lock"
             val conn = (java.net.URL(urlStr).openConnection() as java.net.HttpURLConnection).apply {
                 requestMethod = "GET"

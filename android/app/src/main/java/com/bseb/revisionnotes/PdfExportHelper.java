@@ -54,9 +54,14 @@ public final class PdfExportHelper {
     private static final long PRINT_JOB_POLL_INTERVAL_MS = 1000L;
     private static final int A4_PORTRAIT_W_PT = 595;
     private static final int A4_PORTRAIT_H_PT = 842;
+    private static final int MAX_PDF_PAGES = 120;
     private static final Map<WebView, PrintRequest> ACTIVE_PRINTS = new WeakHashMap<>();
     private static final Handler MAIN_HANDLER = new Handler(Looper.getMainLooper());
     private static final ExecutorService IO_EXECUTOR = Executors.newSingleThreadExecutor();
+
+    public static void shutdownIoExecutor() {
+        IO_EXECUTOR.shutdown();
+    }
 
     private PdfExportHelper() {
     }
@@ -79,7 +84,12 @@ public final class PdfExportHelper {
                             onSuccess.accept(savedDisplayPath);
                         }
                     });
-                } catch (Exception ex) {
+                } catch (OutOfMemoryError oom) {
+                Log.e(TAG, "Out of memory rendering silent A4 PDF", oom);
+                if (onError != null) {
+                    onError.accept("PDF export exceeded available memory. Try exporting fewer chapters at once.");
+                }
+            } catch (Exception ex) {
                     Log.e(TAG, "Failed saving silent A4 PDF to Downloads", ex);
                     MAIN_HANDLER.post(() -> {
                         if (onError != null) {
@@ -140,14 +150,24 @@ public final class PdfExportHelper {
                             shareIntent.putExtra(Intent.EXTRA_TEXT, "Science & Entrance A4 Study Notes PDF — generated with AbhyasOS.");
                             shareIntent.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION);
                             activity.startActivity(Intent.createChooser(shareIntent, "Share Notes PDF"));
-                        } catch (Exception ex) {
+                        } catch (OutOfMemoryError oom) {
+                Log.e(TAG, "Out of memory rendering silent A4 PDF", oom);
+                if (onError != null) {
+                    onError.accept("PDF export exceeded available memory. Try exporting fewer chapters at once.");
+                }
+            } catch (Exception ex) {
                             Log.e(TAG, "Failed launching PDF share sheet", ex);
                             if (onError != null) {
                                 onError.accept("Could not open share sheet for PDF.");
                             }
                         }
                     });
-                } catch (Exception ex) {
+                } catch (OutOfMemoryError oom) {
+                Log.e(TAG, "Out of memory rendering silent A4 PDF", oom);
+                if (onError != null) {
+                    onError.accept("PDF export exceeded available memory. Try exporting fewer chapters at once.");
+                }
+            } catch (Exception ex) {
                     Log.e(TAG, "Failed preparing PDF for share", ex);
                     MAIN_HANDLER.post(() -> {
                         if (onError != null) {
@@ -278,10 +298,13 @@ public final class PdfExportHelper {
                     int totalW = Math.max(1, Math.round((float) docW * webScale));
                     int totalH = Math.max(1, Math.round((float) docH * webScale));
                     int sliceH = Math.max(1, Math.round(totalW * ((float) pageH / (float) pageW)));
-                    for (int y = 0; y < totalH; y += sliceH) {
+                    for (int y = 0; y < totalH && slices.size() < MAX_PDF_PAGES; y += sliceH) {
                         int h = Math.min(sliceH, totalH - y);
                         slices.add(new PageSlice(0, y, totalW, h));
                     }
+                }
+                if (slices.size() > MAX_PDF_PAGES) {
+                    slices = slices.subList(0, MAX_PDF_PAGES);
                 }
 
                 if (slices.isEmpty()) {
@@ -348,6 +371,11 @@ public final class PdfExportHelper {
                     }
                     webView.scrollTo(origScrollX, origScrollY);
                 }
+            } catch (OutOfMemoryError oom) {
+                Log.e(TAG, "Out of memory rendering silent A4 PDF", oom);
+                if (onError != null) {
+                    onError.accept("PDF export exceeded available memory. Try exporting fewer chapters at once.");
+                }
             } catch (Exception ex) {
                 Log.e(TAG, "Error rendering silent A4 PDF", ex);
                 if (onError != null) {
@@ -382,6 +410,11 @@ public final class PdfExportHelper {
                 // MediaStore may auto-rename on a name collision ("name (2).pdf"),
                 // so report the name actually stored rather than the requested one.
                 return "Downloads/" + DOWNLOADS_SUBFOLDER + "/" + queryDisplayName(context, uri, safeFileName);
+            } catch (OutOfMemoryError oom) {
+                Log.e(TAG, "Out of memory rendering silent A4 PDF", oom);
+                if (onError != null) {
+                    onError.accept("PDF export exceeded available memory. Try exporting fewer chapters at once.");
+                }
             } catch (Exception ex) {
                 context.getContentResolver().delete(uri, null, null);
                 throw (ex instanceof IOException) ? (IOException) ex : new IOException(ex);

@@ -1,8 +1,12 @@
 package com.bseb.revisionnotes
 
 import android.content.Context
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.runBlocking
 import org.json.JSONArray
 import org.json.JSONObject
+import java.net.HttpURLConnection
+import java.net.URL
 import java.security.MessageDigest
 import java.security.SecureRandom
 import java.text.SimpleDateFormat
@@ -12,13 +16,197 @@ import java.util.TimeZone
 import java.util.UUID
 
 /**
- * Local offline cache and native bridge store for community events, leaderboards,
- * and Master Owner controls on Android. Cloud sync is handled strictly via the
- * Pure Firebase Distributed Architecture in WebView / browser runtimes (zero Supabase).
+ * Local offline cache + authenticated Firestore REST sync for community events,
+ * leaderboards, and Master Owner controls on Android.
+ *
+ * Uses the same authenticated Firestore REST pattern as AdminPanelManager
+ * (Firebase ID token + server-enforced firestore.rules). Local cache remains
+ * the offline fallback whenever unconfigured, signed out, or offline.
  */
 object FirebaseCommunityStore {
 
-    fun isConfigured(@Suppress("UNUSED_PARAMETER") context: Context): Boolean = true
+    fun isConfigured(@Suppress("UNUSED_PARAMETER") context: Context): Boolean =
+        BuildConfig.FIREBASE_PROJECT_ID.trim().isNotBlank()
+
+    private fun baseDocPath(): String =
+        "projects/${BuildConfig.FIREBASE_PROJECT_ID.trim()}/databases/(default)/documents"
+
+    private fun baseUrl(): String =
+        "https://firestore.googleapis.com/v1/${baseDocPath()}"
+
+    private fun fetchFreshIdToken(context: Context): String? = runCatching {
+        runBlocking(Dispatchers.IO) { GoogleSignInManager.ensureFreshIdToken(context) }
+    }.getOrNull()?.takeIf { it.isNotBlank() }
+
+    private fun firestoreJsonToPlain(value: JSONObject?): Any? {
+        if (value == null) return null
+        return when {
+            value.has("stringValue") -> value.optString("stringValue")
+            value.has("integerValue") -> value.optString("integerValue").toLongOrNull() ?: 0L
+            value.has("doubleValue") -> value.optDouble("doubleValue", 0.0)
+            value.has("booleanValue") -> value.optBoolean("booleanValue", false)
+            value.has("timestampValue") -> value.optString("timestampValue")
+            value.has("nullValue") -> JSONObject.NULL
+            value.has("mapValue") -> {
+                val fields = value.optJSONObject("mapValue")?.optJSONObject("fields") ?: JSONObject()
+                val out = JSONObject()
+                val keys = fields.keys()
+                while (keys.hasNext()) {
+                    val k = keys.next()
+                    out.put(k, firestoreJsonToPlain(fields.optJSONObject(k)) ?: JSONObject.NULL)
+                }
+                out
+            }
+            value.has("arrayValue") -> {
+                val arr = value.optJSONObject("arrayValue")?.optJSONArray("values") ?: JSONArray()
+                val out = JSONArray()
+                for (i in 0 until arr.length()) {
+                    out.put(firestoreJsonToPlain(arr.optJSONObject(i)) ?: JSONObject.NULL)
+                }
+                out
+            }
+            else -> null
+        }
+    }
+
+    private fun parseDocumentFields(doc: JSONObject): JSONObject {
+        val fields = doc.optJSONObject("fields") ?: return JSONObject()
+        val out = JSONObject()
+        val keys = fields.keys()
+        while (keys.hasNext()) {
+            val k = keys.next()
+            out.put(k, firestoreJsonToPlain(fields.optJSONObject(k)) ?: JSONObject.NULL)
+        }
+        return out
+    }
+
+    private fun plainToFirestoreValue(v: Any?): JSONObject {
+        return when (v) {
+            null, JSONObject.NULL -> JSONObject().put("nullValue", JSONObject.NULL)
+            is Boolean -> JSONObject().put("booleanValue", v)
+            is Int -> JSONObject().put("integerValue", v.toString())
+            is Long -> JSONObject().put("integerValue", v.toString())
+            is Double -> JSONObject().put("doubleValue", v)
+            is Float -> JSONObject().put("doubleValue", v.toDouble())
+            else -> JSONObject().put("stringValue", v.toString())
+        }
+    }
+
+    private fun restGetDoc(pathSuffix: String, idToken: String?): JSONObject? {
+        val conn = (URL("${baseUrl()}/$pathSuffix").openConnection() as HttpURLConnection).apply {
+            requestMethod = "GET"
+            connectTimeout = 8_000
+            readTimeout = 8_000
+            if (!idToken.isNullOrBlank()) setRequestProperty("Authorization", "Bearer $idToken")
+        }
+        return try {
+            if (conn.responseCode !in 200..299) null
+            else parseDocumentFields(JSONObject(conn.inputStream.bufferedReader().use { it.readText() }))
+        } finally {
+            conn.disconnect()
+        }
+    }
+
+    private fun restRunTopperShowcaseQuery(idToken: String?): List<JSONObject>? {
+        val conn = (URL("${baseUrl()}:runQuery").openConnection() as HttpURLConnection).apply {
+            requestMethod = "POST"
+            connectTimeout = 8_000
+            readTimeout = 10_000
+            doOutput = true
+            setRequestProperty("Content-Type", "application/json; charset=utf-8")
+            if (!idToken.isNullOrBlank()) setRequestProperty("Authorization", "Bearer $idToken")
+        }
+        val queryBody = JSONObject().put(
+            "structuredQuery",
+            JSONObject()
+                .put("from", JSONArray().put(JSONObject().put("collectionId", "topper_showcase")))
+                .put(
+                    "where",
+                    JSONObject().put(
+                        "compositeFilter",
+                        JSONObject()
+                            .put("op", "AND")
+                            .put(
+                                "filters",
+                                JSONArray()
+                                    .put(
+                                        JSONObject().put(
+                                            "fieldFilter",
+                                            JSONObject()
+                                                .put("field", JSONObject().put("fieldPath", "badgeUnlocked"))
+                                                .put("op", "EQUAL")
+                                                .put("value", JSONObject().put("booleanValue", true))
+                                        )
+                                    )
+                                    .put(
+                                        JSONObject().put(
+                                            "fieldFilter",
+                                            JSONObject()
+                                                .put("field", JSONObject().put("fieldPath", "publicNotesConfig"))
+                                                .put("op", "IS_NULL")
+                                        )
+                                    )
+                            )
+                    )
+                )
+                .put("limit", 50)
+        )
+        return try {
+            conn.outputStream.bufferedWriter().use { it.write(queryBody.toString()) }
+            if (conn.responseCode !in 200..299) return null
+            val arr = JSONArray(conn.inputStream.bufferedReader().use { it.readText() })
+            val out = ArrayList<JSONObject>()
+            for (i in 0 until arr.length()) {
+                val doc = arr.optJSONObject(i)?.optJSONObject("document") ?: continue
+                out.add(parseDocumentFields(doc))
+            }
+            out
+        } finally {
+            conn.disconnect()
+        }
+    }
+
+    private fun restCommitDoc(
+        docPathSuffix: String,
+        idToken: String,
+        fieldsMap: Map<String, Any?>,
+        serverTimestampFields: List<String> = listOf("updatedAt"),
+    ): Boolean {
+        val fieldsJson = JSONObject()
+        fieldsMap.forEach { (k, v) -> fieldsJson.put(k, plainToFirestoreValue(v)) }
+        val fieldTransforms = JSONArray()
+        serverTimestampFields.forEach { f ->
+            fieldTransforms.put(
+                JSONObject()
+                    .put("fieldPath", f)
+                    .put("setToServerValue", "REQUEST_TIME")
+            )
+        }
+        val write = JSONObject().put(
+            "update",
+            JSONObject()
+                .put("name", "${baseDocPath()}/$docPathSuffix")
+                .put("fields", fieldsJson)
+        )
+        if (fieldTransforms.length() > 0) {
+            write.put("updateTransforms", fieldTransforms)
+        }
+        val commitBody = JSONObject().put("writes", JSONArray().put(write))
+        val conn = (URL("${baseUrl()}:commit").openConnection() as HttpURLConnection).apply {
+            requestMethod = "POST"
+            connectTimeout = 8_000
+            readTimeout = 10_000
+            doOutput = true
+            setRequestProperty("Content-Type", "application/json; charset=utf-8")
+            setRequestProperty("Authorization", "Bearer $idToken")
+        }
+        return try {
+            conn.outputStream.bufferedWriter().use { it.write(commitBody.toString()) }
+            conn.responseCode in 200..299
+        } finally {
+            conn.disconnect()
+        }
+    }
 
     fun hasOwnerPinConfigured(context: Context): Boolean {
         return BuildConfig.MASTER_OWNER_PIN_HASH.isNotBlank() ||
@@ -56,11 +244,14 @@ object FirebaseCommunityStore {
 
     fun getStudentIdentityJson(context: Context): String {
         val appCtx = context.applicationContext
+        val configured = isConfigured(appCtx)
+        val signedIn = GoogleSignInManager.currentUser(appCtx) != null
         return JSONObject().apply {
             put("deviceUuid", AppPreferences.getOrCreateDeviceUuid(appCtx))
             put("studentName", AppPreferences.getStudentName(appCtx))
             put("district", AppPreferences.getStudentDistrict(appCtx))
-            put("firebaseConfigured", true)
+            put("firebaseConfigured", configured)
+            put("localCacheOnly", !configured || !signedIn)
             GoogleSignInManager.currentUser(appCtx)?.let { gu ->
                 put("googleUid", gu.uid)
                 put("googleEmail", gu.email)
@@ -109,9 +300,58 @@ object FirebaseCommunityStore {
         }
         AppPreferences.saveCachedLeaderboardJson(appCtx, updated.toString())
 
+        var syncedCloud = false
+        val gu = GoogleSignInManager.currentUser(appCtx)
+        if (isConfigured(appCtx) && gu != null && gu.uid.isNotBlank()) {
+            val token = fetchFreshIdToken(appCtx)
+            if (token != null) {
+                val role = GoogleSignInManager.getResolvedUserRole(appCtx).ifBlank { "student" }
+                val avgScore = input.optInt("accuracyPct", 0).coerceIn(0, 100)
+                val streakDays = input.optInt("streakDays", 0).coerceIn(0, 3650)
+                val rosterOk = runCatching {
+                    restCommitDoc(
+                        "district_roster/${gu.uid}",
+                        token,
+                        mapOf(
+                            "uid" to gu.uid,
+                            "name" to name.ifBlank { "Student" },
+                            "district" to district,
+                            "state" to "Bihar",
+                            "role" to role,
+                            "avgScore" to avgScore,
+                            "streakDays" to streakDays,
+                            "completedChapters" to input.optInt("completedChapters", 0).coerceAtLeast(0),
+                            "testsCount" to input.optInt("testsCount", 1).coerceAtLeast(0),
+                            "storageMode" to "master_firebase",
+                        ),
+                    )
+                }.getOrDefault(false)
+                var topperOk = false
+                if (role == "topper" || role == "admin" || role == "owner") {
+                    topperOk = runCatching {
+                        restCommitDoc(
+                            "topper_showcase/${gu.uid}",
+                            token,
+                            mapOf(
+                                "uid" to gu.uid,
+                                "name" to name.ifBlank { "Topper" },
+                                "district" to district,
+                                "state" to "Bihar",
+                                "avgScore" to avgScore,
+                                "streakDays" to streakDays,
+                                "badgeUnlocked" to true,
+                            ),
+                        )
+                    }.getOrDefault(false)
+                }
+                syncedCloud = rosterOk || topperOk
+            }
+        }
+
         return JSONObject().apply {
             put("ok", true)
-            put("source", "firebase_local_cache")
+            put("source", if (syncedCloud) "firebase_cloud" else "firebase_local_cache")
+            put("firebaseConfigured", isConfigured(appCtx))
             put("entry", entry)
         }
     }
@@ -124,6 +364,45 @@ object FirebaseCommunityStore {
     ): JSONObject {
         val appCtx = context.applicationContext
         val myUuid = AppPreferences.getOrCreateDeviceUuid(appCtx)
+        val configured = isConfigured(appCtx)
+        var remoteSynced = false
+        if (configured) {
+            val token = fetchFreshIdToken(appCtx)
+            val remoteDocs = runCatching { restRunTopperShowcaseQuery(token) }.getOrNull()
+            if (remoteDocs != null) {
+                remoteSynced = true
+                val existingLocal = runCatching { JSONArray(AppPreferences.getCachedLeaderboardJson(appCtx)) }.getOrDefault(JSONArray())
+                val merged = JSONArray()
+                val seenIds = HashSet<String>()
+                remoteDocs.forEach { d ->
+                    val uid = d.optString("uid").trim()
+                    if (uid.isBlank()) return@forEach
+                    val rowId = "topper_$uid"
+                    seenIds.add(rowId)
+                    merged.put(JSONObject().apply {
+                        put("id", rowId)
+                        put("device_uuid", uid)
+                        put("student_name", d.optString("name", "Topper").take(36))
+                        put("district", d.optString("district", "Bihar").take(48))
+                        put("subject_id", "overall")
+                        put("mode_tag", "topper")
+                        put("score", d.optDouble("avgScore", 0.0))
+                        put("max_marks", 100.0)
+                        put("accuracy_pct", d.optInt("avgScore", 0).coerceIn(0, 100))
+                        put("duration_sec", 0)
+                        put("created_at", d.optString("updatedAt").ifBlank { utcIsoNow() })
+                    })
+                }
+                for (i in 0 until existingLocal.length()) {
+                    val item = existingLocal.optJSONObject(i) ?: continue
+                    val id = item.optString("id")
+                    if (!id.startsWith("topper_") && !seenIds.contains(id) && merged.length() < 200) {
+                        merged.put(item)
+                    }
+                }
+                AppPreferences.saveCachedLeaderboardJson(appCtx, merged.toString())
+            }
+        }
         val raw = runCatching { JSONArray(AppPreferences.getCachedLeaderboardJson(appCtx)) }.getOrDefault(JSONArray())
         val list = ArrayList<JSONObject>()
         val weekAgoMs = System.currentTimeMillis() - 7L * 86_400_000L
@@ -165,8 +444,9 @@ object FirebaseCommunityStore {
         }
 
         return JSONObject().apply {
-            put("source", "firebase_local_cache")
-            put("firebaseConfigured", true)
+            put("source", if (remoteSynced) "firebase_cloud" else "local_cache_only")
+            put("firebaseConfigured", configured)
+            put("localCacheOnly", !remoteSynced)
             put("pendingQueueCount", 0)
             put("entries", ranked)
             put("myRank", myRank)
@@ -179,6 +459,23 @@ object FirebaseCommunityStore {
 
     fun fetchLiveCommunityState(context: Context): JSONObject {
         val appCtx = context.applicationContext
+        val configured = isConfigured(appCtx)
+        var remoteSynced = false
+        if (configured) {
+            val token = fetchFreshIdToken(appCtx)
+            if (token != null) {
+                val remoteEv = runCatching { restGetDoc("community_config/active_live_event", token) }.getOrNull()
+                if (remoteEv != null) {
+                    remoteSynced = true
+                    AppPreferences.saveCachedLiveEventJson(appCtx, remoteEv.toString())
+                }
+                val remoteBc = runCatching { restGetDoc("community_config/broadcast_notice", token) }.getOrNull()
+                if (remoteBc != null) {
+                    remoteSynced = true
+                    AppPreferences.saveCachedBroadcastNoticeJson(appCtx, remoteBc.toString())
+                }
+            }
+        }
         val evObj = runCatching { JSONObject(AppPreferences.getCachedLiveEventJson(appCtx)) }.getOrNull()
         val activeEv = if (evObj != null && evObj.optBoolean("is_active", false)) evObj else null
         val mods = runCatching { JSONArray(AppPreferences.getCachedModularTestsJson(appCtx)) }.getOrDefault(JSONArray())
@@ -186,8 +483,10 @@ object FirebaseCommunityStore {
         val activeBc = if (bcObj != null && bcObj.optBoolean("is_active", false)) bcObj else null
 
         return JSONObject().apply {
-            put("source", "firebase_local_cache")
-            put("firebaseConfigured", true)
+            put("source", if (remoteSynced) "firebase_cloud" else "local_cache_only")
+            put("firebaseConfigured", configured)
+            put("localCacheOnly", !remoteSynced)
+            put("modularTestsLocalOnly", true)
             put("activeLiveEvent", activeEv ?: JSONObject.NULL)
             put("modularTests", mods)
             put("broadcastNotice", activeBc ?: JSONObject.NULL)
@@ -202,10 +501,32 @@ object FirebaseCommunityStore {
             put("updated_at", utcIsoNow())
         }
         AppPreferences.saveCachedLiveEventJson(appCtx, stored.toString())
+        val token = if (isConfigured(appCtx)) fetchFreshIdToken(appCtx) else null
+        if (token != null) {
+            restCommitDoc(
+                "community_config/active_live_event",
+                token,
+                mapOf(
+                    "id" to stored.optString("id"),
+                    "title" to stored.optString("title", "Live Mega Test").take(120),
+                    "subject_id" to stored.optString("subject_id", stored.optString("subjectId", "all")).take(32),
+                    "is_active" to true,
+                ),
+            )
+        }
     }
 
     fun closeActiveLiveMegaTest(context: Context): Result<Unit> = runCatching {
-        AppPreferences.saveCachedLiveEventJson(context.applicationContext, "{}")
+        val appCtx = context.applicationContext
+        AppPreferences.saveCachedLiveEventJson(appCtx, "{}")
+        val token = if (isConfigured(appCtx)) fetchFreshIdToken(appCtx) else null
+        if (token != null) {
+            restCommitDoc(
+                "community_config/active_live_event",
+                token,
+                mapOf("is_active" to false),
+            )
+        }
     }
 
     fun publishModularTest(context: Context, payload: JSONObject): Result<Unit> = runCatching {
@@ -224,16 +545,37 @@ object FirebaseCommunityStore {
 
     fun publishBroadcastNotice(context: Context, title: String, message: String, active: Boolean): Result<Unit> = runCatching {
         val appCtx = context.applicationContext
+        val token = if (isConfigured(appCtx)) fetchFreshIdToken(appCtx) else null
         if (!active) {
             AppPreferences.saveCachedBroadcastNoticeJson(appCtx, "{}")
+            if (token != null) {
+                restCommitDoc(
+                    "community_config/broadcast_notice",
+                    token,
+                    mapOf("is_active" to false),
+                )
+            }
         } else {
+            val id = "bc_${System.currentTimeMillis()}"
             val obj = JSONObject().apply {
-                put("id", "bc_${System.currentTimeMillis()}")
+                put("id", id)
                 put("title", title.take(120))
                 put("message", message.take(500))
                 put("is_active", true)
             }
             AppPreferences.saveCachedBroadcastNoticeJson(appCtx, obj.toString())
+            if (token != null) {
+                restCommitDoc(
+                    "community_config/broadcast_notice",
+                    token,
+                    mapOf(
+                        "id" to id,
+                        "title" to title.take(120),
+                        "message" to message.take(500),
+                        "is_active" to true,
+                    ),
+                )
+            }
         }
     }
 

@@ -1,0 +1,45 @@
+# AbhyasOS Content API — Cloudflare Worker
+# Serves study content from R2 at the same domain as the Pages site:
+#   GET  https://abhyasos.dpdns.org/api/content/<key>   (notes JSON, OTA, ...)
+#   GET  https://abhyasos.dpdns.org/r2/<key>            (PDFs / ebooks, same bucket)
+#   PUT  https://abhyasos.dpdns.org/api/content/publish?path=<key>  (admin only)
+#   GET  https://abhyasos.dpdns.org/api/content/health
+#
+# Deploy (from this folder):
+#   npx wrangler login
+#   npx wrangler r2 bucket create abhyasos-content   # once only
+#   npx wrangler deploy
+#
+# Zone note: `abhyasos.dpdns.org` is its own Cloudflare zone
+# (NS alexia/kipp.ns.cloudflare.com), verified 2026-12-15.
+
+name = "abhyasos-content-api"
+main = "src/index.ts"
+compatibility_date = "2025-04-01"
+workers_dev = true
+
+routes = [
+  { pattern = "abhyasos.dpdns.org/api/content", zone_name = "abhyasos.dpdns.org" },
+  { pattern = "abhyasos.dpdns.org/api/content/*", zone_name = "abhyasos.dpdns.org" },
+  { pattern = "abhyasos.dpdns.org/r2", zone_name = "abhyasos.dpdns.org" },
+  { pattern = "abhyasos.dpdns.org/r2/*", zone_name = "abhyasos.dpdns.org" },
+]
+
+[[r2_buckets]]
+binding = "CONTENT"
+bucket_name = "abhyasos-content"
+
+[vars]
+# Public identifiers only — Firebase web config values are not secrets.
+# google-services / token *verification* uses Google's public JWKS, no key needed.
+FIREBASE_PROJECT_ID = "gen-lang-client-03527469-7aaf8"
+FIRESTORE_DATABASE_ID = "(default)"
+# Bootstrap owner/admin emails — mirrors MASTER_ADMIN_EMAILS in
+# src/services/masterFirebase.ts and isBootstrapAdmin() in firestore.rules.
+# Any other user whose Firestore users/{uid} doc has role == "admin" also passes.
+ADMIN_EMAILS = "tanveeralam.lab@gmail.com,tanveer25022@gmail.com,admin.abhyasos@gmail.com"
+# 200 MiB hard cap on a single publish (NCERT PDFs can be large).
+MAX_PUBLISH_BYTES = "209715200"
+
+[observability]
+enabled = true

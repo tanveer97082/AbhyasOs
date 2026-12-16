@@ -1,0 +1,102 @@
+# AbhyasOS — Verification Report (Round 5, 2026-12-16)
+
+## Environment Versions (Termux Sandbox)
+- **Node.js:** `v26.13.1`
+- **firebase-tools:** `15.40.0`
+- **Java:** `openjdk version "17.0.21.1" 2026-11-17`
+- **Android SDK / Gradle:** Not installed in Termux sandbox
+- **Playwright Browsers:** Unsupported in Termux sandbox
+
+---
+
+## Executed Gates (2026-12-16, Exit Code `0`)
+
+| Gate | Command | Result |
+|---|---|---|
+| TypeScript | `node node_modules/typescript/bin/tsc --noEmit` | ✅ Exit `0` (0 errors) |
+| ESLint | `node node_modules/eslint/bin/eslint.js src --quiet` | ✅ Exit `0` (0 errors) |
+| Portal Build | `node scripts/build-portal.mjs` | ✅ `portal/exam_portal.js` (`1658.8 KB` IIFE) + `portal/exam_portal.css` (`274.3 KB`) |
+| Sync & Sign | `OTA_MANIFEST_PRIVATE_KEY="$TMPDIR/ota_manifest_private.pem" node scripts/sync-and-manifest.mjs` | ✅ `notes_data=802 files`, `ota_manifest v2026.12.16-6` (`809 entries`) |
+| Vite Build | `node node_modules/vite/bin/vite.js build` | ✅ `105 modules`, `index-D-rNqgW1.js` `1,528.21 kB` (`426.23 kB` gzip) + lazy `noticesDrawerModal` (`2.19 kB` gzip), `floatingAiTutorModal` (`2.48 kB` gzip), `printStudioModal` (`2.64 kB` gzip) |
+| Sync Check | `OTA_MANIFEST_PUBLIC_KEY="$TMPDIR/ota_manifest_public.pem" node scripts/sync-and-manifest.mjs --check` | ✅ `shared-renderer=125 (0 drift)`, `BRIDGE AUDIT total=177 | called-from-JS=171 | alive-native-only=6 | truly-dead=0` |
+| Portal Boot | `node scripts/test-portal-boot.mjs` | ✅ 5/5 passed (`dashboard`, `revision`, `tests`, `notices` async, `notices-sync-fallback`) |
+| Security Check | `node scripts/security-check.mjs` | ✅ `PASSED` |
+| Math Sanitizer | `node scripts/test-math-sanitizer.mjs` | ✅ `PASS (28 passed, 0 failed)` |
+| WhatsApp Worker | `node scripts/test-whatsapp-worker.mjs` | ✅ `PASS (4/4 worker + otpService fallback checks)` |
+
+### Verbatim Gate Output Excerpt
+```text
+[build-portal] Compiled src/portal -> portal/exam_portal.js (1658.8 KB IIFE) + portal/exam_portal.css (274.3 KB)
+[sync-and-manifest] SYNC COMPLETE | notes_data=802 files (copied=0, removed=0) | ota_manifest v2026.12.16-6 (809 entries)
+✓ 105 modules transformed.
+dist/assets/noticesDrawerModal-BdhR2zMn.js              5.89 kB │ gzip:   2.19 kB
+dist/assets/floatingAiTutorModal-C_N6tFiB.js            7.49 kB │ gzip:   2.48 kB
+dist/assets/printStudioModal-C9qZXdtn.js                8.64 kB │ gzip:   2.64 kB
+dist/assets/index-D-rNqgW1.js                       1,528.21 kB │ gzip: 426.23 kB
+[sync-and-manifest] CSS PARITY | classes web=1902 portal=1205 | theme-overrides web=701 portal=612 | shared-renderer=125 (0 drift)
+[sync-and-manifest] CSS PLATFORM-ONLY | web-only=859 (admin-workspace/print-studio/floating-ai/notes-browser) | portal-only=162 (portal-shell/webview-compact)
+[sync-and-manifest] CSS THEME-DELTAS (web/portal) | abhyas-dark=5/13 abhyas-light=3/4 amoled=228/122 cyber=97/111 dark=20/8 editorial=20/33 eye-shield=4/15 forest=75/60 high-contrast=96/107 light=3/4 midnight=46/48 navy=80/60 sepia=24/27
+[sync-and-manifest] BRIDGE AUDIT | total=177 | called-from-JS=171 | alive-native-only=6 [hasFocusShieldPin, isOfficialNoticeAutofetchEligible, isSpeaking, openTestHistoryHub, setStudentAvatar, shareInstalledApk] | truly-dead=0
+[sync-and-manifest] CHECK PASSED | notes_data=802 files (copied=0, removed=0) | ota_manifest v2026.12.16-6 (809 entries)
+[test-portal-boot] PASS mode=dashboard (html=1932 chars, callbacks=0)
+[test-portal-boot] PASS mode=revision (html=11866 chars, callbacks=0)
+[test-portal-boot] PASS mode=tests (html=14741 chars, callbacks=0)
+[test-portal-boot] PASS mode=notices (html=1387 chars, callbacks=0)
+[test-portal-boot] PASS mode=notices-sync-fallback (html=1387 chars, callbacks=0)
+[test-portal-boot] ALL PORTAL BOOT & CALLBACK SMOKE TESTS PASSED
+[security-check] PASSED: Manifest, FileProvider, R8/Signing, CI workflow, and code security checks succeeded.
+[test-math-sanitizer] PASS (28 passed, 0 failed)
+[test-whatsapp-worker] PASS (4/4 worker + otpService fallback checks)
+```
+
+---
+
+## Clean-Clone Proof
+- Cloned staged tree into `$TMPDIR/abhyasos_clean_proof` (`--no-hardlinks`), applied `git diff --cached --binary`, linked `node_modules`, and passed `tsc`, `eslint`, `build-portal`, `sync-and-manifest`, `vite build`, `sync-and-manifest --check`, `test-portal-boot`, `security-check`, and `test-math-sanitizer`.
+- `UNSTAGED_TRACKED=0`; `colab-tpu-coding-agent/` and `docs/HANDOFF-*.md` remain untracked intentionally.
+
+---
+
+## Desktop / CI-Only Gates (Not Runnable in Termux Sandbox)
+
+Run these on a desktop/CI machine with JDK 21+, Android SDK 35, Playwright browsers, and Firebase/Cloudflare credentials:
+
+1. **Firestore Emulator & Rules Deploy** (Termux has JDK 17; `firebase-tools 15.40.0` requires JDK 21+):
+   ```bash
+   firebase emulators:exec --only firestore --project demo-abhyasos "npm test"
+   firebase deploy --only firestore:rules
+   ```
+2. **Playwright E2E** (includes Download-App card + `#btnHeaderDownloadApk` + 429 retry + lazy Print Studio modal):
+   ```bash
+   npm run test:e2e
+   ```
+3. **Android Unit Tests (incl. `OtaBundleManagerSignatureTest`), Lint & Release APK**:
+   ```bash
+   cd android && ./gradlew testDebugUnitTest lintRelease assembleRelease
+   ```
+4. **Cloudflare Worker Secrets & Deploy**:
+   ```bash
+   cd cloudflare-worker
+   npx wrangler secret put META_WHATSAPP_TOKEN
+   npx wrangler secret put META_WHATSAPP_PHONE_ID
+   npx wrangler deploy
+   ```
+
+---
+
+## Round-7 Addendum: Static CI-Readiness Audit & Community Test Cross-Check (2026-12-16)
+
+### CI-Readiness Audit (`.github/workflows/build-apk.yml`)
+
+| Check | Status | Evidence / Fix |
+|---|---|---|
+| Emulator job Java vs `firebase-tools@13` vs `@firebase/rules-unit-testing@^6.0.0` | **PASS** | [build-apk.yml#L99-L104](file:///data/user/0/ai.antigem/files/home/AbhyasOs/.github/workflows/build-apk.yml#L99-L104): `java-version: '17'` + `firebase-tools@13` + `@firebase/rules-unit-testing@^6.0.0` (`initializeTestEnvironment`). |
+| `npm test` script match | **PASS** | [package.json#L19](file:///data/user/0/ai.antigem/files/home/AbhyasOs/package.json#L19): `"test": "node firestore.rules.emulator.test.mjs"` matches `firebase emulators:exec --only firestore --project demo-abhyasos "npm test"`. |
+| Playwright job, `ci-static-server.mjs`, `playwright.config.mjs`, fixtures | **PASS** | [build-apk.yml#L81](file:///data/user/0/ai.antigem/files/home/AbhyasOs/.github/workflows/build-apk.yml#L81), [playwright.config.mjs#L14-L22](file:///data/user/0/ai.antigem/files/home/AbhyasOs/playwright.config.mjs#L14-L22) (`127.0.0.1:4173`), [tests/ci-static-server.mjs#L9](file:///data/user/0/ai.antigem/files/home/AbhyasOs/tests/ci-static-server.mjs#L9); all 802 `notes_data` files present in `android/app/src/main/assets/notes_data/`. |
+| Gradle 8.13 wrapper, conditional `google-services`, `BuildConfig.*` parity | **PASS** | [build-apk.yml#L160-L167](file:///data/user/0/ai.antigem/files/home/AbhyasOs/.github/workflows/build-apk.yml#L160-L167); every `BuildConfig.*` referenced in Java/Kotlin (`FIREBASE_PROJECT_ID`, `FIREBASE_API_KEY`, `GOOGLE_OAUTH_CLIENT_ID`, `MASTER_OWNER_PIN_HASH`, `ADMIN_EMAILS`, `DEBUG`, `VERSION_CODE`, `VERSION_NAME`) is declared in [android/app/build.gradle.kts#L88-L107](file:///data/user/0/ai.antigem/files/home/AbhyasOs/android/app/build.gradle.kts#L88-L107). |
+| OTA signing hard-fail + stale-asset signature check | **FIXED → PASS** | [build-apk.yml#L41-L45](file:///data/user/0/ai.antigem/files/home/AbhyasOs/.github/workflows/build-apk.yml#L41-L45) & [L189-L193](file:///data/user/0/ai.antigem/files/home/AbhyasOs/.github/workflows/build-apk.yml#L189-L193) hard-fail on missing secrets; updated [build-apk.yml#L70-L79](file:///data/user/0/ai.antigem/files/home/AbhyasOs/.github/workflows/build-apk.yml#L70-L79) so the stale-asset Python gate also fails if `rebuilt.get("signature")` is empty or `signatureAlg != "SHA256withECDSA"`. |
+
+### Community Integration Test & Field-Shape Drift Fix
+- **Drift caught & fixed:** `isValidCommunityConfig()` in [firestore.rules#L190-L195](file:///data/user/0/ai.antigem/files/home/AbhyasOs/firestore.rules#L190-L195) requires `is_active` and `subject_id` (snake_case) via `hasOnly(...)`. Updated [FirebaseCommunityStore.kt](file:///data/user/0/ai.antigem/files/home/AbhyasOs/android/app/src/main/java/com/bseb/revisionnotes/FirebaseCommunityStore.kt) and [firestore.rules.emulator.test.mjs#L448-L460](file:///data/user/0/ai.antigem/files/home/AbhyasOs/firestore.rules.emulator.test.mjs#L448-L460) to use `is_active` and `subject_id` (removed invalid `isActive`/`subjectId` keys).
+- **Status:** `node --check firestore.rules.emulator.test.mjs` → `SYNTAX_OK`. **NOT-RUN** in Termux (JDK 17 vs JDK 21+ required by `firebase-tools 15.40.0`); run via `firebase emulators:exec --only firestore --project demo-abhyasos "npm test"`.
+

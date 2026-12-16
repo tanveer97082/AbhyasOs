@@ -1,4 +1,3 @@
-import { initializeApp, deleteApp } from 'firebase/app';
 import {
   collection,
   doc,
@@ -11,15 +10,12 @@ import {
   serverTimestamp,
 } from 'firebase/firestore';
 import {
-  initResilientFirestore,
   masterDb,
   masterAuth,
   OperationType,
   handleFirestoreError,
-  isValidPersonalConfig,
   syncTopperShowcaseEntry,
   type MasterUserProfile,
-  type PersonalFirebaseConfig,
 } from './masterFirebase';
 import { getActiveStudentVaultDb } from './studentVaultService';
 
@@ -46,7 +42,6 @@ export interface TopperShowcaseEntry {
   streakDays: number;
   badgeUnlocked: boolean;
   notesCount: number;
-  publicNotesConfig: PersonalFirebaseConfig | null;
 }
 
 export interface TopperStrategyNote {
@@ -126,8 +121,8 @@ export function computeRoadToTopperProgress(metrics: {
  * Loads the All-India Topper Leaderboard from Master Firestore's zero-PII
  * `topper_showcase` collection (bounded to top 25 toppers to protect quota).
  */
-export async function fetchAllIndiaTopperLeaderboard(): Promise<TopperShowcaseEntry[]> {
-  if (!masterDb || !masterAuth?.currentUser) return [];
+export async function fetchAllIndiaTopperLeaderboard(maxEntries = 25): Promise<TopperShowcaseEntry[]> {
+  if (!masterDb) return [];
   const colPath = 'topper_showcase';
   try {
     // SEC-15: also constrain publicNotesConfig == null — the showcase list rule
@@ -152,15 +147,10 @@ export async function fetchAllIndiaTopperLeaderboard(): Promise<TopperShowcaseEn
           streakDays: Math.max(1, Number(x.streakDays || 1)),
           badgeUnlocked: Boolean(x.badgeUnlocked),
           notesCount: Math.max(0, Number(x.notesCount || 0)),
-          // SEC-15: new topper_showcase docs no longer carry publicNotesConfig
-          // (removed from schema + sync writes; personal config is owner/admin-only
-          // per security_spec.md invariant #1). Legacy docs may still have it and
-          // are owner/admin-readable only. Null here just disables public-notes loading.
-          publicNotesConfig: isValidPersonalConfig(x.publicNotesConfig) ? x.publicNotesConfig : null,
         };
       })
       .sort((a, b) => b.avgScore - a.avgScore || b.streakDays - a.streakDays)
-      .slice(0, 25);
+      .slice(0, Math.max(1, Math.min(50, Math.round(maxEntries || 25))));
   } catch (err) {
     try {
       handleFirestoreError(err, OperationType.LIST, colPath);
@@ -230,10 +220,10 @@ export async function publishTopperStrategyNote(params: {
     source: 'local_fallback',
   };
 
-  const personalDb = getActiveStudentVaultDb();
-  if (profile.storageMode === 'personal_firebase' && personalDb) {
+  const db = getActiveStudentVaultDb();
+  if (db && masterAuth?.currentUser?.uid === profile.uid) {
     try {
-      await setDoc(doc(personalDb, 'public_notes', noteId), {
+      await setDoc(doc(db, 'public_notes', noteId), {
         authorUid: profile.uid,
         authorName: note.authorName,
         authorDistrict: note.authorDistrict,
@@ -251,59 +241,54 @@ export async function publishTopperStrategyNote(params: {
       await syncTopperShowcaseEntry(profile, existingNotes.length + 1);
       return note;
     } catch (err) {
-      console.warn('Personal vault public_notes write failed, saving locally:', err);
+      console.warn('Firestore public_notes write failed, saving locally without incrementing cloud notesCount:', err);
     }
   }
 
   const localList = [note, ...loadLocalTopperNotes()];
   saveLocalTopperNotes(localList);
-  await syncTopperShowcaseEntry(profile, localList.length);
   return note;
 }
 
 /**
- * Reads published strategy notes directly from a Topper's personal Firebase
- * `public_notes` collection via a short-lived secondary app (0 Master Firestore reads!)
- * and cleans up via `deleteApp()` immediately after fetching.
+ * Reads published strategy notes for a Topper from Firestore `public_notes`
+ * (falling back to local cache when offline).
  */
 export async function fetchStrategyNotesFromTopper(
   topper: TopperShowcaseEntry,
 ): Promise<TopperStrategyNote[]> {
-  if (!isValidPersonalConfig(topper.publicNotesConfig)) {
-    return loadLocalTopperNotes().filter((n) => n.authorUid === topper.uid);
-  }
-  const appName = `topperNotes_${topper.uid.slice(0, 12)}_${Date.now()}`;
-  const tempApp = initializeApp(topper.publicNotesConfig, appName);
-  try {
-    const tempDb = initResilientFirestore(tempApp);
-    const snap = await getDocs(
-      query(collection(tempDb, 'public_notes'), orderBy('createdAtIso', 'desc'), limit(20)),
-    );
-    return snap.docs.map((d) => {
-      const x = d.data() as Record<string, unknown>;
-      return {
-        id: d.id,
-        authorUid: String(x.authorUid || topper.uid),
-        authorName: String(x.authorName || topper.name),
-        authorDistrict: String(x.authorDistrict || topper.district),
-        subjectId: String(x.subjectId || 'biology'),
-        title: String(x.title || 'Topper Strategy'),
-        body: String(x.body || ''),
-        tags: Array.isArray(x.tags) ? x.tags.map((v) => String(v)).slice(0, 5) : [],
-        createdAtIso: String(x.createdAtIso || ''),
-        source: 'personal_firebase',
-      };
-    });
-  } catch (err) {
-    console.warn('Unable to fetch topper public_notes directly:', err);
-    return loadLocalTopperNotes().filter((n) => n.authorUid === topper.uid);
-  } finally {
+  if (masterDb && topper.uid) {
     try {
-      await deleteApp(tempApp);
+      const q = query(
+        collection(masterDb, 'public_notes'),
+        where('authorUid', '==', topper.uid),
+        limit(20),
+      );
+      const snap = await getDocs(q);
+      if (!snap.empty) {
+        return snap.docs
+          .map((d) => {
+            const x = d.data() as Record<string, unknown>;
+            return {
+              id: d.id,
+              authorUid: String(x.authorUid || topper.uid),
+              authorName: String(x.authorName || topper.name),
+              authorDistrict: String(x.authorDistrict || topper.district),
+              subjectId: String(x.subjectId || 'biology'),
+              title: String(x.title || ''),
+              body: String(x.body || ''),
+              tags: Array.isArray(x.tags) ? x.tags.map((t) => String(t)) : [],
+              createdAtIso: String(x.createdAtIso || ''),
+              source: 'personal_firebase' as const,
+            };
+          })
+          .sort((a, b) => b.createdAtIso.localeCompare(a.createdAtIso));
+      }
     } catch {
-      // ignore
+      // Fall back to local cache
     }
   }
+  return loadLocalTopperNotes().filter((n) => n.authorUid === topper.uid);
 }
 
 export function getMyLocalTopperNotes(): TopperStrategyNote[] {

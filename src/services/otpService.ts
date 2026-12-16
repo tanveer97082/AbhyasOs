@@ -1,19 +1,12 @@
-// Cloud-managed WhatsApp OTP config (Firestore `system_config/whatsapp_cloud`).
+// Admin-managed WhatsApp OTP config (Firestore `system_config/whatsapp_cloud`).
 //
-// The Admin Panel -> Cloud & OTP Config tab writes this document (admin-only
-// write in firestore.rules). Student devices read it at OTP-send time and
-// hand it to `deliverViaWhatsAppCloudApi` in otpVerificationService; when it
-// is missing/disabled, the zero-cost wa.me deep-link + email OTP fallbacks
-// stay active, so moving to a dedicated cloud/eSIM number later needs zero
-// code changes — only this document.
-//
-// Honest caveat: the access token lives in that document and is readable by
-// signed-in users (needed for this client-side sending flow). For a future
-// hardening step, move sending into a Cloud Function behind the same
-// interface and make the token server-only.
+// `system_config/*` is strictly admin-only in `firestore.rules`, so student
+// devices cannot read this document directly (they use the zero-cost wa.me
+// deep-link + email OTP fallbacks unless a server/Cloud Function endpoint is
+// wired). Admins can view and update this config in the Admin Panel.
 
 import { doc, getDoc, serverTimestamp, setDoc } from 'firebase/firestore';
-import { masterDb, verifyMasterAdminAuth, type MasterUserProfile } from './masterFirebase';
+import { masterAuth, masterDb, verifyMasterAdminAuth, type MasterUserProfile } from './masterFirebase';
 
 export interface WhatsAppCloudConfig {
   enabled: boolean;
@@ -38,9 +31,9 @@ function cloudDocRef() {
   return doc(masterDb, 'system_config', 'whatsapp_cloud');
 }
 
-/** Load the cloud WhatsApp config; null when Firestore is unavailable. */
+/** Load the admin-only cloud WhatsApp config; null when unavailable or non-admin. */
 export async function loadWhatsAppCloudConfig(): Promise<WhatsAppCloudConfig | null> {
-  if (!masterDb) return null;
+  if (!masterDb || !masterAuth?.currentUser) return null;
   try {
     const snap = await getDoc(cloudDocRef());
     if (!snap.exists()) return null;
@@ -55,6 +48,48 @@ export async function loadWhatsAppCloudConfig(): Promise<WhatsAppCloudConfig | n
     };
   } catch {
     return null;
+  }
+}
+
+export const DEFAULT_WHATSAPP_OTP_WORKER_ENDPOINT =
+  'https://abhyasos.dpdns.org/api/content/otp/whatsapp';
+
+/**
+ * Send a WhatsApp OTP via the Cloudflare Worker endpoint (`META_WHATSAPP_TOKEN`
+ * lives only as a Worker secret via `wrangler secret put META_WHATSAPP_TOKEN`,
+ * never in Firestore or client code). Falls back to `wa.me` when unconfigured.
+ */
+export async function sendWhatsAppOtpViaWorker(
+  phone: string,
+  codeOrToken: string,
+  opts?: { endpoint?: string; phoneNumberId?: string; templateName?: string; languageCode?: string }
+): Promise<{ ok: boolean; reason?: string }> {
+  const endpoint = (opts?.endpoint || DEFAULT_WHATSAPP_OTP_WORKER_ENDPOINT).trim();
+  if (!endpoint.startsWith('https://')) {
+    return { ok: false, reason: 'WhatsApp Worker endpoint must use HTTPS (wa.me fallback active).' };
+  }
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), 12_000);
+  try {
+    const res = await fetch(endpoint, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      signal: ctrl.signal,
+      body: JSON.stringify({
+        phone,
+        code: codeOrToken,
+        phoneNumberId: opts?.phoneNumberId || '',
+        templateName: opts?.templateName || 'abhyasos_otp',
+        languageCode: opts?.languageCode || 'en_US',
+      }),
+    });
+    if (res.ok) return { ok: true };
+    const data = (await res.json().catch(() => null)) as { error?: string } | null;
+    return { ok: false, reason: data?.error || `Worker HTTP ${res.status}` };
+  } catch {
+    return { ok: false, reason: 'WhatsApp Worker unreachable (wa.me fallback active).' };
+  } finally {
+    clearTimeout(timer);
   }
 }
 

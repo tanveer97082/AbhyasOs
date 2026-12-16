@@ -765,6 +765,8 @@ internal fun MainActivity.launchNativeSpeechRecognizer(callbackId: String, langC
                     else -> "Voice dictation stopped"
                 }
                 isVoiceListening = false
+                runCatching { speechRecognizer?.destroy() }
+                speechRecognizer = null
                 broadcastJsEvent(
                     "if (window.onNativeVoiceDictationState) window.onNativeVoiceDictationState(${JSONObject.quote(callbackId)}, 'error', ${JSONObject.quote(msg)});"
                 )
@@ -774,6 +776,8 @@ internal fun MainActivity.launchNativeSpeechRecognizer(callbackId: String, langC
                 val matches = results?.getStringArrayList(SpeechRecognizer.RESULTS_RECOGNITION)
                 val best = matches?.firstOrNull()?.trim().orEmpty()
                 isVoiceListening = false
+                runCatching { speechRecognizer?.destroy() }
+                speechRecognizer = null
                 if (best.isNotEmpty()) {
                     broadcastJsEvent(
                         "if (window.onNativeVoiceDictationResult) window.onNativeVoiceDictationResult(${JSONObject.quote(callbackId)}, ${JSONObject.quote(best)}, true);"

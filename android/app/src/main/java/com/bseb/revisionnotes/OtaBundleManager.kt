@@ -10,7 +10,11 @@ import java.io.FileOutputStream
 import java.io.InputStreamReader
 import java.net.HttpURLConnection
 import java.net.URL
+import java.security.KeyFactory
 import java.security.MessageDigest
+import java.security.Signature
+import java.security.spec.X509EncodedKeySpec
+import android.util.Base64
 import java.util.concurrent.Callable
 import java.util.concurrent.ConcurrentHashMap
 import java.util.concurrent.Executors
@@ -56,6 +60,11 @@ object OtaBundleManager {
     )
     private val ALLOWED_EXTENSIONS = setOf(".json", ".html", ".js", ".css", ".woff2", ".ttf")
     private const val MAX_FILE_BYTES = 15L * 1024L * 1024L // 15 MB hard cap per OTA asset
+    private const val MAX_MANIFEST_ENTRIES = 2500
+    // Base64-encoded X.509 SPKI EC (P-256) public key for verifying signed ota_manifest.json.
+    // Non-blank: unsigned or invalidly signed manifests are rejected by verifyManifestSignature().
+    private const val OTA_MANIFEST_PUBLIC_KEY_B64 =
+        "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEScFAcR2MeWCPndk539d2qbmkYzcEXlctnSaclBClhM6UYuL6YuBA7H4HrkFJEPHnEiruEYdP341bC764iMlV8w=="
     private const val BUNDLE_DIR_NAME = "ota_bundle"
     private const val LEGACY_ACTIVE_DIR_NAME = "ota_active"
     private const val STAGING_DIR_NAME = "ota_staging"
@@ -213,10 +222,17 @@ object OtaBundleManager {
             }
 
             val totalEntries = filesArr.length()
-            if (totalEntries > 500) {
+            if (totalEntries > MAX_MANIFEST_ENTRIES) {
                 return OtaSyncResult(
                     status = OtaSyncResult.Status.FAILED,
-                    message = "Remote OTA manifest exceeds maximum file entry limit.",
+                    message = "Remote OTA manifest exceeds maximum file entry limit ($MAX_MANIFEST_ENTRIES).",
+                    bundleVersion = installedVer.ifBlank { "Bundled" }
+                )
+            }
+            if (!verifyManifestSignature(manifest, remoteVersion, filesArr)) {
+                return OtaSyncResult(
+                    status = OtaSyncResult.Status.FAILED,
+                    message = "Remote OTA manifest signature verification failed.",
                     bundleVersion = installedVer.ifBlank { "Bundled" }
                 )
             }
@@ -356,6 +372,9 @@ object OtaBundleManager {
                     tmpDst.delete()
                 }
             }
+            // Delete any on-device OTA files that disappeared from the manifest
+            pruneRemovedBundleFiles(bDir, nextHashesMap.keys)
+
             saveLocalHashes(bDir, nextHashes)
             sDir.deleteRecursively()
 
@@ -564,6 +583,83 @@ object OtaBundleManager {
             }
         } catch (_: Exception) {
             false
+        }
+    }
+
+    internal fun buildCanonicalSignaturePayload(remoteVersion: String, filesArr: JSONArray): String {
+        val entries = ArrayList<Pair<String, String>>(filesArr.length())
+        for (i in 0 until filesArr.length()) {
+            val obj = filesArr.optJSONObject(i) ?: continue
+            val p = obj.optString("path").trim()
+            val sha = obj.optString("sha256").trim().lowercase()
+            entries.add(p to sha)
+        }
+        entries.sortBy { it.first }
+        return buildString {
+            append("v1|")
+            append(remoteVersion)
+            append('|')
+            append(filesArr.length())
+            append('|')
+            entries.forEachIndexed { idx, (p, sha) ->
+                if (idx > 0) append('\n')
+                append(p).append(':').append(sha)
+            }
+        }
+    }
+
+    internal fun verifyManifestSignature(
+        manifest: JSONObject,
+        remoteVersion: String,
+        filesArr: JSONArray,
+        overridePublicKeyB64: String? = null,
+    ): Boolean {
+        val pubB64 = (overridePublicKeyB64 ?: OTA_MANIFEST_PUBLIC_KEY_B64).trim()
+        if (pubB64.isBlank()) return true
+        val sigB64 = manifest.optString("signature").trim()
+        val sigAlg = manifest.optString("signatureAlg").trim()
+        if (sigB64.isBlank() || sigAlg != "SHA256withECDSA") return false
+        return try {
+            val payload = buildCanonicalSignaturePayload(remoteVersion, filesArr)
+            val keyBytes = Base64.decode(pubB64, Base64.DEFAULT)
+            val pubKey = KeyFactory.getInstance("EC").generatePublic(X509EncodedKeySpec(keyBytes))
+            val sigBytes = Base64.decode(sigB64, Base64.DEFAULT)
+            val verifier = Signature.getInstance("SHA256withECDSA")
+            verifier.initVerify(pubKey)
+            verifier.update(payload.toByteArray(Charsets.UTF_8))
+            verifier.verify(sigBytes)
+        } catch (_: Exception) {
+            false
+        }
+    }
+
+    private fun pruneRemovedBundleFiles(bDir: File, activeRelPaths: Set<String>) {
+        if (!bDir.exists()) return
+        val canonicalBase = try {
+            bDir.canonicalFile
+        } catch (_: Exception) {
+            return
+        }
+        val prefix = canonicalBase.path + File.separator
+        bDir.walkBottomUp().forEach { file ->
+            if (file == bDir) return@forEach
+            if (file.isFile) {
+                if (file.name == LOCAL_HASHES_FILE) return@forEach
+                val rel = try {
+                    val cPath = file.canonicalPath
+                    if (!cPath.startsWith(prefix)) return@forEach
+                    cPath.substring(prefix.length).replace(File.separatorChar, '/')
+                } catch (_: Exception) {
+                    return@forEach
+                }
+                if (rel !in activeRelPaths) {
+                    file.delete()
+                }
+            } else if (file.isDirectory) {
+                if (file.listFiles()?.isEmpty() == true) {
+                    file.delete()
+                }
+            }
         }
     }
 

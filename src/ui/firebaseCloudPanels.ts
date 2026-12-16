@@ -1,6 +1,7 @@
 import type { MasterUserProfile, UserRole } from '../services/masterFirebase';
-import type { ProvisioningOutcome, ProvisioningProgressEvent } from '../services/byobProvisioner';
 import type { StudentVaultSnapshot } from '../services/studentVaultService';
+import type { ContentCdnConfig } from '../services/cloudflareContentService';
+import type { LeaderboardDisplayConfig } from '../services/leaderboardConfigService';
 import type {
   MentorDistrictStudent,
   RoadToTopperProgress,
@@ -23,13 +24,16 @@ export interface FirebaseUiContext {
   viewAsPerspectiveId?: string;
   vaultSnapshot: StudentVaultSnapshot;
   vaultSyncToast: string;
-  manualConfigOpen: boolean;
-  manualConfigDraft: string;
 
-  // BYOB Onboarding Progress Modal
-  byobModalOpen: boolean;
-  byobProgress: ProvisioningProgressEvent | null;
-  byobOutcome: ProvisioningOutcome | null;
+  // Cloudflare R2 & Content CDN Manager (Owner/Admin)
+  contentCdnConfig?: ContentCdnConfig;
+  contentCdnStatus?: string;
+  contentCdnBusy?: boolean;
+  contentCdnHealth?: string;
+
+  // Leaderboard Display Controls (Guest View + Admin Panel)
+  leaderboardConfig?: LeaderboardDisplayConfig;
+  leaderboardAdminStatus?: string;
 
   // Topper Lounge Modal
   topperModalOpen: boolean;
@@ -57,7 +61,7 @@ export interface FirebaseUiContext {
 
   // Admin Dashboard & Live Student Vault Inspector
   adminModalOpen: boolean;
-  adminTab: 'users' | 'questions' | 'features' | 'megatest' | 'alerts' | 'aigen' | 'uninstall' | 'cloudotp' | 'studio' | 'roles' | 'crashes' | 'teamrooms';
+  adminTab: 'users' | 'questions' | 'features' | 'leaderboard' | 'megatest' | 'alerts' | 'aigen' | 'uninstall' | 'cloudotp' | 'studio' | 'roles' | 'crashes' | 'teamrooms' | 'contentcdn';
   adminLoading: boolean;
   adminQSyncing?: boolean;
   adminQSyncStatus?: string;
@@ -223,11 +227,11 @@ export function renderNavDrawerCloudSectionHtml(ctx: FirebaseUiContext): string 
           <span class="fb-role-pill ${rb!.cls}">${rb!.icon} ${escHtml(t(ctx.isEn, rb!.labelEn, rb!.labelHi))}</span>
         </div>
         <div class="fb-drawer-account-meta">
-          <span>${p.storageMode === 'personal_firebase' ? `☁️ ${escHtml(p.personalFirebaseConfig?.projectId || 'Personal Vault')}` : `🔒 ${escHtml(t(ctx.isEn, 'Encrypted Local Vault', 'एन्क्रिप्टेड लोकल वॉल्ट'))}`}</span>
+          <span>☁️ ${escHtml(t(ctx.isEn, 'Central Progress Sync', 'सेंट्रल प्रोग्रेस सिंक'))}</span>
           <span>📍 ${escHtml(p.district)}</span>
         </div>
         <div class="fb-drawer-account-actions">
-          <button type="button" class="btn btn-sm" id="btnNavOpenVaultSettings">⚙️ ${escHtml(t(ctx.isEn, 'Vault Settings', 'वॉल्ट सेटिंग्स'))}</button>
+          <button type="button" class="btn btn-sm" id="btnNavOpenTopperLoungeFromCard">🏅 ${escHtml(t(ctx.isEn, 'Topper Lounge', 'टॉपर लाउंज'))}</button>
           <button type="button" class="btn btn-sm" id="btnNavFirebaseSignOut">${escHtml(t(ctx.isEn, 'Sign Out', 'साइन आउट'))}</button>
         </div>
       </div>
@@ -236,7 +240,7 @@ export function renderNavDrawerCloudSectionHtml(ctx: FirebaseUiContext): string 
       <button type="button" class="nav-drawer-item fb-signin-drawer-btn" id="btnNavGoogleSignIn" ${ctx.authBusy ? 'disabled' : ''}>
         <span class="nav-drawer-item-left">
           <span class="nav-drawer-ico">☁️</span>
-          <span>${escHtml(t(ctx.isEn, 'Sign in with Google (Free Cloud Vault)', 'Google से साइन इन करें (मुफ़्त क्लाउड वॉल्ट)'))}</span>
+          <span>${escHtml(t(ctx.isEn, 'Sign in with Google (Cloud Progress Sync)', 'Google से साइन इन करें (प्रोग्रेस सिंक)'))}</span>
         </span>
         <span class="nav-drawer-item-meta">${ctx.authBusy ? '...' : '→'}</span>
       </button>
@@ -304,10 +308,8 @@ export function renderRoadToTopperCardHtml(ctx: FirebaseUiContext): string {
             <div class="fb-topper-road-sub">
               ${
                 p
-                  ? p.storageMode === 'personal_firebase'
-                    ? escHtml(t(ctx.isEn, `Real-time sync active · ${p.personalFirebaseConfig?.projectId || 'Personal Vault'}`, `रीयलटाइम सिंक सक्रिय · ${p.personalFirebaseConfig?.projectId || 'पर्सनल वॉल्ट'}`))
-                    : escHtml(t(ctx.isEn, 'Signed in · Encrypted Local Vault active (multi-device cloud ready in Settings)', 'लॉगिन सक्रिय · एन्क्रिप्टेड लोकल वॉल्ट चालू'))
-                  : escHtml(t(ctx.isEn, 'Sign in with Google for a free personal Firebase cloud vault & All-India Topper access', 'मुफ़्त पर्सनल Firebase क्लाउड वॉल्ट व ऑल-इंडिया टॉपर एक्सेस के लिए Google से साइन इन करें'))
+                  ? escHtml(t(ctx.isEn, 'Cloud Progress Sync active · Only essential track & XP synced', 'क्लाउड प्रोग्रेस सिंक सक्रिय · केवल आवश्यक प्रगति सिंक'))
+                  : escHtml(t(ctx.isEn, 'Sign in with Google or Email to sync your progress across devices', 'डिवाइस के बीच अपनी प्रगति सिंक करने के लिए Google या Email से साइन इन करें'))
               }
             </div>
           </div>
@@ -359,25 +361,22 @@ export function renderRoadToTopperCardHtml(ctx: FirebaseUiContext): string {
 export function renderFirebaseVaultSettingsCardHtml(ctx: FirebaseUiContext): string {
   const p = ctx.profile;
   const rb = p ? roleBadgeMeta(p.role) : null;
-  const isCloud = p?.storageMode === 'personal_firebase';
 
   return `
     <div class="settings-card">
       <div class="settings-card-head">
-        <h3>☁️ ${escHtml(t(ctx.isEn, 'Pure Firebase Personal Study Vault', 'Firebase पर्सनल स्टडी वॉल्ट'))}</h3>
-        <span class="ai-model-status-pill ${isCloud ? 'active' : ''}">
+        <h3>☁️ ${escHtml(t(ctx.isEn, 'Central Account & Progress Sync', 'सेंट्रल अकाउंट व प्रोग्रेस सिंक'))}</h3>
+        <span class="ai-model-status-pill ${p ? 'active' : ''}">
           ${
             !p
               ? escHtml(t(ctx.isEn, 'Signed Out', 'साइन आउट'))
-              : isCloud
-                ? escHtml(t(ctx.isEn, 'Personal Cloud Live', 'पर्सनल क्लाउड लाइव'))
-                : escHtml(t(ctx.isEn, 'Encrypted Local Vault', 'एन्क्रिप्टेड लोकल'))
+              : escHtml(t(ctx.isEn, 'Cloud Sync Live', 'क्लाउड सिंक लाइव'))
           }
         </span>
       </div>
 
       <div style="font-size:11.4px;color:var(--muted);margin-bottom:8px;line-height:1.45;">
-        ${escHtml(t(ctx.isEn, '100% Pure Firebase BYOB sync: Master Firebase stores only your login & role while all heavy test history, chapters, streaks, and bookmarks sync in real time inside your personal Google Firebase vault (or AES-GCM encrypted local storage).', '100% Pure Firebase BYOB सिंक: आपकी सभी टेस्ट हिस्ट्री, अध्याय, स्ट्रीक व बुकमार्क आपके पर्सनल Firebase वॉल्ट (या AES-GCM एन्क्रिप्टेड लोकल वॉल्ट) में रीयलटाइम सिंक होते हैं।'))}
+        ${escHtml(t(ctx.isEn, 'Ultra-lightweight progress sync: only your profile, streak, XP, completed chapters, recent scores, and bookmarks sync to your AbhyasOS account. Heavy PDFs & question banks load on-demand from Cloudflare Edge.', 'अल्ट्रा-लाइटवेट प्रोग्रेस सिंक: केवल आपकी प्रोफ़ाइल, स्ट्रीक, XP, अध्याय, स्कोर और बुकमार्क सिंक होते हैं। भारी PDF व प्रश्न बैंक Cloudflare Edge से ऑन-डिमांड लोड होते हैं।'))}
       </div>
 
       ${
@@ -388,20 +387,15 @@ export function renderFirebaseVaultSettingsCardHtml(ctx: FirebaseUiContext): str
             <strong>${escHtml(p.name)}</strong> · <span class="fb-role-pill ${rb!.cls}">${rb!.icon} ${escHtml(t(ctx.isEn, rb!.labelEn, rb!.labelHi))}</span>
             <div class="fb-cell-sub">${escHtml(p.email)} · 📍 ${escHtml(p.district)}, ${escHtml(p.state)}</div>
             <div class="fb-cell-sub">
-              ${
-                isCloud
-                  ? `☁️ Project: ${escHtml(p.personalFirebaseConfig?.projectId || p.vaultProjectId || '')} · ${ctx.vaultSnapshot.lastSyncedAt ? `Synced ${escHtml(ctx.vaultSnapshot.lastSyncedAt.slice(11, 19))}` : 'Listening live'}`
-                  : `🔒 ${escHtml(t(ctx.isEn, 'Encrypted Local Vault active (AES-GCM)', 'एन्क्रिप्टेड लोकल वॉल्ट सक्रिय (AES-GCM)'))}`
-              }
+              ☁️ ${ctx.vaultSnapshot.lastSyncedAt ? `Synced ${escHtml(ctx.vaultSnapshot.lastSyncedAt.slice(11, 19))}` : escHtml(t(ctx.isEn, '2s debounced batch sync + offline queue active', '2s बैच सिंक + ऑफ़लाइन कतार सक्रिय'))}
             </div>
           </div>
         </div>
 
         <div class="settings-grid-2" style="margin-top:8px;">
-          <button type="button" class="btn btn-primary btn-sm" id="btnSettingsRetryByob">⚡ ${escHtml(t(ctx.isEn, isCloud ? 'Re-Sync Vault' : 'Auto-Provision Cloud Vault', isCloud ? 'वॉल्ट री-सिंक' : 'क्लाउड वॉल्ट बनाएँ'))}</button>
-          <button type="button" class="btn btn-sm" id="btnSettingsToggleManualVault">🔧 ${escHtml(t(ctx.isEn, 'Link Manual Config', 'मैन्युअल कॉन्फ़िग'))}</button>
-          <button type="button" class="btn btn-sm" id="btnSettingsExportVaultJson">📦 ${escHtml(t(ctx.isEn, 'Export Vault JSON', 'वॉल्ट बैकअप लें'))}</button>
-          <button type="button" class="btn btn-sm" id="btnSettingsImportVaultJson">📥 ${escHtml(t(ctx.isEn, 'Import Vault JSON', 'वॉल्ट रिस्टोर करें'))}</button>
+          <button type="button" class="btn btn-primary btn-sm" id="btnSettingsSyncProgressNow">⚡ ${escHtml(t(ctx.isEn, 'Sync Progress Now', 'अभी सिंक करें'))}</button>
+          <button type="button" class="btn btn-sm" id="btnSettingsExportVaultJson">📦 ${escHtml(t(ctx.isEn, 'Export Progress JSON', 'प्रोग्रेस बैकअप लें'))}</button>
+          <button type="button" class="btn btn-sm" id="btnSettingsImportVaultJson">📥 ${escHtml(t(ctx.isEn, 'Import Progress JSON', 'प्रोग्रेस रिस्टोर करें'))}</button>
         </div>
         <input type="file" id="hiddenVaultBackupImportInput" accept=".json,application/json" style="display:none;" />
 
@@ -410,27 +404,10 @@ export function renderFirebaseVaultSettingsCardHtml(ctx: FirebaseUiContext): str
           <div style="min-width:0;flex:1;">
             <div style="font-size:12px;font-weight:800;">🔒 ${escHtml(t(ctx.isEn, 'Allow Admin Support Diagnostic View', 'सपोर्ट हेतु एडमिन डायग्नोस्टिक अनुमति'))}</div>
             <div style="font-size:11px;color:var(--muted);line-height:1.4;">
-              ${escHtml(t(ctx.isEn, 'Off by default: Admin Vault Inspector only sees anonymized aggregate metrics unless you opt in here.', 'डिफ़ॉल्ट रूप से बंद: अनुमति देने पर ही एडमिन आपका विस्तृत टेस्ट व फ़ोकस इतिहास देख पाएगा।'))}
+              ${escHtml(t(ctx.isEn, 'Off by default: Admin Inspector only sees anonymized aggregate metrics unless you opt in here.', 'डिफ़ॉल्ट रूप से बंद: अनुमति देने पर ही एडमिन आपका विस्तृत टेस्ट इतिहास देख पाएगा।'))}
             </div>
           </div>
         </label>
-
-        ${
-          ctx.manualConfigOpen
-            ? `
-          <div class="fb-manual-cfg-box">
-            <div style="font-size:11.2px;color:var(--muted);margin-bottom:4px;">
-              ${escHtml(t(ctx.isEn, 'Paste your personal Firebase Web App config JSON (apiKey, authDomain, projectId, appId):', 'अपना पर्सनल Firebase Web App JSON कॉन्फ़िग पेस्ट करें:'))}
-            </div>
-            <textarea id="txtManualPersonalFirebaseJson" class="fb-textarea" rows="4" placeholder='{"apiKey":"...","authDomain":"...","projectId":"...","appId":"..."}'>${escHtml(ctx.manualConfigDraft)}</textarea>
-            <div style="display:flex;gap:8px;margin-top:6px;">
-              <button type="button" class="btn btn-primary btn-sm" id="btnSaveManualPersonalVault">💾 ${escHtml(t(ctx.isEn, 'Connect Personal Vault', 'पर्सनल वॉल्ट जोड़ें'))}</button>
-              <button type="button" class="btn btn-sm" id="btnSwitchToLocalFallback">🔒 ${escHtml(t(ctx.isEn, 'Use Local Fallback', 'लोकल मोड चुनें'))}</button>
-            </div>
-          </div>
-        `
-            : ''
-        }
 
         <div style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap;">
           <button type="button" class="btn btn-sm" id="btnSettingsOpenTopperLounge">🏅 ${escHtml(t(ctx.isEn, 'Topper Lounge', 'टॉपर लाउंज'))}</button>
@@ -441,8 +418,8 @@ export function renderFirebaseVaultSettingsCardHtml(ctx: FirebaseUiContext): str
           : `
         ${ctx.googleAuthEnabled !== false ? `
         <button type="button" class="btn btn-primary" id="btnSettingsGoogleSignIn" style="width:100%;" ${ctx.authBusy ? 'disabled' : ''}>
-          ☁️ ${ctx.authBusy ? escHtml(t(ctx.isEn, 'Signing in with Google...', 'Google से लॉगिन हो रहा है...')) : escHtml(t(ctx.isEn, 'Sign in with Google to Activate Personal Cloud Vault', 'पर्सनल क्लाउड वॉल्ट के लिए Google से साइन इन करें'))}
-        </button>` : `<p class="fb-cell-sub">☁️ ${escHtml(t(ctx.isEn, 'Google sign-in is currently disabled by admin — use Email sign-in above.', 'Google sign-in अभी admin द्वारा बंद है — Email से sign-in करें।'))}</p>`}
+          ☁️ ${ctx.authBusy ? escHtml(t(ctx.isEn, 'Signing in with Google...', 'Google से लॉगिन हो रहा है...')) : escHtml(t(ctx.isEn, '1-Tap Sign in with Google', 'Google से 1-टैप साइन इन करें'))}
+        </button>` : `<p class="fb-cell-sub">☁️ ${escHtml(t(ctx.isEn, 'Google sign-in is currently disabled by admin — use Email sign-in.', 'Google sign-in अभी admin द्वारा बंद है — Email से sign-in करें।'))}</p>`}
       `
       }
       ${ctx.vaultSyncToast ? `<div style="margin-top:6px;font-size:11.4px;font-weight:700;color:var(--brand);">${escHtml(ctx.vaultSyncToast)}</div>` : ''}

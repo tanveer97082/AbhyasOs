@@ -8,7 +8,13 @@ import org.gradle.api.GradleException
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
-    id("com.google.gms.google-services")
+}
+
+if (file("google-services.json").exists() ||
+    file("src/debug/google-services.json").exists() ||
+    file("src/release/google-services.json").exists()
+) {
+    apply(plugin = "com.google.gms.google-services")
 }
 
 val keystorePropertiesFile = rootProject.file("keystore.properties")
@@ -90,10 +96,12 @@ android {
         fun appletConfigValue(key: String): String =
             Regex("\"$key\"\\s*:\\s*\"([^\"]*)\"").find(firebaseAppletConfigText)
                 ?.groupValues?.getOrNull(1).orEmpty()
-        buildConfigField("String", "GOOGLE_OAUTH_CLIENT_ID", "\"${appletConfigValue("oAuthClientId")}\"")
-        buildConfigField("String", "FIREBASE_API_KEY", "\"${appletConfigValue("apiKey")}\"")
-        buildConfigField("String", "FIREBASE_PROJECT_ID", "\"${appletConfigValue("projectId")}\"")
-        buildConfigField("String", "FIREBASE_APP_ID", "\"${appletConfigValue("appId")}\"")
+        fun resolvedFirebaseValue(envKey: String, jsonKey: String): String =
+            environment[envKey]?.takeIf { it.isNotBlank() } ?: appletConfigValue(jsonKey)
+        buildConfigField("String", "GOOGLE_OAUTH_CLIENT_ID", "\"${resolvedFirebaseValue("VITE_GOOGLE_OAUTH_CLIENT_ID", "oAuthClientId")}\"")
+        buildConfigField("String", "FIREBASE_API_KEY", "\"${resolvedFirebaseValue("VITE_FIREBASE_API_KEY", "apiKey")}\"")
+        buildConfigField("String", "FIREBASE_PROJECT_ID", "\"${resolvedFirebaseValue("VITE_FIREBASE_PROJECT_ID", "projectId")}\"")
+        buildConfigField("String", "FIREBASE_APP_ID", "\"${resolvedFirebaseValue("VITE_FIREBASE_APP_ID", "appId")}\"")
         // Owner/admin emails (comma-separated, same list as web VITE_ADMIN_EMAIL secret).
         // Empty at build time falls back to GOOGLE sign-in manager's built-in defaults.
         buildConfigField(

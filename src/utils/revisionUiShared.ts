@@ -1,6 +1,6 @@
 import { esc } from './mathSanitizer';
 
-export type TranslatorFn = (en: string, hi: string) => string;
+export type TranslatorFn = (_en: string, _hi: string) => string;
 
 export interface RevisionModeStripOptions {
   qrMode: string;
@@ -283,7 +283,7 @@ export function attachSwipeableFlashcardShared(
 
 export function bindImeSafeSearchInput(
   inputEl: HTMLInputElement | null,
-  onQueryChange: (value: string) => void,
+  onQueryChange: (_value: string) => void,
 ): void {
   if (!inputEl) return;
   let composing = false;

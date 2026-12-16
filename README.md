@@ -44,8 +44,8 @@ Study content is packaged in modular JSON assets (`notes_data/`) separated by su
 - **Live CBT Test Engine & OMR Mode:** Fullscreen exam mode with optional screen-pinning & DND lock, 50% BSEB choice-cap enforcement (35/70 & 50/100), subjective rubric/AI grading, and printable A4 scorecards.
 - **On-Device AI Tutor & OCR:** Optional downloadable MediaPipe small AI model, floating AI tutor bubble, ML Kit (Latin + Devanagari) + Tesseract (Urdu) camera/gallery/screen-crop OCR, and offline TTS.
 - **Native Focus Mode Sync & Home Widget:** One-tap launch of Android's built-in Digital Wellbeing Focus panel (the custom Reels/Shorts accessibility blocker was removed), phone-focus gate, quick tile, and home-screen countdown widget.
-- **Zero-Login Leaderboard & Firebase Cloud:** Optional Bihar district/All-Bihar leaderboard, Live Mega Tests, and Bring-Your-Own-Backend (BYOB) personal Firebase vault.
-- **Live OTA & GitHub Releases:** Silent OTA bundle sync (`ota_manifest.json`) and signed GitHub Release APK updates.
+- **Zero-Login Leaderboard & Firebase Cloud:** Optional Bihar district/All-Bihar & Zero-PII Topper leaderboard (guest-accessible with Admin Panel display controls), Live Mega Tests, and local AES-GCM encrypted vault with Master Firebase cloud sync (legacy BYOB provisioner removed).
+- **Live OTA & GitHub Releases:** Silent OTA bundle sync (`ota_manifest.json`, EC P-256 `SHA256withECDSA`-signed via `OTA_MANIFEST_PRIVATE_KEY` / `OTA_MANIFEST_PUBLIC_KEY`) and signed GitHub Release APK updates.
 
 ## Repository Layout
 
@@ -70,12 +70,15 @@ Study content is packaged in modular JSON assets (`notes_data/`) separated by su
 ├── src/
 │   ├── main.ts                          # Web preview entry & portal controller
 │   ├── style.css & src/styles/          # Modular CSS entry + 8 ordered domain partials
-│   ├── services/                        # Firebase Master, BYOB Vault, Topper, Admin & Crash services
-│   ├── ui/                              # Brand & Firebase cloud UI panels/modals
+│   ├── services/                        # Firebase Master, Encrypted Vault, Topper, Admin, Crash & appDownloadService
+│   ├── ui/                              # Brand, Firebase cloud panels/modals & lazy Print Studio chunk
 │   ├── data/                            # Timetables, community sync, taxonomy & mastery tools
 │   ├── types/                           # Shared TypeScript interfaces
-│   └── utils/                           # Math sanitizer, safe storage, blueprint & theme helpers
+│   └── utils/                           # Math sanitizer, countdownShared, course/info pages, safe storage & theme helpers
+├── cloudflare-worker/                   # Cloudflare Worker R2 Content API + WhatsApp OTP (`cf:dev` / `cf:deploy`)
+├── cdn_content/ & cloudflare_r2_content/ # Gitignored local R2 staging mirrors (not committed)
 ├── public/
+│   ├── privacy-policy.html, about-us.html, terms.html, robots.txt
 │   └── store_screenshots.html           # 1080×1920 store screenshot generator (5 promo cards)
 ├── docs/store-screenshots/              # Pre-rendered 1080×1920 store PNGs (README gallery)
 ├── abhyasos-logo-512.svg / .png         # 1:1 AbhyasOS logo (SVG source + PNG exports) + abhyasos-logo-1x1.html viewer
@@ -115,7 +118,23 @@ cd android
 
 Do not commit keystores or signing passwords.
 
+### OTA Manifest Signing & Key Rotation
+
+- `OTA_MANIFEST_PRIVATE_KEY` (EC P-256 PKCS#8 PEM) lives **only** in CI secrets / owner vault (never commit).
+- `OTA_MANIFEST_PUBLIC_KEY` (EC P-256 SPKI PEM) is used by `sync-and-manifest.mjs --check` and embedded as X.509 base64 in `OtaBundleManager.OTA_MANIFEST_PUBLIC_KEY_B64`.
+- **Owner responsibility & rotation:** If the private key is lost or compromised, generate a new EC P-256 keypair, embed the new public key in `OtaBundleManager.kt`, update CI secrets, re-sign `ota_manifest.json` via `sync-and-manifest.mjs`, and ship an APK update with the new public key before serving manifests signed with the new private key.
+- **Worker secrets:** Set `META_WHATSAPP_TOKEN` (and optional `META_WHATSAPP_PHONE_ID`) via `wrangler secret put` in `cloudflare-worker/` — never store Meta tokens in Firestore or client code.
+
 ## Web Preview
+
+```bash
+npm install
+npm run build
+```
+
+- **Website Download-App UI:** Web visitors see both a dashboard card (`#btnWebDownloadApk`) and a compact persistent header button (`#btnHeaderDownloadApk`, `⬇ App`) powered by `src/services/appDownloadService.ts` (fetches latest `.apk` asset from GitHub Releases with a silent check + click/cooldown retry and releases-page fallback). Both are automatically hidden when `AndroidBridge` is present inside the installed Android app.
+- **Verification Report:** See [docs/VERIFICATION-ROUND5.md](docs/VERIFICATION-ROUND5.md) for full Round 5 gate outputs and CI/desktop commands.
+- **Bridge Audit:** `sync-and-manifest --check` enforces `BRIDGE AUDIT total=171 | called-from-JS=171 | alive-native-only=0 | truly-dead=0` (real JS invocations + bridge-sibling calls only).
 
 The root web preview uses Node.js and npm scripts:
 

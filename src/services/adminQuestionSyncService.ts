@@ -12,6 +12,7 @@ import { masterDb, verifyMasterAdminAuth, type MasterUserProfile } from './maste
 import { EXAM_TRACK_PACKS } from '../data/examTrackPacks';
 import { NEET_PYQ_SET, JEE_PYQ_SET } from '../data/competitivePyqSets';
 import { loadImportedQuestions, type BankQuestion } from './questionBankService';
+import { fetchEdgeContentJson } from './cloudflareContentService';
 
 export type QuestionSourceTag =
   | 'chapter_mcq'
@@ -222,6 +223,31 @@ export async function saveAdminQuestionOverride(
   const current = loadLocalQuestionOverrides();
   const sub = record.subjectId.trim();
   const qid = record.questionId.trim();
+
+  if (masterDb && profile) {
+    await verifyMasterAdminAuth(profile);
+    const safeDocId = `${sub}__${qid}`.replace(/[^a-zA-Z0-9_-]/g, '_').slice(0, 120);
+    await setDoc(
+      doc(masterDb, 'question_overrides', safeDocId),
+      {
+        subjectId: sub,
+        questionId: qid,
+        chapterId: record.chapterId,
+        question: record.question,
+        options: record.options,
+        optionsJson: JSON.stringify(record.options),
+        correctIndex: record.correctIndex,
+        explanation: record.explanation,
+        isCustom: record.isCustom,
+        updatedBy: profile.email,
+        updatedAt: serverTimestamp(),
+      },
+      { merge: true },
+    );
+  } else if (masterDb) {
+    await verifyMasterAdminAuth();
+  }
+
   current[sub] = current[sub] || {};
   current[sub][qid] = {
     ...record,
@@ -244,27 +270,6 @@ export async function saveAdminQuestionOverride(
     // ignore native errors
   }
 
-  if (masterDb && profile) {
-    await verifyMasterAdminAuth(profile);
-    const safeDocId = `${sub}__${qid}`.replace(/[^a-zA-Z0-9_-]/g, '_').slice(0, 120);
-    await setDoc(
-      doc(masterDb, 'question_overrides', safeDocId),
-      {
-        subjectId: sub,
-        questionId: qid,
-        chapterId: record.chapterId,
-        question: record.question,
-        options: record.options,
-        optionsJson: JSON.stringify(record.options),
-        correctIndex: record.correctIndex,
-        explanation: record.explanation,
-        isCustom: record.isCustom,
-        updatedBy: profile.email,
-        updatedAt: serverTimestamp(),
-      },
-      { merge: true },
-    );
-  }
   return current;
 }
 
@@ -349,7 +354,7 @@ export async function syncAllQuestionBanks(options?: {
 
         // Fetch all chapters in parallel (NO chapter limit)
         const chPayloads = await Promise.all(
-          sub.chapters.map((ch) => safeFetchJson<Record<string, unknown>>(`./notes_data/${ch.file}`)),
+          sub.chapters.map((ch) => fetchEdgeContentJson<Record<string, unknown>>(ch.file).catch(() => null)),
         );
         chPayloads.forEach((chData, idx) => {
           const chMeta = sub.chapters[idx];
@@ -430,7 +435,7 @@ export async function syncAllQuestionBanks(options?: {
         });
 
         // Practice Extra Bank (`notes_data/practice_bank/<subId>.json`)
-        const extra = await safeFetchJson<{ mcqs?: unknown[] }>(`./notes_data/practice_bank/${sub.id}.json`);
+        const extra = await fetchEdgeContentJson<{ mcqs?: unknown[] }>(`practice_bank/${sub.id}.json`).catch(() => null);
         if (extra && Array.isArray(extra.mcqs)) {
           extra.mcqs.forEach((rawM, qIdx) => {
             const m = (rawM || {}) as Record<string, unknown>;
@@ -502,7 +507,7 @@ export async function syncAllQuestionBanks(options?: {
     { file: 'jee-mathematics12', indexId: 'mathematics', label: 'JEE Mathematics 12', classTag: '12', exam: 'JEE' },
   ];
   for (const bank of NEETJEE_BANK_FILES) {
-    const data = await safeFetchJson<{ mcqs?: unknown[] }>(`./notes_data/neet_jee_bank/${bank.file}.json`);
+    const data = await fetchEdgeContentJson<{ mcqs?: unknown[] }>(`neet_jee_bank/${bank.file}.json`).catch(() => null);
     if (data && Array.isArray(data.mcqs)) {
       data.mcqs.forEach((rawM, qIdx) => {
         const m = (rawM || {}) as Record<string, unknown>;

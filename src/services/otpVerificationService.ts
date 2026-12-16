@@ -83,9 +83,13 @@ export function isValidOtpPhone(phone: string): boolean {
   return digits.length >= 11 && digits.length <= 15;
 }
 
-function readPending(): PendingOtp | null {
+function pendingKeyForSlot(slot: 'phone' | 'email'): string {
+  return `${PENDING_KEY}.${slot}`;
+}
+
+function readPending(slot: 'phone' | 'email' = 'phone'): PendingOtp | null {
   try {
-    const raw = localStorage.getItem(PENDING_KEY);
+    const raw = localStorage.getItem(pendingKeyForSlot(slot)) || localStorage.getItem(PENDING_KEY);
     if (!raw) return null;
     const parsed = JSON.parse(raw) as PendingOtp;
     if (!parsed || typeof parsed.codeHash !== 'string') return null;
@@ -95,10 +99,10 @@ function readPending(): PendingOtp | null {
   }
 }
 
-function writePending(pending: PendingOtp | null): void {
+function writePending(pending: PendingOtp | null, slot: 'phone' | 'email' = 'phone'): void {
   try {
-    if (pending) localStorage.setItem(PENDING_KEY, JSON.stringify(pending));
-    else localStorage.removeItem(PENDING_KEY);
+    if (pending) localStorage.setItem(pendingKeyForSlot(slot), JSON.stringify(pending));
+    else localStorage.removeItem(pendingKeyForSlot(slot));
   } catch {
     // storage unavailable — verification state simply does not persist
   }
@@ -134,13 +138,16 @@ export async function issueWhatsAppOtp(phone: string): Promise<OtpIssueResult> {
   const normalized = normalizePhoneDigits(trimmed);
   const code = randomOtpCode();
   const expiresAtMs = Date.now() + OTP_TTL_MS;
-  writePending({
-    phone: normalized,
-    channel: 'whatsapp',
-    codeHash: await sha256Hex(`${normalized}:${code}`),
-    expiresAtMs,
-    attemptsLeft: OTP_MAX_ATTEMPTS,
-  });
+  writePending(
+    {
+      phone: normalized,
+      channel: 'whatsapp',
+      codeHash: await sha256Hex(`${normalized}:${code}`),
+      expiresAtMs,
+      attemptsLeft: OTP_MAX_ATTEMPTS,
+    },
+    'phone',
+  );
   return {
     ok: true,
     channel: 'whatsapp',
@@ -164,10 +171,11 @@ export async function verifyOtpForIdentifier(
   identifier: string,
   code: string
 ): Promise<OtpVerifyResult> {
-  const pending = readPending();
+  const slot: 'phone' | 'email' = identifier.includes('@') ? 'email' : 'phone';
+  const pending = readPending(slot);
   if (!pending) return { ok: false, reason: 'no_pending' };
   if (Date.now() > pending.expiresAtMs) {
-    writePending(null);
+    writePending(null, slot);
     return { ok: false, reason: 'expired' };
   }
   const normalized = identifier;
@@ -178,13 +186,13 @@ export async function verifyOtpForIdentifier(
   if (candidate !== pending.codeHash) {
     const attemptsLeft = pending.attemptsLeft - 1;
     if (attemptsLeft <= 0) {
-      writePending(null);
+      writePending(null, slot);
       return { ok: false, reason: 'too_many_attempts', attemptsLeft: 0 };
     }
-    writePending({ ...pending, attemptsLeft });
+    writePending({ ...pending, attemptsLeft }, slot);
     return { ok: false, reason: 'wrong_code', attemptsLeft };
   }
-  writePending(null);
+  writePending(null, slot);
   try {
     localStorage.setItem(VERIFIED_PHONE_KEY, pending.phone);
   } catch {
@@ -220,13 +228,16 @@ export async function issueEmailOtp(email: string): Promise<EmailOtpResult> {
   }
   const code = randomOtpCode();
   const expiresAtMs = Date.now() + OTP_TTL_MS;
-  writePending({
-    phone: identifier,
-    channel: 'email',
-    codeHash: await sha256Hex(`${identifier}:${code}`),
-    expiresAtMs,
-    attemptsLeft: OTP_MAX_ATTEMPTS,
-  });
+  writePending(
+    {
+      phone: identifier,
+      channel: 'email',
+      codeHash: await sha256Hex(`${identifier}:${code}`),
+      expiresAtMs,
+      attemptsLeft: OTP_MAX_ATTEMPTS,
+    },
+    'email',
+  );
   return { ok: true, code, expiresAtMs };
 }
 
@@ -372,6 +383,8 @@ export async function deliverViaWhatsAppCloudApi(
   }
 }
 
+// OTP verified-flags in localStorage (VERIFIED_PHONE_KEY / VERIFIED_EMAIL_KEY) are
+// UI display hints only and MUST NEVER gate anything sensitive (auth, admin, vault, etc.).
 export function getVerifiedPhone(): string {
   try {
     return localStorage.getItem(VERIFIED_PHONE_KEY) || '';

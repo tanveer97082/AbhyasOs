@@ -1,3 +1,15 @@
+import {
+  renderCountdownCardHtml,
+  updateCountdownDom,
+} from './utils/countdownShared';
+import {
+  renderNoticesFilterChipsHtml,
+} from './utils/noticesUiShared';
+import {
+  GITHUB_RELEASES_WEB_URL,
+  fetchLatestGithubRelease,
+  triggerBrowserApkDownload,
+} from './services/appDownloadService';
 import type { DashboardChartsOptions } from './charts/dashboardCharts';
 import {
   getAvailableExamYears,
@@ -6,7 +18,6 @@ import {
   getActiveExamCalendar,
   type BsebOfficialNotice,
   type OfficialEbooksCatalog,
-  computeExamCountdown,
   getRollingSevenDayStreak,
   syncStreakFreezeShield,
   type StreakFreezeSyncResult,
@@ -31,10 +42,18 @@ import {
   pickDefaultTrackForProfile,
   inferStreamFromSubjects,
   isOfficialNoticeAutofetchEligible,
-  type ProfileGoalCategory,
-  type ProfileBoardId,
-  type ProfileStreamId,
 } from './utils/profileBuilderShared';
+import {
+  renderCourseProfileChangerHtml,
+  renderInfoPagesModalHtml,
+  type InfoPageId,
+} from './utils/courseAndInfoShared';
+import {
+  loadLocalLeaderboardConfig,
+  listenLeaderboardConfig,
+  saveLeaderboardConfig,
+  type LeaderboardDisplayConfig,
+} from './services/leaderboardConfigService';
 import {
   APP_FEATURES_CATALOG,
   FEATURE_CONTROL_SCOPES,
@@ -78,7 +97,6 @@ import {
   signOutMaster,
   ensureMasterUserProfile,
   isMasterAdminEmail,
-  savePersonalVaultConfigToMaster,
   saveDiagnosticConsentToMaster,
   updateMasterTopperMilestone,
   createExamRoom,
@@ -92,29 +110,32 @@ import {
   type MasterUserProfile,
   type UserRole,
 } from './services/masterFirebase';
-import type {
-  ProvisioningOutcome,
-  ProvisioningProgressEvent,
-} from './services/byobProvisioner';
 import {
   connectStudentVault,
   disconnectStudentVault,
-  getActiveStudentVaultDb,
   scheduleVaultProgressPush,
   pushVaultProgressNow,
   getActiveStudentVaultSnapshot,
   resetStudentVaultSnapshot,
   exportVaultBackupJson,
   parseVaultBackupJson,
-  saveEncryptedByobConfigLocally,
-  loadEncryptedByobConfigLocally,
-  clearEncryptedByobConfigLocally,
   syncVaultDiagnosticConsent,
   type StudentVaultSnapshot,
   type VaultBookmarkEntry,
   type VaultFocusLogEntry,
   type VaultTestHistoryEntry,
 } from './services/studentVaultService';
+import {
+  fetchEdgeContentJson,
+  getContentCdnConfigSync,
+  loadContentCdnConfig,
+  subscribeContentCdnConfig,
+  saveContentCdnConfig,
+  testCloudflareCdnHealth,
+  clearEdgeContentCache,
+  publishContentToCloudflare,
+  type ContentCdnConfig,
+} from './services/cloudflareContentService';
 import {
   computeRoadToTopperProgress,
   fetchAllIndiaTopperLeaderboard,
@@ -273,6 +294,7 @@ import type {
 import {
   sanitizeMathText,
   sanitizeMathHtml,
+  sanitizeHtmlAllowlist,
   esc,
   escMath,
   sanitizeHttpUrl,
@@ -374,8 +396,6 @@ const SEEN_NOTICES_KEY = 'bseb_seen_notices_v1';
 const DL_EBOOKS_KEY = 'bseb_downloaded_ebooks_v1';
 const SEEN_HISTORY_KEY = 'bseb_seen_history_v1';
 const ONBOARDING_DONE_KEY = 'bseb_onboarding_done';
-const GITHUB_LATEST_API = 'https://api.github.com/repos/tanveer97082/AbhyasOs/releases/latest';
-const GITHUB_RELEASES_WEB_URL = 'https://github.com/tanveer97082/AbhyasOs/releases/latest';
 
 // ==================== SMART ANTI-REPETITION HISTORY ENGINE ====================
 type SeenHistoryMap = Record<string, number>;
@@ -672,25 +692,26 @@ function loadCompletedChapters(): Record<string, number> {
     }
   };
   try {
+    absorb(localStorage.getItem(COMPLETED_CHAPTERS_KEY));
+  } catch {
+    // ignore storage errors
+  }
+  try {
     const bridge = (
       window as unknown as { AndroidBridge?: { getCompletedChaptersJson?: () => string } }
     ).AndroidBridge;
     if (bridge?.getCompletedChaptersJson) {
       absorb(bridge.getCompletedChaptersJson());
-      try {
-        localStorage.setItem(COMPLETED_CHAPTERS_KEY, JSON.stringify(result));
-      } catch {
-        // ignore storage errors
+      if (Object.keys(result).length > 0) {
+        try {
+          localStorage.setItem(COMPLETED_CHAPTERS_KEY, JSON.stringify(result));
+        } catch {
+          // ignore storage errors
+        }
       }
-      return result;
     }
   } catch {
     // ignore bridge errors on web
-  }
-  try {
-    absorb(localStorage.getItem(COMPLETED_CHAPTERS_KEY));
-  } catch {
-    // ignore storage errors
   }
   return result;
 }
@@ -1197,19 +1218,6 @@ function renderStudentAvatarSvg(avatarId: string, sizeClass = ''): string {
   `;
 }
 
-function getSubjectAccentColor(subjectId: string): string {
-  const map: Record<string, string> = {
-    biology: '#10B981',
-    physics: '#0EA5E9',
-    chemistry: '#8B5CF6',
-    mathematics: '#F59E0B',
-    english: '#F43F5E',
-    hindi: '#EA580C',
-    urdu: '#14B8A6',
-  };
-  return map[subjectId] || 'var(--brand)';
-}
-
 function renderSubjectIndicatorBadgeHtml(subjectId: string, useEn = false): string {
   const id = (subjectId || '').toLowerCase();
   const labels: Record<string, { en: string; hi: string }> = {
@@ -1225,13 +1233,6 @@ function renderSubjectIndicatorBadgeHtml(subjectId: string, useEn = false): stri
   const text = isUrduSubjectId(id) ? info.hi : useEn ? info.en : info.hi;
   const safeKey = labels[id] ? id : 'default';
   return `<span class="sub-ind-badge sub-ind-${safeKey}" aria-label="${esc(info.en)}"><span class="sub-ind-swatch" aria-hidden="true"></span>${esc(text)}</span>`;
-}
-
-function getTimeOfDayGreeting(): string {
-  const h = new Date().getHours();
-  if (h < 12) return ui('Good Morning', 'सुप्रभात');
-  if (h < 17) return ui('Good Afternoon', 'नमस्कार');
-  return ui('Good Evening', 'शुभ संध्या');
 }
 
 function loadSavedPrintState(settings: StoredSettings): PrintState {
@@ -1402,6 +1403,9 @@ const state = {
   inlinePrintBarOpen: false,
   settingsModalOpen: false,
   profileModalOpen: false,
+  courseChangerShowAll: false,
+  infoPagesModalOpen: false,
+  infoPageActive: 'privacy' as InfoPageId,
   forceStudentProfileView: false,
   profileToastText: '',
   profileDraft: {
@@ -1551,11 +1555,12 @@ const state = {
     lastOauthAccessToken: null as string | null,
     vaultSnapshot: getActiveStudentVaultSnapshot() as StudentVaultSnapshot,
     vaultSyncToast: '',
-    manualConfigOpen: false,
-    manualConfigDraft: '',
-    byobModalOpen: false,
-    byobProgress: null as ProvisioningProgressEvent | null,
-    byobOutcome: null as ProvisioningOutcome | null,
+    contentCdnConfig: getContentCdnConfigSync() as ContentCdnConfig,
+    contentCdnStatus: '',
+    contentCdnBusy: false,
+    contentCdnHealth: '',
+    leaderboardConfig: loadLocalLeaderboardConfig() as LeaderboardDisplayConfig,
+    leaderboardAdminStatus: '',
     topperModalOpen: false,
     topperTab: 'leaderboard' as 'leaderboard' | 'hard_mock' | 'notes',
     topperLoading: false,
@@ -1577,7 +1582,7 @@ const state = {
     mentorStudents: [] as MentorDistrictStudent[],
     mentorError: '',
     adminModalOpen: false,
-    adminTab: 'users' as 'users' | 'questions' | 'features' | 'megatest' | 'alerts' | 'aigen' | 'uninstall' | 'cloudotp' | 'studio' | 'roles' | 'crashes' | 'teamrooms',
+    adminTab: 'users' as 'users' | 'questions' | 'features' | 'leaderboard' | 'megatest' | 'alerts' | 'aigen' | 'uninstall' | 'cloudotp' | 'studio' | 'roles' | 'crashes' | 'teamrooms' | 'contentcdn',
     adminLoading: false,
     adminQSyncing: false,
     adminQSyncStatus: '',
@@ -2133,8 +2138,15 @@ function resolveSubjPoints(s: SubjectiveItem, useEn: boolean): string[] {
   return [];
 }
 
-async function fetchJson<T>(url: string): Promise<T> {
-  const res = await fetch(url);
+async function fetchJson<T>(url: string, timeoutMs = 10000): Promise<T> {
+  const ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+  const timer = ctrl ? window.setTimeout(() => ctrl.abort(), timeoutMs) : null;
+  let res: Response;
+  try {
+    res = await fetch(url, ctrl ? { signal: ctrl.signal } : undefined);
+  } finally {
+    if (timer !== null) window.clearTimeout(timer);
+  }
   if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
   const text = await res.text();
   try {
@@ -2212,8 +2224,8 @@ async function ensureSubjectLoaded(subjectId: string): Promise<SubjectFull> {
     try {
       const chapters = await Promise.all(
         summary.chapterSummaries.map((chapter) =>
-          fetchJson<ChapterModel>(
-            `./notes_data/${chapter.file || `${subjectId}/ch${String(chapter.id).padStart(2, '0')}.json`}`,
+          fetchEdgeContentJson<ChapterModel>(
+            `${chapter.file || `${subjectId}/ch${String(chapter.id).padStart(2, '0')}.json`}`,
           ),
         ),
       );
@@ -2233,7 +2245,7 @@ async function ensureModelPapersLoaded(): Promise<ModelPaper[]> {
   if (modelPapersInFlight) return modelPapersInFlight;
   modelPapersInFlight = (async () => {
     try {
-      state.modelPapers = await fetchJson<ModelPaper[]>('./notes_data/model_papers/index.json');
+      state.modelPapers = await fetchEdgeContentJson<ModelPaper[]>('model_papers/index.json');
       state.practiceSetsCatalogCache = null;
       return state.modelPapers;
     } finally {
@@ -2250,7 +2262,7 @@ async function ensureModelPaperLoaded(subjectId: string, paperId: string): Promi
     if (!inFlight) {
       inFlight = (async () => {
         try {
-          const loaded = await fetchJson<ModelPaper[]>(`./notes_data/model_papers/${subjectId}.json`);
+          const loaded = await fetchEdgeContentJson<ModelPaper[]>(`model_papers/${subjectId}.json`);
           state.modelPaperBanks.set(subjectId, loaded);
           return loaded;
         } finally {
@@ -2275,8 +2287,8 @@ async function ensurePracticeExtraBankLoaded(
   if (inFlight) return inFlight;
   const promise = (async () => {
     try {
-      const bank = await fetchJson<PracticeExtraSubjectBank>(
-        `./notes_data/practice_bank/${subjectId}.json`,
+      const bank = await fetchEdgeContentJson<PracticeExtraSubjectBank>(
+        `practice_bank/${subjectId}.json`,
       );
       state.practiceExtraBank[subjectId] = bank;
       return bank;
@@ -2301,14 +2313,6 @@ function getSelectedChapters(sub: SubjectFull): ChapterModel[] {
   }
   const single = sub.chapters.filter((ch) => ch.id === state.activeChapterId);
   return single.length ? single : sub.chapters.slice(0, 1);
-}
-
-function getActiveTabBarTitle(): string {
-  return 'AbhyasOS';
-}
-
-function getBrandMiniLogoSvg(): string {
-  return `<svg width="24" height="24" viewBox="0 0 108 108" aria-hidden="true" style="flex-shrink:0;border-radius:6px;box-shadow:0 1px 3px rgba(0,0,0,0.22);"><rect width="108" height="108" rx="20" fill="#0B5D56"/><path d="M54,18 L79,28 L79,54 C79,71 67,83 54,90 C41,83 29,71 29,54 L29,28 Z" fill="#0F766E" stroke="#F8FAFC" stroke-width="3"/><path d="M54,48 C48,44 41,44 36,46 L36,68 C42,66 48,66 54,70 Z" fill="#FFFFFF"/><path d="M54,48 C60,44 67,44 72,46 L72,68 C66,66 60,66 54,70 Z" fill="#E6FFFA"/><path d="M54,23 L56.8,31 L65,31.2 L58.4,36 L60.8,43.8 L54,39.2 L47.2,43.8 L49.6,36 L43,31.2 L51.2,31 Z" fill="#F59E0B"/></svg>`;
 }
 
 // ==================== A4 NOTES RENDERER ====================
@@ -2760,7 +2764,7 @@ function buildStructuredNotesHtml(chapter: ChapterModel, isUrdu = false, useEn =
       const slotId = `${state.activeSubjectId}-ch${chapter.id}-svg-${svgIdx++}`;
       const customImg = state.customDiagramImages.get(slotId);
       const visual = customImg
-        ? `<img class="ncert-photo" src="${customImg}" alt="NCERT Diagram" />`
+        ? `<img class="ncert-photo" src="${esc(customImg)}" alt="NCERT Diagram" />`
         : svgBlock;
       return `<div class="diagram-slot" data-section="diagrams" data-slot="${slotId}">${visual}</div>`;
     });
@@ -2963,7 +2967,9 @@ function extractChapterTopics(
   const topics: ChapterTopicSection[] = [];
   if (typeof document !== 'undefined') {
     const host = document.createElement('div');
-    host.innerHTML = notesHtml;
+    // P0-1: notesHtml embeds (sanitized) chapter HTML — re-run the allowlist at
+    // the sink so no path into this innerHTML can carry active markup.
+    host.innerHTML = sanitizeHtmlAllowlist(notesHtml);
 
     // 1. Primary path: official NCERT numbered sub-topic sections (<section class="ncert-subtopic">)
     const ncertSections = Array.from(host.querySelectorAll(':scope > section.ncert-subtopic, section.ncert-subtopic'));
@@ -3642,11 +3648,6 @@ function getDisplayStudentName(): string {
   return clean || 'Student';
 }
 
-function getDisplayStudentFirstName(): string {
-  const first = getDisplayStudentName().split(/\s+/).filter(Boolean)[0];
-  return first || 'Student';
-}
-
 function renderEbooksSubpageHtml(subjectId: string): string {
   const subs = getVisibleSubjects();
   const sub = subs.find((s) => s.id === subjectId) || state.subjectsIndex.find((s) => s.id === subjectId);
@@ -3869,13 +3870,14 @@ function renderNotesTabHtml(): string {
               const unitDoneCount = unitChapters.filter((ch) => isChapterCompleted(subSummary.id, ch.id)).length;
               const unitTitle = formatUnitHeading(u, isUrdu, useEn);
               return `
-                <div class="unit-accordion expanded ${isUrdu ? 'rtl-urdu urdu-text' : ''}" ${isUrdu ? 'dir="rtl" lang="ur"' : ''}>
-                  <div class="unit-acc-head">
+                <div class="unit-accordion ${expanded ? 'expanded' : ''} ${isUrdu ? 'rtl-urdu urdu-text' : ''}" ${isUrdu ? 'dir="rtl" lang="ur"' : ''}>
+                  <button type="button" class="unit-acc-head" data-toggle-notes-unit="${esc(u.id)}" aria-expanded="${expanded ? 'true' : 'false'}">
                     <div class="unit-acc-head-info">
                       <div class="unit-acc-title">${esc(unitTitle)}</div>
                       <div class="unit-acc-meta">${uiCount(unitChapters.length, 'Chapter', 'Chapters', 'अध्याय')}${u.bsebWeightage ? ` · ${esc(u.bsebWeightage)}` : ''}${unitDoneCount > 0 ? ` · <span class="ch-complete-inline">✓ ${unitDoneCount}/${unitChapters.length} ${isUrdu ? 'مکمل' : ui('Complete', 'पूर्ण')}</span>` : ''}</div>
                     </div>
-                  </div>
+                    <span class="unit-acc-chevron" aria-hidden="true">${expanded ? '▾' : '▸'}</span>
+                  </button>
                   <div class="unit-acc-body">
                           <div class="unit-full-row">
                             <button type="button" class="unit-full-pill" data-open-notes-unit="${esc(u.id)}">📖 ${ui('Full Unit', 'पूरी इकाई')}</button>
@@ -3915,6 +3917,7 @@ function renderNotesTabHtml(): string {
                                         ${renderSubjectIndicatorBadgeHtml(subSummary.id, useEn)}
                                         <span class="unit-ch-marks-meta">${esc(marksPillText)}</span>
                                       </div>
+                                      <button type="button" class="unit-ch-quiz-btn" data-start-chapter-quiz-sub="${esc(subSummary.id)}" data-start-chapter-quiz-ch="${ch.id}">${quizBtnLabel}</button>
                                     </div>
                                   </div>
                                 `;
@@ -4233,14 +4236,6 @@ function computeDashboardStats() {
     masteredQ: Math.max(mastered, totalSolved),
     streak: effectiveStreak,
   };
-}
-
-function getSubjectMasteredChaptersCount(subjectId: string): number {
-  let count = 0;
-  Object.values(state.analytics.chapterStats || {}).forEach((st) => {
-    if (st.subjectId === subjectId && st.total > 0) count++;
-  });
-  return count;
 }
 
 function computeWeakChapters() {
@@ -5712,7 +5707,6 @@ function renderRevisionTabHtml(): string {
   if (state.qrCardIdx >= cards.length) state.qrCardIdx = 0;
 
   const knownCount = cards.filter((c) => state.quickRev.cardMastery[c.id]?.status === 'known').length;
-  const reviseCount = cards.filter((c) => state.quickRev.cardMastery[c.id]?.status === 'revise').length;
   const mistakeCount = state.quickRev.mistakes.length;
   const dueQueue = buildDueTodayQueue();
   const dueTodayCount = dueQueue.length;
@@ -7124,25 +7118,6 @@ function getFrontPageRole(): string {
   return real;
 }
 
-function frontRoleLabel(role: string): string {
-  switch (role) {
-    case 'owner':
-      return '👑 Owner';
-    case 'admin':
-      return '🛡️ Admin';
-    case 'tutor':
-      return '👨‍🏫 Tutor';
-    case 'mentor':
-      return '🧭 Mentor';
-    case 'tester':
-      return '🧪 QA Tester';
-    case 'topper':
-      return '⭐ Verified Student';
-    default:
-      return '🎓 Student';
-  }
-}
-
 function readImportedBankCountBySubject(): Record<string, number> {
   try {
     const parsed = JSON.parse(
@@ -7510,6 +7485,79 @@ function renderRoleFrontPageHtml(role: string): string {
 let jeeOfficialFeedCache: JeeOfficialFeed | null = null;
 let neetOfficialFeedCache: JeeOfficialFeed | null = null;
 
+// ==================== WEBSITE: DOWNLOAD ANDROID APP (GitHub Releases) ====================
+let latestReleaseAutoChecked = false;
+let latestReleaseAutoCooldownUntil = 0;
+
+function ensureLatestReleaseLoadedSilent(): void {
+  if (
+    getNativeBridge() ||
+    state.latestRelease ||
+    state.updateChecking ||
+    latestReleaseAutoChecked ||
+    Date.now() < latestReleaseAutoCooldownUntil
+  ) {
+    return;
+  }
+  latestReleaseAutoChecked = true;
+  queueMicrotask(() => {
+    void (async () => {
+      state.updateChecking = true;
+      try {
+        const result = await fetchLatestGithubRelease();
+        if (result.ok) {
+          state.latestRelease = result.rel;
+          state.updateStatusText = `Release ${result.rel.tagName} found on GitHub Releases.`;
+        } else {
+          state.updateStatusText = result.message;
+          latestReleaseAutoChecked = false;
+          latestReleaseAutoCooldownUntil = Date.now() + 30_000;
+        }
+      } catch (err) {
+        state.updateStatusText = `Unable to reach GitHub API: ${String(err)}`;
+        latestReleaseAutoChecked = false;
+        latestReleaseAutoCooldownUntil = Date.now() + 30_000;
+      } finally {
+        state.updateChecking = false;
+        renderApp();
+      }
+    })();
+  });
+}
+
+function renderGetAndroidAppCardHtml(): string {
+  // Website visitors get a direct APK download; inside the Android app the
+  // native updater (settings / unified update popup) handles updates instead.
+  if (getNativeBridge()) return '';
+  ensureLatestReleaseLoadedSilent();
+  const rel = state.latestRelease;
+  const checking = state.updateChecking;
+  return `
+    <section class="settings-card" aria-label="${ui('Download the AbhyasOS Android App', 'AbhyasOS Android ऐप डाउनलोड करें')}" style="border:1px solid var(--brand);">
+      <h3 style="margin:0 0 5px;">📲 ${ui('Get the AbhyasOS Android App', 'AbhyasOS Android ऐप पाएं')}</h3>
+      <div style="font-size:12px;color:var(--muted);line-height:1.5;">
+        ${ui(
+          'Offline notes, timed CBT exams, AI/OCR tutor and the print studio — without needing the website every time. One signed universal APK for Android phones.',
+          'ऑफ़लाइन नोट्स, टाइम्ड CBT परीक्षा, AI/OCR ट्यूटर और प्रिंट स्टूडियो — हर बार वेबसाइट खोले बिना। Android फ़ोन के लिए एक साइन किया हुआ यूनिवर्सल APK।',
+        )}
+      </div>
+      ${
+        rel
+          ? `<div style="margin-top:8px;font-size:12px;font-weight:800;color:var(--ink);">${esc(rel.releaseName)} (${esc(rel.tagName)})${rel.publishedAt ? ` · ${esc(rel.publishedAt)}` : ''}</div>
+             <div style="font-size:11.6px;color:var(--brand);font-weight:700;margin-top:2px;">${esc(rel.apkName)} · ${formatFileBytes(rel.apkSizeBytes)} · Android 7.0+</div>`
+          : `<div style="margin-top:8px;font-size:11.6px;color:var(--muted);font-weight:700;">${checking ? ui('⏳ Checking latest release on GitHub…', '⏳ GitHub पर नवीनतम रिलीज़ जांची जा रही है…') : ''}</div>`
+      }
+      <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap;">
+        <button type="button" class="btn btn-primary btn-sm" style="flex:1;min-width:180px;" id="btnWebDownloadApk" ${checking && !rel ? 'disabled' : ''}>
+          ${checking && !rel ? `⏳ ${ui('Checking…', 'जांच हो रही…')}` : `⬇ ${ui('Download Android App (.apk)', 'Android ऐप डाउनलोड करें (.apk)')}${rel && rel.apkSizeBytes > 0 ? ` · ${formatFileBytes(rel.apkSizeBytes)}` : ''}`}
+        </button>
+        <a href="${esc(sanitizeHttpUrl(GITHUB_RELEASES_WEB_URL, GITHUB_RELEASES_WEB_URL))}" target="_blank" rel="noopener noreferrer" class="btn btn-sm" style="text-decoration:none;">${ui('All releases ↗', 'सभी रिलीज़ ↗')}</a>
+      </div>
+      <div style="font-size:11px;color:var(--muted);margin-top:6px;line-height:1.45;">${ui('After downloading, allow “Install via browser” if Android asks, then open the APK to install. Updates arrive later via in-app OTA + GitHub Releases.', 'डाउनलोड के बाद अगर Android पूछे तो “ब्राउज़र से इंस्टॉल” की अनुमति दें, फिर APK खोलकर इंस्टॉल करें।')}</div>
+    </section>
+  `;
+}
+
 function renderDashboardTabHtml(): string {
   const frontRole = getFrontPageRole();
   if (frontRole !== 'student' && frontRole !== 'topper') {
@@ -7528,7 +7576,6 @@ function renderDashboardTabHtml(): string {
     state.countdownSubjectId = countdownSlots[0].subjectId;
   }
   const activeSlot = countdownSlots.find((slot) => slot.subjectId === state.countdownSubjectId) || countdownSlots[0];
-  const cd = computeExamCountdown(activeSlot.examIso);
   const kpi = computeDashboardStats();
   const resumable = state.analytics.resumableTest;
   const chProg = getOverallChapterCompletionProgress();
@@ -7552,42 +7599,26 @@ function renderDashboardTabHtml(): string {
   }
 
   // 1. Live Subject-Wise Exam Countdown Card
-  html += `
-    <section class="countdown-card" aria-label="${ui('AbhyasOS Exam Countdown', 'AbhyasOS परीक्षा उल्टी गिनती')}">
-      <div class="countdown-head">
-        <div class="countdown-title">⏳ ${esc(activeTrack.shortName)} · ${ui(`Exam Countdown ${examCalendar.year}`, `परीक्षा काउंटडाउन ${examCalendar.year}`)}</div>
-        <div class="countdown-year-pills" role="group" aria-label="${ui('Exam Session Year', 'परीक्षा सत्र वर्ष')}">
-          ${availableExamYears
-            .filter((yr) => yr >= 2027)
-            .map((yr) => `<button type="button" class="countdown-year-btn ${yr === examCalendar.year ? 'active' : ''}" data-cd-year="${yr}">${yr}</button>`)
-            .join('')}
-        </div>
-        <div class="countdown-date-meta">${esc(isEn ? activeSlot.dateLabelEn : activeSlot.dateLabelHi)} · ${esc(isEn ? activeSlot.shiftEn : activeSlot.shiftHi)}</div>
-      </div>
-      <div class="countdown-digits" id="bsebCountdownDigits">
-        <div class="countdown-unit">
-          <div class="countdown-num" id="cdDays">${String(cd.days).padStart(2, '0')}</div>
-          <div class="countdown-lbl">${ui('DAYS', 'दिन')}</div>
-        </div>
-        <div class="countdown-unit">
-          <div class="countdown-num" id="cdHours">${String(cd.hours).padStart(2, '0')}</div>
-          <div class="countdown-lbl">${ui('HOURS', 'घंटे')}</div>
-        </div>
-        <div class="countdown-unit">
-          <div class="countdown-num" id="cdMins">${String(cd.mins).padStart(2, '0')}</div>
-          <div class="countdown-lbl">${ui('MINS', 'मिनट')}</div>
-        </div>
-      </div>
-      <div class="countdown-sub-strip" role="tablist" aria-label="${ui('Exam Subject Timetable', 'परीक्षा विषय समय-सारणी')}">
-        ${countdownSlots
-          .map((slot) => {
-            const lbl = isEn ? slot.labelEn : slot.labelHi;
-            return `<button type="button" class="countdown-sub-btn ${slot.subjectId === activeSlot.subjectId ? 'active' : ''}" data-cd-sub="${esc(slot.subjectId)}">${esc(lbl)}</button>`;
-          })
-          .join('')}
-      </div>
-    </section>
-  `;
+  html += renderCountdownCardHtml({
+    year: examCalendar.year,
+    availYears: availableExamYears.filter((yr) => yr >= 2027),
+    activeSlot,
+    pills: countdownSlots,
+    selectedSubjectId: activeSlot.subjectId,
+    useEn: isEn,
+    daysId: 'cdDays',
+    hoursId: 'cdHours',
+    minsId: 'cdMins',
+    kickerText: `${activeTrack.shortName} · ${ui(`Exam Countdown ${examCalendar.year}`, `परीक्षा काउंटडाउन ${examCalendar.year}`)}`,
+    yearAriaLabel: ui('Exam Session Year', 'परीक्षा सत्र वर्ष'),
+    daysLabel: ui('DAYS', 'दिन'),
+    hoursLabel: ui('HOURS', 'घंटे'),
+    minsLabel: ui('MINS', 'मिनट'),
+    padDays: true,
+  });
+
+  // 1B. Download Android App (website visitors — direct APK from GitHub Releases; hidden inside the app)
+  html += renderGetAndroidAppCardHtml();
 
   // 2A. Team Test hub (prominent, outside deep cards — visible for every track)
   if (isFeatureActive('practice_tests')) {
@@ -8612,7 +8643,7 @@ async function buildQuestionPoolSession(
       const bank = state.modelPaperBanks.get(subjectId);
       const papers =
         bank ||
-        (await fetchJson<ModelPaper[]>(`./notes_data/model_papers/${subjectId}.json`).then((arr) => {
+        (await fetchEdgeContentJson<ModelPaper[]>(`model_papers/${subjectId}.json`).then((arr) => {
           state.modelPaperBanks.set(subjectId, arr);
           return arr;
         }));
@@ -8890,21 +8921,6 @@ function requestLaunchExamSession(session: ActiveTestSession, bypassPreCheck = f
   state.examInstructionsAck = true;
   state.testHistoryHubOpen = false;
   state.reviewingHistoryId = null;
-  renderApp();
-}
-
-function requestLaunchSprintWithShield(subjectId: string, chapterIds: number[]): void {
-  state.examEnvStatus = readExamEnvironmentStatus();
-  state.examOfflineHelpVisible = false;
-  state.examInstructionsAck = true;
-  state.pendingExamSession = null;
-  const sub = state.subjectsIndex.find((x) => x.id === subjectId);
-  const subLbl = sub ? (state.settings.studyMedium === 'en' ? sub.nameEnglish : sub.nameHindi) : subjectId;
-  state.pendingSprintLaunch = {
-    subjectId,
-    chapterIds,
-    title: `⚡ ${ui('Quick Revision 10Q Sprint', 'क्विक रिवीज़न 10Q स्प्रिंट')} · ${subLbl}`,
-  };
   renderApp();
 }
 
@@ -11752,15 +11768,6 @@ function renderSettingsModalHtml(): string {
     ? `OTA Bundle: ${state.appVersion.otaBundleVersion}${state.appVersion.otaFileCount ? ` · ${state.appVersion.otaFileCount} files` : ''}`
     : ui('OTA Bundle: Offline Bundled', 'OTA बंडल: ऑफ़लाइन बंडल्ड');
 
-  const mediumLabel = s.studyMedium === 'en' ? 'English Medium' : 'हिंदी माध्यम (Hindi Medium)';
-  const enabledNames = state.subjectsIndex
-    .filter((sub) => s.enabledSubjects.includes(sub.id))
-    .map((sub) => formatSubjectDisplayName(sub));
-  const subjectsSummary =
-    enabledNames.length <= 3
-      ? enabledNames.join(', ')
-      : `${enabledNames.length} ${ui('Subjects Active', 'सक्रिय विषय')} (${enabledNames.slice(0, 2).join(', ')}…)`;
-
   const selectedTier = state.aiModelTier || s.aiModelTier || 'lite';
   const tierSizeMb = selectedTier === 'standard' ? 350 : 180;
   const tierShortLabel = selectedTier === 'standard' ? ui('Standard (~350 MB)', 'स्टैंडर्ड (~350 MB)') : ui('Ultra-Fast Lite (~180 MB)', 'अल्ट्रा-फ़ास्ट लाइट (~180 MB)');
@@ -12348,7 +12355,6 @@ function closeAllOverlays(): void {
   state.screenCrop.active = false;
   if (state.floatingAiOpen) state.floatingAiMinimized = true;
   state.fb.adminModalOpen = false;
-  state.fb.byobModalOpen = false;
   state.fb.topperModalOpen = false;
   state.fb.mentorModalOpen = false;
   state.fb.inspectorOpen = false;
@@ -12403,7 +12409,6 @@ function closeActiveOverlay(): boolean {
     state.pendingSprintLaunch ||
     state.topicRecallGate ||
     state.fb.adminModalOpen ||
-    state.fb.byobModalOpen ||
     state.fb.topperModalOpen ||
     state.fb.mentorModalOpen ||
     state.fb.inspectorOpen ||
@@ -12449,7 +12454,6 @@ function syncOverlayScrollLockAndFocus(): void {
       state.chapterQuizModalOpen ||
       state.topicRecallGate ||
       state.screenCrop.active ||
-      state.fb.byobModalOpen ||
       state.fb.topperModalOpen ||
       state.fb.mentorModalOpen ||
       state.fb.adminModalOpen ||
@@ -12842,6 +12846,8 @@ async function startOwnUninstallLockListener(): Promise<void> {
   if (!uid) return;
   uninstallLockListenerStarted = true;
   const svc = await import('./services/uninstallCloudService');
+  if (!uninstallLockListenerStarted || state.fb.profile?.uid !== uid) return;
+  try { unsubOwnUninstallLock?.(); } catch { /* ignore */ }
   unsubOwnUninstallLock = svc.listenOwnUninstallLock(uid, (lock) => {
     if (!lock) return;
     const status = String(lock.status || '');
@@ -12951,6 +12957,8 @@ async function startAuthSettingsListener(): Promise<void> {
   if (authSettingsListenerStarted || !state.fb.profile?.uid) return;
   authSettingsListenerStarted = true;
   const svc = await import('./services/authConfigService');
+  if (!authSettingsListenerStarted || !state.fb.profile?.uid) return;
+  try { unsubAuthSettings?.(); } catch { /* ignore */ }
   unsubAuthSettings = svc.listenAuthSettings((settings) => {
     const prevWhatsOn = state.fb.authSettings?.whatsappOtpEnabled === true;
     state.fb.authSettings = settings;
@@ -12967,6 +12975,8 @@ async function startCustomRolesListener(): Promise<void> {
   if (customRolesListenerStarted || !state.fb.profile?.uid) return;
   customRolesListenerStarted = true;
   const svc = await import('./services/roleBuilderService');
+  if (!customRolesListenerStarted || !state.fb.profile?.uid) return;
+  try { unsubCustomRoles?.(); } catch { /* ignore */ }
   unsubCustomRoles = svc.listenCustomRoles((roles) => {
     const signature = roles.map((r) => `${r.roleId}:${r.name}`).join('|');
     state.fb.customRoles = roles as unknown as Array<Record<string, unknown>>;
@@ -13038,6 +13048,8 @@ async function startFeatureControlsListener(): Promise<void> {
     // ignore native read errors
   }
   const svc = await import('./services/featureControlService');
+  if (!featureControlsListenerStarted || !state.fb.profile?.uid) return;
+  try { unsubFeatureControls?.(); } catch { /* ignore */ }
   unsubFeatureControls = svc.listenFeatureControls((cfg) => {
     const prevSig = JSON.stringify(state.featureControls.scopes || {});
     state.featureControls = cfg;
@@ -13065,6 +13077,8 @@ async function startUpdateRouterListener(): Promise<void> {
     // browser preview — OEM stays unknown, router stays hidden
   }
   const svc = await import('./services/updateRouterService');
+  if (!updateRouterListenerStarted || !state.fb.profile?.uid) return;
+  try { unsubUpdateRouter?.(); } catch { /* ignore */ }
   unsubUpdateRouter = svc.listenUpdateRouterConfig((cfg) => {
     const prev = state.fb.updateRouterConfig;
     state.fb.updateRouterConfig = cfg;
@@ -13337,6 +13351,18 @@ function renderStudentProfileModalHtml(): string {
           </div>
         </div>
 
+        <!-- PW-Style Course & Class Profile Changer -->
+        <div class="settings-card">
+          ${renderCourseProfileChangerHtml({
+            isEn: state.settings.studyMedium === 'en',
+            activeClassLevel: d.classLevel,
+            activeBoard: d.board,
+            activeTrackId: d.targetTrackId || state.activeTrackId,
+            activeStream: normalizeProfileStream(d.stream),
+            showAllCourses: state.courseChangerShowAll,
+          })}
+        </div>
+
         <!-- Edit Name, District & Study Avatar -->
         <div class="settings-card">
           <div class="settings-card-head">
@@ -13511,176 +13537,47 @@ function renderStudentProfileModalHtml(): string {
   `;
 }
 
+let printStudioModalModule: typeof import('./ui/printStudioModal') | null = null;
+let printStudioModalLoading = false;
+
 function renderPrintStudioModalHtml(): string {
-  const p = state.print;
-  const isLand = p.orientation === 'landscape';
+  if (!state.printModalOpen) return '';
+  if (!printStudioModalModule) {
+    if (!printStudioModalLoading) {
+      printStudioModalLoading = true;
+      void import('./ui/printStudioModal')
+        .then((mod) => {
+          printStudioModalModule = mod;
+        })
+        .finally(() => {
+          printStudioModalLoading = false;
+          if (state.printModalOpen) renderApp();
+        });
+    }
+    return `<div class="modal-backdrop open" id="printModalBackdrop"><div class="print-modal pdf-builder-drawer" role="dialog" aria-label="${ui('Custom A4 PDF Builder', 'कस्टम A4 PDF स्टूडियो')}"><div class="pdf-builder-header"><div class="modal-title">📄 ${ui('Loading Print Studio…', 'प्रिंट स्टूडियो लोड हो रहा है…')}</div><button type="button" class="modal-close" id="btnClosePrintModal" aria-label="${ui('Close', 'बंद करें')}">✕</button></div></div></div>`;
+  }
   const subs = getVisibleSubjects();
   const subSummary = subs.find((s) => s.id === state.activeSubjectId) || subs[0];
   const isUrdu = subSummary ? isUrduSubjectId(subSummary.id) : false;
   const useEn = subSummary ? useEnglishFor(subSummary.id) : false;
-  const subLabel = subSummary
-    ? isUrdu
-      ? subSummary.nameHindi
-      : useEn
-        ? subSummary.nameEnglish
-        : subSummary.nameHindi
-    : ui('Subject', 'विषय');
-
-  const scopeMode = state.pdfBuilderScope || 'book';
-  const checkedUnits = state.pdfBuilderUnitIds;
-  const totalBookCh = subSummary?.chapterSummaries.length || 0;
-  const boardVviChecked = Boolean(p.includeVvi || p.includeShortPyqs || p.includeLongPyqs);
-  const mcqsChecked = Boolean(p.includeObjectivePyqs);
-  const includeAnswerKeyAtEnd = !p.hideAnswers;
-  const activeUnitIdsForSub = new Set((subSummary?.units || []).map((u) => u.id));
-  const validCheckedUnitsCount = Array.from(checkedUnits).filter((id) => activeUnitIdsForSub.has(id)).length;
-  const selectedSectionsCount = [
-    p.includeTheory,
-    p.includeTables,
-    p.includeDiagrams,
-    p.includeSolvedExamples,
-    boardVviChecked,
-    mcqsChecked,
-  ].filter(Boolean).length;
-  const exportDisabled = selectedSectionsCount === 0 || (scopeMode === 'units' && validCheckedUnitsCount === 0);
-
-  // Calculate custom chapter/topic summary
-  const customChCount =
-    state.activeSelectedChapterIds.size > 0
-      ? state.activeSelectedChapterIds.size
-      : state.activeScope === 'single'
-        ? 1
-        : totalBookCh;
-  const customTopicCount = state.activeSelectedTopicIds.size;
-
-  const unitsChecklistHtml =
-    scopeMode === 'units' && subSummary
-      ? `<div class="pdf-unit-checklist">
-           ${subSummary.units
-             .map((u) => {
-               const checked = checkedUnits.has(u.id);
-               const uTitle = formatUnitHeading(u, isUrdu, useEn);
-               return `
-                 <label class="pdf-unit-item ${checked ? 'checked' : ''}">
-                   <input type="checkbox" data-pdf-unit-check="${esc(u.id)}" ${checked ? 'checked' : ''} />
-                   <span class="pdf-unit-item-title">${esc(uTitle)}</span>
-                   <span class="pdf-unit-item-meta">${u.chapterIds.length} ${ui('Ch', 'अध्याय')}</span>
-                 </label>
-               `;
-             })
-             .join('')}
-         </div>`
-      : '';
-
-  const customPickerRowHtml =
-    scopeMode === 'custom'
-      ? `<div class="pdf-custom-scope-card">
-           <div class="pdf-custom-scope-info">
-             <strong>${uiCount(customChCount, 'Chapter', 'Chapters', 'अध्याय')}${customTopicCount > 0 ? ` · ${uiCount(customTopicCount, 'Topic', 'Topics', 'टॉपिक')}` : ''}</strong>
-             <span>${ui('Strictly locked to', 'केवल चयनित विषय:')} ${esc(subLabel)}</span>
-           </div>
-           <button type="button" class="btn btn-sm" id="btnPdfPickCustomTopics">✏️ ${ui('Select Chapters / Topics', 'अध्याय / टॉपिक चुनें')}</button>
-         </div>`
-      : '';
-
-  return `
-    <div class="modal-backdrop ${state.printModalOpen ? 'open' : ''}" id="printModalBackdrop">
-      <div class="print-modal pdf-builder-drawer" role="dialog" aria-label="${ui('Custom A4 PDF Builder', 'कस्टम A4 PDF स्टूडियो')}">
-        <div class="pdf-builder-header">
-          <div class="pdf-builder-title-wrap">
-            <div class="modal-title">📄 ${ui('Custom A4 PDF Builder', 'कस्टम A4 PDF स्टूडियो')}</div>
-            <div class="pdf-builder-sub-row">
-              ${subSummary ? renderSubjectIndicatorBadgeHtml(subSummary.id, useEn) : ''}
-              <span>${esc(subLabel)} · ${uiCount(totalBookCh, 'Chapter', 'Chapters', 'अध्याय')}</span>
-            </div>
-          </div>
-          <button type="button" class="modal-close" id="btnClosePrintModal" aria-label="${ui('Close', 'बंद करें')}">✕</button>
-        </div>
-
-        <div class="pdf-builder-scroll">
-          <div class="studio-group">
-            <div class="studio-lbl"><span>1. ${ui('Content Scope', 'सामग्री का दायरा')}</span></div>
-            <div class="pdf-scope-pills">
-              <button type="button" class="opt-chip-btn ${scopeMode === 'book' ? 'active' : ''}" data-pdf-scope="book">📚 ${ui('Full Subject Book', 'पूरी पुस्तक')}</button>
-              <button type="button" class="opt-chip-btn ${scopeMode === 'units' ? 'active' : ''}" data-pdf-scope="units">📑 ${ui('Specific Unit(s)', 'चुनी इकाई')}</button>
-              <button type="button" class="opt-chip-btn ${scopeMode === 'custom' ? 'active' : ''}" data-pdf-scope="custom">🎯 ${ui('Selected Chapters / Topics', 'चुने अध्याय / टॉपिक')}</button>
-            </div>
-            ${unitsChecklistHtml}
-            ${customPickerRowHtml}
-          </div>
-
-          <div class="studio-group">
-            <div class="studio-lbl">
-              <span>2. ${ui('Required Sections Checklist', 'PDF में शामिल करने वाले भाग')}</span>
-              <span class="pdf-sec-count-badge">${selectedSectionsCount}/6</span>
-            </div>
-            <div class="pdf-section-checklist">
-              <label class="pdf-check-card ${p.includeTheory ? 'checked' : ''}">
-                <input type="checkbox" id="chkPdfTheory" ${p.includeTheory ? 'checked' : ''} />
-                <span class="pdf-check-text">${ui('NCERT Core Theory & Definitions', 'NCERT मुख्य थ्योरी व परिभाषाएँ')}</span>
-              </label>
-              <label class="pdf-check-card ${p.includeTables ? 'checked' : ''}">
-                <input type="checkbox" id="chkPdfTables" ${p.includeTables ? 'checked' : ''} />
-                <span class="pdf-check-text">${ui('Key Formulas, Laws & Summary Tables', 'प्रमुख सूत्र, नियम व सारांश तालिकाएँ')}</span>
-              </label>
-              <label class="pdf-check-card ${p.includeDiagrams ? 'checked' : ''}">
-                <input type="checkbox" id="chkPdfDiagrams" ${p.includeDiagrams ? 'checked' : ''} />
-                <span class="pdf-check-text">${ui('Labeled SVG Diagrams', 'नामांकित SVG चित्र (Diagrams)')}</span>
-              </label>
-              <label class="pdf-check-card ${p.includeSolvedExamples ? 'checked' : ''}">
-                <input type="checkbox" id="chkPdfSolvedExamples" ${p.includeSolvedExamples ? 'checked' : ''} />
-                <span class="pdf-check-text">${ui('NCERT Solved Examples & In-Text Questions', 'NCERT हल उदाहरण व पाठ्यनिहित प्रश्न')}</span>
-              </label>
-              <label class="pdf-check-card ${boardVviChecked ? 'checked' : ''}">
-                <input type="checkbox" id="chkPdfBoardVvi" ${boardVviChecked ? 'checked' : ''} />
-                <span class="pdf-check-text">${ui('Board VVI Short (2M) & Long (5M) Answers', 'बोर्ड VVI लघु (2M) व दीर्घ (5M) उत्तर')}</span>
-              </label>
-              <label class="pdf-check-card ${mcqsChecked ? 'checked' : ''}">
-                <input type="checkbox" id="chkPdfMcqs" ${mcqsChecked ? 'checked' : ''} />
-                <span class="pdf-check-text">${ui('Chapter MCQs & PYQs', 'अध्याय वस्तुनिष्ठ (MCQs) व PYQs')}</span>
-              </label>
-              ${
-                mcqsChecked
-                  ? `<label class="pdf-check-subcard ${includeAnswerKeyAtEnd ? 'checked' : ''}">
-                       <input type="checkbox" id="chkPdfAnswerKeyEnd" ${includeAnswerKeyAtEnd ? 'checked' : ''} />
-                       <span>${ui('Include Answer Key at End', 'अंत में उत्तर कुंजी (Answer Key) शामिल करें')}</span>
-                     </label>`
-                  : ''
-              }
-            </div>
-            ${
-              selectedSectionsCount === 0
-                ? `<div class="pdf-validation-hint">${ui('Select at least 1 section above to build your A4 PDF.', 'A4 PDF बनाने के लिए ऊपर से कम से कम 1 भाग चुनें।')}</div>`
-                : ''
-            }
-          </div>
-
-          <div class="studio-group" style="margin-bottom:0;">
-            <div class="studio-lbl"><span>3. ${ui('Print Layout', 'प्रिंट लेआउट')}</span></div>
-            <div class="pdf-layout-grid">
-              <div class="btn-row btn-row-2">
-                <button type="button" class="opt-chip-btn ${!isLand ? 'active' : ''}" data-orient="portrait">📄 ${ui('Portrait', 'पोर्ट्रेट')}</button>
-                <button type="button" class="opt-chip-btn ${isLand ? 'active' : ''}" data-orient="landscape">🖼️ ${ui('Landscape', 'लैंडस्केप')}</button>
-              </div>
-              <div class="btn-row btn-row-2">
-                <button type="button" class="opt-chip-btn ${p.columnCount === 1 ? 'active' : ''}" data-cols="1">${ui('1 Column', '1 कॉलम')}</button>
-                <button type="button" class="opt-chip-btn ${p.columnCount >= 2 ? 'active' : ''}" data-cols="2">${ui('2 Columns', '2 कॉलम')}</button>
-              </div>
-              <div class="btn-row btn-row-2">
-                <button type="button" class="opt-chip-btn ${p.inkMode !== 'bw' ? 'active' : ''}" data-ink="full">🎨 ${ui('Full Color', 'पूर्ण रंग')}</button>
-                <button type="button" class="opt-chip-btn ${p.inkMode === 'bw' ? 'active' : ''}" data-ink="bw">🖨️ ${ui('Ink-Saver B&W', 'इंक-सेवर B&W')}</button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="pdf-builder-footer">
-          <button type="button" class="btn btn-primary" id="btnModalExportPdf" ${exportDisabled ? 'disabled' : ''}>📥 ${ui('Generate & Download A4 PDF', 'A4 PDF बनाएँ व डाउनलोड करें')}</button>
-          <button type="button" class="btn btn-ok" id="btnModalSharePdf" ${exportDisabled ? 'disabled' : ''}>📤 ${ui('Share PDF', 'PDF शेयर करें')}</button>
-        </div>
-      </div>
-    </div>
-  `;
+  const subLabel = subSummary ? subSummary.nameHindi : ui('Subject', 'विषय');
+  return printStudioModalModule.renderPrintStudioModalHtml({
+    print: state.print,
+    printModalOpen: state.printModalOpen,
+    pdfBuilderScope: state.pdfBuilderScope || 'book',
+    pdfBuilderUnitIds: state.pdfBuilderUnitIds,
+    activeSelectedChapterIds: state.activeSelectedChapterIds,
+    activeScope: state.activeScope,
+    activeSelectedTopicIds: state.activeSelectedTopicIds,
+    subSummary,
+    isUrdu,
+    useEn,
+    subLabel,
+    ui,
+    uiCount,
+    formatUnitHeading,
+    renderSubjectIndicatorBadgeHtml,
+  });
 }
 
 // ==================== THEME-AWARE CUSTOM BOTTOM-SHEET PICKER ====================
@@ -14658,36 +14555,30 @@ function renderUnifiedUpdateModalHtml(): string {
 }
 
 // ==================== FLOATING AI EXPLAINER + OCR ("AASAN BHASHA TUTOR") ====================
+/* eslint-disable no-unused-vars -- TypeScript interface method parameter names are documentation */
 interface NativeAndroidBridge {
   getAppVersionInfo?: () => string;
   syncAppTheme?: (themeId: string, statusBarHex: string, isLightTheme: boolean) => string;
   setThemeMode?: (mode: string) => string;
-  cycleStudyTheme?: () => string;
   toggleFloatingAiTutor?: (action?: string) => void;
   openSettings?: () => void;
   isFloatingAiBubbleEnabled?: () => boolean;
   setFloatingAiBubbleEnabled?: (enabled: boolean) => void;
   speakText?: (text: string, langCode?: string, rate?: number) => void;
   stopSpeaking?: () => void;
-  stopTts?: () => void;
-  isSpeaking?: () => boolean;
   getCustomFlashcardsJson?: () => string;
   saveCustomFlashcardsJson?: (json: string) => void;
   downloadOfflineAiModel?: (action?: string, tierId?: string) => void;
   getOfflineAiModelStatus?: () => string;
   getAiModelStatus?: () => string;
   downloadAiModel?: (variant?: string) => void;
-  generateAiResponse?: (prompt: string, contextJson?: string) => string;
   getAiModelTier?: () => string;
   setAiModelTier?: (tierId: string) => void;
   explainInAasanBhasha?: (text: string, medium: string, requestId: string) => void;
   captureAndRecognizeAnswer?: (callbackId?: string) => void;
-  capturePhotoOcr?: (langOrCallbackId?: string, lang?: string) => void;
-  pickGalleryOcr?: (langOrCallbackId?: string, lang?: string) => void;
   captureScreenAreaOcr?: (leftRatio: number, topRatio: number, widthRatio: number, heightRatio: number) => void;
   getStudentName?: () => string;
   setStudentName?: (name: string) => void;
-  setStudentAvatar?: (avatarId: string) => void;
   openStudentProfile?: () => void;
   getTargetBoardScore?: () => number;
   setTargetBoardScore?: (score: number) => void;
@@ -14703,12 +14594,8 @@ interface NativeAndroidBridge {
   setFocusShieldConfig?: (enabled: boolean, blockInsta: boolean, blockYt: boolean, autoTimer: boolean) => string;
   setFocusShieldBlockYtEntertainment?: (enabled: boolean) => string;
   setFocusShieldPin?: (rawPin: string) => boolean;
-  hasFocusShieldPin?: () => boolean;
   openFocusShieldAccessibilitySettings?: () => void;
-  openFocusShieldSettings?: () => void;
   setFocusTimerActive?: (active: boolean) => void;
-  getOtaReleaseInfoJson?: () => string;
-  getInstalledOtaVersion?: () => string;
   getUpdateRouterConfigJson?: () => string;
   getDeviceOemInfo?: () => string;
   openOemStoreUpdate?: (storePackage: string, storeDeepLink: string) => void;
@@ -14716,17 +14603,11 @@ interface NativeAndroidBridge {
   getNativeFocusReport?: () => string;
   getPhoneFocusState?: () => string;
   openPhoneFocusSettings?: () => void;
-  openPhoneFocusPanel?: () => void;
   isUninstallProtectionActive?: () => boolean;
   enableUninstallProtection?: (adminPinHash: string, approvalUid?: string) => void;
   requestAdminUninstallApproval?: (enteredPinOrToken: string) => boolean;
   releaseUninstallProtectionNatively?: () => void;
-  getCachedCloudVaultJson?: () => string;
-  saveByobVaultConfig?: (configJson?: string) => boolean;
-  getByobVaultStatusJson?: () => string;
-  getByobVaultConfigJson?: () => string;
-  clearByobVaultConfig?: () => boolean;
-  getLocalVaultKeyB64?: () => string;
+  // Legacy BYOB bridge methods removed (replaced by studentVaultService local AES-GCM + master cloud sync).
   getBookmarksJson?: () => string;
   getCompletedChaptersJson?: () => string;
   evaluateSubjectiveAnswer?: (
@@ -14743,9 +14624,8 @@ interface NativeAndroidBridge {
   renderEbookPdfPage?: (ebookId: string, pageIndex: number, scale: number, nightMode?: boolean) => string;
   closeEbookPdfSession?: () => boolean;
   fetchOfficialBsebNotices?: () => string;
+  fetchOfficialBsebNoticesAsync?: (callbackId: string) => void;
   applyOtaUpdate?: () => void;
-  shareInstalledApk?: () => void;
-  shareOfflineApk?: () => void;
   saveSilentPdf?: (html?: string, fileName?: string) => void;
   exportPdfReport?: (title?: string) => void;
   printActiveWebView?: (title?: string) => void;
@@ -14762,7 +14642,6 @@ interface NativeAndroidBridge {
   enableDndNow?: () => void;
   toggleDndMode?: () => void;
   syncCompletedTestsCount?: (count: number) => void;
-  openTestHistoryHub?: () => void;
   startVoiceDictation?: (callbackIdOrLang: string, langCode?: string) => void;
   stopVoiceDictation?: () => void;
   getStudentIdentityJson?: () => string;
@@ -14776,8 +14655,8 @@ interface NativeAndroidBridge {
   applyOnboardingWizardJson?: (wizardJson: string) => void;
   getFeatureControlsJson?: () => string;
   setFeatureControlsJson?: (json: string) => void;
-  isOfficialNoticeAutofetchEligible?: () => boolean;
 }
+/* eslint-enable no-unused-vars */
 
 function getNativeBridge(): NativeAndroidBridge | undefined {
   const win = window as unknown as {
@@ -16081,6 +15960,38 @@ function registerNativeAiCallbacks(): void {
   };
 }
 
+function createNativeNoticeFetcher(bridge: NativeAndroidBridge | null | undefined): (() => Promise<string>) | undefined {
+  if (!bridge) return undefined;
+  if (typeof bridge.fetchOfficialBsebNoticesAsync === 'function') {
+    return () =>
+      new Promise<string>((resolve) => {
+        const cbId = `bseb_notice_${Date.now()}_${Math.random().toString(36).slice(2, 8)}`;
+        const w = window as unknown as {
+          onNativeOfficialBsebNoticesResult?: (id: string, json: string) => void;
+        };
+        const prev = w.onNativeOfficialBsebNoticesResult;
+        const timer = window.setTimeout(() => {
+          w.onNativeOfficialBsebNoticesResult = prev;
+          resolve(typeof bridge.fetchOfficialBsebNotices === 'function' ? bridge.fetchOfficialBsebNotices() : '[]');
+        }, 15_000);
+        w.onNativeOfficialBsebNoticesResult = (id: string, json: string) => {
+          if (id !== cbId) {
+            prev?.(id, json);
+            return;
+          }
+          window.clearTimeout(timer);
+          w.onNativeOfficialBsebNoticesResult = prev;
+          resolve(json || '[]');
+        };
+        bridge.fetchOfficialBsebNoticesAsync!(cbId);
+      });
+  }
+  if (typeof bridge.fetchOfficialBsebNotices === 'function') {
+    return async () => bridge.fetchOfficialBsebNotices!();
+  }
+  return undefined;
+}
+
 async function loadOfficialNotices(forceSync = false): Promise<void> {
   const scope = getActiveStudentProfileScope();
   if (!isNoticeAutofetchActive()) {
@@ -16093,10 +16004,7 @@ async function loadOfficialNotices(forceSync = false): Promise<void> {
   state.noticesLoading = true;
   if (forceSync) renderApp();
   const bridge = getNativeBridge();
-  const nativeFetcher =
-    bridge && typeof bridge.fetchOfficialBsebNotices === 'function'
-      ? () => bridge.fetchOfficialBsebNotices!()
-      : undefined;
+  const nativeFetcher = createNativeNoticeFetcher(bridge);
 
   const res = await noticeSyncManager.syncNotices({
     forceRemote: forceSync,
@@ -16325,122 +16233,47 @@ function renderNoticesPageHtml(): string {
       'यह पेज खुलने पर auto-fetch करता है: बोर्ड सूचनाएँ आधिकारिक feed से sync होती हैं, और JEE/NEET सूचनाएँ रोज़ आधिकारिक NTA/IIT साइटों से auto-fetch होती हैं। कभी भी Refresh दबाकर अभी फिर fetch कर सकते हैं। हर सूचना में पूरी जानकारी और नीचे आधिकारिक PDF source link दिखता है।',
     )}</p>
     <div style="display:flex;gap:6px;flex-wrap:wrap;margin:8px 0" role="tablist" aria-label="${ui('Filter notices', 'सूचनाएँ फ़िल्टर करें')}">
-      ${chips.map((c) => `<button type="button" role="tab" aria-selected="${filter === c.key}" class="notice-filter-btn ${filter === c.key ? 'active' : ''}" data-notices-page-filter="${c.key}">${esc(isEn ? c.en : c.hi)}${esc(c.count)}</button>`).join('')}
+      ${renderNoticesFilterChipsHtml(chips, filter, isEn, 'data-notices-page-filter')}
     </div>
     <div data-notices-page-list>${renderNoticesPageListHtml()}</div>
   </div>`;
 }
 
+let noticeDrawerModalModule: typeof import('./ui/noticesDrawerModal') | null = null;
+let noticeDrawerModalLoading = false;
+
 function renderNoticeDrawerHtml(): string {
   if (!state.noticesDrawerOpen) return '';
-  const isEn = state.settings.studyMedium === 'en';
+  if (!noticeDrawerModalModule) {
+    if (!noticeDrawerModalLoading) {
+      noticeDrawerModalLoading = true;
+      void import('./ui/noticesDrawerModal')
+        .then((mod) => {
+          noticeDrawerModalModule = mod;
+        })
+        .finally(() => {
+          noticeDrawerModalLoading = false;
+          if (state.noticesDrawerOpen) renderApp();
+        });
+    }
+    return `<div class="notice-drawer-backdrop no-print" id="noticeDrawerBackdrop"><div class="notice-drawer-card" role="dialog" aria-modal="true" aria-label="${ui('Official Board & Exam Notices', 'आधिकारिक बोर्ड व परीक्षा सूचनाएँ')}"><div class="notice-drawer-head"><div class="notice-drawer-title">🔔 ${ui('Loading Notices…', 'सूचनाएँ लोड हो रही हैं…')}</div><button type="button" class="modal-close" id="btnCloseNoticeDrawer" aria-label="${ui('Close', 'बंद करें')}">✕</button></div></div></div>`;
+  }
   const scope = getActiveStudentProfileScope();
-  const autofetchEligible = isOfficialNoticeAutofetchEligible(scope);
-  const featureAllowed = isFeatureActive('official_notices');
-  const seenSet = new Set(state.noticesSeenIds);
-  const unreadTotal = autofetchEligible && featureAllowed ? state.notices.filter((n) => !seenSet.has(n.id)).length : 0;
-
-  const categories: Array<{ key: NoticeCategoryFilter; labelEn: string; labelHi: string }> = [
-    { key: 'all', labelEn: 'All Notices', labelHi: 'सभी सूचनाएँ' },
-    { key: 'exam_form', labelEn: 'Exam Form & Registration', labelHi: 'परीक्षा फॉर्म व पंजीयन' },
-    { key: 'admit_card', labelEn: 'Dummy Admit Card / Admit Card', labelHi: 'डमी / मुख्य एडमिट कार्ड' },
-    { key: 'sentup_practical', labelEn: 'Sent-Up & Practical', labelHi: 'सेंट-अप व प्रैक्टिकल' },
-    { key: 'model_datesheet', labelEn: 'Model Paper & Date Sheet', labelHi: 'मॉडल पेपर व डेट शीट' },
-  ];
-
-  const countForCat = (key: NoticeCategoryFilter): number =>
-    key === 'all'
-      ? state.notices.length
-      : state.notices.filter((n) => normalizeNoticeCategory(n) === key).length;
-
-  const visibleNotices =
-    state.noticesCategoryFilter === 'all'
-      ? state.notices
-      : state.notices.filter((n) => normalizeNoticeCategory(n) === state.noticesCategoryFilter);
-
-  const syncedLabel = state.noticesLastSynced
-    ? state.noticesLastSynced.slice(0, 10)
-    : '2026-12-09';
-
-  return `
-    <div class="notice-drawer-backdrop no-print" id="noticeDrawerBackdrop">
-      <div class="notice-drawer-card" role="dialog" aria-modal="true" aria-label="${ui('Official Board & Exam Notices', 'आधिकारिक बोर्ड व परीक्षा सूचनाएँ')}">
-        <div class="notice-drawer-head">
-          <div style="min-width:0;flex:1;">
-            <div class="notice-drawer-title">🔔 ${ui('Official Board & Exam Notices', 'आधिकारिक बोर्ड व परीक्षा सूचनाएँ')}</div>
-            <div class="notice-drawer-sub">${ui(
-              `Class ${scope.classLevel} · ${scope.board} · Session ${resolveActiveExamYear()} · Synced ${syncedLabel}`,
-              `कक्षा ${scope.classLevel} · ${scope.board} · सत्र ${resolveActiveExamYear()} · सिंक ${syncedLabel}`,
-            )}</div>
-          </div>
-          <div class="notice-head-actions">
-            ${
-              autofetchEligible && featureAllowed && unreadTotal > 0
-                ? `<button type="button" class="btn btn-sm" id="btnMarkAllNoticesRead">✓ ${ui('Mark Read', 'पढ़ा मानें')}</button>`
-                : ''
-            }
-            ${
-              autofetchEligible && featureAllowed
-                ? `<button type="button" class="btn btn-sm" id="btnRefreshNotices" title="${ui('Sync Official Board & Exam Circulars', 'आधिकारिक सूचना सिंक करें')}" ${state.noticesLoading ? 'disabled' : ''}>${state.noticesLoading ? '⏳' : '🔄'}</button>`
-                : ''
-            }
-            <button type="button" class="modal-close" id="btnCloseNoticeDrawer" aria-label="${ui('Close', 'बंद करें')}">✕</button>
-          </div>
-        </div>
-
-        ${
-          !featureAllowed
-            ? `<div class="notice-drawer-body"><div class="notice-empty-state">🔒 ${ui('Official Notice alerts are currently restricted by Admin for your Class / Competition level.', 'आधिकारिक सूचना अलर्ट अभी एडमिन द्वारा आपकी कक्षा / प्रतियोगी स्तर के लिए प्रतिबंधित हैं।')}</div></div>`
-            : !autofetchEligible
-              ? `<div class="notice-drawer-body"><div class="notice-empty-state">ℹ️ ${ui(
-                  'Official notification auto-fetch is enabled only for Class 9–12 (CBSE / BSEB / Boards) and Competition Exam tracks. Update your profile in Student Profile Builder to enable live circulars.',
-                  'आधिकारिक सूचना ऑटो-फ़ेच केवल कक्षा 9–12 (CBSE / BSEB / बोर्ड) और प्रतियोगी परीक्षा ट्रैक के लिए सक्रिय है। लाइव परिपत्र पाने के लिए प्रोफ़ाइल बिल्डर से अपना लक्ष्य चुनें।',
-                )}</div></div>`
-              : `
-              <div class="notice-filter-bar" role="tablist" aria-label="${ui('Filter official notices by category', 'श्रेणी के अनुसार सूचनाएँ फ़िल्टर करें')}">
-                ${categories
-                  .map((c) => {
-                    const cnt = countForCat(c.key);
-                    const active = state.noticesCategoryFilter === c.key;
-                    return `<button type="button" role="tab" aria-selected="${active}" class="notice-filter-btn ${active ? 'active' : ''}" data-notice-cat="${c.key}">${esc(isEn ? c.labelEn : c.labelHi)} (${cnt})</button>`;
-                  })
-                  .join('')}
-              </div>
-              <div class="notice-drawer-body">
-                ${
-                  visibleNotices.length === 0
-                    ? `<div class="notice-empty-state">${ui(
-                        'No official board or exam circulars in this category yet. Tap 🔄 to refresh.',
-                        'इस श्रेणी में अभी कोई आधिकारिक बोर्ड या परीक्षा परिपत्र नहीं है। ताज़ा करने के लिए 🔄 दबाएँ।',
-                      )}</div>`
-                    : visibleNotices
-                        .map((n) => {
-                          const isUnread = !seenSet.has(n.id);
-                          const targetUrl = n.pdfUrl || n.url || 'https://biharboardonline.bihar.gov.in/';
-                          const sourceHost = n.officialSource || 'biharboardonline.bihar.gov.in';
-                          return `
-                            <article class="notice-item ${isUnread ? 'unread' : ''}" data-notice-read="${esc(n.id)}">
-                              <div class="notice-meta">
-                                <span>${esc(n.circularNo)} · ${esc(n.category)}${isUnread ? ` · ${ui('NEW', 'नया')}` : ''}</span>
-                                <span class="tabular-nums">${esc(n.issuedDate)}</span>
-                              </div>
-                              <div class="notice-title">${esc(isEn ? n.titleEn : n.titleHi)}</div>
-                              <div class="notice-summary">${esc(isEn ? n.summaryEn : n.summaryHi)}</div>
-                              <div class="notice-actions-row">
-                                <span class="notice-source-text">${esc(sourceHost)}</span>
-                                <a href="${esc(sanitizeHttpUrl(targetUrl, 'https://biharboardonline.bihar.gov.in/'))}" target="_blank" rel="noopener noreferrer" class="btn btn-sm notice-open-link" data-notice-open-id="${esc(n.id)}">🔗 ${ui('Official Portal / PDF', 'आधिकारिक पोर्टल / PDF')}</a>
-                              </div>
-                            </article>
-                          `;
-                        })
-                        .join('')
-                }
-              </div>
-            `
-        }
-      </div>
-    </div>
-  `;
+  return noticeDrawerModalModule.renderNoticeDrawerModalHtml({
+    isEn: state.settings.studyMedium === 'en',
+    classLevel: scope.classLevel,
+    board: scope.board,
+    sessionYear: resolveActiveExamYear(),
+    syncedLabel: state.noticesLastSynced ? state.noticesLastSynced.slice(0, 10) : '2026-12-09',
+    autofetchEligible: isOfficialNoticeAutofetchEligible(scope),
+    featureAllowed: isFeatureActive('official_notices'),
+    noticesLoading: state.noticesLoading,
+    noticesCategoryFilter: state.noticesCategoryFilter,
+    notices: state.notices,
+    seenIds: state.noticesSeenIds,
+    normalizeNoticeCategory,
+    ui,
+  });
 }
 
 let activeFloatingAiSpeechRec: WebSpeechRecognitionLike | null = null;
@@ -17156,7 +16989,6 @@ function renderNavDrawerHtml(): string {
   const studentDisplay = getDisplayStudentName();
   const unreadNotices = getTotalUnreadNoticesCount();
   const visibleBookmarks = state.bookmarks.filter((bm) => isSubjectEnabled(bm.subjectId));
-  const themeMeta = getQuickThemeToggleMeta();
   const mediumText = state.settings.studyMedium === 'en' ? `Target ${state.settings.targetBoardScore || 90}%+ · English Medium` : `लक्ष्य ${state.settings.targetBoardScore || 90}%+ · हिंदी माध्यम`;
 
   return `
@@ -17251,6 +17083,14 @@ function renderNavDrawerHtml(): string {
               : ''
           }
 
+          <button type="button" class="nav-drawer-item" id="btnNavDrawerLeaderboard">
+            <span class="nav-drawer-item-left">
+              <span class="nav-drawer-ico">🏆</span>
+              <span>${ui('Topper Leaderboard (Guest View)', 'टॉपर लीडरबोर्ड')}</span>
+            </span>
+            <span class="nav-drawer-item-meta">→</span>
+          </button>
+
           <button type="button" class="nav-drawer-item" id="btnNavDrawerSettings">
             <span class="nav-drawer-item-left">
               <span class="nav-drawer-ico">⚙</span>
@@ -17263,6 +17103,12 @@ function renderNavDrawerHtml(): string {
         <div class="nav-drawer-footer">
           ${renderAbhyasOsLogoHtml({ size: 28, showWordmark: true, compact: true })}
           <span>${esc(`AbhyasOS · ${state.appVersion.versionName ? `v${state.appVersion.versionName.replace(/^[vV]/, '')}` : 'v2026.12.x'} · Build ${state.appVersion.versionCode || state.appVersion.otaBundleVersion || '—'}`)}</span>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:6px;font-size:11px;">
+            <button type="button" class="btn btn-sm" data-open-info-page="privacy">🔒 ${ui('Privacy', 'गोपनीयता')}</button>
+            <button type="button" class="btn btn-sm" data-open-info-page="about">ℹ️ ${ui('About Us', 'हमारे बारे में')}</button>
+            <button type="button" class="btn btn-sm" data-open-info-page="terms">📜 ${ui('Terms', 'नियम')}</button>
+            <button type="button" class="btn btn-sm" data-open-info-page="robots">🤖 robots.txt</button>
+          </div>
         </div>
       </aside>
     </div>
@@ -18429,6 +18275,9 @@ function renderTestHistoryAnalyticsModalHtml(): string {
   `;
 }
 
+let floatingAiTutorModule: typeof import('./ui/floatingAiTutorModal') | null = null;
+let floatingAiTutorLoading = false;
+
 function renderFloatingAiTutorHtml(): string {
   if (!state.floatingAiOpen || state.screenCrop.active) return '';
   const isLocalReady = state.aiModelState === 'SMALL_MODEL_ACTIVE';
@@ -18453,122 +18302,50 @@ function renderFloatingAiTutorHtml(): string {
     `;
   }
 
+  if (!floatingAiTutorModule) {
+    if (!floatingAiTutorLoading) {
+      floatingAiTutorLoading = true;
+      void import('./ui/floatingAiTutorModal')
+        .then((mod) => {
+          floatingAiTutorModule = mod;
+        })
+        .finally(() => {
+          floatingAiTutorLoading = false;
+          if (state.floatingAiOpen && !state.floatingAiMinimized) renderApp();
+        });
+    }
+    return `
+      <div class="floating-ai-backdrop no-print" id="floatingAiBackdrop"></div>
+      <section class="floating-ai-drawer no-print" id="floatingAiPanel" role="dialog" aria-modal="true" aria-label="${ui('BSEB AI Tutor', 'BSEB AI ट्यूटर')}">
+        <header class="fai-drawer-head">
+          <div class="fai-head-left"><span class="fai-head-title">🤖 ${ui('Loading AI Tutor…', 'AI ट्यूटर लोड हो रहा है…')}</span></div>
+          <div class="fai-head-actions"><button type="button" class="fai-icon-btn" id="btnFloatingAiMin" aria-label="${ui('Minimize', 'छोटा करें')}">✕</button></div>
+        </header>
+      </section>
+    `;
+  }
+
   const ctx = getActiveFloatingAiContext();
   const contextLabel = ctx.chapterTitle
     ? `${ctx.subjectName} · Ch ${ctx.chapterId}: ${ctx.chapterTitle}`
     : ctx.subjectName;
   const isInputUrdu = containsUrduScript(state.floatingAiInput) || ctx.isUrdu;
-
-  const messagesHtml = state.floatingAiMessages.length
-    ? state.floatingAiMessages
-        .map((msg) => {
-          const rtlClass = msg.isUrdu ? 'rtl-urdu' : '';
-          const rtlAttrs = msg.isUrdu ? 'dir="rtl" lang="ur"' : '';
-          if (msg.role === 'user') {
-            return `
-              <div class="fai-msg-row user">
-                <div class="fai-msg-bubble ${rtlClass}" ${rtlAttrs}>${esc(msg.text)}</div>
-              </div>
-            `;
-          }
-          const isSpeakingThis = state.ttsPlaying && state.ttsActiveSource === `floating_ai_${msg.id}`;
-          return `
-            <div class="fai-msg-row ai">
-              <div class="fai-msg-bubble ${rtlClass}" ${rtlAttrs}>${formatAiChatMarkdownHtml(msg.text)}</div>
-              <div class="fai-msg-tools">
-                <button type="button" class="fai-tool-btn ${isSpeakingThis ? 'is-active' : ''}" data-fai-speak="${esc(msg.id)}">
-                  ${isSpeakingThis ? `⏹ ${ui('Stop', 'रोकें')}` : `🔊 ${ui('Listen', 'सुनें')}`}
-                </button>
-                <button type="button" class="fai-tool-btn ${msg.copied ? 'is-done' : ''}" data-fai-copy="${esc(msg.id)}">
-                  ${msg.copied ? `✓ ${ui('Copied', 'कॉपी हुआ')}` : `📋 ${ui('Copy', 'कॉपी')}`}
-                </button>
-                <button type="button" class="fai-tool-btn ${msg.savedCard ? 'is-done' : ''}" data-fai-save-fc="${esc(msg.id)}">
-                  ${msg.savedCard ? `✓ ${ui('Saved', 'सहेजा गया')}` : `🃏 ${ui('Save to Flashcards', 'फ़्लैशकार्ड में सहेजें')}`}
-                </button>
-              </div>
-            </div>
-          `;
-        })
-        .join('')
-    : `
-      <div class="fai-welcome-card">
-        <div class="fai-welcome-icon" aria-hidden="true">🤖</div>
-        <div class="fai-welcome-title">${ui('Ask Anything About Class 12 BSEB', 'कक्षा 12 BSEB का कोई भी प्रश्न पूछें')}</div>
-        <div class="fai-welcome-sub">${esc(
-          ui(
-            `Tap a quick study chip below for ${ctx.chapterTitle || ctx.subjectName}, snap a question photo with 📷, or speak your doubt with 🎙️.`,
-            `${ctx.chapterTitle || ctx.subjectName} के लिए नीचे दिए गए चिप दबाएँ, 📷 से प्रश्न स्कैन करें या 🎙️ से बोलकर पूछें।`,
-          ),
-        )}</div>
-      </div>
-    `;
-
-  const typingHtml = state.floatingAiBusy
-    ? `
-      <div class="fai-msg-row ai">
-        <div class="fai-msg-bubble">
-          <div class="fai-typing-dots" aria-label="${ui('Thinking', 'उत्तर तैयार हो रहा है')}">
-            <span></span><span></span><span></span>
-          </div>
-        </div>
-      </div>
-    `
-    : '';
-
-  return `
-    <div class="floating-ai-backdrop no-print" id="floatingAiBackdrop"></div>
-    <section class="floating-ai-drawer ${state.floatingAiFullscreen ? 'is-fullscreen' : ''} no-print" id="floatingAiPanel" role="dialog" aria-modal="true" aria-label="${ui('BSEB AI Tutor', 'BSEB AI ट्यूटर')}">
-      <div class="fai-sheet-grabber" aria-hidden="true"></div>
-      <header class="fai-drawer-head">
-        <div class="fai-head-left">
-          <div class="fai-head-title-row">
-            <span class="fai-head-title">🤖 ${ui('BSEB AI Tutor', 'BSEB AI ट्यूटर')}</span>
-            ${
-              isLocalReady
-                ? `<span class="fai-model-badge is-local" title="${ui('On-device AI model active', 'ऑन-डिवाइस AI मॉडल सक्रिय')}">⚡ Lite AI</span>`
-                : `<button type="button" class="fai-model-badge is-setup" id="btnFloatingAiSetupModel" title="${ui('Configure offline on-device AI model', 'ऑफ़लाइन AI मॉडल सेटअप करें')}">⚙️ ${ui('Setup Model', 'मॉडल सेटअप')}</button>`
-            }
-          </div>
-          <div class="fai-context-pill" title="${esc(contextLabel)}">
-            <span class="fai-context-dot" aria-hidden="true"></span>
-            <span>${esc(contextLabel)}</span>
-          </div>
-        </div>
-        <div class="fai-head-actions">
-          <button type="button" class="fai-icon-btn" id="btnFloatingAiClear" title="${ui('Clear chat', 'चैट साफ़ करें')}" aria-label="${ui('Clear chat', 'चैट साफ़ करें')}">🧹</button>
-          <button type="button" class="fai-icon-btn" id="btnFloatingAiExpand" title="${state.floatingAiFullscreen ? ui('Exit fullscreen', 'फ़ुलस्क्रीन बंद करें') : ui('Expand fullscreen', 'फ़ुलस्क्रीन खोलें')}" aria-label="${ui('Toggle fullscreen', 'फ़ुलस्क्रीन बदलें')}">${state.floatingAiFullscreen ? '⤡' : '⤢'}</button>
-          <button type="button" class="fai-icon-btn" id="btnFloatingAiMin" title="${ui('Minimize to bubble', 'बबल में छोटा करें')}" aria-label="${ui('Minimize', 'छोटा करें')}">✕</button>
-        </div>
-      </header>
-
-      <div class="fai-chat-feed" id="faiChatFeed">
-        ${messagesHtml}
-        ${typingHtml}
-      </div>
-
-      ${state.floatingAiStatus ? `<div class="fai-status-bar" id="faiStatusBar">${esc(state.floatingAiStatus)}</div>` : ''}
-
-      <div class="fai-prompt-rail" role="toolbar" aria-label="${ui('Quick study prompts', 'त्वरित अध्ययन विकल्प')}">
-        <button type="button" class="fai-prompt-chip" data-fai-chip="explain">💡 ${ui('Explain Simply', 'आसान भाषा में')}</button>
-        <button type="button" class="fai-prompt-chip" data-fai-chip="two_mark">✍️ ${ui('2-Mark Answer', '2-अंक उत्तर')}</button>
-        <button type="button" class="fai-prompt-chip" data-fai-chip="five_mark">📝 ${ui('5-Mark Board Format', '5-अंक बोर्ड फॉर्मेट')}</button>
-        <button type="button" class="fai-prompt-chip" data-fai-chip="trick">⚡ ${ui('Memory Trick', 'याद करने की ट्रिक')}</button>
-        <button type="button" class="fai-prompt-chip" data-fai-chip="mcqs">❓ ${ui('Ask 3 MCQs', '3 MCQ पूछो')}</button>
-      </div>
-
-      <div class="fai-composer">
-        <input type="file" id="floatingAiWebOcrInput" accept="image/*" capture="environment" style="display:none;" />
-        <button type="button" class="fai-composer-btn" id="btnFloatingAiOcr" title="${ui('Snap Question (OCR)', 'प्रश्न स्कैन करें (OCR)')}" aria-label="${ui('Snap Question OCR', 'प्रश्न OCR स्कैन')}">📷</button>
-        <button type="button" class="fai-composer-btn" id="btnFloatingAiSelectArea" title="${ui('Crop Screen Area', 'स्क्रीन भाग चुनें')}" aria-label="${ui('Crop Screen Area', 'स्क्रीन भाग चुनें')}">✂️</button>
-        <button type="button" class="fai-composer-btn ${state.floatingAiVoiceListening ? 'is-listening' : ''}" id="btnFloatingAiVoice" title="${ui('Voice Ask (Hindi / English / Urdu)', 'बोलकर पूछें (हिंदी / English / उर्दू)')}" aria-label="${ui('Voice Ask', 'बोलकर पूछें')}">${state.floatingAiVoiceListening ? '⏹' : '🎙️'}</button>
-        <textarea class="fai-composer-input ${isInputUrdu ? 'rtl-urdu' : ''}" id="floatingAiInput" rows="1" ${isInputUrdu ? 'dir="rtl" lang="ur"' : ''} placeholder="${ui(
-          'Ask any Class 12 doubt, formula, or question...',
-          'कक्षा 12 का कोई भी प्रश्न या सूत्र पूछें...',
-        )}">${esc(state.floatingAiInput)}</textarea>
-        <button type="button" class="fai-send-btn" id="btnFloatingAiExplain" ${state.floatingAiBusy ? 'disabled' : ''} title="${ui('Send', 'भेजें')}" aria-label="${ui('Send message', 'संदेश भेजें')}">➤</button>
-      </div>
-    </section>
-  `;
+  return floatingAiTutorModule.renderFloatingAiTutorDrawerHtml({
+    isLocalReady,
+    contextLabel,
+    chapterOrSubjectName: ctx.chapterTitle || ctx.subjectName,
+    isInputUrdu,
+    floatingAiInput: state.floatingAiInput,
+    floatingAiBusy: state.floatingAiBusy,
+    floatingAiFullscreen: state.floatingAiFullscreen,
+    floatingAiStatus: state.floatingAiStatus,
+    floatingAiVoiceListening: state.floatingAiVoiceListening,
+    ttsPlaying: state.ttsPlaying,
+    ttsActiveSource: state.ttsActiveSource,
+    messages: state.floatingAiMessages,
+    ui,
+    formatAiChatMarkdownHtml,
+  });
 }
 
 function renderSnapFlashcardModalHtml(): string {
@@ -18816,7 +18593,9 @@ function extractChapterTerminologyCards(
       : chapter.fullNotesHtml || '';
   if (htmlSrc && typeof document !== 'undefined') {
     const host = document.createElement('div');
-    host.innerHTML = htmlSrc;
+    // P0-1: raw chapter HTML must never reach innerHTML unsanitized (even on a
+    // detached host, <img onerror> fires). Text extraction below is unaffected.
+    host.innerHTML = sanitizeHtmlAllowlist(htmlSrc);
 
     // Extract <li><b>Term:</b> Definition</li> and <p><strong>Term:</strong> Definition</p>
     host.querySelectorAll('li, p').forEach((node) => {
@@ -20184,7 +19963,6 @@ function isAnyModalOrInteractiveOverlayOpen(): boolean {
       state.inAppPdfViewer ||
       state.crashModalOpen ||
       state.bookmarksDrawerOpen ||
-      state.fb.byobModalOpen ||
       state.fb.topperModalOpen ||
       state.fb.mentorModalOpen ||
       state.fb.adminModalOpen ||
@@ -20276,7 +20054,7 @@ function computeDualProgressSummary(): DualProgressSummary {
 
 function buildCurrentVaultPushPayload(): {
   uid: string;
-  storageMode: 'personal_firebase' | 'local_fallback';
+  storageMode: 'personal_firebase' | 'local_fallback' | 'cloud_sync';
   streakDays: number;
   avgScorePct: number;
   dailyGoalQ: number;
@@ -20348,7 +20126,15 @@ function queueFirebaseVaultSync(): void {
   if (applyingRemoteVaultSnapshot) return;
   const payload = buildCurrentVaultPushPayload();
   if (!payload || !state.fb.profile) return;
-  scheduleVaultProgressPush(payload);
+  const ob = state.onboardingDraft;
+  scheduleVaultProgressPush({
+    ...payload,
+    testsCompleted: payload.testHistory.length,
+    medium: state.settings.studyMedium || 'en',
+    board: String(ob?.board || state.fb.profile.board || 'BSEB'),
+    class: String(ob?.classLevel || state.fb.profile.class || '12'),
+    examTrack: String(ob?.goalCategory || state.fb.profile.examTrack || 'board'),
+  });
 
   // Sync ONLY lightweight milestone summary to Master Firebase when stats actually change
   const rtt = computeRoadToTopperProgress({
@@ -20388,7 +20174,7 @@ function queueFirebaseVaultSync(): void {
 
 function absorbRemoteVaultSnapshotIntoAppState(snap: StudentVaultSnapshot): void {
   state.fb.vaultSnapshot = snap;
-  if (snap.storageMode !== 'personal_firebase') return;
+  if (snap.storageMode !== 'personal_firebase' && snap.storageMode !== 'cloud_sync') return;
 
   applyingRemoteVaultSnapshot = true;
   try {
@@ -20521,37 +20307,24 @@ function absorbRemoteVaultSnapshotIntoAppState(snap: StudentVaultSnapshot): void
 
 async function mountStudentVaultForProfile(
   profile: MasterUserProfile,
-  options?: { interactive?: boolean; allowRedirect?: boolean },
+  _options?: { interactive?: boolean; allowRedirect?: boolean },
 ): Promise<StudentVaultSnapshot> {
-  let personalCfg = profile.personalFirebaseConfig;
-  if (profile.storageMode === 'personal_firebase') {
-    if (personalCfg) {
-      await saveEncryptedByobConfigLocally(profile.uid, personalCfg).catch(() => {});
-      profile.vaultProjectId = personalCfg.projectId;
-    } else {
-      const recovered = await loadEncryptedByobConfigLocally(profile.uid).catch(() => null);
-      if (recovered) {
-        personalCfg = recovered;
-        profile.personalFirebaseConfig = recovered;
-        profile.vaultProjectId = recovered.projectId;
-      }
-    }
-  }
-  const snap = await connectStudentVault({
-    uid: profile.uid,
-    storageMode: profile.storageMode,
-    personalFirebaseConfig: personalCfg,
-    interactive: options?.interactive,
-    allowRedirect: options?.allowRedirect,
-    callbacks: {
-      onSnapshotUpdate: (s) => {
+  const snap = await connectStudentVault(
+    {
+      uid: profile.uid,
+      email: profile.email,
+      storageMode: profile.storageMode,
+      remoteProfile: profile,
+    },
+    {
+      onSnapshotUpdate: (s: StudentVaultSnapshot) => {
         absorbRemoteVaultSnapshotIntoAppState(s);
       },
-      onSyncError: (msg) => {
-        state.fb.vaultSyncToast = ui(`Vault sync note: ${msg}`, `वॉल्ट सिंक सूचना: ${msg}`);
+      onSyncError: (msg: string) => {
+        state.fb.vaultSyncToast = ui(`Sync note: ${msg}`, `सिंक सूचना: ${msg}`);
       },
     },
-  });
+  );
   queueFirebaseVaultSync();
   return snap;
 }
@@ -20577,11 +20350,12 @@ function buildFirebaseUiCtx(): FirebaseUiContext {
     viewAsPerspectiveId: readViewAsPerspectiveId(),
     vaultSnapshot: state.fb.vaultSnapshot,
     vaultSyncToast: state.fb.vaultSyncToast,
-    manualConfigOpen: state.fb.manualConfigOpen,
-    manualConfigDraft: state.fb.manualConfigDraft,
-    byobModalOpen: state.fb.byobModalOpen,
-    byobProgress: state.fb.byobProgress,
-    byobOutcome: state.fb.byobOutcome,
+    contentCdnConfig: state.fb.contentCdnConfig,
+    contentCdnStatus: state.fb.contentCdnStatus,
+    contentCdnBusy: state.fb.contentCdnBusy,
+    contentCdnHealth: state.fb.contentCdnHealth,
+    leaderboardConfig: state.fb.leaderboardConfig,
+    leaderboardAdminStatus: state.fb.leaderboardAdminStatus,
     topperModalOpen: state.fb.topperModalOpen,
     topperTab: state.fb.topperTab,
     topperLoading: state.fb.topperLoading,
@@ -20645,46 +20419,7 @@ function buildFirebaseUiCtx(): FirebaseUiContext {
   };
 }
 
-async function runByobOnboardingFlow(
-  profile: MasterUserProfile,
-  oauthAccessToken: string | null,
-): Promise<void> {
-  state.fb.byobModalOpen = true;
-  state.fb.byobOutcome = null;
-  state.fb.byobProgress = {
-    stage: 'checking_token',
-    percent: 10,
-    labelEn: 'Setting up your personal cloud study vault...',
-    labelHi: 'आपका पर्सनल क्लाउड स्टडी वॉल्ट सेटअप हो रहा है...',
-  };
-  await ensureFirebaseCloudModals();
-  renderApp();
-
-  const { provisionStudentPersonalVault } = await import('./services/byobProvisioner');
-  const outcome = await provisionStudentPersonalVault({
-    uid: profile.uid,
-    email: profile.email,
-    displayName: profile.name,
-    oauthAccessToken,
-    onProgress: (ev) => {
-      state.fb.byobProgress = ev;
-      renderApp();
-    },
-  });
-
-  state.fb.byobOutcome = outcome;
-  if (state.fb.profile && state.fb.profile.uid === profile.uid) {
-    state.fb.profile = {
-      ...state.fb.profile,
-      storageMode: outcome.storageMode,
-      personalFirebaseConfig: outcome.personalFirebaseConfig,
-    };
-    await mountStudentVaultForProfile(state.fb.profile, { interactive: false });
-  }
-  renderApp();
-}
-
-async function handleGoogleMasterSignIn(triggerByobRetry = false): Promise<void> {
+async function handleGoogleMasterSignIn(): Promise<void> {
   if (state.fb.authBusy) return;
   state.fb.authBusy = true;
   state.fb.authError = '';
@@ -20694,7 +20429,6 @@ async function handleGoogleMasterSignIn(triggerByobRetry = false): Promise<void>
     const res = await signInWithGoogleMaster({
       district: getLocalStudentDistrict(),
       state: 'Bihar',
-      requestByobScopes: true,
     });
 
     state.fb.profile = res.profile;
@@ -20715,28 +20449,15 @@ async function handleGoogleMasterSignIn(triggerByobRetry = false): Promise<void>
       state.onboardingStep = 1;
       state.onboardingOpen = true;
       renderApp();
-    } else if (res.isFirstTimeSetup || triggerByobRetry) {
-      await runByobOnboardingFlow(res.profile, res.oauthAccessToken);
     } else {
-      const vaultSnap = await mountStudentVaultForProfile(res.profile, {
+      await mountStudentVaultForProfile(res.profile, {
         interactive: true,
         allowRedirect: false,
       });
-      if (res.profile.storageMode === 'personal_firebase' && vaultSnap.authStatus === 'vault_auth_required') {
-        state.fb.vaultSyncToast = ui(
-          `Signed in · Open Settings → Re-Sync Vault to authorize ${res.profile.personalFirebaseConfig?.projectId || 'Personal Vault'}`,
-          `लॉगिन सफल · ${res.profile.personalFirebaseConfig?.projectId || 'पर्सनल वॉल्ट'} को अधिकृत करने के लिए सेटिंग्स → वॉल्ट री-सिंक दबाएँ`,
-        );
-      } else {
-        state.fb.vaultSyncToast = ui(
-          res.profile.storageMode === 'personal_firebase'
-            ? `Connected live to ${res.profile.personalFirebaseConfig?.projectId || 'Personal Vault'}`
-            : 'Signed in · Encrypted Local Vault active',
-          res.profile.storageMode === 'personal_firebase'
-            ? `${res.profile.personalFirebaseConfig?.projectId || 'पर्सनल वॉल्ट'} से लाइव कनेक्टेड`
-            : 'साइन-इन सफल · एन्क्रिप्टेड लोकल वॉल्ट सक्रिय',
-        );
-      }
+      state.fb.vaultSyncToast = ui(
+        'Signed in · Central Progress Sync active',
+        'साइन-इन सफल · सेंट्रल प्रोग्रेस सिंक सक्रिय',
+      );
       renderApp();
     }
     requestCommunityStateRefresh(false);
@@ -20790,6 +20511,12 @@ const USER_SCOPED_LOCAL_STORAGE_KEYS: readonly string[] = [
   'abhyasos_tutor_custom_qs_v1', // Tutor custom question bank
   'abhyasos.emailVerified.v1', // Per-account email OTP verification flag
   'abhyasos.verifiedPhone.v1', // Per-account phone OTP verification
+  'abhyasos.cachedMasterProfile.v1', // Cached Master Firebase profile
+  'abhyasos_attempt_history_v1', // Per-user attempt history
+  'bseb_cached_leaderboard_v1', // Cached leaderboard snapshot
+  'bseb_cached_community_state_v1', // Cached community state
+  'abhyasos.questionBank.imported.v1', // Imported custom question bank
+  'abhyasos.questionOverrides.v1', // Admin/user question overrides cache
 ];
 
 /**
@@ -20806,9 +20533,8 @@ function clearUserLocalDataOnSignOut(): void {
   }
   state.topicRecallGate = null;
 
-  // 1) Remove user-scoped localStorage keys, including every encrypted vault & BYOB snapshot.
+  // 1) Remove user-scoped localStorage keys, including every encrypted vault snapshot.
   try {
-    clearEncryptedByobConfigLocally();
     USER_SCOPED_LOCAL_STORAGE_KEYS.forEach((key) => localStorage.removeItem(key));
     // Simulated-role/demo state must not carry over to the next signed-in user.
     localStorage.removeItem('abhyasos.viewAsPerspective.v1');
@@ -20831,7 +20557,7 @@ function clearUserLocalDataOnSignOut(): void {
       | undefined;
     bridge?.saveCustomFlashcardsJson?.('[]');
     bridge?.saveSavedQuestionsJson?.('[]');
-    bridge?.clearByobVaultConfig?.();
+    // Legacy BYOB bridge clearByobVaultConfig removed; vault reset handled by disconnectStudentVault().
     bridge?.setStudentIdentity?.('Student', 'Patna');
   } catch {
     // ignore bridge errors on web preview
@@ -20983,9 +20709,7 @@ function schedulePostAuthDeferredWarmup(): void {
         renderApp();
       }
     },
-    bridgeForPoll && typeof bridgeForPoll.fetchOfficialBsebNotices === 'function'
-      ? () => bridgeForPoll.fetchOfficialBsebNotices!()
-      : undefined,
+    createNativeNoticeFetcher(bridgeForPoll),
     () => Boolean(state.fb.profile) && isNoticeAutofetchActive(),
   );
   // Defer non-critical metadata fetches so authenticated dashboard paints first, and NEVER preload
@@ -21003,9 +20727,12 @@ function schedulePostAuthDeferredWarmup(): void {
   }, 400);
 }
 
+let authSessionEpoch = 0;
+
 function startMasterFirebaseAuthListener(): void {
   if (unsubMasterAuthHandle) return;
   unsubMasterAuthHandle = subscribeMasterAuth((user) => {
+    const epoch = ++authSessionEpoch;
     if (!user) {
       stopAuthenticatedCloudListeners();
       noticeSyncManager.stopBackgroundPolling();
@@ -21023,6 +20750,7 @@ function startMasterFirebaseAuthListener(): void {
       state: 'Bihar',
     })
       .then(async ({ profile, createdNew }) => {
+        if (epoch !== authSessionEpoch || state.fb.authBusy) return;
         state.fb.authReady = true;
         state.fb.profile = profile;
         state.fb.emailVerified = Boolean(user.emailVerified);
@@ -21040,11 +20768,13 @@ function startMasterFirebaseAuthListener(): void {
         void startUpdateRouterListener();
         void startFeatureControlsListener();
         await mountStudentVaultForProfile(profile, { interactive: false });
+        if (epoch !== authSessionEpoch || state.fb.profile?.uid !== profile.uid) return;
         requestCommunityStateRefresh(false);
         renderApp();
         schedulePostAuthDeferredWarmup();
       })
       .catch((err) => {
+        if (epoch !== authSessionEpoch) return;
         state.fb.authReady = true;
         const errCode = (err as { code?: string })?.code || '';
         state.fb.authError =
@@ -21068,7 +20798,7 @@ async function openTopperLoungeModal(initialTab: 'leaderboard' | 'hard_mock' | '
   state.fb.selectedTopperAuthor = null;
   await ensureFirebaseCloudModals();
   renderApp();
-  if (state.fb.profile) {
+  if (state.fb.profile || state.fb.leaderboardConfig.allowGuestView !== false) {
     await refreshTopperLeaderboard();
   }
 }
@@ -21077,7 +20807,7 @@ async function refreshTopperLeaderboard(): Promise<void> {
   state.fb.topperLoading = true;
   renderApp();
   try {
-    state.fb.topperLeaderboard = await fetchAllIndiaTopperLeaderboard();
+    state.fb.topperLeaderboard = await fetchAllIndiaTopperLeaderboard(state.fb.leaderboardConfig.maxEntries);
   } finally {
     state.fb.topperLoading = false;
     renderApp();
@@ -21213,7 +20943,7 @@ function bindFirebaseCloudEvents(): void {
   ['btnTopBarGoogleSignIn', 'btnNavGoogleSignIn', 'btnDashGoogleSignIn', 'btnSettingsGoogleSignIn', 'btnAuthGateGoogle'].forEach((id) => {
     document.getElementById(id)?.addEventListener('click', () => {
       state.navDrawerOpen = false;
-      void handleGoogleMasterSignIn(false);
+      void handleGoogleMasterSignIn();
     });
   });
 
@@ -21225,10 +20955,9 @@ function bindFirebaseCloudEvents(): void {
     });
   });
 
-  document.getElementById('btnNavOpenVaultSettings')?.addEventListener('click', () => {
-    closeAllTopBarSheets();
-    state.settingsModalOpen = true;
-    renderApp();
+  document.getElementById('btnNavOpenTopperLoungeFromCard')?.addEventListener('click', () => {
+    state.navDrawerOpen = false;
+    void openTopperLoungeModal('leaderboard');
   });
 
   // Topper Lounge openers
@@ -21865,17 +21594,6 @@ function bindFirebaseCloudEvents(): void {
         renderApp();
       })();
     });
-  });
-
-  // BYOB Onboarding Progress Modal
-  document.getElementById('btnCloseByobModal')?.addEventListener('click', () => {
-    state.fb.byobModalOpen = false;
-    renderApp();
-  });
-  document.getElementById('btnSkipByobToLocal')?.addEventListener('click', () => {
-    state.fb.byobModalOpen = false;
-    state.fb.vaultSyncToast = ui('Using Encrypted Local Vault mode.', 'एन्क्रिप्टेड लोकल वॉल्ट मोड सक्रिय।');
-    renderApp();
   });
 
   // Topper Lounge controls
@@ -22525,7 +22243,16 @@ function bindFirebaseCloudEvents(): void {
       return;
     }
     const otpSvc = await import('./services/otpVerificationService');
-    const cloud = await (await import('./services/otpService')).loadWhatsAppCloudConfig();
+    const { loadWhatsAppCloudConfig, sendWhatsAppOtpViaWorker } = await import('./services/otpService');
+    const cloud = await loadWhatsAppCloudConfig();
+    const workerSent = await sendWhatsAppOtpViaWorker(phone, testCode, {
+      phoneNumberId: form.whatsappPhoneNumberId || cloud?.phoneNumberId,
+      templateName: form.whatsappTemplateName || cloud?.templateName,
+    });
+    if (workerSent.ok) {
+      st.textContent = `✓ Test OTP Worker (META_WHATSAPP_TOKEN) se bhej diya — code ${testCode}`;
+      return;
+    }
     const cfg = cloud
       ? {
           enabled: true,
@@ -22537,7 +22264,7 @@ function bindFirebaseCloudEvents(): void {
     const sent = await otpSvc.deliverViaWhatsAppCloudApi(phone, testCode, cfg);
     st.textContent = sent.ok
       ? `✓ Test OTP Cloud API se bhej diya — code ${testCode}`
-      : `✖ Test bhej nahi paye: ${gateway.reason || ''} ${sent.reason || ''} — wa.me fallback student UI me active rahega.`;
+      : `✖ Test bhej nahi paye: ${gateway.reason || ''} ${workerSent.reason || ''} ${sent.reason || ''} — wa.me fallback student UI me active rahega.`;
   });
   const authPhoneInput = document.getElementById('inpAuthWaPhoneId') as HTMLInputElement | null;
   if (authPhoneInput && !authPhoneInput.dataset.loaded) {
@@ -22915,13 +22642,19 @@ function bindFirebaseCloudEvents(): void {
 
   document.querySelectorAll<HTMLButtonElement>('[data-admin-tab]').forEach((btn) => {
     btn.addEventListener('click', () => {
-      const validTabs = ['users', 'questions', 'features', 'megatest', 'alerts', 'aigen', 'uninstall', 'cloudotp', 'studio', 'roles', 'crashes', 'teamrooms'];
+      const validTabs = ['users', 'questions', 'features', 'megatest', 'alerts', 'aigen', 'uninstall', 'cloudotp', 'studio', 'roles', 'crashes', 'teamrooms', 'contentcdn'];
       const nextTab = (
         validTabs.includes(btn.dataset.adminTab || '') ? btn.dataset.adminTab : 'users'
       ) as typeof state.fb.adminTab;
       state.fb.adminTab = nextTab;
       state.fb.adminToast = '';
       renderApp();
+      if (nextTab === 'contentcdn') {
+        void loadContentCdnConfig().then((cfg) => {
+          state.fb.contentCdnConfig = cfg;
+          renderApp();
+        }).catch(() => undefined);
+      }
       if (nextTab === 'crashes' && state.fb.adminCrashReports.length === 0 && !state.fb.adminCrashLoading) {
         void loadAdminCrashReports();
       }
@@ -23217,87 +22950,122 @@ function bindFirebaseCloudEvents(): void {
     });
   });
 
-  // Settings Personal Firebase Vault controls
-  document.getElementById('btnSettingsRetryByob')?.addEventListener('click', async () => {
+  // Settings Central Progress Sync & Admin Cloudflare CDN controls
+  document.getElementById('btnSettingsSyncProgressNow')?.addEventListener('click', async () => {
     if (!state.fb.profile) return;
-    if (state.fb.profile.storageMode === 'personal_firebase') {
-      if (!getActiveStudentVaultDb()) {
-        await mountStudentVaultForProfile(state.fb.profile, {
-          interactive: true,
-          allowRedirect: true,
-        });
-      }
-      if (!getActiveStudentVaultDb()) {
-        renderApp();
-        return;
-      }
-      const payload = buildCurrentVaultPushPayload();
-      if (payload) {
-        await pushVaultProgressNow(payload);
-        state.fb.vaultSyncToast = ui('Synced all study data to your Personal Firebase Vault!', 'आपका सारा डेटा पर्सनल Firebase वॉल्ट में सिंक हो गया!');
-        renderApp();
-      }
+    const payload = buildCurrentVaultPushPayload();
+    if (payload) {
+      await pushVaultProgressNow({
+        ...payload,
+        testsCompleted: payload.testHistory.length,
+      });
+      state.fb.vaultSyncToast = ui('Progress synced to AbhyasOS Cloud!', 'प्रगति AbhyasOS क्लाउड पर सिंक हो गई!');
+      renderApp();
+    }
+  });
+  document.getElementById('btnSaveLbConfig')?.addEventListener('click', async () => {
+    const enabled = Boolean((document.getElementById('chkLbEnabled') as HTMLInputElement | null)?.checked);
+    const allowGuestView = Boolean((document.getElementById('chkLbGuestView') as HTMLInputElement | null)?.checked);
+    const showRank = Boolean((document.getElementById('chkLbShowRank') as HTMLInputElement | null)?.checked);
+    const showScore = Boolean((document.getElementById('chkLbShowScore') as HTMLInputElement | null)?.checked);
+    const showLocation = Boolean((document.getElementById('chkLbShowLocation') as HTMLInputElement | null)?.checked);
+    const showStreak = Boolean((document.getElementById('chkLbShowStreak') as HTMLInputElement | null)?.checked);
+    const showNotesButton = Boolean((document.getElementById('chkLbShowNotesBtn') as HTMLInputElement | null)?.checked);
+    const headline = ((document.getElementById('inpLbHeadline') as HTMLInputElement | null)?.value || '').trim();
+    const maxEntries = Number((document.getElementById('selLbMaxEntries') as HTMLSelectElement | null)?.value || 25);
+    state.fb.leaderboardAdminStatus = ui('Saving leaderboard settings...', 'लीडरबोर्ड सेटिंग्स सेव हो रही हैं...');
+    renderApp();
+    try {
+      const saved = await saveLeaderboardConfig({
+        enabled,
+        allowGuestView,
+        showRank,
+        showScore,
+        showLocation,
+        showStreak,
+        showNotesButton,
+        headline,
+        maxEntries,
+      });
+      state.fb.leaderboardConfig = saved;
+      state.fb.leaderboardAdminStatus = ui('✓ Leaderboard controls saved live!', '✓ लीडरबोर्ड नियंत्रण लाइव सेव हो गए!');
+    } catch (err) {
+      state.fb.leaderboardAdminStatus = `Save failed: ${err instanceof Error ? err.message : String(err)}`;
+    } finally {
+      renderApp();
+    }
+  });
+  document.getElementById('btnSaveContentCdnConfig')?.addEventListener('click', async () => {
+    const workerUrl = ((document.getElementById('inpCdnWorkerUrl') as HTMLInputElement | null)?.value || '').trim();
+    const r2Url = ((document.getElementById('inpCdnR2Url') as HTMLInputElement | null)?.value || '').trim();
+    const ttl = Number((document.getElementById('inpCdnCacheTtl') as HTMLInputElement | null)?.value || 168);
+    const enabled = Boolean((document.getElementById('chkCdnEnabled') as HTMLInputElement | null)?.checked);
+    state.fb.contentCdnBusy = true;
+    state.fb.contentCdnStatus = 'Saving to app_config/content_cdn...';
+    renderApp();
+    try {
+      const saved = await saveContentCdnConfig({
+        workerApiUrl: workerUrl,
+        r2PublicUrl: r2Url,
+        cacheTtlHours: ttl,
+        enableEdgeCache: enabled,
+      });
+      state.fb.contentCdnConfig = saved;
+      state.fb.contentCdnStatus = '✓ Saved to app_config/content_cdn!';
+    } catch (err) {
+      state.fb.contentCdnStatus = `Save failed: ${err instanceof Error ? err.message : String(err)}`;
+    } finally {
+      state.fb.contentCdnBusy = false;
+      renderApp();
+    }
+  });
+  document.getElementById('btnTestContentCdnHealth')?.addEventListener('click', async () => {
+    const workerUrl = ((document.getElementById('inpCdnWorkerUrl') as HTMLInputElement | null)?.value || '').trim();
+    const r2Url = ((document.getElementById('inpCdnR2Url') as HTMLInputElement | null)?.value || '').trim();
+    state.fb.contentCdnBusy = true;
+    state.fb.contentCdnHealth = 'Testing Cloudflare Worker & R2 endpoint...';
+    renderApp();
+    try {
+      const res = await testCloudflareCdnHealth({ workerApiUrl: workerUrl, r2PublicUrl: r2Url });
+      state.fb.contentCdnHealth = res.ok
+        ? `✓ ${res.detail} (${res.status}, ${res.latencyMs}ms) — ${res.endpoint}`
+        : `⚠️ ${res.detail} (${res.status}, ${res.latencyMs}ms) — ${res.endpoint}`;
+    } finally {
+      state.fb.contentCdnBusy = false;
+      renderApp();
+    }
+  });
+  document.getElementById('btnClearLocalEdgeCache')?.addEventListener('click', async () => {
+    await clearEdgeContentCache();
+    state.fb.contentCdnStatus = '✓ Cleared local IndexedDB & CacheStorage edge content cache.';
+    renderApp();
+  });
+  document.getElementById('btnPublishContentToR2')?.addEventListener('click', async () => {
+    const key = ((document.getElementById('inpCdnPublishKey') as HTMLInputElement | null)?.value || '').trim();
+    const fileInput = document.getElementById('fileCdnPublishAsset') as HTMLInputElement | null;
+    const file = fileInput?.files?.[0];
+    if (!key || !file) {
+      state.fb.contentCdnStatus = 'Provide an R2 object key and select a PDF or JSON file.';
+      renderApp();
       return;
     }
-    if (state.fb.lastOauthAccessToken) {
-      await runByobOnboardingFlow(state.fb.profile, state.fb.lastOauthAccessToken);
-    } else {
-      await handleGoogleMasterSignIn(true);
-    }
-  });
-  document.getElementById('btnSettingsToggleManualVault')?.addEventListener('click', () => {
-    state.fb.manualConfigOpen = !state.fb.manualConfigOpen;
+    state.fb.contentCdnBusy = true;
+    state.fb.contentCdnStatus = `Publishing ${key} (${(file.size / 1024).toFixed(1)} KB)...`;
     renderApp();
-  });
-  const txtManual = document.getElementById('txtManualPersonalFirebaseJson') as HTMLTextAreaElement | null;
-  txtManual?.addEventListener('input', () => {
-    state.fb.manualConfigDraft = txtManual.value;
-  });
-  document.getElementById('btnSaveManualPersonalVault')?.addEventListener('click', async () => {
-    if (!state.fb.profile) return;
     try {
-      const parsed = JSON.parse(state.fb.manualConfigDraft.trim());
-      const { connectManualPersonalVault } = await import('./services/byobProvisioner');
-      const res = await connectManualPersonalVault(state.fb.profile.uid, parsed);
-      if (!res.ok || !res.config) {
-        state.fb.vaultSyncToast = res.error || ui('Invalid Firebase config JSON.', 'अमान्य Firebase कॉन्फ़िग JSON।');
-        renderApp();
-        return;
-      }
-      state.fb.profile = {
-        ...state.fb.profile,
-        personalFirebaseConfig: res.config,
-        storageMode: 'personal_firebase',
-      };
-      state.fb.manualConfigOpen = false;
-      const snap = await mountStudentVaultForProfile(state.fb.profile, {
-        interactive: true,
-        allowRedirect: true,
+      const out = await publishContentToCloudflare({
+        path: key,
+        content: file,
+        contentType: file.type || (key.endsWith('.pdf') ? 'application/pdf' : 'application/json'),
       });
-      if (snap.connected && snap.storageMode === 'personal_firebase') {
-        state.fb.vaultSyncToast = ui(`Connected to personal vault: ${res.config.projectId}`, `पर्सनल वॉल्ट जुड़ा: ${res.config.projectId}`);
-      }
-      renderApp();
-    } catch {
-      state.fb.vaultSyncToast = ui('Please paste valid JSON with apiKey, authDomain, projectId, and appId.', 'मान्य JSON पेस्ट करें।');
+      state.fb.contentCdnConfig = getContentCdnConfigSync();
+      state.fb.contentCdnStatus = `✓ ${out.message} (${out.url})`;
+    } catch (err) {
+      state.fb.contentCdnStatus = `Publish failed: ${err instanceof Error ? err.message : String(err)}`;
+    } finally {
+      state.fb.contentCdnBusy = false;
       renderApp();
     }
-  });
-  document.getElementById('btnSwitchToLocalFallback')?.addEventListener('click', async () => {
-    if (!state.fb.profile) return;
-    await savePersonalVaultConfigToMaster(state.fb.profile.uid, null, 'local_fallback');
-    clearEncryptedByobConfigLocally(state.fb.profile.uid);
-    getNativeBridge()?.clearByobVaultConfig?.();
-    state.fb.profile = {
-      ...state.fb.profile,
-      personalFirebaseConfig: null,
-      vaultProjectId: null,
-      storageMode: 'local_fallback',
-    };
-    state.fb.manualConfigOpen = false;
-    await mountStudentVaultForProfile(state.fb.profile, { interactive: false });
-    state.fb.vaultSyncToast = ui('Switched to Encrypted Local Vault mode.', 'एन्क्रिप्टेड लोकल वॉल्ट मोड चालू किया गया।');
-    renderApp();
   });
   document.getElementById('switchVaultDiagnosticConsent')?.addEventListener('change', async (ev) => {
     const profile = state.fb.profile;
@@ -23343,7 +23111,7 @@ function bindFirebaseCloudEvents(): void {
           bookmarks: payload.bookmarks,
         }
       : state.fb.vaultSnapshot;
-    const json = exportVaultBackupJson(snap, state.fb.profile?.name || state.settings.studentName || 'Student');
+    const json = exportVaultBackupJson(snap);
     const blob = new Blob([json], { type: 'application/json' });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
@@ -23361,17 +23129,18 @@ function bindFirebaseCloudEvents(): void {
   hiddenImport?.addEventListener('change', async () => {
     const file = hiddenImport.files?.[0];
     if (!file) return;
-    const text = await file.text();
-    const parsed = parseVaultBackupJson(text);
-    if (!parsed) {
+    try {
+      const text = await file.text();
+      const parsed = parseVaultBackupJson(text);
+      absorbRemoteVaultSnapshotIntoAppState({ ...parsed, storageMode: 'cloud_sync' });
+      queueFirebaseVaultSync();
+      state.fb.vaultSyncToast = ui('Study vault backup restored & synced!', 'स्टडी वॉल्ट बैकअप रिस्टोर व सिंक हुआ!');
+    } catch {
       state.fb.vaultSyncToast = ui('Invalid study vault backup file.', 'अमान्य स्टडी वॉल्ट बैकअप फ़ाइल।');
+    } finally {
+      hiddenImport.value = '';
       renderApp();
-      return;
     }
-    absorbRemoteVaultSnapshotIntoAppState({ ...parsed, storageMode: 'personal_firebase' });
-    queueFirebaseVaultSync();
-    state.fb.vaultSyncToast = ui('Study vault backup restored & synced!', 'स्टडी वॉल्ट बैकअप रिस्टोर व सिंक हुआ!');
-    renderApp();
   });
 }
 
@@ -23496,8 +23265,6 @@ function renderCommunityLiveBannersHtml(): string {
   const bc = comm.broadcastNotice;
   const ev = comm.activeLiveEvent;
   const mods = comm.modularTests || [];
-  const xp = computeWebStudyXp();
-  const idInfo = getStudentIdentity(state.settings.studentName || 'Student');
   let out = '';
 
   if (bc && bc.is_active && (bc.title || bc.message)) {
@@ -24051,7 +23818,7 @@ function bindAuthGateEvents(): void {
   const gatePassword = () =>
     (document.getElementById('inpGatePassword') as HTMLInputElement | null)?.value || '';
   document.getElementById('btnAuthGateGoogle')?.addEventListener('click', () => {
-    void handleGoogleMasterSignIn(false);
+    void handleGoogleMasterSignIn();
   });
   const runGateAuth = async (signUp: boolean) => {
     const email = gateEmail();
@@ -24737,6 +24504,7 @@ function renderApp(): void {
             <span>🏆</span>
           </button>` : ''}` : renderViewAsPillHtml('inline')}
           ${state.fb.profile?.role === 'admin' ? `<button type="button" class="topbar-admin-btn" id="btnTopBarAdminConsole" aria-label="${ui('Admin Console', 'एडमिन कंसोल')}" title="${ui('Admin Console', 'एडमिन कंसोल')}">🛡️</button>` : ''}
+          ${!getNativeBridge() ? `<button type="button" class="topbar-xp-btn" id="btnHeaderDownloadApk" aria-label="${ui('Download Android App (.apk)', 'Android ऐप डाउनलोड करें (.apk)')}" title="${ui('Download AbhyasOS Android APK', 'AbhyasOS Android APK डाउनलोड करें')}">⬇ App</button>` : ''}
         </div>
       </header>
       `
@@ -24799,6 +24567,19 @@ function renderApp(): void {
       ${isLiveExamActive || !isFeatureActive('print_export') ? '' : renderPrintStudioModalHtml()}
       ${isLiveExamActive ? '' : renderSettingsModalHtml()}
       ${isLiveExamActive ? '' : renderStudentProfileModalHtml()}
+      ${
+        state.infoPagesModalOpen
+          ? `<div class="modal-backdrop open no-print" id="infoPagesModalBackdrop">
+              <div class="settings-modal" role="dialog" aria-modal="true" aria-label="AbhyasOS Info &amp; Legal Pages">
+                <div class="modal-head">
+                  <div class="modal-title">ℹ️ ${ui('AbhyasOS — Pages & Policies', 'AbhyasOS — पेज व नीतियाँ')}</div>
+                  <button type="button" class="modal-close" id="btnCloseInfoPagesModal" aria-label="Close">✕</button>
+                </div>
+                ${renderInfoPagesModalHtml(state.infoPageActive, state.settings.studyMedium === 'en')}
+              </div>
+            </div>`
+          : ''
+      }
       ${isLiveExamActive ? '' : renderShareApkModalHtml()}
       ${isLiveExamActive ? '' : renderUnifiedUpdateModalHtml()}
       ${isLiveExamActive ? '' : renderBottomSheetPickerHtml()}
@@ -24816,7 +24597,6 @@ function renderApp(): void {
       ${isLiveExamActive || !isFeatureActive('live_mega_test') ? '' : renderLiveTestSyllabusModalHtml()}
       ${isLiveExamActive ? '' : renderTargetSetupModalHtml()}
       ${isLiveExamActive ? '' : renderOnboardingWizardModalHtml()}
-      ${isLiveExamActive || !firebaseCloudModalsCache ? '' : firebaseCloudModalsCache.renderByobOnboardingModalHtml(buildFirebaseUiCtx())}
       ${isLiveExamActive || !firebaseCloudModalsCache ? '' : firebaseCloudModalsCache.renderTopperLoungeModalHtml(buildFirebaseUiCtx())}
       ${isLiveExamActive || !firebaseCloudModalsCache ? '' : firebaseCloudModalsCache.renderMentorHubModalHtml(buildFirebaseUiCtx())}
       ${isLiveExamActive || !firebaseCloudModalsCache ? '' : firebaseCloudModalsCache.renderAdminDashboardModalHtml(buildFirebaseUiCtx())}
@@ -25510,6 +25290,70 @@ function bindEvents(): void {
       renderApp();
     });
   });
+  document.getElementById('btnNavDrawerLeaderboard')?.addEventListener('click', () => {
+    closeAllTopBarSheets();
+    void openTopperLoungeModal('leaderboard');
+  });
+  document.querySelectorAll<HTMLButtonElement>('[data-open-info-page]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      closeAllTopBarSheets();
+      state.infoPageActive = (btn.dataset.openInfoPage as InfoPageId) || 'privacy';
+      state.infoPagesModalOpen = true;
+      renderApp();
+    });
+  });
+  document.querySelectorAll<HTMLButtonElement>('[data-info-page-tab]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      state.infoPageActive = (btn.dataset.infoPageTab as InfoPageId) || 'privacy';
+      renderApp();
+    });
+  });
+  document.getElementById('btnCloseInfoPagesModal')?.addEventListener('click', () => {
+    state.infoPagesModalOpen = false;
+    renderApp();
+  });
+  document.getElementById('infoPagesModalBackdrop')?.addEventListener('click', (e) => {
+    if (e.target === e.currentTarget) {
+      state.infoPagesModalOpen = false;
+      renderApp();
+    }
+  });
+  document.querySelectorAll<HTMLButtonElement>('[data-course-toggle-all]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      state.courseChangerShowAll = !state.courseChangerShowAll;
+      renderApp();
+    });
+  });
+  document.querySelectorAll<HTMLButtonElement>('[data-course-pick]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const cls = btn.dataset.courseClass;
+      const brd = btn.dataset.courseBoard;
+      const goal = btn.dataset.courseGoal;
+      const track = btn.dataset.courseTrack;
+      const stream = btn.dataset.courseStream;
+      const med = btn.dataset.courseMedium;
+      const lang = btn.dataset.courseLang;
+      if (med === 'en' || med === 'hi') state.profileDraft.studyMedium = med;
+      if (lang === 'urdu' || lang === 'hindi') state.profileDraft.activeLanguageSubject = lang;
+      if (cls) state.profileDraft.classLevel = normalizeProfileClassLevel(cls);
+      if (brd) {
+        const nb = normalizeProfileBoard(brd);
+        state.profileDraft.board = nb;
+        state.profileDraft.board11 = nb === 'BSEB' ? 'BSEB' : 'CBSE';
+      }
+      if (goal) state.profileDraft.goalCategory = normalizeProfileGoalCategory(goal);
+      if (stream) state.profileDraft.stream = normalizeProfileStream(stream);
+      if (track) state.profileDraft.targetTrackId = track;
+      state.profileDraft.enabledSubjects = resolveSubjectsForStream({
+        classLevel: state.profileDraft.classLevel,
+        board: state.profileDraft.board,
+        stream: normalizeProfileStream(state.profileDraft.stream),
+        activeLanguage: state.profileDraft.activeLanguageSubject,
+        customSubjects: state.profileDraft.enabledSubjects,
+      });
+      renderApp();
+    });
+  });
   document.getElementById('btnNavDrawerSettings')?.addEventListener('click', () => {
     closeAllTopBarSheets();
     syncFocusShieldConfigWithNative(false);
@@ -25591,40 +25435,31 @@ function bindEvents(): void {
     // Remote gateway first (webhook holds the Meta token server-side).
     const authSvc = await import('./services/authConfigService');
     const authSettingsNow = state.fb.authSettings ?? (await authSvc.loadAuthSettings());
-    if (authSettingsNow.whatsappOtpEnabled && authSettingsNow.whatsappProvider === 'webhook') {
-      const gatewaySent = await authSvc.deliverWhatsAppOtpViaGateway(
-        authSettingsNow,
-        otpPhoneValue(),
-        res.token
-      );
-      if (gatewaySent.ok) {
-        st.textContent = `💬 WhatsApp OTP bhej diya gaya — token ${res.token} enter karein (10 min valid).`;
-        return;
+    if (authSettingsNow.whatsappOtpEnabled) {
+      if (authSettingsNow.whatsappProvider === 'webhook') {
+        const gatewaySent = await authSvc.deliverWhatsAppOtpViaGateway(
+          authSettingsNow,
+          otpPhoneValue(),
+          res.token
+        );
+        if (gatewaySent.ok) {
+          st.textContent = `💬 WhatsApp OTP bhej diya gaya — token ${res.token} enter karein (10 min valid).`;
+          return;
+        }
+      } else {
+        const { sendWhatsAppOtpViaWorker } = await import('./services/otpService');
+        const workerSent = await sendWhatsAppOtpViaWorker(otpPhoneValue(), res.token, {
+          phoneNumberId: authSettingsNow.whatsappPhoneNumberId,
+          templateName: authSettingsNow.whatsappTemplateName,
+        });
+        if (workerSent.ok) {
+          st.textContent = `💬 WhatsApp OTP Worker se bhej diya gaya — token ${res.token} enter karein (10 min valid).`;
+          return;
+        }
       }
     }
-    // Future-ready: if the Admin enabled WhatsApp Cloud API, fire the
-    // template message directly; otherwise zero-cost wa.me deep-link.
-    let cfg = svc.getWhatsAppCloudApiConfig();
-    try {
-      const cloudCfg = await (await import('./services/otpService')).loadWhatsAppCloudConfig();
-      if (cloudCfg) {
-        cfg = {
-          enabled: cloudCfg.enabled,
-          phoneNumberId: cloudCfg.phoneNumberId,
-          accessToken: cloudCfg.accessToken,
-          templateName: cloudCfg.templateName,
-        };
-      }
-    } catch {
-      // Firestore config unavailable — local toggle (if any) still applies
-    }
-    if (cfg.enabled && cfg.phoneNumberId && cfg.accessToken) {
-      const sent = await svc.deliverViaWhatsAppCloudApi(otpPhoneValue(), res.token, cfg);
-      if (sent.ok) {
-        st.textContent = `💬 WhatsApp Cloud API se token bhej diya — token ${res.token} enter karein (10 min valid).`;
-        return;
-      }
-    }
+    // Fallback: zero-cost wa.me deep-link when Worker/gateway is unconfigured or unreachable.
+    // Note: localStorage OTP verified flags never gate anything sensitive.
     window.open(res.deepLink, '_blank');
     st.textContent = `💬 WhatsApp Quick-Verify khul gaya — token bhej kar wapas aake token ${res.token} enter karein (10 min valid).`;
   });
@@ -27270,42 +27105,14 @@ function bindEvents(): void {
     );
     renderApp();
     try {
-      const resp = await fetch(GITHUB_LATEST_API, {
-        headers: { Accept: 'application/vnd.github+json' },
-      });
-      if (!resp.ok) {
-        state.updateStatusText = `GitHub Releases returned HTTP ${resp.status}.`;
+      const result = await fetchLatestGithubRelease();
+      if (!result.ok) {
+        state.updateStatusText = result.message;
       } else {
-        const data = (await resp.json()) as {
-          tag_name?: string;
-          name?: string;
-          body?: string;
-          html_url?: string;
-          published_at?: string;
-          assets?: Array<{ name?: string; size?: number; browser_download_url?: string }>;
-        };
-        const assets = data.assets || [];
-        const apkAsset =
-          assets.find((a) => (a.name || '').toLowerCase().endsWith('.apk') && !(a.name || '').toLowerCase().includes('debug')) ||
-          assets.find((a) => (a.name || '').toLowerCase().endsWith('.apk'));
-        const tag = (data.tag_name || '').trim();
-        if (!apkAsset || !apkAsset.browser_download_url) {
-          state.updateStatusText = `Latest release (${tag || 'latest'}) does not have an .apk asset attached yet.`;
-        } else {
-          state.latestRelease = {
-            tagName: tag,
-            releaseName: (data.name || tag || 'Latest Release').trim(),
-            releaseNotes: (data.body || 'Latest AbhyasOS release.').trim(),
-            publishedAt: (data.published_at || '').slice(0, 10),
-            apkName: apkAsset.name || 'AbhyasOS_Update.apk',
-            apkDownloadUrl: apkAsset.browser_download_url,
-            apkSizeBytes: apkAsset.size || 0,
-            htmlUrl: data.html_url || '',
-          };
-          state.updateStatusText = `Release ${tag} found on GitHub Releases.`;
-          state.settingsModalOpen = false;
-          state.unifiedUpdateModalOpen = true;
-        }
+        state.latestRelease = result.rel;
+        state.updateStatusText = `Release ${result.rel.tagName} found on GitHub Releases.`;
+        state.settingsModalOpen = false;
+        state.unifiedUpdateModalOpen = true;
       }
     } catch (err) {
       state.updateStatusText = `Unable to reach GitHub API: ${String(err)}`;
@@ -27349,6 +27156,15 @@ function bindEvents(): void {
   const activateBackgroundApkReady = () => {
     const rel = state.latestRelease;
     if (!rel) return;
+    // On the plain website (no Android bridge) "download" must be a real
+    // browser download — the in-app banner below only helps inside the app.
+    if (!getNativeBridge()) {
+      state.unifiedUpdateModalOpen = false;
+      state.settingsModalOpen = false;
+      triggerBrowserApkDownload(rel);
+      renderApp();
+      return;
+    }
     state.unifiedUpdateModalOpen = false;
     state.settingsModalOpen = false;
     state.updateReadyBannerTag = rel.tagName;
@@ -27357,6 +27173,38 @@ function bindEvents(): void {
   };
   document.getElementById('btnPopupDownloadApkBg')?.addEventListener('click', activateBackgroundApkReady);
   document.getElementById('btnDownloadApkBgSettings')?.addEventListener('click', activateBackgroundApkReady);
+  const handleWebApkDownloadClick = async (): Promise<void> => {
+    if (getNativeBridge()) {
+      activateBackgroundApkReady();
+      return;
+    }
+    let rel = state.latestRelease;
+    if (!rel) {
+      try {
+        const result = await fetchLatestGithubRelease();
+        if (result.ok) {
+          rel = result.rel;
+          state.latestRelease = rel;
+        } else {
+          state.updateStatusText = result.message;
+        }
+      } catch (err) {
+        state.updateStatusText = `Unable to reach GitHub API: ${String(err)}`;
+      }
+    }
+    if (rel) {
+      triggerBrowserApkDownload(rel);
+    } else {
+      renderApp();
+      window.open(GITHUB_RELEASES_WEB_URL, '_blank', 'noopener');
+    }
+  };
+  document.getElementById('btnWebDownloadApk')?.addEventListener('click', () => {
+    void handleWebApkDownloadClick();
+  });
+  document.getElementById('btnHeaderDownloadApk')?.addEventListener('click', () => {
+    void handleWebApkDownloadClick();
+  });
 
   // 4-Tab Bottom Navigation
   document.querySelectorAll<HTMLButtonElement>('[data-tab]').forEach((btn) => {
@@ -32282,6 +32130,10 @@ async function init(): Promise<void> {
     syncNativeCompletedTestsCount();
     getOrCreateLocalDeviceUuid();
     startMasterFirebaseAuthListener();
+    subscribeContentCdnConfig(() => {});
+    listenLeaderboardConfig((cfg) => {
+      state.fb.leaderboardConfig = cfg;
+    });
     // Global delegated click & submit guard: zero accidental page reloads or hash jumps
     document.addEventListener(
       'click',
@@ -32370,13 +32222,7 @@ async function init(): Promise<void> {
       const activeCalSlots = getExamTimetableForSession(state.countdownExamYear);
       const slot = activeCalSlots.find((x) => x.subjectId === state.countdownSubjectId) || activeCalSlots[0];
       if (!slot) return;
-      const cd = computeExamCountdown(slot.examIso);
-      const dEl = document.getElementById('cdDays') || document.getElementById('cd-days');
-      const hEl = document.getElementById('cdHours') || document.getElementById('cd-hours');
-      const mEl = document.getElementById('cdMins') || document.getElementById('cd-mins');
-      if (dEl) dEl.textContent = String(cd.days).padStart(2, '0');
-      if (hEl) hEl.textContent = String(cd.hours).padStart(2, '0');
-      if (mEl) mEl.textContent = String(cd.mins).padStart(2, '0');
+      updateCountdownDom(slot.examIso, 'cdDays', 'cdHours', 'cdMins', 'cd-days', 'cd-hours', 'cd-mins');
     }, 1000);
     window.addEventListener('pagehide', () => {
       unsubCommunitySync();

@@ -213,10 +213,19 @@ export async function openInAppPdfViewerShared(
   adapter.render();
 
   if (!cleanUrl) return;
+  const ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+  const timer = ctrl ? window.setTimeout(() => ctrl.abort(), 25000) : null;
   try {
-    const resp = await fetch(cleanUrl, { mode: 'cors' });
+    const resp = await fetch(cleanUrl, { mode: 'cors', ...(ctrl ? { signal: ctrl.signal } : {}) });
     if (resp.ok) {
+      const contentLen = Number(resp.headers.get('content-length') || 0);
+      if (contentLen > 50 * 1024 * 1024) {
+        throw new Error('PDF exceeds 50 MB size limit.');
+      }
       const blob = await resp.blob();
+      if (blob.size > 50 * 1024 * 1024) {
+        throw new Error('PDF exceeds 50 MB size limit.');
+      }
       const cur = adapter.getViewer();
       if (blob.size > 512 && cur && cur.ebookId === ebookId) {
         const blobUrl = URL.createObjectURL(blob);
@@ -229,6 +238,8 @@ export async function openInAppPdfViewerShared(
     }
   } catch {
     // CORS blocked direct fetch; embed safely inside in-app iframe using Google PDF viewer fallback
+  } finally {
+    if (timer !== null) window.clearTimeout(timer);
   }
   const cur = adapter.getViewer();
   if (cur && cur.ebookId === ebookId) {
@@ -299,7 +310,7 @@ export function renderInAppPdfModalHtmlShared(
                        title="${esc(v.title)}"
                        class="inapp-pdf-iframe ${v.nightMode ? 'is-inverted' : ''}"
                        style="${v.fitWidth ? '' : `transform:scale(${v.zoom.toFixed(2)});transform-origin:top left;`}"
-                       sandbox="allow-scripts allow-same-origin allow-forms"
+                       sandbox="allow-scripts allow-forms"
                      ></iframe>`
           }
         </div>

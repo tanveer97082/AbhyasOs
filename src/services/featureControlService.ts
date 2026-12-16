@@ -144,7 +144,6 @@ export async function saveFeatureControls(
     ...normalizeFeatureControls(config),
     updatedAtIso: new Date().toISOString(),
   };
-  writeCachedFeatureControls(norm);
   if (masterDb && profile) {
     await verifyMasterAdminAuth(profile);
     await setDoc(
@@ -156,7 +155,10 @@ export async function saveFeatureControls(
       },
       { merge: false },
     );
+  } else if (masterDb) {
+    await verifyMasterAdminAuth();
   }
+  writeCachedFeatureControls(norm);
   return norm;
 }
 

@@ -9,6 +9,7 @@ import {
   esc,
   escMath,
   sanitizeHttpUrl,
+  sanitizeHtmlAllowlist,
 } from '../utils/mathSanitizer';
 import {
   safeStorageGet,
@@ -78,6 +79,19 @@ import { getCompetitivePyqSet } from '../data/competitivePyqSets';
 import { classifySyllabusScope } from '../data/syllabusScope';
 import { ABHYAS_TRACKS } from '../ui/abhyasBrand';
 import {
+  renderCourseProfileChangerHtml,
+  renderInfoPagesModalHtml,
+} from '../utils/courseAndInfoShared';
+import {
+  renderCountdownCardHtml,
+  updateCountdownDom,
+} from '../utils/countdownShared';
+import {
+  renderBoardNoticeItemHtml,
+  renderNoticeFeedCardHtml,
+  renderNoticesFilterChipsHtml,
+} from '../utils/noticesUiShared';
+import {
   APP_FEATURES_CATALOG,
   FEATURE_CONTROL_SCOPES,
   DEFAULT_FEATURE_CONTROLS,
@@ -103,6 +117,7 @@ export interface PortalSharedDeps {
   esc: typeof esc;
   escMath: typeof escMath;
   sanitizeHttpUrl: typeof sanitizeHttpUrl;
+  sanitizeHtmlAllowlist: typeof sanitizeHtmlAllowlist;
   safeStorageGet: typeof safeStorageGet;
   safeStorageSet: typeof safeStorageSet;
   safeJsonParse: typeof safeJsonParse;
@@ -180,6 +195,13 @@ export interface PortalSharedDeps {
   normalizeProfileStream: typeof normalizeProfileStream;
   isOfficialNoticeAutofetchEligible: typeof isOfficialNoticeAutofetchEligible;
   checkFeatureEnabledForProfile: typeof checkFeatureEnabledForProfile;
+  renderCourseProfileChangerHtml: typeof renderCourseProfileChangerHtml;
+  renderInfoPagesModalHtml: typeof renderInfoPagesModalHtml;
+  renderCountdownCardHtml: typeof renderCountdownCardHtml;
+  updateCountdownDom: typeof updateCountdownDom;
+  renderBoardNoticeItemHtml: typeof renderBoardNoticeItemHtml;
+  renderNoticeFeedCardHtml: typeof renderNoticeFeedCardHtml;
+  renderNoticesFilterChipsHtml: typeof renderNoticesFilterChipsHtml;
 }
 
 const sharedDeps: PortalSharedDeps = {
@@ -190,6 +212,7 @@ const sharedDeps: PortalSharedDeps = {
   esc,
   escMath,
   sanitizeHttpUrl,
+  sanitizeHtmlAllowlist,
   safeStorageGet,
   safeStorageSet,
   safeJsonParse,
@@ -267,6 +290,13 @@ const sharedDeps: PortalSharedDeps = {
   normalizeProfileStream,
   isOfficialNoticeAutofetchEligible,
   checkFeatureEnabledForProfile,
+  renderCourseProfileChangerHtml,
+  renderInfoPagesModalHtml,
+  renderCountdownCardHtml,
+  updateCountdownDom,
+  renderBoardNoticeItemHtml,
+  renderNoticeFeedCardHtml,
+  renderNoticesFilterChipsHtml,
 };
 
 bootPortalRuntime(sharedDeps);

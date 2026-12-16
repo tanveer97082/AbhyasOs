@@ -1,4 +1,4 @@
-# AbhyasOS — Architecture Audit (2026-12-15)
+# AbhyasOS — Architecture Audit (2026-12-16)
 
 Whole-codebase audit: structure, web↔portal sync contract, bugs found & fixed,
 upgrades applied, and the remaining backlog. Verified by running the gates
@@ -30,13 +30,20 @@ below, not by reading alone.
                     notes_data/ (802 files, ~138MB): android assets are the
                     source of truth → scripts/sync-and-manifest.mjs copies
                     android → public/, regenerates ota_manifest.json (sha256
-                    per file, 806 entries) and verifies dist/ parity.
+                    per file, 809 entries incl. fonts/*, ECDSA-signed when
+                    OTA_MANIFEST_PRIVATE_KEY is set) and verifies dist/ parity.
+                    (Gitignored cdn_content/ & cloudflare_r2_content/ hold
+                    optional local R2 mirrors for cloudflare-worker/.)
                                                 │
                     Firebase: master project (auth, exam_rooms,
                     question_reports, district_roster, crash_reports,
-                    app_config…) + per-student BYOB vault
-                    (src/services/studentVaultService.ts)
+                    app_config…) + local AES-GCM encrypted vault with
+                    lightweight Master Firebase sync (src/services/studentVaultService.ts;
+                    legacy BYOB provisioner removed — legacy BYOB users re-sync
+                    lightweight progress on sign-in).
 ```
+
+- **Asset cleanup (2026-12-16):** The 4 legacy `public/assets/aistudio/*.jpg` screenshots were intentionally removed (replaced by `abhyasos-logo-512.svg` and the `docs/store-screenshots/*.png` gallery).
 
 ## 2. Sync contract (how drift is prevented)
 
@@ -108,21 +115,21 @@ below, not by reading alone.
 - Lockfile pruned to the real dependency graph; install size and audit
   surface reduced.
 
-## 5. Verification (all run locally unless noted)
+## 5. Verification (2026-12-16 — Termux sandbox unless noted)
 
 | Gate | Result |
 |---|---|
 | `tsc --noEmit` (strict) | ✅ 0 errors |
-| `eslint src` (core error rules, CI-gated) | ✅ 0 errors (240 unused-var warnings, non-blocking) |
-| `vite build` (via node; sandbox lacks `/usr/bin/env`) | ✅ |
-| `build-portal` + boot test (dashboard/revision/tests/notices) | ✅ |
-| `sync-and-manifest` + `--check` (802 files, OTA v2026.12.07-150) | ✅ |
-| `security:check` | ✅ |
-| Firestore rules emulator (`firestore.rules.emulator.test.mjs`) | ✅ 95 passed, 0 failed |
-| Rules deployed to project `gen-lang-client-03527469-7aaf8` | ✅ (twice: team rooms/reports, then crash hardening) |
-| Bank data validation (12 files, levels, numericals ≥605/file) | ✅ |
-| Playwright e2e | CI only (no browsers in sandbox) |
-| APK release build | CI only (signed, needs secrets) |
+| `eslint src --quiet` (core error rules, CI-gated) | ✅ 0 errors |
+| `vite build` | ✅ 105 modules, `index` `1,528.21 kB` (`426.23 kB` gzip); lazy `noticesDrawerModal` (`2.19 kB` gzip) + `floatingAiTutorModal` (`2.48 kB` gzip) + `printStudioModal` (`2.64 kB` gzip) |
+| `build-portal` + `test-portal-boot` (5 cases: dashboard/revision/tests/notices/notices-sync-fallback) | ✅ `1658.8 KB` IIFE + `274.3 KB` CSS; 5/5 PASS |
+| `sync-and-manifest` + `--check` | ✅ 802 `notes_data` files, 809 OTA entries (`v2026.12.16-7`), `shared-renderer=131` (0 drift), `BRIDGE AUDIT total=171 \| called-from-JS=171 \| alive-native-only=0 \| truly-dead=0` |
+| `security:check` | ✅ PASSED |
+| `test-math-sanitizer.mjs` | ✅ 28 passed, 0 failed |
+| `test-whatsapp-worker.mjs` | ✅ 4/4 passed (health flag, 503 unconfigured, `wa.me` fallback) |
+| Firestore rules emulator + deploy | ⏳ CI / desktop only (Termux has JDK 17; `firebase-tools` requires JDK 21+) |
+| Playwright e2e (`npm run test:e2e`) | ⏳ CI / desktop only (no browser binaries in Termux; Download-App + header + 429 retry + lazy Print Studio specs added) |
+| Android Gradle (`testDebugUnitTest lintRelease assembleRelease`) | ⏳ CI / desktop only (no Android SDK in Termux; `OtaBundleManagerSignatureTest` added) |
 
 ## 6. Remaining backlog (honest list, in priority order)
 

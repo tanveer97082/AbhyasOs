@@ -16,12 +16,16 @@
     "security:check": "node scripts/security-check.mjs",
     "test:portal": "node scripts/test-portal-boot.mjs",
     "test:e2e": "playwright test",
+    "verify": "node scripts/verify-local.mjs",
     "test": "node firestore.rules.emulator.test.mjs",
     "deploy:rules": "firebase deploy --only firestore:rules",
     "build:all": "npm run build",
     "lint": "tsc --noEmit",
     "lint:eslint": "eslint src",
-    "preview": "vite preview --port=3000 --host=0.0.0.0"
+    "preview": "vite preview --port=3000 --host=0.0.0.0",
+    "cf:dev": "npx wrangler dev --config cloudflare-worker/wrangler.toml",
+    "cf:deploy": "npx wrangler deploy --config cloudflare-worker/wrangler.toml",
+    "cf:tail": "npx wrangler tail --config cloudflare-worker/wrangler.toml"
   },
   "devDependencies": {
     "@firebase/eslint-plugin-security-rules": "^0.0.2",

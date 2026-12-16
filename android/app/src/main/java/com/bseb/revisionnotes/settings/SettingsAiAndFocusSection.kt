@@ -472,23 +472,46 @@ private fun SettingsActivity.handleUninstallGuardAction() {
                     return@setPositiveButton
                 }
                 val prefs = uninstallGuardEncryptedPrefs()
+                val nowMs = System.currentTimeMillis()
+                val lockoutUntilMs = prefs?.getLong("lockout_until_ms", 0L) ?: 0L
+                if (lockoutUntilMs > nowMs) {
+                    Toast.makeText(
+                        this,
+                        if (isEn) "Too many failed attempts. Try again later." else "बहुत अधिक गलत प्रयास। कृपया बाद में प्रयास करें।",
+                        Toast.LENGTH_LONG
+                    ).show()
+                    return@setPositiveButton
+                }
                 val storedHash = prefs?.getString("admin_pin_hash", "").orEmpty()
                 val enteredHash = uninstallSha256Hex("pin:abhyasos-deviceadmin-v1:$entered")
                 val pinOk = storedHash.isNotBlank() && MessageDigest.isEqual(
                     storedHash.toByteArray(Charsets.UTF_8),
                     enteredHash.toByteArray(Charsets.UTF_8)
                 )
+                val serverCode = prefs?.getString("server_approval_code", "").orEmpty()
+                val serverCodeOk = serverCode.isNotBlank() && MessageDigest.isEqual(
+                    serverCode.toByteArray(Charsets.UTF_8),
+                    entered.toByteArray(Charsets.UTF_8)
+                )
                 val uid = prefs?.getString("approval_uid", "").orEmpty()
                 var codeOk = false
-                if (uid.isNotBlank()) {
-                    val now = System.currentTimeMillis()
+                if (!pinOk && !serverCodeOk && uid.isNotBlank()) {
                     for (dayOffset in listOf(0L, -86_400_000L)) {
-                        if (entered == uninstallApprovalCodeFor(uid, Date(now + dayOffset))) {
+                        if (entered == uninstallApprovalCodeFor(uid, Date(nowMs + dayOffset))) {
                             codeOk = true
                         }
                     }
                 }
-                if (!pinOk && !codeOk) {
+                if (!pinOk && !serverCodeOk && !codeOk) {
+                    if (prefs != null) {
+                        val nextAttempts = prefs.getInt("failed_attempts", 0) + 1
+                        val editor = prefs.edit().putInt("failed_attempts", nextAttempts)
+                        if (nextAttempts >= 5) {
+                            editor.putLong("lockout_until_ms", nowMs + 15L * 60L * 1000L)
+                                .putInt("failed_attempts", 0)
+                        }
+                        editor.apply()
+                    }
                     Toast.makeText(
                         this,
                         if (isEn) "Invalid Admin PIN or approval code." else "गलत एडमिन PIN या अप्रूवल कोड।",
@@ -496,6 +519,7 @@ private fun SettingsActivity.handleUninstallGuardAction() {
                     ).show()
                     return@setPositiveButton
                 }
+                prefs?.edit()?.remove("failed_attempts")?.remove("lockout_until_ms")?.apply()
                 runCatching { dpm.removeActiveAdmin(component) }
                 refreshFocusShieldUi()
                 Toast.makeText(

@@ -129,11 +129,25 @@ internal fun MainActivity.bridgeEvaluateSubjectiveAnswer(
     }
 }
 
-internal fun MainActivity.bridgeFetchOfficialBsebNotices(): String = try {
-    runBlocking(Dispatchers.IO) { fetchOrFallbackBsebNoticesJson() }
-} catch (ex: Exception) {
-    Log.w("WebAppBridge", "Falling back to cached BSEB 2027 notices", ex)
+internal fun MainActivity.bridgeFetchOfficialBsebNotices(): String =
     defaultOfficialBsebNoticesJson()
+
+internal fun MainActivity.bridgeFetchOfficialBsebNoticesAsync(callbackId: String?) {
+    val safeCb = callbackId.orEmpty().trim()
+    lifecycleScope.launch(Dispatchers.IO) {
+        val json = try {
+            fetchOrFallbackBsebNoticesJson()
+        } catch (ex: Exception) {
+            Log.w("WebAppBridge", "Falling back to cached BSEB 2027 notices", ex)
+            defaultOfficialBsebNoticesJson()
+        }
+        withContext(Dispatchers.Main) {
+            if (isFinishing || isDestroyed) return@withContext
+            broadcastJsEvent(
+                "if (window.onNativeOfficialBsebNoticesResult) window.onNativeOfficialBsebNoticesResult(${JSONObject.quote(safeCb)}, ${JSONObject.quote(json)});"
+            )
+        }
+    }
 }
 
 internal fun MainActivity.bridgeApplyOtaUpdate() {
@@ -232,8 +246,8 @@ internal fun MainActivity.bridgeGenerateAiResponse(prompt: String?, contextJson:
         if (chapter.isNotBlank()) append("Chapter: ").append(chapter).append('\n')
         append(prompt.orEmpty())
     }.trim()
-    return try {
-        runBlocking(Dispatchers.IO) {
+    lifecycleScope.launch(Dispatchers.IO) {
+        try {
             val explanation = OfflineAiTutorEngine.explainInAasanBhasha(
                 context = host,
                 rawText = enrichedPrompt,
@@ -244,11 +258,15 @@ internal fun MainActivity.bridgeGenerateAiResponse(prompt: String?, contextJson:
                 put("response", explanation)
             }.toString()
             dispatchNativeBridgeEvent("AI_RESPONSE_RESULT", payload)
-            explanation
+        } catch (_: Exception) {
+            val payload = JSONObject().apply {
+                put("requestId", reqId)
+                put("response", "")
+            }.toString()
+            dispatchNativeBridgeEvent("AI_RESPONSE_RESULT", payload)
         }
-    } catch (_: Exception) {
-        ""
     }
+    return ""
 }
 
 internal fun MainActivity.bridgeExplainInAasanBhasha(inputText: String?, mediumCode: String?, requestId: String?) {

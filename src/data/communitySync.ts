@@ -493,7 +493,7 @@ export async function fetchLeaderboardRemote(
   studentName: string,
 ): Promise<LeaderboardSnapshot> {
   const fallback = buildLocalLeaderboardSnapshot(scope, districtFilter, eventId, studentName);
-  if (!masterDb || !masterAuth?.currentUser) {
+  if (!masterDb) {
     return fallback;
   }
 
@@ -501,6 +501,7 @@ export async function fetchLeaderboardRemote(
     const q = query(
       collection(masterDb, 'topper_showcase'),
       where('badgeUnlocked', '==', true),
+      where('publicNotesConfig', '==', null),
       limit(50),
     );
     const snap = await getDocs(q);

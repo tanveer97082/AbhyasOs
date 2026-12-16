@@ -7,6 +7,7 @@ export function bootPortalRuntime(shared) {
     esc: _sharedEsc,
     escMath: _sharedEscMath,
     sanitizeHttpUrl: _sharedSanitizeHttpUrl,
+    sanitizeHtmlAllowlist: _sharedSanitizeHtmlAllowlist,
     safeStorageGet: _sharedSafeStorageGet,
     safeStorageSet: _sharedSafeStorageSet,
     safeJsonParse: _sharedSafeJsonParse,
@@ -20,6 +21,11 @@ export function bootPortalRuntime(shared) {
     getExamTimetableForSession: _sharedGetExamTimetableForSession,
     getActiveExamCalendar: _sharedGetActiveExamCalendar,
     computeExamCountdown: _sharedComputeExamCountdown,
+    renderCountdownCardHtml: _sharedRenderCountdownCardHtml,
+    updateCountdownDom: _sharedUpdateCountdownDom,
+    renderBoardNoticeItemHtml: _sharedRenderBoardNoticeItemHtml,
+    renderNoticeFeedCardHtml: _sharedRenderNoticeFeedCardHtml,
+    renderNoticesFilterChipsHtml: _sharedRenderNoticesFilterChipsHtml,
     autoGradeSubjectiveAnswer: _sharedAutoGradeSubjectiveAnswer,
     evaluateBsebChoiceRule: _sharedEvaluateBsebChoiceRule,
     scheduleSpacedCard: _sharedScheduleSpacedCard,
@@ -84,10 +90,17 @@ export function bootPortalRuntime(shared) {
     normalizeProfileStream: _sharedNormalizeProfileStream,
     isOfficialNoticeAutofetchEligible: _sharedIsOfficialNoticeAutofetchEligible,
     checkFeatureEnabledForProfile: _sharedCheckFeatureEnabledForProfile,
+    renderCourseProfileChangerHtml: _sharedRenderCourseProfileChangerHtml,
+    renderInfoPagesModalHtml: _sharedRenderInfoPagesModalHtml,
   } = shared;
 
   const params = new URLSearchParams(window.location.search);
   const MODE = params.get('mode') || 'dashboard';
+  function setPortalAppHtml(nextHtml) {
+    const root = document.getElementById('app');
+    if (root) root.innerHTML = nextHtml;
+  }
+
   const STORAGE_KEY = 'bseb_notes_studio_analytics_v2';
 
   let rawSubjectsIndex = [];
@@ -350,6 +363,13 @@ export function bootPortalRuntime(shared) {
     return out;
   }
 
+  // P0-1: chapter/diagram HTML is untrusted (remote-capable) — allowlist it
+  // before it is stored as svgRaw or rendered. Shared fn also re-sanitizes
+  // inside buildInteractiveDiagramSvg; this guards the extraction sink.
+  function sanitizePortalHtml(html) {
+    return typeof _sharedSanitizeHtmlAllowlist === 'function' ? _sharedSanitizeHtmlAllowlist(html || '') : html;
+  }
+
   function extractDiagramsPortal(subId, chapters, useEn) {
     const out = [];
     const seen = new Set();
@@ -358,10 +378,11 @@ export function bootPortalRuntime(shared) {
     (chapters || []).forEach(ch => {
       const chTitle = chapterDisplayTitle(ch, useEn);
       if (ch.diagram && typeof ch.diagram.svgMarkup === 'string' && ch.diagram.svgMarkup.indexOf('<svg') !== -1) {
-        const sig = ch.diagram.svgMarkup.slice(0, 100);
+        const cleanSvg = sanitizePortalHtml(ch.diagram.svgMarkup);
+        const sig = cleanSvg.slice(0, 100);
         if (!seen.has(sig)) {
           seen.add(sig);
-          out.push({ id: `ch_${subId}_${ch.id}_d`, subjectId: subId, chapterId: ch.id, title: `Ch ${ch.id}: ${ch.diagram.title || chTitle}`, titleEn: `Ch ${ch.id}: ${ch.diagram.titleEn || chTitle}`, svgRaw: ch.diagram.svgMarkup });
+          out.push({ id: `ch_${subId}_${ch.id}_d`, subjectId: subId, chapterId: ch.id, title: `Ch ${ch.id}: ${ch.diagram.title || chTitle}`, titleEn: `Ch ${ch.id}: ${ch.diagram.titleEn || chTitle}`, svgRaw: cleanSvg });
         }
       }
       const htmlSrc = balanceHtmlContainerTags((useEn && ch.fullNotesHtmlEn) ? ch.fullNotesHtmlEn : (ch.fullNotesHtml || ''));
@@ -369,7 +390,7 @@ export function bootPortalRuntime(shared) {
         const re = /<svg\b[\s\S]*?<\/svg>/gi;
         let m, cnt = 0;
         while ((m = re.exec(htmlSrc)) !== null && cnt < 3) {
-          const s = m[0];
+          const s = sanitizePortalHtml(m[0]);
           const texts = s.match(/<text\b[^>]*>[\s\S]*?<\/text>/gi) || [];
           if (texts.length < 3) continue;
           const sig = s.slice(0, 100);
@@ -3295,7 +3316,7 @@ export function bootPortalRuntime(shared) {
   const PORTAL_UPDATE_ROUTER_CACHE_KEY = 'abhyasos_update_router_v1';
   const PORTAL_RULES_META_CACHE_KEY = 'abhyasos_firebase_rules_meta_v1';
   const PORTAL_WA_CLOUD_CACHE_KEY = 'abhyasos_wa_cloud_cfg_v1';
-  const PORTAL_PENDING_OTP_KEY = 'abhyasos_pending_otp_v1';
+  const PORTAL_PENDING_OTP_KEY = 'abhyasos.pendingOtp.v1';
   const PORTAL_DEMO_STUDENT_KEY = 'abhyasos_demo_student_v1';
   const PORTAL_DEMO_BACKUP_KEY = 'abhyasos_demo_real_backup_v1';
 
@@ -4274,8 +4295,11 @@ export function bootPortalRuntime(shared) {
     let out = _sharedRenderQuestionReportModalHtml ? _sharedRenderQuestionReportModalHtml(studyMedium === 'en') : '';
     if (MODE !== 'dashboard') {
       out += renderPortalAuthModalHtml();
+      out += renderPortalLeaderboardModalHtml();
       out += renderPortalUninstallModalHtml();
     }
+    out += renderPortalCourseChangerModalHtml();
+    out += renderPortalInfoPagesModalHtml();
     out += renderPortalEbooksModalHtml();
     out += renderPortalPdfModalHtml();
     out += renderPortalUninstallReleasePopupHtml();
@@ -4853,6 +4877,7 @@ export function bootPortalRuntime(shared) {
   let portalAdminQCh = 'all';
   let portalAdminQTopic = 'all';
   let portalAdminQSearch = '';
+  const PORTAL_FEATURE_CONTROLS_KEY = 'abhyasos.featureControls.v1';
   let portalAdminQPage = 0;
   let portalAdminEditQ = null;
   let portalFeatureControls = (function () {
@@ -4868,6 +4893,18 @@ export function bootPortalRuntime(shared) {
   })();
   let portalAdminFeatureScopeId = 'class_6';
   let portalAdminFeatureStatus = '';
+  let portalCourseChangerOpen = false;
+  let portalCourseChangerShowAll = false;
+  let portalInfoPagesOpen = false;
+  let portalInfoPageActive = 'privacy';
+  let portalAdminLbStatus = '';
+  let portalLeaderboardConfig = (function () {
+    try {
+      const raw = localStorage.getItem('abhyasos.leaderboardConfig.v1');
+      if (raw) return Object.assign({ enabled: true, allowGuestView: true, showRank: true, showScore: true, showLocation: true, showStreak: true, showNotesButton: true, maxEntries: 25, headline: 'Verified Gold Toppers across India (Zero-PII Showcase)' }, JSON.parse(raw) || {});
+    } catch (_e) {}
+    return { enabled: true, allowGuestView: true, showRank: true, showScore: true, showLocation: true, showStreak: true, showNotesButton: true, maxEntries: 25, headline: 'Verified Gold Toppers across India (Zero-PII Showcase)' };
+  })();
 
   function getPortalActiveProfileScope() {
     let savedMeta = {};
@@ -4950,6 +4987,9 @@ export function bootPortalRuntime(shared) {
       if (window.AndroidBridge && typeof window.AndroidBridge.setFeatureControlsJson === 'function') {
         try { window.AndroidBridge.setFeatureControlsJson(JSON.stringify(payloadObj)); } catch (_e) {}
       }
+    } else if (docId === 'leaderboard_config') {
+      portalLeaderboardConfig = Object.assign({}, portalLeaderboardConfig, payloadObj || {});
+      try { localStorage.setItem('abhyasos.leaderboardConfig.v1', JSON.stringify(portalLeaderboardConfig)); } catch (_e) {}
     }
   }
 
@@ -4963,6 +5003,7 @@ export function bootPortalRuntime(shared) {
       try { window.AndroidBridge.fetchAppConfigJson('view_as_policy', 'portal_policy_cfg'); } catch (_e) {}
       try { window.AndroidBridge.fetchAppConfigJson('update_router', 'portal_router_cfg'); } catch (_e) {}
       try { window.AndroidBridge.fetchAppConfigJson('feature_controls', 'portal_feature_cfg'); } catch (_e) {}
+      try { window.AndroidBridge.fetchAppConfigJson('leaderboard_config', 'portal_lb_cfg'); } catch (_e) {}
     }
     refreshPortalGoogleAuthSync();
     if (portalGoogleAuth && portalGoogleAuth.isAdmin && window.AndroidBridge && typeof window.AndroidBridge.adminFetchCustomRoles === 'function') {
@@ -5163,9 +5204,12 @@ export function bootPortalRuntime(shared) {
         bookmarks = JSON.parse(localStorage.getItem('bseb_notes_studio_bookmarks_v1') || '[]') || [];
       }
     } catch (_e) {}
+    const xpObj = computePortalStudyXp();
+    const streakDaysVal = Number((analytics && (analytics.streakDays != null ? analytics.streakDays : analytics.streak)) || 0);
     return JSON.stringify({
-      xp: computePortalStudyXp(),
-      streak: Number((analytics && analytics.streak) || 0),
+      xp: Number((xpObj && xpObj.totalXp) || 0),
+      streakDays: streakDaysVal,
+      streak: streakDaysVal,
       chapterProgress: chapterProgress,
       testHistory: hist,
       bookmarks: bookmarks.slice(0, 100)
@@ -5689,6 +5733,18 @@ export function bootPortalRuntime(shared) {
           ${portalAuthError ? `<div style="margin-top:10px;padding:9px 11px;border-radius:10px;background:rgba(220,38,38,0.10);border:1px solid rgba(220,38,38,0.35);color:#dc2626;font-size:12px;font-weight:700;">${esc(portalAuthError)}</div>` : ''}
         `}
         ${portalAuthNotice ? `<div style="margin-top:10px;padding:9px 11px;border-radius:10px;background:rgba(22,163,74,0.12);border:1px solid rgba(22,163,74,0.40);color:#16a34a;font-size:12px;font-weight:700;">${esc(portalAuthNotice)}</div>` : ''}
+        <div style="margin-top:12px;padding-top:10px;border-top:1px solid var(--border);display:flex;flex-direction:column;gap:8px;">
+          ${(portalLeaderboardConfig.enabled !== false && portalLeaderboardConfig.allowGuestView !== false)
+            ? `<button type="button" class="btn btn-sm" id="btnPortalAuthOpenLb" style="width:100%;">🏆 ${t('View Leaderboard (Without Login)', 'बिना लॉगिन लीडरबोर्ड देखें')}</button>`
+            : ''}
+          <div style="display:flex;flex-wrap:wrap;gap:6px;justify-content:center;">
+            <button type="button" class="btn btn-sm" data-portal-open-info="privacy">🔒 ${t('Privacy Policy', 'गोपनीयता')}</button>
+            <button type="button" class="btn btn-sm" data-portal-open-info="about">ℹ️ ${t('About Us', 'हमारे बारे में')}</button>
+            <button type="button" class="btn btn-sm" data-portal-open-info="terms">📜 ${t('Terms', 'नियम')}</button>
+            <button type="button" class="btn btn-sm" data-portal-open-info="robots">🤖 robots.txt</button>
+            <button type="button" class="btn btn-sm" data-portal-open-info="contact">💬 ${t('Contact', 'संपर्क')}</button>
+          </div>
+        </div>
       `;
     }
     return `
@@ -5709,24 +5765,40 @@ export function bootPortalRuntime(shared) {
     return d.length === 10 ? ('91' + d) : d;
   }
 
-  function savePortalPendingOtp(rec) {
-    try { localStorage.setItem(PORTAL_PENDING_OTP_KEY, JSON.stringify(rec)); } catch (_e) {}
+  function portalOtpSlotKey(channelOrId) {
+    const slot = (channelOrId === 'email' || String(channelOrId || '').includes('@')) ? 'email' : 'phone';
+    return PORTAL_PENDING_OTP_KEY + '.' + slot;
   }
 
-  function readPortalPendingOtp() {
+  function portalCryptoRandomInt(maxExclusive) {
     try {
-      const raw = localStorage.getItem(PORTAL_PENDING_OTP_KEY);
+      if (typeof crypto !== 'undefined' && typeof crypto.getRandomValues === 'function') {
+        const buf = new Uint32Array(1);
+        crypto.getRandomValues(buf);
+        return buf[0] % maxExclusive;
+      }
+    } catch (_e) {}
+    return Math.floor(Math.random() * maxExclusive);
+  }
+
+  function savePortalPendingOtp(rec) {
+    try { localStorage.setItem(portalOtpSlotKey(rec && (rec.channel || rec.identifier)), JSON.stringify(rec)); } catch (_e) {}
+  }
+
+  function readPortalPendingOtp(identifier) {
+    try {
+      const raw = localStorage.getItem(portalOtpSlotKey(identifier));
       return raw ? JSON.parse(raw) : null;
     } catch (_e) { return null; }
   }
 
   function verifyPortalPendingOtp(identifier, code) {
-    const pending = readPortalPendingOtp();
+    const pending = readPortalPendingOtp(identifier);
     if (!pending || !pending.codeHash) {
       return Promise.resolve({ ok: false, msg: t('Tap Send OTP first.', 'पहले OTP भेजें।') });
     }
     if (Date.now() > Number(pending.expiresAtMs || 0)) {
-      try { localStorage.removeItem(PORTAL_PENDING_OTP_KEY); } catch (_e) {}
+      try { localStorage.removeItem(portalOtpSlotKey(identifier)); } catch (_e) {}
       return Promise.resolve({ ok: false, msg: t('OTP expired (10m). Request a new one.', 'OTP समाप्त हो गया — नया भेजें।') });
     }
     if (String(pending.identifier || '') !== String(identifier || '')) {
@@ -5736,14 +5808,14 @@ export function bootPortalRuntime(shared) {
       if (cand !== pending.codeHash) {
         const left = Number(pending.attemptsLeft || 1) - 1;
         if (left <= 0) {
-          try { localStorage.removeItem(PORTAL_PENDING_OTP_KEY); } catch (_e) {}
+          try { localStorage.removeItem(portalOtpSlotKey(identifier)); } catch (_e) {}
           return { ok: false, msg: t('Too many wrong attempts — request new OTP.', 'अधिक गलत प्रयास — नया OTP भेजें।') };
         }
         pending.attemptsLeft = left;
         savePortalPendingOtp(pending);
         return { ok: false, msg: t(`Wrong code — ${left} attempt(s) left.`, `गलत कोड — ${left} प्रयास शेष।`) };
       }
-      try { localStorage.removeItem(PORTAL_PENDING_OTP_KEY); } catch (_e) {}
+      try { localStorage.removeItem(portalOtpSlotKey(identifier)); } catch (_e) {}
       return { ok: true, identifier: identifier };
     });
   }
@@ -5898,7 +5970,8 @@ export function bootPortalRuntime(shared) {
         refreshAuthUi();
         return;
       }
-      const code = String(Math.floor(100000 + Math.random() * 900000));
+      let code = '';
+      for (let i = 0; i < 6; i++) code += String(portalCryptoRandomInt(10));
       const expiresAtMs = Date.now() + 10 * 60 * 1000;
       sha256HexPortal(email + ':' + code).then(function (hash) {
         savePortalPendingOtp({ identifier: email, channel: 'email', codeHash: hash, expiresAtMs: expiresAtMs, attemptsLeft: 5 });
@@ -5958,7 +6031,7 @@ export function bootPortalRuntime(shared) {
       }
       const alphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
       let token = '';
-      for (let i = 0; i < 8; i++) token += alphabet.charAt(Math.floor(Math.random() * alphabet.length));
+      for (let i = 0; i < 8; i++) token += alphabet.charAt(portalCryptoRandomInt(alphabet.length));
       const expiresAtMs = Date.now() + 10 * 60 * 1000;
       sha256HexPortal(digits + ':' + token).then(function (hash) {
         savePortalPendingOtp({ identifier: digits, channel: 'whatsapp', codeHash: hash, expiresAtMs: expiresAtMs, attemptsLeft: 5 });
@@ -6060,8 +6133,7 @@ export function bootPortalRuntime(shared) {
       const cached = file ? portalAdminNJCache[file] : null;
       if (!cached) {
         if (file) {
-          fetch('./notes_data/neet_jee_bank/' + file + '.json')
-            .then(function (r) { return r.ok ? r.json() : null; })
+          portalFetchEdgeJson('notes_data/neet_jee_bank/' + file + '.json')
             .then(function (bank) {
               if (bank && Array.isArray(bank.mcqs)) {
                 portalAdminNJCache[file] = bank.mcqs.map(function (m, idx) {
@@ -6419,6 +6491,30 @@ export function bootPortalRuntime(shared) {
           ${portalAdminFeatureStatus ? `<span style="font-size:11px;color:var(--brand);font-weight:700;">${esc(portalAdminFeatureStatus)}</span>` : ''}
         </div>
       `;
+    } else if (portalAdminTab === 'leaderboard') {
+      const lb = portalLeaderboardConfig || {};
+      tabBody = `
+        <div style="font-weight:900;font-size:12.5px;color:var(--ink);margin-bottom:6px;">🏆 ${t('Leaderboard Display Controls', 'लीडरबोर्ड डिस्प्ले नियंत्रण')}</div>
+        <div style="font-size:11px;color:var(--muted);margin-bottom:8px;">${t('Control what students & guests see on the Leaderboard without login (app_config/leaderboard_config).', 'बिना लॉगिन के लीडरबोर्ड पर क्या-क्या दिखे, यहाँ से नियंत्रित करें।')}</div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:6px;margin-bottom:10px;font-size:11.5px;">
+          <label style="display:flex;align-items:center;gap:6px;"><input type="checkbox" id="chkPortalLbEnabled" ${lb.enabled !== false ? 'checked' : ''} /> <span>${t('Enable Leaderboard', 'लीडरबोर्ड चालू रखें')}</span></label>
+          <label style="display:flex;align-items:center;gap:6px;"><input type="checkbox" id="chkPortalLbGuestView" ${lb.allowGuestView !== false ? 'checked' : ''} /> <span>${t('Allow Guest View (No Login)', 'बिना लॉगिन देखने की अनुमति')}</span></label>
+          <label style="display:flex;align-items:center;gap:6px;"><input type="checkbox" id="chkPortalLbShowRank" ${lb.showRank !== false ? 'checked' : ''} /> <span>${t('Show Rank (🥇 / #N)', 'रैंक दिखाएँ')}</span></label>
+          <label style="display:flex;align-items:center;gap:6px;"><input type="checkbox" id="chkPortalLbShowScore" ${lb.showScore !== false ? 'checked' : ''} /> <span>${t('Show Score / XP', 'स्कोर / XP दिखाएँ')}</span></label>
+          <label style="display:flex;align-items:center;gap:6px;"><input type="checkbox" id="chkPortalLbShowLocation" ${lb.showLocation !== false ? 'checked' : ''} /> <span>${t('Show District / City', 'ज़िला दिखाएँ')}</span></label>
+          <label style="display:flex;align-items:center;gap:6px;"><input type="checkbox" id="chkPortalLbShowStreak" ${lb.showStreak !== false ? 'checked' : ''} /> <span>${t('Show Streak (🔥)', 'स्ट्रीक (🔥) दिखाएँ')}</span></label>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 110px;gap:6px;margin-bottom:8px;">
+          <input type="text" id="inpPortalLbHeadline" maxlength="120" value="${esc(lb.headline || '')}" placeholder="Leaderboard headline" style="padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12px;" />
+          <select id="selPortalLbMaxEntries" style="padding:7px 6px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12px;">
+            ${[5, 10, 25, 50].map(function (n) { return `<option value="${n}" ${(Number(lb.maxEntries) || 25) === n ? 'selected' : ''}>Top ${n}</option>`; }).join('')}
+          </select>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+          <button type="button" class="btn btn-primary btn-sm" id="btnPortalSaveLbConfig">💾 ${t('Save Leaderboard Controls', 'लीडरबोर्ड नियंत्रण सेव करें')}</button>
+          ${portalAdminLbStatus ? `<span style="font-size:11px;color:var(--brand);font-weight:700;">${esc(portalAdminLbStatus)}</span>` : ''}
+        </div>
+      `;
     } else if (portalAdminTab === 'tests') {
       const inputSm = 'width:100%;padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12px;';
       tabBody = `
@@ -6762,6 +6858,7 @@ export function bootPortalRuntime(shared) {
             <button type="button" class="btn btn-sm ${portalAdminTab === 'users' ? 'btn-primary' : ''}" id="btnAdminTab_users">👥 ${t('Users', 'यूज़र्स')} (${users.length})</button>
             <button type="button" class="btn btn-sm ${portalAdminTab === 'questions' ? 'btn-primary' : ''}" id="btnAdminTab_questions">📚 ${t('Questions', 'प्रश्न')}</button>
             <button type="button" class="btn btn-sm ${portalAdminTab === 'features' ? 'btn-primary' : ''}" id="btnAdminTab_features">🎛️ ${t('Features', 'फ़ीचर्स')}</button>
+            <button type="button" class="btn btn-sm ${portalAdminTab === 'leaderboard' ? 'btn-primary' : ''}" id="btnAdminTab_leaderboard">🏆 ${t('Leaderboard', 'लीडरबोर्ड')}</button>
             <button type="button" class="btn btn-sm ${portalAdminTab === 'tests' ? 'btn-primary' : ''}" id="btnAdminTab_tests">🔴 ${t('Live', 'लाइव')}</button>
             <button type="button" class="btn btn-sm ${portalAdminTab === 'studio' ? 'btn-primary' : ''}" id="btnAdminTab_studio">🔥 ${t('Studio', 'स्टूडियो')}</button>
             <button type="button" class="btn btn-sm ${portalAdminTab === 'roles' ? 'btn-primary' : ''}" id="btnAdminTab_roles">🎭 ${t('Roles', 'रोल्स')}</button>
@@ -7016,18 +7113,27 @@ export function bootPortalRuntime(shared) {
 
   function renderPortalLeaderboardModalHtml() {
     if (!portalLeaderboardOpen) return '';
+    const lbCfg = portalLeaderboardConfig || {};
     const data = portalLeaderboardData || {};
-    const entries = Array.isArray(data.entries) ? data.entries : [];
+    const maxN = Math.max(5, Math.min(50, Number(lbCfg.maxEntries) || 25));
+    const entries = (Array.isArray(data.entries) ? data.entries : []).slice(0, maxN);
     const myEntry = data.myEntry;
     const sc = portalLeaderboardScope;
     const myXp = computePortalStudyXp();
+    const isSignedIn = Boolean(portalGoogleAuth && portalGoogleAuth.signedIn);
     return `
-      <div class="onboarding-backdrop" id="portalLbBackdrop">
+      <div class="onboarding-backdrop" id="portalLbBackdrop" style="z-index:1750;">
         <div class="onboarding-modal" style="max-width:540px;max-height:86vh;display:flex;flex-direction:column;">
           <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;">
             <div style="font-size:15.5px;font-weight:900;">🏆 ${t('AbhyasOS Topper Leaderboard', 'AbhyasOS टॉपर लीडरबोर्ड')}</div>
             <button type="button" class="btn btn-sm" id="btnClosePortalLb">✕</button>
           </div>
+          ${lbCfg.enabled === false
+            ? `<div style="padding:20px;text-align:center;color:var(--muted);font-size:12.5px;">${t('Leaderboard is currently hidden by the Administrator.', 'लीडरबोर्ड अभी एडमिन द्वारा छिपाया गया है।')}</div>`
+            : (!isSignedIn && lbCfg.allowGuestView === false)
+              ? `<div style="padding:20px;text-align:center;color:var(--muted);font-size:12.5px;">${t('Sign in to view the Leaderboard.', 'लीडरबोर्ड देखने के लिए साइन इन करें।')}</div>`
+              : `
+          ${lbCfg.headline ? `<div style="font-size:11.5px;font-weight:700;color:var(--muted);margin-bottom:6px;">${esc(lbCfg.headline)}</div>` : ''}
           <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-bottom:8px;">
             <div style="display:flex;gap:5px;flex-wrap:wrap;">
               <button type="button" class="btn btn-sm ${sc === 'all' ? 'btn-primary' : ''}" data-p-lb-scope="all">${t('All-Bihar XP', 'संपूर्ण बिहार XP')}</button>
@@ -7059,7 +7165,7 @@ export function bootPortalRuntime(shared) {
                     const scoreLabel = isXpRow
                       ? `${Math.round(row.composite_xp != null ? row.composite_xp : (row.score || 0))} XP`
                       : `${formatHalfMarkPortal(row.score)}/${Math.round(row.max_marks || 70)}`;
-                    return `<div class="lb-row ${row.isMe ? 'me' : ''}"><div style="width:32px;text-align:center;font-weight:900;">${medal}</div><div style="flex:1;min-width:0;"><div style="font-weight:800;font-size:12.4px;">${esc(row.student_name)} ${row.isMe ? `<span style="font-size:9.5px;padding:1px 5px;border-radius:4px;background:var(--brand);color:#fff;">YOU</span>` : ''}</div><div style="font-size:10.6px;color:var(--muted);">${esc(row.district)} · ${esc(String(row.subject_id || '').toUpperCase())}</div>${isXpRow && xpTag.isXp ? `<div class="lb-xp-breakdown"><span>⚡ ${xpTag.questions} Qs</span><span>⏱ ${xpTag.focusMinutes}m</span><span>📖 ${xpTag.chapters} Ch</span><span>🔥 ${xpTag.streak}d</span></div>` : ''}</div><div style="text-align:right;"><div style="font-weight:900;font-size:12.5px;">${scoreLabel}</div><div style="font-size:10.5px;color:var(--ok);font-weight:700;">${row.accuracy_pct || 0}% acc</div></div></div>`;
+                    return `<div class="lb-row ${row.isMe ? 'me' : ''}">${lbCfg.showRank !== false ? `<div style="width:32px;text-align:center;font-weight:900;">${medal}</div>` : ''}<div style="flex:1;min-width:0;"><div style="font-weight:800;font-size:12.4px;">${esc(row.student_name)} ${row.isMe ? `<span style="font-size:9.5px;padding:1px 5px;border-radius:4px;background:var(--brand);color:#fff;">YOU</span>` : ''}</div>${lbCfg.showLocation !== false ? `<div style="font-size:10.6px;color:var(--muted);">${esc(row.district)} · ${esc(String(row.subject_id || '').toUpperCase())}</div>` : ''}${isXpRow && xpTag.isXp ? `<div class="lb-xp-breakdown"><span>⚡ ${xpTag.questions} Qs</span><span>⏱ ${xpTag.focusMinutes}m</span><span>📖 ${xpTag.chapters} Ch</span>${lbCfg.showStreak !== false ? `<span>🔥 ${xpTag.streak}d</span>` : ''}</div>` : ''}</div>${lbCfg.showScore !== false ? `<div style="text-align:right;"><div style="font-weight:900;font-size:12.5px;">${scoreLabel}</div><div style="font-size:10.5px;color:var(--ok);font-weight:700;">${row.accuracy_pct || 0}% acc</div></div>` : ''}</div>`;
                   }).join('')}
           </div>
           <div class="lb-pinned-me">
@@ -7069,6 +7175,45 @@ export function bootPortalRuntime(shared) {
               <div style="font-weight:900;">${myEntry ? (sc !== 'mega' ? `${Math.round(myEntry.composite_xp != null ? myEntry.composite_xp : (myEntry.score || 0))} XP · ${myEntry.accuracy_pct || 0}%` : `${formatHalfMarkPortal(myEntry.score)}/${Math.round(myEntry.max_marks || 70)} · ${myEntry.accuracy_pct || 0}%`) : `${myXp.totalXp} XP`}</div>
             </div>
           </div>
+          `}
+        </div>
+      </div>
+    `;
+  }
+
+  function renderPortalCourseChangerModalHtml() {
+    if (!portalCourseChangerOpen) return '';
+    const scope = getPortalActiveProfileScope();
+    return `
+      <div class="onboarding-backdrop" id="portalCourseChangerBackdrop" style="z-index:1760;">
+        <div class="onboarding-modal" style="max-width:680px;max-height:88vh;overflow-y:auto;">
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;">
+            <div style="font-size:15.5px;font-weight:900;">🎯 ${t('Switch Course & Class', 'कोर्स व कक्षा बदलें')}</div>
+            <button type="button" class="btn btn-sm" id="btnClosePortalCourseChanger">✕</button>
+          </div>
+          ${_sharedRenderCourseProfileChangerHtml ? _sharedRenderCourseProfileChangerHtml({
+            isEn: studyMedium === 'en',
+            activeClassLevel: scope.classLevel,
+            activeBoard: scope.board,
+            activeTrackId: scope.targetTrackId,
+            activeStream: portalOnboardingDraft && portalOnboardingDraft.stream ? portalOnboardingDraft.stream : 'pcmb',
+            showAllCourses: portalCourseChangerShowAll,
+          }) : ''}
+        </div>
+      </div>
+    `;
+  }
+
+  function renderPortalInfoPagesModalHtml() {
+    if (!portalInfoPagesOpen) return '';
+    return `
+      <div class="onboarding-backdrop" id="portalInfoPagesBackdrop" style="z-index:1780;">
+        <div class="onboarding-modal" style="max-width:620px;max-height:86vh;overflow-y:auto;">
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;">
+            <div style="font-size:15.5px;font-weight:900;">ℹ️ ${t('AbhyasOS — Pages & Policies', 'AbhyasOS — पेज व नीतियाँ')}</div>
+            <button type="button" class="btn btn-sm" id="btnClosePortalInfoPages">✕</button>
+          </div>
+          ${_sharedRenderInfoPagesModalHtml ? _sharedRenderInfoPagesModalHtml(portalInfoPageActive, studyMedium === 'en') : ''}
         </div>
       </div>
     `;
@@ -7079,8 +7224,57 @@ export function bootPortalRuntime(shared) {
     if (btnPortalGoogleSignIn) btnPortalGoogleSignIn.onclick = function () {
       if (window.AndroidBridge && window.AndroidBridge.requestGoogleSignIn) window.AndroidBridge.requestGoogleSignIn();
     };
+    const clearPortalUserLocalDataOnSignOut = function () {
+      const keysToClear = [
+        'bseb_notes_studio_analytics_v2',
+        'bseb_notes_studio_analytics_v1',
+        'bseb_notes_studio_completed_chapters_v1',
+        'bseb_completed_chapters_v1',
+        'bseb_notes_studio_bookmarks_v1',
+        'bseb_saved_questions_v1',
+        'bseb_quick_revision_v1',
+        'bseb_daily_target_plan_v1',
+        'bseb_daily_target_goal_v1',
+        'bseb_seen_history_v1',
+        'bseb_active_study_dates_v1',
+        'bseb_downloaded_ebooks_v1',
+        'bseb_in_progress_notes_v1',
+        'bseb_in_progress_rev_v1',
+        'bseb_custom_flashcards_v1',
+        'bseb_custom_snap_flashcards_v1',
+        'bseb_chapter_focus_sessions_v1',
+        'bseb_ncert_chapter_quiz_scores_v1',
+        'bseb_student_district_v1',
+        'bseb_student_avatar_v1',
+        'bseb_onboarding_profile_v1',
+        'bseb_local_topper_public_notes_v1',
+        'bseb_saarthi_pending_crash_queue_v1',
+        'bseb_cached_leaderboard_v1',
+        'bseb_cached_community_state_v1',
+        'abhyasos_attempt_history_v1',
+        'abhyasos_target_track_v1',
+        'abhyasos.cachedMasterProfile.v1',
+        'abhyasos.questionBank.imported.v1',
+        'abhyasos.questionOverrides.v1',
+        'abhyasos.emailVerified.v1',
+        'abhyasos.verifiedPhone.v1',
+        'abhyasos.pendingOtp.v1.phone',
+        'abhyasos.pendingOtp.v1.email',
+        'abhyasos.viewAsPerspective.v1',
+        'abhyasos.viewAsTrack.v1',
+        'abhyasos_view_as_role_v1',
+      ];
+      try {
+        keysToClear.forEach(function (k) { localStorage.removeItem(k); });
+        for (let i = localStorage.length - 1; i >= 0; i--) {
+          const k = localStorage.key(i);
+          if (k && k.startsWith('abhyasos.vault.v1.')) localStorage.removeItem(k);
+        }
+      } catch (_e) {}
+    };
     const btnPortalGoogleSignOut = document.getElementById('btnPortalGoogleSignOut');
     if (btnPortalGoogleSignOut) btnPortalGoogleSignOut.onclick = function () {
+      clearPortalUserLocalDataOnSignOut();
       if (window.AndroidBridge && window.AndroidBridge.requestGoogleSignOut) window.AndroidBridge.requestGoogleSignOut();
     };
     const btnPortalOpenAdmin = document.getElementById('btnPortalOpenAdmin');
@@ -7282,7 +7476,7 @@ export function bootPortalRuntime(shared) {
     };
     const btnPortalAdminRefresh = document.getElementById('btnPortalAdminRefresh');
     if (btnPortalAdminRefresh) btnPortalAdminRefresh.onclick = openPortalAdminPanel;
-    ['users', 'questions', 'features', 'tests', 'studio', 'roles', 'auth', 'updates', 'uninstall', 'crashes'].forEach(function (tabId) {
+    ['users', 'questions', 'features', 'leaderboard', 'tests', 'studio', 'roles', 'auth', 'updates', 'uninstall', 'crashes'].forEach(function (tabId) {
       const tabBtn = document.getElementById('btnAdminTab_' + tabId);
       if (tabBtn) tabBtn.onclick = function () {
         portalAdminTab = tabId;
@@ -7290,6 +7484,8 @@ export function bootPortalRuntime(shared) {
         portalAdminEditQ = null;
         if (tabId === 'features' && window.AndroidBridge && typeof window.AndroidBridge.fetchAppConfigJson === 'function') {
           try { window.AndroidBridge.fetchAppConfigJson('feature_controls', 'portal_feature_cfg'); } catch (_e) {}
+        } else if (tabId === 'leaderboard' && window.AndroidBridge && typeof window.AndroidBridge.fetchAppConfigJson === 'function') {
+          try { window.AndroidBridge.fetchAppConfigJson('leaderboard_config', 'portal_lb_cfg'); } catch (_e) {}
         } else if (tabId === 'studio' && window.AndroidBridge) {
           if (typeof window.AndroidBridge.fetchAppConfigJson === 'function') {
             try { window.AndroidBridge.fetchAppConfigJson('firebase_rules_meta', 'studio_rules_meta'); } catch (_e) {}
@@ -7939,6 +8135,128 @@ export function bootPortalRuntime(shared) {
     if (closeLb) closeLb.onclick = function () { portalLeaderboardOpen = false; if (MODE === 'dashboard') renderDashboard(); else if (activeTest && activeTest.submitted) renderLiveCbt(); };
     const lbBg = document.getElementById('portalLbBackdrop');
     if (lbBg) lbBg.onclick = function (e) { if (e.target === lbBg) { portalLeaderboardOpen = false; if (MODE === 'dashboard') renderDashboard(); else if (activeTest && activeTest.submitted) renderLiveCbt(); } };
+    const btnPortalSaveLbConfig = document.getElementById('btnPortalSaveLbConfig');
+    if (btnPortalSaveLbConfig) btnPortalSaveLbConfig.onclick = function () {
+      const nextCfg = {
+        enabled: Boolean(document.getElementById('chkPortalLbEnabled') && document.getElementById('chkPortalLbEnabled').checked),
+        allowGuestView: Boolean(document.getElementById('chkPortalLbGuestView') && document.getElementById('chkPortalLbGuestView').checked),
+        showRank: Boolean(document.getElementById('chkPortalLbShowRank') && document.getElementById('chkPortalLbShowRank').checked),
+        showScore: Boolean(document.getElementById('chkPortalLbShowScore') && document.getElementById('chkPortalLbShowScore').checked),
+        showLocation: Boolean(document.getElementById('chkPortalLbShowLocation') && document.getElementById('chkPortalLbShowLocation').checked),
+        showStreak: Boolean(document.getElementById('chkPortalLbShowStreak') && document.getElementById('chkPortalLbShowStreak').checked),
+        showNotesButton: true,
+        headline: String((document.getElementById('inpPortalLbHeadline') && document.getElementById('inpPortalLbHeadline').value) || '').trim() || 'Verified Gold Toppers across India (Zero-PII Showcase)',
+        maxEntries: Number((document.getElementById('selPortalLbMaxEntries') && document.getElementById('selPortalLbMaxEntries').value) || 25),
+      };
+      portalLeaderboardConfig = Object.assign({}, portalLeaderboardConfig, nextCfg);
+      const rawLb = JSON.stringify(portalLeaderboardConfig);
+      try { localStorage.setItem('abhyasos.leaderboardConfig.v1', rawLb); } catch (_e) {}
+      if (window.AndroidBridge && typeof window.AndroidBridge.adminUpsertDoc === 'function') {
+        try { window.AndroidBridge.adminUpsertDoc('app_config/leaderboard_config', rawLb, 'portal_save_lb_cfg'); } catch (_e) {}
+      }
+      portalAdminLbStatus = t('✓ Leaderboard controls saved!', '✓ लीडरबोर्ड नियंत्रण सेव हो गए!');
+      if (MODE === 'dashboard') renderDashboard();
+    };
+    const btnPortalAuthOpenLb = document.getElementById('btnPortalAuthOpenLb');
+    if (btnPortalAuthOpenLb) btnPortalAuthOpenLb.onclick = function () {
+      portalLeaderboardOpen = true;
+      requestPortalLeaderboard();
+      if (MODE === 'dashboard') renderDashboard();
+      else renderPortalGlobalOverlays();
+    };
+    document.querySelectorAll('[data-portal-open-info]').forEach(function (btn) {
+      btn.onclick = function () {
+        portalInfoPageActive = this.getAttribute('data-portal-open-info') || 'privacy';
+        portalInfoPagesOpen = true;
+        if (MODE === 'dashboard') renderDashboard();
+        else renderPortalGlobalOverlays();
+      };
+    });
+    document.querySelectorAll('[data-info-page-tab]').forEach(function (btn) {
+      btn.onclick = function () {
+        portalInfoPageActive = this.getAttribute('data-info-page-tab') || 'privacy';
+        if (MODE === 'dashboard') renderDashboard();
+        else renderPortalGlobalOverlays();
+      };
+    });
+    const btnClosePortalInfoPages = document.getElementById('btnClosePortalInfoPages');
+    if (btnClosePortalInfoPages) btnClosePortalInfoPages.onclick = function () {
+      portalInfoPagesOpen = false;
+      if (MODE === 'dashboard') renderDashboard();
+      else renderPortalGlobalOverlays();
+    };
+    const btnPortalOpenCourseChanger = document.getElementById('btnPortalOpenCourseChanger');
+    if (btnPortalOpenCourseChanger) btnPortalOpenCourseChanger.onclick = function () {
+      portalCourseChangerOpen = true;
+      if (MODE === 'dashboard') renderDashboard();
+      else renderPortalGlobalOverlays();
+    };
+    const btnClosePortalCourseChanger = document.getElementById('btnClosePortalCourseChanger');
+    if (btnClosePortalCourseChanger) btnClosePortalCourseChanger.onclick = function () {
+      portalCourseChangerOpen = false;
+      if (MODE === 'dashboard') renderDashboard();
+      else renderPortalGlobalOverlays();
+    };
+    document.querySelectorAll('[data-course-toggle-all]').forEach(function (btn) {
+      btn.onclick = function () {
+        portalCourseChangerShowAll = !portalCourseChangerShowAll;
+        if (MODE === 'dashboard') renderDashboard();
+        else renderPortalGlobalOverlays();
+      };
+    });
+    document.querySelectorAll('[data-course-pick]').forEach(function (btn) {
+      btn.onclick = function () {
+        const cls = this.getAttribute('data-course-class') || '';
+        const brd = this.getAttribute('data-course-board') || '';
+        const goal = this.getAttribute('data-course-goal') || '';
+        const track = this.getAttribute('data-course-track') || '';
+        const stream = this.getAttribute('data-course-stream') || '';
+        const med = this.getAttribute('data-course-medium') || '';
+        const lang = this.getAttribute('data-course-lang') || '';
+        if (med === 'en' || med === 'hi') {
+          studyMedium = med;
+          if (portalOnboardingDraft) portalOnboardingDraft.studyMedium = med;
+          if (window.AndroidBridge && window.AndroidBridge.setStudyMedium) {
+            try { window.AndroidBridge.setStudyMedium(med); } catch (_e) {}
+          }
+        }
+        if (lang === 'urdu' || lang === 'hindi') {
+          if (portalOnboardingDraft) portalOnboardingDraft.languageSubject = lang;
+          if (window.AndroidBridge && window.AndroidBridge.setActiveLanguageSubject) {
+            try { window.AndroidBridge.setActiveLanguageSubject(lang); } catch (_e) {}
+          }
+        }
+        if (portalOnboardingDraft) {
+          if (cls) portalOnboardingDraft.classLevel = _sharedNormalizeProfileClassLevel ? _sharedNormalizeProfileClassLevel(cls) : cls;
+          if (brd) portalOnboardingDraft.board = _sharedNormalizeProfileBoard ? _sharedNormalizeProfileBoard(brd) : brd;
+          if (goal) portalOnboardingDraft.goalCategory = _sharedNormalizeProfileGoalCategory ? _sharedNormalizeProfileGoalCategory(goal) : goal;
+          if (stream) portalOnboardingDraft.stream = _sharedNormalizeProfileStream ? _sharedNormalizeProfileStream(stream) : stream;
+          if (track) {
+            portalOnboardingDraft.targetTrackId = track;
+            portalExamPackTrackId = track;
+          }
+          portalSyncOnboardingSubjects(portalOnboardingDraft);
+          try {
+            localStorage.setItem('bseb_onboarding_profile_v1', JSON.stringify({
+              goalCategory: portalOnboardingDraft.goalCategory,
+              board: portalOnboardingDraft.board,
+              classLevel: portalOnboardingDraft.classLevel,
+              stream: portalOnboardingDraft.stream || 'pcmb',
+              targetTrackId: portalOnboardingDraft.targetTrackId || '',
+              district: portalOnboardingDraft.studentDistrict || 'Patna',
+            }));
+          } catch (_e) {}
+          if (window.AndroidBridge && window.AndroidBridge.applyOnboardingWizardJson) {
+            try { window.AndroidBridge.applyOnboardingWizardJson(JSON.stringify(portalOnboardingDraft)); } catch (_e) {}
+          }
+        }
+        rawSubjectsIndex = [];
+        portalCourseChangerOpen = false;
+        triggerCompletionPop(t('✓ Course & Class switched!', '✓ कोर्स व कक्षा बदल गई!'));
+        if (MODE === 'dashboard') renderDashboard();
+        else renderPortalGlobalOverlays();
+      };
+    });
     const refLb = document.getElementById('btnRefreshPortalLb');
     if (refLb) refLb.onclick = function () { requestPortalLeaderboard(); if (MODE === 'dashboard') renderDashboard(); else if (activeTest && activeTest.submitted) renderLiveCbt(); };
     const syncXpBtn = document.getElementById('btnPortalSyncXp');
@@ -10086,15 +10404,77 @@ export function bootPortalRuntime(shared) {
     if (appEl) _sharedRestoreHorizontalScrolls(prevHorizontalRails, appEl);
   }
 
+  async function portalFetchEdgeJson(relPath) {
+    const fullRel = String(relPath || '').replace(/^\.\//, '').replace(/^\/+/, '');
+    let workerBase = 'https://abhyasos.dpdns.org/api/content';
+    let r2Base = '';
+    let enabled = true;
+    let ttlMs = 168 * 3600 * 1000;
+    try {
+      const rawCfg =
+        localStorage.getItem('abhyasos_content_cdn_v1') ||
+        localStorage.getItem('abhyasos.contentCdnConfig.v1');
+      if (rawCfg) {
+        const parsed = JSON.parse(rawCfg);
+        if (parsed && (parsed.enabled === false || parsed.enableEdgeCache === false)) enabled = false;
+        const w = String(parsed?.workerApiUrl || parsed?.workerApiBaseUrl || '').trim().replace(/\/+$/, '');
+        if (/^https:\/\//i.test(w)) workerBase = w;
+        const r = String(parsed?.r2PublicUrl || parsed?.r2PublicBaseUrl || '').trim().replace(/\/+$/, '');
+        if (/^https:\/\//i.test(r)) r2Base = r;
+        if (parsed && parsed.cacheTtlHours) {
+          ttlMs = Math.max(1, Math.min(720, Number(parsed.cacheTtlHours))) * 3600 * 1000;
+        }
+      }
+    } catch (e) {}
+    const urls = [];
+    if (enabled) {
+      if (workerBase) urls.push(workerBase + '/' + fullRel);
+      if (r2Base) urls.push(r2Base + '/' + fullRel);
+    }
+    urls.push('./' + fullRel);
+    for (let i = 0; i < urls.length; i++) {
+      const url = urls[i];
+      try {
+        const cache = typeof caches !== 'undefined' ? await caches.open('abhyasos-edge-content-v1').catch(function () { return null; }) : null;
+        if (cache) {
+          const hit = await cache.match(url).catch(function () { return null; });
+          if (hit && hit.ok) {
+            const cachedAt = Number(hit.headers.get('X-Abhyas-Cached-At') || 0);
+            if (cachedAt && Date.now() - cachedAt <= ttlMs) {
+              return await hit.json();
+            }
+          }
+        }
+        const ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+        const timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 8000) : null;
+        let res;
+        try {
+          res = await fetch(url, ctrl ? { signal: ctrl.signal } : undefined);
+        } finally {
+          if (timer) clearTimeout(timer);
+        }
+        if (!res.ok) continue;
+        const data = await res.json();
+        if (cache) {
+          const cachedResp = new Response(JSON.stringify(data), {
+            headers: {
+              'Content-Type': 'application/json; charset=utf-8',
+              'X-Abhyas-Cached-At': String(Date.now()),
+            },
+          });
+          cache.put(url, cachedResp).catch(function () {});
+        }
+        return data;
+      } catch (e) {}
+    }
+    return null;
+  }
+
   async function portalFetchOfficialFeed(kind) {
     const file = kind === 'NEET' ? 'neet_official_feed.json' : 'jee_official_feed.json';
-    try {
-      const remote = await fetch('https://raw.githubusercontent.com/tanveer97082/AbhyasOs/main/public/notes_data/' + file);
-      if (remote.ok) return await remote.json();
-    } catch (e) {}
-    const res = await fetch('./notes_data/' + file);
-    if (!res.ok) throw new Error(kind + ' feed ' + res.status);
-    return await res.json();
+    const data = await portalFetchEdgeJson('notes_data/' + file);
+    if (data) return data;
+    throw new Error(kind + ' feed unavailable');
   }
 
   const teamRoomPending = new Map();
@@ -10186,42 +10566,78 @@ export function bootPortalRuntime(shared) {
   };
 
   function portalNoticeFeedCardHtml(item, kindLabel) {
-    const url = String(item.url || '');
-    const detailLine = t(
-      `Auto-fetched from the official ${kindLabel} portal${item.year ? ' · Year ' + item.year : ''}. Open the source PDF below for the complete official notice.`,
-      `आधिकारिक ${kindLabel} portal से auto-fetched${item.year ? ' · वर्ष ' + item.year : ''}। पूरी आधिकारिक सूचना के लिए नीचे PDF खोलें।`
-    );
-    return `<article style="border:1px solid var(--border,#e2e8f0);border-radius:14px;padding:12px;margin:10px 0;background:#fff">
-      <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:space-between;font-size:11px;color:#64748b;font-weight:700">
-        <span><span style="background:${kindLabel === 'NEET' ? '#16a34a' : '#7c3aed'};color:#fff;border-radius:10px;padding:2px 8px">${esc(kindLabel)}</span> ${esc(item.source || kindLabel)}</span>
-        <span>${item.year ? esc(String(item.year)) : ''}</span>
-      </div>
-      <div style="font-weight:800;font-size:14.5px;margin:6px 0 3px;color:#0f172a">${esc(item.title || '')}</div>
-      <div style="font-size:13px;color:#334155;line-height:1.55">${esc(detailLine)}</div>
-      <div style="border-top:1px dashed #cbd5e1;margin-top:9px;padding-top:8px;font-size:12px">
-        📄 <strong>${t('Source (Official PDF)', 'स्रोत (आधिकारिक PDF)')}: ${esc(item.source || kindLabel)}</strong><br>
-        <a href="${esc(url)}" target="_blank" rel="noopener" style="color:#1d4ed8;word-break:break-all">${esc(url)}</a>
-      </div>
-    </article>`;
+    return _sharedRenderNoticeFeedCardHtml(item, kindLabel, studyMedium === 'en');
+  }
+
+  let portalBoardNoticesCache = null;
+
+  function fetchPortalBoardNoticesAsync() {
+    if (portalBoardNoticesCache) return Promise.resolve(portalBoardNoticesCache);
+    const bridge = window.AndroidBridge;
+    if (!bridge) return Promise.resolve([]);
+    if (typeof bridge.fetchOfficialBsebNoticesAsync === 'function') {
+      return new Promise(function (resolve) {
+        const cbId = 'portal_bseb_' + Date.now() + '_' + Math.random().toString(36).slice(2, 8);
+        const prev = window.onNativeOfficialBsebNoticesResult;
+        const timer = setTimeout(function () {
+          window.onNativeOfficialBsebNoticesResult = prev;
+          try {
+            const raw = typeof bridge.fetchOfficialBsebNotices === 'function' ? bridge.fetchOfficialBsebNotices() : '[]';
+            const parsed = JSON.parse(raw || '[]');
+            resolve(Array.isArray(parsed) ? parsed : []);
+          } catch (_e) { resolve([]); }
+        }, 15000);
+        window.onNativeOfficialBsebNoticesResult = function (id, json) {
+          if (id !== cbId) {
+            if (typeof prev === 'function') prev(id, json);
+            return;
+          }
+          clearTimeout(timer);
+          window.onNativeOfficialBsebNoticesResult = prev;
+          try {
+            const parsed = JSON.parse(json || '[]');
+            resolve(Array.isArray(parsed) ? parsed : []);
+          } catch (_e) { resolve([]); }
+        };
+        try {
+          bridge.fetchOfficialBsebNoticesAsync(cbId);
+        } catch (_e) {
+          clearTimeout(timer);
+          window.onNativeOfficialBsebNoticesResult = prev;
+          resolve([]);
+        }
+      });
+    }
+    if (typeof bridge.fetchOfficialBsebNotices === 'function') {
+      try {
+        const parsed = JSON.parse(bridge.fetchOfficialBsebNotices() || '[]');
+        return Promise.resolve(Array.isArray(parsed) ? parsed : []);
+      } catch (_e) { return Promise.resolve([]); }
+    }
+    return Promise.resolve([]);
   }
 
   async function fillPortalNoticesList() {
     const listEl = document.querySelector('[data-portal-notices-list]');
     if (!listEl) return;
     try {
-      const [jeeRes, neetRes] = await Promise.allSettled([
+      const [jeeRes, neetRes, boardRes] = await Promise.allSettled([
         portalJeeFeedCache ? Promise.resolve(portalJeeFeedCache) : portalFetchOfficialFeed('JEE'),
         portalNeetFeedCache ? Promise.resolve(portalNeetFeedCache) : portalFetchOfficialFeed('NEET'),
+        fetchPortalBoardNoticesAsync(),
       ]);
       if (jeeRes.status === 'fulfilled') portalJeeFeedCache = jeeRes.value;
       if (neetRes.status === 'fulfilled') portalNeetFeedCache = neetRes.value;
+      if (boardRes.status === 'fulfilled' && Array.isArray(boardRes.value)) portalBoardNoticesCache = boardRes.value;
     } catch (e) {}
     const f = portalNoticesFilter;
     const parts = [];
     if (f === 'all' || f === 'board') {
+      const boardItems = Array.isArray(portalBoardNoticesCache) ? portalBoardNoticesCache.slice(0, 5) : [];
       parts.push(`<article style="border:1px solid var(--border,#e2e8f0);border-radius:14px;padding:12px;margin:10px 0;background:#fff">
         <div style="font-weight:800;font-size:14px;color:#0f172a">📋 ${t('Board Notices (BSEB / CBSE)', 'बोर्ड सूचनाएँ (BSEB / CBSE)')}</div>
         <div style="font-size:13px;color:#334155;line-height:1.55;margin:5px 0">${t('Board circulars with full details and PDF source are shown in the official board notices drawer.', 'पूरी जानकारी और PDF source के साथ बोर्ड परिपत्र आधिकारिक बोर्ड notices drawer में दिखते हैं।')}</div>
+        ${boardItems.length ? boardItems.map(bn => _sharedRenderBoardNoticeItemHtml(bn || {}, studyMedium === 'en', false)).join('') : ''}
         <button type="button" class="btn btn-primary btn-sm" id="btnPortalOpenBoardNotices">${t('Open Board Notices', 'बोर्ड सूचनाएँ खोलें')}</button>
       </article>`);
     }
@@ -10275,7 +10691,7 @@ export function bootPortalRuntime(shared) {
         'यह पेज खुलने पर आधिकारिक स्रोतों से auto-fetch करता है (रोज़ sync)। कभी भी Refresh दबाकर अभी फिर fetch कर सकते हैं। हर सूचना में पूरी जानकारी और नीचे आधिकारिक PDF source link दिखता है।'
       )}</p>
       <div style="display:flex;gap:6px;flex-wrap:wrap;margin:8px 0">
-        ${chips.map(c => `<button type="button" class="btn btn-sm ${portalNoticesFilter === c.key ? 'btn-primary' : ''}" data-portal-notices-filter="${c.key}">${esc(studyMedium === 'en' ? c.en : c.hi)}</button>`).join('')}
+        ${_sharedRenderNoticesFilterChipsHtml(chips, portalNoticesFilter, studyMedium === 'en', 'data-portal-notices-filter', 'btn-primary', 'btn btn-sm')}
       </div>
       <div data-portal-notices-list>${t('Loading notices…', 'सूचनाएँ लोड हो रही हैं…')}</div>
     </div>`;
@@ -12608,15 +13024,16 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
         }
       } catch (e) {}
     };
+    try { absorb(localStorage.getItem(COMPLETED_CHAPTERS_STORAGE_KEY)); } catch (e) {}
     if (window.AndroidBridge && window.AndroidBridge.getCompletedChaptersJson) {
       try {
         const nativeRaw = window.AndroidBridge.getCompletedChaptersJson() || '{}';
         absorb(nativeRaw);
-        try { localStorage.setItem(COMPLETED_CHAPTERS_STORAGE_KEY, JSON.stringify(result)); } catch (e) {}
-        return result;
+        if (Object.keys(result).length > 0) {
+          try { localStorage.setItem(COMPLETED_CHAPTERS_STORAGE_KEY, JSON.stringify(result)); } catch (e) {}
+        }
       } catch (e) {}
     }
-    try { absorb(localStorage.getItem(COMPLETED_CHAPTERS_STORAGE_KEY)); } catch (e) {}
     return result;
   }
 
@@ -12676,7 +13093,6 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
       countdownSubjectId = firstCd ? firstCd.subjectId : 'biology';
     }
     const activeCd = sessionSlots.find(x => x.subjectId === countdownSubjectId) || sessionSlots[0];
-    const cdParts = computeCountdownPortal(activeCd.examIso);
     const cdPills = sessionSlots.filter(x => isSubjectEnabled(x.subjectId));
     const streakDays7 = getSevenDayStreakPortal();
 
@@ -12747,7 +13163,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
       html += renderPortalAdminModalHtml();
       html += renderPortalAuthModalHtml();
       html += renderPortalUninstallModalHtml();
-      document.getElementById('app').innerHTML = html;
+      setPortalAppHtml(html);
       bindDashboardEvents();
       bindBottomSheetEvents();
       renderPortalGlobalOverlays();
@@ -12758,38 +13174,22 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
     html += renderPortalCommunityBannersHtml();
 
     // 1. Live Subject-Wise Dynamic Session Exam Countdown Card
-    html += `
-      <section class="countdown-card">
-        <div class="countdown-head">
-          <div style="min-width:0;">
-            <div class="countdown-kicker">🎯 ${t(`AbhyasOS · Board Exam ${activeCal.year}`, `AbhyasOS · बोर्ड परीक्षा ${activeCal.year}`)}</div>
-            <div class="countdown-sub">${esc(studyMedium === 'en' ? activeCd.labelEn : activeCd.labelHi)} · ${esc(studyMedium === 'en' ? activeCd.dateEn : activeCd.dateHi)}</div>
-          </div>
-          <div class="countdown-year-pills" role="group" aria-label="${t('Exam Session Year', 'परीक्षा सत्र वर्ष')}">
-            ${availYears.map(yr => `<button type="button" class="countdown-year-btn ${yr === activeCal.year ? 'active' : ''}" data-cd-year="${yr}">${yr}</button>`).join('')}
-          </div>
-        </div>
-        <div class="countdown-grid">
-          <div class="countdown-box">
-            <div class="countdown-val" id="pCdDays">${cdParts.days}</div>
-            <div class="countdown-lbl">${t('DAYS', 'दिन')}</div>
-          </div>
-          <div class="countdown-box">
-            <div class="countdown-val" id="pCdHours">${String(cdParts.hours).padStart(2, '0')}</div>
-            <div class="countdown-lbl">${t('HOURS', 'घंटे')}</div>
-          </div>
-          <div class="countdown-box">
-            <div class="countdown-val" id="pCdMins">${String(cdParts.mins).padStart(2, '0')}</div>
-            <div class="countdown-lbl">${t('MINS', 'मिनट')}</div>
-          </div>
-        </div>
-        <div class="countdown-pills">
-          ${cdPills.map(item => `
-            <button type="button" class="countdown-pill ${item.subjectId === countdownSubjectId ? 'active' : ''}" data-cd-sub="${esc(item.subjectId)}">${esc(studyMedium === 'en' ? item.labelEn : item.labelHi)}</button>
-          `).join('')}
-        </div>
-      </section>
-    `;
+    html += _sharedRenderCountdownCardHtml({
+      year: activeCal.year,
+      availYears,
+      activeSlot: activeCd,
+      pills: cdPills,
+      selectedSubjectId: countdownSubjectId,
+      useEn: studyMedium === 'en',
+      daysId: 'pCdDays',
+      hoursId: 'pCdHours',
+      minsId: 'pCdMins',
+      kickerText: t(`AbhyasOS · Board Exam ${activeCal.year}`, `AbhyasOS · बोर्ड परीक्षा ${activeCal.year}`),
+      yearAriaLabel: t('Exam Session Year', 'परीक्षा सत्र वर्ष'),
+      daysLabel: t('DAYS', 'दिन'),
+      hoursLabel: t('HOURS', 'घंटे'),
+      minsLabel: t('MINS', 'मिनट'),
+    });
 
     // 2A. Team Test hub (prominent, outside deep cards)
     if ((isPortalFeatureActive('practice_tests') || isPortalFeatureActive('exam_packs')) && _sharedRenderTeamTestHubHtml) {
@@ -13231,6 +13631,20 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
           ? `<div class="continue-study-list">${continueItems.join('')}</div>`
           : `<div class="continue-study-empty">✨ ${t('No paused reading or unfinished practice right now. Any chapter or test left midway will appear here automatically.', 'अभी कोई अधूरा अध्याय या अभ्यास नहीं है। जो भी पढ़ना या प्रैक्टिस बीच में छूटेगा, वह यहाँ दिखाई देगा।')}</div>`}
       </section>
+      <section class="continue-study-card" style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:space-between;">
+        <div style="display:flex;flex-wrap:wrap;gap:6px;">
+          <button type="button" class="btn btn-primary btn-sm" id="btnPortalOpenCourseChanger">🎯 ${t('Change Class / Course', 'कक्षा / कोर्स बदलें')}</button>
+          ${(portalLeaderboardConfig.enabled !== false)
+            ? `<button type="button" class="btn btn-sm" id="btnPortalAuthOpenLb">🏆 ${t('Leaderboard', 'लीडरबोर्ड')}</button>`
+            : ''}
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:6px;">
+          <button type="button" class="btn btn-sm" data-portal-open-info="privacy">🔒 ${t('Privacy', 'गोपनीयता')}</button>
+          <button type="button" class="btn btn-sm" data-portal-open-info="about">ℹ️ ${t('About Us', 'हमारे बारे में')}</button>
+          <button type="button" class="btn btn-sm" data-portal-open-info="terms">📜 ${t('Terms', 'नियम')}</button>
+          <button type="button" class="btn btn-sm" data-portal-open-info="robots">🤖 robots.txt</button>
+        </div>
+      </section>
     `;
 
     html += '</div>';
@@ -13244,8 +13658,10 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
     html += renderPortalAuthModalHtml();
     html += renderPortalAdminModalHtml();
     html += renderPortalUninstallModalHtml();
+    html += renderPortalCourseChangerModalHtml();
+    html += renderPortalInfoPagesModalHtml();
     html += renderPortalOnboardingWizardHtml();
-    document.getElementById('app').innerHTML = html;
+    setPortalAppHtml(html);
     bindDashboardEvents();
     bindBottomSheetEvents();
     renderPortalGlobalOverlays();
@@ -14331,14 +14747,19 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
     if (activeTest.durationMinutes > 0 && !activeTest.timerEndsAtMs) {
       activeTest.timerEndsAtMs = Date.now() + Math.max(0, activeTest.remainingSec || 0) * 1000;
     }
+    if (!activeTest.timerStartedAtMs) {
+      activeTest.timerStartedAtMs = Date.now() - Math.max(0, activeTest.elapsedSec || 0) * 1000;
+    }
     timerInterval = setInterval(() => {
       if (!activeTest || activeTest.submitted) {
         stopTimer();
         return;
       }
       ensureCbtMetaPortal(activeTest);
-      activeTest.elapsedSec = (activeTest.elapsedSec || 0) + 1;
-      activeTest.sectionTimeSec[activeSection] = (activeTest.sectionTimeSec[activeSection] || 0) + 1;
+      const prevElapsed = activeTest.elapsedSec || 0;
+      activeTest.elapsedSec = Math.max(prevElapsed, Math.round((Date.now() - activeTest.timerStartedAtMs) / 1000));
+      const deltaSec = Math.max(1, activeTest.elapsedSec - prevElapsed);
+      activeTest.sectionTimeSec[activeSection] = (activeTest.sectionTimeSec[activeSection] || 0) + deltaSec;
       const isTimed = activeTest.durationMinutes > 0;
       if (isTimed) {
         if (activeTest.timerEndsAtMs) {
@@ -16049,7 +16470,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
     syncNativeExamModePortal(false);
     exitExamLockPortal();
     if (directExamActivePortal) {
-      document.getElementById('app').innerHTML = `<div style="padding:36px 16px;text-align:center;color:var(--muted);font-weight:700;">⏳ ${t('Preparing live exam...', 'लाइव परीक्षा तैयार हो रही है...')}</div>`;
+      setPortalAppHtml(`<div style="padding:36px 16px;text-align:center;color:var(--muted);font-weight:700;">⏳ ${t('Preparing live exam...', 'लाइव परीक्षा तैयार हो रही है...')}</div>`);
       return;
     }
 
@@ -16057,7 +16478,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
     const catalog = getPracticeSetsCatalog();
 
     if (!subs.length || !catalog.length) {
-      document.getElementById('app').innerHTML = '<div class="card">Practice sets are temporarily unavailable. Please try again later.</div>';
+      setPortalAppHtml('<div class="card">Practice sets are temporarily unavailable. Please try again later.</div>');
       return;
     }
 
@@ -16135,7 +16556,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
           </div>
         `;
       }
-      document.getElementById('app').innerHTML = html;
+      setPortalAppHtml(html);
       bindArchiveEvents();
       return;
     }
@@ -16434,7 +16855,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
       ${renderBottomSheetHtml()}
     `;
 
-    document.getElementById('app').innerHTML = html;
+    setPortalAppHtml(html);
     bindArchiveEvents();
     bindBottomSheetEvents();
     document.querySelectorAll('[data-analysis-notes]').forEach(function (btn) {
@@ -17206,7 +17627,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
 
     if (cur.submitted) {
       syncNativeExamModePortal(false);
-      document.getElementById('app').innerHTML = renderPostSubmitAnalyticsHtmlPortal(cur, useEnCbt, showBothCbt, enPrimary, isUrdu) + renderPortalLeaderboardModalHtml();
+      setPortalAppHtml(renderPostSubmitAnalyticsHtmlPortal(cur, useEnCbt, showBothCbt, enPrimary, isUrdu) + renderPortalLeaderboardModalHtml());
       bindLiveCbtEvents();
       return;
     }
@@ -17388,7 +17809,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
       ${renderCbtPaletteDrawerHtmlPortal(cur)}
       ${renderCbtSubmitConfirmModalHtmlPortal(cur)}
     `;
-    document.getElementById('app').innerHTML = html;
+    setPortalAppHtml(html);
     bindLiveCbtEvents();
   }
 
@@ -18124,14 +18545,10 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
     const portalCountdownHandle = setInterval(function () {
       if (MODE !== 'dashboard' || document.hidden) return;
       const slots = getPortalCountdownSlots(countdownExamYear);
+      if (!Array.isArray(slots) || slots.length === 0) return;
       const activeCd = slots.find(x => x.subjectId === countdownSubjectId) || slots[0];
-      const p = computeCountdownPortal(activeCd.examIso);
-      const dEl = document.getElementById('pCdDays') || document.getElementById('cd-days');
-      const hEl = document.getElementById('pCdHours') || document.getElementById('cd-hours');
-      const mEl = document.getElementById('pCdMins') || document.getElementById('cd-mins');
-      if (dEl) dEl.textContent = String(p.days);
-      if (hEl) hEl.textContent = String(p.hours).padStart(2, '0');
-      if (mEl) mEl.textContent = String(p.mins).padStart(2, '0');
+      if (!activeCd) return;
+      _sharedUpdateCountdownDom(activeCd.examIso, 'pCdDays', 'pCdHours', 'pCdMins', 'cd-days', 'cd-hours', 'cd-mins');
     }, 1000);
     const portalLiveSyncHandle = setInterval(function () {
       if (document.hidden) return;

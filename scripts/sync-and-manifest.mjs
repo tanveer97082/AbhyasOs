@@ -8,6 +8,7 @@ const ROOT = process.cwd();
 const DIST_DIR = path.join(ROOT, 'dist');
 const ASSETS_DIR = path.join(ROOT, 'android', 'app', 'src', 'main', 'assets');
 const ANDROID_NOTES_DIR = path.join(ASSETS_DIR, 'notes_data');
+const CDN_NOTES_DIR = path.join(ROOT, 'cdn_content', 'notes_data');
 const PUBLIC_NOTES_DIR = path.join(ROOT, 'public', 'notes_data');
 const MANIFEST_PATH = path.join(ROOT, 'ota_manifest.json');
 const PUBLIC_MANIFEST_PATH = path.join(ROOT, 'public', 'ota_manifest.json');
@@ -115,10 +116,51 @@ function verifyCoreAssets() {
   const idx = JSON.parse(fs.readFileSync(subjectsIndexPath, 'utf8'));
   const subjectsArr = Array.isArray(idx) ? idx : idx.subjects || [];
   const foundIds = new Set(subjectsArr.map((s) => s.id || s.i));
+
+  // Validate every chapter ref (c[].f) in subjects_index.json exists in shipped locations
+  const missingChapters = [];
+  for (const subj of subjectsArr) {
+    const sid = subj.id || subj.i;
+    if (!sid) fail('Subject entry missing id/i in subjects_index.json');
+    const bankPath = path.join(ANDROID_NOTES_DIR, 'practice_bank', `${sid}.json`);
+    if (!fs.existsSync(bankPath)) {
+      fail(`Missing shipped practice_bank/${sid}.json`);
+    }
+    try {
+      const bankData = JSON.parse(fs.readFileSync(bankPath, 'utf8'));
+      const qCount = Array.isArray(bankData)
+        ? bankData.length
+        : Array.isArray(bankData?.mcqs)
+          ? bankData.mcqs.length
+          : Array.isArray(bankData?.questions)
+            ? bankData.questions.length
+            : 0;
+      if (qCount === 0) {
+        fail(`Empty practice_bank/${sid}.json`);
+      }
+    } catch (err) {
+      fail(`Invalid JSON in practice_bank/${sid}.json: ${err?.message || err}`);
+    }
+    for (const ch of subj.c || []) {
+      const rel = ch && ch.f;
+      if (!rel || typeof rel !== 'string') {
+        fail(`Subject '${sid}' has chapter entry missing 'f' path in subjects_index.json`);
+      }
+      const androidChapter = path.join(ANDROID_NOTES_DIR, rel);
+      if (!fs.existsSync(androidChapter)) {
+        missingChapters.push(`android:${rel}`);
+      } else if (CHECK_ONLY && !fs.existsSync(path.join(PUBLIC_NOTES_DIR, rel))) {
+        missingChapters.push(`public:${rel}`);
+      }
+    }
+  }
+  if (missingChapters.length > 0) {
+    const sample = missingChapters.slice(0, 5).join(', ');
+    fail(`Missing ${missingChapters.length} shipped chapter file(s) referenced by subjects_index.json (e.g. ${sample})`);
+  }
+
   for (const sid of SUBJECT_IDS) {
     if (!foundIds.has(sid)) fail(`Subject '${sid}' missing from subjects_index.json`);
-    const bankPath = path.join(ANDROID_NOTES_DIR, 'practice_bank', `${sid}.json`);
-    if (!fs.existsSync(bankPath)) fail(`Missing practice_bank/${sid}.json`);
     const modelPath = path.join(ANDROID_NOTES_DIR, 'model_papers', `${sid}.json`);
     if (!fs.existsSync(modelPath)) fail(`Missing model_papers/${sid}.json`);
 
@@ -146,6 +188,25 @@ function verifyCoreAssets() {
       }
     }
   }
+
+  // Enforce < 5 MB core UI/portal assets budget (excluding bundled notes_data) and < 165 MB total
+  let totalAssetBytes = 0;
+  let coreNonNotesBytes = 0;
+  for (const rel of walkFiles(ASSETS_DIR)) {
+    const size = fs.statSync(path.join(ASSETS_DIR, rel)).size;
+    totalAssetBytes += size;
+    if (!rel.startsWith('notes_data/')) {
+      coreNonNotesBytes += size;
+    }
+  }
+  const maxCoreBytes = 5 * 1024 * 1024;
+  if (coreNonNotesBytes > maxCoreBytes) {
+    fail(`Core non-notes android assets size ${(coreNonNotesBytes / (1024 * 1024)).toFixed(2)} MB exceeds 5.00 MB budget.`);
+  }
+  const maxTotalBytes = 165 * 1024 * 1024;
+  if (totalAssetBytes > maxTotalBytes) {
+    fail(`Total android assets size ${(totalAssetBytes / (1024 * 1024)).toFixed(2)} MB exceeds 165.00 MB budget.`);
+  }
 }
 
 // Single-source-of-truth parity guard between Web (/src/) and Android Portal build outputs.
@@ -166,6 +227,133 @@ function verifyPortalParity() {
     .filter((f) => f.endsWith('.css'))
     .map((f) => fs.readFileSync(path.join(ROOT, 'src', 'styles', f), 'utf8'))
     .join('\n');
+
+  const webCssClasses = new Set((styleFiles.match(/\.[a-zA-Z_-][a-zA-Z0-9_-]*/g) || []).map((c) => c.slice(1)));
+  const portalCssClasses = new Set((portalCss.match(/\.[a-zA-Z_-][a-zA-Z0-9_-]*/g) || []).map((c) => c.slice(1)));
+  const webClassCount = webCssClasses.size;
+  const portalClassCount = portalCssClasses.size;
+  const webThemeOverrides = (styleFiles.match(/data-theme="/g) || []).length;
+  const portalThemeOverrides = (portalCss.match(/data-theme="/g) || []).length;
+
+  // Shared-renderer CSS parity: every class emitted by *Shared.ts or src/data/*.ts
+  // that is styled on one shell must exist in BOTH web CSS and portal CSS.
+  const sharedRendererFiles = [
+    ...fs.readdirSync(path.join(ROOT, 'src', 'utils')).filter((f) => f.endsWith('Shared.ts')).map((f) => path.join(ROOT, 'src', 'utils', f)),
+    ...fs.readdirSync(path.join(ROOT, 'src', 'data')).filter((f) => f.endsWith('.ts')).map((f) => path.join(ROOT, 'src', 'data', f)),
+  ];
+  const sharedRenderedClasses = new Set();
+  for (const sf of sharedRendererFiles) {
+    const code = fs.readFileSync(sf, 'utf8');
+    const re = /class\s*=\s*["'`]([^"'`$]+)["'`]/g;
+    let m;
+    while ((m = re.exec(code)) !== null) {
+      for (const tok of m[1].split(/\s+/)) {
+        const clean = tok.trim();
+        if (clean && /^[a-zA-Z_-][a-zA-Z0-9_-]*$/.test(clean)) sharedRenderedClasses.add(clean);
+      }
+    }
+  }
+  const missingInPortal = [...sharedRenderedClasses].filter((c) => webCssClasses.has(c) && !portalCssClasses.has(c)).sort();
+  const missingInWeb = [...sharedRenderedClasses].filter((c) => portalCssClasses.has(c) && !webCssClasses.has(c)).sort();
+  if (missingInPortal.length > 0 || missingInWeb.length > 0) {
+    fail(
+      `Shared-renderer CSS parity drift detected! missingInPortal=[${missingInPortal.join(', ')}] missingInWeb=[${missingInWeb.join(', ')}]`,
+    );
+  }
+
+  if (CHECK_ONLY) {
+    const webOnlyClasses = [...webCssClasses].filter((c) => !portalCssClasses.has(c));
+    const portalOnlyClasses = [...portalCssClasses].filter((c) => !webCssClasses.has(c));
+    console.log(
+      `[sync-and-manifest] CSS PARITY | classes web=${webClassCount} portal=${portalClassCount} | theme-overrides web=${webThemeOverrides} portal=${portalThemeOverrides} | shared-renderer=${sharedRenderedClasses.size} (0 drift)`,
+    );
+    console.log(
+      `[sync-and-manifest] CSS PLATFORM-ONLY | web-only=${webOnlyClasses.length} (admin-workspace/print-studio/floating-ai/notes-browser) | portal-only=${portalOnlyClasses.length} (portal-shell/webview-compact)`,
+    );
+    const countThemeMap = (css) => {
+      const m = css.match(/data-theme="([^"]+)"/g) || [];
+      const out = {};
+      for (const hit of m) {
+        const k = hit.slice(12, -1);
+        out[k] = (out[k] || 0) + 1;
+      }
+      return out;
+    };
+    const wtMap = countThemeMap(styleFiles);
+    const ptMap = countThemeMap(portalCss);
+    const themeSummary = [...new Set([...Object.keys(wtMap), ...Object.keys(ptMap)])]
+      .sort()
+      .map((k) => `${k}=${wtMap[k] || 0}/${ptMap[k] || 0}`)
+      .join(' ');
+    console.log(`[sync-and-manifest] CSS THEME-DELTAS (web/portal; deltas are web-only admin/print/floating-ai/notes-browser) | ${themeSummary}`);
+    const maPath = path.join(ROOT, 'android', 'app', 'src', 'main', 'java', 'com', 'bseb', 'revisionnotes', 'MainActivity.kt');
+    if (fs.existsSync(maPath)) {
+      const maLines = fs.readFileSync(maPath, 'utf8').split('\n');
+      const bridgeNames = new Set();
+      const declLines = new Set();
+      for (let i = 0; i < maLines.length; i++) {
+        if (maLines[i].includes('@JavascriptInterface')) {
+          for (let j = i + 1; j < Math.min(i + 4, maLines.length); j++) {
+            const fm = maLines[j].match(/fun\s+([A-Za-z0-9_]+)\s*\(/);
+            if (fm) {
+              bridgeNames.add(fm[1]);
+              declLines.add(j);
+              break;
+            }
+          }
+        }
+      }
+      const collectExt = (dir, exts) => {
+        const out = [];
+        if (!fs.existsSync(dir)) return out;
+        for (const ent of fs.readdirSync(dir, { withFileTypes: true })) {
+          const p = path.join(dir, ent.name);
+          if (ent.isDirectory()) out.push(...collectExt(p, exts));
+          else if (exts.some((e) => ent.name.endsWith(e))) out.push(p);
+        }
+        return out;
+      };
+      const bridgeStart = maLines.findIndex((l) => l.includes('inner class NotesReaderBridge'));
+      const printScriptPath = path.join(ROOT, 'android', 'app', 'src', 'main', 'java', 'com', 'bseb', 'revisionnotes', 'print', 'PrintScriptBuilder.kt');
+      const jsCorpus = [
+        srcMain,
+        portalJs,
+        fs.readFileSync(path.join(ROOT, 'src', 'portal', 'portalRuntime.js'), 'utf8'),
+        fs.existsSync(printScriptPath) ? fs.readFileSync(printScriptPath, 'utf8') : '',
+        ...collectExt(path.join(ROOT, 'src', 'utils'), ['.ts']).map((f) => fs.readFileSync(f, 'utf8')),
+        ...collectExt(path.join(ROOT, 'src', 'ui'), ['.ts']).map((f) => fs.readFileSync(f, 'utf8')),
+        ...collectExt(path.join(ROOT, 'src', 'services'), ['.ts']).map((f) => fs.readFileSync(f, 'utf8')),
+        ...collectExt(path.join(ROOT, 'src', 'data'), ['.ts']).map((f) => fs.readFileSync(f, 'utf8')),
+      ].join('\n');
+      // Only sibling calls inside bridge inner classes count as alive-native-only
+      // (same-named functions in AppPreferences/OfflineTtsManager/SettingsActivity do not).
+      const NATIVE_ONLY_ALLOWLIST = new Set();
+      const calledJs = [];
+      const aliveNative = [];
+      const trulyDead = [];
+      for (const name of [...bridgeNames].sort()) {
+        const jsCallRe = new RegExp(`(?:\\.|\\?\\.)\\s*${name}(?:!|\\?\\.)?\\s*\\(|\\[\\s*["']${name}["']\\s*\\]`);
+        if (jsCallRe.test(jsCorpus)) {
+          calledJs.push(name);
+          continue;
+        }
+        let siblingUsed = false;
+        const bareCallRe = new RegExp(`(?<!\\.)\\b${name}\\s*\\(`);
+        for (let i = Math.max(0, bridgeStart); i < maLines.length; i++) {
+          if (declLines.has(i)) continue;
+          if (bareCallRe.test(maLines[i])) { siblingUsed = true; break; }
+        }
+        if (siblingUsed || NATIVE_ONLY_ALLOWLIST.has(name)) aliveNative.push(name);
+        else trulyDead.push(name);
+      }
+      console.log(
+        `[sync-and-manifest] BRIDGE AUDIT | total=${bridgeNames.size} | called-from-JS=${calledJs.length} | alive-native-only=${aliveNative.length} [${aliveNative.join(', ')}] | truly-dead=${trulyDead.length}${trulyDead.length ? ` [${trulyDead.join(', ')}]` : ''}`,
+      );
+      if (trulyDead.length > 0) {
+        fail(`BRIDGE AUDIT failed: ${trulyDead.length} truly-dead @JavascriptInterface method(s): ${trulyDead.join(', ')}`);
+      }
+    }
+  }
 
   // Verify compiled portal JS is valid classic JS (no ESM import/export) and parses cleanly
   if (/^\s*(?:import|export)\s/m.test(portalJs)) {
@@ -381,6 +569,9 @@ function buildManifestFiles() {
   for (const rel of walkFiles(path.join(ASSETS_DIR, 'portal'))) {
     candidates.push(`portal/${rel}`);
   }
+  for (const rel of walkFiles(path.join(ASSETS_DIR, 'fonts'))) {
+    candidates.push(`fonts/${rel}`);
+  }
   for (const rel of walkFiles(ANDROID_NOTES_DIR)) {
     candidates.push(`notes_data/${rel}`);
   }
@@ -423,6 +614,52 @@ function loadUpdateRouterMirror() {
   return JSON.parse(JSON.stringify(DEFAULT_UPDATE_ROUTER));
 }
 
+function canonicalManifestPayload(bundleVersion, files) {
+  const lines = files
+    .slice()
+    .sort((a, b) => (a.path < b.path ? -1 : a.path > b.path ? 1 : 0))
+    .map((f) => `${f.path}:${String(f.sha256).toLowerCase()}`);
+  return `v1|${bundleVersion}|${files.length}|${lines.join('\n')}`;
+}
+
+function signManifestIfConfigured(bundleVersion, files) {
+  const rawKey = (process.env.OTA_MANIFEST_PRIVATE_KEY || '').trim();
+  if (!rawKey) return null;
+  const pem = rawKey.includes('BEGIN ') ? rawKey : fs.readFileSync(rawKey, 'utf8');
+  const payload = canonicalManifestPayload(bundleVersion, files);
+  const sig = crypto.sign('sha256', Buffer.from(payload, 'utf8'), pem);
+  return { signatureAlg: 'SHA256withECDSA', signature: sig.toString('base64') };
+}
+
+function hasEmbeddedOtaPubKey() {
+  const ktPath = path.join(ROOT, 'android', 'app', 'src', 'main', 'java', 'com', 'bseb', 'revisionnotes', 'OtaBundleManager.kt');
+  if (!fs.existsSync(ktPath)) return false;
+  const src = fs.readFileSync(ktPath, 'utf8');
+  const m = src.match(/OTA_MANIFEST_PUBLIC_KEY_B64\s*=\s*"([^"]*)"/);
+  return Boolean(m && m[1].trim().length > 0);
+}
+
+function verifyManifestSignatureIfPresent(manifest) {
+  const rawPub = (process.env.OTA_MANIFEST_PUBLIC_KEY || '').trim();
+  const requireSigned = Boolean(rawPub) || (process.env.CI === 'true' && hasEmbeddedOtaPubKey());
+  if (!requireSigned) return;
+  if (!manifest.signature || manifest.signatureAlg !== 'SHA256withECDSA') {
+    fail('ota_manifest.json is missing a valid SHA256withECDSA signature (OtaBundleManager embeds a non-empty public key).');
+  }
+  if (!rawPub) return;
+  const pem = rawPub.includes('BEGIN ') ? rawPub : fs.readFileSync(rawPub, 'utf8');
+  const payload = canonicalManifestPayload(manifest.bundleVersion, manifest.files || []);
+  const ok = crypto.verify(
+    'sha256',
+    Buffer.from(payload, 'utf8'),
+    pem,
+    Buffer.from(String(manifest.signature), 'base64'),
+  );
+  if (!ok) {
+    fail('ota_manifest.json signature verification failed.');
+  }
+}
+
 function syncOrCheckOtaManifest() {
   const freshFiles = buildManifestFiles();
   let existing = null;
@@ -457,6 +694,7 @@ function syncOrCheckOtaManifest() {
     if (!fs.existsSync(ANDROID_MANIFEST_PATH) || sha256File(ANDROID_MANIFEST_PATH).sha256 !== sha256File(MANIFEST_PATH).sha256) {
       fail('android/app/src/main/assets/ota_manifest.json is missing or out of sync with ota_manifest.json. Run: npm run sync:android');
     }
+    verifyManifestSignatureIfPresent(existing);
     return { bundleVersion: existing.bundleVersion, fileCount: freshFiles.length, changed: false };
   }
 
@@ -483,8 +721,6 @@ function syncOrCheckOtaManifest() {
     const today = new Date().toISOString().slice(0, 10).replace(/-/g, '.');
     if (m && m[1] === today) {
       nextVersion = `${today}-${Number(m[2]) + 1}`;
-    } else if (m) {
-      nextVersion = `${m[1]}-${Number(m[2]) + 1}`;
     } else {
       nextVersion = `${today}-1`;
     }
@@ -493,7 +729,8 @@ function syncOrCheckOtaManifest() {
   // Byte-stable no-op when nothing changed: rewriting generatedAt here
   // would churn ota_manifest.json on every standalone sync and instantly
   // stale the dist/ copy produced by the preceding `vite build`.
-  if (!changed && existing && Array.isArray(existing.files) && existing.bundleVersion) {
+  const hasPrivKey = Boolean((process.env.OTA_MANIFEST_PRIVATE_KEY || '').trim());
+  if (!changed && existing && Array.isArray(existing.files) && existing.bundleVersion && (!hasPrivKey || existing.signature)) {
     const rootManifestSha = sha256File(MANIFEST_PATH).sha256;
     for (const targetPath of [PUBLIC_MANIFEST_PATH, ANDROID_MANIFEST_PATH]) {
       if (!fs.existsSync(targetPath) || sha256File(targetPath).sha256 !== rootManifestSha) {
@@ -504,6 +741,7 @@ function syncOrCheckOtaManifest() {
     return { bundleVersion: existing.bundleVersion, fileCount: freshFiles.length, changed: false };
   }
 
+  const sigInfo = signManifestIfConfigured(nextVersion, freshFiles);
   const manifest = {
     appName: 'AbhyasOS',
     tagline: 'Science & Entrance Operating System',
@@ -512,6 +750,7 @@ function syncOrCheckOtaManifest() {
     repo: 'tanveer97082/AbhyasOs',
     branch: 'main',
     fileCount: freshFiles.length,
+    ...(sigInfo ? sigInfo : {}),
     updateRouter: nextRouterMirror,
     files: freshFiles,
   };

@@ -51,41 +51,48 @@ const APP_VERSION_FALLBACK = 'v4.5-abhyasos';
 /**
  * Pending crash queue is encrypted at rest (SEC-21).
  * WebCrypto AES-GCM + PBKDF2, same envelope shape as the encrypted local vault
- * in studentVaultService.ts. App-scoped key (no uid) because crash drafts can
- * be captured before the user signs in.
+ * in studentVaultService.ts. Because crash drafts can be captured before sign-in,
+ * the key is derived from the origin string (obfuscation against casual inspection,
+ * not secret-key confidentiality on a compromised device).
  */
 let crashQueueCryptoKey: CryptoKey | null = null;
-let crashQueueKeyDerived = false;
+let crashQueueKeyPromise: Promise<CryptoKey | null> | null = null;
 
 async function deriveCrashQueueKey(): Promise<CryptoKey | null> {
   if (typeof crypto === 'undefined' || !crypto.subtle) return null;
-  if (crashQueueKeyDerived) return crashQueueCryptoKey;
-  crashQueueKeyDerived = true;
-  try {
-    const enc = new TextEncoder();
-    const baseKey = await crypto.subtle.importKey(
-      'raw',
-      enc.encode(`bseb-crash-queue::app::${window.location.origin}`),
-      { name: 'PBKDF2' },
-      false,
-      ['deriveKey'],
-    );
-    crashQueueCryptoKey = await crypto.subtle.deriveKey(
-      {
-        name: 'PBKDF2',
-        salt: enc.encode('bseb-notes-crash-queue-v1-salt'),
-        iterations: 60000,
-        hash: 'SHA-256',
-      },
-      baseKey,
-      { name: 'AES-GCM', length: 256 },
-      false,
-      ['encrypt', 'decrypt'],
-    );
-  } catch {
-    crashQueueCryptoKey = null;
-  }
-  return crashQueueCryptoKey;
+  if (crashQueueCryptoKey) return crashQueueCryptoKey;
+  if (crashQueueKeyPromise) return crashQueueKeyPromise;
+  crashQueueKeyPromise = (async () => {
+    try {
+      const enc = new TextEncoder();
+      const baseKey = await crypto.subtle.importKey(
+        'raw',
+        enc.encode(`bseb-crash-queue::app::${window.location.origin}`),
+        { name: 'PBKDF2' },
+        false,
+        ['deriveKey'],
+      );
+      crashQueueCryptoKey = await crypto.subtle.deriveKey(
+        {
+          name: 'PBKDF2',
+          salt: enc.encode('bseb-notes-crash-queue-v1-salt'),
+          iterations: 60000,
+          hash: 'SHA-256',
+        },
+        baseKey,
+        { name: 'AES-GCM', length: 256 },
+        false,
+        ['encrypt', 'decrypt'],
+      );
+      return crashQueueCryptoKey;
+    } catch {
+      crashQueueCryptoKey = null;
+      return null;
+    } finally {
+      crashQueueKeyPromise = null;
+    }
+  })();
+  return crashQueueKeyPromise;
 }
 
 function bytesToBase64(bytes: Uint8Array): string {

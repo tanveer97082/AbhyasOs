@@ -274,9 +274,27 @@ internal fun MainActivity.configureWebViews() {
             lower.startsWith("data:image/webp;base64,")
     }
 
+    // P0-2: the portal's edge-content fetch (portalFetchEdgeJson) must be able
+    // to reach the Worker/R2 content endpoints, but nothing else remote may
+    // load inside the WebView. Narrow allowlist: https subresource (non
+    // main-frame) requests to abhyasos.dpdns.org /api/content/* or /r2/* only.
+    // Returning null lets the request proceed; everything else gets the
+    // empty 200 stub below. Main-frame navigations stay governed by
+    // handleSafeWebViewOverride (external Intent), never in-page loads.
+    fun isAllowedEdgeContentUrl(rawUrl: String): Boolean {
+        val parsed = runCatching { Uri.parse(rawUrl) }.getOrNull() ?: return false
+        if (!parsed.scheme.equals("https", ignoreCase = true)) return false
+        if (!parsed.host.equals("abhyasos.dpdns.org", ignoreCase = true)) return false
+        val path = parsed.path ?: return false
+        return path == "/api/content" || path.startsWith("/api/content/") || path.startsWith("/r2/")
+    }
+
     fun shouldInterceptSafeWebViewRequest(request: WebResourceRequest?): WebResourceResponse? {
         val rawUrl = request?.url?.toString()?.trim().orEmpty()
         if (rawUrl.isEmpty() || isAllowedLocalWebViewUrl(rawUrl) || isSafeInlineImageDataUrl(rawUrl)) {
+            return null
+        }
+        if (request?.isForMainFrame != true && isAllowedEdgeContentUrl(rawUrl)) {
             return null
         }
         return WebResourceResponse("text/plain", "utf-8", ByteArrayInputStream(ByteArray(0)))
@@ -326,13 +344,13 @@ internal fun MainActivity.configureWebViews() {
     }
     setupCommon(binding.revisionWebView, allowZoom = false, forceLightOnly = true)
     run {
-        val bridge = StudyPortalBridge(binding.revisionWebView)
+        val bridge = WebAppBridge(binding.revisionWebView)
         binding.revisionWebView.addJavascriptInterface(bridge, "AndroidBridge")
         binding.revisionWebView.addJavascriptInterface(bridge, "NativeBridge")
     }
     setupCommon(binding.testsWebView, allowZoom = false, forceLightOnly = true)
     run {
-        val bridge = TestsPortalBridge(binding.testsWebView)
+        val bridge = WebAppBridge(binding.testsWebView)
         binding.testsWebView.addJavascriptInterface(bridge, "AndroidBridge")
         binding.testsWebView.addJavascriptInterface(bridge, "NativeBridge")
     }

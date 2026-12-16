@@ -1,3 +1,5 @@
+import { sanitizeHtmlAllowlist } from '../utils/mathSanitizer';
+
 export interface BsebChoiceEvaluation {
   attemptedIndices: number[];
   countedSet: Set<number>;
@@ -1046,16 +1048,20 @@ export function buildInteractiveDiagramSvg(
   opts: InteractiveDiagramSvgOptions,
 ): MaskedDiagramQuiz {
   const labels: DiagramPinLabel[] = [];
-  if (!svgRaw || typeof DOMParser === 'undefined') {
-    return { maskedSvg: svgRaw, labels };
+  // P0-1: diagram SVG comes from (now remote) chapter content — allowlist it
+  // before any DOM parsing/serialization, and only ever fall back to the
+  // sanitized string (never the raw input).
+  const cleanSvgRaw = sanitizeHtmlAllowlist(svgRaw || '');
+  if (!cleanSvgRaw || typeof DOMParser === 'undefined') {
+    return { maskedSvg: cleanSvgRaw, labels };
   }
 
   try {
-    const safeSvgRaw = svgRaw.replace(/&(?!amp;|lt;|gt;|quot;|apos;|#\d+;|#x[0-9a-fA-F]+;)/g, '&amp;');
+    const safeSvgRaw = cleanSvgRaw.replace(/&(?!amp;|lt;|gt;|quot;|apos;|#\d+;|#x[0-9a-fA-F]+;)/g, '&amp;');
     const parser = new DOMParser();
     const doc = parser.parseFromString(safeSvgRaw, 'image/svg+xml');
     const svgEl = doc.querySelector('svg');
-    if (!svgEl || doc.querySelector('parsererror')) return { maskedSvg: svgRaw, labels };
+    if (!svgEl || doc.querySelector('parsererror')) return { maskedSvg: cleanSvgRaw, labels };
 
     svgEl.setAttribute('style', 'width:100%;height:auto;max-height:360px;display:block;pointer-events:auto;user-select:none;touch-action:manipulation;position:relative;z-index:5;');
     const textNodes = Array.from(svgEl.querySelectorAll('text'));
@@ -1393,7 +1399,7 @@ export function buildInteractiveDiagramSvg(
     const serializer = new XMLSerializer();
     return { maskedSvg: serializer.serializeToString(svgEl), labels };
   } catch {
-    return { maskedSvg: svgRaw, labels };
+    return { maskedSvg: cleanSvgRaw, labels };
   }
 }
 

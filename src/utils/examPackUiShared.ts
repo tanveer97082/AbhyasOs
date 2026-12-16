@@ -521,6 +521,11 @@ function initTimedMockSection(doc: ParentNode, callbacks: ExamPackBindCallbacks 
             areaEl.style.display = '';
             renderCurrent();
             timerId = window.setInterval(() => {
+              if (!timerEl.isConnected) {
+                window.clearInterval(timerId);
+                timerId = undefined;
+                return;
+              }
               remainingSec -= 1;
               timerEl.textContent = fmtTime(Math.max(0, remainingSec));
               if (remainingSec <= 0) submitMock(true);
@@ -1675,8 +1680,85 @@ function teamLevelOfBankItem(item: AbhyasBankQuestion & { difficulty?: string; l
   return 'normal';
 }
 
+async function fetchEdgeJsonPortalSafe<T>(relPath: string): Promise<T | null> {
+  const clean = relPath.replace(/^\.\//, '').replace(/^\/+/, '');
+  const fullRel = clean.startsWith('notes_data/') ? clean : `notes_data/${clean}`;
+  let workerBase = 'https://abhyasos.dpdns.org/api/content';
+  let r2Base = '';
+  let enabled = true;
+  let ttlMs = 168 * 3600 * 1000;
+  try {
+    const rawCfg =
+      localStorage.getItem('abhyasos_content_cdn_v1') ||
+      localStorage.getItem('abhyasos.contentCdnConfig.v1');
+    if (rawCfg) {
+      const parsed = JSON.parse(rawCfg) as {
+        enabled?: boolean;
+        enableEdgeCache?: boolean;
+        workerApiUrl?: string;
+        workerApiBaseUrl?: string;
+        r2PublicUrl?: string;
+        r2PublicBaseUrl?: string;
+        cacheTtlHours?: number;
+      };
+      if (parsed.enabled === false || parsed.enableEdgeCache === false) enabled = false;
+      const w = String(parsed.workerApiUrl || parsed.workerApiBaseUrl || '').trim().replace(/\/+$/, '');
+      if (/^https:\/\//i.test(w)) workerBase = w;
+      const r = String(parsed.r2PublicUrl || parsed.r2PublicBaseUrl || '').trim().replace(/\/+$/, '');
+      if (/^https:\/\//i.test(r)) r2Base = r;
+      if (parsed.cacheTtlHours) {
+        ttlMs = Math.max(1, Math.min(720, Number(parsed.cacheTtlHours))) * 3600 * 1000;
+      }
+    }
+  } catch {
+    // ignore
+  }
+  const urls: string[] = [];
+  if (enabled) {
+    if (workerBase) urls.push(`${workerBase}/${fullRel}`);
+    if (r2Base) urls.push(`${r2Base}/${fullRel}`);
+  }
+  urls.push(`./${fullRel}`);
+  for (const url of urls) {
+    try {
+      const cache = typeof caches !== 'undefined' ? await caches.open('abhyasos-edge-content-v1').catch(() => null) : null;
+      if (cache) {
+        const hit = await cache.match(url).catch(() => null);
+        if (hit && hit.ok) {
+          const cachedAt = Number(hit.headers.get('X-Abhyas-Cached-At') || 0);
+          if (cachedAt && Date.now() - cachedAt <= ttlMs) {
+            return (await hit.json()) as T;
+          }
+        }
+      }
+      const ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+      const timer = ctrl ? setTimeout(() => ctrl.abort(), 8000) : null;
+      let res: Response;
+      try {
+        res = await fetch(url, ctrl ? { signal: ctrl.signal } : undefined);
+      } finally {
+        if (timer) clearTimeout(timer);
+      }
+      if (!res.ok) continue;
+      const data = (await res.json()) as T;
+      if (cache) {
+        const cachedResp = new Response(JSON.stringify(data), {
+          headers: {
+            'Content-Type': 'application/json; charset=utf-8',
+            'X-Abhyas-Cached-At': String(Date.now()),
+          },
+        });
+        void cache.put(url, cachedResp).catch(() => undefined);
+      }
+      return data;
+    } catch {
+      // try next url
+    }
+  }
+  return null;
+}
+
 async function buildTeamPool(config: TeamTestConfig): Promise<TeamPoolItem[]> {
-  const rng = teamMulberry32(config.seed);
   const pool: TeamPoolItem[] = [];
   if (config.exam === 'NEET' || config.exam === 'JEE') {
     const exam = config.exam;
@@ -1707,9 +1789,8 @@ async function buildTeamPool(config: TeamTestConfig): Promise<TeamPoolItem[]> {
   if (!subjectId) return pool;
   let mcqs: AbhyasBankQuestion[] = [];
   try {
-    const res = await fetch(`./notes_data/practice_bank/${subjectId}.json`);
-    if (res.ok) {
-      const bank = (await res.json()) as { mcqs?: AbhyasBankQuestion[] };
+    const bank = await fetchEdgeJsonPortalSafe<{ mcqs?: AbhyasBankQuestion[] }>(`practice_bank/${subjectId}.json`);
+    if (bank) {
       mcqs = Array.isArray(bank.mcqs) ? bank.mcqs : [];
     }
   } catch {
@@ -1856,7 +1937,7 @@ function initTeamTestHub(doc: ParentNode, callbacks: ExamPackBindCallbacks): voi
     const submitTeamMock = async (auto = false): Promise<void> => {
       if (submitted || !ctx) return;
       submitted = true;
-      if (timerId !== undefined) { window.clearInterval(timerId); timerId = undefined; }
+      stopTimers();
       let correct = 0;
       let wrong = 0;
       const mistakes: QuestionMistakeItem[] = [];
@@ -1947,6 +2028,11 @@ function initTeamTestHub(doc: ParentNode, callbacks: ExamPackBindCallbacks): voi
       renderCurrent();
       if (timerId !== undefined) window.clearInterval(timerId);
       timerId = window.setInterval(() => {
+        if (!wrap.isConnected) {
+          window.clearInterval(timerId);
+          timerId = undefined;
+          return;
+        }
         remainingSec -= 1;
         timerEl.textContent = fmtClock(Math.max(0, remainingSec));
         if (remainingSec <= 0) void submitTeamMock(true);
@@ -2037,6 +2123,7 @@ function initTeamTestHub(doc: ParentNode, callbacks: ExamPackBindCallbacks): voi
       }
       const hostEnd = target.closest('[data-team-host-end]');
       if (hostEnd && ctx && transport && ctx.mode === 'online') {
+        stopTimers();
         void transport.updateRoom(ctx.code, { status: 'finished' } as Partial<TeamRoom>);
         return;
       }
@@ -2314,6 +2401,13 @@ export function bindExamPackEvents(root: ParentNode, callbacks: ExamPackBindCall
       };
       renderTimer();
       activeEpTimer = window.setInterval(() => {
+        if (!card.isConnected) {
+          if (activeEpTimer !== undefined) {
+            window.clearInterval(activeEpTimer);
+            activeEpTimer = undefined;
+          }
+          return;
+        }
         remaining -= 1;
         if (remaining <= 0) {
           quizEl.dataset.epSubmitted = '1';
@@ -2582,10 +2676,9 @@ function loadAbhyasSubject(
     for (const { indexId, file } of entry.banks) {
       let mcqs: AbhyasBankQuestion[] = [];
       try {
-        let res = await fetch(`./notes_data/neet_jee_bank/${file}.json`).catch(() => null);
-        if (!res || !res.ok) res = await fetch(`./notes_data/practice_bank/${indexId}.json`);
-        if (!res.ok) continue;
-        const bank = (await res.json()) as { mcqs?: AbhyasBankQuestion[] };
+        let bank = await fetchEdgeJsonPortalSafe<{ mcqs?: AbhyasBankQuestion[] }>(`neet_jee_bank/${file}.json`);
+        if (!bank) bank = await fetchEdgeJsonPortalSafe<{ mcqs?: AbhyasBankQuestion[] }>(`practice_bank/${indexId}.json`);
+        if (!bank) continue;
         mcqs = Array.isArray(bank.mcqs) ? bank.mcqs : [];
       } catch {
         continue;

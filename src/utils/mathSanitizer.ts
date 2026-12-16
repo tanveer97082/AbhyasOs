@@ -152,45 +152,356 @@ function balanceHtmlContainerTags(html: string): string {
   return out;
 }
 
+// --- Allowlist HTML sanitizer (P0-1) ---------------------------------------
+// Content can now arrive from the remote Worker/R2 edge, so notes/diagram HTML
+// must be treated as untrusted. This is a pure string tokenizer (no DOM), so it
+// behaves identically in the browser, the Android WebView portal bundle, and
+// the node test harness. It keeps only the markup the notes/diagram corpus
+// actually uses (flow content, tables, inline SVG shapes, math spans) and:
+//   * drops script/style/iframe/object/embed/form/template/foreignObject/
+//     MathML/SMIL-animation elements together with their contents,
+//   * strips every on* event attribute and any attribute not allowlisted,
+//   * rejects javascript:/data:text/html/vbscript:/file: URLs (entity-decoded
+//     and control-stripped before the scheme check, like browser URL parsing),
+//   * limits href/src to http(s), relative URLs, and (img only) data:image.
+
+const NOTES_ALLOWED_TAGS = new Set([
+  'a', 'abbr', 'b', 'bdi', 'bdo', 'blockquote', 'br', 'caption', 'cite', 'code', 'dd', 'details',
+  'div', 'dl', 'dt', 'em', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'hr', 'i', 'img', 'li', 'mark',
+  'ol', 'p', 'pre', 'q', 's', 'section', 'small', 'span', 'strong', 'sub', 'summary', 'sup',
+  'table', 'tbody', 'td', 'tfoot', 'th', 'thead', 'tr', 'u', 'ul',
+  'svg', 'g', 'defs', 'marker', 'path', 'rect', 'circle', 'ellipse', 'line', 'polyline',
+  'polygon', 'text', 'tspan', 'lineargradient', 'radialgradient', 'stop', 'clippath', 'mask',
+  'pattern', 'use', 'image',
+]);
+
+const NOTES_SVG_TAGS = new Set([
+  'svg', 'g', 'defs', 'marker', 'path', 'rect', 'circle', 'ellipse', 'line', 'polyline',
+  'polygon', 'text', 'tspan', 'lineargradient', 'radialgradient', 'stop', 'clippath', 'mask',
+  'pattern', 'use', 'image',
+]);
+
+// Removed together with their contents (nesting-aware).
+const NOTES_DROP_CONTENT_TAGS = new Set([
+  'script', 'style', 'iframe', 'object', 'applet', 'form', 'noscript', 'template',
+  'foreignobject', 'annotation-xml', 'math', 'mtext', 'title',
+  'animate', 'set', 'animatetransform', 'animatemotion',
+]);
+// Void elements that never have contents to skip over.
+const NOTES_DROP_VOID_TAGS = new Set(['base', 'link', 'meta', 'embed']);
+
+const NOTES_GLOBAL_ATTRS = new Set(['class', 'id', 'title', 'lang', 'dir', 'role', 'tabindex', 'style', 'hidden']);
+
+const NOTES_SVG_ATTRS = new Set([
+  'x', 'y', 'x1', 'y1', 'x2', 'y2', 'cx', 'cy', 'r', 'rx', 'ry', 'width', 'height', 'd',
+  'points', 'transform', 'viewbox', 'preserveaspectratio', 'xmlns', 'fill', 'stroke',
+  'stroke-width', 'stroke-dasharray', 'stroke-dashoffset', 'stroke-linecap', 'stroke-linejoin',
+  'stroke-miterlimit', 'stroke-opacity', 'fill-opacity', 'opacity', 'font-size', 'font-weight',
+  'font-family', 'font-style', 'text-anchor', 'dy', 'dx', 'baseline-shift', 'marker-start',
+  'marker-mid', 'marker-end', 'markerwidth', 'markerheight', 'markerunits', 'refx', 'refy',
+  'orient', 'offset', 'stop-color', 'stop-opacity', 'gradientunits', 'gradienttransform',
+  'spreadmethod', 'clippathunits', 'maskunits', 'maskcontentunits', 'href', 'xlink:href',
+]);
+
+const NOTES_TAG_ATTRS: Record<string, Set<string>> = {
+  a: new Set(['href', 'target', 'rel']),
+  img: new Set(['src', 'alt', 'width', 'height', 'loading']),
+  image: new Set(['src', 'alt', 'width', 'height']),
+  td: new Set(['colspan', 'rowspan']),
+  th: new Set(['colspan', 'rowspan']),
+  ol: new Set(['start', 'type']),
+  li: new Set(['value']),
+  blockquote: new Set(['cite']),
+  q: new Set(['cite']),
+};
+
+// Attribute names whose case matters inside inline SVG.
+const NOTES_ATTR_CANONICAL: Record<string, string> = {
+  viewbox: 'viewBox',
+  preserveaspectratio: 'preserveAspectRatio',
+  markerwidth: 'markerWidth',
+  markerheight: 'markerHeight',
+  markerunits: 'markerUnits',
+  refx: 'refX',
+  refy: 'refY',
+  gradientunits: 'gradientUnits',
+  gradienttransform: 'gradientTransform',
+  spreadmethod: 'spreadMethod',
+  clippathunits: 'clipPathUnits',
+  maskunits: 'maskUnits',
+  maskcontentunits: 'maskContentUnits',
+};
+
+const NAMED_ENTITIES: Record<string, string> = {
+  amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", colon: ':', Tab: '\t', NewLine: '\n',
+  sol: '/', lpar: '(', rpar: ')',
+};
+
+function decodeHtmlEntities(value: string): string {
+  return value.replace(/&(#(?:[xX][0-9a-fA-F]+|\d+)|[a-zA-Z][a-zA-Z0-9]*);?/g, (whole, body: string) => {
+    if (body.startsWith('#')) {
+      const num = body[1] === 'x' || body[1] === 'X' ? parseInt(body.slice(2), 16) : parseInt(body.slice(1), 10);
+      if (!Number.isFinite(num) || num < 0 || num > 0x10ffff) return whole;
+      try {
+        return String.fromCodePoint(num);
+      } catch {
+        return whole;
+      }
+    }
+    return NAMED_ENTITIES[body] ?? whole;
+  });
+}
+
+function escapeHtmlAttr(value: string): string {
+  return value
+    .replace(/&/g, '&amp;')
+    .replace(/"/g, '&quot;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
+
+function isSafeNotesUrl(decoded: string, opts: { allowDataImage?: boolean; allowMailTel?: boolean }): boolean {
+  // Browsers strip tabs/newlines anywhere in a URL and leading C0 controls.
+  // eslint-disable-next-line no-control-regex
+  const compact = decoded.replace(/[\u0000-\u0020]/g, '');
+  if (!compact) return false;
+  if (compact.startsWith('//')) return false; // protocol-relative: not needed by notes content
+  const scheme = /^([a-zA-Z][a-zA-Z0-9+.-]*):/.exec(compact)?.[1]?.toLowerCase();
+  if (!scheme) return true; // relative path, fragment, or query
+  if (scheme === 'http' || scheme === 'https') return true;
+  if (opts.allowMailTel && (scheme === 'mailto' || scheme === 'tel')) return true;
+  if (opts.allowDataImage && /^data:image\/(?:png|jpe?g|gif|webp);base64,/i.test(compact)) return true;
+  return false;
+}
+
+function sanitizeStyleAttrValue(decoded: string): string | null {
+  const compact = decoded.replace(/[\t\r\n]/g, '');
+  if (/url\s*\(|expression\s*\(|javascript:|vbscript:|-moz-binding|behavior\s*:/i.test(compact)) return null;
+  const kept = compact
+    .split(';')
+    .map((d) => d.trim())
+    .filter((d) => /^[a-z-]+\s*:\s*\S/.test(d));
+  return kept.length > 0 ? kept.join(';') : null;
+}
+
+function sanitizeNotesAttrs(tag: string, attrs: Array<readonly [string, string]>): string {
+  const out: Array<readonly [string, string]> = [];
+  const seen = new Set<string>();
+  let targetBlank = false;
+  let relValue: string[] = [];
+  for (const [rawName, rawValue] of attrs) {
+    const lower = rawName.toLowerCase();
+    if (seen.has(lower) || lower.startsWith('on')) continue;
+    const decoded = decodeHtmlEntities(rawValue);
+    const tagAttrs = NOTES_TAG_ATTRS[tag];
+    const isAllowed =
+      NOTES_GLOBAL_ATTRS.has(lower) ||
+      lower.startsWith('aria-') ||
+      /^data-[a-z0-9_-]+$/.test(lower) ||
+      (tagAttrs?.has(lower) ?? false) ||
+      NOTES_SVG_ATTRS.has(lower);
+    if (!isAllowed) continue;
+
+    let value = decoded.trim();
+    if (lower === 'style') {
+      const clean = sanitizeStyleAttrValue(decoded);
+      if (!clean) continue;
+      value = clean;
+    } else if (lower === 'href' || lower === 'xlink:href') {
+      if (tag === 'use') {
+        if (!value.startsWith('#')) continue;
+      } else if (tag === 'a') {
+        if (!isSafeNotesUrl(decoded, { allowMailTel: true })) continue;
+      } else if (tag === 'image') {
+        if (!isSafeNotesUrl(decoded, { allowDataImage: true })) continue;
+      } else {
+        continue;
+      }
+    } else if (lower === 'src' && (tag === 'img' || tag === 'image')) {
+      if (!isSafeNotesUrl(decoded, { allowDataImage: true })) continue;
+    } else if (lower === 'cite') {
+      if (!isSafeNotesUrl(decoded, {})) continue;
+    } else if (lower === 'target') {
+      if (value !== '_blank' && value !== '_self') continue;
+      targetBlank = value === '_blank';
+    } else if (lower === 'rel') {
+      relValue = value.split(/\s+/).filter((t) => ['noopener', 'noreferrer', 'nofollow', 'ugc', 'sponsored'].includes(t));
+      continue; // re-emitted below together with the _blank hardening
+    } else if (lower === 'loading') {
+      if (value !== 'lazy' && value !== 'eager') continue;
+    } else if (/url\s*\(/i.test(decoded)) {
+      // Paint-server references only: fill="url(#id)" etc.
+      if (!/^url\(\s*['"]?#[a-zA-Z0-9_-]+['"]?\s*\)$/.test(value)) continue;
+    }
+    seen.add(lower);
+    out.push([NOTES_ATTR_CANONICAL[lower] ?? lower, value]);
+  }
+  if (tag === 'a') {
+    if (targetBlank) {
+      for (const t of ['noopener', 'noreferrer']) if (!relValue.includes(t)) relValue.push(t);
+    }
+    if (relValue.length > 0) out.push(['rel', relValue.join(' ')]);
+  }
+  return out.map(([n, v]) => ` ${n}="${escapeHtmlAttr(v)}"`).join('');
+}
+
+function processNotesHtml(html: string, applyMath: boolean): string {
+  let out = '';
+  let i = 0;
+  const n = html.length;
+  let dropTag: string | null = null;
+  let dropDepth = 0;
+  let svgDepth = 0;
+  let subSupDepth = 0;
+
+  const emitText = (text: string) => {
+    if (dropTag || !text) return;
+    if (!applyMath) {
+      out += text;
+      return;
+    }
+    out +=
+      subSupDepth > 0
+        ? text.replace(/\\%/g, '%').replace(/\u20D7/g, '')
+        : sanitizeMathText(text, svgDepth === 0);
+  };
+
+  while (i < n) {
+    const lt = html.indexOf('<', i);
+    if (lt === -1) {
+      emitText(html.slice(i));
+      break;
+    }
+    if (lt > i) emitText(html.slice(i, lt));
+
+    if (html.startsWith('<!--', lt)) {
+      const end = html.indexOf('-->', lt + 4);
+      i = end === -1 ? n : end + 3;
+      continue;
+    }
+    if (html.startsWith('<![CDATA[', lt)) {
+      const end = html.indexOf(']]>', lt + 9);
+      i = end === -1 ? n : end + 3;
+      continue;
+    }
+    const next = html[lt + 1] || '';
+    if (next === '!' || next === '?') {
+      const end = html.indexOf('>', lt + 2);
+      i = end === -1 ? n : end + 1;
+      continue;
+    }
+    const tagMatch = /^<(\/?)([a-zA-Z][a-zA-Z0-9-]*)/.exec(html.slice(lt, lt + 80));
+    if (!tagMatch) {
+      emitText('&lt;');
+      i = lt + 1;
+      continue;
+    }
+
+    // Parse attributes (quote-aware); an unquoted '<' before '>' means this
+    // was literal text such as "A<170" — emit '&lt;' and rescan after it.
+    let p = lt + tagMatch[0].length;
+    const attrs: Array<readonly [string, string]> = [];
+    let selfClosing = false;
+    let closed = false;
+    while (p < n) {
+      while (p < n && /\s/.test(html[p])) p++;
+      if (p >= n) break;
+      const ch = html[p];
+      if (ch === '>') {
+        closed = true;
+        p++;
+        break;
+      }
+      if (ch === '/') {
+        if (html[p + 1] === '>') {
+          selfClosing = true;
+          closed = true;
+          p += 2;
+        } else {
+          p++;
+        }
+        continue;
+      }
+      if (ch === '<') break;
+      const nameStart = p;
+      while (p < n && !/[\s=/>]/.test(html[p]) && html[p] !== '<') p++;
+      const attrName = html.slice(nameStart, p);
+      if (!attrName) break;
+      while (p < n && /\s/.test(html[p])) p++;
+      let attrValue = '';
+      if (html[p] === '=') {
+        p++;
+        while (p < n && /\s/.test(html[p])) p++;
+        const quote = html[p];
+        if (quote === '"' || quote === "'") {
+          const endQuote = html.indexOf(quote, p + 1);
+          if (endQuote === -1) break;
+          attrValue = html.slice(p + 1, endQuote);
+          p = endQuote + 1;
+        } else {
+          const valStart = p;
+          while (p < n && !/\s/.test(html[p]) && html[p] !== '>') p++;
+          attrValue = html.slice(valStart, p);
+        }
+      }
+      attrs.push([attrName, attrValue]);
+    }
+    if (!closed) {
+      emitText('&lt;');
+      i = lt + 1;
+      continue;
+    }
+    i = p;
+
+    const isClose = tagMatch[1] === '/';
+    const name = tagMatch[2].toLowerCase();
+
+    if (dropTag) {
+      if (!isClose && name === dropTag && !selfClosing) dropDepth++;
+      else if (isClose && name === dropTag) {
+        dropDepth--;
+        if (dropDepth <= 0) dropTag = null;
+      }
+      continue;
+    }
+
+    if (isClose) {
+      if (name === 'svg' && svgDepth > 0) svgDepth--;
+      if ((name === 'sub' || name === 'sup') && subSupDepth > 0) subSupDepth--;
+      if (NOTES_ALLOWED_TAGS.has(name)) out += `</${name}>`;
+      continue;
+    }
+
+    if (NOTES_DROP_CONTENT_TAGS.has(name)) {
+      if (!selfClosing) {
+        dropTag = name;
+        dropDepth = 1;
+      }
+      continue;
+    }
+    if (NOTES_DROP_VOID_TAGS.has(name)) continue;
+    if (!NOTES_ALLOWED_TAGS.has(name)) continue; // strip tag, keep inner text
+
+    if (name === 'svg') svgDepth++;
+    if (name === 'sub' || name === 'sup') subSupDepth++;
+    const selfCloseOut = selfClosing && NOTES_SVG_TAGS.has(name) ? '/>' : '>';
+    out += `<${name}${sanitizeNotesAttrs(name, attrs)}${selfCloseOut}`;
+    if (selfClosing && name === 'svg') svgDepth = Math.max(0, svgDepth - 1);
+  }
+  return out;
+}
+
+/** Allowlist-sanitizes notes/diagram HTML without any math conversion. */
+export function sanitizeHtmlAllowlist(html: string): string {
+  if (!html) return html;
+  return processNotesHtml(html, false);
+}
+
 export function sanitizeMathHtml(html: string): string {
   if (!html) return html;
   const rawCleaned = html.replace(/<div class="diagram-(?:tools|controls)[^"]*"[^>]*>[\s\S]*?<\/div>/gi, '');
   const cleaned = balanceHtmlContainerTags(rawCleaned);
-  if (!HAS_RAW_LATEX_RE.test(cleaned) && !cleaned.includes('\u20D7')) return cleaned;
-  const tagRe = /<\/?[a-zA-Z][a-zA-Z0-9-]*(?:\s+(?:[^"'<>]|"[^"]*"|'[^']*')*)?\s*\/?>/g;
-  return cleaned
-    .split(/(<svg\b[\s\S]*?<\/svg>)/gi)
-    .map((part) => {
-      const allowHtml = !/^<svg\b/i.test(part);
-      let res = '';
-      let last = 0;
-      let subSupDepth = 0;
-      tagRe.lastIndex = 0;
-      let m: RegExpExecArray | null;
-      while ((m = tagRe.exec(part)) !== null) {
-        if (m.index > last) {
-          const slice = part.slice(last, m.index);
-          res +=
-            subSupDepth > 0
-              ? slice.replace(/\\%/g, '%').replace(/\u20D7/g, '')
-              : sanitizeMathText(slice, allowHtml);
-        }
-        const tag = m[0];
-        if (/^<(?:sub|sup)\b/i.test(tag)) subSupDepth++;
-        else if (/^<\/(?:sub|sup)>/i.test(tag)) subSupDepth = Math.max(0, subSupDepth - 1);
-        res += tag;
-        last = tagRe.lastIndex;
-      }
-      if (last < part.length) {
-        const tail = part.slice(last);
-        res +=
-          subSupDepth > 0
-            ? tail.replace(/\\%/g, '%').replace(/\u20D7/g, '')
-            : sanitizeMathText(tail, allowHtml);
-      }
-      return res;
-    })
-    .join('');
+  return processNotesHtml(cleaned, true);
 }
 
 function mapSubSupToPlain(raw: string): string {

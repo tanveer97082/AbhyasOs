@@ -12,9 +12,14 @@ import java.io.InputStreamReader
  * (Biology, Physics, Chemistry, Mathematics, Hindi, English, Urdu) plus Official BSEB
  * 2018-2026 Model Papers from verified OTA bundle overrides or bundled Android assets.
  */
-class NotesRepository(private val context: Context) {
+class NotesRepository(appOrActivityContext: Context) {
 
-    private val assetCache = object : LruCache<String, String>(8) {}
+    private val context: Context = appOrActivityContext.applicationContext
+    // 12 MB bounded cache sized in KB so large chapter JSONs cannot OOM the heap.
+    private val assetCache = object : LruCache<String, String>(12 * 1024) {
+        override fun sizeOf(key: String, value: String): Int =
+            ((value.length * 2) / 1024).coerceAtLeast(1)
+    }
     private var indexCache: List<SubjectSummaryModel>? = null
     private var rawSubjectsIndexJson: String? = null
 

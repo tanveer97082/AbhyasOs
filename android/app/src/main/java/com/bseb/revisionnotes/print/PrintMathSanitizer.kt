@@ -279,8 +279,24 @@ internal object PrintMathSanitizer {
         return finalOut.toString()
     }
 
+    private val DANGEROUS_BLOCK_REGEX = Regex(
+        """<\s*(script|foreignObject|iframe|object|embed|applet)\b[\s\S]*?</\s*\1\s*>|<\s*(script|foreignObject|iframe|object|embed|applet)\b[^>]*/?\s*>""",
+        RegexOption.IGNORE_CASE,
+    )
+    private val EVENT_ATTR_REGEX = Regex(
+        """\s+on[a-z]+\s*=\s*(?:"[^"]*"|'[^']*'|[^\s>]+)""",
+        RegexOption.IGNORE_CASE,
+    )
+    private val UNSAFE_URI_ATTR_REGEX = Regex(
+        """\b(href|src|xlink:href|action|formaction)\s*=\s*(?:"\s*(?:javascript|vbscript|data\s*:\s*text/html)[^"]*"|'\s*(?:javascript|vbscript|data\s*:\s*text/html)[^']*')""",
+        RegexOption.IGNORE_CASE,
+    )
+
     fun sanitizeMathHtml(html: String): String {
         val rawCleaned = html
+            .replace(DANGEROUS_BLOCK_REGEX, "")
+            .replace(EVENT_ATTR_REGEX, "")
+            .replace(UNSAFE_URI_ATTR_REGEX, """$1="#"""")
             .replace(Regex("""<div class="diagram-(?:tools|controls)[^"]*"[^>]*>[\s\S]*?</div>""", RegexOption.IGNORE_CASE), "")
             .replace(Regex("""<button\b[^>]*>[^<]*(?:Replace with NCERT Photo|Restore SVG)[^<]*</button>""", RegexOption.IGNORE_CASE), "")
         val cleaned = balanceHtmlContainerTags(rawCleaned)

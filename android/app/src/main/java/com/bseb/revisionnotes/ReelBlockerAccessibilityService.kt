@@ -332,7 +332,7 @@ class ReelBlockerAccessibilityService : AccessibilityService() {
             text = if (hasCustom) {
                 "Parent / Study Unlock Key (PIN)"
             } else {
-                "Enter Study Unlock Key (Default: 2027 · Change in Settings)"
+                "Enter Study Unlock Key (Set custom PIN in Settings)"
             }
             setTextColor(Color.parseColor("#CBD5E1"))
             textSize = 12f

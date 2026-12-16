@@ -104,9 +104,11 @@ service cloud.firestore {
     }
 
     function isValidUserDirectory(data) {
-      return data.keys().hasAll(['uid', 'email', 'name', 'role', 'storageMode', 'topperStats', 'createdAt', 'updatedAt']) &&
+      return data.keys().hasAll(['uid', 'email', 'name', 'role', 'topperStats', 'createdAt', 'updatedAt']) &&
         data.keys().hasOnly([
           'uid', 'email', 'name', 'district', 'state', 'role',
+          'medium', 'board', 'class', 'examTrack',
+          'completedChapters', 'xp', 'streak', 'dailyGoal', 'recentTestScores', 'bookmarks',
           'personalFirebaseConfig', 'storageMode', 'diagnosticConsent',
           'diagnosticConsentUpdatedAt', 'topperStats', 'createdAt', 'updatedAt'
         ]) &&
@@ -115,8 +117,18 @@ service cloud.firestore {
         data.name is string && data.name.size() >= 1 && data.name.size() <= 64 &&
         (!('district' in data) || (data.district is string && data.district.size() <= 48)) &&
         (!('state' in data) || (data.state is string && data.state.size() <= 48)) &&
+        (!('medium' in data) || (data.medium is string && data.medium.size() <= 24)) &&
+        (!('board' in data) || (data.board is string && data.board.size() <= 32)) &&
+        (!('class' in data) || (data.class is string && data.class.size() <= 24)) &&
+        (!('examTrack' in data) || (data.examTrack is string && data.examTrack.size() <= 48)) &&
+        (!('completedChapters' in data) || (data.completedChapters is list && data.completedChapters.size() <= 500)) &&
+        (!('xp' in data) || (data.xp is int && data.xp >= 0 && data.xp <= 10000000)) &&
+        (!('streak' in data) || (data.streak is int && data.streak >= 0 && data.streak <= 3650)) &&
+        (!('dailyGoal' in data) || (data.dailyGoal is int && data.dailyGoal >= 1 && data.dailyGoal <= 500)) &&
+        (!('recentTestScores' in data) || (data.recentTestScores is list && data.recentTestScores.size() <= 50)) &&
+        (!('bookmarks' in data) || (data.bookmarks is list && data.bookmarks.size() <= 200)) &&
         isValidRole(data.role) &&
-        isValidStorageMode(data.storageMode) &&
+        (!('storageMode' in data) || isValidStorageMode(data.storageMode)) &&
         (!('diagnosticConsent' in data) || data.diagnosticConsent is bool) &&
         (!('diagnosticConsentUpdatedAt' in data) || data.diagnosticConsentUpdatedAt == null || (data.diagnosticConsentUpdatedAt is string && data.diagnosticConsentUpdatedAt.size() <= 64)) &&
         (!('personalFirebaseConfig' in data) || isValidPersonalConfig(data.personalFirebaseConfig)) &&
@@ -340,13 +352,15 @@ service cloud.firestore {
             isAdmin() &&
             incoming().diff(existing()).affectedKeys().hasOnly(['role', 'district', 'state', 'topperStats', 'updatedAt'])
           ) ||
-          // Tier 2: Owner updates profile, personal BYOB vault config, diagnostic consent, or milestone summary (role strictly immutable)
+          // Tier 2: Owner updates profile, track, lightweight progress, diagnostic consent, or milestone summary (role strictly immutable)
           (
             isOwner(uid) &&
             incoming().role == existing().role &&
             (!('district' in existing()) || incoming().district == existing().district) &&
             incoming().diff(existing()).affectedKeys().hasOnly([
-              'name', 'district', 'state', 'personalFirebaseConfig', 'storageMode',
+              'name', 'district', 'state', 'medium', 'board', 'class', 'examTrack',
+              'completedChapters', 'xp', 'streak', 'dailyGoal', 'recentTestScores', 'bookmarks',
+              'personalFirebaseConfig', 'storageMode',
               'diagnosticConsent', 'diagnosticConsentUpdatedAt', 'topperStats', 'updatedAt'
             ])
           ) ||
@@ -367,9 +381,9 @@ service cloud.firestore {
     // allowed for known public config IDs (onboarding before sign-in), admin-only write.
     // Secrets never live here (tokens live in admin-only system_config).
     match /app_config/{configId} {
-      allow get: if isValidId(configId) && configId in ['auth_settings', 'update_router', 'view_as_policy', 'feature_controls'];
+      allow get: if isValidId(configId) && configId in ['auth_settings', 'update_router', 'view_as_policy', 'feature_controls', 'content_cdn', 'leaderboard_config'];
       allow list: if false;
-      allow write: if isValidId(configId) && configId in ['auth_settings', 'update_router', 'view_as_policy', 'feature_controls'] && isAdmin();
+      allow write: if isValidId(configId) && configId in ['auth_settings', 'update_router', 'view_as_policy', 'feature_controls', 'content_cdn', 'leaderboard_config'] && isAdmin();
     }
 
     match /question_overrides/{overrideId} {
@@ -458,19 +472,15 @@ service cloud.firestore {
       // personalFirebaseConfig is readable ONLY by owner/admin (spec invariant #1).
       // Legacy docs that still carry publicNotesConfig remain owner/admin-readable only;
       // PII-free docs (new writes) stay publicly readable when badgeUnlocked.
-      allow get: if isSignedIn() && isValidId(uid) &&
+      allow get: if isValidId(uid) &&
         (
-          isAdmin() ||
-          isOwner(uid) ||
+          (isSignedIn() && (isAdmin() || isOwner(uid))) ||
           (!('publicNotesConfig' in resource.data) && resource.data.badgeUnlocked == true)
         );
       // List must be provable from query constraints (SEC-15): clients must query
       // where('badgeUnlocked','==',true) AND where('publicNotesConfig','==',null).
-      allow list: if isSignedIn() &&
-        (
-          isAdmin() ||
-          (resource.data.badgeUnlocked == true && resource.data.publicNotesConfig == null)
-        );
+      allow list: if (isSignedIn() && isAdmin()) ||
+        (resource.data.badgeUnlocked == true && resource.data.publicNotesConfig == null);
 
       allow create: if isVerified() &&
         isValidId(uid) &&
@@ -497,6 +507,20 @@ service cloud.firestore {
         );
 
       allow delete: if isVerified() && isValidId(uid) && isAdmin();
+    }
+
+    // Public Topper strategy guides (zero-PII study notes).
+    match /public_notes/{noteId} {
+      allow read: if true;
+      allow create, update: if isVerified() &&
+        isValidId(noteId) &&
+        isTopperOrAdminUser() &&
+        incoming().authorUid == request.auth.uid &&
+        isStr(incoming().title, 1, 140) &&
+        isStr(incoming().body, 1, 8000) &&
+        isStr(incoming().subjectId, 1, 48) &&
+        incoming().updatedAt == request.time;
+      allow delete: if isAdmin() || (isSignedIn() && resource.data.authorUid == request.auth.uid);
     }
 
     // ==================== 4. ZERO-PII MENTOR DISTRICT ROSTER ====================

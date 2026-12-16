@@ -398,13 +398,21 @@ export function renderD3PerformanceTrendChart(
   // Interactive inspected point detail strip (updates cleanly on hover/tap — works great on touch!)
   const detailBar = root.append('div').attr('class', 'd3-trend-detail');
 
+  function escChartText(v: string): string {
+    return String(v || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
   function updateDetail(d: TestTrendDatum, index: number) {
     const scoreStr =
       d.mcqMax + d.subjMax > 0
         ? ` · ${d.mcqEarned + d.subjEarned}/${d.mcqMax + d.subjMax}M`
         : '';
     detailBar.html(
-      `<span class="d3-detail-title">#${index + 1} · ${d.subjectLabel} · ${formatShortDate(d.date)}</span>` +
+      `<span class="d3-detail-title">#${index + 1} · ${escChartText(d.subjectLabel)} · ${formatShortDate(d.date)}</span>` +
         `<strong class="d3-detail-score" style="color:${scoreColor(d.percentage, palette)}">${d.percentage}%${scoreStr}</strong>`,
     );
   }

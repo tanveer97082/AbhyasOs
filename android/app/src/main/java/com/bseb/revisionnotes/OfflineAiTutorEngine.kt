@@ -357,12 +357,29 @@ object OfflineAiTutorEngine {
             if (part.length() < MIN_VALID_MODEL_BYTES) {
                 throw IllegalStateException("Downloaded model file is incomplete.")
             }
+            val expectedSha = conn.getHeaderField("X-Checksum-Sha256")?.trim()?.lowercase()
+            val actualSha = java.security.MessageDigest.getInstance("SHA-256").let { md ->
+                part.inputStream().use { inp ->
+                    val buf = ByteArray(32 * 1024)
+                    while (true) {
+                        val r = inp.read(buf)
+                        if (r <= 0) break
+                        md.update(buf, 0, r)
+                    }
+                }
+                md.digest().joinToString("") { "%02x".format(it) }
+            }
+            if (!expectedSha.isNullOrBlank() && expectedSha.length == 64 && actualSha != expectedSha) {
+                part.delete()
+                throw IllegalStateException("Downloaded model SHA-256 checksum mismatch.")
+            }
 
             if (target.exists()) target.delete()
             if (!part.renameTo(target)) {
                 part.copyTo(target, overwrite = true)
                 part.delete()
             }
+            File(target.parentFile, "${target.name}.sha256").writeText(actualSha)
 
             lastProgressPct.set(100)
             lastDownloadedBytes.set(target.length())

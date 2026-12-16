@@ -313,6 +313,434 @@
     }
     return out.replace(/\u20D7/g, "");
   }
+  const NOTES_ALLOWED_TAGS = /* @__PURE__ */ new Set([
+    "a",
+    "abbr",
+    "b",
+    "bdi",
+    "bdo",
+    "blockquote",
+    "br",
+    "caption",
+    "cite",
+    "code",
+    "dd",
+    "details",
+    "div",
+    "dl",
+    "dt",
+    "em",
+    "h1",
+    "h2",
+    "h3",
+    "h4",
+    "h5",
+    "h6",
+    "hr",
+    "i",
+    "img",
+    "li",
+    "mark",
+    "ol",
+    "p",
+    "pre",
+    "q",
+    "s",
+    "section",
+    "small",
+    "span",
+    "strong",
+    "sub",
+    "summary",
+    "sup",
+    "table",
+    "tbody",
+    "td",
+    "tfoot",
+    "th",
+    "thead",
+    "tr",
+    "u",
+    "ul",
+    "svg",
+    "g",
+    "defs",
+    "marker",
+    "path",
+    "rect",
+    "circle",
+    "ellipse",
+    "line",
+    "polyline",
+    "polygon",
+    "text",
+    "tspan",
+    "lineargradient",
+    "radialgradient",
+    "stop",
+    "clippath",
+    "mask",
+    "pattern",
+    "use",
+    "image"
+  ]);
+  const NOTES_SVG_TAGS = /* @__PURE__ */ new Set([
+    "svg",
+    "g",
+    "defs",
+    "marker",
+    "path",
+    "rect",
+    "circle",
+    "ellipse",
+    "line",
+    "polyline",
+    "polygon",
+    "text",
+    "tspan",
+    "lineargradient",
+    "radialgradient",
+    "stop",
+    "clippath",
+    "mask",
+    "pattern",
+    "use",
+    "image"
+  ]);
+  const NOTES_DROP_CONTENT_TAGS = /* @__PURE__ */ new Set([
+    "script",
+    "style",
+    "iframe",
+    "object",
+    "applet",
+    "form",
+    "noscript",
+    "template",
+    "foreignobject",
+    "annotation-xml",
+    "math",
+    "mtext",
+    "title",
+    "animate",
+    "set",
+    "animatetransform",
+    "animatemotion"
+  ]);
+  const NOTES_DROP_VOID_TAGS = /* @__PURE__ */ new Set(["base", "link", "meta", "embed"]);
+  const NOTES_GLOBAL_ATTRS = /* @__PURE__ */ new Set(["class", "id", "title", "lang", "dir", "role", "tabindex", "style", "hidden"]);
+  const NOTES_SVG_ATTRS = /* @__PURE__ */ new Set([
+    "x",
+    "y",
+    "x1",
+    "y1",
+    "x2",
+    "y2",
+    "cx",
+    "cy",
+    "r",
+    "rx",
+    "ry",
+    "width",
+    "height",
+    "d",
+    "points",
+    "transform",
+    "viewbox",
+    "preserveaspectratio",
+    "xmlns",
+    "fill",
+    "stroke",
+    "stroke-width",
+    "stroke-dasharray",
+    "stroke-dashoffset",
+    "stroke-linecap",
+    "stroke-linejoin",
+    "stroke-miterlimit",
+    "stroke-opacity",
+    "fill-opacity",
+    "opacity",
+    "font-size",
+    "font-weight",
+    "font-family",
+    "font-style",
+    "text-anchor",
+    "dy",
+    "dx",
+    "baseline-shift",
+    "marker-start",
+    "marker-mid",
+    "marker-end",
+    "markerwidth",
+    "markerheight",
+    "markerunits",
+    "refx",
+    "refy",
+    "orient",
+    "offset",
+    "stop-color",
+    "stop-opacity",
+    "gradientunits",
+    "gradienttransform",
+    "spreadmethod",
+    "clippathunits",
+    "maskunits",
+    "maskcontentunits",
+    "href",
+    "xlink:href"
+  ]);
+  const NOTES_TAG_ATTRS = {
+    a: /* @__PURE__ */ new Set(["href", "target", "rel"]),
+    img: /* @__PURE__ */ new Set(["src", "alt", "width", "height", "loading"]),
+    image: /* @__PURE__ */ new Set(["src", "alt", "width", "height"]),
+    td: /* @__PURE__ */ new Set(["colspan", "rowspan"]),
+    th: /* @__PURE__ */ new Set(["colspan", "rowspan"]),
+    ol: /* @__PURE__ */ new Set(["start", "type"]),
+    li: /* @__PURE__ */ new Set(["value"]),
+    blockquote: /* @__PURE__ */ new Set(["cite"]),
+    q: /* @__PURE__ */ new Set(["cite"])
+  };
+  const NOTES_ATTR_CANONICAL = {
+    viewbox: "viewBox",
+    preserveaspectratio: "preserveAspectRatio",
+    markerwidth: "markerWidth",
+    markerheight: "markerHeight",
+    markerunits: "markerUnits",
+    refx: "refX",
+    refy: "refY",
+    gradientunits: "gradientUnits",
+    gradienttransform: "gradientTransform",
+    spreadmethod: "spreadMethod",
+    clippathunits: "clipPathUnits",
+    maskunits: "maskUnits",
+    maskcontentunits: "maskContentUnits"
+  };
+  const NAMED_ENTITIES = {
+    amp: "&",
+    lt: "<",
+    gt: ">",
+    quot: '"',
+    apos: "'",
+    colon: ":",
+    Tab: "	",
+    NewLine: "\n",
+    sol: "/",
+    lpar: "(",
+    rpar: ")"
+  };
+  function decodeHtmlEntities(value) {
+    return value.replace(/&(#(?:[xX][0-9a-fA-F]+|\d+)|[a-zA-Z][a-zA-Z0-9]*);?/g, (whole, body) => {
+      if (body.startsWith("#")) {
+        const num = body[1] === "x" || body[1] === "X" ? parseInt(body.slice(2), 16) : parseInt(body.slice(1), 10);
+        if (!Number.isFinite(num) || num < 0 || num > 1114111) return whole;
+        try {
+          return String.fromCodePoint(num);
+        } catch {
+          return whole;
+        }
+      }
+      return NAMED_ENTITIES[body] ?? whole;
+    });
+  }
+  function escapeHtmlAttr(value) {
+    return value.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  }
+  function isSafeNotesUrl(decoded, opts) {
+    const compact = decoded.replace(/[\u0000-\u0020]/g, "");
+    if (!compact) return false;
+    if (compact.startsWith("//")) return false;
+    const scheme = /^([a-zA-Z][a-zA-Z0-9+.-]*):/.exec(compact)?.[1]?.toLowerCase();
+    if (!scheme) return true;
+    if (scheme === "http" || scheme === "https") return true;
+    if (opts.allowMailTel && (scheme === "mailto" || scheme === "tel")) return true;
+    if (opts.allowDataImage && /^data:image\/(?:png|jpe?g|gif|webp);base64,/i.test(compact)) return true;
+    return false;
+  }
+  function sanitizeStyleAttrValue(decoded) {
+    const compact = decoded.replace(/[\t\r\n]/g, "");
+    if (/url\s*\(|expression\s*\(|javascript:|vbscript:|-moz-binding|behavior\s*:/i.test(compact)) return null;
+    const kept = compact.split(";").map((d) => d.trim()).filter((d) => /^[a-z-]+\s*:\s*\S/.test(d));
+    return kept.length > 0 ? kept.join(";") : null;
+  }
+  function sanitizeNotesAttrs(tag, attrs) {
+    const out = [];
+    const seen = /* @__PURE__ */ new Set();
+    let targetBlank = false;
+    let relValue = [];
+    for (const [rawName, rawValue] of attrs) {
+      const lower = rawName.toLowerCase();
+      if (seen.has(lower) || lower.startsWith("on")) continue;
+      const decoded = decodeHtmlEntities(rawValue);
+      const tagAttrs = NOTES_TAG_ATTRS[tag];
+      const isAllowed = NOTES_GLOBAL_ATTRS.has(lower) || lower.startsWith("aria-") || /^data-[a-z0-9_-]+$/.test(lower) || (tagAttrs?.has(lower) ?? false) || NOTES_SVG_ATTRS.has(lower);
+      if (!isAllowed) continue;
+      let value = decoded.trim();
+      if (lower === "style") {
+        const clean = sanitizeStyleAttrValue(decoded);
+        if (!clean) continue;
+        value = clean;
+      } else if (lower === "href" || lower === "xlink:href") {
+        if (tag === "use") {
+          if (!value.startsWith("#")) continue;
+        } else if (tag === "a") {
+          if (!isSafeNotesUrl(decoded, { allowMailTel: true })) continue;
+        } else if (tag === "image") {
+          if (!isSafeNotesUrl(decoded, { allowDataImage: true })) continue;
+        } else {
+          continue;
+        }
+      } else if (lower === "src" && (tag === "img" || tag === "image")) {
+        if (!isSafeNotesUrl(decoded, { allowDataImage: true })) continue;
+      } else if (lower === "cite") {
+        if (!isSafeNotesUrl(decoded, {})) continue;
+      } else if (lower === "target") {
+        if (value !== "_blank" && value !== "_self") continue;
+        targetBlank = value === "_blank";
+      } else if (lower === "rel") {
+        relValue = value.split(/\s+/).filter((t) => ["noopener", "noreferrer", "nofollow", "ugc", "sponsored"].includes(t));
+        continue;
+      } else if (lower === "loading") {
+        if (value !== "lazy" && value !== "eager") continue;
+      } else if (/url\s*\(/i.test(decoded)) {
+        if (!/^url\(\s*['"]?#[a-zA-Z0-9_-]+['"]?\s*\)$/.test(value)) continue;
+      }
+      seen.add(lower);
+      out.push([NOTES_ATTR_CANONICAL[lower] ?? lower, value]);
+    }
+    if (tag === "a") {
+      if (targetBlank) {
+        for (const t of ["noopener", "noreferrer"]) if (!relValue.includes(t)) relValue.push(t);
+      }
+      if (relValue.length > 0) out.push(["rel", relValue.join(" ")]);
+    }
+    return out.map(([n2, v]) => ` ${n2}="${escapeHtmlAttr(v)}"`).join("");
+  }
+  function processNotesHtml(html, applyMath) {
+    let out = "";
+    let i = 0;
+    const n2 = html.length;
+    let dropTag = null;
+    let dropDepth = 0;
+    const emitText = (text) => {
+      if (dropTag || !text) return;
+      {
+        out += text;
+        return;
+      }
+    };
+    while (i < n2) {
+      const lt = html.indexOf("<", i);
+      if (lt === -1) {
+        emitText(html.slice(i));
+        break;
+      }
+      if (lt > i) emitText(html.slice(i, lt));
+      if (html.startsWith("<!--", lt)) {
+        const end = html.indexOf("-->", lt + 4);
+        i = end === -1 ? n2 : end + 3;
+        continue;
+      }
+      if (html.startsWith("<![CDATA[", lt)) {
+        const end = html.indexOf("]]>", lt + 9);
+        i = end === -1 ? n2 : end + 3;
+        continue;
+      }
+      const next = html[lt + 1] || "";
+      if (next === "!" || next === "?") {
+        const end = html.indexOf(">", lt + 2);
+        i = end === -1 ? n2 : end + 1;
+        continue;
+      }
+      const tagMatch = /^<(\/?)([a-zA-Z][a-zA-Z0-9-]*)/.exec(html.slice(lt, lt + 80));
+      if (!tagMatch) {
+        emitText("&lt;");
+        i = lt + 1;
+        continue;
+      }
+      let p = lt + tagMatch[0].length;
+      const attrs = [];
+      let selfClosing = false;
+      let closed = false;
+      while (p < n2) {
+        while (p < n2 && /\s/.test(html[p])) p++;
+        if (p >= n2) break;
+        const ch = html[p];
+        if (ch === ">") {
+          closed = true;
+          p++;
+          break;
+        }
+        if (ch === "/") {
+          if (html[p + 1] === ">") {
+            selfClosing = true;
+            closed = true;
+            p += 2;
+          } else {
+            p++;
+          }
+          continue;
+        }
+        if (ch === "<") break;
+        const nameStart = p;
+        while (p < n2 && !/[\s=/>]/.test(html[p]) && html[p] !== "<") p++;
+        const attrName = html.slice(nameStart, p);
+        if (!attrName) break;
+        while (p < n2 && /\s/.test(html[p])) p++;
+        let attrValue = "";
+        if (html[p] === "=") {
+          p++;
+          while (p < n2 && /\s/.test(html[p])) p++;
+          const quote = html[p];
+          if (quote === '"' || quote === "'") {
+            const endQuote = html.indexOf(quote, p + 1);
+            if (endQuote === -1) break;
+            attrValue = html.slice(p + 1, endQuote);
+            p = endQuote + 1;
+          } else {
+            const valStart = p;
+            while (p < n2 && !/\s/.test(html[p]) && html[p] !== ">") p++;
+            attrValue = html.slice(valStart, p);
+          }
+        }
+        attrs.push([attrName, attrValue]);
+      }
+      if (!closed) {
+        emitText("&lt;");
+        i = lt + 1;
+        continue;
+      }
+      i = p;
+      const isClose = tagMatch[1] === "/";
+      const name = tagMatch[2].toLowerCase();
+      if (dropTag) {
+        if (!isClose && name === dropTag && !selfClosing) dropDepth++;
+        else if (isClose && name === dropTag) {
+          dropDepth--;
+          if (dropDepth <= 0) dropTag = null;
+        }
+        continue;
+      }
+      if (isClose) {
+        if (NOTES_ALLOWED_TAGS.has(name)) out += `</${name}>`;
+        continue;
+      }
+      if (NOTES_DROP_CONTENT_TAGS.has(name)) {
+        if (!selfClosing) {
+          dropTag = name;
+          dropDepth = 1;
+        }
+        continue;
+      }
+      if (NOTES_DROP_VOID_TAGS.has(name)) continue;
+      if (!NOTES_ALLOWED_TAGS.has(name)) continue;
+      const selfCloseOut = selfClosing && NOTES_SVG_TAGS.has(name) ? "/>" : ">";
+      out += `<${name}${sanitizeNotesAttrs(name, attrs)}${selfCloseOut}`;
+    }
+    return out;
+  }
+  function sanitizeHtmlAllowlist(html) {
+    if (!html) return html;
+    return processNotesHtml(html);
+  }
   function mapSubSupToPlain(raw) {
     if (!raw || !raw.includes("<") && !raw.includes(">")) return raw;
     return raw.replace(/<sup>([^<>{}]{1,24})<\/sup>/gi, (_, inner) => {
@@ -1675,15 +2103,16 @@
   }
   function buildInteractiveDiagramSvg(svgRaw, opts) {
     const labels = [];
-    if (!svgRaw || typeof DOMParser === "undefined") {
-      return { maskedSvg: svgRaw, labels };
+    const cleanSvgRaw = sanitizeHtmlAllowlist(svgRaw || "");
+    if (!cleanSvgRaw || typeof DOMParser === "undefined") {
+      return { maskedSvg: cleanSvgRaw, labels };
     }
     try {
-      const safeSvgRaw = svgRaw.replace(/&(?!amp;|lt;|gt;|quot;|apos;|#\d+;|#x[0-9a-fA-F]+;)/g, "&amp;");
+      const safeSvgRaw = cleanSvgRaw.replace(/&(?!amp;|lt;|gt;|quot;|apos;|#\d+;|#x[0-9a-fA-F]+;)/g, "&amp;");
       const parser = new DOMParser();
       const doc = parser.parseFromString(safeSvgRaw, "image/svg+xml");
       const svgEl = doc.querySelector("svg");
-      if (!svgEl || doc.querySelector("parsererror")) return { maskedSvg: svgRaw, labels };
+      if (!svgEl || doc.querySelector("parsererror")) return { maskedSvg: cleanSvgRaw, labels };
       svgEl.setAttribute("style", "width:100%;height:auto;max-height:360px;display:block;pointer-events:auto;user-select:none;touch-action:manipulation;position:relative;z-index:5;");
       const textNodes = Array.from(svgEl.querySelectorAll("text"));
       let pinNum = 0;
@@ -1988,7 +2417,7 @@
       const serializer = new XMLSerializer();
       return { maskedSvg: serializer.serializeToString(svgEl), labels };
     } catch {
-      return { maskedSvg: svgRaw, labels };
+      return { maskedSvg: cleanSvgRaw, labels };
     }
   }
   function buildLastHourSubjectDigest(chapters, useEn) {
@@ -2793,10 +3222,19 @@
     });
     adapter.render();
     if (!cleanUrl) return;
+    const ctrl = typeof AbortController !== "undefined" ? new AbortController() : null;
+    const timer = ctrl ? window.setTimeout(() => ctrl.abort(), 25e3) : null;
     try {
-      const resp = await fetch(cleanUrl, { mode: "cors" });
+      const resp = await fetch(cleanUrl, { mode: "cors", ...ctrl ? { signal: ctrl.signal } : {} });
       if (resp.ok) {
+        const contentLen = Number(resp.headers.get("content-length") || 0);
+        if (contentLen > 50 * 1024 * 1024) {
+          throw new Error("PDF exceeds 50 MB size limit.");
+        }
         const blob = await resp.blob();
+        if (blob.size > 50 * 1024 * 1024) {
+          throw new Error("PDF exceeds 50 MB size limit.");
+        }
         const cur2 = adapter.getViewer();
         if (blob.size > 512 && cur2 && cur2.ebookId === ebookId) {
           const blobUrl = URL.createObjectURL(blob);
@@ -2808,6 +3246,8 @@
         }
       }
     } catch {
+    } finally {
+      if (timer !== null) window.clearTimeout(timer);
     }
     const cur = adapter.getViewer();
     if (cur && cur.ebookId === ebookId) {
@@ -2859,7 +3299,7 @@
                        title="${esc(v.title)}"
                        class="inapp-pdf-iframe ${v.nightMode ? "is-inverted" : ""}"
                        style="${v.fitWidth ? "" : `transform:scale(${v.zoom.toFixed(2)});transform-origin:top left;`}"
-                       sandbox="allow-scripts allow-same-origin allow-forms"
+                       sandbox="allow-scripts allow-forms"
                      ></iframe>`}
         </div>
 
@@ -5238,6 +5678,11 @@
               areaEl.style.display = "";
               renderCurrent();
               timerId = window.setInterval(() => {
+                if (!timerEl.isConnected) {
+                  window.clearInterval(timerId);
+                  timerId = void 0;
+                  return;
+                }
                 remainingSec -= 1;
                 timerEl.textContent = fmtTime(Math.max(0, remainingSec));
                 if (remainingSec <= 0) submitMock(true);
@@ -6109,8 +6554,72 @@
     if (d === "vvi" || layer === 3) return "hard";
     return "normal";
   }
+  async function fetchEdgeJsonPortalSafe(relPath) {
+    const clean = relPath.replace(/^\.\//, "").replace(/^\/+/, "");
+    const fullRel = clean.startsWith("notes_data/") ? clean : `notes_data/${clean}`;
+    let workerBase = "https://abhyasos.dpdns.org/api/content";
+    let r2Base = "";
+    let enabled = true;
+    let ttlMs = 168 * 3600 * 1e3;
+    try {
+      const rawCfg = localStorage.getItem("abhyasos_content_cdn_v1") || localStorage.getItem("abhyasos.contentCdnConfig.v1");
+      if (rawCfg) {
+        const parsed = JSON.parse(rawCfg);
+        if (parsed.enabled === false || parsed.enableEdgeCache === false) enabled = false;
+        const w = String(parsed.workerApiUrl || parsed.workerApiBaseUrl || "").trim().replace(/\/+$/, "");
+        if (/^https:\/\//i.test(w)) workerBase = w;
+        const r2 = String(parsed.r2PublicUrl || parsed.r2PublicBaseUrl || "").trim().replace(/\/+$/, "");
+        if (/^https:\/\//i.test(r2)) r2Base = r2;
+        if (parsed.cacheTtlHours) {
+          ttlMs = Math.max(1, Math.min(720, Number(parsed.cacheTtlHours))) * 3600 * 1e3;
+        }
+      }
+    } catch {
+    }
+    const urls = [];
+    if (enabled) {
+      if (workerBase) urls.push(`${workerBase}/${fullRel}`);
+      if (r2Base) urls.push(`${r2Base}/${fullRel}`);
+    }
+    urls.push(`./${fullRel}`);
+    for (const url of urls) {
+      try {
+        const cache = typeof caches !== "undefined" ? await caches.open("abhyasos-edge-content-v1").catch(() => null) : null;
+        if (cache) {
+          const hit = await cache.match(url).catch(() => null);
+          if (hit && hit.ok) {
+            const cachedAt = Number(hit.headers.get("X-Abhyas-Cached-At") || 0);
+            if (cachedAt && Date.now() - cachedAt <= ttlMs) {
+              return await hit.json();
+            }
+          }
+        }
+        const ctrl = typeof AbortController !== "undefined" ? new AbortController() : null;
+        const timer = ctrl ? setTimeout(() => ctrl.abort(), 8e3) : null;
+        let res;
+        try {
+          res = await fetch(url, ctrl ? { signal: ctrl.signal } : void 0);
+        } finally {
+          if (timer) clearTimeout(timer);
+        }
+        if (!res.ok) continue;
+        const data = await res.json();
+        if (cache) {
+          const cachedResp = new Response(JSON.stringify(data), {
+            headers: {
+              "Content-Type": "application/json; charset=utf-8",
+              "X-Abhyas-Cached-At": String(Date.now())
+            }
+          });
+          void cache.put(url, cachedResp).catch(() => void 0);
+        }
+        return data;
+      } catch {
+      }
+    }
+    return null;
+  }
   async function buildTeamPool(config) {
-    teamMulberry32(config.seed);
     const pool = [];
     if (config.exam === "NEET" || config.exam === "JEE") {
       const exam = config.exam;
@@ -6138,9 +6647,8 @@
     if (!subjectId) return pool;
     let mcqs = [];
     try {
-      const res = await fetch(`./notes_data/practice_bank/${subjectId}.json`);
-      if (res.ok) {
-        const bank = await res.json();
+      const bank = await fetchEdgeJsonPortalSafe(`practice_bank/${subjectId}.json`);
+      if (bank) {
         mcqs = Array.isArray(bank.mcqs) ? bank.mcqs : [];
       }
     } catch {
@@ -6227,6 +6735,16 @@
         const sec = secs % 60;
         return h > 0 ? `${h}:${String(m).padStart(2, "0")}:${String(sec).padStart(2, "0")}` : `${m}:${String(sec).padStart(2, "0")}`;
       };
+      const stopTimers = () => {
+        if (timerId !== void 0) {
+          window.clearInterval(timerId);
+          timerId = void 0;
+        }
+        if (pollId !== void 0) {
+          window.clearInterval(pollId);
+          pollId = void 0;
+        }
+      };
       const setStatus = (html) => {
         statusEl.innerHTML = html;
       };
@@ -6271,10 +6789,7 @@
       const submitTeamMock = async (auto = false) => {
         if (submitted || !ctx) return;
         submitted = true;
-        if (timerId !== void 0) {
-          window.clearInterval(timerId);
-          timerId = void 0;
-        }
+        stopTimers();
         let correct = 0;
         let wrong = 0;
         const mistakes = [];
@@ -6367,6 +6882,11 @@
         renderCurrent();
         if (timerId !== void 0) window.clearInterval(timerId);
         timerId = window.setInterval(() => {
+          if (!wrap.isConnected) {
+            window.clearInterval(timerId);
+            timerId = void 0;
+            return;
+          }
           remainingSec -= 1;
           timerEl.textContent = fmtClock(Math.max(0, remainingSec));
           if (remainingSec <= 0) void submitTeamMock(true);
@@ -6465,6 +6985,7 @@
         }
         const hostEnd = target.closest("[data-team-host-end]");
         if (hostEnd && ctx && transport && ctx.mode === "online") {
+          stopTimers();
           void transport.updateRoom(ctx.code, { status: "finished" });
           return;
         }
@@ -6743,6 +7264,13 @@
         };
         renderTimer();
         activeEpTimer = window.setInterval(() => {
+          if (!card.isConnected) {
+            if (activeEpTimer !== void 0) {
+              window.clearInterval(activeEpTimer);
+              activeEpTimer = void 0;
+            }
+            return;
+          }
           remaining -= 1;
           if (remaining <= 0) {
             quizEl.dataset.epSubmitted = "1";
@@ -6888,10 +7416,9 @@
       for (const { indexId, file } of entry.banks) {
         let mcqs = [];
         try {
-          let res = await fetch(`./notes_data/neet_jee_bank/${file}.json`).catch(() => null);
-          if (!res || !res.ok) res = await fetch(`./notes_data/practice_bank/${indexId}.json`);
-          if (!res.ok) continue;
-          const bank = await res.json();
+          let bank = await fetchEdgeJsonPortalSafe(`neet_jee_bank/${file}.json`);
+          if (!bank) bank = await fetchEdgeJsonPortalSafe(`practice_bank/${indexId}.json`);
+          if (!bank) continue;
           mcqs = Array.isArray(bank.mcqs) ? bank.mcqs : [];
         } catch {
           continue;
@@ -7436,6 +7963,454 @@
       recommendedSubjects: ["physics", "chemistry", "mathematics", "biology"]
     }
   ];
+  const COURSE_CATEGORY_CARDS = [
+    {
+      id: "school_boards",
+      titleEn: "School Boards",
+      titleHi: "स्कूल बोर्ड (Class 6–12)",
+      icon: "🎒",
+      tintBg: "rgba(245, 158, 11, 0.10)",
+      accentColor: "#d97706",
+      pills: [
+        { id: "c6_bseb", labelEn: "Class 6", labelHi: "कक्षा 6", classLevel: "6", board: "BSEB", goalCategory: "board", targetTrackId: "bseb_foundation" },
+        { id: "c7_bseb", labelEn: "Class 7", labelHi: "कक्षा 7", classLevel: "7", board: "BSEB", goalCategory: "board", targetTrackId: "bseb_foundation" },
+        { id: "c8_bseb", labelEn: "Class 8", labelHi: "कक्षा 8", classLevel: "8", board: "BSEB", goalCategory: "board", targetTrackId: "bseb_foundation" },
+        { id: "c9_bseb", labelEn: "Class 9", labelHi: "कक्षा 9", classLevel: "9", board: "BSEB", goalCategory: "board", targetTrackId: "bseb_foundation" },
+        { id: "c10_bseb", labelEn: "Class 10", labelHi: "कक्षा 10", classLevel: "10", board: "BSEB", goalCategory: "board", targetTrackId: "bseb_matric" },
+        { id: "c11_bseb", labelEn: "Class 11", labelHi: "कक्षा 11", classLevel: "11", board: "BSEB", goalCategory: "board", targetTrackId: "bseb_science" },
+        { id: "c12_bseb", labelEn: "Class 12", labelHi: "कक्षा 12", classLevel: "12", board: "BSEB", goalCategory: "board", targetTrackId: "bseb_science" }
+      ]
+    },
+    {
+      id: "class12_boards",
+      titleEn: "Class 12 Science & Boards",
+      titleHi: "कक्षा 12 विज्ञान व बोर्ड",
+      icon: "📚",
+      tintBg: "rgba(37, 99, 235, 0.10)",
+      accentColor: "#2563eb",
+      pills: [
+        { id: "c12_bseb_sci", labelEn: "BSEB 12th", labelHi: "BSEB 12वीं", classLevel: "12", board: "BSEB", goalCategory: "board", targetTrackId: "bseb_science", stream: "pcmb" },
+        { id: "c12_cbse_sci", labelEn: "CBSE 12th", labelHi: "CBSE 12वीं", classLevel: "12", board: "CBSE", goalCategory: "board", targetTrackId: "cbse_science", stream: "pcmb" },
+        { id: "c12_pcm", labelEn: "PCM", labelHi: "PCM (गणित)", classLevel: "12", board: "BSEB", goalCategory: "board", targetTrackId: "bseb_science", stream: "pcm" },
+        { id: "c12_pcb", labelEn: "PCB", labelHi: "PCB (जीव विज्ञान)", classLevel: "12", board: "BSEB", goalCategory: "board", targetTrackId: "bseb_science", stream: "pcb" }
+      ]
+    },
+    {
+      id: "neet_ug",
+      titleEn: "NEET (Medical)",
+      titleHi: "NEET UG (मेडिकल)",
+      icon: "🧬",
+      tintBg: "rgba(16, 185, 129, 0.10)",
+      accentColor: "#059669",
+      pills: [
+        { id: "neet_11", labelEn: "Class 11", labelHi: "कक्षा 11", classLevel: "11", board: "CBSE", goalCategory: "competitive", targetTrackId: "neet_ug", stream: "pcb" },
+        { id: "neet_12", labelEn: "Class 12", labelHi: "कक्षा 12", classLevel: "12", board: "CBSE", goalCategory: "competitive", targetTrackId: "neet_ug", stream: "pcb" },
+        { id: "neet_drop", labelEn: "Dropper", labelHi: "ड्रॉपर / टारगेट", classLevel: "12", board: "BSEB", goalCategory: "competitive", targetTrackId: "neet_ug", stream: "pcb" }
+      ]
+    },
+    {
+      id: "iit_jee",
+      titleEn: "IIT JEE (Main & Adv)",
+      titleHi: "IIT JEE (मेन व एडवांस्ड)",
+      icon: "⚛️",
+      tintBg: "rgba(139, 92, 246, 0.10)",
+      accentColor: "#7c3aed",
+      pills: [
+        { id: "jee_11", labelEn: "Class 11", labelHi: "कक्षा 11", classLevel: "11", board: "CBSE", goalCategory: "competitive", targetTrackId: "jee_main", stream: "pcm" },
+        { id: "jee_12", labelEn: "Class 12", labelHi: "कक्षा 12", classLevel: "12", board: "CBSE", goalCategory: "competitive", targetTrackId: "jee_main", stream: "pcm" },
+        { id: "jee_drop", labelEn: "Dropper", labelHi: "ड्रॉपर / टारगेट", classLevel: "12", board: "BSEB", goalCategory: "competitive", targetTrackId: "jee_main", stream: "pcm" }
+      ]
+    },
+    {
+      id: "class11_boards",
+      titleEn: "Class 11 (CBSE & BSEB)",
+      titleHi: "कक्षा 11 (CBSE व BSEB)",
+      icon: "🧪",
+      tintBg: "rgba(14, 165, 233, 0.10)",
+      accentColor: "#0284c7",
+      pills: [
+        { id: "c11_cbse", labelEn: "CBSE Class 11", labelHi: "CBSE कक्षा 11", classLevel: "11", board: "CBSE", goalCategory: "board", targetTrackId: "cbse_science", stream: "pcmb" },
+        { id: "c11_bseb", labelEn: "BSEB Class 11", labelHi: "BSEB कक्षा 11", classLevel: "11", board: "BSEB", goalCategory: "board", targetTrackId: "bseb_science", stream: "pcmb" }
+      ]
+    },
+    {
+      id: "iat_cuet",
+      titleEn: "IAT / IISER & CUET UG",
+      titleHi: "IAT / IISER व CUET UG",
+      icon: "🎓",
+      tintBg: "rgba(236, 72, 153, 0.10)",
+      accentColor: "#db2777",
+      pills: [
+        { id: "iat_12", labelEn: "IAT / IISER", labelHi: "IAT / IISER", classLevel: "12", board: "CBSE", goalCategory: "competitive", targetTrackId: "iat_iiser", stream: "pcmb" },
+        { id: "cuet_12", labelEn: "CUET UG", labelHi: "CUET UG", classLevel: "12", board: "CBSE", goalCategory: "competitive", targetTrackId: "cuet_ug", stream: "pcmb" }
+      ]
+    },
+    {
+      id: "under10_entrance",
+      titleEn: "Navodaya & Sainik (Under-10)",
+      titleHi: "नवोदय व सैनिक स्कूल",
+      icon: "🏫",
+      tintBg: "rgba(20, 184, 166, 0.10)",
+      accentColor: "#0d9488",
+      pills: [
+        { id: "jnvst", labelEn: "Navodaya JNVST", labelHi: "नवोदय JNVST", classLevel: "6", board: "CBSE", goalCategory: "foundation", targetTrackId: "navodaya_jnvst" },
+        { id: "sainik", labelEn: "Sainik School", labelHi: "सैनिक स्कूल", classLevel: "6", board: "CBSE", goalCategory: "foundation", targetTrackId: "sainik_school" },
+        { id: "rms_cet", labelEn: "RMS CET", labelHi: "RMS CET", classLevel: "6", board: "CBSE", goalCategory: "foundation", targetTrackId: "rms_cet" },
+        { id: "nmms", labelEn: "NMMS", labelHi: "NMMS छात्रवृत्ति", classLevel: "8", board: "BSEB", goalCategory: "foundation", targetTrackId: "nmms_scholarship" },
+        { id: "simultala", labelEn: "Simultala", labelHi: "सिमुलतला", classLevel: "6", board: "BSEB", goalCategory: "foundation", targetTrackId: "simultala" }
+      ]
+    },
+    {
+      id: "olympiads_talent",
+      titleEn: "Olympiads & Entrance",
+      titleHi: "ओलंपियाड व प्रवेश परीक्षा",
+      icon: "🏅",
+      tintBg: "rgba(234, 179, 8, 0.12)",
+      accentColor: "#ca8a04",
+      pills: [
+        { id: "jr_oly", labelEn: "Junior Olympiads", labelHi: "जूनियर ओलंपियाड", classLevel: "8", board: "CBSE", goalCategory: "foundation", targetTrackId: "junior_olympiads" },
+        { id: "ioqm", labelEn: "IOQM / IMO", labelHi: "IOQM / IMO", classLevel: "10", board: "CBSE", goalCategory: "foundation", targetTrackId: "ioqm_imo" },
+        { id: "amu", labelEn: "AMU Entrance", labelHi: "AMU प्रवेश", classLevel: "9", board: "CBSE", goalCategory: "foundation", targetTrackId: "amu_entrance" },
+        { id: "jmi", labelEn: "JMI Entrance", labelHi: "JMI प्रवेश", classLevel: "9", board: "CBSE", goalCategory: "foundation", targetTrackId: "jmi_entrance" }
+      ]
+    }
+  ];
+  const ALL_COURSES_ACCORDION = [
+    {
+      id: "acc_boards",
+      titleEn: "School Boards (Class 6 to 12)",
+      titleHi: "स्कूल बोर्ड (कक्षा 6 से 12)",
+      subtitleEn: "BSEB (Bihar Board), CBSE & NCERT Chapter-Wise Notes + Practice Bank",
+      subtitleHi: "BSEB (बिहार बोर्ड), CBSE व NCERT अध्यायवार नोट्स + प्रैक्टिस बैंक",
+      items: COURSE_CATEGORY_CARDS[0].pills.concat(COURSE_CATEGORY_CARDS[1].pills, COURSE_CATEGORY_CARDS[4].pills)
+    },
+    {
+      id: "acc_competitive",
+      titleEn: "Competitive Exams",
+      titleHi: "प्रतियोगी परीक्षाएँ (NEET / JEE / IAT / CUET)",
+      subtitleEn: "NEET UG, IIT JEE Main & Adv, IAT / IISER, CUET UG",
+      subtitleHi: "NEET UG, IIT JEE मेन, IAT / IISER, CUET UG",
+      items: COURSE_CATEGORY_CARDS[2].pills.concat(COURSE_CATEGORY_CARDS[3].pills, COURSE_CATEGORY_CARDS[5].pills)
+    },
+    {
+      id: "acc_under10",
+      titleEn: "School Preparation & Foundation (Under-10)",
+      titleHi: "फाउंडेशन व स्कूल प्रवेश परीक्षाएँ",
+      subtitleEn: "Navodaya JNVST, Sainik School, RMS CET, NMMS, Simultala, AMU/JMI, Olympiads",
+      subtitleHi: "नवोदय, सैनिक स्कूल, RMS, NMMS, सिमुलतला, AMU/JMI, ओलंपियाड",
+      items: COURSE_CATEGORY_CARDS[6].pills.concat(COURSE_CATEGORY_CARDS[7].pills)
+    },
+    {
+      id: "acc_medium",
+      titleEn: "Language & Medium Tracks",
+      titleHi: "भाषा व माध्यम (हिंदी / English / اردو)",
+      subtitleEn: "Switch study medium or language track (Hindi / Urdu) for your current class",
+      subtitleHi: "अपनी कक्षा के लिए हिंदी, English या उर्दू माध्यम चुनें",
+      items: [
+        { id: "med_hi", labelEn: "Hindi Medium", labelHi: "हिंदी माध्यम", classLevel: "", board: "BSEB", goalCategory: "board", targetTrackId: "", studyMedium: "hi", activeLanguageSubject: "hindi" },
+        { id: "med_en", labelEn: "English Medium", labelHi: "English Medium", classLevel: "", board: "CBSE", goalCategory: "board", targetTrackId: "", studyMedium: "en", activeLanguageSubject: "hindi" },
+        { id: "med_ur", labelEn: "Urdu Track (اردو)", labelHi: "उर्दू ट्रैक (اردو)", classLevel: "", board: "BSEB", goalCategory: "board", targetTrackId: "", studyMedium: "hi", activeLanguageSubject: "urdu" }
+      ]
+    }
+  ];
+  function renderCourseProfileChangerHtml(opts) {
+    const { isEn, activeClassLevel, activeBoard, activeTrackId, activeStream, showAllCourses } = opts;
+    const isPillActive = (p) => {
+      if (p.studyMedium) return false;
+      const sameClass = !p.classLevel || String(p.classLevel) === String(activeClassLevel);
+      const sameBoard = !p.board || p.board === activeBoard;
+      const sameTrack = !p.targetTrackId || p.targetTrackId === activeTrackId;
+      const sameStream = !p.stream || p.stream === activeStream;
+      return sameClass && sameBoard && sameTrack && sameStream;
+    };
+    return `
+    <div class="course-changer-wrap">
+      <div class="course-changer-head">
+        <div>
+          <div class="course-changer-title">🎯 ${esc(isEn ? "Exam Categories & Class Changer" : "परीक्षा श्रेणी व कक्षा चुनें")}</div>
+          <div class="course-changer-sub">${esc(isEn ? "Pick your exact Class, Board, or Entrance Track to switch notes, mock tests & syllabus" : "अपनी कक्षा, बोर्ड या प्रवेश परीक्षा चुनें — नोट्स व टेस्ट तुरंत अपडेट होंगे")}</div>
+        </div>
+        <button type="button" class="btn btn-sm" data-course-toggle-all="1">
+          ${showAllCourses ? isEn ? "Grid View" : "ग्रिड व्यू" : isEn ? "All Courses ▾" : "सभी कोर्स ▾"}
+        </button>
+      </div>
+      ${showAllCourses ? `<div class="course-accordion-list">
+              ${ALL_COURSES_ACCORDION.map(
+      (grp, idx) => `
+                  <details class="course-accordion-item" ${idx === 0 ? "open" : ""}>
+                    <summary class="course-accordion-summary">
+                      <div>
+                        <div class="course-acc-title">${esc(isEn ? grp.titleEn : grp.titleHi)}</div>
+                        <div class="course-acc-sub">${esc(isEn ? grp.subtitleEn : grp.subtitleHi)}</div>
+                      </div>
+                      <span class="course-acc-chev">▾</span>
+                    </summary>
+                    <div class="course-pill-row">
+                      ${grp.items.map(
+        (p) => `<button type="button" class="course-pill-btn ${isPillActive(p) ? "active" : ""}"
+                            data-course-pick="${esc(p.id)}"
+                            data-course-class="${esc(p.classLevel)}"
+                            data-course-board="${esc(p.board)}"
+                            data-course-goal="${esc(p.goalCategory)}"
+                            data-course-track="${esc(p.targetTrackId)}"
+                            data-course-stream="${esc(p.stream || "")}"
+                            data-course-medium="${esc(p.studyMedium || "")}"
+                            data-course-lang="${esc(p.activeLanguageSubject || "")}">
+                            ${esc(isEn ? p.labelEn : p.labelHi)}
+                          </button>`
+      ).join("")}
+                    </div>
+                  </details>
+                `
+    ).join("")}
+            </div>` : `<div class="course-cat-grid">
+              ${COURSE_CATEGORY_CARDS.map(
+      (cat) => `
+                  <div class="course-cat-card" style="--cat-tint:${cat.tintBg};--cat-accent:${cat.accentColor};">
+                    <div class="course-cat-top">
+                      <div style="min-width:0;flex:1;">
+                        <div class="course-cat-title">${esc(isEn ? cat.titleEn : cat.titleHi)}</div>
+                        <div class="course-pill-row">
+                          ${cat.pills.map(
+        (p) => `<button type="button" class="course-pill-btn ${isPillActive(p) ? "active" : ""}"
+                                data-course-pick="${esc(p.id)}"
+                                data-course-class="${esc(p.classLevel)}"
+                                data-course-board="${esc(p.board)}"
+                                data-course-goal="${esc(p.goalCategory)}"
+                                data-course-track="${esc(p.targetTrackId)}"
+                                data-course-stream="${esc(p.stream || "")}">
+                                ${esc(isEn ? p.labelEn : p.labelHi)}
+                              </button>`
+      ).join("")}
+                        </div>
+                      </div>
+                      <div class="course-cat-ico" aria-hidden="true">${cat.icon}</div>
+                    </div>
+                  </div>
+                `
+    ).join("")}
+            </div>`}
+    </div>
+  `;
+  }
+  const IN_APP_INFO_PAGES = [
+    {
+      id: "privacy",
+      labelEn: "Privacy Policy",
+      labelHi: "गोपनीयता नीति",
+      icon: "🔒",
+      bodyHtmlEn: `
+      <h3>Privacy Policy — AbhyasOS</h3>
+      <p>AbhyasOS is built as an offline-first study operating system. Your chapter progress, bookmarks, flashcards, and analytics stay on your device unless you choose to sign in for cloud sync.</p>
+      <ul>
+        <li><strong>Account Data:</strong> When you sign in with Google, only your name, email, UID, and selected study profile (class/board/district) are used for vault sync.</li>
+        <li><strong>Zero-PII Leaderboard:</strong> The public Topper Showcase displays only display name, district/state, accuracy %, and streak days — never email, phone, or private vault keys.</li>
+        <li><strong>Permissions:</strong> Camera/Gallery is used only if you trigger OCR/diagram capture; Accessibility Focus Shield is strictly opt-in.</li>
+      </ul>
+    `,
+      bodyHtmlHi: `
+      <h3>गोपनीयता नीति — AbhyasOS</h3>
+      <p>AbhyasOS एक ऑफ़लाइन-फ़र्स्ट स्टडी प्लेटफ़ॉर्म है। आपकी प्रगति, बुकमार्क और फ़्लैशकार्ड आपके डिवाइस पर सुरक्षित रहते हैं।</p>
+      <ul>
+        <li><strong>खाता डेटा:</strong> Google साइन-इन करने पर केवल नाम, ईमेल, UID और चुना गया कोर्स/कक्षा क्लाउड सिंक के लिए उपयोग होता है।</li>
+        <li><strong>Zero-PII लीडरबोर्ड:</strong> पब्लिक टॉपर लीडरबोर्ड में केवल नाम, ज़िला/राज्य, प्रतिशत व स्ट्रीक दिखती है — ईमेल या फ़ोन नंबर कभी नहीं।</li>
+      </ul>
+    `
+    },
+    {
+      id: "about",
+      labelEn: "About Us",
+      labelHi: "हमारे बारे में",
+      icon: "ℹ️",
+      bodyHtmlEn: `
+      <h3>About AbhyasOS</h3>
+      <p>AbhyasOS (Science &amp; Entrance Operating System) provides bilingual (Hindi, English, Urdu) NCERT &amp; State Board notes, timed CBT mock tests, flashcards, and formula sheets for Class 6–12, NEET, JEE, IAT/IISER, CUET, and Under-10 Foundation exams.</p>
+      <ul>
+        <li><strong>56+ Subject Banks:</strong> Structured Class 6–12 notes and NCERT line-by-line practice banks.</li>
+        <li><strong>Offline-Ready:</strong> Bundled offline assets + verified OTA updates.</li>
+      </ul>
+    `,
+      bodyHtmlHi: `
+      <h3>AbhyasOS के बारे में</h3>
+      <p>AbhyasOS कक्षा 6 से 12 (BSEB/CBSE), NEET, JEE, IAT/IISER, CUET और नवोदय/सैनिक स्कूल जैसी परीक्षाओं के लिए हिंदी, अंग्रेज़ी और उर्दू में ऑफ़लाइन नोट्स व CBT मॉक टेस्ट प्रदान करता है।</p>
+    `
+    },
+    {
+      id: "terms",
+      labelEn: "Terms & Disclaimer",
+      labelHi: "नियम व अस्वीकरण",
+      icon: "📜",
+      bodyHtmlEn: `
+      <h3>Terms of Use &amp; Academic Disclaimer</h3>
+      <ul>
+        <li><strong>Educational Use:</strong> Notes, model papers, and PYQ-pattern practice banks are strictly for personal exam preparation.</li>
+        <li><strong>Independent Platform:</strong> AbhyasOS is not officially affiliated with BSEB, CBSE, NTA, or NCERT. Always verify official dates on respective board websites.</li>
+        <li><strong>Fair Play:</strong> Automated scraping or score manipulation on leaderboards is prohibited.</li>
+      </ul>
+    `,
+      bodyHtmlHi: `
+      <h3>उपयोग की शर्तें व अस्वीकरण</h3>
+      <ul>
+        <li><strong>शैक्षणिक उपयोग:</strong> सभी नोट्स, मॉडल पेपर व टेस्ट केवल छात्रों की तैयारी के लिए हैं।</li>
+        <li><strong>स्वतंत्र प्लेटफ़ॉर्म:</strong> AbhyasOS किसी सरकारी बोर्ड (BSEB/CBSE/NTA/NCERT) से आधिकारिक रूप से संबद्ध नहीं है।</li>
+      </ul>
+    `
+    },
+    {
+      id: "robots",
+      labelEn: "robots.txt & Sitemap",
+      labelHi: "robots.txt व नीति",
+      icon: "🤖",
+      bodyHtmlEn: `
+      <h3>Crawler &amp; Indexing Policy (<code>/robots.txt</code>)</h3>
+      <pre style="background:rgba(15,23,42,0.75);color:#e2e8f0;padding:12px;border-radius:10px;overflow:auto;font-size:12px;">User-agent: *
+Allow: /
+Allow: /privacy-policy.html
+Allow: /about-us.html
+Allow: /terms.html
+
+Disallow: /api/
+Disallow: /notes_data/practice_bank/</pre>
+    `,
+      bodyHtmlHi: `
+      <h3>क्रॉलर नीति (<code>/robots.txt</code>)</h3>
+      <pre style="background:rgba(15,23,42,0.75);color:#e2e8f0;padding:12px;border-radius:10px;overflow:auto;font-size:12px;">User-agent: *
+Allow: /
+Allow: /privacy-policy.html
+Allow: /about-us.html
+Allow: /terms.html
+
+Disallow: /api/
+Disallow: /notes_data/practice_bank/</pre>
+    `
+    },
+    {
+      id: "contact",
+      labelEn: "Contact & Support",
+      labelHi: "संपर्क व सहायता",
+      icon: "💬",
+      bodyHtmlEn: `
+      <h3>Support &amp; Feedback</h3>
+      <p>For syllabus corrections, account deletion requests, or bug reports, use the in-app Help / Crash Diagnostics or reach out via the official AbhyasOS support channel listed in Play Store / App Settings.</p>
+    `,
+      bodyHtmlHi: `
+      <h3>संपर्क व सहायता</h3>
+      <p>नोट्स में सुधार, खाता हटाने या तकनीकी सहायता के लिए ऐप सेटिंग्स में मौजूद सहायता विकल्प का उपयोग करें।</p>
+    `
+    }
+  ];
+  function renderInfoPagesModalHtml(activePageId, isEn) {
+    const active = IN_APP_INFO_PAGES.find((p) => p.id === activePageId) || IN_APP_INFO_PAGES[0];
+    return `
+    <div class="info-pages-tabs" role="tablist">
+      ${IN_APP_INFO_PAGES.map(
+      (pg) => `<button type="button" role="tab" class="info-page-tab ${pg.id === active.id ? "active" : ""}" data-info-page-tab="${pg.id}">
+          ${pg.icon} ${esc(isEn ? pg.labelEn : pg.labelHi)}
+        </button>`
+    ).join("")}
+    </div>
+    <div class="info-page-body">
+      ${isEn ? active.bodyHtmlEn : active.bodyHtmlHi}
+    </div>
+  `;
+  }
+  function renderCountdownCardHtml(opts) {
+    const cdParts = computeExamCountdown(opts.activeSlot.examIso);
+    const subLabel = opts.useEn ? opts.activeSlot.labelEn : opts.activeSlot.labelHi;
+    const subDate = opts.useEn ? opts.activeSlot.dateEn || opts.activeSlot.dateLabelEn || "" : opts.activeSlot.dateHi || opts.activeSlot.dateLabelHi || "";
+    const daysStr = opts.padDays ? String(cdParts.days).padStart(2, "0") : String(cdParts.days);
+    return `
+      <section class="countdown-card">
+        <div class="countdown-head">
+          <div style="min-width:0;">
+            <div class="countdown-kicker">🎯 ${esc(opts.kickerText)}</div>
+            <div class="countdown-sub">${esc(subLabel)}${subDate ? ` · ${esc(subDate)}` : ""}</div>
+          </div>
+          <div class="countdown-year-pills" role="group" aria-label="${esc(opts.yearAriaLabel)}">
+            ${opts.availYears.map((yr) => `<button type="button" class="countdown-year-btn ${yr === opts.year ? "active" : ""}" data-cd-year="${yr}">${yr}</button>`).join("")}
+          </div>
+        </div>
+        <div class="countdown-grid">
+          <div class="countdown-box">
+            <div class="countdown-val" id="${esc(opts.daysId)}">${daysStr}</div>
+            <div class="countdown-lbl">${esc(opts.daysLabel)}</div>
+          </div>
+          <div class="countdown-box">
+            <div class="countdown-val" id="${esc(opts.hoursId)}">${String(cdParts.hours).padStart(2, "0")}</div>
+            <div class="countdown-lbl">${esc(opts.hoursLabel)}</div>
+          </div>
+          <div class="countdown-box">
+            <div class="countdown-val" id="${esc(opts.minsId)}">${String(cdParts.mins).padStart(2, "0")}</div>
+            <div class="countdown-lbl">${esc(opts.minsLabel)}</div>
+          </div>
+        </div>
+        <div class="countdown-pills">
+          ${opts.pills.map(
+      (item) => `
+            <button type="button" class="countdown-pill ${item.subjectId === opts.selectedSubjectId ? "active" : ""}" data-cd-sub="${esc(item.subjectId)}">${esc(opts.useEn ? item.labelEn : item.labelHi)}</button>
+          `
+    ).join("")}
+        </div>
+      </section>
+    `;
+  }
+  function updateCountdownDom(examIso, daysId, hoursId, minsId, fallbackDaysId, fallbackHoursId, fallbackMinsId) {
+    const p = computeExamCountdown(examIso);
+    const dEl = document.getElementById(daysId) || (fallbackDaysId ? document.getElementById(fallbackDaysId) : null);
+    const hEl = document.getElementById(hoursId) || (fallbackHoursId ? document.getElementById(fallbackHoursId) : null);
+    const mEl = document.getElementById(minsId) || (fallbackMinsId ? document.getElementById(fallbackMinsId) : null);
+    if (dEl) dEl.textContent = String(p.days);
+    if (hEl) hEl.textContent = String(p.hours).padStart(2, "0");
+    if (mEl) mEl.textContent = String(p.mins).padStart(2, "0");
+  }
+  function renderNoticeFeedCardHtml(item, kindLabel, useEn) {
+    const safeUrl = sanitizeHttpUrl(item.url || "", "https://nta.ac.in/");
+    const detailLine = useEn ? `Auto-fetched from the official ${kindLabel} portal${item.year ? " · Year " + item.year : ""}. Open the source PDF below for the complete official notice.` : `आधिकारिक ${kindLabel} portal से auto-fetched${item.year ? " · वर्ष " + item.year : ""}। पूरी आधिकारिक सूचना के लिए नीचे PDF खोलें।`;
+    const sourceLabel = useEn ? "Source (Official PDF)" : "स्रोत (आधिकारिक PDF)";
+    const badgeColor = kindLabel === "NEET" ? "#16a34a" : "#7c3aed";
+    return `<article style="border:1px solid var(--border,#e2e8f0);border-radius:14px;padding:12px;margin:10px 0;background:#fff">
+      <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:space-between;font-size:11px;color:#64748b;font-weight:700">
+        <span><span style="background:${badgeColor};color:#fff;border-radius:10px;padding:2px 8px">${esc(kindLabel)}</span> ${esc(item.source || kindLabel)}</span>
+        <span>${item.year ? esc(String(item.year)) : ""}</span>
+      </div>
+      <div style="font-weight:800;font-size:14.5px;margin:6px 0 3px;color:#0f172a">${esc(item.title || "")}</div>
+      <div style="font-size:13px;color:#334155;line-height:1.55">${esc(detailLine)}</div>
+      <div style="border-top:1px dashed #cbd5e1;margin-top:9px;padding-top:8px;font-size:12px">
+        📄 <strong>${sourceLabel}: ${esc(item.source || kindLabel)}</strong><br>
+        <a href="${esc(safeUrl)}" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;word-break:break-all">${esc(safeUrl)}</a>
+      </div>
+    </article>`;
+  }
+  function renderBoardNoticeItemHtml(n2, useEn, isUnread = false) {
+    const id = String(n2.id || "");
+    const targetUrl = n2.pdfUrl || n2.url || "https://biharboardonline.bihar.gov.in/";
+    const sourceHost = n2.officialSource || "biharboardonline.bihar.gov.in";
+    const title = useEn ? n2.titleEn || n2.titleHi || n2.title || "" : n2.titleHi || n2.titleEn || n2.title || "";
+    const summary = useEn ? n2.summaryEn || n2.summaryHi || "" : n2.summaryHi || n2.summaryEn || "";
+    const newTag = isUnread ? ` · ${useEn ? "NEW" : "नया"}` : "";
+    const openLbl = useEn ? "Official Portal / PDF" : "आधिकारिक पोर्टल / PDF";
+    return `
+    <article class="notice-item ${isUnread ? "unread" : ""}" data-notice-read="${esc(id)}">
+      <div class="notice-meta">
+        <span>${esc(n2.circularNo || "BSEB")} · ${esc(n2.category || "board")}${newTag}</span>
+        <span class="tabular-nums">${esc(n2.issuedDate || "")}</span>
+      </div>
+      <div class="notice-title">${esc(title)}</div>
+      ${summary ? `<div class="notice-summary">${esc(summary)}</div>` : ""}
+      <div class="notice-actions-row">
+        <span class="notice-source-text">${esc(sourceHost)}</span>
+        <a href="${esc(sanitizeHttpUrl(targetUrl, "https://biharboardonline.bihar.gov.in/"))}" target="_blank" rel="noopener noreferrer" class="btn btn-sm notice-open-link" data-notice-open-id="${esc(id)}">🔗 ${openLbl}</a>
+      </div>
+    </article>
+  `;
+  }
+  function renderNoticesFilterChipsHtml(chips, activeKey, useEn, dataAttr, activeClass = "active", baseClass = "notice-filter-btn") {
+    return chips.map((c) => {
+      const active = activeKey === c.key;
+      const cls = active ? `${baseClass} ${activeClass}`.trim() : baseClass;
+      return `<button type="button" role="tab" aria-selected="${active}" class="${cls}" ${dataAttr}="${esc(c.key)}">${esc(useEn ? c.en : c.hi)}${c.count ? esc(c.count) : ""}</button>`;
+    }).join("");
+  }
   const PROFILE_CLASSES = ["6", "7", "8", "9", "10", "11", "12"];
   const PROFILE_BOARDS = ["BSEB", "CBSE", "ICSE", "State Board"];
   const COMPETITION_TRACK_IDS = new Set(
@@ -7630,6 +8605,7 @@
       esc: _sharedEsc,
       escMath: _sharedEscMath,
       sanitizeHttpUrl: _sharedSanitizeHttpUrl,
+      sanitizeHtmlAllowlist: _sharedSanitizeHtmlAllowlist,
       safeStorageGet: _sharedSafeStorageGet,
       safeStorageSet: _sharedSafeStorageSet,
       safeJsonParse: _sharedSafeJsonParse,
@@ -7643,6 +8619,11 @@
       getExamTimetableForSession: _sharedGetExamTimetableForSession,
       getActiveExamCalendar: _sharedGetActiveExamCalendar,
       computeExamCountdown: _sharedComputeExamCountdown,
+      renderCountdownCardHtml: _sharedRenderCountdownCardHtml,
+      updateCountdownDom: _sharedUpdateCountdownDom,
+      renderBoardNoticeItemHtml: _sharedRenderBoardNoticeItemHtml,
+      renderNoticeFeedCardHtml: _sharedRenderNoticeFeedCardHtml,
+      renderNoticesFilterChipsHtml: _sharedRenderNoticesFilterChipsHtml,
       autoGradeSubjectiveAnswer: _sharedAutoGradeSubjectiveAnswer,
       evaluateBsebChoiceRule: _sharedEvaluateBsebChoiceRule,
       scheduleSpacedCard: _sharedScheduleSpacedCard,
@@ -7706,10 +8687,16 @@
       normalizeProfileGoalCategory: _sharedNormalizeProfileGoalCategory,
       normalizeProfileStream: _sharedNormalizeProfileStream,
       isOfficialNoticeAutofetchEligible: _sharedIsOfficialNoticeAutofetchEligible,
-      checkFeatureEnabledForProfile: _sharedCheckFeatureEnabledForProfile
+      checkFeatureEnabledForProfile: _sharedCheckFeatureEnabledForProfile,
+      renderCourseProfileChangerHtml: _sharedRenderCourseProfileChangerHtml,
+      renderInfoPagesModalHtml: _sharedRenderInfoPagesModalHtml
     } = shared;
     const params = new URLSearchParams(window.location.search);
     const MODE = params.get("mode") || "dashboard";
+    function setPortalAppHtml(nextHtml) {
+      const root = document.getElementById("app");
+      if (root) root.innerHTML = nextHtml;
+    }
     const STORAGE_KEY = "bseb_notes_studio_analytics_v2";
     let rawSubjectsIndex = [];
     let subjectsIndex = [];
@@ -7965,6 +8952,9 @@
       while (secDepth-- > 0) out += "</section>";
       return out;
     }
+    function sanitizePortalHtml(html) {
+      return typeof _sharedSanitizeHtmlAllowlist === "function" ? _sharedSanitizeHtmlAllowlist(html || "") : html;
+    }
     function extractDiagramsPortal(subId, chapters, useEn) {
       const out = [];
       const seen = /* @__PURE__ */ new Set();
@@ -7976,10 +8966,11 @@
       (chapters || []).forEach((ch) => {
         const chTitle = chapterDisplayTitle(ch, useEn);
         if (ch.diagram && typeof ch.diagram.svgMarkup === "string" && ch.diagram.svgMarkup.indexOf("<svg") !== -1) {
-          const sig = ch.diagram.svgMarkup.slice(0, 100);
+          const cleanSvg = sanitizePortalHtml(ch.diagram.svgMarkup);
+          const sig = cleanSvg.slice(0, 100);
           if (!seen.has(sig)) {
             seen.add(sig);
-            out.push({ id: `ch_${subId}_${ch.id}_d`, subjectId: subId, chapterId: ch.id, title: `Ch ${ch.id}: ${ch.diagram.title || chTitle}`, titleEn: `Ch ${ch.id}: ${ch.diagram.titleEn || chTitle}`, svgRaw: ch.diagram.svgMarkup });
+            out.push({ id: `ch_${subId}_${ch.id}_d`, subjectId: subId, chapterId: ch.id, title: `Ch ${ch.id}: ${ch.diagram.title || chTitle}`, titleEn: `Ch ${ch.id}: ${ch.diagram.titleEn || chTitle}`, svgRaw: cleanSvg });
           }
         }
         const htmlSrc = balanceHtmlContainerTags(useEn && ch.fullNotesHtmlEn ? ch.fullNotesHtmlEn : ch.fullNotesHtml || "");
@@ -7987,7 +8978,7 @@
           const re = /<svg\b[\s\S]*?<\/svg>/gi;
           let m, cnt = 0;
           while ((m = re.exec(htmlSrc)) !== null && cnt < 3) {
-            const s = m[0];
+            const s = sanitizePortalHtml(m[0]);
             const texts = s.match(/<text\b[^>]*>[\s\S]*?<\/text>/gi) || [];
             if (texts.length < 3) continue;
             const sig = s.slice(0, 100);
@@ -8022,9 +9013,6 @@
       } catch (e) {
         return [getTodayLocalIsoPortal()];
       }
-    }
-    function computeCountdownPortal(examIso) {
-      return _sharedComputeExamCountdown(examIso);
     }
     function getSevenDayStreakPortal() {
       const dates = recordTodayStudyDatePortal();
@@ -10816,7 +11804,7 @@ ${found}` : found;
     const PORTAL_UPDATE_ROUTER_CACHE_KEY = "abhyasos_update_router_v1";
     const PORTAL_RULES_META_CACHE_KEY = "abhyasos_firebase_rules_meta_v1";
     const PORTAL_WA_CLOUD_CACHE_KEY = "abhyasos_wa_cloud_cfg_v1";
-    const PORTAL_PENDING_OTP_KEY = "abhyasos_pending_otp_v1";
+    const PORTAL_PENDING_OTP_KEY = "abhyasos.pendingOtp.v1";
     const PORTAL_DEMO_STUDENT_KEY = "abhyasos_demo_student_v1";
     const PORTAL_DEMO_BACKUP_KEY = "abhyasos_demo_real_backup_v1";
     const DEFAULT_PORTAL_AUTH_SETTINGS = {
@@ -11691,8 +12679,11 @@ ${found}` : found;
       let out = _sharedRenderQuestionReportModalHtml ? _sharedRenderQuestionReportModalHtml(studyMedium === "en") : "";
       if (MODE !== "dashboard") {
         out += renderPortalAuthModalHtml();
+        out += renderPortalLeaderboardModalHtml();
         out += renderPortalUninstallModalHtml();
       }
+      out += renderPortalCourseChangerModalHtml();
+      out += renderPortalInfoPagesModalHtml();
       out += renderPortalEbooksModalHtml();
       out += renderPortalPdfModalHtml();
       out += renderPortalUninstallReleasePopupHtml();
@@ -12303,6 +13294,7 @@ ${found}` : found;
     let portalAdminQCh = "all";
     let portalAdminQTopic = "all";
     let portalAdminQSearch = "";
+    const PORTAL_FEATURE_CONTROLS_KEY = "abhyasos.featureControls.v1";
     let portalAdminQPage = 0;
     let portalAdminEditQ = null;
     let portalFeatureControls = (function() {
@@ -12319,6 +13311,19 @@ ${found}` : found;
     })();
     let portalAdminFeatureScopeId = "class_6";
     let portalAdminFeatureStatus = "";
+    let portalCourseChangerOpen = false;
+    let portalCourseChangerShowAll = false;
+    let portalInfoPagesOpen = false;
+    let portalInfoPageActive = "privacy";
+    let portalAdminLbStatus = "";
+    let portalLeaderboardConfig = (function() {
+      try {
+        const raw = localStorage.getItem("abhyasos.leaderboardConfig.v1");
+        if (raw) return Object.assign({ enabled: true, allowGuestView: true, showRank: true, showScore: true, showLocation: true, showStreak: true, showNotesButton: true, maxEntries: 25, headline: "Verified Gold Toppers across India (Zero-PII Showcase)" }, JSON.parse(raw) || {});
+      } catch (_e) {
+      }
+      return { enabled: true, allowGuestView: true, showRank: true, showScore: true, showLocation: true, showStreak: true, showNotesButton: true, maxEntries: 25, headline: "Verified Gold Toppers across India (Zero-PII Showcase)" };
+    })();
     function getPortalActiveProfileScope() {
       let savedMeta = {};
       try {
@@ -12408,6 +13413,12 @@ ${found}` : found;
           } catch (_e) {
           }
         }
+      } else if (docId === "leaderboard_config") {
+        portalLeaderboardConfig = Object.assign({}, portalLeaderboardConfig, payloadObj || {});
+        try {
+          localStorage.setItem("abhyasos.leaderboardConfig.v1", JSON.stringify(portalLeaderboardConfig));
+        } catch (_e) {
+        }
       }
     }
     function fetchPortalRemoteConfigsOnStartup() {
@@ -12431,6 +13442,10 @@ ${found}` : found;
         }
         try {
           window.AndroidBridge.fetchAppConfigJson("feature_controls", "portal_feature_cfg");
+        } catch (_e) {
+        }
+        try {
+          window.AndroidBridge.fetchAppConfigJson("leaderboard_config", "portal_lb_cfg");
         } catch (_e) {
         }
       }
@@ -12646,9 +13661,12 @@ ${found}` : found;
         }
       } catch (_e) {
       }
+      const xpObj = computePortalStudyXp();
+      const streakDaysVal = Number(analytics && (analytics.streakDays != null ? analytics.streakDays : analytics.streak) || 0);
       return JSON.stringify({
-        xp: computePortalStudyXp(),
-        streak: Number(analytics && analytics.streak || 0),
+        xp: Number(xpObj && xpObj.totalXp || 0),
+        streakDays: streakDaysVal,
+        streak: streakDaysVal,
         chapterProgress,
         testHistory: hist,
         bookmarks: bookmarks.slice(0, 100)
@@ -13162,6 +14180,16 @@ ${found}` : found;
           ${portalAuthError ? `<div style="margin-top:10px;padding:9px 11px;border-radius:10px;background:rgba(220,38,38,0.10);border:1px solid rgba(220,38,38,0.35);color:#dc2626;font-size:12px;font-weight:700;">${esc2(portalAuthError)}</div>` : ""}
         `}
         ${portalAuthNotice ? `<div style="margin-top:10px;padding:9px 11px;border-radius:10px;background:rgba(22,163,74,0.12);border:1px solid rgba(22,163,74,0.40);color:#16a34a;font-size:12px;font-weight:700;">${esc2(portalAuthNotice)}</div>` : ""}
+        <div style="margin-top:12px;padding-top:10px;border-top:1px solid var(--border);display:flex;flex-direction:column;gap:8px;">
+          ${portalLeaderboardConfig.enabled !== false && portalLeaderboardConfig.allowGuestView !== false ? `<button type="button" class="btn btn-sm" id="btnPortalAuthOpenLb" style="width:100%;">🏆 ${t("View Leaderboard (Without Login)", "बिना लॉगिन लीडरबोर्ड देखें")}</button>` : ""}
+          <div style="display:flex;flex-wrap:wrap;gap:6px;justify-content:center;">
+            <button type="button" class="btn btn-sm" data-portal-open-info="privacy">🔒 ${t("Privacy Policy", "गोपनीयता")}</button>
+            <button type="button" class="btn btn-sm" data-portal-open-info="about">ℹ️ ${t("About Us", "हमारे बारे में")}</button>
+            <button type="button" class="btn btn-sm" data-portal-open-info="terms">📜 ${t("Terms", "नियम")}</button>
+            <button type="button" class="btn btn-sm" data-portal-open-info="robots">🤖 robots.txt</button>
+            <button type="button" class="btn btn-sm" data-portal-open-info="contact">💬 ${t("Contact", "संपर्क")}</button>
+          </div>
+        </div>
       `;
       }
       return `
@@ -13180,28 +14208,43 @@ ${found}` : found;
       const d = String(raw || "").replace(/\D/g, "");
       return d.length === 10 ? "91" + d : d;
     }
+    function portalOtpSlotKey(channelOrId) {
+      const slot = channelOrId === "email" || String(channelOrId || "").includes("@") ? "email" : "phone";
+      return PORTAL_PENDING_OTP_KEY + "." + slot;
+    }
+    function portalCryptoRandomInt(maxExclusive) {
+      try {
+        if (typeof crypto !== "undefined" && typeof crypto.getRandomValues === "function") {
+          const buf = new Uint32Array(1);
+          crypto.getRandomValues(buf);
+          return buf[0] % maxExclusive;
+        }
+      } catch (_e) {
+      }
+      return Math.floor(Math.random() * maxExclusive);
+    }
     function savePortalPendingOtp(rec) {
       try {
-        localStorage.setItem(PORTAL_PENDING_OTP_KEY, JSON.stringify(rec));
+        localStorage.setItem(portalOtpSlotKey(rec && (rec.channel || rec.identifier)), JSON.stringify(rec));
       } catch (_e) {
       }
     }
-    function readPortalPendingOtp() {
+    function readPortalPendingOtp(identifier) {
       try {
-        const raw = localStorage.getItem(PORTAL_PENDING_OTP_KEY);
+        const raw = localStorage.getItem(portalOtpSlotKey(identifier));
         return raw ? JSON.parse(raw) : null;
       } catch (_e) {
         return null;
       }
     }
     function verifyPortalPendingOtp(identifier, code) {
-      const pending = readPortalPendingOtp();
+      const pending = readPortalPendingOtp(identifier);
       if (!pending || !pending.codeHash) {
         return Promise.resolve({ ok: false, msg: t("Tap Send OTP first.", "पहले OTP भेजें।") });
       }
       if (Date.now() > Number(pending.expiresAtMs || 0)) {
         try {
-          localStorage.removeItem(PORTAL_PENDING_OTP_KEY);
+          localStorage.removeItem(portalOtpSlotKey(identifier));
         } catch (_e) {
         }
         return Promise.resolve({ ok: false, msg: t("OTP expired (10m). Request a new one.", "OTP समाप्त हो गया — नया भेजें।") });
@@ -13214,7 +14257,7 @@ ${found}` : found;
           const left = Number(pending.attemptsLeft || 1) - 1;
           if (left <= 0) {
             try {
-              localStorage.removeItem(PORTAL_PENDING_OTP_KEY);
+              localStorage.removeItem(portalOtpSlotKey(identifier));
             } catch (_e) {
             }
             return { ok: false, msg: t("Too many wrong attempts — request new OTP.", "अधिक गलत प्रयास — नया OTP भेजें।") };
@@ -13224,7 +14267,7 @@ ${found}` : found;
           return { ok: false, msg: t(`Wrong code — ${left} attempt(s) left.`, `गलत कोड — ${left} प्रयास शेष।`) };
         }
         try {
-          localStorage.removeItem(PORTAL_PENDING_OTP_KEY);
+          localStorage.removeItem(portalOtpSlotKey(identifier));
         } catch (_e) {
         }
         return { ok: true, identifier };
@@ -13472,7 +14515,8 @@ ${found}` : found;
           refreshAuthUi();
           return;
         }
-        const code = String(Math.floor(1e5 + Math.random() * 9e5));
+        let code = "";
+        for (let i = 0; i < 6; i++) code += String(portalCryptoRandomInt(10));
         const expiresAtMs = Date.now() + 10 * 60 * 1e3;
         sha256HexPortal(email + ":" + code).then(function(hash) {
           savePortalPendingOtp({ identifier: email, channel: "email", codeHash: hash, expiresAtMs, attemptsLeft: 5 });
@@ -13536,7 +14580,7 @@ ${found}` : found;
         }
         const alphabet = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
         let token = "";
-        for (let i = 0; i < 8; i++) token += alphabet.charAt(Math.floor(Math.random() * alphabet.length));
+        for (let i = 0; i < 8; i++) token += alphabet.charAt(portalCryptoRandomInt(alphabet.length));
         const expiresAtMs = Date.now() + 10 * 60 * 1e3;
         sha256HexPortal(digits + ":" + token).then(function(hash) {
           savePortalPendingOtp({ identifier: digits, channel: "whatsapp", codeHash: hash, expiresAtMs, attemptsLeft: 5 });
@@ -13650,9 +14694,7 @@ ${found}` : found;
         const cached = file ? portalAdminNJCache[file] : null;
         if (!cached) {
           if (file) {
-            fetch("./notes_data/neet_jee_bank/" + file + ".json").then(function(r2) {
-              return r2.ok ? r2.json() : null;
-            }).then(function(bank) {
+            portalFetchEdgeJson("notes_data/neet_jee_bank/" + file + ".json").then(function(bank) {
               if (bank && Array.isArray(bank.mcqs)) {
                 portalAdminNJCache[file] = bank.mcqs.map(function(m, idx) {
                   return Object.assign({}, m, {
@@ -13997,6 +15039,32 @@ ${found}` : found;
           <button type="button" class="btn btn-primary btn-sm" id="btnPortalSaveFeatures">💾 ${t("Save & Sync Features", "फ़ीचर नियंत्रण सेव करें")}</button>
           <button type="button" class="btn btn-sm" id="btnPortalEnableScopeFeatures">✅ ${t("Enable All", "सब चालू")}</button>
           ${portalAdminFeatureStatus ? `<span style="font-size:11px;color:var(--brand);font-weight:700;">${esc2(portalAdminFeatureStatus)}</span>` : ""}
+        </div>
+      `;
+      } else if (portalAdminTab === "leaderboard") {
+        const lb = portalLeaderboardConfig || {};
+        tabBody = `
+        <div style="font-weight:900;font-size:12.5px;color:var(--ink);margin-bottom:6px;">🏆 ${t("Leaderboard Display Controls", "लीडरबोर्ड डिस्प्ले नियंत्रण")}</div>
+        <div style="font-size:11px;color:var(--muted);margin-bottom:8px;">${t("Control what students & guests see on the Leaderboard without login (app_config/leaderboard_config).", "बिना लॉगिन के लीडरबोर्ड पर क्या-क्या दिखे, यहाँ से नियंत्रित करें।")}</div>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:6px;margin-bottom:10px;font-size:11.5px;">
+          <label style="display:flex;align-items:center;gap:6px;"><input type="checkbox" id="chkPortalLbEnabled" ${lb.enabled !== false ? "checked" : ""} /> <span>${t("Enable Leaderboard", "लीडरबोर्ड चालू रखें")}</span></label>
+          <label style="display:flex;align-items:center;gap:6px;"><input type="checkbox" id="chkPortalLbGuestView" ${lb.allowGuestView !== false ? "checked" : ""} /> <span>${t("Allow Guest View (No Login)", "बिना लॉगिन देखने की अनुमति")}</span></label>
+          <label style="display:flex;align-items:center;gap:6px;"><input type="checkbox" id="chkPortalLbShowRank" ${lb.showRank !== false ? "checked" : ""} /> <span>${t("Show Rank (🥇 / #N)", "रैंक दिखाएँ")}</span></label>
+          <label style="display:flex;align-items:center;gap:6px;"><input type="checkbox" id="chkPortalLbShowScore" ${lb.showScore !== false ? "checked" : ""} /> <span>${t("Show Score / XP", "स्कोर / XP दिखाएँ")}</span></label>
+          <label style="display:flex;align-items:center;gap:6px;"><input type="checkbox" id="chkPortalLbShowLocation" ${lb.showLocation !== false ? "checked" : ""} /> <span>${t("Show District / City", "ज़िला दिखाएँ")}</span></label>
+          <label style="display:flex;align-items:center;gap:6px;"><input type="checkbox" id="chkPortalLbShowStreak" ${lb.showStreak !== false ? "checked" : ""} /> <span>${t("Show Streak (🔥)", "स्ट्रीक (🔥) दिखाएँ")}</span></label>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 110px;gap:6px;margin-bottom:8px;">
+          <input type="text" id="inpPortalLbHeadline" maxlength="120" value="${esc2(lb.headline || "")}" placeholder="Leaderboard headline" style="padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12px;" />
+          <select id="selPortalLbMaxEntries" style="padding:7px 6px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12px;">
+            ${[5, 10, 25, 50].map(function(n2) {
+          return `<option value="${n2}" ${(Number(lb.maxEntries) || 25) === n2 ? "selected" : ""}>Top ${n2}</option>`;
+        }).join("")}
+          </select>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+          <button type="button" class="btn btn-primary btn-sm" id="btnPortalSaveLbConfig">💾 ${t("Save Leaderboard Controls", "लीडरबोर्ड नियंत्रण सेव करें")}</button>
+          ${portalAdminLbStatus ? `<span style="font-size:11px;color:var(--brand);font-weight:700;">${esc2(portalAdminLbStatus)}</span>` : ""}
         </div>
       `;
       } else if (portalAdminTab === "tests") {
@@ -14347,6 +15415,7 @@ ${found}` : found;
             <button type="button" class="btn btn-sm ${portalAdminTab === "users" ? "btn-primary" : ""}" id="btnAdminTab_users">👥 ${t("Users", "यूज़र्स")} (${users.length})</button>
             <button type="button" class="btn btn-sm ${portalAdminTab === "questions" ? "btn-primary" : ""}" id="btnAdminTab_questions">📚 ${t("Questions", "प्रश्न")}</button>
             <button type="button" class="btn btn-sm ${portalAdminTab === "features" ? "btn-primary" : ""}" id="btnAdminTab_features">🎛️ ${t("Features", "फ़ीचर्स")}</button>
+            <button type="button" class="btn btn-sm ${portalAdminTab === "leaderboard" ? "btn-primary" : ""}" id="btnAdminTab_leaderboard">🏆 ${t("Leaderboard", "लीडरबोर्ड")}</button>
             <button type="button" class="btn btn-sm ${portalAdminTab === "tests" ? "btn-primary" : ""}" id="btnAdminTab_tests">🔴 ${t("Live", "लाइव")}</button>
             <button type="button" class="btn btn-sm ${portalAdminTab === "studio" ? "btn-primary" : ""}" id="btnAdminTab_studio">🔥 ${t("Studio", "स्टूडियो")}</button>
             <button type="button" class="btn btn-sm ${portalAdminTab === "roles" ? "btn-primary" : ""}" id="btnAdminTab_roles">🎭 ${t("Roles", "रोल्स")}</button>
@@ -14594,18 +15663,23 @@ ${found}` : found;
     }
     function renderPortalLeaderboardModalHtml() {
       if (!portalLeaderboardOpen) return "";
+      const lbCfg = portalLeaderboardConfig || {};
       const data = portalLeaderboardData || {};
-      const entries = Array.isArray(data.entries) ? data.entries : [];
+      const maxN = Math.max(5, Math.min(50, Number(lbCfg.maxEntries) || 25));
+      const entries = (Array.isArray(data.entries) ? data.entries : []).slice(0, maxN);
       const myEntry = data.myEntry;
       const sc = portalLeaderboardScope;
       const myXp = computePortalStudyXp();
+      const isSignedIn = Boolean(portalGoogleAuth && portalGoogleAuth.signedIn);
       return `
-      <div class="onboarding-backdrop" id="portalLbBackdrop">
+      <div class="onboarding-backdrop" id="portalLbBackdrop" style="z-index:1750;">
         <div class="onboarding-modal" style="max-width:540px;max-height:86vh;display:flex;flex-direction:column;">
           <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;">
             <div style="font-size:15.5px;font-weight:900;">🏆 ${t("AbhyasOS Topper Leaderboard", "AbhyasOS टॉपर लीडरबोर्ड")}</div>
             <button type="button" class="btn btn-sm" id="btnClosePortalLb">✕</button>
           </div>
+          ${lbCfg.enabled === false ? `<div style="padding:20px;text-align:center;color:var(--muted);font-size:12.5px;">${t("Leaderboard is currently hidden by the Administrator.", "लीडरबोर्ड अभी एडमिन द्वारा छिपाया गया है।")}</div>` : !isSignedIn && lbCfg.allowGuestView === false ? `<div style="padding:20px;text-align:center;color:var(--muted);font-size:12.5px;">${t("Sign in to view the Leaderboard.", "लीडरबोर्ड देखने के लिए साइन इन करें।")}</div>` : `
+          ${lbCfg.headline ? `<div style="font-size:11.5px;font-weight:700;color:var(--muted);margin-bottom:6px;">${esc2(lbCfg.headline)}</div>` : ""}
           <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;margin-bottom:8px;">
             <div style="display:flex;gap:5px;flex-wrap:wrap;">
               <button type="button" class="btn btn-sm ${sc === "all" ? "btn-primary" : ""}" data-p-lb-scope="all">${t("All-Bihar XP", "संपूर्ण बिहार XP")}</button>
@@ -14631,7 +15705,7 @@ ${found}` : found;
         const xpTag = parsePortalStudyXpTag(row.mode_tag);
         const isXpRow = sc !== "mega";
         const scoreLabel = isXpRow ? `${Math.round(row.composite_xp != null ? row.composite_xp : row.score || 0)} XP` : `${formatHalfMarkPortal(row.score)}/${Math.round(row.max_marks || 70)}`;
-        return `<div class="lb-row ${row.isMe ? "me" : ""}"><div style="width:32px;text-align:center;font-weight:900;">${medal}</div><div style="flex:1;min-width:0;"><div style="font-weight:800;font-size:12.4px;">${esc2(row.student_name)} ${row.isMe ? `<span style="font-size:9.5px;padding:1px 5px;border-radius:4px;background:var(--brand);color:#fff;">YOU</span>` : ""}</div><div style="font-size:10.6px;color:var(--muted);">${esc2(row.district)} · ${esc2(String(row.subject_id || "").toUpperCase())}</div>${isXpRow && xpTag.isXp ? `<div class="lb-xp-breakdown"><span>⚡ ${xpTag.questions} Qs</span><span>⏱ ${xpTag.focusMinutes}m</span><span>📖 ${xpTag.chapters} Ch</span><span>🔥 ${xpTag.streak}d</span></div>` : ""}</div><div style="text-align:right;"><div style="font-weight:900;font-size:12.5px;">${scoreLabel}</div><div style="font-size:10.5px;color:var(--ok);font-weight:700;">${row.accuracy_pct || 0}% acc</div></div></div>`;
+        return `<div class="lb-row ${row.isMe ? "me" : ""}">${lbCfg.showRank !== false ? `<div style="width:32px;text-align:center;font-weight:900;">${medal}</div>` : ""}<div style="flex:1;min-width:0;"><div style="font-weight:800;font-size:12.4px;">${esc2(row.student_name)} ${row.isMe ? `<span style="font-size:9.5px;padding:1px 5px;border-radius:4px;background:var(--brand);color:#fff;">YOU</span>` : ""}</div>${lbCfg.showLocation !== false ? `<div style="font-size:10.6px;color:var(--muted);">${esc2(row.district)} · ${esc2(String(row.subject_id || "").toUpperCase())}</div>` : ""}${isXpRow && xpTag.isXp ? `<div class="lb-xp-breakdown"><span>⚡ ${xpTag.questions} Qs</span><span>⏱ ${xpTag.focusMinutes}m</span><span>📖 ${xpTag.chapters} Ch</span>${lbCfg.showStreak !== false ? `<span>🔥 ${xpTag.streak}d</span>` : ""}</div>` : ""}</div>${lbCfg.showScore !== false ? `<div style="text-align:right;"><div style="font-weight:900;font-size:12.5px;">${scoreLabel}</div><div style="font-size:10.5px;color:var(--ok);font-weight:700;">${row.accuracy_pct || 0}% acc</div></div>` : ""}</div>`;
       }).join("")}
           </div>
           <div class="lb-pinned-me">
@@ -14641,6 +15715,43 @@ ${found}` : found;
               <div style="font-weight:900;">${myEntry ? sc !== "mega" ? `${Math.round(myEntry.composite_xp != null ? myEntry.composite_xp : myEntry.score || 0)} XP · ${myEntry.accuracy_pct || 0}%` : `${formatHalfMarkPortal(myEntry.score)}/${Math.round(myEntry.max_marks || 70)} · ${myEntry.accuracy_pct || 0}%` : `${myXp.totalXp} XP`}</div>
             </div>
           </div>
+          `}
+        </div>
+      </div>
+    `;
+    }
+    function renderPortalCourseChangerModalHtml() {
+      if (!portalCourseChangerOpen) return "";
+      const scope = getPortalActiveProfileScope();
+      return `
+      <div class="onboarding-backdrop" id="portalCourseChangerBackdrop" style="z-index:1760;">
+        <div class="onboarding-modal" style="max-width:680px;max-height:88vh;overflow-y:auto;">
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;">
+            <div style="font-size:15.5px;font-weight:900;">🎯 ${t("Switch Course & Class", "कोर्स व कक्षा बदलें")}</div>
+            <button type="button" class="btn btn-sm" id="btnClosePortalCourseChanger">✕</button>
+          </div>
+          ${_sharedRenderCourseProfileChangerHtml ? _sharedRenderCourseProfileChangerHtml({
+        isEn: studyMedium === "en",
+        activeClassLevel: scope.classLevel,
+        activeBoard: scope.board,
+        activeTrackId: scope.targetTrackId,
+        activeStream: portalOnboardingDraft && portalOnboardingDraft.stream ? portalOnboardingDraft.stream : "pcmb",
+        showAllCourses: portalCourseChangerShowAll
+      }) : ""}
+        </div>
+      </div>
+    `;
+    }
+    function renderPortalInfoPagesModalHtml() {
+      if (!portalInfoPagesOpen) return "";
+      return `
+      <div class="onboarding-backdrop" id="portalInfoPagesBackdrop" style="z-index:1780;">
+        <div class="onboarding-modal" style="max-width:620px;max-height:86vh;overflow-y:auto;">
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;">
+            <div style="font-size:15.5px;font-weight:900;">ℹ️ ${t("AbhyasOS — Pages & Policies", "AbhyasOS — पेज व नीतियाँ")}</div>
+            <button type="button" class="btn btn-sm" id="btnClosePortalInfoPages">✕</button>
+          </div>
+          ${_sharedRenderInfoPagesModalHtml ? _sharedRenderInfoPagesModalHtml(portalInfoPageActive, studyMedium === "en") : ""}
         </div>
       </div>
     `;
@@ -14650,8 +15761,60 @@ ${found}` : found;
       if (btnPortalGoogleSignIn) btnPortalGoogleSignIn.onclick = function() {
         if (window.AndroidBridge && window.AndroidBridge.requestGoogleSignIn) window.AndroidBridge.requestGoogleSignIn();
       };
+      const clearPortalUserLocalDataOnSignOut = function() {
+        const keysToClear = [
+          "bseb_notes_studio_analytics_v2",
+          "bseb_notes_studio_analytics_v1",
+          "bseb_notes_studio_completed_chapters_v1",
+          "bseb_completed_chapters_v1",
+          "bseb_notes_studio_bookmarks_v1",
+          "bseb_saved_questions_v1",
+          "bseb_quick_revision_v1",
+          "bseb_daily_target_plan_v1",
+          "bseb_daily_target_goal_v1",
+          "bseb_seen_history_v1",
+          "bseb_active_study_dates_v1",
+          "bseb_downloaded_ebooks_v1",
+          "bseb_in_progress_notes_v1",
+          "bseb_in_progress_rev_v1",
+          "bseb_custom_flashcards_v1",
+          "bseb_custom_snap_flashcards_v1",
+          "bseb_chapter_focus_sessions_v1",
+          "bseb_ncert_chapter_quiz_scores_v1",
+          "bseb_student_district_v1",
+          "bseb_student_avatar_v1",
+          "bseb_onboarding_profile_v1",
+          "bseb_local_topper_public_notes_v1",
+          "bseb_saarthi_pending_crash_queue_v1",
+          "bseb_cached_leaderboard_v1",
+          "bseb_cached_community_state_v1",
+          "abhyasos_attempt_history_v1",
+          "abhyasos_target_track_v1",
+          "abhyasos.cachedMasterProfile.v1",
+          "abhyasos.questionBank.imported.v1",
+          "abhyasos.questionOverrides.v1",
+          "abhyasos.emailVerified.v1",
+          "abhyasos.verifiedPhone.v1",
+          "abhyasos.pendingOtp.v1.phone",
+          "abhyasos.pendingOtp.v1.email",
+          "abhyasos.viewAsPerspective.v1",
+          "abhyasos.viewAsTrack.v1",
+          "abhyasos_view_as_role_v1"
+        ];
+        try {
+          keysToClear.forEach(function(k) {
+            localStorage.removeItem(k);
+          });
+          for (let i = localStorage.length - 1; i >= 0; i--) {
+            const k = localStorage.key(i);
+            if (k && k.startsWith("abhyasos.vault.v1.")) localStorage.removeItem(k);
+          }
+        } catch (_e) {
+        }
+      };
       const btnPortalGoogleSignOut = document.getElementById("btnPortalGoogleSignOut");
       if (btnPortalGoogleSignOut) btnPortalGoogleSignOut.onclick = function() {
+        clearPortalUserLocalDataOnSignOut();
         if (window.AndroidBridge && window.AndroidBridge.requestGoogleSignOut) window.AndroidBridge.requestGoogleSignOut();
       };
       const btnPortalOpenAdmin = document.getElementById("btnPortalOpenAdmin");
@@ -14894,7 +16057,7 @@ ${found}` : found;
       };
       const btnPortalAdminRefresh = document.getElementById("btnPortalAdminRefresh");
       if (btnPortalAdminRefresh) btnPortalAdminRefresh.onclick = openPortalAdminPanel;
-      ["users", "questions", "features", "tests", "studio", "roles", "auth", "updates", "uninstall", "crashes"].forEach(function(tabId) {
+      ["users", "questions", "features", "leaderboard", "tests", "studio", "roles", "auth", "updates", "uninstall", "crashes"].forEach(function(tabId) {
         const tabBtn = document.getElementById("btnAdminTab_" + tabId);
         if (tabBtn) tabBtn.onclick = function() {
           portalAdminTab = tabId;
@@ -14903,6 +16066,11 @@ ${found}` : found;
           if (tabId === "features" && window.AndroidBridge && typeof window.AndroidBridge.fetchAppConfigJson === "function") {
             try {
               window.AndroidBridge.fetchAppConfigJson("feature_controls", "portal_feature_cfg");
+            } catch (_e) {
+            }
+          } else if (tabId === "leaderboard" && window.AndroidBridge && typeof window.AndroidBridge.fetchAppConfigJson === "function") {
+            try {
+              window.AndroidBridge.fetchAppConfigJson("leaderboard_config", "portal_lb_cfg");
             } catch (_e) {
             }
           } else if (tabId === "studio" && window.AndroidBridge) {
@@ -15656,6 +16824,144 @@ ${found}` : found;
           else if (activeTest && activeTest.submitted) renderLiveCbt();
         }
       };
+      const btnPortalSaveLbConfig = document.getElementById("btnPortalSaveLbConfig");
+      if (btnPortalSaveLbConfig) btnPortalSaveLbConfig.onclick = function() {
+        const nextCfg = {
+          enabled: Boolean(document.getElementById("chkPortalLbEnabled") && document.getElementById("chkPortalLbEnabled").checked),
+          allowGuestView: Boolean(document.getElementById("chkPortalLbGuestView") && document.getElementById("chkPortalLbGuestView").checked),
+          showRank: Boolean(document.getElementById("chkPortalLbShowRank") && document.getElementById("chkPortalLbShowRank").checked),
+          showScore: Boolean(document.getElementById("chkPortalLbShowScore") && document.getElementById("chkPortalLbShowScore").checked),
+          showLocation: Boolean(document.getElementById("chkPortalLbShowLocation") && document.getElementById("chkPortalLbShowLocation").checked),
+          showStreak: Boolean(document.getElementById("chkPortalLbShowStreak") && document.getElementById("chkPortalLbShowStreak").checked),
+          showNotesButton: true,
+          headline: String(document.getElementById("inpPortalLbHeadline") && document.getElementById("inpPortalLbHeadline").value || "").trim() || "Verified Gold Toppers across India (Zero-PII Showcase)",
+          maxEntries: Number(document.getElementById("selPortalLbMaxEntries") && document.getElementById("selPortalLbMaxEntries").value || 25)
+        };
+        portalLeaderboardConfig = Object.assign({}, portalLeaderboardConfig, nextCfg);
+        const rawLb = JSON.stringify(portalLeaderboardConfig);
+        try {
+          localStorage.setItem("abhyasos.leaderboardConfig.v1", rawLb);
+        } catch (_e) {
+        }
+        if (window.AndroidBridge && typeof window.AndroidBridge.adminUpsertDoc === "function") {
+          try {
+            window.AndroidBridge.adminUpsertDoc("app_config/leaderboard_config", rawLb, "portal_save_lb_cfg");
+          } catch (_e) {
+          }
+        }
+        portalAdminLbStatus = t("✓ Leaderboard controls saved!", "✓ लीडरबोर्ड नियंत्रण सेव हो गए!");
+        if (MODE === "dashboard") renderDashboard();
+      };
+      const btnPortalAuthOpenLb = document.getElementById("btnPortalAuthOpenLb");
+      if (btnPortalAuthOpenLb) btnPortalAuthOpenLb.onclick = function() {
+        portalLeaderboardOpen = true;
+        requestPortalLeaderboard();
+        if (MODE === "dashboard") renderDashboard();
+        else renderPortalGlobalOverlays();
+      };
+      document.querySelectorAll("[data-portal-open-info]").forEach(function(btn) {
+        btn.onclick = function() {
+          portalInfoPageActive = this.getAttribute("data-portal-open-info") || "privacy";
+          portalInfoPagesOpen = true;
+          if (MODE === "dashboard") renderDashboard();
+          else renderPortalGlobalOverlays();
+        };
+      });
+      document.querySelectorAll("[data-info-page-tab]").forEach(function(btn) {
+        btn.onclick = function() {
+          portalInfoPageActive = this.getAttribute("data-info-page-tab") || "privacy";
+          if (MODE === "dashboard") renderDashboard();
+          else renderPortalGlobalOverlays();
+        };
+      });
+      const btnClosePortalInfoPages = document.getElementById("btnClosePortalInfoPages");
+      if (btnClosePortalInfoPages) btnClosePortalInfoPages.onclick = function() {
+        portalInfoPagesOpen = false;
+        if (MODE === "dashboard") renderDashboard();
+        else renderPortalGlobalOverlays();
+      };
+      const btnPortalOpenCourseChanger = document.getElementById("btnPortalOpenCourseChanger");
+      if (btnPortalOpenCourseChanger) btnPortalOpenCourseChanger.onclick = function() {
+        portalCourseChangerOpen = true;
+        if (MODE === "dashboard") renderDashboard();
+        else renderPortalGlobalOverlays();
+      };
+      const btnClosePortalCourseChanger = document.getElementById("btnClosePortalCourseChanger");
+      if (btnClosePortalCourseChanger) btnClosePortalCourseChanger.onclick = function() {
+        portalCourseChangerOpen = false;
+        if (MODE === "dashboard") renderDashboard();
+        else renderPortalGlobalOverlays();
+      };
+      document.querySelectorAll("[data-course-toggle-all]").forEach(function(btn) {
+        btn.onclick = function() {
+          portalCourseChangerShowAll = !portalCourseChangerShowAll;
+          if (MODE === "dashboard") renderDashboard();
+          else renderPortalGlobalOverlays();
+        };
+      });
+      document.querySelectorAll("[data-course-pick]").forEach(function(btn) {
+        btn.onclick = function() {
+          const cls = this.getAttribute("data-course-class") || "";
+          const brd = this.getAttribute("data-course-board") || "";
+          const goal = this.getAttribute("data-course-goal") || "";
+          const track = this.getAttribute("data-course-track") || "";
+          const stream = this.getAttribute("data-course-stream") || "";
+          const med = this.getAttribute("data-course-medium") || "";
+          const lang = this.getAttribute("data-course-lang") || "";
+          if (med === "en" || med === "hi") {
+            studyMedium = med;
+            if (portalOnboardingDraft) portalOnboardingDraft.studyMedium = med;
+            if (window.AndroidBridge && window.AndroidBridge.setStudyMedium) {
+              try {
+                window.AndroidBridge.setStudyMedium(med);
+              } catch (_e) {
+              }
+            }
+          }
+          if (lang === "urdu" || lang === "hindi") {
+            if (portalOnboardingDraft) portalOnboardingDraft.languageSubject = lang;
+            if (window.AndroidBridge && window.AndroidBridge.setActiveLanguageSubject) {
+              try {
+                window.AndroidBridge.setActiveLanguageSubject(lang);
+              } catch (_e) {
+              }
+            }
+          }
+          if (portalOnboardingDraft) {
+            if (cls) portalOnboardingDraft.classLevel = _sharedNormalizeProfileClassLevel ? _sharedNormalizeProfileClassLevel(cls) : cls;
+            if (brd) portalOnboardingDraft.board = _sharedNormalizeProfileBoard ? _sharedNormalizeProfileBoard(brd) : brd;
+            if (goal) portalOnboardingDraft.goalCategory = _sharedNormalizeProfileGoalCategory ? _sharedNormalizeProfileGoalCategory(goal) : goal;
+            if (stream) portalOnboardingDraft.stream = _sharedNormalizeProfileStream ? _sharedNormalizeProfileStream(stream) : stream;
+            if (track) {
+              portalOnboardingDraft.targetTrackId = track;
+              portalExamPackTrackId = track;
+            }
+            portalSyncOnboardingSubjects(portalOnboardingDraft);
+            try {
+              localStorage.setItem("bseb_onboarding_profile_v1", JSON.stringify({
+                goalCategory: portalOnboardingDraft.goalCategory,
+                board: portalOnboardingDraft.board,
+                classLevel: portalOnboardingDraft.classLevel,
+                stream: portalOnboardingDraft.stream || "pcmb",
+                targetTrackId: portalOnboardingDraft.targetTrackId || "",
+                district: portalOnboardingDraft.studentDistrict || "Patna"
+              }));
+            } catch (_e) {
+            }
+            if (window.AndroidBridge && window.AndroidBridge.applyOnboardingWizardJson) {
+              try {
+                window.AndroidBridge.applyOnboardingWizardJson(JSON.stringify(portalOnboardingDraft));
+              } catch (_e) {
+              }
+            }
+          }
+          rawSubjectsIndex = [];
+          portalCourseChangerOpen = false;
+          triggerCompletionPop(t("✓ Course & Class switched!", "✓ कोर्स व कक्षा बदल गई!"));
+          if (MODE === "dashboard") renderDashboard();
+          else renderPortalGlobalOverlays();
+        };
+      });
       const refLb = document.getElementById("btnRefreshPortalLb");
       if (refLb) refLb.onclick = function() {
         requestPortalLeaderboard();
@@ -17706,16 +19012,83 @@ ${found}` : found;
       }
       if (appEl) _sharedRestoreHorizontalScrolls(prevHorizontalRails, appEl);
     }
-    async function portalFetchOfficialFeed(kind) {
-      const file = kind === "NEET" ? "neet_official_feed.json" : "jee_official_feed.json";
+    async function portalFetchEdgeJson(relPath) {
+      const fullRel = String(relPath || "").replace(/^\.\//, "").replace(/^\/+/, "");
+      let workerBase = "https://abhyasos.dpdns.org/api/content";
+      let r2Base = "";
+      let enabled = true;
+      let ttlMs = 168 * 3600 * 1e3;
       try {
-        const remote = await fetch("https://raw.githubusercontent.com/tanveer97082/AbhyasOs/main/public/notes_data/" + file);
-        if (remote.ok) return await remote.json();
+        const rawCfg = localStorage.getItem("abhyasos_content_cdn_v1") || localStorage.getItem("abhyasos.contentCdnConfig.v1");
+        if (rawCfg) {
+          const parsed = JSON.parse(rawCfg);
+          if (parsed && (parsed.enabled === false || parsed.enableEdgeCache === false)) enabled = false;
+          const w = String(parsed?.workerApiUrl || parsed?.workerApiBaseUrl || "").trim().replace(/\/+$/, "");
+          if (/^https:\/\//i.test(w)) workerBase = w;
+          const r2 = String(parsed?.r2PublicUrl || parsed?.r2PublicBaseUrl || "").trim().replace(/\/+$/, "");
+          if (/^https:\/\//i.test(r2)) r2Base = r2;
+          if (parsed && parsed.cacheTtlHours) {
+            ttlMs = Math.max(1, Math.min(720, Number(parsed.cacheTtlHours))) * 3600 * 1e3;
+          }
+        }
       } catch (e) {
       }
-      const res = await fetch("./notes_data/" + file);
-      if (!res.ok) throw new Error(kind + " feed " + res.status);
-      return await res.json();
+      const urls = [];
+      if (enabled) {
+        if (workerBase) urls.push(workerBase + "/" + fullRel);
+        if (r2Base) urls.push(r2Base + "/" + fullRel);
+      }
+      urls.push("./" + fullRel);
+      for (let i = 0; i < urls.length; i++) {
+        const url = urls[i];
+        try {
+          const cache = typeof caches !== "undefined" ? await caches.open("abhyasos-edge-content-v1").catch(function() {
+            return null;
+          }) : null;
+          if (cache) {
+            const hit = await cache.match(url).catch(function() {
+              return null;
+            });
+            if (hit && hit.ok) {
+              const cachedAt = Number(hit.headers.get("X-Abhyas-Cached-At") || 0);
+              if (cachedAt && Date.now() - cachedAt <= ttlMs) {
+                return await hit.json();
+              }
+            }
+          }
+          const ctrl = typeof AbortController !== "undefined" ? new AbortController() : null;
+          const timer = ctrl ? setTimeout(function() {
+            ctrl.abort();
+          }, 8e3) : null;
+          let res;
+          try {
+            res = await fetch(url, ctrl ? { signal: ctrl.signal } : void 0);
+          } finally {
+            if (timer) clearTimeout(timer);
+          }
+          if (!res.ok) continue;
+          const data = await res.json();
+          if (cache) {
+            const cachedResp = new Response(JSON.stringify(data), {
+              headers: {
+                "Content-Type": "application/json; charset=utf-8",
+                "X-Abhyas-Cached-At": String(Date.now())
+              }
+            });
+            cache.put(url, cachedResp).catch(function() {
+            });
+          }
+          return data;
+        } catch (e) {
+        }
+      }
+      return null;
+    }
+    async function portalFetchOfficialFeed(kind) {
+      const file = kind === "NEET" ? "neet_official_feed.json" : "jee_official_feed.json";
+      const data = await portalFetchEdgeJson("notes_data/" + file);
+      if (data) return data;
+      throw new Error(kind + " feed unavailable");
     }
     const teamRoomPending = /* @__PURE__ */ new Map();
     if (typeof window !== "undefined" && !window.onTeamRoomResult) {
@@ -17818,42 +19191,82 @@ ${found}` : found;
       }
     };
     function portalNoticeFeedCardHtml(item, kindLabel) {
-      const url = String(item.url || "");
-      const detailLine = t(
-        `Auto-fetched from the official ${kindLabel} portal${item.year ? " · Year " + item.year : ""}. Open the source PDF below for the complete official notice.`,
-        `आधिकारिक ${kindLabel} portal से auto-fetched${item.year ? " · वर्ष " + item.year : ""}। पूरी आधिकारिक सूचना के लिए नीचे PDF खोलें।`
-      );
-      return `<article style="border:1px solid var(--border,#e2e8f0);border-radius:14px;padding:12px;margin:10px 0;background:#fff">
-      <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:space-between;font-size:11px;color:#64748b;font-weight:700">
-        <span><span style="background:${kindLabel === "NEET" ? "#16a34a" : "#7c3aed"};color:#fff;border-radius:10px;padding:2px 8px">${esc2(kindLabel)}</span> ${esc2(item.source || kindLabel)}</span>
-        <span>${item.year ? esc2(String(item.year)) : ""}</span>
-      </div>
-      <div style="font-weight:800;font-size:14.5px;margin:6px 0 3px;color:#0f172a">${esc2(item.title || "")}</div>
-      <div style="font-size:13px;color:#334155;line-height:1.55">${esc2(detailLine)}</div>
-      <div style="border-top:1px dashed #cbd5e1;margin-top:9px;padding-top:8px;font-size:12px">
-        📄 <strong>${t("Source (Official PDF)", "स्रोत (आधिकारिक PDF)")}: ${esc2(item.source || kindLabel)}</strong><br>
-        <a href="${esc2(url)}" target="_blank" rel="noopener" style="color:#1d4ed8;word-break:break-all">${esc2(url)}</a>
-      </div>
-    </article>`;
+      return _sharedRenderNoticeFeedCardHtml(item, kindLabel, studyMedium === "en");
+    }
+    let portalBoardNoticesCache = null;
+    function fetchPortalBoardNoticesAsync() {
+      if (portalBoardNoticesCache) return Promise.resolve(portalBoardNoticesCache);
+      const bridge = window.AndroidBridge;
+      if (!bridge) return Promise.resolve([]);
+      if (typeof bridge.fetchOfficialBsebNoticesAsync === "function") {
+        return new Promise(function(resolve) {
+          const cbId = "portal_bseb_" + Date.now() + "_" + Math.random().toString(36).slice(2, 8);
+          const prev = window.onNativeOfficialBsebNoticesResult;
+          const timer = setTimeout(function() {
+            window.onNativeOfficialBsebNoticesResult = prev;
+            try {
+              const raw = typeof bridge.fetchOfficialBsebNotices === "function" ? bridge.fetchOfficialBsebNotices() : "[]";
+              const parsed = JSON.parse(raw || "[]");
+              resolve(Array.isArray(parsed) ? parsed : []);
+            } catch (_e) {
+              resolve([]);
+            }
+          }, 15e3);
+          window.onNativeOfficialBsebNoticesResult = function(id, json) {
+            if (id !== cbId) {
+              if (typeof prev === "function") prev(id, json);
+              return;
+            }
+            clearTimeout(timer);
+            window.onNativeOfficialBsebNoticesResult = prev;
+            try {
+              const parsed = JSON.parse(json || "[]");
+              resolve(Array.isArray(parsed) ? parsed : []);
+            } catch (_e) {
+              resolve([]);
+            }
+          };
+          try {
+            bridge.fetchOfficialBsebNoticesAsync(cbId);
+          } catch (_e) {
+            clearTimeout(timer);
+            window.onNativeOfficialBsebNoticesResult = prev;
+            resolve([]);
+          }
+        });
+      }
+      if (typeof bridge.fetchOfficialBsebNotices === "function") {
+        try {
+          const parsed = JSON.parse(bridge.fetchOfficialBsebNotices() || "[]");
+          return Promise.resolve(Array.isArray(parsed) ? parsed : []);
+        } catch (_e) {
+          return Promise.resolve([]);
+        }
+      }
+      return Promise.resolve([]);
     }
     async function fillPortalNoticesList() {
       const listEl = document.querySelector("[data-portal-notices-list]");
       if (!listEl) return;
       try {
-        const [jeeRes, neetRes] = await Promise.allSettled([
+        const [jeeRes, neetRes, boardRes] = await Promise.allSettled([
           portalJeeFeedCache ? Promise.resolve(portalJeeFeedCache) : portalFetchOfficialFeed("JEE"),
-          portalNeetFeedCache ? Promise.resolve(portalNeetFeedCache) : portalFetchOfficialFeed("NEET")
+          portalNeetFeedCache ? Promise.resolve(portalNeetFeedCache) : portalFetchOfficialFeed("NEET"),
+          fetchPortalBoardNoticesAsync()
         ]);
         if (jeeRes.status === "fulfilled") portalJeeFeedCache = jeeRes.value;
         if (neetRes.status === "fulfilled") portalNeetFeedCache = neetRes.value;
+        if (boardRes.status === "fulfilled" && Array.isArray(boardRes.value)) portalBoardNoticesCache = boardRes.value;
       } catch (e) {
       }
       const f = portalNoticesFilter;
       const parts = [];
       if (f === "all" || f === "board") {
+        const boardItems = Array.isArray(portalBoardNoticesCache) ? portalBoardNoticesCache.slice(0, 5) : [];
         parts.push(`<article style="border:1px solid var(--border,#e2e8f0);border-radius:14px;padding:12px;margin:10px 0;background:#fff">
         <div style="font-weight:800;font-size:14px;color:#0f172a">📋 ${t("Board Notices (BSEB / CBSE)", "बोर्ड सूचनाएँ (BSEB / CBSE)")}</div>
         <div style="font-size:13px;color:#334155;line-height:1.55;margin:5px 0">${t("Board circulars with full details and PDF source are shown in the official board notices drawer.", "पूरी जानकारी और PDF source के साथ बोर्ड परिपत्र आधिकारिक बोर्ड notices drawer में दिखते हैं।")}</div>
+        ${boardItems.length ? boardItems.map((bn) => _sharedRenderBoardNoticeItemHtml(bn || {}, studyMedium === "en", false)).join("") : ""}
         <button type="button" class="btn btn-primary btn-sm" id="btnPortalOpenBoardNotices">${t("Open Board Notices", "बोर्ड सूचनाएँ खोलें")}</button>
       </article>`);
       }
@@ -17913,7 +19326,7 @@ ${found}` : found;
         "यह पेज खुलने पर आधिकारिक स्रोतों से auto-fetch करता है (रोज़ sync)। कभी भी Refresh दबाकर अभी फिर fetch कर सकते हैं। हर सूचना में पूरी जानकारी और नीचे आधिकारिक PDF source link दिखता है।"
       )}</p>
       <div style="display:flex;gap:6px;flex-wrap:wrap;margin:8px 0">
-        ${chips.map((c) => `<button type="button" class="btn btn-sm ${portalNoticesFilter === c.key ? "btn-primary" : ""}" data-portal-notices-filter="${c.key}">${esc2(studyMedium === "en" ? c.en : c.hi)}</button>`).join("")}
+        ${_sharedRenderNoticesFilterChipsHtml(chips, portalNoticesFilter, studyMedium === "en", "data-portal-notices-filter", "btn-primary", "btn btn-sm")}
       </div>
       <div data-portal-notices-list>${t("Loading notices…", "सूचनाएँ लोड हो रही हैं…")}</div>
     </div>`;
@@ -20209,21 +21622,22 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         } catch (e) {
         }
       };
+      try {
+        absorb(localStorage.getItem(COMPLETED_CHAPTERS_STORAGE_KEY));
+      } catch (e) {
+      }
       if (window.AndroidBridge && window.AndroidBridge.getCompletedChaptersJson) {
         try {
           const nativeRaw = window.AndroidBridge.getCompletedChaptersJson() || "{}";
           absorb(nativeRaw);
-          try {
-            localStorage.setItem(COMPLETED_CHAPTERS_STORAGE_KEY, JSON.stringify(result));
-          } catch (e) {
+          if (Object.keys(result).length > 0) {
+            try {
+              localStorage.setItem(COMPLETED_CHAPTERS_STORAGE_KEY, JSON.stringify(result));
+            } catch (e) {
+            }
           }
-          return result;
         } catch (e) {
         }
-      }
-      try {
-        absorb(localStorage.getItem(COMPLETED_CHAPTERS_STORAGE_KEY));
-      } catch (e) {
       }
       return result;
     }
@@ -20279,7 +21693,6 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         countdownSubjectId = firstCd ? firstCd.subjectId : "biology";
       }
       const activeCd = sessionSlots.find((x) => x.subjectId === countdownSubjectId) || sessionSlots[0];
-      const cdParts = computeCountdownPortal(activeCd.examIso);
       const cdPills = sessionSlots.filter((x) => isSubjectEnabled(x.subjectId));
       const streakDays7 = getSevenDayStreakPortal();
       const kpi = computeOverallStats();
@@ -20359,7 +21772,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         html += renderPortalAdminModalHtml();
         html += renderPortalAuthModalHtml();
         html += renderPortalUninstallModalHtml();
-        document.getElementById("app").innerHTML = html;
+        setPortalAppHtml(html);
         bindDashboardEvents();
         bindBottomSheetEvents();
         renderPortalGlobalOverlays();
@@ -20367,38 +21780,22 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       }
       html += renderPortalOemStoreBannerHtml();
       html += renderPortalCommunityBannersHtml();
-      html += `
-      <section class="countdown-card">
-        <div class="countdown-head">
-          <div style="min-width:0;">
-            <div class="countdown-kicker">🎯 ${t(`AbhyasOS · Board Exam ${activeCal.year}`, `AbhyasOS · बोर्ड परीक्षा ${activeCal.year}`)}</div>
-            <div class="countdown-sub">${esc2(studyMedium === "en" ? activeCd.labelEn : activeCd.labelHi)} · ${esc2(studyMedium === "en" ? activeCd.dateEn : activeCd.dateHi)}</div>
-          </div>
-          <div class="countdown-year-pills" role="group" aria-label="${t("Exam Session Year", "परीक्षा सत्र वर्ष")}">
-            ${availYears.map((yr) => `<button type="button" class="countdown-year-btn ${yr === activeCal.year ? "active" : ""}" data-cd-year="${yr}">${yr}</button>`).join("")}
-          </div>
-        </div>
-        <div class="countdown-grid">
-          <div class="countdown-box">
-            <div class="countdown-val" id="pCdDays">${cdParts.days}</div>
-            <div class="countdown-lbl">${t("DAYS", "दिन")}</div>
-          </div>
-          <div class="countdown-box">
-            <div class="countdown-val" id="pCdHours">${String(cdParts.hours).padStart(2, "0")}</div>
-            <div class="countdown-lbl">${t("HOURS", "घंटे")}</div>
-          </div>
-          <div class="countdown-box">
-            <div class="countdown-val" id="pCdMins">${String(cdParts.mins).padStart(2, "0")}</div>
-            <div class="countdown-lbl">${t("MINS", "मिनट")}</div>
-          </div>
-        </div>
-        <div class="countdown-pills">
-          ${cdPills.map((item) => `
-            <button type="button" class="countdown-pill ${item.subjectId === countdownSubjectId ? "active" : ""}" data-cd-sub="${esc2(item.subjectId)}">${esc2(studyMedium === "en" ? item.labelEn : item.labelHi)}</button>
-          `).join("")}
-        </div>
-      </section>
-    `;
+      html += _sharedRenderCountdownCardHtml({
+        year: activeCal.year,
+        availYears,
+        activeSlot: activeCd,
+        pills: cdPills,
+        selectedSubjectId: countdownSubjectId,
+        useEn: studyMedium === "en",
+        daysId: "pCdDays",
+        hoursId: "pCdHours",
+        minsId: "pCdMins",
+        kickerText: t(`AbhyasOS · Board Exam ${activeCal.year}`, `AbhyasOS · बोर्ड परीक्षा ${activeCal.year}`),
+        yearAriaLabel: t("Exam Session Year", "परीक्षा सत्र वर्ष"),
+        daysLabel: t("DAYS", "दिन"),
+        hoursLabel: t("HOURS", "घंटे"),
+        minsLabel: t("MINS", "मिनट")
+      });
       if ((isPortalFeatureActive("practice_tests") || isPortalFeatureActive("exam_packs")) && _sharedRenderTeamTestHubHtml) {
         const portalTeamPreset = portalExamPackTrackId.startsWith("neet") ? "NEET" : portalExamPackTrackId.startsWith("jee") ? "JEE" : portalExamPackTrackId === "board_neet_jee" ? "board" : "competitive";
         html += _sharedRenderTeamTestHubHtml({ isEn: studyMedium === "en", presetExam: portalTeamPreset });
@@ -20821,6 +22218,18 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         </div>
         ${continueItems.length > 0 ? `<div class="continue-study-list">${continueItems.join("")}</div>` : `<div class="continue-study-empty">✨ ${t("No paused reading or unfinished practice right now. Any chapter or test left midway will appear here automatically.", "अभी कोई अधूरा अध्याय या अभ्यास नहीं है। जो भी पढ़ना या प्रैक्टिस बीच में छूटेगा, वह यहाँ दिखाई देगा।")}</div>`}
       </section>
+      <section class="continue-study-card" style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:space-between;">
+        <div style="display:flex;flex-wrap:wrap;gap:6px;">
+          <button type="button" class="btn btn-primary btn-sm" id="btnPortalOpenCourseChanger">🎯 ${t("Change Class / Course", "कक्षा / कोर्स बदलें")}</button>
+          ${portalLeaderboardConfig.enabled !== false ? `<button type="button" class="btn btn-sm" id="btnPortalAuthOpenLb">🏆 ${t("Leaderboard", "लीडरबोर्ड")}</button>` : ""}
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:6px;">
+          <button type="button" class="btn btn-sm" data-portal-open-info="privacy">🔒 ${t("Privacy", "गोपनीयता")}</button>
+          <button type="button" class="btn btn-sm" data-portal-open-info="about">ℹ️ ${t("About Us", "हमारे बारे में")}</button>
+          <button type="button" class="btn btn-sm" data-portal-open-info="terms">📜 ${t("Terms", "नियम")}</button>
+          <button type="button" class="btn btn-sm" data-portal-open-info="robots">🤖 robots.txt</button>
+        </div>
+      </section>
     `;
       html += "</div>";
       html += renderBottomSheetHtml();
@@ -20833,8 +22242,10 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       html += renderPortalAuthModalHtml();
       html += renderPortalAdminModalHtml();
       html += renderPortalUninstallModalHtml();
+      html += renderPortalCourseChangerModalHtml();
+      html += renderPortalInfoPagesModalHtml();
       html += renderPortalOnboardingWizardHtml();
-      document.getElementById("app").innerHTML = html;
+      setPortalAppHtml(html);
       bindDashboardEvents();
       bindBottomSheetEvents();
       renderPortalGlobalOverlays();
@@ -22010,14 +23421,19 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       if (activeTest.durationMinutes > 0 && !activeTest.timerEndsAtMs) {
         activeTest.timerEndsAtMs = Date.now() + Math.max(0, activeTest.remainingSec || 0) * 1e3;
       }
+      if (!activeTest.timerStartedAtMs) {
+        activeTest.timerStartedAtMs = Date.now() - Math.max(0, activeTest.elapsedSec || 0) * 1e3;
+      }
       timerInterval = setInterval(() => {
         if (!activeTest || activeTest.submitted) {
           stopTimer();
           return;
         }
         ensureCbtMetaPortal(activeTest);
-        activeTest.elapsedSec = (activeTest.elapsedSec || 0) + 1;
-        activeTest.sectionTimeSec[activeSection] = (activeTest.sectionTimeSec[activeSection] || 0) + 1;
+        const prevElapsed = activeTest.elapsedSec || 0;
+        activeTest.elapsedSec = Math.max(prevElapsed, Math.round((Date.now() - activeTest.timerStartedAtMs) / 1e3));
+        const deltaSec = Math.max(1, activeTest.elapsedSec - prevElapsed);
+        activeTest.sectionTimeSec[activeSection] = (activeTest.sectionTimeSec[activeSection] || 0) + deltaSec;
         const isTimed = activeTest.durationMinutes > 0;
         if (isTimed) {
           if (activeTest.timerEndsAtMs) {
@@ -23707,13 +25123,13 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       syncNativeExamModePortal(false);
       exitExamLockPortal();
       if (directExamActivePortal) {
-        document.getElementById("app").innerHTML = `<div style="padding:36px 16px;text-align:center;color:var(--muted);font-weight:700;">⏳ ${t("Preparing live exam...", "लाइव परीक्षा तैयार हो रही है...")}</div>`;
+        setPortalAppHtml(`<div style="padding:36px 16px;text-align:center;color:var(--muted);font-weight:700;">⏳ ${t("Preparing live exam...", "लाइव परीक्षा तैयार हो रही है...")}</div>`);
         return;
       }
       const subs = loadSubjectsIndex();
       const catalog = getPracticeSetsCatalog();
       if (!subs.length || !catalog.length) {
-        document.getElementById("app").innerHTML = '<div class="card">Practice sets are temporarily unavailable. Please try again later.</div>';
+        setPortalAppHtml('<div class="card">Practice sets are temporarily unavailable. Please try again later.</div>');
         return;
       }
       if (!testHubSubjectId || !isSubjectEnabled(testHubSubjectId)) {
@@ -23788,7 +25204,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
           </div>
         `;
         }
-        document.getElementById("app").innerHTML = html2;
+        setPortalAppHtml(html2);
         bindArchiveEvents();
         return;
       }
@@ -24068,7 +25484,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       ${testHubPanel === "practice" ? practicePanelHtml : seriesPanelHtml}
       ${renderBottomSheetHtml()}
     `;
-      document.getElementById("app").innerHTML = html;
+      setPortalAppHtml(html);
       bindArchiveEvents();
       bindBottomSheetEvents();
       document.querySelectorAll("[data-analysis-notes]").forEach(function(btn) {
@@ -24857,7 +26273,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       const enPrimary = useEnglishFor(cur.subjectId);
       if (cur.submitted) {
         syncNativeExamModePortal(false);
-        document.getElementById("app").innerHTML = renderPostSubmitAnalyticsHtmlPortal(cur, useEnCbt, showBothCbt, enPrimary, isUrdu) + renderPortalLeaderboardModalHtml();
+        setPortalAppHtml(renderPostSubmitAnalyticsHtmlPortal(cur, useEnCbt, showBothCbt, enPrimary, isUrdu) + renderPortalLeaderboardModalHtml());
         bindLiveCbtEvents();
         return;
       }
@@ -25033,7 +26449,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       ${renderCbtPaletteDrawerHtmlPortal(cur)}
       ${renderCbtSubmitConfirmModalHtmlPortal(cur)}
     `;
-      document.getElementById("app").innerHTML = html;
+      setPortalAppHtml(html);
       bindLiveCbtEvents();
     }
     function moveCbtQuestionPortal(step) {
@@ -25802,14 +27218,10 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       const portalCountdownHandle = setInterval(function() {
         if (MODE !== "dashboard" || document.hidden) return;
         const slots = getPortalCountdownSlots(countdownExamYear);
+        if (!Array.isArray(slots) || slots.length === 0) return;
         const activeCd = slots.find((x) => x.subjectId === countdownSubjectId) || slots[0];
-        const p = computeCountdownPortal(activeCd.examIso);
-        const dEl = document.getElementById("pCdDays") || document.getElementById("cd-days");
-        const hEl = document.getElementById("pCdHours") || document.getElementById("cd-hours");
-        const mEl = document.getElementById("pCdMins") || document.getElementById("cd-mins");
-        if (dEl) dEl.textContent = String(p.days);
-        if (hEl) hEl.textContent = String(p.hours).padStart(2, "0");
-        if (mEl) mEl.textContent = String(p.mins).padStart(2, "0");
+        if (!activeCd) return;
+        _sharedUpdateCountdownDom(activeCd.examIso, "pCdDays", "pCdHours", "pCdMins", "cd-days", "cd-hours", "cd-mins");
       }, 1e3);
       const portalLiveSyncHandle = setInterval(function() {
         if (document.hidden) return;
@@ -27200,6 +28612,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
     esc,
     escMath,
     sanitizeHttpUrl,
+    sanitizeHtmlAllowlist,
     safeStorageGet,
     safeStorageSet,
     safeJsonParse,
@@ -27276,7 +28689,14 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
     normalizeProfileGoalCategory,
     normalizeProfileStream,
     isOfficialNoticeAutofetchEligible,
-    checkFeatureEnabledForProfile
+    checkFeatureEnabledForProfile,
+    renderCourseProfileChangerHtml,
+    renderInfoPagesModalHtml,
+    renderCountdownCardHtml,
+    updateCountdownDom,
+    renderBoardNoticeItemHtml,
+    renderNoticeFeedCardHtml,
+    renderNoticesFilterChipsHtml
   };
   bootPortalRuntime(sharedDeps);
 })();

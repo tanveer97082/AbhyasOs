@@ -176,11 +176,28 @@ object UrduOcrHelper {
                     partFile.delete()
                     throw IllegalStateException("Downloaded Urdu OCR model was incomplete.")
                 }
+                val expectedSha = conn.getHeaderField("X-Checksum-Sha256")?.trim()?.lowercase()
+                val actualSha = java.security.MessageDigest.getInstance("SHA-256").let { md ->
+                    partFile.inputStream().use { inp ->
+                        val buf = ByteArray(16 * 1024)
+                        while (true) {
+                            val r = inp.read(buf)
+                            if (r <= 0) break
+                            md.update(buf, 0, r)
+                        }
+                    }
+                    md.digest().joinToString("") { "%02x".format(it) }
+                }
+                if (!expectedSha.isNullOrBlank() && expectedSha.length == 64 && actualSha != expectedSha) {
+                    partFile.delete()
+                    throw IllegalStateException("Urdu OCR model SHA-256 mismatch.")
+                }
                 if (target.exists()) target.delete()
                 if (!partFile.renameTo(target)) {
                     partFile.copyTo(target, overwrite = true)
                     partFile.delete()
                 }
+                File(target.parentFile, "${target.name}.sha256").writeText(actualSha)
                 onStatus?.invoke("✓ Urdu OCR model ready offline. Reading text...")
                 return
             } catch (ex: Exception) {

@@ -79,8 +79,10 @@ const savedAnalyticsFixture = {
   chapterStats: {},
 };
 
-for (const mode of ['dashboard', 'revision', 'tests', 'notices']) {
+for (const mode of ['dashboard', 'revision', 'tests', 'notices', 'notices-sync-fallback']) {
+  const effectiveMode = mode === 'notices-sync-fallback' ? 'notices' : mode;
   const appEl = makeEl();
+  const noticesListEl = makeEl();
   const docEl = makeEl();
   const doc = {
     documentElement: docEl,
@@ -88,7 +90,7 @@ for (const mode of ['dashboard', 'revision', 'tests', 'notices']) {
     body: makeEl(),
     activeElement: null,
     getElementById: (id) => (id === 'app' ? appEl : makeEl()),
-    querySelector: () => null,
+    querySelector: (sel) => (sel === '[data-portal-notices-list]' ? noticesListEl : null),
     querySelectorAll: () => [],
     createElement: () => makeEl(),
     addEventListener: () => {},
@@ -103,8 +105,8 @@ for (const mode of ['dashboard', 'revision', 'tests', 'notices']) {
 
   const win = {
     location: {
-      search: `?mode=${mode}`,
-      href: `file:///android_asset/exam_portal.html?mode=${mode}`,
+      search: `?mode=${effectiveMode}`,
+      href: `file:///android_asset/exam_portal.html?mode=${effectiveMode}`,
     },
     localStorage: {
       getItem: (k) => (ls.has(k) ? ls.get(k) : null),
@@ -162,6 +164,21 @@ for (const mode of ['dashboard', 'revision', 'tests', 'notices']) {
       getSavedQuestionsJson: () => '[]',
       syncCompletedTestsCount: () => {},
       getCommunityStateJson: () => '{}',
+      ...(mode === 'notices'
+        ? {
+            fetchOfficialBsebNoticesAsync: (cbId) => {
+              queueMicrotask(() => {
+                if (typeof ctx.window.onNativeOfficialBsebNoticesResult === 'function') {
+                  ctx.window.onNativeOfficialBsebNoticesResult(
+                    cbId,
+                    JSON.stringify([{ titleEn: 'BSEB Async Circular 2027' }]),
+                  );
+                }
+              });
+            },
+          }
+        : {}),
+      fetchOfficialBsebNotices: () => JSON.stringify([{ titleEn: 'BSEB Sync Fallback 2027' }]),
     },
     addEventListener: () => {},
     removeEventListener: () => {},
@@ -264,8 +281,20 @@ for (const mode of ['dashboard', 'revision', 'tests', 'notices']) {
       fail(`Post-boot callbacks logged runtime errors:\n  ${runtimeErrors.join('\n  ')}`);
     }
   }
-  if (mode === 'notices' && !appEl.innerHTML.includes('btnPortalNoticesRefresh')) {
+  if (effectiveMode === 'notices' && !appEl.innerHTML.includes('btnPortalNoticesRefresh')) {
     fail('Notices mode did not render the notices page (refresh button missing)');
+  }
+  if (mode === 'notices') {
+    await new Promise((r) => setTimeout(r, 20));
+    if (!noticesListEl.innerHTML.includes('BSEB Async Circular 2027')) {
+      fail('Notices mode did not render async board notice callback payload');
+    }
+  }
+  if (mode === 'notices-sync-fallback') {
+    await new Promise((r) => setTimeout(r, 20));
+    if (!noticesListEl.innerHTML.includes('BSEB Sync Fallback 2027')) {
+      fail('Notices mode did not render sync fallback board notice payload');
+    }
   }
   console.log(`[test-portal-boot] PASS mode=${mode} (html=${appEl.innerHTML.length} chars, callbacks=${savedAnalyticsCallCount})`);
 }

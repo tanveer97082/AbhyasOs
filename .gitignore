@@ -22,4 +22,11 @@ dist/
 .env.*.local
 playwright-report/
 playwright-artifacts/
+.wrangler/
+.dev.vars
+.dev.vars.*
+
+# R2/CDN staging trees (large local content mirrors)
+cdn_content/
+cloudflare_r2_content/
 

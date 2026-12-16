@@ -165,7 +165,6 @@ class SettingsActivity : AppCompatActivity() {
         SystemBarInsets.apply(window, binding.settingsRoot, binding.settingsTopBar, binding.settingsContent)
 
         binding.btnSettingsBack.setOnClickListener { runUiSafely("Return to dashboard") { finish() } }
-        binding.cardBackupStorage.root.visibility = View.GONE
         binding.cardStudyPrefs.tvStudentNameLbl.visibility = View.GONE
         binding.cardStudyPrefs.btnEditStudentName.visibility = View.GONE
         binding.cardStudyPrefs.tvStudyMediumLbl.visibility = View.GONE
@@ -179,6 +178,7 @@ class SettingsActivity : AppCompatActivity() {
         setupReadingPreferences()
         setupOfflineAiModelCard()
         setupFocusShieldAndWidgetCard()
+        setupBackupStorageCard()
         setupGitHubUpdaterCard()
         runUiSafely("Apply settings localization") { applyMediumLocalization() }
         runUiSafely("Apply settings theme") { applyCurrentThemePalette() }

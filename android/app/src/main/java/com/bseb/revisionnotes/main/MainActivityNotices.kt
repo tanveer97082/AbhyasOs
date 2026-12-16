@@ -303,7 +303,7 @@ internal fun MainActivity.maybePostNewNoticeNotification(notices: JSONArray) {
             putExtra("open_notices_drawer", true)
         }
         val pendingFlags = PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
-        val pendingIntent = PendingIntent.getActivity(this, 2027, openIntent, pendingFlags)
+        val pendingIntent = PendingIntent.getActivity(this, 20271, openIntent, pendingFlags)
 
         val isEn = AppPreferences.getStudyMedium(this) == StudyMedium.ENGLISH
         val title = if (isEn) {

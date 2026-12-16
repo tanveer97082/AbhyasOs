@@ -597,13 +597,16 @@ class MainActivity : AppCompatActivity() {
                     activeUnitId = initialSummary.units.firstOrNull()?.id.orEmpty()
                 }
                 loadDashboardPortal()
+                requestNotificationPermissionIfNeeded()
                 refreshUpdateReadyBanner()
                 runUnifiedStartupUpdateCheck()
-                lifecycleScope.launch(Dispatchers.IO) {
-                    val stateJson = FirebaseCommunityStore.fetchLiveCommunityState(this@MainActivity).toString()
-                    broadcastJsEvent(
-                        "if (window.onNativeCommunityStateResult) window.onNativeCommunityStateResult('startup', ${JSONObject.quote(stateJson)});"
-                    )
+                if (FirebaseCommunityStore.isConfigured(this@MainActivity)) {
+                    lifecycleScope.launch(Dispatchers.IO) {
+                        val stateJson = FirebaseCommunityStore.fetchLiveCommunityState(this@MainActivity).toString()
+                        broadcastJsEvent(
+                            "if (window.onNativeCommunityStateResult) window.onNativeCommunityStateResult('startup', ${JSONObject.quote(stateJson)});"
+                        )
+                    }
                 }
                 if (intent?.action == ACTION_TRIGGER_TUTOR_OCR) {
                     showOcrSourcePicker(callbackId = "floating_tutor")
@@ -648,7 +651,20 @@ class MainActivity : AppCompatActivity() {
         runCatching { activeInAppPdfDialog?.dismiss() }
         activeInAppPdfDialog = null
         OfflineTtsManager.stop()
+        runCatching { PdfExportHelper.shutdownIoExecutor() }
         tempPrintWebView = null
+        listOf(
+            binding.dashboardWebView,
+            binding.revisionWebView,
+            binding.testsWebView,
+            binding.notesWebView,
+        ).forEach { wv ->
+            runCatching {
+                (wv.parent as? ViewGroup)?.removeView(wv)
+                wv.stopLoading()
+                wv.destroy()
+            }.onFailure { Log.w("MainActivity", "Could not destroy WebView cleanly", it) }
+        }
         super.onDestroy()
     }
 
@@ -762,13 +778,39 @@ class MainActivity : AppCompatActivity() {
             } else if (dashboardWebViewReady) {
                 binding.dashboardWebView.evaluateJavascript("if (window.refreshDashboard) window.refreshDashboard();", null)
             }
-            lifecycleScope.launch(Dispatchers.IO) {
-                val commJson = FirebaseCommunityStore.fetchLiveCommunityState(this@MainActivity).toString()
-                broadcastJsEvent(
-                    "if (window.onNativeCommunityStateResult) window.onNativeCommunityStateResult('resume_sync', ${JSONObject.quote(commJson)});"
-                )
+            if (FirebaseCommunityStore.isConfigured(this)) {
+                lifecycleScope.launch(Dispatchers.IO) {
+                    val commJson = FirebaseCommunityStore.fetchLiveCommunityState(this@MainActivity).toString()
+                    broadcastJsEvent(
+                        "if (window.onNativeCommunityStateResult) window.onNativeCommunityStateResult('resume_sync', ${JSONObject.quote(commJson)});"
+                    )
+                }
             }
             refreshUpdateReadyBanner()
+        }
+    }
+
+    private fun requestNotificationPermissionIfNeeded() {
+        if (android.os.Build.VERSION.SDK_INT < android.os.Build.VERSION_CODES.TIRAMISU) return
+        val perm = android.Manifest.permission.POST_NOTIFICATIONS
+        if (androidx.core.content.ContextCompat.checkSelfPermission(this, perm) ==
+            android.content.pm.PackageManager.PERMISSION_GRANTED
+        ) return
+        val prefs = getPreferences(MODE_PRIVATE)
+        if (prefs.getBoolean("notif_perm_requested", false)) return
+        prefs.edit().putBoolean("notif_perm_requested", true).apply()
+        androidx.core.app.ActivityCompat.requestPermissions(this, arrayOf(perm), 7402)
+    }
+
+    override fun onRequestPermissionsResult(
+        requestCode: Int,
+        permissions: Array<out String>,
+        grantResults: IntArray,
+    ) {
+        super.onRequestPermissionsResult(requestCode, permissions, grantResults)
+        if (requestCode == 7402) {
+            val granted = grantResults.firstOrNull() == android.content.pm.PackageManager.PERMISSION_GRANTED
+            Log.d("MainActivity", "POST_NOTIFICATIONS permission granted=$granted")
         }
     }
 
@@ -900,26 +942,9 @@ class MainActivity : AppCompatActivity() {
         }
 
         @JavascriptInterface
-        fun cycleStudyTheme(): String {
-            if (!isTrustedBridgeWebViewSync(hostWebView)) return ""
-            val next = AppPreferences.cycleStudyReadingTheme(this@MainActivity)
-            runOnUiThread {
-                if (!isTrustedBridgeWebViewSync(hostWebView)) return@runOnUiThread
-                applyLiveThemeToUi()
-            }
-            return next.prefValue
-        }
-
-        @JavascriptInterface
         fun getCustomAccentHex(): String {
             if (!isTrustedBridgeWebViewSync(hostWebView)) return ""
             return AppPreferences.getCustomAccentHex(this@MainActivity)
-        }
-
-        @JavascriptInterface
-        fun getUiScale(): Float {
-            if (!isTrustedBridgeWebViewSync(hostWebView)) return 1f
-            return AppPreferences.getUiScale(this@MainActivity)
         }
 
         @JavascriptInterface
@@ -957,19 +982,6 @@ class MainActivity : AppCompatActivity() {
         fun getActiveLanguageSubject(): String {
             if (!isTrustedBridgeWebViewSync(hostWebView)) return "hindi"
             return AppPreferences.getActiveLanguageSubject(this@MainActivity).prefValue
-        }
-
-        @JavascriptInterface
-        fun getPrintSettingsJson(): String {
-            if (!isTrustedBridgeWebViewSync(hostWebView)) return "{}"
-            return AppPreferences.getPrintSettingsJson(this@MainActivity)
-        }
-
-        @JavascriptInterface
-        fun savePrintSettingsJson(json: String) {
-            if (!isTrustedBridgeWebViewSync(hostWebView)) return
-            if (!isValidJsonStructure(json, 100_000, expectArray = false)) return
-            bridgeSavePrintSettingsJson(json)
         }
 
         @JavascriptInterface
@@ -1075,20 +1087,6 @@ class MainActivity : AppCompatActivity() {
         }
 
         @JavascriptInterface
-        fun saveBookmarksJson(json: String) {
-            if (!isTrustedBridgeWebViewSync(hostWebView)) return
-            if (!isValidJsonStructure(json, 1_000_000, expectArray = true)) return
-            AppPreferences.saveBookmarksJson(this@MainActivity, json)
-            runOnUiThread {
-                if (isFinishing || isDestroyed) return@runOnUiThread
-                updateBookmarkButtonUi()
-                if (dashboardWebViewReady) {
-                    binding.dashboardWebView.evaluateJavascript("if (window.refreshDashboard) window.refreshDashboard();", null)
-                }
-            }
-        }
-
-        @JavascriptInterface
         fun removeBookmark(subjectId: String, chapterId: Int) {
             if (!isTrustedBridgeWebViewSync(hostWebView)) return
             val cleanSubject = subjectId.trim().take(48)
@@ -1165,15 +1163,6 @@ class MainActivity : AppCompatActivity() {
         }
 
         @JavascriptInterface
-        fun openPrintStudioFromWeb() {
-            if (!isTrustedBridgeWebViewSync(hostWebView)) return
-            runOnUiThread {
-                if (!isTrustedBridgeWebViewSync(hostWebView)) return@runOnUiThread
-                runUiSafely("Open Print Studio") { showPrintStudioModal() }
-            }
-        }
-
-        @JavascriptInterface
         fun openSettingsFromWeb() {
             if (!isTrustedBridgeWebViewSync(hostWebView)) return
             runOnUiThread {
@@ -1214,9 +1203,6 @@ class MainActivity : AppCompatActivity() {
                 }
             }
         }
-
-        @JavascriptInterface
-        fun exportA4PdfFromWeb() = downloadA4PdfFromWeb()
 
         @JavascriptInterface
         fun downloadA4PdfFromWeb() {
@@ -1291,41 +1277,6 @@ class MainActivity : AppCompatActivity() {
         }
 
         @JavascriptInterface
-        fun capturePhotoOcr() = capturePhotoOcr("answer_ocr", "")
-
-        @JavascriptInterface
-        fun capturePhotoOcr(lang: String?) = capturePhotoOcr("answer_ocr", lang)
-
-        @JavascriptInterface
-        fun capturePhotoOcr(callbackId: String?, lang: String?) {
-            val safeCallback = callbackId.orEmpty().ifBlank { "answer_ocr" }
-            val useUrdu = lang.orEmpty().trim().lowercase(Locale.US).startsWith("ur")
-            runOnUiThread {
-                if (!isTrustedBridgeWebView(hostWebView)) return@runOnUiThread
-                suppressExamFocusViolationForPicker = true
-                pendingOcrCallbackId = safeCallback
-                pendingOcrUseUrdu = useUrdu
-                requestCameraAndLaunchOcr()
-            }
-        }
-
-        @JavascriptInterface
-        fun pickGalleryOcr(lang: String?) = pickGalleryOcr("answer_ocr", lang)
-
-        @JavascriptInterface
-        fun pickGalleryOcr(callbackId: String?, lang: String?) {
-            val safeCallback = callbackId.orEmpty().ifBlank { "answer_ocr" }
-            val useUrdu = lang.orEmpty().trim().lowercase(Locale.US).startsWith("ur")
-            runOnUiThread {
-                if (!isTrustedBridgeWebView(hostWebView)) return@runOnUiThread
-                suppressExamFocusViolationForPicker = true
-                pendingOcrCallbackId = safeCallback
-                pendingOcrUseUrdu = useUrdu
-                ocrGalleryPickerLauncher.launch("image/*")
-            }
-        }
-
-        @JavascriptInterface
         fun captureScreenAreaOcr(leftRatio: Float, topRatio: Float, widthRatio: Float, heightRatio: Float) {
             runOnUiThread {
                 if (!isTrustedBridgeWebView(hostWebView)) return@runOnUiThread
@@ -1364,6 +1315,12 @@ class MainActivity : AppCompatActivity() {
         }
 
         @JavascriptInterface
+        fun fetchOfficialBsebNoticesAsync(callbackId: String?) {
+            if (!isTrustedBridgeWebViewSync(hostWebView)) return
+            bridgeFetchOfficialBsebNoticesAsync(callbackId)
+        }
+
+        @JavascriptInterface
         fun toggleFloatingAiTutor() = toggleFloatingAiTutor("")
 
         @JavascriptInterface
@@ -1394,12 +1351,6 @@ class MainActivity : AppCompatActivity() {
         fun getAiModelTier(): String {
             if (!isTrustedBridgeWebViewSync(hostWebView)) return "lite"
             return AppPreferences.getAiModelTier(this@MainActivity)
-        }
-
-        @JavascriptInterface
-        fun generateAiResponse(prompt: String?, contextJson: String?): String {
-            if (!isTrustedBridgeWebViewSync(hostWebView)) return ""
-            return bridgeGenerateAiResponse(prompt, contextJson)
         }
 
         @JavascriptInterface
@@ -1508,6 +1459,12 @@ class MainActivity : AppCompatActivity() {
             } catch (_: Exception) {
                 return false
             }
+            val nowMs = System.currentTimeMillis()
+            val lockoutUntilMs = prefs.getLong("lockout_until_ms", 0L)
+            if (lockoutUntilMs > nowMs) {
+                return false
+            }
+
             val storedHash = prefs.getString("admin_pin_hash", "") ?: ""
             val enteredHash = uninstallSha256Hex("pin:abhyasos-deviceadmin-v1:" + entered)
             val pinOk = storedHash.isNotBlank() && java.security.MessageDigest.isEqual(
@@ -1515,17 +1472,32 @@ class MainActivity : AppCompatActivity() {
                 enteredHash.toByteArray(Charsets.UTF_8)
             )
 
+            val serverCode = prefs.getString("server_approval_code", "") ?: ""
+            val serverCodeOk = serverCode.isNotBlank() && java.security.MessageDigest.isEqual(
+                serverCode.toByteArray(Charsets.UTF_8),
+                entered.toByteArray(Charsets.UTF_8)
+            )
+
             var codeOk = false
             val uid = prefs.getString("approval_uid", "") ?: ""
-            if (uid.isNotBlank()) {
-                val now = System.currentTimeMillis()
+            if (!pinOk && !serverCodeOk && uid.isNotBlank()) {
                 for (dayOffset in listOf(0L, -86_400_000L)) {
-                    if (entered == uninstallApprovalCodeFor(uid, java.util.Date(now + dayOffset))) {
+                    if (entered == uninstallApprovalCodeFor(uid, java.util.Date(nowMs + dayOffset))) {
                         codeOk = true
                     }
                 }
             }
-            if (!pinOk && !codeOk) return false
+            if (!pinOk && !serverCodeOk && !codeOk) {
+                val nextAttempts = prefs.getInt("failed_attempts", 0) + 1
+                val editor = prefs.edit().putInt("failed_attempts", nextAttempts)
+                if (nextAttempts >= 5) {
+                    editor.putLong("lockout_until_ms", nowMs + 15L * 60L * 1000L)
+                        .putInt("failed_attempts", 0)
+                }
+                editor.apply()
+                return false
+            }
+            prefs.edit().remove("failed_attempts").remove("lockout_until_ms").apply()
             return try {
                 dpm.removeActiveAdmin(component)
                 true
@@ -1567,24 +1539,55 @@ class MainActivity : AppCompatActivity() {
             }
         }
 
+        private fun verifyServerUninstallApproval(): Boolean {
+            val user = GoogleSignInManager.currentUser(this@MainActivity) ?: return false
+            val uid = user.uid.trim()
+            if (!uid.matches(Regex("^[a-zA-Z0-9_-]{1,128}$"))) return false
+            val projectId = BuildConfig.FIREBASE_PROJECT_ID.trim()
+            if (projectId.isBlank()) return false
+            val idToken = GoogleSignInManager.ensureFreshIdToken(this@MainActivity) ?: return false
+            val urlStr = "https://firestore.googleapis.com/v1/projects/$projectId/databases/(default)/documents/users/$uid/security_control/uninstall_lock"
+            val conn = (java.net.URL(urlStr).openConnection() as java.net.HttpURLConnection).apply {
+                requestMethod = "GET"
+                setRequestProperty("Authorization", "Bearer $idToken")
+                connectTimeout = 8000
+                readTimeout = 8000
+            }
+            return try {
+                if (conn.responseCode !in 200..299) return false
+                val text = conn.inputStream?.bufferedReader()?.use { it.readText() }.orEmpty()
+                val fields = org.json.JSONObject(text).optJSONObject("fields") ?: return false
+                val status = fields.optJSONObject("status")?.optString("stringValue").orEmpty()
+                status == "approved" || status == "admin_released"
+            } catch (_: Exception) {
+                false
+            } finally {
+                conn.disconnect()
+            }
+        }
+
         @JavascriptInterface
         fun releaseUninstallProtectionNatively() {
             if (!isTrustedBridgeWebViewSync(hostWebView)) return
-            runOnUiThread {
-                if (!isTrustedBridgeWebViewSync(hostWebView)) return@runOnUiThread
-                runCatching {
-                    val dpm = uninstallDevicePolicyManager()
-                    val component = uninstallAdminComponent()
-                    val wasActive = runCatching { dpm.isAdminActive(component) }.getOrDefault(false)
-                    if (wasActive) {
-                        runCatching { dpm.removeActiveAdmin(component) }
+            Thread {
+                val serverApproved = runCatching { verifyServerUninstallApproval() }.getOrDefault(false)
+                if (!serverApproved) return@Thread
+                runOnUiThread {
+                    if (!isTrustedBridgeWebViewSync(hostWebView)) return@runOnUiThread
+                    runCatching {
+                        val dpm = uninstallDevicePolicyManager()
+                        val component = uninstallAdminComponent()
+                        val wasActive = runCatching { dpm.isAdminActive(component) }.getOrDefault(false)
+                        if (wasActive) {
+                            runCatching { dpm.removeActiveAdmin(component) }
+                        }
+                        showUninstallReleasedNotification()
+                        val envJson = buildExamEnvironmentStatusJson()
+                        dispatchNativeBridgeEvent("PROTECTION_STATE_CHANGED", envJson)
+                        broadcastJsEvent("if (typeof window.refreshDashboard === 'function') window.refreshDashboard();")
                     }
-                    showUninstallReleasedNotification()
-                    val envJson = buildExamEnvironmentStatusJson()
-                    dispatchNativeBridgeEvent("PROTECTION_STATE_CHANGED", envJson)
-                    broadcastJsEvent("if (typeof window.refreshDashboard === 'function') window.refreshDashboard();")
                 }
-            }
+            }.start()
         }
 
         @JavascriptInterface
@@ -1732,9 +1735,6 @@ class MainActivity : AppCompatActivity() {
         }
 
         @JavascriptInterface
-        fun openPhoneFocusPanel() = openPhoneFocusSettings()
-
-        @JavascriptInterface
         fun openPhoneFocusSettings() {
             if (!isTrustedBridgeWebViewSync(hostWebView)) return
             runOnUiThread {
@@ -1795,19 +1795,10 @@ class MainActivity : AppCompatActivity() {
         }
 
         @JavascriptInterface
-        fun stopTts() = stopSpeaking()
-
-        @JavascriptInterface
         fun stopSpeaking() {
             if (!isTrustedBridgeWebViewSync(hostWebView)) return
             OfflineTtsManager.stop()
             broadcastJsEvent("if (window.onNativeTtsState) window.onNativeTtsState(false);")
-        }
-
-        @JavascriptInterface
-        fun isSpeaking(): Boolean {
-            if (!isTrustedBridgeWebViewSync(hostWebView)) return false
-            return OfflineTtsManager.isSpeaking()
         }
 
         @JavascriptInterface
@@ -1936,9 +1927,6 @@ class MainActivity : AppCompatActivity() {
         }
 
         @JavascriptInterface
-        fun openFocusShieldSettings() = openFocusShieldAccessibilitySettings()
-
-        @JavascriptInterface
         fun openFocusShieldAccessibilitySettings() {
             // Native-first Focus Shield: legacy name kept for JS compatibility,
             // but it now opens Android's built-in Focus Mode / DND settings.
@@ -1949,19 +1937,6 @@ class MainActivity : AppCompatActivity() {
         fun setFocusTimerActive(active: Boolean) {
             if (!isTrustedBridgeWebViewSync(hostWebView)) return
             AppPreferences.setFocusTimerActive(this@MainActivity, active)
-        }
-
-        @JavascriptInterface
-        fun getInstalledOtaVersion(): String = getOtaReleaseInfoJson()
-
-        @JavascriptInterface
-        fun getOtaReleaseInfoJson(): String {
-            if (!isTrustedBridgeWebViewSync(hostWebView)) return "{}"
-            return JSONObject().apply {
-                put("appVersion", InstalledAppVersion.versionName(this@MainActivity))
-                put("otaBundleVersion", OtaBundleManager.getInstalledBundleVersion(this@MainActivity))
-                put("otaLastSyncedMs", AppPreferences.getOtaLastSyncedMs(this@MainActivity))
-            }.toString()
         }
 
         @JavascriptInterface
@@ -2022,47 +1997,6 @@ class MainActivity : AppCompatActivity() {
         }
 
         @JavascriptInterface
-        fun saveByobVaultConfig(configJson: String?): Boolean {
-            if (!isTrustedBridgeWebViewSync(hostWebView)) return false
-            val uid = GoogleSignInManager.currentUser(this@MainActivity)?.uid?.trim().orEmpty()
-            val raw = configJson.orEmpty().trim()
-            if (uid.isBlank() || !isValidJsonStructure(raw, 16_384, expectArray = false)) return false
-            EncryptedAuthPrefs.saveByobConfigJson(this@MainActivity, uid, raw)
-            return true
-        }
-
-        @JavascriptInterface
-        fun getByobVaultStatusJson(): String {
-            if (!isTrustedBridgeWebViewSync(hostWebView)) return "{\"configured\":false,\"projectId\":\"\"}"
-            val uid = GoogleSignInManager.currentUser(this@MainActivity)?.uid?.trim().orEmpty()
-            if (uid.isBlank()) return "{\"configured\":false,\"projectId\":\"\"}"
-            return EncryptedAuthPrefs.getByobStatusJson(this@MainActivity, uid)
-        }
-
-        @JavascriptInterface
-        fun getByobVaultConfigJson(): String {
-            if (!isTrustedBridgeWebViewSync(hostWebView)) return ""
-            val uid = GoogleSignInManager.currentUser(this@MainActivity)?.uid?.trim().orEmpty()
-            if (uid.isBlank()) return ""
-            return EncryptedAuthPrefs.getByobConfigJson(this@MainActivity, uid)
-        }
-
-        @JavascriptInterface
-        fun clearByobVaultConfig(): Boolean {
-            if (!isTrustedBridgeWebViewSync(hostWebView)) return false
-            val uid = GoogleSignInManager.currentUser(this@MainActivity)?.uid?.trim().orEmpty()
-            if (uid.isBlank()) return false
-            EncryptedAuthPrefs.clearByobConfig(this@MainActivity, uid)
-            return true
-        }
-
-        @JavascriptInterface
-        fun getLocalVaultKeyB64(): String {
-            if (!isTrustedBridgeWebViewSync(hostWebView)) return ""
-            return EncryptedAuthPrefs.getOrCreateLocalVaultKeyB64(this@MainActivity)
-        }
-
-        @JavascriptInterface
         fun getQuestionOverridesJson(): String {
             if (!isTrustedBridgeWebViewSync(hostWebView)) return "{}"
             return com.bseb.revisionnotes.AdminPanelManager.getLocalQuestionOverridesJson(this@MainActivity)
@@ -2079,13 +2013,6 @@ class MainActivity : AppCompatActivity() {
             if (!isTrustedBridgeWebViewSync(hostWebView)) return
             if (!isValidJsonStructure(payloadJson.orEmpty(), 65_536, expectArray = false)) return
             AppPreferences.setFeatureControlsJson(this@MainActivity, payloadJson.orEmpty())
-        }
-
-        @JavascriptInterface
-        fun isOfficialNoticeAutofetchEligible(): Boolean {
-            if (!isTrustedBridgeWebViewSync(hostWebView)) return false
-            return AppPreferences.isOfficialNoticeAutofetchEligible(this@MainActivity) &&
-                AppPreferences.isFeatureEnabled(this@MainActivity, "official_notices")
         }
 
         // ---- Cloud account + vault commands shared by every portal WebView ----
@@ -2397,23 +2324,6 @@ class MainActivity : AppCompatActivity() {
         }
 
         @JavascriptInterface
-        fun openTestHistoryHub() {
-            if (!isTrustedBridgeWebViewSync(hostWebView)) return
-            runOnUiThread {
-                if (!isTrustedBridgeWebViewSync(hostWebView)) return@runOnUiThread
-                pendingOpenTestHistoryHub = true
-                switchTab(R.id.nav_tests)
-                if (testsWebViewReady) {
-                    pendingOpenTestHistoryHub = false
-                    binding.testsWebView.evaluateJavascript(
-                        "if (typeof window.openTestHistoryHub === 'function') window.openTestHistoryHub();",
-                        null
-                    )
-                }
-            }
-        }
-
-        @JavascriptInterface
         fun evaluateSubjectiveAnswer(
             callbackId: String?,
             questionText: String?,
@@ -2454,22 +2364,6 @@ class MainActivity : AppCompatActivity() {
         fun setActiveLanguageSubject(langCode: String) {
             if (!isTrustedBridgeWebViewSync(hostWebView, requiredTabId = R.id.nav_dashboard)) return
             bridgeSetActiveLanguageSubject(langCode)
-        }
-
-        @JavascriptInterface
-        fun shareOfflineApk() = shareInstalledApk()
-
-        @JavascriptInterface
-        fun shareInstalledApk() {
-            confirmSensitiveBridgeAction(
-                webView = hostWebView,
-                requiredTabId = R.id.nav_dashboard,
-                title = "Share App APK",
-                message = "Prepare and share the installed AbhyasOS APK using Android's share sheet?",
-                positiveLabel = "Share APK"
-            ) {
-                runUiSafely("Share App APK") { shareInstalledApkFromMain() }
-            }
         }
 
         @JavascriptInterface
@@ -2637,12 +2531,6 @@ class MainActivity : AppCompatActivity() {
         }
 
         @JavascriptInterface
-        fun setStudentAvatar(avatarId: String?) {
-            if (!isTrustedBridgeWebViewSync(hostWebView, requiredTabId = R.id.nav_dashboard)) return
-            AppPreferences.setStudentAvatar(this@MainActivity, (avatarId ?: "scholar").trim().take(24))
-        }
-
-        @JavascriptInterface
         fun setTargetBoardScore(score: Int) {
             if (!isTrustedBridgeWebViewSync(hostWebView, requiredTabId = R.id.nav_dashboard)) return
             AppPreferences.setTargetBoardScore(this@MainActivity, score.coerceIn(60, 100))
@@ -2700,12 +2588,6 @@ class MainActivity : AppCompatActivity() {
         }
 
         @JavascriptInterface
-        fun hasFocusShieldPin(): Boolean {
-            if (!isTrustedBridgeWebViewSync(hostWebView)) return false
-            return AppPreferences.hasFocusShieldPin(this@MainActivity)
-        }
-
-        @JavascriptInterface
         fun applyOnboardingWizardJson(payloadJson: String?) {
             if (!isTrustedBridgeWebViewSync(hostWebView, requiredTabId = R.id.nav_dashboard)) return
             if (!isValidJsonStructure(payloadJson.orEmpty(), 32_768, expectArray = false)) return
@@ -2733,12 +2615,6 @@ class MainActivity : AppCompatActivity() {
             ) {
                 bridgeCloseActiveLiveTest()
             }
-        }
-
-        @JavascriptInterface
-        fun getCachedCloudVaultJson(): String {
-            if (!isTrustedBridgeWebViewSync(hostWebView, requiredTabId = R.id.nav_dashboard)) return "{}"
-            return com.bseb.revisionnotes.CloudVaultSyncManager.getCachedSnapshotJson(this@MainActivity)
         }
 
         private fun runVerifiedAdminAction(

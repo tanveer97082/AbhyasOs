@@ -1,6 +1,6 @@
-import type { ProvisioningStageId } from '../services/byobProvisioner';
 import type { CrashReportRecord } from '../services/crashReporterService';
 import type { UserRole } from '../services/masterFirebase';
+import { DEFAULT_CONTENT_CDN_CONFIG } from '../services/cloudflareContentService';
 import { BIHAR_DISTRICTS } from '../data/communitySync';
 import {
   APP_FEATURES_CATALOG,
@@ -39,98 +39,6 @@ function resolveEffectiveRole(ctx: FirebaseUiContext): UserRole | null {
   if (!ctx.profile) return null;
   if ((ctx.profile.role === 'admin' || ctx.profile.role === 'tester') && ctx.viewAsRole) return ctx.viewAsRole;
   return ctx.profile.role;
-}
-
-const BYOB_STAGE_ORDER: Array<{ id: ProvisioningStageId; labelEn: string; labelHi: string }> = [
-  { id: 'checking_token', labelEn: 'Verify Google OAuth cloud permissions', labelHi: 'Google OAuth क्लाउड अनुमति की जाँच' },
-  { id: 'creating_project', labelEn: 'Create personal project (study-vault-<uid>)', labelHi: 'व्यक्तिगत प्रोजेक्ट (study-vault-<uid>) बनाना' },
-  { id: 'enabling_firebase', labelEn: 'Enable Firebase Management services', labelHi: 'Firebase सेवाएँ सक्रिय करना' },
-  { id: 'registering_webapp', labelEn: 'Register Web App & fetch multi-device keys', labelHi: 'वेब ऐप पंजीकरण व मल्टी-डिवाइस कुंजी' },
-  { id: 'creating_firestore', labelEn: 'Provision Cloud Firestore in Mumbai (asia-south1)', labelHi: 'मुंबई (asia-south1) में Cloud Firestore बनाना' },
-  { id: 'deploying_rules', labelEn: 'Deploy Owner + Admin + Topper Public Notes rules', labelHi: 'सुरक्षा नियम तैनात करना' },
-  { id: 'saving_config', labelEn: 'Save vault pointer to Master Directory', labelHi: 'मास्टर डायरेक्टरी से वॉल्ट लिंक करना' },
-];
-
-export function renderByobOnboardingModalHtml(ctx: FirebaseUiContext): string {
-  if (!ctx.byobModalOpen) return '';
-  const prog = ctx.byobProgress;
-  const out = ctx.byobOutcome;
-  const pct = out ? 100 : (prog?.percent ?? 12);
-  const currentIdx = prog ? BYOB_STAGE_ORDER.findIndex((s) => s.id === prog.stage) : 0;
-  const isDone = Boolean(out);
-  const isSuccess = Boolean(out?.ok);
-
-  return `
-    <div class="modal-backdrop open no-print" id="byobModalBackdrop">
-      <div class="modal-card fb-byob-modal" role="dialog" aria-modal="true" aria-label="${escHtml(t(ctx.isEn, 'Setting up your personal cloud study vault', 'पर्सनल क्लाउड स्टडी वॉल्ट सेटअप'))}">
-        <div class="fb-byob-header">
-          <div class="fb-byob-ico">${isDone ? (isSuccess ? '☁️' : '🔒') : '⚡'}</div>
-          <div>
-            <h3 style="margin:0;font-size:16px;font-weight:900;">
-              ${
-                !isDone
-                  ? escHtml(t(ctx.isEn, 'Setting up your personal cloud study vault...', 'आपका पर्सनल क्लाउड स्टडी वॉल्ट बन रहा है...'))
-                  : isSuccess
-                    ? escHtml(t(ctx.isEn, 'Personal Cloud Study Vault Ready!', 'पर्सनल क्लाउड स्टडी वॉल्ट तैयार है!'))
-                    : escHtml(t(ctx.isEn, 'Encrypted Local Vault Activated', 'एन्क्रिप्टेड लोकल वॉल्ट सक्रिय'))
-              }
-            </h3>
-            <p style="margin:3px 0 0;font-size:11.8px;color:var(--muted);">
-              ${escHtml(
-                out
-                  ? t(ctx.isEn, out.userMessageEn, out.userMessageHi)
-                  : prog
-                    ? t(ctx.isEn, prog.labelEn, prog.labelHi)
-                    : t(ctx.isEn, 'Zero-server-cost BYOB architecture — your study history lives in your own Google Cloud account.', 'ज़ीरो-सर्वर-कॉस्ट BYOB आर्किटेक्चर — आपका डेटा आपके अपने Google खाते में सुरक्षित रहता है।'),
-              )}
-            </p>
-          </div>
-        </div>
-
-        <div class="fb-byob-bar-wrap">
-          <div class="fb-road-track" style="height:10px;">
-            <div class="fb-road-fill ${isDone && !isSuccess ? 'fallback' : ''}" style="width:${pct}%;"></div>
-          </div>
-          <span class="fb-byob-pct">${pct}%</span>
-        </div>
-
-        <div class="fb-byob-steps">
-          ${BYOB_STAGE_ORDER.map((step, idx) => {
-            const done = isSuccess || (currentIdx > idx && !out);
-            const active = !isDone && currentIdx === idx;
-            const icon = done ? '✓' : active ? '◌' : out && !isSuccess ? '•' : '○';
-            return `
-              <div class="fb-byob-step ${done ? 'done' : active ? 'active' : ''}">
-                <span class="fb-byob-step-ico">${icon}</span>
-                <span>${escHtml(t(ctx.isEn, step.labelEn, step.labelHi))}</span>
-              </div>
-            `;
-          }).join('')}
-        </div>
-
-        ${
-          isDone
-            ? `
-          <div class="fb-byob-footer">
-            ${
-              !isSuccess
-                ? `<div class="fb-byob-fallback-note">🛡️ ${escHtml(t(ctx.isEn, 'Your study progress is AES-GCM encrypted locally with 1-click JSON Export/Import backup. You can retry cloud provisioning or link an existing Firebase project anytime in Settings.', 'आपकी पढ़ाई की प्रगति AES-GCM एन्क्रिप्टेड है और JSON बैकअप उपलब्ध है। सेटिंग्स से कभी भी क्लाउड वॉल्ट जोड़ सकते हैं।'))}</div>`
-                : `<div class="fb-byob-success-note">✅ ${escHtml(t(ctx.isEn, `Project ${out?.projectId || ''} is synced live across Web, Android APK & AI Studio Preview.`, `प्रोजेक्ट ${out?.projectId || ''} वेब व Android APK पर रीयलटाइम सिंक है।`))}</div>`
-            }
-            <button type="button" class="btn btn-primary" id="btnCloseByobModal" style="width:100%;">
-              ${escHtml(t(ctx.isEn, 'Continue to Study Studio →', 'अध्ययन स्टूडियो में जाएँ →'))}
-            </button>
-          </div>
-        `
-            : `
-          <div style="display:flex;justify-content:flex-end;margin-top:10px;">
-            <button type="button" class="btn btn-sm" id="btnSkipByobToLocal">${escHtml(t(ctx.isEn, 'Use Local Vault for Now', 'अभी लोकल वॉल्ट उपयोग करें'))}</button>
-          </div>
-        `
-        }
-      </div>
-    </div>
-  `;
 }
 
 export function renderTopperLoungeModalHtml(ctx: FirebaseUiContext): string {
@@ -188,36 +96,57 @@ export function renderTopperLoungeModalHtml(ctx: FirebaseUiContext): string {
 
           ${
             ctx.topperTab === 'leaderboard'
-              ? `
-            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
-              <span style="font-size:12px;font-weight:700;color:var(--muted);">${escHtml(t(ctx.isEn, 'Verified Gold Toppers across India (Zero-PII Showcase)', 'भारत भर के वेरिफ़ाइड गोल्ड टॉपर्स'))}</span>
+              ? (() => {
+                  const lb = ctx.leaderboardConfig || {
+                    enabled: true,
+                    allowGuestView: true,
+                    showRank: true,
+                    showScore: true,
+                    showLocation: true,
+                    showStreak: true,
+                    showNotesButton: true,
+                    maxEntries: 25,
+                    headline: 'Verified Gold Toppers across India (Zero-PII Showcase)',
+                  };
+                  if (!lb.enabled) {
+                    return `<div class="fb-empty-box">${escHtml(t(ctx.isEn, 'Leaderboard is currently hidden by the Administrator.', 'लीडरबोर्ड अभी एडमिन द्वारा छिपाया गया है।'))}</div>`;
+                  }
+                  const rows = ctx.topperLeaderboard.slice(0, lb.maxEntries || 25);
+                  return `
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;gap:8px;flex-wrap:wrap;">
+              <span style="font-size:12px;font-weight:700;color:var(--muted);">${escHtml(lb.headline || t(ctx.isEn, 'Verified Gold Toppers across India (Zero-PII Showcase)', 'भारत भर के वेरिफ़ाइड गोल्ड टॉपर्स'))}</span>
               <button type="button" class="btn btn-sm" id="btnRefreshTopperLb">🔄 ${escHtml(t(ctx.isEn, 'Refresh', 'रीफ़्रेश'))}</button>
             </div>
             ${
-              !p
+              !p && !lb.allowGuestView
                 ? `<div class="fb-empty-box">${escHtml(t(ctx.isEn, 'Sign in with Google to view the live All-India Topper Leaderboard.', 'लाइव ऑल-इंडिया टॉपर लीडरबोर्ड देखने के लिए Google से साइन इन करें।'))}</div>`
                 : ctx.topperLoading
                   ? `<div class="fb-empty-box">${escHtml(t(ctx.isEn, 'Loading verified toppers...', 'वेरिफ़ाइड टॉपर्स लोड हो रहे हैं...'))}</div>`
-                  : ctx.topperLeaderboard.length === 0
+                  : rows.length === 0
                     ? `<div class="fb-empty-box">${escHtml(t(ctx.isEn, 'No verified toppers listed yet. Reach 85%+ accuracy & 7-day streak or get promoted by Admin!', 'अभी कोई वेरिफ़ाइड टॉपर सूचीबद्ध नहीं है। 85%+ सटीकता व 7-दिन की स्ट्रीक हासिल करें!'))}</div>`
                     : `<div class="fb-table-list">
-                        ${ctx.topperLeaderboard
-                          .map(
-                            (tp, i) => `
+                        ${rows
+                          .map((tp, i) => {
+                            const metaParts: string[] = [];
+                            if (lb.showLocation) metaParts.push(`📍 ${escHtml(tp.district)}, ${escHtml(tp.state)}`);
+                            if (lb.showStreak) metaParts.push(`🔥 ${tp.streakDays}d`);
+                            if (lb.showScore) metaParts.push(`🎯 ${tp.avgScore}%`);
+                            return `
                           <div class="fb-topper-row">
-                            <div class="fb-topper-rank">${i === 0 ? '🥇' : i === 1 ? '🥈' : i === 2 ? '🥉' : `#${i + 1}`}</div>
+                            ${lb.showRank ? `<div class="fb-topper-rank">${i === 0 ? '🥇' : i === 1 ? '🥈' : i === 2 ? '🥉' : `#${i + 1}`}</div>` : ''}
                             <div style="min-width:0;flex:1;">
                               <div class="fb-topper-name">${escHtml(tp.name)} <span class="fb-gold-mini">🏅 Topper</span></div>
-                              <div class="fb-topper-meta">📍 ${escHtml(tp.district)}, ${escHtml(tp.state)} · 🔥 ${tp.streakDays}d · 🎯 ${tp.avgScore}%</div>
+                              ${metaParts.length ? `<div class="fb-topper-meta">${metaParts.join(' · ')}</div>` : ''}
                             </div>
-                            <button type="button" class="btn btn-sm" data-read-topper-notes="${escHtml(tp.uid)}">📖 ${escHtml(t(ctx.isEn, `Notes (${tp.notesCount})`, `नोट्स (${tp.notesCount})`))}</button>
+                            ${lb.showNotesButton ? `<button type="button" class="btn btn-sm" data-read-topper-notes="${escHtml(tp.uid)}">📖 ${escHtml(t(ctx.isEn, `Notes (${tp.notesCount})`, `नोट्स (${tp.notesCount})`))}</button>` : ''}
                           </div>
-                        `,
-                          )
+                        `;
+                          })
                           .join('')}
                       </div>`
             }
-          `
+          `;
+                })()
               : ctx.topperTab === 'hard_mock'
                 ? `
             <div class="fb-hard-mock-intro">
@@ -470,6 +399,9 @@ export function renderAdminDashboardModalHtml(ctx: FirebaseUiContext): string {
             <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'features' ? 'active' : ''}" data-admin-tab="features">
               🎛️ ${escHtml(t(ctx.isEn, 'Feature Controls', 'फ़ीचर नियंत्रण'))}
             </button>
+            <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'leaderboard' ? 'active' : ''}" data-admin-tab="leaderboard">
+              🏆 ${escHtml(t(ctx.isEn, 'Leaderboard Controls', 'लीडरबोर्ड नियंत्रण'))}
+            </button>
             <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'megatest' ? 'active' : ''}" data-admin-tab="megatest">
               🧪 ${escHtml(t(ctx.isEn, 'Mega Test Configurator', 'मेगा टेस्ट कॉन्फ़िगरेटर'))}
             </button>
@@ -498,10 +430,15 @@ export function renderAdminDashboardModalHtml(ctx: FirebaseUiContext): string {
             <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'teamrooms' ? 'active' : ''}" data-admin-tab="teamrooms">
               👥 ${escHtml(t(ctx.isEn, 'Team Test Rooms', 'टीम टेस्ट रूम्स'))}
             </button>
+            <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'contentcdn' ? 'active' : ''}" data-admin-tab="contentcdn">
+              ☁️ ${escHtml(t(ctx.isEn, 'Cloudflare R2 & CDN', 'Cloudflare R2 व CDN'))}
+            </button>
           </div>
 
           ${
-            ctx.adminTab === 'teamrooms'
+            ctx.adminTab === 'contentcdn'
+              ? renderAdminContentCdnPanelHtml(ctx)
+              : ctx.adminTab === 'teamrooms'
               ? renderAdminTeamRoomsPanelHtml(ctx)
               : ctx.adminTab === 'crashes'
               ? renderAdminCrashReportsPanelHtml(ctx)
@@ -509,6 +446,8 @@ export function renderAdminDashboardModalHtml(ctx: FirebaseUiContext): string {
                 ? renderAdminQuestionsPanelHtml(ctx)
                 : ctx.adminTab === 'features'
                   ? renderAdminFeaturesPanelHtml(ctx)
+                  : ctx.adminTab === 'leaderboard'
+                    ? renderAdminLeaderboardPanelHtml(ctx)
                   : ctx.adminTab === 'megatest'
                   ? renderAdminMegaTestPanelHtml(ctx)
                   : ctx.adminTab === 'alerts'
@@ -573,12 +512,12 @@ export function renderAdminDashboardModalHtml(ctx: FirebaseUiContext): string {
                             <td>
                               <strong>${escHtml(u.name)}</strong>
                               <div class="fb-cell-sub">${escHtml(u.email)}</div>
-                              <div class="fb-cell-sub">${u.storageMode === 'personal_firebase' ? '✓ Cloud vault' : '🔒 Local only'} · ${u.diagnosticConsent ? '🔓 Support consent ON' : '🕵️ Anonymized'}</div>
+                              <div class="fb-cell-sub">${u.storageMode === 'cloud_sync' || u.storageMode === 'personal_firebase' ? '✓ Cloud sync' : '🔒 Local only'} · ${u.diagnosticConsent ? '🔓 Support consent ON' : '🕵️ Anonymized'}</div>
                               <div class="fb-cell-sub">📍 ${escHtml(u.district)}, ${escHtml(u.state)}</div>
                             </td>
                             <td>
-                              <span class="fb-vault-tag ${u.storageMode === 'personal_firebase' ? 'cloud' : 'local'}">
-                                ${u.storageMode === 'personal_firebase' ? `☁️ ${escHtml(u.vaultProjectId || u.personalFirebaseConfig?.projectId || 'BYOB')}` : '🔒 Local'}
+                              <span class="fb-vault-tag ${u.storageMode === 'cloud_sync' || u.storageMode === 'personal_firebase' ? 'cloud' : 'local'}">
+                                ${u.storageMode === 'cloud_sync' || u.storageMode === 'personal_firebase' ? '☁️ Cloud Sync' : '🔒 Local'}
                               </span>
                             </td>
                             <td>
@@ -1339,6 +1278,74 @@ function renderAdminCloudOtpPanelHtml(ctx: FirebaseUiContext): string {
   `;
 }
 
+function renderAdminContentCdnPanelHtml(ctx: FirebaseUiContext): string {
+  const cfg = ctx.contentCdnConfig || DEFAULT_CONTENT_CDN_CONFIG;
+  return `
+    <div class="fb-modal-body">
+      <div class="fb-admin-subcard">
+        <div class="fb-admin-subhead">
+          <div>
+            <h4 style="margin:0;">☁️ ${escHtml(t(ctx.isEn, 'Cloudflare R2 & Content CDN Manager', 'Cloudflare R2 व कंटेंट CDN मैनेजर'))}</h4>
+            <p class="fb-cell-sub" style="margin:4px 0 0;">
+              ${escHtml(t(ctx.isEn, 'All heavy NCERT PDFs, chapter JSON notes, MCQ question banks, and OTA bundles are delivered on-demand from Cloudflare Edge (stored in app_config/content_cdn) so the core APK stays under 5 MB.', 'सभी भारी NCERT PDF, अध्याय नोट्स, प्रश्न बैंक व OTA बंडल Cloudflare Edge से ऑन-डिमांड लोड होते हैं ताकि ऐप 5 MB से कम रहे।'))}
+            </p>
+          </div>
+          <span class="ai-model-status-pill ${cfg.enableEdgeCache ? 'active' : ''}">${cfg.enableEdgeCache ? 'EDGE CDN ON' : 'LOCAL ONLY'}</span>
+        </div>
+
+        <div class="settings-grid-2" style="margin-top:10px;">
+          <label style="display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:700;">
+            <span>${escHtml(t(ctx.isEn, 'Cloudflare Worker API Endpoint', 'Cloudflare Worker API एंडपॉइंट'))}</span>
+            <input type="url" id="inpCdnWorkerUrl" class="fb-input" value="${escHtml(cfg.workerApiUrl)}" placeholder="https://abhyasos.dpdns.org/api/content" />
+          </label>
+          <label style="display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:700;">
+            <span>${escHtml(t(ctx.isEn, 'R2 Bucket Public URL', 'R2 बकेट पब्लिक URL'))}</span>
+            <input type="url" id="inpCdnR2Url" class="fb-input" value="${escHtml(cfg.r2PublicUrl)}" placeholder="https://abhyasos.dpdns.org/r2" />
+          </label>
+          <label style="display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:700;">
+            <span>${escHtml(t(ctx.isEn, 'Offline Cache TTL (Hours)', 'ऑफ़लाइन कैश TTL (घंटे)'))}</span>
+            <input type="number" id="inpCdnCacheTtl" class="fb-input" min="1" max="720" value="${escHtml(String(cfg.cacheTtlHours))}" />
+          </label>
+        </div>
+
+        <label style="display:flex;align-items:center;gap:8px;margin-top:10px;font-size:12px;font-weight:700;cursor:pointer;">
+          <input type="checkbox" id="chkCdnEnabled" ${cfg.enableEdgeCache ? 'checked' : ''} />
+          <span>${escHtml(t(ctx.isEn, 'Enable Cloudflare Edge Content Delivery (IndexedDB + CacheStorage)', 'Cloudflare Edge कंटेंट डिलीवरी चालू करें'))}</span>
+        </label>
+
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;align-items:center;">
+          <button type="button" class="btn btn-primary btn-sm" id="btnSaveContentCdnConfig" ${ctx.contentCdnBusy ? 'disabled' : ''}>💾 ${escHtml(t(ctx.isEn, 'Save to app_config/content_cdn', 'CDN कॉन्फ़िग सहेजें'))}</button>
+          <button type="button" class="btn btn-sm" id="btnTestContentCdnHealth" ${ctx.contentCdnBusy ? 'disabled' : ''}>🩺 ${escHtml(t(ctx.isEn, 'Test Worker & R2 Health', 'Worker व R2 जाँचें'))}</button>
+          <button type="button" class="btn btn-sm" id="btnClearLocalEdgeCache">🧹 ${escHtml(t(ctx.isEn, 'Clear Local Edge Cache', 'लोकल एज कैश साफ़ करें'))}</button>
+        </div>
+        ${ctx.contentCdnHealth ? `<div class="fb-cell-sub" style="margin-top:6px;">${escHtml(ctx.contentCdnHealth)}</div>` : ''}
+      </div>
+
+      <div class="fb-admin-subcard" style="margin-top:12px;">
+        <h4 style="margin:0 0 6px;">🚀 ${escHtml(t(ctx.isEn, 'Publish / Sync PDF or Question Bank JSON to R2', 'R2 पर नया PDF या प्रश्न बैंक JSON पब्लिश करें'))}</h4>
+        <div class="settings-grid-2">
+          <label style="display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:700;">
+            <span>${escHtml(t(ctx.isEn, 'Target R2 Object Key', 'टारगेट R2 ऑब्जेक्ट की'))}</span>
+            <input type="text" id="inpCdnPublishKey" class="fb-input" placeholder="notes_data/practice_bank/physics.json" />
+          </label>
+          <label style="display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:700;">
+            <span>${escHtml(t(ctx.isEn, 'Select PDF or JSON File', 'PDF या JSON फ़ाइल चुनें'))}</span>
+            <input type="file" id="fileCdnPublishAsset" accept=".json,.pdf,application/json,application/pdf" class="fb-input" />
+          </label>
+        </div>
+        <label style="display:flex;align-items:center;gap:8px;margin-top:8px;font-size:12px;cursor:pointer;">
+          <input type="checkbox" id="chkCdnBumpVersion" checked />
+          <span>${escHtml(t(ctx.isEn, 'Auto-bump contentVersion in app_config/content_cdn after publish', 'पब्लिश के बाद contentVersion स्वतः अपडेट करें'))}</span>
+        </label>
+        <div style="display:flex;gap:8px;align-items:center;margin-top:10px;">
+          <button type="button" class="btn btn-primary btn-sm" id="btnPublishContentToR2" ${ctx.contentCdnBusy ? 'disabled' : ''}>☁️ ${escHtml(t(ctx.isEn, 'Publish to Cloudflare R2', 'Cloudflare R2 पर पब्लिश करें'))}</button>
+        </div>
+        ${ctx.contentCdnStatus ? `<div style="margin-top:8px;font-size:12px;font-weight:700;color:var(--brand);" role="status">${escHtml(ctx.contentCdnStatus)}</div>` : ''}
+      </div>
+    </div>
+  `;
+}
+
 function renderAdminFirebaseStudioPanelHtml(ctx: FirebaseUiContext): string {
   return `
     <div class="fb-modal-body">
@@ -1506,7 +1513,7 @@ function renderStudentVaultInspectorPanelHtml(ctx: FirebaseUiContext): string {
 
           <div class="fb-inspector-summary">
             <div class="fb-inspector-kpi"><span>${escHtml(t(ctx.isEn, 'Student', 'छात्र'))}</span><strong>${escHtml(d.anonymized ? d.anonymizedLabel : d.student.name)}</strong><small>${escHtml(d.anonymized ? d.student.email : d.student.email)}</small></div>
-            <div class="fb-inspector-kpi"><span>${escHtml(t(ctx.isEn, 'Vault Source', 'वॉल्ट स्रोत'))}</span><strong>${d.source === 'personal_firebase' ? (d.anonymized ? '☁️ Redacted BYOB' : `☁️ ${escHtml(d.projectId || 'BYOB')}`) : '🔒 Local Fallback'}</strong><small>📍 ${escHtml(d.student.district)}</small></div>
+            <div class="fb-inspector-kpi"><span>${escHtml(t(ctx.isEn, 'Sync Source', 'सिंक स्रोत'))}</span><strong>${d.source === 'cloud_sync' || d.source === 'personal_firebase' ? (d.anonymized ? '☁️ Redacted Cloud' : '☁️ Central Cloud Sync') : '🔒 Local Fallback'}</strong><small>📍 ${escHtml(d.student.district)}</small></div>
             <div class="fb-inspector-kpi"><span>${escHtml(t(ctx.isEn, 'Avg Score', 'औसत स्कोर'))}</span><strong>${d.avgScorePct}%</strong><small>🔥 ${d.streakDays}d streak</small></div>
             <div class="fb-inspector-kpi"><span>${escHtml(t(ctx.isEn, 'Chapters Done', 'पूर्ण अध्याय'))}</span><strong>${d.completedChaptersCount}</strong><small>${d.testsCompletedCount} ${escHtml(t(ctx.isEn, 'Tests synced', 'टेस्ट सिंक'))} · 🔖 ${d.bookmarksCount}</small></div>
           </div>
@@ -1573,3 +1580,48 @@ function renderStudentVaultInspectorPanelHtml(ctx: FirebaseUiContext): string {
   `;
 }
 
+
+function renderAdminLeaderboardPanelHtml(ctx: FirebaseUiContext): string {
+  const lb = ctx.leaderboardConfig || {
+    enabled: true,
+    allowGuestView: true,
+    showRank: true,
+    showScore: true,
+    showLocation: true,
+    showStreak: true,
+    showNotesButton: true,
+    maxEntries: 25,
+    headline: 'Verified Gold Toppers across India (Zero-PII Showcase)',
+  };
+  return `
+    <div class="fb-admin-card">
+      <div class="fb-admin-card-head">
+        <strong>🏆 ${escHtml(t(ctx.isEn, 'Public Leaderboard Display Controls', 'पब्लिक लीडरबोर्ड डिस्प्ले नियंत्रण'))}</strong>
+        <span style="font-size:11.5px;color:var(--muted);">${escHtml(t(ctx.isEn, 'Control what students & guests see on the Leaderboard without login (app_config/leaderboard_config).', 'बिना लॉगिन के लीडरबोर्ड पर क्या-क्या दिखे, यहाँ से नियंत्रित करें।'))}</span>
+      </div>
+      ${ctx.leaderboardAdminStatus ? `<div class="settings-toast" style="margin-bottom:10px;">${escHtml(ctx.leaderboardAdminStatus)}</div>` : ''}
+      <div class="fb-admin-form-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-bottom:12px;">
+        <label class="fb-check-row"><input type="checkbox" id="chkLbEnabled" ${lb.enabled ? 'checked' : ''} /> <span>${escHtml(t(ctx.isEn, 'Enable Leaderboard Section', 'लीडरबोर्ड सेक्शन चालू रखें'))}</span></label>
+        <label class="fb-check-row"><input type="checkbox" id="chkLbGuestView" ${lb.allowGuestView ? 'checked' : ''} /> <span>${escHtml(t(ctx.isEn, 'Allow Viewing Without Login (Guest)', 'बिना लॉगिन (Guest) देखने की अनुमति दें'))}</span></label>
+        <label class="fb-check-row"><input type="checkbox" id="chkLbShowRank" ${lb.showRank ? 'checked' : ''} /> <span>${escHtml(t(ctx.isEn, 'Show Rank Badge (🥇 / #N)', 'रैंक बैज दिखाएँ (🥇 / #N)'))}</span></label>
+        <label class="fb-check-row"><input type="checkbox" id="chkLbShowScore" ${lb.showScore ? 'checked' : ''} /> <span>${escHtml(t(ctx.isEn, 'Show Accuracy / Score (%)', 'सटीकता / स्कोर (%) दिखाएँ'))}</span></label>
+        <label class="fb-check-row"><input type="checkbox" id="chkLbShowLocation" ${lb.showLocation ? 'checked' : ''} /> <span>${escHtml(t(ctx.isEn, 'Show District & State', 'ज़िला व राज्य दिखाएँ'))}</span></label>
+        <label class="fb-check-row"><input type="checkbox" id="chkLbShowStreak" ${lb.showStreak ? 'checked' : ''} /> <span>${escHtml(t(ctx.isEn, 'Show Study Streak (🔥)', 'स्टडी स्ट्रीक (🔥) दिखाएँ'))}</span></label>
+        <label class="fb-check-row"><input type="checkbox" id="chkLbShowNotesBtn" ${lb.showNotesButton ? 'checked' : ''} /> <span>${escHtml(t(ctx.isEn, 'Show Topper Notes Button', 'टॉपर नोट्स बटन दिखाएँ'))}</span></label>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 160px;gap:10px;margin-bottom:12px;">
+        <div>
+          <label style="display:block;font-size:11.5px;font-weight:700;color:var(--muted);margin-bottom:4px;">${escHtml(t(ctx.isEn, 'Leaderboard Headline', 'लीडरबोर्ड शीर्षक'))}</label>
+          <input type="text" id="inpLbHeadline" maxlength="120" value="${escHtml(lb.headline)}" style="width:100%;min-height:38px;padding:6px 10px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);" />
+        </div>
+        <div>
+          <label style="display:block;font-size:11.5px;font-weight:700;color:var(--muted);margin-bottom:4px;">${escHtml(t(ctx.isEn, 'Max Visible Entries', 'अधिकतम प्रविष्टियाँ'))}</label>
+          <select id="selLbMaxEntries" style="width:100%;min-height:38px;padding:6px 10px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);">
+            ${[5, 10, 25, 50].map((n) => `<option value="${n}" ${lb.maxEntries === n ? 'selected' : ''}>Top ${n}</option>`).join('')}
+          </select>
+        </div>
+      </div>
+      <button type="button" class="btn btn-primary" id="btnSaveLbConfig">💾 ${escHtml(t(ctx.isEn, 'Save Leaderboard Controls', 'लीडरबोर्ड नियंत्रण सेव करें'))}</button>
+    </div>
+  `;
+}

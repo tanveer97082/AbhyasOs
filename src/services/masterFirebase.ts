@@ -4,6 +4,10 @@ import {
   getAuth,
   GoogleAuthProvider,
   signInWithPopup,
+  signInWithEmailAndPassword,
+  createUserWithEmailAndPassword,
+  sendPasswordResetEmail,
+  updateProfile,
   signOut,
   onAuthStateChanged,
   type Auth,
@@ -36,7 +40,7 @@ import provisionedAppletConfig from '../../firebase-applet-config.json';
 import type { QuestionReport, TeamRoom } from '../utils/examPackUiShared';
 
 export type UserRole = 'admin' | 'mentor' | 'topper' | 'student' | 'tester' | 'tutor';
-export type StorageMode = 'personal_firebase' | 'local_fallback';
+export type StorageMode = 'personal_firebase' | 'local_fallback' | 'cloud_sync';
 
 export interface PersonalFirebaseConfig {
   apiKey: string;
@@ -53,6 +57,15 @@ export interface TopperStats {
   badgeUnlocked: boolean;
 }
 
+export interface CompactTestScoreEntry {
+  id: string;
+  subject: string;
+  score: number;
+  total: number;
+  pct: number;
+  date: string;
+}
+
 export interface MasterUserProfile {
   uid: string;
   email: string;
@@ -60,6 +73,16 @@ export interface MasterUserProfile {
   district: string;
   state: string;
   role: UserRole;
+  medium?: string;
+  board?: string;
+  class?: string;
+  examTrack?: string;
+  completedChapters?: string[];
+  xp?: number;
+  streak?: number;
+  dailyGoal?: number;
+  recentTestScores?: CompactTestScoreEntry[];
+  bookmarks?: string[];
   personalFirebaseConfig: PersonalFirebaseConfig | null;
   vaultProjectId?: string | null;
   storageMode: StorageMode;
@@ -389,14 +412,10 @@ function authErrorIsRetryable(code: string): boolean {
   );
 }
 
-function buildProvider(includeCloudScopes: boolean): GoogleAuthProvider {
+function buildProvider(): GoogleAuthProvider {
   const provider = new GoogleAuthProvider();
   provider.addScope('email');
   provider.addScope('profile');
-  if (includeCloudScopes) {
-    provider.addScope('https://www.googleapis.com/auth/cloud-platform');
-    provider.addScope('https://www.googleapis.com/auth/firebase');
-  }
   provider.setCustomParameters({
     prompt: 'select_account',
   });
@@ -420,23 +439,16 @@ export async function signInWithGoogleMaster(options?: {
     throw new Error('Master Firebase is not configured. Check firebase-applet-config.json.');
   }
 
-  const wantCloudScopes = options?.requestByobScopes !== false;
   let credResult;
-  let hasCloudProvisionScope = wantCloudScopes;
   const webView = isAndroidWebViewEnv();
 
   try {
     if (webView) {
-      // signInWithPopup is not supported in an Android WebView. The master session
-      // is completed by the native GoogleSignIn bridge (main.ts) outside Firebase JS
-      // web auth; surface a clear, actionable error so the caller can fall back to
-      // Encrypted Local Vault instead of crashing with an obscure rejection.
       throw new Error('auth/operation-not-supported-in-this-environment');
     }
-    credResult = await signInWithPopup(masterAuth, buildProvider(wantCloudScopes));
+    credResult = await signInWithPopup(masterAuth, buildProvider());
   } catch (err) {
     const code = (err as { code?: string })?.code || '';
-    // User cancelled / block — never retry; surface the rejection as-is.
     if (
       code === 'auth/popup-closed-by-user' ||
       code === 'auth/cancelled-popup-request' ||
@@ -444,30 +456,22 @@ export async function signInWithGoogleMaster(options?: {
     ) {
       throw err;
     }
-    // OAuth consent / scope failure: retry once with basic profile+email scopes only.
-    if (
-      wantCloudScopes &&
-      !authErrorIsRetryable(code) &&
-      code !== 'auth/account-exists-with-different-credential' &&
-      code !== 'auth/requires-recent-login'
-    ) {
-      hasCloudProvisionScope = false;
-      credResult = await signInWithPopup(masterAuth, buildProvider(false));
-    } else if (code === 'auth/account-exists-with-different-credential') {
+    if (code === 'auth/account-exists-with-different-credential') {
       throw new Error(
         'This Google account is already linked to a different sign-in method. Please sign in with that method instead, or contact your admin.',
       );
-    } else if (code === 'auth/requires-recent-login') {
+    }
+    if (code === 'auth/requires-recent-login') {
       throw new Error(
         'Google requires you to re-sign in for security. Please try signing in again.',
       );
-    } else if (authErrorIsRetryable(code) || webView) {
-      throw new Error(
-        `Google sign-in is not available in this environment (${code || 'unknown'}). You can continue with Encrypted Local Vault.`,
-      );
-    } else {
-      throw err;
     }
+    if (authErrorIsRetryable(code) || webView) {
+      throw new Error(
+        `Google sign-in is not available in this environment (${code || 'unknown'}). Use Email/Password sign-in or continue offline.`,
+      );
+    }
+    throw err;
   }
 
   const oauthCred = GoogleAuthProvider.credentialFromResult(credResult);
@@ -479,17 +483,80 @@ export async function signInWithGoogleMaster(options?: {
     state: options?.state,
   });
 
-  const isFirstTimeSetup =
-    createdNew ||
-    (!profile.personalFirebaseConfig && profile.storageMode !== 'personal_firebase');
-
   return {
     user,
     profile,
     oauthAccessToken,
-    hasCloudProvisionScope: Boolean(hasCloudProvisionScope && oauthAccessToken),
-    isFirstTimeSetup,
+    hasCloudProvisionScope: false,
+    isFirstTimeSetup: createdNew,
   };
+}
+
+export async function signInWithEmailMaster(params: {
+  email: string;
+  password: string;
+  district?: string;
+  state?: string;
+}): Promise<MasterSignInResult> {
+  if (!masterAuth || !masterDb) {
+    throw new Error('Master Firebase is not configured. Check firebase-applet-config.json.');
+  }
+  const credResult = await signInWithEmailAndPassword(
+    masterAuth,
+    params.email.trim(),
+    params.password,
+  );
+  const { profile, createdNew } = await ensureMasterUserProfile(credResult.user, {
+    district: params.district,
+    state: params.state,
+  });
+  return {
+    user: credResult.user,
+    profile,
+    oauthAccessToken: null,
+    hasCloudProvisionScope: false,
+    isFirstTimeSetup: createdNew,
+  };
+}
+
+export async function signUpWithEmailMaster(params: {
+  email: string;
+  password: string;
+  displayName?: string;
+  district?: string;
+  state?: string;
+}): Promise<MasterSignInResult> {
+  if (!masterAuth || !masterDb) {
+    throw new Error('Master Firebase is not configured. Check firebase-applet-config.json.');
+  }
+  const credResult = await createUserWithEmailAndPassword(
+    masterAuth,
+    params.email.trim(),
+    params.password,
+  );
+  if (params.displayName?.trim()) {
+    await updateProfile(credResult.user, {
+      displayName: params.displayName.trim().slice(0, 64),
+    }).catch(() => undefined);
+  }
+  const { profile, createdNew } = await ensureMasterUserProfile(credResult.user, {
+    district: params.district,
+    state: params.state,
+  });
+  return {
+    user: credResult.user,
+    profile,
+    oauthAccessToken: null,
+    hasCloudProvisionScope: false,
+    isFirstTimeSetup: createdNew,
+  };
+}
+
+export async function sendPasswordResetMaster(email: string): Promise<void> {
+  if (!masterAuth) {
+    throw new Error('Master Firebase Auth is unavailable.');
+  }
+  await sendPasswordResetEmail(masterAuth, email.trim());
 }
 
 const CACHED_PROFILE_KEY = 'abhyasos.cachedMasterProfile.v1';
@@ -640,6 +707,16 @@ export async function ensureMasterUserProfile(
       district: typeof d.district === 'string' && d.district.trim() ? d.district : (defaults?.district || 'Patna').slice(0, 48),
       state: typeof d.state === 'string' && d.state.trim() ? d.state : (defaults?.state || 'Bihar').slice(0, 48),
       role: resolvedRole,
+      medium: typeof d.medium === 'string' ? d.medium : undefined,
+      board: typeof d.board === 'string' ? d.board : undefined,
+      class: typeof d.class === 'string' ? d.class : undefined,
+      examTrack: typeof d.examTrack === 'string' ? d.examTrack : undefined,
+      completedChapters: Array.isArray(d.completedChapters) ? (d.completedChapters as string[]) : undefined,
+      xp: typeof d.xp === 'number' ? d.xp : undefined,
+      streak: typeof d.streak === 'number' ? d.streak : undefined,
+      dailyGoal: typeof d.dailyGoal === 'number' ? d.dailyGoal : undefined,
+      recentTestScores: Array.isArray(d.recentTestScores) ? (d.recentTestScores as CompactTestScoreEntry[]) : undefined,
+      bookmarks: Array.isArray(d.bookmarks) ? (d.bookmarks as string[]) : undefined,
       personalFirebaseConfig: isValidPersonalConfig(d.personalFirebaseConfig)
         ? sanitizePersonalConfig(d.personalFirebaseConfig)
         : null,
@@ -692,7 +769,7 @@ export async function ensureMasterUserProfile(
   };
 
   try {
-    await setDoc(ref, newDoc);
+    await setDoc(ref, newDoc, { merge: true });
   } catch (err) {
     if (!user.emailVerified && isPermissionDeniedError(err)) {
       const fallback = buildUnverifiedFallbackProfile(user, defaults);
@@ -838,6 +915,171 @@ export async function updateMasterUserLocation(
   } catch {
     // non-fatal
   }
+}
+
+export interface LightweightProgressPatch {
+  name?: string;
+  medium?: string;
+  board?: string;
+  class?: string;
+  examTrack?: string;
+  completedChapters?: string[];
+  xp?: number;
+  streak?: number;
+  dailyGoal?: number;
+  recentTestScores?: CompactTestScoreEntry[];
+  bookmarks?: string[];
+}
+
+const PROGRESS_QUEUE_KEY_PREFIX = 'abhyasos_progress_sync_queue_v1_';
+const progressDebounceTimers = new Map<string, number>();
+
+function readQueuedProgress(uid: string): LightweightProgressPatch | null {
+  try {
+    const raw = localStorage.getItem(`${PROGRESS_QUEUE_KEY_PREFIX}${uid}`);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw) as LightweightProgressPatch;
+    return parsed && typeof parsed === 'object' ? parsed : null;
+  } catch {
+    return null;
+  }
+}
+
+function writeQueuedProgress(uid: string, patch: LightweightProgressPatch | null): void {
+  try {
+    const key = `${PROGRESS_QUEUE_KEY_PREFIX}${uid}`;
+    if (!patch || Object.keys(patch).length === 0) {
+      localStorage.removeItem(key);
+    } else {
+      localStorage.setItem(key, JSON.stringify(patch));
+    }
+  } catch {
+    // ignore storage quota errors
+  }
+}
+
+function sanitizeProgressPatch(patch: LightweightProgressPatch): Record<string, unknown> {
+  const out: Record<string, unknown> = {};
+  if (typeof patch.name === 'string' && patch.name.trim()) out.name = patch.name.trim().slice(0, 64);
+  if (typeof patch.medium === 'string' && patch.medium.trim()) out.medium = patch.medium.trim().slice(0, 24);
+  if (typeof patch.board === 'string' && patch.board.trim()) out.board = patch.board.trim().slice(0, 32);
+  if (typeof patch.class === 'string' && patch.class.trim()) out.class = patch.class.trim().slice(0, 24);
+  if (typeof patch.examTrack === 'string' && patch.examTrack.trim()) out.examTrack = patch.examTrack.trim().slice(0, 48);
+  if (Array.isArray(patch.completedChapters)) {
+    out.completedChapters = patch.completedChapters.slice(0, 500).map((c) => String(c).slice(0, 48));
+  }
+  if (typeof patch.xp === 'number' && Number.isFinite(patch.xp)) {
+    out.xp = Math.max(0, Math.min(10000000, Math.round(patch.xp)));
+  }
+  if (typeof patch.streak === 'number' && Number.isFinite(patch.streak)) {
+    out.streak = Math.max(0, Math.min(3650, Math.round(patch.streak)));
+  }
+  if (typeof patch.dailyGoal === 'number' && Number.isFinite(patch.dailyGoal)) {
+    out.dailyGoal = Math.max(1, Math.min(500, Math.round(patch.dailyGoal)));
+  }
+  if (Array.isArray(patch.recentTestScores)) {
+    out.recentTestScores = patch.recentTestScores.slice(0, 50).map((s) => ({
+      id: String(s.id || '').slice(0, 48),
+      subject: String(s.subject || '').slice(0, 32),
+      score: Number(s.score || 0),
+      total: Math.max(1, Number(s.total || 1)),
+      pct: Math.max(0, Math.min(100, Math.round(Number(s.pct || 0)))),
+      date: String(s.date || '').slice(0, 32),
+    }));
+  }
+  if (Array.isArray(patch.bookmarks)) {
+    out.bookmarks = patch.bookmarks.slice(0, 200).map((b) => String(b).slice(0, 80));
+  }
+  return out;
+}
+
+const progressFlushInFlight = new Map<string, Promise<boolean>>();
+
+export async function flushLightweightProgressSync(uid: string): Promise<boolean> {
+  if (!uid || !masterDb || !masterAuth?.currentUser || masterAuth.currentUser.uid !== uid) {
+    return false;
+  }
+  if (typeof navigator !== 'undefined' && navigator.onLine === false) {
+    return false;
+  }
+  const existingFlush = progressFlushInFlight.get(uid);
+  if (existingFlush) return existingFlush;
+
+  const work = (async (): Promise<boolean> => {
+    const queued = readQueuedProgress(uid);
+    if (!queued) return true;
+    const clean = sanitizeProgressPatch(queued);
+    if (Object.keys(clean).length === 0) {
+      writeQueuedProgress(uid, null);
+      return true;
+    }
+    const sentSnapshot = clean as Record<string, unknown>;
+    try {
+      await updateDoc(doc(masterDb!, 'users', uid), {
+        ...clean,
+        updatedAt: serverTimestamp(),
+      });
+      // Clear only keys that were not modified mid-flight.
+      const latest = readQueuedProgress(uid);
+      if (latest) {
+        const remaining: Record<string, unknown> = {};
+        for (const [k, v] of Object.entries(latest)) {
+          if (!(k in sentSnapshot) || JSON.stringify(v) !== JSON.stringify(sentSnapshot[k])) {
+            remaining[k] = v;
+          }
+        }
+        writeQueuedProgress(uid, Object.keys(remaining).length > 0 ? (remaining as LightweightProgressPatch) : null);
+      }
+      return true;
+    } catch (err) {
+      if (!masterAuth?.currentUser?.emailVerified && isPermissionDeniedError(err)) {
+        return false;
+      }
+      console.warn('Lightweight progress sync deferred to offline queue:', err);
+      return false;
+    }
+  })();
+
+  progressFlushInFlight.set(uid, work);
+  try {
+    return await work;
+  } finally {
+    progressFlushInFlight.delete(uid);
+  }
+}
+
+/**
+ * Debounced (2s) batch sync for lightweight Identity, Track, and Progress state
+ * into central Firestore users/{uid}, backed by a localStorage offline queue.
+ * Returns true if durably written to the offline queue.
+ */
+export function queueLightweightProgressSync(uid: string, patch: LightweightProgressPatch): boolean {
+  if (!uid) return false;
+  const existing = readQueuedProgress(uid) || {};
+  const merged: LightweightProgressPatch = { ...existing, ...patch };
+  try {
+    writeQueuedProgress(uid, merged);
+  } catch {
+    return false;
+  }
+
+  const prevTimer = progressDebounceTimers.get(uid);
+  if (prevTimer !== undefined) {
+    window.clearTimeout(prevTimer);
+  }
+  const timerId = window.setTimeout(() => {
+    progressDebounceTimers.delete(uid);
+    void flushLightweightProgressSync(uid);
+  }, 2000);
+  progressDebounceTimers.set(uid, timerId);
+  return true;
+}
+
+if (typeof window !== 'undefined') {
+  window.addEventListener('online', () => {
+    const uid = masterAuth?.currentUser?.uid;
+    if (uid) void flushLightweightProgressSync(uid);
+  });
 }
 
 export interface DualProgressRosterSummary {

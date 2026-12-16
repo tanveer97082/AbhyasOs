@@ -343,4 +343,114 @@ test.describe('AbhyasOS Browser Glitch & UI Verification', () => {
     const callsAfterStudentView = await page.evaluate(() => window.__roleChromeCalls);
     expect(callsAfterStudentView[callsAfterStudentView.length - 1]).toEqual(['student', false]);
   });
+
+  test('Web Dashboard Download Android App card renders GitHub release version+size and downloads mocked APK asset', async ({ page }) => {
+    const fakeApkUrl = 'https://github.com/tanveer97082/AbhyasOs/releases/download/v9.9.9/AbhyasOS-v9.9.9-release.apk';
+    await page.route('https://api.github.com/repos/tanveer97082/AbhyasOs/releases/latest', async (route) => {
+      await route.fulfill({
+        status: 200,
+        contentType: 'application/json',
+        body: JSON.stringify({
+          tag_name: 'v9.9.9',
+          name: 'AbhyasOS v9.9.9',
+          body: 'Mocked release notes',
+          published_at: '2026-12-16T00:00:00Z',
+          html_url: 'https://github.com/tanveer97082/AbhyasOs/releases/tag/v9.9.9',
+          assets: [
+            {
+              name: 'AbhyasOS-v9.9.9-release.apk',
+              size: 26214400,
+              browser_download_url: fakeApkUrl,
+            },
+          ],
+        }),
+      });
+    });
+
+    await page.addInitScript(() => {
+      localStorage.setItem('bseb_onboarding_done', '1');
+      window.__downloadedAnchors = [];
+      const origClick = HTMLAnchorElement.prototype.click;
+      HTMLAnchorElement.prototype.click = function () {
+        if (this.download && this.href) {
+          window.__downloadedAnchors.push({ href: this.href, download: this.download });
+          return;
+        }
+        return origClick.apply(this, arguments);
+      };
+    });
+
+    await page.goto('/', { waitUntil: 'domcontentloaded' });
+    const btn = page.locator('#btnWebDownloadApk');
+    await btn.waitFor({ state: 'visible', timeout: 15000 });
+    await expect(page.locator('text=v9.9.9')).toBeVisible({ timeout: 10000 });
+    await expect(btn).toContainText('25.0 MB', { timeout: 10000 });
+
+    await btn.click();
+    const downloads = await page.evaluate(() => window.__downloadedAnchors);
+    expect(downloads.length).toBeGreaterThanOrEqual(1);
+    expect(downloads[downloads.length - 1]).toEqual({
+      href: fakeApkUrl,
+      download: 'AbhyasOS-v9.9.9-release.apk',
+    });
+
+    const headerBtn = page.locator('#btnHeaderDownloadApk');
+    await headerBtn.waitFor({ state: 'visible', timeout: 5000 });
+    await headerBtn.click();
+    const downloadsAfterHeader = await page.evaluate(() => window.__downloadedAnchors);
+    expect(downloadsAfterHeader.length).toBeGreaterThanOrEqual(2);
+    expect(downloadsAfterHeader[downloadsAfterHeader.length - 1]).toEqual({
+      href: fakeApkUrl,
+      download: 'AbhyasOS-v9.9.9-release.apk',
+    });
+  });
+
+  test('Web Print Studio lazy modal opens and renders when triggered', async ({ page }) => {
+    await page.addInitScript(() => {
+      localStorage.setItem('bseb_onboarding_done', '1');
+    });
+    await page.goto('/', { waitUntil: 'domcontentloaded' });
+    await page.locator('[data-tab="notes"]').first().click();
+    const openBtn = page.locator('#btnNotesPrintStudio');
+    await openBtn.waitFor({ state: 'visible', timeout: 10000 });
+    await openBtn.click();
+    await page.locator('#printModalBackdrop.open').waitFor({ state: 'visible', timeout: 10000 });
+    await expect(page.locator('#btnModalExportPdf')).toBeVisible({ timeout: 10000 });
+  });
+
+  test('Web Download-App button retries after GitHub 429 failure and downloads APK', async ({ page }) => {
+    const fakeApkUrl = 'https://github.com/tanveer97082/AbhyasOs/releases/download/v9.9.9/AbhyasOS-v9.9.9-release.apk';
+    let calls = 0;
+    await page.route('https://api.github.com/repos/tanveer97082/AbhyasOs/releases/latest', async (route) => {
+      calls += 1;
+      if (calls === 1) {
+        await route.fulfill({ status: 429, contentType: 'application/json', body: '{"message":"rate limit"}' });
+        return;
+      }
+      await route.fulfill({
+        status: 200,
+        contentType: 'application/json',
+        body: JSON.stringify({
+          tag_name: 'v9.9.9',
+          name: 'AbhyasOS v9.9.9',
+          assets: [{ name: 'AbhyasOS-v9.9.9-release.apk', size: 26214400, browser_download_url: fakeApkUrl }],
+        }),
+      });
+    });
+    await page.addInitScript(() => {
+      localStorage.setItem('bseb_onboarding_done', '1');
+      window.__downloadedAnchors = [];
+      HTMLAnchorElement.prototype.click = function () {
+        if (this.download && this.href) window.__downloadedAnchors.push({ href: this.href, download: this.download });
+      };
+    });
+    await page.goto('/', { waitUntil: 'domcontentloaded' });
+    const btn = page.locator('#btnWebDownloadApk');
+    await btn.waitFor({ state: 'visible', timeout: 15000 });
+    await expect(btn).toBeEnabled({ timeout: 10000 });
+    await btn.click();
+    await page.waitForFunction(() => (window.__downloadedAnchors || []).length >= 1, null, { timeout: 10000 });
+    const downloads = await page.evaluate(() => window.__downloadedAnchors);
+    expect(downloads[0].href).toBe(fakeApkUrl);
+  });
 });

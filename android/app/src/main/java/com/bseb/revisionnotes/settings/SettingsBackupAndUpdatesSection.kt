@@ -163,11 +163,15 @@ internal fun SettingsActivity.refreshPreferenceControls() {
 
 
 internal fun SettingsActivity.clearTemporaryPdfCache(): Long {
-    val pdfCache = File(cacheDir, "pdf")
-    if (!pdfCache.exists()) return 0L
-    val size = directorySize(pdfCache)
-    if (!pdfCache.deleteRecursively()) throw IllegalStateException("Could not delete the PDF cache.")
-    return size
+    var totalFreed = 0L
+    for (dirName in listOf("pdf", "shared_pdfs", "ocr_captures")) {
+        val dir = File(cacheDir, dirName)
+        if (!dir.exists()) continue
+        val size = directorySize(dir)
+        if (!dir.deleteRecursively()) throw IllegalStateException("Could not delete temporary cache ($dirName).")
+        totalFreed += size
+    }
+    return totalFreed
 }
 
 

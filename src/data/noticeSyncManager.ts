@@ -395,7 +395,7 @@ export class NoticeSyncManager {
 
   async syncNotices(options?: {
     forceRemote?: boolean;
-    nativeFetcher?: () => string;
+    nativeFetcher?: () => string | Promise<string>;
     eligibilityProfile?: {
       classLevel?: unknown;
       board?: unknown;
@@ -426,7 +426,7 @@ export class NoticeSyncManager {
 
   private async performSyncNotices(options?: {
     forceRemote?: boolean;
-    nativeFetcher?: () => string;
+    nativeFetcher?: () => string | Promise<string>;
   }): Promise<NoticeSyncResult> {
     const prevIds = new Set(this.loadCachedNotices().map((n) => n.id));
     const merged: BsebOfficialNotice[] = [];
@@ -435,7 +435,7 @@ export class NoticeSyncManager {
     // 1. CORS-free Native AndroidBridge HTTP sync (checks official BSEB/CBSE/Exam portals + verified feed)
     if (options?.nativeFetcher) {
       try {
-        const raw = options.nativeFetcher();
+        const raw = await options.nativeFetcher();
         if (raw) {
           const parsed = parseAndFilterOfficialNotices(JSON.parse(raw));
           if (parsed.length > 0) {
@@ -450,9 +450,12 @@ export class NoticeSyncManager {
 
     // 2. Local bundled verified archive (public/notes_data/bseb_2027_notices.json)
     try {
+      const ctrl = new AbortController();
+      const timeoutId = window.setTimeout(() => ctrl.abort(), 5000);
       const resp = await fetch(`./notes_data/bseb_2027_notices.json${options?.forceRemote ? `?ts=${Date.now()}` : ''}`, {
         cache: options?.forceRemote ? 'no-store' : 'default',
-      });
+        signal: ctrl.signal,
+      }).finally(() => window.clearTimeout(timeoutId));
       if (resp.ok) {
         const json = await resp.json();
         const parsed = parseAndFilterOfficialNotices(json);
@@ -508,7 +511,7 @@ export class NoticeSyncManager {
   startBackgroundPolling(
     intervalMs: number,
     onUpdate: (res: NoticeSyncResult) => void,
-    nativeFetcher?: () => string,
+    nativeFetcher?: () => string | Promise<string>,
     canPoll?: () => boolean,
   ): void {
     this.stopBackgroundPolling();

@@ -413,6 +413,51 @@ console.log('question_reports:');
   await check('admin reads reports', getDoc(doc(dbAdm, 'question_reports', 'qr-1700000000000-123456')), true);
 }
 
+// ---------- leaderboard_config, guest topper_showcase, public_notes ----------
+console.log('leaderboard_config & public topper_showcase:');
+{
+  const dbAnon = anon.firestore(), dbA = studentA.firestore(), dbAdm = admin1.firestore();
+  await check('admin writes leaderboard_config', setDoc(doc(dbAdm, 'app_config', 'leaderboard_config'), { enabled: true, allowGuestView: true, maxEntries: 25 }), true);
+  await check('student cannot write leaderboard_config', setDoc(doc(dbA, 'app_config', 'leaderboard_config'), { enabled: false }), false);
+  await check('guest reads leaderboard_config', getDoc(doc(dbAnon, 'app_config', 'leaderboard_config')), true);
+  await testEnv.withSecurityRulesDisabled(async (ctx) => {
+    await setDoc(doc(ctx.firestore(), 'topper_showcase', 'topper-guest-1'), {
+      uid: 'topper-guest-1', name: 'Guest Topper', district: 'Patna', state: 'Bihar',
+      avgScore: 95, streakDays: 14, badgeUnlocked: true, publicNotesConfig: null, notesCount: 0,
+      updatedAt: serverTimestamp(),
+    });
+  });
+  await check('guest gets zero-PII topper_showcase', getDoc(doc(dbAnon, 'topper_showcase', 'topper-guest-1')), true);
+  await check('guest lists zero-PII topper_showcase', getDocs(query(collection(dbAnon, 'topper_showcase'), where('badgeUnlocked', '==', true), where('publicNotesConfig', '==', null))), true);
+}
+
+// ---------- community sync: leaderboard submit->fetch + live-test publish->join->close ----------
+console.log('community sync (leaderboard + live-test lifecycle):');
+{
+  const dbA = studentA.firestore(), dbB = studentB.firestore(), dbAdm = admin1.firestore();
+  await check('client A (roster) submits leaderboard score', setDoc(doc(dbA, 'district_roster', 'studentA'), {
+    uid: 'studentA', name: 'Student A', district: 'Patna', state: 'Bihar', role: 'student',
+    avgScore: 88, streakDays: 5, completedChapters: 12, testsCount: 4, storageMode: 'master_firebase',
+    updatedAt: serverTimestamp(),
+  }), true);
+  await check('admin publishes topper_showcase row for client A', setDoc(doc(dbAdm, 'topper_showcase', 'studentA'), {
+    uid: 'studentA', name: 'Student A', district: 'Patna', state: 'Bihar',
+    avgScore: 88, streakDays: 5, badgeUnlocked: true, notesCount: 0, updatedAt: serverTimestamp(),
+  }), true);
+  await check('client B fetches client A leaderboard row', getDoc(doc(dbB, 'topper_showcase', 'studentA')), true);
+  await check('client B queries topper_showcase leaderboard shape', getDocs(query(collection(dbB, 'topper_showcase'), where('badgeUnlocked', '==', true), where('publicNotesConfig', '==', null))), true);
+  await check('admin publishes active_live_event', setDoc(doc(dbAdm, 'community_config', 'active_live_event'), {
+    id: 'live_test_1', title: 'BSEB Mega Test', subject_id: 'physics', is_active: true, updatedAt: serverTimestamp(),
+  }), true);
+  await check('student B reads active_live_event', getDoc(doc(dbB, 'community_config', 'active_live_event')), true);
+  await check('student B cannot overwrite active_live_event', setDoc(doc(dbB, 'community_config', 'active_live_event'), {
+    id: 'live_test_1', is_active: false, updatedAt: serverTimestamp(),
+  }), false);
+  await check('admin closes active_live_event', setDoc(doc(dbAdm, 'community_config', 'active_live_event'), {
+    id: 'live_test_1', title: 'BSEB Mega Test', subject_id: 'physics', is_active: false, updatedAt: serverTimestamp(),
+  }), true);
+}
+
 await testEnv.cleanup();
 console.log(`\nFirestore rules emulator tests: ${passed} passed, ${failed} failed`);
 if (failures.length) {

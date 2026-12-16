@@ -403,7 +403,7 @@ test.describe('AbhyasOS Browser Glitch & UI Verification', () => {
     const btn = page.locator('#btnWebDownloadApk');
     await btn.waitFor({ state: 'visible', timeout: 15000 });
     await expect(page.locator('text=v9.9.9').first()).toBeVisible({ timeout: 10000 });
-    await expect(btn).toContainText('25.0 MB', { timeout: 10000 });
+    await expect(btn).toContainText('25.00 MB', { timeout: 10000 });
 
     await btn.click();
     const downloads = await page.evaluate(() => window.__downloadedAnchors);

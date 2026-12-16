@@ -12273,7 +12273,6 @@ type TopBarSheetId = 'daily-goal' | 'streak' | 'xp' | 'leaderboard' | 'account' 
 let lastFocusedBeforeOverlay: HTMLElement | null = null;
 let wasOverlayOpen = false;
 let globalOverlayKeyAndClickBound = false;
-let webDownloadDelegationBound = false;
 
 function hideViewAsMenu(): boolean {
   const menu = document.getElementById('viewAsPillMenu');
@@ -24883,6 +24882,68 @@ function triggerPrintExport(): void {
   }
 }
 
+const activateBackgroundApkReady = (): void => {
+  const rel = state.latestRelease;
+  if (!rel) return;
+  // On the plain website (no Android bridge) "download" must be a real
+  // browser download — the in-app banner only helps inside the app.
+  if (!getNativeBridge()) {
+    state.unifiedUpdateModalOpen = false;
+    state.settingsModalOpen = false;
+    triggerBrowserApkDownload(rel);
+    renderApp();
+    return;
+  }
+  state.unifiedUpdateModalOpen = false;
+  state.settingsModalOpen = false;
+  state.updateReadyBannerTag = rel.tagName;
+  state.updateReadyBannerUrl = rel.apkDownloadUrl;
+  renderApp();
+};
+
+const handleWebApkDownloadClick = async (): Promise<void> => {
+  if (getNativeBridge()) {
+    activateBackgroundApkReady();
+    return;
+  }
+  let rel = state.latestRelease;
+  if (!rel) {
+    try {
+      const result = await fetchLatestGithubRelease();
+      if (result.ok) {
+        rel = result.rel;
+        state.latestRelease = rel;
+      } else {
+        state.updateStatusText = result.message;
+      }
+    } catch (err) {
+      state.updateStatusText = `Unable to reach GitHub API: ${String(err)}`;
+    }
+  }
+  if (rel) {
+    triggerBrowserApkDownload(rel);
+  } else {
+    renderApp();
+    window.open(GITHUB_RELEASES_WEB_URL, '_blank', 'noopener');
+  }
+};
+
+// Delegated ONCE at module scope: these buttons live in HTML that is re-rendered
+// constantly (auth gate, dashboard header, update modals), so per-element
+// binding inside bindEvents silently detaches after any re-render.
+document.addEventListener('click', (ev) => {
+  const target = ev.target instanceof Element
+    ? ev.target.closest('#btnWebDownloadApk, #btnHeaderDownloadApk, #btnPopupDownloadApkBg, #btnDownloadApkBgSettings')
+    : null;
+  if (!target) return;
+  ev.preventDefault();
+  if (target.id === 'btnPopupDownloadApkBg' || target.id === 'btnDownloadApkBgSettings') {
+    activateBackgroundApkReady();
+  } else {
+    void handleWebApkDownloadClick();
+  }
+});
+
 function bindEvents(): void {
   // Global Escape-key close & View-As menu outside-click dismissal (bound once)
   if (!globalOverlayKeyAndClickBound) {
@@ -27159,64 +27220,6 @@ function bindEvents(): void {
   document.getElementById('btnPopupCheckRelease')?.addEventListener('click', () => {
     void triggerGitHubReleaseCheck();
   });
-  const activateBackgroundApkReady = () => {
-    const rel = state.latestRelease;
-    if (!rel) return;
-    // On the plain website (no Android bridge) "download" must be a real
-    // browser download — the in-app banner below only helps inside the app.
-    if (!getNativeBridge()) {
-      state.unifiedUpdateModalOpen = false;
-      state.settingsModalOpen = false;
-      triggerBrowserApkDownload(rel);
-      renderApp();
-      return;
-    }
-    state.unifiedUpdateModalOpen = false;
-    state.settingsModalOpen = false;
-    state.updateReadyBannerTag = rel.tagName;
-    state.updateReadyBannerUrl = rel.apkDownloadUrl;
-    renderApp();
-  };
-  document.getElementById('btnPopupDownloadApkBg')?.addEventListener('click', activateBackgroundApkReady);
-  document.getElementById('btnDownloadApkBgSettings')?.addEventListener('click', activateBackgroundApkReady);
-  const handleWebApkDownloadClick = async (): Promise<void> => {
-    if (getNativeBridge()) {
-      activateBackgroundApkReady();
-      return;
-    }
-    let rel = state.latestRelease;
-    if (!rel) {
-      try {
-        const result = await fetchLatestGithubRelease();
-        if (result.ok) {
-          rel = result.rel;
-          state.latestRelease = rel;
-        } else {
-          state.updateStatusText = result.message;
-        }
-      } catch (err) {
-        state.updateStatusText = `Unable to reach GitHub API: ${String(err)}`;
-      }
-    }
-    if (rel) {
-      triggerBrowserApkDownload(rel);
-    } else {
-      renderApp();
-      window.open(GITHUB_RELEASES_WEB_URL, '_blank', 'noopener');
-    }
-  };
-  // Delegated once: these buttons live in HTML that is re-rendered constantly
-  // (auth gate, dashboard, header), so per-element binding silently detaches.
-  if (!webDownloadDelegationBound) {
-    webDownloadDelegationBound = true;
-    document.addEventListener('click', (ev) => {
-      const target = ev.target instanceof Element ? ev.target.closest('#btnWebDownloadApk, #btnHeaderDownloadApk') : null;
-      if (!target) return;
-      ev.preventDefault();
-      void handleWebApkDownloadClick();
-    });
-  }
-
   // 4-Tab Bottom Navigation
   document.querySelectorAll<HTMLButtonElement>('[data-tab]').forEach((btn) => {
     btn.addEventListener('click', async () => {

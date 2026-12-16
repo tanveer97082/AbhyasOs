@@ -475,7 +475,8 @@ service cloud.firestore {
       allow get: if isValidId(uid) &&
         (
           (isSignedIn() && (isAdmin() || isOwner(uid))) ||
-          (resource.data.publicNotesConfig == null && resource.data.badgeUnlocked == true)
+          ((!('publicNotesConfig' in resource.data) || resource.data.publicNotesConfig == null) &&
+            resource.data.badgeUnlocked == true)
         );
       // List must be provable from query constraints (SEC-15): clients must query
       // where('badgeUnlocked','==',true) AND where('publicNotesConfig','==',null).

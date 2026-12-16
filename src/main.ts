@@ -12273,6 +12273,7 @@ type TopBarSheetId = 'daily-goal' | 'streak' | 'xp' | 'leaderboard' | 'account' 
 let lastFocusedBeforeOverlay: HTMLElement | null = null;
 let wasOverlayOpen = false;
 let globalOverlayKeyAndClickBound = false;
+let webDownloadDelegationBound = false;
 
 function hideViewAsMenu(): boolean {
   const menu = document.getElementById('viewAsPillMenu');
@@ -27204,12 +27205,17 @@ function bindEvents(): void {
       window.open(GITHUB_RELEASES_WEB_URL, '_blank', 'noopener');
     }
   };
-  document.getElementById('btnWebDownloadApk')?.addEventListener('click', () => {
-    void handleWebApkDownloadClick();
-  });
-  document.getElementById('btnHeaderDownloadApk')?.addEventListener('click', () => {
-    void handleWebApkDownloadClick();
-  });
+  // Delegated once: these buttons live in HTML that is re-rendered constantly
+  // (auth gate, dashboard, header), so per-element binding silently detaches.
+  if (!webDownloadDelegationBound) {
+    webDownloadDelegationBound = true;
+    document.addEventListener('click', (ev) => {
+      const target = ev.target instanceof Element ? ev.target.closest('#btnWebDownloadApk, #btnHeaderDownloadApk') : null;
+      if (!target) return;
+      ev.preventDefault();
+      void handleWebApkDownloadClick();
+    });
+  }
 
   // 4-Tab Bottom Navigation
   document.querySelectorAll<HTMLButtonElement>('[data-tab]').forEach((btn) => {

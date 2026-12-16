@@ -402,7 +402,7 @@ test.describe('AbhyasOS Browser Glitch & UI Verification', () => {
     await page.goto('/', { waitUntil: 'domcontentloaded' });
     const btn = page.locator('#btnWebDownloadApk');
     await btn.waitFor({ state: 'visible', timeout: 15000 });
-    await expect(page.locator('text=v9.9.9')).toBeVisible({ timeout: 10000 });
+    await expect(page.locator('text=v9.9.9').first()).toBeVisible({ timeout: 10000 });
     await expect(btn).toContainText('25.0 MB', { timeout: 10000 });
 
     await btn.click();
@@ -433,6 +433,7 @@ test.describe('AbhyasOS Browser Glitch & UI Verification', () => {
     // The print studio lives inside the signed-in shell. CI has no Firebase
     // session, so when the auth gate is shown we assert it and stop; the lazy
     // print-studio chunk itself is guarded at build time by scripts/verify-local.mjs.
+    await page.waitForSelector('.bottom-nav, .auth-gate', { timeout: 25000 });
     const gate = page.locator('.auth-gate');
     if (await gate.count()) {
       await expect(gate).toBeVisible();

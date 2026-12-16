@@ -411,10 +411,12 @@ public final class PdfExportHelper {
                 // so report the name actually stored rather than the requested one.
                 return "Downloads/" + DOWNLOADS_SUBFOLDER + "/" + queryDisplayName(context, uri, safeFileName);
             } catch (OutOfMemoryError oom) {
-                Log.e(TAG, "Out of memory rendering silent A4 PDF", oom);
-                if (onError != null) {
-                    onError.accept("PDF export exceeded available memory. Try exporting fewer chapters at once.");
-                }
+                // Caller (downloadWebViewPdfSilently) reports OOM via onError; clean
+                // the pending MediaStore row here and rethrow so memory pressure is
+                // never swallowed into a fake success.
+                Log.e(TAG, "Out of memory writing silent A4 PDF", oom);
+                context.getContentResolver().delete(uri, null, null);
+                throw oom;
             } catch (Exception ex) {
                 context.getContentResolver().delete(uri, null, null);
                 throw (ex instanceof IOException) ? (IOException) ex : new IOException(ex);

@@ -4,6 +4,7 @@
 // (not a reproduction of any official paper). Mock Test reuses the same pool timed.
 
 import { JNVST_SET_A, JNVST_SET_B, JNVST_SET_9 } from './jnvstPyqSets';
+import { UNDER10_PYQ_SETS } from './under10PyqSets';
 
 export interface ExamPackQuestion {
   qEn: string;
@@ -957,6 +958,12 @@ export const EXAM_TRACK_PACKS: ExamTrackPack[] = [
     ],
   },
 ];
+
+// Attach the generated full-length practice sets to every track that does not
+// already carry hand-authored pyqSets (Navodaya keeps its exact-pattern sets).
+for (const pack of EXAM_TRACK_PACKS) {
+  if (!pack.pyqSets && UNDER10_PYQ_SETS[pack.trackId]) pack.pyqSets = UNDER10_PYQ_SETS[pack.trackId];
+}
 
 const packById = new Map(EXAM_TRACK_PACKS.map((p) => [p.trackId, p]));
 

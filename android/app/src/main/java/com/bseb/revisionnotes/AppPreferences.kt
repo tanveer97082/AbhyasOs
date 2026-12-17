@@ -192,7 +192,9 @@ object AppPreferences {
         "biology10", "physics10", "chemistry10", "mathematics10", "hindi10", "english10", "urdu10", "socialscience10", "sanskrit10",
         "biology11", "physics11", "chemistry11", "mathematics11", "hindi11", "english11", "urdu11",
         "biologycb11", "physicscb11", "chemistrycb11", "mathematicscb11", "englishcb11", "hindicb11", "urducb11",
-        "biologybseb11", "physicsbseb11", "chemistrybseb11", "mathematicsbseb11", "englishbseb11", "hindibseb11", "urdubseb11"
+        "biologybseb11", "physicsbseb11", "chemistrybseb11", "mathematicsbseb11", "englishbseb11", "hindibseb11", "urdubseb11",
+        "physicscb12", "chemistrycb12", "mathematicscb12", "biologycb12", "hindicb12", "englishcb12",
+        "history11", "politicalscience11", "economics11", "history12", "politicalscience12", "economics12"
     )
     private val MEDIUM_SWITCHABLE_SUBJECTS = setOf(
         "biology", "physics", "chemistry", "mathematics",
@@ -203,14 +205,18 @@ object AppPreferences {
         "biology10", "physics10", "chemistry10", "mathematics10", "socialscience10",
         "biology11", "physics11", "chemistry11", "mathematics11",
         "biologycb11", "physicscb11", "chemistrycb11", "mathematicscb11",
-        "biologybseb11", "physicsbseb11", "chemistrybseb11", "mathematicsbseb11"
+        "biologybseb11", "physicsbseb11", "chemistrybseb11", "mathematicsbseb11",
+        "physicscb12", "chemistrycb12", "mathematicscb12", "biologycb12",
+        "history11", "politicalscience11", "economics11", "history12", "politicalscience12", "economics12"
     )
 
     internal fun classSuffixOf(subjectId: String): String = when {
         subjectId in CORE_SUBJECT_IDS && subjectId.endsWith("bseb11") -> "bseb11"
         subjectId in CORE_SUBJECT_IDS && subjectId.endsWith("cb11") -> "cb11"
+        subjectId in CORE_SUBJECT_IDS && subjectId.endsWith("cb12") -> "cb12"
         subjectId in CORE_SUBJECT_IDS && subjectId.endsWith("10") -> "10"
         subjectId in CORE_SUBJECT_IDS && subjectId.endsWith("11") -> "11"
+        subjectId in CORE_SUBJECT_IDS && subjectId.endsWith("12") -> "12"
         subjectId in CORE_SUBJECT_IDS && subjectId.endsWith("9") -> "9"
         subjectId in CORE_SUBJECT_IDS && subjectId.endsWith("8") -> "8"
         subjectId in CORE_SUBJECT_IDS && subjectId.endsWith("7") -> "7"
@@ -219,7 +225,7 @@ object AppPreferences {
     }
 
     internal fun baseSubjectIdOf(subjectId: String): String {
-        val m = Regex("^(physics|chemistry|mathematics|biology|english|hindi|urdu|socialscience|sanskrit)(10|[6-9]|(cb|bseb)?11)$").matchEntire(subjectId)
+        val m = Regex("^(physics|chemistry|mathematics|biology|english|hindi|urdu|socialscience|sanskrit|history|politicalscience|economics)(10|[6-9]|(cb|bseb)?1[12])$").matchEntire(subjectId)
         return m?.groupValues?.get(1) ?: subjectId
     }
 

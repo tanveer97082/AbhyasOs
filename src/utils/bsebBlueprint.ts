@@ -45,13 +45,13 @@ export function classifyMcqLayer(m: McqItem): 1 | 2 | 3 | 4 {
 }
 
 export function baseSubjectIdOf(subjectId: string): string {
-  const m = subjectId.match(/^(physics|chemistry|mathematics|biology|english|hindi|urdu|socialscience|sanskrit)(10|[6-9]|(cb|bseb)?11)$/);
+  const m = subjectId.match(/^(physics|chemistry|mathematics|biology|english|hindi|urdu|socialscience|sanskrit|history|politicalscience|economics)(10|[6-9]|(cb|bseb)?1[12])$/);
   return m ? m[1] : subjectId;
 }
 
 export function subjectBoardOf(subjectId: string): 'CBSE' | 'BSEB' | null {
   if (/bseb11$/.test(subjectId)) return 'BSEB';
-  if (/cb11$/.test(subjectId)) return 'CBSE';
+  if (/cb1[12]$/.test(subjectId)) return 'CBSE';
   if (/^(physics|chemistry|mathematics|biology|english|hindi|urdu)11$/.test(subjectId)) return 'CBSE';
   return null;
 }

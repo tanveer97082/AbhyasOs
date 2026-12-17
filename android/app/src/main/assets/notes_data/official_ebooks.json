@@ -6936,6 +6936,1310 @@
      "urlHi": "https://ncert.nic.in/textbook/pdf/kessk212.pdf"
     }
    ]
+  },
+  "physicscb12": {
+   "bookTitleHi": "भौतिकी (कक्षा 12 · CBSE) — NCERT CBSE पाठ्यक्रम",
+   "bookTitleEn": "Physics (Class 12 · CBSE) + CBSE Syllabus PDFs",
+   "chapters": [
+    {
+     "ch": 1,
+     "titleHi": "वैद्युत आवेश तथा क्षेत्र",
+     "titleEn": "Electric Charges and Fields",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhph101.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/leph101.pdf"
+    },
+    {
+     "ch": 2,
+     "titleHi": "स्थिरवैद्युत विभव तथा धारिता",
+     "titleEn": "Electrostatic Potential and Capacitance",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhph102.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/leph102.pdf"
+    },
+    {
+     "ch": 3,
+     "titleHi": "विद्युत धारा",
+     "titleEn": "Current Electricity",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhph103.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/leph103.pdf"
+    },
+    {
+     "ch": 4,
+     "titleHi": "गतिमान आवेश और चुंबकत्व",
+     "titleEn": "Moving Charges and Magnetism",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhph104.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/leph104.pdf"
+    },
+    {
+     "ch": 5,
+     "titleHi": "चुंबकत्व एवं द्रव्य",
+     "titleEn": "Magnetism and Matter",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhph105.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/leph105.pdf"
+    },
+    {
+     "ch": 6,
+     "titleHi": "वैद्युतचुंबकीय प्रेरण",
+     "titleEn": "Electromagnetic Induction",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhph106.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/leph106.pdf"
+    },
+    {
+     "ch": 7,
+     "titleHi": "प्रत्यावर्ती धारा",
+     "titleEn": "Alternating Current",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhph107.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/leph107.pdf"
+    },
+    {
+     "ch": 8,
+     "titleHi": "वैद्युतचुंबकीय तरंगें",
+     "titleEn": "Electromagnetic Waves",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhph108.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/leph108.pdf"
+    },
+    {
+     "ch": 9,
+     "titleHi": "किरण प्रकाशिकी एवं प्रकाशिक यंत्र",
+     "titleEn": "Ray Optics and Optical Instruments",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhph201.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/leph201.pdf"
+    },
+    {
+     "ch": 10,
+     "titleHi": "तरंग-प्रकाशिकी",
+     "titleEn": "Wave Optics",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhph202.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/leph202.pdf"
+    },
+    {
+     "ch": 11,
+     "titleHi": "विकिरण तथा द्रव्य की द्वैत प्रकृति",
+     "titleEn": "Dual Nature of Radiation and Matter",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhph203.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/leph203.pdf"
+    },
+    {
+     "ch": 12,
+     "titleHi": "परमाणु",
+     "titleEn": "Atoms",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhph204.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/leph204.pdf"
+    },
+    {
+     "ch": 13,
+     "titleHi": "नाभिक",
+     "titleEn": "Nuclei",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhph205.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/leph205.pdf"
+    }
+   ]
+  },
+  "chemistrycb12": {
+   "bookTitleHi": "रसायन विज्ञान (कक्षा 12 · CBSE) — NCERT CBSE पाठ्यक्रम",
+   "bookTitleEn": "Chemistry (Class 12 · CBSE) + CBSE Syllabus PDFs",
+   "chapters": [
+    {
+     "ch": 1,
+     "titleHi": "विलयन",
+     "titleEn": "Solutions",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhch101.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/lech101.pdf"
+    },
+    {
+     "ch": 2,
+     "titleHi": "वैद्युतरसायन",
+     "titleEn": "Electrochemistry",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhch102.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/lech102.pdf"
+    },
+    {
+     "ch": 3,
+     "titleHi": "रासायनिक बलगतिकी",
+     "titleEn": "Chemical Kinetics",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhch103.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/lech103.pdf"
+    },
+    {
+     "ch": 4,
+     "titleHi": "तत्वों के निष्कर्षण के सिद्धांत एवं प्रक्रम",
+     "titleEn": "General Principles and Processes of Isolation of Elements",
+     "bsebRationalized": true,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhch104.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/lech104.pdf"
+    },
+    {
+     "ch": 5,
+     "titleHi": "p-ब्लॉक के तत्व",
+     "titleEn": "The p-Block Elements",
+     "bsebRationalized": true,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhch104.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/lech104.pdf"
+    },
+    {
+     "ch": 6,
+     "titleHi": "d एवं f ब्लॉक के तत्व",
+     "titleEn": "The d- and f-Block Elements",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhch104.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/lech104.pdf"
+    },
+    {
+     "ch": 7,
+     "titleHi": "उपसहसंयोजन यौगिक",
+     "titleEn": "Coordination Compounds",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhch105.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/lech105.pdf"
+    },
+    {
+     "ch": 8,
+     "titleHi": "हैलोऐल्केन तथा हैलोऐरीन",
+     "titleEn": "Haloalkanes and Haloarenes",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhch201.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/lech201.pdf"
+    },
+    {
+     "ch": 9,
+     "titleHi": "ऐल्कोहॉल, फ़ीनॉल एवं ईथर",
+     "titleEn": "Alcohols, Phenols and Ethers",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhch202.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/lech202.pdf"
+    },
+    {
+     "ch": 10,
+     "titleHi": "ऐल्डिहाइड, कीटोन एवं कार्बोक्सिलिक अम्ल",
+     "titleEn": "Aldehydes, Ketones and Carboxylic Acids",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhch203.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/lech203.pdf"
+    },
+    {
+     "ch": 11,
+     "titleHi": "ऐमीन",
+     "titleEn": "Amines",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhch204.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/lech204.pdf"
+    },
+    {
+     "ch": 12,
+     "titleHi": "जैव-अणु",
+     "titleEn": "Biomolecules",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhch205.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/lech205.pdf"
+    }
+   ]
+  },
+  "mathematicscb12": {
+   "bookTitleHi": "गणित (कक्षा 12 · CBSE) — NCERT CBSE पाठ्यक्रम",
+   "bookTitleEn": "Mathematics (Class 12 · CBSE) + CBSE Syllabus PDFs",
+   "chapters": [
+    {
+     "ch": 1,
+     "titleHi": "संबंध एवं फलन",
+     "titleEn": "Relations and Functions",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhmh101.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/lemh101.pdf"
+    },
+    {
+     "ch": 2,
+     "titleHi": "प्रतिलोम त्रिकोणमितीय फलन",
+     "titleEn": "Inverse Trigonometric Functions",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhmh102.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/lemh102.pdf"
+    },
+    {
+     "ch": 3,
+     "titleHi": "आव्यूह",
+     "titleEn": "Matrices",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhmh103.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/lemh103.pdf"
+    },
+    {
+     "ch": 4,
+     "titleHi": "सारणिक",
+     "titleEn": "Determinants",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhmh104.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/lemh104.pdf"
+    },
+    {
+     "ch": 5,
+     "titleHi": "सांतत्य तथा अवकलनीयता",
+     "titleEn": "Continuity and Differentiability",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhmh105.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/lemh105.pdf"
+    },
+    {
+     "ch": 6,
+     "titleHi": "अवकलज के अनुप्रयोग",
+     "titleEn": "Application of Derivatives",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhmh106.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/lemh106.pdf"
+    },
+    {
+     "ch": 7,
+     "titleHi": "समाकलन",
+     "titleEn": "Integrals",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhmh201.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/lemh201.pdf"
+    },
+    {
+     "ch": 8,
+     "titleHi": "समाकलनों के अनुप्रयोग",
+     "titleEn": "Application of Integrals",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhmh202.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/lemh202.pdf"
+    },
+    {
+     "ch": 9,
+     "titleHi": "अवकल समीकरण",
+     "titleEn": "Differential Equations",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhmh203.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/lemh203.pdf"
+    },
+    {
+     "ch": 10,
+     "titleHi": "सदिश बीजगणित",
+     "titleEn": "Vector Algebra",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhmh204.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/lemh204.pdf"
+    },
+    {
+     "ch": 11,
+     "titleHi": "त्रि-विमीय ज्यामिति",
+     "titleEn": "Three Dimensional Geometry",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhmh205.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/lemh205.pdf"
+    },
+    {
+     "ch": 12,
+     "titleHi": "रैखिक प्रोग्रामन",
+     "titleEn": "Linear Programming",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhmh206.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/lemh206.pdf"
+    },
+    {
+     "ch": 13,
+     "titleHi": "प्रायिकता",
+     "titleEn": "Probability",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhmh207.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/lemh207.pdf"
+    }
+   ]
+  },
+  "biologycb12": {
+   "bookTitleHi": "जीव विज्ञान (कक्षा 12 · CBSE) — NCERT CBSE पाठ्यक्रम",
+   "bookTitleEn": "Biology (Class 12 · CBSE) + CBSE Syllabus PDFs",
+   "chapters": [
+    {
+     "ch": 1,
+     "titleHi": "पुष्पी पादपों में लैंगिक जनन",
+     "titleEn": "Sexual Reproduction in Flowering Plants",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhbo101.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/lebo101.pdf"
+    },
+    {
+     "ch": 2,
+     "titleHi": "मानव जनन",
+     "titleEn": "Human Reproduction",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhbo102.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/lebo102.pdf"
+    },
+    {
+     "ch": 3,
+     "titleHi": "जनन स्वास्थ्य",
+     "titleEn": "Reproductive Health",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhbo103.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/lebo103.pdf"
+    },
+    {
+     "ch": 4,
+     "titleHi": "वंशागति तथा विविधता के सिद्धांत",
+     "titleEn": "Principles of Inheritance and Variation",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhbo104.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/lebo104.pdf"
+    },
+    {
+     "ch": 5,
+     "titleHi": "वंशागति के आणविक आधार",
+     "titleEn": "Molecular Basis of Inheritance",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhbo105.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/lebo105.pdf"
+    },
+    {
+     "ch": 6,
+     "titleHi": "विकास",
+     "titleEn": "Evolution",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhbo106.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/lebo106.pdf"
+    },
+    {
+     "ch": 7,
+     "titleHi": "मानव स्वास्थ्य तथा रोग",
+     "titleEn": "Human Health and Disease",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhbo107.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/lebo107.pdf"
+    },
+    {
+     "ch": 8,
+     "titleHi": "मानव कल्याण में सूक्ष्मजीव",
+     "titleEn": "Microbes in Human Welfare",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhbo108.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/lebo108.pdf"
+    },
+    {
+     "ch": 9,
+     "titleHi": "जैव प्रौद्योगिकी — सिद्धांत व प्रक्रम",
+     "titleEn": "Biotechnology: Principles and Processes",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhbo109.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/lebo109.pdf"
+    },
+    {
+     "ch": 10,
+     "titleHi": "जैव प्रौद्योगिकी एवं उसके उपयोग",
+     "titleEn": "Biotechnology and Its Applications",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhbo110.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/lebo110.pdf"
+    },
+    {
+     "ch": 11,
+     "titleHi": "जीव और समष्टियाँ",
+     "titleEn": "Organisms and Populations",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhbo111.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/lebo111.pdf"
+    },
+    {
+     "ch": 12,
+     "titleHi": "पारितंत्र",
+     "titleEn": "Ecosystem",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhbo112.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/lebo112.pdf"
+    },
+    {
+     "ch": 13,
+     "titleHi": "जैव-विविधता एवं संरक्षण",
+     "titleEn": "Biodiversity and Conservation",
+     "bsebRationalized": false,
+     "urlHi": "https://ncert.nic.in/textbook/pdf/lhbo113.pdf",
+     "urlEn": "https://ncert.nic.in/textbook/pdf/lebo113.pdf"
+    }
+   ]
+  },
+  "hindicb12": {
+   "bookTitleHi": "हिंदी (कक्षा 12 · CBSE) — NCERT CBSE पाठ्यक्रम",
+   "bookTitleEn": "Hindi (Class 12 · CBSE) + CBSE Syllabus PDFs",
+   "chapters": [
+    {
+     "ch": 1,
+     "titleHi": "भक्तिन",
+     "titleEn": "Bhaktin (Mahadevi Verma)",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/khhs201.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/khhs201.pdf"
+    },
+    {
+     "ch": 2,
+     "titleHi": "बाज़ार दर्शन",
+     "titleEn": "Bazar Darshan (Jainendra Kumar)",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/khhs202.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/khhs202.pdf"
+    },
+    {
+     "ch": 3,
+     "titleHi": "काले मेघा पानी दे",
+     "titleEn": "Kale Megha Pani De (Dharmveer Bharati)",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/khhs203.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/khhs203.pdf"
+    },
+    {
+     "ch": 4,
+     "titleHi": "पहलवान की ढोलक",
+     "titleEn": "Pehlwan Ki Dholak (Phanishwarnath Renu)",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/khhs204.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/khhs204.pdf"
+    },
+    {
+     "ch": 5,
+     "titleHi": "आत्मपरिचय",
+     "titleEn": "Atmaparichay (Harivansh Rai Bachchan)",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/khhs205.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/khhs205.pdf"
+    },
+    {
+     "ch": 6,
+     "titleHi": "पतंग",
+     "titleEn": "Patang (Alok Dhanva)",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/khhs206.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/khhs206.pdf"
+    },
+    {
+     "ch": 7,
+     "titleHi": "कविता के बहाने",
+     "titleEn": "Kavita Ke Bahane (Kunwar Narayan)",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/khhs207.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/khhs207.pdf"
+    },
+    {
+     "ch": 8,
+     "titleHi": "बात सीधी थी पर",
+     "titleEn": "Baat Seedhi Thi Par (Kunwar Narayan)",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/khhs208.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/khhs208.pdf"
+    },
+    {
+     "ch": 9,
+     "titleHi": "उषा",
+     "titleEn": "Usha (Shamsher Bahadur Singh)",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/khhs209.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/khhs209.pdf"
+    },
+    {
+     "ch": 10,
+     "titleHi": "छोटा मेरा खेत, बगुलों के पंख",
+     "titleEn": "Chhota Mera Khet Bagulon Ke Pankh (Uday Prakash, Kumar Shiv)",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/khhs210.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/khhs210.pdf"
+    },
+    {
+     "ch": 11,
+     "titleHi": "कवितावली — लक्ष्मण-मूर्च्छा और राम का विलाप",
+     "titleEn": "Kavitavali Lakshman Murchha Ram Vilap (Tulsidas)",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/khhs211.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/khhs211.pdf"
+    },
+    {
+     "ch": 12,
+     "titleHi": "रुबाइयाँ",
+     "titleEn": "Rubaiyan (Firaq Gorakhpuri)",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/khhs212.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/khhs212.pdf"
+    },
+    {
+     "ch": 13,
+     "titleHi": "ग़ज़ल",
+     "titleEn": "Ghazal (Firaq Gorakhpuri)",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/khhs213.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/khhs213.pdf"
+    },
+    {
+     "ch": 14,
+     "titleHi": "सिल्वर वेडिंग",
+     "titleEn": "Silver Wedding (Manohar Shyam Joshi)",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/khhs214.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/khhs214.pdf"
+    },
+    {
+     "ch": 15,
+     "titleHi": "जूझ",
+     "titleEn": "Joojh (Anand Yadav)",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/khhs215.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/khhs215.pdf"
+    },
+    {
+     "ch": 16,
+     "titleHi": "अतीत में दबे पाँव",
+     "titleEn": "Ateet Mein Dabe Paon (Omprakash Valmiki)",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/khhs216.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/khhs216.pdf"
+    }
+   ]
+  },
+  "englishcb12": {
+   "bookTitleHi": "अंग्रेज़ी (कक्षा 12 · CBSE) — NCERT CBSE पाठ्यक्रम",
+   "bookTitleEn": "English (Class 12 · CBSE) + CBSE Syllabus PDFs",
+   "chapters": [
+    {
+     "ch": 1,
+     "titleHi": "द लास्ट लेसन",
+     "titleEn": "The Last Lesson (Alphonse Daudet)",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kefl101.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kefl101.pdf"
+    },
+    {
+     "ch": 2,
+     "titleHi": "लॉस्ट स्प्रिंग",
+     "titleEn": "Lost Spring (Anees Jung)",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kefl102.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kefl102.pdf"
+    },
+    {
+     "ch": 3,
+     "titleHi": "डीप वॉटर",
+     "titleEn": "Deep Water (William Douglas)",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kefl103.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kefl103.pdf"
+    },
+    {
+     "ch": 4,
+     "titleHi": "इंडिगो",
+     "titleEn": "Indigo (Louis Fischer)",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kefl104.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kefl104.pdf"
+    },
+    {
+     "ch": 5,
+     "titleHi": "पोएट्स ऐंड पैनकेक्स",
+     "titleEn": "Poets and Pancakes (Asokamitran)",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kefl105.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kefl105.pdf"
+    },
+    {
+     "ch": 6,
+     "titleHi": "द इंटरव्यू",
+     "titleEn": "The Interview (Christopher Silvester)",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kefl106.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kefl106.pdf"
+    },
+    {
+     "ch": 7,
+     "titleHi": "गोइंग प्लेसेस",
+     "titleEn": "Going Places (A. R. Rahman)",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kefl107.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kefl107.pdf"
+    },
+    {
+     "ch": 8,
+     "titleHi": "माय मदर ऐट सिक्स्टी-सिक्स",
+     "titleEn": "My Mother at Sixty-six (Kamala Das)",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kefl108.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kefl108.pdf"
+    },
+    {
+     "ch": 9,
+     "titleHi": "कीपिंग क्वाइट",
+     "titleEn": "Keeping Quiet (Pablo Neruda)",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kefl109.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kefl109.pdf"
+    },
+    {
+     "ch": 10,
+     "titleHi": "अ थिंग ऑफ ब्यूटी",
+     "titleEn": "A Thing of Beauty (John Keats)",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kefl110.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kefl110.pdf"
+    },
+    {
+     "ch": 11,
+     "titleHi": "आंट जेनिफ़र्स टाइगर्स",
+     "titleEn": "Aunt Jennifers Tigers (Adrienne Rich)",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kefl111.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kefl111.pdf"
+    },
+    {
+     "ch": 12,
+     "titleHi": "अ रोडसाइड स्टैंड",
+     "titleEn": "A Roadside Stand (Robert Frost)",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kefl112.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kefl112.pdf"
+    },
+    {
+     "ch": 13,
+     "titleHi": "द थर्ड लेवल",
+     "titleEn": "The Third Level (Jack Finney)",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kevt101.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kevt101.pdf"
+    },
+    {
+     "ch": 14,
+     "titleHi": "द टाइगर किंग",
+     "titleEn": "The Tiger King (Kalki)",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kevt102.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kevt102.pdf"
+    },
+    {
+     "ch": 15,
+     "titleHi": "जर्नी टू द एंड ऑफ द अर्थ",
+     "titleEn": "Journey to the End of the Earth (Tishani Doshi)",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kevt103.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kevt103.pdf"
+    }
+   ]
+  },
+  "history11": {
+   "bookTitleHi": "इतिहास (कक्षा 11) — NCERT/BSEB पाठ्यक्रम",
+   "bookTitleEn": "History (Class 11) + Syllabus PDFs",
+   "chapters": [
+    {
+     "ch": 1,
+     "titleHi": "विश्व इतिहास का परिचय",
+     "titleEn": "Introduction to World History",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kehi101.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kehi101.pdf"
+    },
+    {
+     "ch": 2,
+     "titleHi": "प्रारंभिक समाज",
+     "titleEn": "Early Societies",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kehi102.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kehi102.pdf"
+    },
+    {
+     "ch": 3,
+     "titleHi": "लेखन और नगर जीवन",
+     "titleEn": "Writing and City Life",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kehi103.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kehi103.pdf"
+    },
+    {
+     "ch": 4,
+     "titleHi": "तीन महाद्वीपों में फैला साम्राज्य",
+     "titleEn": "An Empire Across Three Continents",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kehi104.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kehi104.pdf"
+    },
+    {
+     "ch": 5,
+     "titleHi": "खानाबदोश साम्राज्य",
+     "titleEn": "The Nomadic Empires",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kehi105.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kehi105.pdf"
+    },
+    {
+     "ch": 6,
+     "titleHi": "सैन्य तकनीक में परिवर्तन",
+     "titleEn": "Changes in Military Technology",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kehi106.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kehi106.pdf"
+    },
+    {
+     "ch": 7,
+     "titleHi": "स्वदेशी लोगों का विस्थापन",
+     "titleEn": "Displacing Indigenous Peoples",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kehi107.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kehi107.pdf"
+    },
+    {
+     "ch": 8,
+     "titleHi": "आधुनिकीकरण के मार्ग",
+     "titleEn": "Paths to Modernisation",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kehi108.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kehi108.pdf"
+    }
+   ]
+  },
+  "politicalscience11": {
+   "bookTitleHi": "राजनीति विज्ञान (कक्षा 11) — NCERT/BSEB पाठ्यक्रम",
+   "bookTitleEn": "Political Science (Class 11) + Syllabus PDFs",
+   "chapters": [
+    {
+     "ch": 1,
+     "titleHi": "संविधान: क्यों और कैसे?",
+     "titleEn": "Constitution Why and How",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kepo101.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kepo101.pdf"
+    },
+    {
+     "ch": 2,
+     "titleHi": "भारतीय संविधान में अधिकार",
+     "titleEn": "Rights in the Indian Constitution",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kepo102.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kepo102.pdf"
+    },
+    {
+     "ch": 3,
+     "titleHi": "चुनाव और प्रतिनिधित्व",
+     "titleEn": "Election and Representation",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kepo103.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kepo103.pdf"
+    },
+    {
+     "ch": 4,
+     "titleHi": "कार्यपालिका",
+     "titleEn": "Executive",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kepo104.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kepo104.pdf"
+    },
+    {
+     "ch": 5,
+     "titleHi": "विधायिका",
+     "titleEn": "Legislature",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kepo105.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kepo105.pdf"
+    },
+    {
+     "ch": 6,
+     "titleHi": "न्यायपालिका",
+     "titleEn": "Judiciary",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kepo106.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kepo106.pdf"
+    },
+    {
+     "ch": 7,
+     "titleHi": "संघवाद",
+     "titleEn": "Federalism",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kepo107.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kepo107.pdf"
+    },
+    {
+     "ch": 8,
+     "titleHi": "संविधान एक जीवंत दस्तावेज़",
+     "titleEn": "Constitution as a Living Document",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kepo108.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kepo108.pdf"
+    },
+    {
+     "ch": 9,
+     "titleHi": "संविधान का दर्शन",
+     "titleEn": "The Philosophy of the Constitution",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kepo109.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kepo109.pdf"
+    },
+    {
+     "ch": 10,
+     "titleHi": "राजनीतिक सिद्धांत का परिचय",
+     "titleEn": "Introduction to Political Theory",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kept101.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kept101.pdf"
+    },
+    {
+     "ch": 11,
+     "titleHi": "स्वतंत्रता",
+     "titleEn": "Freedom",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kept102.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kept102.pdf"
+    },
+    {
+     "ch": 12,
+     "titleHi": "समानता",
+     "titleEn": "Equality",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kept103.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kept103.pdf"
+    },
+    {
+     "ch": 13,
+     "titleHi": "सामाजिक न्याय",
+     "titleEn": "Social Justice",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kept104.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kept104.pdf"
+    },
+    {
+     "ch": 14,
+     "titleHi": "अधिकार (राइट्स)",
+     "titleEn": "Rights",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kept105.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kept105.pdf"
+    },
+    {
+     "ch": 15,
+     "titleHi": "शांति",
+     "titleEn": "Peace",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kept106.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kept106.pdf"
+    },
+    {
+     "ch": 16,
+     "titleHi": "विकास",
+     "titleEn": "Development",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kept107.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kept107.pdf"
+    },
+    {
+     "ch": 17,
+     "titleHi": "न्याय",
+     "titleEn": "Justice",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kept108.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kept108.pdf"
+    }
+   ]
+  },
+  "economics11": {
+   "bookTitleHi": "अर्थशास्त्र (कक्षा 11) — NCERT/BSEB पाठ्यक्रम",
+   "bookTitleEn": "Economics (Class 11) + Syllabus PDFs",
+   "chapters": [
+    {
+     "ch": 1,
+     "titleHi": "सांख्यिकी का परिचय",
+     "titleEn": "Introduction to Statistics",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/keec101.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/keec101.pdf"
+    },
+    {
+     "ch": 2,
+     "titleHi": "आँकड़ों का संग्रह",
+     "titleEn": "Collection of Data",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/keec102.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/keec102.pdf"
+    },
+    {
+     "ch": 3,
+     "titleHi": "आँकड़ों का संगठन",
+     "titleEn": "Organisation of Data",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/keec103.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/keec103.pdf"
+    },
+    {
+     "ch": 4,
+     "titleHi": "आँकड़ों की प्रस्तुति",
+     "titleEn": "Presentation of Data",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/keec104.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/keec104.pdf"
+    },
+    {
+     "ch": 5,
+     "titleHi": "केंद्रीय प्रवृत्ति के माप",
+     "titleEn": "Measures of Central Tendency",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/keec105.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/keec105.pdf"
+    },
+    {
+     "ch": 6,
+     "titleHi": "स्वतंत्रता के समय भारतीय अर्थव्यवस्था",
+     "titleEn": "Indian Economy on the Eve of Independence",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/keie101.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/keie101.pdf"
+    },
+    {
+     "ch": 7,
+     "titleHi": "भारत और उसके पड़ोसियों के विकास अनुभव",
+     "titleEn": "Comparative Development Experiences of India and Its Neighbours",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/keie102.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/keie102.pdf"
+    },
+    {
+     "ch": 8,
+     "titleHi": "निर्धनता",
+     "titleEn": "Poverty",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/keie103.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/keie103.pdf"
+    },
+    {
+     "ch": 9,
+     "titleHi": "भारत में मानव पूँजी निर्माण",
+     "titleEn": "Human Capital Formation in India",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/keie104.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/keie104.pdf"
+    },
+    {
+     "ch": 10,
+     "titleHi": "रोज़गार: वृद्धि, अनौपचारीकरण और अन्य मुद्दे",
+     "titleEn": "Employment Growth Informalisation and Other Issues",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/keie105.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/keie105.pdf"
+    },
+    {
+     "ch": 11,
+     "titleHi": "पर्यावरण और सतत विकास",
+     "titleEn": "Environment and Sustainable Development",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/keie106.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/keie106.pdf"
+    }
+   ]
+  },
+  "history12": {
+   "bookTitleHi": "इतिहास (कक्षा 12) — NCERT/BSEB पाठ्यक्रम",
+   "bookTitleEn": "History (Class 12) + Syllabus PDFs",
+   "chapters": [
+    {
+     "ch": 1,
+     "titleHi": "ईंटें, मनके और हड्डियाँ",
+     "titleEn": "Bricks Beads and Bones (Harappan Civilisation)",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kehi101.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kehi101.pdf"
+    },
+    {
+     "ch": 2,
+     "titleHi": "राजा, किसान और नगर",
+     "titleEn": "Kings Peasants and Towns",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kehi102.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kehi102.pdf"
+    },
+    {
+     "ch": 3,
+     "titleHi": "राजत्व, नातेदारी और जाति",
+     "titleEn": "Kingship Kinship and Caste",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kehi103.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kehi103.pdf"
+    },
+    {
+     "ch": 4,
+     "titleHi": "विचारक, विश्वास और इमारतें",
+     "titleEn": "Thinkers Beliefs and Buildings",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kehi104.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kehi104.pdf"
+    },
+    {
+     "ch": 5,
+     "titleHi": "भक्ति-सूफ़ी परंपराएँ",
+     "titleEn": "Bhakti-Sufi Traditions",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kehi105.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kehi105.pdf"
+    },
+    {
+     "ch": 6,
+     "titleHi": "एक साम्राज्यवादी राजधानी: विजयनगर",
+     "titleEn": "An Imperial Capital Vijayanagara",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kehi106.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kehi106.pdf"
+    },
+    {
+     "ch": 7,
+     "titleHi": "किसान, ज़मींदार और राज्य",
+     "titleEn": "Peasants Zamindars and the State",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kehi107.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kehi107.pdf"
+    },
+    {
+     "ch": 8,
+     "titleHi": "औपनिवेशिक काल और देहात",
+     "titleEn": "Colonialism and the Countryside",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kehi202.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kehi202.pdf"
+    },
+    {
+     "ch": 9,
+     "titleHi": "1857: विद्रोह और राज",
+     "titleEn": "Rebels and the Raj (1857)",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kehi203.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kehi203.pdf"
+    },
+    {
+     "ch": 10,
+     "titleHi": "महात्मा गांधी और राष्ट्रवादी आंदोलन",
+     "titleEn": "Mahatma Gandhi and the Nationalist Movement",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kehi205.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kehi205.pdf"
+    },
+    {
+     "ch": 11,
+     "titleHi": "संविधान का निर्माण",
+     "titleEn": "Framing the Constitution",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kehi301.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kehi301.pdf"
+    },
+    {
+     "ch": 12,
+     "titleHi": "विभाजन को समझना",
+     "titleEn": "Understanding Partition",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kehi302.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kehi302.pdf"
+    }
+   ]
+  },
+  "politicalscience12": {
+   "bookTitleHi": "राजनीति विज्ञान (कक्षा 12) — NCERT/BSEB पाठ्यक्रम",
+   "bookTitleEn": "Political Science (Class 12) + Syllabus PDFs",
+   "chapters": [
+    {
+     "ch": 1,
+     "titleHi": "द्विध्रुवीयता का अंत",
+     "titleEn": "End of Bipolarity",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kepo202.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kepo202.pdf"
+    },
+    {
+     "ch": 2,
+     "titleHi": "अमेरिकी प्रभुत्व",
+     "titleEn": "US Hegemony",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kepo203.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kepo203.pdf"
+    },
+    {
+     "ch": 3,
+     "titleHi": "सत्ता के वैकल्पिक केंद्र",
+     "titleEn": "Alternative Centres of Power",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kepo204.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kepo204.pdf"
+    },
+    {
+     "ch": 4,
+     "titleHi": "समकालीन दक्षिण एशिया",
+     "titleEn": "Contemporary South Asia",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kepo205.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kepo205.pdf"
+    },
+    {
+     "ch": 5,
+     "titleHi": "अंतर्राष्ट्रीय संगठन",
+     "titleEn": "International Organisations",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kepo206.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kepo206.pdf"
+    },
+    {
+     "ch": 6,
+     "titleHi": "वैश्वीकरण",
+     "titleEn": "Globalisation",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kepo209.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kepo209.pdf"
+    },
+    {
+     "ch": 7,
+     "titleHi": "राष्ट्र-निर्माण की चुनौती",
+     "titleEn": "Challenge of Nation-Building",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kepo301.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kepo301.pdf"
+    },
+    {
+     "ch": 8,
+     "titleHi": "एक-दलीय प्रभुत्व का युग",
+     "titleEn": "Era of One-Party Dominance",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kepo302.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kepo302.pdf"
+    },
+    {
+     "ch": 9,
+     "titleHi": "योजनाबद्ध विकास की राजनीति",
+     "titleEn": "Politics of Planned Development",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kepo303.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kepo303.pdf"
+    },
+    {
+     "ch": 10,
+     "titleHi": "भारत के विदेश संबंध",
+     "titleEn": "Indias External Relations",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kepo304.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kepo304.pdf"
+    },
+    {
+     "ch": 11,
+     "titleHi": "कांग्रेस प्रणाली के समक्ष चुनौतियाँ और पुनर्स्थापना",
+     "titleEn": "Challenges to and Restoration of Congress System",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kepo305.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kepo305.pdf"
+    },
+    {
+     "ch": 12,
+     "titleHi": "लोकतांत्रिक व्यवस्था का संकट",
+     "titleEn": "Crisis of Democratic Order",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kepo306.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kepo306.pdf"
+    },
+    {
+     "ch": 13,
+     "titleHi": "क्षेत्रीय आकांक्षाएँ",
+     "titleEn": "Regional Aspirations",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kepo307.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kepo307.pdf"
+    },
+    {
+     "ch": 14,
+     "titleHi": "भारतीय राजनीति में हाल के विकास",
+     "titleEn": "Recent Developments in Indian Politics",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/kepo308.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/kepo308.pdf"
+    }
+   ]
+  },
+  "economics12": {
+   "bookTitleHi": "अर्थशास्त्र (कक्षा 12) — NCERT/BSEB पाठ्यक्रम",
+   "bookTitleEn": "Economics (Class 12) + Syllabus PDFs",
+   "chapters": [
+    {
+     "ch": 1,
+     "titleHi": "समष्टि अर्थशास्त्र का परिचय",
+     "titleEn": "Introduction to Macroeconomics",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/keec201.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/keec201.pdf"
+    },
+    {
+     "ch": 2,
+     "titleHi": "कुल माँग और कुल पूर्ति",
+     "titleEn": "Aggregate Demand and Aggregate Supply",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/keec202.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/keec202.pdf"
+    },
+    {
+     "ch": 3,
+     "titleHi": "आय और रोज़गार का निर्धारण",
+     "titleEn": "Determinants of Income and Employment",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/keec203.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/keec203.pdf"
+    },
+    {
+     "ch": 4,
+     "titleHi": "सरकारी बजट और अर्थव्यवस्था",
+     "titleEn": "Government Budget and the Economy",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/keec204.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/keec204.pdf"
+    },
+    {
+     "ch": 5,
+     "titleHi": "खुली अर्थव्यवस्था के समष्टि अर्थशास्त्रीय मुद्दे",
+     "titleEn": "Open Economy Macroeconomic Issues",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/keec205.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/keec205.pdf"
+    },
+    {
+     "ch": 6,
+     "titleHi": "1947-90 के दौरान विकास अनुभव और 1991 के बाद आर्थिक सुधार",
+     "titleEn": "Development Experience 1947-90 and Economic Reforms Since 1991",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/keie201.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/keie201.pdf"
+    },
+    {
+     "ch": 7,
+     "titleHi": "ग्रामीण विकास",
+     "titleEn": "Rural Development",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/keie202.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/keie202.pdf"
+    },
+    {
+     "ch": 8,
+     "titleHi": "रोज़गार: वृद्धि, अनौपचारीकरण और अन्य मुद्दे",
+     "titleEn": "Employment Growth Informalisation and Other Issues",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/keie203.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/keie203.pdf"
+    },
+    {
+     "ch": 9,
+     "titleHi": "पर्यावरण और सतत विकास",
+     "titleEn": "Environment and Sustainable Development",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/keie204.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/keie204.pdf"
+    },
+    {
+     "ch": 10,
+     "titleHi": "भारत के विकास अनुभव पर बहस",
+     "titleEn": "Development Experience of India: A Debate",
+     "bsebRationalized": true,
+     "urlEn": "https://ncert.nic.in/textbook/pdf/keie205.pdf",
+     "urlHi": "https://ncert.nic.in/textbook/pdf/keie205.pdf"
+    }
+   ]
   }
  }
 }

@@ -482,7 +482,7 @@ console.log('admin_audit + role-change mirror:');
     updateDoc(doc(dbAdm, 'district_roster', 'studentA'), { role: 'topper', updatedAt: serverTimestamp() }),
     setDoc(doc(dbAdm, 'topper_showcase', 'studentA'), {
       uid: 'studentA', name: 'Student A', district: 'Patna', state: 'Bihar',
-      avgScore: 88, streakDays: 5, badgeUnlocked: true, role: 'topper', notesCount: 0, updatedAt: serverTimestamp(),
+      avgScore: 88, streakDays: 5, badgeUnlocked: true, notesCount: 0, updatedAt: serverTimestamp(),
     }),
   ]), true);
 }

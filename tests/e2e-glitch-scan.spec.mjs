@@ -65,6 +65,17 @@ async function seedCachedStudentProfile(page) {
         updatedAt: null,
       }),
     );
+    // Real app demo-student shell: keeps the student UI mounted even when
+    // the Firebase auth listener resolves signed-out in the hermetic test.
+    localStorage.setItem('abhyasos.demoStudentMode.v1', '1');
+    localStorage.setItem(
+      'abhyasos.demoStudentProfile.v1',
+      JSON.stringify({ name: 'CI Student', classLevel: '12', trackId: 'bseb_science' }),
+    );
+    localStorage.setItem(
+      'abhyasos.onboardingBoardClass.v1',
+      JSON.stringify({ goalCategory: 'board', board: 'BSEB', classLevel: '12', stream: 'pcmb', targetTrackId: 'bseb_science' }),
+    );
   });
 }
 

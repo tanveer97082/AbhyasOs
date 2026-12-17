@@ -48,6 +48,26 @@ async function routeEdgeContent(page) {
 
 
 
+async function seedCachedStudentProfile(page) {
+  await page.addInitScript(() => {
+    localStorage.setItem('bseb_onboarding_done', '1');
+    localStorage.setItem(
+      'abhyasos.cachedMasterProfile.v1',
+      JSON.stringify({
+        uid: 'ci_student_1',
+        email: 'student@abhyasos.test',
+        name: 'CI Student',
+        role: 'student',
+        district: 'Patna',
+        storageMode: 'local_fallback',
+        topperStats: {},
+        createdAt: null,
+        updatedAt: null,
+      }),
+    );
+  });
+}
+
 async function assertNoHorizontalOverflow(page, label) {
   const metrics = await page.evaluate(() => ({
     scrollWidth: document.documentElement.scrollWidth,

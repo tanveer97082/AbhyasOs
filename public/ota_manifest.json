@@ -1,13 +1,13 @@
 {
   "appName": "AbhyasOS",
   "tagline": "Science & Entrance Operating System",
-  "bundleVersion": "2026.12.17-1",
-  "generatedAt": "2026-12-17T04:47:47Z",
+  "bundleVersion": "2026.12.17-6",
+  "generatedAt": "2026-12-17T06:43:30Z",
   "repo": "tanveer97082/AbhyasOs",
   "branch": "main",
-  "fileCount": 809,
+  "fileCount": 987,
   "signatureAlg": "SHA256withECDSA",
-  "signature": "MEYCIQCvKTv/Z/hlHkE1O+oaeNRFWJwpMDcKYI35aqoDv0FydAIhAILJtqTV0O+otzLSz2ACvuB7gRHjKadimkjv+Sl/HgS1",
+  "signature": "MEUCICVGYgKyW/RXbG53hzRDnkAoANBfTRgJgTlxUulj8jHBAiEA/4IqchZ0Ky9xbZ0pgfBnq5KMVND3BG+WJVARCzb5Zb4=",
   "updateRouter": {
     "globalOemRouterEnabled": false,
     "stores": {
@@ -692,6 +692,210 @@
       "sourcePath": "android/app/src/main/assets/notes_data/class10/physics/ch04.json",
       "sha256": "5e0d34388a90310a909c400e010d847c028ee03670ae8f612260774745cf7949",
       "size": 67986
+    },
+    {
+      "path": "notes_data/class10/sanskrit/ch01.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class10/sanskrit/ch01.json",
+      "sha256": "350bbb13923ed3ebf1ed8cb142ba29cc76f1ffa96fd5bb9acfe941fcb2cbd6a7",
+      "size": 41253
+    },
+    {
+      "path": "notes_data/class10/sanskrit/ch02.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class10/sanskrit/ch02.json",
+      "sha256": "b52e7a9174580546a766110c9d3037f02ddda23b0fdb1665d10835cd48b5af53",
+      "size": 41336
+    },
+    {
+      "path": "notes_data/class10/sanskrit/ch03.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class10/sanskrit/ch03.json",
+      "sha256": "ef3885a41827ce6a45bd39cbfd3cfb073a755a6602232c0889627db0319f15e1",
+      "size": 41095
+    },
+    {
+      "path": "notes_data/class10/sanskrit/ch04.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class10/sanskrit/ch04.json",
+      "sha256": "021c968cf247a916828427b7559643cc36a64f68a4a9b4593284ef982a3d3230",
+      "size": 41256
+    },
+    {
+      "path": "notes_data/class10/sanskrit/ch05.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class10/sanskrit/ch05.json",
+      "sha256": "768d8fba1f49d75f47bce5e73a339ae06990004a76593cad080b8b62d0d5304a",
+      "size": 47435
+    },
+    {
+      "path": "notes_data/class10/sanskrit/ch06.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class10/sanskrit/ch06.json",
+      "sha256": "c74c20d6e446f917e2cc6956daecd0457182e8569f611845a4fddd062112109a",
+      "size": 44332
+    },
+    {
+      "path": "notes_data/class10/sanskrit/ch07.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class10/sanskrit/ch07.json",
+      "sha256": "55e77d930485ca0eb9870477a19a225b1375a950904d7abe18ad6c9cfc6b4b73",
+      "size": 43493
+    },
+    {
+      "path": "notes_data/class10/sanskrit/ch08.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class10/sanskrit/ch08.json",
+      "sha256": "7e450fb517dcd594444fc6e236e9a1f48e1b420d1d7cec5451a99f3b3471087b",
+      "size": 43205
+    },
+    {
+      "path": "notes_data/class10/sanskrit/ch09.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class10/sanskrit/ch09.json",
+      "sha256": "b29411b47480b6903f34d7a7c37887d32a58193e9c98459d98242aa54c85d8bb",
+      "size": 46704
+    },
+    {
+      "path": "notes_data/class10/sanskrit/ch10.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class10/sanskrit/ch10.json",
+      "sha256": "035c140ce2008882a2ce249f461567a0491babb425326e02e147c19c7be9cc91",
+      "size": 47223
+    },
+    {
+      "path": "notes_data/class10/sanskrit/ch11.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class10/sanskrit/ch11.json",
+      "sha256": "0e2cfbb29ba25d8190bdfb7a9d87d3467d32b3591db5decdb7b50e8283928d0d",
+      "size": 48626
+    },
+    {
+      "path": "notes_data/class10/sanskrit/ch12.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class10/sanskrit/ch12.json",
+      "sha256": "4694270562a3d42a622fd30d9d93c9b6caef4c23e0348fd1959cb3e10beb98a4",
+      "size": 55232
+    },
+    {
+      "path": "notes_data/class10/socialscience/ch01.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class10/socialscience/ch01.json",
+      "sha256": "4ed249089dce72bf725097358df1fc47d98ff4abf6229eae5aae8abb5ccc4581",
+      "size": 50751
+    },
+    {
+      "path": "notes_data/class10/socialscience/ch02.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class10/socialscience/ch02.json",
+      "sha256": "5bcb0c5b64f2c46502ab29e055bceb327a83c474a79cc5d2950bdf15d73ae14a",
+      "size": 52418
+    },
+    {
+      "path": "notes_data/class10/socialscience/ch03.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class10/socialscience/ch03.json",
+      "sha256": "51e426e7ed7a629afc83638de1a2f5732a9d187d73eeed5db7f20eeec99e8376",
+      "size": 51509
+    },
+    {
+      "path": "notes_data/class10/socialscience/ch04.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class10/socialscience/ch04.json",
+      "sha256": "21c5cefd09018a447f2d73ea1e508d3040f7ab1bf7eb5e9b35194c7739f9dae8",
+      "size": 50633
+    },
+    {
+      "path": "notes_data/class10/socialscience/ch05.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class10/socialscience/ch05.json",
+      "sha256": "d61cb1dc62fd36f28084a465b9158ac12fe2ce005480780aad36c751bf78ae2a",
+      "size": 49527
+    },
+    {
+      "path": "notes_data/class10/socialscience/ch06.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class10/socialscience/ch06.json",
+      "sha256": "87bf7245b3f651e1130fbc5066477d811d2c3b67f23e3c1b566e309fc9eadd2d",
+      "size": 46545
+    },
+    {
+      "path": "notes_data/class10/socialscience/ch07.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class10/socialscience/ch07.json",
+      "sha256": "012f1ea26dedd9692f25c06dd7b435d81142e0cc176d2bacba620c5fdc33d6f3",
+      "size": 47635
+    },
+    {
+      "path": "notes_data/class10/socialscience/ch08.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class10/socialscience/ch08.json",
+      "sha256": "7c84cc6d50dcbc9b648d44001d7c032ea4ecdcf5547bf97fae1d69c9da48fbb6",
+      "size": 44627
+    },
+    {
+      "path": "notes_data/class10/socialscience/ch09.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class10/socialscience/ch09.json",
+      "sha256": "c3d2b25a79883efd33f28568591cd0cd514701cc3073177e7777cce7b866677f",
+      "size": 42653
+    },
+    {
+      "path": "notes_data/class10/socialscience/ch10.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class10/socialscience/ch10.json",
+      "sha256": "05cd5a63dc9f63bd33bf9c782f0256bc420091cd47ea36cb542a0d9b546effc4",
+      "size": 48943
+    },
+    {
+      "path": "notes_data/class10/socialscience/ch11.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class10/socialscience/ch11.json",
+      "sha256": "4023c2df71b55b080b8812f7b98a1894a849d641948ecd54e91d445c33e80795",
+      "size": 49695
+    },
+    {
+      "path": "notes_data/class10/socialscience/ch12.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class10/socialscience/ch12.json",
+      "sha256": "0266928afe1fffd957ba732bffa7b325e7b5f1d943923361c1bcd0be14503277",
+      "size": 46025
+    },
+    {
+      "path": "notes_data/class10/socialscience/ch13.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class10/socialscience/ch13.json",
+      "sha256": "f9b91928f201589da01763d0c14951e5d980fdfa3a4dc43f1be3c87841696b93",
+      "size": 49486
+    },
+    {
+      "path": "notes_data/class10/socialscience/ch14.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class10/socialscience/ch14.json",
+      "sha256": "06825fe6b4523cdf9b5dff56dfc3d9719d85b3ddec027d9062ba76850fc6136f",
+      "size": 52984
+    },
+    {
+      "path": "notes_data/class10/socialscience/ch15.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class10/socialscience/ch15.json",
+      "sha256": "b4262f705e44c1f537c359de8f1c89a4e948fbde18f5715d2721a36dba56146a",
+      "size": 45106
+    },
+    {
+      "path": "notes_data/class10/socialscience/ch16.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class10/socialscience/ch16.json",
+      "sha256": "00eb09bfaf2f730a78188f732a235166a551b9741ac269839efb388ea3570588",
+      "size": 52775
+    },
+    {
+      "path": "notes_data/class10/socialscience/ch17.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class10/socialscience/ch17.json",
+      "sha256": "3dd64713ea75a065cf09fd70da6fcf5dee050167ec6187dfbc0e86760e2683ae",
+      "size": 52913
+    },
+    {
+      "path": "notes_data/class10/socialscience/ch18.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class10/socialscience/ch18.json",
+      "sha256": "e55842bb99569fcf15f8cb6f9e42daec58fed29690c21ff8a9a291a393fdb3d2",
+      "size": 48641
+    },
+    {
+      "path": "notes_data/class10/socialscience/ch19.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class10/socialscience/ch19.json",
+      "sha256": "e80edc75c7d45847d95046b846c68d649d42a2f84b3281d0c82da2416560ca13",
+      "size": 55229
+    },
+    {
+      "path": "notes_data/class10/socialscience/ch20.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class10/socialscience/ch20.json",
+      "sha256": "0cea1adfc1f5ad7a9c5b3706e4d152820ddc2c361f19e7eac138f6fc910c9168",
+      "size": 55842
+    },
+    {
+      "path": "notes_data/class10/socialscience/ch21.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class10/socialscience/ch21.json",
+      "sha256": "e2c0e44de6cf2207b569c7d57538bd0bc514a9f2d029bb994cf5bdb4e36d4937",
+      "size": 56047
+    },
+    {
+      "path": "notes_data/class10/socialscience/ch22.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class10/socialscience/ch22.json",
+      "sha256": "1deeed867da30987ad9f895b951ff05219bbd1505c2237eb95a724a4a439efa0",
+      "size": 53244
     },
     {
       "path": "notes_data/class10/urdu/ch01.json",
@@ -2236,6 +2440,180 @@
       "size": 51650
     },
     {
+      "path": "notes_data/class6/sanskrit/ch01.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class6/sanskrit/ch01.json",
+      "sha256": "02a2ced88980c8ac7b7a19284fd0cad9844e4949316715c4c9c7e76ac79010c4",
+      "size": 49036
+    },
+    {
+      "path": "notes_data/class6/sanskrit/ch02.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class6/sanskrit/ch02.json",
+      "sha256": "f25d1e0a3d214dae4ac1486107f48da7b70d94fa3b6db3c68bd417f56e3b565e",
+      "size": 57654
+    },
+    {
+      "path": "notes_data/class6/sanskrit/ch03.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class6/sanskrit/ch03.json",
+      "sha256": "2372258ad9f37c26a970ac981a0a183be5d000e060a8d1af55c23ea5212c913a",
+      "size": 46407
+    },
+    {
+      "path": "notes_data/class6/sanskrit/ch04.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class6/sanskrit/ch04.json",
+      "sha256": "699fffc47a075d4b2200d4fdeb15ff923021aece1d99f2624b06963676cc4a52",
+      "size": 44649
+    },
+    {
+      "path": "notes_data/class6/sanskrit/ch05.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class6/sanskrit/ch05.json",
+      "sha256": "8582785710a5d320224c9cf8b4409806a2e679637a165269e287c86240863c96",
+      "size": 44183
+    },
+    {
+      "path": "notes_data/class6/sanskrit/ch06.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class6/sanskrit/ch06.json",
+      "sha256": "238d104fdaf0724d4d74d70930bca1b2933ee401ffb0e6b194e760a8ff3cbbaa",
+      "size": 39977
+    },
+    {
+      "path": "notes_data/class6/sanskrit/ch07.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class6/sanskrit/ch07.json",
+      "sha256": "6c954c90ca9770069cc85545467584df1dd71a265b78cb9b369c89dff56c287f",
+      "size": 45149
+    },
+    {
+      "path": "notes_data/class6/sanskrit/ch08.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class6/sanskrit/ch08.json",
+      "sha256": "e52244fffcd99d3b27c17e5d5763227a52f4a9482bb0721c22fe30734729eec8",
+      "size": 48749
+    },
+    {
+      "path": "notes_data/class6/sanskrit/ch09.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class6/sanskrit/ch09.json",
+      "sha256": "8a885b21e433a4fcb3449706bed8867d0a44c6de4c8cce9cf6efcee443187e20",
+      "size": 43016
+    },
+    {
+      "path": "notes_data/class6/sanskrit/ch10.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class6/sanskrit/ch10.json",
+      "sha256": "93be5285636f2ea495516fdca9171592c00fd3e5a942c7a30d338cb91cdc8e05",
+      "size": 44986
+    },
+    {
+      "path": "notes_data/class6/sanskrit/ch11.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class6/sanskrit/ch11.json",
+      "sha256": "4892ce9e0c5b1c4a6e5637af0a6dfe76359e1e1e24c8fe167054c43333c7e06f",
+      "size": 42870
+    },
+    {
+      "path": "notes_data/class6/sanskrit/ch12.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class6/sanskrit/ch12.json",
+      "sha256": "ccfeb2e214464a6bbdea65f44c44bf46e913b1f97eeb2b2f9653290642b3c2a8",
+      "size": 42817
+    },
+    {
+      "path": "notes_data/class6/sanskrit/ch13.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class6/sanskrit/ch13.json",
+      "sha256": "3084b6bb47e9d4e4e8272c3c44c574ceda663664439e84bbbac06b762252e84a",
+      "size": 43964
+    },
+    {
+      "path": "notes_data/class6/sanskrit/ch14.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class6/sanskrit/ch14.json",
+      "sha256": "386c36dd08f332e5b8ab834a15c8d200a1513b189e5e9535f521e4bf2fa788e6",
+      "size": 42489
+    },
+    {
+      "path": "notes_data/class6/sanskrit/ch15.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class6/sanskrit/ch15.json",
+      "sha256": "ecc973fb4d2002cb4da6f24da6c3d2a413fbbf927578e267fdc705278f4b912e",
+      "size": 43697
+    },
+    {
+      "path": "notes_data/class6/socialscience/ch01.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class6/socialscience/ch01.json",
+      "sha256": "dc95ae29283e05ab5afb6eef70df2424ace12e20798494f5c246200f202eec2a",
+      "size": 55757
+    },
+    {
+      "path": "notes_data/class6/socialscience/ch02.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class6/socialscience/ch02.json",
+      "sha256": "cdb85f8e202c1a70f01b7f4b51b82757b2f9405c86d9124f9b4068fd10eedf29",
+      "size": 59767
+    },
+    {
+      "path": "notes_data/class6/socialscience/ch03.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class6/socialscience/ch03.json",
+      "sha256": "5140f025e1751e069c041f8dc0c6f99893e066cba9bbd8e51f36e1b1be668ed9",
+      "size": 52459
+    },
+    {
+      "path": "notes_data/class6/socialscience/ch04.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class6/socialscience/ch04.json",
+      "sha256": "72460626698000a8aed6145996d24a44f71ba229dcc00a1c398e85b3a567e193",
+      "size": 49959
+    },
+    {
+      "path": "notes_data/class6/socialscience/ch05.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class6/socialscience/ch05.json",
+      "sha256": "64807c29a8d1e8f3350dfcec5376fc79fc80868e7e1b3ff45a818d97d69961d3",
+      "size": 53012
+    },
+    {
+      "path": "notes_data/class6/socialscience/ch06.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class6/socialscience/ch06.json",
+      "sha256": "792b0b0f2d72a37d9bec4a327c14eef41bff927c282f5dd33aec02737e5cac60",
+      "size": 56041
+    },
+    {
+      "path": "notes_data/class6/socialscience/ch07.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class6/socialscience/ch07.json",
+      "sha256": "456a41eba841206bcffbace3c06de722ffeeb630a82e0093b23d18a303cf2d40",
+      "size": 54894
+    },
+    {
+      "path": "notes_data/class6/socialscience/ch08.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class6/socialscience/ch08.json",
+      "sha256": "22db8cb72e2774ddba136269c840aba6507413df2021757168634c3040654e9f",
+      "size": 53923
+    },
+    {
+      "path": "notes_data/class6/socialscience/ch09.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class6/socialscience/ch09.json",
+      "sha256": "85db3e169f10cec47571e560f81e8eacf553b96bbf7b70a5869636b35fe02ba8",
+      "size": 51828
+    },
+    {
+      "path": "notes_data/class6/socialscience/ch10.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class6/socialscience/ch10.json",
+      "sha256": "79d67a87157bef5e5fb418a4cf8d6922012c5a77461144c127f914784e20f1a0",
+      "size": 54922
+    },
+    {
+      "path": "notes_data/class6/socialscience/ch11.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class6/socialscience/ch11.json",
+      "sha256": "3d5ff543fd155ce5d37208fb9528d8012adf6c4892a6ed032e57237a7636295e",
+      "size": 58537
+    },
+    {
+      "path": "notes_data/class6/socialscience/ch12.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class6/socialscience/ch12.json",
+      "sha256": "8cb60170b15dc79e5b256413dfbf2a2c63ffedc7c01de9e941a016fc39dd3215",
+      "size": 48166
+    },
+    {
+      "path": "notes_data/class6/socialscience/ch13.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class6/socialscience/ch13.json",
+      "sha256": "0a533210f088992fe4a1b65a0f430d63f6680bf7f5f3f60431ba44939eed5a32",
+      "size": 52281
+    },
+    {
+      "path": "notes_data/class6/socialscience/ch14.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class6/socialscience/ch14.json",
+      "sha256": "722f8c296f27746605e7dd12d2e853b649b71c3045534bb07fe80879fdd1dabb",
+      "size": 58249
+    },
+    {
       "path": "notes_data/class6/urdu/ch01.json",
       "sourcePath": "android/app/src/main/assets/notes_data/class6/urdu/ch01.json",
       "sha256": "8184b579449a3e122e10bac099d754f3958efc03bdf679cc0a84a7fd3063ea41",
@@ -2678,6 +3056,228 @@
       "sourcePath": "android/app/src/main/assets/notes_data/class7/physics/ch04.json",
       "sha256": "afcc839ac6eaad30f2c2951e3e06cea311c9c1a743527ac8ae970e2b69238fbb",
       "size": 54179
+    },
+    {
+      "path": "notes_data/class7/sanskrit/ch01.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class7/sanskrit/ch01.json",
+      "sha256": "bf9098ea1dabdb772327bca348c259f0b5e73028b237cb919ec6011a049e36cf",
+      "size": 44147
+    },
+    {
+      "path": "notes_data/class7/sanskrit/ch02.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class7/sanskrit/ch02.json",
+      "sha256": "2b522626048ce0c1881d77abeee01712d7ad303a7b9836e6113641b9b98393da",
+      "size": 43801
+    },
+    {
+      "path": "notes_data/class7/sanskrit/ch03.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class7/sanskrit/ch03.json",
+      "sha256": "0e300141643b153c97acaa96f7e0ce0ec7bf434806a91bd8a1734742640c8339",
+      "size": 46611
+    },
+    {
+      "path": "notes_data/class7/sanskrit/ch04.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class7/sanskrit/ch04.json",
+      "sha256": "510f8599d0ffb8d43559d834f8712da23d09bc4f0c7cf8785bf9a78acfb4b0c8",
+      "size": 44559
+    },
+    {
+      "path": "notes_data/class7/sanskrit/ch05.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class7/sanskrit/ch05.json",
+      "sha256": "39fa9ea699aba9f023a9719cac33fb91630f32c33398a6b10fb35df474a23cf0",
+      "size": 45941
+    },
+    {
+      "path": "notes_data/class7/sanskrit/ch06.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class7/sanskrit/ch06.json",
+      "sha256": "bc9c52644034c0f4454c2c45ac6c74fb1611631445c4c37271fa4ccb1fe26814",
+      "size": 43800
+    },
+    {
+      "path": "notes_data/class7/sanskrit/ch07.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class7/sanskrit/ch07.json",
+      "sha256": "f2e5b6779ab59eaa853b091807e9c58259a54cb5e8fe04c5b5e4564519aba705",
+      "size": 46422
+    },
+    {
+      "path": "notes_data/class7/sanskrit/ch08.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class7/sanskrit/ch08.json",
+      "sha256": "e3868b1ecbc1442465032b9e49b9dbdbc7363deadddf6df1a3ee12b6e1eb3110",
+      "size": 39845
+    },
+    {
+      "path": "notes_data/class7/sanskrit/ch09.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class7/sanskrit/ch09.json",
+      "sha256": "bdc6a28f898b016059fa52e7dea94ec72a69ccbe0cc06cc127bcdcccf0d4d1d7",
+      "size": 43834
+    },
+    {
+      "path": "notes_data/class7/sanskrit/ch10.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class7/sanskrit/ch10.json",
+      "sha256": "7ee6d9f211364126d05943be87113f6cc5132fdd0479f04af473e0f747545438",
+      "size": 44536
+    },
+    {
+      "path": "notes_data/class7/sanskrit/ch11.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class7/sanskrit/ch11.json",
+      "sha256": "4ab09ac7ced715f7536583f03207b58af717b6f33270e55e89c33e48b2bb2ec4",
+      "size": 48866
+    },
+    {
+      "path": "notes_data/class7/sanskrit/ch12.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class7/sanskrit/ch12.json",
+      "sha256": "3d5f814a2a927fe4842c305431b36c46f265019ed4fc2c54c24cb87e9a2d51f1",
+      "size": 44313
+    },
+    {
+      "path": "notes_data/class7/socialscience/ch01.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class7/socialscience/ch01.json",
+      "sha256": "24c7594ead8b906a3f8a4a01e429123cfdf84497c98fdeaeefff72c97121df41",
+      "size": 51623
+    },
+    {
+      "path": "notes_data/class7/socialscience/ch02.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class7/socialscience/ch02.json",
+      "sha256": "34b409d849396699892ffbde444597d9e3508aa7451028dcda474bc65cac69c3",
+      "size": 53815
+    },
+    {
+      "path": "notes_data/class7/socialscience/ch03.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class7/socialscience/ch03.json",
+      "sha256": "c892556b6ada842be9f8c0278308d1c9ae46fd57f7c5e566fc2d3d564cc88ce6",
+      "size": 51745
+    },
+    {
+      "path": "notes_data/class7/socialscience/ch04.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class7/socialscience/ch04.json",
+      "sha256": "d915d531951258553b2deddb9e2d496c882f4c5dfd32edd22ad98e9544a5c9da",
+      "size": 52246
+    },
+    {
+      "path": "notes_data/class7/socialscience/ch05.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class7/socialscience/ch05.json",
+      "sha256": "d70adbf53e86fbf1254ca656a27420a6f3523036e22c9a78272c41b8b2ef7a69",
+      "size": 51166
+    },
+    {
+      "path": "notes_data/class7/socialscience/ch06.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class7/socialscience/ch06.json",
+      "sha256": "973811454390ceaf6443125571ee5b2c5dc23c3a480fce63b9bb0de34401924b",
+      "size": 50476
+    },
+    {
+      "path": "notes_data/class7/socialscience/ch07.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class7/socialscience/ch07.json",
+      "sha256": "2f868e99ef8cf8039db4e24d7743b2977c5b3593605c1807a37c488a308b6388",
+      "size": 50989
+    },
+    {
+      "path": "notes_data/class7/socialscience/ch08.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class7/socialscience/ch08.json",
+      "sha256": "5506cea2094963f30a5330556843e6a86fba24915fabf8ba2369875d3d85e4f2",
+      "size": 53305
+    },
+    {
+      "path": "notes_data/class7/socialscience/ch09.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class7/socialscience/ch09.json",
+      "sha256": "e323ec1dcef166b580ae8836624f69f52e1324517a7ad2a92cbc5dcdae1e350c",
+      "size": 53209
+    },
+    {
+      "path": "notes_data/class7/socialscience/ch10.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class7/socialscience/ch10.json",
+      "sha256": "c2433860dfe563e32e687a6da0c886e915eeaa3491ad86546c354fbb13aadfc5",
+      "size": 47634
+    },
+    {
+      "path": "notes_data/class7/socialscience/ch11.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class7/socialscience/ch11.json",
+      "sha256": "18d7f6862df11824f392179495a35cda49f5097e7dadac394ce238301ff97a4b",
+      "size": 50237
+    },
+    {
+      "path": "notes_data/class7/socialscience/ch12.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class7/socialscience/ch12.json",
+      "sha256": "95770501acf4d3794f911b0ca20a60dfea0b3b0b7a6d15fa57bb790e87089605",
+      "size": 47126
+    },
+    {
+      "path": "notes_data/class7/socialscience/ch13.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class7/socialscience/ch13.json",
+      "sha256": "f0b3668e51c4b38d356c220be94e224d0090057758bb03a31d1a352f67c77aee",
+      "size": 46215
+    },
+    {
+      "path": "notes_data/class7/socialscience/ch14.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class7/socialscience/ch14.json",
+      "sha256": "9cc5b1112c868ec4653a1a6e4a667bbcec3d03b0b906b094bd96960dad17b1d4",
+      "size": 47691
+    },
+    {
+      "path": "notes_data/class7/socialscience/ch15.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class7/socialscience/ch15.json",
+      "sha256": "eb21c25858c8ea50b91f2b329065407deb9d0d6a28b9d4c13e266f17e774ba27",
+      "size": 54029
+    },
+    {
+      "path": "notes_data/class7/socialscience/ch16.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class7/socialscience/ch16.json",
+      "sha256": "63095f08051aecf0bb079267b3909ffc46664d3aa07703600705e268bf48aaef",
+      "size": 51244
+    },
+    {
+      "path": "notes_data/class7/socialscience/ch17.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class7/socialscience/ch17.json",
+      "sha256": "d8914df587a41927a321cf8ecdc374b57dd2e9c47ed3b1ab3a8bb4b59c1b26e9",
+      "size": 49471
+    },
+    {
+      "path": "notes_data/class7/socialscience/ch18.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class7/socialscience/ch18.json",
+      "sha256": "19899cd5973c72e4ae3e98beecb02e6cc7fa9e454ba233f85f37b2780ce82cb3",
+      "size": 53066
+    },
+    {
+      "path": "notes_data/class7/socialscience/ch19.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class7/socialscience/ch19.json",
+      "sha256": "7eb755f015507142dc8e76bb5e5369777e16329bdf92d50c0ef075a5d886b4fb",
+      "size": 54335
+    },
+    {
+      "path": "notes_data/class7/socialscience/ch20.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class7/socialscience/ch20.json",
+      "sha256": "d971a70f464730e00441fcb2c61df63bd70364cdac0f68693998d5dc0f4fcb29",
+      "size": 52824
+    },
+    {
+      "path": "notes_data/class7/socialscience/ch21.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class7/socialscience/ch21.json",
+      "sha256": "824456dc49ad7f1872e78415efefa183851e7093da49f404ecdd260b6e193097",
+      "size": 53608
+    },
+    {
+      "path": "notes_data/class7/socialscience/ch22.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class7/socialscience/ch22.json",
+      "sha256": "f1d8ba8a42d54b43476af971c61709fe7f77ea5c80f2e9361527bd50bac49331",
+      "size": 48705
+    },
+    {
+      "path": "notes_data/class7/socialscience/ch23.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class7/socialscience/ch23.json",
+      "sha256": "1e4a9b206de5ddc5e7755b62535c204e14a0d40430f10bceddd0832b6fa8088e",
+      "size": 49048
+    },
+    {
+      "path": "notes_data/class7/socialscience/ch24.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class7/socialscience/ch24.json",
+      "sha256": "14d03b0afd8c01f084736ab1bd245f42d846f3a641b8cb95b9fef649baca899b",
+      "size": 48607
+    },
+    {
+      "path": "notes_data/class7/socialscience/ch25.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class7/socialscience/ch25.json",
+      "sha256": "d67aeff9a6c3dbb0bbc0c9ed6c4a0224b2ff682b6cd1b70f61ea38121b2e2a06",
+      "size": 50019
     },
     {
       "path": "notes_data/class7/urdu/ch01.json",
@@ -3134,6 +3734,222 @@
       "sourcePath": "android/app/src/main/assets/notes_data/class8/physics/ch05.json",
       "sha256": "7f31af335d87c8039b5c9d6ded8e2aa6e6ff4c6201d024501624b4dd10559b76",
       "size": 50391
+    },
+    {
+      "path": "notes_data/class8/sanskrit/ch01.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class8/sanskrit/ch01.json",
+      "sha256": "7ec2f9b6c649a5ee735a8ea77c925786483f3794115c36272b224971ea96766f",
+      "size": 46790
+    },
+    {
+      "path": "notes_data/class8/sanskrit/ch02.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class8/sanskrit/ch02.json",
+      "sha256": "f1f82396098c945f256f5be2f41af479b98876361872c38a0e6eeb46aa3c83ac",
+      "size": 45661
+    },
+    {
+      "path": "notes_data/class8/sanskrit/ch03.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class8/sanskrit/ch03.json",
+      "sha256": "58a9cfc3960a8eaed6ca5e3f339f72aba63b4838f82ac6fcbf89cb2c579130ac",
+      "size": 47410
+    },
+    {
+      "path": "notes_data/class8/sanskrit/ch04.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class8/sanskrit/ch04.json",
+      "sha256": "8a827bda2880dbf57969ed1eac2835470c7a0ab5237b4bac940c7f5a5a731d40",
+      "size": 49070
+    },
+    {
+      "path": "notes_data/class8/sanskrit/ch05.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class8/sanskrit/ch05.json",
+      "sha256": "7b37665abb5b2037da2b865d92c63a00003337779d9df3f2b38595e5e784c4e3",
+      "size": 46605
+    },
+    {
+      "path": "notes_data/class8/sanskrit/ch06.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class8/sanskrit/ch06.json",
+      "sha256": "d543a06f42749b19ac0eb466b57dd8f99dd93ecbcfbce8eed70edd1623d723cf",
+      "size": 48265
+    },
+    {
+      "path": "notes_data/class8/sanskrit/ch07.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class8/sanskrit/ch07.json",
+      "sha256": "8b93bfaf08879e19430c40089e96e8ebbba63eaa34d3d504d3447138413db703",
+      "size": 49775
+    },
+    {
+      "path": "notes_data/class8/sanskrit/ch08.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class8/sanskrit/ch08.json",
+      "sha256": "afe66dbe269c669eddb6adc48f7ccbe5579b388d8b0e44f6f92c7237fdfd2bc9",
+      "size": 50336
+    },
+    {
+      "path": "notes_data/class8/sanskrit/ch09.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class8/sanskrit/ch09.json",
+      "sha256": "62ee2369c0e06306cacedc541b306621a2cf8531942b6a12d375f795be0ed792",
+      "size": 53041
+    },
+    {
+      "path": "notes_data/class8/sanskrit/ch10.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class8/sanskrit/ch10.json",
+      "sha256": "95d1586eb859540c01195393db4114d8a2105a2bd658b26f7354487b36f6b195",
+      "size": 52828
+    },
+    {
+      "path": "notes_data/class8/sanskrit/ch11.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class8/sanskrit/ch11.json",
+      "sha256": "c8ecd8b2aceffea3d19213403ed35166b3da134bf0a96b1e80c0ad349d39de94",
+      "size": 50867
+    },
+    {
+      "path": "notes_data/class8/sanskrit/ch12.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class8/sanskrit/ch12.json",
+      "sha256": "7b43dc3418ac18177f2489be138a70eb3371602653f7fe79be606028b5526473",
+      "size": 49565
+    },
+    {
+      "path": "notes_data/class8/socialscience/ch01.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class8/socialscience/ch01.json",
+      "sha256": "434028bd2be39f6f44f883dcd8b9b1dfde4a7c3f40c44dba5d138c9b604e496f",
+      "size": 49221
+    },
+    {
+      "path": "notes_data/class8/socialscience/ch02.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class8/socialscience/ch02.json",
+      "sha256": "397871634682e41d18d54647dc2eca4123fc5252b4cb6ecfd85984e8518027cd",
+      "size": 53742
+    },
+    {
+      "path": "notes_data/class8/socialscience/ch03.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class8/socialscience/ch03.json",
+      "sha256": "7a0e0cc113713f2d2cc47254d604358ca498b07278215a0e1717e708eb2979f7",
+      "size": 53199
+    },
+    {
+      "path": "notes_data/class8/socialscience/ch04.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class8/socialscience/ch04.json",
+      "sha256": "695fb0567ac569dace370fcd1fe966040b76db85b1099b3a635c8e458f663f96",
+      "size": 51585
+    },
+    {
+      "path": "notes_data/class8/socialscience/ch05.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class8/socialscience/ch05.json",
+      "sha256": "fe792e1de0bdd6e7105e04e30f5c061e4f2aecf21cf4931d1554448b6c84838e",
+      "size": 54560
+    },
+    {
+      "path": "notes_data/class8/socialscience/ch06.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class8/socialscience/ch06.json",
+      "sha256": "d6d4f228809939190a280d6edbb7228d466711a9e642175887068596f8c775aa",
+      "size": 57090
+    },
+    {
+      "path": "notes_data/class8/socialscience/ch07.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class8/socialscience/ch07.json",
+      "sha256": "6edd85dba7c44861e3bfb48c82d988973c05b88be553eb723146146565b21deb",
+      "size": 53351
+    },
+    {
+      "path": "notes_data/class8/socialscience/ch08.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class8/socialscience/ch08.json",
+      "sha256": "15b3ced13eb12c0e149c2bcdcba286e34dd861654ab96d8f4a5eee09e389d334",
+      "size": 52807
+    },
+    {
+      "path": "notes_data/class8/socialscience/ch09.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class8/socialscience/ch09.json",
+      "sha256": "da09ae184f4019ed8988f8f5fba0d4e8d7fe81f8a3f30fda449ab4ac24dc3eb5",
+      "size": 49227
+    },
+    {
+      "path": "notes_data/class8/socialscience/ch10.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class8/socialscience/ch10.json",
+      "sha256": "60d4f88072d5641fb1c79c6173f11f0bc3668a1a8c6d953183693a218f1ae4c3",
+      "size": 49452
+    },
+    {
+      "path": "notes_data/class8/socialscience/ch11.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class8/socialscience/ch11.json",
+      "sha256": "83a810a70f0ae6f2876bfa6241ab0ec6d39e82b2b9935100a2f698099900db55",
+      "size": 48786
+    },
+    {
+      "path": "notes_data/class8/socialscience/ch12.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class8/socialscience/ch12.json",
+      "sha256": "193a4113fb888aa8a27923223038595fb00d187fe8a39b31b722b3da2369304b",
+      "size": 47433
+    },
+    {
+      "path": "notes_data/class8/socialscience/ch13.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class8/socialscience/ch13.json",
+      "sha256": "5051961776938190c72a87584e6f4bfd3b1726268c99417080ca52c6e5e0900c",
+      "size": 49302
+    },
+    {
+      "path": "notes_data/class8/socialscience/ch14.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class8/socialscience/ch14.json",
+      "sha256": "f6bfedeb275d893cac50f32943bb5b2fb71cb34c63b5fd4ef0a7c14adc5e47a7",
+      "size": 45436
+    },
+    {
+      "path": "notes_data/class8/socialscience/ch15.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class8/socialscience/ch15.json",
+      "sha256": "ad52ff583f458ea502b0f9d2b681ec7191c320b7d48e4aa2b08e002d61e5c3d4",
+      "size": 54481
+    },
+    {
+      "path": "notes_data/class8/socialscience/ch16.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class8/socialscience/ch16.json",
+      "sha256": "66336b85a7f26fa5fcad8b89347f662d46671ca2df5fe57aa359392b707e1e7f",
+      "size": 56032
+    },
+    {
+      "path": "notes_data/class8/socialscience/ch17.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class8/socialscience/ch17.json",
+      "sha256": "7cc23ebc6f177db717a9e64be52408848e420013a87d99fa6a146b9042efc3cd",
+      "size": 52675
+    },
+    {
+      "path": "notes_data/class8/socialscience/ch18.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class8/socialscience/ch18.json",
+      "sha256": "15eac939a107a0ac3bb70fb87cac325db804c0a32b9836945f3a7be7e498eeab",
+      "size": 54381
+    },
+    {
+      "path": "notes_data/class8/socialscience/ch19.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class8/socialscience/ch19.json",
+      "sha256": "ac3c21201bb80432d7d15ce77fdd362837fdbb7a086dd6fa57f66310c0b997b6",
+      "size": 49894
+    },
+    {
+      "path": "notes_data/class8/socialscience/ch20.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class8/socialscience/ch20.json",
+      "sha256": "317dff68dfbac068732a4d06b6c0621f055a622739ca367eafd0fbed9f3b9f15",
+      "size": 49931
+    },
+    {
+      "path": "notes_data/class8/socialscience/ch21.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class8/socialscience/ch21.json",
+      "sha256": "81443d9b70f87b581911de9dc0f02a8c6d7e56d095014edbbbc807d0501c36be",
+      "size": 51359
+    },
+    {
+      "path": "notes_data/class8/socialscience/ch22.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class8/socialscience/ch22.json",
+      "sha256": "aff7f670e63976ef1e38e185199d220d898a651124f3988e394c2b9dcaceea71",
+      "size": 49524
+    },
+    {
+      "path": "notes_data/class8/socialscience/ch23.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class8/socialscience/ch23.json",
+      "sha256": "8221a7c6b066808e7dd0f152418988d4ef6aedd474e2e2bbfe3452317774e120",
+      "size": 50199
+    },
+    {
+      "path": "notes_data/class8/socialscience/ch24.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class8/socialscience/ch24.json",
+      "sha256": "a7e8d072b5efc7285e35d1c7efececd9503efd120f997f9987ee03bca0be591d",
+      "size": 52175
     },
     {
       "path": "notes_data/class8/urdu/ch01.json",
@@ -3638,6 +4454,198 @@
       "sourcePath": "android/app/src/main/assets/notes_data/class9/physics/ch05.json",
       "sha256": "66032844f3436211d8e859203b119700734f3d0921adf214bebc49fe124b4eda",
       "size": 55191
+    },
+    {
+      "path": "notes_data/class9/sanskrit/ch01.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class9/sanskrit/ch01.json",
+      "sha256": "4b19e3abdb9f53b88a5f9fbd00c07681fedfb526891b9e5395776e11180522f6",
+      "size": 44201
+    },
+    {
+      "path": "notes_data/class9/sanskrit/ch02.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class9/sanskrit/ch02.json",
+      "sha256": "e3de5e371acbd269519567cca0485f9e0df3dbc1f6c853ea9a1da2116095e5da",
+      "size": 42324
+    },
+    {
+      "path": "notes_data/class9/sanskrit/ch03.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class9/sanskrit/ch03.json",
+      "sha256": "c72a2dfb60f63af827c627a18dcc65e86f774579a9ea1673d3424a73d5921443",
+      "size": 40761
+    },
+    {
+      "path": "notes_data/class9/sanskrit/ch04.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class9/sanskrit/ch04.json",
+      "sha256": "62ff01bcd002efce3437fc5fde3303f263eba63dd64d7cdc0360eadd31fdecb1",
+      "size": 41616
+    },
+    {
+      "path": "notes_data/class9/sanskrit/ch05.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class9/sanskrit/ch05.json",
+      "sha256": "ff056d2a43ecb2758a09b382f2b5e289678274918e65ba5bbc21c77729c36fa6",
+      "size": 44397
+    },
+    {
+      "path": "notes_data/class9/sanskrit/ch06.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class9/sanskrit/ch06.json",
+      "sha256": "d850a63432d883f3f67f39280ebd173858ad9a262a583fccdbea2dce5375a938",
+      "size": 41467
+    },
+    {
+      "path": "notes_data/class9/sanskrit/ch07.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class9/sanskrit/ch07.json",
+      "sha256": "1fbcb1fa5fa351454849a79d7cde50bfe4b55b424bfa8c5952ebc0dd3d36e71c",
+      "size": 42254
+    },
+    {
+      "path": "notes_data/class9/sanskrit/ch08.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class9/sanskrit/ch08.json",
+      "sha256": "9d85683a40224ed102820ed5490432af6d71b99d519ffbfbc22e874e80f003bb",
+      "size": 39227
+    },
+    {
+      "path": "notes_data/class9/sanskrit/ch09.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class9/sanskrit/ch09.json",
+      "sha256": "8b054ddab45f7d00f685939e32ab23f93e64c216016796bb8cf364ce12d87a88",
+      "size": 43808
+    },
+    {
+      "path": "notes_data/class9/sanskrit/ch10.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class9/sanskrit/ch10.json",
+      "sha256": "cd5cd3af655cd2116b2c756381b4fb3daf35c7363dd55d59990d99bad54cc84e",
+      "size": 43744
+    },
+    {
+      "path": "notes_data/class9/sanskrit/ch11.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class9/sanskrit/ch11.json",
+      "sha256": "c5aa42beb79ec69dfd39015c954afb9f5f4607728ac7eb6d42f734f7bcaff6aa",
+      "size": 48547
+    },
+    {
+      "path": "notes_data/class9/sanskrit/ch12.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class9/sanskrit/ch12.json",
+      "sha256": "15f8252073444054674555f32b6bf2d5315ba69593e82614c106fcc381f1940c",
+      "size": 50064
+    },
+    {
+      "path": "notes_data/class9/socialscience/ch01.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class9/socialscience/ch01.json",
+      "sha256": "5fa8cacc01dbe267e75b6cbd83a198b5a58c5464edd923d8228ff88c00e5b3f7",
+      "size": 59519
+    },
+    {
+      "path": "notes_data/class9/socialscience/ch02.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class9/socialscience/ch02.json",
+      "sha256": "27806d4a225d356f6e04477130280754e3a7141596809968c35fe4b810ce85c1",
+      "size": 51171
+    },
+    {
+      "path": "notes_data/class9/socialscience/ch03.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class9/socialscience/ch03.json",
+      "sha256": "cadf385602ba3a0ad7989a0e6241544faa46fb0d1a9730310c90506504ca4fa8",
+      "size": 53515
+    },
+    {
+      "path": "notes_data/class9/socialscience/ch04.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class9/socialscience/ch04.json",
+      "sha256": "fff3a208209bfe0b2804c3a4b57af705220fdab19e37415d2cfe23641370043d",
+      "size": 51964
+    },
+    {
+      "path": "notes_data/class9/socialscience/ch05.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class9/socialscience/ch05.json",
+      "sha256": "3e5fe1c7dd7cb38e548b89906d4155e3e14242520120b0b3cc9dc6d52a7e76e2",
+      "size": 45520
+    },
+    {
+      "path": "notes_data/class9/socialscience/ch06.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class9/socialscience/ch06.json",
+      "sha256": "f5667dba8131a0d127e118363f7a1fa201b153fb08bd591b7767f0db32dd537e",
+      "size": 48111
+    },
+    {
+      "path": "notes_data/class9/socialscience/ch07.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class9/socialscience/ch07.json",
+      "sha256": "3e2c9494023ac69293bd2093dcd3de0ea313187fdd2840590c4e9d2a8e81a54c",
+      "size": 50330
+    },
+    {
+      "path": "notes_data/class9/socialscience/ch08.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class9/socialscience/ch08.json",
+      "sha256": "420461ede9461b08866eca634fdfd69680c7454af7e523589421a449e982a6d3",
+      "size": 48130
+    },
+    {
+      "path": "notes_data/class9/socialscience/ch09.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class9/socialscience/ch09.json",
+      "sha256": "f76579ed332b4da631885046442c33d130fff0711483b638a4cad749f3cad828",
+      "size": 49590
+    },
+    {
+      "path": "notes_data/class9/socialscience/ch10.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class9/socialscience/ch10.json",
+      "sha256": "4b06c0ebb4b8038e9641c22d3a6781524f355a6b77c95e5c98b5c8559617f4c0",
+      "size": 52887
+    },
+    {
+      "path": "notes_data/class9/socialscience/ch11.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class9/socialscience/ch11.json",
+      "sha256": "5999c29f247c9b7f80196bc105d6ea52beb0fd83876e4da43b0a2d9092ff2b1e",
+      "size": 48687
+    },
+    {
+      "path": "notes_data/class9/socialscience/ch12.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class9/socialscience/ch12.json",
+      "sha256": "4d060be986333cbe6eb18b973a85f682b81361a3441c017b3f205299a1a289aa",
+      "size": 49578
+    },
+    {
+      "path": "notes_data/class9/socialscience/ch13.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class9/socialscience/ch13.json",
+      "sha256": "b6f927a3a52999b3d10e888fe7349824a0f2acc9085de91c2c23ce8115bcd3c0",
+      "size": 49812
+    },
+    {
+      "path": "notes_data/class9/socialscience/ch14.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class9/socialscience/ch14.json",
+      "sha256": "a6f042512d982c09156f39878b78ee52e34e036c268f10b4f529978f577764f2",
+      "size": 48654
+    },
+    {
+      "path": "notes_data/class9/socialscience/ch15.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class9/socialscience/ch15.json",
+      "sha256": "77bebee603c9ac01f338f9708affaf6097f6a2f81100528d62e6fdff04e7b940",
+      "size": 50683
+    },
+    {
+      "path": "notes_data/class9/socialscience/ch16.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class9/socialscience/ch16.json",
+      "sha256": "42bddb15d35f22a55196d9230775ec4f4a5613e601cada3dc7b37905cf593e92",
+      "size": 53513
+    },
+    {
+      "path": "notes_data/class9/socialscience/ch17.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class9/socialscience/ch17.json",
+      "sha256": "4fdc936a4d76ad2e9ac4073cd613075ff804f863158e91ac0b6fbabe2b2e5b1b",
+      "size": 46979
+    },
+    {
+      "path": "notes_data/class9/socialscience/ch18.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class9/socialscience/ch18.json",
+      "sha256": "fd4aee2bfff7bf3199f46d76df080c5bca37d8c993af935c169fb46c73fb8267",
+      "size": 44662
+    },
+    {
+      "path": "notes_data/class9/socialscience/ch19.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class9/socialscience/ch19.json",
+      "sha256": "cd3c68fbcb6047b9b2a8ad0bfe6aed2c13bfeeeb135cbed40b6d7ee55c01be43",
+      "size": 49884
+    },
+    {
+      "path": "notes_data/class9/socialscience/ch20.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class9/socialscience/ch20.json",
+      "sha256": "ff63aa56735da95c594db25d46155f116f17d8472e49c90acb89a0c3e3459c54",
+      "size": 51898
     },
     {
       "path": "notes_data/class9/urdu/ch01.json",
@@ -4296,8 +5304,8 @@
     {
       "path": "notes_data/official_ebooks.json",
       "sourcePath": "android/app/src/main/assets/notes_data/official_ebooks.json",
-      "sha256": "451d074fa3efe768d7b555a075a3fc2c5751a847ac059c4c2ce0b2ee19aafa5d",
-      "size": 200974
+      "sha256": "35a8c4e30ebb5792fdef6c561eb5ac0117d20a14bc3e47142807722f8a93f62a",
+      "size": 254177
     },
     {
       "path": "notes_data/physics/ch01.json",
@@ -4678,6 +5686,66 @@
       "size": 124743
     },
     {
+      "path": "notes_data/practice_bank/sanskrit10.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/practice_bank/sanskrit10.json",
+      "sha256": "a154fc2063dcbf26a31110cab36e46e1dd286d3ecb902b92e225cf70c9d2cbb8",
+      "size": 93554
+    },
+    {
+      "path": "notes_data/practice_bank/sanskrit6.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/practice_bank/sanskrit6.json",
+      "sha256": "01a11d6b0b0c62fd81368a213f4534d456910591ce8b20e644912b5a156ffdf1",
+      "size": 119565
+    },
+    {
+      "path": "notes_data/practice_bank/sanskrit7.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/practice_bank/sanskrit7.json",
+      "sha256": "e25d3b56512a085df450517473d9e2b926380afeede029636568b6fed8393cd5",
+      "size": 94446
+    },
+    {
+      "path": "notes_data/practice_bank/sanskrit8.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/practice_bank/sanskrit8.json",
+      "sha256": "b94c068713a7bac8584e4bccf337298069905fc0490a1ba9c39d839a4c1cf6ac",
+      "size": 103536
+    },
+    {
+      "path": "notes_data/practice_bank/sanskrit9.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/practice_bank/sanskrit9.json",
+      "sha256": "388516e0187b207249248d07697e02bc62f0203ee27573db3e32d47f9d7ef3c1",
+      "size": 90941
+    },
+    {
+      "path": "notes_data/practice_bank/socialscience10.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/practice_bank/socialscience10.json",
+      "sha256": "90248ab8eb1debeea3eefd3ce02b09e787c57489be4d4952c11b619789bfba0c",
+      "size": 191437
+    },
+    {
+      "path": "notes_data/practice_bank/socialscience6.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/practice_bank/socialscience6.json",
+      "sha256": "2d48897637a179ff00ef2b9ed264f32abb80037a7d62d6105c4494f99db0b529",
+      "size": 135118
+    },
+    {
+      "path": "notes_data/practice_bank/socialscience7.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/practice_bank/socialscience7.json",
+      "sha256": "ae5b244c9b087369231f07b7a3c9d8e23d3388dfc0a5252d1698769d5c6a48ad",
+      "size": 223876
+    },
+    {
+      "path": "notes_data/practice_bank/socialscience8.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/practice_bank/socialscience8.json",
+      "sha256": "e1d641c50517d34e96c0eafd537eb01f57d3edb69657275e544c883a7f359a2c",
+      "size": 215549
+    },
+    {
+      "path": "notes_data/practice_bank/socialscience9.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/practice_bank/socialscience9.json",
+      "sha256": "5e9da82ad2f777e9e1fb3315a94ed388dfed52a128b0ae81533d19232b574a2a",
+      "size": 174933
+    },
+    {
       "path": "notes_data/practice_bank/urdu.json",
       "sourcePath": "android/app/src/main/assets/notes_data/practice_bank/urdu.json",
       "sha256": "ecc49f7c490a3b5fd7dc7fbd8b16bbcc23c34227acd159ba2d768781e0b82089",
@@ -4734,8 +5802,8 @@
     {
       "path": "notes_data/subjects_index.json",
       "sourcePath": "android/app/src/main/assets/notes_data/subjects_index.json",
-      "sha256": "5f05291791d86339b09aa7bd9270edf92bfa13f9146c7cabc87bca9caef96d96",
-      "size": 208627
+      "sha256": "22dcdae95645af64f7db844fdcecbdb9738e3a8234f811fe59dc2febb5c36e82",
+      "size": 258136
     },
     {
       "path": "notes_data/topic_taxonomy.json",
@@ -4884,8 +5952,8 @@
     {
       "path": "portal/exam_portal.js",
       "sourcePath": "android/app/src/main/assets/portal/exam_portal.js",
-      "sha256": "ce16390db807495b7230d20c5543eb45aa224381a53d79a2cfefe8bc02a02ee1",
-      "size": 1751069
+      "sha256": "927f29fe634315c001beff2c6b13a00ed809c5c39ebe86671aa58fc7976fa569",
+      "size": 1751249
     },
     {
       "path": "update_router.json",

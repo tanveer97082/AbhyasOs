@@ -5,11 +5,11 @@
 
 import { baseSubjectIdOf } from './bsebBlueprint';
 
-export const CLASS6_SUBJECT_IDS = ['physics6', 'chemistry6', 'mathematics6', 'biology6', 'english6', 'hindi6', 'urdu6'] as const;
-export const CLASS7_SUBJECT_IDS = ['physics7', 'chemistry7', 'mathematics7', 'biology7', 'english7', 'hindi7', 'urdu7'] as const;
-export const CLASS8_SUBJECT_IDS = ['physics8', 'chemistry8', 'mathematics8', 'biology8', 'english8', 'hindi8', 'urdu8'] as const;
-export const CLASS9_SUBJECT_IDS = ['physics9', 'chemistry9', 'mathematics9', 'biology9', 'english9', 'hindi9', 'urdu9'] as const;
-export const CLASS10_SUBJECT_IDS = ['physics10', 'chemistry10', 'mathematics10', 'biology10', 'english10', 'hindi10', 'urdu10'] as const;
+export const CLASS6_SUBJECT_IDS = ['physics6', 'chemistry6', 'mathematics6', 'biology6', 'english6', 'hindi6', 'urdu6', 'socialscience6', 'sanskrit6'] as const;
+export const CLASS7_SUBJECT_IDS = ['physics7', 'chemistry7', 'mathematics7', 'biology7', 'english7', 'hindi7', 'urdu7', 'socialscience7', 'sanskrit7'] as const;
+export const CLASS8_SUBJECT_IDS = ['physics8', 'chemistry8', 'mathematics8', 'biology8', 'english8', 'hindi8', 'urdu8', 'socialscience8', 'sanskrit8'] as const;
+export const CLASS9_SUBJECT_IDS = ['physics9', 'chemistry9', 'mathematics9', 'biology9', 'english9', 'hindi9', 'urdu9', 'socialscience9', 'sanskrit9'] as const;
+export const CLASS10_SUBJECT_IDS = ['physics10', 'chemistry10', 'mathematics10', 'biology10', 'english10', 'hindi10', 'urdu10', 'socialscience10', 'sanskrit10'] as const;
 export const CLASS11_CBSE_IDS = ['physicscb11', 'chemistrycb11', 'mathematicscb11', 'biologycb11', 'englishcb11', 'hindicb11', 'urducb11'] as const;
 export const CLASS11_BSEB_IDS = ['physicsbseb11', 'chemistrybseb11', 'mathematicsbseb11', 'biologybseb11', 'englishbseb11', 'hindibseb11', 'urdubseb11'] as const;
 export const LEGACY_CLASS11_IDS = ['physics11', 'chemistry11', 'mathematics11', 'biology11', 'english11', 'hindi11', 'urdu11'] as const;

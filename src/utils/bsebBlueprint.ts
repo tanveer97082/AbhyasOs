@@ -45,7 +45,7 @@ export function classifyMcqLayer(m: McqItem): 1 | 2 | 3 | 4 {
 }
 
 export function baseSubjectIdOf(subjectId: string): string {
-  const m = subjectId.match(/^(physics|chemistry|mathematics|biology|english|hindi|urdu)(10|[6-9]|(cb|bseb)?11)$/);
+  const m = subjectId.match(/^(physics|chemistry|mathematics|biology|english|hindi|urdu|socialscience|sanskrit)(10|[6-9]|(cb|bseb)?11)$/);
   return m ? m[1] : subjectId;
 }
 

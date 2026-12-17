@@ -185,22 +185,22 @@ object AppPreferences {
     )
     internal val CORE_SUBJECT_IDS = setOf(
         "biology", "physics", "chemistry", "mathematics", "hindi", "english", "urdu",
-        "biology6", "physics6", "chemistry6", "mathematics6", "hindi6", "english6", "urdu6",
-        "biology7", "physics7", "chemistry7", "mathematics7", "hindi7", "english7", "urdu7",
-        "biology8", "physics8", "chemistry8", "mathematics8", "hindi8", "english8", "urdu8",
-        "biology9", "physics9", "chemistry9", "mathematics9", "hindi9", "english9", "urdu9",
-        "biology10", "physics10", "chemistry10", "mathematics10", "hindi10", "english10", "urdu10",
+        "biology6", "physics6", "chemistry6", "mathematics6", "hindi6", "english6", "urdu6", "socialscience6", "sanskrit6",
+        "biology7", "physics7", "chemistry7", "mathematics7", "hindi7", "english7", "urdu7", "socialscience7", "sanskrit7",
+        "biology8", "physics8", "chemistry8", "mathematics8", "hindi8", "english8", "urdu8", "socialscience8", "sanskrit8",
+        "biology9", "physics9", "chemistry9", "mathematics9", "hindi9", "english9", "urdu9", "socialscience9", "sanskrit9",
+        "biology10", "physics10", "chemistry10", "mathematics10", "hindi10", "english10", "urdu10", "socialscience10", "sanskrit10",
         "biology11", "physics11", "chemistry11", "mathematics11", "hindi11", "english11", "urdu11",
         "biologycb11", "physicscb11", "chemistrycb11", "mathematicscb11", "englishcb11", "hindicb11", "urducb11",
         "biologybseb11", "physicsbseb11", "chemistrybseb11", "mathematicsbseb11", "englishbseb11", "hindibseb11", "urdubseb11"
     )
     private val MEDIUM_SWITCHABLE_SUBJECTS = setOf(
         "biology", "physics", "chemistry", "mathematics",
-        "biology6", "physics6", "chemistry6", "mathematics6",
-        "biology7", "physics7", "chemistry7", "mathematics7",
-        "biology8", "physics8", "chemistry8", "mathematics8",
-        "biology9", "physics9", "chemistry9", "mathematics9",
-        "biology10", "physics10", "chemistry10", "mathematics10",
+        "biology6", "physics6", "chemistry6", "mathematics6", "socialscience6",
+        "biology7", "physics7", "chemistry7", "mathematics7", "socialscience7",
+        "biology8", "physics8", "chemistry8", "mathematics8", "socialscience8",
+        "biology9", "physics9", "chemistry9", "mathematics9", "socialscience9",
+        "biology10", "physics10", "chemistry10", "mathematics10", "socialscience10",
         "biology11", "physics11", "chemistry11", "mathematics11",
         "biologycb11", "physicscb11", "chemistrycb11", "mathematicscb11",
         "biologybseb11", "physicsbseb11", "chemistrybseb11", "mathematicsbseb11"
@@ -219,7 +219,7 @@ object AppPreferences {
     }
 
     internal fun baseSubjectIdOf(subjectId: String): String {
-        val m = Regex("^(physics|chemistry|mathematics|biology|english|hindi|urdu)(10|[6-9]|(cb|bseb)?11)$").matchEntire(subjectId)
+        val m = Regex("^(physics|chemistry|mathematics|biology|english|hindi|urdu|socialscience|sanskrit)(10|[6-9]|(cb|bseb)?11)$").matchEntire(subjectId)
         return m?.groupValues?.get(1) ?: subjectId
     }
 

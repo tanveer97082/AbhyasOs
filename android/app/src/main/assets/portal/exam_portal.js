@@ -8765,7 +8765,7 @@ Disallow: /notes_data/practice_bank/</pre>
   }
   function baseSubjectOfId(subjectId) {
     const m = String(subjectId || "").match(
-      /^(physics|chemistry|mathematics|biology|english|hindi|urdu|socialscience|sanskrit)(10|[6-9]|(cb|bseb)?11)$/
+      /^(physics|chemistry|mathematics|biology|english|hindi|urdu)(10|[6-9]|(cb|bseb)?11)$/
     );
     return m ? m[1] : String(subjectId || "");
   }
@@ -8867,9 +8867,7 @@ Disallow: /notes_data/practice_bank/</pre>
   const APP_FEATURES_CATALOG = [
     { id: "notes_reader", icon: "📖", labelEn: "Notes Reader & NCERT Topics", labelHi: "नोट्स रीडर व NCERT टॉपिक", group: "study" },
     { id: "ebooks_pdf", icon: "📚", labelEn: "Official E-Books & PDF Viewer", labelHi: "आधिकारिक ई-बुक व PDF व्यूअर", group: "study" },
-    { id: "ebook_download", icon: "⬇️", labelEn: "Official E-Book Offline Download", labelHi: "ई-बुक ऑफ़लाइन डाउनलोड", group: "study" },
     { id: "print_export", icon: "🖨️", labelEn: "A4 Print & PDF Export Studio", labelHi: "प्रिंट व PDF एक्सपोर्ट स्टूडियो", group: "tools" },
-    { id: "quick_pdf_export", icon: "📥", labelEn: "Quick Reader PDF Download", labelHi: "क्विक रीडर PDF डाउनलोड", group: "tools" },
     { id: "revision_flashcards", icon: "⚡", labelEn: "Quick Revision & Flashcards", labelHi: "क्विक रिवीज़न व फ़्लैशकार्ड", group: "study" },
     { id: "diagram_lab", icon: "🔬", labelEn: "Interactive Diagram Lab", labelHi: "इंटरैक्टिव डायग्राम लैब", group: "study" },
     { id: "formula_sheet", icon: "📐", labelEn: "Formula Pocket Sheet", labelHi: "फ़ॉर्मूला पॉकेट शीट", group: "study" },
@@ -8878,14 +8876,11 @@ Disallow: /notes_data/practice_bank/</pre>
     { id: "live_mega_test", icon: "🔴", labelEn: "Simultaneous Live Mega Tests", labelHi: "लाइव मेगा टेस्ट", group: "practice" },
     { id: "exam_packs", icon: "🏅", labelEn: "Competition / Under-10 Exam Packs", labelHi: "प्रतियोगी / अंडर-10 परीक्षा पैक", group: "practice" },
     { id: "ai_tutor", icon: "🤖", labelEn: "Floating & Offline AI Tutor", labelHi: "फ़्लोटिंग व ऑफ़लाइन AI ट्यूटर", group: "tools" },
-    { id: "ai_model_download", icon: "🧠", labelEn: "Offline AI Model Download", labelHi: "ऑफ़लाइन AI मॉडल डाउनलोड", group: "tools" },
-    { id: "ocr_tools", icon: "📷", labelEn: "Camera / Gallery / Screen-Crop OCR", labelHi: "कैमरा / गैलरी / स्क्रीन-क्रॉप OCR", group: "tools" },
     { id: "official_notices", icon: "🔔", labelEn: "Official Notices Auto-Fetch", labelHi: "आधिकारिक सूचना ऑटो-फ़ेच", group: "community" },
     { id: "leaderboard", icon: "🏆", labelEn: "District & All-India Leaderboard", labelHi: "ज़िला व ऑल-इंडिया लीडरबोर्ड", group: "community" },
     { id: "focus_shield", icon: "🛡️", labelEn: "Focus Shield & Reels Blocker", labelHi: "फ़ोकस शील्ड व रील्स ब्लॉकर", group: "tools" },
     { id: "voice_tts", icon: "🔊", labelEn: "Read Aloud / Audio Revision", labelHi: "ऑडियो रिवीज़न (TTS)", group: "tools" },
-    { id: "bookmarks_notes", icon: "🔖", labelEn: "Bookmarks, Pinned & Snap Cards", labelHi: "बुकमार्क, पिन व स्नैप कार्ड", group: "tools" },
-    { id: "theme_picker", icon: "🎨", labelEn: "Theme & Accent Picker", labelHi: "थीम व एक्सेंट चयनकर्ता", group: "tools" }
+    { id: "bookmarks_notes", icon: "🔖", labelEn: "Bookmarks, Pinned & Snap Cards", labelHi: "बुकमार्क, पिन व स्नैप कार्ड", group: "tools" }
   ];
   const FEATURE_CONTROL_SCOPES = [
     { id: "class_6", labelEn: "Class 6", labelHi: "कक्षा 6", group: "class" },
@@ -8907,7 +8902,6 @@ Disallow: /notes_data/practice_bank/</pre>
     updatedAtIso: "",
     restrictionMessageEn: "This feature is currently restricted for your selected Class / Competition level by Admin.",
     restrictionMessageHi: "यह फ़ीचर अभी एडमिन द्वारा आपकी चयनित कक्षा / प्रतियोगी स्तर के लिए प्रतिबंधित है।",
-    allowedThemes: [],
     scopes: {}
   };
   function checkFeatureEnabledForProfile(featureId, profile, cfg) {
@@ -8920,25 +8914,6 @@ Disallow: /notes_data/practice_bank/</pre>
       }
     }
     return { enabled: true, restrictedByScope: null };
-  }
-  const KNOWN_THEME_IDS = [
-    "system",
-    ...THEME_PRESETS.map((p) => p.id)
-  ];
-  const KNOWN_THEME_ID_SET = new Set(KNOWN_THEME_IDS);
-  function sanitizeAllowedThemesList(raw) {
-    if (!Array.isArray(raw)) return [];
-    const seen = /* @__PURE__ */ new Set();
-    const out = [];
-    for (const item of raw) {
-      if (typeof item !== "string") continue;
-      const clean = item.trim();
-      if (!KNOWN_THEME_ID_SET.has(clean) || seen.has(clean)) continue;
-      seen.add(clean);
-      out.push(clean);
-      if (out.length >= 16) break;
-    }
-    return out;
   }
   const VALID_FEATURE_IDS = new Set(APP_FEATURES_CATALOG.map((f) => f.id));
   function isKnownFeatureId(id) {
@@ -8977,59 +8952,6 @@ Disallow: /notes_data/practice_bank/</pre>
       return grant.enabled;
     }
     return checkFeatureEnabledForProfile(featureId, ctx.profileScope, ctx.controls).enabled;
-  }
-  function resolveAllowedThemes(ctx) {
-    const pickerAllowed = resolveFeatureAccess("theme_picker", ctx);
-    if (!pickerAllowed) {
-      return {
-        pickerAllowed: false,
-        allowedThemes: [],
-        defaultTheme: "abhyas-dark"
-      };
-    }
-    if (ctx.role === "admin" && !ctx.viewAsRole) {
-      return {
-        pickerAllowed: true,
-        allowedThemes: [...KNOWN_THEME_IDS],
-        defaultTheme: "abhyas-dark"
-      };
-    }
-    const scopeMap = ctx.controls?.scopes || {};
-    const scopes = resolveFeatureRestrictionScopes(ctx.profileScope);
-    let chosen = null;
-    let hadConfiguredList = false;
-    for (const scopeId of scopes) {
-      const rawScopeThemes = scopeMap[scopeId]?.allowedThemes;
-      if (Array.isArray(rawScopeThemes) && rawScopeThemes.length > 0) {
-        hadConfiguredList = true;
-        const valid = sanitizeAllowedThemesList(rawScopeThemes);
-        if (valid.length > 0) {
-          chosen = valid;
-          break;
-        }
-      }
-    }
-    if (!chosen) {
-      const rawGlobal = ctx.controls?.allowedThemes;
-      if (Array.isArray(rawGlobal) && rawGlobal.length > 0) {
-        hadConfiguredList = true;
-        chosen = sanitizeAllowedThemesList(rawGlobal);
-      }
-    }
-    let allowedThemes;
-    if (!hadConfiguredList) {
-      allowedThemes = [...KNOWN_THEME_IDS];
-    } else if (!chosen || chosen.length === 0) {
-      allowedThemes = ["abhyas-dark"];
-    } else {
-      allowedThemes = chosen;
-    }
-    const defaultTheme = allowedThemes.includes("abhyas-dark") ? "abhyas-dark" : allowedThemes.find((t) => t !== "system") || allowedThemes[0] || "abhyas-dark";
-    return {
-      pickerAllowed: true,
-      allowedThemes,
-      defaultTheme
-    };
   }
   const CLASS6_SUBJECT_IDS = ["physics6", "chemistry6", "mathematics6", "biology6", "english6", "hindi6", "urdu6", "socialscience6", "sanskrit6"];
   const CLASS7_SUBJECT_IDS = ["physics7", "chemistry7", "mathematics7", "biology7", "english7", "hindi7", "urdu7", "socialscience7", "sanskrit7"];
@@ -9134,10 +9056,7 @@ Disallow: /notes_data/practice_bank/</pre>
       getChapterTopicListShared: _sharedGetChapterTopicListShared,
       inferTopicForTextShared: _sharedInferTopicForTextShared,
       buildContentPrefetchPlan: _sharedBuildContentPrefetchPlan,
-      KNOWN_THEME_IDS: _SHARED_KNOWN_THEME_IDS,
-      resolveAllowedThemes: _sharedResolveAllowedThemes,
       resolveFeatureAccess: _sharedResolveFeatureAccess,
-      sanitizeAllowedThemesList: _sharedSanitizeAllowedThemesList,
       sanitizeFeatureGrantsMap: _sharedSanitizeFeatureGrantsMap,
       autoGradeSubjectiveAnswer: _sharedAutoGradeSubjectiveAnswer,
       evaluateBsebChoiceRule: _sharedEvaluateBsebChoiceRule,
@@ -10056,7 +9975,6 @@ Disallow: /notes_data/practice_bank/</pre>
     function speakPortalOffline(rawText, langHint, sourceId) {
       const clean = String(rawText || "").replace(/<[^>]+>/g, " ").replace(/[*_`#]+/g, " ").replace(/\s+/g, " ").trim();
       if (!clean) return;
-      if (!isPortalFeatureActive("voice_tts")) return;
       const lang = containsUrduScript(clean) ? "ur" : langHint === "ur" ? "ur" : langHint === "en" ? "en" : "hi";
       stopSpeechReadAloud();
       portalTtsPlaying = true;
@@ -10441,7 +10359,7 @@ Disallow: /notes_data/practice_bank/</pre>
               </select>
             </div>
             <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
-              ${isPortalFeatureActive("ocr_tools") ? `<button type="button" class="btn btn-primary btn-sm" id="btnTriggerSnapOcr">📷 ${t("Scan Photo (Hindi / English / Urdu)", "फ़ोटो स्कैन करें (हिंदी / English / Urdu)")}</button>` : ""}
+              <button type="button" class="btn btn-primary btn-sm" id="btnTriggerSnapOcr">📷 ${t("Scan Photo (Hindi / English / Urdu)", "फ़ोटो स्कैन करें (हिंदी / English / Urdu)")}</button>
               <button type="button" class="btn btn-sm" id="btnClearSnapFields">↺ ${t("Clear", "साफ़ करें")}</button>
             </div>
             ${snapStatus ? `<div style="font-size:11.4px;font-weight:700;color:var(--brand);margin-bottom:6px;">${esc2(snapStatus)}</div>` : ""}
@@ -12838,7 +12756,7 @@ ${found}` : found;
       return _sharedRenderInAppPdfModalHtmlShared(portalPdfViewer, t);
     }
     function renderPortalEbooksModalHtml() {
-      if (!portalEbooksModalOpen || !isPortalFeatureActive("ebooks_pdf")) return "";
+      if (!portalEbooksModalOpen) return "";
       const subs = loadSubjectsIndex();
       const catSubjects = portalEbooksCatalog && portalEbooksCatalog.subjects || {};
       const activeSid = catSubjects[portalEbooksSubjectId] ? portalEbooksSubjectId : subs[0] && subs[0].id || "biology";
@@ -12870,7 +12788,7 @@ ${found}` : found;
                       <div class="portal-ebook-row-title">Ch ${chNum}. ${esc2(chTitle)}</div>
                       <div class="portal-ebook-row-meta">${useEn ? "English" : isUrduSubjectPortal(activeSid) ? "Urdu / BSEB" : "हिंदी"}${ch.bsebRationalized ? " · BSEB Archive" : ""}</div>
                     </div>
-                    ${downloaded ? `<button type="button" class="btn btn-primary btn-sm" data-pebook-view="${esc2(ebookId)}" data-pebook-url="${esc2(pdfUrl)}" data-pebook-title="${esc2(chTitle)}">👁️ ${t("Open PDF", "PDF खोलें")}</button>` : isPortalFeatureActive("ebook_download") ? `<button type="button" class="btn btn-sm" data-pebook-dl="${esc2(ebookId)}" data-pebook-url="${esc2(pdfUrl)}" data-pebook-title="${esc2(chTitle)}" ${downloading ? "disabled" : ""}>${downloading ? "⏳ ..." : "⬇️ " + t("Download", "डाउनलोड")}</button>` : `<span style="font-size:11px;color:var(--muted);">🔒 ${t("Download Off", "डाउनलोड बंद")}</span>`}
+                    ${downloaded ? `<button type="button" class="btn btn-primary btn-sm" data-pebook-view="${esc2(ebookId)}" data-pebook-url="${esc2(pdfUrl)}" data-pebook-title="${esc2(chTitle)}">👁️ ${t("Open PDF", "PDF खोलें")}</button>` : `<button type="button" class="btn btn-sm" data-pebook-dl="${esc2(ebookId)}" data-pebook-url="${esc2(pdfUrl)}" data-pebook-title="${esc2(chTitle)}" ${downloading ? "disabled" : ""}>${downloading ? "⏳ ..." : "⬇️ " + t("Download", "डाउनलोड")}</button>`}
                   </div>`;
       }).join("")}
           </div>
@@ -13154,7 +13072,6 @@ ${found}` : found;
       });
       document.querySelectorAll("[data-pebook-dl]").forEach(function(b) {
         b.onclick = function() {
-          if (!isPortalFeatureActive("ebook_download")) return;
           const id = this.getAttribute("data-pebook-dl") || "";
           const url = this.getAttribute("data-pebook-url") || "";
           const title = this.getAttribute("data-pebook-title") || id;
@@ -13826,35 +13743,6 @@ ${found}` : found;
         viewAsRole: portalRoleViewAs || null
       });
     }
-    function getPortalAllowedThemesResolution() {
-      const uid = portalGoogleAuth && portalGoogleAuth.uid ? portalGoogleAuth.uid : "";
-      if (typeof _sharedResolveAllowedThemes === "function") {
-        return _sharedResolveAllowedThemes({
-          grants: getPortalFeatureGrantsMap(uid),
-          profileScope: getPortalActiveProfileScope(),
-          controls: portalFeatureControls,
-          role: portalGoogleAuth && portalGoogleAuth.isAdmin ? "admin" : "student",
-          viewAsRole: portalRoleViewAs || null
-        });
-      }
-      return { pickerAllowed: isPortalFeatureActive("theme_picker"), allowedThemes: _SHARED_KNOWN_THEME_IDS || [], defaultTheme: "abhyas-dark" };
-    }
-    function enforcePortalAllowedThemeIfNeeded() {
-      const res = getPortalAllowedThemesResolution();
-      if (!res.pickerAllowed || !Array.isArray(res.allowedThemes) || res.allowedThemes.length === 0) return;
-      const curAttr = document.documentElement.getAttribute("data-theme") || "abhyas-dark";
-      const curNorm = normalizePortalThemeId(curAttr);
-      if (res.allowedThemes.indexOf(curNorm) === -1) {
-        applyAppAppearance(res.defaultTheme || "abhyas-dark", "", true);
-      }
-    }
-    function renderPortalFeatureRestrictedHtml(featureId) {
-      const meta = (_SHARED_APP_FEATURES_CATALOG || []).find(function(f) {
-        return f.id === featureId;
-      });
-      const msg = studyMedium === "en" ? portalFeatureControls && portalFeatureControls.restrictionMessageEn || "This feature is currently restricted by Admin." : portalFeatureControls && portalFeatureControls.restrictionMessageHi || "यह फ़ीचर अभी एडमिन द्वारा प्रतिबंधित है।";
-      return '<div class="portal-wrap"><div class="card" style="text-align:center;padding:22px 16px;border:1.5px solid #EF4444;"><div style="font-size:30px;margin-bottom:6px;">🔒</div><h3 style="margin:0 0 6px;">' + esc2(meta ? studyMedium === "en" ? meta.labelEn : meta.labelHi : "Feature Restricted") + '</h3><p style="font-size:12.5px;color:var(--muted);margin:0;">' + esc2(msg) + "</p></div></div>";
-    }
     let portalStudioCollection = "users";
     let portalStudioDocs = [];
     let portalStudioSearch = "";
@@ -13919,7 +13807,6 @@ ${found}` : found;
           localStorage.setItem("abhyasos.featureControls.v1", JSON.stringify(payloadObj));
         } catch (_e) {
         }
-        enforcePortalAllowedThemeIfNeeded();
         if (window.AndroidBridge && typeof window.AndroidBridge.setFeatureControlsJson === "function") {
           try {
             window.AndroidBridge.setFeatureControlsJson(JSON.stringify(payloadObj));
@@ -15680,9 +15567,6 @@ ${found}` : found;
         const inputSm = "width:100%;padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12px;";
         const curScopes = portalFeatureControls && portalFeatureControls.scopes || {};
         const curFlags = curScopes[portalAdminFeatureScopeId] || {};
-        const globalAllowedThemes = Array.isArray(portalFeatureControls && portalFeatureControls.allowedThemes) ? portalFeatureControls.allowedThemes : [];
-        const scopeAllowedThemes = Array.isArray(curFlags.allowedThemes) ? curFlags.allowedThemes : [];
-        const portalThemeIds = _SHARED_KNOWN_THEME_IDS || ["system", "abhyas-dark", "abhyas-light", "editorial", "sepia", "midnight", "cyber", "eye-shield"];
         tabBody2 = `
         <div style="font-size:11.5px;color:var(--muted);margin-bottom:6px;">🎛️ ${t("Enable or restrict every feature per Class / Board / Competition Level.", "कक्षा, बोर्ड और प्रतियोगी स्तर के अनुसार हर फ़ीचर चालू या बंद करें।")}</div>
         <select id="selPortalFeatureScope" style="${inputSm}margin-bottom:8px;">
@@ -15690,7 +15574,7 @@ ${found}` : found;
           return `<option value="${esc2(sc.id)}" ${portalAdminFeatureScopeId === sc.id ? "selected" : ""}>${esc2(sc.labelEn)}</option>`;
         }).join("")}
         </select>
-        <div style="max-height:190px;overflow-y:auto;display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:8px;">
+        <div style="max-height:210px;overflow-y:auto;display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:8px;">
           ${(_SHARED_APP_FEATURES_CATALOG || []).map(function(ft) {
           const on = curFlags[ft.id] !== false;
           return `<label style="padding:6px 8px;border-radius:8px;border:1px solid ${on ? "var(--border)" : "#EF4444"};font-size:11.5px;display:flex;align-items:center;justify-content:space-between;gap:6px;">
@@ -15698,26 +15582,6 @@ ${found}` : found;
               <input type="checkbox" data-portal-feat-toggle="${esc2(ft.id)}" ${on ? "checked" : ""} />
             </label>`;
         }).join("")}
-        </div>
-        <div style="padding:8px;border:1px solid var(--border);border-radius:8px;margin-bottom:8px;">
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:4px;">
-            <strong style="font-size:11.5px;">🎨 ${t("Allowed Themes (empty = all)", "अनुमत थीम (खाली = सभी)")}</strong>
-            <button type="button" class="btn btn-sm" id="btnPortalResetAllowedThemes">↺ ${t("Themes: all allowed", "थीम: सभी अनुमत")}</button>
-          </div>
-          <div style="font-size:10.5px;color:var(--muted);margin-bottom:4px;">${t("Global:", "ग्लोबल:")} ${globalAllowedThemes.length === 0 ? t("All", "सभी") : esc2(globalAllowedThemes.join(", "))}</div>
-          <div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:6px;">
-            ${portalThemeIds.map(function(tid) {
-          const chk = globalAllowedThemes.length === 0 || globalAllowedThemes.indexOf(tid) !== -1;
-          return `<label style="display:inline-flex;align-items:center;gap:3px;font-size:10.5px;padding:3px 6px;border:1px solid var(--border);border-radius:6px;"><input type="checkbox" data-portal-global-theme="${esc2(tid)}" ${chk ? "checked" : ""} />${esc2(tid)}</label>`;
-        }).join("")}
-          </div>
-          <div style="font-size:10.5px;color:var(--muted);margin-bottom:4px;">${t("Scope Override:", "स्कोप ओवरराइड:")} ${scopeAllowedThemes.length === 0 ? t("Inherits Global", "ग्लोबल के अनुसार") : esc2(scopeAllowedThemes.join(", "))}</div>
-          <div style="display:flex;flex-wrap:wrap;gap:4px;">
-            ${portalThemeIds.map(function(tid) {
-          const chk = scopeAllowedThemes.indexOf(tid) !== -1;
-          return `<label style="display:inline-flex;align-items:center;gap:3px;font-size:10.5px;padding:3px 6px;border:1px solid var(--border);border-radius:6px;"><input type="checkbox" data-portal-scope-theme="${esc2(tid)}" ${chk ? "checked" : ""} />${esc2(tid)}</label>`;
-        }).join("")}
-          </div>
         </div>
         <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
           <button type="button" class="btn btn-primary btn-sm" id="btnPortalSaveFeatures">💾 ${t("Save & Sync Features", "फ़ीचर नियंत्रण सेव करें")}</button>
@@ -16391,7 +16255,7 @@ ${found}` : found;
     `;
     }
     function renderPortalLeaderboardModalHtml() {
-      if (!portalLeaderboardOpen || !isPortalFeatureActive("leaderboard")) return "";
+      if (!portalLeaderboardOpen) return "";
       const lbCfg = portalLeaderboardConfig || {};
       const data = portalLeaderboardData || {};
       const maxN = Math.max(5, Math.min(50, Number(lbCfg.maxEntries) || 25));
@@ -17299,67 +17163,6 @@ ${found}` : found;
         }
         if (MODE === "dashboard") renderDashboard();
       };
-      document.querySelectorAll("[data-portal-global-theme]").forEach(function(cb) {
-        cb.onchange = function() {
-          const tid = cb.getAttribute("data-portal-global-theme");
-          if (!tid) return;
-          const allIds = _SHARED_KNOWN_THEME_IDS || ["system", "abhyas-dark", "abhyas-light", "editorial", "sepia", "midnight", "cyber", "eye-shield"];
-          const prev = Array.isArray(portalFeatureControls && portalFeatureControls.allowedThemes) && portalFeatureControls.allowedThemes.length > 0 ? portalFeatureControls.allowedThemes.slice() : allIds.slice();
-          const set = new Set(prev);
-          if (cb.checked) set.add(tid);
-          else set.delete(tid);
-          if (set.size === 0) set.add("abhyas-dark");
-          const nextList = set.size === allIds.length ? [] : allIds.filter(function(id) {
-            return set.has(id);
-          });
-          portalFeatureControls = Object.assign({}, portalFeatureControls, { allowedThemes: nextList });
-          try {
-            localStorage.setItem("abhyasos.featureControls.v1", JSON.stringify(portalFeatureControls));
-          } catch (_e) {
-          }
-          if (MODE === "dashboard") renderDashboard();
-        };
-      });
-      document.querySelectorAll("[data-portal-scope-theme]").forEach(function(cb) {
-        cb.onchange = function() {
-          const tid = cb.getAttribute("data-portal-scope-theme");
-          if (!tid) return;
-          const allIds = _SHARED_KNOWN_THEME_IDS || ["system", "abhyas-dark", "abhyas-light", "editorial", "sepia", "midnight", "cyber", "eye-shield"];
-          const scopes = Object.assign({}, portalFeatureControls && portalFeatureControls.scopes || {});
-          const sMap = Object.assign({}, scopes[portalAdminFeatureScopeId] || {});
-          const set = new Set(Array.isArray(sMap.allowedThemes) ? sMap.allowedThemes : []);
-          if (cb.checked) set.add(tid);
-          else set.delete(tid);
-          if (set.size === 0) delete sMap.allowedThemes;
-          else sMap.allowedThemes = allIds.filter(function(id) {
-            return set.has(id);
-          });
-          if (Object.keys(sMap).length === 0) delete scopes[portalAdminFeatureScopeId];
-          else scopes[portalAdminFeatureScopeId] = sMap;
-          portalFeatureControls = Object.assign({}, portalFeatureControls, { scopes });
-          try {
-            localStorage.setItem("abhyasos.featureControls.v1", JSON.stringify(portalFeatureControls));
-          } catch (_e) {
-          }
-          if (MODE === "dashboard") renderDashboard();
-        };
-      });
-      const btnPortalResetAllowedThemes = document.getElementById("btnPortalResetAllowedThemes");
-      if (btnPortalResetAllowedThemes) btnPortalResetAllowedThemes.onclick = function() {
-        const scopes = Object.assign({}, portalFeatureControls && portalFeatureControls.scopes || {});
-        if (scopes[portalAdminFeatureScopeId]) {
-          const sMap = Object.assign({}, scopes[portalAdminFeatureScopeId]);
-          delete sMap.allowedThemes;
-          if (Object.keys(sMap).length === 0) delete scopes[portalAdminFeatureScopeId];
-          else scopes[portalAdminFeatureScopeId] = sMap;
-        }
-        portalFeatureControls = Object.assign({}, portalFeatureControls, { allowedThemes: [], scopes });
-        try {
-          localStorage.setItem("abhyasos.featureControls.v1", JSON.stringify(portalFeatureControls));
-        } catch (_e) {
-        }
-        if (MODE === "dashboard") renderDashboard();
-      };
       const btnPortalSaveFeatures = document.getElementById("btnPortalSaveFeatures");
       if (btnPortalSaveFeatures) btnPortalSaveFeatures.onclick = function() {
         portalFeatureControls = Object.assign({}, portalFeatureControls, { version: 1, updatedAtIso: (/* @__PURE__ */ new Date()).toISOString() });
@@ -17368,7 +17171,6 @@ ${found}` : found;
           localStorage.setItem("abhyasos.featureControls.v1", rawJson);
         } catch (_e) {
         }
-        enforcePortalAllowedThemeIfNeeded();
         if (window.AndroidBridge && typeof window.AndroidBridge.setFeatureControlsJson === "function") {
           try {
             window.AndroidBridge.setFeatureControlsJson(rawJson);
@@ -19090,10 +18892,6 @@ ${found}` : found;
     `;
     }
     function renderRevisionView() {
-      if (!isPortalFeatureActive("revision_flashcards")) {
-        setPortalAppHtml(renderPortalFeatureRestrictedHtml("revision_flashcards"));
-        return;
-      }
       try {
         const pendingMode = window.localStorage.getItem("abhyasos_portal_pending_qr_mode");
         if (pendingMode) {
@@ -20265,10 +20063,6 @@ ${found}` : found;
       }
     }
     function renderNoticesView() {
-      if (!isPortalFeatureActive("official_notices")) {
-        setPortalAppHtml(renderPortalFeatureRestrictedHtml("official_notices"));
-        return;
-      }
       const chips = [
         { key: "all", en: "All", hi: "सभी" },
         { key: "board", en: "Board", hi: "बोर्ड" },
@@ -22357,7 +22151,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       const subs = loadSubjectsIndex();
       const models = loadModelPapers();
       const catalog = [];
-      if (isPortalFeatureActive("cbt_model_papers")) models.forEach((p) => {
+      models.forEach((p) => {
         catalog.push({
           id: p.id,
           category: "models",
@@ -24110,13 +23904,9 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         if (portalOnboardingDraft.targetTrackId) portalExamPackTrackId = portalOnboardingDraft.targetTrackId;
         portalOnboardingOpen = false;
         portalStudentAvatar = portalOnboardingDraft.studentAvatar || "scholar";
-        const themeResOnb = getPortalAllowedThemesResolution();
-        let chosenTheme = normalizePortalThemeId(
+        const chosenTheme = normalizePortalThemeId(
           portalOnboardingDraft.themeMode && portalOnboardingDraft.themeMode !== "system" ? portalOnboardingDraft.themeMode : window.AndroidBridge && window.AndroidBridge.getThemeMode && window.AndroidBridge.getThemeMode() || "abhyas-dark"
         );
-        if (themeResOnb.pickerAllowed && themeResOnb.allowedThemes.length > 0 && themeResOnb.allowedThemes.indexOf(chosenTheme) === -1) {
-          chosenTheme = themeResOnb.defaultTheme || "abhyas-dark";
-        }
         portalOnboardingDraft.themeMode = chosenTheme;
         applyAppAppearance(chosenTheme, "", true);
         targetDailyGoal = portalOnboardingDraft.dailyTargetGoal || 10;
@@ -26169,10 +25959,6 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       renderTestsView();
     }
     function renderTestsView() {
-      if (!isPortalFeatureActive("practice_tests")) {
-        setPortalAppHtml(renderPortalFeatureRestrictedHtml("practice_tests"));
-        return;
-      }
       if (activeTest) {
         renderLiveCbt();
         return;
@@ -27425,7 +27211,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
           <div class="cbt-q-stem">${escMath2(qMain)}${q2.year ? ` <span class="q-year">[${esc2(q2.year)}]</span>` : ""}</div>
           ${qAlt && qAlt !== qMain ? `<div class="cbt-q-stem-sub">${escMath2(qAlt)}</div>` : ""}
           <div class="cbt-subj-toolbar">
-            ${isPortalFeatureActive("ocr_tools") ? `<button type="button" class="cbt-tool-btn" data-cbt-photo="${cbId}">📷 ${t("Photo / Scan Answer", "फ़ोटो / उत्तर स्कैन")}</button>` : ""}
+            <button type="button" class="cbt-tool-btn" data-cbt-photo="${cbId}">📷 ${t("Photo / Scan Answer", "फ़ोटो / उत्तर स्कैन")}</button>
             <button type="button" class="cbt-tool-btn cbt-voice-btn ${isListening ? "is-listening" : ""}" data-cbt-voice="${cbId}">
               ${isListening ? `⏹ ${t("Stop Voice", "वॉइस रोकें")}` : `🎙️ ${t("Voice Input (Bolkar Likhein)", "बोलकर लिखें")}`}
             </button>
@@ -28211,7 +27997,6 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
             const parsedFc = JSON.parse(data.featureControlsJson);
             if (parsedFc && typeof parsedFc === "object") {
               portalFeatureControls = parsedFc;
-              enforcePortalAllowedThemeIfNeeded();
               try {
                 localStorage.setItem(PORTAL_FEATURE_CONTROLS_KEY, JSON.stringify(parsedFc));
               } catch (_e) {
@@ -28965,7 +28750,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       }
       function renderFai() {
         refreshModelBadge();
-        if (!fai.open || isPortalExamActive() || !isPortalFeatureActive("ai_tutor")) {
+        if (!fai.open || isPortalExamActive()) {
           host.innerHTML = "";
           syncPortalOverlayScrollLockAndFocus();
           return;
@@ -28993,7 +28778,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
           return '<div class="fai-msg-row ai"><div class="fai-msg-bubble' + rtlCls + '"' + rtlAttr + ">" + formatPortalChatMd(m.text) + '</div><div class="fai-msg-tools"><button type="button" class="fai-tool-btn' + (speakingThis ? " is-active" : "") + '" data-pfai-speak="' + esc2(m.id) + '">' + (speakingThis ? "⏹ " + (isEn ? "Stop" : "रोकें") : "🔊 " + (isEn ? "Listen" : "सुनें")) + '</button><button type="button" class="fai-tool-btn' + (m.copied ? " is-done" : "") + '" data-pfai-copy="' + esc2(m.id) + '">' + (m.copied ? "✓ " + (isEn ? "Copied" : "कॉपी हुआ") : "📋 " + (isEn ? "Copy" : "कॉपी")) + '</button><button type="button" class="fai-tool-btn' + (m.savedCard ? " is-done" : "") + '" data-pfai-save="' + esc2(m.id) + '">' + (m.savedCard ? "✓ " + (isEn ? "Saved" : "सहेजा गया") : "🃏 " + (isEn ? "Save to Flashcards" : "फ़्लैशकार्ड में सहेजें")) + "</button></div></div>";
         }).join("") : '<div class="fai-welcome-card"><div class="fai-welcome-icon" aria-hidden="true">🤖</div><div class="fai-welcome-title">' + (isEn ? "Ask Anything About Class 12 BSEB" : "कक्षा 12 BSEB का कोई भी प्रश्न पूछें") + '</div><div class="fai-welcome-sub">' + esc2(isEn ? "Tap a quick chip below for " + (ctx.chapterTitle || ctx.subjectName) + ", snap a photo with 📷, or speak your doubt with 🎙️." : (ctx.chapterTitle || ctx.subjectName) + " के लिए नीचे दिए गए चिप दबाएँ, 📷 से प्रश्न स्कैन करें या 🎙️ से बोलकर पूछें।") + "</div></div>";
         const typingHtml = fai.busy ? '<div class="fai-msg-row ai"><div class="fai-msg-bubble"><div class="fai-typing-dots"><span></span><span></span><span></span></div></div></div>' : "";
-        host.innerHTML = '<div class="fai-backdrop" id="faiBackdrop"></div><section class="fai-drawer' + (fai.fullscreen ? " is-fullscreen" : "") + '" id="faiDrawer" role="dialog" aria-modal="true" aria-label="BSEB AI Tutor"><div class="fai-sheet-grabber" aria-hidden="true"></div><header class="fai-drawer-head"><div class="fai-head-left"><div class="fai-head-title-row"><span class="fai-head-title">🤖 ' + (isEn ? "BSEB AI Tutor" : "BSEB AI ट्यूटर") + "</span>" + (fai.localModelReady ? '<span class="fai-model-badge is-local">⚡ Lite AI</span>' : '<button type="button" class="fai-model-badge is-setup" id="faiSetupModel">⚙️ ' + (isEn ? "Setup Model" : "मॉडल सेटअप") + "</button>") + '</div><div class="fai-context-pill" title="' + esc2(ctxLabel) + '"><span class="fai-context-dot"></span><span>' + esc2(ctxLabel) + '</span></div></div><div class="fai-head-actions"><button type="button" class="fai-icon-btn" id="faiClear" title="' + (isEn ? "Clear chat" : "चैट साफ़ करें") + '">🧹</button><button type="button" class="fai-icon-btn" id="faiExpand" title="' + (fai.fullscreen ? "Exit fullscreen" : "Fullscreen") + '">' + (fai.fullscreen ? "⤡" : "⤢") + '</button><button type="button" class="fai-icon-btn" id="faiMin" title="' + (isEn ? "Minimize" : "बंद करें") + '">✕</button></div></header><div class="fai-chat-feed" id="faiChatFeed">' + msgsHtml + typingHtml + "</div>" + (fai.status ? '<div class="fai-status-bar" id="faiStatusBar">' + esc2(fai.status) + "</div>" : "") + '<div class="fai-prompt-rail"><button type="button" class="fai-prompt-chip" data-pfai-chip="explain">💡 ' + (isEn ? "Explain Simply" : "आसान भाषा में") + '</button><button type="button" class="fai-prompt-chip" data-pfai-chip="two_mark">✍️ ' + (isEn ? "2-Mark Answer" : "2-अंक उत्तर") + '</button><button type="button" class="fai-prompt-chip" data-pfai-chip="five_mark">📝 ' + (isEn ? "5-Mark Board Format" : "5-अंक बोर्ड फॉर्मेट") + '</button><button type="button" class="fai-prompt-chip" data-pfai-chip="trick">⚡ ' + (isEn ? "Memory Trick" : "याद करने की ट्रिक") + '</button><button type="button" class="fai-prompt-chip" data-pfai-chip="mcqs">❓ ' + (isEn ? "Ask 3 MCQs" : "3 MCQ पूछो") + '</button></div><div class="fai-composer">' + (isPortalFeatureActive("ocr_tools") ? '<input type="file" id="faiWebOcrFile" accept="image/*" capture="environment" style="display:none;" /><button type="button" class="fai-composer-btn" id="faiOcr" title="' + (isEn ? "Snap Question (OCR)" : "प्रश्न स्कैन करें (OCR)") + '">📷</button><button type="button" class="fai-composer-btn" id="faiSelectArea" title="' + (isEn ? "Crop Screen Area" : "स्क्रीन भाग चुनें") + '">✂️</button>' : "") + '<button type="button" class="fai-composer-btn' + (fai.voiceListening ? " is-listening" : "") + '" id="faiVoice" title="' + (isEn ? "Voice Ask" : "बोलकर पूछें") + '">' + (fai.voiceListening ? "⏹" : "🎙️") + '</button><textarea class="fai-composer-input' + (isInpUr ? " rtl-urdu" : "") + '" id="faiInput" rows="1"' + (isInpUr ? ' dir="rtl" lang="ur"' : "") + ' placeholder="' + (isEn ? "Ask any Class 12 doubt, formula, or question..." : "कक्षा 12 का कोई भी प्रश्न या सूत्र पूछें...") + '">' + esc2(fai.input) + '</textarea><button type="button" class="fai-send-btn" id="faiSend"' + (fai.busy ? " disabled" : "") + ' title="' + (isEn ? "Send" : "भेजें") + '">➤</button></div></section>';
+        host.innerHTML = '<div class="fai-backdrop" id="faiBackdrop"></div><section class="fai-drawer' + (fai.fullscreen ? " is-fullscreen" : "") + '" id="faiDrawer" role="dialog" aria-modal="true" aria-label="BSEB AI Tutor"><div class="fai-sheet-grabber" aria-hidden="true"></div><header class="fai-drawer-head"><div class="fai-head-left"><div class="fai-head-title-row"><span class="fai-head-title">🤖 ' + (isEn ? "BSEB AI Tutor" : "BSEB AI ट्यूटर") + "</span>" + (fai.localModelReady ? '<span class="fai-model-badge is-local">⚡ Lite AI</span>' : '<button type="button" class="fai-model-badge is-setup" id="faiSetupModel">⚙️ ' + (isEn ? "Setup Model" : "मॉडल सेटअप") + "</button>") + '</div><div class="fai-context-pill" title="' + esc2(ctxLabel) + '"><span class="fai-context-dot"></span><span>' + esc2(ctxLabel) + '</span></div></div><div class="fai-head-actions"><button type="button" class="fai-icon-btn" id="faiClear" title="' + (isEn ? "Clear chat" : "चैट साफ़ करें") + '">🧹</button><button type="button" class="fai-icon-btn" id="faiExpand" title="' + (fai.fullscreen ? "Exit fullscreen" : "Fullscreen") + '">' + (fai.fullscreen ? "⤡" : "⤢") + '</button><button type="button" class="fai-icon-btn" id="faiMin" title="' + (isEn ? "Minimize" : "बंद करें") + '">✕</button></div></header><div class="fai-chat-feed" id="faiChatFeed">' + msgsHtml + typingHtml + "</div>" + (fai.status ? '<div class="fai-status-bar" id="faiStatusBar">' + esc2(fai.status) + "</div>" : "") + '<div class="fai-prompt-rail"><button type="button" class="fai-prompt-chip" data-pfai-chip="explain">💡 ' + (isEn ? "Explain Simply" : "आसान भाषा में") + '</button><button type="button" class="fai-prompt-chip" data-pfai-chip="two_mark">✍️ ' + (isEn ? "2-Mark Answer" : "2-अंक उत्तर") + '</button><button type="button" class="fai-prompt-chip" data-pfai-chip="five_mark">📝 ' + (isEn ? "5-Mark Board Format" : "5-अंक बोर्ड फॉर्मेट") + '</button><button type="button" class="fai-prompt-chip" data-pfai-chip="trick">⚡ ' + (isEn ? "Memory Trick" : "याद करने की ट्रिक") + '</button><button type="button" class="fai-prompt-chip" data-pfai-chip="mcqs">❓ ' + (isEn ? "Ask 3 MCQs" : "3 MCQ पूछो") + '</button></div><div class="fai-composer"><input type="file" id="faiWebOcrFile" accept="image/*" capture="environment" style="display:none;" /><button type="button" class="fai-composer-btn" id="faiOcr" title="' + (isEn ? "Snap Question (OCR)" : "प्रश्न स्कैन करें (OCR)") + '">📷</button><button type="button" class="fai-composer-btn" id="faiSelectArea" title="' + (isEn ? "Crop Screen Area" : "स्क्रीन भाग चुनें") + '">✂️</button><button type="button" class="fai-composer-btn' + (fai.voiceListening ? " is-listening" : "") + '" id="faiVoice" title="' + (isEn ? "Voice Ask" : "बोलकर पूछें") + '">' + (fai.voiceListening ? "⏹" : "🎙️") + '</button><textarea class="fai-composer-input' + (isInpUr ? " rtl-urdu" : "") + '" id="faiInput" rows="1"' + (isInpUr ? ' dir="rtl" lang="ur"' : "") + ' placeholder="' + (isEn ? "Ask any Class 12 doubt, formula, or question..." : "कक्षा 12 का कोई भी प्रश्न या सूत्र पूछें...") + '">' + esc2(fai.input) + '</textarea><button type="button" class="fai-send-btn" id="faiSend"' + (fai.busy ? " disabled" : "") + ' title="' + (isEn ? "Send" : "भेजें") + '">➤</button></div></section>';
         function minimizeDrawer() {
           stopPortalVoice(true);
           fai.minimized = true;
@@ -29766,10 +29551,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
     getChapterTopicListShared,
     inferTopicForTextShared,
     buildContentPrefetchPlan,
-    KNOWN_THEME_IDS,
-    resolveAllowedThemes,
     resolveFeatureAccess,
-    sanitizeAllowedThemesList,
     sanitizeFeatureGrantsMap
   };
   bootPortalRuntime(sharedDeps);

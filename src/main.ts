@@ -7517,7 +7517,7 @@ function renderDashboardTabHtml(): string {
   });
 
   // 1B. Download Android App (website visitors — direct APK from GitHub Releases; hidden inside the app)
-  html += renderGetAndroidAppCardHtml();
+// html += renderGetAndroidAppCardHtml(); // replaced by slim banner below
 
   // 2A. Team Test hub (prominent, outside deep cards — visible for every track)
   if (isFeatureActive('practice_tests')) {
@@ -24201,47 +24201,155 @@ function renderAuthGateHtml(): string {
   const whatsappEnabled = state.fb.authSettings?.whatsappOtpEnabled === true;
   const consented = state.fb.guardianConsentChecked === true;
   const disAttr = consented ? '' : 'disabled';
+  const langBtnLabel = state.settings.studyMedium === 'en' ? 'हिंदी' : 'English';
   return `
     <div class="auth-gate no-print">
-      ${renderGetAndroidAppCardHtml()}
-      <div class="auth-gate-card">
-        ${renderAbhyasOsLogoHtml({ size: 48, showWordmark: true, showTagline: true })}
-        <p class="auth-gate-sub">${ui('Sign in to continue your study streak, rank list aur personal cloud vault.', 'अपनी स्टडी स्ट्रीक, रैंक सूची और क्लाउड वॉल्ट के लिए साइन इन करें।')}</p>
-        <label class="auth-guardian-consent" style="display:flex;align-items:flex-start;gap:8px;text-align:left;font-size:12px;line-height:1.45;padding:9px 10px;border-radius:10px;border:1px solid var(--border);background:var(--bg-elevated, var(--surface-subtle));margin-bottom:10px;cursor:pointer;">
-          <input type="checkbox" id="chkGateGuardianConsent" ${consented ? 'checked' : ''} style="margin-top:2px;flex-shrink:0;" />
-          <span>${ui('I am 18 or older, or I have parent/guardian permission to use cloud sync', 'मेरी उम्र 18 वर्ष या अधिक है, या मुझे क्लाउड सिंक उपयोग करने के लिए माता-पिता/अभिभावक की अनुमति है')}</span>
-        </label>
-        <button type="button" class="btn btn-primary" id="btnAuthGateGoogle" ${disAttr} style="width:100%;min-height:46px;font-weight:800;">☁️ ${ui('Sign in with Google', 'Google से Sign In करें')}</button>
-        <div class="auth-gate-divider">${ui('or with Email', 'या Email से')}</div>
-        <input type="email" id="inpGateEmail" class="fb-input" inputmode="email" placeholder="${ui('Email address', 'ईमेल पता')}" style="width:100%;" autocomplete="email" />
-        <input type="password" id="inpGatePassword" class="fb-input" placeholder="${ui('Password', 'पासवर्ड')}" style="width:100%;" autocomplete="current-password" />
-        <div style="display:flex;gap:8px;">
-          <button type="button" class="btn btn-primary btn-sm" id="btnGateSignIn" ${disAttr} style="flex:1;min-height:42px;">${ui('Sign In', 'साइन इन करें')}</button>
-          <button type="button" class="btn btn-sm" id="btnGateSignUp" ${disAttr} style="flex:1;min-height:42px;">${ui('Create Account', 'खाता बनाएँ')}</button>
+      <div class="auth-gate-container">
+        <header class="auth-gate-topbar">
+          ${renderAbhyasOsLogoHtml({ size: 40, showWordmark: true, showTagline: true })}
+          <nav class="auth-gate-topbar-links" aria-label="${ui('Front page navigation', 'मुख्य पृष्ठ नेविगेशन')}">
+            <a class="auth-gate-nav-link" href="./about-us.html">${ui('About', 'हमारे बारे में')}</a>
+            <a class="auth-gate-nav-link" href="./terms.html">${ui('Terms', 'शर्तें')}</a>
+            <a class="auth-gate-nav-link" href="./privacy-policy.html">${ui('Privacy', 'गोपनीयता')}</a>
+            <a class="auth-gate-nav-link" href="./contact.html">${ui('Contact', 'संपर्क')}</a>
+            <button type="button" class="auth-gate-lang-btn" id="btnGateLangToggle" aria-label="${ui('Switch language', 'भाषा बदलें')}">🌐 ${langBtnLabel}</button>
+          </nav>
+        </header>
+
+        <div class="auth-gate-shell">
+          <div class="auth-gate-hero">
+            <span class="auth-gate-badge">✨ ${ui('Class 6–12 · BSEB & CBSE · Offline + Cloud', 'कक्षा 6–12 · BSEB व CBSE · ऑफ़लाइन + क्लाउड')}</span>
+            <h1 class="auth-gate-headline">${ui('Master Your Board & Entrance Prep — Without Distractions.', 'बोर्ड और प्रवेश परीक्षा की पूरी तैयारी — बिना किसी भटकाव के।')}</h1>
+            <p class="auth-gate-lead">${ui('Structured NCERT & Bihar Board chapter notes, timed CBT mock exams, AI/OCR doubt solver, and print-ready PDF sheets in Hindi & English.', 'NCERT और बिहार बोर्ड के अध्यायवार नोट्स, टाइम्ड CBT मॉक टेस्ट, AI/OCR डाउट सॉल्वर और प्रिंट-रेडी PDF शीट्स हिंदी और अंग्रेजी में।')}</p>
+
+            <div class="auth-gate-features">
+              <div class="auth-gate-feature">
+                <div class="auth-gate-feature-title">📚 ${ui('Smart Notes & PYQs', 'स्मार्ट नोट्स व PYQs')}</div>
+                <div class="auth-gate-feature-desc">${ui('Bilingual chapter summaries, diagrams, formulas, and topic recall gates.', 'द्विभाषी अध्याय सारांश, आरेख, सूत्र और रिकॉल प्रश्न।')}</div>
+              </div>
+              <div class="auth-gate-feature">
+                <div class="auth-gate-feature-title">⏱️ ${ui('Real CBT Mock Tests', 'असली CBT मॉक टेस्ट')}</div>
+                <div class="auth-gate-feature-desc">${ui('Timed model papers, live leaderboards, and weak-chapter analytics.', 'टाइम्ड मॉडल पेपर, लाइव लीडरबोर्ड और कमजोर अध्याय विश्लेषण।')}</div>
+              </div>
+              <div class="auth-gate-feature">
+                <div class="auth-gate-feature-title">🤖 ${ui('AI & OCR Doubt Tutor', 'AI व OCR डाउट ट्यूटर')}</div>
+                <div class="auth-gate-feature-desc">${ui('Snap a question or highlight text for step-by-step explanations.', 'सवाल स्कैन करें या टेक्स्ट चुनें और चरण-दर-चरण हल पाएं।')}</div>
+              </div>
+              <div class="auth-gate-feature">
+                <div class="auth-gate-feature-title">🖨️ ${ui('Print Studio & Vault', 'प्रिंट स्टूडियो व वॉल्ट')}</div>
+                <div class="auth-gate-feature-desc">${ui('Export crisp A4 revision sheets and sync your streak across devices.', 'साफ़ A4 रिवीजन शीट प्रिंट करें और सभी डिवाइस पर स्ट्रीक सिंक रखें।')}</div>
+              </div>
+            </div>
+
+            <div class="auth-gate-app-wrap">
+              ${renderGetAndroidAppCardHtml()}
+            </div>
+          </div>
+
+          <div class="auth-gate-card">
+            <div class="auth-gate-card-head">
+              <h2 class="auth-gate-card-title">${ui('Sign in to AbhyasOS', 'AbhyasOS में साइन इन करें')}</h2>
+              <p class="auth-gate-sub">${ui('Continue your study streak, rank list & personal cloud vault.', 'अपनी स्टडी स्ट्रीक, रैंक सूची और क्लाउड वॉल्ट के लिए साइन इन करें।')}</p>
+            </div>
+            <label class="auth-guardian-consent" style="display:flex;align-items:flex-start;gap:8px;text-align:left;font-size:12px;line-height:1.45;padding:9px 10px;border-radius:10px;border:1px solid var(--border);background:var(--bg-elevated, var(--surface-subtle));margin-bottom:2px;cursor:pointer;">
+              <input type="checkbox" id="chkGateGuardianConsent" ${consented ? 'checked' : ''} style="margin-top:2px;flex-shrink:0;" />
+              <span>${ui('I am 18 or older, or I have parent/guardian permission to use cloud sync', 'मेरी उम्र 18 वर्ष या अधिक है, या मुझे क्लाउड सिंक उपयोग करने के लिए माता-पिता/अभिभावक की अनुमति है')}</span>
+            </label>
+            <button type="button" class="btn btn-primary" id="btnAuthGateGoogle" ${disAttr} style="width:100%;min-height:46px;font-weight:800;">☁️ ${ui('Sign in with Google', 'Google से Sign In करें')}</button>
+            <div class="auth-gate-divider">${ui('or with Email', 'या Email से')}</div>
+            <input type="email" id="inpGateEmail" class="fb-input" inputmode="email" placeholder="${ui('Email address', 'ईमेल पता')}" style="width:100%;" autocomplete="email" />
+            <input type="password" id="inpGatePassword" class="fb-input" placeholder="${ui('Password', 'पासवर्ड')}" style="width:100%;" autocomplete="current-password" />
+            <div style="display:flex;gap:8px;">
+              <button type="button" class="btn btn-primary btn-sm" id="btnGateSignIn" ${disAttr} style="flex:1;min-height:42px;">${ui('Sign In', 'साइन इन करें')}</button>
+              <button type="button" class="btn btn-sm" id="btnGateSignUp" ${disAttr} style="flex:1;min-height:42px;">${ui('Create Account', 'खाता बनाएँ')}</button>
+            </div>
+            <button type="button" class="auth-gate-link" id="btnGateForgot">🔑 ${ui('Forgot Password?', 'पासवर्ड भूल गए?')}</button>
+            ${
+              whatsappEnabled
+                ? `<div class="auth-gate-wa">
+                     <div style="display:flex;gap:8px;align-items:center;">
+                       <span class="fb-input" style="width:54px;text-align:center;font-weight:800;">+91</span>
+                       <input type="tel" id="inpGatePhone" class="fb-input" inputmode="tel" placeholder="${ui('10-digit mobile', '10-अंकों का मोबाइल')}" style="flex:1;" />
+                       <button type="button" class="btn btn-sm" id="btnGateSendWa" ${disAttr}>💬 ${ui('Send OTP', 'OTP भेजें')}</button>
+                     </div>
+                     <div style="display:flex;gap:8px;align-items:center;margin-top:8px;">
+                       <input type="text" id="inpGateWaCode" class="fb-input" inputmode="numeric" maxlength="10" placeholder="######" style="width:140px;" />
+                       <button type="button" class="btn btn-sm" id="btnGateVerifyWa" ${disAttr}>✓ ${ui('Verify WhatsApp', 'WhatsApp सत्यापित करें')}</button>
+                     </div>
+                   </div>`
+                : ''
+            }
+            <div id="gateAuthStatus" class="fb-cell-sub" role="status" style="text-align:center;"></div>
+            <p class="fb-cell-sub" style="text-align:center;margin:4px 0 0;font-size:11.5px;line-height:1.45;">
+              ${ui(
+                'By signing in, you agree to our <a href="./privacy-policy.html" target="_blank" rel="noopener noreferrer">Privacy Policy</a> &amp; <a href="./terms.html" target="_blank" rel="noopener noreferrer">Terms</a>. Students under 18 should use cloud sync with parent/guardian permission.',
+                'साइन इन करके आप हमारी <a href="./privacy-policy.html" target="_blank" rel="noopener noreferrer">गोपनीयता नीति</a> और <a href="./terms.html" target="_blank" rel="noopener noreferrer">शर्तों</a> से सहमत होते हैं। 18 वर्ष से कम उम्र के छात्र अभिभावक की अनुमति से क्लाउड सिंक उपयोग करें।',
+              )}
+            </p>
+          </div>
         </div>
-        <button type="button" class="auth-gate-link" id="btnGateForgot">🔑 ${ui('Forgot Password?', 'पासवर्ड भूल गए?')}</button>
-        ${
-          whatsappEnabled
-            ? `<div class="auth-gate-wa">
-                 <div style="display:flex;gap:8px;align-items:center;">
-                   <span class="fb-input" style="width:54px;text-align:center;font-weight:800;">+91</span>
-                   <input type="tel" id="inpGatePhone" class="fb-input" inputmode="tel" placeholder="${ui('10-digit mobile', '10-अंकों का मोबाइल')}" style="flex:1;" />
-                   <button type="button" class="btn btn-sm" id="btnGateSendWa" ${disAttr}>💬 ${ui('Send OTP', 'OTP भेजें')}</button>
-                 </div>
-                 <div style="display:flex;gap:8px;align-items:center;margin-top:8px;">
-                   <input type="text" id="inpGateWaCode" class="fb-input" inputmode="numeric" maxlength="10" placeholder="######" style="width:140px;" />
-                   <button type="button" class="btn btn-sm" id="btnGateVerifyWa" ${disAttr}>✓ ${ui('Verify WhatsApp', 'WhatsApp सत्यापित करें')}</button>
-                 </div>
-               </div>`
-            : ''
-        }
-        <div id="gateAuthStatus" class="fb-cell-sub" role="status" style="text-align:center;"></div>
-        <p class="fb-cell-sub" style="text-align:center;margin:8px 0 0;font-size:11.5px;line-height:1.45;">
-          ${ui(
-            'By signing in, you agree to our <a href="./privacy-policy.html" target="_blank" rel="noopener noreferrer">Privacy Policy</a> &amp; <a href="./terms.html" target="_blank" rel="noopener noreferrer">Terms</a>. Students under 18 should use cloud sync with parent/guardian permission.',
-            'साइन इन करके आप हमारी <a href="./privacy-policy.html" target="_blank" rel="noopener noreferrer">गोपनीयता नीति</a> और <a href="./terms.html" target="_blank" rel="noopener noreferrer">शर्तों</a> से सहमत होते हैं। 18 वर्ष से कम उम्र के छात्र अभिभावक की अनुमति से क्लाउड सिंक उपयोग करें।',
-          )}
-        </p>
+
+        <section class="auth-gate-bottom-band" aria-label="${ui('Supported Courses & Platform Highlights', 'समर्थित कोर्स और प्लेटफ़ॉर्म विशेषताएं')}">
+          <div class="auth-gate-bottom-head">
+            <h2 class="auth-gate-bottom-title">🎯 ${ui('Exam Tracks & Syllabus Coverage', 'परीक्षा ट्रैक और पाठ्यक्रम कवरेज')}</h2>
+            <span style="font-size:12px;color:var(--text-secondary,var(--muted));font-weight:700;">${ui('100% Free · Bilingual · Offline-First', '100% निःशुल्क · द्विभाषी · ऑफ़लाइन-प्रथम')}</span>
+          </div>
+          <div class="auth-gate-tracks">
+            <span class="auth-gate-track-pill">🏫 ${ui('Class 6–12 (BSEB & CBSE)', 'कक्षा 6–12 (BSEB व CBSE)')}</span>
+            <span class="auth-gate-track-pill">🩺 NEET UG</span>
+            <span class="auth-gate-track-pill">⚙️ JEE Main</span>
+            <span class="auth-gate-track-pill">🎓 CUET UG &amp; IAT</span>
+            <span class="auth-gate-track-pill">🏅 ${ui('Navodaya · Sainik · Olympiads', 'नवोदय · सैनिक · ओलंपियाड')}</span>
+          </div>
+          <div class="auth-gate-trust-grid">
+            <div class="auth-gate-trust-card">
+              <strong>⚡ ${ui('Works Smoothly Offline', 'ऑफ़लाइन भी तेज़ चले')}</strong>
+              <span>${ui('Read chapters, practice MCQs, and revise formulas even on slow or patchy connections.', 'धीमे नेटवर्क या बिना इंटरनेट के भी अध्याय पढ़ें, प्रश्न अभ्यास करें और सूत्र दोहराएं।')}</span>
+            </div>
+            <div class="auth-gate-trust-card">
+              <strong>🛡️ ${ui('Zero Ads · Student-Safe', 'बिना विज्ञापन · छात्र-सुरक्षित')}</strong>
+              <span>${ui('No ad trackers, no data selling, and optional parent/guardian consent for cloud sync.', 'कोई विज्ञापन ट्रैकर नहीं, डेटा बिक्री नहीं, और क्लाउड सिंक के लिए अभिभावक सहमति।')}</span>
+            </div>
+            <div class="auth-gate-trust-card">
+              <strong>☁️ ${ui('Cloud Vault & Leaderboard', 'क्लाउड वॉल्ट व लीडरबोर्ड')}</strong>
+              <span>${ui('Sync your streak, bookmarks, and mock test rank securely across web and Android.', 'वेब और Android पर अपनी स्ट्रीक, बुकमार्क और मॉक टेस्ट रैंक सुरक्षित सिंक करें।')}</span>
+            </div>
+          </div>
+        </section>
+
+        <footer class="auth-gate-footer">
+          <div class="auth-gate-footer-grid">
+            <div class="auth-gate-footer-col">
+              ${renderAbhyasOsLogoHtml({ size: 32, showWordmark: true, showTagline: false })}
+              <p style="margin:4px 0 0;line-height:1.5;max-width:34ch;">
+                ${ui('Science & Entrance Operating System for focused Class 6–12, BSEB/CBSE, NEET, JEE, and Foundation preparation.', 'कक्षा 6–12, BSEB/CBSE, NEET, JEE और फाउंडेशन की केंद्रित तैयारी के लिए निर्मित।')}
+              </p>
+              <span style="font-size:11.5px;">AbhyasOS Education · Bihar, India</span>
+            </div>
+            <div class="auth-gate-footer-col">
+              <h3>${ui('Platform', 'प्लेटफ़ॉर्म')}</h3>
+              <a href="#btnAuthGateGoogle">${ui('Sign In / Create Account', 'साइन इन / नया खाता')}</a>
+              <a href="#btnWebDownloadApk">${ui('Download Android App', 'Android ऐप डाउनलोड')}</a>
+              <a href="./about-us.html">${ui('Courses & About Us', 'कोर्स व हमारे बारे में')}</a>
+            </div>
+            <div class="auth-gate-footer-col">
+              <h3>${ui('Legal', 'कानूनी')}</h3>
+              <a href="./privacy-policy.html">${ui('Privacy Policy', 'गोपनीयता नीति')}</a>
+              <a href="./terms.html">${ui('Terms & Refund Policy', 'शर्तें व रिफंड नीति')}</a>
+              <a href="./robots.txt">robots.txt</a>
+            </div>
+            <div class="auth-gate-footer-col">
+              <h3>${ui('Support', 'सहायता')}</h3>
+              <a href="./contact.html">${ui('Contact & Help Center', 'संपर्क व सहायता केंद्र')}</a>
+              <a href="mailto:admin.abhyasos@gmail.com">admin.abhyasos@gmail.com</a>
+              <a href="./contact.html#data-deletion">${ui('Data Deletion Request', 'डेटा हटाने का अनुरोध')}</a>
+            </div>
+          </div>
+          <div class="auth-gate-footer-bar">
+            <span>&copy; 2026 AbhyasOS Education · ${ui('All rights reserved.', 'सर्वाधिकार सुरक्षित।')}</span>
+            <span>${ui('Independent study platform · Not affiliated with BSEB/CBSE/NTA.', 'स्वतंत्र अध्ययन प्लेटफ़ॉर्म · BSEB/CBSE/NTA से संबद्ध नहीं।')}</span>
+          </div>
+        </footer>
       </div>
     </div>
   `;
@@ -24285,6 +24393,11 @@ function renderGuardianConsentPromptModalHtml(): string {
 }
 
 function bindAuthGateEvents(): void {
+  document.getElementById('btnGateLangToggle')?.addEventListener('click', () => {
+    state.settings.studyMedium = state.settings.studyMedium === 'en' ? 'hi' : 'en';
+    saveSettings(state.settings);
+    renderApp();
+  });
   const setGateStatus = (msg: string) => {
     const el = document.getElementById('gateAuthStatus');
     if (el) el.textContent = msg;
@@ -25011,6 +25124,36 @@ function renderApp(): void {
   root.innerHTML = `
     <div class="app-shell${fullScreenCls}${printFriendlyCls}${examFullscreenCls}">
       ${topBarHtml}
+      <!-- Admin role chip -->
+<div class="fixed top-6 left-1/2 -translate-x-1/2 z-30 flex items-center gap-2">
+  <button
+    type="button"
+    class="rounded-full border-2 border-theme/30 px-3 py-1 text-xs font-medium text-theme transition-colors hover:bg-theme/10"
+    aria-label="Switch role"
+  >
+    Admin: STUDENT ▾
+  </button>
+  <svg class="w-3 h-3 text-theme/60" viewBox="0 0 12 12" fill="currentColor">
+    <path d="M9.41 5.65L5.19 1.43a.75.75 0 0 0-1.06 1.06l3.59 3.59a.75.75 0 0 0 1.06 0z"/>
+  </svg>
+</div>
+      <!-- Floating FAB – compact pill, never overlaps the bottom nav -->
+<div
+  class="fixed bottom-76 right-4 z-20 flex items-center justify-center"
+  style="
+    width: 44px; height: 44px;
+    background: var(--accent, #eab308);
+    border-radius: 9999px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.35);
+  ">
+  <button
+    type="button"
+    class="text-white text-sm hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-theme"
+    aria-label="Open floating action"
+  >
+    ⊕
+  </button>
+</div>
       ${viewAsBannerHtml}
       ${isLiveExamActive || showRoleTopBarInlineViewAs || Boolean(viewAsBannerHtml) ? '' : renderViewAsPillHtml('floating')}
       ${renderPhoneFocusGateHtml()}
@@ -25033,26 +25176,26 @@ function renderApp(): void {
       ${
         isLiveExamActive || !isStudentFacingHeader
           ? ''
-          : `<nav class="bottom-nav no-print" aria-label="Primary Tabs">
+          : `<nav class="bottom-nav grid grid-cols-5 whitespace-nowrap text-[10px] no-print" aria-label="Primary Tabs">
               <button type="button" class="bottom-tab ${state.tab === 'dashboard' ? 'active' : ''}" data-tab="dashboard">
                 <span class="tab-ico">📊</span>
-                <span>${ui('Dashboard', 'डैशबोर्ड')}</span>
+                <span>Home</span>
               </button>
               <button type="button" class="bottom-tab ${state.tab === 'notes' ? 'active' : ''}" data-tab="notes">
                 <span class="tab-ico">📖</span>
-                <span>${ui('Notes & E-Books', 'नोट्स व ई-बुक')}</span>
+                <span>Notes</span>
               </button>
               <button type="button" class="bottom-tab ${state.tab === 'revision' ? 'active' : ''}" data-tab="revision">
                 <span class="tab-ico">⚡</span>
-                <span>${ui('Revision', 'क्विक रिवीज़न')}</span>
+                <span>Revise</span>
               </button>
               <button type="button" class="bottom-tab ${state.tab === 'tests' ? 'active' : ''}" data-tab="tests">
                 <span class="tab-ico">📝</span>
-                <span>${ui('Tests', 'टेस्ट व सेट्स')}</span>
+                <span>Tests</span>
               </button>
               <button type="button" class="bottom-tab ${state.tab === 'notices' ? 'active' : ''}" data-tab="notices">
                 <span class="tab-ico">🔔</span>
-                <span>${ui('Notices', 'सूचनाएँ')}${unreadNotices > 0 ? ` (${unreadNotices > 9 ? '9+' : unreadNotices})` : ''}</span>
+                <span>Notices</span>
               </button>
             </nav>`
       }

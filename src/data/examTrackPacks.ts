@@ -3,6 +3,8 @@
 // PYQ section = previous-year *pattern* practice questions written for this app
 // (not a reproduction of any official paper). Mock Test reuses the same pool timed.
 
+import { JNVST_SET_A, JNVST_SET_B } from './jnvstPyqSets';
+
 export interface ExamPackQuestion {
   qEn: string;
   qHi: string;
@@ -27,6 +29,14 @@ export interface ExamPackRevision {
   factHi: string;
 }
 
+export interface ExamPackPyqSet {
+  titleEn: string;
+  titleHi: string;
+  noteEn?: string;
+  noteHi?: string;
+  questions: ExamPackQuestion[];
+}
+
 export interface ExamTrackPack {
   trackId: string;
   level: 'top' | 'foundation';
@@ -38,6 +48,8 @@ export interface ExamTrackPack {
   notes: ExamPackNote[];
   revision: ExamPackRevision[];
   pyq: ExamPackQuestion[];
+  /** Extra complete PYQ-pattern sets rendered as their own interactive quizzes below the main PYQ pool. */
+  pyqSets?: ExamPackPyqSet[];
 }
 
 const q = (
@@ -75,7 +87,7 @@ export const EXAM_TRACK_PACKS: ExamTrackPack[] = [
       'Class 6: 80 questions, 100 marks, 2 hours — Mental Ability 40Q/50M, Arithmetic 20Q/25M, Language 20Q/25M. Class 9 lateral-entry pattern is different; always check the latest NVS bulletin.',
     patternHi:
       'कक्षा 6: 80 प्रश्न, 100 अंक, 2 घंटे — मानसिक योग्यता 40 प्रश्न/50 अंक, अंकगणित 20/25, भाषा 20/25। कक्षा 9 का पैटर्न अलग होता है; नवीनतम NVS बुलेटिन ज़रूर देखें।',
-    testDurationMinutes: 10,
+    testDurationMinutes: 120,
     notes: [
       n(
         'Mental Ability (biggest section)',
@@ -134,15 +146,15 @@ export const EXAM_TRACK_PACKS: ExamTrackPack[] = [
       r('Odd one out', 'Odd one out', 'Find the one item that differs in kind, not just in looks.', 'वह वस्तु खोजें जो प्रकार में अलग है, सिर्फ़ दिखने में नहीं।'),
       r('Perimeter vs Area', 'Perimeter बनाम Area', 'Perimeter is the boundary length; area is the space inside.', 'Perimeter सीमा की लंबाई है; area अंदर का स्थान है।'),
     ],
-    pyq: [
-      q('Odd one out: Apple, Mango, Banana, Potato', 'विषम चुनें: सेब, आम, केला, आलू', ['Apple', 'Mango', 'Banana', 'Potato'], 3, 'Mental Ability', 'Potato is a vegetable; the rest are fruits.', 'आलू सब्ज़ी है; बाकी फल हैं।'),
-      q('Next number: 2, 6, 12, 20, 30, ?', 'अगली संख्या: 2, 6, 12, 20, 30, ?', ['38', '42', '40', '44'], 1, 'Series', 'Differences increase by 2: 4, 6, 8, 10, next 12 → 30+12 = 42.', 'अंतर 2-2 बढ़ते हैं: 4, 6, 8, 10, अगला 12 → 30+12 = 42।'),
-      q('If 5×5 = 25 and 6×6 = 36, then 7×7 = ?', 'यदि 5×5 = 25 और 6×6 = 36, तो 7×7 = ?', ['47', '49', '42', '56'], 1, 'Mental Ability', 'It is a square pattern: 7² = 49.', 'यह वर्ग पैटर्न है: 7² = 49।'),
-      q('LCM of 12 and 18 is:', '12 और 18 का LCM है:', ['36', '24', '72', '18'], 0, 'Arithmetic', '36 is divisible by both 12 and 18 and is the smallest such number.', '36 दोनों से विभाज्य है और सबसे छोटी ऐसी संख्या है।'),
-      q('3/4 of 96 is:', '96 का 3/4 है:', ['64', '72', '80', '48'], 1, 'Arithmetic', '96 ÷ 4 = 24; 24 × 3 = 72.', '96 ÷ 4 = 24; 24 × 3 = 72।'),
-      q("Synonym of 'rapid' is:", "'rapid' का पर्यायवाची है:", ['Slow', 'Late', 'Fast', 'Weak'], 2, 'Language', 'Rapid means fast.', 'Rapid का अर्थ है तेज़।'),
-      q('Odd one out: 121, 144, 190, 169', 'विषम चुनें: 121, 144, 190, 169', ['121', '144', '190', '169'], 2, 'Mental Ability', '121, 144 and 169 are perfect squares (11², 12², 13²); 190 is not.', '121, 144, 169 पूर्ण वर्ग हैं (11², 12², 13²); 190 नहीं है।'),
-      q('Perimeter of a square of side 9 cm is:', '9 cm भुजा वाले वर्ग का perimeter है:', ['18 cm', '27 cm', '36 cm', '81 cm'], 2, 'Arithmetic', 'Perimeter = 4 × 9 = 36 cm.', 'Perimeter = 4 × 9 = 36 cm।'),
+    pyq: JNVST_SET_A,
+    pyqSets: [
+      {
+        titleEn: 'JNVST Set B (complete paper)',
+        titleHi: 'JNVST सेट B (पूरा प्रश्नपत्र)',
+        noteEn: 'Full pattern: Mental Ability 40 + Arithmetic 20 + Language 20. Official model papers: navodaya.gov.in → JNVST → Sample Papers.',
+        noteHi: 'पूरा पैटर्न: मानसिक योग्यता 40 + अंकगणित 20 + भाषा 20। आधिकारिक मॉडल पेपर: navodaya.gov.in → JNVST → Sample Papers।',
+        questions: JNVST_SET_B,
+      },
     ],
   },
   {

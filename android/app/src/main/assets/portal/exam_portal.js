@@ -3856,6 +3856,1457 @@
     </article>
   `;
   }
+  const q$1 = (qEn, qHi, options, answer, subject, explainEn, explainHi) => ({ qEn, qHi, options, answer, subject, explainEn, explainHi });
+  const JNVST_SET_A = [
+    // ================= Mental Ability (40) =================
+    q$1(
+      "Next number: 3, 6, 11, 18, 27, ?",
+      "अगली संख्या: 3, 6, 11, 18, 27, ?",
+      ["35", "38", "40", "36"],
+      1,
+      "MAT · Series",
+      "Differences are 3, 5, 7, 9, 11 → 27 + 11 = 38.",
+      "अंतर 3, 5, 7, 9, 11 हैं → 27 + 11 = 38।"
+    ),
+    q$1(
+      "Odd one out: 2, 4, 6, 9, 10",
+      "विषम चुनें: 2, 4, 6, 9, 10",
+      ["2", "4", "9", "10"],
+      2,
+      "MAT · Odd One Out",
+      "9 is an odd number; all the others are even.",
+      "9 विषम संख्या है; बाकी सब सम हैं।"
+    ),
+    q$1(
+      "Next letter: A, C, F, J, O, ?",
+      "अगला अक्षर: A, C, F, J, O, ?",
+      ["T", "U", "V", "S"],
+      1,
+      "MAT · Letter Series",
+      "Steps of +2, +3, +4, +5, +6 → O + 6 = U.",
+      "चरण +2, +3, +4, +5, +6 → O + 6 = U।"
+    ),
+    q$1(
+      "If CAT is written as DBU, then DOG is written as:",
+      "यदि CAT को DBU लिखा जाता है, तो DOG को लिखेंगे:",
+      ["EPH", "EOH", "FPH", "EPG"],
+      0,
+      "MAT · Coding",
+      "Each letter moves one step forward: D→E, O→P, G→H.",
+      "हर अक्षर एक कदम आगे: D→E, O→P, G→H।"
+    ),
+    q$1(
+      "A man walks 5 km north, 3 km east, then 5 km south. How far is he from his starting point?",
+      "एक आदमी 5 किमी उत्तर, 3 किमी पूर्व, फिर 5 किमी दक्षिण चला। वह प्रारंभ से कितना दूर है?",
+      ["3 km", "5 km", "8 km", "13 km"],
+      0,
+      "MAT · Direction",
+      "North and south cancel out; he is 3 km east of the start.",
+      "उत्तर और दक्षिण कट जाते हैं; वह प्रारंभ से 3 किमी पूर्व में है।"
+    ),
+    q$1(
+      "In a row of 20 children, Ramesh is 7th from the left. What is his position from the right?",
+      "20 बच्चों की पंक्ति में रमेश बाएँ से 7वाँ है। दाएँ से उसका स्थान क्या है?",
+      ["13", "14", "15", "12"],
+      1,
+      "MAT · Ranking",
+      "20 − 7 + 1 = 14th from the right.",
+      "20 − 7 + 1 = दाएँ से 14वाँ।"
+    ),
+    q$1(
+      "Ravi is 8 years old. His mother is 4 times his age. What will be her age after 2 years?",
+      "रवि 8 वर्ष का है। उसकी माँ उसकी आयु से 4 गुना है। 2 वर्ष बाद माँ की आयु क्या होगी?",
+      ["32", "34", "36", "30"],
+      1,
+      "MAT · Age",
+      "Mother is 32 now; after 2 years she will be 34.",
+      "माँ अभी 32 की है; 2 वर्ष बाद 34 की होगी।"
+    ),
+    q$1(
+      "Which digit looks the same in a mirror?",
+      "कौन-सा अंक दर्पण में वैसा ही दिखता है?",
+      ["2", "5", "8", "7"],
+      2,
+      "MAT · Mirror Image",
+      "8 is symmetric; 2, 5 and 7 change in a mirror.",
+      "8 सममित है; 2, 5 और 7 दर्पण में बदल जाते हैं।"
+    ),
+    q$1(
+      "If today is Monday, what day will it be after 15 days?",
+      "आज सोमवार है, तो 15 दिन बाद कौन-सा दिन होगा?",
+      ["Sunday", "Tuesday", "Monday", "Wednesday"],
+      1,
+      "MAT · Calendar",
+      "15 ÷ 7 leaves remainder 1 → Monday + 1 = Tuesday.",
+      "15 ÷ 7 का शेष 1 → सोमवार + 1 = मंगलवार।"
+    ),
+    q$1(
+      "What is the angle between the hands of a clock at 3 o'clock?",
+      "3 बजे घड़ी की सुइयों के बीच कितना कोण बनता है?",
+      ["60 degrees", "90 degrees", "120 degrees", "45 degrees"],
+      1,
+      "MAT · Clock",
+      "Each hour = 30 degrees; 3 hours → 90 degrees.",
+      "हर घंटा = 30 अंश; 3 घंटे → 90 अंश।"
+    ),
+    q$1(
+      "Next number: 1, 4, 9, 16, 25, ?",
+      "अगली संख्या: 1, 4, 9, 16, 25, ?",
+      ["30", "36", "34", "49"],
+      1,
+      "MAT · Series",
+      "These are squares: 1², 2², … 6² = 36.",
+      "ये वर्ग हैं: 1², 2², … 6² = 36।"
+    ),
+    q$1(
+      "Which is the 7th letter from the right in the English alphabet?",
+      "अंग्रेज़ी वर्णमाला में दाएँ से 7वाँ अक्षर कौन-सा है?",
+      ["S", "T", "U", "R"],
+      1,
+      "MAT · Alphabet",
+      "26 − 7 + 1 = 20 → the 20th letter is T.",
+      "26 − 7 + 1 = 20 → 20वाँ अक्षर T है।"
+    ),
+    q$1(
+      "Sita says pointing to a man: He is the son of my mother. Who is the man to Sita?",
+      "सीता एक आदमी की ओर इशारा करके कहती है: वह मेरी माँ का बेटा है। सीता के लिए वह कौन है?",
+      ["Father", "Uncle", "Brother", "Son"],
+      2,
+      "MAT · Relation",
+      "Mother's son is her brother.",
+      "माँ का बेटा उसका भाई है।"
+    ),
+    q$1(
+      "Odd one out: Triangle, Square, Circle, Rectangle",
+      "विषम चुनें: त्रिभुज, वर्ग, वृत्त, आयत",
+      ["Triangle", "Square", "Circle", "Rectangle"],
+      2,
+      "MAT · Odd One Out",
+      "A circle has no corners; the others have straight sides and corners.",
+      "वृत्त में कोई कोना नहीं; बाकी में सीधी भुजाएँ और कोने हैं।"
+    ),
+    q$1(
+      "Which of these is a prime number?",
+      "इनमें से कौन अभाज्य संख्या है?",
+      ["21", "27", "29", "33"],
+      2,
+      "MAT · Numbers",
+      "29 is prime; 21, 27 and 33 are divisible by 3.",
+      "29 अभाज्य है; 21, 27 और 33 में 3 का भाग जाता है।"
+    ),
+    q$1(
+      "Arrange in dictionary order: Cat, Bat, Ant, Dog. Which comes second?",
+      "शब्दकोश क्रम में रखें: Cat, Bat, Ant, Dog। दूसरा कौन आएगा?",
+      ["Ant", "Bat", "Cat", "Dog"],
+      1,
+      "MAT · Ordering",
+      "Order is Ant, Bat, Cat, Dog → second is Bat.",
+      "क्रम है Ant, Bat, Cat, Dog → दूसरा Bat।"
+    ),
+    q$1(
+      "Next number: 5, 10, 20, 40, ?",
+      "अगली संख्या: 5, 10, 20, 40, ?",
+      ["60", "70", "80", "100"],
+      2,
+      "MAT · Series",
+      "Each number doubles → 40 × 2 = 80.",
+      "हर संख्या दोगुनी होती है → 40 × 2 = 80।"
+    ),
+    q$1(
+      "Odd pair: 2-4, 3-9, 4-16, 5-30",
+      "विषम जोड़ा: 2-4, 3-9, 4-16, 5-30",
+      ["2-4", "3-9", "4-16", "5-30"],
+      3,
+      "MAT · Odd Pair",
+      "Each second number is the square (5²=25, not 30).",
+      "हर दूसरी संख्या वर्ग है (5²=25, 30 नहीं)।"
+    ),
+    q$1(
+      "If 2★3 = 6 and 3★4 = 12, then 4★5 = ?",
+      "यदि 2★3 = 6 और 3★4 = 12, तो 4★5 = ?",
+      ["18", "20", "24", "16"],
+      1,
+      "MAT · Pattern",
+      "★ means multiplication → 4 × 5 = 20.",
+      "★ का अर्थ गुणा है → 4 × 5 = 20।"
+    ),
+    q$1(
+      "How many times does the digit 7 appear from 1 to 100?",
+      "1 से 100 तक अंक 7 कितनी बार आता है?",
+      ["10", "19", "20", "21"],
+      2,
+      "MAT · Counting",
+      "10 times in ones (7,17,…97) + 10 times in tens (70–79) = 20.",
+      "इकाई में 10 बार + दहाई में 10 बार (70–79) = 20।"
+    ),
+    q$1(
+      "How many vowels are there in the word EDUCATION?",
+      "EDUCATION शब्द में कितने स्वर हैं?",
+      ["4", "5", "6", "3"],
+      1,
+      "MAT · Words",
+      "E, U, A, I, O → 5 vowels.",
+      "E, U, A, I, O → 5 स्वर।"
+    ),
+    q$1(
+      "Facing north, you turn right twice. Which direction are you facing now?",
+      "उत्तर की ओर मुँह करके दो बार दाएँ मुड़े। अब किस दिशा में हैं?",
+      ["North", "East", "South", "West"],
+      2,
+      "MAT · Direction",
+      "North → East → South.",
+      "उत्तर → पूर्व → दक्षिण।"
+    ),
+    q$1(
+      "Next letter: Z, X, V, T, ?",
+      "अगला अक्षर: Z, X, V, T, ?",
+      ["R", "S", "P", "Q"],
+      0,
+      "MAT · Letter Series",
+      "Moving 2 letters back each time → R.",
+      "हर बार 2 अक्षर पीछे → R।"
+    ),
+    q$1(
+      "Which is heavier: 1 kg of cotton or 1 kg of iron?",
+      "कौन भारी है: 1 किलो रुई या 1 किलो लोहा?",
+      ["Iron", "Cotton", "Both equal", "Depends on shape"],
+      2,
+      "MAT · Reasoning",
+      "Both weigh exactly 1 kg.",
+      "दोनों का भार ठीक 1 किलो है।"
+    ),
+    q$1(
+      "Odd one out: Rose, Lotus, Marigold, Mango",
+      "विषम चुनें: गुलाब, कमल, गेंदा, आम",
+      ["Rose", "Lotus", "Marigold", "Mango"],
+      3,
+      "MAT · Odd One Out",
+      "Mango is a fruit; the rest are flowers.",
+      "आम फल है; बाकी फूल हैं।"
+    ),
+    q$1(
+      "If MAN = 28 (13+1+14), then SUN = ?",
+      "यदि MAN = 28 (13+1+14), तो SUN = ?",
+      ["50", "54", "52", "56"],
+      1,
+      "MAT · Coding",
+      "S19 + U21 + N14 = 54.",
+      "S19 + U21 + N14 = 54।"
+    ),
+    q$1(
+      "Next number: 2, 3, 5, 7, 11, ?",
+      "अगली संख्या: 2, 3, 5, 7, 11, ?",
+      ["12", "13", "15", "14"],
+      1,
+      "MAT · Series",
+      "Prime numbers → next is 13.",
+      "अभाज्य संख्याएँ → अगली 13 है।"
+    ),
+    q$1(
+      "Eye : See :: Ear : ?",
+      "आँख : देखना :: कान : ?",
+      ["Speak", "Hear", "Walk", "Smell"],
+      1,
+      "MAT · Analogy",
+      "Eye is used to see, ear is used to hear.",
+      "आँख देखने के लिए, कान सुनने के लिए।"
+    ),
+    q$1(
+      "Ravi is 12th from the top and 15th from the bottom. How many students are there?",
+      "रवि ऊपर से 12वाँ और नीचे से 15वाँ है। कुल कितने विद्यार्थी?",
+      ["25", "26", "27", "24"],
+      1,
+      "MAT · Ranking",
+      "12 + 15 − 1 = 26.",
+      "12 + 15 − 1 = 26।"
+    ),
+    q$1(
+      "A clock shows 3:00. What time appears in a mirror?",
+      "घड़ी 3:00 दिखाती है। दर्पण में क्या समय दिखेगा?",
+      ["9:00", "3:00", "6:00", "12:00"],
+      0,
+      "MAT · Mirror Time",
+      "Mirror time = 11:60 − shown time → 11:60 − 3:00 = 8:60 = 9:00.",
+      "दर्पण समय = 11:60 − दिखाया समय → 9:00।"
+    ),
+    q$1(
+      "Smallest 3-digit number divisible by 9?",
+      "9 से विभाज्य सबसे छोटी 3-अंकीय संख्या?",
+      ["100", "108", "111", "117"],
+      1,
+      "MAT · Numbers",
+      "100 ÷ 9 leaves 1 → next multiple is 108.",
+      "100 ÷ 9 में 1 शेष → अगला गुणज 108 है।"
+    ),
+    q$1(
+      "Which letter is 4th to the left of K?",
+      "K से चौथा बाएँ कौन-सा अक्षर है?",
+      ["F", "G", "H", "I"],
+      1,
+      "MAT · Alphabet",
+      "A B C D E F G H I J K → G is 4 left of K.",
+      "G, K से चार स्थान बाएँ है।"
+    ),
+    q$1(
+      "Next number: 1, 8, 27, 64, ?",
+      "अगली संख्या: 1, 8, 27, 64, ?",
+      ["100", "121", "125", "216"],
+      2,
+      "MAT · Series",
+      "Cubes: 1³, 2³, 3³, 4³ → 5³ = 125.",
+      "घन: 1³, 2³, 3³, 4³ → 5³ = 125।"
+    ),
+    q$1(
+      "Odd one out: 12, 18, 24, 27",
+      "विषम चुनें: 12, 18, 24, 27",
+      ["12", "18", "24", "27"],
+      3,
+      "MAT · Odd One Out",
+      "27 is not divisible by 6; the rest are.",
+      "27 में 6 का भाग नहीं जाता; बाकी में जाता है।"
+    ),
+    q$1(
+      "If P > Q and Q > R, then which is true?",
+      "यदि P > Q और Q > R, तो कौन सत्य है?",
+      ["P < R", "P > R", "P = R", "R > P"],
+      1,
+      "MAT · Reasoning",
+      "P is greater than Q and Q greater than R → P > R.",
+      "P, Q से बड़ा और Q, R से बड़ा → P > R।"
+    ),
+    q$1(
+      "How many letters come between A and E in the alphabet?",
+      "वर्णमाला में A और E के बीच कितने अक्षर हैं?",
+      ["2", "3", "4", "5"],
+      1,
+      "MAT · Alphabet",
+      "B, C, D → 3 letters.",
+      "B, C, D → 3 अक्षर।"
+    ),
+    q$1(
+      "Next number: 1, 2, 4, 7, 11, 16, ?",
+      "अगली संख्या: 1, 2, 4, 7, 11, 16, ?",
+      ["21", "22", "23", "20"],
+      1,
+      "MAT · Series",
+      "Differences 1, 2, 3, 4, 5, 6 → 16 + 6 = 22.",
+      "अंतर 1, 2, 3, 4, 5, 6 → 16 + 6 = 22।"
+    ),
+    q$1(
+      "Which word CANNOT be made from the letters of EDUCATION?",
+      "EDUCATION के अक्षरों से कौन-सा शब्द नहीं बन सकता?",
+      ["TEA", "DATE", "DOG", "NICE"],
+      2,
+      "MAT · Words",
+      "DOG needs G, which is not in EDUCATION.",
+      "DOG के लिए G चाहिए जो EDUCATION में नहीं है।"
+    ),
+    q$1(
+      "Largest 2-digit prime number?",
+      "सबसे बड़ी 2-अंकीय अभाज्य संख्या?",
+      ["91", "95", "97", "99"],
+      2,
+      "MAT · Numbers",
+      "97 is prime; 91 = 7×13, 95 = 5×19, 99 = 9×11.",
+      "97 अभाज्य है; 91 = 7×13, 95 = 5×19, 99 = 9×11।"
+    ),
+    q$1(
+      "A is above B, and C is above A. Who is topmost?",
+      "A, B के ऊपर है और C, A के ऊपर है। सबसे ऊपर कौन है?",
+      ["A", "B", "C", "D"],
+      2,
+      "MAT · Ordering",
+      "C is above A which is above B → C is topmost.",
+      "C, A के ऊपर और A, B के ऊपर → C सबसे ऊपर है।"
+    ),
+    // ================= Arithmetic (20) =================
+    q$1(
+      "What is 3/4 of 60?",
+      "60 का 3/4 कितना है?",
+      ["40", "45", "50", "48"],
+      1,
+      "Arithmetic · Fraction",
+      "60 ÷ 4 = 15; 15 × 3 = 45.",
+      "60 ÷ 4 = 15; 15 × 3 = 45।"
+    ),
+    q$1(
+      "What is 0.25 × 8?",
+      "0.25 × 8 कितना है?",
+      ["1.5", "2", "2.5", "3"],
+      1,
+      "Arithmetic · Decimal",
+      "0.25 = 1/4; 8 ÷ 4 = 2.",
+      "0.25 = 1/4; 8 ÷ 4 = 2।"
+    ),
+    q$1(
+      "Find the average of 5, 10 and 15.",
+      "5, 10 और 15 का औसत निकालें।",
+      ["8", "10", "12", "15"],
+      1,
+      "Arithmetic · Average",
+      "(5+10+15) ÷ 3 = 30 ÷ 3 = 10.",
+      "(5+10+15) ÷ 3 = 30 ÷ 3 = 10।"
+    ),
+    q$1(
+      "An item costs Rs 100 and is sold for Rs 120. Profit percent?",
+      "एक वस्तु 100 रुपये की है और 120 रुपये में बिकी। लाभ प्रतिशत?",
+      ["10%", "20%", "25%", "15%"],
+      1,
+      "Arithmetic · Profit",
+      "Profit 20 on 100 → 20%.",
+      "100 पर लाभ 20 → 20%।"
+    ),
+    q$1(
+      "Find the LCM of 6 and 8.",
+      "6 और 8 का लघुत्तम समापवर्त्य (LCM) निकालें।",
+      ["12", "24", "48", "16"],
+      1,
+      "Arithmetic · LCM",
+      "Multiples of 8: 8, 16, 24 → 24 is the first common one.",
+      "8 के गुणज: 8, 16, 24 → पहला साझा 24।"
+    ),
+    q$1(
+      "Find the HCF of 12 and 18.",
+      "12 और 18 का महत्तम समापवर्तक (HCF) निकालें।",
+      ["2", "3", "6", "12"],
+      2,
+      "Arithmetic · HCF",
+      "Factors common: 1, 2, 3, 6 → greatest is 6.",
+      "साझा गुणनखंड: 1, 2, 3, 6 → सबसे बड़ा 6।"
+    ),
+    q$1(
+      "Simple interest on Rs 1000 at 5% for 2 years?",
+      "1000 रुपये पर 5% से 2 वर्ष का साधारण ब्याज?",
+      ["50", "100", "150", "200"],
+      1,
+      "Arithmetic · Interest",
+      "SI = P×R×T/100 = 1000×5×2/100 = 100.",
+      "SI = P×R×T/100 = 1000×5×2/100 = 100।"
+    ),
+    q$1(
+      "What is 1/2 + 1/4?",
+      "1/2 + 1/4 कितना है?",
+      ["2/6", "3/4", "1/6", "2/4"],
+      1,
+      "Arithmetic · Fraction",
+      "Common denominator: 2/4 + 1/4 = 3/4.",
+      "हर समान करें: 2/4 + 1/4 = 3/4।"
+    ),
+    q$1(
+      "A train covers 60 km in 2 hours. Its speed?",
+      "एक रेलगाड़ी 2 घंटे में 60 किमी चलती है। उसकी चाल?",
+      ["20 km/h", "30 km/h", "40 km/h", "60 km/h"],
+      1,
+      "Arithmetic · Speed",
+      "Speed = distance ÷ time = 60 ÷ 2 = 30 km/h.",
+      "चाल = दूरी ÷ समय = 60 ÷ 2 = 30 किमी/घंटा।"
+    ),
+    q$1(
+      "Perimeter of a rectangle of sides 5 cm and 3 cm?",
+      "5 सेमी और 3 सेमी भुजाओं वाले आयत का परिमाप?",
+      ["8 cm", "15 cm", "16 cm", "30 cm"],
+      2,
+      "Arithmetic · Geometry",
+      "2 × (5 + 3) = 16 cm.",
+      "2 × (5 + 3) = 16 सेमी।"
+    ),
+    q$1(
+      "Area of a square of side 7 cm?",
+      "7 सेमी भुजा वाले वर्ग का क्षेत्रफल?",
+      ["14 sq cm", "28 sq cm", "49 sq cm", "21 sq cm"],
+      2,
+      "Arithmetic · Geometry",
+      "Area = side × side = 7 × 7 = 49 sq cm.",
+      "क्षेत्रफल = भुजा × भुजा = 7 × 7 = 49 वर्ग सेमी।"
+    ),
+    q$1(
+      "What is 15% of 200?",
+      "200 का 15% कितना है?",
+      ["20", "30", "25", "35"],
+      1,
+      "Arithmetic · Percentage",
+      "200 × 15/100 = 30.",
+      "200 × 15/100 = 30।"
+    ),
+    q$1(
+      "Rs 50 is shared in the ratio 3:2. What is the smaller share?",
+      "50 रुपये 3:2 अनुपात में बाँटे जाएँ। छोटा हिस्सा कितना?",
+      ["30", "20", "25", "15"],
+      1,
+      "Arithmetic · Ratio",
+      "Total parts 5 → one part 10 → smaller share 2 × 10 = 20.",
+      "कुल भाग 5 → एक भाग 10 → छोटा हिस्सा 2 × 10 = 20।"
+    ),
+    q$1(
+      "A man finishes a job in 2 days. What part of the job does he do in 1 day?",
+      "एक आदमी काम 2 दिन में पूरा करता है। 1 दिन में काम का कितना भाग करेगा?",
+      ["1/4", "1/2", "1/3", "2"],
+      1,
+      "Arithmetic · Work",
+      "The whole job is 1; in 1 of 2 days he does 1/2.",
+      "कुल काम 1; 2 में से 1 दिन में 1/2 भाग।"
+    ),
+    q$1(
+      "5 pens cost Rs 40. What do 8 pens cost?",
+      "5 पेन 40 रुपये के हैं। 8 पेन कितने के होंगे?",
+      ["56", "64", "72", "60"],
+      1,
+      "Arithmetic · Unitary",
+      "One pen = 8 → 8 pens = 64.",
+      "एक पेन = 8 → 8 पेन = 64।"
+    ),
+    q$1(
+      "What is (−5) + 8?",
+      "(−5) + 8 कितना है?",
+      ["−13", "3", "−3", "13"],
+      1,
+      "Arithmetic · Integers",
+      "Moving 8 steps right from −5 lands on 3.",
+      "−5 से 8 कदम दाएँ → 3।"
+    ),
+    q$1(
+      "Write 3/8 as a decimal.",
+      "3/8 को दशमलव में लिखें।",
+      ["0.35", "0.375", "0.38", "0.325"],
+      1,
+      "Arithmetic · Decimal",
+      "3 ÷ 8 = 0.375.",
+      "3 ÷ 8 = 0.375।"
+    ),
+    q$1(
+      "Round 4567 to the nearest hundred.",
+      "4567 को निकटतम सौ तक पूर्णांकित करें।",
+      ["4500", "4600", "4570", "4000"],
+      1,
+      "Arithmetic · Rounding",
+      "67 is nearer to 100 → 4600.",
+      "67, 100 के निकट है → 4600।"
+    ),
+    q$1(
+      "How long is it from 2:30 to 4:15?",
+      "2:30 से 4:15 तक कितना समय है?",
+      ["1 h 30 m", "1 h 45 m", "2 h 15 m", "2 h 45 m"],
+      1,
+      "Arithmetic · Time",
+      "2:30 → 3:30 is 1 h; 3:30 → 4:15 is 45 m → 1 h 45 m.",
+      "2:30 → 3:30 एक घंटा; 3:30 → 4:15 45 मिनट → 1 घंटा 45 मिनट।"
+    ),
+    q$1(
+      "Square root of 144?",
+      "144 का वर्गमूल?",
+      ["11", "12", "13", "14"],
+      1,
+      "Arithmetic · Square Root",
+      "12 × 12 = 144.",
+      "12 × 12 = 144।"
+    ),
+    // ================= Language (20) =================
+    q$1(
+      "Synonym (पर्यायवाची) of सूर्य:",
+      "सूर्य का पर्यायवाची:",
+      ["चाँद", "रवि", "तारा", "आकाश"],
+      1,
+      "Language · Hindi",
+      "रवि, दिनकर, भानु are synonyms of सूर्य; चाँद is the moon.",
+      "रवि, दिनकर, भानु सूर्य के पर्यायवाची हैं; चाँद चंद्रमा है।"
+    ),
+    q$1(
+      "Antonym (विलोम) of दिन:",
+      "दिन का विलोम:",
+      ["सुबह", "रात", "दोपहर", "शाम"],
+      1,
+      "Language · Hindi",
+      "दिन (day) ↔ रात (night).",
+      "दिन का उल्टा रात है।"
+    ),
+    q$1(
+      "Meaning of the idiom आँखों का तारा:",
+      "मुहावरे आँखों का तारा का अर्थ:",
+      ["बहुत दूर", "बहुत प्यारा", "आँख में दर्द", "नींद आना"],
+      1,
+      "Language · Hindi",
+      "आँखों का तारा = very dear (बहुत प्यारा).",
+      "आँखों का तारा = बहुत प्यारा।"
+    ),
+    q$1(
+      "One word for सप्ताह में एक बार होने वाला:",
+      "सप्ताह में एक बार होने वाले के लिए एक शब्द:",
+      ["दैनिक", "साप्ताहिक", "मासिक", "वार्षिक"],
+      1,
+      "Language · Hindi",
+      "सप्ताह में एक बार = साप्ताहिक (weekly).",
+      "सप्ताह में एक बार = साप्ताहिक।"
+    ),
+    q$1(
+      "Join by sandhi: सूर्य + उदय = ?",
+      "संधि कीजिए: सूर्य + उदय = ?",
+      ["सूर्योदय", "सूर्यउदय", "सूर्यौदय", "सूर्यादय"],
+      0,
+      "Language · Hindi",
+      "अ + उ = ओ (गुण संधि) → सूर्योदय.",
+      "अ + उ = ओ (गुण संधि) → सूर्योदय।"
+    ),
+    q$1(
+      "Gender (लिंग) of पुस्तक:",
+      "पुस्तक का लिंग:",
+      ["पुल्लिंग", "स्त्रीलिंग", "नपुंसकलिंग", "उभयलिंग"],
+      1,
+      "Language · Hindi",
+      "पुस्तक is feminine (स्त्रीलिंग).",
+      "पुस्तक स्त्रीलिंग है।"
+    ),
+    q$1(
+      "Plural (बहुवचन) of बच्चा:",
+      "बच्चा का बहुवचन:",
+      ["बच्चों", "बच्चे", "बच्चा", "बच्चियाँ"],
+      1,
+      "Language · Hindi",
+      "बच्चा → बच्चे.",
+      "बच्चा का बहुवचन बच्चे है।"
+    ),
+    q$1(
+      "Tense of वह जा रहा है:",
+      "वह जा रहा है — यह कौन-सा काल है?",
+      ["भूतकाल", "वर्तमान काल", "भविष्य काल", "पूर्ण काल"],
+      1,
+      "Language · Hindi",
+      "रहा है shows an ongoing action now → present continuous.",
+      "रहा है वर्तमान में चल रही क्रिया दिखाता है।"
+    ),
+    q$1(
+      "Correct spelling:",
+      "शुद्ध वर्तनी कौन-सी है?",
+      ["परीक्षा", "परिक्षा", "परीक्ष्या", "पारीक्षा"],
+      0,
+      "Language · Hindi",
+      "Correct spelling is परीक्षा.",
+      "शुद्ध वर्तनी परीक्षा है।"
+    ),
+    q$1(
+      "Idiom meaning of नौ दो ग्यारह होना:",
+      "मुहावरे नौ दो ग्यारह होना का अर्थ:",
+      ["जीतना", "भाग जाना", "सो जाना", "गिनना"],
+      1,
+      "Language · Hindi",
+      "नौ दो ग्यारह होना = to run away (भाग जाना).",
+      "नौ दो ग्यारह होना = भाग जाना।"
+    ),
+    q$1(
+      "Synonym of brave:",
+      "brave का पर्यायवाची:",
+      ["coward", "courageous", "weak", "lazy"],
+      1,
+      "Language · English",
+      "Brave = courageous.",
+      "Brave का अर्थ courageous है।"
+    ),
+    q$1(
+      "Antonym of ancient:",
+      "ancient का विलोम:",
+      ["old", "modern", "antique", "past"],
+      1,
+      "Language · English",
+      "Ancient (पुराना) ↔ modern (आधुनिक).",
+      "Ancient (पुराना) का उल्टा modern (आधुनिक) है।"
+    ),
+    q$1(
+      "She ___ to school every day.",
+      "She ___ to school every day.",
+      ["go", "goes", "going", "gone"],
+      1,
+      "Language · English",
+      "Third person singular in simple present takes goes.",
+      "प्रथम पुरुष एकवचन में goes आता है।"
+    ),
+    q$1(
+      "He is ___ honest man.",
+      "He is ___ honest man.",
+      ["a", "an", "the", "no article"],
+      1,
+      "Language · English",
+      "h in honest is silent, so the word starts with a vowel sound → an.",
+      "honest में h मौन है, इसलिए स्वर ध्वनि से शुरुआत → an।"
+    ),
+    q$1(
+      "Plural of child:",
+      "child का बहुवचन:",
+      ["childs", "children", "childes", "childrens"],
+      1,
+      "Language · English",
+      "Irregular plural: child → children.",
+      "अनियमित बहुवचन: child → children।"
+    ),
+    q$1(
+      "Past tense of go:",
+      "go का भूतकाल:",
+      ["goed", "gone", "went", "going"],
+      2,
+      "Language · English",
+      "go → went (gone is the past participle).",
+      "go → went (gone कृदंत है)।"
+    ),
+    q$1(
+      "The book is ___ the table.",
+      "The book is ___ the table.",
+      ["in", "on", "at", "under"],
+      1,
+      "Language · English",
+      "On the table = surface par.",
+      "On the table = मेज़ की सतह पर।"
+    ),
+    q$1(
+      "Which sentence is correct?",
+      "कौन-सा वाक्य शुद्ध है?",
+      ["She don’t know.", "She doesn’t know.", "She not know.", "She not knows."],
+      1,
+      "Language · English",
+      "Third person singular she takes does: she doesn’t know.",
+      "प्रथम पुरुष एकवचन she के साथ does: she doesn’t know।"
+    ),
+    q$1(
+      "Read: Mohan lives in a village. He gets up early and helps his father in the field. Where does Mohan live?",
+      "पढ़ें: मोहन गाँव में रहता है। वह सुबह जल्दी उठता है और खेत में पिता की मदद करता है। मोहन कहाँ रहता है?",
+      ["city", "village", "town", "hill"],
+      1,
+      "Language · Reading",
+      "The first line says he lives in a village.",
+      "पहली पंक्ति कहती है कि वह गाँव में रहता है।"
+    ),
+    q$1(
+      "One word for a person who writes books:",
+      "पुस्तकें लिखने वाले के लिए एक शब्द:",
+      ["actor", "author", "artist", "architect"],
+      1,
+      "Language · English",
+      "A person who writes books is an author.",
+      "पुस्तकें लिखने वाला author कहलाता है।"
+    )
+  ];
+  const JNVST_SET_B = [
+    // ================= Mental Ability (40) =================
+    q$1(
+      "Next number: 4, 9, 16, 25, ?",
+      "अगली संख्या: 4, 9, 16, 25, ?",
+      ["30", "36", "34", "49"],
+      1,
+      "MAT · Series",
+      "Squares 2², 3², 4², 5² → 6² = 36.",
+      "वर्ग 2², 3², 4², 5² → 6² = 36।"
+    ),
+    q$1(
+      "Odd one out: Cow, Goat, Lion, Buffalo",
+      "विषम चुनें: गाय, बकरी, शेर, भैंस",
+      ["Cow", "Goat", "Lion", "Buffalo"],
+      2,
+      "MAT · Odd One Out",
+      "Lion is wild; the rest are domestic animals.",
+      "शेर जंगली है; बाकी पालतू पशु हैं।"
+    ),
+    q$1(
+      "Next letter: B, E, I, N, ?",
+      "अगला अक्षर: B, E, I, N, ?",
+      ["S", "T", "U", "R"],
+      1,
+      "MAT · Letter Series",
+      "Steps +3, +4, +5, +6 → N + 6 = T.",
+      "चरण +3, +4, +5, +6 → N + 6 = T।"
+    ),
+    q$1(
+      "If MOON is written as NPPM, then STAR is written as:",
+      "यदि MOON को NPPM लिखा जाता है, तो STAR को लिखेंगे:",
+      ["TUBS", "TUBR", "SUBS", "TUCS"],
+      0,
+      "MAT · Coding",
+      "Each letter moves one step forward: S→T, T→U, A→B, R→S.",
+      "हर अक्षर एक कदम आगे: S→T, T→U, A→B, R→S।"
+    ),
+    q$1(
+      "Facing south, you turn left then right. Which direction are you facing now?",
+      "दक्षिण की ओर मुँह करके पहले बाएँ फिर दाएँ मुड़े। अब किस दिशा में हैं?",
+      ["North", "East", "South", "West"],
+      2,
+      "MAT · Direction",
+      "South → East (left) → South (right).",
+      "दक्षिण → पूर्व (बाएँ) → दक्षिण (दाएँ)।"
+    ),
+    q$1(
+      "In a row of 30 children, Sita is 14th from the right. What is her position from the left?",
+      "30 बच्चों की पंक्ति में सीता दाएँ से 14वीं है। बाएँ से उसका स्थान?",
+      ["16", "17", "18", "15"],
+      1,
+      "MAT · Ranking",
+      "30 − 14 + 1 = 17th from the left.",
+      "30 − 14 + 1 = बाएँ से 17वीं।"
+    ),
+    q$1(
+      "The sum of the ages of a father and son is 40. If the father is 30, how old is the son?",
+      "पिता और पुत्र की आयु का योग 40 है। पिता 30 के हैं तो पुत्र कितने का है?",
+      ["8", "10", "12", "15"],
+      1,
+      "MAT · Age",
+      "40 − 30 = 10.",
+      "40 − 30 = 10।"
+    ),
+    q$1(
+      "Which capital letter looks the same in a mirror?",
+      "कौन-सा बड़ा अक्षर दर्पण में वैसा ही दिखता है?",
+      ["B", "A", "C", "D"],
+      1,
+      "MAT · Mirror Image",
+      "A is symmetric about a vertical line; B, C, D change.",
+      "A ऊर्ध्वाधर रेखा के बारे में सममित है; B, C, D बदल जाते हैं।"
+    ),
+    q$1(
+      "If 1 January is Wednesday, what is 1 February? (January has 31 days)",
+      "यदि 1 जनवरी बुधवार है, तो 1 फरवरी क्या होगी? (जनवरी में 31 दिन)",
+      ["Friday", "Saturday", "Sunday", "Thursday"],
+      1,
+      "MAT · Calendar",
+      "31 days → remainder 3 → Wednesday + 3 = Saturday.",
+      "31 दिन → शेष 3 → बुधवार + 3 = शनिवार।"
+    ),
+    q$1(
+      "What is the angle between the hands at 6 o'clock?",
+      "6 बजे सुइयों के बीच कितना कोण है?",
+      ["90 degrees", "180 degrees", "120 degrees", "150 degrees"],
+      1,
+      "MAT · Clock",
+      "Hands are opposite each other → 180 degrees.",
+      "सुइयाँ आमने-सामने हैं → 180 अंश।"
+    ),
+    q$1(
+      "Next number: 7, 14, 28, 56, ?",
+      "अगली संख्या: 7, 14, 28, 56, ?",
+      ["98", "112", "84", "120"],
+      1,
+      "MAT · Series",
+      "Doubling each time → 56 × 2 = 112.",
+      "हर बार दोगुना → 56 × 2 = 112।"
+    ),
+    q$1(
+      "Which is the 5th letter from the right in the English alphabet?",
+      "अंग्रेज़ी वर्णमाला में दाएँ से 5वाँ अक्षर?",
+      ["U", "V", "W", "T"],
+      1,
+      "MAT · Alphabet",
+      "26 − 5 + 1 = 22 → V.",
+      "26 − 5 + 1 = 22 → V।"
+    ),
+    q$1(
+      "Pointing to a photo: She is the daughter of my grandfather's only son. Who is she to me?",
+      "फोटो की ओर इशारा: वह मेरे दादा के एकमात्र बेटे की बेटी है। वह मेरे लिए कौन है?",
+      ["Mother", "Sister", "Aunt", "Daughter"],
+      1,
+      "MAT · Relation",
+      "Grandfather's only son = my father → his daughter = my sister.",
+      "दादा का एकमात्र बेटा = मेरे पिता → उनकी बेटी = मेरी बहन।"
+    ),
+    q$1(
+      "Odd one out: Cube, Sphere, Cylinder, Square",
+      "विषम चुनें: घन, गोला, बेलन, वर्ग",
+      ["Cube", "Sphere", "Cylinder", "Square"],
+      3,
+      "MAT · Odd One Out",
+      "Square is 2-dimensional; the others are solids.",
+      "वर्ग द्विविमीय है; बाकी ठोस हैं।"
+    ),
+    q$1(
+      "Which of these is a composite number?",
+      "इनमें से कौन भाज्य संख्या है?",
+      ["17", "19", "21", "23"],
+      2,
+      "MAT · Numbers",
+      "21 = 3 × 7; 17, 19, 23 are prime.",
+      "21 = 3 × 7; 17, 19, 23 अभाज्य हैं।"
+    ),
+    q$1(
+      "Dictionary order: Apple, Mango, Banana, Cherry. Which is third?",
+      "शब्दकोश क्रम: Apple, Mango, Banana, Cherry। तीसरा कौन?",
+      ["Apple", "Mango", "Banana", "Cherry"],
+      3,
+      "MAT · Ordering",
+      "Order: Apple, Banana, Cherry, Mango → third is Cherry.",
+      "क्रम: Apple, Banana, Cherry, Mango → तीसरा Cherry।"
+    ),
+    q$1(
+      "Next number: 100, 50, 25, 12.5, ?",
+      "अगली संख्या: 100, 50, 25, 12.5, ?",
+      ["6", "6.25", "5", "12"],
+      1,
+      "MAT · Series",
+      "Halving each time → 12.5 ÷ 2 = 6.25.",
+      "हर बार आधा → 12.5 ÷ 2 = 6.25।"
+    ),
+    q$1(
+      "Odd pair: 4-2, 6-3, 8-4, 9-5",
+      "विषम जोड़ा: 4-2, 6-3, 8-4, 9-5",
+      ["4-2", "6-3", "8-4", "9-5"],
+      3,
+      "MAT · Odd Pair",
+      "First is double the second (9-5 breaks it: 9 ≠ 2×5).",
+      "पहला दूसरे का दुगुना है (9-5 में नहीं: 9 ≠ 2×5)।"
+    ),
+    q$1(
+      "If 3#2 = 9 and 4#2 = 16, then 5#2 = ?",
+      "यदि 3#2 = 9 और 4#2 = 16, तो 5#2 = ?",
+      ["20", "25", "30", "10"],
+      1,
+      "MAT · Pattern",
+      "# means square of the first number → 5² = 25.",
+      "# का अर्थ पहली संख्या का वर्ग है → 5² = 25।"
+    ),
+    q$1(
+      "How many times does the digit 5 appear from 1 to 50?",
+      "1 से 50 तक अंक 5 कितनी बार आता है?",
+      ["5", "6", "7", "4"],
+      1,
+      "MAT · Counting",
+      "5, 15, 25, 35, 45, 50 → 6 times.",
+      "5, 15, 25, 35, 45, 50 → 6 बार।"
+    ),
+    q$1(
+      "How many vowels are in BEAUTIFUL?",
+      "BEAUTIFUL में कितने स्वर हैं?",
+      ["4", "5", "6", "7"],
+      1,
+      "MAT · Words",
+      "E, A, U, I, U → 5 vowels.",
+      "E, A, U, I, U → 5 स्वर।"
+    ),
+    q$1(
+      "Facing east, turn left twice. Which direction now?",
+      "पूर्व की ओर मुँह करके दो बार बाएँ मुड़े। अब कौन-सी दिशा?",
+      ["East", "North", "West", "South"],
+      2,
+      "MAT · Direction",
+      "East → North → West.",
+      "पूर्व → उत्तर → पश्चिम।"
+    ),
+    q$1(
+      "Next letter: M, K, I, G, ?",
+      "अगला अक्षर: M, K, I, G, ?",
+      ["E", "F", "D", "C"],
+      0,
+      "MAT · Letter Series",
+      "Two letters back each time → E.",
+      "हर बार दो अक्षर पीछे → E।"
+    ),
+    q$1(
+      "1 hour equals how many seconds?",
+      "1 घंटा में कितने सेकंड होते हैं?",
+      ["60", "360", "3600", "36000"],
+      2,
+      "MAT · Units",
+      "60 minutes × 60 seconds = 3600.",
+      "60 मिनट × 60 सेकंड = 3600।"
+    ),
+    q$1(
+      "Odd one out: Circle, Triangle, Square, Rectangle",
+      "विषम चुनें: वृत्त, त्रिभुज, वर्ग, आयत",
+      ["Circle", "Triangle", "Square", "Rectangle"],
+      0,
+      "MAT · Odd One Out",
+      "Circle has no straight sides; the rest have.",
+      "वृत्त की कोई सीधी भुजा नहीं; बाकी की हैं।"
+    ),
+    q$1(
+      "If SIT = 48 (19+9+20), then TAP = ?",
+      "यदि SIT = 48 (19+9+20), तो TAP = ?",
+      ["36", "37", "38", "35"],
+      1,
+      "MAT · Coding",
+      "T20 + A1 + P16 = 37.",
+      "T20 + A1 + P16 = 37।"
+    ),
+    q$1(
+      "Next number: 1, 1, 2, 3, 5, 8, ?",
+      "अगली संख्या: 1, 1, 2, 3, 5, 8, ?",
+      ["11", "13", "12", "15"],
+      1,
+      "MAT · Series",
+      "Fibonacci: each is the sum of the previous two → 5 + 8 = 13.",
+      "फिबोनाची: हर संख्या पिछली दो का योग → 5 + 8 = 13।"
+    ),
+    q$1(
+      "Book : Read :: Pen : ?",
+      "पुस्तक : पढ़ना :: कलम : ?",
+      ["Draw", "Write", "Cut", "Fold"],
+      1,
+      "MAT · Analogy",
+      "A book is used for reading, a pen for writing.",
+      "पुस्तक पढ़ने के लिए, कलम लिखने के लिए।"
+    ),
+    q$1(
+      "In a class of 40, Ravi is 18th from the top. What is his rank from the bottom?",
+      "40 के वर्ग में रवि ऊपर से 18वाँ है। नीचे से कौन-सा स्थान?",
+      ["22", "23", "24", "21"],
+      1,
+      "MAT · Ranking",
+      "40 − 18 + 1 = 23.",
+      "40 − 18 + 1 = 23।"
+    ),
+    q$1(
+      "A clock shows 9:15. What time appears in a mirror?",
+      "घड़ी 9:15 दिखाती है। दर्पण में क्या दिखेगा?",
+      ["2:45", "3:45", "2:15", "3:15"],
+      0,
+      "MAT · Mirror Time",
+      "11:60 − 9:15 = 2:45.",
+      "11:60 − 9:15 = 2:45।"
+    ),
+    q$1(
+      "Largest 3-digit number divisible by 5?",
+      "5 से विभाज्य सबसे बड़ी 3-अंकीय संख्या?",
+      ["990", "995", "999", "985"],
+      1,
+      "MAT · Numbers",
+      "995 ends in 5 and is the largest below 1000.",
+      "995 5 पर समाप्त होती है और 1000 से नीचे सबसे बड़ी है।"
+    ),
+    q$1(
+      "Which letter is 2nd to the right of P?",
+      "P से दूसरा दाएँ अक्षर?",
+      ["O", "Q", "R", "N"],
+      2,
+      "MAT · Alphabet",
+      "P → Q (1st) → R (2nd).",
+      "P → Q (पहला) → R (दूसरा)।"
+    ),
+    q$1(
+      "Next number: 2, 6, 18, 54, ?",
+      "अगली संख्या: 2, 6, 18, 54, ?",
+      ["108", "162", "216", "144"],
+      1,
+      "MAT · Series",
+      "Multiply by 3 → 54 × 3 = 162.",
+      "3 से गुणा → 54 × 3 = 162।"
+    ),
+    q$1(
+      "Odd one out: 5, 10, 15, 21",
+      "विषम चुनें: 5, 10, 15, 21",
+      ["5", "10", "15", "21"],
+      3,
+      "MAT · Odd One Out",
+      "21 is not a multiple of 5; the rest are.",
+      "21, 5 का गुणज नहीं; बाकी हैं।"
+    ),
+    q$1(
+      "If A < B and B < C, then which is true?",
+      "यदि A < B और B < C, तो कौन सत्य है?",
+      ["A > C", "A < C", "A = C", "C < A"],
+      1,
+      "MAT · Reasoning",
+      "A is smallest, C largest → A < C.",
+      "A सबसे छोटा, C सबसे बड़ा → A < C।"
+    ),
+    q$1(
+      "How many letters are between M and P?",
+      "M और P के बीच कितने अक्षर हैं?",
+      ["1", "2", "3", "4"],
+      1,
+      "MAT · Alphabet",
+      "N, O → 2 letters.",
+      "N, O → 2 अक्षर।"
+    ),
+    q$1(
+      "Next number: 10, 9, 7, 4, ?",
+      "अगली संख्या: 10, 9, 7, 4, ?",
+      ["0", "1", "2", "-1"],
+      0,
+      "MAT · Series",
+      "Differences −1, −2, −3, −4 → 4 − 4 = 0.",
+      "अंतर −1, −2, −3, −4 → 4 − 4 = 0।"
+    ),
+    q$1(
+      "Which word CANNOT be made from the letters of TRIANGLE?",
+      "TRIANGLE के अक्षरों से कौन-सा शब्द नहीं बन सकता?",
+      ["RAIN", "TABLE", "LATE", "MILK"],
+      3,
+      "MAT · Words",
+      "MILK needs M and K which are not in TRIANGLE.",
+      "MILK के लिए M और K चाहिए जो TRIANGLE में नहीं हैं।"
+    ),
+    q$1(
+      "Smallest 2-digit composite number?",
+      "सबसे छोटी 2-अंकीय भाज्य संख्या?",
+      ["11", "10", "12", "9"],
+      1,
+      "MAT · Numbers",
+      "10 = 2 × 5 is the smallest 2-digit composite (9 is 1-digit).",
+      "10 = 2 × 5 सबसे छोटी 2-अंकीय भाज्य है (9 एक-अंकीय है)।"
+    ),
+    q$1(
+      "X is above Y, and Z is below Y. Who is topmost?",
+      "X, Y के ऊपर है और Z, Y के नीचे है। सबसे ऊपर कौन?",
+      ["X", "Y", "Z", "Cannot say"],
+      0,
+      "MAT · Ordering",
+      "X > Y > Z → X is topmost.",
+      "X > Y > Z → X सबसे ऊपर।"
+    ),
+    // ================= Arithmetic (20) =================
+    q$1(
+      "What is 2/5 of 25?",
+      "25 का 2/5 कितना है?",
+      ["5", "10", "15", "20"],
+      1,
+      "Arithmetic · Fraction",
+      "25 ÷ 5 = 5; 5 × 2 = 10.",
+      "25 ÷ 5 = 5; 5 × 2 = 10।"
+    ),
+    q$1(
+      "What is 0.5 × 12?",
+      "0.5 × 12 कितना है?",
+      ["5", "6", "7", "4"],
+      1,
+      "Arithmetic · Decimal",
+      "0.5 = 1/2; 12 ÷ 2 = 6.",
+      "0.5 = 1/2; 12 ÷ 2 = 6।"
+    ),
+    q$1(
+      "Find the average of 2, 4, 6 and 8.",
+      "2, 4, 6 और 8 का औसत?",
+      ["4", "5", "6", "7"],
+      1,
+      "Arithmetic · Average",
+      "(2+4+6+8) ÷ 4 = 20 ÷ 4 = 5.",
+      "(2+4+6+8) ÷ 4 = 20 ÷ 4 = 5।"
+    ),
+    q$1(
+      "An item costs Rs 80 and is sold for Rs 100. Profit percent?",
+      "वस्तु 80 रुपये की, बिकी 100 में। लाभ प्रतिशत?",
+      ["20%", "25%", "30%", "15%"],
+      1,
+      "Arithmetic · Profit",
+      "Profit 20 on 80 → 20/80 × 100 = 25%.",
+      "80 पर 20 लाभ → 20/80 × 100 = 25%।"
+    ),
+    q$1(
+      "LCM of 4 and 6?",
+      "4 और 6 का LCM?",
+      ["6", "12", "24", "8"],
+      1,
+      "Arithmetic · LCM",
+      "Multiples of 6: 6, 12 → first common is 12.",
+      "6 के गुणज: 6, 12 → पहला साझा 12।"
+    ),
+    q$1(
+      "HCF of 15 and 25?",
+      "15 और 25 का HCF?",
+      ["3", "5", "10", "15"],
+      1,
+      "Arithmetic · HCF",
+      "Common factors 1, 5 → HCF is 5.",
+      "साझा गुणनखंड 1, 5 → HCF 5।"
+    ),
+    q$1(
+      "Simple interest on Rs 500 at 4% for 3 years?",
+      "500 रुपये पर 4% से 3 वर्ष का साधारण ब्याज?",
+      ["40", "60", "80", "20"],
+      1,
+      "Arithmetic · Interest",
+      "500 × 4 × 3 / 100 = 60.",
+      "500 × 4 × 3 / 100 = 60।"
+    ),
+    q$1(
+      "What is 1/3 + 1/6?",
+      "1/3 + 1/6 कितना है?",
+      ["2/9", "1/2", "1/3", "2/6"],
+      1,
+      "Arithmetic · Fraction",
+      "2/6 + 1/6 = 3/6 = 1/2.",
+      "2/6 + 1/6 = 3/6 = 1/2।"
+    ),
+    q$1(
+      "A bus covers 90 km in 3 hours. Its speed?",
+      "बस 3 घंटे में 90 किमी चलती है। चाल?",
+      ["20 km/h", "30 km/h", "45 km/h", "60 km/h"],
+      1,
+      "Arithmetic · Speed",
+      "90 ÷ 3 = 30 km/h.",
+      "90 ÷ 3 = 30 किमी/घंटा।"
+    ),
+    q$1(
+      "Perimeter of a square of side 6 cm?",
+      "6 सेमी भुजा वाले वर्ग का परिमाप?",
+      ["12 cm", "24 cm", "36 cm", "18 cm"],
+      1,
+      "Arithmetic · Geometry",
+      "4 × 6 = 24 cm.",
+      "4 × 6 = 24 सेमी।"
+    ),
+    q$1(
+      "Area of a rectangle 8 cm by 4 cm?",
+      "8 सेमी × 4 सेमी आयत का क्षेत्रफल?",
+      ["12 sq cm", "24 sq cm", "32 sq cm", "16 sq cm"],
+      2,
+      "Arithmetic · Geometry",
+      "8 × 4 = 32 sq cm.",
+      "8 × 4 = 32 वर्ग सेमी।"
+    ),
+    q$1(
+      "What is 25% of 80?",
+      "80 का 25%?",
+      ["15", "20", "25", "30"],
+      1,
+      "Arithmetic · Percentage",
+      "80 ÷ 4 = 20 (25% is one quarter).",
+      "80 ÷ 4 = 20 (25% एक चौथाई है)।"
+    ),
+    q$1(
+      "Rs 64 is shared in the ratio 5:3. What is the larger share?",
+      "64 रुपये 5:3 में बाँटे जाएँ। बड़ा हिस्सा?",
+      ["40", "24", "32", "16"],
+      0,
+      "Arithmetic · Ratio",
+      "Total parts 8 → one part 8 → larger 5 × 8 = 40.",
+      "कुल भाग 8 → एक भाग 8 → बड़ा 5 × 8 = 40।"
+    ),
+    q$1(
+      "A job takes 4 days. What part is done in 1 day?",
+      "काम 4 दिन में होता है। 1 दिन में कितना भाग?",
+      ["1/2", "1/4", "1/3", "1/5"],
+      1,
+      "Arithmetic · Work",
+      "The whole job is 1 → 1 day of 4 = 1/4.",
+      "कुल काम 1 → 4 में से 1 दिन = 1/4।"
+    ),
+    q$1(
+      "3 kg of rice cost Rs 60. What do 7 kg cost?",
+      "3 किलो चावल 60 रुपये का है। 7 किलो कितने का?",
+      ["120", "140", "160", "100"],
+      1,
+      "Arithmetic · Unitary",
+      "1 kg = 20 → 7 kg = 140.",
+      "1 किलो = 20 → 7 किलो = 140।"
+    ),
+    q$1(
+      "What is (−8) + 3?",
+      "(−8) + 3 कितना है?",
+      ["−11", "−5", "5", "11"],
+      1,
+      "Arithmetic · Integers",
+      "3 steps right from −8 lands on −5.",
+      "−8 से 3 कदम दाएँ → −5।"
+    ),
+    q$1(
+      "Write 5/8 as a decimal.",
+      "5/8 को दशमलव में लिखें।",
+      ["0.58", "0.625", "0.65", "0.615"],
+      1,
+      "Arithmetic · Decimal",
+      "5 ÷ 8 = 0.625.",
+      "5 ÷ 8 = 0.625।"
+    ),
+    q$1(
+      "Round 6789 to the nearest ten.",
+      "6789 को निकटतम दहाई तक पूर्णांकित करें।",
+      ["6780", "6790", "6800", "6700"],
+      1,
+      "Arithmetic · Rounding",
+      "Last digit 9 rounds up → 6790.",
+      "अंतिम अंक 9 ऊपर जाता है → 6790।"
+    ),
+    q$1(
+      "How long is it from 9:45 to 11:20?",
+      "9:45 से 11:20 तक कितना समय?",
+      ["1 h 25 m", "1 h 35 m", "2 h 25 m", "1 h 45 m"],
+      1,
+      "Arithmetic · Time",
+      "9:45 → 10:45 is 1 h; 10:45 → 11:20 is 35 m → 1 h 35 m.",
+      "9:45 → 10:45 एक घंटा; 10:45 → 11:20 35 मिनट → 1 घंटा 35 मिनट।"
+    ),
+    q$1(
+      "Square root of 169?",
+      "169 का वर्गमूल?",
+      ["12", "13", "14", "11"],
+      1,
+      "Arithmetic · Square Root",
+      "13 × 13 = 169.",
+      "13 × 13 = 169।"
+    ),
+    // ================= Language (20) =================
+    q$1(
+      "Synonym (पर्यायवाची) of पृथ्वी:",
+      "पृथ्वी का पर्यायवाची:",
+      ["आकाश", "धरती", "सूर्य", "नदी"],
+      1,
+      "Language · Hindi",
+      "धरती, भूमि, वसुधा are synonyms of पृथ्वी.",
+      "धरती, भूमि, वसुधा पृथ्वी के पर्यायवाची हैं।"
+    ),
+    q$1(
+      "Antonym (विलोम) of उचित:",
+      "उचित का विलोम:",
+      ["सही", "अनुचित", "ठीक", "उपयुक्त"],
+      1,
+      "Language · Hindi",
+      "उचित (proper) ↔ अनुचित (improper).",
+      "उचित का उल्टा अनुचित है।"
+    ),
+    q$1(
+      "Meaning of the idiom अंधे की लाठी:",
+      "मुहावरे अंधे की लाठी का अर्थ:",
+      ["अंधा आदमी", "एकमात्र सहारा", "लाठी चोरी", "कमज़ोरी"],
+      1,
+      "Language · Hindi",
+      "अंधे की लाठी = the only support (एकमात्र सहारा).",
+      "अंधे की लाठी = एकमात्र सहारा।"
+    ),
+    q$1(
+      "One word for जो सब कुछ जानता हो:",
+      "जो सब कुछ जानता हो, के लिए एक शब्द:",
+      ["विद्वान", "सर्वज्ञ", "ज्ञानी", "अज्ञ"],
+      1,
+      "Language · Hindi",
+      "सब कुछ जानने वाला = सर्वज्ञ (omniscient).",
+      "सब कुछ जानने वाला = सर्वज्ञ।"
+    ),
+    q$1(
+      "Join by sandhi: राम + अयन = ?",
+      "संधि कीजिए: राम + अयन = ?",
+      ["रामायण", "राम्अयन", "रामयन", "रामौयन"],
+      0,
+      "Language · Hindi",
+      "अ + अ = आ (दीर्घ संधि) → रामायण.",
+      "अ + अ = आ (दीर्घ संधि) → रामायण।"
+    ),
+    q$1(
+      "Gender (लिंग) of नदी:",
+      "नदी का लिंग:",
+      ["पुल्लिंग", "स्त्रीलिंग", "नपुंसकलिंग", "उभयलिंग"],
+      1,
+      "Language · Hindi",
+      "नदी is feminine (स्त्रीलिंग).",
+      "नदी स्त्रीलिंग है।"
+    ),
+    q$1(
+      "Plural (बहुवचन) of बात:",
+      "बात का बहुवचन:",
+      ["बातों", "बातें", "बातिया", "बाते"],
+      1,
+      "Language · Hindi",
+      "बात → बातें.",
+      "बात का बहुवचन बातें है।"
+    ),
+    q$1(
+      "Tense of वह खेलेगा:",
+      "वह खेलेगा — कौन-सा काल है?",
+      ["भूतकाल", "वर्तमान काल", "भविष्य काल", "पूर्ण काल"],
+      2,
+      "Language · Hindi",
+      "गा ending shows a future action → future tense.",
+      "गा अंत भविष्य क्रिया दिखाता है।"
+    ),
+    q$1(
+      "Correct spelling:",
+      "शुद्ध वर्तनी कौन-सी है?",
+      ["विद्यालय", "विध्यालय", "विद्यलाय", "विद्यलय"],
+      0,
+      "Language · Hindi",
+      "Correct spelling is विद्यालय.",
+      "शुद्ध वर्तनी विद्यालय है।"
+    ),
+    q$1(
+      "Meaning of the idiom कान भरना:",
+      "मुहावरे कान भरना का अर्थ:",
+      ["सुनना", "चुगली करना", "बहरा होना", "कान साफ करना"],
+      1,
+      "Language · Hindi",
+      "कान भरना = to gossip / backbite (चुगली करना).",
+      "कान भरना = चुगली करना।"
+    ),
+    q$1(
+      "Synonym of happy:",
+      "happy का पर्यायवाची:",
+      ["sad", "glad", "angry", "tired"],
+      1,
+      "Language · English",
+      "Happy = glad.",
+      "Happy का अर्थ glad है।"
+    ),
+    q$1(
+      "Antonym of difficult:",
+      "difficult का विलोम:",
+      ["hard", "easy", "tough", "strong"],
+      1,
+      "Language · English",
+      "Difficult ↔ easy.",
+      "Difficult का उल्टा easy है।"
+    ),
+    q$1(
+      "They ___ playing cricket yesterday.",
+      "They ___ playing cricket yesterday.",
+      ["are", "were", "was", "is"],
+      1,
+      "Language · English",
+      "They is plural and the sentence is past → were.",
+      "They बहुवचन है और वाक्य भूतकाल का → were।"
+    ),
+    q$1(
+      "She is ___ university student.",
+      "She is ___ university student.",
+      ["a", "an", "the", "no article"],
+      0,
+      "Language · English",
+      "University begins with the y sound, so a is used.",
+      "University का उच्चारण य से शुरू होता है, इसलिए a आता है।"
+    ),
+    q$1(
+      "Plural of foot:",
+      "foot का बहुवचन:",
+      ["foots", "feet", "footes", "feets"],
+      1,
+      "Language · English",
+      "Irregular plural: foot → feet.",
+      "अनियमित बहुवचन: foot → feet।"
+    ),
+    q$1(
+      "Past tense of see:",
+      "see का भूतकाल:",
+      ["seed", "saw", "seen", "seeing"],
+      1,
+      "Language · English",
+      "see → saw (seen is the past participle).",
+      "see → saw (seen कृदंत है)।"
+    ),
+    q$1(
+      "He lives ___ Patna.",
+      "He lives ___ Patna.",
+      ["at", "in", "on", "to"],
+      1,
+      "Language · English",
+      "In is used with cities and countries.",
+      "शहर और देश के साथ in आता है।"
+    ),
+    q$1(
+      "Which sentence is correct?",
+      "कौन-सा वाक्य शुद्ध है?",
+      ["He don’t like tea.", "He doesn’t like tea.", "He not like tea.", "He not likes tea."],
+      1,
+      "Language · English",
+      "Third person singular he takes does: he doesn’t like tea.",
+      "प्रथम पुरुष एकवचन he के साथ does: he doesn’t like tea।"
+    ),
+    q$1(
+      "Read: The sun rises in the east. Birds fly in the sky. Where does the sun rise?",
+      "पढ़ें: सूरज पूर्व में उगता है। पक्षी आकाश में उड़ते हैं। सूरज कहाँ उगता है?",
+      ["west", "east", "north", "south"],
+      1,
+      "Language · Reading",
+      "The first sentence says in the east.",
+      "पहला वाक्य कहता है पूर्व में।"
+    ),
+    q$1(
+      "One word for a doctor who treats children:",
+      "बच्चों का इलाज करने वाले डॉक्टर के लिए एक शब्द:",
+      ["surgeon", "paediatrician", "dentist", "physician"],
+      1,
+      "Language · English",
+      "A child specialist is a paediatrician.",
+      "बच्चों के विशेषज्ञ को paediatrician कहते हैं।"
+    )
+  ];
   const q = (qEn, qHi, options, answer, subject, explainEn, explainHi) => ({ qEn, qHi, options, answer, subject, explainEn, explainHi });
   const n = (titleEn, titleHi, bulletsEn, bulletsHi) => ({
     titleEn,
@@ -3878,7 +5329,7 @@
       titleHi: "नवोदय JNVST",
       patternEn: "Class 6: 80 questions, 100 marks, 2 hours — Mental Ability 40Q/50M, Arithmetic 20Q/25M, Language 20Q/25M. Class 9 lateral-entry pattern is different; always check the latest NVS bulletin.",
       patternHi: "कक्षा 6: 80 प्रश्न, 100 अंक, 2 घंटे — मानसिक योग्यता 40 प्रश्न/50 अंक, अंकगणित 20/25, भाषा 20/25। कक्षा 9 का पैटर्न अलग होता है; नवीनतम NVS बुलेटिन ज़रूर देखें।",
-      testDurationMinutes: 10,
+      testDurationMinutes: 120,
       notes: [
         n(
           "Mental Ability (biggest section)",
@@ -3937,15 +5388,15 @@
         r("Odd one out", "Odd one out", "Find the one item that differs in kind, not just in looks.", "वह वस्तु खोजें जो प्रकार में अलग है, सिर्फ़ दिखने में नहीं।"),
         r("Perimeter vs Area", "Perimeter बनाम Area", "Perimeter is the boundary length; area is the space inside.", "Perimeter सीमा की लंबाई है; area अंदर का स्थान है।")
       ],
-      pyq: [
-        q("Odd one out: Apple, Mango, Banana, Potato", "विषम चुनें: सेब, आम, केला, आलू", ["Apple", "Mango", "Banana", "Potato"], 3, "Mental Ability", "Potato is a vegetable; the rest are fruits.", "आलू सब्ज़ी है; बाकी फल हैं।"),
-        q("Next number: 2, 6, 12, 20, 30, ?", "अगली संख्या: 2, 6, 12, 20, 30, ?", ["38", "42", "40", "44"], 1, "Series", "Differences increase by 2: 4, 6, 8, 10, next 12 → 30+12 = 42.", "अंतर 2-2 बढ़ते हैं: 4, 6, 8, 10, अगला 12 → 30+12 = 42।"),
-        q("If 5×5 = 25 and 6×6 = 36, then 7×7 = ?", "यदि 5×5 = 25 और 6×6 = 36, तो 7×7 = ?", ["47", "49", "42", "56"], 1, "Mental Ability", "It is a square pattern: 7² = 49.", "यह वर्ग पैटर्न है: 7² = 49।"),
-        q("LCM of 12 and 18 is:", "12 और 18 का LCM है:", ["36", "24", "72", "18"], 0, "Arithmetic", "36 is divisible by both 12 and 18 and is the smallest such number.", "36 दोनों से विभाज्य है और सबसे छोटी ऐसी संख्या है।"),
-        q("3/4 of 96 is:", "96 का 3/4 है:", ["64", "72", "80", "48"], 1, "Arithmetic", "96 ÷ 4 = 24; 24 × 3 = 72.", "96 ÷ 4 = 24; 24 × 3 = 72।"),
-        q("Synonym of 'rapid' is:", "'rapid' का पर्यायवाची है:", ["Slow", "Late", "Fast", "Weak"], 2, "Language", "Rapid means fast.", "Rapid का अर्थ है तेज़।"),
-        q("Odd one out: 121, 144, 190, 169", "विषम चुनें: 121, 144, 190, 169", ["121", "144", "190", "169"], 2, "Mental Ability", "121, 144 and 169 are perfect squares (11², 12², 13²); 190 is not.", "121, 144, 169 पूर्ण वर्ग हैं (11², 12², 13²); 190 नहीं है।"),
-        q("Perimeter of a square of side 9 cm is:", "9 cm भुजा वाले वर्ग का perimeter है:", ["18 cm", "27 cm", "36 cm", "81 cm"], 2, "Arithmetic", "Perimeter = 4 × 9 = 36 cm.", "Perimeter = 4 × 9 = 36 cm।")
+      pyq: JNVST_SET_A,
+      pyqSets: [
+        {
+          titleEn: "JNVST Set B (complete paper)",
+          titleHi: "JNVST सेट B (पूरा प्रश्नपत्र)",
+          noteEn: "Full pattern: Mental Ability 40 + Arithmetic 20 + Language 20. Official model papers: navodaya.gov.in → JNVST → Sample Papers.",
+          noteHi: "पूरा पैटर्न: मानसिक योग्यता 40 + अंकगणित 20 + भाषा 20। आधिकारिक मॉडल पेपर: navodaya.gov.in → JNVST → Sample Papers।",
+          questions: JNVST_SET_B
+        }
       ]
     },
     {
@@ -5326,6 +6777,15 @@
     }).join("");
     const pyqHtml = pack.pyq.map((item, i) => questionHtml(item, isEn, i)).join("");
     const testHtml = pack.pyq.map((item, i) => questionHtml(item, isEn, i)).join("");
+    const pyqSetsHtml = (pack.pyqSets || []).map((set, si) => {
+      const note = isEn ? set.noteEn : set.noteHi || set.noteEn;
+      return `<h4 class="ep-h4">${esc(isEn ? set.titleEn : set.titleHi)}</h4>
+    ${note ? `<p class="ep-note">${esc(note)}</p>` : ""}
+    <div data-ep-quiz="pyq-set-${si + 1}">
+      <div class="ep-score" data-ep-score>0 / ${set.questions.length} · ${isEn ? "Attempted: 0" : "प्रयास: 0"}</div>
+      ${set.questions.map((item, i) => questionHtml(item, isEn, i)).join("")}
+    </div>`;
+    }).join("");
     const revisionHtml = pack.revision.map(
       (card) => `<div class="ep-revcard"><b>${esc(isEn ? card.titleEn : card.titleHi)}</b><span>${esc(isEn ? card.factEn : card.factHi)}</span></div>`
     ).join("");
@@ -5355,6 +6815,7 @@
   <div class="ep-panel ep-hidden" data-ep-panel="pyq" data-ep-quiz="pyq">
     <div class="ep-score" data-ep-score>0 / ${pack.pyq.length} · ${isEn ? "Attempted: 0" : "प्रयास: 0"}</div>
     ${pyqHtml}
+    ${pyqSetsHtml}
     <button type="button" class="ep-openbtn" data-ep-open-tab="revision">${isEn ? "Now revise these topics →" : "अब इन topics की revision करें →"}</button>
   </div>
 
@@ -8765,7 +10226,7 @@ Disallow: /notes_data/practice_bank/</pre>
   }
   function baseSubjectOfId(subjectId) {
     const m = String(subjectId || "").match(
-      /^(physics|chemistry|mathematics|biology|english|hindi|urdu)(10|[6-9]|(cb|bseb)?11)$/
+      /^(physics|chemistry|mathematics|biology|english|hindi|urdu|socialscience|sanskrit)(10|[6-9]|(cb|bseb)?11)$/
     );
     return m ? m[1] : String(subjectId || "");
   }
@@ -8867,7 +10328,9 @@ Disallow: /notes_data/practice_bank/</pre>
   const APP_FEATURES_CATALOG = [
     { id: "notes_reader", icon: "📖", labelEn: "Notes Reader & NCERT Topics", labelHi: "नोट्स रीडर व NCERT टॉपिक", group: "study" },
     { id: "ebooks_pdf", icon: "📚", labelEn: "Official E-Books & PDF Viewer", labelHi: "आधिकारिक ई-बुक व PDF व्यूअर", group: "study" },
+    { id: "ebook_download", icon: "⬇️", labelEn: "Official E-Book Offline Download", labelHi: "ई-बुक ऑफ़लाइन डाउनलोड", group: "study" },
     { id: "print_export", icon: "🖨️", labelEn: "A4 Print & PDF Export Studio", labelHi: "प्रिंट व PDF एक्सपोर्ट स्टूडियो", group: "tools" },
+    { id: "quick_pdf_export", icon: "📥", labelEn: "Quick Reader PDF Download", labelHi: "क्विक रीडर PDF डाउनलोड", group: "tools" },
     { id: "revision_flashcards", icon: "⚡", labelEn: "Quick Revision & Flashcards", labelHi: "क्विक रिवीज़न व फ़्लैशकार्ड", group: "study" },
     { id: "diagram_lab", icon: "🔬", labelEn: "Interactive Diagram Lab", labelHi: "इंटरैक्टिव डायग्राम लैब", group: "study" },
     { id: "formula_sheet", icon: "📐", labelEn: "Formula Pocket Sheet", labelHi: "फ़ॉर्मूला पॉकेट शीट", group: "study" },
@@ -8876,11 +10339,14 @@ Disallow: /notes_data/practice_bank/</pre>
     { id: "live_mega_test", icon: "🔴", labelEn: "Simultaneous Live Mega Tests", labelHi: "लाइव मेगा टेस्ट", group: "practice" },
     { id: "exam_packs", icon: "🏅", labelEn: "Competition / Under-10 Exam Packs", labelHi: "प्रतियोगी / अंडर-10 परीक्षा पैक", group: "practice" },
     { id: "ai_tutor", icon: "🤖", labelEn: "Floating & Offline AI Tutor", labelHi: "फ़्लोटिंग व ऑफ़लाइन AI ट्यूटर", group: "tools" },
+    { id: "ai_model_download", icon: "🧠", labelEn: "Offline AI Model Download", labelHi: "ऑफ़लाइन AI मॉडल डाउनलोड", group: "tools" },
+    { id: "ocr_tools", icon: "📷", labelEn: "Camera / Gallery / Screen-Crop OCR", labelHi: "कैमरा / गैलरी / स्क्रीन-क्रॉप OCR", group: "tools" },
     { id: "official_notices", icon: "🔔", labelEn: "Official Notices Auto-Fetch", labelHi: "आधिकारिक सूचना ऑटो-फ़ेच", group: "community" },
     { id: "leaderboard", icon: "🏆", labelEn: "District & All-India Leaderboard", labelHi: "ज़िला व ऑल-इंडिया लीडरबोर्ड", group: "community" },
     { id: "focus_shield", icon: "🛡️", labelEn: "Focus Shield & Reels Blocker", labelHi: "फ़ोकस शील्ड व रील्स ब्लॉकर", group: "tools" },
     { id: "voice_tts", icon: "🔊", labelEn: "Read Aloud / Audio Revision", labelHi: "ऑडियो रिवीज़न (TTS)", group: "tools" },
-    { id: "bookmarks_notes", icon: "🔖", labelEn: "Bookmarks, Pinned & Snap Cards", labelHi: "बुकमार्क, पिन व स्नैप कार्ड", group: "tools" }
+    { id: "bookmarks_notes", icon: "🔖", labelEn: "Bookmarks, Pinned & Snap Cards", labelHi: "बुकमार्क, पिन व स्नैप कार्ड", group: "tools" },
+    { id: "theme_picker", icon: "🎨", labelEn: "Theme & Accent Picker", labelHi: "थीम व एक्सेंट चयनकर्ता", group: "tools" }
   ];
   const FEATURE_CONTROL_SCOPES = [
     { id: "class_6", labelEn: "Class 6", labelHi: "कक्षा 6", group: "class" },
@@ -8902,6 +10368,7 @@ Disallow: /notes_data/practice_bank/</pre>
     updatedAtIso: "",
     restrictionMessageEn: "This feature is currently restricted for your selected Class / Competition level by Admin.",
     restrictionMessageHi: "यह फ़ीचर अभी एडमिन द्वारा आपकी चयनित कक्षा / प्रतियोगी स्तर के लिए प्रतिबंधित है।",
+    allowedThemes: [],
     scopes: {}
   };
   function checkFeatureEnabledForProfile(featureId, profile, cfg) {
@@ -8914,6 +10381,25 @@ Disallow: /notes_data/practice_bank/</pre>
       }
     }
     return { enabled: true, restrictedByScope: null };
+  }
+  const KNOWN_THEME_IDS = [
+    "system",
+    ...THEME_PRESETS.map((p) => p.id)
+  ];
+  const KNOWN_THEME_ID_SET = new Set(KNOWN_THEME_IDS);
+  function sanitizeAllowedThemesList(raw) {
+    if (!Array.isArray(raw)) return [];
+    const seen = /* @__PURE__ */ new Set();
+    const out = [];
+    for (const item of raw) {
+      if (typeof item !== "string") continue;
+      const clean = item.trim();
+      if (!KNOWN_THEME_ID_SET.has(clean) || seen.has(clean)) continue;
+      seen.add(clean);
+      out.push(clean);
+      if (out.length >= 16) break;
+    }
+    return out;
   }
   const VALID_FEATURE_IDS = new Set(APP_FEATURES_CATALOG.map((f) => f.id));
   function isKnownFeatureId(id) {
@@ -8952,6 +10438,59 @@ Disallow: /notes_data/practice_bank/</pre>
       return grant.enabled;
     }
     return checkFeatureEnabledForProfile(featureId, ctx.profileScope, ctx.controls).enabled;
+  }
+  function resolveAllowedThemes(ctx) {
+    const pickerAllowed = resolveFeatureAccess("theme_picker", ctx);
+    if (!pickerAllowed) {
+      return {
+        pickerAllowed: false,
+        allowedThemes: [],
+        defaultTheme: "abhyas-dark"
+      };
+    }
+    if (ctx.role === "admin" && !ctx.viewAsRole) {
+      return {
+        pickerAllowed: true,
+        allowedThemes: [...KNOWN_THEME_IDS],
+        defaultTheme: "abhyas-dark"
+      };
+    }
+    const scopeMap = ctx.controls?.scopes || {};
+    const scopes = resolveFeatureRestrictionScopes(ctx.profileScope);
+    let chosen = null;
+    let hadConfiguredList = false;
+    for (const scopeId of scopes) {
+      const rawScopeThemes = scopeMap[scopeId]?.allowedThemes;
+      if (Array.isArray(rawScopeThemes) && rawScopeThemes.length > 0) {
+        hadConfiguredList = true;
+        const valid = sanitizeAllowedThemesList(rawScopeThemes);
+        if (valid.length > 0) {
+          chosen = valid;
+          break;
+        }
+      }
+    }
+    if (!chosen) {
+      const rawGlobal = ctx.controls?.allowedThemes;
+      if (Array.isArray(rawGlobal) && rawGlobal.length > 0) {
+        hadConfiguredList = true;
+        chosen = sanitizeAllowedThemesList(rawGlobal);
+      }
+    }
+    let allowedThemes;
+    if (!hadConfiguredList) {
+      allowedThemes = [...KNOWN_THEME_IDS];
+    } else if (!chosen || chosen.length === 0) {
+      allowedThemes = ["abhyas-dark"];
+    } else {
+      allowedThemes = chosen;
+    }
+    const defaultTheme = allowedThemes.includes("abhyas-dark") ? "abhyas-dark" : allowedThemes.find((t) => t !== "system") || allowedThemes[0] || "abhyas-dark";
+    return {
+      pickerAllowed: true,
+      allowedThemes,
+      defaultTheme
+    };
   }
   const CLASS6_SUBJECT_IDS = ["physics6", "chemistry6", "mathematics6", "biology6", "english6", "hindi6", "urdu6", "socialscience6", "sanskrit6"];
   const CLASS7_SUBJECT_IDS = ["physics7", "chemistry7", "mathematics7", "biology7", "english7", "hindi7", "urdu7", "socialscience7", "sanskrit7"];
@@ -9056,7 +10595,10 @@ Disallow: /notes_data/practice_bank/</pre>
       getChapterTopicListShared: _sharedGetChapterTopicListShared,
       inferTopicForTextShared: _sharedInferTopicForTextShared,
       buildContentPrefetchPlan: _sharedBuildContentPrefetchPlan,
+      KNOWN_THEME_IDS: _SHARED_KNOWN_THEME_IDS,
+      resolveAllowedThemes: _sharedResolveAllowedThemes,
       resolveFeatureAccess: _sharedResolveFeatureAccess,
+      sanitizeAllowedThemesList: _sharedSanitizeAllowedThemesList,
       sanitizeFeatureGrantsMap: _sharedSanitizeFeatureGrantsMap,
       autoGradeSubjectiveAnswer: _sharedAutoGradeSubjectiveAnswer,
       evaluateBsebChoiceRule: _sharedEvaluateBsebChoiceRule,
@@ -9975,6 +11517,7 @@ Disallow: /notes_data/practice_bank/</pre>
     function speakPortalOffline(rawText, langHint, sourceId) {
       const clean = String(rawText || "").replace(/<[^>]+>/g, " ").replace(/[*_`#]+/g, " ").replace(/\s+/g, " ").trim();
       if (!clean) return;
+      if (!isPortalFeatureActive("voice_tts")) return;
       const lang = containsUrduScript(clean) ? "ur" : langHint === "ur" ? "ur" : langHint === "en" ? "en" : "hi";
       stopSpeechReadAloud();
       portalTtsPlaying = true;
@@ -10359,7 +11902,7 @@ Disallow: /notes_data/practice_bank/</pre>
               </select>
             </div>
             <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
-              <button type="button" class="btn btn-primary btn-sm" id="btnTriggerSnapOcr">📷 ${t("Scan Photo (Hindi / English / Urdu)", "फ़ोटो स्कैन करें (हिंदी / English / Urdu)")}</button>
+              ${isPortalFeatureActive("ocr_tools") ? `<button type="button" class="btn btn-primary btn-sm" id="btnTriggerSnapOcr">📷 ${t("Scan Photo (Hindi / English / Urdu)", "फ़ोटो स्कैन करें (हिंदी / English / Urdu)")}</button>` : ""}
               <button type="button" class="btn btn-sm" id="btnClearSnapFields">↺ ${t("Clear", "साफ़ करें")}</button>
             </div>
             ${snapStatus ? `<div style="font-size:11.4px;font-weight:700;color:var(--brand);margin-bottom:6px;">${esc2(snapStatus)}</div>` : ""}
@@ -12756,7 +14299,7 @@ ${found}` : found;
       return _sharedRenderInAppPdfModalHtmlShared(portalPdfViewer, t);
     }
     function renderPortalEbooksModalHtml() {
-      if (!portalEbooksModalOpen) return "";
+      if (!portalEbooksModalOpen || !isPortalFeatureActive("ebooks_pdf")) return "";
       const subs = loadSubjectsIndex();
       const catSubjects = portalEbooksCatalog && portalEbooksCatalog.subjects || {};
       const activeSid = catSubjects[portalEbooksSubjectId] ? portalEbooksSubjectId : subs[0] && subs[0].id || "biology";
@@ -12788,7 +14331,7 @@ ${found}` : found;
                       <div class="portal-ebook-row-title">Ch ${chNum}. ${esc2(chTitle)}</div>
                       <div class="portal-ebook-row-meta">${useEn ? "English" : isUrduSubjectPortal(activeSid) ? "Urdu / BSEB" : "हिंदी"}${ch.bsebRationalized ? " · BSEB Archive" : ""}</div>
                     </div>
-                    ${downloaded ? `<button type="button" class="btn btn-primary btn-sm" data-pebook-view="${esc2(ebookId)}" data-pebook-url="${esc2(pdfUrl)}" data-pebook-title="${esc2(chTitle)}">👁️ ${t("Open PDF", "PDF खोलें")}</button>` : `<button type="button" class="btn btn-sm" data-pebook-dl="${esc2(ebookId)}" data-pebook-url="${esc2(pdfUrl)}" data-pebook-title="${esc2(chTitle)}" ${downloading ? "disabled" : ""}>${downloading ? "⏳ ..." : "⬇️ " + t("Download", "डाउनलोड")}</button>`}
+                    ${downloaded ? `<button type="button" class="btn btn-primary btn-sm" data-pebook-view="${esc2(ebookId)}" data-pebook-url="${esc2(pdfUrl)}" data-pebook-title="${esc2(chTitle)}">👁️ ${t("Open PDF", "PDF खोलें")}</button>` : isPortalFeatureActive("ebook_download") ? `<button type="button" class="btn btn-sm" data-pebook-dl="${esc2(ebookId)}" data-pebook-url="${esc2(pdfUrl)}" data-pebook-title="${esc2(chTitle)}" ${downloading ? "disabled" : ""}>${downloading ? "⏳ ..." : "⬇️ " + t("Download", "डाउनलोड")}</button>` : `<span style="font-size:11px;color:var(--muted);">🔒 ${t("Download Off", "डाउनलोड बंद")}</span>`}
                   </div>`;
       }).join("")}
           </div>
@@ -13072,6 +14615,7 @@ ${found}` : found;
       });
       document.querySelectorAll("[data-pebook-dl]").forEach(function(b) {
         b.onclick = function() {
+          if (!isPortalFeatureActive("ebook_download")) return;
           const id = this.getAttribute("data-pebook-dl") || "";
           const url = this.getAttribute("data-pebook-url") || "";
           const title = this.getAttribute("data-pebook-title") || id;
@@ -13743,6 +15287,35 @@ ${found}` : found;
         viewAsRole: portalRoleViewAs || null
       });
     }
+    function getPortalAllowedThemesResolution() {
+      const uid = portalGoogleAuth && portalGoogleAuth.uid ? portalGoogleAuth.uid : "";
+      if (typeof _sharedResolveAllowedThemes === "function") {
+        return _sharedResolveAllowedThemes({
+          grants: getPortalFeatureGrantsMap(uid),
+          profileScope: getPortalActiveProfileScope(),
+          controls: portalFeatureControls,
+          role: portalGoogleAuth && portalGoogleAuth.isAdmin ? "admin" : "student",
+          viewAsRole: portalRoleViewAs || null
+        });
+      }
+      return { pickerAllowed: isPortalFeatureActive("theme_picker"), allowedThemes: _SHARED_KNOWN_THEME_IDS || [], defaultTheme: "abhyas-dark" };
+    }
+    function enforcePortalAllowedThemeIfNeeded() {
+      const res = getPortalAllowedThemesResolution();
+      if (!res.pickerAllowed || !Array.isArray(res.allowedThemes) || res.allowedThemes.length === 0) return;
+      const curAttr = document.documentElement.getAttribute("data-theme") || "abhyas-dark";
+      const curNorm = normalizePortalThemeId(curAttr);
+      if (res.allowedThemes.indexOf(curNorm) === -1) {
+        applyAppAppearance(res.defaultTheme || "abhyas-dark", "", true);
+      }
+    }
+    function renderPortalFeatureRestrictedHtml(featureId) {
+      const meta = (_SHARED_APP_FEATURES_CATALOG || []).find(function(f) {
+        return f.id === featureId;
+      });
+      const msg = studyMedium === "en" ? portalFeatureControls && portalFeatureControls.restrictionMessageEn || "This feature is currently restricted by Admin." : portalFeatureControls && portalFeatureControls.restrictionMessageHi || "यह फ़ीचर अभी एडमिन द्वारा प्रतिबंधित है।";
+      return '<div class="portal-wrap"><div class="card" style="text-align:center;padding:22px 16px;border:1.5px solid #EF4444;"><div style="font-size:30px;margin-bottom:6px;">🔒</div><h3 style="margin:0 0 6px;">' + esc2(meta ? studyMedium === "en" ? meta.labelEn : meta.labelHi : "Feature Restricted") + '</h3><p style="font-size:12.5px;color:var(--muted);margin:0;">' + esc2(msg) + "</p></div></div>";
+    }
     let portalStudioCollection = "users";
     let portalStudioDocs = [];
     let portalStudioSearch = "";
@@ -13807,6 +15380,7 @@ ${found}` : found;
           localStorage.setItem("abhyasos.featureControls.v1", JSON.stringify(payloadObj));
         } catch (_e) {
         }
+        enforcePortalAllowedThemeIfNeeded();
         if (window.AndroidBridge && typeof window.AndroidBridge.setFeatureControlsJson === "function") {
           try {
             window.AndroidBridge.setFeatureControlsJson(JSON.stringify(payloadObj));
@@ -15567,6 +17141,9 @@ ${found}` : found;
         const inputSm = "width:100%;padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12px;";
         const curScopes = portalFeatureControls && portalFeatureControls.scopes || {};
         const curFlags = curScopes[portalAdminFeatureScopeId] || {};
+        const globalAllowedThemes = Array.isArray(portalFeatureControls && portalFeatureControls.allowedThemes) ? portalFeatureControls.allowedThemes : [];
+        const scopeAllowedThemes = Array.isArray(curFlags.allowedThemes) ? curFlags.allowedThemes : [];
+        const portalThemeIds = _SHARED_KNOWN_THEME_IDS || ["system", "abhyas-dark", "abhyas-light", "editorial", "sepia", "midnight", "cyber", "eye-shield"];
         tabBody2 = `
         <div style="font-size:11.5px;color:var(--muted);margin-bottom:6px;">🎛️ ${t("Enable or restrict every feature per Class / Board / Competition Level.", "कक्षा, बोर्ड और प्रतियोगी स्तर के अनुसार हर फ़ीचर चालू या बंद करें।")}</div>
         <select id="selPortalFeatureScope" style="${inputSm}margin-bottom:8px;">
@@ -15574,7 +17151,7 @@ ${found}` : found;
           return `<option value="${esc2(sc.id)}" ${portalAdminFeatureScopeId === sc.id ? "selected" : ""}>${esc2(sc.labelEn)}</option>`;
         }).join("")}
         </select>
-        <div style="max-height:210px;overflow-y:auto;display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:8px;">
+        <div style="max-height:190px;overflow-y:auto;display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:8px;">
           ${(_SHARED_APP_FEATURES_CATALOG || []).map(function(ft) {
           const on = curFlags[ft.id] !== false;
           return `<label style="padding:6px 8px;border-radius:8px;border:1px solid ${on ? "var(--border)" : "#EF4444"};font-size:11.5px;display:flex;align-items:center;justify-content:space-between;gap:6px;">
@@ -15582,6 +17159,26 @@ ${found}` : found;
               <input type="checkbox" data-portal-feat-toggle="${esc2(ft.id)}" ${on ? "checked" : ""} />
             </label>`;
         }).join("")}
+        </div>
+        <div style="padding:8px;border:1px solid var(--border);border-radius:8px;margin-bottom:8px;">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:4px;">
+            <strong style="font-size:11.5px;">🎨 ${t("Allowed Themes (empty = all)", "अनुमत थीम (खाली = सभी)")}</strong>
+            <button type="button" class="btn btn-sm" id="btnPortalResetAllowedThemes">↺ ${t("Themes: all allowed", "थीम: सभी अनुमत")}</button>
+          </div>
+          <div style="font-size:10.5px;color:var(--muted);margin-bottom:4px;">${t("Global:", "ग्लोबल:")} ${globalAllowedThemes.length === 0 ? t("All", "सभी") : esc2(globalAllowedThemes.join(", "))}</div>
+          <div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:6px;">
+            ${portalThemeIds.map(function(tid) {
+          const chk = globalAllowedThemes.length === 0 || globalAllowedThemes.indexOf(tid) !== -1;
+          return `<label style="display:inline-flex;align-items:center;gap:3px;font-size:10.5px;padding:3px 6px;border:1px solid var(--border);border-radius:6px;"><input type="checkbox" data-portal-global-theme="${esc2(tid)}" ${chk ? "checked" : ""} />${esc2(tid)}</label>`;
+        }).join("")}
+          </div>
+          <div style="font-size:10.5px;color:var(--muted);margin-bottom:4px;">${t("Scope Override:", "स्कोप ओवरराइड:")} ${scopeAllowedThemes.length === 0 ? t("Inherits Global", "ग्लोबल के अनुसार") : esc2(scopeAllowedThemes.join(", "))}</div>
+          <div style="display:flex;flex-wrap:wrap;gap:4px;">
+            ${portalThemeIds.map(function(tid) {
+          const chk = scopeAllowedThemes.indexOf(tid) !== -1;
+          return `<label style="display:inline-flex;align-items:center;gap:3px;font-size:10.5px;padding:3px 6px;border:1px solid var(--border);border-radius:6px;"><input type="checkbox" data-portal-scope-theme="${esc2(tid)}" ${chk ? "checked" : ""} />${esc2(tid)}</label>`;
+        }).join("")}
+          </div>
         </div>
         <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
           <button type="button" class="btn btn-primary btn-sm" id="btnPortalSaveFeatures">💾 ${t("Save & Sync Features", "फ़ीचर नियंत्रण सेव करें")}</button>
@@ -16255,7 +17852,7 @@ ${found}` : found;
     `;
     }
     function renderPortalLeaderboardModalHtml() {
-      if (!portalLeaderboardOpen) return "";
+      if (!portalLeaderboardOpen || !isPortalFeatureActive("leaderboard")) return "";
       const lbCfg = portalLeaderboardConfig || {};
       const data = portalLeaderboardData || {};
       const maxN = Math.max(5, Math.min(50, Number(lbCfg.maxEntries) || 25));
@@ -17163,6 +18760,67 @@ ${found}` : found;
         }
         if (MODE === "dashboard") renderDashboard();
       };
+      document.querySelectorAll("[data-portal-global-theme]").forEach(function(cb) {
+        cb.onchange = function() {
+          const tid = cb.getAttribute("data-portal-global-theme");
+          if (!tid) return;
+          const allIds = _SHARED_KNOWN_THEME_IDS || ["system", "abhyas-dark", "abhyas-light", "editorial", "sepia", "midnight", "cyber", "eye-shield"];
+          const prev = Array.isArray(portalFeatureControls && portalFeatureControls.allowedThemes) && portalFeatureControls.allowedThemes.length > 0 ? portalFeatureControls.allowedThemes.slice() : allIds.slice();
+          const set = new Set(prev);
+          if (cb.checked) set.add(tid);
+          else set.delete(tid);
+          if (set.size === 0) set.add("abhyas-dark");
+          const nextList = set.size === allIds.length ? [] : allIds.filter(function(id) {
+            return set.has(id);
+          });
+          portalFeatureControls = Object.assign({}, portalFeatureControls, { allowedThemes: nextList });
+          try {
+            localStorage.setItem("abhyasos.featureControls.v1", JSON.stringify(portalFeatureControls));
+          } catch (_e) {
+          }
+          if (MODE === "dashboard") renderDashboard();
+        };
+      });
+      document.querySelectorAll("[data-portal-scope-theme]").forEach(function(cb) {
+        cb.onchange = function() {
+          const tid = cb.getAttribute("data-portal-scope-theme");
+          if (!tid) return;
+          const allIds = _SHARED_KNOWN_THEME_IDS || ["system", "abhyas-dark", "abhyas-light", "editorial", "sepia", "midnight", "cyber", "eye-shield"];
+          const scopes = Object.assign({}, portalFeatureControls && portalFeatureControls.scopes || {});
+          const sMap = Object.assign({}, scopes[portalAdminFeatureScopeId] || {});
+          const set = new Set(Array.isArray(sMap.allowedThemes) ? sMap.allowedThemes : []);
+          if (cb.checked) set.add(tid);
+          else set.delete(tid);
+          if (set.size === 0) delete sMap.allowedThemes;
+          else sMap.allowedThemes = allIds.filter(function(id) {
+            return set.has(id);
+          });
+          if (Object.keys(sMap).length === 0) delete scopes[portalAdminFeatureScopeId];
+          else scopes[portalAdminFeatureScopeId] = sMap;
+          portalFeatureControls = Object.assign({}, portalFeatureControls, { scopes });
+          try {
+            localStorage.setItem("abhyasos.featureControls.v1", JSON.stringify(portalFeatureControls));
+          } catch (_e) {
+          }
+          if (MODE === "dashboard") renderDashboard();
+        };
+      });
+      const btnPortalResetAllowedThemes = document.getElementById("btnPortalResetAllowedThemes");
+      if (btnPortalResetAllowedThemes) btnPortalResetAllowedThemes.onclick = function() {
+        const scopes = Object.assign({}, portalFeatureControls && portalFeatureControls.scopes || {});
+        if (scopes[portalAdminFeatureScopeId]) {
+          const sMap = Object.assign({}, scopes[portalAdminFeatureScopeId]);
+          delete sMap.allowedThemes;
+          if (Object.keys(sMap).length === 0) delete scopes[portalAdminFeatureScopeId];
+          else scopes[portalAdminFeatureScopeId] = sMap;
+        }
+        portalFeatureControls = Object.assign({}, portalFeatureControls, { allowedThemes: [], scopes });
+        try {
+          localStorage.setItem("abhyasos.featureControls.v1", JSON.stringify(portalFeatureControls));
+        } catch (_e) {
+        }
+        if (MODE === "dashboard") renderDashboard();
+      };
       const btnPortalSaveFeatures = document.getElementById("btnPortalSaveFeatures");
       if (btnPortalSaveFeatures) btnPortalSaveFeatures.onclick = function() {
         portalFeatureControls = Object.assign({}, portalFeatureControls, { version: 1, updatedAtIso: (/* @__PURE__ */ new Date()).toISOString() });
@@ -17171,6 +18829,7 @@ ${found}` : found;
           localStorage.setItem("abhyasos.featureControls.v1", rawJson);
         } catch (_e) {
         }
+        enforcePortalAllowedThemeIfNeeded();
         if (window.AndroidBridge && typeof window.AndroidBridge.setFeatureControlsJson === "function") {
           try {
             window.AndroidBridge.setFeatureControlsJson(rawJson);
@@ -18892,6 +20551,10 @@ ${found}` : found;
     `;
     }
     function renderRevisionView() {
+      if (!isPortalFeatureActive("revision_flashcards")) {
+        setPortalAppHtml(renderPortalFeatureRestrictedHtml("revision_flashcards"));
+        return;
+      }
       try {
         const pendingMode = window.localStorage.getItem("abhyasos_portal_pending_qr_mode");
         if (pendingMode) {
@@ -20063,6 +21726,10 @@ ${found}` : found;
       }
     }
     function renderNoticesView() {
+      if (!isPortalFeatureActive("official_notices")) {
+        setPortalAppHtml(renderPortalFeatureRestrictedHtml("official_notices"));
+        return;
+      }
       const chips = [
         { key: "all", en: "All", hi: "सभी" },
         { key: "board", en: "Board", hi: "बोर्ड" },
@@ -22151,7 +23818,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       const subs = loadSubjectsIndex();
       const models = loadModelPapers();
       const catalog = [];
-      models.forEach((p) => {
+      if (isPortalFeatureActive("cbt_model_papers")) models.forEach((p) => {
         catalog.push({
           id: p.id,
           category: "models",
@@ -23904,9 +25571,13 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         if (portalOnboardingDraft.targetTrackId) portalExamPackTrackId = portalOnboardingDraft.targetTrackId;
         portalOnboardingOpen = false;
         portalStudentAvatar = portalOnboardingDraft.studentAvatar || "scholar";
-        const chosenTheme = normalizePortalThemeId(
+        const themeResOnb = getPortalAllowedThemesResolution();
+        let chosenTheme = normalizePortalThemeId(
           portalOnboardingDraft.themeMode && portalOnboardingDraft.themeMode !== "system" ? portalOnboardingDraft.themeMode : window.AndroidBridge && window.AndroidBridge.getThemeMode && window.AndroidBridge.getThemeMode() || "abhyas-dark"
         );
+        if (themeResOnb.pickerAllowed && themeResOnb.allowedThemes.length > 0 && themeResOnb.allowedThemes.indexOf(chosenTheme) === -1) {
+          chosenTheme = themeResOnb.defaultTheme || "abhyas-dark";
+        }
         portalOnboardingDraft.themeMode = chosenTheme;
         applyAppAppearance(chosenTheme, "", true);
         targetDailyGoal = portalOnboardingDraft.dailyTargetGoal || 10;
@@ -25959,6 +27630,10 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       renderTestsView();
     }
     function renderTestsView() {
+      if (!isPortalFeatureActive("practice_tests")) {
+        setPortalAppHtml(renderPortalFeatureRestrictedHtml("practice_tests"));
+        return;
+      }
       if (activeTest) {
         renderLiveCbt();
         return;
@@ -27211,7 +28886,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
           <div class="cbt-q-stem">${escMath2(qMain)}${q2.year ? ` <span class="q-year">[${esc2(q2.year)}]</span>` : ""}</div>
           ${qAlt && qAlt !== qMain ? `<div class="cbt-q-stem-sub">${escMath2(qAlt)}</div>` : ""}
           <div class="cbt-subj-toolbar">
-            <button type="button" class="cbt-tool-btn" data-cbt-photo="${cbId}">📷 ${t("Photo / Scan Answer", "फ़ोटो / उत्तर स्कैन")}</button>
+            ${isPortalFeatureActive("ocr_tools") ? `<button type="button" class="cbt-tool-btn" data-cbt-photo="${cbId}">📷 ${t("Photo / Scan Answer", "फ़ोटो / उत्तर स्कैन")}</button>` : ""}
             <button type="button" class="cbt-tool-btn cbt-voice-btn ${isListening ? "is-listening" : ""}" data-cbt-voice="${cbId}">
               ${isListening ? `⏹ ${t("Stop Voice", "वॉइस रोकें")}` : `🎙️ ${t("Voice Input (Bolkar Likhein)", "बोलकर लिखें")}`}
             </button>
@@ -27997,6 +29672,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
             const parsedFc = JSON.parse(data.featureControlsJson);
             if (parsedFc && typeof parsedFc === "object") {
               portalFeatureControls = parsedFc;
+              enforcePortalAllowedThemeIfNeeded();
               try {
                 localStorage.setItem(PORTAL_FEATURE_CONTROLS_KEY, JSON.stringify(parsedFc));
               } catch (_e) {
@@ -28750,7 +30426,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
       }
       function renderFai() {
         refreshModelBadge();
-        if (!fai.open || isPortalExamActive()) {
+        if (!fai.open || isPortalExamActive() || !isPortalFeatureActive("ai_tutor")) {
           host.innerHTML = "";
           syncPortalOverlayScrollLockAndFocus();
           return;
@@ -28778,7 +30454,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
           return '<div class="fai-msg-row ai"><div class="fai-msg-bubble' + rtlCls + '"' + rtlAttr + ">" + formatPortalChatMd(m.text) + '</div><div class="fai-msg-tools"><button type="button" class="fai-tool-btn' + (speakingThis ? " is-active" : "") + '" data-pfai-speak="' + esc2(m.id) + '">' + (speakingThis ? "⏹ " + (isEn ? "Stop" : "रोकें") : "🔊 " + (isEn ? "Listen" : "सुनें")) + '</button><button type="button" class="fai-tool-btn' + (m.copied ? " is-done" : "") + '" data-pfai-copy="' + esc2(m.id) + '">' + (m.copied ? "✓ " + (isEn ? "Copied" : "कॉपी हुआ") : "📋 " + (isEn ? "Copy" : "कॉपी")) + '</button><button type="button" class="fai-tool-btn' + (m.savedCard ? " is-done" : "") + '" data-pfai-save="' + esc2(m.id) + '">' + (m.savedCard ? "✓ " + (isEn ? "Saved" : "सहेजा गया") : "🃏 " + (isEn ? "Save to Flashcards" : "फ़्लैशकार्ड में सहेजें")) + "</button></div></div>";
         }).join("") : '<div class="fai-welcome-card"><div class="fai-welcome-icon" aria-hidden="true">🤖</div><div class="fai-welcome-title">' + (isEn ? "Ask Anything About Class 12 BSEB" : "कक्षा 12 BSEB का कोई भी प्रश्न पूछें") + '</div><div class="fai-welcome-sub">' + esc2(isEn ? "Tap a quick chip below for " + (ctx.chapterTitle || ctx.subjectName) + ", snap a photo with 📷, or speak your doubt with 🎙️." : (ctx.chapterTitle || ctx.subjectName) + " के लिए नीचे दिए गए चिप दबाएँ, 📷 से प्रश्न स्कैन करें या 🎙️ से बोलकर पूछें।") + "</div></div>";
         const typingHtml = fai.busy ? '<div class="fai-msg-row ai"><div class="fai-msg-bubble"><div class="fai-typing-dots"><span></span><span></span><span></span></div></div></div>' : "";
-        host.innerHTML = '<div class="fai-backdrop" id="faiBackdrop"></div><section class="fai-drawer' + (fai.fullscreen ? " is-fullscreen" : "") + '" id="faiDrawer" role="dialog" aria-modal="true" aria-label="BSEB AI Tutor"><div class="fai-sheet-grabber" aria-hidden="true"></div><header class="fai-drawer-head"><div class="fai-head-left"><div class="fai-head-title-row"><span class="fai-head-title">🤖 ' + (isEn ? "BSEB AI Tutor" : "BSEB AI ट्यूटर") + "</span>" + (fai.localModelReady ? '<span class="fai-model-badge is-local">⚡ Lite AI</span>' : '<button type="button" class="fai-model-badge is-setup" id="faiSetupModel">⚙️ ' + (isEn ? "Setup Model" : "मॉडल सेटअप") + "</button>") + '</div><div class="fai-context-pill" title="' + esc2(ctxLabel) + '"><span class="fai-context-dot"></span><span>' + esc2(ctxLabel) + '</span></div></div><div class="fai-head-actions"><button type="button" class="fai-icon-btn" id="faiClear" title="' + (isEn ? "Clear chat" : "चैट साफ़ करें") + '">🧹</button><button type="button" class="fai-icon-btn" id="faiExpand" title="' + (fai.fullscreen ? "Exit fullscreen" : "Fullscreen") + '">' + (fai.fullscreen ? "⤡" : "⤢") + '</button><button type="button" class="fai-icon-btn" id="faiMin" title="' + (isEn ? "Minimize" : "बंद करें") + '">✕</button></div></header><div class="fai-chat-feed" id="faiChatFeed">' + msgsHtml + typingHtml + "</div>" + (fai.status ? '<div class="fai-status-bar" id="faiStatusBar">' + esc2(fai.status) + "</div>" : "") + '<div class="fai-prompt-rail"><button type="button" class="fai-prompt-chip" data-pfai-chip="explain">💡 ' + (isEn ? "Explain Simply" : "आसान भाषा में") + '</button><button type="button" class="fai-prompt-chip" data-pfai-chip="two_mark">✍️ ' + (isEn ? "2-Mark Answer" : "2-अंक उत्तर") + '</button><button type="button" class="fai-prompt-chip" data-pfai-chip="five_mark">📝 ' + (isEn ? "5-Mark Board Format" : "5-अंक बोर्ड फॉर्मेट") + '</button><button type="button" class="fai-prompt-chip" data-pfai-chip="trick">⚡ ' + (isEn ? "Memory Trick" : "याद करने की ट्रिक") + '</button><button type="button" class="fai-prompt-chip" data-pfai-chip="mcqs">❓ ' + (isEn ? "Ask 3 MCQs" : "3 MCQ पूछो") + '</button></div><div class="fai-composer"><input type="file" id="faiWebOcrFile" accept="image/*" capture="environment" style="display:none;" /><button type="button" class="fai-composer-btn" id="faiOcr" title="' + (isEn ? "Snap Question (OCR)" : "प्रश्न स्कैन करें (OCR)") + '">📷</button><button type="button" class="fai-composer-btn" id="faiSelectArea" title="' + (isEn ? "Crop Screen Area" : "स्क्रीन भाग चुनें") + '">✂️</button><button type="button" class="fai-composer-btn' + (fai.voiceListening ? " is-listening" : "") + '" id="faiVoice" title="' + (isEn ? "Voice Ask" : "बोलकर पूछें") + '">' + (fai.voiceListening ? "⏹" : "🎙️") + '</button><textarea class="fai-composer-input' + (isInpUr ? " rtl-urdu" : "") + '" id="faiInput" rows="1"' + (isInpUr ? ' dir="rtl" lang="ur"' : "") + ' placeholder="' + (isEn ? "Ask any Class 12 doubt, formula, or question..." : "कक्षा 12 का कोई भी प्रश्न या सूत्र पूछें...") + '">' + esc2(fai.input) + '</textarea><button type="button" class="fai-send-btn" id="faiSend"' + (fai.busy ? " disabled" : "") + ' title="' + (isEn ? "Send" : "भेजें") + '">➤</button></div></section>';
+        host.innerHTML = '<div class="fai-backdrop" id="faiBackdrop"></div><section class="fai-drawer' + (fai.fullscreen ? " is-fullscreen" : "") + '" id="faiDrawer" role="dialog" aria-modal="true" aria-label="BSEB AI Tutor"><div class="fai-sheet-grabber" aria-hidden="true"></div><header class="fai-drawer-head"><div class="fai-head-left"><div class="fai-head-title-row"><span class="fai-head-title">🤖 ' + (isEn ? "BSEB AI Tutor" : "BSEB AI ट्यूटर") + "</span>" + (fai.localModelReady ? '<span class="fai-model-badge is-local">⚡ Lite AI</span>' : '<button type="button" class="fai-model-badge is-setup" id="faiSetupModel">⚙️ ' + (isEn ? "Setup Model" : "मॉडल सेटअप") + "</button>") + '</div><div class="fai-context-pill" title="' + esc2(ctxLabel) + '"><span class="fai-context-dot"></span><span>' + esc2(ctxLabel) + '</span></div></div><div class="fai-head-actions"><button type="button" class="fai-icon-btn" id="faiClear" title="' + (isEn ? "Clear chat" : "चैट साफ़ करें") + '">🧹</button><button type="button" class="fai-icon-btn" id="faiExpand" title="' + (fai.fullscreen ? "Exit fullscreen" : "Fullscreen") + '">' + (fai.fullscreen ? "⤡" : "⤢") + '</button><button type="button" class="fai-icon-btn" id="faiMin" title="' + (isEn ? "Minimize" : "बंद करें") + '">✕</button></div></header><div class="fai-chat-feed" id="faiChatFeed">' + msgsHtml + typingHtml + "</div>" + (fai.status ? '<div class="fai-status-bar" id="faiStatusBar">' + esc2(fai.status) + "</div>" : "") + '<div class="fai-prompt-rail"><button type="button" class="fai-prompt-chip" data-pfai-chip="explain">💡 ' + (isEn ? "Explain Simply" : "आसान भाषा में") + '</button><button type="button" class="fai-prompt-chip" data-pfai-chip="two_mark">✍️ ' + (isEn ? "2-Mark Answer" : "2-अंक उत्तर") + '</button><button type="button" class="fai-prompt-chip" data-pfai-chip="five_mark">📝 ' + (isEn ? "5-Mark Board Format" : "5-अंक बोर्ड फॉर्मेट") + '</button><button type="button" class="fai-prompt-chip" data-pfai-chip="trick">⚡ ' + (isEn ? "Memory Trick" : "याद करने की ट्रिक") + '</button><button type="button" class="fai-prompt-chip" data-pfai-chip="mcqs">❓ ' + (isEn ? "Ask 3 MCQs" : "3 MCQ पूछो") + '</button></div><div class="fai-composer">' + (isPortalFeatureActive("ocr_tools") ? '<input type="file" id="faiWebOcrFile" accept="image/*" capture="environment" style="display:none;" /><button type="button" class="fai-composer-btn" id="faiOcr" title="' + (isEn ? "Snap Question (OCR)" : "प्रश्न स्कैन करें (OCR)") + '">📷</button><button type="button" class="fai-composer-btn" id="faiSelectArea" title="' + (isEn ? "Crop Screen Area" : "स्क्रीन भाग चुनें") + '">✂️</button>' : "") + '<button type="button" class="fai-composer-btn' + (fai.voiceListening ? " is-listening" : "") + '" id="faiVoice" title="' + (isEn ? "Voice Ask" : "बोलकर पूछें") + '">' + (fai.voiceListening ? "⏹" : "🎙️") + '</button><textarea class="fai-composer-input' + (isInpUr ? " rtl-urdu" : "") + '" id="faiInput" rows="1"' + (isInpUr ? ' dir="rtl" lang="ur"' : "") + ' placeholder="' + (isEn ? "Ask any Class 12 doubt, formula, or question..." : "कक्षा 12 का कोई भी प्रश्न या सूत्र पूछें...") + '">' + esc2(fai.input) + '</textarea><button type="button" class="fai-send-btn" id="faiSend"' + (fai.busy ? " disabled" : "") + ' title="' + (isEn ? "Send" : "भेजें") + '">➤</button></div></section>';
         function minimizeDrawer() {
           stopPortalVoice(true);
           fai.minimized = true;
@@ -29551,7 +31227,10 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
     getChapterTopicListShared,
     inferTopicForTextShared,
     buildContentPrefetchPlan,
+    KNOWN_THEME_IDS,
+    resolveAllowedThemes,
     resolveFeatureAccess,
+    sanitizeAllowedThemesList,
     sanitizeFeatureGrantsMap
   };
   bootPortalRuntime(sharedDeps);

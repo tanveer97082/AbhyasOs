@@ -104,6 +104,19 @@ export function renderExamPackHtml(pack: ExamTrackPack, opts: ExamPackRenderOpti
 
   const pyqHtml = pack.pyq.map((item, i) => questionHtml(item, isEn, i)).join('');
   const testHtml = pack.pyq.map((item, i) => questionHtml(item, isEn, i)).join('');
+  // Extra complete sets: each gets its own [data-ep-quiz] container so the
+  // generic option/score binding handles it (independent score per set).
+  const pyqSetsHtml = (pack.pyqSets || [])
+    .map((set, si) => {
+      const note = isEn ? set.noteEn : set.noteHi || set.noteEn;
+      return `<h4 class="ep-h4">${esc(isEn ? set.titleEn : set.titleHi)}</h4>
+    ${note ? `<p class="ep-note">${esc(note)}</p>` : ''}
+    <div data-ep-quiz="pyq-set-${si + 1}">
+      <div class="ep-score" data-ep-score>0 / ${set.questions.length} · ${isEn ? 'Attempted: 0' : 'प्रयास: 0'}</div>
+      ${set.questions.map((item, i) => questionHtml(item, isEn, i)).join('')}
+    </div>`;
+    })
+    .join('');
 
   const revisionHtml = pack.revision
     .map(
@@ -142,6 +155,7 @@ export function renderExamPackHtml(pack: ExamTrackPack, opts: ExamPackRenderOpti
   <div class="ep-panel ep-hidden" data-ep-panel="pyq" data-ep-quiz="pyq">
     <div class="ep-score" data-ep-score>0 / ${pack.pyq.length} · ${isEn ? 'Attempted: 0' : 'प्रयास: 0'}</div>
     ${pyqHtml}
+    ${pyqSetsHtml}
     <button type="button" class="ep-openbtn" data-ep-open-tab="revision">${isEn ? 'Now revise these topics →' : 'अब इन topics की revision करें →'}</button>
   </div>
 

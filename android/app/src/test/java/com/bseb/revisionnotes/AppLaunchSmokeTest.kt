@@ -33,7 +33,11 @@ class AppLaunchSmokeTest {
         )
         val repo = NotesRepository(context)
         val subjects = repo.getSubjectSummaries()
-        assertEquals("Expected 7 subjects each for Class 12, 11-CBSE, 11-BSEB, 10, 9, 8, 7 and 6", 56, subjects.size)
+        assertEquals(
+            "Expected 7 core subjects per class (12, 11-CBSE, 11-BSEB, 10, 9, 8, 7, 6) + Social Science/Sanskrit (6-10) + Class 12 CBSE + Humanities (11-12)",
+            78,
+            subjects.size,
+        )
         val expectedIds = setOf(
             "biology", "physics", "chemistry", "mathematics", "hindi", "english", "urdu",
             "biology10", "physics10", "chemistry10", "mathematics10", "hindi10", "english10", "urdu10",
@@ -42,7 +46,11 @@ class AppLaunchSmokeTest {
             "biology6", "physics6", "chemistry6", "mathematics6", "hindi6", "english6", "urdu6",
             "biology7", "physics7", "chemistry7", "mathematics7", "hindi7", "english7", "urdu7",
             "biology8", "physics8", "chemistry8", "mathematics8", "hindi8", "english8", "urdu8",
-            "biology9", "physics9", "chemistry9", "mathematics9", "hindi9", "english9", "urdu9"
+            "biology9", "physics9", "chemistry9", "mathematics9", "hindi9", "english9", "urdu9",
+            "socialscience6", "sanskrit6", "socialscience7", "sanskrit7", "socialscience8", "sanskrit8",
+            "socialscience9", "sanskrit9", "socialscience10", "sanskrit10",
+            "physicscb12", "chemistrycb12", "mathematicscb12", "biologycb12", "hindicb12", "englishcb12",
+            "history11", "politicalscience11", "economics11", "history12", "politicalscience12", "economics12"
         )
         assertEquals(expectedIds, subjects.map { it.id }.toSet())
 

@@ -10500,7 +10500,7 @@ Disallow: /notes_data/practice_bank/</pre>
   const CLASS11_CBSE_IDS = ["physicscb11", "chemistrycb11", "mathematicscb11", "biologycb11", "englishcb11", "hindicb11", "urducb11"];
   const CLASS11_BSEB_IDS = ["physicsbseb11", "chemistrybseb11", "mathematicsbseb11", "biologybseb11", "englishbseb11", "hindibseb11", "urdubseb11"];
   const LEGACY_CLASS11_IDS = ["physics11", "chemistry11", "mathematics11", "biology11", "english11", "hindi11", "urdu11"];
-  const CLASS12_CBSE_IDS = ["physicscb12", "chemistrycb12", "mathematicscb12", "biologycb12", "hindicb12", "englishcb12"];
+  const CLASS12_CBSE_IDS = ["physicscb12", "chemistrycb12", "mathematicscb12", "biologycb12", "hindicb12", "englishcb12", "urducb12"];
   const HUMANITIES11_IDS = ["history11", "politicalscience11", "economics11"];
   const HUMANITIES12_IDS = ["history12", "politicalscience12", "economics12"];
   const CLASS11_SUBJECT_IDS = [...CLASS11_CBSE_IDS, ...CLASS11_BSEB_IDS, ...LEGACY_CLASS11_IDS, ...HUMANITIES11_IDS];

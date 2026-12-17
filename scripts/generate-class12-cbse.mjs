@@ -17,6 +17,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { HINDI12CBSE } from './lib/class12cb-hindi.mjs';
 import { ENGLISH12CBSE } from './lib/class12cb-english.mjs';
+import { URDU12CBSE } from './lib/class12cb-urdu.mjs';
 
 const ROOT = process.cwd();
 const ASSETS_NOTES = path.join(ROOT, 'android', 'app', 'src', 'main', 'assets', 'notes_data');
@@ -186,10 +187,18 @@ function buildPracticeBank(subject, builtChapters) {
 }
 
 // ---------- authored Hindi/English PDF codes (best-effort) ----------
-function pdfForLang(subject, chNum) {
+function pdfForLang(subject, raw, chNum) {
   const en = (code) => `${NCERT_BASE}${code}.pdf`;
   if (subject.id === 'hindicb12') {
     const u = en(`khhs2${pad2(chNum)}`);
+    return { urlEn: u, urlHi: u };
+  }
+  if (subject.id === 'urducb12') {
+    // Nai Awaaz (Urdu Core XII) = luna1 + original lesson number; grammar
+    // chapters have no chapter number so they carry no PDF link.
+    const bch = Number(raw.bch || 0);
+    if (!bch) return null;
+    const u = en(`luna1${pad2(bch)}`);
     return { urlEn: u, urlHi: u };
   }
   const code = chNum <= 12 ? `kefl1${pad2(chNum)}` : `kevt1${pad2(chNum - 12)}`;
@@ -295,7 +304,7 @@ for (const cfg of PCMB) {
 }
 
 // Part B: authored Hindi + English
-for (const subject of [HINDI12CBSE, ENGLISH12CBSE]) {
+for (const subject of [HINDI12CBSE, ENGLISH12CBSE, URDU12CBSE]) {
   const dir = path.join(ASSETS_NOTES, 'class12cbse', subject.base);
   fs.mkdirSync(dir, { recursive: true });
   const built = [];
@@ -321,9 +330,12 @@ for (const subject of [HINDI12CBSE, ENGLISH12CBSE]) {
   ebookSubjects[subject.id] = {
     bookTitleHi: `${subject.nameHi} — NCERT CBSE पाठ्यक्रम`,
     bookTitleEn: `${subject.nameEn} + CBSE Syllabus PDFs`,
-    chapters: subject.chapters.map((raw, idx) => ({
-      ch: idx + 1, titleHi: raw.hi, titleEn: raw.en, bsebRationalized: true, ...pdfForLang(subject, idx + 1),
-    })),
+    chapters: subject.chapters
+      .map((raw, idx) => {
+        const pdf = pdfForLang(subject, raw, idx + 1);
+        return pdf ? { ch: idx + 1, titleHi: raw.hi, titleEn: raw.en, bsebRationalized: true, ...pdf } : null;
+      })
+      .filter(Boolean),
   };
   console.log(`[generate-class12-cbse] ${subject.id}: ${subject.chapters.length} chapters`);
 }

@@ -193,7 +193,7 @@ object AppPreferences {
         "biology11", "physics11", "chemistry11", "mathematics11", "hindi11", "english11", "urdu11",
         "biologycb11", "physicscb11", "chemistrycb11", "mathematicscb11", "englishcb11", "hindicb11", "urducb11",
         "biologybseb11", "physicsbseb11", "chemistrybseb11", "mathematicsbseb11", "englishbseb11", "hindibseb11", "urdubseb11",
-        "physicscb12", "chemistrycb12", "mathematicscb12", "biologycb12", "hindicb12", "englishcb12",
+        "physicscb12", "chemistrycb12", "mathematicscb12", "biologycb12", "hindicb12", "englishcb12", "urducb12",
         "history11", "politicalscience11", "economics11", "history12", "politicalscience12", "economics12"
     )
     private val MEDIUM_SWITCHABLE_SUBJECTS = setOf(

@@ -1,13 +1,11 @@
 {
   "appName": "AbhyasOS",
   "tagline": "Science & Entrance Operating System",
-  "bundleVersion": "2026.12.17-13",
-  "generatedAt": "2026-12-17T18:53:18Z",
+  "bundleVersion": "2026.12.17-14",
+  "generatedAt": "2026-12-17T20:42:38Z",
   "repo": "tanveer97082/AbhyasOs",
   "branch": "main",
-  "fileCount": 1153,
-  "signatureAlg": "SHA256withECDSA",
-  "signature": "MEQCIHqguB9VUYPt7DnshlnfCuqAzLInqvfVObuW6DCA9mP4AiALU3jf5QCJ74nelmkxLrPdW7UU805ZfmFsxz0uRs1F7g==",
+  "fileCount": 1167,
   "updateRouter": {
     "globalOemRouterEnabled": false,
     "stores": {
@@ -2984,6 +2982,84 @@
       "sourcePath": "android/app/src/main/assets/notes_data/class12cbse/physics/ch13.json",
       "sha256": "be3a16326901e7416a8ccfe41ee3fce5d7f93d3847650871c9348513e4997b7b",
       "size": 248862
+    },
+    {
+      "path": "notes_data/class12cbse/urducb12/ch01.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class12cbse/urducb12/ch01.json",
+      "sha256": "ccb2a662c84a4a02eeb04085899d056e7b138f8b3d14dfa3550f37794a9379c5",
+      "size": 49916
+    },
+    {
+      "path": "notes_data/class12cbse/urducb12/ch02.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class12cbse/urducb12/ch02.json",
+      "sha256": "6c2aeb9496b160a05c92712004ce7d80608bb468761ffa819f93c33467759c6e",
+      "size": 46256
+    },
+    {
+      "path": "notes_data/class12cbse/urducb12/ch03.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class12cbse/urducb12/ch03.json",
+      "sha256": "72b3163de4023ae5627503635aab376f48636a8cd59ca2473c63a6313592b79e",
+      "size": 48029
+    },
+    {
+      "path": "notes_data/class12cbse/urducb12/ch04.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class12cbse/urducb12/ch04.json",
+      "sha256": "98a98bd6ef35c8a6dffc72803999db52aeea52e41cea1f715336c56937c3ea69",
+      "size": 49657
+    },
+    {
+      "path": "notes_data/class12cbse/urducb12/ch05.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class12cbse/urducb12/ch05.json",
+      "sha256": "a42aec7bef2c97844ad1969ff97aeabb7506d09fa760fef4ccb51031354852ac",
+      "size": 45090
+    },
+    {
+      "path": "notes_data/class12cbse/urducb12/ch06.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class12cbse/urducb12/ch06.json",
+      "sha256": "17273f918867544e05aeaefca8208dde9fe699f8b0556f3e468a031e8902a1de",
+      "size": 41854
+    },
+    {
+      "path": "notes_data/class12cbse/urducb12/ch07.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class12cbse/urducb12/ch07.json",
+      "sha256": "f48673962a5c7449f3cd9c1cfbc8d1ea6d378d5d3a7e20fee8568c3b73248129",
+      "size": 44612
+    },
+    {
+      "path": "notes_data/class12cbse/urducb12/ch08.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class12cbse/urducb12/ch08.json",
+      "sha256": "8bfc6e7ecad7267a9aba0652630d7d856c0c65dceb928d7278dea06b348ba797",
+      "size": 50343
+    },
+    {
+      "path": "notes_data/class12cbse/urducb12/ch09.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class12cbse/urducb12/ch09.json",
+      "sha256": "62db9b5ebc9fc1c648dee1cc6ad082c87e864fcbb3dafae2e3ca084e2e525bb4",
+      "size": 45993
+    },
+    {
+      "path": "notes_data/class12cbse/urducb12/ch10.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class12cbse/urducb12/ch10.json",
+      "sha256": "0dc0d18daecc0a41e7ae443f2453f99e2623becefc11821f1d6dd9356b227028",
+      "size": 45932
+    },
+    {
+      "path": "notes_data/class12cbse/urducb12/ch11.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class12cbse/urducb12/ch11.json",
+      "sha256": "656c6f4153e6c3721fd9c37dcfd157c52261af3eedf4f3d8136b8edd04985ea9",
+      "size": 45253
+    },
+    {
+      "path": "notes_data/class12cbse/urducb12/ch12.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class12cbse/urducb12/ch12.json",
+      "sha256": "fab2ed6ec8bd5fbd9159864e234636d49ab8e2b7dc3f3a282c12045ff6471c3f",
+      "size": 46870
+    },
+    {
+      "path": "notes_data/class12cbse/urducb12/ch13.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/class12cbse/urducb12/ch13.json",
+      "sha256": "b311b87e608d84f23066c19af85a61469be31ce3c65653eb9d8ce1f46039ba7a",
+      "size": 48529
     },
     {
       "path": "notes_data/class6/biology/ch01.json",
@@ -6228,8 +6304,8 @@
     {
       "path": "notes_data/official_ebooks.json",
       "sourcePath": "android/app/src/main/assets/notes_data/official_ebooks.json",
-      "sha256": "ccb2f978285a4aa393facab6275f1ed49b638f4c418629ea533968706350426d",
-      "size": 303547
+      "sha256": "6de683bd8405f1302f036c399a7535eccc35866f81a693d5ec23d308809fbccc",
+      "size": 306719
     },
     {
       "path": "notes_data/physics/ch01.json",
@@ -6790,6 +6866,12 @@
       "size": 105597
     },
     {
+      "path": "notes_data/practice_bank/urducb12.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/practice_bank/urducb12.json",
+      "sha256": "0c64e38b2446df689157a501e77ea61b19b8915a069d36bf109e653209857be2",
+      "size": 107386
+    },
+    {
       "path": "notes_data/subject_physics.json",
       "sourcePath": "android/app/src/main/assets/notes_data/subject_physics.json",
       "sha256": "13a03e18f6223d6e1b749d705ce44da56a9bb77837b62d1ae764d44c5f9fd0de",
@@ -6798,8 +6880,8 @@
     {
       "path": "notes_data/subjects_index.json",
       "sourcePath": "android/app/src/main/assets/notes_data/subjects_index.json",
-      "sha256": "8a92acd04a9ca3d8c176712a1fbe1b2b052e033b26a3b75c1c0afc3d7057c63a",
-      "size": 304688
+      "sha256": "0e0b480447fb9c164f6e1505078365629b68d464e3e3969f27dd1f4576d47bdb",
+      "size": 308357
     },
     {
       "path": "notes_data/topic_taxonomy.json",
@@ -6948,8 +7030,8 @@
     {
       "path": "portal/exam_portal.js",
       "sourcePath": "android/app/src/main/assets/portal/exam_portal.js",
-      "sha256": "6b46339a893cd1a3943e9edaf34823b746d129be18ecd4b19bfd0437bcadae82",
-      "size": 1822952
+      "sha256": "df6d9071dcbf669dee5a5565dace9b5a1374546efe49d9c84c9fa1179b3d0396",
+      "size": 1822964
     },
     {
       "path": "update_router.json",

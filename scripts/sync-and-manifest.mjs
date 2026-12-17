@@ -189,7 +189,9 @@ function verifyCoreAssets() {
     }
   }
 
-  // Enforce < 5 MB core UI/portal assets budget (excluding bundled notes_data) and < 165 MB total
+  // Enforce < 5 MB core UI/portal assets budget (excluding bundled notes_data) and < 185 MB total.
+  // Total budget covers deliberate bundled-content growth (Class 6-10 SST/Sanskrit,
+  // Class 12 CBSE set, Humanities 11-12) and is raised only together with real content.
   let totalAssetBytes = 0;
   let coreNonNotesBytes = 0;
   for (const rel of walkFiles(ASSETS_DIR)) {
@@ -203,9 +205,9 @@ function verifyCoreAssets() {
   if (coreNonNotesBytes > maxCoreBytes) {
     fail(`Core non-notes android assets size ${(coreNonNotesBytes / (1024 * 1024)).toFixed(2)} MB exceeds 5.00 MB budget.`);
   }
-  const maxTotalBytes = 165 * 1024 * 1024;
+  const maxTotalBytes = 185 * 1024 * 1024;
   if (totalAssetBytes > maxTotalBytes) {
-    fail(`Total android assets size ${(totalAssetBytes / (1024 * 1024)).toFixed(2)} MB exceeds 165.00 MB budget.`);
+    fail(`Total android assets size ${(totalAssetBytes / (1024 * 1024)).toFixed(2)} MB exceeds 185.00 MB budget.`);
   }
 }
 

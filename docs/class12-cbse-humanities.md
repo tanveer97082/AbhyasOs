@@ -11,9 +11,11 @@
 | `hindicb12` | Authored: Aroh Bhag-2 rationalised (prose 4 + poetry 9, excl. deleted Charlie Chaplin/Namak/Muktibodh/Raghuvira Sahaya) + Vitan-2 (3) | 16 |
 | `englishcb12` | Authored: Flamingo prose 7 + poetry 5 + Vistas 3 | 15 |
 
-Urdu CBSE 12 variant deferred (CBSE Urdu Core uses different selections
-than the BSEB Kahkashan-based book; BSEB Urdu 12 already covers Urdu-medium
-students). PCMB practice banks are filtered copies (3,673 MCQs total);
+Urdu CBSE 12 (`urducb12`, 13 chapters): Nai Awaaz (NCERT) rationalised to
+the 11 retained lessons (CBSE-deleted: Japan, Bade Bol ka Sar Neecha, Ek
+Gadhe ki Sarguzasht, Rubaiyan, Phool Mala) + 2 Urdu Qawaid grammar chapters.
+Titles keep Urdu script; explanatory text is Hindi/English.
+PCMB practice banks are filtered copies (3,673 MCQs total);
 Hindi/English banks are authored-format banks (4 MCQs/chapter + shorts).
 Generator: `scripts/generate-class12-cbse.mjs` (id/topic rewriting to
 `*cb12` forms; ebooks filtered from the BSEB12 catalog entries).

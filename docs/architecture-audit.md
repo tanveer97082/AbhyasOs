@@ -138,7 +138,12 @@ below, not by reading alone.
    closure) are the main drift/merge risk. Extract incrementally into
    shared TS modules (the DI-shim pattern in `src/portal/index.ts` already
    shows the way); do not big-bang rewrite.
-2. **Data weight**: `notes_data` (~138MB) is committed twice in git
+2. **E2E coverage for cached-profile features**: two Playwright tests
+   (content prefetch, feature-controls gating) are `test.fixme` because the
+   web auth gate blocks them hermetically; they need a Firebase Auth
+   mock/emulator or an authenticated shell fixture. The missing
+   `seedCachedStudentProfile` helper was restored meanwhile.
+3. **Data weight**: `notes_data` (~138MB) is committed twice in git
    (`public/` + android assets). Consider LFS/object storage; OTA manifest
    hashing already supports external hosting.
 3. **Web bundle**: index chunk ~1.5MB (420KB gzip). Admin/cloud code and

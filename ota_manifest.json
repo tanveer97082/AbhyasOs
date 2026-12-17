@@ -2,10 +2,12 @@
   "appName": "AbhyasOS",
   "tagline": "Science & Entrance Operating System",
   "bundleVersion": "2026.12.17-14",
-  "generatedAt": "2026-12-17T20:42:38Z",
+  "generatedAt": "2026-12-17T20:51:07Z",
   "repo": "tanveer97082/AbhyasOs",
   "branch": "main",
   "fileCount": 1167,
+  "signatureAlg": "SHA256withECDSA",
+  "signature": "MEUCIQDxWwM/jUIBcwowyMXHHfRYGhktN0PLVK3/avE4XHhscQIgc71U/7LJkotekF88w0+nETnSRWYdMPzCn5OJSnPMtPg=",
   "updateRouter": {
     "globalOemRouterEnabled": false,
     "stores": {

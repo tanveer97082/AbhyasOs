@@ -641,10 +641,15 @@ function hasEmbeddedOtaPubKey() {
 
 function verifyManifestSignatureIfPresent(manifest) {
   const rawPub = (process.env.OTA_MANIFEST_PUBLIC_KEY || '').trim();
-  const requireSigned = Boolean(rawPub) || (process.env.CI === 'true' && hasEmbeddedOtaPubKey());
-  if (!requireSigned) return;
+  const hasPrivKey = Boolean((process.env.OTA_MANIFEST_PRIVATE_KEY || '').trim());
+  const forceRequired = (process.env.OTA_REQUIRE_SIGNATURE || '').trim() === 'true';
+  const requireSigned = Boolean(rawPub) || hasPrivKey || forceRequired;
+  if (!requireSigned) {
+    // No signing context (e.g. web/Pages CI build): do not require a signature.
+    return;
+  }
   if (!manifest.signature || manifest.signatureAlg !== 'SHA256withECDSA') {
-    fail('ota_manifest.json is missing a valid SHA256withECDSA signature (OtaBundleManager embeds a non-empty public key).');
+    fail('ota_manifest.json is missing a valid SHA256withECDSA signature (signing context was enabled).');
   }
   if (!rawPub) return;
   const pem = rawPub.includes('BEGIN ') ? rawPub : fs.readFileSync(rawPub, 'utf8');

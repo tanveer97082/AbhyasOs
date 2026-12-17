@@ -2,8 +2,14 @@ import { initializeApp, getApps, getApp, type FirebaseApp } from 'firebase/app';
 import { initializeAppCheck, ReCaptchaV3Provider } from 'firebase/app-check';
 import {
   getAuth,
+  initializeAuth,
+  indexedDBLocalPersistence,
+  browserLocalPersistence,
+  setPersistence,
   GoogleAuthProvider,
   signInWithPopup,
+  signInWithRedirect,
+  getRedirectResult,
   signInWithEmailAndPassword,
   createUserWithEmailAndPassword,
   sendPasswordResetEmail,
@@ -238,7 +244,17 @@ if (isMasterFirebaseConfigured()) {
     // App Check is optional until enforcement is enabled in the console;
     // a failed init must never break auth/Firestore startup.
   }
-  masterAuthInstance = getAuth(masterAppInstance);
+  try {
+    masterAuthInstance = initializeAuth(masterAppInstance, {
+      persistence: [indexedDBLocalPersistence, browserLocalPersistence],
+    });
+  } catch {
+    masterAuthInstance = getAuth(masterAppInstance);
+  }
+  void setPersistence(masterAuthInstance, indexedDBLocalPersistence).catch(() => {
+    if (!masterAuthInstance) return;
+    void setPersistence(masterAuthInstance, browserLocalPersistence).catch(() => undefined);
+  });
   masterDbInstance = initResilientFirestore(
     masterAppInstance,
     MASTER_FIRESTORE_DATABASE_ID || undefined,
@@ -495,6 +511,40 @@ export function subscribeMasterAuth(callback: (_user: User | null) => void): () 
   return onAuthStateChanged(masterAuth, callback);
 }
 
+export async function resolveGoogleRedirectResult(options?: {
+  district?: string;
+  state?: string;
+}): Promise<MasterSignInResult | null> {
+  if (!masterAuth || !masterDb) return null;
+  try {
+    const credResult = await getRedirectResult(masterAuth);
+    if (!credResult || !credResult.user) return null;
+    const oauthCred = GoogleAuthProvider.credentialFromResult(credResult);
+    const oauthAccessToken = oauthCred?.accessToken || null;
+    const user = credResult.user;
+    const { profile, createdNew } = await ensureMasterUserProfile(user, {
+      district: options?.district,
+      state: options?.state,
+    });
+    return {
+      user,
+      profile,
+      oauthAccessToken,
+      hasCloudProvisionScope: false,
+      isFirstTimeSetup: createdNew,
+    };
+  } catch (err) {
+    const code = (err as { code?: string })?.code || '';
+    console.warn('[MasterFirebase] getRedirectResult failed:', code || err);
+    if (code === 'auth/unauthorized-domain') {
+      throw new Error(
+        'This domain (abhyasos.dpdns.org) is not authorized in Firebase Auth. Add it under Firebase Console → Authentication → Settings → Authorized domains.',
+      );
+    }
+    throw err;
+  }
+}
+
 export async function signInWithGoogleMaster(options?: {
   district?: string;
   state?: string;
@@ -511,15 +561,27 @@ export async function signInWithGoogleMaster(options?: {
     if (webView) {
       throw new Error('auth/operation-not-supported-in-this-environment');
     }
+    await setPersistence(masterAuth, indexedDBLocalPersistence).catch(() =>
+      setPersistence(masterAuth!, browserLocalPersistence).catch(() => undefined),
+    );
     credResult = await signInWithPopup(masterAuth, buildProvider());
   } catch (err) {
     const code = (err as { code?: string })?.code || '';
+    if (code === 'auth/popup-blocked' && !webView) {
+      console.warn('[MasterFirebase] Popup blocked; falling back to signInWithRedirect');
+      await signInWithRedirect(masterAuth, buildProvider());
+      throw new Error('auth/redirect-initiated');
+    }
     if (
       code === 'auth/popup-closed-by-user' ||
-      code === 'auth/cancelled-popup-request' ||
-      code === 'auth/popup-blocked'
+      code === 'auth/cancelled-popup-request'
     ) {
       throw err;
+    }
+    if (code === 'auth/unauthorized-domain') {
+      throw new Error(
+        'This domain is not authorized in Firebase Auth. Ensure abhyasos.dpdns.org is added to Firebase Console → Authorized domains.',
+      );
     }
     if (code === 'auth/account-exists-with-different-credential') {
       throw new Error(

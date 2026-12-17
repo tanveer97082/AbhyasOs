@@ -335,112 +335,78 @@ export function renderAdminDashboardModalHtml(ctx: FirebaseUiContext): string {
   if (!p || p.role !== 'admin') return '';
 
   const openCrashCount = ctx.adminCrashReports.filter((r) => r.status === 'open').length;
-  const waCfg = getWhatsAppCloudApiConfig();
 
   const activePreviewRole = ctx.viewAsRole || 'admin';
   const viewAsRoles: UserRole[] = ['admin', 'mentor', 'topper', 'student', 'tester', 'tutor'];
+  const tabBtn = (id: string, icon: string, en: string, hi: string, badgeHtml = '') =>
+    `<button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === id ? 'active' : ''}" data-admin-tab="${id}">${icon} <span>${escHtml(t(ctx.isEn, en, hi))}</span>${badgeHtml}</button>`;
+  const crashBadge = openCrashCount > 0 ? `<span class="fb-crash-count-badge">${openCrashCount}</span>` : '';
 
   return `
     <div class="modal-backdrop open no-print" id="adminDashBackdrop">
       <div class="modal-card fb-admin-modal" role="dialog" aria-modal="true" aria-label="${escHtml(t(ctx.isEn, 'AbhyasOS Owner Admin Console', 'AbhyasOS ओनर एडमिन कंसोल'))}">
         <div class="fb-modal-head fb-admin-head">
-          <div style="display:flex;align-items:center;gap:10px;min-width:0;">
+          <div style="display:flex;align-items:center;gap:10px;min-width:0;flex:1;">
             ${renderAbhyasOsLogoHtml({ size: 32, showWordmark: false })}
             <div style="min-width:0;">
-              <h3 style="margin:0;font-size:16px;font-weight:900;">👑 ${escHtml(t(ctx.isEn, 'AbhyasOS — Owner Admin Console', 'AbhyasOS — ओनर एडमिन कंसोल'))}</h3>
-              <div style="font-size:11.5px;color:var(--muted);">
-                ${escHtml(t(ctx.isEn, 'Master User Directory · 1-Click RBAC · Live Student Vault Inspector · Crash & Glitch Triage', 'मास्टर डायरेक्टरी · 1-क्लिक RBAC · लाइव वॉल्ट इंस्पेक्टर · क्रैश व ग्लिच रिपोर्ट्स'))}
+              <h3 style="margin:0;font-size:15.5px;font-weight:900;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">👑 ${escHtml(t(ctx.isEn, 'AbhyasOS — Owner Admin Console', 'AbhyasOS — ओनर एडमिन कंसोल'))}</h3>
+              <div class="fb-admin-head-sub">
+                ${escHtml(t(ctx.isEn, 'Master Directory · RBAC · Vault Inspector · Triage', 'मास्टर डायरेक्टरी · RBAC · वॉल्ट इंस्पेक्टर · रिपोर्ट्स'))}
               </div>
             </div>
           </div>
-          <button type="button" class="btn btn-sm" id="btnCloseAdminDashboard">✕</button>
-        </div>
-
-        <div class="abhyas-viewas-strip">
-          <span style="font-size:11.8px;font-weight:800;color:var(--text-primary,var(--ink));">👁️ ${escHtml(t(ctx.isEn, 'View As Role (Instant UI Preview):', 'रोल प्रीव्यू (तुरंत UI देखें):'))}</span>
-          <div class="abhyas-viewas-controls">
-            ${viewAsRoles
-              .map((r) => {
-                const m = roleBadgeMeta(r);
-                const isOn = activePreviewRole === r;
-                return `<button type="button" class="abhyas-viewas-chip ${isOn ? 'active' : ''}" data-set-view-as-role="${r}">${m.icon} ${escHtml(t(ctx.isEn, m.labelEn, m.labelHi))}</button>`;
-              })
-              .join('')}
+          <div class="fb-admin-head-actions">
+            <label class="fb-admin-viewas-inline">
+              <span>👁️ ${escHtml(t(ctx.isEn, 'View As:', 'रोल:'))}</span>
+              <select id="selAdminViewAsRole" class="fb-input fb-admin-viewas-select" aria-label="${escHtml(t(ctx.isEn, 'View As Role', 'रोल प्रीव्यू'))}">
+                ${viewAsRoles
+                  .map((r) => {
+                    const m = roleBadgeMeta(r);
+                    return `<option value="${r}" ${activePreviewRole === r ? 'selected' : ''}>${m.icon} ${escHtml(t(ctx.isEn, m.labelEn, m.labelHi))}</option>`;
+                  })
+                  .join('')}
+              </select>
+            </label>
+            <button type="button" class="btn btn-sm" id="btnCloseAdminDashboard" aria-label="${escHtml(t(ctx.isEn, 'Close Admin Console', 'एडमिन कंसोल बंद करें'))}">✕</button>
           </div>
-        </div>
-
-        <div class="fb-filter-bar" style="align-items:center;">
-          <strong style="font-size:12px;">🔑 ${escHtml(t(ctx.isEn, 'Generate Uninstall Approval Code', 'Uninstall Approval Code बनाएँ'))}</strong>
-          <input type="text" id="inpAdminApprovalUid" class="fb-input" placeholder="${escHtml(t(ctx.isEn, 'Student UID', 'Student UID'))}" />
-          <button type="button" class="btn btn-sm" id="btnGenUninstallApproval">${escHtml(t(ctx.isEn, 'Generate', 'बनाएँ'))}</button>
-          <span id="adminApprovalOut" class="fb-cell-sub" role="status"></span>
-        </div>
-
-        <div class="fb-filter-bar" style="align-items:center;">
-          <strong style="font-size:12px;">⚙️ ${escHtml(t(ctx.isEn, 'WhatsApp Cloud API (future)', 'WhatsApp Cloud API (भविष्य)'))}</strong>
-          <label style="font-size:11.5px;"><input type="checkbox" id="chkWaCloudEnabled" ${waCfg.enabled ? 'checked' : ''} /> ${escHtml(t(ctx.isEn, 'Enabled', 'चालू'))}</label>
-          <input type="text" id="inpWaPhoneNumberId" class="fb-input" placeholder="Phone Number ID" value="${escHtml(waCfg.phoneNumberId)}" />
-          <input type="password" id="inpWaAccessToken" class="fb-input" placeholder="Access Token" value="${escHtml(waCfg.accessToken)}" autocomplete="off" />
-          <input type="text" id="inpWaTemplateName" class="fb-input" placeholder="Template (abhyasos_otp)" value="${escHtml(waCfg.templateName)}" />
-          <button type="button" class="btn btn-sm" id="btnSaveWaCloudConfig">${escHtml(t(ctx.isEn, 'Save', 'सहेजें'))}</button>
-          <span id="waCloudStatus" class="fb-cell-sub" role="status">${waCfg.enabled ? '✓ ON' : escHtml(t(ctx.isEn, 'OFF — zero-cost wa.me active', 'OFF — wa.me active'))}</span>
         </div>
 
         ${
           ctx.inspectorOpen
             ? renderStudentVaultInspectorPanelHtml(ctx)
             : `
-          <div class="fb-admin-tabs" role="tablist">
-            <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'users' ? 'active' : ''}" data-admin-tab="users">
-              👥 ${escHtml(t(ctx.isEn, 'User Directory & Roles', 'उपयोगकर्ता व भूमिकाएँ'))}
-            </button>
-            <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'questions' ? 'active' : ''}" data-admin-tab="questions">
-              📚 ${escHtml(t(ctx.isEn, 'Question Sync & Bank', 'पूर्ण प्रश्न सिंक व बैंक'))}
-            </button>
-            <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'features' ? 'active' : ''}" data-admin-tab="features">
-              🎛️ ${escHtml(t(ctx.isEn, 'Feature Controls', 'फ़ीचर नियंत्रण'))}
-            </button>
-            <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'leaderboard' ? 'active' : ''}" data-admin-tab="leaderboard">
-              🏆 ${escHtml(t(ctx.isEn, 'Leaderboard Controls', 'लीडरबोर्ड नियंत्रण'))}
-            </button>
-            <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'megatest' ? 'active' : ''}" data-admin-tab="megatest">
-              🧪 ${escHtml(t(ctx.isEn, 'Mega Test Configurator', 'मेगा टेस्ट कॉन्फ़िगरेटर'))}
-            </button>
-            <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'alerts' ? 'active' : ''}" data-admin-tab="alerts">
-              📣 ${escHtml(t(ctx.isEn, 'Broadcast Center', 'ब्रॉडकास्ट सेंटर'))}
-            </button>
-            <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'aigen' ? 'active' : ''}" data-admin-tab="aigen">
-              🤖 ${escHtml(t(ctx.isEn, 'AI Batch Generator', 'AI बैच जेनरेटर'))}
-            </button>
-            <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'uninstall' ? 'active' : ''}" data-admin-tab="uninstall">
-              🔒 ${escHtml(t(ctx.isEn, 'Uninstall Control', 'अनइंस्टॉल कंट्रोल'))}
-            </button>
-            <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'cloudotp' ? 'active' : ''}" data-admin-tab="cloudotp">
-              🔐 ${escHtml(t(ctx.isEn, 'Auth & OTP Gateway', 'Auth & OTP Gateway'))}
-            </button>
-            <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'studio' ? 'active' : ''}" data-admin-tab="studio">
-              🔥 ${escHtml(t(ctx.isEn, 'Firebase Studio', 'Firebase Studio'))}
-            </button>
-            <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'roles' ? 'active' : ''}" data-admin-tab="roles">
-              🎭 ${escHtml(t(ctx.isEn, 'Role Architect', 'Role Architect'))}
-            </button>
-            <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'crashes' ? 'active' : ''}" data-admin-tab="crashes">
-              🐞 ${escHtml(t(ctx.isEn, 'Crash & Glitch Reports', 'क्रैश व ग्लिच रिपोर्ट्स'))}
-              ${openCrashCount > 0 ? `<span class="fb-crash-count-badge">${openCrashCount}</span>` : ''}
-            </button>
-            <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'teamrooms' ? 'active' : ''}" data-admin-tab="teamrooms">
-              👥 ${escHtml(t(ctx.isEn, 'Team Test Rooms', 'टीम टेस्ट रूम्स'))}
-            </button>
-            <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'contentcdn' ? 'active' : ''}" data-admin-tab="contentcdn">
-              ☁️ ${escHtml(t(ctx.isEn, 'Cloudflare R2 & CDN', 'Cloudflare R2 व CDN'))}
-            </button>
-            <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'audit' ? 'active' : ''}" data-admin-tab="audit">
-              📜 ${escHtml(t(ctx.isEn, 'Audit Log', 'ऑडिट लॉग'))}
-            </button>
-            <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'deletions' ? 'active' : ''}" data-admin-tab="deletions">
-              🗑️ ${escHtml(t(ctx.isEn, 'Deletion Requests', 'डेटा डिलीट अनुरोध'))}
-            </button>
-          </div>
+          <div class="fb-admin-workspace">
+            <aside class="fb-admin-sidebar" role="tablist" aria-label="${escHtml(t(ctx.isEn, 'Admin Sections', 'एडमिन अनुभाग'))}">
+              <div class="fb-admin-nav-group">
+                <div class="fb-admin-nav-label">${escHtml(t(ctx.isEn, 'Users & RBAC', 'उपयोगकर्ता व RBAC'))}</div>
+                ${tabBtn('users', '👥', 'User Directory & Roles', 'उपयोगकर्ता व भूमिकाएँ')}
+                ${tabBtn('roles', '🎭', 'Role Architect', 'Role Architect')}
+                ${tabBtn('teamrooms', '🏁', 'Team Test Rooms', 'टीम टेस्ट रूम्स')}
+              </div>
+              <div class="fb-admin-nav-group">
+                <div class="fb-admin-nav-label">${escHtml(t(ctx.isEn, 'Content & Tests', 'कंटेंट व टेस्ट'))}</div>
+                ${tabBtn('questions', '📚', 'Question Sync & Bank', 'पूर्ण प्रश्न सिंक व बैंक')}
+                ${tabBtn('megatest', '🧪', 'Mega Test Config', 'मेगा टेस्ट कॉन्फ़िग')}
+                ${tabBtn('leaderboard', '🏆', 'Leaderboard Controls', 'लीडरबोर्ड नियंत्रण')}
+                ${tabBtn('aigen', '🤖', 'AI Batch Generator', 'AI बैच जेनरेटर')}
+              </div>
+              <div class="fb-admin-nav-group">
+                <div class="fb-admin-nav-label">${escHtml(t(ctx.isEn, 'Gateways & Config', 'गेटवे व कॉन्फ़िग'))}</div>
+                ${tabBtn('features', '🎛️', 'Feature Controls', 'फ़ीचर नियंत्रण')}
+                ${tabBtn('cloudotp', '🔐', 'Auth & OTP Gateway', 'Auth & OTP Gateway')}
+                ${tabBtn('contentcdn', '☁️', 'Cloudflare R2 & CDN', 'Cloudflare R2 व CDN')}
+                ${tabBtn('alerts', '📣', 'Broadcast Center', 'ब्रॉडकास्ट सेंटर')}
+                ${tabBtn('studio', '🔥', 'Firebase Studio', 'Firebase Studio')}
+              </div>
+              <div class="fb-admin-nav-group">
+                <div class="fb-admin-nav-label">${escHtml(t(ctx.isEn, 'Logs & Safety', 'लॉग व सुरक्षा'))}</div>
+                ${tabBtn('crashes', '🐞', 'Crash & Glitch Reports', 'क्रैश व ग्लिच रिपोर्ट्स', crashBadge)}
+                ${tabBtn('uninstall', '🔒', 'Uninstall Control', 'अनइंस्टॉल कंट्रोल')}
+                ${tabBtn('audit', '📜', 'Audit Log', 'ऑडिट लॉग')}
+                ${tabBtn('deletions', '🗑️', 'Deletion Requests', 'डेटा डिलीट अनुरोध')}
+              </div>
+            </aside>
+            <div class="fb-admin-main">
 
           ${
             ctx.adminTab === 'deletions'
@@ -493,12 +459,22 @@ export function renderAdminDashboardModalHtml(ctx: FirebaseUiContext): string {
           </div>
 
           <div class="fb-modal-body">
-            ${ctx.adminError ? `<div class="fb-inline-err">${escHtml(ctx.adminError)}</div>` : ''}
+            ${ctx.adminError ? `<div class="fb-inline-err" style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;"><span>${escHtml(ctx.adminError)}</span><button type="button" class="btn btn-sm" id="btnAdminRetryUsers">🔄 ${escHtml(t(ctx.isEn, 'Retry', 'पुनः प्रयास करें'))}</button></div>` : ''}
             ${ctx.adminToast ? `<div class="fb-inline-ok">${escHtml(ctx.adminToast)}</div>` : ''}
 
             ${
               ctx.adminLoading
-                ? `<div class="fb-empty-box">${escHtml(t(ctx.isEn, 'Fetching bounded 20-user page from Master Firestore...', 'मास्टर Firestore से 20 उपयोगकर्ता लोड हो रहे हैं...'))}</div>`
+                ? `<div class="fb-skeleton-wrap">
+                     <div class="fb-skeleton-head">⏳ ${escHtml(t(ctx.isEn, 'Loading users...', 'उपयोगकर्ता लोड हो रहे हैं...'))}</div>
+                     <div class="fb-admin-table-wrap">
+                       <table class="fb-admin-table fb-skeleton-table">
+                         <thead><tr><th>${escHtml(t(ctx.isEn, 'User & Location', 'उपयोगकर्ता व ज़िला'))}</th><th>${escHtml(t(ctx.isEn, 'Storage Vault', 'स्टोरेज वॉल्ट'))}</th><th>${escHtml(t(ctx.isEn, 'Stats', 'आँकड़े'))}</th><th>${escHtml(t(ctx.isEn, 'Role Control', 'भूमिका नियंत्रण'))}</th><th>${escHtml(t(ctx.isEn, 'Vault Inspector', 'वॉल्ट इंस्पेक्टर'))}</th></tr></thead>
+                         <tbody>
+                           ${[1, 2, 3, 4, 5].map(() => `<tr><td><div class="fb-skel-line w-70"></div><div class="fb-skel-line w-50"></div></td><td><div class="fb-skel-pill"></div></td><td><div class="fb-skel-line w-60"></div></td><td><div class="fb-skel-pill"></div></td><td><div class="fb-skel-pill"></div></td></tr>`).join('')}
+                         </tbody>
+                       </table>
+                     </div>
+                   </div>`
                 : ctx.adminUsers.length === 0
                   ? `<div class="fb-empty-box">${escHtml(t(ctx.isEn, 'No users match the active filters.', 'चयनित फ़िल्टर से कोई उपयोगकर्ता नहीं मिला।'))}</div>`
                   : `
@@ -579,6 +555,8 @@ export function renderAdminDashboardModalHtml(ctx: FirebaseUiContext): string {
           </div>
         `
           }
+            </div>
+          </div>
         `
         }
       </div>
@@ -1219,6 +1197,12 @@ function renderAdminUninstallPanelHtml(ctx: FirebaseUiContext): string {
   const rows = ctx.uninstallRequests || [];
   return `
     <div class="fb-modal-body">
+      <div class="fb-filter-bar" style="align-items:center;margin-bottom:10px;">
+        <strong style="font-size:12px;">🔑 ${escHtml(t(ctx.isEn, 'Generate Uninstall Approval Code', 'Uninstall Approval Code बनाएँ'))}</strong>
+        <input type="text" id="inpAdminApprovalUid" class="fb-input" placeholder="${escHtml(t(ctx.isEn, 'Student UID', 'Student UID'))}" />
+        <button type="button" class="btn btn-sm" id="btnGenUninstallApproval">${escHtml(t(ctx.isEn, 'Generate', 'बनाएँ'))}</button>
+        <span id="adminApprovalOut" class="fb-cell-sub" role="status"></span>
+      </div>
       <div class="fb-filter-bar" style="align-items:center;">
         <strong style="font-size:12px;">🔒 ${escHtml(t(ctx.isEn, 'Uninstall Control — Live Requests Queue', 'Uninstall Control — लाइव रिक्वेस्ट'))}</strong>
         <input type="text" id="inpUninstallAdminMsg" class="fb-input" placeholder="${escHtml(t(ctx.isEn, 'Optional admin message (shown to student)', 'वैकल्पिक admin संदेश'))}" style="flex:1;min-width:200px;" />
@@ -1255,6 +1239,7 @@ function renderAdminUninstallPanelHtml(ctx: FirebaseUiContext): string {
 }
 
 function renderAdminCloudOtpPanelHtml(ctx: FirebaseUiContext): string {
+  const waCfg = getWhatsAppCloudApiConfig();
   const oemLabels: Record<string, string> = {
     vivo: 'Vivo / iQOO V-Appstore',
     xiaomi: 'Xiaomi / Redmi / POCO GetApps',
@@ -1300,6 +1285,15 @@ function renderAdminCloudOtpPanelHtml(ctx: FirebaseUiContext): string {
         <span id="authGatewayStatus" class="fb-cell-sub" role="status"></span>
       </div>
       <hr style="margin:14px 0;opacity:.25;" />
+      <div class="fb-filter-bar" style="align-items:center;margin-bottom:10px;">
+        <strong style="font-size:12px;">⚙️ ${escHtml(t(ctx.isEn, 'WhatsApp Cloud API (future)', 'WhatsApp Cloud API (भविष्य)'))}</strong>
+        <label style="font-size:11.5px;"><input type="checkbox" id="chkWaCloudEnabled" ${waCfg.enabled ? 'checked' : ''} /> ${escHtml(t(ctx.isEn, 'Enabled', 'चालू'))}</label>
+        <input type="text" id="inpWaPhoneNumberId" class="fb-input" placeholder="Phone Number ID" value="${escHtml(waCfg.phoneNumberId)}" />
+        <input type="password" id="inpWaAccessToken" class="fb-input" placeholder="Access Token" value="${escHtml(waCfg.accessToken)}" autocomplete="off" />
+        <input type="text" id="inpWaTemplateName" class="fb-input" placeholder="Template (abhyasos_otp)" value="${escHtml(waCfg.templateName)}" />
+        <button type="button" class="btn btn-sm" id="btnSaveWaCloudConfig">${escHtml(t(ctx.isEn, 'Save', 'सहेजें'))}</button>
+        <span id="waCloudStatus" class="fb-cell-sub" role="status">${waCfg.enabled ? '✓ ON' : escHtml(t(ctx.isEn, 'OFF — zero-cost wa.me active', 'OFF — wa.me active'))}</span>
+      </div>
       <div class="fb-inline-ok" style="margin-bottom:8px;">☁️ ${escHtml(t(ctx.isEn, 'Config Firestore system_config/whatsapp_cloud me save hota hai (admin-only write). OFF/test mode me zero-cost Email OTP + wa.me deep-link fallback active rehta hai — dedicated cloud number par switch karne ke liye sirf yahan credentials bharo, code change nahi lagega.', 'Config Firestore में save होता है।'))}</div>
       <div class="fb-admin-module-grid">
         <label style="font-size:12px;"><input type="checkbox" id="chkCloudEnabled" /> ${escHtml(t(ctx.isEn, 'Enable WhatsApp Cloud API', 'WhatsApp Cloud API चालू करें'))}</label>

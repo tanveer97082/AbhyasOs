@@ -98,6 +98,7 @@ import type { DocumentData, QueryDocumentSnapshot } from 'firebase/firestore';
 import {
   subscribeMasterAuth,
   signInWithGoogleMaster,
+  resolveGoogleRedirectResult,
   signOutMaster,
   ensureMasterUserProfile,
   isMasterAdminEmail,
@@ -322,6 +323,9 @@ import {
 import {
   ALL_SUBJECT_IDS,
   DEFAULT_ENABLED_SUBJECTS,
+  CLASS12_CBSE_IDS,
+  HUMANITIES11_IDS,
+  HUMANITIES12_IDS,
   subjectClassLevelOf,
   subjectBoardOf11,
   classSubjectSuffix,
@@ -957,7 +961,14 @@ function sanitizeEnabledSubjects(raw: unknown, fallbackLang: ActiveLanguageSubje
     return defaults;
   }
   const clean = Array.from(
-    new Set(raw.map((x) => String(x || '')).filter((id) => (ALL_SUBJECT_IDS as readonly string[]).includes(id))),
+    new Set(
+      raw
+        .map((x) => String(x || ''))
+        .filter((id) => (ALL_SUBJECT_IDS as readonly string[]).includes(id))
+        // Class filter: ids of another class must not linger after a class change
+        // (they made the subject list look stuck on the previous class).
+        .filter((id) => subjectClassLevelOf(id) === normalizeClassLevel(classLevel)),
+    ),
   );
   return clean.length > 0 ? clean : defaults;
 }
@@ -969,6 +980,7 @@ function loadSettings(): StoredSettings {
     uiScale: 1,
     classLevel: '12',
     board11: 'CBSE',
+    board12: 'BSEB',
     goalCategory: 'board',
     board: 'BSEB',
     stream: 'pcmb',
@@ -1024,6 +1036,7 @@ function loadSettings(): StoredSettings {
       uiScale,
       classLevel: normalizeClassLevel(parsed.classLevel),
       board11: parsed.board11 === 'BSEB' || (Array.isArray(parsed.enabledSubjects) && parsed.enabledSubjects.some((x) => String(x).endsWith('bseb11'))) ? 'BSEB' : 'CBSE',
+      board12: parsed.board12 === 'CBSE' || (Array.isArray(parsed.enabledSubjects) && parsed.enabledSubjects.some((x) => String(x).endsWith('cb12'))) ? 'CBSE' : 'BSEB',
       goalCategory: normalizeProfileGoalCategory(parsed.goalCategory),
       board: normalizeProfileBoard(parsed.board || (parsed.board11 === 'BSEB' ? 'BSEB' : 'BSEB')),
       stream: normalizeProfileStream(parsed.stream),
@@ -1505,6 +1518,8 @@ const state = {
     authReady: false,
     authBusy: false,
     authError: '',
+    authProfileFetchFailed: false,
+    signedInUid: '',
     profile: null as MasterUserProfile | null,
     emailVerified: false,
     viewAsRole: null as UserRole | null,
@@ -2866,6 +2881,7 @@ function isSubjectEnabled(subjectId: string): boolean {
   return isSubjectEnabledForScope(subjectId, {
     classLevel: state.settings.classLevel || '12',
     board11: state.settings.board11 || 'CBSE',
+    board12: state.settings.board12 || 'BSEB',
     enabledSubjects: state.settings.enabledSubjects,
     activeLanguageSubject: state.settings.activeLanguageSubject,
   });
@@ -13288,16 +13304,34 @@ function renderStudentProfileModalHtml(): string {
   ];
   const goalChoices = [15, 25, 40, 60];
 
+  // Class-driven subject chips: EVERY subject that exists for the selected
+  // class (incl. Social Science/Sanskrit 6-10, Humanities 11-12 and the
+  // Class 12 CBSE set) instead of a fixed 7-subject list.
   const profSfx = classSubjectSuffix(d.classLevel, d.board === 'BSEB' ? 'BSEB' : 'CBSE');
-  const subjectChoices = [
-    { id: `biology${profSfx}`, label: ui('🧬 Biology', '🧬 जीव विज्ञान') },
-    { id: `physics${profSfx}`, label: ui('⚡ Physics', '⚡ भौतिकी') },
-    { id: `chemistry${profSfx}`, label: ui('🧪 Chemistry', '🧪 रसायन') },
-    { id: `mathematics${profSfx}`, label: ui('📐 Maths', '📐 गणित') },
-    { id: `english${profSfx}`, label: ui('📘 English', '📘 अंग्रेज़ी') },
-    { id: `hindi${profSfx}`, label: ui('📙 Hindi', '📙 हिंदी') },
-    { id: `urdu${profSfx}`, label: ui('📗 Urdu', '📗 उर्दू') },
-  ];
+  const draftBoard11 = d.board === 'BSEB' ? 'BSEB' : 'CBSE';
+  const draftBoard12 = d.board === 'CBSE' ? 'CBSE' : 'BSEB';
+  const subjectIconOf = (id: string): string => {
+    const base = baseSubjectIdOf(id);
+    const icons: Record<string, string> = {
+      physics: '⚡', chemistry: '🧪', mathematics: '📐', biology: '🧬', english: '📘',
+      hindi: '📙', urdu: '📗', socialscience: '🏛️', sanskrit: '🕉️', history: '🏺',
+      politicalscience: '⚖️', economics: '📈',
+    };
+    return icons[base] || '📚';
+  };
+  const subjectChoices = state.subjectsIndex
+    .filter((s) => subjectClassLevelOf(s.id) === normalizeClassLevel(d.classLevel))
+    .filter((s) => {
+      const lvl = subjectClassLevelOf(s.id);
+      if (lvl === '11') return subjectBoardOf11(s.id) === draftBoard11;
+      if (lvl === '12') {
+        if ((HUMANITIES12_IDS as readonly string[]).includes(s.id)) return true;
+        const isCb = (CLASS12_CBSE_IDS as readonly string[]).includes(s.id);
+        return draftBoard12 === 'CBSE' ? isCb : !isCb;
+      }
+      return true;
+    })
+    .map((s) => ({ id: s.id, label: `${subjectIconOf(s.id)} ${formatSubjectDisplayName(s)}` }));
   const filteredTracks = getTracksForProfile(
     normalizeProfileGoalCategory(d.goalCategory),
     normalizeProfileClassLevel(d.classLevel),
@@ -20439,6 +20473,10 @@ async function handleGoogleMasterSignIn(): Promise<void> {
   } catch (err) {
     state.fb.authBusy = false;
     const msg = err instanceof Error ? err.message : String(err);
+    if (msg.includes('auth/redirect-initiated')) {
+      renderApp();
+      return;
+    }
     if (!msg.includes('popup-closed-by-user')) {
       state.fb.authError = ui(`Google Sign-In failed: ${msg}`, `Google साइन-इन विफल: ${msg}`);
     }
@@ -20871,6 +20909,29 @@ let authSessionEpoch = 0;
 
 function startMasterFirebaseAuthListener(): void {
   if (unsubMasterAuthHandle) return;
+  void resolveGoogleRedirectResult({
+    district: getLocalStudentDistrict(),
+    state: 'Bihar',
+  })
+    .then((res) => {
+      if (!res || state.fb.profile) return;
+      state.fb.authReady = true;
+      state.fb.authProfileFetchFailed = false;
+      state.fb.authError = '';
+      state.fb.signedInUid = res.user.uid;
+      state.fb.profile = res.profile;
+      state.fb.emailVerified = Boolean(res.user.emailVerified);
+      state.fb.lastOauthAccessToken = res.oauthAccessToken;
+      rehydrateViewAsRoleFromStorage();
+      renderApp();
+    })
+    .catch((err) => {
+      const msg = err instanceof Error ? err.message : String(err);
+      console.warn('[AbhyasOS Auth] Redirect result error:', msg);
+      state.fb.authError = ui(`Google Sign-In redirect failed: ${msg}`, `Google साइन-इन रीडायरेक्ट विफल: ${msg}`);
+      renderApp();
+    });
+
   unsubMasterAuthHandle = subscribeMasterAuth((user) => {
     const epoch = ++authSessionEpoch;
     if (!user) {
@@ -20879,6 +20940,8 @@ function startMasterFirebaseAuthListener(): void {
       noticeSyncManager.stopBackgroundPolling();
       postAuthWarmupScheduled = false;
       state.fb.authReady = true;
+      state.fb.authProfileFetchFailed = false;
+      state.fb.signedInUid = '';
       state.fb.profile = null;
       state.fb.emailVerified = false;
       state.fb.ownDeletionRequest = null;
@@ -20886,6 +20949,7 @@ function startMasterFirebaseAuthListener(): void {
       renderApp();
       return;
     }
+    state.fb.signedInUid = user.uid;
     if (state.fb.authBusy) return;
     void ensureMasterUserProfile(user, {
       district: getLocalStudentDistrict(),
@@ -20894,6 +20958,8 @@ function startMasterFirebaseAuthListener(): void {
       .then(async ({ profile, createdNew }) => {
         if (epoch !== authSessionEpoch || state.fb.authBusy) return;
         state.fb.authReady = true;
+        state.fb.authProfileFetchFailed = false;
+        state.fb.authError = '';
         state.fb.profile = profile;
         state.fb.emailVerified = Boolean(user.emailVerified);
         rehydrateViewAsRoleFromStorage();
@@ -20924,6 +20990,7 @@ function startMasterFirebaseAuthListener(): void {
       .catch((err) => {
         if (epoch !== authSessionEpoch) return;
         state.fb.authReady = true;
+        state.fb.authProfileFetchFailed = true;
         const errCode = (err as { code?: string })?.code || '';
         state.fb.authError =
           errCode === 'auth/operation-not-allowed'
@@ -21095,7 +21162,7 @@ async function loadAdminUsersPageAt(pageIdx: number): Promise<void> {
   try {
     const cursor = state.fb.adminCursorStack[pageIdx] ?? null;
     const { fetchAdminUsersPage } = await import('./services/adminInspectorService');
-    const res = await fetchAdminUsersPage({
+    const fetchPromise = fetchAdminUsersPage({
       callerProfile: state.fb.profile,
       filter: {
         emailQuery: state.fb.adminEmailFilter,
@@ -21104,6 +21171,12 @@ async function loadAdminUsersPageAt(pageIdx: number): Promise<void> {
       },
       cursor,
     });
+    const res = await Promise.race([
+      fetchPromise,
+      new Promise<never>((_, reject) => {
+        window.setTimeout(() => reject(new Error('ADMIN_USERS_TIMEOUT')), 8000);
+      }),
+    ]);
     state.fb.adminUsers = res.users;
     state.fb.adminUsersLoaded = true;
     state.fb.adminPageIndex = pageIdx;
@@ -21113,7 +21186,13 @@ async function loadAdminUsersPageAt(pageIdx: number): Promise<void> {
       state.fb.adminCursorStack[pageIdx + 1] = res.lastCursor;
     }
   } catch (err) {
-    state.fb.adminError = formatFirestoreErrorForUser(err, 'Failed to load admin users.');
+    state.fb.adminError =
+      err instanceof Error && err.message === 'ADMIN_USERS_TIMEOUT'
+        ? ui(
+            'Loading users took longer than 8 seconds. Check your connection and tap Retry.',
+            'उपयोगकर्ता लोड होने में 8 सेकंड से अधिक समय लगा। नेटवर्क जांचें और पुनः प्रयास करें।',
+          )
+        : formatFirestoreErrorForUser(err, 'Failed to load admin users.');
   } finally {
     state.fb.adminUsersAttempted = true;
     state.fb.adminLoading = false;
@@ -21169,58 +21248,64 @@ function bindFirebaseCloudEvents(): void {
     });
   });
 
-  // Owner/Admin 1-Tap View As Role Switcher
-  document.querySelectorAll<HTMLButtonElement>('[data-set-view-as-role]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      if (state.fb.profile?.role !== 'admin' && state.fb.profile?.role !== 'tester') return;
-      const role = btn.dataset.setViewAsRole as UserRole;
-      if (role.startsWith('custom:')) {
-        const customExists = (state.fb.customRoles || []).some(
-          (r) => String(r.roleId || '') === role.slice('custom:'.length)
-        );
-        if (!customExists) return;
-        state.fb.viewAsRole = role as unknown as UserRole;
-        state.fb.adminModalOpen = false;
-        state.tab = 'dashboard';
-        try {
-          localStorage.setItem(
-            'abhyasos.viewAsPerspective.v1',
-            JSON.stringify({ id: role, role, track: null, at: Date.now() })
-          );
-          localStorage.removeItem('abhyasos.viewAsTrack.v1');
-          localStorage.setItem('abhyasos_view_as_role_v1', role);
-        } catch {
-          // storage unavailable — perspective still applies for this session
-        }
-        renderApp();
-        return;
-      }
-      if (!role || !['admin', 'mentor', 'topper', 'student', 'tester', 'tutor'].includes(role)) return;
-      state.fb.viewAsRole = role === 'admin' ? null : role;
-      if (role !== 'admin') {
-        state.fb.adminModalOpen = false;
-      }
-      if (role !== 'student' && role !== 'topper') {
-        state.tab = 'dashboard';
-      }
-      const perspectiveId =
-        role === 'student'
-          ? 'free-student'
-          : role === 'topper'
-            ? 'verified-student'
-            : role;
+  // Owner/Admin 1-Tap View As Role Switcher (shared by buttons + Admin header select)
+  const applyViewAsRoleSelection = (role: UserRole) => {
+    if (state.fb.profile?.role !== 'admin' && state.fb.profile?.role !== 'tester') return;
+    if (role.startsWith('custom:')) {
+      const customExists = (state.fb.customRoles || []).some(
+        (r) => String(r.roleId || '') === role.slice('custom:'.length)
+      );
+      if (!customExists) return;
+      state.fb.viewAsRole = role as unknown as UserRole;
+      state.fb.adminModalOpen = false;
+      state.tab = 'dashboard';
       try {
         localStorage.setItem(
           'abhyasos.viewAsPerspective.v1',
-          JSON.stringify({ id: perspectiveId, role: state.fb.viewAsRole, track: null, at: Date.now() })
+          JSON.stringify({ id: role, role, track: null, at: Date.now() })
         );
         localStorage.removeItem('abhyasos.viewAsTrack.v1');
-        localStorage.setItem('abhyasos_view_as_role_v1', perspectiveId);
+        localStorage.setItem('abhyasos_view_as_role_v1', role);
       } catch {
         // storage unavailable — perspective still applies for this session
       }
       renderApp();
+      return;
+    }
+    if (!role || !['admin', 'mentor', 'topper', 'student', 'tester', 'tutor'].includes(role)) return;
+    state.fb.viewAsRole = role === 'admin' ? null : role;
+    if (role !== 'admin') {
+      state.fb.adminModalOpen = false;
+    }
+    if (role !== 'student' && role !== 'topper') {
+      state.tab = 'dashboard';
+    }
+    const perspectiveId =
+      role === 'student'
+        ? 'free-student'
+        : role === 'topper'
+          ? 'verified-student'
+          : role;
+    try {
+      localStorage.setItem(
+        'abhyasos.viewAsPerspective.v1',
+        JSON.stringify({ id: perspectiveId, role: state.fb.viewAsRole, track: null, at: Date.now() })
+      );
+      localStorage.removeItem('abhyasos.viewAsTrack.v1');
+      localStorage.setItem('abhyasos_view_as_role_v1', perspectiveId);
+    } catch {
+      // storage unavailable — perspective still applies for this session
+    }
+    renderApp();
+  };
+  document.querySelectorAll<HTMLButtonElement>('[data-set-view-as-role]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      applyViewAsRoleSelection(btn.dataset.setViewAsRole as UserRole);
     });
+  });
+  const selAdminViewAsRole = document.getElementById('selAdminViewAsRole') as HTMLSelectElement | null;
+  selAdminViewAsRole?.addEventListener('change', () => {
+    applyViewAsRoleSelection(selAdminViewAsRole.value as UserRole);
   });
   document.getElementById('btnExitViewAsRole')?.addEventListener('click', () => {
     if (state.fb.profile?.role !== 'admin' && state.fb.profile?.role !== 'tester') return;
@@ -21934,6 +22019,9 @@ function bindFirebaseCloudEvents(): void {
   document.getElementById('btnAdminApplyFilters')?.addEventListener('click', () => {
     state.fb.adminCursorStack = [null];
     void loadAdminUsersPageAt(0);
+  });
+  document.getElementById('btnAdminRetryUsers')?.addEventListener('click', () => {
+    void loadAdminUsersPageAt(state.fb.adminPageIndex || 0);
   });
   document.getElementById('btnGenUninstallApproval')?.addEventListener('click', async () => {
     const out = document.getElementById('adminApprovalOut');
@@ -24218,7 +24306,25 @@ function renderTargetSetupModalHtml(): string {
 }
 
 function isAuthGateRequired(): boolean {
-  return state.fb.authReady && !state.fb.profile && !state.guestPreview;
+  return state.fb.authReady && !state.fb.profile && !state.fb.authProfileFetchFailed && !state.guestPreview;
+}
+
+function renderAuthProfileRetryHtml(): string {
+  return `
+    <div class="auth-gate no-print">
+      <div class="auth-gate-card" style="margin:auto;">
+        <div class="auth-gate-card-head">
+          ${renderAbhyasOsLogoHtml({ size: 40, showWordmark: true, showTagline: false })}
+          <h2 class="auth-gate-card-title">${ui('Session Active — Syncing Profile', 'सत्र सक्रिय है — प्रोफ़ाइल सिंक हो रही है')}</h2>
+          <p class="auth-gate-sub">${ui('You are signed in, but Firestore took too long to load your profile. Tap Retry without signing out.', 'आप साइन इन हैं, लेकिन Firestore से प्रोफ़ाइल लोड नहीं हो सकी। बिना साइन-आउट किए पुनः प्रयास करें।')}</p>
+        </div>
+        ${state.fb.authError ? `<div class="fb-inline-err">${esc(state.fb.authError)}</div>` : ''}
+        <button type="button" class="btn btn-primary" id="btnRetryAuthProfile" style="width:100%;min-height:44px;font-weight:800;">🔄 ${ui('Retry Loading Profile', 'प्रोफ़ाइल पुनः लोड करें')}</button>
+        <button type="button" class="auth-gate-guest-btn" id="btnRetryAuthGuest">📖 ${ui('Browse Offline Notes Meanwhile', 'तब तक ऑफ़लाइन नोट्स देखें')}</button>
+        <button type="button" class="auth-gate-link" id="btnRetryAuthSignOut">${ui('Sign Out & Switch Account', 'साइन आउट करें')}</button>
+      </div>
+    </div>
+  `;
 }
 
 function renderAuthCheckingSplashHtml(): string {
@@ -24347,7 +24453,7 @@ function renderAuthGateHtml(): string {
                    </div>`
                 : ''
             }
-            <div id="gateAuthStatus" class="fb-cell-sub" role="status" style="text-align:center;"></div>
+            <div id="gateAuthStatus" class="fb-cell-sub${state.fb.authError ? ' is-error' : ''}" role="status" style="text-align:center;">${esc(state.fb.authError || '')}</div>
             <button type="button" class="auth-gate-guest-btn" id="btnGateGuestBrowse">📖 ${ui('Browse Free Notes as Guest', 'गेस्ट के रूप में फ्री नोट्स देखें')}</button>
             <p class="fb-cell-sub" style="text-align:center;margin:4px 0 0;font-size:11.5px;line-height:1.45;">
               ${ui(
@@ -25175,6 +25281,31 @@ function renderApp(): void {
   if (isAuthGateRequired()) {
     root.innerHTML = renderAuthGateHtml();
     bindAuthGateEvents();
+    return;
+  }
+
+  if (state.fb.authReady && !state.fb.profile && state.fb.authProfileFetchFailed && state.fb.signedInUid && !state.guestPreview) {
+    root.innerHTML = renderAuthProfileRetryHtml();
+    document.getElementById('btnRetryAuthProfile')?.addEventListener('click', () => {
+      state.fb.authProfileFetchFailed = false;
+      state.fb.authError = '';
+      state.fb.authReady = false;
+      if (unsubMasterAuthHandle) {
+        unsubMasterAuthHandle();
+        unsubMasterAuthHandle = null;
+      }
+      renderApp();
+      startMasterFirebaseAuthListener();
+    });
+    document.getElementById('btnRetryAuthGuest')?.addEventListener('click', () => {
+      state.guestPreview = true;
+      state.tab = 'notes';
+      renderApp();
+    });
+    document.getElementById('btnRetryAuthSignOut')?.addEventListener('click', () => {
+      state.fb.authProfileFetchFailed = false;
+      void handleGoogleMasterSignOut();
+    });
     return;
   }
 
@@ -26551,10 +26682,12 @@ function bindEvents(): void {
     btn.addEventListener('click', () => {
       const nextClass = normalizeClassLevel(btn.dataset.profileClass);
       state.profileDraft.classLevel = nextClass;
+      // Remap the CURRENT selection to the new class (keeps extra subjects like
+      // Social Science/Sanskrit) instead of resetting to the stream list.
       state.profileDraft.enabledSubjects = resolveSubjectsForStream({
         classLevel: nextClass,
         board: state.profileDraft.board,
-        stream: normalizeProfileStream(state.profileDraft.stream),
+        stream: 'custom',
         activeLanguage: state.profileDraft.activeLanguageSubject,
         customSubjects: state.profileDraft.enabledSubjects,
       });
@@ -26606,6 +26739,7 @@ function bindEvents(): void {
     state.settings.classLevel = normCls;
     state.settings.board = normBrd;
     state.settings.board11 = normBrd === 'BSEB' ? 'BSEB' : 'CBSE';
+    state.settings.board12 = normBrd === 'CBSE' ? 'CBSE' : 'BSEB';
     state.settings.goalCategory = normGoal;
     state.settings.stream = normStream;
     state.settings.targetTrackId = d.targetTrackId || state.activeTrackId;
@@ -26626,8 +26760,9 @@ function bindEvents(): void {
       pacePreset: snappedQ >= 40 ? 'topper' : snappedQ <= 15 ? 'sprint' : 'standard',
     };
     saveDailyTargetPlan(state.targetPlan);
-    if (!enabled.includes(state.activeSubjectId) || subjectClassLevelOf(state.activeSubjectId) !== state.settings.classLevel || (state.settings.classLevel === '11' && subjectBoardOf11(state.activeSubjectId) !== state.settings.board11)) {
-      state.activeSubjectId = enabled[0] || 'biology';
+    if (!isSubjectEnabled(state.activeSubjectId)) {
+      const firstVisible = getVisibleSubjects()[0]?.id;
+      state.activeSubjectId = firstVisible || enabled[0] || 'biology';
       state.qrSubjectId = state.activeSubjectId;
       state.boardSubId = state.activeSubjectId;
       state.builderSubjectId = state.activeSubjectId;
@@ -32641,6 +32776,7 @@ function bindEvents(): void {
     state.settings.classLevel = normCls;
     state.settings.board = normBrd;
     state.settings.board11 = normBrd === 'BSEB' ? 'BSEB' : 'CBSE';
+    state.settings.board12 = normBrd === 'CBSE' ? 'CBSE' : 'BSEB';
     state.settings.goalCategory = normGoal;
     state.settings.stream = normStream;
     state.settings.targetTrackId = d.targetTrackId || state.activeTrackId;

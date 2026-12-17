@@ -280,7 +280,7 @@ export function clearPendingNativeCrashOnDevice(): void {
 
 export function installGlobalCrashCapture(params: {
   getActiveScreen: () => string;
-  onCrashCaptured: (draft: CapturedCrashDraft) => void;
+  onCrashCaptured: (_draft: CapturedCrashDraft) => void;
 }): void {
   if (typeof window === 'undefined' || captureInstalled) return;
   captureInstalled = true;

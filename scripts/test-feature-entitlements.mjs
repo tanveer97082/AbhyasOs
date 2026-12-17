@@ -12,7 +12,7 @@ const out = esbuild.buildSync({
 });
 const code = out.outputFiles[0].text;
 const modUrl = `data:text/javascript;base64,${Buffer.from(code, 'utf8').toString('base64')}`;
-const { resolveFeatureAccess, sanitizeFeatureGrantsMap } = await import(modUrl);
+const { resolveFeatureAccess, sanitizeFeatureGrantsMap, resolveAllowedThemes, KNOWN_THEME_IDS } = await import(modUrl);
 
 const scope = {
   classLevel: 'class_12',
@@ -118,4 +118,57 @@ assert.ok(sanitized.ai_tutor && sanitized.ai_tutor.note.length === 120);
 assert.equal(sanitized.bogus_feat, undefined);
 assert.equal(sanitized.notes_reader, undefined);
 
-console.log('[test-feature-entitlements] PASS (7/7 resolution & sanitizer checks)');
+// 8. Theme allowlist: empty/absent => all known themes
+const themeDefault = resolveAllowedThemes({
+  grants: {},
+  profileScope: scope,
+  controls,
+  role: 'student',
+});
+assert.equal(themeDefault.pickerAllowed, true);
+assert.deepEqual(themeDefault.allowedThemes, KNOWN_THEME_IDS);
+assert.equal(themeDefault.defaultTheme, 'abhyas-dark');
+
+// 9. Theme allowlist: global vs scope override (scope wins) & invalid IDs filtered
+const themeControls = {
+  ...controls,
+  allowedThemes: ['abhyas-dark', 'bogus-theme', 'sepia'],
+  scopes: {
+    ...controls.scopes,
+    class_12: {
+      ...controls.scopes.class_12,
+      allowedThemes: ['editorial', 'invalid-id'],
+    },
+  },
+};
+const themeScopeRes = resolveAllowedThemes({
+  grants: {},
+  profileScope: scope,
+  controls: themeControls,
+  role: 'student',
+});
+assert.equal(themeScopeRes.pickerAllowed, true);
+assert.deepEqual(themeScopeRes.allowedThemes, ['editorial']);
+assert.equal(themeScopeRes.defaultTheme, 'editorial');
+
+// 10. Theme allowlist: grant theme_picker=false hides picker
+const themeDenied = resolveAllowedThemes({
+  grants: { theme_picker: { featureId: 'theme_picker', enabled: false } },
+  profileScope: scope,
+  controls: themeControls,
+  role: 'student',
+});
+assert.equal(themeDenied.pickerAllowed, false);
+assert.deepEqual(themeDenied.allowedThemes, []);
+
+// 11. Theme allowlist: all invalid IDs clamp to ['abhyas-dark']
+const themeClamp = resolveAllowedThemes({
+  grants: {},
+  profileScope: { classLevel: 'class_9', board: 'cbse', goalCategory: 'board', isUnder10: false },
+  controls: { ...controls, allowedThemes: ['invalid-1', 'invalid-2'] },
+  role: 'student',
+});
+assert.equal(themeClamp.pickerAllowed, true);
+assert.deepEqual(themeClamp.allowedThemes, ['abhyas-dark']);
+
+console.log('[test-feature-entitlements] PASS (11/11 resolution, sanitizer & theme allowlist checks)');

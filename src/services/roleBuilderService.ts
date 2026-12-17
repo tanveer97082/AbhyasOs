@@ -167,7 +167,7 @@ export async function listCustomRoles(): Promise<CustomRoleDoc[]> {
 }
 
 export function listenCustomRoles(
-  callback: (roles: CustomRoleDoc[]) => void
+  callback: (_roles: CustomRoleDoc[]) => void
 ): () => void {
   if (!masterDb || !masterAuth?.currentUser) {
     callback([]);
@@ -319,7 +319,7 @@ export async function loadViewAsPolicy(): Promise<ViewAsPolicy> {
 }
 
 export function listenViewAsPolicy(
-  callback: (policy: ViewAsPolicy) => void
+  callback: (_policy: ViewAsPolicy) => void
 ): () => void {
   if (!masterDb) {
     callback({ ...DEFAULT_VIEW_AS_POLICY });

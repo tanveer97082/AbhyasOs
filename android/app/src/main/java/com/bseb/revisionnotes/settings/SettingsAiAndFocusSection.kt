@@ -39,6 +39,16 @@ import java.util.TimeZone
 
 internal fun SettingsActivity.setupOfflineAiModelCard() {
     val hostActivity = this
+    val aiTutorAllowed = AppPreferences.isFeatureEnabledCached(this, "ai_tutor")
+    val aiModelDlAllowed = AppPreferences.isFeatureEnabledCached(this, "ai_model_download")
+    val focusAllowed = AppPreferences.isFeatureEnabledCached(this, "focus_shield")
+    binding.cardOfflineAiModel.root.visibility = if (aiTutorAllowed || aiModelDlAllowed) View.VISIBLE else View.GONE
+    binding.cardOfflineAiModel.switchFloatingAiBubble.visibility = if (aiTutorAllowed) View.VISIBLE else View.GONE
+    binding.cardOfflineAiModel.btnLaunchFloatingTutor.visibility = if (aiTutorAllowed) View.VISIBLE else View.GONE
+    binding.cardOfflineAiModel.aiTierToggleGroup.visibility = if (aiModelDlAllowed) View.VISIBLE else View.GONE
+    binding.cardOfflineAiModel.btnDownloadAiModel.visibility = if (aiModelDlAllowed) View.VISIBLE else View.GONE
+    binding.cardOfflineAiModel.btnRemoveAiModel.visibility = if (aiModelDlAllowed) View.VISIBLE else View.GONE
+    binding.cardFocusShield.root.visibility = if (focusAllowed) View.VISIBLE else View.GONE
     syncFloatingAiSwitchUi()
     syncAiTierToggleUi()
     refreshOfflineAiModelUi()

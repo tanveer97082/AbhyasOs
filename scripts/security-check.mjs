@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 import fs from 'node:fs';
 import path from 'node:path';
+import { execFileSync } from 'node:child_process';
 
 const ROOT = process.cwd();
 const failures = [];
@@ -168,9 +169,49 @@ function checkAndroidAndWebCode() {
   }
 }
 
+function checkTrackedSecrets() {
+  let trackedRaw = '';
+  try {
+    trackedRaw = execFileSync('git', ['ls-files'], { cwd: ROOT, encoding: 'utf8' });
+  } catch {
+    warnings.push('git ls-files unavailable; skipped tracked-file secret scan');
+    return;
+  }
+  const binaryExts = new Set([
+    '.png', '.jpg', '.jpeg', '.webp', '.gif', '.ico', '.pdf', '.ttf', '.woff', '.woff2',
+    '.jar', '.so', '.aar', '.keystore', '.jks', '.apk', '.zip', '.tflite', '.bin', '.mp3', '.mp4',
+  ]);
+  const selfFiles = new Set(['.gitleaks.toml', 'scripts/security-check.mjs']);
+  const secretRules = [
+    { name: 'GitHub PAT', re: /\b(?:ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,})\b/ },
+    { name: 'AWS Access Key', re: /\bAKIA[0-9A-Z]{16}\b/ },
+    { name: 'Google API Key', re: /\bAIza[0-9A-Za-z_-]{35}\b/, allowPathRe: /firebase-applet-config\.json$/ },
+    { name: 'Private Key Block', re: /-----BEGIN (?:RSA |EC |DSA |OPENSSH )?PRIVATE KEY-----/ },
+    { name: 'GitLab PAT', re: /\bglpat-[A-Za-z0-9_-]{20,}\b/ },
+    { name: 'Slack Token', re: /\bxox[baprs]-[A-Za-z0-9-]{10,}\b/ },
+    { name: 'OpenAI/Bearer Key', re: /\bsk-[A-Za-z0-9]{24,}\b/ },
+  ];
+  const tracked = trackedRaw.split(/\r?\n/).filter(Boolean);
+  for (const rel of tracked) {
+    if (selfFiles.has(rel)) continue;
+    const ext = path.extname(rel).toLowerCase();
+    if (binaryExts.has(ext)) continue;
+    const full = path.join(ROOT, rel);
+    if (!fs.existsSync(full)) continue;
+    const content = fs.readFileSync(full, 'utf8');
+    for (const rule of secretRules) {
+      if (rule.allowPathRe && rule.allowPathRe.test(rel)) continue;
+      if (rule.re.test(content)) {
+        failures.push(`${rel}: ${rule.name} secret pattern matched (gitleaks-equivalent scan)`);
+      }
+    }
+  }
+}
+
 checkManifestAndXml();
 checkGradleAndCi();
 checkAndroidAndWebCode();
+checkTrackedSecrets();
 
 if (warnings.length > 0) {
   console.warn('[security-check] WARNINGS:');

@@ -73,7 +73,6 @@ export async function loadFeatureGrants(uid: string): Promise<FeatureGrantMap> {
   if (!cleanUid) return {};
   const cached = getCachedFeatureGrants(cleanUid);
   if (!masterDb || !masterAuth?.currentUser) return cached;
-  const colPath = `users/${cleanUid}/feature_grants`;
   try {
     const snap = await getDocs(collection(masterDb, 'users', cleanUid, 'feature_grants'));
     const next: FeatureGrantMap = {};

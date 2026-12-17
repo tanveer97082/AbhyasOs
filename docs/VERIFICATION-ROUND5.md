@@ -174,3 +174,63 @@ Run these on a desktop/CI machine with JDK 21+, Android SDK 35, Playwright brows
   - Confirm GitHub Actions secrets `OTA_MANIFEST_PRIVATE_KEY` and `OTA_MANIFEST_PUBLIC_KEY` are set and OTA private-key backup location is secured.
   - Confirm Cloudflare Worker secrets (`META_WHATSAPP_TOKEN`, `META_WHATSAPP_PHONE_ID`) + `npx wrangler deploy` from desktop.
 
+---
+
+## Round-16 Addendum — Complete Feature Registry, Theme Allowlist & Cross-Shell Enforcement (2026-12-17)
+
+- **Catalog additions (21 total IDs)**: Added `theme_picker`, `quick_pdf_export`, `ebook_download`, `ocr_tools`, `ai_model_download` to `APP_FEATURES_CATALOG` (`src/utils/profileBuilderShared.ts`) and `isValidFeatureId` (`firestore.rules`). Parity verified by `verifyFeatureCatalogRulesParity()` in `scripts/sync-and-manifest.mjs`.
+- **Theme allowlist (`allowedThemes`)**: Added `allowedThemes?: string[]` (global + per-scope) to `FeatureControlsConfig`, `resolveAllowedThemes()` (`src/utils/featureEntitlementsShared.ts`), `isValidAllowedThemesList` (`firestore.rules`), and Admin UI multi-select + `"Themes: all allowed"` reset + `theme_allowlist` audit log across Web, Portal, and Native Owner Panel.
+- **Firestore Rules Deploy**: `node /data/user/0/ai.antigem/files/usr/bin/firebase deploy --only firestore:rules --project gen-lang-client-03527469-7aaf8` -> **Deploy complete!**.
+- **Unit Tests**: `node scripts/test-feature-entitlements.mjs` -> **PASS (11/11 resolution, sanitizer & theme allowlist checks)**.
+- **Syntax Checks**: `node --check firestore.rules.emulator.test.mjs` -> exit 0; `node --check tests/e2e-glitch-scan.spec.mjs` -> exit 0.
+- **Local `npm run verify` (with OTA signing keys)**: **ALL 9 LOCAL GATES PASSED** (`tsc` 0 errors, `eslint src` 0 errors, `build-portal` `1722.8 KB IIFE`, `vite build` `index 1,569.52 kB | gzip: 437.69 kB`, `sync --check` `shared-renderer=131 (0 drift)` & `BRIDGE AUDIT total=176 | called-from-JS=176 | alive-native-only=0 | truly-dead=0`, `test:portal` `5/5`, `security:check`, `test-math-sanitizer` `28/28`, `test-whatsapp-worker` `4/4`).
+- **NOT-RUN in Termux (run on Desktop/CI)**:
+  - `firebase emulators:exec --only firestore --project demo-abhyasos "npm test"` (blocked: Termux `openjdk 17.0.21.1` vs JDK 21+ required by `firebase-tools`)
+  - `npx playwright install --with-deps chromium && npm run test:e2e` (blocked: Chromium unsupported in Termux)
+  - `cd android && ./gradlew testDebugUnitTest lintRelease assembleRelease` (blocked: no Android SDK in Termux)
+
+---
+
+## Round-17 Addendum — Kotlin Compile/Lint Fixes, Alt-Text Audit & Execution Proofs (2026-12-17)
+
+### P0. Kotlin Compile Fixes & Sibling Audit
+- **Verified fixes**:
+  - `AdminPanelManager.kt`: `import java.util.Locale` (`L15`, used at `L982`), `GoogleSignInManager.currentUser(context)?.email` (`L699, L1072`, 0 `getGoogleEmail` hits), `GoogleSignInManager.ensureFreshIdToken(context)` (`L84, L693, L722, L743, L1067`, 0 `getFreshIdToken` hits).
+  - `SettingsBackupAndUpdatesSection.kt`: `AppPreferences.getStudyMedium(...) == StudyMedium.ENGLISH` (`L385, L436, L561, L630`).
+- **Additional compile & lint bugs caught and fixed**:
+  - `AdminPanelManager.kt:602,623`: `upsertDoc` destructured `val (_, token)` instead of `val (adminUid, token)`, causing `Unresolved reference 'adminUid'` at `L623`. Fixed destructuring to `val (adminUid, token) = requireAdminToken(context)`.
+  - `AdminPanelManager.kt:1069,1116,1151,1187`: 4 `[NewApi]` lint errors from `java.time.Instant.now().toString()` (API 26 vs `minSdk` 24). Replaced with API-24-compatible `nowIso8601Utc()` (`SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss.SSS'Z'", Locale.US)` in `UTC`).
+- **Sibling grep patterns (all clean)**:
+  - `rg -n "getGoogleEmail|getFreshIdToken|ensureFreshIdToken|\.lowercase\(Locale" android/app/src/main/java/` -> 0 hits for `getGoogleEmail`/`getFreshIdToken`; all `ensureFreshIdToken` calls inside `suspend`/`withContext`/`runBlocking`; all `.lowercase(Locale.*)` files import `java.util.Locale`.
+  - `rg -n "getStudyMedium" android/app/src/main/java/` and `rg -n 'getStudyMedium.*==\s*"|==\s*"(en|hi)"' android/app/src/main/java/` -> 0 string comparisons on `getStudyMedium` (only `MainActivityEbooksAndPdf.kt:965` compares regex group `med == "en"`).
+  - `AppPreferences.(get|save)[A-Za-z0-9_]+` AST/regex check -> 77 definitions in `AppPreferences.kt` + `prefs/*.kt`, 0 missing calls.
+
+### P1. Accessibility `alt=` Audit
+- `src/utils/mathSanitizer.ts:208-209`: `alt` already allowed in `NOTES_TAG_ATTRS.img` and `NOTES_TAG_ATTRS.image`.
+- `alt=` counts (before -> after, unchanged because all existing `<img>` tags already had `alt=`):
+  - `src/main.ts`: 3/3 (`L2788`, `L11026`, `L11489`)
+  - `src/utils/pdfViewerShared.ts`: 1/1 (`L299-304`)
+  - `src/utils/examPackUiShared.ts`: 0/0 (no `<img>` tags)
+  - `src/portal/portalRuntime.js`: 2/2 (`L18141`, `L18285`)
+  - `public/notes_data/**/*.json`: 60/60 `<img>` tags have `alt=` (`noAlt: 0`)
+
+### P2. Execution Proof Attempts & Receipts
+- **Local `npm run verify` (with OTA signing keys)**: **9/9 PASSED** (`tsc` 0 errors, `eslint src` 0 errors, `build-portal` `1722.8 KB IIFE`, `vite build` `index 1,569.52 kB | gzip: 437.69 kB`, `sync --check` `shared-renderer=131 (0 drift)` & `BRIDGE AUDIT total=176 | called-from-JS=176 | alive-native-only=0 | truly-dead=0`, `test:portal` `5/5`, `security:check`, `test-math-sanitizer` `28/28`, `test-whatsapp-worker` `4/4`).
+- **Android Gradle (`cd android && ./gradlew lintRelease assembleRelease --console=plain`)**: **BUILD SUCCESSFUL in 13m 31s** (exit 0; `compileReleaseKotlin`, `lintAnalyzeRelease`, `minifyReleaseWithR8`, `lintRelease`, `packageRelease`, `assembleRelease` all passed).
+- **Android Unit Tests (`cd android && ./gradlew testDebugUnitTest --console=plain`)**: `compileDebugUnitTestKotlin` PASSED; runtime **BLOCKED** in Termux/aarch64 (`9 tests completed, 9 failed`: `java.lang.UnsatisfiedLinkError at ClassLoader.java:2434` / `AssertionError at DefaultNativeRuntimeLoader.java:159` — Robolectric native runtime lacks aarch64/Termux binary).
+- **Firestore Emulator (`firebase emulators:exec --only firestore --project demo-abhyasos "npm test"`)**: **BLOCKED** in Termux (`openjdk version "17.0.21.1"`, `Error: firebase-tools no longer supports Java version before 21. Please install a JDK at version 25 or above to get a compatible runtime.`).
+- **Playwright E2E (`npx playwright install --with-deps chromium && npm run test:e2e`)**: **BLOCKED** in Termux (`Error: Unsupported platform: android` at `playwright-core/.../computeDefaultCacheDirectory`).
+- **Firestore Rules Deploy**: No `firestore.rules` changes in Round 17 (already deployed 2026-12-17 in Round 16).
+
+### P3. Staging & Final Owner Checklist
+- **Staged files**: All tracked modified files staged via `git add -u` (`git diff --name-only` is empty; `0` commits made; `docs/HANDOFF-*.md` left untracked).
+- **Suggested commit split**:
+  1. `feat(rules,tests): add 21-feature registry, allowedThemes validation, and emulator/e2e coverage` (`firestore.rules`, `firestore.rules.emulator.test.mjs`, `scripts/test-feature-entitlements.mjs`, `tests/e2e-glitch-scan.spec.mjs`)
+  2. `feat(web,portal,android): enforce 21 features, allowedThemes allowlist, and fix Android compile/lint` (`src/*`, `portal/*`, `android/*`, `ota_manifest.json`, `public/ota_manifest.json`, `docs/VERIFICATION-ROUND5.md`)
+- **Owner Final Checklist**:
+  1. Review staged diff, commit in 1–2 commits, and `git push` to `main` → verify `.github/workflows/build-apk.yml` (Firestore emulator, Playwright E2E, Gradle `testDebugUnitTest lintRelease assembleRelease`).
+  2. Confirm GitHub Actions secrets `OTA_MANIFEST_PRIVATE_KEY` and `OTA_MANIFEST_PUBLIC_KEY` are set, and OTA private-key backup outside repo (`$TMPDIR/ota_manifest_private.pem`) is safely archived.
+  3. Confirm Cloudflare Worker secrets (`META_WHATSAPP_TOKEN`, `META_WHATSAPP_PHONE_ID`) + `cd cloudflare-worker && npx wrangler deploy` from desktop.
+  4. `firestore.rules` already deployed to `gen-lang-client-03527469-7aaf8` (2026-12-17).
+
+

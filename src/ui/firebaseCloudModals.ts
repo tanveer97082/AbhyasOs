@@ -17,6 +17,7 @@ import { getWhatsAppCloudApiConfig } from '../services/otpVerificationService';
 import { STUDIO_COLLECTIONS } from '../services/firebaseStudioService';
 import firestoreRulesText from '../../firestore.rules?raw';
 import { renderAbhyasOsLogoHtml } from './abhyasBrand';
+import { THEME_PRESETS } from '../utils/themeRegistry';
 import {
   roleBadgeMeta,
   type FirebaseUiContext,
@@ -1001,6 +1002,13 @@ function renderAdminFeaturesPanelHtml(ctx: FirebaseUiContext): string {
     })
     .filter(Boolean);
 
+  const globalAllowed = Array.isArray(cfg.allowedThemes) ? cfg.allowedThemes : [];
+  const scopeAllowed = Array.isArray(scopeFlags.allowedThemes) ? scopeFlags.allowedThemes : [];
+  const themeMetaList = [
+    ...THEME_PRESETS.map((tp) => ({ id: tp.id, label: `${tp.icon} ${ctx.isEn ? tp.labelEn : tp.labelHi}` })),
+    { id: 'system', label: `🌓 ${t(ctx.isEn, 'System Auto', 'सिस्टम ऑटो')}` },
+  ];
+
   return `
     <div class="fb-modal-body">
       <div class="fb-inline-ok" style="margin-bottom:8px;">
@@ -1050,6 +1058,27 @@ function renderAdminFeaturesPanelHtml(ctx: FirebaseUiContext): string {
             </label>
           `;
         }).join('')}
+      </div>
+
+      <div class="fb-crash-card" style="padding:10px;margin-bottom:10px;">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
+          <strong style="font-size:12px;">🎨 ${escHtml(t(ctx.isEn, 'Allowed Themes (empty = all allowed)', 'अनुमत थीम (खाली = सभी अनुमत)'))}</strong>
+          <button type="button" class="btn btn-sm" id="btnResetAllowedThemes">↺ ${escHtml(t(ctx.isEn, 'Themes: all allowed', 'थीम: सभी अनुमत'))}</button>
+        </div>
+        <div style="font-size:11px;color:var(--muted);margin-bottom:6px;">${escHtml(t(ctx.isEn, 'Global Allowlist:', 'ग्लोबल अनुमति सूची:'))} ${globalAllowed.length === 0 ? escHtml(t(ctx.isEn, 'All themes', 'सभी थीम')) : escHtml(globalAllowed.join(', '))}</div>
+        <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px;">
+          ${themeMetaList.map((tm) => {
+            const checked = globalAllowed.length === 0 || globalAllowed.includes(tm.id);
+            return `<label style="display:inline-flex;align-items:center;gap:4px;font-size:11px;padding:4px 8px;border:1px solid var(--border);border-radius:8px;cursor:pointer;"><input type="checkbox" data-global-theme-allow="${escHtml(tm.id)}" ${checked ? 'checked' : ''} />${escHtml(tm.label)}</label>`;
+          }).join('')}
+        </div>
+        <div style="font-size:11px;color:var(--muted);margin-bottom:6px;">${escHtml(t(ctx.isEn, `Scope Override (${activeScopeMeta.labelEn}):`, `स्कोप ओवरराइड (${activeScopeMeta.labelHi}):`))} ${scopeAllowed.length === 0 ? escHtml(t(ctx.isEn, 'Inherits Global', 'ग्लोबल के अनुसार')) : escHtml(scopeAllowed.join(', '))}</div>
+        <div style="display:flex;flex-wrap:wrap;gap:6px;">
+          ${themeMetaList.map((tm) => {
+            const checked = scopeAllowed.includes(tm.id);
+            return `<label style="display:inline-flex;align-items:center;gap:4px;font-size:11px;padding:4px 8px;border:1px solid var(--border);border-radius:8px;cursor:pointer;"><input type="checkbox" data-scope-theme-allow="${escHtml(tm.id)}" ${checked ? 'checked' : ''} />${escHtml(tm.label)}</label>`;
+          }).join('')}
+        </div>
       </div>
 
       <div class="fb-admin-module-grid" style="margin-bottom:10px;">

@@ -433,7 +433,7 @@ internal fun SettingsActivity.runGoogleAuthToggle() {
                 refreshGoogleAuthUi()
                 Toast.makeText(hostActivity, "Signed out of Google", Toast.LENGTH_SHORT).show()
             } else {
-                val isEn = AppPreferences.getStudyMedium(hostActivity) == "en"
+                val isEn = AppPreferences.getStudyMedium(hostActivity) == StudyMedium.ENGLISH
                 if (!GoogleSignInManager.confirmGuardianConsent(hostActivity, isEn)) {
                     return@launch
                 }

@@ -47,10 +47,15 @@ internal fun SettingsActivity.accentLabel(hex: String, isEn: Boolean): String {
 
 
 internal fun SettingsActivity.setupAppearanceCard() {
+    val themeAllowed = AppPreferences.isFeatureEnabledCached(this, "theme_picker")
+    binding.cardAppearance.btnSelectTheme.visibility = if (themeAllowed) android.view.View.VISIBLE else android.view.View.GONE
+    binding.cardAppearance.btnSelectAccent.visibility = if (themeAllowed) android.view.View.VISIBLE else android.view.View.GONE
     binding.cardAppearance.btnSelectTheme.setOnClickListener {
+        if (!AppPreferences.isFeatureEnabledCached(this, "theme_picker")) return@setOnClickListener
         runUiSafely("Choose theme") { showThemePickerDialog() }
     }
     binding.cardAppearance.btnSelectAccent.setOnClickListener {
+        if (!AppPreferences.isFeatureEnabledCached(this, "theme_picker")) return@setOnClickListener
         runUiSafely("Choose accent color") { showAccentPickerDialog() }
     }
 
@@ -88,7 +93,9 @@ internal fun SettingsActivity.syncScaleToggleUi() {
 
 internal fun SettingsActivity.showThemePickerDialog() {
     val isEn = AppPreferences.getStudyMedium(this) == StudyMedium.ENGLISH
-    val modes = listOf(
+    val allowed = AppPreferences.getAllowedThemesCached(this)
+    if (allowed.isEmpty()) return
+    val allModes = listOf(
         AppThemeMode.EDITORIAL,
         AppThemeMode.LIGHT,
         AppThemeMode.SEPIA,
@@ -98,6 +105,7 @@ internal fun SettingsActivity.showThemePickerDialog() {
         AppThemeMode.EYE_SHIELD,
         AppThemeMode.SYSTEM
     )
+    val modes = allModes.filter { it in allowed }.ifEmpty { listOf(AppThemeMode.AMOLED_DARK) }
     val labels = modes.map { themeLabel(it, isEn) }.toTypedArray()
     val currentIdx = modes.indexOf(AppPreferences.getThemeMode(this)).coerceAtLeast(0)
     MaterialAlertDialogBuilder(this)

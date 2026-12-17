@@ -109,7 +109,7 @@ export async function loadAuthSettings(): Promise<AuthSettings> {
  * Returns the unsubscribe function.
  */
 export function listenAuthSettings(
-  callback: (settings: AuthSettings) => void
+  callback: (_settings: AuthSettings) => void
 ): () => void {
   const cached = readCachedAuthSettings();
   callback(cached ?? { ...DEFAULT_AUTH_SETTINGS });

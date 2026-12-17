@@ -311,7 +311,9 @@ internal fun SettingsActivity.showNativeFeatureControlsDialog() {
     val features = listOf(
         "notes_reader" to "Notes Reader & NCERT",
         "ebooks_pdf" to "Official E-Books & PDF",
+        "ebook_download" to "E-Book Offline Download",
         "print_export" to "A4 Print / PDF Export",
+        "quick_pdf_export" to "Quick Reader PDF Download",
         "revision_flashcards" to "Quick Revision & Flashcards",
         "diagram_lab" to "Interactive Diagram Lab",
         "formula_sheet" to "Formula Pocket Sheet",
@@ -320,12 +322,16 @@ internal fun SettingsActivity.showNativeFeatureControlsDialog() {
         "live_mega_test" to "Live Mega Tests",
         "exam_packs" to "Competition / Under-10 Exam Packs",
         "ai_tutor" to "Floating & Offline AI Tutor",
+        "ai_model_download" to "Offline AI Model Download",
+        "ocr_tools" to "Camera / Gallery / Crop OCR",
         "official_notices" to "Official Notices Auto-Fetch",
         "leaderboard" to "District & All-India Leaderboard",
         "focus_shield" to "Focus Shield & Reels Blocker",
         "voice_tts" to "Read Aloud TTS",
-        "bookmarks_notes" to "Bookmarks & Snap Cards"
+        "bookmarks_notes" to "Bookmarks & Snap Cards",
+        "theme_picker" to "Theme & Accent Picker"
     )
+    val themeIds = listOf("system", "abhyas-dark", "abhyas-light", "editorial", "sepia", "midnight", "cyber", "eye-shield")
     val rawCfg = AppPreferences.getFeatureControlsJson(this)
     val cfgObj = runCatching { org.json.JSONObject(rawCfg) }.getOrElse { org.json.JSONObject() }
     val scopesObj = cfgObj.optJSONObject("scopes") ?: org.json.JSONObject()
@@ -363,6 +369,40 @@ internal fun SettingsActivity.showNativeFeatureControlsDialog() {
             }
             cbList.addView(cb)
         }
+        val themeHeader = android.widget.TextView(hostActivity).apply {
+            text = "\n🎨 Allowed Themes (Global — empty = all):"
+            textSize = 13f
+            setTypeface(null, android.graphics.Typeface.BOLD)
+        }
+        cbList.addView(themeHeader)
+        val globalArr = cfgObj.optJSONArray("allowedThemes") ?: org.json.JSONArray()
+        val globalSet = mutableSetOf<String>()
+        for (i in 0 until globalArr.length()) globalSet.add(globalArr.optString(i))
+        themeIds.forEach { tid ->
+            val cb = android.widget.CheckBox(hostActivity).apply {
+                text = "Theme: $tid"
+                isChecked = globalSet.isEmpty() || tid in globalSet
+                setOnCheckedChangeListener { _, checked ->
+                    val cur = cfgObj.optJSONArray("allowedThemes") ?: org.json.JSONArray()
+                    val next = mutableSetOf<String>()
+                    if (cur.length() == 0) next.addAll(themeIds) else for (i in 0 until cur.length()) next.add(cur.optString(i))
+                    if (checked) next.add(tid) else next.remove(tid)
+                    if (next.isEmpty()) next.add("abhyas-dark")
+                    val out = org.json.JSONArray()
+                    if (next.size < themeIds.size) themeIds.filter { it in next }.forEach { out.put(it) }
+                    cfgObj.put("allowedThemes", out)
+                }
+            }
+            cbList.addView(cb)
+        }
+        val resetThemesBtn = android.widget.Button(hostActivity).apply {
+            text = "↺ Themes: all allowed"
+            setOnClickListener {
+                cfgObj.put("allowedThemes", org.json.JSONArray())
+                renderChecksFor(scopeId)
+            }
+        }
+        cbList.addView(resetThemesBtn)
     }
 
     spScope.onItemSelectedListener = object : android.widget.AdapterView.OnItemSelectedListener {

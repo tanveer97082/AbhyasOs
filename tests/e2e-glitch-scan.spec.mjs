@@ -513,4 +513,40 @@ test.describe('AbhyasOS Browser Glitch & UI Verification', () => {
     await page.waitForTimeout(2500);
     expect(ch01NetworkCalls).toBe(callsAfterWarm);
   });
+
+  test('feature_controls gates theme_picker, allowedThemes subset, and ai_tutor', async ({ page }) => {
+    await routeEdgeContent(page);
+    await seedCachedStudentProfile(page);
+    await page.addInitScript(() => {
+      localStorage.setItem('abhyasos.featureControls.v1', JSON.stringify({
+        version: 1,
+        allowedThemes: ['abhyas-dark', 'editorial'],
+        scopes: {
+          class_12: {
+            ai_tutor: false,
+          },
+        },
+      }));
+    });
+    await page.goto('/', { waitUntil: 'domcontentloaded' });
+    await page.locator('#btnOpenNavDrawer').waitFor({ state: 'visible', timeout: 15000 });
+    await page.locator('#btnOpenNavDrawer').click();
+    await expect(page.locator('#btnNavDrawerOpenTutor')).toHaveCount(0);
+    await page.locator('#btnNavDrawerSettings').click();
+    await page.locator('[data-toggle-settings-dd="theme"]').click();
+    const themeBtns = page.locator('[data-theme-pill]');
+    await expect(themeBtns).toHaveCount(2);
+
+    // Disable theme_picker completely
+    await page.evaluate(() => {
+      localStorage.setItem('abhyasos.featureControls.v1', JSON.stringify({
+        version: 1,
+        scopes: { class_12: { theme_picker: false, ai_tutor: false } },
+      }));
+    });
+    await page.reload({ waitUntil: 'domcontentloaded' });
+    await page.locator('#btnOpenNavDrawer').click();
+    await page.locator('#btnNavDrawerSettings').click();
+    await expect(page.locator('[data-toggle-settings-dd="theme"]')).toHaveCount(0);
+  });
 });

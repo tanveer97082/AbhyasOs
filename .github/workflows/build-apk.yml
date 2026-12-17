@@ -49,6 +49,7 @@ jobs:
             npm install --no-audit --no-fund
           fi
           npx tsc --noEmit
+          npm run lint
           npx eslint src
           npm run build
           node scripts/sync-and-manifest.mjs --check

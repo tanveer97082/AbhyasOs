@@ -89,7 +89,7 @@ export async function fetchLeaderboardConfig(): Promise<LeaderboardDisplayConfig
 }
 
 export function listenLeaderboardConfig(
-  onUpdate: (cfg: LeaderboardDisplayConfig) => void,
+  onUpdate: (_cfg: LeaderboardDisplayConfig) => void,
 ): Unsubscribe {
   if (!masterDb) {
     onUpdate(loadLocalLeaderboardConfig());

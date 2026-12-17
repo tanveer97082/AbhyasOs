@@ -210,8 +210,8 @@ function readItemTaxonomyIds(item: unknown): { topicId?: string; subTopicId?: st
 
 export function filterItemsByTopicScope<T>(
   items: T[],
-  getText: (item: T) => string,
-  getChapterId: (item: T) => number | undefined,
+  getText: (_item: T) => string,
+  getChapterId: (_item: T) => number | undefined,
   taxonomy: TopicTaxonomyMap | null | undefined,
   subjectId: string,
   selectedTopicIds: Iterable<string>,
@@ -243,8 +243,8 @@ export function filterItemsByTopicScope<T>(
 
 export function prioritizeItemsByTopicScope<T>(
   items: T[],
-  getText: (item: T) => string,
-  getChapterId: (item: T) => number | undefined,
+  getText: (_item: T) => string,
+  getChapterId: (_item: T) => number | undefined,
   taxonomy: TopicTaxonomyMap | null | undefined,
   subjectId: string,
   selectedTopicIds: Iterable<string>,

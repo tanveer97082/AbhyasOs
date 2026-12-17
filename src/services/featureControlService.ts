@@ -11,6 +11,7 @@ import {
   type ScopeFeatureFlags,
   type FeatureControlsConfig,
 } from '../utils/profileBuilderShared';
+import { sanitizeAllowedThemesList } from '../utils/featureEntitlementsShared';
 
 export {
   APP_FEATURES_CATALOG,
@@ -30,7 +31,7 @@ const VALID_SCOPE_SET = new Set<string>(FEATURE_CONTROL_SCOPES.map((s) => s.id))
 
 export function normalizeFeatureControls(raw: unknown): FeatureControlsConfig {
   if (!raw || typeof raw !== 'object') {
-    return { ...DEFAULT_FEATURE_CONTROLS, scopes: {} };
+    return { ...DEFAULT_FEATURE_CONTROLS, allowedThemes: [], scopes: {} };
   }
   const obj = raw as Record<string, unknown>;
   const scopesOut: Record<string, ScopeFeatureFlags> = {};
@@ -39,9 +40,14 @@ export function normalizeFeatureControls(raw: unknown): FeatureControlsConfig {
     if (!VALID_SCOPE_SET.has(scopeId) || !val || typeof val !== 'object') continue;
     const flags: ScopeFeatureFlags = {};
     for (const [featId, enabled] of Object.entries(val as Record<string, unknown>)) {
+      if (featId === 'allowedThemes') continue;
       if (VALID_FEATURE_SET.has(featId) && typeof enabled === 'boolean' && !enabled) {
         flags[featId as AppFeatureId] = false;
       }
+    }
+    const scopeAllowed = sanitizeAllowedThemesList((val as Record<string, unknown>).allowedThemes);
+    if (scopeAllowed.length > 0) {
+      flags.allowedThemes = scopeAllowed;
     }
     if (Object.keys(flags).length > 0) {
       scopesOut[scopeId] = flags;
@@ -54,6 +60,7 @@ export function normalizeFeatureControls(raw: unknown): FeatureControlsConfig {
       String(obj.restrictionMessageEn || '').trim() || DEFAULT_FEATURE_CONTROLS.restrictionMessageEn,
     restrictionMessageHi:
       String(obj.restrictionMessageHi || '').trim() || DEFAULT_FEATURE_CONTROLS.restrictionMessageHi,
+    allowedThemes: sanitizeAllowedThemesList(obj.allowedThemes),
     scopes: scopesOut,
   };
 }
@@ -77,7 +84,7 @@ export function writeCachedFeatureControls(config: FeatureControlsConfig): void 
   }
   try {
     const w = window as unknown as {
-      AndroidBridge?: { setFeatureControlsJson?: (json: string) => void };
+      AndroidBridge?: { setFeatureControlsJson?: (_json: string) => void };
     };
     w.AndroidBridge?.setFeatureControlsJson?.(JSON.stringify(norm));
   } catch {
@@ -106,7 +113,7 @@ export async function loadFeatureControls(): Promise<FeatureControlsConfig> {
 }
 
 export function listenFeatureControls(
-  callback: (cfg: FeatureControlsConfig) => void,
+  callback: (_cfg: FeatureControlsConfig) => void,
 ): () => void {
   const cached = readCachedFeatureControls();
   callback(cached);

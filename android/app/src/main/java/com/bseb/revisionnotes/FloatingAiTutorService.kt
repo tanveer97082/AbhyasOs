@@ -882,6 +882,10 @@ class FloatingAiTutorService : Service() {
             private set
 
         fun start(context: Context, initialText: String = "") {
+            if (!AppPreferences.isFeatureEnabledCached(context, "ai_tutor")) {
+                Log.w(TAG, "FloatingAiTutorService start blocked: ai_tutor is restricted")
+                return
+            }
             val intent = Intent(context, FloatingAiTutorService::class.java).apply {
                 action = if (initialText.isNotBlank()) ACTION_OPEN_WITH_TEXT else ACTION_START
                 if (initialText.isNotBlank()) putExtra(EXTRA_TEXT, initialText)

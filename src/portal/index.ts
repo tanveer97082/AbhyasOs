@@ -98,7 +98,10 @@ import {
 } from '../utils/topicInferenceShared';
 import { buildContentPrefetchPlan } from '../utils/contentPrefetchShared';
 import {
+  KNOWN_THEME_IDS,
+  resolveAllowedThemes,
   resolveFeatureAccess,
+  sanitizeAllowedThemesList,
   sanitizeFeatureGrantsMap,
 } from '../utils/featureEntitlementsShared';
 import {
@@ -232,7 +235,10 @@ export interface PortalSharedDeps {
   getChapterTopicListShared: typeof getChapterTopicListShared;
   inferTopicForTextShared: typeof inferTopicForTextShared;
   buildContentPrefetchPlan: typeof buildContentPrefetchPlan;
+  KNOWN_THEME_IDS: typeof KNOWN_THEME_IDS;
+  resolveAllowedThemes: typeof resolveAllowedThemes;
   resolveFeatureAccess: typeof resolveFeatureAccess;
+  sanitizeAllowedThemesList: typeof sanitizeAllowedThemesList;
   sanitizeFeatureGrantsMap: typeof sanitizeFeatureGrantsMap;
 }
 
@@ -340,7 +346,10 @@ const sharedDeps: PortalSharedDeps = {
   getChapterTopicListShared,
   inferTopicForTextShared,
   buildContentPrefetchPlan,
+  KNOWN_THEME_IDS,
+  resolveAllowedThemes,
   resolveFeatureAccess,
+  sanitizeAllowedThemesList,
   sanitizeFeatureGrantsMap,
 };
 

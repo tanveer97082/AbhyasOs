@@ -179,13 +179,13 @@ export interface QuestionMistakeItem {
 }
 
 export interface ExamPackBindCallbacks {
-  onTrackChange?: (trackId: string) => void;
-  onOpenTab?: (tab: 'notes' | 'revision' | 'tests') => void;
-  onOpenNotes?: (subjectId: string, chapterId: number) => void;
-  onOpenRevision?: (subjectId: string) => void;
-  onQuestionMistakes?: (items: QuestionMistakeItem[]) => void;
+  onTrackChange?: (_trackId: string) => void;
+  onOpenTab?: (_tab: 'notes' | 'revision' | 'tests') => void;
+  onOpenNotes?: (_subjectId: string, _chapterId: number) => void;
+  onOpenRevision?: (_subjectId: string) => void;
+  onQuestionMistakes?: (_items: QuestionMistakeItem[]) => void;
   onDataChanged?: () => void;
-  onSubmitReport?: (report: QuestionReport) => void;
+  onSubmitReport?: (_report: QuestionReport) => void;
   teamTransport?: TeamTransport;
 }
 
@@ -1454,10 +1454,10 @@ export interface TeamTransport {
   userName: () => string;
   userClass: () => string;
   userId: () => string;
-  createRoom: (room: TeamRoom) => Promise<boolean>;
-  fetchRoom: (code: string) => Promise<TeamRoom | null>;
-  updateRoom: (code: string, partial: Partial<TeamRoom>) => Promise<boolean>;
-  submitResult: (code: string, uid: string, result: NonNullable<TeamRoomMember['result']>) => Promise<boolean>;
+  createRoom: (_room: TeamRoom) => Promise<boolean>;
+  fetchRoom: (_code: string) => Promise<TeamRoom | null>;
+  updateRoom: (_code: string, _partial: Partial<TeamRoom>) => Promise<boolean>;
+  submitResult: (_code: string, _uid: string, _result: NonNullable<TeamRoomMember['result']>) => Promise<boolean>;
 }
 
 const TEAM_CODE_ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';

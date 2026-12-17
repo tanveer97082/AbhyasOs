@@ -20,20 +20,20 @@ export interface InAppPdfViewerState {
 }
 
 export interface PdfViewerBridge {
-  openEbookPdfSession?: (ebookId: string) => string;
-  renderEbookPdfPage?: (ebookId: string, pageIndex: number, scale: number, nightMode?: boolean) => string;
+  openEbookPdfSession?: (_ebookId: string) => string;
+  renderEbookPdfPage?: (_ebookId: string, _pageIndex: number, _scale: number, _nightMode?: boolean) => string;
   closeEbookPdfSession?: () => unknown;
-  openDownloadedEbook?: (ebookId: string) => boolean;
+  openDownloadedEbook?: (_ebookId: string) => boolean;
 }
 
 export interface PdfViewerHostAdapter {
   getViewer: () => InAppPdfViewerState | null;
-  setViewer: (next: InAppPdfViewerState | null) => void;
+  setViewer: (_next: InAppPdfViewerState | null) => void;
   getBridge: () => PdfViewerBridge | null | undefined;
   isNightDefault: () => boolean;
   render: () => void;
-  t: (en: string, hi: string) => string;
-  sanitizeUrl?: (url: string) => string;
+  t: (_en: string, _hi: string) => string;
+  sanitizeUrl?: (_url: string) => string;
 }
 
 function capturePdfScrollState(): { top: number; left: number } {
@@ -251,7 +251,7 @@ export async function openInAppPdfViewerShared(
 
 export function renderInAppPdfModalHtmlShared(
   v: InAppPdfViewerState | null,
-  t: (en: string, hi: string) => string,
+  t: (_en: string, _hi: string) => string,
 ): string {
   if (!v) return '';
   const zoomPct = Math.round(v.zoom * 100);

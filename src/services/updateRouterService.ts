@@ -133,7 +133,7 @@ export async function loadUpdateRouterConfig(): Promise<UpdateRouterConfig> {
 }
 
 export function listenUpdateRouterConfig(
-  callback: (config: UpdateRouterConfig) => void
+  callback: (_config: UpdateRouterConfig) => void
 ): () => void {
   const cached = readCachedUpdateRouter();
   if (cached) callback(cached);

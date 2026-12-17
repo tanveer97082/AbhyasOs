@@ -31,7 +31,7 @@ export interface DashboardChartsOptions {
   subjects: SubjectCompletionDatum[];
   history: TestTrendDatum[];
   selectedTrendSubject: string;
-  onSelectSubject?: (subjectId: string) => void;
+  onSelectSubject?: (_subjectId: string) => void;
   onStartFirstTest?: () => void;
 }
 

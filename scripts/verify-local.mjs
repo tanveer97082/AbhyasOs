@@ -14,15 +14,17 @@ const envWithPub =
     : process.env;
 
 const steps = [
-  ['1/9 tsc --noEmit', ['node_modules/typescript/bin/tsc', '--noEmit'], process.env],
-  ['2/9 eslint src', ['node_modules/eslint/bin/eslint.js', 'src', '--quiet'], process.env],
-  ['3/9 build-portal', ['scripts/build-portal.mjs'], process.env],
-  ['4/9 vite build', ['node_modules/vite/bin/vite.js', 'build'], process.env],
-  ['5/9 sync-and-manifest --check', ['scripts/sync-and-manifest.mjs', '--check'], envWithPub],
-  ['6/9 test:portal', ['scripts/test-portal-boot.mjs'], process.env],
-  ['7/9 security:check', ['scripts/security-check.mjs'], process.env],
-  ['8/9 test-math-sanitizer', ['scripts/test-math-sanitizer.mjs'], process.env],
-  ['9/9 test-whatsapp-worker', ['scripts/test-whatsapp-worker.mjs'], process.env],
+  ['1/11 tsc --noEmit', ['node_modules/typescript/bin/tsc', '--noEmit'], process.env],
+  ['2/11 eslint src', ['node_modules/eslint/bin/eslint.js', 'src', '--quiet'], process.env],
+  ['3/11 build-portal', ['scripts/build-portal.mjs'], process.env],
+  ['4/11 vite build', ['node_modules/vite/bin/vite.js', 'build'], process.env],
+  ['5/11 sync-and-manifest --check', ['scripts/sync-and-manifest.mjs', '--check'], envWithPub],
+  ['6/11 test:portal', ['scripts/test-portal-boot.mjs'], process.env],
+  ['7/11 security:check', ['scripts/security-check.mjs'], process.env],
+  ['8/11 test-math-sanitizer', ['scripts/test-math-sanitizer.mjs'], process.env],
+  ['9/11 test-whatsapp-worker', ['scripts/test-whatsapp-worker.mjs'], process.env],
+  ['10/11 test-content-prefetch', ['scripts/test-content-prefetch.mjs'], process.env],
+  ['11/11 test-feature-entitlements', ['scripts/test-feature-entitlements.mjs'], process.env],
 ];
 
 for (const [label, args, env] of steps) {
@@ -51,4 +53,4 @@ for (const chunk of requiredLazyChunks) {
 }
 console.log('[verify] lazy chunks present: ' + requiredLazyChunks.join(', '));
 
-console.log('\n[verify] ALL 9 LOCAL GATES PASSED');
+console.log('\n[verify] ALL 11 LOCAL GATES PASSED');

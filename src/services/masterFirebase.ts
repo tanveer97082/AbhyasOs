@@ -103,6 +103,7 @@ export interface MasterSignInResult {
   isFirstTimeSetup: boolean;
 }
 
+/* eslint-disable no-unused-vars -- TS enum members are exported via OperationType */
 export enum OperationType {
   CREATE = 'create',
   UPDATE = 'update',
@@ -111,6 +112,7 @@ export enum OperationType {
   GET = 'get',
   WRITE = 'write',
 }
+/* eslint-enable no-unused-vars */
 
 export interface FirestoreErrorInfo {
   error: string;
@@ -485,7 +487,7 @@ function buildProvider(): GoogleAuthProvider {
   return provider;
 }
 
-export function subscribeMasterAuth(callback: (user: User | null) => void): () => void {
+export function subscribeMasterAuth(callback: (_user: User | null) => void): () => void {
   if (!masterAuth) {
     callback(null);
     return () => {};

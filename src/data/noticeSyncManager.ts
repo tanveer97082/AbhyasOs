@@ -510,7 +510,7 @@ export class NoticeSyncManager {
 
   startBackgroundPolling(
     intervalMs: number,
-    onUpdate: (res: NoticeSyncResult) => void,
+    onUpdate: (_res: NoticeSyncResult) => void,
     nativeFetcher?: () => string | Promise<string>,
     canPoll?: () => boolean,
   ): void {

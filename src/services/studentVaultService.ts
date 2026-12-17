@@ -66,8 +66,8 @@ export interface StudentVaultSnapshot {
 }
 
 export interface StudentVaultSyncCallbacks {
-  onSnapshotUpdate: (snapshot: StudentVaultSnapshot) => void;
-  onSyncError?: (message: string) => void;
+  onSnapshotUpdate: (_snapshot: StudentVaultSnapshot) => void;
+  onSyncError?: (_message: string) => void;
 }
 
 let activeSyncUid = '';
@@ -424,8 +424,8 @@ export function pushVaultProgressNow(payload: VaultPushPayload): Promise<Student
 
 export function scheduleVaultProgressPush(
   payload: VaultPushPayload,
-  onDone?: (snap: StudentVaultSnapshot) => void,
-  _onErr?: (msg: string) => void,
+  onDone?: (_snap: StudentVaultSnapshot) => void,
+  _onErr?: (_msg: string) => void,
 ): void {
   void pushVaultProgressNow(payload).then((snap) => {
     if (onDone) onDone(snap);

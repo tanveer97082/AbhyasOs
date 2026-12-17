@@ -919,11 +919,18 @@ internal fun MainActivity.setupNotesNavigationAndUtilities() {
         showQuickSectionsPickerDialog()
     }
 
+    val printAllowed = AppPreferences.isFeatureEnabledCached(this, "print_export")
+    val quickPdfAllowed = AppPreferences.isFeatureEnabledCached(this, "quick_pdf_export")
+    binding.notesReaderStage.btnOpenPrintStudio.visibility = if (printAllowed) View.VISIBLE else View.GONE
+    binding.notesReaderStage.btnQuickDownloadPdf.visibility = if (quickPdfAllowed) View.VISIBLE else View.GONE
+
     setSafeClickListener(binding.notesReaderStage.btnOpenPrintStudio, "Open Print Studio") {
+        if (!AppPreferences.isFeatureEnabledCached(this, "print_export")) return@setSafeClickListener
         showPrintStudioModal()
     }
 
     setSafeClickListener(binding.notesReaderStage.btnQuickDownloadPdf, "Download A4 PDF") {
+        if (!AppPreferences.isFeatureEnabledCached(this, "quick_pdf_export")) return@setSafeClickListener
         runWhenNotesReady { triggerA4SaveExport() }
     }
 

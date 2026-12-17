@@ -21,6 +21,8 @@ export interface FloatingAiTutorDrawerContext {
   floatingAiVoiceListening: boolean;
   ttsPlaying: boolean;
   ttsActiveSource: string;
+  allowModelDownload?: boolean;
+  allowOcr?: boolean;
   messages: FloatingAiMessageView[];
   ui: (_en: string, _hi: string) => string;
   formatAiChatMarkdownHtml: (_text: string) => string;
@@ -39,6 +41,8 @@ export function renderFloatingAiTutorDrawerHtml(ctx: FloatingAiTutorDrawerContex
     floatingAiVoiceListening,
     ttsPlaying,
     ttsActiveSource,
+    allowModelDownload = true,
+    allowOcr = true,
     messages,
     ui,
     formatAiChatMarkdownHtml,
@@ -111,7 +115,9 @@ export function renderFloatingAiTutorDrawerHtml(ctx: FloatingAiTutorDrawerContex
             ${
               isLocalReady
                 ? `<span class="fai-model-badge is-local" title="${ui('On-device AI model active', 'ऑन-डिवाइस AI मॉडल सक्रिय')}">⚡ Lite AI</span>`
-                : `<button type="button" class="fai-model-badge is-setup" id="btnFloatingAiSetupModel" title="${ui('Configure offline on-device AI model', 'ऑफ़लाइन AI मॉडल सेटअप करें')}">⚙️ ${ui('Setup Model', 'मॉडल सेटअप')}</button>`
+                : allowModelDownload
+                  ? `<button type="button" class="fai-model-badge is-setup" id="btnFloatingAiSetupModel" title="${ui('Configure offline on-device AI model', 'ऑफ़लाइन AI मॉडल सेटअप करें')}">⚙️ ${ui('Setup Model', 'मॉडल सेटअप')}</button>`
+                  : ''
             }
           </div>
           <div class="fai-context-pill" title="${esc(contextLabel)}">
@@ -142,9 +148,9 @@ export function renderFloatingAiTutorDrawerHtml(ctx: FloatingAiTutorDrawerContex
       </div>
 
       <div class="fai-composer">
-        <input type="file" id="floatingAiWebOcrInput" accept="image/*" capture="environment" style="display:none;" />
+        ${allowOcr ? `<input type="file" id="floatingAiWebOcrInput" accept="image/*" capture="environment" style="display:none;" />
         <button type="button" class="fai-composer-btn" id="btnFloatingAiOcr" title="${ui('Snap Question (OCR)', 'प्रश्न स्कैन करें (OCR)')}" aria-label="${ui('Snap Question OCR', 'प्रश्न OCR स्कैन')}">📷</button>
-        <button type="button" class="fai-composer-btn" id="btnFloatingAiSelectArea" title="${ui('Crop Screen Area', 'स्क्रीन भाग चुनें')}" aria-label="${ui('Crop Screen Area', 'स्क्रीन भाग चुनें')}">✂️</button>
+        <button type="button" class="fai-composer-btn" id="btnFloatingAiSelectArea" title="${ui('Crop Screen Area', 'स्क्रीन भाग चुनें')}" aria-label="${ui('Crop Screen Area', 'स्क्रीन भाग चुनें')}">✂️</button>` : ''}
         <button type="button" class="fai-composer-btn ${floatingAiVoiceListening ? 'is-listening' : ''}" id="btnFloatingAiVoice" title="${ui('Voice Ask (Hindi / English / Urdu)', 'बोलकर पूछें (हिंदी / English / उर्दू)')}" aria-label="${ui('Voice Ask', 'बोलकर पूछें')}">${floatingAiVoiceListening ? '⏹' : '🎙️'}</button>
         <textarea class="fai-composer-input ${isInputUrdu ? 'rtl-urdu' : ''}" id="floatingAiInput" rows="1" ${isInputUrdu ? 'dir="rtl" lang="ur"' : ''} placeholder="${ui(
           'Ask any Class 12 doubt, formula, or question...',

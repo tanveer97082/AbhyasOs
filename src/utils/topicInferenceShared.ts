@@ -8,8 +8,8 @@ import {
 } from '../data/topicTaxonomyTools';
 
 export interface TopicInferenceDeps {
-  chapterDisplayTitle?: (chapter: ChapterLikeForTopics, useEn: boolean) => string;
-  sanitizeMathText?: (raw: string, inline?: boolean) => string;
+  chapterDisplayTitle?: (_chapter: ChapterLikeForTopics, _useEn: boolean) => string;
+  sanitizeMathText?: (_raw: string, _inline?: boolean) => string;
 }
 
 export interface TopicListOptions {

@@ -94,7 +94,7 @@ export async function loadContentCdnConfig(): Promise<ContentCdnConfig> {
 }
 
 export function subscribeContentCdnConfig(
-  callback: (cfg: ContentCdnConfig) => void,
+  callback: (_cfg: ContentCdnConfig) => void,
 ): () => void {
   callback(getContentCdnConfigSync());
   if (!masterDb) return () => {};

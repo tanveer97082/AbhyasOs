@@ -40,11 +40,21 @@ service cloud.firestore {
 
     function isValidFeatureId(featureId) {
       return featureId in [
-        'notes_reader', 'ebooks_pdf', 'print_export', 'revision_flashcards',
-        'diagram_lab', 'formula_sheet', 'practice_tests', 'cbt_model_papers',
-        'live_mega_test', 'exam_packs', 'ai_tutor', 'official_notices',
-        'leaderboard', 'focus_shield', 'voice_tts', 'bookmarks_notes'
+        'notes_reader', 'ebooks_pdf', 'ebook_download', 'print_export', 'quick_pdf_export',
+        'revision_flashcards', 'diagram_lab', 'formula_sheet', 'practice_tests', 'cbt_model_papers',
+        'live_mega_test', 'exam_packs', 'ai_tutor', 'ai_model_download', 'ocr_tools',
+        'official_notices', 'leaderboard', 'focus_shield', 'voice_tts', 'bookmarks_notes',
+        'theme_picker'
       ];
+    }
+
+    function isValidAllowedThemesList(themes) {
+      return themes is list &&
+        themes.size() <= 16 &&
+        themes.hasOnly([
+          'system', 'abhyas-dark', 'abhyas-light', 'editorial',
+          'sepia', 'midnight', 'cyber', 'eye-shield'
+        ]);
     }
 
     function callerUserExists() {
@@ -401,7 +411,8 @@ service cloud.firestore {
     match /app_config/{configId} {
       allow get: if isValidId(configId) && configId in ['auth_settings', 'update_router', 'view_as_policy', 'feature_controls', 'content_cdn', 'leaderboard_config'];
       allow list: if false;
-      allow write: if isValidId(configId) && configId in ['auth_settings', 'update_router', 'view_as_policy', 'feature_controls', 'content_cdn', 'leaderboard_config'] && isAdmin();
+      allow write: if isValidId(configId) && configId in ['auth_settings', 'update_router', 'view_as_policy', 'feature_controls', 'content_cdn', 'leaderboard_config'] && isAdmin() &&
+        (configId != 'feature_controls' || !('allowedThemes' in incoming()) || isValidAllowedThemesList(incoming().allowedThemes));
     }
 
     match /question_overrides/{overrideId} {

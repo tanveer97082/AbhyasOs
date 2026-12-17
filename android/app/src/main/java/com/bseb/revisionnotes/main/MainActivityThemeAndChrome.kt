@@ -365,8 +365,20 @@ internal fun MainActivity.setupTopBar() {
     setSafeClickListener(binding.topAppBar.btnOpenNotices, "Open Official Board Notices") {
         showOfficialBsebNoticesDrawer()
     }
+    val themeAllowed = AppPreferences.isFeatureEnabledCached(this, "theme_picker")
+    binding.topAppBar.btnQuickThemeToggle.visibility = if (themeAllowed) View.VISIBLE else View.GONE
     setSafeClickListener(binding.topAppBar.btnQuickThemeToggle, "Switch Reading Theme") {
-        val next = AppPreferences.cycleStudyReadingTheme(this)
+        if (!AppPreferences.isFeatureEnabledCached(this, "theme_picker")) return@setSafeClickListener
+        val allowedCycle = AppPreferences.getAllowedThemesCached(this).filter { it != AppThemeMode.SYSTEM }
+        val next = if (allowedCycle.isNotEmpty()) {
+            val cur = AppPreferences.getThemeMode(this)
+            val idx = allowedCycle.indexOf(cur)
+            val chosen = allowedCycle[(idx + 1) % allowedCycle.size]
+            AppPreferences.setThemeMode(this, chosen)
+            chosen
+        } else {
+            AppPreferences.cycleStudyReadingTheme(this)
+        }
         applyLiveThemeToUi()
         val isEn = printState.studyMedium == StudyMedium.ENGLISH
         val msg = when (next) {

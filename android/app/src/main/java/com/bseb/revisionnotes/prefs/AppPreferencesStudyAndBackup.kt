@@ -322,3 +322,93 @@ fun AppPreferences.setFeatureGrantsJson(context: Context, uid: String, json: Str
     prefs(context).edit().putString("feature_grants_$cleanUid", json).apply()
 }
 
+private fun AppPreferences.resolveProfileFeatureScopes(context: Context): List<String> {
+    val scopes = mutableListOf<String>()
+    val cls = getClassLevel(context)
+    if (cls in setOf("6", "7", "8", "9", "10", "11", "12")) {
+        scopes.add("class_$cls")
+    }
+    when (getStudentBoard(context).uppercase(Locale.US)) {
+        "CBSE", "NCERT" -> scopes.add("board_cbse")
+        "ICSE" -> scopes.add("board_icse")
+        "STATE BOARD", "STATE" -> scopes.add("board_state")
+        else -> scopes.add("board_bseb")
+    }
+    val trackId = getTargetTrackId(context).lowercase(Locale.US)
+    if (trackId in setOf("navodaya_jnvst", "sainik_school", "rms_cet", "nmms_scholarship", "junior_olympiads", "ioqm_imo", "simultala", "amu_entrance", "jmi_entrance", "emrs_selection", "private_school_olympiads")) {
+        scopes.add("comp_under10")
+    } else if (trackId in setOf("neet_ug", "jee_main_adv", "iiser_iat", "olympiad_pcmb")) {
+        scopes.add("comp_senior")
+    }
+    return scopes
+}
+
+fun AppPreferences.isFeatureEnabledCached(context: Context, featureId: String): Boolean {
+    if (GoogleSignInManager.isAdmin(context)) return true
+    val uid = GoogleSignInManager.currentUser(context)?.uid.orEmpty()
+    if (uid.isNotBlank()) {
+        val grants = runCatching { JSONObject(getFeatureGrantsJson(context, uid)) }.getOrNull()
+        val grantObj = grants?.optJSONObject(featureId)
+        if (grantObj != null && grantObj.has("enabled")) {
+            return grantObj.optBoolean("enabled", true)
+        }
+    }
+    val cfg = runCatching { JSONObject(getFeatureControlsJson(context)) }.getOrNull() ?: return true
+    val scopesObj = cfg.optJSONObject("scopes") ?: return true
+    for (scopeId in resolveProfileFeatureScopes(context)) {
+        val sObj = scopesObj.optJSONObject(scopeId) ?: continue
+        if (sObj.has(featureId) && !sObj.optBoolean(featureId, true)) {
+            return false
+        }
+    }
+    return true
+}
+
+private val KNOWN_THEME_ID_TO_MODE = mapOf(
+    "system" to AppThemeMode.SYSTEM,
+    "abhyas-dark" to AppThemeMode.AMOLED_DARK,
+    "amoled" to AppThemeMode.AMOLED_DARK,
+    "abhyas-light" to AppThemeMode.LIGHT,
+    "light" to AppThemeMode.LIGHT,
+    "editorial" to AppThemeMode.EDITORIAL,
+    "sepia" to AppThemeMode.SEPIA,
+    "midnight" to AppThemeMode.MIDNIGHT,
+    "cyber" to AppThemeMode.CYBER,
+    "eye-shield" to AppThemeMode.EYE_SHIELD,
+)
+
+fun AppPreferences.getAllowedThemesCached(context: Context): List<AppThemeMode> {
+    if (!isFeatureEnabledCached(context, "theme_picker")) return emptyList()
+    if (GoogleSignInManager.isAdmin(context)) return AppThemeMode.values().toList()
+    val cfg = runCatching { JSONObject(getFeatureControlsJson(context)) }.getOrNull()
+        ?: return AppThemeMode.values().toList()
+    val scopesObj = cfg.optJSONObject("scopes")
+    var configured = false
+    val parsed = mutableListOf<AppThemeMode>()
+    if (scopesObj != null) {
+        for (scopeId in resolveProfileFeatureScopes(context)) {
+            val arr = scopesObj.optJSONObject(scopeId)?.optJSONArray("allowedThemes")
+            if (arr != null && arr.length() > 0) {
+                configured = true
+                for (i in 0 until arr.length()) {
+                    val m = KNOWN_THEME_ID_TO_MODE[arr.optString(i).trim().lowercase(Locale.US)]
+                    if (m != null && m !in parsed) parsed.add(m)
+                }
+                if (parsed.isNotEmpty()) break
+            }
+        }
+    }
+    if (parsed.isEmpty()) {
+        val globalArr = cfg.optJSONArray("allowedThemes")
+        if (globalArr != null && globalArr.length() > 0) {
+            configured = true
+            for (i in 0 until globalArr.length()) {
+                val m = KNOWN_THEME_ID_TO_MODE[globalArr.optString(i).trim().lowercase(Locale.US)]
+                if (m != null && m !in parsed) parsed.add(m)
+            }
+        }
+    }
+    if (!configured) return AppThemeMode.values().toList()
+    return if (parsed.isEmpty()) listOf(AppThemeMode.AMOLED_DARK) else parsed
+}
+

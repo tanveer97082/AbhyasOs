@@ -136,11 +136,11 @@ const SYNC_CHANNEL_NAME = 'bseb_live_sync_v1';
 
 interface CommunityBridge {
   getStudentIdentityJson?: () => string;
-  setStudentIdentity?: (name: string, district: string) => void;
-  submitLeaderboardResult?: (resultJson: string) => void;
-  fetchLeaderboard?: (callbackId: string, scope: string, district: string, eventId: string) => void;
-  fetchLiveCommunityState?: (callbackId: string) => void;
-  publishSectionLiveTest?: (payloadJson: string) => void;
+  setStudentIdentity?: (_name: string, _district: string) => void;
+  submitLeaderboardResult?: (_resultJson: string) => void;
+  fetchLeaderboard?: (_callbackId: string, _scope: string, _district: string, _eventId: string) => void;
+  fetchLiveCommunityState?: (_callbackId: string) => void;
+  publishSectionLiveTest?: (_payloadJson: string) => void;
   closeActiveLiveTest?: () => void;
 }
 
@@ -200,7 +200,7 @@ export function broadcastCommunitySyncPing(reason: string): void {
   }
 }
 
-export function onCommunitySyncEvent(handler: (reason: string) => void): () => void {
+export function onCommunitySyncEvent(handler: (_reason: string) => void): () => void {
   const ch = getSyncChannel();
   const onMsg = (ev: MessageEvent) => {
     const data = ev.data as { type?: string; reason?: string } | null;

@@ -544,6 +544,31 @@ console.log('guardian consent & data_deletion_requests:');
     status: 'completed', processedBy: 'admin1', processedAt: serverTimestamp(), updatedAt: serverTimestamp(),
   }), true);
   await check('admin cannot delete data_deletion_requests doc', deleteDoc(doc(dbAdm, 'data_deletion_requests', 'studentA')), false);
+
+  // Round 16: feature_controls allowedThemes + new feature_grants IDs
+  await check('admin writes valid allowedThemes on feature_controls', setDoc(doc(dbAdm, 'app_config', 'feature_controls'), {
+    version: 1,
+    allowedThemes: ['abhyas-dark', 'editorial', 'sepia'],
+    scopes: {},
+  }), true);
+  await check('admin denied unknown theme id in allowedThemes', setDoc(doc(dbAdm, 'app_config', 'feature_controls'), {
+    version: 1,
+    allowedThemes: ['abhyas-dark', 'bogus_theme'],
+    scopes: {},
+  }), false);
+  await check('studentA denied writing feature_controls', setDoc(doc(dbA, 'app_config', 'feature_controls'), {
+    version: 1,
+    allowedThemes: ['abhyas-dark'],
+    scopes: {},
+  }), false);
+  for (const newFeatId of ['theme_picker', 'quick_pdf_export', 'ebook_download', 'ocr_tools', 'ai_model_download']) {
+    await check(`admin grants new feature ${newFeatId}`, setDoc(doc(dbAdm, 'users', 'studentA', 'feature_grants', newFeatId), {
+      enabled: false,
+      grantedBy: 'admin1',
+      grantedAt: serverTimestamp(),
+      updatedAt: serverTimestamp(),
+    }), true);
+  }
 }
 
 await testEnv.cleanup();

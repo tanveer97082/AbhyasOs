@@ -37,7 +37,10 @@ export function bootPortalRuntime(shared) {
     getChapterTopicListShared: _sharedGetChapterTopicListShared,
     inferTopicForTextShared: _sharedInferTopicForTextShared,
     buildContentPrefetchPlan: _sharedBuildContentPrefetchPlan,
+    KNOWN_THEME_IDS: _SHARED_KNOWN_THEME_IDS,
+    resolveAllowedThemes: _sharedResolveAllowedThemes,
     resolveFeatureAccess: _sharedResolveFeatureAccess,
+    sanitizeAllowedThemesList: _sharedSanitizeAllowedThemesList,
     sanitizeFeatureGrantsMap: _sharedSanitizeFeatureGrantsMap,
     autoGradeSubjectiveAnswer: _sharedAutoGradeSubjectiveAnswer,
     evaluateBsebChoiceRule: _sharedEvaluateBsebChoiceRule,
@@ -1020,6 +1023,7 @@ export function bootPortalRuntime(shared) {
       .replace(/\s+/g, ' ')
       .trim();
     if (!clean) return;
+    if (!isPortalFeatureActive('voice_tts')) return;
     const lang = containsUrduScript(clean)
       ? 'ur'
       : (langHint === 'ur' ? 'ur' : (langHint === 'en' ? 'en' : 'hi'));
@@ -1428,7 +1432,7 @@ export function bootPortalRuntime(shared) {
               </select>
             </div>
             <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
-              <button type="button" class="btn btn-primary btn-sm" id="btnTriggerSnapOcr">📷 ${t('Scan Photo (Hindi / English / Urdu)', 'फ़ोटो स्कैन करें (हिंदी / English / Urdu)')}</button>
+              ${isPortalFeatureActive('ocr_tools') ? `<button type="button" class="btn btn-primary btn-sm" id="btnTriggerSnapOcr">📷 ${t('Scan Photo (Hindi / English / Urdu)', 'फ़ोटो स्कैन करें (हिंदी / English / Urdu)')}</button>` : ''}
               <button type="button" class="btn btn-sm" id="btnClearSnapFields">↺ ${t('Clear', 'साफ़ करें')}</button>
             </div>
             ${snapStatus ? `<div style="font-size:11.4px;font-weight:700;color:var(--brand);margin-bottom:6px;">${esc(snapStatus)}</div>` : ''}
@@ -3948,7 +3952,7 @@ export function bootPortalRuntime(shared) {
   }
 
   function renderPortalEbooksModalHtml() {
-    if (!portalEbooksModalOpen) return '';
+    if (!portalEbooksModalOpen || !isPortalFeatureActive('ebooks_pdf')) return '';
     const subs = loadSubjectsIndex();
     const catSubjects = (portalEbooksCatalog && portalEbooksCatalog.subjects) || {};
     const activeSid = catSubjects[portalEbooksSubjectId] ? portalEbooksSubjectId : ((subs[0] && subs[0].id) || 'biology');
@@ -3984,7 +3988,9 @@ export function bootPortalRuntime(shared) {
                     </div>
                     ${downloaded
                       ? `<button type="button" class="btn btn-primary btn-sm" data-pebook-view="${esc(ebookId)}" data-pebook-url="${esc(pdfUrl)}" data-pebook-title="${esc(chTitle)}">👁️ ${t('Open PDF', 'PDF खोलें')}</button>`
-                      : `<button type="button" class="btn btn-sm" data-pebook-dl="${esc(ebookId)}" data-pebook-url="${esc(pdfUrl)}" data-pebook-title="${esc(chTitle)}" ${downloading ? 'disabled' : ''}>${downloading ? '⏳ ...' : ('⬇️ ' + t('Download', 'डाउनलोड'))}</button>`}
+                      : isPortalFeatureActive('ebook_download')
+                        ? `<button type="button" class="btn btn-sm" data-pebook-dl="${esc(ebookId)}" data-pebook-url="${esc(pdfUrl)}" data-pebook-title="${esc(chTitle)}" ${downloading ? 'disabled' : ''}>${downloading ? '⏳ ...' : ('⬇️ ' + t('Download', 'डाउनलोड'))}</button>`
+                        : `<span style="font-size:11px;color:var(--muted);">🔒 ${t('Download Off', 'डाउनलोड बंद')}</span>`}
                   </div>`;
                 }).join('')}
           </div>
@@ -4262,6 +4268,7 @@ export function bootPortalRuntime(shared) {
     });
     document.querySelectorAll('[data-pebook-dl]').forEach(function (b) {
       b.onclick = function () {
+        if (!isPortalFeatureActive('ebook_download')) return;
         const id = this.getAttribute('data-pebook-dl') || '';
         const url = this.getAttribute('data-pebook-url') || '';
         const title = this.getAttribute('data-pebook-title') || id;
@@ -4908,6 +4915,42 @@ export function bootPortalRuntime(shared) {
       viewAsRole: portalRoleViewAs || null
     });
   }
+
+  function getPortalAllowedThemesResolution() {
+    const uid = (portalGoogleAuth && portalGoogleAuth.uid) ? portalGoogleAuth.uid : '';
+    if (typeof _sharedResolveAllowedThemes === 'function') {
+      return _sharedResolveAllowedThemes({
+        grants: getPortalFeatureGrantsMap(uid),
+        profileScope: getPortalActiveProfileScope(),
+        controls: portalFeatureControls,
+        role: (portalGoogleAuth && portalGoogleAuth.isAdmin) ? 'admin' : 'student',
+        viewAsRole: portalRoleViewAs || null
+      });
+    }
+    return { pickerAllowed: isPortalFeatureActive('theme_picker'), allowedThemes: _SHARED_KNOWN_THEME_IDS || [], defaultTheme: 'abhyas-dark' };
+  }
+
+  function enforcePortalAllowedThemeIfNeeded() {
+    const res = getPortalAllowedThemesResolution();
+    if (!res.pickerAllowed || !Array.isArray(res.allowedThemes) || res.allowedThemes.length === 0) return;
+    const curAttr = document.documentElement.getAttribute('data-theme') || 'abhyas-dark';
+    const curNorm = normalizePortalThemeId(curAttr);
+    if (res.allowedThemes.indexOf(curNorm) === -1) {
+      applyAppAppearance(res.defaultTheme || 'abhyas-dark', '', true);
+    }
+  }
+
+  function renderPortalFeatureRestrictedHtml(featureId) {
+    const meta = (_SHARED_APP_FEATURES_CATALOG || []).find(function (f) { return f.id === featureId; });
+    const msg = studyMedium === 'en'
+      ? ((portalFeatureControls && portalFeatureControls.restrictionMessageEn) || 'This feature is currently restricted by Admin.')
+      : ((portalFeatureControls && portalFeatureControls.restrictionMessageHi) || 'यह फ़ीचर अभी एडमिन द्वारा प्रतिबंधित है।');
+    return '<div class="portal-wrap"><div class="card" style="text-align:center;padding:22px 16px;border:1.5px solid #EF4444;">' +
+      '<div style="font-size:30px;margin-bottom:6px;">🔒</div>' +
+      '<h3 style="margin:0 0 6px;">' + esc(meta ? (studyMedium === 'en' ? meta.labelEn : meta.labelHi) : 'Feature Restricted') + '</h3>' +
+      '<p style="font-size:12.5px;color:var(--muted);margin:0;">' + esc(msg) + '</p>' +
+      '</div></div>';
+  }
   let portalStudioCollection = 'users';
   let portalStudioDocs = [];
   let portalStudioSearch = '';
@@ -4967,6 +5010,7 @@ export function bootPortalRuntime(shared) {
     } else if (docId === 'feature_controls') {
       portalFeatureControls = payloadObj;
       try { localStorage.setItem('abhyasos.featureControls.v1', JSON.stringify(payloadObj)); } catch (_e) {}
+      enforcePortalAllowedThemeIfNeeded();
       if (window.AndroidBridge && typeof window.AndroidBridge.setFeatureControlsJson === 'function') {
         try { window.AndroidBridge.setFeatureControlsJson(JSON.stringify(payloadObj)); } catch (_e) {}
       }
@@ -6596,6 +6640,9 @@ export function bootPortalRuntime(shared) {
       const inputSm = 'width:100%;padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12px;';
       const curScopes = (portalFeatureControls && portalFeatureControls.scopes) || {};
       const curFlags = curScopes[portalAdminFeatureScopeId] || {};
+      const globalAllowedThemes = Array.isArray(portalFeatureControls && portalFeatureControls.allowedThemes) ? portalFeatureControls.allowedThemes : [];
+      const scopeAllowedThemes = Array.isArray(curFlags.allowedThemes) ? curFlags.allowedThemes : [];
+      const portalThemeIds = _SHARED_KNOWN_THEME_IDS || ['system', 'abhyas-dark', 'abhyas-light', 'editorial', 'sepia', 'midnight', 'cyber', 'eye-shield'];
       tabBody = `
         <div style="font-size:11.5px;color:var(--muted);margin-bottom:6px;">🎛️ ${t('Enable or restrict every feature per Class / Board / Competition Level.', 'कक्षा, बोर्ड और प्रतियोगी स्तर के अनुसार हर फ़ीचर चालू या बंद करें।')}</div>
         <select id="selPortalFeatureScope" style="${inputSm}margin-bottom:8px;">
@@ -6603,7 +6650,7 @@ export function bootPortalRuntime(shared) {
             return `<option value="${esc(sc.id)}" ${portalAdminFeatureScopeId === sc.id ? 'selected' : ''}>${esc(sc.labelEn)}</option>`;
           }).join('')}
         </select>
-        <div style="max-height:210px;overflow-y:auto;display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:8px;">
+        <div style="max-height:190px;overflow-y:auto;display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:8px;">
           ${(_SHARED_APP_FEATURES_CATALOG || []).map(function (ft) {
             const on = curFlags[ft.id] !== false;
             return `<label style="padding:6px 8px;border-radius:8px;border:1px solid ${on ? 'var(--border)' : '#EF4444'};font-size:11.5px;display:flex;align-items:center;justify-content:space-between;gap:6px;">
@@ -6611,6 +6658,26 @@ export function bootPortalRuntime(shared) {
               <input type="checkbox" data-portal-feat-toggle="${esc(ft.id)}" ${on ? 'checked' : ''} />
             </label>`;
           }).join('')}
+        </div>
+        <div style="padding:8px;border:1px solid var(--border);border-radius:8px;margin-bottom:8px;">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:4px;">
+            <strong style="font-size:11.5px;">🎨 ${t('Allowed Themes (empty = all)', 'अनुमत थीम (खाली = सभी)')}</strong>
+            <button type="button" class="btn btn-sm" id="btnPortalResetAllowedThemes">↺ ${t('Themes: all allowed', 'थीम: सभी अनुमत')}</button>
+          </div>
+          <div style="font-size:10.5px;color:var(--muted);margin-bottom:4px;">${t('Global:', 'ग्लोबल:')} ${globalAllowedThemes.length === 0 ? t('All', 'सभी') : esc(globalAllowedThemes.join(', '))}</div>
+          <div style="display:flex;flex-wrap:wrap;gap:4px;margin-bottom:6px;">
+            ${portalThemeIds.map(function (tid) {
+              const chk = globalAllowedThemes.length === 0 || globalAllowedThemes.indexOf(tid) !== -1;
+              return `<label style="display:inline-flex;align-items:center;gap:3px;font-size:10.5px;padding:3px 6px;border:1px solid var(--border);border-radius:6px;"><input type="checkbox" data-portal-global-theme="${esc(tid)}" ${chk ? 'checked' : ''} />${esc(tid)}</label>`;
+            }).join('')}
+          </div>
+          <div style="font-size:10.5px;color:var(--muted);margin-bottom:4px;">${t('Scope Override:', 'स्कोप ओवरराइड:')} ${scopeAllowedThemes.length === 0 ? t('Inherits Global', 'ग्लोबल के अनुसार') : esc(scopeAllowedThemes.join(', '))}</div>
+          <div style="display:flex;flex-wrap:wrap;gap:4px;">
+            ${portalThemeIds.map(function (tid) {
+              const chk = scopeAllowedThemes.indexOf(tid) !== -1;
+              return `<label style="display:inline-flex;align-items:center;gap:3px;font-size:10.5px;padding:3px 6px;border:1px solid var(--border);border-radius:6px;"><input type="checkbox" data-portal-scope-theme="${esc(tid)}" ${chk ? 'checked' : ''} />${esc(tid)}</label>`;
+            }).join('')}
+          </div>
         </div>
         <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
           <button type="button" class="btn btn-primary btn-sm" id="btnPortalSaveFeatures">💾 ${t('Save & Sync Features', 'फ़ीचर नियंत्रण सेव करें')}</button>
@@ -7284,7 +7351,7 @@ export function bootPortalRuntime(shared) {
   }
 
   function renderPortalLeaderboardModalHtml() {
-    if (!portalLeaderboardOpen) return '';
+    if (!portalLeaderboardOpen || !isPortalFeatureActive('leaderboard')) return '';
     const lbCfg = portalLeaderboardConfig || {};
     const data = portalLeaderboardData || {};
     const maxN = Math.max(5, Math.min(50, Number(lbCfg.maxEntries) || 25));
@@ -8092,11 +8159,59 @@ export function bootPortalRuntime(shared) {
       try { localStorage.setItem('abhyasos.featureControls.v1', JSON.stringify(portalFeatureControls)); } catch (_e) {}
       if (MODE === 'dashboard') renderDashboard();
     };
+    document.querySelectorAll('[data-portal-global-theme]').forEach(function (cb) {
+      cb.onchange = function () {
+        const tid = cb.getAttribute('data-portal-global-theme');
+        if (!tid) return;
+        const allIds = _SHARED_KNOWN_THEME_IDS || ['system', 'abhyas-dark', 'abhyas-light', 'editorial', 'sepia', 'midnight', 'cyber', 'eye-shield'];
+        const prev = (Array.isArray(portalFeatureControls && portalFeatureControls.allowedThemes) && portalFeatureControls.allowedThemes.length > 0)
+          ? portalFeatureControls.allowedThemes.slice()
+          : allIds.slice();
+        const set = new Set(prev);
+        if (cb.checked) set.add(tid); else set.delete(tid);
+        if (set.size === 0) set.add('abhyas-dark');
+        const nextList = set.size === allIds.length ? [] : allIds.filter(function (id) { return set.has(id); });
+        portalFeatureControls = Object.assign({}, portalFeatureControls, { allowedThemes: nextList });
+        try { localStorage.setItem('abhyasos.featureControls.v1', JSON.stringify(portalFeatureControls)); } catch (_e) {}
+        if (MODE === 'dashboard') renderDashboard();
+      };
+    });
+    document.querySelectorAll('[data-portal-scope-theme]').forEach(function (cb) {
+      cb.onchange = function () {
+        const tid = cb.getAttribute('data-portal-scope-theme');
+        if (!tid) return;
+        const allIds = _SHARED_KNOWN_THEME_IDS || ['system', 'abhyas-dark', 'abhyas-light', 'editorial', 'sepia', 'midnight', 'cyber', 'eye-shield'];
+        const scopes = Object.assign({}, (portalFeatureControls && portalFeatureControls.scopes) || {});
+        const sMap = Object.assign({}, scopes[portalAdminFeatureScopeId] || {});
+        const set = new Set(Array.isArray(sMap.allowedThemes) ? sMap.allowedThemes : []);
+        if (cb.checked) set.add(tid); else set.delete(tid);
+        if (set.size === 0) delete sMap.allowedThemes;
+        else sMap.allowedThemes = allIds.filter(function (id) { return set.has(id); });
+        if (Object.keys(sMap).length === 0) delete scopes[portalAdminFeatureScopeId]; else scopes[portalAdminFeatureScopeId] = sMap;
+        portalFeatureControls = Object.assign({}, portalFeatureControls, { scopes: scopes });
+        try { localStorage.setItem('abhyasos.featureControls.v1', JSON.stringify(portalFeatureControls)); } catch (_e) {}
+        if (MODE === 'dashboard') renderDashboard();
+      };
+    });
+    const btnPortalResetAllowedThemes = document.getElementById('btnPortalResetAllowedThemes');
+    if (btnPortalResetAllowedThemes) btnPortalResetAllowedThemes.onclick = function () {
+      const scopes = Object.assign({}, (portalFeatureControls && portalFeatureControls.scopes) || {});
+      if (scopes[portalAdminFeatureScopeId]) {
+        const sMap = Object.assign({}, scopes[portalAdminFeatureScopeId]);
+        delete sMap.allowedThemes;
+        if (Object.keys(sMap).length === 0) delete scopes[portalAdminFeatureScopeId];
+        else scopes[portalAdminFeatureScopeId] = sMap;
+      }
+      portalFeatureControls = Object.assign({}, portalFeatureControls, { allowedThemes: [], scopes: scopes });
+      try { localStorage.setItem('abhyasos.featureControls.v1', JSON.stringify(portalFeatureControls)); } catch (_e) {}
+      if (MODE === 'dashboard') renderDashboard();
+    };
     const btnPortalSaveFeatures = document.getElementById('btnPortalSaveFeatures');
     if (btnPortalSaveFeatures) btnPortalSaveFeatures.onclick = function () {
       portalFeatureControls = Object.assign({}, portalFeatureControls, { version: 1, updatedAtIso: new Date().toISOString() });
       const rawJson = JSON.stringify(portalFeatureControls);
       try { localStorage.setItem('abhyasos.featureControls.v1', rawJson); } catch (_e) {}
+      enforcePortalAllowedThemeIfNeeded();
       if (window.AndroidBridge && typeof window.AndroidBridge.setFeatureControlsJson === 'function') {
         try { window.AndroidBridge.setFeatureControlsJson(rawJson); } catch (_e) {}
       }
@@ -9807,6 +9922,10 @@ export function bootPortalRuntime(shared) {
 
   // ==================== DEDICATED 9-MODE QUICK REVISION STUDIO ====================
   function renderRevisionView() {
+    if (!isPortalFeatureActive('revision_flashcards')) {
+      setPortalAppHtml(renderPortalFeatureRestrictedHtml('revision_flashcards'));
+      return;
+    }
     try {
       const pendingMode = window.localStorage.getItem('abhyasos_portal_pending_qr_mode');
       if (pendingMode) {
@@ -10996,6 +11115,10 @@ export function bootPortalRuntime(shared) {
   }
 
   function renderNoticesView() {
+    if (!isPortalFeatureActive('official_notices')) {
+      setPortalAppHtml(renderPortalFeatureRestrictedHtml('official_notices'));
+      return;
+    }
     const chips = [
       { key: 'all', en: 'All', hi: 'सभी' },
       { key: 'board', en: 'Board', hi: 'बोर्ड' },
@@ -13043,7 +13166,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
     const catalog = [];
 
     // 1. Official BSEB Model Sets (2018-2026)
-    models.forEach(p => {
+    if (isPortalFeatureActive('cbt_model_papers')) models.forEach(p => {
       catalog.push({
         id: p.id,
         category: 'models',
@@ -14778,11 +14901,15 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
       if (portalOnboardingDraft.targetTrackId) portalExamPackTrackId = portalOnboardingDraft.targetTrackId;
       portalOnboardingOpen = false;
       portalStudentAvatar = portalOnboardingDraft.studentAvatar || 'scholar';
-      const chosenTheme = normalizePortalThemeId(
+      const themeResOnb = getPortalAllowedThemesResolution();
+      let chosenTheme = normalizePortalThemeId(
         (portalOnboardingDraft.themeMode && portalOnboardingDraft.themeMode !== 'system')
           ? portalOnboardingDraft.themeMode
           : ((window.AndroidBridge && window.AndroidBridge.getThemeMode && window.AndroidBridge.getThemeMode()) || 'abhyas-dark')
       );
+      if (themeResOnb.pickerAllowed && themeResOnb.allowedThemes.length > 0 && themeResOnb.allowedThemes.indexOf(chosenTheme) === -1) {
+        chosenTheme = themeResOnb.defaultTheme || 'abhyas-dark';
+      }
       portalOnboardingDraft.themeMode = chosenTheme;
       applyAppAppearance(chosenTheme, '', true);
       targetDailyGoal = portalOnboardingDraft.dailyTargetGoal || 10;
@@ -16874,6 +17001,10 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
   }
 
   function renderTestsView() {
+    if (!isPortalFeatureActive('practice_tests')) {
+      setPortalAppHtml(renderPortalFeatureRestrictedHtml('practice_tests'));
+      return;
+    }
     if (activeTest) {
       renderLiveCbt();
       return;
@@ -18138,7 +18269,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
           <div class="cbt-q-stem">${escMath(qMain)}${q.year ? ` <span class="q-year">[${esc(q.year)}]</span>` : ''}</div>
           ${qAlt && qAlt !== qMain ? `<div class="cbt-q-stem-sub">${escMath(qAlt)}</div>` : ''}
           <div class="cbt-subj-toolbar">
-            <button type="button" class="cbt-tool-btn" data-cbt-photo="${cbId}">📷 ${t('Photo / Scan Answer', 'फ़ोटो / उत्तर स्कैन')}</button>
+            ${isPortalFeatureActive('ocr_tools') ? `<button type="button" class="cbt-tool-btn" data-cbt-photo="${cbId}">📷 ${t('Photo / Scan Answer', 'फ़ोटो / उत्तर स्कैन')}</button>` : ''}
             <button type="button" class="cbt-tool-btn cbt-voice-btn ${isListening ? 'is-listening' : ''}" data-cbt-voice="${cbId}">
               ${isListening ? `⏹ ${t('Stop Voice', 'वॉइस रोकें')}` : `🎙️ ${t('Voice Input (Bolkar Likhein)', 'बोलकर लिखें')}`}
             </button>
@@ -18891,6 +19022,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
           const parsedFc = JSON.parse(data.featureControlsJson);
           if (parsedFc && typeof parsedFc === 'object') {
             portalFeatureControls = parsedFc;
+      enforcePortalAllowedThemeIfNeeded();
             try { localStorage.setItem(PORTAL_FEATURE_CONTROLS_KEY, JSON.stringify(parsedFc)); } catch (_e) {}
             changed = true;
           }
@@ -19596,7 +19728,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
 
     function renderFai() {
       refreshModelBadge();
-      if (!fai.open || isPortalExamActive()) { host.innerHTML = ''; syncPortalOverlayScrollLockAndFocus(); return; }
+      if (!fai.open || isPortalExamActive() || !isPortalFeatureActive('ai_tutor')) { host.innerHTML = ''; syncPortalOverlayScrollLockAndFocus(); return; }
       const isEn = studyMedium === 'en';
       if (fai.minimized) {
         const dockClass = fai.dock.side === 'left' ? 'docked-left' : 'docked-right';
@@ -19678,9 +19810,11 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
             '<button type="button" class="fai-prompt-chip" data-pfai-chip="mcqs">❓ ' + (isEn ? 'Ask 3 MCQs' : '3 MCQ पूछो') + '</button>' +
           '</div>' +
           '<div class="fai-composer">' +
-            '<input type="file" id="faiWebOcrFile" accept="image/*" capture="environment" style="display:none;" />' +
-            '<button type="button" class="fai-composer-btn" id="faiOcr" title="' + (isEn ? 'Snap Question (OCR)' : 'प्रश्न स्कैन करें (OCR)') + '">📷</button>' +
-            '<button type="button" class="fai-composer-btn" id="faiSelectArea" title="' + (isEn ? 'Crop Screen Area' : 'स्क्रीन भाग चुनें') + '">✂️</button>' +
+            (isPortalFeatureActive('ocr_tools')
+              ? '<input type="file" id="faiWebOcrFile" accept="image/*" capture="environment" style="display:none;" />' +
+                '<button type="button" class="fai-composer-btn" id="faiOcr" title="' + (isEn ? 'Snap Question (OCR)' : 'प्रश्न स्कैन करें (OCR)') + '">📷</button>' +
+                '<button type="button" class="fai-composer-btn" id="faiSelectArea" title="' + (isEn ? 'Crop Screen Area' : 'स्क्रीन भाग चुनें') + '">✂️</button>'
+              : '') +
             '<button type="button" class="fai-composer-btn' + (fai.voiceListening ? ' is-listening' : '') + '" id="faiVoice" title="' + (isEn ? 'Voice Ask' : 'बोलकर पूछें') + '">' + (fai.voiceListening ? '⏹' : '🎙️') + '</button>' +
             '<textarea class="fai-composer-input' + (isInpUr ? ' rtl-urdu' : '') + '" id="faiInput" rows="1"' + (isInpUr ? ' dir="rtl" lang="ur"' : '') + ' placeholder="' + (isEn ? 'Ask any Class 12 doubt, formula, or question...' : 'कक्षा 12 का कोई भी प्रश्न या सूत्र पूछें...') + '">' + esc(fai.input) + '</textarea>' +
             '<button type="button" class="fai-send-btn" id="faiSend"' + (fai.busy ? ' disabled' : '') + ' title="' + (isEn ? 'Send' : 'भेजें') + '">➤</button>' +

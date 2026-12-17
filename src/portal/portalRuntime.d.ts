@@ -1,1 +1,1 @@
-export declare function bootPortalRuntime(shared: import('./index').PortalSharedDeps): void;
+export declare function bootPortalRuntime(_shared: import('./index').PortalSharedDeps): void;

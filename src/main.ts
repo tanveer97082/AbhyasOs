@@ -44,6 +44,7 @@ import {
   isOfficialNoticeAutofetchEligible,
 } from './utils/profileBuilderShared';
 import {
+  resolveAllowedThemes,
   resolveFeatureAccess,
   type FeatureGrantMap,
 } from './utils/featureEntitlementsShared';
@@ -64,7 +65,6 @@ import {
   DEFAULT_FEATURE_CONTROLS,
   readCachedFeatureControls,
   writeCachedFeatureControls,
-  isFeatureEnabledForProfile,
   getFeatureRestrictionReason,
   type AppFeatureId,
   type FeatureControlsConfig,
@@ -245,7 +245,6 @@ import {
 } from './data/formulaPocketSheet';
 import {
   openInAppPdfViewerShared,
-  closeInAppPdfViewerShared,
   renderInAppPdfModalHtmlShared,
   bindInAppPdfModalEventsShared,
   type InAppPdfViewerState,
@@ -321,15 +320,6 @@ import {
   sanitizeHttpUrl,
 } from './utils/mathSanitizer';
 import {
-  CLASS6_SUBJECT_IDS,
-  CLASS7_SUBJECT_IDS,
-  CLASS8_SUBJECT_IDS,
-  CLASS9_SUBJECT_IDS,
-  CLASS10_SUBJECT_IDS,
-  CLASS11_CBSE_IDS,
-  CLASS11_BSEB_IDS,
-  LEGACY_CLASS11_IDS,
-  CLASS11_SUBJECT_IDS,
   ALL_SUBJECT_IDS,
   DEFAULT_ENABLED_SUBJECTS,
   subjectClassLevelOf,
@@ -361,6 +351,16 @@ import {
   resolveEffectiveThemeId,
   getThemePresetMeta,
 } from './utils/themeRegistry';
+import {
+  COOKIE_CONSENT_KEY,
+  renderCookieConsentBannerHtml as renderCookieConsentBannerHtmlUi,
+} from './ui/cookieConsentBanner';
+import {
+  STUDENT_AVATARS,
+  renderStudentAvatarSvg,
+  renderSubjectIndicatorBadgeHtml,
+} from './ui/studentAvatars';
+import { renderAndroidAppDownloadCardHtml } from './ui/androidAppDownloadCard';
 
 const LIVE_SYSTEM_EVENTS_LOG_KEY = 'abhyas_live_system_events_v1';
 
@@ -487,7 +487,7 @@ function getSeenTimestamp(scopeKey: string, itemId: string): number {
 function sortByAntiRepetition<T>(
   items: T[],
   scopeKey: string,
-  getId: (item: T) => string,
+  getId: (_item: T) => string,
   shuffleSeed = 0,
 ): { ordered: T[]; unseenCount: number } {
   const unseen: T[] = [];
@@ -676,7 +676,7 @@ function saveSavedQuestions(list: SavedQuestionBookmark[]): void {
   }
   try {
     const bridge = (
-      window as unknown as { AndroidBridge?: { saveSavedQuestionsJson?: (json: string) => void } }
+      window as unknown as { AndroidBridge?: { saveSavedQuestionsJson?: (_json: string) => void } }
     ).AndroidBridge;
     bridge?.saveSavedQuestionsJson?.(payload);
   } catch {
@@ -765,7 +765,7 @@ function saveCompletedChapters(map: Record<string, number>): void {
   }
   try {
     const bridge = (
-      window as unknown as { AndroidBridge?: { saveCompletedChaptersJson?: (json: string) => void } }
+      window as unknown as { AndroidBridge?: { saveCompletedChaptersJson?: (_json: string) => void } }
     ).AndroidBridge;
     bridge?.saveCompletedChaptersJson?.(serialized);
   } catch {
@@ -941,7 +941,7 @@ function saveCustomSnapFlashcards(cards: CustomSnapFlashcard[]): void {
   try {
     const json = JSON.stringify(cards);
     localStorage.setItem(CUSTOM_FLASHCARDS_KEY, json);
-    const bridge = (window as unknown as { AndroidBridge?: { saveCustomFlashcardsJson?: (j: string) => void } }).AndroidBridge;
+    const bridge = (window as unknown as { AndroidBridge?: { saveCustomFlashcardsJson?: (_j: string) => void } }).AndroidBridge;
     if (bridge && typeof bridge.saveCustomFlashcardsJson === 'function') {
       bridge.saveCustomFlashcardsJson(json);
     }
@@ -1188,53 +1188,6 @@ function getAutoShuffledTargetSubject(subs: SubjectSummary[]): SubjectSummary | 
   const dp = getDailyProgressToday();
   const shuffleIdx = (hash + dp.chaptersDone.length + dp.testsDone) % pool.length;
   return pool[shuffleIdx] || pool[0];
-}
-
-interface StudentAvatarOption {
-  id: string;
-  labelEn: string;
-  labelHi: string;
-  bgA: string;
-  bgB: string;
-  fg: string;
-  glyph: string;
-}
-
-const STUDENT_AVATARS: StudentAvatarOption[] = [
-  { id: 'scholar', labelEn: 'Scholar', labelHi: 'विद्वान', bgA: '#0F4C5C', bgB: '#14B8A6', fg: '#FFFFFF', glyph: '<path d="M12 6l12 6-12 6L0 12 12 6zm-7 9.2V20c0 1.8 3.1 3.5 7 3.5s7-1.7 7-3.5v-4.8l-7 3.5-7-3.5z" transform="translate(8 7) scale(0.92)"/>' },
-  { id: 'bio', labelEn: 'Bio Med', labelHi: 'बायो मेड', bgA: '#065F46', bgB: '#10B981', fg: '#FFFFFF', glyph: '<path d="M7 4c4 3 6 5 10 8M17 4c-4 3-6 5-10 8M7 12c4 3 6 5 10 8M17 12c-4 3-6 5-10 8M8.5 7h7M8.5 15h7" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" fill="none" transform="translate(8 8)"/>' },
-  { id: 'physics', labelEn: 'Physics', labelHi: 'भौतिकी', bgA: '#0C4A6E', bgB: '#38BDF8', fg: '#FFFFFF', glyph: '<g transform="translate(20 20)"><circle r="2.8" fill="currentColor"/><ellipse rx="11" ry="4.4" fill="none" stroke="currentColor" stroke-width="1.7" transform="rotate(30)"/><ellipse rx="11" ry="4.4" fill="none" stroke="currentColor" stroke-width="1.7" transform="rotate(-30)"/><ellipse rx="11" ry="4.4" fill="none" stroke="currentColor" stroke-width="1.7" transform="rotate(90)"/></g>' },
-  { id: 'chem', labelEn: 'Chem Lab', labelHi: 'रसायन', bgA: '#4C1D95', bgB: '#8B5CF6', fg: '#FFFFFF', glyph: '<path d="M10 3h4v5l5.5 9.2A2.2 2.2 0 0 1 17.6 20.5H6.4a2.2 2.2 0 0 1-1.9-3.3L10 8V3zm-2 11.5h8" stroke="currentColor" stroke-width="2" stroke-linejoin="round" fill="none" transform="translate(8 8)"/>' },
-  { id: 'math', labelEn: 'Math Ace', labelHi: 'गणितज्ञ', bgA: '#92400E', bgB: '#F59E0B', fg: '#FFFFFF', glyph: '<text x="20" y="26" text-anchor="middle" fill="currentColor" font-size="18" font-weight="900" font-family="Georgia,serif">π</text>' },
-  { id: 'rocket', labelEn: 'Rank 1', labelHi: 'रैंक 1', bgA: '#9F1239', bgB: '#FB7185', fg: '#FFFFFF', glyph: '<path d="M12 2c4.2 2.4 6.5 6.8 6.5 11.2L15 16.5H9L5.5 13.2C5.5 8.8 7.8 4.4 12 2zm0 5.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM9 19l3 3 3-3H9z" fill="currentColor" transform="translate(8 8)"/>' },
-  { id: 'book', labelEn: 'Reader', labelHi: 'अध्येता', bgA: '#1E3A8A', bgB: '#60A5FA', fg: '#FFFFFF', glyph: '<path d="M3 5.5A2.5 2.5 0 0 1 5.5 3H11v16H5.5A2.5 2.5 0 0 0 3 21V5.5zm18 0A2.5 2.5 0 0 0 18.5 3H13v16h5.5a2.5 2.5 0 0 1 2.5 2V5.5z" fill="currentColor" transform="translate(8 8)"/>' },
-  { id: 'owl', labelEn: 'Night Owl', labelHi: 'नाइट आउल', bgA: '#1F2937', bgB: '#FBBF24', fg: '#FFFFFF', glyph: '<path d="M16.5 13.5A7.5 7.5 0 0 1 8.5 3.5a7.5 7.5 0 1 0 11 9.5 6.2 6.2 0 0 1-3 .5z" fill="currentColor" transform="translate(9 8)"/>' },
-];
-
-function renderStudentAvatarSvg(avatarId: string, sizeClass = ''): string {
-  const av = STUDENT_AVATARS.find((a) => a.id === avatarId) || STUDENT_AVATARS[0];
-  return `
-    <span class="avatar-badge ${sizeClass}" style="background:linear-gradient(135deg, ${av.bgA}, ${av.bgB});color:${av.fg};" aria-hidden="true">
-      <svg viewBox="0 0 40 40">${av.glyph}</svg>
-    </span>
-  `;
-}
-
-function renderSubjectIndicatorBadgeHtml(subjectId: string, useEn = false): string {
-  const id = (subjectId || '').toLowerCase();
-  const labels: Record<string, { en: string; hi: string }> = {
-    physics: { en: 'PHY', hi: 'भौतिकी' },
-    chemistry: { en: 'CHEM', hi: 'रसायन' },
-    biology: { en: 'BIO', hi: 'जीव' },
-    mathematics: { en: 'MATH', hi: 'गणित' },
-    english: { en: 'ENG', hi: 'ENG' },
-    hindi: { en: 'HIN', hi: 'हिंदी' },
-    urdu: { en: 'URD', hi: 'اردو' },
-  };
-  const info = labels[id] || { en: id.slice(0, 4).toUpperCase() || 'SUB', hi: id.slice(0, 4).toUpperCase() || 'विषय' };
-  const text = isUrduSubjectId(id) ? info.hi : useEn ? info.en : info.hi;
-  const safeKey = labels[id] ? id : 'default';
-  return `<span class="sub-ind-badge sub-ind-${safeKey}" aria-label="${esc(info.en)}"><span class="sub-ind-swatch" aria-hidden="true"></span>${esc(text)}</span>`;
 }
 
 function loadSavedPrintState(settings: StoredSettings): PrintState {
@@ -2524,7 +2477,7 @@ function buildChapterPyqFlowHtml(chapter: ChapterModel, isUrdu = false, useEn = 
 
   const hasNotesTopicFilter =
     state.activeSelectedTopicIds.size > 0 || state.activeSelectedSubTopicIds.size > 0;
-  const filterNotesPyq = <T,>(arr: T[], getText: (item: T) => string): T[] =>
+  const filterNotesPyq = <T,>(arr: T[], getText: (_item: T) => string): T[] =>
     hasNotesTopicFilter
       ? filterItemsByTopicScope(
           arr,
@@ -3556,7 +3509,7 @@ function buildNotesReaderBarHtml(
         </button>
         <div class="reader-right-actions" dir="ltr">
           <button type="button" class="reader-fc-btn" id="btnOpenChapterFlashcards" aria-label="${ui('Swipeable Flashcards', 'फ्लैशकार्ड मोड')}" title="${ui('Quick Terminology Flashcards (Swipeable)', 'अध्याय शब्दावली स्वाइप फ्लैशकार्ड')}">🃏 <span class="reader-fc-label">${ui('Cards', 'कार्ड')}</span></button>
-          <button type="button" class="reader-pdf-btn" id="btnQuickDownloadPdf" aria-label="${ui('Download PDF', 'PDF डाउनलोड करें')}" title="${ui('Save A4 PDF', 'A4 PDF सेव करें')}">📥 PDF</button>
+          ${isFeatureActive('quick_pdf_export') ? `<button type="button" class="reader-pdf-btn" id="btnQuickDownloadPdf" aria-label="${ui('Download PDF', 'PDF डाउनलोड करें')}" title="${ui('Save A4 PDF', 'A4 PDF सेव करें')}">📥 PDF</button>` : ''}
         </div>
       </div>
       ${state.pdfStatusToast ? `<div style="margin-top:6px;padding:6px 10px;border-radius:8px;background:var(--brand-soft);color:var(--brand-dark);font-size:11.6px;font-weight:700;">${esc(state.pdfStatusToast)}</div>` : ''}
@@ -3637,19 +3590,14 @@ function triggerCompletionPop(label: string): void {
   }, 1050);
 }
 
-function getQuickThemeToggleMeta(): { icon: string; title: string } {
-  const preset = getThemePresetMeta(state.settings.themeMode);
-  const label = state.settings.studyMedium === 'en' ? preset.labelEn : preset.labelHi;
-  return {
-    icon: preset.icon,
-    title: `${ui('Theme:', 'थीम:')} ${label} (${ui('Tap to switch', 'बदलने के लिए टैप करें')})`,
-  };
-}
-
 function cycleStudyReadingTheme(): void {
+  if (!isFeatureActive('theme_picker')) return;
+  const themeRes = getAllowedThemesResolution();
+  const allowedPresets = THEME_PRESETS.filter((p) => themeRes.allowedThemes.includes(p.id));
+  if (allowedPresets.length === 0) return;
   const resolved = resolveEffectiveThemeId(state.settings.themeMode);
-  const idx = THEME_PRESETS.findIndex((p) => p.id === resolved);
-  const nextPreset = THEME_PRESETS[(idx + 1) % THEME_PRESETS.length];
+  const idx = allowedPresets.findIndex((p) => p.id === resolved);
+  const nextPreset = allowedPresets[(idx + 1) % allowedPresets.length];
   const next: ThemeMode = nextPreset.id;
   state.settings.themeMode = next;
   saveSettings(state.settings);
@@ -3718,7 +3666,9 @@ function renderEbooksSubpageHtml(subjectId: string): string {
                       ${
                         downloaded
                           ? `<button type="button" class="btn btn-sm btn-view-pdf" data-ebook-view="${esc(ebookId)}" data-ebook-url="${esc(pdfUrl)}" data-ebook-title="${esc(chTitle)}">👁️ ${ui('Open PDF', 'PDF खोलें')}</button>`
-                          : `<button type="button" class="btn btn-sm btn-primary" data-ebook-dl="${esc(ebookId)}" data-ebook-url="${esc(pdfUrl)}" data-ebook-title="${esc(chTitle)}" ${downloading ? 'disabled' : ''}>${downloading ? '⏳ ...' : `⬇️ ${ui('Download', 'डाउनलोड')}`}</button>`
+                          : isFeatureActive('ebook_download')
+                            ? `<button type="button" class="btn btn-sm btn-primary" data-ebook-dl="${esc(ebookId)}" data-ebook-url="${esc(pdfUrl)}" data-ebook-title="${esc(chTitle)}" ${downloading ? 'disabled' : ''}>${downloading ? '⏳ ...' : `⬇️ ${ui('Download', 'डाउनलोड')}`}</button>`
+                            : `<span class="fb-tag-pill">🔒 ${ui('Download Off', 'डाउनलोड बंद')}</span>`
                       }
                     </div>
                   `;
@@ -3866,10 +3816,10 @@ function renderNotesTabHtml(): string {
               <span aria-hidden="true">🎯</span>
               <span>${ui('Custom Study', 'कस्टम अध्ययन')}</span>
             </button>
-            <button type="button" class="notes-hdr-pill primary" id="btnOpenNotesPdfBuilder" title="${ui('Build custom A4 PDF with selected sections', 'चुने हुए भागों के साथ कस्टम A4 PDF बनाएँ')}">
+            ${isFeatureActive('print_export') ? `<button type="button" class="notes-hdr-pill primary" id="btnOpenNotesPdfBuilder" title="${ui('Build custom A4 PDF with selected sections', 'चुने हुए भागों के साथ कस्टम A4 PDF बनाएँ')}">
               <span aria-hidden="true">📄</span>
               <span>${ui('PDF Builder', 'PDF स्टूडियो')}</span>
-            </button>
+            </button>` : ''}
           </div>
         </div>
 
@@ -4251,36 +4201,6 @@ function computeDashboardStats() {
     masteredQ: Math.max(mastered, totalSolved),
     streak: effectiveStreak,
   };
-}
-
-function computeWeakChapters() {
-  const entries = Object.values(state.analytics.chapterStats || {})
-    .filter((st) => st.total > 0)
-    .map((st) => ({
-      ...st,
-      accuracy: Math.round((st.correct / st.total) * 100),
-      marksRange: '',
-    }))
-    .filter((x) => x.accuracy < 75)
-    .sort((a, b) => a.accuracy - b.accuracy);
-
-  if (entries.length > 0) return entries.slice(0, 6);
-
-  return state.subjectsIndex.slice(0, 5).flatMap((sub) => {
-    const ch = sub.chapterSummaries?.[0];
-    if (!ch) return [];
-    return [
-      {
-        subjectId: sub.id,
-        subjectHindi: sub.nameHindi,
-        chapterId: ch.id,
-        chapterTitle: ch.titleHindi,
-        accuracy: null as number | null,
-        total: 0,
-        marksRange: ch.bsebMarksRange || '',
-      },
-    ];
-  });
 }
 
 // ==================== SMART QUICK REVISION STUDIO (WEB) ====================
@@ -7528,32 +7448,13 @@ function renderGetAndroidAppCardHtml(): string {
   // native updater (settings / unified update popup) handles updates instead.
   if (getNativeBridge()) return '';
   ensureLatestReleaseLoadedSilent();
-  const rel = state.latestRelease;
-  const checking = state.updateChecking;
-  return `
-    <section class="settings-card" aria-label="${ui('Download the AbhyasOS Android App', 'AbhyasOS Android ऐप डाउनलोड करें')}" style="border:1px solid var(--brand);">
-      <h3 style="margin:0 0 5px;">📲 ${ui('Get the AbhyasOS Android App', 'AbhyasOS Android ऐप पाएं')}</h3>
-      <div style="font-size:12px;color:var(--muted);line-height:1.5;">
-        ${ui(
-          'Offline notes, timed CBT exams, AI/OCR tutor and the print studio — without needing the website every time. One signed universal APK for Android phones.',
-          'ऑफ़लाइन नोट्स, टाइम्ड CBT परीक्षा, AI/OCR ट्यूटर और प्रिंट स्टूडियो — हर बार वेबसाइट खोले बिना। Android फ़ोन के लिए एक साइन किया हुआ यूनिवर्सल APK।',
-        )}
-      </div>
-      ${
-        rel
-          ? `<div style="margin-top:8px;font-size:12px;font-weight:800;color:var(--ink);">${esc(rel.releaseName)} (${esc(rel.tagName)})${rel.publishedAt ? ` · ${esc(rel.publishedAt)}` : ''}</div>
-             <div style="font-size:11.6px;color:var(--brand);font-weight:700;margin-top:2px;">${esc(rel.apkName)} · ${formatFileBytes(rel.apkSizeBytes)} · Android 7.0+</div>`
-          : `<div style="margin-top:8px;font-size:11.6px;color:var(--muted);font-weight:700;">${checking ? ui('⏳ Checking latest release on GitHub…', '⏳ GitHub पर नवीनतम रिलीज़ जांची जा रही है…') : ''}</div>`
-      }
-      <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap;">
-        <button type="button" class="btn btn-primary btn-sm" style="flex:1;min-width:180px;" id="btnWebDownloadApk" ${checking && !rel ? 'disabled' : ''}>
-          ${checking && !rel ? `⏳ ${ui('Checking…', 'जांच हो रही…')}` : `⬇ ${ui('Download Android App (.apk)', 'Android ऐप डाउनलोड करें (.apk)')}${rel && rel.apkSizeBytes > 0 ? ` · ${formatFileBytes(rel.apkSizeBytes)}` : ''}`}
-        </button>
-        <a href="${esc(sanitizeHttpUrl(GITHUB_RELEASES_WEB_URL, GITHUB_RELEASES_WEB_URL))}" target="_blank" rel="noopener noreferrer" class="btn btn-sm" style="text-decoration:none;">${ui('All releases ↗', 'सभी रिलीज़ ↗')}</a>
-      </div>
-      <div style="font-size:11px;color:var(--muted);margin-top:6px;line-height:1.45;">${ui('After downloading, allow “Install via browser” if Android asks, then open the APK to install. Updates arrive later via in-app OTA + GitHub Releases.', 'डाउनलोड के बाद अगर Android पूछे तो “ब्राउज़र से इंस्टॉल” की अनुमति दें, फिर APK खोलकर इंस्टॉल करें।')}</div>
-    </section>
-  `;
+  return renderAndroidAppDownloadCardHtml({
+    latestRelease: state.latestRelease,
+    checking: state.updateChecking,
+    releasesWebUrl: GITHUB_RELEASES_WEB_URL,
+    formatFileBytes,
+    ui,
+  });
 }
 
 function renderDashboardTabHtml(): string {
@@ -8315,8 +8216,8 @@ interface WebSpeechRecognitionLike {
   continuous: boolean;
   interimResults: boolean;
   onstart: (() => void) | null;
-  onresult: ((ev: { resultIndex: number; results: ArrayLike<{ isFinal: boolean; 0: { transcript: string } }> }) => void) | null;
-  onerror: ((ev: { error?: string }) => void) | null;
+  onresult: ((_ev: { resultIndex: number; results: ArrayLike<{ isFinal: boolean; 0: { transcript: string } }> }) => void) | null;
+  onerror: ((_ev: { error?: string }) => void) | null;
   onend: (() => void) | null;
   start: () => void;
   stop: () => void;
@@ -9024,10 +8925,11 @@ function getPracticeSetsCatalog(): PracticeCatalogItem[] {
   const subs = getVisibleSubjects();
   const catalog: PracticeCatalogItem[] = [];
 
-  // 1. Official BSEB Model Sets (2018-2027) — filtered by active language subject
-  state.modelPapers
-    .filter((p) => isSubjectEnabled(p.subjectId))
-    .forEach((p) => {
+  // 1. Official BSEB Model Sets (2018-2027) — filtered by active language subject & cbt_model_papers feature
+  if (isFeatureActive('cbt_model_papers')) {
+    state.modelPapers
+      .filter((p) => isSubjectEnabled(p.subjectId))
+      .forEach((p) => {
       catalog.push({
         id: p.id,
         category: 'models',
@@ -9046,6 +8948,7 @@ function getPracticeSetsCatalog(): PracticeCatalogItem[] {
         sourceType: 'model',
       });
     });
+  }
 
   const sentupYears = [2027, 2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018];
   const ncertThemes: Array<{ key: string; hi: string; ur: string }> = [
@@ -9245,6 +9148,7 @@ async function buildSessionFromCatalogItem(
 }
 
 async function startModelPaper(paperId: string): Promise<void> {
+  if (!isFeatureActive('cbt_model_papers')) return;
   await ensureModelPapersLoaded();
   const catalog = getPracticeSetsCatalog();
   const item = catalog.find((x) => x.id === paperId) || catalog[0];
@@ -9599,6 +9503,7 @@ function renderAutoGradeCardHtml(cbId: string): string {
 }
 
 function triggerWebImageOcrFallback(cbId: string): void {
+  if (!isFeatureActive('ocr_tools')) return;
   const input = document.createElement('input');
   input.type = 'file';
   input.accept = 'image/*';
@@ -9633,7 +9538,7 @@ function triggerWebImageOcrFallback(cbId: string): void {
     let extracted = '';
     try {
       const winAny = window as unknown as {
-        TextDetector?: new () => { detect: (img: ImageBitmap) => Promise<Array<{ rawValue?: string }>> };
+        TextDetector?: new () => { detect: (_img: ImageBitmap) => Promise<Array<{ rawValue?: string }>> };
       };
       if (typeof winAny.TextDetector === 'function' && typeof createImageBitmap === 'function') {
         const bitmap = await createImageBitmap(file);
@@ -10148,9 +10053,13 @@ function renderTestsTabHtml(): string {
                 ? `<button type="button" class="btn btn-sm" id="btnTestsViewAllLiveHistory">${ui('All Live', 'सभी लाइव')} (${liveAttempts.length})</button>`
                 : ''
             }
-            <button type="button" class="btn btn-primary btn-sm" id="${activeLiveEv ? 'btnTestsJoinLiveNow' : 'btnTestsStartLiveQuick'}">
-              ${activeLiveEv ? `🚀 ${ui('Join Live', 'जॉइन करें')}` : `🚀 ${ui('Start Live', 'लाइव शुरू')}`}
-            </button>
+          ${
+            isFeatureActive('live_mega_test')
+              ? `<button type="button" class="btn btn-primary btn-sm" id="${activeLiveEv ? 'btnTestsJoinLiveNow' : 'btnTestsStartLiveQuick'}">
+                  ${activeLiveEv ? `🚀 ${ui('Join Live', 'जॉइन करें')}` : `🚀 ${ui('Start Live', 'लाइव शुरू')}`}
+                </button>`
+              : `<span class="fb-tag-pill">🔒 ${ui('Live Tests Off', 'लाइव टेस्ट बंद')}</span>`
+          }
           </div>
         </div>
 
@@ -10981,10 +10890,10 @@ function renderActiveCbtFullscreenHtml(t: ActiveTestSession): string {
         }
 
         <div class="cbt-subj-toolbar" style="direction:ltr;">
-          <button type="button" class="cbt-input-tool-btn" data-ocr-subj="${cbId}">
+          ${isFeatureActive('ocr_tools') ? `<button type="button" class="cbt-input-tool-btn" data-ocr-subj="${cbId}">
             <span>📷</span>
             <span>${ui('Photo / Scan Answer', 'फ़ोटो / उत्तर स्कैन')}</span>
-          </button>
+          </button>` : ''}
           <button type="button" class="cbt-input-tool-btn cbt-voice-btn ${isListening ? 'is-listening' : ''}" data-voice-subj="${cbId}">
             <span class="cbt-mic-dot" aria-hidden="true">🎙️</span>
             <span>${isListening ? ui('Stop Voice', 'रिकॉर्डिंग रोकें') : ui('Voice Input (Bolkar Likhein)', 'बोलकर लिखें (Voice)')}</span>
@@ -11725,7 +11634,9 @@ function renderShareApkModalHtml(): string {
 function renderSettingsModalHtml(): string {
   const s = state.settings;
   const rel = state.latestRelease;
-  const themeChoices: Array<{ id: ThemeMode; label: string; dot: string; acc2: string; bg: string }> = [
+  const themeRes = getAllowedThemesResolution();
+  const allowedThemeSet = new Set(themeRes.allowedThemes);
+  const allThemeChoices: Array<{ id: ThemeMode; label: string; dot: string; acc2: string; bg: string }> = [
     ...THEME_PRESETS.map((tp) => ({
       id: tp.id as ThemeMode,
       label: `${tp.icon} ${s.studyMedium === 'en' ? tp.labelEn : tp.labelHi}`,
@@ -11735,8 +11646,14 @@ function renderSettingsModalHtml(): string {
     })),
     { id: 'system', label: `🌓 ${ui('System Auto', 'सिस्टम ऑटो')}`, dot: '#64748B', acc2: '#3B82F6', bg: '#E2E8F0' },
   ];
+  const themeChoices = themeRes.pickerAllowed
+    ? allThemeChoices.filter((tc) => allowedThemeSet.has(tc.id))
+    : [];
   const normalizedTheme = normalizeThemeMode(s.themeMode);
-  const activeThemeMeta = themeChoices.find((t) => t.id === normalizedTheme) || themeChoices[1];
+  const activeThemeMeta =
+    themeChoices.find((t) => t.id === normalizedTheme) ||
+    allThemeChoices.find((t) => t.id === normalizedTheme) ||
+    allThemeChoices[0];
   const accentPresets = [
     { hex: '', label: ui('Default', 'डिफ़ॉल्ट'), swatch: activeThemeMeta.dot },
     { hex: '#0F4C5C', label: 'Teal', swatch: '#0F4C5C' },
@@ -11941,53 +11858,57 @@ function renderSettingsModalHtml(): string {
             <h3>${ui('Appearance & Theme', 'थीम और दिखावट')}</h3>
           </div>
 
-          <button type="button" class="settings-dd-trigger" data-toggle-settings-dd="theme">
-            <span class="settings-dd-left">
-              <span class="theme-swatch-cluster">
-                <span class="sw-bg" style="background:${activeThemeMeta.bg};"></span>
-                <span class="sw-acc" style="background:${s.accentColor || activeThemeMeta.dot};"></span>
-              </span>
-              <span><strong>${ui('Theme:', 'थीम:')}</strong> ${esc(activeThemeMeta.label)}</span>
-            </span>
-            <span class="settings-dd-caret">${state.settingsDropdownOpen === 'theme' ? '▴' : '▾'}</span>
-          </button>
-
           ${
-            state.settingsDropdownOpen === 'theme'
-              ? `<div class="settings-dd-panel">
-                  <div class="theme-palette-grid">
-                    ${themeChoices
-                      .map(
-                        (tc) => `
-                          <button type="button" class="theme-opt-btn ${normalizedTheme === tc.id ? 'active' : ''}" data-theme-pill="${tc.id}">
-                            <span class="theme-swatch-cluster">
-                              <span class="sw-bg" style="background:${tc.bg};"></span>
-                              <span class="sw-acc" style="background:${tc.dot};"></span>
-                            </span>
-                            <span>${esc(tc.label)}</span>
-                          </button>
-                        `,
-                      )
-                      .join('')}
-                  </div>
-                  <div class="accent-picker-row">
-                    <span class="settings-field-label" style="margin:0;">${ui('Accent Color', 'एक्सेंट रंग')}</span>
-                    <div class="accent-swatches">
-                      ${accentPresets
-                        .map(
-                          (ap) => `
-                            <button type="button" class="accent-swatch-btn ${s.accentColor === ap.hex ? 'active' : ''}" data-accent-pick="${ap.hex}" title="${esc(ap.label)}" style="background:${ap.swatch};">${ap.hex === '' ? '↺' : ''}</button>
-                          `,
-                        )
-                        .join('')}
-                      <label class="accent-custom-label" title="${ui('Custom Color Picker', 'कस्टम रंग चुनें')}">
-                        <input type="color" id="inputCustomAccent" value="${esc(s.accentColor || activeThemeMeta.dot)}" />
-                        <span>🎨</span>
-                      </label>
-                    </div>
-                  </div>
-                </div>`
-              : ''
+            themeRes.pickerAllowed
+              ? `<button type="button" class="settings-dd-trigger" data-toggle-settings-dd="theme">
+                  <span class="settings-dd-left">
+                    <span class="theme-swatch-cluster">
+                      <span class="sw-bg" style="background:${activeThemeMeta.bg};"></span>
+                      <span class="sw-acc" style="background:${s.accentColor || activeThemeMeta.dot};"></span>
+                    </span>
+                    <span><strong>${ui('Theme:', 'थीम:')}</strong> ${esc(activeThemeMeta.label)}</span>
+                  </span>
+                  <span class="settings-dd-caret">${state.settingsDropdownOpen === 'theme' ? '▴' : '▾'}</span>
+                </button>
+
+                ${
+                  state.settingsDropdownOpen === 'theme'
+                    ? `<div class="settings-dd-panel">
+                        <div class="theme-palette-grid">
+                          ${themeChoices
+                            .map(
+                              (tc) => `
+                                <button type="button" class="theme-opt-btn ${normalizedTheme === tc.id ? 'active' : ''}" data-theme-pill="${tc.id}">
+                                  <span class="theme-swatch-cluster">
+                                    <span class="sw-bg" style="background:${tc.bg};"></span>
+                                    <span class="sw-acc" style="background:${tc.dot};"></span>
+                                  </span>
+                                  <span>${esc(tc.label)}</span>
+                                </button>
+                              `,
+                            )
+                            .join('')}
+                        </div>
+                        <div class="accent-picker-row">
+                          <span class="settings-field-label" style="margin:0;">${ui('Accent Color', 'एक्सेंट रंग')}</span>
+                          <div class="accent-swatches">
+                            ${accentPresets
+                              .map(
+                                (ap) => `
+                                  <button type="button" class="accent-swatch-btn ${s.accentColor === ap.hex ? 'active' : ''}" data-accent-pick="${ap.hex}" title="${esc(ap.label)}" style="background:${ap.swatch};">${ap.hex === '' ? '↺' : ''}</button>
+                                `,
+                              )
+                              .join('')}
+                            <label class="accent-custom-label" title="${ui('Custom Color Picker', 'कस्टम रंग चुनें')}">
+                              <input type="color" id="inputCustomAccent" value="${esc(s.accentColor || activeThemeMeta.dot)}" />
+                              <span>🎨</span>
+                            </label>
+                          </div>
+                        </div>
+                      </div>`
+                    : ''
+                }`
+              : `<div class="fb-tag-pill" style="margin-bottom:8px;">🔒 ${ui('Theme & Accent picker is restricted by Admin.', 'थीम व एक्सेंट चयनकर्ता एडमिन द्वारा प्रतिबंधित है।')}</div>`
           }
 
           <div class="settings-scale-row">
@@ -12053,12 +11974,12 @@ function renderSettingsModalHtml(): string {
         </div>
 
         <!-- 2B. Compact Offline AI Tutor & Model Tier Downloader -->
-        <div class="settings-card">
+        ${(isFeatureActive('ai_tutor') || isFeatureActive('ai_model_download')) ? `<div class="settings-card">
           <div class="settings-card-head">
             <h3>🧠 ${ui('Offline AI Tutor & Model Tier', 'ऑफ़लाइन AI ट्यूटर व मॉडल चयन')}</h3>
             <span class="ai-model-status-pill ${state.aiModelState === 'SMALL_MODEL_ACTIVE' ? 'active' : ''}">${esc(state.aiModelStatusLabel)}</span>
           </div>
-          <label class="settings-toggle-row" for="switchSettingsFloatingAi">
+          ${isFeatureActive('ai_tutor') ? `<label class="settings-toggle-row" for="switchSettingsFloatingAi">
             <div class="settings-toggle-text">
               <span class="settings-toggle-title" style="display:inline-flex;align-items:center;gap:6px;">${renderCleanAiIconSvg(16)} ${ui('Enable Floating AI Tutor Bubble', 'फ़्लोटिंग AI ट्यूटर बबल सक्रिय करें')}</span>
               <span class="settings-toggle-sub">${ui('Turn ON for draggable AI + OCR bubble over Notes, Revision & Tests; OFF to hide.', 'ऑन करने पर ड्रैगेबल AI + OCR बबल दिखता है; ऑफ़ करने पर साफ़-सुथरा बंद हो जाता है।')}</span>
@@ -12067,9 +11988,9 @@ function renderSettingsModalHtml(): string {
               <input type="checkbox" id="switchSettingsFloatingAi" ${state.settings.floatingAiBubbleEnabled ? 'checked' : ''} />
               <span class="toggle-slider"></span>
             </span>
-          </label>
+          </label>` : ''}
 
-          <div class="ai-tier-grid" role="radiogroup" aria-label="${ui('Select Offline AI Model Tier', 'ऑफ़लाइन AI मॉडल चुनें')}">
+          ${isFeatureActive('ai_model_download') ? `<div class="ai-tier-grid" role="radiogroup" aria-label="${ui('Select Offline AI Model Tier', 'ऑफ़लाइन AI मॉडल चुनें')}">
             <button type="button" class="ai-tier-card ${selectedTier === 'lite' ? 'active' : ''}" data-ai-tier="lite" ${state.aiModelState === 'DOWNLOADING' ? 'disabled' : ''}>
               <div class="ai-tier-head">
                 <span class="ai-tier-title">⚡ ${ui('Ultra-Fast Lite', 'अल्ट्रा-फ़ास्ट लाइट')}</span>
@@ -12094,30 +12015,32 @@ function renderSettingsModalHtml(): string {
                    ${state.aiModelState === 'PAUSED' ? ui('Paused', 'रुका हुआ') : ui('Downloading', 'डाउनलोड हो रहा है')} · ${state.aiModelProgress}% (${state.aiModelDownloadedMb} / ${state.aiModelTotalMb || tierSizeMb} MB)
                  </div>`
               : ''
-          }
+          }` : ''}
           <div class="settings-grid-2">
             ${
-              state.aiModelState === 'DOWNLOADING'
-                ? `<button type="button" class="btn btn-sm" id="btnAiModelPause">⏸ ${ui('Pause', 'रोकें')}</button>
-                   <button type="button" class="btn btn-sm settings-danger-btn" id="btnAiModelRemove">🗑 ${ui('Cancel / Remove', 'रद्द करें')}</button>`
-                : state.aiModelState === 'PAUSED'
-                  ? `<button type="button" class="btn btn-primary btn-sm" id="btnAiModelDownload">▶ ${ui(`Resume (~${tierSizeMb} MB)`, `जारी रखें (~${tierSizeMb} MB)`)}</button>
-                     <button type="button" class="btn btn-sm settings-danger-btn" id="btnAiModelRemove">🗑 ${ui('Remove', 'हटाएं')}</button>`
-                  : state.aiModelState === 'SMALL_MODEL_ACTIVE'
-                    ? `<button type="button" class="btn btn-ok btn-sm" id="btnSettingsLaunchFloatingAi" style="display:inline-flex;align-items:center;justify-content:center;gap:6px;">${renderCleanAiIconSvg(15)} ${ui('Open AI Tutor', 'AI ट्यूटर खोलें')}</button>
-                       <button type="button" class="btn btn-sm settings-danger-btn" id="btnAiModelRemove">🗑 ${ui(`Remove (~${state.aiModelTotalMb || tierSizeMb} MB)`, 'मॉडल हटाएं')}</button>`
-                    : `<button type="button" class="btn btn-primary btn-sm" style="grid-column:1/-1;" id="btnAiModelDownload">⬇️ ${ui(`Download ${tierShortLabel}`, `${tierShortLabel} डाउनलोड करें`)}</button>`
+              !isFeatureActive('ai_model_download')
+                ? ''
+                : state.aiModelState === 'DOWNLOADING'
+                  ? `<button type="button" class="btn btn-sm" id="btnAiModelPause">⏸ ${ui('Pause', 'रोकें')}</button>
+                     <button type="button" class="btn btn-sm settings-danger-btn" id="btnAiModelRemove">🗑 ${ui('Cancel / Remove', 'रद्द करें')}</button>`
+                  : state.aiModelState === 'PAUSED'
+                    ? `<button type="button" class="btn btn-primary btn-sm" id="btnAiModelDownload">▶ ${ui(`Resume (~${tierSizeMb} MB)`, `जारी रखें (~${tierSizeMb} MB)`)}</button>
+                       <button type="button" class="btn btn-sm settings-danger-btn" id="btnAiModelRemove">🗑 ${ui('Remove', 'हटाएं')}</button>`
+                    : state.aiModelState === 'SMALL_MODEL_ACTIVE'
+                      ? `${isFeatureActive('ai_tutor') ? `<button type="button" class="btn btn-ok btn-sm" id="btnSettingsLaunchFloatingAi" style="display:inline-flex;align-items:center;justify-content:center;gap:6px;">${renderCleanAiIconSvg(15)} ${ui('Open AI Tutor', 'AI ट्यूटर खोलें')}</button>` : ''}
+                         <button type="button" class="btn btn-sm settings-danger-btn" id="btnAiModelRemove">🗑 ${ui(`Remove (~${state.aiModelTotalMb || tierSizeMb} MB)`, 'मॉडल हटाएं')}</button>`
+                      : `<button type="button" class="btn btn-primary btn-sm" style="grid-column:1/-1;" id="btnAiModelDownload">⬇️ ${ui(`Download ${tierShortLabel}`, `${tierShortLabel} डाउनलोड करें`)}</button>`
             }
             ${
-              state.aiModelState !== 'SMALL_MODEL_ACTIVE'
+              isFeatureActive('ai_tutor') && state.aiModelState !== 'SMALL_MODEL_ACTIVE'
                 ? `<button type="button" class="btn btn-sm" style="grid-column:1/-1;display:inline-flex;align-items:center;justify-content:center;gap:6px;" id="btnSettingsLaunchFloatingAi">${renderCleanAiIconSvg(15)} ${ui('Launch Floating AI Explainer + OCR', 'फ़्लोटिंग AI एक्सप्लेनर + OCR खोलें')}</button>`
                 : ''
             }
           </div>
-        </div>
+        </div>` : ''}
 
         <!-- 2C. Focus Shield (Compact Control Panel + Smart YouTube Entertainment Blocker + Study Unlock Key) -->
-        <div class="settings-card focus-shield-card">
+        ${isFeatureActive('focus_shield') ? `<div class="settings-card focus-shield-card">
           <div class="focus-shield-head">
             <div class="focus-shield-title-wrap">
               <h3>🛡️ ${ui('Focus Shield', 'फ़ोकस शील्ड')}</h3>
@@ -12189,7 +12112,7 @@ function renderSettingsModalHtml(): string {
             <button type="button" class="btn btn-primary btn-sm" id="btnSettingsOpenPhoneFocusSettings">⚙️ ${ui('Open Phone Focus Panel', 'Phone Focus Panel खोलें')}</button>
             <button type="button" class="btn btn-sm" id="btnSettingsPinWidget">📌 ${ui('Add Home Widget', 'होम विजेट जोड़ें')}</button>
           </div>
-        </div>
+        </div>` : ''}
 
         <!-- Uninstall Prevention (Device Admin, Admin Approval required) -->
         <div class="settings-card">
@@ -13033,6 +12956,28 @@ function isFeatureActive(featureId: AppFeatureId): boolean {
   });
 }
 
+function getAllowedThemesResolution() {
+  return resolveAllowedThemes({
+    grants: state.fb.userFeatureGrants,
+    profileScope: getActiveStudentProfileScope(),
+    controls: state.featureControls,
+    role: state.fb.profile?.role,
+    viewAsRole: state.fb.viewAsRole,
+  });
+}
+
+function enforceAllowedThemeIfNeeded(): void {
+  const res = getAllowedThemesResolution();
+  if (!res.pickerAllowed || res.allowedThemes.length === 0) return;
+  const current = normalizeThemeMode(state.settings.themeMode);
+  if (!res.allowedThemes.includes(current)) {
+    const fallback = normalizeThemeMode(res.defaultTheme);
+    state.settings.themeMode = fallback;
+    saveSettings(state.settings);
+    applyDocumentTheme(fallback, state.settings.accentColor, state.settings.uiScale, true);
+  }
+}
+
 function isNoticeAutofetchActive(): boolean {
   return isOfficialNoticeAutofetchEligible(getActiveStudentProfileScope()) && isFeatureActive('official_notices');
 }
@@ -13075,10 +13020,18 @@ async function startFeatureControlsListener(): Promise<void> {
   if (!featureControlsListenerStarted || !state.fb.profile?.uid) return;
   try { unsubFeatureControls?.(); } catch { /* ignore */ }
   unsubFeatureControls = svc.listenFeatureControls((cfg) => {
-    const prevSig = JSON.stringify(state.featureControls.scopes || {});
+    const prevSig = JSON.stringify({
+      scopes: state.featureControls.scopes || {},
+      allowedThemes: state.featureControls.allowedThemes || [],
+    });
     state.featureControls = cfg;
     state.fb.adminFeatureControls = cfg;
-    if (prevSig !== JSON.stringify(cfg.scopes || {})) {
+    enforceAllowedThemeIfNeeded();
+    const nextSig = JSON.stringify({
+      scopes: cfg.scopes || {},
+      allowedThemes: cfg.allowedThemes || [],
+    });
+    if (prevSig !== nextSig) {
       if (!isNoticeAutofetchActive()) {
         noticeSyncManager.stopBackgroundPolling();
         state.notices = [];
@@ -14709,22 +14662,7 @@ function triggerNativeOrBrowserPrint(jobTitle = 'AbhyasOS_Report'): void {
   window.print();
 }
 
-function callNativeProtectionStatusRaw(): string {
-  const bridge = getNativeBridge();
-  if (!bridge) return '';
-  try {
-    if (typeof bridge.getDeviceProtectionStatus === 'function') {
-      return bridge.getDeviceProtectionStatus() || '';
-    }
-    if (typeof bridge.getExamEnvironmentStatus === 'function') {
-      return bridge.getExamEnvironmentStatus() || '';
-    }
-  } catch {
-    // ignore bridge read error
-  }
-  return '';
-}
-
+// eslint-disable-next-line no-unused-vars -- retained for bridge-audit invocation coverage of openInternetPanel
 function callNativeOpenInternetPanel(): boolean {
   const bridge = getNativeBridge();
   if (!bridge) return false;
@@ -14747,6 +14685,7 @@ function callNativeOpenInternetPanel(): boolean {
   return false;
 }
 
+// eslint-disable-next-line no-unused-vars -- retained for bridge-audit invocation coverage of toggleDndMode
 function callNativeToggleDnd(): boolean {
   const bridge = getNativeBridge();
   if (!bridge) return false;
@@ -14767,30 +14706,6 @@ function callNativeToggleDnd(): boolean {
     // fallback handled by caller
   }
   return false;
-}
-
-function callNativeEnterExamLock(enablePinning: boolean, enableDnd: boolean): boolean {
-  const bridge = getNativeBridge();
-  if (!bridge || typeof bridge.enterExamLockMode !== 'function') return false;
-  try {
-    bridge.enterExamLockMode(enablePinning, enableDnd);
-    return true;
-  } catch {
-    try {
-      (bridge.enterExamLockMode as (p: boolean) => void)(enablePinning);
-      return true;
-    } catch {
-      return false;
-    }
-  }
-}
-
-function callNativeExitExamLock(): void {
-  try {
-    getNativeBridge()?.exitExamLockMode?.();
-  } catch {
-    // ignore
-  }
 }
 
 function callNativePinCountdownWidget(): string {
@@ -15039,10 +14954,6 @@ const webPdfViewerAdapter: PdfViewerHostAdapter = {
   sanitizeUrl: (url) => sanitizeHttpUrl(url, ''),
 };
 
-function closeInAppPdfViewer(): void {
-  closeInAppPdfViewerShared(webPdfViewerAdapter);
-}
-
 async function openInAppPdfViewer(ebookId: string, title: string, url: string): Promise<void> {
   await openInAppPdfViewerShared(webPdfViewerAdapter, ebookId, title, url);
 }
@@ -15244,41 +15155,41 @@ function registerNativeAiCallbacks(): void {
   if (aiCallbacksRegistered) return;
   aiCallbacksRegistered = true;
   const win = window as unknown as {
-    onOfflineAiModelStatus?: (payload: string) => void;
-    onNativeOcrResult?: (callbackId: string, recognizedText: string) => void;
-    onNativeSubjectiveEvalResult?: (callbackId: string, payloadJson: string) => void;
-    onNativeVoiceDictationState?: (callbackId: string, status: string, detail?: string) => void;
-    onNativeVoiceDictationResult?: (callbackId: string, transcript: string, isFinal?: boolean) => void;
+    onOfflineAiModelStatus?: (_payload: string) => void;
+    onNativeOcrResult?: (_callbackId: string, _recognizedText: string) => void;
+    onNativeSubjectiveEvalResult?: (_callbackId: string, _payloadJson: string) => void;
+    onNativeVoiceDictationState?: (_callbackId: string, _status: string, _detail?: string) => void;
+    onNativeVoiceDictationResult?: (_callbackId: string, _transcript: string, _isFinal?: boolean) => void;
     onNativeExamBackPressed?: () => void;
     onNativeTestsBackPressed?: () => boolean;
     onNativeDirectExamExit?: () => void;
-    onNativeExamFocusLost?: (reason?: string) => void;
-    onNativeExamEnvStatus?: (payloadJson: string) => void;
-    onNativeBridgeEvent?: (eventType: string, payloadJson?: string) => void;
+    onNativeExamFocusLost?: (_reason?: string) => void;
+    onNativeExamEnvStatus?: (_payloadJson: string) => void;
+    onNativeBridgeEvent?: (_eventType: string, _payloadJson?: string) => void;
     onNativeSignedOut?: () => void;
-    onNativeGoogleAuthResult?: (payloadJson: string) => void;
-    completeEmailLinkSignIn?: (url: string) => void;
+    onNativeGoogleAuthResult?: (_payloadJson: string) => void;
+    completeEmailLinkSignIn?: (_url: string) => void;
     openTestHistoryHub?: () => void;
     openLeaderboardModal?: () => void;
     openXpBreakdownModal?: () => void;
     openPortalAccountModal?: () => void;
     openTargetSetupModal?: () => void;
     openStreakBreakdownModal?: () => void;
-    openFormulaPocketSheet?: (subjectId?: string, unitId?: string) => void;
+    openFormulaPocketSheet?: (_subjectId?: string, _unitId?: string) => void;
     refreshDashboard?: () => void;
-    openRevisionContext?: (subjectId: string, chapterId?: number) => void;
-    startConfiguredTest?: (configJson: string | Record<string, unknown>) => void;
-    syncFromNative?: (payloadJson: string | Record<string, unknown>) => void;
-    setAppTheme?: (darkOrTheme: boolean | string) => void;
-    setStudyMedium?: (mediumCode: string) => void;
-    setActiveLanguageSubject?: (langCode: string) => void;
-    onAasanBhashaResult?: (requestId: string, answer: string) => void;
-    onOfficialEbookStatus?: (ebookId: string, status: string, detail?: string) => void;
-    onNativeOtaResult?: (payload: string) => void;
-    onNativeTtsState?: (speaking: boolean, status?: string) => void;
-    onNativeLeaderboardResult?: (callbackId: string, payloadJson: string) => void;
-    onNativeCommunityStateResult?: (callbackId: string, payloadJson: string) => void;
-    onNativeLeaderboardSynced?: (payloadJson: string) => void;
+    openRevisionContext?: (_subjectId: string, _chapterId?: number) => void;
+    startConfiguredTest?: (_configJson: string | Record<string, unknown>) => void;
+    syncFromNative?: (_payloadJson: string | Record<string, unknown>) => void;
+    setAppTheme?: (_darkOrTheme: boolean | string) => void;
+    setStudyMedium?: (_mediumCode: string) => void;
+    setActiveLanguageSubject?: (_langCode: string) => void;
+    onAasanBhashaResult?: (_requestId: string, _answer: string) => void;
+    onOfficialEbookStatus?: (_ebookId: string, _status: string, _detail?: string) => void;
+    onNativeOtaResult?: (_payload: string) => void;
+    onNativeTtsState?: (_speaking: boolean, _status?: string) => void;
+    onNativeLeaderboardResult?: (_callbackId: string, _payloadJson: string) => void;
+    onNativeCommunityStateResult?: (_callbackId: string, _payloadJson: string) => void;
+    onNativeLeaderboardSynced?: (_payloadJson: string) => void;
   };
   const prevOcr = win.onNativeOcrResult;
   win.openLeaderboardModal = () => {
@@ -15991,7 +15902,7 @@ function createNativeNoticeFetcher(bridge: NativeAndroidBridge | null | undefine
       new Promise<string>((resolve) => {
         const cbId = `bseb_notice_${Date.now()}_${Math.random().toString(36).slice(2, 8)}`;
         const w = window as unknown as {
-          onNativeOfficialBsebNoticesResult?: (id: string, json: string) => void;
+          onNativeOfficialBsebNoticesResult?: (_id: string, _json: string) => void;
         };
         const prev = w.onNativeOfficialBsebNoticesResult;
         const timer = window.setTimeout(() => {
@@ -16757,7 +16668,7 @@ function toggleFloatingAiVoiceInput(): void {
   }
 }
 
-function saveAiMessageToFlashcards(msgId: string, anchorEl?: HTMLElement | null): void {
+function saveAiMessageToFlashcards(msgId: string, _anchorEl?: HTMLElement | null): void {
   const idx = state.floatingAiMessages.findIndex((m) => m.id === msgId);
   if (idx < 0) return;
   const aiMsg = state.floatingAiMessages[idx];
@@ -18366,6 +18277,8 @@ function renderFloatingAiTutorHtml(): string {
     floatingAiVoiceListening: state.floatingAiVoiceListening,
     ttsPlaying: state.ttsPlaying,
     ttsActiveSource: state.ttsActiveSource,
+    allowModelDownload: isFeatureActive('ai_model_download'),
+    allowOcr: isFeatureActive('ocr_tools'),
     messages: state.floatingAiMessages,
     ui,
     formatAiChatMarkdownHtml,
@@ -20591,7 +20504,7 @@ function clearUserLocalDataOnSignOut(): void {
   // 2) Clear native (Android WebView) mirrors so they cannot rehydrate the data.
   try {
     const bridge = getNativeBridge() as
-      | (NativeAndroidBridge & { saveSavedQuestionsJson?: (json: string) => void })
+      | (NativeAndroidBridge & { saveSavedQuestionsJson?: (_json: string) => void })
       | undefined;
     bridge?.saveCustomFlashcardsJson?.('[]');
     bridge?.saveSavedQuestionsJson?.('[]');
@@ -20856,7 +20769,7 @@ function scheduleBackgroundContentPrefetch(uid: string): void {
   };
 
   const w = window as unknown as {
-    requestIdleCallback?: (cb: () => void, opts?: { timeout?: number }) => number;
+    requestIdleCallback?: (_cb: () => void, _opts?: { timeout?: number }) => number;
   };
   if (typeof w.requestIdleCallback === 'function') {
     w.requestIdleCallback(() => void run(), { timeout: 2500 });
@@ -23191,6 +23104,74 @@ function bindFirebaseCloudEvents(): void {
     writeCachedFeatureControls(nextCfg);
     renderApp();
   });
+  document.querySelectorAll<HTMLInputElement>('[data-global-theme-allow]').forEach((cb) => {
+    cb.addEventListener('change', () => {
+      const themeId = cb.dataset.globalThemeAllow || '';
+      if (!themeId) return;
+      const allIds = ['system', ...THEME_PRESETS.map((p) => p.id)];
+      const prev = Array.isArray(state.fb.adminFeatureControls.allowedThemes) && state.fb.adminFeatureControls.allowedThemes.length > 0
+        ? [...state.fb.adminFeatureControls.allowedThemes]
+        : [...allIds];
+      const set = new Set(prev);
+      if (cb.checked) set.add(themeId);
+      else set.delete(themeId);
+      if (set.size === 0) set.add('abhyas-dark');
+      const nextList = set.size === allIds.length ? [] : allIds.filter((id) => set.has(id));
+      const nextCfg: FeatureControlsConfig = {
+        ...state.fb.adminFeatureControls,
+        allowedThemes: nextList,
+      };
+      state.fb.adminFeatureControls = nextCfg;
+      state.featureControls = nextCfg;
+      writeCachedFeatureControls(nextCfg);
+      renderApp();
+    });
+  });
+  document.querySelectorAll<HTMLInputElement>('[data-scope-theme-allow]').forEach((cb) => {
+    cb.addEventListener('change', () => {
+      const themeId = cb.dataset.scopeThemeAllow || '';
+      if (!themeId) return;
+      const scopeId = state.fb.adminFeatureScopeId || 'class_6';
+      const allIds = ['system', ...THEME_PRESETS.map((p) => p.id)];
+      const nextCfg: FeatureControlsConfig = {
+        ...state.fb.adminFeatureControls,
+        scopes: { ...state.fb.adminFeatureControls.scopes },
+      };
+      const curScope = { ...(nextCfg.scopes[scopeId] || {}) };
+      const set = new Set(Array.isArray(curScope.allowedThemes) ? curScope.allowedThemes : []);
+      if (cb.checked) set.add(themeId);
+      else set.delete(themeId);
+      if (set.size === 0) {
+        delete curScope.allowedThemes;
+      } else {
+        curScope.allowedThemes = allIds.filter((id) => set.has(id));
+      }
+      if (Object.keys(curScope).length === 0) delete nextCfg.scopes[scopeId];
+      else nextCfg.scopes[scopeId] = curScope;
+      state.fb.adminFeatureControls = nextCfg;
+      state.featureControls = nextCfg;
+      writeCachedFeatureControls(nextCfg);
+      renderApp();
+    });
+  });
+  document.getElementById('btnResetAllowedThemes')?.addEventListener('click', () => {
+    const scopeId = state.fb.adminFeatureScopeId || 'class_6';
+    const nextCfg: FeatureControlsConfig = {
+      ...state.fb.adminFeatureControls,
+      allowedThemes: [],
+      scopes: { ...state.fb.adminFeatureControls.scopes },
+    };
+    if (nextCfg.scopes[scopeId]) {
+      const curScope = { ...nextCfg.scopes[scopeId] };
+      delete curScope.allowedThemes;
+      if (Object.keys(curScope).length === 0) delete nextCfg.scopes[scopeId];
+      else nextCfg.scopes[scopeId] = curScope;
+    }
+    state.fb.adminFeatureControls = nextCfg;
+    state.featureControls = nextCfg;
+    writeCachedFeatureControls(nextCfg);
+    renderApp();
+  });
   document.getElementById('btnSaveFeatureControls')?.addEventListener('click', async () => {
     const msgEn = (document.getElementById('inpFeatureMsgEn') as HTMLInputElement | null)?.value?.trim();
     const msgHi = (document.getElementById('inpFeatureMsgHi') as HTMLInputElement | null)?.value?.trim();
@@ -23207,6 +23188,20 @@ function bindFirebaseCloudEvents(): void {
       const saved = await svc.saveFeatureControls(state.fb.profile, nextCfg);
       state.fb.adminFeatureControls = saved;
       state.featureControls = saved;
+      enforceAllowedThemeIfNeeded();
+      try {
+        const adminSvc = await import('./services/adminInspectorService');
+        const scopeId = state.fb.adminFeatureScopeId || 'class_6';
+        await adminSvc.writeAdminAuditLog({
+          callerProfile: state.fb.profile,
+          action: 'theme_allowlist',
+          target: `app_config/feature_controls#${scopeId}`,
+          before: `global=${(nextCfg.allowedThemes || []).join(',') || 'all'}`,
+          after: `global=${(saved.allowedThemes || []).join(',') || 'all'}; scope=${(saved.scopes?.[scopeId]?.allowedThemes || []).join(',') || 'inherit'}`,
+        });
+      } catch {
+        // non-blocking audit
+      }
       state.fb.adminFeatureStatus = ui(
         '✓ Saved & synced to app_config/feature_controls for all student devices!',
         '✓ सभी डिवाइस के लिए फ़ीचर नियंत्रण सेव व सिंक हो गया!',
@@ -24252,26 +24247,8 @@ function renderAuthGateHtml(): string {
   `;
 }
 
-const COOKIE_CONSENT_KEY = 'abhyasos.cookieConsent.v1';
-
 function renderCookieConsentBannerHtml(): string {
-  if (typeof window !== 'undefined' && (window as unknown as { AndroidBridge?: unknown }).AndroidBridge) return '';
-  try {
-    if (localStorage.getItem(COOKIE_CONSENT_KEY) === '1') return '';
-  } catch {
-    return '';
-  }
-  return `
-    <aside id="cookieConsentBanner" class="no-print" role="region" aria-label="${ui('Essential storage notice', 'आवश्यक स्टोरेज सूचना')}" style="position:fixed;left:12px;right:12px;bottom:76px;z-index:1200;max-width:560px;margin:0 auto;padding:12px 14px;border-radius:14px;background:var(--surface,#0f172a);color:var(--text-primary,#f8fafc);border:1px solid var(--border-subtle,#334155);box-shadow:0 12px 32px rgba(2,6,23,0.35);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;font-size:12.5px;line-height:1.45;">
-      <div style="flex:1 1 240px;">
-        <strong>🍪 ${ui('Essential Storage Only', 'केवल आवश्यक स्टोरेज')}</strong> — ${ui('AbhyasOS uses localStorage for offline notes, progress &amp; sign-in. Zero ad trackers.', 'AbhyasOS ऑफ़लाइन नोट्स व प्रगति सहेजने के लिए localStorage उपयोग करता है — कोई विज्ञापन ट्रैकर नहीं।')}
-      </div>
-      <div style="display:flex;gap:8px;align-items:center;">
-        <button type="button" class="btn btn-sm" id="btnOpenCookiePolicy">${ui('Cookie Policy', 'कुकी नीति')}</button>
-        <button type="button" class="btn btn-primary btn-sm" id="btnAcceptCookieConsent">${ui('Accept Essential', 'स्वीकार करें')}</button>
-      </div>
-    </aside>
-  `;
+  return renderCookieConsentBannerHtmlUi(ui);
 }
 
 function renderGuardianConsentPromptModalHtml(): string {
@@ -27018,6 +26995,7 @@ function bindEvents(): void {
   document.querySelectorAll<HTMLButtonElement>('[data-ebook-dl]').forEach((btn) => {
     btn.addEventListener('click', (ev) => {
       ev.preventDefault();
+      if (!isFeatureActive('ebook_download')) return;
       const ebookId = btn.dataset.ebookDl || '';
       const url = btn.dataset.ebookUrl || '';
       const title = btn.dataset.ebookTitle || ebookId;
@@ -27102,6 +27080,7 @@ function bindEvents(): void {
 
   document.querySelectorAll<HTMLButtonElement>('[data-ai-tier]').forEach((btn) => {
     btn.addEventListener('click', () => {
+      if (!isFeatureActive('ai_model_download')) return;
       const tier: 'lite' | 'standard' = btn.dataset.aiTier === 'standard' ? 'standard' : 'lite';
       state.aiModelTier = tier;
       state.settings.aiModelTier = tier;
@@ -27120,6 +27099,7 @@ function bindEvents(): void {
   });
 
   document.getElementById('btnAiModelDownload')?.addEventListener('click', () => {
+    if (!isFeatureActive('ai_model_download')) return;
     controlOfflineAiModelDownload('start');
   });
 
@@ -27417,7 +27397,7 @@ function bindEvents(): void {
       let extracted = '';
       try {
         const winAny = window as unknown as {
-          TextDetector?: new () => { detect: (src: ImageBitmap) => Promise<Array<{ rawValue?: string }>> };
+          TextDetector?: new () => { detect: (_src: ImageBitmap) => Promise<Array<{ rawValue?: string }>> };
         };
         if (typeof winAny.TextDetector === 'function' && typeof createImageBitmap === 'function') {
           const bmp = await createImageBitmap(file);
@@ -28344,6 +28324,7 @@ function bindEvents(): void {
     openNotesHierarchySheet({ lockedSubject: true, returnToPdfBuilder: false });
   });
   document.getElementById('btnOpenNotesPdfBuilder')?.addEventListener('click', () => {
+    if (!isFeatureActive('print_export')) return;
     const subSum = state.subjectsIndex.find((s) => s.id === state.activeSubjectId);
     if (subSum) {
       const validIds = new Set(subSum.units.map((u) => u.id));
@@ -28399,6 +28380,7 @@ function bindEvents(): void {
     btn.addEventListener('click', openChapterFlashcardsDeck);
   });
   document.getElementById('btnQuickDownloadPdf')?.addEventListener('click', () => {
+    if (!isFeatureActive('quick_pdf_export')) return;
     triggerDirectNotesPdfDownload();
   });
   document.getElementById('btnQuickSharePdf')?.addEventListener('click', () => {
@@ -28864,7 +28846,7 @@ function bindEvents(): void {
       let found = '';
       try {
         const winAny = window as unknown as {
-          TextDetector?: new () => { detect: (src: ImageBitmap) => Promise<Array<{ rawValue?: string }>> };
+          TextDetector?: new () => { detect: (_src: ImageBitmap) => Promise<Array<{ rawValue?: string }>> };
         };
         if (typeof winAny.TextDetector === 'function' && typeof createImageBitmap === 'function') {
           const bmp = await createImageBitmap(file);
@@ -31252,6 +31234,7 @@ function bindEvents(): void {
   });
   document.querySelectorAll<HTMLButtonElement>('[data-print-catalog]').forEach((btn) => {
     btn.addEventListener('click', async () => {
+      if (!isFeatureActive('print_export')) return;
       const item = getPracticeSetsCatalog().find((x) => x.id === btn.dataset.printCatalog);
       if (!item) return;
       const session = await buildSessionFromCatalogItem(item);
@@ -32762,7 +32745,7 @@ async function init(): Promise<void> {
       },
       false,
     );
-    (window as unknown as { openInAppPdfReader?: (id: string, title?: string, url?: string) => void }).openInAppPdfReader = (
+    (window as unknown as { openInAppPdfReader?: (_id: string, _title?: string, _url?: string) => void }).openInAppPdfReader = (
       id: string,
       title = '',
       url = '',

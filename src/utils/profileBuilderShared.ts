@@ -69,7 +69,7 @@ export function normalizeProfileStream(raw: unknown): ProfileStreamId {
 
 export function baseSubjectOfId(subjectId: string): string {
   const m = String(subjectId || '').match(
-    /^(physics|chemistry|mathematics|biology|english|hindi|urdu)(10|[6-9]|(cb|bseb)?11)$/,
+    /^(physics|chemistry|mathematics|biology|english|hindi|urdu|socialscience|sanskrit)(10|[6-9]|(cb|bseb)?11)$/,
   );
   return m ? m[1] : String(subjectId || '');
 }
@@ -240,7 +240,9 @@ export function resolveFeatureRestrictionScopes(profile: {
 export type AppFeatureId =
   | 'notes_reader'
   | 'ebooks_pdf'
+  | 'ebook_download'
   | 'print_export'
+  | 'quick_pdf_export'
   | 'revision_flashcards'
   | 'diagram_lab'
   | 'formula_sheet'
@@ -249,11 +251,14 @@ export type AppFeatureId =
   | 'live_mega_test'
   | 'exam_packs'
   | 'ai_tutor'
+  | 'ai_model_download'
+  | 'ocr_tools'
   | 'official_notices'
   | 'leaderboard'
   | 'focus_shield'
   | 'voice_tts'
-  | 'bookmarks_notes';
+  | 'bookmarks_notes'
+  | 'theme_picker';
 
 export interface AppFeatureMeta {
   id: AppFeatureId;
@@ -266,7 +271,9 @@ export interface AppFeatureMeta {
 export const APP_FEATURES_CATALOG: AppFeatureMeta[] = [
   { id: 'notes_reader', icon: '📖', labelEn: 'Notes Reader & NCERT Topics', labelHi: 'नोट्स रीडर व NCERT टॉपिक', group: 'study' },
   { id: 'ebooks_pdf', icon: '📚', labelEn: 'Official E-Books & PDF Viewer', labelHi: 'आधिकारिक ई-बुक व PDF व्यूअर', group: 'study' },
+  { id: 'ebook_download', icon: '⬇️', labelEn: 'Official E-Book Offline Download', labelHi: 'ई-बुक ऑफ़लाइन डाउनलोड', group: 'study' },
   { id: 'print_export', icon: '🖨️', labelEn: 'A4 Print & PDF Export Studio', labelHi: 'प्रिंट व PDF एक्सपोर्ट स्टूडियो', group: 'tools' },
+  { id: 'quick_pdf_export', icon: '📥', labelEn: 'Quick Reader PDF Download', labelHi: 'क्विक रीडर PDF डाउनलोड', group: 'tools' },
   { id: 'revision_flashcards', icon: '⚡', labelEn: 'Quick Revision & Flashcards', labelHi: 'क्विक रिवीज़न व फ़्लैशकार्ड', group: 'study' },
   { id: 'diagram_lab', icon: '🔬', labelEn: 'Interactive Diagram Lab', labelHi: 'इंटरैक्टिव डायग्राम लैब', group: 'study' },
   { id: 'formula_sheet', icon: '📐', labelEn: 'Formula Pocket Sheet', labelHi: 'फ़ॉर्मूला पॉकेट शीट', group: 'study' },
@@ -275,11 +282,14 @@ export const APP_FEATURES_CATALOG: AppFeatureMeta[] = [
   { id: 'live_mega_test', icon: '🔴', labelEn: 'Simultaneous Live Mega Tests', labelHi: 'लाइव मेगा टेस्ट', group: 'practice' },
   { id: 'exam_packs', icon: '🏅', labelEn: 'Competition / Under-10 Exam Packs', labelHi: 'प्रतियोगी / अंडर-10 परीक्षा पैक', group: 'practice' },
   { id: 'ai_tutor', icon: '🤖', labelEn: 'Floating & Offline AI Tutor', labelHi: 'फ़्लोटिंग व ऑफ़लाइन AI ट्यूटर', group: 'tools' },
+  { id: 'ai_model_download', icon: '🧠', labelEn: 'Offline AI Model Download', labelHi: 'ऑफ़लाइन AI मॉडल डाउनलोड', group: 'tools' },
+  { id: 'ocr_tools', icon: '📷', labelEn: 'Camera / Gallery / Screen-Crop OCR', labelHi: 'कैमरा / गैलरी / स्क्रीन-क्रॉप OCR', group: 'tools' },
   { id: 'official_notices', icon: '🔔', labelEn: 'Official Notices Auto-Fetch', labelHi: 'आधिकारिक सूचना ऑटो-फ़ेच', group: 'community' },
   { id: 'leaderboard', icon: '🏆', labelEn: 'District & All-India Leaderboard', labelHi: 'ज़िला व ऑल-इंडिया लीडरबोर्ड', group: 'community' },
   { id: 'focus_shield', icon: '🛡️', labelEn: 'Focus Shield & Reels Blocker', labelHi: 'फ़ोकस शील्ड व रील्स ब्लॉकर', group: 'tools' },
   { id: 'voice_tts', icon: '🔊', labelEn: 'Read Aloud / Audio Revision', labelHi: 'ऑडियो रिवीज़न (TTS)', group: 'tools' },
   { id: 'bookmarks_notes', icon: '🔖', labelEn: 'Bookmarks, Pinned & Snap Cards', labelHi: 'बुकमार्क, पिन व स्नैप कार्ड', group: 'tools' },
+  { id: 'theme_picker', icon: '🎨', labelEn: 'Theme & Accent Picker', labelHi: 'थीम व एक्सेंट चयनकर्ता', group: 'tools' },
 ];
 
 export interface FeatureScopeOption {
@@ -305,13 +315,16 @@ export const FEATURE_CONTROL_SCOPES: FeatureScopeOption[] = [
   { id: 'comp_senior', labelEn: 'Competition: NEET / JEE / IAT / Olympiad', labelHi: 'प्रतियोगी: NEET / JEE / IAT / ओलंपियाड', group: 'competition' },
 ];
 
-export type ScopeFeatureFlags = Partial<Record<AppFeatureId, boolean>>;
+export type ScopeFeatureFlags = Partial<Record<AppFeatureId, boolean>> & {
+  allowedThemes?: string[];
+};
 
 export interface FeatureControlsConfig {
   version: number;
   updatedAtIso: string;
   restrictionMessageEn: string;
   restrictionMessageHi: string;
+  allowedThemes?: string[];
   scopes: Record<string, ScopeFeatureFlags>;
 }
 
@@ -320,6 +333,7 @@ export const DEFAULT_FEATURE_CONTROLS: FeatureControlsConfig = {
   updatedAtIso: '',
   restrictionMessageEn: 'This feature is currently restricted for your selected Class / Competition level by Admin.',
   restrictionMessageHi: 'यह फ़ीचर अभी एडमिन द्वारा आपकी चयनित कक्षा / प्रतियोगी स्तर के लिए प्रतिबंधित है।',
+  allowedThemes: [],
   scopes: {},
 };
 

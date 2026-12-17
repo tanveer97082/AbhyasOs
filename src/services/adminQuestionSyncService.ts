@@ -263,7 +263,7 @@ export async function saveAdminQuestionOverride(
 
   try {
     const w = window as unknown as {
-      AndroidBridge?: { adminSaveQuestionOverride?: (json: string) => void };
+      AndroidBridge?: { adminSaveQuestionOverride?: (_json: string) => void };
     };
     w.AndroidBridge?.adminSaveQuestionOverride?.(JSON.stringify(record));
   } catch {
@@ -307,7 +307,7 @@ function normalizeOptionsList(raw: unknown): string[] {
 
 export async function syncAllQuestionBanks(options?: {
   subjectIdsFilter?: string[];
-  onProgress?: (done: number, total: number, label: string) => void;
+  onProgress?: (_done: number, _total: number, _label: string) => void;
 }): Promise<FullQuestionSyncResult> {
   const [subjects, overridesMap] = await Promise.all([
     fetchAllSubjectsCatalog(),

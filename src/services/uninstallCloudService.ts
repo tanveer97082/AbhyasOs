@@ -92,7 +92,7 @@ export async function submitUninstallRequest(
  */
 export function listenOwnUninstallLock(
   uid: string,
-  callback: (lock: UninstallLockDoc | null) => void
+  callback: (_lock: UninstallLockDoc | null) => void
 ): () => void {
   if (!masterDb || !masterAuth?.currentUser) return () => undefined;
 
@@ -137,7 +137,7 @@ export function listenOwnUninstallLock(
  * Returns the unsubscribe function.
  */
 export function listenUninstallRequestsQueue(
-  callback: (rows: UninstallRequestRecord[]) => void
+  callback: (_rows: UninstallRequestRecord[]) => void
 ): () => void {
   if (!masterDb || !masterAuth?.currentUser) return () => undefined;
 

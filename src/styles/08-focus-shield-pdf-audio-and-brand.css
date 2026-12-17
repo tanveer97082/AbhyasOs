@@ -256,6 +256,47 @@
   min-width: 0;
 }
 
+.auth-gate-hero-intro {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+}
+
+.auth-gate-preview-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.auth-gate-preview-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 40px;
+  padding: 8px 14px;
+  border-radius: 12px;
+  font-size: 12.5px;
+  font-weight: 800;
+  cursor: pointer;
+  border: 1px solid rgba(59, 130, 246, 0.35);
+  background: var(--brand-soft, rgba(37, 99, 235, 0.16));
+  color: var(--text-primary, #f8fafc);
+  transition: transform 0.12s ease, border-color 0.15s ease;
+}
+
+.auth-gate-preview-btn:hover {
+  border-color: var(--brand, #3b82f6);
+  transform: translateY(-1px);
+}
+
+.auth-gate-preview-btn.is-secondary {
+  background: var(--bg-card, #111318);
+  border-color: var(--border-subtle, #1e2430);
+  color: var(--text-primary, #f8fafc);
+}
+
 .auth-gate-badge {
   align-self: flex-start;
   display: inline-flex;
@@ -375,6 +416,98 @@
   width: 100%;
   box-sizing: border-box;
   border-radius: 16px;
+}
+
+.apk-meta-line {
+  margin-top: 8px;
+  font-size: 12px;
+  color: var(--text-secondary, #94a3b8);
+  line-height: 1.45;
+}
+
+.apk-meta-line strong {
+  color: var(--text-primary, #f8fafc);
+}
+
+.apk-install-help {
+  margin-top: 8px;
+  font-size: 11.5px;
+  color: var(--text-secondary, #94a3b8);
+}
+
+.apk-install-help summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--brand, #60a5fa);
+  list-style: none;
+  user-select: none;
+}
+
+.apk-install-help summary::-webkit-details-marker {
+  display: none;
+}
+
+.apk-install-steps {
+  margin-top: 6px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: var(--bg-elevated, #181b22);
+  border: 1px solid var(--border-subtle, #1e2430);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  font-size: 11.5px;
+  color: var(--text-primary, #f8fafc);
+}
+
+.auth-guardian-consent.needs-attention {
+  border-color: #f59e0b !important;
+  box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.28);
+}
+
+.auth-gate-btn-pending {
+  opacity: 0.78;
+}
+
+#gateAuthStatus.is-error {
+  color: #fbbf24;
+  font-weight: 700;
+  background: rgba(245, 158, 11, 0.12);
+  border: 1px solid rgba(245, 158, 11, 0.32);
+  border-radius: 10px;
+  padding: 7px 10px;
+}
+
+.auth-gate-guest-btn {
+  width: 100%;
+  min-height: 40px;
+  border-radius: 12px;
+  border: 1px dashed var(--border-subtle, #2b3446);
+  background: var(--bg-elevated, #181b22);
+  color: var(--text-primary, #f8fafc);
+  font-size: 12.5px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.auth-gate-guest-btn:hover {
+  border-color: var(--brand, #3b82f6);
+  background: var(--brand-soft, rgba(37, 99, 235, 0.14));
+}
+
+.guest-preview-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 8px 14px;
+  background: rgba(37, 99, 235, 0.14);
+  border-bottom: 1px solid rgba(59, 130, 246, 0.3);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-primary, #f8fafc);
 }
 
 .auth-gate-card {
@@ -621,12 +754,29 @@
 @media (max-width: 960px) {
   .auth-gate-shell {
     grid-template-columns: minmax(0, 1fr);
-    gap: 18px;
+    gap: 16px;
+  }
+
+  .auth-gate-hero {
+    display: contents;
+  }
+
+  .auth-gate-hero-intro {
+    order: 1;
   }
 
   .auth-gate-card {
+    order: 2;
     max-width: 100%;
     justify-self: stretch;
+  }
+
+  .auth-gate-app-wrap {
+    order: 3;
+  }
+
+  .auth-gate-features {
+    order: 4;
   }
 
   .auth-gate-course-grid {

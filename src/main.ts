@@ -1361,6 +1361,7 @@ const state = {
   courseChangerShowAll: false,
   infoPagesModalOpen: false,
   infoPageActive: 'privacy' as InfoPageId,
+  guestPreview: false,
   forceStudentProfileView: false,
   profileToastText: '',
   profileDraft: {
@@ -7072,13 +7073,16 @@ function renderDemoStudentBuilderHtml(): string {
 function renderDashKpiCellHtml(
   val: string,
   lbl: string,
-  opts?: { variant?: 'brand' | 'ok'; skeleton?: boolean; buttonId?: string },
+  opts?: { variant?: 'brand' | 'ok' | 'warn' | 'info' | 'muted'; badge?: string; skeleton?: boolean; buttonId?: string },
 ): string {
   const valCls = opts?.variant ? `dash-kpi-val ${opts.variant}` : 'dash-kpi-val';
   const innerVal = opts?.skeleton
     ? `<span class="kpi-skeleton" role="status" aria-label="${esc(ui('Loading', 'लोड हो रहा है'))}"></span>`
     : esc(val);
-  const content = `<div class="${valCls}">${innerVal}</div><div class="dash-kpi-lbl">${esc(lbl)}</div>`;
+  const badgeHtml = opts?.badge
+    ? `<span class="dash-kpi-badge ${opts.variant || 'muted'}">${esc(opts.badge)}</span>`
+    : '';
+  const content = `<div class="dash-kpi-top"><div class="${valCls}">${innerVal}</div>${badgeHtml}</div><div class="dash-kpi-lbl">${esc(lbl)}</div>`;
   if (opts?.buttonId) {
     return `<button type="button" class="dash-kpi-cell interactive" id="${esc(opts.buttonId)}">${content}</button>`;
   }
@@ -7178,8 +7182,8 @@ function renderRoleFrontPageHtml(role: string): string {
     : state.appVersion.otaLastSyncedMs > 0
       ? '✓ Synced'
       : 'Offline bundled';
-  const adminTabBtn = (tab: string, label: string) =>
-    `<button type="button" class="btn btn-sm" data-role-admin-tab="${esc(tab)}">${esc(label)}</button>`;
+  const adminTabBtn = (tab: string, label: string, primary = false) =>
+    `<button type="button" class="btn ${primary ? 'btn-primary ' : ''}btn-sm" data-role-admin-tab="${esc(tab)}">${esc(label)}</button>`;
   const canFetchAdminUsers = state.fb.profile?.role === 'admin';
   const ensureAdminUsersLoaded = () => {
     if (
@@ -7198,51 +7202,75 @@ function renderRoleFrontPageHtml(role: string): string {
   const studentsLoading =
     state.fb.adminLoading ||
     (canFetchAdminUsers && !state.fb.adminUsersLoaded && !state.fb.adminUsersAttempted);
+  const loadedStudentsVal = `${state.fb.adminUsers.length}${state.fb.adminHasMore ? '+' : ''}`;
+  const loadedStudentsLbl = state.fb.adminHasMore ? 'Loaded Students (Page 1)' : 'Total Students';
+  const otaStatusPill = state.latestRelease
+    ? `<span class="saas-pill is-info">🆕 ${esc(otaLabel)}</span>`
+    : state.appVersion.otaLastSyncedMs > 0
+      ? `<span class="saas-pill is-ok">✓ ${esc(otaLabel)}</span>`
+      : `<span class="saas-pill is-muted">${esc(otaLabel)}</span>`;
   let body = '';
   if (role === 'owner') {
     ensureAdminUsersLoaded();
     body = `
       ${renderDashKpiGridHtml(
         [
-          renderDashKpiCellHtml(String(state.fb.adminUsers.length), 'Students (loaded page)', { skeleton: studentsLoading }),
-          renderDashKpiCellHtml(String(pendingUninstall), 'Pending Uninstall Approvals'),
-          renderDashKpiCellHtml(String(openCrashes), 'Open Crash Reports'),
-          renderDashKpiCellHtml(waOn ? 'ON' : 'OFF', 'WhatsApp OTP', { variant: waOn ? 'ok' : undefined }),
+          renderDashKpiCellHtml(loadedStudentsVal, loadedStudentsLbl, { variant: 'brand', skeleton: studentsLoading }),
+          renderDashKpiCellHtml(String(pendingUninstall), 'Pending Uninstall Approvals', {
+            variant: pendingUninstall > 0 ? 'warn' : 'ok',
+            badge: pendingUninstall > 0 ? 'Action needed' : 'Clear',
+          }),
+          renderDashKpiCellHtml(String(openCrashes), 'Open Crash Reports', {
+            variant: openCrashes > 0 ? 'warn' : 'ok',
+            badge: openCrashes > 0 ? `${openCrashes} Open` : 'Clean',
+          }),
+          renderDashKpiCellHtml(waOn ? 'ON' : 'OFF', 'WhatsApp OTP', {
+            variant: waOn ? 'ok' : 'muted',
+            badge: waOn ? 'Live' : 'Fallback',
+          }),
         ],
         'role',
       )}
-      ${renderRoleActionCardHtml(
-        `✅ ${ui('Pending Approvals', 'Pending Approvals')}`,
-        `<p class="fb-cell-sub">🔒 Uninstall Requests: <strong>${pendingUninstall}</strong> · 🐞 Crash Reports: <strong>${openCrashes}</strong></p>`,
-        `${adminTabBtn('uninstall', '🔒 Uninstall Control')}${adminTabBtn('crashes', '🐞 Crash Vault')}${adminTabBtn('users', '👥 Users & Roles')}`,
-      )}
-      ${renderRoleActionCardHtml(
-        `🌐 ${ui('System Gateways', 'System Gateways')}`,
-        `<p class="fb-cell-sub">💬 WhatsApp OTP: <strong>${waOn ? 'ON' : 'OFF — wa.me/Email fallback active'}</strong> · 📦 GitHub OTA: <strong>${esc(otaLabel)}</strong></p>`,
-        `${adminTabBtn('cloudotp', '🔐 Auth & OTP Gateway')}<button type="button" class="btn btn-sm" id="btnRoleOpenSettings">⚙️ ${ui('Settings', 'Settings')}</button>`,
-      )}
-      ${renderRoleActionCardHtml(
-        `⚡ ${ui('Quick Admin Actions', 'Quick Actions')}`,
-        '',
-        `${adminTabBtn('megatest', '🧪 Mega Test')}${adminTabBtn('alerts', '📣 Broadcast')}${adminTabBtn('questions', '📚 Question Manager')}<button type="button" class="btn btn-sm" id="btnToggleDemoBuilder">🎭 Demo Student Profile</button>`,
-      )}
+      <div class="owner-cards-grid">
+        ${renderRoleActionCardHtml(
+          `✅ ${ui('Pending Approvals', 'Pending Approvals')}`,
+          `<div class="owner-status-row">
+             <span class="saas-pill ${pendingUninstall > 0 ? 'is-warn' : 'is-ok'}">🔒 Uninstall: ${pendingUninstall}</span>
+             <span class="saas-pill ${openCrashes > 0 ? 'is-warn' : 'is-ok'}">🐞 Crashes: ${openCrashes}</span>
+           </div>`,
+          `${adminTabBtn('uninstall', '🔒 Uninstall Control', pendingUninstall > 0)}${adminTabBtn('crashes', '🐞 Crash Vault', openCrashes > 0 && pendingUninstall === 0)}${adminTabBtn('users', '👥 Users & Roles')}`,
+        )}
+        ${renderRoleActionCardHtml(
+          `🌐 ${ui('System Gateways', 'System Gateways')}`,
+          `<div class="owner-status-row">
+             <span class="saas-pill ${waOn ? 'is-ok' : 'is-muted'}">💬 WhatsApp OTP: ${waOn ? 'ON' : 'OFF (Fallback)'}</span>
+             ${otaStatusPill}
+           </div>`,
+          `${adminTabBtn('cloudotp', '🔐 Auth & OTP Gateway', true)}<button type="button" class="btn btn-sm" id="btnRoleOpenSettings">⚙️ ${ui('Settings', 'Settings')}</button>`,
+        )}
+        ${renderRoleActionCardHtml(
+          `⚡ ${ui('Quick Admin Actions', 'Quick Actions')}`,
+          `<p class="fb-cell-sub">${ui('Launch mega tests, broadcast notices, manage questions, or preview student experience.', 'मेगा टेस्ट, नोटिस ब्रॉडकास्ट, प्रश्न प्रबंधन या स्टूडेंट प्रीव्यू खोलें।')}</p>`,
+          `${adminTabBtn('megatest', '🧪 Mega Test', true)}${adminTabBtn('alerts', '📣 Broadcast')}${adminTabBtn('questions', '📚 Question Manager')}<button type="button" class="btn btn-sm" id="btnToggleDemoBuilder">🎭 Demo Student</button>`,
+        )}
+      </div>
       ${renderDemoStudentBuilderHtml()}`;
   } else if (role === 'admin') {
     ensureAdminUsersLoaded();
     body = `
       ${renderDashKpiGridHtml(
         [
-          renderDashKpiCellHtml(String(state.fb.adminUsers.length), 'Students (loaded page)', { skeleton: studentsLoading }),
-          renderDashKpiCellHtml(String(pendingUninstall), 'Pending Uninstalls'),
-          renderDashKpiCellHtml(String(openCrashes), 'Open Crash Reports'),
-          renderDashKpiCellHtml(String(bankTotal), 'Bank Questions'),
+          renderDashKpiCellHtml(loadedStudentsVal, loadedStudentsLbl, { variant: 'brand', skeleton: studentsLoading }),
+          renderDashKpiCellHtml(String(pendingUninstall), 'Pending Uninstalls', { variant: pendingUninstall > 0 ? 'warn' : 'ok' }),
+          renderDashKpiCellHtml(String(openCrashes), 'Open Crash Reports', { variant: openCrashes > 0 ? 'warn' : 'ok' }),
+          renderDashKpiCellHtml(String(bankTotal), 'Bank Questions', { variant: 'info' }),
         ],
         'role',
       )}
       ${renderRoleActionCardHtml(
         `📌 ${ui('Required Admin Tasks', 'Required Admin Tasks')}`,
         `<p class="fb-cell-sub">🔒 Uninstall approvals pending: <strong>${pendingUninstall}</strong> · 🐞 Open crash reports: <strong>${openCrashes}</strong> · 📚 Imported questions: <strong>${bankTotal}</strong></p>`,
-        `${adminTabBtn('uninstall', '🔒 Uninstall Queue')}${adminTabBtn('crashes', '🐞 Crash Vault')}${adminTabBtn('questions', '📚 Content / Question Reviews')}${adminTabBtn('megatest', '🧪 Live Test Controls')}`,
+        `${adminTabBtn('uninstall', '🔒 Uninstall Queue', pendingUninstall > 0)}${adminTabBtn('crashes', '🐞 Crash Vault')}${adminTabBtn('questions', '📚 Content / Question Reviews')}${adminTabBtn('megatest', '🧪 Live Test Controls')}`,
       )}
       ${renderRoleActionCardHtml(
         `🎭 ${ui('Admin Setup & Demo Student Profile Wizard', 'Admin Setup & Demo Wizard')}`,
@@ -24190,7 +24218,7 @@ function renderTargetSetupModalHtml(): string {
 }
 
 function isAuthGateRequired(): boolean {
-  return state.fb.authReady && !state.fb.profile;
+  return state.fb.authReady && !state.fb.profile && !state.guestPreview;
 }
 
 function renderAuthCheckingSplashHtml(): string {
@@ -24200,7 +24228,7 @@ function renderAuthCheckingSplashHtml(): string {
 function renderAuthGateHtml(): string {
   const whatsappEnabled = state.fb.authSettings?.whatsappOtpEnabled === true;
   const consented = state.fb.guardianConsentChecked === true;
-  const disAttr = consented ? '' : 'disabled';
+  const pendingCls = consented ? '' : ' auth-gate-btn-pending';
   const langBtnLabel = state.settings.studyMedium === 'en' ? 'हिंदी' : 'English';
   return `
     <div class="auth-gate no-print">
@@ -24208,6 +24236,8 @@ function renderAuthGateHtml(): string {
         <header class="auth-gate-topbar">
           ${renderAbhyasOsLogoHtml({ size: 40, showWordmark: true, showTagline: true })}
           <nav class="auth-gate-topbar-links" aria-label="${ui('Front page navigation', 'मुख्य पृष्ठ नेविगेशन')}">
+            <a class="auth-gate-nav-link" href="#courses">${ui('Courses', 'कोर्स')}</a>
+            <a class="auth-gate-nav-link" href="#features">${ui('How It Works', 'कैसे काम करता है')}</a>
             <a class="auth-gate-nav-link" href="./about-us.html">${ui('About', 'हमारे बारे में')}</a>
             <a class="auth-gate-nav-link" href="./terms.html">${ui('Terms', 'शर्तें')}</a>
             <a class="auth-gate-nav-link" href="./privacy-policy.html">${ui('Privacy', 'गोपनीयता')}</a>
@@ -24218,26 +24248,33 @@ function renderAuthGateHtml(): string {
 
         <div class="auth-gate-shell">
           <div class="auth-gate-hero">
-            <span class="auth-gate-badge">✨ ${ui("India's Offline-First Study OS · Class 6–12 & Entrances", 'भारत का ऑफ़लाइन-प्रथम स्टडी OS · कक्षा 6–12 व प्रवेश परीक्षा')}</span>
-            <h1 class="auth-gate-headline">${ui('Board &amp; Entrance Prep — <span class="auth-gate-hl-accent">Smarter, Faster, Distraction-Free.</span>', 'बोर्ड और प्रवेश परीक्षा की तैयारी — <span class="auth-gate-hl-accent">तेज़, साफ़ और बिना किसी भटकाव के।</span>')}</h1>
-            <p class="auth-gate-lead">${ui('Structured NCERT & Bihar Board chapter notes, timed CBT mock exams, AI/OCR doubt solver, and print-ready A4 PDF sheets in Hindi, English & Urdu.', 'NCERT और बिहार बोर्ड के अध्यायवार नोट्स, टाइम्ड CBT मॉक टेस्ट, AI/OCR डाउट सॉल्वर और प्रिंट-रेडी A4 PDF शीट्स हिंदी, अंग्रेजी व उर्दू में।')}</p>
+            <div class="auth-gate-hero-intro">
+              <span class="auth-gate-badge">✨ ${ui("India's Offline-First Study OS · Class 6–12 & Entrances", 'भारत का ऑफ़लाइन-प्रथम स्टडी OS · कक्षा 6–12 व प्रवेश परीक्षा')}</span>
+              <h1 class="auth-gate-headline">${ui('Board &amp; Entrance Prep — <span class="auth-gate-hl-accent">Smarter, Faster, Distraction-Free.</span>', 'बोर्ड और प्रवेश परीक्षा की तैयारी — <span class="auth-gate-hl-accent">तेज़, साफ़ और बिना किसी भटकाव के।</span>')}</h1>
+              <p class="auth-gate-lead">${ui('Structured NCERT & Bihar Board chapter notes, timed CBT mock exams, AI/OCR doubt solver, and print-ready A4 PDF sheets in Hindi, English & Urdu.', 'NCERT और बिहार बोर्ड के अध्यायवार नोट्स, टाइम्ड CBT मॉक टेस्ट, AI/OCR डाउट सॉल्वर और प्रिंट-रेडी A4 PDF शीट्स हिंदी, अंग्रेजी व उर्दू में।')}</p>
 
-            <div class="auth-gate-stats">
-              <div class="auth-gate-stat">
-                <strong>${ui('Class 6–12', 'कक्षा 6–12')}</strong>
-                <span>${ui('BSEB & CBSE', 'BSEB व CBSE')}</span>
+              <div class="auth-gate-preview-row">
+                <button type="button" class="auth-gate-preview-btn" id="btnGatePreviewNotes">📖 ${ui('Preview Sample Notes', 'सैंपल नोट्स देखें')}</button>
+                <button type="button" class="auth-gate-preview-btn is-secondary" id="btnGateTryMock">📝 ${ui('Try 1 Free Mock Test (Without Login)', '1 फ्री मॉक टेस्ट आज़माएँ (बिना लॉगिन)')}</button>
               </div>
-              <div class="auth-gate-stat">
-                <strong>1,100+</strong>
-                <span>${ui('Notes & Banks', 'नोट्स व बैंक')}</span>
-              </div>
-              <div class="auth-gate-stat">
-                <strong>3 ${ui('Media', 'माध्यम')}</strong>
-                <span>EN · HI · UR</span>
-              </div>
-              <div class="auth-gate-stat">
-                <strong>100% ${ui('Free', 'निःशुल्क')}</strong>
-                <span>${ui('Zero Ads', 'बिना विज्ञापन')}</span>
+
+              <div class="auth-gate-stats">
+                <div class="auth-gate-stat">
+                  <strong>${ui('Class 6–12', 'कक्षा 6–12')}</strong>
+                  <span>${ui('BSEB & CBSE', 'BSEB व CBSE')}</span>
+                </div>
+                <div class="auth-gate-stat">
+                  <strong>1,100+</strong>
+                  <span>${ui('Notes & Banks', 'नोट्स व बैंक')}</span>
+                </div>
+                <div class="auth-gate-stat">
+                  <strong>3 ${ui('Media', 'माध्यम')}</strong>
+                  <span>EN · HI · UR</span>
+                </div>
+                <div class="auth-gate-stat">
+                  <strong>100% ${ui('Free', 'निःशुल्क')}</strong>
+                  <span>${ui('Zero Ads', 'बिना विज्ञापन')}</span>
+                </div>
               </div>
             </div>
 
@@ -24286,13 +24323,13 @@ function renderAuthGateHtml(): string {
               <input type="checkbox" id="chkGateGuardianConsent" ${consented ? 'checked' : ''} style="margin-top:2px;flex-shrink:0;" />
               <span>${ui('I am 18 or older, or I have parent/guardian permission to use cloud sync', 'मेरी उम्र 18 वर्ष या अधिक है, या मुझे क्लाउड सिंक उपयोग करने के लिए माता-पिता/अभिभावक की अनुमति है')}</span>
             </label>
-            <button type="button" class="btn btn-primary" id="btnAuthGateGoogle" ${disAttr} style="width:100%;min-height:46px;font-weight:800;">☁️ ${ui('Sign in with Google', 'Google से Sign In करें')}</button>
+            <button type="button" class="btn btn-primary${pendingCls}" id="btnAuthGateGoogle" style="width:100%;min-height:46px;font-weight:800;">☁️ ${ui('Sign in with Google', 'Google से Sign In करें')}</button>
             <div class="auth-gate-divider">${ui('or with Email', 'या Email से')}</div>
             <input type="email" id="inpGateEmail" class="fb-input" inputmode="email" placeholder="${ui('Email address', 'ईमेल पता')}" style="width:100%;" autocomplete="email" />
             <input type="password" id="inpGatePassword" class="fb-input" placeholder="${ui('Password', 'पासवर्ड')}" style="width:100%;" autocomplete="current-password" />
             <div style="display:flex;gap:8px;">
-              <button type="button" class="btn btn-primary btn-sm" id="btnGateSignIn" ${disAttr} style="flex:1;min-height:42px;">${ui('Sign In', 'साइन इन करें')}</button>
-              <button type="button" class="btn btn-sm" id="btnGateSignUp" ${disAttr} style="flex:1;min-height:42px;">${ui('Create Account', 'खाता बनाएँ')}</button>
+              <button type="button" class="btn btn-primary btn-sm${pendingCls}" id="btnGateSignIn" style="flex:1;min-height:42px;">${ui('Sign In', 'साइन इन करें')}</button>
+              <button type="button" class="btn btn-sm${pendingCls}" id="btnGateSignUp" style="flex:1;min-height:42px;">${ui('Create Account', 'खाता बनाएँ')}</button>
             </div>
             <button type="button" class="auth-gate-link" id="btnGateForgot">🔑 ${ui('Forgot Password?', 'पासवर्ड भूल गए?')}</button>
             ${
@@ -24301,16 +24338,17 @@ function renderAuthGateHtml(): string {
                      <div style="display:flex;gap:8px;align-items:center;">
                        <span class="fb-input" style="width:54px;text-align:center;font-weight:800;">+91</span>
                        <input type="tel" id="inpGatePhone" class="fb-input" inputmode="tel" placeholder="${ui('10-digit mobile', '10-अंकों का मोबाइल')}" style="flex:1;" />
-                       <button type="button" class="btn btn-sm" id="btnGateSendWa" ${disAttr}>💬 ${ui('Send OTP', 'OTP भेजें')}</button>
+                       <button type="button" class="btn btn-sm${pendingCls}" id="btnGateSendWa">💬 ${ui('Send OTP', 'OTP भेजें')}</button>
                      </div>
                      <div style="display:flex;gap:8px;align-items:center;margin-top:8px;">
                        <input type="text" id="inpGateWaCode" class="fb-input" inputmode="numeric" maxlength="10" placeholder="######" style="width:140px;" />
-                       <button type="button" class="btn btn-sm" id="btnGateVerifyWa" ${disAttr}>✓ ${ui('Verify WhatsApp', 'WhatsApp सत्यापित करें')}</button>
+                       <button type="button" class="btn btn-sm${pendingCls}" id="btnGateVerifyWa">✓ ${ui('Verify WhatsApp', 'WhatsApp सत्यापित करें')}</button>
                      </div>
                    </div>`
                 : ''
             }
             <div id="gateAuthStatus" class="fb-cell-sub" role="status" style="text-align:center;"></div>
+            <button type="button" class="auth-gate-guest-btn" id="btnGateGuestBrowse">📖 ${ui('Browse Free Notes as Guest', 'गेस्ट के रूप में फ्री नोट्स देखें')}</button>
             <p class="fb-cell-sub" style="text-align:center;margin:4px 0 0;font-size:11.5px;line-height:1.45;">
               ${ui(
                 'By signing in, you agree to our <a href="./privacy-policy.html" target="_blank" rel="noopener noreferrer">Privacy Policy</a> &amp; <a href="./terms.html" target="_blank" rel="noopener noreferrer">Terms</a>. Students under 18 should use cloud sync with parent/guardian permission.',
@@ -24402,7 +24440,6 @@ function renderAuthGateHtml(): string {
               <h3>${ui('Legal', 'कानूनी')}</h3>
               <a href="./privacy-policy.html">${ui('Privacy Policy', 'गोपनीयता नीति')}</a>
               <a href="./terms.html">${ui('Terms & Refund Policy', 'शर्तें व रिफंड नीति')}</a>
-              <a href="./robots.txt">robots.txt</a>
             </div>
             <div class="auth-gate-footer-col">
               <h3>${ui('Support', 'सहायता')}</h3>
@@ -24464,16 +24501,49 @@ function bindAuthGateEvents(): void {
     saveSettings(state.settings);
     renderApp();
   });
-  const setGateStatus = (msg: string) => {
+  const enterGuestPreview = (targetTab: ActiveTab) => {
+    state.guestPreview = true;
+    state.tab = targetTab;
+    renderApp();
+  };
+  document.getElementById('btnGatePreviewNotes')?.addEventListener('click', () => enterGuestPreview('notes'));
+  document.getElementById('btnGateGuestBrowse')?.addEventListener('click', () => enterGuestPreview('notes'));
+  document.getElementById('btnGateTryMock')?.addEventListener('click', () => enterGuestPreview('tests'));
+
+  const setGateStatus = (msg: string, isError = false) => {
     const el = document.getElementById('gateAuthStatus');
-    if (el) el.textContent = msg;
+    if (el) {
+      el.textContent = msg;
+      el.classList.toggle('is-error', isError && Boolean(msg));
+    }
+  };
+  const showConsentRequiredHint = () => {
+    setGateStatus(
+      ui(
+        'Please tick the 18+ / parent-guardian permission checkbox above before signing in.',
+        'कृपया साइन इन करने से पहले ऊपर 18+ / माता-पिता अनुमति बॉक्स पर टिक करें।',
+      ),
+      true,
+    );
+    const consentLabel = document.querySelector<HTMLElement>('.auth-guardian-consent');
+    if (consentLabel) {
+      consentLabel.classList.add('needs-attention');
+      window.setTimeout(() => consentLabel.classList.remove('needs-attention'), 1600);
+    }
+    (document.getElementById('chkGateGuardianConsent') as HTMLInputElement | null)?.focus();
   };
   const syncGateConsentButtons = () => {
     const ok = state.fb.guardianConsentChecked === true;
     ['btnAuthGateGoogle', 'btnGateSignIn', 'btnGateSignUp', 'btnGateSendWa', 'btnGateVerifyWa'].forEach((id) => {
       const btn = document.getElementById(id) as HTMLButtonElement | null;
-      if (btn) btn.disabled = !ok;
+      if (btn) btn.classList.toggle('auth-gate-btn-pending', !ok);
     });
+    if (ok) {
+      document.querySelector('.auth-guardian-consent')?.classList.remove('needs-attention');
+      if (document.getElementById('gateAuthStatus')?.classList.contains('is-error')) {
+        setGateStatus('');
+      }
+    }
   };
   document.getElementById('chkGateGuardianConsent')?.addEventListener('change', (ev) => {
     state.fb.guardianConsentChecked = Boolean((ev.currentTarget as HTMLInputElement).checked);
@@ -24486,14 +24556,14 @@ function bindAuthGateEvents(): void {
     (document.getElementById('inpGatePassword') as HTMLInputElement | null)?.value || '';
   document.getElementById('btnAuthGateGoogle')?.addEventListener('click', () => {
     if (!state.fb.guardianConsentChecked) {
-      setGateStatus(ui('Please confirm the 18+ / parent-guardian consent box first.', 'कृपया पहले 18+ / अभिभावक अनुमति बॉक्स पर टिक करें।'));
+      showConsentRequiredHint();
       return;
     }
     void handleGoogleMasterSignIn();
   });
   const runGateAuth = async (signUp: boolean) => {
     if (!state.fb.guardianConsentChecked) {
-      setGateStatus(ui('Please confirm the 18+ / parent-guardian consent box first.', 'कृपया पहले 18+ / अभिभावक अनुमति बॉक्स पर टिक करें।'));
+      showConsentRequiredHint();
       return;
     }
     const email = gateEmail();
@@ -24556,6 +24626,10 @@ function bindAuthGateEvents(): void {
     }
   });
   document.getElementById('btnGateSendWa')?.addEventListener('click', async () => {
+    if (!state.fb.guardianConsentChecked) {
+      showConsentRequiredHint();
+      return;
+    }
     const phone =
       (document.getElementById('inpGatePhone') as HTMLInputElement | null)?.value || '';
     const svc = await import('./services/otpVerificationService');
@@ -24568,6 +24642,10 @@ function bindAuthGateEvents(): void {
     setGateStatus(`💬 WhatsApp token ${res.token} bhej kar neeche wahi token enter karo (10 min valid).`);
   });
   document.getElementById('btnGateVerifyWa')?.addEventListener('click', async () => {
+    if (!state.fb.guardianConsentChecked) {
+      showConsentRequiredHint();
+      return;
+    }
     const phone =
       (document.getElementById('inpGatePhone') as HTMLInputElement | null)?.value || '';
     const code =
@@ -25187,39 +25265,18 @@ function renderApp(): void {
 
   const viewAsBannerHtml = isLiveExamActive ? '' : renderViewAsRoleBannerHtml(buildFirebaseUiCtx());
 
+  const guestBannerHtml =
+    state.guestPreview && !state.fb.profile && !isLiveExamActive
+      ? `<div class="guest-preview-banner no-print">
+           <span>👀 ${ui('Guest Preview Mode — Notes & sample mock tests are unlocked. Sign in to save cloud progress & ranks.', 'गेस्ट प्रीव्यू मोड — नोट्स व सैंपल मॉक टेस्ट खुले हैं। क्लाउड प्रोग्रेस और रैंक सेव करने के लिए साइन इन करें।')}</span>
+           <button type="button" class="btn btn-primary btn-sm" id="btnExitGuestPreview">${ui('Sign In / Create Account', 'साइन इन / नया खाता')}</button>
+         </div>`
+      : '';
+
   root.innerHTML = `
     <div class="app-shell${fullScreenCls}${printFriendlyCls}${examFullscreenCls}">
+      ${guestBannerHtml}
       ${topBarHtml}
-      <!-- Admin role chip -->
-<div class="fixed top-6 left-1/2 -translate-x-1/2 z-30 flex items-center gap-2">
-  <button
-    type="button"
-    class="rounded-full border-2 border-theme/30 px-3 py-1 text-xs font-medium text-theme transition-colors hover:bg-theme/10"
-    aria-label="Switch role"
-  >
-    Admin: STUDENT ▾
-  </button>
-  <svg class="w-3 h-3 text-theme/60" viewBox="0 0 12 12" fill="currentColor">
-    <path d="M9.41 5.65L5.19 1.43a.75.75 0 0 0-1.06 1.06l3.59 3.59a.75.75 0 0 0 1.06 0z"/>
-  </svg>
-</div>
-      <!-- Floating FAB – compact pill, never overlaps the bottom nav -->
-<div
-  class="fixed bottom-76 right-4 z-20 flex items-center justify-center"
-  style="
-    width: 44px; height: 44px;
-    background: var(--accent, #eab308);
-    border-radius: 9999px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.35);
-  ">
-  <button
-    type="button"
-    class="text-white text-sm hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-theme"
-    aria-label="Open floating action"
-  >
-    ⊕
-  </button>
-</div>
       ${viewAsBannerHtml}
       ${isLiveExamActive || showRoleTopBarInlineViewAs || Boolean(viewAsBannerHtml) ? '' : renderViewAsPillHtml('floating')}
       ${renderPhoneFocusGateHtml()}
@@ -25331,6 +25388,11 @@ function renderApp(): void {
     nextDrawerBody.scrollTop = prevDrawerScrollTop;
   }
   restoreHorizontalScrolls(prevHorizontalRails, root);
+
+  document.getElementById('btnExitGuestPreview')?.addEventListener('click', () => {
+    state.guestPreview = false;
+    renderApp();
+  });
 
   document.querySelectorAll<HTMLInputElement>('input[type="checkbox"][data-indeterminate="true"]').forEach((cb) => {
     cb.indeterminate = true;

@@ -386,3 +386,147 @@
 .info-page-body li {
   margin-bottom: 6px;
 }
+
+/* --- Modern SaaS Owner Dashboard Grid, KPI Badges & Action Cards --- */
+.dash-kpi-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.role-kpi-grid .dash-kpi-cell {
+  background: var(--bg-card, #111318);
+  border: 1px solid var(--border-subtle, #1e2430);
+  border-radius: 14px;
+  padding: 14px 15px;
+  text-align: left;
+}
+
+.role-kpi-grid .dash-kpi-val {
+  font-size: clamp(1.35rem, 2.4vw, 1.75rem);
+  font-weight: 900;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.dash-kpi-val.warn {
+  color: #f87171;
+}
+
+.dash-kpi-val.info {
+  color: #818cf8;
+}
+
+.dash-kpi-val.muted {
+  color: var(--text-secondary, #94a3b8);
+}
+
+.dash-kpi-badge {
+  font-size: 10.5px;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 999px;
+  letter-spacing: 0.02em;
+}
+
+.dash-kpi-badge.brand {
+  background: rgba(37, 99, 235, 0.16);
+  color: #60a5fa;
+  border: 1px solid rgba(59, 130, 246, 0.32);
+}
+
+.dash-kpi-badge.ok {
+  background: rgba(16, 185, 129, 0.14);
+  color: #34d399;
+  border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.dash-kpi-badge.warn {
+  background: rgba(239, 68, 68, 0.15);
+  color: #fca5a5;
+  border: 1px solid rgba(239, 68, 68, 0.35);
+}
+
+.dash-kpi-badge.info {
+  background: rgba(99, 102, 241, 0.16);
+  color: #a5b4fc;
+  border: 1px solid rgba(99, 102, 241, 0.35);
+}
+
+.dash-kpi-badge.muted {
+  background: rgba(148, 163, 184, 0.14);
+  color: #cbd5e1;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+}
+
+.owner-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.owner-cards-grid > .settings-card {
+  margin: 0;
+  padding: 16px 18px;
+  border-radius: 16px;
+  border: 1px solid var(--border-subtle, #1e2430);
+  background: var(--bg-card, #111318);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.owner-cards-grid > .settings-card:last-child {
+  grid-column: 1 / -1;
+}
+
+.owner-status-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 4px 0;
+}
+
+.saas-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11.5px;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.saas-pill.is-ok {
+  background: rgba(16, 185, 129, 0.14);
+  color: #34d399;
+  border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.saas-pill.is-warn {
+  background: rgba(239, 68, 68, 0.15);
+  color: #fca5a5;
+  border: 1px solid rgba(239, 68, 68, 0.34);
+}
+
+.saas-pill.is-info {
+  background: rgba(99, 102, 241, 0.16);
+  color: #a5b4fc;
+  border: 1px solid rgba(99, 102, 241, 0.34);
+}
+
+.saas-pill.is-muted {
+  background: rgba(148, 163, 184, 0.13);
+  color: #cbd5e1;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+}
+
+@media (max-width: 720px) {
+  .owner-cards-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

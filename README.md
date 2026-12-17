@@ -124,6 +124,7 @@ Do not commit keystores or signing passwords.
 - `OTA_MANIFEST_PUBLIC_KEY` (EC P-256 SPKI PEM) is used by `sync-and-manifest.mjs --check` and embedded as X.509 base64 in `OtaBundleManager.OTA_MANIFEST_PUBLIC_KEY_B64`.
 - **Owner responsibility & rotation:** If the private key is lost or compromised, generate a new EC P-256 keypair, embed the new public key in `OtaBundleManager.kt`, update CI secrets, re-sign `ota_manifest.json` via `sync-and-manifest.mjs`, and ship an APK update with the new public key before serving manifests signed with the new private key.
 - **Worker secrets:** Set `META_WHATSAPP_TOKEN` (and optional `META_WHATSAPP_PHONE_ID`) via `wrangler secret put` in `cloudflare-worker/` — never store Meta tokens in Firestore or client code.
+- **Incident & Breach Response:** See [docs/INCIDENT-RESPONSE.md](docs/INCIDENT-RESPONSE.md) for the 72-hour triage, containment, key-rotation, and notification SOP (`admin.abhyasos@gmail.com`).
 
 ## Web Preview
 

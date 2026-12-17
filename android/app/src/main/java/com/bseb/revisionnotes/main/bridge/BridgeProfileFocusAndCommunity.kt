@@ -698,7 +698,13 @@ internal fun MainActivity.bridgeAdminFetchDashboard() {
     lifecycleScope.launch {
         val result = com.bseb.revisionnotes.AdminPanelManager.fetchDashboardData(host)
         val payload = result.getOrElse {
-            JSONObject().put("error", it.message ?: "Admin data load fail hua").toString()
+            JSONObject().put(
+                "error",
+                com.bseb.revisionnotes.AdminPanelManager.formatFirestoreErrorForUi(
+                    it,
+                    "Admin data load fail hua"
+                )
+            ).toString()
         }
         if (!host.isFinishing && !host.isDestroyed) {
             host.broadcastJsEvent(
@@ -713,7 +719,13 @@ internal fun MainActivity.bridgeAdminInspectStudent(uid: String?) {
     lifecycleScope.launch {
         val result = com.bseb.revisionnotes.AdminPanelManager.inspectStudentVault(host, uid.orEmpty())
         val payload = result.getOrElse {
-            JSONObject().put("error", it.message ?: "Student vault load fail hua").toString()
+            JSONObject().put(
+                "error",
+                com.bseb.revisionnotes.AdminPanelManager.formatFirestoreErrorForUi(
+                    it,
+                    "Student vault load fail hua"
+                )
+            ).toString()
         }
         if (!host.isFinishing && !host.isDestroyed) {
             host.broadcastJsEvent(
@@ -734,7 +746,12 @@ internal fun MainActivity.bridgeAdminUpdateUserRole(uid: String?, role: String?)
             }
         }.onFailure {
             if (!host.isFinishing && !host.isDestroyed) {
-                host.showActionError(it.message ?: "Role update fail hua")
+                host.showActionError(
+                    com.bseb.revisionnotes.AdminPanelManager.formatFirestoreErrorForUi(
+                        it,
+                        "Role update fail hua"
+                    )
+                )
             }
         }
     }

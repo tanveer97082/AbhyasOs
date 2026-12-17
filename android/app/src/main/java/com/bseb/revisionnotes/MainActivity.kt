@@ -2690,6 +2690,102 @@ class MainActivity : AppCompatActivity() {
         }
 
         @JavascriptInterface
+        fun getFeatureGrantsJson(uid: String?): String {
+            return AppPreferences.getFeatureGrantsJson(this@MainActivity, uid.orEmpty())
+        }
+
+        @JavascriptInterface
+        fun setFeatureGrantJson(uid: String?, featureId: String?, mode: String?) {
+            val cleanUid = uid.orEmpty().trim()
+            val cleanFeat = featureId.orEmpty().trim()
+            val cleanMode = mode.orEmpty().trim().lowercase(Locale.US).ifBlank { "default" }
+            runVerifiedAdminAction(
+                confirmTitle = "Update Feature Access",
+                confirmMessage = "Set $cleanFeat to \"$cleanMode\" for this user?",
+                positiveLabel = "Confirm"
+            ) {
+                lifecycleScope.launch {
+                    AdminPanelManager.setFeatureGrant(this@MainActivity, cleanUid, cleanFeat, cleanMode)
+                }
+            }
+        }
+
+        @JavascriptInterface
+        fun requestOwnDataDeletion(reason: String?) {
+            runOnUiThread {
+                if (!isTrustedBridgeWebView(hostWebView, requiredTabId = R.id.nav_dashboard)) return@runOnUiThread
+                lifecycleScope.launch {
+                    val res = AdminPanelManager.requestOwnDataDeletion(this@MainActivity, reason.orEmpty())
+                    val payload = res.getOrElse {
+                        JSONObject().put(
+                            "ok", false
+                        ).put(
+                            "error",
+                            AdminPanelManager.formatFirestoreErrorForUi(it, "Deletion request failed.")
+                        ).toString()
+                    }
+                    if (!isFinishing && !isDestroyed) {
+                        broadcastJsEvent("if (window.onNativeDeletionRequestResult) window.onNativeDeletionRequestResult(${JSONObject.quote(payload)});")
+                    }
+                }
+            }
+        }
+
+        @JavascriptInterface
+        fun adminProcessDeletionRequest(targetUid: String?) {
+            val cleanUid = targetUid.orEmpty().trim()
+            runVerifiedAdminAction(
+                confirmTitle = "Process Data Deletion",
+                confirmMessage = "Permanently delete all cloud data for user $cleanUid?",
+                positiveLabel = "Delete All"
+            ) {
+                lifecycleScope.launch {
+                    val res = AdminPanelManager.processDeletionRequest(this@MainActivity, cleanUid)
+                    val payload = res.fold(
+                        onSuccess = { cnt ->
+                            JSONObject().put("ok", true).put("uid", cleanUid).put("deletedDocs", cnt).toString()
+                        },
+                        onFailure = { ex ->
+                            JSONObject().put("ok", false).put("uid", cleanUid)
+                                .put("error", AdminPanelManager.formatFirestoreErrorForUi(ex, "Deletion failed — kept in processing."))
+                                .toString()
+                        }
+                    )
+                    if (!isFinishing && !isDestroyed) {
+                        broadcastJsEvent("if (window.onNativeAdminDeletionResult) window.onNativeAdminDeletionResult(${JSONObject.quote(payload)});")
+                        bridgeAdminFetchDashboard()
+                    }
+                }
+            }
+        }
+
+        @JavascriptInterface
+        fun adminRejectDeletionRequest(targetUid: String?) {
+            val cleanUid = targetUid.orEmpty().trim()
+            runVerifiedAdminAction(
+                confirmTitle = "Reject Deletion Request",
+                confirmMessage = "Mark deletion request for $cleanUid as rejected?",
+                positiveLabel = "Reject"
+            ) {
+                lifecycleScope.launch {
+                    val res = AdminPanelManager.rejectDeletionRequest(this@MainActivity, cleanUid)
+                    val payload = res.fold(
+                        onSuccess = { JSONObject().put("ok", true).put("uid", cleanUid).put("rejected", true).toString() },
+                        onFailure = { ex ->
+                            JSONObject().put("ok", false).put("uid", cleanUid)
+                                .put("error", AdminPanelManager.formatFirestoreErrorForUi(ex, "Reject failed."))
+                                .toString()
+                        }
+                    )
+                    if (!isFinishing && !isDestroyed) {
+                        broadcastJsEvent("if (window.onNativeAdminDeletionResult) window.onNativeAdminDeletionResult(${JSONObject.quote(payload)});")
+                        bridgeAdminFetchDashboard()
+                    }
+                }
+            }
+        }
+
+        @JavascriptInterface
         fun adminUpdateCrashStatus(reportId: String?, status: String?) {
             val safeStatus = status.orEmpty().trim().ifBlank { "resolved" }
             runVerifiedAdminAction(

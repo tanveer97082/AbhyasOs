@@ -433,10 +433,20 @@ export function renderAdminDashboardModalHtml(ctx: FirebaseUiContext): string {
             <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'contentcdn' ? 'active' : ''}" data-admin-tab="contentcdn">
               ☁️ ${escHtml(t(ctx.isEn, 'Cloudflare R2 & CDN', 'Cloudflare R2 व CDN'))}
             </button>
+            <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'audit' ? 'active' : ''}" data-admin-tab="audit">
+              📜 ${escHtml(t(ctx.isEn, 'Audit Log', 'ऑडिट लॉग'))}
+            </button>
+            <button type="button" role="tab" class="fb-admin-tab-btn ${ctx.adminTab === 'deletions' ? 'active' : ''}" data-admin-tab="deletions">
+              🗑️ ${escHtml(t(ctx.isEn, 'Deletion Requests', 'डेटा डिलीट अनुरोध'))}
+            </button>
           </div>
 
           ${
-            ctx.adminTab === 'contentcdn'
+            ctx.adminTab === 'deletions'
+              ? renderAdminDeletionRequestsPanelHtml(ctx)
+              : ctx.adminTab === 'audit'
+              ? renderAdminAuditLogPanelHtml(ctx)
+              : ctx.adminTab === 'contentcdn'
               ? renderAdminContentCdnPanelHtml(ctx)
               : ctx.adminTab === 'teamrooms'
               ? renderAdminTeamRoomsPanelHtml(ctx)
@@ -1341,7 +1351,77 @@ function renderAdminContentCdnPanelHtml(ctx: FirebaseUiContext): string {
           <button type="button" class="btn btn-primary btn-sm" id="btnPublishContentToR2" ${ctx.contentCdnBusy ? 'disabled' : ''}>☁️ ${escHtml(t(ctx.isEn, 'Publish to Cloudflare R2', 'Cloudflare R2 पर पब्लिश करें'))}</button>
         </div>
         ${ctx.contentCdnStatus ? `<div style="margin-top:8px;font-size:12px;font-weight:700;color:var(--brand);" role="status">${escHtml(ctx.contentCdnStatus)}</div>` : ''}
+        <div style="margin-top:12px;padding-top:10px;border-top:1px solid var(--border-subtle,rgba(148,163,184,0.22));font-size:12px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
+            <strong>📦 ${escHtml(t(ctx.isEn, 'Last Published Keys (app_config/content_cdn)', 'हालिया पब्लिश की गई कुंजियाँ'))}</strong>
+            <span class="fb-cell-sub">contentVersion: <code>${escHtml(cfg.contentVersion || 'not-set')}</code></span>
+          </div>
+          ${
+            Array.isArray(cfg.lastPublishedKeys) && cfg.lastPublishedKeys.length > 0
+              ? `<ul style="margin:4px 0 8px;padding-left:18px;">
+                  ${cfg.lastPublishedKeys
+                    .slice(0, 8)
+                    .map(
+                      (entry) =>
+                        `<li><code>${escHtml(entry.key)}</code> · <span class="fb-cell-sub">${escHtml(entry.publishedAt)}${entry.contentVersion ? ` (${escHtml(entry.contentVersion)})` : ''}</span></li>`,
+                    )
+                    .join('')}
+                </ul>`
+              : `<div class="fb-cell-sub" style="margin-bottom:6px;">${escHtml(t(ctx.isEn, 'No keys published from this console yet.', 'इस कंसोल से अभी कोई की पब्लिश नहीं हुई है।'))}</div>`
+          }
+          <div class="fb-cell-sub">
+            💡 <strong>${escHtml(t(ctx.isEn, 'Purge Edge Cache:', 'एज कैश पर्ज:'))}</strong> ${escHtml(t(ctx.isEn, 'Worker edge cache uses 1d + 7d SWR. Auto-bumping contentVersion or purging Cloudflare cache invalidates stale CDN responses immediately.', 'Worker एज कैश 1d + 7d SWR उपयोग करता है; तुरंत अपडेट के लिए contentVersion बढ़ाएँ या Cloudflare कैश पर्ज करें।'))}
+          </div>
+        </div>
       </div>
+    </div>
+  `;
+}
+
+function renderAdminAuditLogPanelHtml(ctx: FirebaseUiContext): string {
+  const logs = Array.isArray(ctx.adminAuditLogs) ? ctx.adminAuditLogs : [];
+  return `
+    <div class="fb-modal-body">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
+        <div>
+          <h4 style="margin:0;">📜 ${escHtml(t(ctx.isEn, 'Admin Audit Trail (Last 50 Actions)', 'एडमिन ऑडिट लॉग (अंतिम 50 कार्य)'))}</h4>
+          <div class="fb-cell-sub">${escHtml(t(ctx.isEn, 'Immutable log in admin_audit/{autoId} — admin read-only, append-only.', 'admin_audit/{autoId} में अपरिवर्तनीय लॉग।'))}</div>
+        </div>
+        <button type="button" class="btn btn-sm" id="btnAdminRefreshAudit" ${ctx.adminAuditLoading ? 'disabled' : ''}>🔄 ${escHtml(t(ctx.isEn, 'Refresh Audit Log', 'रीफ़्रेश करें'))}</button>
+      </div>
+      ${
+        ctx.adminAuditLoading
+          ? `<div class="fb-cell-sub">${escHtml(t(ctx.isEn, 'Loading audit entries…', 'ऑडिट लॉग लोड हो रहा है…'))}</div>`
+          : logs.length === 0
+            ? `<div class="fb-cell-sub">${escHtml(t(ctx.isEn, 'No audit entries recorded yet.', 'अभी कोई ऑडिट प्रविष्टि नहीं है।'))}</div>`
+            : `<div class="fb-table-wrap"><table class="fb-table">
+                <thead>
+                  <tr>
+                    <th>${escHtml(t(ctx.isEn, 'Time', 'समय'))}</th>
+                    <th>${escHtml(t(ctx.isEn, 'Actor', 'एडमिन'))}</th>
+                    <th>${escHtml(t(ctx.isEn, 'Action', 'कार्य'))}</th>
+                    <th>${escHtml(t(ctx.isEn, 'Target', 'लक्ष्य'))}</th>
+                    <th>${escHtml(t(ctx.isEn, 'Before → After', 'पहले → बाद'))}</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  ${logs
+                    .slice(0, 50)
+                    .map(
+                      (row) => `
+                        <tr>
+                          <td class="fb-cell-sub">${escHtml(row.timestamp ? row.timestamp.slice(0, 19).replace('T', ' ') : '—')}</td>
+                          <td>${escHtml(row.actorEmail || row.actorUid)}</td>
+                          <td><code>${escHtml(row.action)}</code></td>
+                          <td><code>${escHtml(row.target)}</code></td>
+                          <td class="fb-cell-sub">${escHtml(row.before || '—')} → <strong>${escHtml(row.after || '—')}</strong></td>
+                        </tr>
+                      `,
+                    )
+                    .join('')}
+                </tbody>
+              </table></div>`
+      }
     </div>
   `;
 }
@@ -1520,6 +1600,8 @@ function renderStudentVaultInspectorPanelHtml(ctx: FirebaseUiContext): string {
 
           ${d.notice ? `<div class="fb-byob-fallback-note" style="margin:8px 0;">ℹ️ ${escHtml(d.notice)}</div>` : ''}
 
+          ${renderAdminUserFeatureGrantsSectionHtml(ctx, d.student.uid)}
+
           ${
             !d.consentGranted || d.anonymized
               ? `
@@ -1581,6 +1663,71 @@ function renderStudentVaultInspectorPanelHtml(ctx: FirebaseUiContext): string {
 }
 
 
+function renderAdminUserFeatureGrantsSectionHtml(ctx: FirebaseUiContext, targetUid: string): string {
+  const grants = ctx.adminInspectGrants || {};
+  const draft = ctx.adminInspectGrantsDraft || {};
+  const isAdmin = ctx.profile?.role === 'admin';
+  const existingList = Object.values(grants).filter(Boolean);
+  return `
+    <div class="fb-inspector-box" style="margin:10px 0;">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
+        <div>
+          <h4 style="margin:0;">🎛️ ${escHtml(t(ctx.isEn, 'Per-User Feature Access', 'प्रति-यूज़र फ़ीचर नियंत्रण'))}</h4>
+          <div class="fb-cell-sub">${escHtml(t(ctx.isEn, 'Overrides global profile-scope controls for this user only.', 'इस छात्र के लिए ग्लोबल नियम ओवरराइड करें।'))} (<code>${escHtml(targetUid)}</code>)</div>
+        </div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;">
+          <button type="button" class="btn btn-sm" id="btnAdminPresetFullAccess" ${!isAdmin || ctx.adminInspectGrantsBusy ? 'disabled' : ''}>✨ ${escHtml(t(ctx.isEn, 'Full access', 'सभी चालू'))}</button>
+          <button type="button" class="btn btn-sm" id="btnAdminPresetStudentDefault" ${!isAdmin || ctx.adminInspectGrantsBusy ? 'disabled' : ''}>🎓 ${escHtml(t(ctx.isEn, 'Student default', 'डिफ़ॉल्ट'))}</button>
+          <button type="button" class="btn btn-sm" id="btnAdminPresetClearAll" ${!isAdmin || ctx.adminInspectGrantsBusy ? 'disabled' : ''}>🧹 ${escHtml(t(ctx.isEn, 'Clear all', 'सभी साफ़'))}</button>
+        </div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:6px;max-height:240px;overflow-y:auto;padding-right:2px;">
+        ${APP_FEATURES_CATALOG.map((ft) => {
+          const curDraft =
+            draft[ft.id] ||
+            (grants[ft.id] ? (grants[ft.id]?.enabled ? 'on' : 'off') : 'default');
+          return `
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;padding:6px 8px;border:1px solid var(--border);border-radius:8px;font-size:11.5px;">
+              <div style="min-width:0;">
+                <div style="font-weight:700;">${ft.icon} ${escHtml(ctx.isEn ? ft.labelEn : ft.labelHi)}</div>
+                <div class="fb-cell-sub"><code>${escHtml(ft.id)}</code> · ${escHtml(ft.group)}</div>
+              </div>
+              <div style="display:flex;gap:3px;flex-shrink:0;" role="group" aria-label="${escHtml(ft.id)}">
+                <button type="button" class="btn btn-sm ${curDraft === 'default' ? 'btn-primary' : ''}" data-admin-grant-feat="${escHtml(ft.id)}" data-admin-grant-val="default">${escHtml(t(ctx.isEn, 'Def', 'डिफ़'))}</button>
+                <button type="button" class="btn btn-sm ${curDraft === 'on' ? 'btn-primary' : ''}" data-admin-grant-feat="${escHtml(ft.id)}" data-admin-grant-val="on">ON</button>
+                <button type="button" class="btn btn-sm ${curDraft === 'off' ? 'btn-primary' : ''}" data-admin-grant-feat="${escHtml(ft.id)}" data-admin-grant-val="off">OFF</button>
+              </div>
+            </div>
+          `;
+        }).join('')}
+      </div>
+
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:8px;">
+        <button type="button" class="btn btn-primary btn-sm" id="btnAdminSaveUserGrants" ${!isAdmin || ctx.adminInspectGrantsBusy ? 'disabled' : ''}>💾 ${escHtml(t(ctx.isEn, 'Save Feature Access', 'फ़ीचर एक्सेस सेव करें'))}</button>
+        ${ctx.adminInspectGrantsStatus ? `<span class="fb-cell-sub" role="status">${escHtml(ctx.adminInspectGrantsStatus)}</span>` : ''}
+      </div>
+
+      ${
+        existingList.length > 0
+          ? `<div style="margin-top:8px;padding-top:6px;border-top:1px solid var(--border);font-size:11.5px;">
+              <strong>${escHtml(t(ctx.isEn, 'Active Grants:', 'सक्रिय अनुदान:'))}</strong>
+              <ul style="margin:4px 0 0;padding-left:18px;">
+                ${existingList
+                  .map(
+                    (g) =>
+                      `<li><code>${escHtml(g?.featureId)}</code> → <strong>${g?.enabled ? 'ON' : 'OFF'}</strong> <span class="fb-cell-sub">(by ${escHtml(g?.grantedBy || 'admin')}${g?.grantedAtIso ? ` · ${escHtml(g.grantedAtIso.slice(0, 16).replace('T', ' '))}` : ''}${g?.note ? ` · ${escHtml(g.note)}` : ''})</span></li>`,
+                  )
+                  .join('')}
+              </ul>
+            </div>`
+          : ''
+      }
+    </div>
+  `;
+}
+
+
 function renderAdminLeaderboardPanelHtml(ctx: FirebaseUiContext): string {
   const lb = ctx.leaderboardConfig || {
     enabled: true,
@@ -1622,6 +1769,54 @@ function renderAdminLeaderboardPanelHtml(ctx: FirebaseUiContext): string {
         </div>
       </div>
       <button type="button" class="btn btn-primary" id="btnSaveLbConfig">💾 ${escHtml(t(ctx.isEn, 'Save Leaderboard Controls', 'लीडरबोर्ड नियंत्रण सेव करें'))}</button>
+    </div>
+  `;
+}
+
+function renderAdminDeletionRequestsPanelHtml(ctx: FirebaseUiContext): string {
+  const rows = ctx.adminDeletionRequests || [];
+  return `
+    <div class="fb-modal-body">
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
+        <div>
+          <strong style="font-size:14px;">🗑️ ${escHtml(t(ctx.isEn, 'In-App Account & Data Deletion Queue', 'इन-ऐप खाता व डेटा डिलीट कतार'))}</strong>
+          <div class="fb-cell-sub">${escHtml(t(ctx.isEn, 'Processes deletion in strict order: subcollections → roster → showcase → public_notes → uninstall_requests → users/{uid} → audit.', 'डिलीट क्रम: सब-कलेक्शन → रोस्टर → शोकेस → पब्लिक नोट्स → अनइंस्टॉल → users/{uid} → ऑडिट।'))}</div>
+        </div>
+        <button type="button" class="btn btn-sm" id="btnAdminRefreshDeletions">🔄 ${escHtml(t(ctx.isEn, 'Refresh', 'रीफ़्रेश'))}</button>
+      </div>
+      ${ctx.adminDeletionStatus ? `<div class="settings-toast" role="status" style="margin-bottom:10px;">${escHtml(ctx.adminDeletionStatus)}</div>` : ''}
+      ${
+        ctx.adminDeletionLoading
+          ? `<div class="fb-empty-box">${escHtml(t(ctx.isEn, 'Loading deletion requests...', 'डिलीट अनुरोध लोड हो रहे हैं...'))}</div>`
+          : rows.length === 0
+            ? `<div class="fb-empty-box">${escHtml(t(ctx.isEn, 'No account deletion requests in queue.', 'कतार में कोई डेटा डिलीट अनुरोध नहीं है।'))}</div>`
+            : `<div class="fb-table-list">
+                ${rows
+                  .map((r) => {
+                    const busy = ctx.adminDeletionBusyUid === r.uid;
+                    const done = r.status === 'completed' || r.status === 'rejected';
+                    return `
+                      <div class="fb-user-row">
+                        <div style="min-width:0;flex:1;">
+                          <div class="fb-user-name">${escHtml(r.name || r.email || r.uid)} <span class="fb-tag-pill">${escHtml(r.status.toUpperCase())}</span></div>
+                          <div class="fb-cell-sub">${escHtml(r.email || '')} · <code>${escHtml(r.uid)}</code></div>
+                          ${r.reason ? `<div class="fb-cell-sub">${escHtml(r.reason)}</div>` : ''}
+                          ${r.note ? `<div class="fb-cell-sub">${escHtml(r.note)}</div>` : ''}
+                        </div>
+                        <div style="display:flex;gap:6px;flex-wrap:wrap;">
+                          ${
+                            !done
+                              ? `<button type="button" class="btn btn-primary btn-sm" data-admin-process-deletion="${escHtml(r.uid)}" ${busy ? 'disabled' : ''}>${busy ? '…' : escHtml(t(ctx.isEn, 'Process Delete', 'डिलीट पूरा करें'))}</button>
+                                 <button type="button" class="btn btn-sm" data-admin-reject-deletion="${escHtml(r.uid)}" ${busy ? 'disabled' : ''}>${escHtml(t(ctx.isEn, 'Reject', 'अस्वीकार'))}</button>`
+                              : ''
+                          }
+                        </div>
+                      </div>
+                    `;
+                  })
+                  .join('')}
+              </div>`
+      }
     </div>
   `;
 }

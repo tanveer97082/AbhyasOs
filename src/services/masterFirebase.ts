@@ -88,6 +88,8 @@ export interface MasterUserProfile {
   storageMode: StorageMode;
   diagnosticConsent?: boolean;
   diagnosticConsentUpdatedAt?: string | null;
+  guardianConsentAt?: Timestamp | string | null;
+  consentMethod?: string | null;
   topperStats: TopperStats;
   createdAt?: Timestamp | string | null;
   updatedAt?: Timestamp | string | null;
@@ -274,6 +276,67 @@ export function handleFirestoreError(
   };
   console.error('Firestore Error:', JSON.stringify(errInfo));
   throw new Error(JSON.stringify(errInfo));
+}
+
+export function formatFirestoreErrorForUser(
+  err: unknown,
+  fallback = 'Cloud operation failed — please retry.',
+  lang: 'en' | 'hi' = 'en',
+): string {
+  const raw = err instanceof Error ? err.message : String(err || '');
+  let detail = raw.trim();
+  if (detail.startsWith('{')) {
+    try {
+      const parsed = JSON.parse(detail) as { error?: string; path?: string };
+      if (parsed && typeof parsed.error === 'string' && parsed.error.trim()) {
+        detail = parsed.error.trim();
+      }
+    } catch {
+      console.warn('Firestore UI error (unparseable):', raw);
+      return fallback;
+    }
+  }
+  const lower = detail.toLowerCase();
+  const isHi = lang === 'hi';
+  if (lower.includes('permission-denied') || lower.includes('missing or insufficient permissions')) {
+    return isHi
+      ? 'अनुमति अस्वीकृत — एडमिन साइन-इन और Firestore नियम जांचें।'
+      : 'Permission denied — verify admin sign-in and Firestore rules.';
+  }
+  if (lower.includes('unauthenticated')) {
+    return isHi
+      ? 'साइन-इन आवश्यक है — कृपया पुनः साइन इन करें।'
+      : 'Sign-in required — please sign in again.';
+  }
+  if (lower.includes('not-found') || lower.includes('not found')) {
+    return isHi
+      ? 'अनुरोधित क्लाउड रिकॉर्ड नहीं मिला।'
+      : 'Requested cloud record was not found.';
+  }
+  if (lower.includes('failed-precondition') || lower.includes('index')) {
+    return isHi
+      ? 'प्रीकंडीशन या इंडेक्स जांच विफल — विवरण के लिए कंसोल देखें।'
+      : 'Operation precondition/index check failed — check console for details.';
+  }
+  if (lower.includes('unavailable') || lower.includes('offline') || lower.includes('network')) {
+    return isHi
+      ? 'नेटवर्क उपलब्ध नहीं — कनेक्शन जांचें और पुनः प्रयास करें।'
+      : 'Network unavailable — check your connection and retry.';
+  }
+  if (lower.includes('deadline-exceeded') || lower.includes('timed out') || lower.includes('timeout')) {
+    return isHi
+      ? 'अनुरोध का समय समाप्त हो गया — कृपया पुनः प्रयास करें।'
+      : 'Request timed out — please try again.';
+  }
+  if (lower.includes('already-exists')) {
+    return isHi
+      ? 'यह रिकॉर्ड पहले से मौजूद है।'
+      : 'This record already exists.';
+  }
+  if (detail) {
+    console.warn('Firestore UI error detail:', detail);
+  }
+  return fallback;
 }
 
 async function testConnection(): Promise<void> {
@@ -729,6 +792,8 @@ export async function ensureMasterUserProfile(
       diagnosticConsent: d.diagnosticConsent === true,
       diagnosticConsentUpdatedAt:
         typeof d.diagnosticConsentUpdatedAt === 'string' ? d.diagnosticConsentUpdatedAt : null,
+      guardianConsentAt: (d.guardianConsentAt as Timestamp | string | null) ?? null,
+      consentMethod: typeof d.consentMethod === 'string' ? d.consentMethod : null,
       topperStats: {
         avgScore: Math.max(0, Math.min(100, Math.round(Number(rawStats.avgScore || 0)))),
         streakDays: Math.max(1, Math.min(3650, Math.round(Number(rawStats.streakDays || 1)))),
@@ -759,6 +824,8 @@ export async function ensureMasterUserProfile(
     storageMode: 'local_fallback' as StorageMode,
     diagnosticConsent: false,
     diagnosticConsentUpdatedAt: null,
+    guardianConsentAt: serverTimestamp(),
+    consentMethod: 'self_attestation_v1',
     topperStats: {
       avgScore: 0,
       streakDays: 1,
@@ -788,11 +855,14 @@ export async function ensureMasterUserProfile(
     role: initialRole,
     personalFirebaseConfig: null,
     storageMode: 'local_fallback',
+    guardianConsentAt: new Date().toISOString(),
+    consentMethod: 'self_attestation_v1',
     topperStats: { avgScore: 0, streakDays: 1, badgeUnlocked: false },
     createdAt: new Date().toISOString(),
     updatedAt: new Date().toISOString(),
   };
 
+  markLocalGuardianConsent(user.uid);
   cacheMasterProfile(profile);
   void syncDistrictRosterSummary(profile);
   return { profile, createdNew: true };
@@ -1337,5 +1407,96 @@ export async function deleteExamRoom(code: string): Promise<boolean> {
   } catch (err) {
     console.warn('deleteExamRoom failed:', err);
     return false;
+  }
+}
+
+const GUARDIAN_CONSENT_KEY_PREFIX = 'abhyasos.guardianConsent.v1.';
+
+export function hasLocalGuardianConsent(uid?: string): boolean {
+  if (!uid || typeof localStorage === 'undefined') return false;
+  try {
+    return localStorage.getItem(`${GUARDIAN_CONSENT_KEY_PREFIX}${uid}`) === '1';
+  } catch {
+    return false;
+  }
+}
+
+export function markLocalGuardianConsent(uid?: string): void {
+  if (!uid || typeof localStorage === 'undefined') return;
+  try {
+    localStorage.setItem(`${GUARDIAN_CONSENT_KEY_PREFIX}${uid}`, '1');
+  } catch {
+    // storage unavailable
+  }
+}
+
+export async function recordGuardianConsentOnProfile(uid: string): Promise<void> {
+  markLocalGuardianConsent(uid);
+  if (!masterDb || !masterAuth?.currentUser || masterAuth.currentUser.uid !== uid) return;
+  const userPath = `users/${uid}`;
+  try {
+    await updateDoc(doc(masterDb, 'users', uid), {
+      guardianConsentAt: serverTimestamp(),
+      consentMethod: 'self_attestation_v1',
+      updatedAt: serverTimestamp(),
+    });
+  } catch (err) {
+    handleFirestoreError(err, OperationType.UPDATE, userPath);
+  }
+}
+
+export interface DataDeletionRequestDoc {
+  uid: string;
+  email?: string;
+  name?: string;
+  reason?: string;
+  status: 'requested' | 'processing' | 'completed' | 'rejected';
+  requestedAt?: unknown;
+  processedAt?: unknown;
+  processedBy?: string;
+  note?: string;
+}
+
+export async function fetchOwnDataDeletionRequest(
+  uid: string,
+): Promise<DataDeletionRequestDoc | null> {
+  if (!masterDb || !masterAuth?.currentUser || masterAuth.currentUser.uid !== uid) return null;
+  try {
+    const snap = await getDoc(doc(masterDb, 'data_deletion_requests', uid));
+    if (!snap.exists()) return null;
+    return snap.data() as DataDeletionRequestDoc;
+  } catch (err) {
+    console.warn('fetchOwnDataDeletionRequest failed:', err);
+    return null;
+  }
+}
+
+export async function submitDataDeletionRequest(params: {
+  uid: string;
+  email?: string;
+  name?: string;
+  reason?: string;
+}): Promise<DataDeletionRequestDoc> {
+  if (!masterDb || !masterAuth?.currentUser || masterAuth.currentUser.uid !== params.uid) {
+    throw new Error('Sign in required before requesting account deletion.');
+  }
+  const path = `data_deletion_requests/${params.uid}`;
+  const payload = {
+    uid: params.uid,
+    email: String(params.email || '').trim().slice(0, 140),
+    name: String(params.name || '').trim().slice(0, 64),
+    reason: String(params.reason || 'User requested in-app account & cloud data deletion').trim().slice(0, 300),
+    status: 'requested' as const,
+    requestedAt: serverTimestamp(),
+    updatedAt: serverTimestamp(),
+  };
+  try {
+    await setDoc(doc(masterDb, 'data_deletion_requests', params.uid), payload);
+    return {
+      ...payload,
+      requestedAt: new Date().toISOString(),
+    };
+  } catch (err) {
+    handleFirestoreError(err, OperationType.CREATE, path);
   }
 }

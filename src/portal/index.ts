@@ -96,6 +96,11 @@ import {
   getChapterTopicListShared,
   inferTopicForTextShared,
 } from '../utils/topicInferenceShared';
+import { buildContentPrefetchPlan } from '../utils/contentPrefetchShared';
+import {
+  resolveFeatureAccess,
+  sanitizeFeatureGrantsMap,
+} from '../utils/featureEntitlementsShared';
 import {
   subjectClassLevelOf,
   subjectBoardOf11,
@@ -226,6 +231,9 @@ export interface PortalSharedDeps {
   matchExactNcertSubTopic: typeof matchExactNcertSubTopic;
   getChapterTopicListShared: typeof getChapterTopicListShared;
   inferTopicForTextShared: typeof inferTopicForTextShared;
+  buildContentPrefetchPlan: typeof buildContentPrefetchPlan;
+  resolveFeatureAccess: typeof resolveFeatureAccess;
+  sanitizeFeatureGrantsMap: typeof sanitizeFeatureGrantsMap;
 }
 
 const sharedDeps: PortalSharedDeps = {
@@ -331,6 +339,9 @@ const sharedDeps: PortalSharedDeps = {
   matchExactNcertSubTopic,
   getChapterTopicListShared,
   inferTopicForTextShared,
+  buildContentPrefetchPlan,
+  resolveFeatureAccess,
+  sanitizeFeatureGrantsMap,
 };
 
 bootPortalRuntime(sharedDeps);

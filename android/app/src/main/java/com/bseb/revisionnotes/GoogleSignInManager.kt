@@ -2,7 +2,11 @@ package com.bseb.revisionnotes
 
 import android.content.Context
 import android.util.Log
+import android.widget.CheckBox
+import android.widget.LinearLayout
 import androidx.activity.ComponentActivity
+import androidx.appcompat.app.AlertDialog
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import androidx.credentials.ClearCredentialStateRequest
 import androidx.credentials.CredentialManager
 import androidx.credentials.CustomCredential
@@ -441,6 +445,62 @@ object GoogleSignInManager {
             msg.contains("BILLING_NOT_ENABLED") ->
                 "Firebase project me Phone Auth SMS quota/billing limit active hai."
             else -> ex.message ?: "Authentication failed. Please try again."
+        }
+    }
+
+    suspend fun confirmGuardianConsent(
+        activity: ComponentActivity,
+        isEnglish: Boolean = true,
+    ): Boolean = withContext(Dispatchers.Main) {
+        if (activity.isFinishing || activity.isDestroyed) return@withContext false
+        suspendCancellableCoroutine { cont ->
+            val pad = (20 * activity.resources.displayMetrics.density).toInt()
+            val check = CheckBox(activity).apply {
+                text = if (isEnglish) {
+                    "I am 18 or older, or I have parent/guardian permission to use cloud sync"
+                } else {
+                    "मेरी उम्र 18 वर्ष या अधिक है, या मुझे क्लाउड सिंक उपयोग करने के लिए माता-पिता/अभिभावक की अनुमति है"
+                }
+            }
+            val box = LinearLayout(activity).apply {
+                orientation = LinearLayout.VERTICAL
+                setPadding(pad, pad / 2, pad, 0)
+                addView(check)
+            }
+            var settled = false
+            val dialog = MaterialAlertDialogBuilder(activity)
+                .setTitle(if (isEnglish) "Cloud Sync Consent" else "क्लाउड सिंक सहमति")
+                .setView(box)
+                .setNegativeButton(if (isEnglish) "Cancel" else "रद्द करें") { _, _ ->
+                    if (!settled) {
+                        settled = true
+                        cont.resume(false)
+                    }
+                }
+                .setPositiveButton(if (isEnglish) "Continue with Google" else "Google से जारी रखें") { _, _ ->
+                    if (!settled) {
+                        settled = true
+                        cont.resume(true)
+                    }
+                }
+                .setOnCancelListener {
+                    if (!settled) {
+                        settled = true
+                        cont.resume(false)
+                    }
+                }
+                .create()
+            dialog.setOnShowListener {
+                val posBtn = dialog.getButton(AlertDialog.BUTTON_POSITIVE)
+                posBtn?.isEnabled = false
+                check.setOnCheckedChangeListener { _, isChecked ->
+                    posBtn?.isEnabled = isChecked
+                }
+            }
+            dialog.show()
+            cont.invokeOnCancellation {
+                if (dialog.isShowing) dialog.dismiss()
+            }
         }
     }
 

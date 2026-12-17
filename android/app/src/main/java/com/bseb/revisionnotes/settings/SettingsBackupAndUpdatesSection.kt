@@ -264,6 +264,10 @@ internal fun SettingsActivity.setupGitHubUpdaterCard() {
     binding.cardUpdates.btnCheckUpdates.setOnClickListener {
         runUiSafely("Check for updates") { runManualUpdateCheck() }
     }
+    binding.cardUpdates.tvUpdateStatusBadge.setOnLongClickListener {
+        runUiSafely("Owner Controls") { promptMasterOwnerPinAndOpenPanel() }
+        true
+    }
 
     binding.cardUpdates.btnDownloadInstallApk.setOnClickListener {
         runUiSafely("Download update") {
@@ -429,6 +433,10 @@ internal fun SettingsActivity.runGoogleAuthToggle() {
                 refreshGoogleAuthUi()
                 Toast.makeText(hostActivity, "Signed out of Google", Toast.LENGTH_SHORT).show()
             } else {
+                val isEn = AppPreferences.getStudyMedium(hostActivity) == "en"
+                if (!GoogleSignInManager.confirmGuardianConsent(hostActivity, isEn)) {
+                    return@launch
+                }
                 val result = GoogleSignInManager.signIn(hostActivity)
                 refreshGoogleAuthUi()
                 result.onSuccess { user ->

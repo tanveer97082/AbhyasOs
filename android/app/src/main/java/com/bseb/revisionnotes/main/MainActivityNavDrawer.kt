@@ -358,6 +358,9 @@ internal fun MainActivity.showNavigationDrawerDialog() {
                             Toast.LENGTH_SHORT
                         ).show()
                     } else {
+                        if (!GoogleSignInManager.confirmGuardianConsent(hostActivity, isEn)) {
+                            return@launch
+                        }
                         val res = GoogleSignInManager.signIn(hostActivity)
                         hostActivity.portalStudentChromeOverride = null
                         hostActivity.updateTopBarVisibility()

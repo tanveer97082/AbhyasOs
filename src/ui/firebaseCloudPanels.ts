@@ -1,4 +1,4 @@
-import type { MasterUserProfile, UserRole } from '../services/masterFirebase';
+import type { MasterUserProfile, UserRole, DataDeletionRequestDoc } from '../services/masterFirebase';
 import type { StudentVaultSnapshot } from '../services/studentVaultService';
 import type { ContentCdnConfig } from '../services/cloudflareContentService';
 import type { LeaderboardDisplayConfig } from '../services/leaderboardConfigService';
@@ -8,7 +8,12 @@ import type {
   TopperShowcaseEntry,
   TopperStrategyNote,
 } from '../services/topperService';
-import type { InspectedStudentVaultData } from '../services/adminInspectorService';
+import type {
+  AdminAuditLogEntry,
+  InspectedStudentVaultData,
+} from '../services/adminInspectorService';
+import type { FeatureGrantMap } from '../utils/featureEntitlementsShared';
+import type { AppFeatureId } from '../utils/profileBuilderShared';
 import type { CrashReportRecord } from '../services/crashReporterService';
 import type { FeatureControlsConfig } from '../services/featureControlService';
 import type { SyncedAdminQuestion } from '../services/adminQuestionSyncService';
@@ -30,6 +35,16 @@ export interface FirebaseUiContext {
   contentCdnStatus?: string;
   contentCdnBusy?: boolean;
   contentCdnHealth?: string;
+  adminAuditLogs?: AdminAuditLogEntry[];
+  adminAuditLoading?: boolean;
+  adminDeletionRequests?: DataDeletionRequestDoc[];
+  adminDeletionLoading?: boolean;
+  adminDeletionBusyUid?: string;
+  adminDeletionStatus?: string;
+  adminInspectGrants?: FeatureGrantMap;
+  adminInspectGrantsDraft?: Partial<Record<AppFeatureId, 'default' | 'on' | 'off'>>;
+  adminInspectGrantsBusy?: boolean;
+  adminInspectGrantsStatus?: string;
 
   // Leaderboard Display Controls (Guest View + Admin Panel)
   leaderboardConfig?: LeaderboardDisplayConfig;
@@ -61,7 +76,7 @@ export interface FirebaseUiContext {
 
   // Admin Dashboard & Live Student Vault Inspector
   adminModalOpen: boolean;
-  adminTab: 'users' | 'questions' | 'features' | 'leaderboard' | 'megatest' | 'alerts' | 'aigen' | 'uninstall' | 'cloudotp' | 'studio' | 'roles' | 'crashes' | 'teamrooms' | 'contentcdn';
+  adminTab: 'users' | 'questions' | 'features' | 'leaderboard' | 'megatest' | 'alerts' | 'aigen' | 'uninstall' | 'cloudotp' | 'studio' | 'roles' | 'crashes' | 'teamrooms' | 'contentcdn' | 'audit' | 'deletions';
   adminLoading: boolean;
   adminQSyncing?: boolean;
   adminQSyncStatus?: string;

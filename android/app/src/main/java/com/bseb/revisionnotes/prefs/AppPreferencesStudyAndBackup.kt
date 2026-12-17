@@ -310,3 +310,15 @@ fun AppPreferences.setExpandedNotesUnits(context: Context, subjectId: String, un
     prefs(context).edit().putStringSet(key, unitIds.toSet()).apply()
 }
 
+fun AppPreferences.getFeatureGrantsJson(context: Context, uid: String): String {
+    val cleanUid = uid.trim()
+    if (cleanUid.isBlank()) return "{}"
+    return prefs(context).getString("feature_grants_$cleanUid", "{}") ?: "{}"
+}
+
+fun AppPreferences.setFeatureGrantsJson(context: Context, uid: String, json: String) {
+    val cleanUid = uid.trim()
+    if (cleanUid.isBlank()) return
+    prefs(context).edit().putString("feature_grants_$cleanUid", json).apply()
+}
+

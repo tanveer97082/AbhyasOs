@@ -44,6 +44,10 @@ import {
   isOfficialNoticeAutofetchEligible,
 } from './utils/profileBuilderShared';
 import {
+  resolveFeatureAccess,
+  type FeatureGrantMap,
+} from './utils/featureEntitlementsShared';
+import {
   renderCourseProfileChangerHtml,
   renderInfoPagesModalHtml,
   type InfoPageId,
@@ -97,6 +101,7 @@ import {
   signOutMaster,
   ensureMasterUserProfile,
   isMasterAdminEmail,
+  formatFirestoreErrorForUser,
   saveDiagnosticConsentToMaster,
   updateMasterTopperMilestone,
   createExamRoom,
@@ -107,6 +112,11 @@ import {
   fetchQuestionReports,
   fetchExamRooms,
   deleteExamRoom,
+  hasLocalGuardianConsent,
+  recordGuardianConsentOnProfile,
+  fetchOwnDataDeletionRequest,
+  submitDataDeletionRequest,
+  type DataDeletionRequestDoc,
   type MasterUserProfile,
   type UserRole,
 } from './services/masterFirebase';
@@ -127,6 +137,7 @@ import {
 } from './services/studentVaultService';
 import {
   fetchEdgeContentJson,
+  isEdgeContentCached,
   getContentCdnConfigSync,
   loadContentCdnConfig,
   subscribeContentCdnConfig,
@@ -136,6 +147,13 @@ import {
   publishContentToCloudflare,
   type ContentCdnConfig,
 } from './services/cloudflareContentService';
+import {
+  buildContentPrefetchPlan,
+  formatBytesCompact,
+  type OtaManifestFileEntry,
+  type PrefetchModelPaperEntry,
+  type PrefetchSubjectEntry,
+} from './utils/contentPrefetchShared';
 import {
   computeRoadToTopperProgress,
   fetchAllIndiaTopperLeaderboard,
@@ -1566,7 +1584,25 @@ const state = {
     mentorStudents: [] as MentorDistrictStudent[],
     mentorError: '',
     adminModalOpen: false,
-    adminTab: 'users' as 'users' | 'questions' | 'features' | 'leaderboard' | 'megatest' | 'alerts' | 'aigen' | 'uninstall' | 'cloudotp' | 'studio' | 'roles' | 'crashes' | 'teamrooms' | 'contentcdn',
+    adminTab: 'users' as 'users' | 'questions' | 'features' | 'leaderboard' | 'megatest' | 'alerts' | 'aigen' | 'uninstall' | 'cloudotp' | 'studio' | 'roles' | 'crashes' | 'teamrooms' | 'contentcdn' | 'audit' | 'deletions',
+    adminAuditLogs: [] as Array<{ id: string; actorUid: string; actorEmail: string; action: string; target: string; before: string; after: string; timestamp: string }>,
+    adminAuditLoading: false,
+    adminDeletionRequests: [] as DataDeletionRequestDoc[],
+    adminDeletionLoading: false,
+    adminDeletionBusyUid: '',
+    adminDeletionStatus: '',
+    guardianConsentChecked: false,
+    guardianPromptSaving: false,
+    guardianPromptError: '',
+    ownDeletionRequest: null as DataDeletionRequestDoc | null,
+    deletionRequestBusy: false,
+    deletionRequestStatus: '',
+    userFeatureGrants: {} as FeatureGrantMap,
+    userFeatureGrantsUid: '',
+    adminInspectGrants: {} as FeatureGrantMap,
+    adminInspectGrantsDraft: {} as Partial<Record<AppFeatureId, 'default' | 'on' | 'off'>>,
+    adminInspectGrantsBusy: false,
+    adminInspectGrantsStatus: '',
     adminLoading: false,
     adminQSyncing: false,
     adminQSyncStatus: '',
@@ -2748,7 +2784,7 @@ function buildStructuredNotesHtml(chapter: ChapterModel, isUrdu = false, useEn =
       const slotId = `${state.activeSubjectId}-ch${chapter.id}-svg-${svgIdx++}`;
       const customImg = state.customDiagramImages.get(slotId);
       const visual = customImg
-        ? `<img class="ncert-photo" src="${esc(customImg)}" alt="NCERT Diagram" />`
+        ? `<img class="ncert-photo" src="${esc(customImg)}" alt="${esc(chapter.titleEnglish || chapter.titleHindi || 'NCERT')} diagram ${svgIdx}" />`
         : svgBlock;
       return `<div class="diagram-slot" data-section="diagrams" data-slot="${slotId}">${visual}</div>`;
     });
@@ -12238,6 +12274,29 @@ function renderSettingsModalHtml(): string {
                 </div>`
               : ''
           }
+          ${
+            state.fb.profile
+              ? `<div style="margin-top:12px;padding-top:10px;border-top:1px solid var(--border);display:flex;flex-direction:column;gap:6px;">
+                  <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;">
+                    <span style="font-size:12px;font-weight:800;color:var(--ink);">🗑️ ${ui('Account & Cloud Data Deletion', 'खाता व क्लाउड डेटा डिलीशन')}</span>
+                    ${
+                      state.fb.ownDeletionRequest
+                        ? `<span class="focus-shield-pill ${state.fb.ownDeletionRequest.status === 'completed' ? 'is-ok' : 'is-warn'}">${esc(state.fb.ownDeletionRequest.status.toUpperCase())}</span>`
+                        : ''
+                    }
+                  </div>
+                  <div style="font-size:11.2px;color:var(--muted);">${ui('Deletes your cloud profile, vault sync, test history, bookmarks, and topper notes.', 'आपकी क्लाउड प्रोफ़ाइल, वॉल्ट, टेस्ट इतिहास, बुकमार्क व नोट्स हटाता है।')}</div>
+                  <button type="button" class="btn btn-sm" id="btnSettingsRequestDeletion" ${state.fb.deletionRequestBusy || (state.fb.ownDeletionRequest && state.fb.ownDeletionRequest.status !== 'rejected') ? 'disabled' : ''} style="color:#dc2626;border-color:rgba(220,38,38,0.4);">
+                    🗑️ ${
+                      state.fb.ownDeletionRequest && state.fb.ownDeletionRequest.status !== 'rejected'
+                        ? ui(`Deletion ${state.fb.ownDeletionRequest.status}`, `डिलीशन स्थिति: ${state.fb.ownDeletionRequest.status}`)
+                        : ui('Request account & data deletion', 'खाता व डेटा डिलीट अनुरोध भेजें')
+                    }
+                  </button>
+                  ${state.fb.deletionRequestStatus ? `<div style="font-size:11.4px;color:var(--brand);" role="status">${esc(state.fb.deletionRequestStatus)}</div>` : ''}
+                </div>`
+              : ''
+          }
         </div>
       </div>
     </div>
@@ -12965,10 +13024,13 @@ function getActiveStudentProfileScope() {
 }
 
 function isFeatureActive(featureId: AppFeatureId): boolean {
-  if (state.fb.profile?.role === 'admin' && !state.fb.viewAsRole) {
-    return true;
-  }
-  return isFeatureEnabledForProfile(featureId, getActiveStudentProfileScope(), state.featureControls);
+  return resolveFeatureAccess(featureId, {
+    grants: state.fb.userFeatureGrants,
+    profileScope: getActiveStudentProfileScope(),
+    controls: state.featureControls,
+    role: state.fb.profile?.role,
+    viewAsRole: state.fb.viewAsRole,
+  });
 }
 
 function isNoticeAutofetchActive(): boolean {
@@ -20339,6 +20401,16 @@ function buildFirebaseUiCtx(): FirebaseUiContext {
     mentorError: state.fb.mentorError,
     adminModalOpen: state.fb.adminModalOpen,
     adminTab: state.fb.adminTab,
+    adminAuditLogs: state.fb.adminAuditLogs,
+    adminAuditLoading: state.fb.adminAuditLoading,
+    adminDeletionRequests: state.fb.adminDeletionRequests,
+    adminDeletionLoading: state.fb.adminDeletionLoading,
+    adminDeletionBusyUid: state.fb.adminDeletionBusyUid,
+    adminDeletionStatus: state.fb.adminDeletionStatus,
+    adminInspectGrants: state.fb.adminInspectGrants,
+    adminInspectGrantsDraft: state.fb.adminInspectGrantsDraft,
+    adminInspectGrantsBusy: state.fb.adminInspectGrantsBusy,
+    adminInspectGrantsStatus: state.fb.adminInspectGrantsStatus,
     adminLoading: state.fb.adminLoading,
     adminQSyncing: state.fb.adminQSyncing,
     adminQSyncStatus: state.fb.adminQSyncStatus,
@@ -20506,8 +20578,12 @@ function clearUserLocalDataOnSignOut(): void {
     localStorage.removeItem('abhyasos.demoStudentProfile.v1');
     for (let i = localStorage.length - 1; i >= 0; i--) {
       const key = localStorage.key(i);
-      if (key && key.startsWith(ENCRYPTED_VAULT_PREFIX)) localStorage.removeItem(key);
+      if (key && (key.startsWith(ENCRYPTED_VAULT_PREFIX) || key.startsWith('abhyasos.featureGrants.v1.'))) {
+        localStorage.removeItem(key);
+      }
     }
+    state.fb.userFeatureGrants = {};
+    state.fb.userFeatureGrantsUid = '';
   } catch {
     // ignore storage errors
   }
@@ -20649,11 +20725,168 @@ async function handleGoogleMasterSignOut(): Promise<void> {
   } finally {
     clearUserLocalDataOnSignOut();
   }
+  cancelBackgroundContentPrefetch();
   state.fb.vaultSyncToast = ui(
     'Signed out — local study data cleared.',
     'साइन आउट हुआ — स्थानीय अध्ययन डेटा साफ़ किया गया।',
   );
   renderApp();
+}
+
+const CONTENT_PREFETCH_MARKER_PREFIX = 'abhyasos.contentPrefetch.v1.';
+let activePrefetchAbort: AbortController | null = null;
+let activePrefetchUid: string | null = null;
+
+function cancelBackgroundContentPrefetch(): void {
+  if (activePrefetchAbort) {
+    try {
+      activePrefetchAbort.abort();
+    } catch {
+      /* ignore */
+    }
+    activePrefetchAbort = null;
+  }
+  activePrefetchUid = null;
+}
+
+function scheduleBackgroundContentPrefetch(uid: string): void {
+  const cleanUid = String(uid || '').trim();
+  if (!cleanUid) return;
+  if (typeof navigator !== 'undefined' && navigator.onLine === false) return;
+  const markerKey = `${CONTENT_PREFETCH_MARKER_PREFIX}${cleanUid}`;
+  try {
+    const raw = localStorage.getItem(markerKey);
+    if (raw) {
+      const parsed = JSON.parse(raw) as { v?: number; completed?: boolean };
+      if (parsed && parsed.v === 1 && parsed.completed) return;
+    }
+  } catch {
+    /* ignore */
+  }
+  if (activePrefetchUid === cleanUid && activePrefetchAbort) return;
+
+  cancelBackgroundContentPrefetch();
+  const ctrl = new AbortController();
+  activePrefetchAbort = ctrl;
+  activePrefetchUid = cleanUid;
+
+  const run = async () => {
+    try {
+      if (ctrl.signal.aborted || state.fb.profile?.uid !== cleanUid) return;
+      const subjectsIndex = await fetchEdgeContentJson<PrefetchSubjectEntry[]>('subjects_index.json', {
+        signal: ctrl.signal,
+      }).catch(() => []);
+      if (ctrl.signal.aborted || state.fb.profile?.uid !== cleanUid) return;
+      if (!Array.isArray(subjectsIndex) || subjectsIndex.length === 0) return;
+
+      const [modelPapersIndex, otaManifest] = await Promise.all([
+        fetchEdgeContentJson<PrefetchModelPaperEntry[]>('model_papers/index.json', {
+          signal: ctrl.signal,
+        }).catch(() => []),
+        fetch('./ota_manifest.json', { signal: ctrl.signal })
+          .then((r) => (r.ok ? (r.json() as Promise<{ files?: OtaManifestFileEntry[] }>) : null))
+          .catch(() => null),
+      ]);
+      if (ctrl.signal.aborted || state.fb.profile?.uid !== cleanUid) return;
+
+      const enabledSubjects = getVisibleSubjects().map((s) => s.id);
+      const plan = buildContentPrefetchPlan({
+        subjectsIndex,
+        enabledSubjectIds: enabledSubjects.length ? enabledSubjects : null,
+        otaManifest,
+        modelPapersIndex,
+      });
+      if (!plan.totalFiles) return;
+
+      let completed = 0;
+      let failed = 0;
+      let cursor = 0;
+      const concurrency = 3;
+
+      const worker = async () => {
+        while (!ctrl.signal.aborted && state.fb.profile?.uid === cleanUid) {
+          const idx = cursor++;
+          if (idx >= plan.files.length) return;
+          const file = plan.files[idx];
+          try {
+            const already = await isEdgeContentCached(file);
+            if (!already) {
+              await fetchEdgeContentJson(file, { signal: ctrl.signal });
+            }
+            completed += 1;
+          } catch (err) {
+            if (ctrl.signal.aborted || (err instanceof Error && err.name === 'AbortError')) return;
+            failed += 1;
+          }
+        }
+      };
+
+      await Promise.all(Array.from({ length: Math.min(concurrency, plan.files.length) }, () => worker()));
+      if (ctrl.signal.aborted || state.fb.profile?.uid !== cleanUid) return;
+
+      if (failed === 0 && completed === plan.totalFiles) {
+        try {
+          localStorage.setItem(
+            markerKey,
+            JSON.stringify({
+              v: 1,
+              completed: true,
+              completedAt: new Date().toISOString(),
+              totalFiles: plan.totalFiles,
+              estimatedBytes: plan.estimatedBytes,
+            }),
+          );
+        } catch {
+          /* ignore quota */
+        }
+        const sizeNote = plan.estimatedBytes > 0 ? ` (${formatBytesCompact(plan.estimatedBytes)})` : '';
+        state.fb.vaultSyncToast = ui(
+          `Offline cache ready: ${plan.totalFiles} study files${sizeNote}`,
+          `ऑफ़लाइन कैश तैयार: ${plan.totalFiles} अध्ययन फ़ाइलें${sizeNote}`,
+        );
+      }
+    } catch {
+      // Never throw into auth flow; retry next launch
+    } finally {
+      if (activePrefetchAbort === ctrl) {
+        activePrefetchAbort = null;
+        activePrefetchUid = null;
+      }
+    }
+  };
+
+  const w = window as unknown as {
+    requestIdleCallback?: (cb: () => void, opts?: { timeout?: number }) => number;
+  };
+  if (typeof w.requestIdleCallback === 'function') {
+    w.requestIdleCallback(() => void run(), { timeout: 2500 });
+  } else {
+    window.setTimeout(() => void run(), 1500);
+  }
+}
+
+let userFeatureGrantsAttemptedUid = '';
+
+async function loadUserFeatureGrantsForUid(uid: string): Promise<void> {
+  const cleanUid = String(uid || '').trim();
+  if (!cleanUid) return;
+  if (userFeatureGrantsAttemptedUid === cleanUid && state.fb.userFeatureGrantsUid === cleanUid) return;
+  try {
+    const svc = await import('./services/userEntitlementsService');
+    const cached = svc.getCachedFeatureGrants(cleanUid);
+    if (Object.keys(cached).length > 0 && state.fb.profile?.uid === cleanUid) {
+      state.fb.userFeatureGrants = cached;
+      state.fb.userFeatureGrantsUid = cleanUid;
+    }
+    const fresh = await svc.loadFeatureGrants(cleanUid);
+    if (state.fb.profile?.uid !== cleanUid) return;
+    state.fb.userFeatureGrants = fresh;
+    state.fb.userFeatureGrantsUid = cleanUid;
+    userFeatureGrantsAttemptedUid = cleanUid;
+    renderApp();
+  } catch {
+    // non-blocking; retry on next launch/render
+  }
 }
 
 function schedulePostAuthDeferredWarmup(): void {
@@ -20686,6 +20919,10 @@ function schedulePostAuthDeferredWarmup(): void {
     if (isOnboardingDone()) {
       void runSilentPostSetupOtaSync();
     }
+    if (state.fb.profile?.uid) {
+      void loadUserFeatureGrantsForUid(state.fb.profile.uid);
+      scheduleBackgroundContentPrefetch(state.fb.profile.uid);
+    }
   }, 400);
 }
 
@@ -20696,12 +20933,14 @@ function startMasterFirebaseAuthListener(): void {
   unsubMasterAuthHandle = subscribeMasterAuth((user) => {
     const epoch = ++authSessionEpoch;
     if (!user) {
+      cancelBackgroundContentPrefetch();
       stopAuthenticatedCloudListeners();
       noticeSyncManager.stopBackgroundPolling();
       postAuthWarmupScheduled = false;
       state.fb.authReady = true;
       state.fb.profile = null;
       state.fb.emailVerified = false;
+      state.fb.ownDeletionRequest = null;
       void disconnectStudentVault();
       renderApp();
       return;
@@ -20729,6 +20968,12 @@ function startMasterFirebaseAuthListener(): void {
         void startCustomRolesListener();
         void startUpdateRouterListener();
         void startFeatureControlsListener();
+        void fetchOwnDataDeletionRequest(profile.uid).then((req) => {
+          if (epoch === authSessionEpoch && state.fb.profile?.uid === profile.uid) {
+            state.fb.ownDeletionRequest = req;
+            renderApp();
+          }
+        }).catch(() => undefined);
         await mountStudentVaultForProfile(profile, { interactive: false });
         if (epoch !== authSessionEpoch || state.fb.profile?.uid !== profile.uid) return;
         requestCommunityStateRefresh(false);
@@ -20835,9 +21080,44 @@ async function loadAdminCrashReports(): Promise<void> {
       state.fb.adminQuestionReports = [];
     }
   } catch (err) {
-    state.fb.adminCrashError = err instanceof Error ? err.message : String(err);
+    state.fb.adminCrashError = formatFirestoreErrorForUser(err, 'Failed to load crash reports.');
   } finally {
     state.fb.adminCrashLoading = false;
+    renderApp();
+  }
+}
+
+async function loadAdminAuditLogs(): Promise<void> {
+  if (!state.fb.profile || state.fb.profile.role !== 'admin') return;
+  state.fb.adminAuditLoading = true;
+  renderApp();
+  try {
+    const { fetchAdminAuditLogs } = await import('./services/adminInspectorService');
+    state.fb.adminAuditLogs = await fetchAdminAuditLogs({ callerProfile: state.fb.profile, maxEntries: 50 });
+  } catch (err) {
+    state.fb.adminError = formatFirestoreErrorForUser(err, 'Failed to load audit log.', state.settings.studyMedium === 'en' ? 'en' : 'hi');
+  } finally {
+    state.fb.adminAuditLoading = false;
+    renderApp();
+  }
+}
+
+async function loadAdminDeletionRequests(): Promise<void> {
+  if (!state.fb.profile || state.fb.profile.role !== 'admin') return;
+  state.fb.adminDeletionLoading = true;
+  state.fb.adminDeletionStatus = '';
+  renderApp();
+  try {
+    const { fetchDataDeletionRequests } = await import('./services/adminInspectorService');
+    state.fb.adminDeletionRequests = await fetchDataDeletionRequests({ callerProfile: state.fb.profile, maxEntries: 50 });
+  } catch (err) {
+    state.fb.adminDeletionStatus = formatFirestoreErrorForUser(
+      err,
+      'Failed to load deletion requests.',
+      state.settings.studyMedium === 'en' ? 'en' : 'hi',
+    );
+  } finally {
+    state.fb.adminDeletionLoading = false;
     renderApp();
   }
 }
@@ -20892,7 +21172,7 @@ async function loadAdminUsersPageAt(pageIdx: number): Promise<void> {
       state.fb.adminCursorStack[pageIdx + 1] = res.lastCursor;
     }
   } catch (err) {
-    state.fb.adminError = err instanceof Error ? err.message : String(err);
+    state.fb.adminError = formatFirestoreErrorForUser(err, 'Failed to load admin users.');
   } finally {
     state.fb.adminUsersAttempted = true;
     state.fb.adminLoading = false;
@@ -21109,6 +21389,7 @@ function bindFirebaseCloudEvents(): void {
             state.fb.profile = cachedProfile;
             rehydrateViewAsRoleFromStorage();
             renderApp();
+            scheduleBackgroundContentPrefetch(cachedProfile.uid);
           }
         } catch {
           // no cache (first-ever launch) — guest UI until auth resolves
@@ -21983,8 +22264,11 @@ function bindFirebaseCloudEvents(): void {
       renderApp();
     } catch (err) {
       if (st) {
-        st.textContent =
-          err instanceof Error ? err.message : 'Role create failed — admin sign-in check karo.';
+        st.textContent = formatFirestoreErrorForUser(
+          err,
+          'Role create failed — admin sign-in check karo.',
+          state.settings.studyMedium === 'en' ? 'en' : 'hi',
+        );
       }
     }
   });
@@ -22535,7 +22819,7 @@ function bindFirebaseCloudEvents(): void {
           `${target.name} को ${nextRole.toUpperCase()} बनाया गया।`,
         );
       } catch (err) {
-        state.fb.adminError = err instanceof Error ? err.message : String(err);
+        state.fb.adminError = formatFirestoreErrorForUser(err, 'Failed to update user role.');
       } finally {
         state.fb.adminRoleSavingUid = '';
         renderApp();
@@ -22553,15 +22837,29 @@ function bindFirebaseCloudEvents(): void {
       state.fb.inspectorData = null;
       renderApp();
       try {
-        const { inspectStudentPersonalVault } = await import('./services/adminInspectorService');
-        const res = await inspectStudentPersonalVault({
-          callerProfile: state.fb.profile,
-          student,
-        });
+        const [{ inspectStudentPersonalVault }, { loadFeatureGrants }] = await Promise.all([
+          import('./services/adminInspectorService'),
+          import('./services/userEntitlementsService'),
+        ]);
+        const [res, grants] = await Promise.all([
+          inspectStudentPersonalVault({
+            callerProfile: state.fb.profile,
+            student,
+          }),
+          loadFeatureGrants(student.uid).catch(() => ({} as FeatureGrantMap)),
+        ]);
         state.fb.inspectorData = res.data;
+        state.fb.adminInspectGrants = grants;
+        const draft: Partial<Record<AppFeatureId, 'default' | 'on' | 'off'>> = {};
+        for (const ft of APP_FEATURES_CATALOG) {
+          const g = grants[ft.id];
+          draft[ft.id] = g ? (g.enabled ? 'on' : 'off') : 'default';
+        }
+        state.fb.adminInspectGrantsDraft = draft;
+        state.fb.adminInspectGrantsStatus = '';
         activeVaultInspectorCleanup = res.cleanup;
       } catch (err) {
-        state.fb.adminError = err instanceof Error ? err.message : String(err);
+        state.fb.adminError = formatFirestoreErrorForUser(err, 'Failed to inspect student vault.');
         state.fb.inspectorOpen = false;
       } finally {
         state.fb.inspectorLoading = false;
@@ -22571,6 +22869,85 @@ function bindFirebaseCloudEvents(): void {
   });
   document.getElementById('btnCloseVaultInspector')?.addEventListener('click', () => {
     void closeVaultInspectorCleanly().then(() => renderApp()).catch(() => renderApp());
+  });
+  document.querySelectorAll<HTMLButtonElement>('[data-admin-grant-feat]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const fid = btn.dataset.adminGrantFeat as AppFeatureId | undefined;
+      const val = btn.dataset.adminGrantVal as 'default' | 'on' | 'off' | undefined;
+      if (!fid || !val) return;
+      state.fb.adminInspectGrantsDraft = {
+        ...state.fb.adminInspectGrantsDraft,
+        [fid]: val,
+      };
+      renderApp();
+    });
+  });
+  document.getElementById('btnAdminPresetFullAccess')?.addEventListener('click', () => {
+    const next: Partial<Record<AppFeatureId, 'default' | 'on' | 'off'>> = {};
+    for (const ft of APP_FEATURES_CATALOG) next[ft.id] = 'on';
+    state.fb.adminInspectGrantsDraft = next;
+    renderApp();
+  });
+  document.getElementById('btnAdminPresetStudentDefault')?.addEventListener('click', () => {
+    const next: Partial<Record<AppFeatureId, 'default' | 'on' | 'off'>> = {};
+    for (const ft of APP_FEATURES_CATALOG) next[ft.id] = 'default';
+    state.fb.adminInspectGrantsDraft = next;
+    renderApp();
+  });
+  document.getElementById('btnAdminPresetClearAll')?.addEventListener('click', () => {
+    const next: Partial<Record<AppFeatureId, 'default' | 'on' | 'off'>> = {};
+    for (const ft of APP_FEATURES_CATALOG) next[ft.id] = 'default';
+    state.fb.adminInspectGrantsDraft = next;
+    renderApp();
+  });
+  document.getElementById('btnAdminSaveUserGrants')?.addEventListener('click', async () => {
+    const targetUid = state.fb.inspectorData?.student?.uid;
+    if (!targetUid || !state.fb.profile || state.fb.profile.role !== 'admin') return;
+    state.fb.adminInspectGrantsBusy = true;
+    state.fb.adminInspectGrantsStatus = ui('Saving per-user feature grants...', 'फ़ीचर अनुदान सहेजे जा रहे हैं...');
+    renderApp();
+    try {
+      const { setFeatureGrant, clearFeatureGrant, loadFeatureGrants } = await import(
+        './services/userEntitlementsService'
+      );
+      const current = state.fb.adminInspectGrants || {};
+      const draft = state.fb.adminInspectGrantsDraft || {};
+      for (const ft of APP_FEATURES_CATALOG) {
+        const desired = draft[ft.id] || 'default';
+        const existing = current[ft.id];
+        if (desired === 'default') {
+          if (existing) {
+            await clearFeatureGrant({
+              callerProfile: state.fb.profile,
+              targetUid,
+              featureId: ft.id,
+            });
+          }
+        } else {
+          const wantBool = desired === 'on';
+          if (!existing || existing.enabled !== wantBool) {
+            await setFeatureGrant({
+              callerProfile: state.fb.profile,
+              targetUid,
+              featureId: ft.id,
+              enabled: wantBool,
+            });
+          }
+        }
+      }
+      const fresh = await loadFeatureGrants(targetUid);
+      state.fb.adminInspectGrants = fresh;
+      if (state.fb.profile.uid === targetUid) {
+        state.fb.userFeatureGrants = fresh;
+        state.fb.userFeatureGrantsUid = targetUid;
+      }
+      state.fb.adminInspectGrantsStatus = ui('✓ Per-user feature access saved.', '✓ प्रति-यूज़र फ़ीचर एक्सेस सहेजा गया।');
+    } catch (err) {
+      state.fb.adminInspectGrantsStatus = formatFirestoreErrorForUser(err, 'Failed to save feature grants.');
+    } finally {
+      state.fb.adminInspectGrantsBusy = false;
+      renderApp();
+    }
   });
 
   // Admin Console Tab Switcher, Full Question Sync, Feature Controls & Crash Reports Triage Actions
@@ -22604,13 +22981,19 @@ function bindFirebaseCloudEvents(): void {
 
   document.querySelectorAll<HTMLButtonElement>('[data-admin-tab]').forEach((btn) => {
     btn.addEventListener('click', () => {
-      const validTabs = ['users', 'questions', 'features', 'megatest', 'alerts', 'aigen', 'uninstall', 'cloudotp', 'studio', 'roles', 'crashes', 'teamrooms', 'contentcdn'];
+      const validTabs = ['users', 'questions', 'features', 'leaderboard', 'megatest', 'alerts', 'aigen', 'uninstall', 'cloudotp', 'studio', 'roles', 'crashes', 'teamrooms', 'contentcdn', 'audit', 'deletions'];
       const nextTab = (
         validTabs.includes(btn.dataset.adminTab || '') ? btn.dataset.adminTab : 'users'
       ) as typeof state.fb.adminTab;
       state.fb.adminTab = nextTab;
       state.fb.adminToast = '';
       renderApp();
+      if (nextTab === 'deletions') {
+        void loadAdminDeletionRequests();
+      }
+      if (nextTab === 'audit') {
+        void loadAdminAuditLogs();
+      }
       if (nextTab === 'contentcdn') {
         void loadContentCdnConfig().then((cfg) => {
           state.fb.contentCdnConfig = cfg;
@@ -22881,7 +23264,11 @@ function bindFirebaseCloudEvents(): void {
           ? ui('Crash report marked as Resolved.', 'क्रैश रिपोर्ट हल चिह्नित हो गई।')
           : ui('Crash report reopened.', 'क्रैश रिपोर्ट पुनः खोली गई।');
       } catch (err) {
-        state.fb.adminCrashError = err instanceof Error ? err.message : String(err);
+        state.fb.adminCrashError = formatFirestoreErrorForUser(
+          err,
+          'Failed to update crash report.',
+          state.settings.studyMedium === 'en' ? 'en' : 'hi',
+        );
       } finally {
         state.fb.adminCrashActionBusyId = '';
         renderApp();
@@ -22904,7 +23291,11 @@ function bindFirebaseCloudEvents(): void {
         state.fb.adminCrashReports = state.fb.adminCrashReports.filter((r) => r.id !== id);
         state.fb.adminToast = ui('Crash report deleted.', 'क्रैश रिपोर्ट हटा दी गई।');
       } catch (err) {
-        state.fb.adminCrashError = err instanceof Error ? err.message : String(err);
+        state.fb.adminCrashError = formatFirestoreErrorForUser(
+          err,
+          'Failed to delete crash report.',
+          state.settings.studyMedium === 'en' ? 'en' : 'hi',
+        );
       } finally {
         state.fb.adminCrashActionBusyId = '';
         renderApp();
@@ -22975,7 +23366,7 @@ function bindFirebaseCloudEvents(): void {
       state.fb.contentCdnConfig = saved;
       state.fb.contentCdnStatus = '✓ Saved to app_config/content_cdn!';
     } catch (err) {
-      state.fb.contentCdnStatus = `Save failed: ${err instanceof Error ? err.message : String(err)}`;
+      state.fb.contentCdnStatus = `Save failed: ${formatFirestoreErrorForUser(err, 'Unable to save CDN config.')}`;
     } finally {
       state.fb.contentCdnBusy = false;
       renderApp();
@@ -23002,6 +23393,76 @@ function bindFirebaseCloudEvents(): void {
     state.fb.contentCdnStatus = '✓ Cleared local IndexedDB & CacheStorage edge content cache.';
     renderApp();
   });
+  document.getElementById('btnAdminRefreshAudit')?.addEventListener('click', () => {
+    void loadAdminAuditLogs();
+  });
+  document.getElementById('btnAdminRefreshDeletions')?.addEventListener('click', () => {
+    void loadAdminDeletionRequests();
+  });
+  document.querySelectorAll<HTMLButtonElement>('[data-admin-process-deletion]').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const targetUid = btn.dataset.adminProcessDeletion || '';
+      if (!targetUid || !state.fb.profile) return;
+      const confirmed = window.confirm(
+        ui(
+          `Permanently delete all cloud data for ${targetUid} (vault, tests, progress, bookmarks, notes, profile)?`,
+          `${targetUid} का सारा क्लाउड डेटा (वॉल्ट, टेस्ट, प्रगति, बुकमार्क, नोट्स, प्रोफ़ाइल) स्थायी रूप से हटाएं?`,
+        ),
+      );
+      if (!confirmed) return;
+      state.fb.adminDeletionBusyUid = targetUid;
+      state.fb.adminDeletionStatus = '';
+      renderApp();
+      try {
+        const { processDataDeletionRequest } = await import('./services/adminInspectorService');
+        const res = await processDataDeletionRequest({
+          callerProfile: state.fb.profile,
+          targetUid,
+        });
+        state.fb.adminDeletionStatus = ui(
+          `✓ Deletion completed (${res.deletedDocs} docs removed).`,
+          `✓ डेटा डिलीशन पूरा हुआ (${res.deletedDocs} दस्तावेज़ हटाए गए)।`,
+        );
+        await loadAdminDeletionRequests();
+      } catch (err) {
+        state.fb.adminDeletionStatus = formatFirestoreErrorForUser(
+          err,
+          'Deletion failed — request kept in processing for retry.',
+          state.settings.studyMedium === 'en' ? 'en' : 'hi',
+        );
+      } finally {
+        state.fb.adminDeletionBusyUid = '';
+        renderApp();
+      }
+    });
+  });
+  document.querySelectorAll<HTMLButtonElement>('[data-admin-reject-deletion]').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const targetUid = btn.dataset.adminRejectDeletion || '';
+      if (!targetUid || !state.fb.profile) return;
+      state.fb.adminDeletionBusyUid = targetUid;
+      state.fb.adminDeletionStatus = '';
+      renderApp();
+      try {
+        const { rejectDataDeletionRequest } = await import('./services/adminInspectorService');
+        await rejectDataDeletionRequest({
+          callerProfile: state.fb.profile,
+          targetUid,
+        });
+        state.fb.adminDeletionStatus = ui('Request marked as rejected.', 'अनुरोध अस्वीकृत चिह्नित किया गया।');
+        await loadAdminDeletionRequests();
+      } catch (err) {
+        state.fb.adminDeletionStatus = formatFirestoreErrorForUser(
+          err,
+          'Failed to reject deletion request.',
+          state.settings.studyMedium === 'en' ? 'en' : 'hi',
+        );
+      } finally {
+        state.fb.adminDeletionBusyUid = '';
+        renderApp();
+      }
+    });
+  });
   document.getElementById('btnPublishContentToR2')?.addEventListener('click', async () => {
     const key = ((document.getElementById('inpCdnPublishKey') as HTMLInputElement | null)?.value || '').trim();
     const fileInput = document.getElementById('fileCdnPublishAsset') as HTMLInputElement | null;
@@ -23011,6 +23472,7 @@ function bindFirebaseCloudEvents(): void {
       renderApp();
       return;
     }
+    const shouldBump = (document.getElementById('chkCdnBumpVersion') as HTMLInputElement | null)?.checked !== false;
     state.fb.contentCdnBusy = true;
     state.fb.contentCdnStatus = `Publishing ${key} (${(file.size / 1024).toFixed(1)} KB)...`;
     renderApp();
@@ -23020,10 +23482,17 @@ function bindFirebaseCloudEvents(): void {
         content: file,
         contentType: file.type || (key.endsWith('.pdf') ? 'application/pdf' : 'application/json'),
       });
-      state.fb.contentCdnConfig = getContentCdnConfigSync();
+      let updatedCfg = getContentCdnConfigSync();
+      if (shouldBump && updatedCfg.contentVersion) {
+        updatedCfg = await saveContentCdnConfig({
+          contentVersion: updatedCfg.contentVersion,
+          lastPublishedKeys: updatedCfg.lastPublishedKeys,
+        }).catch(() => updatedCfg);
+      }
+      state.fb.contentCdnConfig = updatedCfg;
       state.fb.contentCdnStatus = `✓ ${out.message} (${out.url})`;
     } catch (err) {
-      state.fb.contentCdnStatus = `Publish failed: ${err instanceof Error ? err.message : String(err)}`;
+      state.fb.contentCdnStatus = `Publish failed: ${formatFirestoreErrorForUser(err, 'Publish failed.')}`;
     } finally {
       state.fb.contentCdnBusy = false;
       renderApp();
@@ -23735,19 +24204,25 @@ function renderAuthCheckingSplashHtml(): string {
 
 function renderAuthGateHtml(): string {
   const whatsappEnabled = state.fb.authSettings?.whatsappOtpEnabled === true;
+  const consented = state.fb.guardianConsentChecked === true;
+  const disAttr = consented ? '' : 'disabled';
   return `
     <div class="auth-gate no-print">
       ${renderGetAndroidAppCardHtml()}
       <div class="auth-gate-card">
         ${renderAbhyasOsLogoHtml({ size: 48, showWordmark: true, showTagline: true })}
         <p class="auth-gate-sub">${ui('Sign in to continue your study streak, rank list aur personal cloud vault.', 'अपनी स्टडी स्ट्रीक, रैंक सूची और क्लाउड वॉल्ट के लिए साइन इन करें।')}</p>
-        <button type="button" class="btn btn-primary" id="btnAuthGateGoogle" style="width:100%;min-height:46px;font-weight:800;">☁️ ${ui('Sign in with Google', 'Google से Sign In करें')}</button>
+        <label class="auth-guardian-consent" style="display:flex;align-items:flex-start;gap:8px;text-align:left;font-size:12px;line-height:1.45;padding:9px 10px;border-radius:10px;border:1px solid var(--border);background:var(--bg-elevated, var(--surface-subtle));margin-bottom:10px;cursor:pointer;">
+          <input type="checkbox" id="chkGateGuardianConsent" ${consented ? 'checked' : ''} style="margin-top:2px;flex-shrink:0;" />
+          <span>${ui('I am 18 or older, or I have parent/guardian permission to use cloud sync', 'मेरी उम्र 18 वर्ष या अधिक है, या मुझे क्लाउड सिंक उपयोग करने के लिए माता-पिता/अभिभावक की अनुमति है')}</span>
+        </label>
+        <button type="button" class="btn btn-primary" id="btnAuthGateGoogle" ${disAttr} style="width:100%;min-height:46px;font-weight:800;">☁️ ${ui('Sign in with Google', 'Google से Sign In करें')}</button>
         <div class="auth-gate-divider">${ui('or with Email', 'या Email से')}</div>
         <input type="email" id="inpGateEmail" class="fb-input" inputmode="email" placeholder="${ui('Email address', 'ईमेल पता')}" style="width:100%;" autocomplete="email" />
         <input type="password" id="inpGatePassword" class="fb-input" placeholder="${ui('Password', 'पासवर्ड')}" style="width:100%;" autocomplete="current-password" />
         <div style="display:flex;gap:8px;">
-          <button type="button" class="btn btn-primary btn-sm" id="btnGateSignIn" style="flex:1;min-height:42px;">${ui('Sign In', 'साइन इन करें')}</button>
-          <button type="button" class="btn btn-sm" id="btnGateSignUp" style="flex:1;min-height:42px;">${ui('Create Account', 'खाता बनाएँ')}</button>
+          <button type="button" class="btn btn-primary btn-sm" id="btnGateSignIn" ${disAttr} style="flex:1;min-height:42px;">${ui('Sign In', 'साइन इन करें')}</button>
+          <button type="button" class="btn btn-sm" id="btnGateSignUp" ${disAttr} style="flex:1;min-height:42px;">${ui('Create Account', 'खाता बनाएँ')}</button>
         </div>
         <button type="button" class="auth-gate-link" id="btnGateForgot">🔑 ${ui('Forgot Password?', 'पासवर्ड भूल गए?')}</button>
         ${
@@ -23756,11 +24231,11 @@ function renderAuthGateHtml(): string {
                  <div style="display:flex;gap:8px;align-items:center;">
                    <span class="fb-input" style="width:54px;text-align:center;font-weight:800;">+91</span>
                    <input type="tel" id="inpGatePhone" class="fb-input" inputmode="tel" placeholder="${ui('10-digit mobile', '10-अंकों का मोबाइल')}" style="flex:1;" />
-                   <button type="button" class="btn btn-sm" id="btnGateSendWa">💬 ${ui('Send OTP', 'OTP भेजें')}</button>
+                   <button type="button" class="btn btn-sm" id="btnGateSendWa" ${disAttr}>💬 ${ui('Send OTP', 'OTP भेजें')}</button>
                  </div>
                  <div style="display:flex;gap:8px;align-items:center;margin-top:8px;">
                    <input type="text" id="inpGateWaCode" class="fb-input" inputmode="numeric" maxlength="10" placeholder="######" style="width:140px;" />
-                   <button type="button" class="btn btn-sm" id="btnGateVerifyWa">✓ ${ui('Verify WhatsApp', 'WhatsApp सत्यापित करें')}</button>
+                   <button type="button" class="btn btn-sm" id="btnGateVerifyWa" ${disAttr}>✓ ${ui('Verify WhatsApp', 'WhatsApp सत्यापित करें')}</button>
                  </div>
                </div>`
             : ''
@@ -23799,19 +24274,72 @@ function renderCookieConsentBannerHtml(): string {
   `;
 }
 
+function renderGuardianConsentPromptModalHtml(): string {
+  const p = state.fb.profile;
+  if (!p || !p.uid || p.guardianConsentAt || hasLocalGuardianConsent(p.uid)) return '';
+  if (typeof window !== 'undefined' && (window as unknown as { AndroidBridge?: unknown }).AndroidBridge) return '';
+  if (p.uid === 'e2e-student' || p.uid.startsWith('e2e-')) return '';
+  const checked = state.fb.guardianConsentChecked === true;
+  return `
+    <div class="modal-backdrop open no-print" id="guardianConsentBackdrop" style="z-index:1750;">
+      <div class="modal-card" role="dialog" aria-modal="true" aria-label="${esc(ui('Age & Parental Consent', 'आयु व अभिभावक अनुमति'))}" style="max-width:440px;">
+        <div class="modal-head">
+          <h3>🛡️ ${ui('One-Time Cloud Sync Consent', 'एक-बार क्लाउड सिंक सहमति')}</h3>
+        </div>
+        <div class="modal-body" style="padding:14px 16px;">
+          <p style="font-size:13px;line-height:1.5;margin:0 0 12px;">
+            ${ui(
+              'To continue using AbhyasOS cloud sync, please confirm that you are 18+ or have parent/guardian permission.',
+              'AbhyasOS क्लाउड सिंक जारी रखने के लिए कृपया पुष्टि करें कि आप 18+ हैं या आपके पास माता-पिता/अभिभावक की अनुमति है।',
+            )}
+          </p>
+          <label style="display:flex;align-items:flex-start;gap:8px;font-size:12.5px;line-height:1.45;padding:10px;border-radius:10px;border:1px solid var(--border);cursor:pointer;">
+            <input type="checkbox" id="chkExistingGuardianConsent" ${checked ? 'checked' : ''} style="margin-top:2px;flex-shrink:0;" />
+            <span>${ui('I am 18 or older, or I have parent/guardian permission to use cloud sync', 'मेरी उम्र 18 वर्ष या अधिक है, या मुझे क्लाउड सिंक उपयोग करने के लिए माता-पिता/अभिभावक की अनुमति है')}</span>
+          </label>
+          ${state.fb.guardianPromptError ? `<div class="fb-inline-err" style="margin-top:8px;">${esc(state.fb.guardianPromptError)}</div>` : ''}
+          <button type="button" class="btn btn-primary" id="btnConfirmExistingGuardianConsent" ${!checked || state.fb.guardianPromptSaving ? 'disabled' : ''} style="width:100%;margin-top:12px;">
+            ${state.fb.guardianPromptSaving ? ui('Saving…', 'सहेजा जा रहा है…') : ui('Confirm & Continue', 'पुष्टि करें और जारी रखें')}
+          </button>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
 function bindAuthGateEvents(): void {
   const setGateStatus = (msg: string) => {
     const el = document.getElementById('gateAuthStatus');
     if (el) el.textContent = msg;
   };
+  const syncGateConsentButtons = () => {
+    const ok = state.fb.guardianConsentChecked === true;
+    ['btnAuthGateGoogle', 'btnGateSignIn', 'btnGateSignUp', 'btnGateSendWa', 'btnGateVerifyWa'].forEach((id) => {
+      const btn = document.getElementById(id) as HTMLButtonElement | null;
+      if (btn) btn.disabled = !ok;
+    });
+  };
+  document.getElementById('chkGateGuardianConsent')?.addEventListener('change', (ev) => {
+    state.fb.guardianConsentChecked = Boolean((ev.currentTarget as HTMLInputElement).checked);
+    syncGateConsentButtons();
+  });
+  syncGateConsentButtons();
   const gateEmail = () =>
     (document.getElementById('inpGateEmail') as HTMLInputElement | null)?.value.trim() || '';
   const gatePassword = () =>
     (document.getElementById('inpGatePassword') as HTMLInputElement | null)?.value || '';
   document.getElementById('btnAuthGateGoogle')?.addEventListener('click', () => {
+    if (!state.fb.guardianConsentChecked) {
+      setGateStatus(ui('Please confirm the 18+ / parent-guardian consent box first.', 'कृपया पहले 18+ / अभिभावक अनुमति बॉक्स पर टिक करें।'));
+      return;
+    }
     void handleGoogleMasterSignIn();
   });
   const runGateAuth = async (signUp: boolean) => {
+    if (!state.fb.guardianConsentChecked) {
+      setGateStatus(ui('Please confirm the 18+ / parent-guardian consent box first.', 'कृपया पहले 18+ / अभिभावक अनुमति बॉक्स पर टिक करें।'));
+      return;
+    }
     const email = gateEmail();
     const password = gatePassword();
     if (!email || password.length < 6) {
@@ -24593,6 +25121,7 @@ function renderApp(): void {
       ${isLiveExamActive || !firebaseCloudModalsCache ? '' : firebaseCloudModalsCache.renderAdminDashboardModalHtml(buildFirebaseUiCtx())}
       ${isLiveExamActive || !isFeatureActive('ai_tutor') ? '' : renderFloatingAiTutorHtml()}
       ${isLiveExamActive ? '' : renderCookieConsentBannerHtml()}
+      ${isLiveExamActive ? '' : renderGuardianConsentPromptModalHtml()}
       ${isLiveExamActive ? '' : renderScreenCropOverlayHtml()}
       ${isLiveExamActive || !isFeatureActive('ebooks_pdf') ? '' : renderInAppPdfModalHtml()}
       ${isLiveExamActive || !isFeatureActive('bookmarks_notes') ? '' : renderSavedBookmarksDrawerHtml()}
@@ -26117,6 +26646,67 @@ function bindEvents(): void {
     state.crashSubmitFeedback = '';
     state.crashModalOpen = true;
     renderApp();
+  });
+  document.getElementById('btnSettingsRequestDeletion')?.addEventListener('click', async () => {
+    const profile = state.fb.profile;
+    if (!profile || state.fb.deletionRequestBusy) return;
+    const confirmed = window.confirm(
+      ui(
+        'Request permanent deletion of your cloud account & data? Scope: cloud profile, vault sync, test history, chapter progress, bookmarks, focus logs, feature grants, and published topper notes. Local offline notes on this device are not deleted.',
+        'क्या आप अपने क्लाउड खाते व डेटा को स्थायी रूप से हटाने का अनुरोध भेजना चाहते हैं? इसमें क्लाउड प्रोफ़ाइल, वॉल्ट, टेस्ट इतिहास, प्रगति, बुकमार्क, फ़ोकस लॉग व टॉपर नोट्स शामिल हैं।',
+      ),
+    );
+    if (!confirmed) return;
+    state.fb.deletionRequestBusy = true;
+    state.fb.deletionRequestStatus = '';
+    renderApp();
+    try {
+      const req = await submitDataDeletionRequest({
+        uid: profile.uid,
+        email: profile.email,
+        name: profile.name,
+      });
+      state.fb.ownDeletionRequest = req;
+      state.fb.deletionRequestStatus = ui(
+        '✓ Deletion request submitted. Admin will process it shortly.',
+        '✓ डिलीशन अनुरोध सबमिट हो गया। एडमिन शीघ्र प्रक्रिया करेगा।',
+      );
+    } catch (err) {
+      state.fb.deletionRequestStatus = formatFirestoreErrorForUser(
+        err,
+        'Could not submit deletion request.',
+        state.settings.studyMedium === 'en' ? 'en' : 'hi',
+      );
+    } finally {
+      state.fb.deletionRequestBusy = false;
+      renderApp();
+    }
+  });
+  document.getElementById('chkExistingGuardianConsent')?.addEventListener('change', (ev) => {
+    state.fb.guardianConsentChecked = Boolean((ev.currentTarget as HTMLInputElement).checked);
+    const btn = document.getElementById('btnConfirmExistingGuardianConsent') as HTMLButtonElement | null;
+    if (btn) btn.disabled = !state.fb.guardianConsentChecked || state.fb.guardianPromptSaving;
+  });
+  document.getElementById('btnConfirmExistingGuardianConsent')?.addEventListener('click', async () => {
+    const profile = state.fb.profile;
+    if (!profile || !state.fb.guardianConsentChecked || state.fb.guardianPromptSaving) return;
+    state.fb.guardianPromptSaving = true;
+    state.fb.guardianPromptError = '';
+    renderApp();
+    try {
+      await recordGuardianConsentOnProfile(profile.uid);
+      profile.guardianConsentAt = new Date().toISOString();
+      profile.consentMethod = 'self_attestation_v1';
+    } catch (err) {
+      state.fb.guardianPromptError = formatFirestoreErrorForUser(
+        err,
+        'Could not save consent — please retry.',
+        state.settings.studyMedium === 'en' ? 'en' : 'hi',
+      );
+    } finally {
+      state.fb.guardianPromptSaving = false;
+      renderApp();
+    }
   });
   document.getElementById('btnCrashBannerOpenModal')?.addEventListener('click', () => {
     state.crashModalDraft = state.crashBannerDraft || buildManualGlitchDraft(`${state.tab}/${state.activeSubjectId || 'home'}`);

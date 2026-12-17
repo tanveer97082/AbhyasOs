@@ -814,8 +814,27 @@ function verifyDistParity() {
   }
 }
 
+function verifyFeatureCatalogRulesParity() {
+  const rulesSrc = fs.readFileSync(path.join(ROOT, 'firestore.rules'), 'utf8');
+  const sharedSrc = fs.readFileSync(path.join(ROOT, 'src/utils/profileBuilderShared.ts'), 'utf8');
+  const rulesMatch = rulesSrc.match(/function\s+isValidFeatureId\s*\(\s*featureId\s*\)\s*\{[\s\S]*?return\s+featureId\s+in\s+\[([\s\S]*?)\]\s*;/);
+  if (!rulesMatch) {
+    fail('firestore.rules is missing isValidFeatureId(featureId) feature list');
+  }
+  const rulesIds = Array.from(rulesMatch[1].matchAll(/'([a-z0-9_]+)'/g)).map((m) => m[1]).sort();
+  const catalogBlock = sharedSrc.match(/export\s+const\s+APP_FEATURES_CATALOG\s*:[\s\S]*?=\s*\[([\s\S]*?)\];/);
+  if (!catalogBlock) {
+    fail('src/utils/profileBuilderShared.ts is missing APP_FEATURES_CATALOG');
+  }
+  const catalogIds = Array.from(catalogBlock[1].matchAll(/id:\s*'([a-z0-9_]+)'/g)).map((m) => m[1]).sort();
+  if (JSON.stringify(rulesIds) !== JSON.stringify(catalogIds)) {
+    fail(`Feature ID mismatch between firestore.rules (${rulesIds.join(',')}) and APP_FEATURES_CATALOG (${catalogIds.join(',')})`);
+  }
+}
+
 verifyCoreAssets();
 verifyPortalParity();
+verifyFeatureCatalogRulesParity();
 syncOrCheckUpdateRouter();
 const syncStats = syncOrCheckPublicNotes();
 const manifestStats = syncOrCheckOtaManifest();

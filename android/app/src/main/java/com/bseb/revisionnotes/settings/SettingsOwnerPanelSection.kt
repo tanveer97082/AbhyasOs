@@ -27,6 +27,15 @@ import java.io.File
 import java.io.OutputStreamWriter
 
 internal fun SettingsActivity.promptMasterOwnerPinAndOpenPanel() {
+    val hasBuildPin = BuildConfig.MASTER_OWNER_PIN_HASH.isNotBlank()
+    val hasLocalPin = AppPreferences.getOwnerPinHash(this).isNotBlank()
+    if (!hasBuildPin && !hasLocalPin) {
+        Toast.makeText(
+            this,
+            "Master Owner PIN is not configured in this build.",
+            Toast.LENGTH_LONG
+        ).show()
+    }
     val hasPin = FirebaseCommunityStore.hasOwnerPinConfigured(this)
     val pad = (16 * resources.displayMetrics.density).toInt()
     val input = EditText(this).apply {
@@ -35,10 +44,12 @@ internal fun SettingsActivity.promptMasterOwnerPinAndOpenPanel() {
         setPadding(pad, pad, pad, pad)
     }
     MaterialAlertDialogBuilder(this)
-        .setTitle(if (hasPin) "👑 Master Owner Verification" else "👑 Setup Master Owner PIN")
+        .setTitle(if (hasPin) "👑 Master Owner Verification" else "👑 Owner PIN Not Configured")
         .setMessage(
-            if (hasPin) "Enter your Master Owner PIN to open Live Mega Test & Moderation Controls."
-            else "No Owner PIN is set yet. Choose a 4–12 digit PIN to protect Master Owner Controls on this device."
+            when {
+                hasPin -> "Enter your Master Owner PIN to open Live Mega Test & Moderation Controls."
+                else -> "Master Owner PIN is not configured in this build. You can optionally set a local 4–12 digit device PIN below to unlock Owner Controls."
+            }
         )
         .setView(input)
         .setNegativeButton("Cancel", null)

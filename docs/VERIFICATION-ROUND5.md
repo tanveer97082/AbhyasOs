@@ -119,3 +119,58 @@ Run these on a desktop/CI machine with JDK 21+, Android SDK 35, Playwright brows
 - `.gitignore` now ignores `__pycache__/` and `*.pyc` (colab-tpu-coding-agent/).
 - Android `getPracticeBankJson` untrusted-bridge fallback aligned from `"[]"` to
   `"{}"` (matches the error path and the practice-bank object schema).
+
+---
+
+## Round-15 Addendum: Compliance, Guardian Gate, In-App Deletion, Incident SOP & Error Mapping (2026-12-17)
+
+### Summary of Changes
+- **P0 Age / Parental Consent Gate:**
+  - `src/main.ts` (`renderAuthGateHtml`, `bindAuthGateEvents`, `renderGuardianConsentPromptModalHtml`), `src/portal/portalRuntime.js` (`renderPortalAuthModalHtml`, `bindPortalAuthModalEvents`), and `android/.../GoogleSignInManager.kt` (`confirmGuardianConsent`, wired into `SettingsBackupAndUpdatesSection.kt` and `MainActivityNavDrawer.kt`): mandatory 18+ / parent-guardian checkbox disables cloud sign-in/sign-up actions until checked. Offline notes remain ungated; never shown in Android app reader or after consent is recorded.
+  - `src/services/masterFirebase.ts` & `firestore.rules`: records `guardianConsentAt` (timestamp) + `consentMethod: 'self_attestation_v1'` on `users/{uid}` (new profiles + one-time prompt for existing signed-in users).
+  - `public/privacy-policy.html` (§4) & `public/terms.html`: documented the mandatory attestation checkbox mechanism.
+- **P1 In-App Data Deletion Flow:**
+  - `firestore.rules`: added `match /data_deletion_requests/{uid}` (owner create with `status == 'requested'` & `requestedAt == request.time`; owner/admin read; admin-only status updates `requested` → `processing` → `completed`/`rejected` with `processedAt` + `processedBy`; `allow delete: if false`) and enabled admin `allow delete` on `users/{uid}` and its subcollections (`vault_state`, `test_history`, `chapter_progress`, `bookmarks`, `focus_logs`).
+  - `src/main.ts` (`btnSettingsRequestDeletion`) & `src/portal/portalRuntime.js` (`btnPortalRequestDeletion` + `AndroidBridge.requestOwnDataDeletion`): student confirmation dialog + live status chip.
+  - `src/services/adminInspectorService.ts` (`processDataDeletionRequest`), `src/ui/firebaseCloudModals.ts` (`deletions` tab), `src/portal/portalRuntime.js` (`deletions` tab), `android/.../AdminPanelManager.kt`, and `MainActivity.kt`: ordered deletion (`vault_state`, `test_history`, `chapter_progress`, `bookmarks`, `focus_logs`, `feature_grants`, `security_control` → `district_roster/{uid}` → `topper_showcase/{uid}` → `public_notes` where `authorUid == uid` → `uninstall_requests/{uid}` → `users/{uid}` → `admin_audit` → `completed`), leaving status in `processing` on partial failure.
+  - `firestore.rules.emulator.test.mjs`: added guardian consent + `data_deletion_requests` rules tests (`node --check firestore.rules.emulator.test.mjs` passed).
+- **P2 72-Hour Breach Response SOP:** Created `docs/INCIDENT-RESPONSE.md` and linked it from `public/privacy-policy.html` §5 and `README.md`.
+- **P3 Admin Error Mapping:** Mapped `permission-denied`, `not-found`, `failed-precondition`, `unavailable`, `deadline-exceeded`, `already-exists` to friendly EN/HI messages in `src/services/masterFirebase.ts` (`formatFirestoreErrorForUser`), `src/main.ts` (fixed raw `err.message`/`String(err)` in role/crash handlers), `src/portal/portalRuntime.js` (`formatPortalFirestoreError`), `AdminPanelManager.kt` (`formatFirestoreErrorForUi`), and `BridgeProfileFocusAndCommunity.kt`.
+- **P4 Accessibility (`<img>` alt audit):** Audited all 6 `<img>` elements in `src/` (`src/main.ts`, `src/utils/pdfViewerShared.ts`, `src/portal/portalRuntime.js`); 6/6 now carry descriptive `alt` text (enhanced `src/main.ts` NCERT diagram `alt` with chapter title + index).
+
+### Gate Results (2026-12-17)
+- `OTA_MANIFEST_PUBLIC_KEY="$TMPDIR/ota_manifest_public.pem" OTA_MANIFEST_PRIVATE_KEY="$TMPDIR/ota_manifest_private.pem" npm run verify` → **PASS (ALL 9 LOCAL GATES PASSED)**:
+  - `tsc --noEmit`: 0 errors
+  - `eslint src`: 0 errors
+  - `build-portal`: `1710.0 KB IIFE` + `275.6 KB` CSS
+  - `vite build`: `index` `1,563.24 kB | gzip: 435.85 kB`
+  - `sync-and-manifest --check`: `shared-renderer=131 (0 drift)`, `BRIDGE AUDIT | total=176 | called-from-JS=176 | alive-native-only=0 [] | truly-dead=0`, `ota_manifest v2026.12.17-1 (809 entries)`
+  - `test:portal`: 5/5 modes passed
+  - `security:check`: PASSED
+  - `test-math-sanitizer`: 28/28 passed
+  - `test-whatsapp-worker`: 4/4 passed
+- `node --check firestore.rules.emulator.test.mjs` → **PASS**
+- **Firestore Rules Deploy:** `firebase deploy --only firestore:rules --project gen-lang-client-03527469-7aaf8` → **DEPLOYED** (`✔ cloud.firestore: rules file firestore.rules compiled successfully`, `✔ firestore: released rules firestore.rules to cloud.firestore`, `✔ Deploy complete!`).
+
+### NOT-RUN Blockers in Termux Sandbox
+1. **Firestore Emulator:** `firebase emulators:exec --only firestore --project demo-abhyasos "npm test"` — blocked in Termux (`java -version` = `openjdk version "17.0.21.1"`; `firebase-tools` requires JDK 21+).
+2. **Playwright E2E:** `npx playwright install --with-deps chromium && npm run test:e2e` — blocked in Termux (Chromium unsupported on Android Termux).
+3. **Android Gradle:** `cd android && ./gradlew testDebugUnitTest lintRelease assembleRelease` — blocked in Termux (no Android SDK installed).
+4. **Cloudflare Worker Deploy:** `cd cloudflare-worker && npx wrangler whoami` failed with `Error: Unsupported platform: android arm64 LE` (`workerd/lib/main.js:60`). Owner desktop commands:
+   ```bash
+   cd cloudflare-worker
+   npx wrangler secret put META_WHATSAPP_TOKEN
+   npx wrangler secret put META_WHATSAPP_PHONE_ID
+   npx wrangler deploy
+   ```
+
+### Pre-Commit & Owner Checklist
+- **Intentionally Untracked:** `colab-tpu-coding-agent/`, `docs/HANDOFF-*.md` (plus gitignored `cdn_content/`, `cloudflare_r2_content/`).
+- **Suggested Commit Split:**
+  1. `feat(compliance): add DPDP guardian consent gate, in-app data deletion flow, and 72h incident SOP` (`firestore.rules`, `firestore.rules.emulator.test.mjs`, `public/*`, `docs/INCIDENT-RESPONSE.md`, `README.md`)
+  2. `feat(app): wire guardian gate, deletion queue, admin error mapping, and img alt improvements` (`src/*`, `portal/*`, `android/*`, `docs/VERIFICATION-ROUND5.md`)
+- **Owner Final Checklist:**
+  - Commit & push to `main` → confirm `.github/workflows/build-apk.yml` all 3 jobs green.
+  - Confirm GitHub Actions secrets `OTA_MANIFEST_PRIVATE_KEY` and `OTA_MANIFEST_PUBLIC_KEY` are set and OTA private-key backup location is secured.
+  - Confirm Cloudflare Worker secrets (`META_WHATSAPP_TOKEN`, `META_WHATSAPP_PHONE_ID`) + `npx wrangler deploy` from desktop.
+

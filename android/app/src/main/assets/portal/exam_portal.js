@@ -8649,57 +8649,86 @@ Disallow: /notes_data/practice_bank/</pre>
     }
     return topics[fallbackIdx % topics.length];
   }
-  const CLASS6_SUBJECT_IDS = ["physics6", "chemistry6", "mathematics6", "biology6", "english6", "hindi6", "urdu6"];
-  const CLASS7_SUBJECT_IDS = ["physics7", "chemistry7", "mathematics7", "biology7", "english7", "hindi7", "urdu7"];
-  const CLASS8_SUBJECT_IDS = ["physics8", "chemistry8", "mathematics8", "biology8", "english8", "hindi8", "urdu8"];
-  const CLASS9_SUBJECT_IDS = ["physics9", "chemistry9", "mathematics9", "biology9", "english9", "hindi9", "urdu9"];
-  const CLASS10_SUBJECT_IDS = ["physics10", "chemistry10", "mathematics10", "biology10", "english10", "hindi10", "urdu10"];
-  const CLASS11_CBSE_IDS = ["physicscb11", "chemistrycb11", "mathematicscb11", "biologycb11", "englishcb11", "hindicb11", "urducb11"];
-  const CLASS11_BSEB_IDS = ["physicsbseb11", "chemistrybseb11", "mathematicsbseb11", "biologybseb11", "englishbseb11", "hindibseb11", "urdubseb11"];
-  const LEGACY_CLASS11_IDS = ["physics11", "chemistry11", "mathematics11", "biology11", "english11", "hindi11", "urdu11"];
-  const CLASS11_SUBJECT_IDS = [...CLASS11_CBSE_IDS, ...CLASS11_BSEB_IDS, ...LEGACY_CLASS11_IDS];
-  [
-    "physics",
-    "chemistry",
-    "mathematics",
-    "biology",
-    "english",
-    "hindi",
-    "urdu",
-    ...CLASS6_SUBJECT_IDS,
-    ...CLASS7_SUBJECT_IDS,
-    ...CLASS8_SUBJECT_IDS,
-    ...CLASS9_SUBJECT_IDS,
-    ...CLASS10_SUBJECT_IDS,
-    ...CLASS11_CBSE_IDS,
-    ...CLASS11_BSEB_IDS
-  ];
-  function subjectClassLevelOf(subjectId) {
-    if (CLASS6_SUBJECT_IDS.includes(subjectId)) return "6";
-    if (CLASS7_SUBJECT_IDS.includes(subjectId)) return "7";
-    if (CLASS8_SUBJECT_IDS.includes(subjectId)) return "8";
-    if (CLASS9_SUBJECT_IDS.includes(subjectId)) return "9";
-    if (CLASS10_SUBJECT_IDS.includes(subjectId)) return "10";
-    return CLASS11_SUBJECT_IDS.includes(subjectId) ? "11" : "12";
+  function normalizePrefetchPath(raw) {
+    return String(raw || "").trim().replace(/^\.\//, "").replace(/^notes_data\//, "").replace(/^\/+/, "");
   }
-  function subjectBoardOf11(subjectId) {
-    return CLASS11_BSEB_IDS.includes(subjectId) ? "BSEB" : "CBSE";
-  }
-  function isUrduSubjectId(subjectId) {
-    return baseSubjectIdOf(String(subjectId || "")) === "urdu";
-  }
-  function isSubjectEnabledForScope(subjectId, ctx) {
-    const lvl = subjectClassLevelOf(subjectId);
-    if (lvl !== (ctx.classLevel || "12")) return false;
-    if (lvl === "11" && subjectBoardOf11(subjectId) !== (ctx.board11 || "CBSE")) return false;
-    const enabled = ctx.enabledSubjects;
-    if (Array.isArray(enabled) && enabled.length > 0) {
-      return enabled.includes(subjectId);
+  function buildOtaSizeMap(otaManifest) {
+    const sizes = /* @__PURE__ */ new Map();
+    if (!otaManifest) return sizes;
+    const list = Array.isArray(otaManifest) ? otaManifest : Array.isArray(otaManifest.files) ? otaManifest.files : null;
+    if (list) {
+      for (const item of list) {
+        if (!item || typeof item.path !== "string") continue;
+        const norm = normalizePrefetchPath(item.path);
+        const sz = Number(item.size || 0);
+        if (norm && sz > 0) sizes.set(norm, sz);
+      }
+      return sizes;
     }
-    const base = baseSubjectIdOf(subjectId);
-    if (base === "hindi") return ctx.activeLanguageSubject === "hindi";
-    if (base === "urdu") return isUrduSubjectId(String(ctx.activeLanguageSubject || ""));
-    return true;
+    for (const [k, v] of Object.entries(otaManifest)) {
+      if (!v || typeof v !== "object") continue;
+      const norm = normalizePrefetchPath(k);
+      const sz = Number(v.size || 0);
+      if (norm && sz > 0) sizes.set(norm, sz);
+    }
+    return sizes;
+  }
+  function buildContentPrefetchPlan(params) {
+    const seen = /* @__PURE__ */ new Set();
+    const files = [];
+    const pushFile = (raw) => {
+      const norm = normalizePrefetchPath(raw);
+      if (!norm || seen.has(norm)) return;
+      seen.add(norm);
+      files.push(norm);
+    };
+    const enabledSet = /* @__PURE__ */ new Set();
+    if (params.enabledSubjectIds) {
+      for (const id of params.enabledSubjectIds) {
+        const clean = String(id || "").trim().toLowerCase();
+        if (clean) enabledSet.add(clean);
+      }
+    }
+    const filterByEnabled = enabledSet.size > 0;
+    pushFile("topic_taxonomy.json");
+    pushFile("model_papers/index.json");
+    if (Array.isArray(params.modelPapersIndex)) {
+      for (const mp of params.modelPapersIndex) {
+        const mpId = String(mp?.id || "").trim();
+        const subId = String(mp?.subjectId || "").trim().toLowerCase();
+        if (!mpId) continue;
+        if (filterByEnabled && subId && !enabledSet.has(subId)) continue;
+        pushFile(`model_papers/${mpId}.json`);
+      }
+    }
+    const subjects = Array.isArray(params.subjectsIndex) ? params.subjectsIndex : [];
+    for (const sub of subjects) {
+      const sid = String(sub?.id || sub?.i || "").trim();
+      if (!sid) continue;
+      if (filterByEnabled && !enabledSet.has(sid.toLowerCase())) continue;
+      pushFile(`practice_bank/${sid}.json`);
+      const chapters = Array.isArray(sub.c) ? sub.c : Array.isArray(sub.chapterSummaries) ? sub.chapterSummaries : Array.isArray(sub.chapters) ? sub.chapters : [];
+      for (const ch of chapters) {
+        const chFile = String(ch?.f || ch?.file || "").trim();
+        if (chFile) pushFile(chFile);
+      }
+    }
+    const sizeMap = buildOtaSizeMap(params.otaManifest);
+    let estimatedBytes = 0;
+    let knownSizeCount = 0;
+    for (const f of files) {
+      const sz = sizeMap.get(f) || 0;
+      if (sz > 0) {
+        estimatedBytes += sz;
+        knownSizeCount += 1;
+      }
+    }
+    return {
+      files,
+      totalFiles: files.length,
+      estimatedBytes,
+      knownSizeCount
+    };
   }
   const PROFILE_CLASSES = ["6", "7", "8", "9", "10", "11", "12"];
   const PROFILE_BOARDS = ["BSEB", "CBSE", "ICSE", "State Board"];
@@ -8886,6 +8915,96 @@ Disallow: /notes_data/practice_bank/</pre>
     }
     return { enabled: true, restrictedByScope: null };
   }
+  const VALID_FEATURE_IDS = new Set(APP_FEATURES_CATALOG.map((f) => f.id));
+  function isKnownFeatureId(id) {
+    return VALID_FEATURE_IDS.has(id);
+  }
+  function sanitizeFeatureGrantsMap(raw) {
+    const out = {};
+    if (!raw || typeof raw !== "object") return out;
+    for (const [k, v] of Object.entries(raw)) {
+      if (!isKnownFeatureId(k) || !v || typeof v !== "object") continue;
+      const obj = v;
+      if (typeof obj.enabled !== "boolean") continue;
+      const rec = {
+        featureId: k,
+        enabled: obj.enabled
+      };
+      if (typeof obj.grantedBy === "string" && obj.grantedBy.trim()) {
+        rec.grantedBy = obj.grantedBy.trim().slice(0, 128);
+      }
+      if (typeof obj.grantedAtIso === "string" && obj.grantedAtIso.trim()) {
+        rec.grantedAtIso = obj.grantedAtIso.trim().slice(0, 48);
+      }
+      if (typeof obj.note === "string" && obj.note.trim()) {
+        rec.note = obj.note.trim().slice(0, 120);
+      }
+      out[k] = rec;
+    }
+    return out;
+  }
+  function resolveFeatureAccess(featureId, ctx) {
+    if (ctx.role === "admin" && !ctx.viewAsRole) {
+      return true;
+    }
+    const grant = ctx.grants?.[featureId];
+    if (grant && typeof grant.enabled === "boolean") {
+      return grant.enabled;
+    }
+    return checkFeatureEnabledForProfile(featureId, ctx.profileScope, ctx.controls).enabled;
+  }
+  const CLASS6_SUBJECT_IDS = ["physics6", "chemistry6", "mathematics6", "biology6", "english6", "hindi6", "urdu6"];
+  const CLASS7_SUBJECT_IDS = ["physics7", "chemistry7", "mathematics7", "biology7", "english7", "hindi7", "urdu7"];
+  const CLASS8_SUBJECT_IDS = ["physics8", "chemistry8", "mathematics8", "biology8", "english8", "hindi8", "urdu8"];
+  const CLASS9_SUBJECT_IDS = ["physics9", "chemistry9", "mathematics9", "biology9", "english9", "hindi9", "urdu9"];
+  const CLASS10_SUBJECT_IDS = ["physics10", "chemistry10", "mathematics10", "biology10", "english10", "hindi10", "urdu10"];
+  const CLASS11_CBSE_IDS = ["physicscb11", "chemistrycb11", "mathematicscb11", "biologycb11", "englishcb11", "hindicb11", "urducb11"];
+  const CLASS11_BSEB_IDS = ["physicsbseb11", "chemistrybseb11", "mathematicsbseb11", "biologybseb11", "englishbseb11", "hindibseb11", "urdubseb11"];
+  const LEGACY_CLASS11_IDS = ["physics11", "chemistry11", "mathematics11", "biology11", "english11", "hindi11", "urdu11"];
+  const CLASS11_SUBJECT_IDS = [...CLASS11_CBSE_IDS, ...CLASS11_BSEB_IDS, ...LEGACY_CLASS11_IDS];
+  [
+    "physics",
+    "chemistry",
+    "mathematics",
+    "biology",
+    "english",
+    "hindi",
+    "urdu",
+    ...CLASS6_SUBJECT_IDS,
+    ...CLASS7_SUBJECT_IDS,
+    ...CLASS8_SUBJECT_IDS,
+    ...CLASS9_SUBJECT_IDS,
+    ...CLASS10_SUBJECT_IDS,
+    ...CLASS11_CBSE_IDS,
+    ...CLASS11_BSEB_IDS
+  ];
+  function subjectClassLevelOf(subjectId) {
+    if (CLASS6_SUBJECT_IDS.includes(subjectId)) return "6";
+    if (CLASS7_SUBJECT_IDS.includes(subjectId)) return "7";
+    if (CLASS8_SUBJECT_IDS.includes(subjectId)) return "8";
+    if (CLASS9_SUBJECT_IDS.includes(subjectId)) return "9";
+    if (CLASS10_SUBJECT_IDS.includes(subjectId)) return "10";
+    return CLASS11_SUBJECT_IDS.includes(subjectId) ? "11" : "12";
+  }
+  function subjectBoardOf11(subjectId) {
+    return CLASS11_BSEB_IDS.includes(subjectId) ? "BSEB" : "CBSE";
+  }
+  function isUrduSubjectId(subjectId) {
+    return baseSubjectIdOf(String(subjectId || "")) === "urdu";
+  }
+  function isSubjectEnabledForScope(subjectId, ctx) {
+    const lvl = subjectClassLevelOf(subjectId);
+    if (lvl !== (ctx.classLevel || "12")) return false;
+    if (lvl === "11" && subjectBoardOf11(subjectId) !== (ctx.board11 || "CBSE")) return false;
+    const enabled = ctx.enabledSubjects;
+    if (Array.isArray(enabled) && enabled.length > 0) {
+      return enabled.includes(subjectId);
+    }
+    const base = baseSubjectIdOf(subjectId);
+    if (base === "hindi") return ctx.activeLanguageSubject === "hindi";
+    if (base === "urdu") return isUrduSubjectId(String(ctx.activeLanguageSubject || ""));
+    return true;
+  }
   function bootPortalRuntime(shared) {
     const {
       THEME_PRESETS: _SHARED_THEME_PRESETS,
@@ -8924,6 +9043,9 @@ Disallow: /notes_data/practice_bank/</pre>
       matchExactNcertSubTopic: _sharedMatchExactNcertSubTopic,
       getChapterTopicListShared: _sharedGetChapterTopicListShared,
       inferTopicForTextShared: _sharedInferTopicForTextShared,
+      buildContentPrefetchPlan: _sharedBuildContentPrefetchPlan,
+      resolveFeatureAccess: _sharedResolveFeatureAccess,
+      sanitizeFeatureGrantsMap: _sharedSanitizeFeatureGrantsMap,
       autoGradeSubjectiveAnswer: _sharedAutoGradeSubjectiveAnswer,
       evaluateBsebChoiceRule: _sharedEvaluateBsebChoiceRule,
       scheduleSpacedCard: _sharedScheduleSpacedCard,
@@ -13486,7 +13608,35 @@ ${found}` : found;
     let portalAdminLoading = false;
     let portalAdminAttempted = false;
     let portalAdminError = "";
-    let portalAdminData = { users: [], crashReports: [], liveTests: [], uninstallRequests: [] };
+    let portalAdminData = { users: [], crashReports: [], liveTests: [], uninstallRequests: [], auditLogs: [], deletionRequests: [] };
+    let portalGuardianConsentChecked = false;
+    let portalDeletionRequestStatus = "";
+    let portalDeletionRequestBusy = false;
+    let portalAdminDeletionBusyUid = "";
+    let portalAdminDeletionStatus = "";
+    function formatPortalFirestoreError(raw, fallback) {
+      const msg = String(raw || "").trim();
+      const lower = msg.toLowerCase();
+      if (lower.includes("permission-denied") || lower.includes("permission_denied") || lower.includes("insufficient permissions") || lower.includes("403")) {
+        return t("Permission denied — verify admin sign-in and Firestore rules.", "अनुमति अस्वीकृत — एडमिन साइन-इन और Firestore नियम जांचें।");
+      }
+      if (lower.includes("not-found") || lower.includes("not_found") || lower.includes("404")) {
+        return t("Requested cloud record was not found.", "अनुरोधित क्लाउड रिकॉर्ड नहीं मिला।");
+      }
+      if (lower.includes("failed-precondition") || lower.includes("failed_precondition") || lower.includes("index")) {
+        return t("Operation precondition/index check failed — check logs.", "प्रीकंडीशन/इंडेक्स जांच विफल — लॉग देखें।");
+      }
+      if (lower.includes("unavailable") || lower.includes("offline") || lower.includes("network") || lower.includes("503")) {
+        return t("Network unavailable — check your connection and retry.", "नेटवर्क उपलब्ध नहीं — कनेक्शन जांचें और पुनः प्रयास करें।");
+      }
+      if (lower.includes("deadline-exceeded") || lower.includes("deadline_exceeded") || lower.includes("timeout") || lower.includes("504")) {
+        return t("Request timed out — please try again.", "अनुरोध का समय समाप्त हो गया — कृपया पुनः प्रयास करें।");
+      }
+      if (lower.includes("already-exists") || lower.includes("already_exists") || lower.includes("409")) {
+        return t("This record already exists.", "यह रिकॉर्ड पहले से मौजूद है।");
+      }
+      return fallback;
+    }
     let portalAdminSearch = "";
     let portalAdminVault = null;
     let portalAdminQSub = "biology";
@@ -13554,10 +13704,32 @@ ${found}` : found;
         targetTrackId: savedMeta.targetTrackId || portalExamPackTrackId || "bseb_science"
       };
     }
+    function getPortalFeatureGrantsMap(uid) {
+      const cleanUid = String(uid || "").trim();
+      if (!cleanUid) return {};
+      try {
+        if (window.AndroidBridge && typeof window.AndroidBridge.getFeatureGrantsJson === "function") {
+          const rawBridge = window.AndroidBridge.getFeatureGrantsJson(cleanUid);
+          if (rawBridge) return _sharedSanitizeFeatureGrantsMap(JSON.parse(rawBridge));
+        }
+      } catch (_e) {
+      }
+      try {
+        const rawLs = localStorage.getItem("abhyasos.featureGrants.v1." + cleanUid);
+        if (rawLs) return _sharedSanitizeFeatureGrantsMap(JSON.parse(rawLs));
+      } catch (_e) {
+      }
+      return {};
+    }
     function isPortalFeatureActive(featureId) {
-      if (portalGoogleAuth && portalGoogleAuth.isAdmin && !portalRoleViewAs) return true;
-      const res = _sharedCheckFeatureEnabledForProfile(featureId, getPortalActiveProfileScope(), portalFeatureControls);
-      return res.enabled;
+      const uid = portalGoogleAuth && portalGoogleAuth.uid ? portalGoogleAuth.uid : "";
+      return _sharedResolveFeatureAccess(featureId, {
+        grants: getPortalFeatureGrantsMap(uid),
+        profileScope: getPortalActiveProfileScope(),
+        controls: portalFeatureControls,
+        role: portalGoogleAuth && portalGoogleAuth.isAdmin ? "admin" : "student",
+        viewAsRole: portalRoleViewAs || null
+      });
     }
     let portalStudioCollection = "users";
     let portalStudioDocs = [];
@@ -13794,14 +13966,16 @@ ${found}` : found;
       try {
         const parsed = JSON.parse(String(payloadJson || "{}"));
         if (parsed && parsed.error) {
-          portalAdminError = String(parsed.error);
+          portalAdminError = formatPortalFirestoreError(parsed.error, t("Could not load admin data — please retry.", "एडमिन डेटा लोड नहीं हो सका।"));
         } else {
           portalAdminError = "";
           portalAdminData = {
             users: Array.isArray(parsed.users) ? parsed.users : [],
             crashReports: Array.isArray(parsed.crashReports) ? parsed.crashReports : [],
             liveTests: Array.isArray(parsed.liveTests) ? parsed.liveTests : [],
-            uninstallRequests: Array.isArray(parsed.uninstallRequests) ? parsed.uninstallRequests : portalAdminData.uninstallRequests || []
+            uninstallRequests: Array.isArray(parsed.uninstallRequests) ? parsed.uninstallRequests : portalAdminData.uninstallRequests || [],
+            auditLogs: Array.isArray(parsed.auditLogs) ? parsed.auditLogs : [],
+            deletionRequests: Array.isArray(parsed.deletionRequests) ? parsed.deletionRequests : []
           };
           if (Array.isArray(parsed.customRoles)) {
             portalCustomRoles = parsed.customRoles;
@@ -13829,11 +14003,40 @@ ${found}` : found;
       try {
         const parsed = JSON.parse(String(payloadJson || "{}"));
         if (parsed && parsed.error) {
-          portalAdminError = String(parsed.error);
+          portalAdminError = formatPortalFirestoreError(parsed.error, t("Could not inspect student vault.", "छात्र वॉल्ट लोड नहीं हो सका।"));
         } else {
           portalAdminVault = parsed;
         }
       } catch (_e) {
+      }
+      if (MODE === "dashboard") renderDashboard();
+    };
+    window.onNativeDeletionRequestResult = function(payloadJson) {
+      portalDeletionRequestBusy = false;
+      try {
+        const parsed = JSON.parse(String(payloadJson || "{}"));
+        if (parsed && parsed.ok) {
+          portalDeletionRequestStatus = t("✓ Deletion request submitted. Admin will process it shortly.", "✓ डिलीशन अनुरोध सबमिट हो गया। एडमिन शीघ्र प्रक्रिया करेगा।");
+        } else {
+          portalDeletionRequestStatus = formatPortalFirestoreError(parsed && parsed.error, t("Could not submit deletion request.", "डिलीशन अनुरोध नहीं भेजा जा सका।"));
+        }
+      } catch (_e) {
+        portalDeletionRequestStatus = t("Could not submit deletion request.", "डिलीशन अनुरोध नहीं भेजा जा सका।");
+      }
+      if (MODE === "dashboard") renderDashboard();
+      else renderPortalGlobalOverlays();
+    };
+    window.onNativeAdminDeletionResult = function(payloadJson) {
+      portalAdminDeletionBusyUid = "";
+      try {
+        const parsed = JSON.parse(String(payloadJson || "{}"));
+        if (parsed && parsed.ok) {
+          portalAdminDeletionStatus = parsed.rejected ? t("Request marked as rejected.", "अनुरोध अस्वीकृत चिह्नित किया गया।") : t("✓ Deletion completed (" + (parsed.deletedDocs || 0) + " docs removed).", "✓ डेटा डिलीशन पूरा हुआ।");
+        } else {
+          portalAdminDeletionStatus = formatPortalFirestoreError(parsed && parsed.error, t("Deletion failed — kept in processing for retry.", "डिलीशन विफल — पुनः प्रयास के लिए processing में रखा गया।"));
+        }
+      } catch (_e) {
+        portalAdminDeletionStatus = t("Deletion failed.", "डिलीशन विफल।");
       }
       if (MODE === "dashboard") renderDashboard();
     };
@@ -13896,6 +14099,9 @@ ${found}` : found;
         try {
           window.AndroidBridge.syncCloudVault(collectPortalCloudPayload());
         } catch (_e) {
+        }
+        if (portalGoogleAuth && portalGoogleAuth.uid) {
+          schedulePortalContentPrefetch(portalGoogleAuth.uid);
         }
       }, 150);
     }
@@ -14355,14 +14561,69 @@ ${found}` : found;
           <button type="button" class="btn btn-sm" id="btnPortalSyncNow" style="flex:1;">☁️ ${t("Sync Now", "सिंक करें")}</button>
           <button type="button" class="btn btn-sm" id="btnPortalAuthSignOut" style="flex:1;">${t("Sign Out", "साइन आउट")}</button>
         </div>
+        <div style="margin-top:10px;padding-top:10px;border-top:1px solid var(--border);display:flex;flex-direction:column;gap:6px;">
+          <button type="button" class="btn btn-sm" id="btnPortalRequestDeletion" ${portalDeletionRequestBusy ? "disabled" : ""} style="color:#dc2626;border-color:rgba(220,38,38,0.4);width:100%;">
+            🗑️ ${t("Request account & data deletion", "खाता व डेटा डिलीट अनुरोध भेजें")}
+          </button>
+          ${portalDeletionRequestStatus ? `<div style="font-size:11.5px;color:var(--brand);font-weight:700;" role="status">${esc2(portalDeletionRequestStatus)}</div>` : ""}
+        </div>
+      `;
+      } else if (portalAdminTab === "deletions") {
+        const delRows = Array.isArray(portalAdminData.deletionRequests) ? portalAdminData.deletionRequests : [];
+        tabBody = `
+        <div style="font-size:11.5px;color:var(--muted);margin-bottom:8px;">${t("Deletes subcollections, roster, showcase, public_notes, uninstall_requests, then users/{uid}.", "सब-कलेक्शन, रोस्टर, शोकेस, पब्लिक नोट्स, अनइंस्टॉल और users/{uid} क्रम से हटाता है।")}</div>
+        ${portalAdminDeletionStatus ? `<div style="margin-bottom:8px;padding:7px 9px;border-radius:8px;background:rgba(37,99,235,0.10);font-size:12px;font-weight:700;">${esc2(portalAdminDeletionStatus)}</div>` : ""}
+        <div style="max-height:240px;overflow-y:auto;display:flex;flex-direction:column;gap:8px;">
+          ${delRows.map(function(r2) {
+          const uid = String(r2.uid || r2._docId || "");
+          const st = String(r2.status || "requested");
+          const done = st === "completed" || st === "rejected";
+          const busyRow = portalAdminDeletionBusyUid === uid;
+          return `<div style="padding:8px 10px;border-radius:10px;border:1px solid var(--border);background:var(--bg);font-size:11.5px;">
+              <div style="display:flex;justify-content:space-between;gap:8px;align-items:center;">
+                <strong>${esc2(r2.name || r2.email || uid)}</strong>
+                <span style="font-size:10.5px;font-weight:800;">${esc2(st.toUpperCase())}</span>
+              </div>
+              <div style="color:var(--muted);margin-top:2px;"><code>${esc2(uid)}</code> · ${esc2(r2.email || "")}</div>
+              ${!done ? `<div style="display:flex;gap:6px;margin-top:6px;">
+                <button type="button" class="btn btn-primary btn-sm" data-portal-process-deletion="${esc2(uid)}" ${busyRow ? "disabled" : ""}>${busyRow ? "…" : t("Process Delete", "डिलीट पूरा करें")}</button>
+                <button type="button" class="btn btn-sm" data-portal-reject-deletion="${esc2(uid)}" ${busyRow ? "disabled" : ""}>${t("Reject", "अस्वीकार")}</button>
+              </div>` : ""}
+            </div>`;
+        }).join("") || `<div style="padding:12px;text-align:center;color:var(--muted);font-size:12px;">${t("No deletion requests yet.", "अभी कोई डेटा डिलीट अनुरोध नहीं है।")}</div>`}
+        </div>
+      `;
+      } else if (portalAdminTab === "audit") {
+        const auditLogs = Array.isArray(portalAdminData.auditLogs) ? portalAdminData.auditLogs : [];
+        tabBody = `
+        <div style="font-size:11.5px;color:var(--muted);margin-bottom:8px;">${t("Last 50 immutable admin actions from admin_audit.", "admin_audit से अंतिम 50 कार्य।")}</div>
+        <div style="max-height:240px;overflow-y:auto;display:flex;flex-direction:column;gap:8px;">
+          ${auditLogs.slice(0, 50).map(function(row) {
+          const ts = String(row.timestampIso || row.timestamp || "").slice(0, 19).replace("T", " ");
+          return `<div style="padding:8px 10px;border-radius:10px;border:1px solid var(--border);background:var(--bg);font-size:11.5px;">
+              <div style="display:flex;justify-content:space-between;gap:8px;">
+                <strong><code>${esc2(row.action || "")}</code></strong>
+                <span style="color:var(--muted);">${esc2(ts || "—")}</span>
+              </div>
+              <div style="color:var(--muted);margin-top:2px;">${esc2(row.actorEmail || row.actorUid || "")} · <code>${esc2(row.target || "")}</code></div>
+              <div style="margin-top:2px;">${esc2(row.before || "—")} → <strong>${esc2(row.after || "—")}</strong></div>
+            </div>`;
+        }).join("") || `<div style="padding:12px;text-align:center;color:var(--muted);font-size:12px;">${t("No audit entries yet.", "अभी कोई ऑडिट प्रविष्टि नहीं है।")}</div>`}
+        </div>
       `;
       } else {
         const showGoogle = authCfg.googleAuthEnabled !== false;
         const showEmail = authCfg.emailAuthEnabled !== false || !showGoogle;
         const showSms = authCfg.phoneSmsEnabled !== false;
         const authTab = portalAuthSignInTab === "phone" && showSms ? "phone" : portalAuthSignInTab === "otp" ? "otp" : "email";
+        const consentOk = portalGuardianConsentChecked === true;
+        const actionDisabled = busy || !consentOk ? "disabled" : "";
         body = `
-        ${showGoogle ? `<button type="button" class="btn btn-primary" id="btnPortalAuthGoogle" style="width:100%;margin-bottom:10px;" ${busy ? "disabled" : ""}>🔐 ${t("Continue with Google", "Google से जारी रखें")}</button>` : ""}
+        <label style="display:flex;align-items:flex-start;gap:8px;text-align:left;font-size:12px;line-height:1.45;padding:9px 10px;border-radius:10px;border:1px solid var(--border);background:var(--bg-elevated, var(--surface-subtle));margin-bottom:10px;cursor:pointer;">
+          <input type="checkbox" id="chkPortalGuardianConsent" ${consentOk ? "checked" : ""} style="margin-top:2px;flex-shrink:0;" />
+          <span>${t("I am 18 or older, or I have parent/guardian permission to use cloud sync", "मेरी उम्र 18 वर्ष या अधिक है, या मुझे क्लाउड सिंक उपयोग करने के लिए माता-पिता/अभिभावक की अनुमति है")}</span>
+        </label>
+        ${showGoogle ? `<button type="button" class="btn btn-primary" id="btnPortalAuthGoogle" style="width:100%;margin-bottom:10px;" ${actionDisabled}>🔐 ${t("Continue with Google", "Google से जारी रखें")}</button>` : ""}
         <div class="otp-channel-tabs" style="margin-bottom:10px;">
           ${showEmail ? `<button type="button" class="btn btn-sm otp-channel-tab ${authTab === "email" ? "btn-primary" : ""}" data-portal-auth-tab="email">📧 ${t("Email", "ईमेल")}</button>` : ""}
           ${showSms ? `<button type="button" class="btn btn-sm otp-channel-tab ${authTab === "phone" ? "btn-primary" : ""}" data-portal-auth-tab="phone">📱 ${t("Mobile OTP", "मोबाइल OTP")}</button>` : ""}
@@ -14374,21 +14635,21 @@ ${found}` : found;
           <label style="${labelStyle}margin-top:10px;">${t("Password", "पासवर्ड")}</label>
           <input type="password" id="portalAuthPassword" placeholder="••••••••" autocomplete="${isSignup ? "new-password" : "current-password"}" style="${inputStyle}" />
           ${portalAuthError ? `<div style="margin-top:10px;padding:9px 11px;border-radius:10px;background:rgba(220,38,38,0.10);border:1px solid rgba(220,38,38,0.35);color:#dc2626;font-size:12px;font-weight:700;">${esc2(portalAuthError)}</div>` : ""}
-          <button type="button" class="btn btn-primary" id="btnPortalAuthSubmit" style="width:100%;margin-top:12px;" ${busy ? "disabled" : ""}>${busy ? t("Please wait…", "रुकें…") : isSignup ? t("Create Account", "खाता बनाएं") : t("Sign In with Email", "ईमेल से साइन इन करें")}</button>
+          <button type="button" class="btn btn-primary" id="btnPortalAuthSubmit" style="width:100%;margin-top:12px;" ${actionDisabled}>${busy ? t("Please wait…", "रुकें…") : isSignup ? t("Create Account", "खाता बनाएं") : t("Sign In with Email", "ईमेल से साइन इन करें")}</button>
           <div style="display:flex;gap:8px;margin-top:8px;">
             <button type="button" class="btn btn-sm" id="btnPortalAuthToggleMode" style="flex:1;">${isSignup ? t("Sign In", "साइन इन") : t("Create Account", "नया खाता")}</button>
             <button type="button" class="btn btn-sm" id="btnPortalAuthForgot" style="flex:1;" ${busy ? "disabled" : ""}>🔑 ${t("Forgot?", "पासवर्ड भूल गए?")}</button>
           </div>
-          <button type="button" class="btn btn-sm" id="btnPortalEmailLink" style="width:100%;margin-top:8px;">📧 ${t("Email me a sign-in link (2FA friendly)", "ईमेल साइन-इन लिंक भेजें")}</button>
+          <button type="button" class="btn btn-sm" id="btnPortalEmailLink" style="width:100%;margin-top:8px;" ${actionDisabled}>📧 ${t("Email me a sign-in link (2FA friendly)", "ईमेल साइन-इन लिंक भेजें")}</button>
         ` : authTab === "phone" && showSms ? `
           <label style="${labelStyle}">${t("Mobile number", "मोबाइल नंबर")}</label>
           <input type="tel" id="portalAuthPhone" value="${esc2(portalPhoneNumberVal || "")}" placeholder="+91 98765 43210" autocomplete="tel" style="${inputStyle}" />
           ${portalPhoneStage === "code" ? `
           <input type="text" inputmode="numeric" id="portalAuthPhoneCode" placeholder="${t("Enter OTP", "OTP डालें")}" style="${inputStyle}margin-top:10px;" />
-          <button type="button" class="btn btn-primary" id="btnPortalPhoneVerify" style="width:100%;margin-top:10px;" ${busy ? "disabled" : ""}>${t("Verify OTP", "OTP जांचें")}</button>
-          <button type="button" class="btn btn-sm" id="btnPortalPhoneResend" style="width:100%;margin-top:8px;">${t("Resend OTP on Mobile", "मोबाइल पर OTP दोबारा भेजें")}</button>
+          <button type="button" class="btn btn-primary" id="btnPortalPhoneVerify" style="width:100%;margin-top:10px;" ${actionDisabled}>${t("Verify OTP", "OTP जांचें")}</button>
+          <button type="button" class="btn btn-sm" id="btnPortalPhoneResend" style="width:100%;margin-top:8px;" ${actionDisabled}>${t("Resend OTP on Mobile", "मोबाइल पर OTP दोबारा भेजें")}</button>
           ` : `
-          <button type="button" class="btn btn-primary" id="btnPortalPhoneSend" style="width:100%;margin-top:10px;" ${busy ? "disabled" : ""}>📱 ${t("Send OTP on Mobile", "मोबाइल पर OTP भेजें")}</button>
+          <button type="button" class="btn btn-primary" id="btnPortalPhoneSend" style="width:100%;margin-top:10px;" ${actionDisabled}>📱 ${t("Send OTP on Mobile", "मोबाइल पर OTP भेजें")}</button>
           `}
           ${portalAuthError ? `<div style="margin-top:10px;padding:9px 11px;border-radius:10px;background:rgba(220,38,38,0.10);border:1px solid rgba(220,38,38,0.35);color:#dc2626;font-size:12px;font-weight:700;">${esc2(portalAuthError)}</div>` : ""}
         ` : `
@@ -14515,8 +14776,41 @@ ${found}` : found;
           refreshAuthUi();
         }
       };
+      const chkPortalGuardian = document.getElementById("chkPortalGuardianConsent");
+      if (chkPortalGuardian) {
+        chkPortalGuardian.onchange = function() {
+          portalGuardianConsentChecked = !!chkPortalGuardian.checked;
+          const disable = portalAuthBusy || !portalGuardianConsentChecked;
+          ["btnPortalAuthGoogle", "btnPortalAuthSubmit", "btnPortalPhoneSend", "btnPortalPhoneVerify", "btnPortalPhoneResend", "btnPortalEmailLink"].forEach(function(bid) {
+            const b = document.getElementById(bid);
+            if (b) b.disabled = disable;
+          });
+        };
+      }
+      const btnPortalRequestDeletion = document.getElementById("btnPortalRequestDeletion");
+      if (btnPortalRequestDeletion) btnPortalRequestDeletion.onclick = function() {
+        if (portalDeletionRequestBusy) return;
+        if (!window.confirm(t(
+          "Request permanent deletion of your cloud account & data (profile, vault sync, test history, bookmarks, topper notes)?",
+          "क्या आप अपने क्लाउड खाते व डेटा (प्रोफ़ाइल, वॉल्ट, टेस्ट इतिहास, बुकमार्क, नोट्स) को स्थायी रूप से हटाने का अनुरोध भेजना चाहते हैं?"
+        ))) return;
+        if (window.AndroidBridge && typeof window.AndroidBridge.requestOwnDataDeletion === "function") {
+          portalDeletionRequestBusy = true;
+          portalDeletionRequestStatus = t("Submitting deletion request…", "डिलीशन अनुरोध भेजा जा रहा है…");
+          refreshAuthUi();
+          window.AndroidBridge.requestOwnDataDeletion("User requested in-app account & cloud data deletion");
+        } else {
+          portalDeletionRequestStatus = t("Deletion request requires Android app cloud bridge.", "यह अनुरोध Android ऐप क्लाउड ब्रिज से जाता है।");
+          refreshAuthUi();
+        }
+      };
       const btnPortalAuthGoogle = document.getElementById("btnPortalAuthGoogle");
       if (btnPortalAuthGoogle) btnPortalAuthGoogle.onclick = function() {
+        if (!portalGuardianConsentChecked) {
+          portalAuthError = t("Please confirm 18+ / parent-guardian consent first.", "कृपया पहले 18+ / अभिभावक अनुमति पर टिक करें।");
+          refreshAuthUi();
+          return;
+        }
         portalAuthBusy = true;
         portalAuthError = "";
         refreshAuthUi();
@@ -14592,6 +14886,11 @@ ${found}` : found;
       };
       const btnPortalAuthSubmit = document.getElementById("btnPortalAuthSubmit");
       if (btnPortalAuthSubmit) btnPortalAuthSubmit.onclick = function() {
+        if (!portalGuardianConsentChecked) {
+          portalAuthError = t("Please confirm 18+ / parent-guardian consent first.", "कृपया पहले 18+ / अभिभावक अनुमति पर टिक करें।");
+          refreshAuthUi();
+          return;
+        }
         const emEl = document.getElementById("portalAuthEmail");
         const pwEl = document.getElementById("portalAuthPassword");
         const emailVal = emEl ? String(emEl.value || "").trim() : "";
@@ -15050,17 +15349,38 @@ ${found}` : found;
       const filteredUsers = q2 ? users.filter(function(u) {
         return String(u.email || "").toLowerCase().includes(q2) || String(u.name || "").toLowerCase().includes(q2) || String(u._docId || "").toLowerCase().includes(q2);
       }) : users;
-      let tabBody = "";
+      let tabBody2 = "";
       if (portalAdminLoading) {
-        tabBody = `<div style="padding:24px;text-align:center;color:var(--muted);font-size:13px;">⏳ ${t("Loading Firebase Admin data...", "Firebase डेटा लोड हो रहा है...")}</div>`;
+        tabBody2 = `<div style="padding:24px;text-align:center;color:var(--muted);font-size:13px;">⏳ ${t("Loading Firebase Admin data...", "Firebase डेटा लोड हो रहा है...")}</div>`;
       } else if (portalAdminTab === "users") {
         const vaultIsAnonymized = Boolean(portalAdminVault && (portalAdminVault.anonymized || portalAdminVault.consentGranted === false));
         const vaultBox = portalAdminVault ? portalAdminVault.loading ? `<div style="padding:10px;border-radius:10px;background:var(--bg-elevated, var(--surface-subtle));margin-bottom:10px;font-size:12px;">⏳ Loading student vault...</div>` : `<div style="padding:12px;border-radius:12px;border:1.5px solid ${vaultIsAnonymized ? "#64748B" : "#2563EB"};background:${vaultIsAnonymized ? "rgba(100,116,139,0.08)" : "rgba(37,99,235,0.06)"};margin-bottom:10px;">
                <div style="font-weight:900;font-size:12.5px;color:var(--ink);margin-bottom:4px;">${vaultIsAnonymized ? `🔒 Anonymized Diagnostics: ${esc2(portalAdminVault.anonymizedLabel || "STU-ANON")}` : `📊 Student Vault: ${esc2(portalAdminVault.uid || "")}`}</div>
                <div style="font-size:12px;color:var(--muted);">XP: <b>${esc2(String(portalAdminVault.summary && portalAdminVault.summary.xp || 0))}</b> · Streak: <b>${esc2(String(portalAdminVault.summary && portalAdminVault.summary.streak || 0))}</b> · Chapters: <b>${esc2(String(portalAdminVault.completedChaptersCount || 0))}</b> · Bookmarks: <b>${esc2(String(portalAdminVault.bookmarksCount || 0))}</b> · Tests: <b>${esc2(String(portalAdminVault.testsCompletedCount != null ? portalAdminVault.testsCompletedCount : (portalAdminVault.testHistory || []).length))}</b></div>
                ${portalAdminVault.notice ? `<div style="font-size:11px;color:var(--muted);margin-top:4px;">${esc2(portalAdminVault.notice)}</div>` : ""}
+               <div style="margin-top:8px;padding-top:8px;border-top:1px solid var(--border);">
+                 <div style="font-weight:800;font-size:11.5px;margin-bottom:4px;">🎛️ ${t("Feature Access", "फ़ीचर एक्सेस")}</div>
+                 <div style="display:flex;flex-direction:column;gap:4px;max-height:140px;overflow-y:auto;">
+                   ${(function() {
+          const targetUid = String(portalAdminVault.uid || "");
+          const gMap = getPortalFeatureGrantsMap(targetUid);
+          return (_SHARED_APP_FEATURES_CATALOG || []).map(function(ft) {
+            const g = gMap[ft.id];
+            const st = g ? g.enabled ? "on" : "off" : "default";
+            return `<div style="display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:11px;">
+                         <span>${ft.icon} ${esc2(ft.labelEn)}</span>
+                         <span style="display:flex;gap:3px;">
+                           <button type="button" class="btn btn-sm ${st === "default" ? "btn-primary" : ""}" data-portal-grant-uid="${esc2(targetUid)}" data-portal-grant-feat="${esc2(ft.id)}" data-portal-grant-val="default">Def</button>
+                           <button type="button" class="btn btn-sm ${st === "on" ? "btn-primary" : ""}" data-portal-grant-uid="${esc2(targetUid)}" data-portal-grant-feat="${esc2(ft.id)}" data-portal-grant-val="on">ON</button>
+                           <button type="button" class="btn btn-sm ${st === "off" ? "btn-primary" : ""}" data-portal-grant-uid="${esc2(targetUid)}" data-portal-grant-feat="${esc2(ft.id)}" data-portal-grant-val="off">OFF</button>
+                         </span>
+                       </div>`;
+          }).join("");
+        })()}
+                 </div>
+               </div>
              </div>` : "";
-        tabBody = `
+        tabBody2 = `
         <input type="text" id="portalAdminSearchInput" value="${esc2(portalAdminSearch || "")}" placeholder="${t("Search by email, name, or UID...", "ईमेल, नाम या UID से खोजें...")}" style="width:100%;padding:9px 11px;border-radius:10px;border:1.5px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:13px;margin-bottom:10px;" />
         ${vaultBox}
         <div style="font-size:11.5px;color:var(--muted);margin-bottom:8px;">${filteredUsers.length} ${t("users", "यूज़र")}</div>
@@ -15166,7 +15486,7 @@ ${found}` : found;
           <button type="button" class="btn btn-primary btn-sm" id="btnAdminSaveQEdit" style="width:100%;">💾 ${t("Save Question Update", "प्रश्न सेव करें")}</button>
         </div>
       ` : "";
-        tabBody = `
+        tabBody2 = `
         <div style="display:flex;gap:4px;flex-wrap:wrap;margin-bottom:6px;">
           ${["all", "6", "7", "8", "9", "10", "11", "12", "Exam Pack"].map(function(ct) {
           return `<button type="button" class="btn btn-sm ${portalAdminQClass === ct ? "btn-primary" : ""}" data-portal-admin-q-class="${esc2(ct)}">${ct === "all" ? "All" : ct === "Exam Pack" ? "Packs" : "Cl " + ct}</button>`;
@@ -15235,7 +15555,7 @@ ${found}` : found;
         const inputSm = "width:100%;padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12px;";
         const curScopes = portalFeatureControls && portalFeatureControls.scopes || {};
         const curFlags = curScopes[portalAdminFeatureScopeId] || {};
-        tabBody = `
+        tabBody2 = `
         <div style="font-size:11.5px;color:var(--muted);margin-bottom:6px;">🎛️ ${t("Enable or restrict every feature per Class / Board / Competition Level.", "कक्षा, बोर्ड और प्रतियोगी स्तर के अनुसार हर फ़ीचर चालू या बंद करें।")}</div>
         <select id="selPortalFeatureScope" style="${inputSm}margin-bottom:8px;">
           ${(_SHARED_FEATURE_CONTROL_SCOPES || []).map(function(sc) {
@@ -15259,7 +15579,7 @@ ${found}` : found;
       `;
       } else if (portalAdminTab === "leaderboard") {
         const lb = portalLeaderboardConfig || {};
-        tabBody = `
+        tabBody2 = `
         <div style="font-weight:900;font-size:12.5px;color:var(--ink);margin-bottom:6px;">🏆 ${t("Leaderboard Display Controls", "लीडरबोर्ड डिस्प्ले नियंत्रण")}</div>
         <div style="font-size:11px;color:var(--muted);margin-bottom:8px;">${t("Control what students & guests see on the Leaderboard without login (app_config/leaderboard_config).", "बिना लॉगिन के लीडरबोर्ड पर क्या-क्या दिखे, यहाँ से नियंत्रित करें।")}</div>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:6px;margin-bottom:10px;font-size:11.5px;">
@@ -15285,7 +15605,7 @@ ${found}` : found;
       `;
       } else if (portalAdminTab === "tests") {
         const inputSm = "width:100%;padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12px;";
-        tabBody = `
+        tabBody2 = `
         <div style="padding:10px;border-radius:12px;border:1px solid var(--border);background:var(--bg-elevated, var(--surface-subtle));margin-bottom:10px;">
           <div style="font-weight:900;font-size:12px;color:var(--ink);margin-bottom:6px;">🚀 ${t("Launch Live Mega Test", "लाइव मेगा टेस्ट शुरू करें")}</div>
           <input type="text" id="adminLiveTestTitle" placeholder="${t("Title (e.g. Sunday All-Bihar Mega Test)", "शीर्षक")}" style="${inputSm}margin-bottom:6px;" />
@@ -15325,7 +15645,7 @@ ${found}` : found;
         const filteredDocs = (portalStudioDocs || []).filter(function(d) {
           return !sq || String(d.id || "").toLowerCase().includes(sq) || JSON.stringify(d.data || {}).toLowerCase().includes(sq);
         });
-        tabBody = `
+        tabBody2 = `
         <div class="admin-studio-panel">
           <div class="admin-card-box">
             <div style="font-weight:900;font-size:12.5px;margin-bottom:6px;">📝 ${t("Firestore Security Rules Viewer / Editor", "Firestore सुरक्षा नियम")}</div>
@@ -15403,7 +15723,7 @@ ${found}` : found;
         }));
         const polAdmin = new Set(portalViewAsPolicy.adminAllowedViewAs || []);
         const polTester = new Set(portalViewAsPolicy.testerAllowedViewAs || []);
-        tabBody = `
+        tabBody2 = `
         <div class="admin-card-box">
           <div style="font-weight:900;font-size:12.5px;margin-bottom:6px;">🎭 ${editRole ? t("Edit Custom Role", "कस्टम रोल संपादित करें") : t("Role Architect — Create Custom Role", "कस्टम रोल बनाएँ")}</div>
           <div class="admin-subgrid">
@@ -15480,7 +15800,7 @@ ${found}` : found;
         const inputSm = "width:100%;padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12px;";
         const ac = portalAuthSettings || DEFAULT_PORTAL_AUTH_SETTINGS;
         const wc = portalWaCloudConfig || {};
-        tabBody = `
+        tabBody2 = `
         <div class="admin-card-box">
           <div style="font-weight:900;font-size:12.5px;margin-bottom:6px;">🔐 ${t("Hybrid Auth Settings (app_config/auth_settings)", "हाइब्रिड Auth सेटिंग्स")}</div>
           <div style="display:flex;gap:10px;flex-wrap:wrap;font-size:11.5px;margin-bottom:8px;">
@@ -15531,7 +15851,7 @@ ${found}` : found;
           { k: "oppo_realme_oneplus", label: "Oppo / Realme / OnePlus Market", pkg: "com.heytap.market" },
           { k: "indus", label: "Indus Appstore", pkg: "com.indus.appstore" }
         ];
-        tabBody = `
+        tabBody2 = `
         <div class="admin-card-box">
           <div style="font-weight:900;font-size:12.5px;margin-bottom:6px;">🏪 ${t("OEM Store & Update Router (app_config/update_router)", "OEM अपडेट राउटर")}</div>
           <label style="display:block;font-size:12px;font-weight:800;margin-bottom:8px;">
@@ -15561,7 +15881,7 @@ ${found}` : found;
       `;
       } else if (portalAdminTab === "uninstall") {
         const reqs = portalAdminData.uninstallRequests || [];
-        tabBody = `
+        tabBody2 = `
         <div class="admin-card-box">
           <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px;">
             <strong style="font-size:12.5px;">🔒 ${t("Uninstall Approval Queue", "अनइंस्टॉल स्वीकृति कतार")} (${reqs.length})</strong>
@@ -15588,9 +15908,52 @@ ${found}` : found;
           </div>
         </div>
       `;
+      } else if (portalAdminTab === "deletions") {
+        const delRows = Array.isArray(portalAdminData.deletionRequests) ? portalAdminData.deletionRequests : [];
+        tabBody2 = `
+        <div style="font-size:11.5px;color:var(--muted);margin-bottom:8px;">${t("Deletes subcollections, roster, showcase, public_notes, uninstall_requests, then users/{uid}.", "सब-कलेक्शन, रोस्टर, शोकेस, पब्लिक नोट्स, अनइंस्टॉल और users/{uid} क्रम से हटाता है।")}</div>
+        ${portalAdminDeletionStatus ? `<div style="margin-bottom:8px;padding:7px 9px;border-radius:8px;background:rgba(37,99,235,0.10);font-size:12px;font-weight:700;">${esc2(portalAdminDeletionStatus)}</div>` : ""}
+        <div style="max-height:240px;overflow-y:auto;display:flex;flex-direction:column;gap:8px;">
+          ${delRows.map(function(r2) {
+          const uid = String(r2.uid || r2._docId || "");
+          const st = String(r2.status || "requested");
+          const done = st === "completed" || st === "rejected";
+          const busyRow = portalAdminDeletionBusyUid === uid;
+          return `<div style="padding:8px 10px;border-radius:10px;border:1px solid var(--border);background:var(--bg);font-size:11.5px;">
+              <div style="display:flex;justify-content:space-between;gap:8px;align-items:center;">
+                <strong>${esc2(r2.name || r2.email || uid)}</strong>
+                <span style="font-size:10.5px;font-weight:800;">${esc2(st.toUpperCase())}</span>
+              </div>
+              <div style="color:var(--muted);margin-top:2px;"><code>${esc2(uid)}</code> · ${esc2(r2.email || "")}</div>
+              ${!done ? `<div style="display:flex;gap:6px;margin-top:6px;">
+                <button type="button" class="btn btn-primary btn-sm" data-portal-process-deletion="${esc2(uid)}" ${busyRow ? "disabled" : ""}>${busyRow ? "…" : t("Process Delete", "डिलीट पूरा करें")}</button>
+                <button type="button" class="btn btn-sm" data-portal-reject-deletion="${esc2(uid)}" ${busyRow ? "disabled" : ""}>${t("Reject", "अस्वीकार")}</button>
+              </div>` : ""}
+            </div>`;
+        }).join("") || `<div style="padding:12px;text-align:center;color:var(--muted);font-size:12px;">${t("No deletion requests yet.", "अभी कोई डेटा डिलीट अनुरोध नहीं है।")}</div>`}
+        </div>
+      `;
+      } else if (portalAdminTab === "audit") {
+        const auditLogs = Array.isArray(portalAdminData.auditLogs) ? portalAdminData.auditLogs : [];
+        tabBody2 = `
+        <div style="font-size:11.5px;color:var(--muted);margin-bottom:8px;">${t("Last 50 immutable admin actions from admin_audit.", "admin_audit से अंतिम 50 कार्य।")}</div>
+        <div style="max-height:240px;overflow-y:auto;display:flex;flex-direction:column;gap:8px;">
+          ${auditLogs.slice(0, 50).map(function(row) {
+          const ts = String(row.timestampIso || row.timestamp || "").slice(0, 19).replace("T", " ");
+          return `<div style="padding:8px 10px;border-radius:10px;border:1px solid var(--border);background:var(--bg);font-size:11.5px;">
+              <div style="display:flex;justify-content:space-between;gap:8px;">
+                <strong><code>${esc2(row.action || "")}</code></strong>
+                <span style="color:var(--muted);">${esc2(ts || "—")}</span>
+              </div>
+              <div style="color:var(--muted);margin-top:2px;">${esc2(row.actorEmail || row.actorUid || "")} · <code>${esc2(row.target || "")}</code></div>
+              <div style="margin-top:2px;">${esc2(row.before || "—")} → <strong>${esc2(row.after || "—")}</strong></div>
+            </div>`;
+        }).join("") || `<div style="padding:12px;text-align:center;color:var(--muted);font-size:12px;">${t("No audit entries yet.", "अभी कोई ऑडिट प्रविष्टि नहीं है।")}</div>`}
+        </div>
+      `;
       } else {
         const inputSm = "width:100%;padding:7px 9px;border-radius:8px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12px;";
-        tabBody = `
+        tabBody2 = `
         <div style="padding:10px;border-radius:12px;border:1px solid var(--border);background:var(--bg-elevated, var(--surface-subtle));margin-bottom:10px;">
           <div style="font-weight:900;font-size:12px;color:var(--ink);margin-bottom:6px;">📢 ${t("Broadcast Announcement", "सभी यूज़र्स को सूचना भेजें")}</div>
           <input type="text" id="adminBcTitle" placeholder="${t("Title", "शीर्षक")}" style="${inputSm}margin-bottom:6px;" />
@@ -15641,8 +16004,10 @@ ${found}` : found;
         return String(r2.status || "requested") === "requested";
       }).length})</button>
             <button type="button" class="btn btn-sm ${portalAdminTab === "crashes" ? "btn-primary" : ""}" id="btnAdminTab_crashes">🔔 ${t("Alerts", "अलर्ट")} (${crashes.length})</button>
+            <button type="button" class="btn btn-sm ${portalAdminTab === "audit" ? "btn-primary" : ""}" id="btnAdminTab_audit">📜 ${t("Audit", "ऑडिट")}</button>
+            <button type="button" class="btn btn-sm ${portalAdminTab === "deletions" ? "btn-primary" : ""}" id="btnAdminTab_deletions">🗑️ ${t("Deletions", "डिलीशन")}</button>
           </div>
-          ${tabBody}
+          ${tabBody2}
         </div>
       </div>
     `;
@@ -16024,13 +16389,14 @@ ${found}` : found;
           });
           for (let i = localStorage.length - 1; i >= 0; i--) {
             const k = localStorage.key(i);
-            if (k && k.startsWith("abhyasos.vault.v1.")) localStorage.removeItem(k);
+            if (k && (k.startsWith("abhyasos.vault.v1.") || k.startsWith("abhyasos.featureGrants.v1."))) localStorage.removeItem(k);
           }
         } catch (_e) {
         }
       };
       const btnPortalGoogleSignOut = document.getElementById("btnPortalGoogleSignOut");
       if (btnPortalGoogleSignOut) btnPortalGoogleSignOut.onclick = function() {
+        cancelPortalContentPrefetch();
         clearPortalUserLocalDataOnSignOut();
         if (window.AndroidBridge && window.AndroidBridge.requestGoogleSignOut) window.AndroidBridge.requestGoogleSignOut();
       };
@@ -16277,7 +16643,56 @@ ${found}` : found;
       };
       const btnPortalAdminRefresh = document.getElementById("btnPortalAdminRefresh");
       if (btnPortalAdminRefresh) btnPortalAdminRefresh.onclick = openPortalAdminPanel;
-      ["users", "questions", "features", "leaderboard", "tests", "studio", "roles", "auth", "updates", "uninstall", "crashes"].forEach(function(tabId) {
+      document.querySelectorAll("[data-portal-grant-feat]").forEach(function(btn) {
+        btn.onclick = function() {
+          const uid = btn.getAttribute("data-portal-grant-uid") || "";
+          const fid = btn.getAttribute("data-portal-grant-feat") || "";
+          const val = btn.getAttribute("data-portal-grant-val") || "default";
+          if (!uid || !fid) return;
+          const nextMap = getPortalFeatureGrantsMap(uid);
+          if (val === "default") {
+            delete nextMap[fid];
+          } else {
+            nextMap[fid] = { featureId: fid, enabled: val === "on" };
+          }
+          try {
+            localStorage.setItem("abhyasos.featureGrants.v1." + uid, JSON.stringify(nextMap));
+          } catch (_e) {
+          }
+          if (window.AndroidBridge && typeof window.AndroidBridge.setFeatureGrantJson === "function") {
+            try {
+              window.AndroidBridge.setFeatureGrantJson(uid, fid, val);
+            } catch (_e) {
+            }
+          }
+          if (MODE === "dashboard") renderDashboard();
+        };
+      });
+      document.querySelectorAll("[data-portal-process-deletion]").forEach(function(btn) {
+        btn.onclick = function() {
+          const uid = btn.getAttribute("data-portal-process-deletion") || "";
+          if (!uid) return;
+          portalAdminDeletionBusyUid = uid;
+          portalAdminDeletionStatus = "";
+          if (window.AndroidBridge && typeof window.AndroidBridge.adminProcessDeletionRequest === "function") {
+            window.AndroidBridge.adminProcessDeletionRequest(uid);
+          }
+          if (MODE === "dashboard") renderDashboard();
+        };
+      });
+      document.querySelectorAll("[data-portal-reject-deletion]").forEach(function(btn) {
+        btn.onclick = function() {
+          const uid = btn.getAttribute("data-portal-reject-deletion") || "";
+          if (!uid) return;
+          portalAdminDeletionBusyUid = uid;
+          portalAdminDeletionStatus = "";
+          if (window.AndroidBridge && typeof window.AndroidBridge.adminRejectDeletionRequest === "function") {
+            window.AndroidBridge.adminRejectDeletionRequest(uid);
+          }
+          if (MODE === "dashboard") renderDashboard();
+        };
+      });
+      ["users", "questions", "features", "leaderboard", "tests", "studio", "roles", "auth", "updates", "uninstall", "crashes", "audit", "deletions"].forEach(function(tabId) {
         const tabBtn = document.getElementById("btnAdminTab_" + tabId);
         if (tabBtn) tabBtn.onclick = function() {
           portalAdminTab = tabId;
@@ -19232,7 +19647,109 @@ ${found}` : found;
       }
       if (appEl) _sharedRestoreHorizontalScrolls(prevHorizontalRails, appEl);
     }
-    async function portalFetchEdgeJson(relPath) {
+    let portalPrefetchAbort = null;
+    let portalPrefetchUid = null;
+    function cancelPortalContentPrefetch() {
+      if (portalPrefetchAbort) {
+        try {
+          portalPrefetchAbort.abort();
+        } catch (_e) {
+        }
+        portalPrefetchAbort = null;
+      }
+      portalPrefetchUid = null;
+    }
+    function schedulePortalContentPrefetch(uid) {
+      const cleanUid = String(uid || "").trim();
+      if (!cleanUid) return;
+      if (typeof window === "undefined" || !window.AndroidBridge) return;
+      if (typeof navigator !== "undefined" && navigator.onLine === false) return;
+      const markerKey = "abhyasos.contentPrefetch.v1." + cleanUid;
+      try {
+        const raw = localStorage.getItem(markerKey);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && parsed.v === 1 && parsed.completed) return;
+        }
+      } catch (_e) {
+      }
+      if (portalPrefetchUid === cleanUid && portalPrefetchAbort) return;
+      cancelPortalContentPrefetch();
+      const ctrl = typeof AbortController !== "undefined" ? new AbortController() : null;
+      portalPrefetchAbort = ctrl;
+      portalPrefetchUid = cleanUid;
+      setTimeout(async function() {
+        try {
+          if (ctrl && ctrl.signal.aborted || !portalGoogleAuth || !portalGoogleAuth.signedIn || portalGoogleAuth.uid !== cleanUid) return;
+          const subjectsIdx = Array.isArray(SUBJECTS_INDEX) && SUBJECTS_INDEX.length ? SUBJECTS_INDEX : await portalFetchEdgeJson("notes_data/subjects_index.json", ctrl ? ctrl.signal : void 0) || [];
+          if (!Array.isArray(subjectsIdx) || !subjectsIdx.length) return;
+          const modelPapersIdx = await portalFetchEdgeJson("notes_data/model_papers/index.json", ctrl ? ctrl.signal : void 0) || [];
+          const enabledIds = (typeof getActiveSubjectScopeIds === "function" ? getActiveSubjectScopeIds() : []) || [];
+          const plan = _sharedBuildContentPrefetchPlan({
+            subjectsIndex: subjectsIdx,
+            enabledSubjectIds: enabledIds.length ? enabledIds : null,
+            modelPapersIndex: Array.isArray(modelPapersIdx) ? modelPapersIdx : []
+          });
+          if (!plan.totalFiles) return;
+          const cache = typeof caches !== "undefined" ? await caches.open("abhyasos-edge-content-v1").catch(function() {
+            return null;
+          }) : null;
+          let completed = 0;
+          let failed = 0;
+          let cursor = 0;
+          const workers = [];
+          const workerCount = Math.min(3, plan.files.length);
+          for (let w = 0; w < workerCount; w++) {
+            workers.push((async function() {
+              while (!(ctrl && ctrl.signal.aborted) && portalGoogleAuth && portalGoogleAuth.uid === cleanUid) {
+                const idx = cursor++;
+                if (idx >= plan.files.length) return;
+                const f = plan.files[idx];
+                try {
+                  let hit = null;
+                  if (cache) {
+                    hit = await cache.match("https://abhyasos.dpdns.org/api/content/notes_data/" + f).catch(function() {
+                      return null;
+                    });
+                  }
+                  if (!hit) {
+                    const res = await portalFetchEdgeJson("notes_data/" + f, ctrl ? ctrl.signal : void 0);
+                    if (!res) {
+                      failed++;
+                      continue;
+                    }
+                  }
+                  completed++;
+                } catch (_e) {
+                  if (ctrl && ctrl.signal.aborted) return;
+                  failed++;
+                }
+              }
+            })());
+          }
+          await Promise.all(workers);
+          if (ctrl && ctrl.signal.aborted || !portalGoogleAuth || portalGoogleAuth.uid !== cleanUid) return;
+          if (failed === 0 && completed === plan.totalFiles) {
+            try {
+              localStorage.setItem(markerKey, JSON.stringify({
+                v: 1,
+                completed: true,
+                completedAt: (/* @__PURE__ */ new Date()).toISOString(),
+                totalFiles: plan.totalFiles
+              }));
+            } catch (_e) {
+            }
+          }
+        } catch (_e) {
+        } finally {
+          if (portalPrefetchAbort === ctrl) {
+            portalPrefetchAbort = null;
+            portalPrefetchUid = null;
+          }
+        }
+      }, 1500);
+    }
+    async function portalFetchEdgeJson(relPath, externalSignal) {
       const fullRel = String(relPath || "").replace(/^\.\//, "").replace(/^\/+/, "");
       let workerBase = "https://abhyasos.dpdns.org/api/content";
       let r2Base = "";
@@ -19277,6 +19794,13 @@ ${found}` : found;
             }
           }
           const ctrl = typeof AbortController !== "undefined" ? new AbortController() : null;
+          const onExtAbort = function() {
+            if (ctrl) ctrl.abort();
+          };
+          if (externalSignal && ctrl) {
+            if (externalSignal.aborted) ctrl.abort();
+            else externalSignal.addEventListener("abort", onExtAbort, { once: true });
+          }
           const timer = ctrl ? setTimeout(function() {
             ctrl.abort();
           }, 8e3) : null;
@@ -19285,6 +19809,7 @@ ${found}` : found;
             res = await fetch(url, ctrl ? { signal: ctrl.signal } : void 0);
           } finally {
             if (timer) clearTimeout(timer);
+            if (externalSignal) externalSignal.removeEventListener("abort", onExtAbort);
           }
           if (!res.ok) continue;
           const data = await res.json();
@@ -22345,6 +22870,49 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         }).join("")}</div>` : ""}
         ${trendSvg}
       `;
+      } else if (portalAdminTab === "deletions") {
+        const delRows = Array.isArray(portalAdminData.deletionRequests) ? portalAdminData.deletionRequests : [];
+        tabBody = `
+        <div style="font-size:11.5px;color:var(--muted);margin-bottom:8px;">${t("Deletes subcollections, roster, showcase, public_notes, uninstall_requests, then users/{uid}.", "सब-कलेक्शन, रोस्टर, शोकेस, पब्लिक नोट्स, अनइंस्टॉल और users/{uid} क्रम से हटाता है।")}</div>
+        ${portalAdminDeletionStatus ? `<div style="margin-bottom:8px;padding:7px 9px;border-radius:8px;background:rgba(37,99,235,0.10);font-size:12px;font-weight:700;">${esc2(portalAdminDeletionStatus)}</div>` : ""}
+        <div style="max-height:240px;overflow-y:auto;display:flex;flex-direction:column;gap:8px;">
+          ${delRows.map(function(r2) {
+          const uid = String(r2.uid || r2._docId || "");
+          const st = String(r2.status || "requested");
+          const done = st === "completed" || st === "rejected";
+          const busyRow = portalAdminDeletionBusyUid === uid;
+          return `<div style="padding:8px 10px;border-radius:10px;border:1px solid var(--border);background:var(--bg);font-size:11.5px;">
+              <div style="display:flex;justify-content:space-between;gap:8px;align-items:center;">
+                <strong>${esc2(r2.name || r2.email || uid)}</strong>
+                <span style="font-size:10.5px;font-weight:800;">${esc2(st.toUpperCase())}</span>
+              </div>
+              <div style="color:var(--muted);margin-top:2px;"><code>${esc2(uid)}</code> · ${esc2(r2.email || "")}</div>
+              ${!done ? `<div style="display:flex;gap:6px;margin-top:6px;">
+                <button type="button" class="btn btn-primary btn-sm" data-portal-process-deletion="${esc2(uid)}" ${busyRow ? "disabled" : ""}>${busyRow ? "…" : t("Process Delete", "डिलीट पूरा करें")}</button>
+                <button type="button" class="btn btn-sm" data-portal-reject-deletion="${esc2(uid)}" ${busyRow ? "disabled" : ""}>${t("Reject", "अस्वीकार")}</button>
+              </div>` : ""}
+            </div>`;
+        }).join("") || `<div style="padding:12px;text-align:center;color:var(--muted);font-size:12px;">${t("No deletion requests yet.", "अभी कोई डेटा डिलीट अनुरोध नहीं है।")}</div>`}
+        </div>
+      `;
+      } else if (portalAdminTab === "audit") {
+        const auditLogs = Array.isArray(portalAdminData.auditLogs) ? portalAdminData.auditLogs : [];
+        tabBody = `
+        <div style="font-size:11.5px;color:var(--muted);margin-bottom:8px;">${t("Last 50 immutable admin actions from admin_audit.", "admin_audit से अंतिम 50 कार्य।")}</div>
+        <div style="max-height:240px;overflow-y:auto;display:flex;flex-direction:column;gap:8px;">
+          ${auditLogs.slice(0, 50).map(function(row) {
+          const ts = String(row.timestampIso || row.timestamp || "").slice(0, 19).replace("T", " ");
+          return `<div style="padding:8px 10px;border-radius:10px;border:1px solid var(--border);background:var(--bg);font-size:11.5px;">
+              <div style="display:flex;justify-content:space-between;gap:8px;">
+                <strong><code>${esc2(row.action || "")}</code></strong>
+                <span style="color:var(--muted);">${esc2(ts || "—")}</span>
+              </div>
+              <div style="color:var(--muted);margin-top:2px;">${esc2(row.actorEmail || row.actorUid || "")} · <code>${esc2(row.target || "")}</code></div>
+              <div style="margin-top:2px;">${esc2(row.before || "—")} → <strong>${esc2(row.after || "—")}</strong></div>
+            </div>`;
+        }).join("") || `<div style="padding:12px;text-align:center;color:var(--muted);font-size:12px;">${t("No audit entries yet.", "अभी कोई ऑडिट प्रविष्टि नहीं है।")}</div>`}
+        </div>
+      `;
       } else {
         const W = 500, H = 152, pL = 22, pR = 14, pT = 22, pB = 24, pW = W - pL - pR, pH = H - pT - pB, cW = pW / 7;
         const goalY = pT + pH * (1 - Math.min(1, 30 / maxFocusDay));
@@ -22653,6 +23221,49 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
         </div>
         <div style="margin-top:8px;padding:7px 10px;border-radius:10px;font-size:11px;font-weight:700;background:${obAutoFetchOn ? "rgba(16,185,129,0.10)" : "rgba(100,116,139,0.12)"};color:${obAutoFetchOn ? "#10b981" : "var(--muted)"};">
           ${obAutoFetchOn ? obT("🔔 Official Board/Exam Notices Auto-Fetch: ACTIVE (Class 9–12 / CBSE / BSEB / Competition)", "🔔 आधिकारिक बोर्ड/परीक्षा सूचना ऑटो-फ़ेच: सक्रिय (कक्षा 9–12 / CBSE / BSEB / प्रतियोगी)") : obT("🔕 Official Notice Auto-Fetch: OFF for regular Class 6–8 school tracks (switch to Competition to enable)", "🔕 आधिकारिक सूचना ऑटो-फ़ेच: सामान्य कक्षा 6–8 के लिए बंद (सक्रिय करने हेतु प्रतियोगी चुनें)")}
+        </div>
+      `;
+      } else if (portalAdminTab === "deletions") {
+        const delRows = Array.isArray(portalAdminData.deletionRequests) ? portalAdminData.deletionRequests : [];
+        tabBody = `
+        <div style="font-size:11.5px;color:var(--muted);margin-bottom:8px;">${t("Deletes subcollections, roster, showcase, public_notes, uninstall_requests, then users/{uid}.", "सब-कलेक्शन, रोस्टर, शोकेस, पब्लिक नोट्स, अनइंस्टॉल और users/{uid} क्रम से हटाता है।")}</div>
+        ${portalAdminDeletionStatus ? `<div style="margin-bottom:8px;padding:7px 9px;border-radius:8px;background:rgba(37,99,235,0.10);font-size:12px;font-weight:700;">${esc2(portalAdminDeletionStatus)}</div>` : ""}
+        <div style="max-height:240px;overflow-y:auto;display:flex;flex-direction:column;gap:8px;">
+          ${delRows.map(function(r2) {
+          const uid = String(r2.uid || r2._docId || "");
+          const st = String(r2.status || "requested");
+          const done = st === "completed" || st === "rejected";
+          const busyRow = portalAdminDeletionBusyUid === uid;
+          return `<div style="padding:8px 10px;border-radius:10px;border:1px solid var(--border);background:var(--bg);font-size:11.5px;">
+              <div style="display:flex;justify-content:space-between;gap:8px;align-items:center;">
+                <strong>${esc2(r2.name || r2.email || uid)}</strong>
+                <span style="font-size:10.5px;font-weight:800;">${esc2(st.toUpperCase())}</span>
+              </div>
+              <div style="color:var(--muted);margin-top:2px;"><code>${esc2(uid)}</code> · ${esc2(r2.email || "")}</div>
+              ${!done ? `<div style="display:flex;gap:6px;margin-top:6px;">
+                <button type="button" class="btn btn-primary btn-sm" data-portal-process-deletion="${esc2(uid)}" ${busyRow ? "disabled" : ""}>${busyRow ? "…" : t("Process Delete", "डिलीट पूरा करें")}</button>
+                <button type="button" class="btn btn-sm" data-portal-reject-deletion="${esc2(uid)}" ${busyRow ? "disabled" : ""}>${t("Reject", "अस्वीकार")}</button>
+              </div>` : ""}
+            </div>`;
+        }).join("") || `<div style="padding:12px;text-align:center;color:var(--muted);font-size:12px;">${t("No deletion requests yet.", "अभी कोई डेटा डिलीट अनुरोध नहीं है।")}</div>`}
+        </div>
+      `;
+      } else if (portalAdminTab === "audit") {
+        const auditLogs = Array.isArray(portalAdminData.auditLogs) ? portalAdminData.auditLogs : [];
+        tabBody = `
+        <div style="font-size:11.5px;color:var(--muted);margin-bottom:8px;">${t("Last 50 immutable admin actions from admin_audit.", "admin_audit से अंतिम 50 कार्य।")}</div>
+        <div style="max-height:240px;overflow-y:auto;display:flex;flex-direction:column;gap:8px;">
+          ${auditLogs.slice(0, 50).map(function(row) {
+          const ts = String(row.timestampIso || row.timestamp || "").slice(0, 19).replace("T", " ");
+          return `<div style="padding:8px 10px;border-radius:10px;border:1px solid var(--border);background:var(--bg);font-size:11.5px;">
+              <div style="display:flex;justify-content:space-between;gap:8px;">
+                <strong><code>${esc2(row.action || "")}</code></strong>
+                <span style="color:var(--muted);">${esc2(ts || "—")}</span>
+              </div>
+              <div style="color:var(--muted);margin-top:2px;">${esc2(row.actorEmail || row.actorUid || "")} · <code>${esc2(row.target || "")}</code></div>
+              <div style="margin-top:2px;">${esc2(row.before || "—")} → <strong>${esc2(row.after || "—")}</strong></div>
+            </div>`;
+        }).join("") || `<div style="padding:12px;text-align:center;color:var(--muted);font-size:12px;">${t("No audit entries yet.", "अभी कोई ऑडिट प्रविष्टि नहीं है।")}</div>`}
         </div>
       `;
       } else {
@@ -28926,7 +29537,10 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? "مختصر اور طو
     renderNoticesFilterChipsHtml,
     matchExactNcertSubTopic,
     getChapterTopicListShared,
-    inferTopicForTextShared
+    inferTopicForTextShared,
+    buildContentPrefetchPlan,
+    resolveFeatureAccess,
+    sanitizeFeatureGrantsMap
   };
   bootPortalRuntime(sharedDeps);
 })();

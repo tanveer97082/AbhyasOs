@@ -481,4 +481,36 @@ test.describe('AbhyasOS Browser Glitch & UI Verification', () => {
     const downloads = await page.evaluate(() => window.__downloadedAnchors);
     expect(downloads[0].href).toBe(fakeApkUrl);
   });
+
+  test('background content prefetch warms edge cache per-uid and serves second load from cache', async ({ page }) => {
+    let ch01NetworkCalls = 0;
+    page.on('request', (req) => {
+      if (req.url().includes('/biology/ch01.json')) ch01NetworkCalls += 1;
+    });
+    await routeEdgeContent(page);
+    await seedCachedStudentProfile(page);
+    await page.goto('/', { waitUntil: 'domcontentloaded' });
+
+    await page.waitForFunction(
+      () => {
+        const raw = localStorage.getItem('abhyasos.contentPrefetch.v1.ci_student_1');
+        if (!raw) return false;
+        try {
+          const p = JSON.parse(raw);
+          return p && p.v === 1 && p.completed === true;
+        } catch {
+          return false;
+        }
+      },
+      null,
+      { timeout: 30000 },
+    );
+
+    const callsAfterWarm = ch01NetworkCalls;
+    expect(callsAfterWarm).toBeGreaterThanOrEqual(1);
+
+    await page.reload({ waitUntil: 'domcontentloaded' });
+    await page.waitForTimeout(2500);
+    expect(ch01NetworkCalls).toBe(callsAfterWarm);
+  });
 });

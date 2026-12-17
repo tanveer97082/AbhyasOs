@@ -458,6 +458,94 @@ console.log('community sync (leaderboard + live-test lifecycle):');
   }), true);
 }
 
+// ---------- admin_audit + role-change mirror ----------
+console.log('admin_audit + role-change mirror:');
+{
+  const dbA = studentA.firestore(), dbAdm = admin1.firestore();
+  await check('admin creates admin_audit with own actorUid', setDoc(doc(dbAdm, 'admin_audit', 'audit_1'), {
+    actorUid: 'admin1', actorEmail: 'admin1@test.com', action: 'role_change',
+    target: 'users/studentA', before: 'student', after: 'topper', timestamp: serverTimestamp(),
+  }), true);
+  await check('admin cannot spoof another actorUid in admin_audit', setDoc(doc(dbAdm, 'admin_audit', 'audit_spoof'), {
+    actorUid: 'other_admin', action: 'role_change', target: 'users/studentA', timestamp: serverTimestamp(),
+  }), false);
+  await check('student cannot create admin_audit', setDoc(doc(dbA, 'admin_audit', 'audit_stu'), {
+    actorUid: 'studentA', action: 'role_change', target: 'users/studentA', timestamp: serverTimestamp(),
+  }), false);
+  await check('student cannot read admin_audit', getDoc(doc(dbA, 'admin_audit', 'audit_1')), false);
+  await check('admin reads admin_audit', getDoc(doc(dbAdm, 'admin_audit', 'audit_1')), true);
+  await check('admin cannot update admin_audit', updateDoc(doc(dbAdm, 'admin_audit', 'audit_1'), { action: 'tamper' }), false);
+  await check('admin cannot delete admin_audit', deleteDoc(doc(dbAdm, 'admin_audit', 'audit_1')), false);
+
+  await check('admin mirrors role change to users, district_roster, topper_showcase', Promise.all([
+    updateDoc(doc(dbAdm, 'users', 'studentA'), { role: 'topper', updatedAt: serverTimestamp() }),
+    updateDoc(doc(dbAdm, 'district_roster', 'studentA'), { role: 'topper', updatedAt: serverTimestamp() }),
+    setDoc(doc(dbAdm, 'topper_showcase', 'studentA'), {
+      uid: 'studentA', name: 'Student A', district: 'Patna', state: 'Bihar',
+      avgScore: 88, streakDays: 5, badgeUnlocked: true, role: 'topper', notesCount: 0, updatedAt: serverTimestamp(),
+    }),
+  ]), true);
+}
+
+// ---------- per-user feature_grants ----------
+console.log('per-user feature_grants:');
+{
+  const dbA = studentA.firestore(), dbB = studentB.firestore(), dbAdm = admin1.firestore();
+  await check('admin grants feature_grants doc for studentA', setDoc(doc(dbAdm, 'users', 'studentA', 'feature_grants', 'ai_tutor'), {
+    enabled: true, grantedBy: 'admin1', grantedAt: serverTimestamp(), note: 'VIP unlock', updatedAt: serverTimestamp(),
+  }), true);
+  await check('studentA reads own feature_grant', getDoc(doc(dbA, 'users', 'studentA', 'feature_grants', 'ai_tutor')), true);
+  await check('studentB cannot read studentA feature_grant', getDoc(doc(dbB, 'users', 'studentA', 'feature_grants', 'ai_tutor')), false);
+  await check('studentA cannot self-grant feature', setDoc(doc(dbA, 'users', 'studentA', 'feature_grants', 'print_export'), {
+    enabled: true, grantedBy: 'studentA', grantedAt: serverTimestamp(), updatedAt: serverTimestamp(),
+  }), false);
+  await check('admin cannot write unknown featureId', setDoc(doc(dbAdm, 'users', 'studentA', 'feature_grants', 'unknown_feat'), {
+    enabled: true, grantedBy: 'admin1', grantedAt: serverTimestamp(), updatedAt: serverTimestamp(),
+  }), false);
+  await check('admin cannot write spoofed grantedBy', setDoc(doc(dbAdm, 'users', 'studentA', 'feature_grants', 'print_export'), {
+    enabled: true, grantedBy: 'other_admin', grantedAt: serverTimestamp(), updatedAt: serverTimestamp(),
+  }), false);
+  await check('admin deletes feature_grant', deleteDoc(doc(dbAdm, 'users', 'studentA', 'feature_grants', 'ai_tutor')), true);
+}
+
+// ---------- guardian consent + in-app data_deletion_requests ----------
+console.log('guardian consent & data_deletion_requests:');
+{
+  const dbA = studentA.firestore(), dbB = studentB.firestore(), dbAdm = admin1.firestore();
+  await check('studentA records guardianConsentAt + self_attestation_v1', updateDoc(doc(dbA, 'users', 'studentA'), {
+    guardianConsentAt: serverTimestamp(),
+    consentMethod: 'self_attestation_v1',
+    updatedAt: serverTimestamp(),
+  }), true);
+  await check('studentA cannot set bogus consentMethod', updateDoc(doc(dbA, 'users', 'studentA'), {
+    consentMethod: 'bogus_method',
+    updatedAt: serverTimestamp(),
+  }), false);
+
+  await check('studentA cannot create deletion request for studentB', setDoc(doc(dbA, 'data_deletion_requests', 'studentB'), {
+    uid: 'studentB', status: 'requested', requestedAt: serverTimestamp(),
+  }), false);
+  await check('studentA cannot create deletion request with completed status', setDoc(doc(dbA, 'data_deletion_requests', 'studentA'), {
+    uid: 'studentA', status: 'completed', requestedAt: serverTimestamp(),
+  }), false);
+  await check('studentA creates own deletion request', setDoc(doc(dbA, 'data_deletion_requests', 'studentA'), {
+    uid: 'studentA', email: 'a@example.com', name: 'Student A', status: 'requested', requestedAt: serverTimestamp(), updatedAt: serverTimestamp(),
+  }), true);
+  await check('studentA reads own deletion request', getDoc(doc(dbA, 'data_deletion_requests', 'studentA')), true);
+  await check('studentB cannot read studentA deletion request', getDoc(doc(dbB, 'data_deletion_requests', 'studentA')), false);
+  await check('studentA cannot update own deletion request status', updateDoc(doc(dbA, 'data_deletion_requests', 'studentA'), {
+    status: 'completed', processedBy: 'studentA', processedAt: serverTimestamp(),
+  }), false);
+  await check('admin moves deletion request to processing', updateDoc(doc(dbAdm, 'data_deletion_requests', 'studentA'), {
+    status: 'processing', processedBy: 'admin1', processedAt: serverTimestamp(), updatedAt: serverTimestamp(),
+  }), true);
+  await check('admin deletes users/studentA during deletion processing', deleteDoc(doc(dbAdm, 'users', 'studentA')), true);
+  await check('admin completes deletion request', updateDoc(doc(dbAdm, 'data_deletion_requests', 'studentA'), {
+    status: 'completed', processedBy: 'admin1', processedAt: serverTimestamp(), updatedAt: serverTimestamp(),
+  }), true);
+  await check('admin cannot delete data_deletion_requests doc', deleteDoc(doc(dbAdm, 'data_deletion_requests', 'studentA')), false);
+}
+
 await testEnv.cleanup();
 console.log(`\nFirestore rules emulator tests: ${passed} passed, ${failed} failed`);
 if (failures.length) {

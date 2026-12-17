@@ -140,6 +140,15 @@ object AdminPanelManager {
             if (updateRouter != null && updateRouter.length() > 0) {
                 AppPreferences.setUpdateRouterJson(context, updateRouter.toString())
             }
+            val auditLogs = runCatching {
+                fetchCollection("${baseUrl()}/admin_audit", token, 50)
+                    .sortedByDescending { it.optString("timestampIso", "") }
+                    .take(50)
+            }.getOrDefault(emptyList())
+            val deletionRequests = runCatching {
+                fetchCollection("${baseUrl()}/data_deletion_requests", token, 50)
+                    .sortedByDescending { it.optString("requestedAt", "") }
+            }.getOrDefault(emptyList())
             val liveTests = mutableListOf<JSONObject>()
             if (activeLiveEvent != null && activeLiveEvent.length() > 0) {
                 activeLiveEvent.put("_docId", "active_live_event")
@@ -160,6 +169,8 @@ object AdminPanelManager {
                 put("viewAsPolicy", viewAsPolicy ?: JSONObject.NULL)
                 put("featureControls", featureControls ?: JSONObject.NULL)
                 put("updateRouter", updateRouter ?: JSONObject.NULL)
+                put("auditLogs", JSONArray(auditLogs))
+                put("deletionRequests", JSONArray(deletionRequests))
                 put("fetchedAt", System.currentTimeMillis())
             }.toString()
             Result.success(out)
@@ -257,11 +268,163 @@ object AdminPanelManager {
                 throw IllegalStateException("Aap apna khud ka admin role nahi hata sakte.")
             }
 
-            val fields = JSONObject().put("role", cleanRole)
-            commitDoc("users/$cleanUid", token, fields, listOf("role", "updatedAt"))
+            val existingUser = runCatching { fetchDoc("${baseUrl()}/users/$cleanUid", token) }.getOrNull()
+            val beforeRole = existingUser?.optString("role", "student").orEmpty().ifBlank { "student" }
+            val existingStats = existingUser?.optJSONObject("topperStats") ?: JSONObject()
+            val avgScore = existingStats.optDouble("avgScore", 0.0)
+            val streakDays = existingStats.optInt("streakDays", 1).coerceAtLeast(1)
+            val badgeUnlocked = cleanRole == "topper" || existingStats.optBoolean("badgeUnlocked", false)
+
+            val topperStatsObj = JSONObject()
+                .put("avgScore", avgScore)
+                .put("streakDays", streakDays)
+                .put("badgeUnlocked", badgeUnlocked)
+            val fields = JSONObject()
+                .put("role", cleanRole)
+                .put("topperStats", topperStatsObj)
+            commitDoc("users/$cleanUid", token, fields, listOf("role", "topperStats", "updatedAt"))
+
+            // Mirror role change to zero-PII district_roster & topper_showcase (matches web adminInspectorService)
+            runCatching {
+                commitDoc(
+                    "district_roster/$cleanUid",
+                    token,
+                    JSONObject().put("role", cleanRole),
+                    listOf("role", "updatedAt"),
+                )
+            }
+            if (cleanRole == "topper") {
+                runCatching {
+                    val showcaseFields = JSONObject()
+                        .put("uid", cleanUid)
+                        .put("name", existingUser?.optString("name", "Topper").orEmpty().ifBlank { "Topper" })
+                        .put("district", existingUser?.optString("district", "Patna").orEmpty().ifBlank { "Patna" })
+                        .put("state", existingUser?.optString("state", "Bihar").orEmpty().ifBlank { "Bihar" })
+                        .put("avgScore", avgScore)
+                        .put("streakDays", streakDays)
+                        .put("badgeUnlocked", true)
+                        .put("role", "topper")
+                    commitDoc(
+                        "topper_showcase/$cleanUid",
+                        token,
+                        showcaseFields,
+                        listOf("uid", "name", "district", "state", "avgScore", "streakDays", "badgeUnlocked", "role", "updatedAt"),
+                    )
+                }
+            } else if (beforeRole == "topper") {
+                runCatching {
+                    commitDoc(
+                        "topper_showcase/$cleanUid",
+                        token,
+                        JSONObject().put("badgeUnlocked", false).put("role", cleanRole),
+                        listOf("badgeUnlocked", "role", "updatedAt"),
+                    )
+                }
+            }
+
+            writeAdminAuditEntry(
+                context = context,
+                token = token,
+                adminUid = adminUid,
+                action = "role_change",
+                target = "users/$cleanUid",
+                before = beforeRole,
+                after = cleanRole,
+            )
             Result.success(Unit)
         } catch (ex: Exception) {
             Log.e(TAG, "updateUserRole failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    suspend fun setFeatureGrant(
+        context: Context,
+        targetUid: String,
+        featureId: String,
+        mode: String,
+    ): Result<String> = withContext(Dispatchers.IO) {
+        try {
+            val (adminUid, token) = requireAdminToken(context)
+            val cleanUid = targetUid.trim()
+            val cleanFeat = featureId.trim()
+            val cleanMode = mode.trim().lowercase()
+            if (cleanUid.isBlank() || cleanFeat.isBlank()) {
+                throw IllegalArgumentException("Invalid UID or featureId")
+            }
+            val currentMap = runCatching {
+                JSONObject(AppPreferences.getFeatureGrantsJson(context, cleanUid))
+            }.getOrDefault(JSONObject())
+            val docPath = "users/$cleanUid/feature_grants/$cleanFeat"
+            if (cleanMode == "default") {
+                val conn = (URL("${baseUrl()}/$docPath").openConnection() as HttpURLConnection).apply {
+                    requestMethod = "DELETE"
+                    setRequestProperty("Authorization", "Bearer $token")
+                    connectTimeout = 8000
+                    readTimeout = 8000
+                }
+                try {
+                    val code = conn.responseCode
+                    if (code !in 200..299 && code != 404) {
+                        throw IllegalStateException("Firestore delete failed ($code)")
+                    }
+                } finally {
+                    conn.disconnect()
+                }
+                currentMap.remove(cleanFeat)
+            } else {
+                val enabled = cleanMode == "on"
+                val nowIso = java.text.SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss.SSS'Z'", java.util.Locale.US).apply {
+                    timeZone = java.util.TimeZone.getTimeZone("UTC")
+                }.format(java.util.Date())
+                val fields = JSONObject()
+                    .put("enabled", enabled)
+                    .put("grantedBy", adminUid)
+                val bodyFields = encodeFields(fields)
+                    .put("grantedAt", JSONObject().put("timestampValue", nowIso))
+                    .put("updatedAt", JSONObject().put("timestampValue", nowIso))
+                val conn = (URL("${baseUrl()}/$docPath").openConnection() as HttpURLConnection).apply {
+                    requestMethod = "PATCH"
+                    setRequestProperty("Authorization", "Bearer $token")
+                    setRequestProperty("Content-Type", "application/json; charset=UTF-8")
+                    connectTimeout = 8000
+                    readTimeout = 8000
+                    doOutput = true
+                }
+                try {
+                    OutputStreamWriter(conn.outputStream, Charsets.UTF_8).use {
+                        it.write(JSONObject().put("fields", bodyFields).toString())
+                    }
+                    val code = conn.responseCode
+                    if (code !in 200..299) {
+                        throw IllegalStateException("Firestore grant write failed ($code)")
+                    }
+                } finally {
+                    conn.disconnect()
+                }
+                currentMap.put(
+                    cleanFeat,
+                    JSONObject()
+                        .put("featureId", cleanFeat)
+                        .put("enabled", enabled)
+                        .put("grantedBy", adminUid)
+                        .put("grantedAtIso", nowIso),
+                )
+            }
+            val updatedJson = currentMap.toString()
+            AppPreferences.setFeatureGrantsJson(context, cleanUid, updatedJson)
+            writeAdminAuditEntry(
+                context = context,
+                token = token,
+                adminUid = adminUid,
+                action = if (cleanMode == "on") "feature_grant" else "feature_revoke",
+                target = docPath,
+                before = "previous",
+                after = cleanMode,
+            )
+            Result.success(updatedJson)
+        } catch (ex: Exception) {
+            Log.e(TAG, "setFeatureGrant failed", ex)
             Result.failure(ex)
         }
     }
@@ -721,6 +884,46 @@ object AdminPanelManager {
         }
     }
 
+    private fun writeAdminAuditEntry(
+        context: Context,
+        token: String,
+        adminUid: String,
+        action: String,
+        target: String,
+        before: String,
+        after: String,
+    ) {
+        runCatching {
+            val email = AppPreferences.getGoogleEmail(context).trim().take(120)
+            val nowIso = java.text.SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss.SSS'Z'", java.util.Locale.US).apply {
+                timeZone = java.util.TimeZone.getTimeZone("UTC")
+            }.format(java.util.Date())
+            val data = JSONObject()
+                .put("actorUid", adminUid)
+                .put("actorEmail", email)
+                .put("action", action.take(80))
+                .put("target", target.take(160))
+                .put("before", before.take(160))
+                .put("after", after.take(160))
+                .put("timestampIso", nowIso)
+            val body = JSONObject().put("fields", encodeFields(data).put("timestamp", JSONObject().put("timestampValue", nowIso))).toString()
+            val conn = (URL("${baseUrl()}/admin_audit").openConnection() as HttpURLConnection).apply {
+                requestMethod = "POST"
+                setRequestProperty("Authorization", "Bearer $token")
+                setRequestProperty("Content-Type", "application/json; charset=UTF-8")
+                connectTimeout = 8000
+                readTimeout = 8000
+                doOutput = true
+            }
+            try {
+                OutputStreamWriter(conn.outputStream, Charsets.UTF_8).use { it.write(body) }
+                conn.responseCode
+            } finally {
+                conn.disconnect()
+            }
+        }
+    }
+
     private fun patchDoc(urlStr: String, idToken: String, data: JSONObject) {
         val fields = encodeFields(data)
         val maskParams = mutableListOf<String>()
@@ -759,6 +962,232 @@ object AdminPanelManager {
             }
         } finally {
             conn.disconnect()
+        }
+    }
+
+    fun formatFirestoreErrorForUi(ex: Throwable, fallback: String): String {
+        val raw = (ex.message ?: "").trim()
+        Log.w(TAG, "Admin Firestore error: $raw", ex)
+        val lower = raw.lowercase(Locale.US)
+        return when {
+            lower.contains("permission_denied") || lower.contains("permission-denied") || lower.contains(" 403") ->
+                "Permission denied — verify admin sign-in and Firestore rules."
+            lower.contains("not_found") || lower.contains("not-found") || lower.contains(" 404") ->
+                "Requested cloud record was not found."
+            lower.contains("failed_precondition") || lower.contains("failed-precondition") ->
+                "Operation precondition/index check failed — check logs for details."
+            lower.contains("unavailable") || lower.contains(" 503") || lower.contains("unable to resolve host") || lower.contains("timeout") ->
+                "Network unavailable — check your connection and retry."
+            lower.contains("deadline_exceeded") || lower.contains("deadline-exceeded") || lower.contains(" 504") ->
+                "Request timed out — please try again."
+            lower.contains("already_exists") || lower.contains("already-exists") || lower.contains(" 409") ->
+                "This record already exists."
+            else -> fallback
+        }
+    }
+
+    private fun deleteDocByPath(docPath: String, token: String) {
+        val url = URL("${baseUrl()}/${docPath.trimStart('/')}")
+        val conn = (url.openConnection() as HttpURLConnection).apply {
+            requestMethod = "DELETE"
+            connectTimeout = 8_000
+            readTimeout = 8_000
+            setRequestProperty("Authorization", "Bearer $token")
+        }
+        try {
+            val code = conn.responseCode
+            if (code !in 200..299 && code != 404) {
+                val err = conn.errorStream?.let { BufferedReader(InputStreamReader(it)).use { r -> r.readText() } }.orEmpty()
+                throw IllegalStateException("Firestore delete failed ($code): $err")
+            }
+        } finally {
+            conn.disconnect()
+        }
+    }
+
+    private fun queryPublicNotesByAuthor(uid: String, token: String): List<String> {
+        val url = URL("${baseUrl()}:runQuery")
+        val structured = JSONObject().put(
+            "structuredQuery",
+            JSONObject()
+                .put("from", JSONArray().put(JSONObject().put("collectionId", "public_notes")))
+                .put(
+                    "where",
+                    JSONObject().put(
+                        "fieldFilter",
+                        JSONObject()
+                            .put("field", JSONObject().put("fieldPath", "authorUid"))
+                            .put("op", "EQUAL")
+                            .put("value", JSONObject().put("stringValue", uid))
+                    )
+                )
+        )
+        val conn = (url.openConnection() as HttpURLConnection).apply {
+            requestMethod = "POST"
+            doOutput = true
+            connectTimeout = 8_000
+            readTimeout = 8_000
+            setRequestProperty("Authorization", "Bearer $token")
+            setRequestProperty("Content-Type", "application/json; charset=UTF-8")
+        }
+        try {
+            OutputStreamWriter(conn.outputStream, Charsets.UTF_8).use { it.write(structured.toString()) }
+            val code = conn.responseCode
+            if (code !in 200..299) return emptyList()
+            val text = BufferedReader(InputStreamReader(conn.inputStream)).use { it.readText() }
+            val arr = JSONArray(text)
+            val ids = mutableListOf<String>()
+            for (i in 0 until arr.length()) {
+                val name = arr.optJSONObject(i)?.optJSONObject("document")?.optString("name", "") ?: ""
+                if (name.contains("/public_notes/")) {
+                    ids.add(name.substringAfterLast("/public_notes/"))
+                }
+            }
+            return ids
+        } finally {
+            conn.disconnect()
+        }
+    }
+
+    suspend fun requestOwnDataDeletion(context: Context, reason: String): Result<String> = withContext(Dispatchers.IO) {
+        try {
+            val user = GoogleSignInManager.currentUser(context)
+                ?: throw SecurityException("Sign-in required before requesting deletion.")
+            val token = GoogleSignInManager.getFreshIdToken(context)
+                ?: throw SecurityException("Auth token unavailable — please re-sign in.")
+            val nowIso = java.time.Instant.now().toString()
+            val fields = JSONObject()
+                .put("uid", JSONObject().put("stringValue", user.uid))
+                .put("email", JSONObject().put("stringValue", user.email.take(140)))
+                .put("name", JSONObject().put("stringValue", user.displayName.take(64)))
+                .put("reason", JSONObject().put("stringValue", reason.ifBlank { "User requested in-app account & cloud data deletion" }.take(300)))
+                .put("status", JSONObject().put("stringValue", "requested"))
+                .put("requestedAt", JSONObject().put("timestampValue", nowIso))
+                .put("updatedAt", JSONObject().put("timestampValue", nowIso))
+            val docPath = "projects/${BuildConfig.FIREBASE_PROJECT_ID}/databases/(default)/documents/data_deletion_requests/${user.uid}"
+            val commitBody = JSONObject().put(
+                "writes",
+                JSONArray().put(
+                    JSONObject()
+                        .put("update", JSONObject().put("name", docPath).put("fields", fields))
+                )
+            )
+            val url = URL("${baseUrl()}:commit")
+            val conn = (url.openConnection() as HttpURLConnection).apply {
+                requestMethod = "POST"
+                doOutput = true
+                connectTimeout = 8_000
+                readTimeout = 8_000
+                setRequestProperty("Authorization", "Bearer $token")
+                setRequestProperty("Content-Type", "application/json; charset=UTF-8")
+            }
+            try {
+                OutputStreamWriter(conn.outputStream, Charsets.UTF_8).use { it.write(commitBody.toString()) }
+                val code = conn.responseCode
+                if (code !in 200..299) {
+                    val err = conn.errorStream?.let { BufferedReader(InputStreamReader(it)).use { r -> r.readText() } }.orEmpty()
+                    throw IllegalStateException("Deletion request failed ($code): $err")
+                }
+            } finally {
+                conn.disconnect()
+            }
+            Result.success(JSONObject().put("ok", true).put("status", "requested").toString())
+        } catch (ex: Exception) {
+            Result.failure(ex)
+        }
+    }
+
+    suspend fun processDeletionRequest(context: Context, targetUid: String): Result<Int> = withContext(Dispatchers.IO) {
+        try {
+            val (adminUid, token) = requireAdminToken(context)
+            val uid = targetUid.trim()
+            if (uid.isEmpty()) throw IllegalArgumentException("Target UID is required.")
+            val nowProcessing = java.time.Instant.now().toString()
+            patchDoc(
+                "${baseUrl()}/data_deletion_requests/$uid",
+                token,
+                JSONObject()
+                    .put("status", "processing")
+                    .put("processedBy", adminUid)
+                    .put("processedAt", nowProcessing)
+                    .put("updatedAt", nowProcessing)
+            )
+            var deleted = 0
+            val subcols = listOf(
+                "vault_state", "test_history", "chapter_progress",
+                "bookmarks", "focus_logs", "feature_grants", "security_control"
+            )
+            for (sub in subcols) {
+                val docs = fetchCollection("${baseUrl()}/users/$uid/$sub", token, 200)
+                for (d in docs) {
+                    val docId = d.optString("_docId", "")
+                    if (docId.isNotEmpty()) {
+                        deleteDocByPath("users/$uid/$sub/$docId", token)
+                        deleted += 1
+                    }
+                }
+            }
+            deleteDocByPath("district_roster/$uid", token); deleted += 1
+            deleteDocByPath("topper_showcase/$uid", token); deleted += 1
+            for (noteId in queryPublicNotesByAuthor(uid, token)) {
+                deleteDocByPath("public_notes/$noteId", token)
+                deleted += 1
+            }
+            deleteDocByPath("uninstall_requests/$uid", token); deleted += 1
+            deleteDocByPath("users/$uid", token); deleted += 1
+
+            val auditId = "del_${System.currentTimeMillis()}_${uid.take(8)}"
+            val nowDone = java.time.Instant.now().toString()
+            runCatching {
+                patchDoc(
+                    "${baseUrl()}/admin_audit/$auditId",
+                    token,
+                    JSONObject()
+                        .put("actorUid", adminUid)
+                        .put("action", "data_deletion_process")
+                        .put("target", "users/$uid")
+                        .put("before", "requested/processing")
+                        .put("after", "completed ($deleted docs)")
+                        .put("timestampIso", nowDone)
+                )
+            }
+            patchDoc(
+                "${baseUrl()}/data_deletion_requests/$uid",
+                token,
+                JSONObject()
+                    .put("status", "completed")
+                    .put("processedBy", adminUid)
+                    .put("processedAt", nowDone)
+                    .put("updatedAt", nowDone)
+                    .put("note", "Deleted $deleted cloud records.")
+            )
+            Result.success(deleted)
+        } catch (ex: Exception) {
+            Log.e(TAG, "processDeletionRequest failed", ex)
+            Result.failure(ex)
+        }
+    }
+
+    suspend fun rejectDeletionRequest(context: Context, targetUid: String): Result<Unit> = withContext(Dispatchers.IO) {
+        try {
+            val (adminUid, token) = requireAdminToken(context)
+            val uid = targetUid.trim()
+            if (uid.isEmpty()) throw IllegalArgumentException("Target UID is required.")
+            val nowIso = java.time.Instant.now().toString()
+            patchDoc(
+                "${baseUrl()}/data_deletion_requests/$uid",
+                token,
+                JSONObject()
+                    .put("status", "rejected")
+                    .put("processedBy", adminUid)
+                    .put("processedAt", nowIso)
+                    .put("updatedAt", nowIso)
+                    .put("note", "Rejected by admin")
+            )
+            Result.success(Unit)
+        } catch (ex: Exception) {
+            Log.e(TAG, "rejectDeletionRequest failed", ex)
+            Result.failure(ex)
         }
     }
 

@@ -7,6 +7,7 @@ import {
   limit,
   startAfter,
   getDocs,
+  addDoc,
   updateDoc,
   deleteDoc,
   serverTimestamp,
@@ -30,6 +31,7 @@ import {
   type MasterUserProfile,
   type UserRole,
   type CompactTestScoreEntry,
+  type DataDeletionRequestDoc,
 } from './masterFirebase';
 import type { VaultFocusLogEntry, VaultTestHistoryEntry } from './studentVaultService';
 import type {
@@ -135,6 +137,8 @@ export async function fetchAdminUsersPage(params: {
 
   const constraints: QueryConstraint[] = [];
 
+  // Note: server-side role/district filtering requires Firestore composite indexes:
+  //   users(role ASC, __name__ ASC), users(district ASC, __name__ ASC), users(role ASC, district ASC, __name__ ASC)
   if (emailTerm) {
     // Prefix range query on email (indexed, zero full-collection scan)
     constraints.push(where('email', '>=', emailTerm));
@@ -152,17 +156,10 @@ export async function fetchAdminUsersPage(params: {
     }
   }
 
-  if (params.cursor) {
-    constraints.push(startAfter(params.cursor));
-  }
-  // Fetch +1 doc to know reliably whether a next page exists
-  constraints.push(limit(ADMIN_USERS_PAGE_SIZE + 1));
-
   try {
     let cursor = params.cursor ?? null;
-    let hasMore = false;
-    let lastCursor: QueryDocumentSnapshot<DocumentData> | null = cursor;
-    const collected: MasterUserProfile[] = [];
+    let rawHasMore = false;
+    const collected: Array<{ profile: MasterUserProfile; snap: QueryDocumentSnapshot<DocumentData> }> = [];
     const maxScans = emailTerm && (role || (district && district !== 'all')) ? 5 : 1;
 
     for (let scan = 0; scan < maxScans; scan++) {
@@ -171,26 +168,29 @@ export async function fetchAdminUsersPage(params: {
       scanConstraints.push(limit(ADMIN_USERS_PAGE_SIZE + 1));
 
       const snap = await getDocs(query(collection(masterDb, colPath), ...scanConstraints));
-      hasMore = snap.docs.length > ADMIN_USERS_PAGE_SIZE;
-      const pageDocs = hasMore ? snap.docs.slice(0, ADMIN_USERS_PAGE_SIZE) : snap.docs;
-      lastCursor = pageDocs.length ? pageDocs[pageDocs.length - 1] : cursor;
-      cursor = lastCursor;
+      rawHasMore = snap.docs.length > ADMIN_USERS_PAGE_SIZE;
+      const pageDocs = rawHasMore ? snap.docs.slice(0, ADMIN_USERS_PAGE_SIZE) : snap.docs;
+      cursor = pageDocs.length ? pageDocs[pageDocs.length - 1] : cursor;
 
-      let batch = pageDocs.map(mapDocToMasterProfile);
-      if (emailTerm) {
-        if (role) batch = batch.filter((u) => u.role === role);
-        if (district && district !== 'all') {
-          batch = batch.filter((u) => u.district.toLowerCase() === district.toLowerCase());
+      for (const d of pageDocs) {
+        const profile = mapDocToMasterProfile(d);
+        if (emailTerm) {
+          if (role && profile.role !== role) continue;
+          if (district && district !== 'all' && profile.district.toLowerCase() !== district.toLowerCase()) continue;
         }
+        collected.push({ profile, snap: d });
       }
-      collected.push(...batch);
-      if (!hasMore || collected.length >= ADMIN_USERS_PAGE_SIZE) break;
+      if (!rawHasMore || collected.length >= ADMIN_USERS_PAGE_SIZE) break;
     }
 
+    const hasOverflow = collected.length > ADMIN_USERS_PAGE_SIZE;
+    const pageItems = collected.slice(0, ADMIN_USERS_PAGE_SIZE);
+    const lastCursor = pageItems.length ? pageItems[pageItems.length - 1].snap : (cursor ?? null);
+
     return {
-      users: collected.slice(0, ADMIN_USERS_PAGE_SIZE),
+      users: pageItems.map((item) => item.profile),
       lastCursor,
-      hasMore,
+      hasMore: hasOverflow || rawHasMore,
     };
   } catch (err) {
     handleFirestoreError(err, OperationType.LIST, colPath);
@@ -253,6 +253,13 @@ export async function updateUserRoleAsAdmin(params: {
       // non-fatal
     }
   }
+  await writeAdminAuditLog({
+    callerProfile: params.callerProfile,
+    action: 'role_change',
+    target: `users/${params.targetUser.uid}`,
+    before: params.targetUser.role,
+    after: params.nextRole,
+  });
 }
 
 /**
@@ -460,6 +467,13 @@ export async function markCrashReportResolvedAsAdmin(params: {
       status: params.resolved ? 'resolved' : 'open',
       updatedAt: serverTimestamp(),
     });
+    await writeAdminAuditLog({
+      callerProfile: params.callerProfile,
+      action: 'crash_status',
+      target: docPath,
+      before: params.resolved ? 'open' : 'resolved',
+      after: params.resolved ? 'resolved' : 'open',
+    });
   } catch (err) {
     handleFirestoreError(err, OperationType.UPDATE, docPath);
   }
@@ -474,8 +488,245 @@ export async function deleteCrashReportAsAdmin(params: {
   const docPath = `crash_reports/${params.reportId}`;
   try {
     await deleteDoc(doc(masterDb, 'crash_reports', params.reportId));
+    await writeAdminAuditLog({
+      callerProfile: params.callerProfile,
+      action: 'crash_delete',
+      target: docPath,
+      before: 'exists',
+      after: 'deleted',
+    });
   } catch (err) {
     handleFirestoreError(err, OperationType.DELETE, docPath);
+  }
+}
+
+export interface AdminAuditLogEntry {
+  id: string;
+  actorUid: string;
+  actorEmail: string;
+  action: string;
+  target: string;
+  before: string;
+  after: string;
+  timestamp: string;
+}
+
+export async function writeAdminAuditLog(params: {
+  callerProfile: MasterUserProfile | null;
+  action: string;
+  target: string;
+  before?: string;
+  after?: string;
+}): Promise<void> {
+  try {
+    await assertVerifiedAdmin(params.callerProfile);
+    if (!masterDb || !masterAuth?.currentUser) return;
+    await addDoc(collection(masterDb, 'admin_audit'), {
+      actorUid: masterAuth.currentUser.uid,
+      actorEmail: String(masterAuth.currentUser.email || params.callerProfile?.email || '').slice(0, 120),
+      action: String(params.action || '').slice(0, 80),
+      target: String(params.target || '').slice(0, 160),
+      before: String(params.before || '').slice(0, 160),
+      after: String(params.after || '').slice(0, 160),
+      timestamp: serverTimestamp(),
+      timestampIso: new Date().toISOString(),
+    });
+  } catch {
+    // Audit logging must remain non-blocking if offline or rules reject
+  }
+}
+
+export async function fetchAdminAuditLogs(params: {
+  callerProfile: MasterUserProfile | null;
+  maxEntries?: number;
+}): Promise<AdminAuditLogEntry[]> {
+  await assertVerifiedAdmin(params.callerProfile);
+  if (!masterDb || !masterAuth?.currentUser) return [];
+  const cap = Math.max(1, Math.min(50, Number(params.maxEntries || 50)));
+  try {
+    const snap = await getDocs(
+      query(collection(masterDb, 'admin_audit'), orderBy('timestamp', 'desc'), limit(cap)),
+    );
+    return snap.docs.map((d) => {
+      const x = d.data() as Record<string, unknown>;
+      const ts = x.timestamp as { toDate?: () => Date } | string | undefined;
+      const iso =
+        typeof x.timestampIso === 'string' && x.timestampIso
+          ? x.timestampIso
+          : ts && typeof ts === 'object' && typeof ts.toDate === 'function'
+            ? ts.toDate().toISOString()
+            : typeof ts === 'string'
+              ? ts
+              : '';
+      return {
+        id: d.id,
+        actorUid: String(x.actorUid || ''),
+        actorEmail: String(x.actorEmail || ''),
+        action: String(x.action || ''),
+        target: String(x.target || ''),
+        before: String(x.before || ''),
+        after: String(x.after || ''),
+        timestamp: iso,
+      };
+    });
+  } catch (err) {
+    handleFirestoreError(err, OperationType.LIST, 'admin_audit');
+  }
+}
+
+export async function fetchDataDeletionRequests(params: {
+  callerProfile: MasterUserProfile | null;
+  maxEntries?: number;
+}): Promise<DataDeletionRequestDoc[]> {
+  await assertVerifiedAdmin(params.callerProfile);
+  if (!masterDb || !masterAuth?.currentUser) return [];
+  const cap = Math.max(1, Math.min(100, Number(params.maxEntries || 50)));
+  try {
+    const snap = await getDocs(
+      query(collection(masterDb, 'data_deletion_requests'), orderBy('requestedAt', 'desc'), limit(cap)),
+    );
+    return snap.docs.map((d) => {
+      const x = d.data() as Record<string, unknown>;
+      return {
+        uid: String(x.uid || d.id),
+        email: typeof x.email === 'string' ? x.email : '',
+        name: typeof x.name === 'string' ? x.name : '',
+        reason: typeof x.reason === 'string' ? x.reason : '',
+        status: (x.status as DataDeletionRequestDoc['status']) || 'requested',
+        requestedAt: x.requestedAt,
+        processedAt: x.processedAt,
+        processedBy: typeof x.processedBy === 'string' ? x.processedBy : '',
+        note: typeof x.note === 'string' ? x.note : '',
+      };
+    });
+  } catch (err) {
+    handleFirestoreError(err, OperationType.LIST, 'data_deletion_requests');
+  }
+}
+
+async function deleteAllSubcollectionDocs(uid: string, subCol: string): Promise<number> {
+  if (!masterDb) return 0;
+  let total = 0;
+  // Loop in batches of 200 until empty so large histories are fully cleared.
+  while (true) {
+    const snap = await getDocs(query(collection(masterDb, 'users', uid, subCol), limit(200)));
+    if (snap.empty) break;
+    for (const d of snap.docs) {
+      await deleteDoc(d.ref);
+      total += 1;
+    }
+    if (snap.size < 200) break;
+  }
+  return total;
+}
+
+export async function processDataDeletionRequest(params: {
+  callerProfile: MasterUserProfile | null;
+  targetUid: string;
+}): Promise<{ deletedDocs: number }> {
+  await assertVerifiedAdmin(params.callerProfile);
+  if (!masterDb || !masterAuth?.currentUser) {
+    throw new Error('Master Firestore unavailable.');
+  }
+  const actorUid = masterAuth.currentUser.uid;
+  const uid = params.targetUid.trim();
+  if (!uid) throw new Error('Target UID is required.');
+
+  const reqRef = doc(masterDb, 'data_deletion_requests', uid);
+  try {
+    await updateDoc(reqRef, {
+      status: 'processing',
+      processedBy: actorUid,
+      processedAt: serverTimestamp(),
+      updatedAt: serverTimestamp(),
+    });
+  } catch (err) {
+    handleFirestoreError(err, OperationType.UPDATE, `data_deletion_requests/${uid}`);
+  }
+
+  let deletedDocs = 0;
+  try {
+    const subcollections = [
+      'vault_state',
+      'test_history',
+      'chapter_progress',
+      'bookmarks',
+      'focus_logs',
+      'feature_grants',
+      'security_control',
+    ];
+    for (const subCol of subcollections) {
+      deletedDocs += await deleteAllSubcollectionDocs(uid, subCol);
+    }
+
+    await deleteDoc(doc(masterDb, 'district_roster', uid));
+    deletedDocs += 1;
+    await deleteDoc(doc(masterDb, 'topper_showcase', uid));
+    deletedDocs += 1;
+
+    const notesSnap = await getDocs(
+      query(collection(masterDb, 'public_notes'), where('authorUid', '==', uid)),
+    );
+    for (const noteDoc of notesSnap.docs) {
+      await deleteDoc(noteDoc.ref);
+      deletedDocs += 1;
+    }
+
+    await deleteDoc(doc(masterDb, 'uninstall_requests', uid));
+    deletedDocs += 1;
+    await deleteDoc(doc(masterDb, 'users', uid));
+    deletedDocs += 1;
+
+    await writeAdminAuditLog({
+      callerProfile: params.callerProfile,
+      action: 'data_deletion_process',
+      target: `users/${uid}`,
+      before: 'requested/processing',
+      after: `completed (${deletedDocs} docs)`,
+    });
+
+    await updateDoc(reqRef, {
+      status: 'completed',
+      processedBy: actorUid,
+      processedAt: serverTimestamp(),
+      updatedAt: serverTimestamp(),
+      note: `Deleted ${deletedDocs} cloud records.`,
+    });
+    return { deletedDocs };
+  } catch (err) {
+    // Keep request in 'processing' for retry; never report partial success.
+    handleFirestoreError(err, OperationType.DELETE, `users/${uid}`);
+  }
+}
+
+export async function rejectDataDeletionRequest(params: {
+  callerProfile: MasterUserProfile | null;
+  targetUid: string;
+  note?: string;
+}): Promise<void> {
+  await assertVerifiedAdmin(params.callerProfile);
+  if (!masterDb || !masterAuth?.currentUser) {
+    throw new Error('Master Firestore unavailable.');
+  }
+  const uid = params.targetUid.trim();
+  const reqRef = doc(masterDb, 'data_deletion_requests', uid);
+  try {
+    await updateDoc(reqRef, {
+      status: 'rejected',
+      processedBy: masterAuth.currentUser.uid,
+      processedAt: serverTimestamp(),
+      updatedAt: serverTimestamp(),
+      note: String(params.note || 'Rejected by admin').trim().slice(0, 300),
+    });
+    await writeAdminAuditLog({
+      callerProfile: params.callerProfile,
+      action: 'data_deletion_reject',
+      target: `data_deletion_requests/${uid}`,
+      before: 'requested',
+      after: 'rejected',
+    });
+  } catch (err) {
+    handleFirestoreError(err, OperationType.UPDATE, `data_deletion_requests/${uid}`);
   }
 }
 

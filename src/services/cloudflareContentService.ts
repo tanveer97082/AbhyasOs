@@ -1,11 +1,19 @@
 import { doc, getDoc, onSnapshot, setDoc, serverTimestamp } from 'firebase/firestore';
 import { masterAuth, masterDb, OperationType, handleFirestoreError, verifyMasterAdminAuth } from './masterFirebase';
 
+export interface ContentCdnPublishedKeyEntry {
+  key: string;
+  publishedAt: string;
+  contentVersion?: string;
+}
+
 export interface ContentCdnConfig {
   workerApiUrl: string;
   r2PublicUrl: string;
   cacheTtlHours: number;
   enableEdgeCache: boolean;
+  contentVersion?: string;
+  lastPublishedKeys?: ContentCdnPublishedKeyEntry[];
   updatedAt?: string;
   updatedBy?: string;
 }
@@ -41,6 +49,8 @@ export function getContentCdnConfigSync(): ContentCdnConfig {
       r2PublicUrl: sanitizeBaseUrl(parsed.r2PublicUrl, DEFAULT_R2_PUBLIC_URL),
       cacheTtlHours: Math.max(1, Math.min(720, Number(parsed.cacheTtlHours || 168))),
       enableEdgeCache: parsed.enableEdgeCache !== false,
+      contentVersion: typeof parsed.contentVersion === 'string' ? parsed.contentVersion : undefined,
+      lastPublishedKeys: Array.isArray(parsed.lastPublishedKeys) ? parsed.lastPublishedKeys.slice(0, 12) : undefined,
       updatedAt: typeof parsed.updatedAt === 'string' ? parsed.updatedAt : undefined,
       updatedBy: typeof parsed.updatedBy === 'string' ? parsed.updatedBy : undefined,
     };
@@ -69,6 +79,10 @@ export async function loadContentCdnConfig(): Promise<ContentCdnConfig> {
       r2PublicUrl: sanitizeBaseUrl(d.r2PublicUrl, DEFAULT_R2_PUBLIC_URL),
       cacheTtlHours: Math.max(1, Math.min(720, Number(d.cacheTtlHours || 168))),
       enableEdgeCache: d.enableEdgeCache !== false,
+      contentVersion: typeof d.contentVersion === 'string' ? d.contentVersion : undefined,
+      lastPublishedKeys: Array.isArray(d.lastPublishedKeys)
+        ? (d.lastPublishedKeys as ContentCdnPublishedKeyEntry[]).slice(0, 12)
+        : undefined,
       updatedAt: typeof d.updatedAt === 'string' ? d.updatedAt : undefined,
       updatedBy: typeof d.updatedBy === 'string' ? d.updatedBy : undefined,
     };
@@ -100,6 +114,10 @@ export function subscribeContentCdnConfig(
           r2PublicUrl: sanitizeBaseUrl(d.r2PublicUrl, DEFAULT_R2_PUBLIC_URL),
           cacheTtlHours: Math.max(1, Math.min(720, Number(d.cacheTtlHours || 168))),
           enableEdgeCache: d.enableEdgeCache !== false,
+          contentVersion: typeof d.contentVersion === 'string' ? d.contentVersion : undefined,
+          lastPublishedKeys: Array.isArray(d.lastPublishedKeys)
+            ? (d.lastPublishedKeys as ContentCdnPublishedKeyEntry[]).slice(0, 12)
+            : undefined,
           updatedAt: typeof d.updatedAt === 'string' ? d.updatedAt : undefined,
           updatedBy: typeof d.updatedBy === 'string' ? d.updatedBy : undefined,
         };
@@ -260,20 +278,49 @@ async function writeCacheStorageJson(url: string, data: unknown): Promise<void> 
   }
 }
 
-async function fetchWithTimeout(url: string, init: RequestInit, timeoutMs = 8000): Promise<Response> {
+async function fetchWithTimeout(
+  url: string,
+  init: RequestInit,
+  timeoutMs = 8000,
+  externalSignal?: AbortSignal,
+): Promise<Response> {
   const ctrl = new AbortController();
+  const onExternalAbort = () => ctrl.abort();
+  if (externalSignal) {
+    if (externalSignal.aborted) {
+      ctrl.abort();
+    } else {
+      externalSignal.addEventListener('abort', onExternalAbort, { once: true });
+    }
+  }
   const timer = setTimeout(() => ctrl.abort(), timeoutMs);
   try {
     return await fetch(url, { ...init, signal: ctrl.signal });
   } finally {
     clearTimeout(timer);
+    if (externalSignal) externalSignal.removeEventListener('abort', onExternalAbort);
   }
+}
+
+export async function isEdgeContentCached(relativePath: string): Promise<boolean> {
+  const cfg = getContentCdnConfigSync();
+  if (!cfg.enableEdgeCache) return false;
+  const clean = normalizeContentPath(relativePath);
+  const maxAgeMs = Math.max(1, cfg.cacheTtlHours) * 3600 * 1000;
+  const idbHit = await readIdbEntry(clean, maxAgeMs);
+  if (idbHit !== null) return true;
+  const workerUrl = `${cfg.workerApiUrl}/${clean}`;
+  const csHit = await readCacheStorageJson(workerUrl, maxAgeMs);
+  return csHit !== null;
 }
 
 export async function fetchEdgeContentJson<T>(
   relativePath: string,
-  options?: { forceRefresh?: boolean },
+  options?: { forceRefresh?: boolean; signal?: AbortSignal },
 ): Promise<T> {
+  if (options?.signal?.aborted) {
+    throw new DOMException('Aborted', 'AbortError');
+  }
   const cfg = getContentCdnConfigSync();
   const clean = normalizeContentPath(relativePath);
   const workerUrl = `${cfg.workerApiUrl}/${clean}`;
@@ -294,11 +341,15 @@ export async function fetchEdgeContentJson<T>(
   const candidates = [workerUrl, r2Url, localUrl];
   let lastErr: unknown = null;
   for (const url of candidates) {
+    if (options?.signal?.aborted) {
+      throw new DOMException('Aborted', 'AbortError');
+    }
     try {
       const resp = await fetchWithTimeout(
         url,
         { cache: options?.forceRefresh ? 'no-store' : 'default' },
         8000,
+        options?.signal,
       );
       if (!resp.ok) {
         lastErr = new Error(`HTTP ${resp.status} for ${url}`);
@@ -328,7 +379,14 @@ export async function publishContentToCloudflare(params: {
   path: string;
   content: string | Blob;
   contentType?: string;
-}): Promise<{ ok: boolean; url: string; message: string }> {
+}): Promise<{
+  ok: boolean;
+  url: string;
+  message: string;
+  key?: string;
+  contentVersion?: string;
+  publishedAt?: string;
+}> {
   const cfg = getContentCdnConfigSync();
   const clean = normalizeContentPath(params.path);
   const targetUrl = `${cfg.workerApiUrl}/publish?path=${encodeURIComponent(clean)}`;
@@ -356,6 +414,15 @@ export async function publishContentToCloudflare(params: {
     throw new Error(`Cloudflare Worker returned HTTP ${resp.status}: ${text || resp.statusText}`);
   }
 
+  const workerBody = (await resp.json().catch(() => ({}))) as {
+    key?: string;
+    contentVersion?: string;
+    publishedAt?: string;
+  };
+  const publishedKey = workerBody.key || clean;
+  const publishedAt = workerBody.publishedAt || new Date().toISOString();
+  const contentVersion = workerBody.contentVersion || '';
+
   if (typeof params.content === 'string' && clean.endsWith('.json')) {
     try {
       const parsed = JSON.parse(params.content);
@@ -366,10 +433,23 @@ export async function publishContentToCloudflare(params: {
     }
   }
 
+  const nextKeys: ContentCdnPublishedKeyEntry[] = [
+    { key: publishedKey, publishedAt, ...(contentVersion ? { contentVersion } : {}) },
+    ...(cfg.lastPublishedKeys || []).filter((entry) => entry.key !== publishedKey),
+  ].slice(0, 12);
+  cacheContentCdnConfigLocally({
+    ...cfg,
+    ...(contentVersion ? { contentVersion } : {}),
+    lastPublishedKeys: nextKeys,
+  });
+
   return {
     ok: true,
     url: `${cfg.r2PublicUrl}/${clean}`,
-    message: `Published ${clean} to Cloudflare R2 & Worker edge.`,
+    key: publishedKey,
+    contentVersion: contentVersion || undefined,
+    publishedAt,
+    message: `Published ${publishedKey} to Cloudflare R2 & Worker edge${contentVersion ? ` (${contentVersion})` : ''}.`,
   };
 }
 

@@ -38,6 +38,15 @@ service cloud.firestore {
         request.auth.token.email.lower() in ['tanveeralam.lab@gmail.com', 'tanveer25022@gmail.com', 'admin.abhyasos@gmail.com'];
     }
 
+    function isValidFeatureId(featureId) {
+      return featureId in [
+        'notes_reader', 'ebooks_pdf', 'print_export', 'revision_flashcards',
+        'diagram_lab', 'formula_sheet', 'practice_tests', 'cbt_model_papers',
+        'live_mega_test', 'exam_packs', 'ai_tutor', 'official_notices',
+        'leaderboard', 'focus_shield', 'voice_tts', 'bookmarks_notes'
+      ];
+    }
+
     function callerUserExists() {
       return isSignedIn() &&
         exists(/databases/$(database)/documents/users/$(request.auth.uid));
@@ -115,7 +124,8 @@ service cloud.firestore {
           'medium', 'board', 'class', 'examTrack',
           'completedChapters', 'xp', 'streak', 'dailyGoal', 'recentTestScores', 'bookmarks',
           'personalFirebaseConfig', 'storageMode', 'diagnosticConsent',
-          'diagnosticConsentUpdatedAt', 'topperStats', 'createdAt', 'updatedAt'
+          'diagnosticConsentUpdatedAt', 'guardianConsentAt', 'consentMethod',
+          'topperStats', 'createdAt', 'updatedAt'
         ]) &&
         isValidId(data.uid) &&
         data.email is string && data.email.size() >= 3 && data.email.size() <= 140 &&
@@ -136,6 +146,8 @@ service cloud.firestore {
         (!('storageMode' in data) || isValidStorageMode(data.storageMode)) &&
         (!('diagnosticConsent' in data) || data.diagnosticConsent is bool) &&
         (!('diagnosticConsentUpdatedAt' in data) || data.diagnosticConsentUpdatedAt == null || (data.diagnosticConsentUpdatedAt is string && data.diagnosticConsentUpdatedAt.size() <= 64)) &&
+        (!('guardianConsentAt' in data) || data.guardianConsentAt == null || data.guardianConsentAt is timestamp) &&
+        (!('consentMethod' in data) || data.consentMethod == null || (data.consentMethod is string && data.consentMethod == 'self_attestation_v1')) &&
         (!('personalFirebaseConfig' in data) || isValidPersonalConfig(data.personalFirebaseConfig)) &&
         isValidTopperStats(data.topperStats) &&
         data.createdAt is timestamp &&
@@ -366,7 +378,8 @@ service cloud.firestore {
               'name', 'district', 'state', 'medium', 'board', 'class', 'examTrack',
               'completedChapters', 'xp', 'streak', 'dailyGoal', 'recentTestScores', 'bookmarks',
               'personalFirebaseConfig', 'storageMode',
-              'diagnosticConsent', 'diagnosticConsentUpdatedAt', 'topperStats', 'updatedAt'
+              'diagnosticConsent', 'diagnosticConsentUpdatedAt',
+              'guardianConsentAt', 'consentMethod', 'topperStats', 'updatedAt'
             ])
           ) ||
           // Bootstrap Owner self-sync to admin role if previously created as student (verified email required via isBootstrapAdmin())
@@ -378,7 +391,7 @@ service cloud.firestore {
           )
         );
 
-      allow delete: if false;
+      allow delete: if isValidId(uid) && isAdmin();
     }
 
     // ==================== 2. APP & SYSTEM CONFIGS ====================
@@ -430,7 +443,7 @@ service cloud.firestore {
         (isAdmin() && (docId == 'privacy' || studentConsentsDiagnostic(uid)))
       );
       allow create, update: if isSignedIn() && isValidId(uid) && isValidId(docId) && isOwner(uid);
-      allow delete: if false;
+      allow delete: if isSignedIn() && isValidId(uid) && isValidId(docId) && (isOwner(uid) || isAdmin());
     }
 
     match /users/{uid}/test_history/{entryId} {
@@ -438,7 +451,8 @@ service cloud.firestore {
         isOwner(uid) ||
         (isAdmin() && studentConsentsDiagnostic(uid))
       );
-      allow create, update, delete: if isSignedIn() && isValidId(uid) && isValidId(entryId) && isOwner(uid);
+      allow create, update: if isSignedIn() && isValidId(uid) && isValidId(entryId) && isOwner(uid);
+      allow delete: if isSignedIn() && isValidId(uid) && isValidId(entryId) && (isOwner(uid) || isAdmin());
     }
 
     match /users/{uid}/chapter_progress/{chapterKey} {
@@ -446,7 +460,8 @@ service cloud.firestore {
         isOwner(uid) ||
         (isAdmin() && studentConsentsDiagnostic(uid))
       );
-      allow create, update, delete: if isSignedIn() && isValidId(uid) && isValidId(chapterKey) && isOwner(uid);
+      allow create, update: if isSignedIn() && isValidId(uid) && isValidId(chapterKey) && isOwner(uid);
+      allow delete: if isSignedIn() && isValidId(uid) && isValidId(chapterKey) && (isOwner(uid) || isAdmin());
     }
 
     match /users/{uid}/bookmarks/{bookmarkId} {
@@ -454,7 +469,8 @@ service cloud.firestore {
         isOwner(uid) ||
         (isAdmin() && studentConsentsDiagnostic(uid))
       );
-      allow create, update, delete: if isSignedIn() && isValidId(uid) && isValidId(bookmarkId) && isOwner(uid);
+      allow create, update: if isSignedIn() && isValidId(uid) && isValidId(bookmarkId) && isOwner(uid);
+      allow delete: if isSignedIn() && isValidId(uid) && isValidId(bookmarkId) && (isOwner(uid) || isAdmin());
     }
 
     match /users/{uid}/focus_logs/{logId} {
@@ -462,7 +478,20 @@ service cloud.firestore {
         isOwner(uid) ||
         (isAdmin() && studentConsentsDiagnostic(uid))
       );
-      allow create, update, delete: if isSignedIn() && isValidId(uid) && isValidId(logId) && isOwner(uid);
+      allow create, update: if isSignedIn() && isValidId(uid) && isValidId(logId) && isOwner(uid);
+      allow delete: if isSignedIn() && isValidId(uid) && isValidId(logId) && (isOwner(uid) || isAdmin());
+    }
+
+    // Per-user feature entitlement overrides (admin-managed, owner-readable).
+    match /users/{uid}/feature_grants/{featureId} {
+      allow read: if isSignedIn() && isValidId(uid) && isValidFeatureId(featureId) && (isOwner(uid) || isAdmin());
+      allow create, update: if isVerified() && isAdmin() && isValidId(uid) && isValidFeatureId(featureId) &&
+        incoming().enabled is bool &&
+        incoming().grantedBy == request.auth.uid &&
+        incoming().grantedAt is timestamp &&
+        incoming().updatedAt == request.time &&
+        (!('note' in incoming()) || (incoming().note is string && incoming().note.size() <= 120));
+      allow delete: if isValidId(uid) && isValidFeatureId(featureId) && isAdmin();
     }
 
     // Dynamic custom roles (Role & Permission Architect).
@@ -683,6 +712,41 @@ service cloud.firestore {
         isValidQuestionReport(incoming());
       allow read, list: if isAdmin();
       allow update, delete: if isAdmin();
+    }
+
+    // ==================== 9. ADMIN AUDIT LOG (immutable append-only trail) ====================
+    match /admin_audit/{auditId} {
+      allow read, list: if isAdmin();
+      allow create: if isAdmin() && isValidId(auditId) &&
+        incoming().actorUid == request.auth.uid &&
+        incoming().action is string &&
+        incoming().action.size() > 0 &&
+        incoming().action.size() <= 80;
+      allow update, delete: if false;
+    }
+
+    // ==================== 10. IN-APP DATA DELETION REQUESTS ====================
+    match /data_deletion_requests/{uid} {
+      allow get: if isSignedIn() && isValidId(uid) && (isOwner(uid) || isAdmin());
+      allow list: if isAdmin();
+      allow create: if isSignedIn() && isValidId(uid) && isOwner(uid) &&
+        incoming().uid == request.auth.uid &&
+        incoming().status == 'requested' &&
+        incoming().requestedAt == request.time &&
+        incoming().keys().hasAll(['uid', 'status', 'requestedAt']) &&
+        incoming().keys().hasOnly(['uid', 'email', 'name', 'reason', 'status', 'requestedAt', 'updatedAt']) &&
+        (!('email' in incoming()) || (incoming().email is string && incoming().email.size() <= 140)) &&
+        (!('name' in incoming()) || (incoming().name is string && incoming().name.size() <= 64)) &&
+        (!('reason' in incoming()) || (incoming().reason is string && incoming().reason.size() <= 300)) &&
+        (!('updatedAt' in incoming()) || incoming().updatedAt == request.time);
+      allow update: if isAdmin() && isValidId(uid) &&
+        incoming().uid == existing().uid &&
+        incoming().requestedAt == existing().requestedAt &&
+        incoming().status in ['requested', 'processing', 'completed', 'rejected'] &&
+        incoming().processedBy == request.auth.uid &&
+        incoming().processedAt == request.time &&
+        (!('note' in incoming()) || (incoming().note is string && incoming().note.size() <= 300));
+      allow delete: if false;
     }
   }
 }

@@ -1,0 +1,121 @@
+import path from 'node:path';
+import assert from 'node:assert/strict';
+import esbuild from 'esbuild';
+
+const root = process.cwd();
+const out = esbuild.buildSync({
+  entryPoints: [path.join(root, 'src/utils/featureEntitlementsShared.ts')],
+  bundle: true,
+  write: false,
+  format: 'esm',
+  platform: 'node',
+});
+const code = out.outputFiles[0].text;
+const modUrl = `data:text/javascript;base64,${Buffer.from(code, 'utf8').toString('base64')}`;
+const { resolveFeatureAccess, sanitizeFeatureGrantsMap } = await import(modUrl);
+
+const scope = {
+  classLevel: 'class_12',
+  board: 'bseb',
+  goalCategory: 'board',
+  isUnder10: false,
+};
+
+const controls = {
+  version: 1,
+  updatedAtIso: '',
+  restrictionMessageEn: '',
+  restrictionMessageHi: '',
+  scopes: {
+    class_12: {
+      ai_tutor: false,
+      notes_reader: true,
+    },
+  },
+};
+
+// 1. Admin bypass (even if explicit false grant exists)
+assert.equal(
+  resolveFeatureAccess('ai_tutor', {
+    grants: { ai_tutor: { featureId: 'ai_tutor', enabled: false } },
+    profileScope: scope,
+    controls,
+    role: 'admin',
+    viewAsRole: null,
+  }),
+  true,
+  'admin bypasses restriction when not previewing',
+);
+
+// 2. Admin previewing as student obeys grant + scope
+assert.equal(
+  resolveFeatureAccess('ai_tutor', {
+    grants: { ai_tutor: { featureId: 'ai_tutor', enabled: false } },
+    profileScope: scope,
+    controls,
+    role: 'admin',
+    viewAsRole: 'student',
+  }),
+  false,
+  'admin with viewAsRole obeys grant/scope',
+);
+
+// 3. Per-user explicit ON overrides scope OFF
+assert.equal(
+  resolveFeatureAccess('ai_tutor', {
+    grants: { ai_tutor: { featureId: 'ai_tutor', enabled: true } },
+    profileScope: scope,
+    controls,
+    role: 'student',
+  }),
+  true,
+  'per-user grant true overrides scope false',
+);
+
+// 4. Per-user explicit OFF overrides scope ON
+assert.equal(
+  resolveFeatureAccess('notes_reader', {
+    grants: { notes_reader: { featureId: 'notes_reader', enabled: false } },
+    profileScope: scope,
+    controls,
+    role: 'student',
+  }),
+  false,
+  'per-user grant false overrides scope true',
+);
+
+// 5. Another student without grant falls back to scope controls
+assert.equal(
+  resolveFeatureAccess('ai_tutor', {
+    grants: {},
+    profileScope: scope,
+    controls,
+    role: 'student',
+  }),
+  false,
+  'student without grant falls back to scope false',
+);
+
+// 6. Default true when neither grant nor scope disables it
+assert.equal(
+  resolveFeatureAccess('formula_sheet', {
+    grants: {},
+    profileScope: scope,
+    controls,
+    role: 'student',
+  }),
+  true,
+  'default true when unrestricted',
+);
+
+// 7. Sanitizer drops unknown feature IDs & non-boolean enabled
+const sanitized = sanitizeFeatureGrantsMap({
+  ai_tutor: { enabled: true, grantedBy: 'admin1', note: 'x'.repeat(200) },
+  bogus_feat: { enabled: true },
+  notes_reader: { enabled: 'yes' },
+});
+assert.ok(sanitized.ai_tutor && sanitized.ai_tutor.note.length === 120);
+assert.equal(sanitized.bogus_feat, undefined);
+assert.equal(sanitized.notes_reader, undefined);
+
+console.log('[test-feature-entitlements] PASS (7/7 resolution & sanitizer checks)');

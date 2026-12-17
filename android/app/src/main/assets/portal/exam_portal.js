@@ -4582,6 +4582,912 @@
       "पुस्तकें लिखने वाला author कहलाता है।"
     )
   ];
+  const JNVST_SET_9 = [
+    // ================= Mathematics (35) =================
+    q$1(
+      "Which of these is a rational number?",
+      "इनमें से कौन परिमेय संख्या है?",
+      ["√2", "3/4", "π", "√5"],
+      1,
+      "Maths · Rational Numbers",
+      "3/4 is of the form p/q, so it is rational; the others are irrational.",
+      "3/4 p/q रूप में है इसलिए परिमेय है; बाकी अपरिमेय हैं।"
+    ),
+    q$1(
+      "The additive inverse of −7 is:",
+      "−7 का योज्य प्रतिलोम:",
+      ["7", "−7", "1/7", "0"],
+      0,
+      "Maths · Rational Numbers",
+      "A number + its additive inverse = 0 → −7 + 7 = 0.",
+      "संख्या + योज्य प्रतिलोम = 0 → −7 + 7 = 0।"
+    ),
+    q$1(
+      "√2025 = ?",
+      "√2025 = ?",
+      ["45", "55", "35", "65"],
+      0,
+      "Maths · Square Roots",
+      "45 × 45 = 2025.",
+      "45 × 45 = 2025।"
+    ),
+    q$1(
+      "What is the cube of 6?",
+      "6 का घन क्या है?",
+      ["36", "216", "144", "18"],
+      1,
+      "Maths · Cubes",
+      "6 × 6 × 6 = 216.",
+      "6 × 6 × 6 = 216।"
+    ),
+    q$1(
+      "What is the smallest number by which 108 should be multiplied to make it a perfect cube?",
+      "108 को पूर्ण घन बनाने के लिए किस सबसे छोटी संख्या से गुणा करें?",
+      ["2", "3", "6", "4"],
+      0,
+      "Maths · Cube Roots",
+      "108 = 2² × 3³; one more 2 makes 2³×3³ = 216 = 6³ → multiply by 2.",
+      "108 = 2² × 3³; एक और 2 देने पर 2³×3³ = 216 = 6³ → 2 से गुणा।"
+    ),
+    q$1(
+      "2³ × 2⁴ = ?",
+      "2³ × 2⁴ = ?",
+      ["2⁷", "2¹²", "4⁷", "2⁶"],
+      0,
+      "Maths · Exponents",
+      "Same base: add powers 3 + 4 = 7.",
+      "एक ही आधार: घात जोड़ें 3 + 4 = 7।"
+    ),
+    q$1(
+      "(5²)³ = ?",
+      "(5²)³ = ?",
+      ["5⁵", "5⁶", "5⁸", "25⁶"],
+      1,
+      "Maths · Exponents",
+      "Power of a power: multiply 2 × 3 = 6.",
+      "घात की घात: 2 × 3 = 6 गुणा।"
+    ),
+    q$1(
+      "If 12 workers build a wall in 10 days, 6 workers will take:",
+      "यदि 12 मजदूर 10 दिन में दीवार बनाते हैं, तो 6 मजदूर लेंगे:",
+      ["5 days", "20 days", "10 days", "15 days"],
+      1,
+      "Maths · Inverse Proportion",
+      "Half workers → double time = 20 days.",
+      "आधे मजदूर → दोगुना समय = 20 दिन।"
+    ),
+    q$1(
+      "A car travels 150 km in 3 hours. How far in 8 hours at the same speed?",
+      "कार 3 घंटे में 150 किमी चलती है। उसी चाल से 8 घंटे में कितनी दूर?",
+      ["300 km", "400 km", "350 km", "450 km"],
+      1,
+      "Maths · Direct Proportion",
+      "Speed 50 km/h → 8 × 50 = 400 km.",
+      "चाल 50 किमी/घंटा → 8 × 50 = 400 किमी।"
+    ),
+    q$1(
+      "A shirt marked ₹800 is sold at 15% discount. Selling price?",
+      "₹800 का शर्ट 15% छूट पर बिका। विक्रय मूल्य?",
+      ["₹680", "₹720", "₹700", "₹650"],
+      0,
+      "Maths · Discount",
+      "800 × 15/100 = 120 → 800 − 120 = 680.",
+      "800 × 15/100 = 120 → 800 − 120 = 680।"
+    ),
+    q$1(
+      "Simple interest on ₹2000 at 6% for 2 years:",
+      "₹2000 पर 6% से 2 वर्ष का साधारण ब्याज:",
+      ["₹120", "₹240", "₹360", "₹200"],
+      1,
+      "Maths · Simple Interest",
+      "2000 × 6 × 2 / 100 = 240.",
+      "2000 × 6 × 2 / 100 = 240।"
+    ),
+    q$1(
+      "Compound interest on ₹1000 at 10% for 2 years:",
+      "₹1000 पर 10% से 2 वर्ष का चक्रवृद्धि ब्याज:",
+      ["₹200", "₹210", "₹220", "₹100"],
+      1,
+      "Maths · Compound Interest",
+      "1000(1.1)² − 1000 = 1210 − 1000 = 210.",
+      "1000(1.1)² − 1000 = 1210 − 1000 = 210।"
+    ),
+    q$1(
+      "If 8 pens cost ₹120, then 5 pens cost:",
+      "यदि 8 पेन ₹120 के हैं, तो 5 पेन के:",
+      ["₹75", "₹80", "₹65", "₹70"],
+      0,
+      "Maths · Unitary Method",
+      "One pen = 15 → 5 × 15 = 75.",
+      "एक पेन = 15 → 5 × 15 = 75।"
+    ),
+    q$1(
+      "What is 20% of 250?",
+      "250 का 20%?",
+      ["40", "50", "60", "25"],
+      1,
+      "Maths · Percentage",
+      "250 × 20/100 = 50.",
+      "250 × 20/100 = 50।"
+    ),
+    q$1(
+      "(x + 3)(x + 4) = ?",
+      "(x + 3)(x + 4) = ?",
+      ["x² + 7x + 12", "x² + 12x + 7", "x² + 7x + 7", "x² + 12"],
+      0,
+      "Maths · Identities",
+      "x² + (3+4)x + 3×4 = x² + 7x + 12.",
+      "x² + (3+4)x + 3×4 = x² + 7x + 12।"
+    ),
+    q$1(
+      "(a + b)² − (a − b)² = ?",
+      "(a + b)² − (a − b)² = ?",
+      ["2ab", "4ab", "a² + b²", "2a²"],
+      1,
+      "Maths · Identities",
+      "(a²+2ab+b²) − (a²−2ab+b²) = 4ab.",
+      "(a²+2ab+b²) − (a²−2ab+b²) = 4ab।"
+    ),
+    q$1(
+      "Factorise: x² − 9",
+      "गुणनखंड करें: x² − 9",
+      ["(x + 3)(x + 3)", "(x − 3)(x − 3)", "(x + 3)(x − 3)", "x(x − 3)"],
+      2,
+      "Maths · Factorisation",
+      "a² − b² = (a + b)(a − b) → (x + 3)(x − 3).",
+      "a² − b² = (a + b)(a − b) → (x + 3)(x − 3)।"
+    ),
+    q$1(
+      "Solve: 3x + 6 = 15",
+      "हल करें: 3x + 6 = 15",
+      ["x = 3", "x = 7", "x = 2", "x = 9"],
+      0,
+      "Maths · Linear Equations",
+      "3x = 9 → x = 3.",
+      "3x = 9 → x = 3।"
+    ),
+    q$1(
+      "The sum of the interior angles of a quadrilateral is:",
+      "चतुर्भुज के अंतः कोणों का योग:",
+      ["180°", "270°", "360°", "540°"],
+      2,
+      "Maths · Quadrilaterals",
+      "(4 − 2) × 180° = 360°.",
+      "(4 − 2) × 180° = 360°।"
+    ),
+    q$1(
+      "Each angle of a rectangle is:",
+      "आयत का प्रत्येक कोण है:",
+      ["60°", "90°", "120°", "45°"],
+      1,
+      "Maths · Quadrilaterals",
+      "A rectangle has four right angles of 90°.",
+      "आयत के चारों कोण 90° के होते हैं।"
+    ),
+    q$1(
+      "Diagonals of a rhombus bisect each other at:",
+      "समचतुर्भुज के विकर्ण एक-दूसरे को काटते हैं:",
+      ["45°", "90°", "60°", "30°"],
+      1,
+      "Maths · Quadrilaterals",
+      "The diagonals of a rhombus are perpendicular to each other (90°).",
+      "समचतुर्भुज के विकर्ण परस्पर लंबवत (90°) होते हैं।"
+    ),
+    q$1(
+      "Area of a trapezium with parallel sides 6 cm, 4 cm and height 5 cm:",
+      "समांतर भुजाएँ 6 सेमी, 4 सेमी व ऊँचाई 5 सेमी के समलंब का क्षेत्रफल:",
+      ["25 sq cm", "50 sq cm", "30 sq cm", "20 sq cm"],
+      0,
+      "Maths · Mensuration",
+      "½ × (6 + 4) × 5 = 25 sq cm.",
+      "½ × (6 + 4) × 5 = 25 वर्ग सेमी।"
+    ),
+    q$1(
+      "Area of a circle of radius 7 cm (π = 22/7):",
+      "त्रिज्या 7 सेमी वाले वृत्त का क्षेत्रफल (π = 22/7):",
+      ["154 sq cm", "44 sq cm", "44 cm", "308 sq cm"],
+      0,
+      "Maths · Mensuration",
+      "πr² = 22/7 × 49 = 154 sq cm.",
+      "πr² = 22/7 × 49 = 154 वर्ग सेमी।"
+    ),
+    q$1(
+      "Volume of a cube of side 4 cm:",
+      "भुजा 4 सेमी वाले घन का आयतन:",
+      ["16 cu cm", "64 cu cm", "48 cu cm", "12 cu cm"],
+      1,
+      "Maths · Mensuration",
+      "side³ = 4 × 4 × 4 = 64 cu cm.",
+      "भुजा³ = 4 × 4 × 4 = 64 घन सेमी।"
+    ),
+    q$1(
+      "Surface area of a cube of side 3 cm:",
+      "भुजा 3 सेमी वाले घन का पृष्ठीय क्षेत्रफल:",
+      ["27 sq cm", "54 sq cm", "36 sq cm", "9 sq cm"],
+      1,
+      "Maths · Mensuration",
+      "6a² = 6 × 9 = 54 sq cm.",
+      "6a² = 6 × 9 = 54 वर्ग सेमी।"
+    ),
+    q$1(
+      "Volume of a cylinder with r = 2 cm, h = 10 cm (π = 3.14):",
+      "r = 2 सेमी, h = 10 सेमी वाले बेलन का आयतन (π = 3.14):",
+      ["125.6 cu cm", "62.8 cu cm", "40 cu cm", "12.56 cu cm"],
+      0,
+      "Maths · Mensuration",
+      "πr²h = 3.14 × 4 × 10 = 125.6 cu cm.",
+      "πr²h = 3.14 × 4 × 10 = 125.6 घन सेमी।"
+    ),
+    q$1(
+      "The mean of 4, 8, 6, 10 is:",
+      "4, 8, 6, 10 का माध्य:",
+      ["7", "8", "6", "9"],
+      0,
+      "Maths · Data Handling",
+      "(4+8+6+10)/4 = 28/4 = 7.",
+      "(4+8+6+10)/4 = 28/4 = 7।"
+    ),
+    q$1(
+      "Probability of getting a head on tossing a coin once:",
+      "एक सिक्का उछालने पर चित आने की प्रायिकता:",
+      ["1", "1/2", "1/4", "0"],
+      1,
+      "Maths · Probability",
+      "One favourable outcome out of two → 1/2.",
+      "दो में से एक अनुकूल परिणाम → 1/2।"
+    ),
+    q$1(
+      "In a pie chart of 360°, a sector of 90° shows what fraction?",
+      "360° के पाई चार्ट में 90° का क्षेत्र कौन-सा भाग दर्शाता है?",
+      ["1/2", "1/4", "1/3", "1/5"],
+      1,
+      "Maths · Data Handling",
+      "90/360 = 1/4.",
+      "90/360 = 1/4।"
+    ),
+    q$1(
+      "The median of 3, 9, 5, 7, 11 is:",
+      "3, 9, 5, 7, 11 की माध्यिका:",
+      ["5", "7", "9", "6"],
+      1,
+      "Maths · Data Handling",
+      "Ordered: 3, 5, 7, 9, 11 → middle is 7.",
+      "क्रम में: 3, 5, 7, 9, 11 → बीच में 7।"
+    ),
+    q$1(
+      "If x + 5 = 12, then 2x = ?",
+      "यदि x + 5 = 12, तो 2x = ?",
+      ["7", "14", "24", "12"],
+      1,
+      "Maths · Linear Equations",
+      "x = 7 → 2x = 14.",
+      "x = 7 → 2x = 14।"
+    ),
+    q$1(
+      "Which of these is a perfect square?",
+      "इनमें से कौन पूर्ण वर्ग है?",
+      ["150", "169", "180", "200"],
+      1,
+      "Maths · Squares",
+      "13² = 169.",
+      "13² = 169।"
+    ),
+    q$1(
+      "45% as a fraction in simplest form:",
+      "45% को सरलतम भिन्न में:",
+      ["9/20", "45/10", "4/5", "9/10"],
+      0,
+      "Maths · Percentage",
+      "45/100 = 9/20.",
+      "45/100 = 9/20।"
+    ),
+    q$1(
+      "The perimeter of a rectangle is 30 cm and length 9 cm. Its breadth is:",
+      "आयत का परिमाप 30 सेमी और लंबाई 9 सेमी। चौड़ाई:",
+      ["6 cm", "7 cm", "5 cm", "8 cm"],
+      0,
+      "Maths · Mensuration",
+      "2(9 + b) = 30 → 9 + b = 15 → b = 6.",
+      "2(9 + b) = 30 → 9 + b = 15 → b = 6।"
+    ),
+    q$1(
+      "A sum doubles itself in 8 years at simple interest. The rate is:",
+      "साधारण ब्याज से कोई धन 8 वर्ष में दुगुना होता है। दर:",
+      ["12.5%", "10%", "15%", "8%"],
+      0,
+      "Maths · Simple Interest",
+      "SI = P in 8 years → P×R×8/100 = P → R = 12.5%.",
+      "8 वर्ष में SI = P → P×R×8/100 = P → R = 12.5%।"
+    ),
+    // ================= General Science (35) =================
+    q$1(
+      "Which of these is a kharif crop?",
+      "इनमें से कौन खरीफ फसल है?",
+      ["Wheat", "Paddy", "Mustard", "Gram"],
+      1,
+      "Science · Agriculture",
+      "Paddy is sown in the rainy season (kharif); wheat, mustard and gram are rabi.",
+      "धान वर्षा ऋतु (खरीफ) में बोया जाता है; गेहूँ, सरसों, चना रबी हैं।"
+    ),
+    q$1(
+      "Which microorganism is used to make curd?",
+      "दही बनाने में कौन सूक्ष्मजीव प्रयोग होता है?",
+      ["Virus", "Lactobacillus bacteria", "Yeast", "Protozoa"],
+      1,
+      "Science · Microorganisms",
+      "Lactobacillus bacteria convert milk into curd.",
+      "लैक्टोबैसिलस जीवाणु दूध को दही में बदलते हैं।"
+    ),
+    q$1(
+      "Malaria is caused by:",
+      "मलेरिया का कारण:",
+      ["Bacteria", "Protozoa (Plasmodium)", "Virus", "Fungus"],
+      1,
+      "Science · Microorganisms",
+      "Plasmodium protozoa, spread by the female Anopheles mosquito.",
+      "प्लाज्मोडियम प्रोटोज़ोआ, जो एनोफ़िलीज़ मादा मच्छर से फैलता है।"
+    ),
+    q$1(
+      "Which is a synthetic fibre?",
+      "कौन संश्लेषित रेशा है?",
+      ["Cotton", "Jute", "Nylon", "Silk"],
+      2,
+      "Science · Fibres",
+      "Nylon is man-made; cotton, jute and silk are natural.",
+      "नायलॉन कृत्रिम है; कपास, जूट, रेशम प्राकृतिक।"
+    ),
+    q$1(
+      "Which is a non-metal?",
+      "कौन अधातु है?",
+      ["Iron", "Sulphur", "Copper", "Aluminium"],
+      1,
+      "Science · Materials",
+      "Sulphur is a non-metal; the others are metals.",
+      "गंधक अधातु है; बाकी धातुएँ हैं।"
+    ),
+    q$1(
+      "Which metal is liquid at room temperature?",
+      "कौन धातु कक्ष ताप पर द्रव है?",
+      ["Mercury", "Sodium", "Lead", "Zinc"],
+      0,
+      "Science · Materials",
+      "Mercury (used in thermometers) is a liquid metal.",
+      "पारा (थर्मामीटर में) द्रव धातु है।"
+    ),
+    q$1(
+      "Rusting of iron requires:",
+      "लोहे में जंग लगने के लिए आवश्यक है:",
+      ["Only air", "Only water", "Air and moisture both", "Neither"],
+      2,
+      "Science · Materials",
+      "Iron rusts when both oxygen (air) and moisture are present.",
+      "लोहा तब जंग लगता है जब ऑक्सीजन (हवा) और नमी दोनों हों।"
+    ),
+    q$1(
+      "Coal and petroleum are called:",
+      "कोयला और पेट्रोलियम कहलाते हैं:",
+      ["Renewable", "Fossil fuels", "Minerals only", "Synthetic"],
+      1,
+      "Science · Resources",
+      "They are fossil fuels formed from dead organic matter over millions of years.",
+      "करोड़ों वर्षों में जीव अवशेषों से बने जीवाश्म ईंधन हैं।"
+    ),
+    q$1(
+      "A substance that burns in air is:",
+      "जो पदार्थ हवा में जलता है वह:",
+      ["Carbon dioxide", "Combustible", "Extinguisher", "Inert"],
+      1,
+      "Science · Combustion",
+      "Combustible substances burn; CO2 and inert gases do not.",
+      "दहनशील पदार्थ जलते हैं; CO2 और अक्रिय गैसें नहीं।"
+    ),
+    q$1(
+      "The lowest temperature at which a substance catches fire is called:",
+      "जिस न्यूनतम ताप पर पदार्थ में आग पकड़ती है उसे कहते हैं:",
+      ["Melting point", "Ignition temperature", "Boiling point", "Freezing point"],
+      1,
+      "Science · Combustion",
+      "Ignition temperature is the minimum temperature of catching fire.",
+      "प्रज्वलन तापमान जलने का न्यूनतम तापमान है।"
+    ),
+    q$1(
+      "Water is used to extinguish fire because:",
+      "आग बुझाने के लिए जल प्रयोग होता है क्योंकि:",
+      ["It burns", "It cools and cuts off air", "It adds oxygen", "It increases heat"],
+      1,
+      "Science · Combustion",
+      "Water lowers temperature and the vapour cuts oxygen supply.",
+      "जल तापमान घटाता है और भाप ऑक्सीजन की आपूर्ति रोकती है।"
+    ),
+    q$1(
+      "The functional unit of life is:",
+      "जीवन की कार्यात्मक इकाई है:",
+      ["Tissue", "Cell", "Organ", "Heart"],
+      1,
+      "Science · Cell",
+      "The cell is the basic functional unit of all living beings.",
+      "कोशिका सभी जीवों की मूल कार्यात्मक इकाई है।"
+    ),
+    q$1(
+      "Which part controls all activities of a cell?",
+      "कोशिका की सभी क्रियाओं को नियंत्रित करता है:",
+      ["Nucleus", "Cell wall", "Vacuole", "Cytoplasm"],
+      0,
+      "Science · Cell",
+      "The nucleus contains genetic material directing cell activity.",
+      "केंद्रक में आनुवंशिक पदार्थ होता है जो क्रियाएँ नियंत्रित करता है।"
+    ),
+    q$1(
+      "Animals that give birth to young ones are called:",
+      "बच्चे जन्मसे देने वाले जंतु कहलाते हैं:",
+      ["Oviparous", "Viviparous", "Asexual", "Hermaphrodite"],
+      1,
+      "Science · Reproduction",
+      "Viviparous animals (humans, cows) give birth; oviparous (birds) lay eggs.",
+      "सजीवप्रज (मनुष्य, गाय) बच्चे देते हैं; अंडप्रज (पक्षी) अंडे देते हैं।"
+    ),
+    q$1(
+      "Which is a asexual reproduction method in plants?",
+      "पौधों में अलैंगिक प्रजनन की विधि कौन है?",
+      ["Pollination", "Vegetative propagation", "Fertilisation", "Germination"],
+      1,
+      "Science · Reproduction",
+      "Vegetative propagation (from stem/cuttings) is asexual.",
+      "कायिक प्रवर्धन (तने/कटिंग से) अलैंगिक है।"
+    ),
+    q$1(
+      "Adolescence is the period of:",
+      "किशोरावस्था का काल है:",
+      ["0–5 years", "6–10 years", "11–19 years", "20–30 years"],
+      2,
+      "Science · Adolescence",
+      "11–19 years is adolescence marked by secondary sexual changes.",
+      "11–19 वर्ष किशोरावस्था है जिसमें द्वितीयक लैंगिक लक्षण आते हैं।"
+    ),
+    q$1(
+      "Which hormone is produced by the testes?",
+      "वृषण कौन-सा हार्मोन बनाते हैं?",
+      ["Insulin", "Testosterone", "Estrogen", "Thyroxine"],
+      1,
+      "Science · Adolescence",
+      "Testosterone controls male secondary sexual characters.",
+      "टेस्टोस्टेरॉन पुरुष द्वितीयक लैंगिक लक्षण नियंत्रित करता है।"
+    ),
+    q$1(
+      "Force is measured in:",
+      "बल की इकाई है:",
+      ["Joule", "Newton", "Watt", "Pascal"],
+      1,
+      "Science · Force",
+      "SI unit of force is the newton (N).",
+      "बल की SI इकाई न्यूटन (N) है।"
+    ),
+    q$1(
+      "The force that opposes motion between two surfaces is:",
+      "दो सतहों के बीच गति का विरोध करने वाला बल:",
+      ["Gravity", "Friction", "Magnetic", "Electrostatic"],
+      1,
+      "Science · Friction",
+      "Friction acts opposite to relative motion.",
+      "घर्षण सापेक्ष गति की विपरीत दिशा में लगता है।"
+    ),
+    q$1(
+      "Friction can be reduced by:",
+      "घर्षण कम किया जा सकता है:",
+      ["Making surfaces rough", "Using lubricants", "Increasing weight", "Pressing harder"],
+      1,
+      "Science · Friction",
+      "Lubricants form a layer reducing friction between surfaces.",
+      "स्नेहक परत बनाकर सतहों के बीच घर्षण घटाते हैं।"
+    ),
+    q$1(
+      "Sound cannot travel through:",
+      "ध्वनि नहीं जा सकती:",
+      ["Solids", "Liquids", "Gases", "Vacuum"],
+      3,
+      "Science · Sound",
+      "Sound needs a medium; there is no medium in a vacuum.",
+      "ध्वनि को माध्यम चाहिए; निर्वात में माध्यम नहीं होता।"
+    ),
+    q$1(
+      "The frequency of vibration is measured in:",
+      "कंपन की आवृत्ति की इकाई:",
+      ["Metre", "Hertz", "Newton", "Second"],
+      1,
+      "Science · Sound",
+      "One vibration per second is one hertz (Hz).",
+      "प्रति सेकंड एक कंपन = एक हर्ट्ज़ (Hz)।"
+    ),
+    q$1(
+      "In a cell, the terminal which is the positive electrode is:",
+      "सेल का धनात्मक ध्रुव:",
+      ["Zinc", "Copper", "Carbon", "Iron"],
+      1,
+      "Science · Electric Current",
+      "The copper rod is the positive terminal; zinc is negative.",
+      "ताँबे की छड़ धनात्मक टर्मिनल है; ज़िंक ऋणात्मक।"
+    ),
+    q$1(
+      "Adding salt to water makes it:",
+      "जल में नमक डालने से वह:",
+      ["A worse conductor", "A better conductor", "An insulator", "unchanged"],
+      1,
+      "Science · Electric Current",
+      "Salt water conducts electricity better (used in electrolysis).",
+      "खारा जल विद्युत का बेहतर चालक है (विद्युत अपघटन में)।"
+    ),
+    q$1(
+      "The law of reflection says the angle of incidence is:",
+      "परावर्तन के नियमानुसार आपतन कोण:",
+      ["Greater than reflection angle", "Equal to the angle of reflection", "Double of reflection angle", "Unrelated"],
+      1,
+      "Science · Light",
+      "Angle of incidence = angle of reflection.",
+      "आपतन कोण = परावर्तन कोण।"
+    ),
+    q$1(
+      "An image in a plane mirror is:",
+      "समतल दर्पण में प्रतिबिंब होता है:",
+      ["Real and inverted", "Virtual and erect", "Real and erect", "Virtual and inverted"],
+      1,
+      "Science · Light",
+      "A plane mirror forms a virtual, erect image of the same size.",
+      "समतल दर्पण आभासी, सीधा, समान आकार का प्रतिबिंब बनाता है।"
+    ),
+    q$1(
+      "Which mirror is used in vehicle headlights?",
+      "वाहन हेडलाइट में कौन दर्पण होता है?",
+      ["Concave", "Convex", "Plane", "None"],
+      0,
+      "Science · Light",
+      "A concave reflector focuses light into a strong beam.",
+      "अवतल परावर्तक प्रकाश को तेज़ किरणपुंज में केंद्रित करता है।"
+    ),
+    q$1(
+      "The sun appears to rise in the east due to:",
+      "सूर्य पूर्व में उगता दिखता है क्योंकि:",
+      ["The sun moves west", "Earth rotates west to east", "Earth revolves around sun", "Moon pulls the sun"],
+      1,
+      "Science · Earth Rotation",
+      "The Earth rotates from west to east making celestial objects appear to rise in the east.",
+      "पृथ्वी पश्चिम से पूर्व घूमती है इसलिए खगोलीय पिंड पूर्व में उगते दिखते हैं।"
+    ),
+    q$1(
+      "Our solar system has how many planets?",
+      "हमारे सौर मंडल में कितने ग्रह हैं?",
+      ["7", "8", "9", "10"],
+      1,
+      "Science · Solar System",
+      "Eight planets: Mercury to Neptune (Pluto was reclassified in 2006).",
+      "आठ ग्रह: बुध से वरुण तक (प्लूटो को 2006 में पुनर्वर्गीकृत किया)।"
+    ),
+    q$1(
+      "The natural satellite of the Earth is:",
+      "पृथ्वी का प्राकृतिक उपग्रह:",
+      ["Sun", "Moon", "Mars", "Venus"],
+      1,
+      "Science · Solar System",
+      "The Moon revolves around the Earth.",
+      "चंद्रमा पृथ्वी की परिक्रमा करता है।"
+    ),
+    q$1(
+      "Which is a greenhouse gas?",
+      "कौन ग्रीनहाउस गैस है?",
+      ["Oxygen", "Nitrogen", "Carbon dioxide", "Argon"],
+      2,
+      "Science · Environment",
+      "CO2 traps heat causing global warming.",
+      "CO2 ऊष्मा रोककर भूमंडलीय ऊष्मन करती है।"
+    ),
+    q$1(
+      "Deforestation leads to:",
+      "वन कटाई से होता है:",
+      ["More rainfall", "Soil erosion", "More oxygen", "Cooler climate"],
+      1,
+      "Science · Environment",
+      "Without tree roots the top soil washes away.",
+      "वृक्ष जड़ों के बिना ऊपरी मिट्टी बह जाती है।"
+    ),
+    q$1(
+      "A plastic is a:",
+      "प्लास्टिक है एक:",
+      ["Natural fibre", "Polymer", "Metal", "Mineral"],
+      1,
+      "Science · Materials",
+      "Plastic is a polymer, a long chain of molecules.",
+      "प्लास्टिक पॉलीमर है, अणुओं की लंबी श्रृंखला।"
+    ),
+    q$1(
+      "Which gas do plants release during photosynthesis?",
+      "प्रकाश संश्लेषण में पौधे कौन गैस छोड़ते हैं?",
+      ["Carbon dioxide", "Oxygen", "Nitrogen", "Hydrogen"],
+      1,
+      "Science · Plants",
+      "Plants take in CO2 and release oxygen in sunlight.",
+      "पौधे सूर्य के प्रकाश में CO2 लेकर ऑक्सीजन छोड़ते हैं।"
+    ),
+    q$1(
+      "Which is a biodegradable waste?",
+      "कौन जैव-निम्नीकरणीय कचरा है?",
+      ["Plastic bag", "Vegetable peels", "Glass", "Aluminium can"],
+      1,
+      "Science · Environment",
+      "Vegetable peels decompose naturally; plastic, glass and metal do not easily.",
+      "सब्जी के छिलके प्राकृतिक रूप से सड़ते हैं; प्लास्टिक, काँच, धातु नहीं।"
+    ),
+    // ================= English (15) =================
+    q$1(
+      "Read: Trees give us shade, fruit and clean air. Yet they are cut for wood. Choose the best title:",
+      "पढ़ें: Trees give us shade, fruit and clean air. Yet they are cut for wood. सर्वोत्तम शीर्षक चुनें:",
+      ["Uses of Wood", "Trees: Friends We Must Protect", "Fruit Market", "Clean Air Only"],
+      1,
+      "English · Comprehension",
+      "The passage contrasts trees gifts with their cutting → protection title fits best.",
+      "पाठ वृक्षों के लाभ और उनकी कटाई दिखाता है → संरक्षण वाला शीर्षक सर्वोत्तम है।"
+    ),
+    q$1(
+      "Choose the correctly spelt word:",
+      "शुद्ध वर्तनी वाला शब्द चुनें:",
+      ["Recieve", "Receive", "Receeve", "Recive"],
+      1,
+      "English · Spelling",
+      "Rule: i before e except after c → receive.",
+      "नियम: c के बाद e पहले → receive।"
+    ),
+    q$1(
+      "Rearrange to make a sentence: is / the / reading / she / book",
+      "वाक्य बनाएँ: is / the / reading / she / book",
+      ["She is reading the book.", "Reading she the book is.", "Is she the reading book.", "The book is she reading."],
+      0,
+      "English · Sentence Structure",
+      "Subject + is + verb-ing + object → She is reading the book.",
+      "कर्ता + is + क्रिया-ing + कर्म → She is reading the book."
+    ),
+    q$1(
+      "Passive voice of: He wrote a letter.",
+      "निष्क्रिय/कर्म वाच्य बनाएँ: He wrote a letter.",
+      ["A letter was written by him.", "A letter is written by him.", "He was written a letter.", "A letter wrote him."],
+      0,
+      "English · Voice",
+      "Past simple passive: was/were + past participle → A letter was written by him.",
+      "भूतकाल का कर्मवाच्य: was + कृदंत → A letter was written by him."
+    ),
+    q$1(
+      "Comparative and superlative of good:",
+      "good का तुलनात्मक और उत्तम रूप:",
+      ["Gooder, goodest", "Better, best", "More good, most good", "Best, better"],
+      1,
+      "English · Degrees",
+      "Irregular: good → better → best.",
+      "अनियमित: good → better → best।"
+    ),
+    q$1(
+      "She ___ play chess when she was five.",
+      "She ___ play chess when she was five.",
+      ["can", "could", "may", "must"],
+      1,
+      "English · Modals",
+      "Past ability → could.",
+      "भूतकाल की योग्यता → could।"
+    ),
+    q$1(
+      "He is good ___ mathematics.",
+      "He is good ___ mathematics.",
+      ["in", "at", "on", "with"],
+      1,
+      "English · Prepositions",
+      "Good at a skill/subject is the correct collocation.",
+      "कौशल/विषय के लिए good at सही है।"
+    ),
+    q$1(
+      "She ___ (read) since morning.",
+      "She ___ (read) since morning.",
+      ["reads", "has been reading", "is reading", "read"],
+      1,
+      "English · Tenses",
+      "Since morning → present perfect continuous: has been reading.",
+      "Since morning → present perfect continuous: has been reading।"
+    ),
+    q$1(
+      'Reported speech: He said, "I am happy."',
+      'अप्रत्यक्ष कथन: He said, "I am happy."',
+      ["He said that he was happy.", "He said that I am happy.", "He says he was happy.", "He said he is happy."],
+      0,
+      "English · Reported Speech",
+      "Present becomes past: am → was; I → he.",
+      "वर्तमान भूत बनता है: am → was; I → he।"
+    ),
+    q$1(
+      'Plural of "ox":',
+      '"ox" का बहुवचन:',
+      ["oxes", "oxen", "oxs", "ox"],
+      1,
+      "English · Nouns",
+      "Irregular plural: ox → oxen.",
+      "अनियमित बहुवचन: ox → oxen।"
+    ),
+    q$1(
+      'Antonym of "generous":',
+      '"generous" का विलोम:',
+      ["kind", "miserly", "rich", "noble"],
+      1,
+      "English · Vocabulary",
+      "Generous (उदार) ↔ miserly (कंजूस).",
+      "Generous (उदार) का उल्टा miserly (कंजूस)।"
+    ),
+    q$1(
+      "Choose the correct article: I saw ___ elephant in the zoo.",
+      "सही articles चुनें: I saw ___ elephant in the zoo.",
+      ["a", "an", "the", "no article"],
+      1,
+      "English · Articles",
+      "Elephant starts with a vowel sound → an.",
+      "Elephant स्वर ध्वनि से शुरू होता है → an।"
+    ),
+    q$1(
+      "Which word is an adverb? fast / quickly / quick / faster",
+      "कौन शब्द क्रिया-विशेषण है? fast / quickly / quick / faster",
+      ["fast", "quickly", "quick", "faster"],
+      1,
+      "English · Parts of Speech",
+      "Quickly ends in -ly and describes a verb → adverb.",
+      "Quickly -ly पर समाप्त होकर क्रिया बताता है → क्रिया-विशेषण।"
+    ),
+    q$1(
+      "Fill in: Neither Ram nor his friends ___ present.",
+      "भरें: Neither Ram nor his friends ___ present.",
+      ["is", "are", "was", "has"],
+      1,
+      "English · Subject-Verb Agreement",
+      "With either/or and neither/nor the verb agrees with the nearer subject → friends → are.",
+      "Either/or और neither/nor में क्रिया निकट कर्ता के अनुसार → friends → are।"
+    ),
+    q$1(
+      "Read: The library has 5000 books. Students visit it daily. What does the library have?",
+      "पढ़ें: The library has 5000 books. Students visit it daily. पुस्तकालय में क्या है?",
+      ["5000 books", "500 books", "5000 students", "Nothing"],
+      0,
+      "English · Comprehension",
+      "The first sentence says 5000 books.",
+      "पहला वाक्य कहता है 5000 पुस्तकें।"
+    ),
+    // ================= Hindi (15) =================
+    q$1(
+      "गद्यांश: सूर्य प्रतिदिन पूर्व से उगता है। इस वाक्य में पूर्व दिशा कौन-सी है?",
+      "गद्यांश: सूर्य प्रतिदिन पूर्व से उगता है। इस वाक्य में पूर्व दिशा कौन-सी है?",
+      ["पश्चिम", "पूर्व", "उत्तर", "दक्षिण"],
+      1,
+      "Hindi · गद्यांश",
+      "वाक्य में स्पष्ट कहा गया है कि सूर्य पूर्व से उगता है।",
+      "वाक्य में स्पष्ट है कि सूर्य पूर्व से उगता है।"
+    ),
+    q$1(
+      "संधि कीजिए: विद्या + आलय = ?",
+      "संधि कीजिए: विद्या + आलय = ?",
+      ["विद्यालय", "विद्याआलय", "विद्यालयः", "विद्यौलय"],
+      0,
+      "Hindi · संधि",
+      "आ + आ = आ (दीर्घ संधि) → विद्यालय।",
+      "आ + आ = आ (दीर्घ संधि) → विद्यालय।"
+    ),
+    q$1(
+      "समास: राजपुत्र = ?",
+      "समास विग्रह: राजपुत्र = ?",
+      ["राजा का पुत्र", "राजा और पुत्र", "राजा के लिए पुत्र", "राजा ही पुत्र"],
+      0,
+      "Hindi · समास",
+      "राज्ञः पुत्रः → तत्पुरुष समास (षष्ठी)।",
+      "राज्ञः पुत्रः → तत्पुरुष समास (षष्ठी)।"
+    ),
+    q$1(
+      "उपसर्ग अलग करें: अनुशासन",
+      "उपसर्ग अलग करें: अनुशासन",
+      ["अनु + शासन", "अ + नुशासन", "अनुश + आसन", "अन + उशासन"],
+      0,
+      "Hindi · उपसर्ग-प्रत्यय",
+      "अनु उपसर्ग + शासन मूल शब्द।",
+      "अनु उपसर्ग + शासन मूल शब्द।"
+    ),
+    q$1(
+      "मुहावरा: नौ दो ग्यारह होना का अर्थ:",
+      "मुहावरा: नौ दो ग्यारह होना का अर्थ:",
+      ["जीतना", "भाग जाना", "सो जाना", "गिनना"],
+      1,
+      "Hindi · मुहावरे",
+      "नौ दो ग्यारह होना = भाग जाना।",
+      "नौ दो ग्यारह होना = भाग जाना।"
+    ),
+    q$1(
+      "विलोम: उदार",
+      "विलोम: उदार",
+      ["दानवीर", "कंजूस", "दयालु", "सज्जन"],
+      1,
+      "Hindi · विलोम",
+      "उदार का विलोम कंजूस है।",
+      "उदार का विलोम कंजूस है।"
+    ),
+    q$1(
+      "पर्यायवाची: अग्नि",
+      "पर्यायवाची: अग्नि",
+      ["जल", "अनल", "वायु", "धरा"],
+      1,
+      "Hindi · पर्यायवाची",
+      "अनल, पावक, हुताशन अग्नि के पर्यायवाची हैं।",
+      "अनल, पावक, हुताशन अग्नि के पर्यायवाची हैं।"
+    ),
+    q$1(
+      "वर्तनी शुद्ध करें: परिक्षा",
+      "वर्तनी शुद्ध करें: परिक्षा",
+      ["परीक्षा", "पारीक्षा", "प्रिक्षा", "परिक्ष्या"],
+      0,
+      "Hindi · वर्तनी",
+      "शुद्ध रूप परीक्षा है।",
+      "शुद्ध रूप परीक्षा है।"
+    ),
+    q$1(
+      "काल पहचानें: वह खेलेगा।",
+      "काल पहचानें: वह खेलेगा।",
+      ["भूतकाल", "वर्तमान काल", "भविष्य काल", "पूर्ण काल"],
+      2,
+      "Hindi · काल",
+      "गा प्रत्यय भविष्य काल दर्शाता है।",
+      "गा प्रत्यय भविष्य काल दर्शाता है।"
+    ),
+    q$1(
+      "वाच्य बदलें: बच्चा पुस्तक पढ़ता है। (कर्मवाच्य)",
+      "वाच्य बदलें: बच्चा पुस्तक पढ़ता है। (कर्मवाच्य)",
+      ["पुस्तक बच्चे से पढ़ी जाती है।", "बच्चा पुस्तक से पढ़ता है।", "पुस्तक बच्चा पढ़ती है।", "बच्चे ने पुस्तक पढ़ी।"],
+      0,
+      "Hindi · वाच्य",
+      "कर्म प्रधान होकर क्रिया कर्म के अनुसार बदलती है → पुस्तक पढ़ी जाती है।",
+      "कर्म प्रधान होकर क्रिया कर्म के अनुसार बदलती है → पुस्तक पढ़ी जाती है।"
+    ),
+    q$1(
+      "वाक्यांश के लिए एक शब्द: जो सब कुछ जानता हो",
+      "वाक्यांश के लिए एक शब्द: जो सब कुछ जानता हो",
+      ["विद्वान", "सर्वज्ञ", "ज्ञानी", "अज्ञ"],
+      1,
+      "Hindi · एक शब्द",
+      "सब कुछ जानने वाला = सर्वज्ञ।",
+      "सब कुछ जानने वाला = सर्वज्ञ।"
+    ),
+    q$1(
+      "मिलान करें: नदी का लिंग?",
+      "नदी का लिंग?",
+      ["पुल्लिंग", "स्त्रीलिंग", "नपुंसकलिंग", "उभयलिंग"],
+      1,
+      "Hindi · लिंग",
+      "नदी स्त्रीलिंग शब्द है।",
+      "नदी स्त्रीलिंग शब्द है।"
+    ),
+    q$1(
+      "बहुवचन बनाएँ: बात",
+      "बहुवचन बनाएँ: बात",
+      ["बातों", "बातें", "बातिया", "बाते"],
+      1,
+      "Hindi · वचन",
+      "बात का बहुवचन बातें है।",
+      "बात का बहुवचन बातें है।"
+    ),
+    q$1(
+      "वाक्य शुद्ध करें: मैं रोटी खाता हूँ। (लड़की बोल रही है)",
+      "वाक्य शुद्ध करें: मैं रोटी खाता हूँ। (लड़की बोल रही है)",
+      ["मैं रोटी खाती हूँ।", "मैं रोटी खाता हूँ।", "मैं रोटी खाऊँगी।", "मैं रोटी खाया।"],
+      0,
+      "Hindi · वाक्य शुद्धि",
+      "स्त्रीलिंग कर्ता के साथ खाती आएगा।",
+      "स्त्रीलिंग कर्ता के साथ खाती आएगा।"
+    ),
+    q$1(
+      "गद्यांश: मोहन प्रतिदिन विद्यालय जाता है। वह कक्षा आठवीं में पढ़ता है। मोहन किस कक्षा में पढ़ता है?",
+      "गद्यांश: मोहन प्रतिदिन विद्यालय जाता है। वह कक्षा आठवीं में पढ़ता है। मोहन किस कक्षा में पढ़ता है?",
+      ["कक्षा 6", "कक्षा 7", "कक्षा 8", "कक्षा 9"],
+      2,
+      "Hindi · गद्यांश",
+      "गद्यांश में कक्षा आठवीं का उल्लेख है।",
+      "गद्यांश में कक्षा आठवीं का उल्लेख है।"
+    )
+  ];
   const JNVST_SET_B = [
     // ================= Mental Ability (40) =================
     q$1(
@@ -5396,6 +6302,13 @@
           noteEn: "Full pattern: Mental Ability 40 + Arithmetic 20 + Language 20. Official model papers: navodaya.gov.in → JNVST → Sample Papers.",
           noteHi: "पूरा पैटर्न: मानसिक योग्यता 40 + अंकगणित 20 + भाषा 20। आधिकारिक मॉडल पेपर: navodaya.gov.in → JNVST → Sample Papers।",
           questions: JNVST_SET_B
+        },
+        {
+          titleEn: "JNVST Class 9 Lateral Entry (complete paper)",
+          titleHi: "JNVST कक्षा 9 लेटरल एंट्री (पूरा प्रश्नपत्र)",
+          noteEn: "Official LEST pattern: 100 questions / 100 marks / 2.5 h, Class-8 level — English 15, Hindi 15, Maths 35, General Science 35. Merit = Maths + Science + better language.",
+          noteHi: "आधिकारिक LEST पैटर्न: 100 प्रश्न / 100 अंक / 2.5 घंटे, कक्षा-8 स्तर — English 15, Hindi 15, Maths 35, General Science 35। मेरिट = Maths + Science + बेहतर भाषा।",
+          questions: JNVST_SET_9
         }
       ]
     },
@@ -10542,14 +11455,14 @@ Disallow: /notes_data/practice_bank/</pre>
     if (lvl !== (ctx.classLevel || "12")) return false;
     const isHumanities = HUMANITIES11_IDS.includes(subjectId) || HUMANITIES12_IDS.includes(subjectId);
     if (!isHumanities && lvl === "11" && subjectBoardOf11(subjectId) !== (ctx.board11 || "CBSE")) return false;
-    const enabled = ctx.enabledSubjects;
-    if (Array.isArray(enabled) && enabled.length > 0) {
-      return enabled.includes(subjectId);
-    }
     if (!isHumanities && lvl === "12") {
       const isCb12 = CLASS12_CBSE_IDS.includes(subjectId);
       if (isCb12 && ctx.board12 !== "CBSE") return false;
       if (!isCb12 && ctx.board12 === "CBSE") return false;
+    }
+    const enabled = ctx.enabledSubjects;
+    if (Array.isArray(enabled) && enabled.length > 0) {
+      return enabled.includes(subjectId);
     }
     const base = baseSubjectIdOf(subjectId);
     if (base === "hindi") return ctx.activeLanguageSubject === "hindi";
@@ -10702,7 +11615,7 @@ Disallow: /notes_data/practice_bank/</pre>
     const configuredPracticeMode = window.AndroidBridge && window.AndroidBridge.getDefaultPracticeMode ? window.AndroidBridge.getDefaultPracticeMode() : "timed";
     let analytics = loadAnalytics();
     function baseSubjectIdPortal(subjectId) {
-      var m = String(subjectId || "").match(/^(physics|chemistry|mathematics|biology|english|hindi|urdu)(10|[6-9]|(cb|bseb)?11)$/);
+      var m = String(subjectId || "").match(/^(physics|chemistry|mathematics|biology|english|hindi|urdu|socialscience|sanskrit|history|politicalscience|economics)(10|[6-9]|(cb|bseb)?1[12])$/);
       return m ? m[1] : subjectId;
     }
     function portalClassSuffix(classLevel, board11) {
@@ -10750,10 +11663,22 @@ Disallow: /notes_data/practice_bank/</pre>
       }
       return "12";
     }
+    function activePortalBoard12() {
+      if (enabledSubjectsSet && enabledSubjectsSet.size > 0) {
+        var cb = 0, other = 0;
+        enabledSubjectsSet.forEach(function(id) {
+          if (/cb12$/.test(id)) cb++;
+          else if (portalClassLevelOf(id) === "12") other++;
+        });
+        return cb > 0 && cb >= other ? "CBSE" : "BSEB";
+      }
+      return "BSEB";
+    }
     function isSubjectEnabled(subjectId) {
       return _sharedIsSubjectEnabledForScope(subjectId, {
         classLevel: activePortalClassLevel(),
         board11: activePortalBoard11(),
+        board12: activePortalBoard12(),
         enabledSubjects: enabledSubjectsSet ? Array.from(enabledSubjectsSet) : null,
         activeLanguageSubject
       });

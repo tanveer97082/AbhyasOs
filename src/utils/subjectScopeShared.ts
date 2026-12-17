@@ -69,22 +69,24 @@ export interface SubjectScopeContext {
 export function isSubjectEnabledForScope(subjectId: string, ctx: SubjectScopeContext): boolean {
   const lvl = subjectClassLevelOf(subjectId);
   if (lvl !== (ctx.classLevel || '12')) return false;
-  // Humanities books are identical for CBSE/BSEB — board-neutral at both levels.
+  // Board set decides WHICH variant of a subject is visible, so it must be
+  // checked before the enabled list: a stale enabled id from the other board
+  // must not resurrect a hidden set (this was the "class/board change does
+  // nothing" bug). Humanities books are identical for CBSE/BSEB.
   const isHumanities = (HUMANITIES11_IDS as readonly string[]).includes(subjectId) ||
     (HUMANITIES12_IDS as readonly string[]).includes(subjectId);
   if (!isHumanities && lvl === '11' && subjectBoardOf11(subjectId) !== (ctx.board11 || 'CBSE')) return false;
-  const enabled = ctx.enabledSubjects;
-  if (Array.isArray(enabled) && enabled.length > 0) {
-    return enabled.includes(subjectId);
-  }
   if (!isHumanities && lvl === '12') {
-    // Class 12 has default (BSEB) ids + cb12 ids; board12 selects the set.
+    // Class 12 has the default (BSEB) ids + cb12 ids; board12 selects the set.
     // Unset board12 preserves the historic default (BSEB set) — deliberately
     // NOT piggybacking board11 (its CBSE default would hide BSEB Class 12).
-    // Explicitly enabled subjects (handled above) always win.
     const isCb12 = (CLASS12_CBSE_IDS as readonly string[]).includes(subjectId);
     if (isCb12 && ctx.board12 !== 'CBSE') return false;
     if (!isCb12 && ctx.board12 === 'CBSE') return false;
+  }
+  const enabled = ctx.enabledSubjects;
+  if (Array.isArray(enabled) && enabled.length > 0) {
+    return enabled.includes(subjectId);
   }
   const base = baseSubjectIdOf(subjectId);
   if (base === 'hindi') return ctx.activeLanguageSubject === 'hindi';

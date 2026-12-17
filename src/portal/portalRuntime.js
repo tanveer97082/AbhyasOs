@@ -149,7 +149,7 @@ export function bootPortalRuntime(shared) {
   let analytics = loadAnalytics();
 
   function baseSubjectIdPortal(subjectId) {
-    var m = String(subjectId || '').match(/^(physics|chemistry|mathematics|biology|english|hindi|urdu)(10|[6-9]|(cb|bseb)?11)$/);
+    var m = String(subjectId || '').match(/^(physics|chemistry|mathematics|biology|english|hindi|urdu|socialscience|sanskrit|history|politicalscience|economics)(10|[6-9]|(cb|bseb)?1[12])$/);
     return m ? m[1] : subjectId;
   }
   function portalClassSuffix(classLevel, board11) {
@@ -189,10 +189,22 @@ export function bootPortalRuntime(shared) {
     }
     return '12';
   }
+  function activePortalBoard12() {
+    if (enabledSubjectsSet && enabledSubjectsSet.size > 0) {
+      var cb = 0, other = 0;
+      enabledSubjectsSet.forEach(function (id) {
+        if (/cb12$/.test(id)) cb++;
+        else if (portalClassLevelOf(id) === '12') other++;
+      });
+      return cb > 0 && cb >= other ? 'CBSE' : 'BSEB';
+    }
+    return 'BSEB';
+  }
   function isSubjectEnabled(subjectId) {
     return _sharedIsSubjectEnabledForScope(subjectId, {
       classLevel: activePortalClassLevel(),
       board11: activePortalBoard11(),
+      board12: activePortalBoard12(),
       enabledSubjects: enabledSubjectsSet ? Array.from(enabledSubjectsSet) : null,
       activeLanguageSubject: activeLanguageSubject,
     });

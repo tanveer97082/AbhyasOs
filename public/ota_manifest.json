@@ -1,13 +1,13 @@
 {
   "appName": "AbhyasOS",
   "tagline": "Science & Entrance Operating System",
-  "bundleVersion": "2026.12.17-14",
-  "generatedAt": "2026-12-17T20:51:07Z",
+  "bundleVersion": "2026.12.17-15",
+  "generatedAt": "2026-12-17T21:56:26Z",
   "repo": "tanveer97082/AbhyasOs",
   "branch": "main",
-  "fileCount": 1167,
+  "fileCount": 1190,
   "signatureAlg": "SHA256withECDSA",
-  "signature": "MEUCIQDxWwM/jUIBcwowyMXHHfRYGhktN0PLVK3/avE4XHhscQIgc71U/7LJkotekF88w0+nETnSRWYdMPzCn5OJSnPMtPg=",
+  "signature": "MEUCIQDspKCU0gv3qr3/7mV+Qj7wdg/XZsqZBb9yo3TO2Xh+MgIgT7mMxlKELl4LiYoeZxInyWE/9a5S/xomGSLQ6Skr55w=",
   "updateRouter": {
     "globalOemRouterEnabled": false,
     "stores": {
@@ -6184,10 +6184,34 @@
       "size": 1492465
     },
     {
+      "path": "notes_data/model_papers/biologycb12.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/model_papers/biologycb12.json",
+      "sha256": "7c6208e24c5cace25dd61e3384cba3144c5746b52859be558a0a934b6ae78e44",
+      "size": 87856
+    },
+    {
       "path": "notes_data/model_papers/chemistry.json",
       "sourcePath": "android/app/src/main/assets/notes_data/model_papers/chemistry.json",
       "sha256": "ee6e5089598a38ad7c27486c411a2bd845ad37c2f3af31266059d02a63caddc9",
       "size": 1160068
+    },
+    {
+      "path": "notes_data/model_papers/chemistrycb12.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/model_papers/chemistrycb12.json",
+      "sha256": "2b1fc7010344da7ea76963ca202a674eda75dd5b059a4cb3fc15de28e8018553",
+      "size": 81655
+    },
+    {
+      "path": "notes_data/model_papers/economics11.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/model_papers/economics11.json",
+      "sha256": "bea4b92176d5f959a0d97c6d2fed4d76353f3b520eabc9e11dcbddfec412a74e",
+      "size": 95483
+    },
+    {
+      "path": "notes_data/model_papers/economics12.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/model_papers/economics12.json",
+      "sha256": "c8a05a5c6cb0b480d8aa4f2c976d247764039e9701c7d70bba1d1f1dfdde3898",
+      "size": 101617
     },
     {
       "path": "notes_data/model_papers/english.json",
@@ -6196,16 +6220,40 @@
       "size": 1400660
     },
     {
+      "path": "notes_data/model_papers/englishcb12.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/model_papers/englishcb12.json",
+      "sha256": "30ce35472c70ef32e5d2d9d297f520226bd0af409c81b06fc5021c935161f21f",
+      "size": 88506
+    },
+    {
       "path": "notes_data/model_papers/hindi.json",
       "sourcePath": "android/app/src/main/assets/notes_data/model_papers/hindi.json",
       "sha256": "c4222374718c09bb04bfcc635f4749397f78e04fc0cf3a4f7feeadb3b16932e3",
       "size": 1464981
     },
     {
+      "path": "notes_data/model_papers/hindicb12.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/model_papers/hindicb12.json",
+      "sha256": "d6d0120e9d87fe8e065171f661de063e62559de0f9989923291785cda1628414",
+      "size": 92671
+    },
+    {
+      "path": "notes_data/model_papers/history11.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/model_papers/history11.json",
+      "sha256": "c3c941035110b93d41a29f99b03ddb1330691d083024cf4f25469dbccf2caab7",
+      "size": 104887
+    },
+    {
+      "path": "notes_data/model_papers/history12.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/model_papers/history12.json",
+      "sha256": "76ce9821d1f0780b685c690330d72cf2659b8141b6993dc9484e428eb65de92f",
+      "size": 102264
+    },
+    {
       "path": "notes_data/model_papers/index.json",
       "sourcePath": "android/app/src/main/assets/notes_data/model_papers/index.json",
-      "sha256": "76c345610722e6aab44149c53d4761a02a0b5af1a7c67dfb24996c154fa84811",
-      "size": 62385
+      "sha256": "580ea70922d73320517a5692f5bccbdbb6791636e38488004da24b0ea982a67f",
+      "size": 75474
     },
     {
       "path": "notes_data/model_papers/mathematics.json",
@@ -6214,16 +6262,106 @@
       "size": 1295873
     },
     {
+      "path": "notes_data/model_papers/mathematicscb12.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/model_papers/mathematicscb12.json",
+      "sha256": "06e9b10d2e217fc189b37fa63394152dd429e0da6d3e6f1941dbb29b6a273306",
+      "size": 71651
+    },
+    {
       "path": "notes_data/model_papers/physics.json",
       "sourcePath": "android/app/src/main/assets/notes_data/model_papers/physics.json",
       "sha256": "63c319ac06a2edff4602d940c36e153001d632194d51ad63a9a4e6e1af9c4751",
       "size": 1275229
     },
     {
+      "path": "notes_data/model_papers/physicscb12.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/model_papers/physicscb12.json",
+      "sha256": "e077c402044238d14d7c648b88ee774ce0016917e72f490d50160bb3ec3bbc47",
+      "size": 78484
+    },
+    {
+      "path": "notes_data/model_papers/politicalscience11.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/model_papers/politicalscience11.json",
+      "sha256": "171ba5c9f90ad06781ba3f68226e8cf94df0826965238f6cb56c1d369ac9f88e",
+      "size": 103647
+    },
+    {
+      "path": "notes_data/model_papers/politicalscience12.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/model_papers/politicalscience12.json",
+      "sha256": "0b1e231acff7e40e52d00707235f21b7c3cad33b4360af3603c26580a611885d",
+      "size": 104848
+    },
+    {
+      "path": "notes_data/model_papers/sanskrit10.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/model_papers/sanskrit10.json",
+      "sha256": "7596ad34f39a726b995131562aa35e02b189a80003af0e2e83db921d11e713c2",
+      "size": 102648
+    },
+    {
+      "path": "notes_data/model_papers/sanskrit6.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/model_papers/sanskrit6.json",
+      "sha256": "7d450d6ac217f058665ec24fa337c5fc6f3e5b8e1422f6ccd38b5ddfff4f8c88",
+      "size": 107165
+    },
+    {
+      "path": "notes_data/model_papers/sanskrit7.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/model_papers/sanskrit7.json",
+      "sha256": "6652c4b4e7fa6206bc4df1f601e86d0eb3e8d3801c83e78841b96c2d084c934c",
+      "size": 105915
+    },
+    {
+      "path": "notes_data/model_papers/sanskrit8.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/model_papers/sanskrit8.json",
+      "sha256": "71b3656941f8d169b0e7e4f0f70575f41e48765d351302d34b6bba3fab992a69",
+      "size": 114304
+    },
+    {
+      "path": "notes_data/model_papers/sanskrit9.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/model_papers/sanskrit9.json",
+      "sha256": "e84b6f081a7194749062a39515e6b3e12581448cfdbf0dec4731deb2ab852d1b",
+      "size": 100953
+    },
+    {
+      "path": "notes_data/model_papers/socialscience10.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/model_papers/socialscience10.json",
+      "sha256": "4fcb0eac73fd9b4cdda35d92ea4b491d57c690053a77a89f3a7846b88c0ac9da",
+      "size": 113691
+    },
+    {
+      "path": "notes_data/model_papers/socialscience6.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/model_papers/socialscience6.json",
+      "sha256": "1c56aac30ad4ecfcec81c948c1669ac1160d6579d82804f5e2d827528de68222",
+      "size": 129917
+    },
+    {
+      "path": "notes_data/model_papers/socialscience7.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/model_papers/socialscience7.json",
+      "sha256": "e81a62640ef76740a89d85dd0a3003a448061e64a2c242f816067748e478503b",
+      "size": 120305
+    },
+    {
+      "path": "notes_data/model_papers/socialscience8.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/model_papers/socialscience8.json",
+      "sha256": "15ed185e291983b020e124d7feaa913de34edcd064ded9569f4c4943e2af579e",
+      "size": 120439
+    },
+    {
+      "path": "notes_data/model_papers/socialscience9.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/model_papers/socialscience9.json",
+      "sha256": "de54b4939ffabeb9c6fe9a51a5dbc519f51f5dc4ec7865aca9c574e32ce128eb",
+      "size": 119121
+    },
+    {
       "path": "notes_data/model_papers/urdu.json",
       "sourcePath": "android/app/src/main/assets/notes_data/model_papers/urdu.json",
       "sha256": "dd78bc2638307d7cd07f65954ee87815096046b0a06a81ac35e850408cd01b69",
       "size": 1697491
+    },
+    {
+      "path": "notes_data/model_papers/urducb12.json",
+      "sourcePath": "android/app/src/main/assets/notes_data/model_papers/urducb12.json",
+      "sha256": "e4608899a8820d10ad4c2aeb6262dbf0038105a88c09ede5fb0013e9082bab60",
+      "size": 101976
     },
     {
       "path": "notes_data/neet_jee_bank/jee-chemistry11.json",
@@ -7032,8 +7170,8 @@
     {
       "path": "portal/exam_portal.js",
       "sourcePath": "android/app/src/main/assets/portal/exam_portal.js",
-      "sha256": "df6d9071dcbf669dee5a5565dace9b5a1374546efe49d9c84c9fa1179b3d0396",
-      "size": 1822964
+      "sha256": "039bba93bdb7fa39c5b71728891d334a209ffcefd4dcc1768ad71cffd59acf77",
+      "size": 1867566
     },
     {
       "path": "update_router.json",

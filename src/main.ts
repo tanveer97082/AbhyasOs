@@ -324,7 +324,6 @@ import {
   ALL_SUBJECT_IDS,
   DEFAULT_ENABLED_SUBJECTS,
   CLASS12_CBSE_IDS,
-  HUMANITIES11_IDS,
   HUMANITIES12_IDS,
   subjectClassLevelOf,
   subjectBoardOf11,
@@ -32829,8 +32828,9 @@ function bindEvents(): void {
       pacePreset: snappedQ >= 40 ? 'topper' : snappedQ <= 15 ? 'sprint' : 'standard',
     };
     saveDailyTargetPlan(state.targetPlan);
-    if (!enabled.includes(state.activeSubjectId)) {
-      state.activeSubjectId = enabled[0] || 'physics';
+    if (!isSubjectEnabled(state.activeSubjectId)) {
+      const firstVisible = getVisibleSubjects()[0]?.id;
+      state.activeSubjectId = firstVisible || enabled[0] || 'physics';
       state.qrSubjectId = state.activeSubjectId;
       state.boardSubId = state.activeSubjectId;
     }
@@ -32930,10 +32930,12 @@ function bindEvents(): void {
   document.getElementById('selObClass')?.addEventListener('change', (ev) => {
     const nextClass = normalizeProfileClassLevel((ev.currentTarget as HTMLSelectElement).value);
     state.onboardingDraft.classLevel = nextClass;
+    // Remap the current selection to the new class so the subject list really
+    // follows the class (keeps extra subjects like Social Science/Sanskrit).
     state.onboardingDraft.enabledSubjects = resolveSubjectsForStream({
       classLevel: nextClass,
       board: state.onboardingDraft.board,
-      stream: normalizeProfileStream(state.onboardingDraft.stream),
+      stream: 'custom',
       activeLanguage: state.onboardingDraft.activeLanguageSubject,
       customSubjects: state.onboardingDraft.enabledSubjects,
     });

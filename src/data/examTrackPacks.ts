@@ -3,7 +3,7 @@
 // PYQ section = previous-year *pattern* practice questions written for this app
 // (not a reproduction of any official paper). Mock Test reuses the same pool timed.
 
-import { JNVST_SET_A, JNVST_SET_B } from './jnvstPyqSets';
+import { JNVST_SET_A, JNVST_SET_B, JNVST_SET_9 } from './jnvstPyqSets';
 
 export interface ExamPackQuestion {
   qEn: string;
@@ -154,6 +154,13 @@ export const EXAM_TRACK_PACKS: ExamTrackPack[] = [
         noteEn: 'Full pattern: Mental Ability 40 + Arithmetic 20 + Language 20. Official model papers: navodaya.gov.in → JNVST → Sample Papers.',
         noteHi: 'पूरा पैटर्न: मानसिक योग्यता 40 + अंकगणित 20 + भाषा 20। आधिकारिक मॉडल पेपर: navodaya.gov.in → JNVST → Sample Papers।',
         questions: JNVST_SET_B,
+      },
+      {
+        titleEn: 'JNVST Class 9 Lateral Entry (complete paper)',
+        titleHi: 'JNVST कक्षा 9 लेटरल एंट्री (पूरा प्रश्नपत्र)',
+        noteEn: 'Official LEST pattern: 100 questions / 100 marks / 2.5 h, Class-8 level — English 15, Hindi 15, Maths 35, General Science 35. Merit = Maths + Science + better language.',
+        noteHi: 'आधिकारिक LEST पैटर्न: 100 प्रश्न / 100 अंक / 2.5 घंटे, कक्षा-8 स्तर — English 15, Hindi 15, Maths 35, General Science 35। मेरिट = Maths + Science + बेहतर भाषा।',
+        questions: JNVST_SET_9,
       },
     ],
   },

@@ -698,6 +698,8 @@ export interface StoredSettings {
   uiScale: number;
   classLevel: '6' | '7' | '8' | '9' | '10' | '11' | '12';
   board11: 'CBSE' | 'BSEB';
+  /** Class 12 board set selector: CBSE shows the *cb12 subjects, BSEB (default) the classic set. */
+  board12?: 'CBSE' | 'BSEB';
   goalCategory?: 'board' | 'entrance' | 'competitive';
   board?: 'BSEB' | 'CBSE' | 'ICSE' | 'State Board';
   stream?: 'pcmb' | 'pcm' | 'pcb' | 'custom';

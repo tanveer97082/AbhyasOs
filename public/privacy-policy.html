@@ -1,86 +1,135 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Privacy Policy — AbhyasOS</title>
-<meta name="description" content="Privacy Policy for AbhyasOS (Science & Entrance Operating System): account information, study progress data, optional device permissions, security and deletion." />
-<style>
-  * { box-sizing: border-box; }
-  body { margin: 0; background: #09090B; color: #E2E8F0; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; line-height: 1.65; }
-  .wrap { max-width: 820px; margin: 0 auto; padding: 40px 20px 64px; }
-  header { text-align: center; margin-bottom: 34px; }
-  header svg { width: 72px; height: 72px; }
-  h1 { color: #F8FAFC; font-size: 30px; margin: 16px 0 8px; }
-  .meta { color: #94A3B8; font-size: 14px; margin: 2px 0; }
-  .meta a { color: #60A5FA; text-decoration: none; }
-  .meta a:hover { text-decoration: underline; }
-  .intro { color: #CBD5E1; font-size: 16px; border-top: 1px solid #1E293B; padding-top: 26px; }
-  h2 { color: #F8FAFC; font-size: 21px; margin: 36px 0 12px; }
-  ul { margin: 0; padding-left: 22px; }
-  li { margin-bottom: 12px; color: #CBD5E1; font-size: 15.5px; }
-  li strong { color: #F8FAFC; }
-  a { color: #60A5FA; }
-  footer { margin-top: 52px; padding-top: 20px; border-top: 1px solid #1E293B; color: #64748B; font-size: 13px; text-align: center; }
-  @media print { body { background: #fff; color: #111827; } h1, h2, li strong { color: #111827; } .intro, li { color: #374151; } }
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — AbhyasOS</title>
+  <meta name="description" content="Privacy Policy for AbhyasOS (Science &amp; Entrance Operating System): account information, study progress data, optional device permissions, security and deletion." />
+  <link rel="stylesheet" href="./pages.css" />
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AbhyasOS logo">
-      <rect x="8" y="8" width="496" height="496" rx="128" fill="#09090B" stroke="#1E293B" stroke-width="8" />
-      <path fill-rule="evenodd" d="M256 96 L360 352 H305.6 L286.4 288 H225.6 L206.4 352 H152 Z M256 192 L273.6 244 H238.4 Z" fill="#2563EB" />
-      <path d="M256 96 L360 352 H305.6 L286.4 288 H256 Z" fill="#10B981" />
-      <path d="M214.4 280 H297.6 L308.8 312 H203.2 Z" fill="#06B6D4" />
-      <path d="M72 360 C136 332 200 332 256 364 C312 332 376 332 440 360 V428 C376 400 312 400 256 432 C200 400 136 400 72 428 Z" fill="#2563EB" />
-      <path d="M248 366.4 H264 V425.6 H248 Z" fill="#06B6D4" />
-      <path d="M256 32 L267.2 68.8 L304 80 L267.2 91.2 L256 128 L244.8 91.2 L208 80 L244.8 68.8 Z" fill="#06B6D4" />
-    </svg>
-    <h1>Privacy Policy for AbhyasOS</h1>
-    <p class="meta"><strong>Effective Date:</strong> December 2026</p>
-    <p class="meta"><strong>Publisher:</strong> AbhyasOS Education · Bihar, India · <a href="mailto:admin.abhyasos@gmail.com">admin.abhyasos@gmail.com</a></p>
-    <p class="meta"><a href="./about-us.html">About Us</a> · <a href="./terms.html">Terms &amp; Refund Policy</a> · <a href="./robots.txt">robots.txt</a> · <a href="./">Back to App</a></p>
-  </header>
+  <div class="site-shell">
+    <header class="site-topbar">
+      <a class="site-brand" href="./">
+        <svg viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AbhyasOS logo">
+          <rect x="8" y="8" width="496" height="496" rx="128" fill="#09090B" stroke="#1E293B" stroke-width="8" />
+          <path fill-rule="evenodd" d="M256 96 L360 352 H305.6 L286.4 288 H225.6 L206.4 352 H152 Z M256 192 L273.6 244 H238.4 Z" fill="#2563EB" />
+          <path d="M256 96 L360 352 H305.6 L286.4 288 H256 Z" fill="#10B981" />
+          <path d="M214.4 280 H297.6 L308.8 312 H203.2 Z" fill="#06B6D4" />
+          <path d="M72 360 C136 332 200 332 256 364 C312 332 376 332 440 360 V428 C376 400 312 400 256 432 C200 400 136 400 72 428 Z" fill="#2563EB" />
+          <path d="M248 366.4 H264 V425.6 H248 Z" fill="#06B6D4" />
+          <path d="M256 32 L267.2 68.8 L304 80 L267.2 91.2 L256 128 L244.8 91.2 L208 80 L244.8 68.8 Z" fill="#06B6D4" />
+        </svg>
+        <span>AbhyasOS</span>
+      </a>
+      <nav class="site-nav" aria-label="Site navigation">
+        <a href="./">Home</a>
+        <a href="./about-us.html">About</a>
+        <a href="./terms.html">Terms</a>
+        <a href="./privacy-policy.html" class="active">Privacy</a>
+        <a href="./contact.html">Contact</a>
+        <a href="./" class="cta">Open App</a>
+      </nav>
+    </header>
 
-  <p class="intro">AbhyasOS (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) respects your privacy and is committed to protecting student and educator data.</p>
+    <section class="page-hero">
+      <span class="page-badge">Privacy &amp; Safety</span>
+      <h1>Privacy Policy for AbhyasOS</h1>
+      <p class="meta"><strong>Effective Date:</strong> December 2026 · <strong>Publisher:</strong> AbhyasOS Education, Bihar, India · <a href="mailto:admin.abhyasos@gmail.com">admin.abhyasos@gmail.com</a></p>
+    </section>
 
-  <h2>1. Information We Collect</h2>
-  <ul>
-    <li><strong>Account Information:</strong> Name, email address, and optional profile preferences (class, board, or exam track) provided during sign-in via Google or Email authentication.</li>
-    <li><strong>Study Progress Data:</strong> Quiz scores, chapter completion progress, bookmarks, and daily study goals stored securely to sync across your devices.</li>
-    <li><strong>Optional Device Permissions:</strong> Usage Access / Focus status (used strictly on-device when enabled by the user to sync with Android Focus Mode) and Device Admin (enabled only with explicit user consent for study lock features).</li>
-  </ul>
+    <main class="content-grid">
+      <article class="info-card">
+        <p>AbhyasOS (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) respects your privacy and is committed to protecting student and educator data.</p>
+      </article>
 
-  <h2>2. How We Use Information</h2>
-  <ul>
-    <li>To personalize exam preparation tracks (Class 6–12 Boards, School Entrances, NEET, JEE, IISER, and Olympiads).</li>
-    <li>To sync offline study bundles and test analytics across sessions.</li>
-    <li>We <strong>never sell or rent</strong> user personal data to third-party advertisers.</li>
-  </ul>
+      <article class="info-card">
+        <h2>1. Information We Collect</h2>
+        <ul>
+          <li><strong>Account Information:</strong> Name, email address, and optional profile preferences (class, board, or exam track) provided during sign-in via Google or Email authentication.</li>
+          <li><strong>Study Progress Data:</strong> Quiz scores, chapter completion progress, bookmarks, and daily study goals stored securely to sync across your devices.</li>
+          <li><strong>Optional Device Permissions:</strong> Usage Access / Focus status (used strictly on-device when enabled by the user to sync with Android Focus Mode) and Device Admin (enabled only with explicit user consent for study lock features).</li>
+        </ul>
+      </article>
 
-  <h2>3. Cookies, Local Storage &amp; Third-Party SDKs</h2>
-  <ul>
-    <li><strong>Essential Local Storage Only:</strong> AbhyasOS uses browser <code>localStorage</code> / <code>IndexedDB</code> and on-device Android preferences strictly for offline notes, study progress, theme selection, and authentication session state. We do <strong>not</strong> use advertising or cross-site tracking cookies.</li>
-    <li><strong>Third-Party SDKs:</strong> Cloud sync and sign-in use Google Firebase (Auth, Firestore, App Check). On-device OCR and PDF viewing use Google ML Kit / Tesseract and Android Pdfium. Zero ad networks or data-broker SDKs are included.</li>
-    <li><strong>No Marketing Emails:</strong> We do not send promotional newsletters; email/OTP is used strictly for account authentication or recovery when initiated by you.</li>
-  </ul>
+      <article class="info-card">
+        <h2>2. How We Use Information</h2>
+        <ul>
+          <li>To personalize exam preparation tracks (Class 6–12 Boards, School Entrances, NEET, JEE, IISER, and Olympiads).</li>
+          <li>To sync offline study bundles and test analytics across sessions.</li>
+          <li>We <strong>never sell or rent</strong> user personal data to third-party advertisers.</li>
+        </ul>
+      </article>
 
-  <h2>4. Student Age &amp; Parental Consent</h2>
-  <ul>
-    <li>AbhyasOS is designed for students (Classes 6–12 and entrance aspirants). Core offline notes and practice require <strong>no account</strong>.</li>
-    <li>Students under 18 years of age should create a cloud-sync account only with the knowledge and consent of a parent or legal guardian. All cloud sign-in and sign-up screens enforce a mandatory 18+ or parent/guardian permission attestation checkbox before cloud sync is activated.</li>
-  </ul>
+      <article class="info-card">
+        <h2>3. Cookies, Local Storage &amp; Third-Party SDKs</h2>
+        <ul>
+          <li><strong>Essential Local Storage Only:</strong> AbhyasOS uses browser <code>localStorage</code> / <code>IndexedDB</code> and on-device Android preferences strictly for offline notes, study progress, theme selection, and authentication session state. We do <strong>not</strong> use advertising or cross-site tracking cookies.</li>
+          <li><strong>Third-Party SDKs:</strong> Cloud sync and sign-in use Google Firebase (Auth, Firestore, App Check). On-device OCR and PDF viewing use Google ML Kit / Tesseract and Android Pdfium. Zero ad networks or data-broker SDKs are included.</li>
+          <li><strong>No Marketing Emails:</strong> We do not send promotional newsletters; email/OTP is used strictly for account authentication or recovery when initiated by you.</li>
+        </ul>
+      </article>
 
-  <h2>5. Data Minimization, Security &amp; Deletion</h2>
-  <ul>
-    <li>We collect only the minimum data needed to sync your study progress and display zero-PII public leaderboard stats (no phone numbers, emails, or addresses are exposed publicly).</li>
-    <li>All cloud data is encrypted in transit and stored securely using Google Firebase infrastructure.</li>
-    <li><strong>Data Deletion Requests:</strong> Users (or parents/guardians) may submit an in-app deletion request directly from Settings or email <a href="mailto:admin.abhyasos@gmail.com?subject=AbhyasOS%20Account%20and%20Data%20Deletion%20Request">admin.abhyasos@gmail.com</a> at any time, and can clear local device data anytime from App Settings.</li>
-    <li><strong>Incident &amp; Breach Response:</strong> Suspected security incidents or data breaches are triaged and notified under our <a href="../docs/INCIDENT-RESPONSE.md">72-hour Incident Response Plan</a>.</li>
-  </ul>
+      <article class="info-card">
+        <h2>4. Student Age &amp; Parental Consent</h2>
+        <ul>
+          <li>AbhyasOS is designed for students (Classes 6–12 and entrance aspirants). Core offline notes and practice require <strong>no account</strong>.</li>
+          <li>Students under 18 years of age should create a cloud-sync account only with the knowledge and consent of a parent or legal guardian. All cloud sign-in and sign-up screens enforce a mandatory 18+ or parent/guardian permission attestation checkbox before cloud sync is activated.</li>
+        </ul>
+      </article>
 
-  <footer>AbhyasOS — Science &amp; Entrance Operating System</footer>
-</div>
+      <article class="info-card">
+        <h2>5. Data Minimization, Security &amp; Deletion</h2>
+        <ul>
+          <li>We collect only the minimum data needed to sync your study progress and display zero-PII public leaderboard stats (no phone numbers, emails, or addresses are exposed publicly).</li>
+          <li>All cloud data is encrypted in transit and stored securely using Google Firebase infrastructure.</li>
+          <li><strong>Data Deletion Requests:</strong> Users (or parents/guardians) may submit an in-app deletion request directly from Settings or email <a href="mailto:admin.abhyasos@gmail.com?subject=AbhyasOS%20Account%20and%20Data%20Deletion%20Request">admin.abhyasos@gmail.com</a> at any time, and can clear local device data anytime from App Settings.</li>
+          <li><strong>Incident &amp; Breach Response:</strong> Suspected security incidents or data breaches are triaged and notified within 72 hours under our security incident response policy (<a href="mailto:admin.abhyasos@gmail.com?subject=AbhyasOS%20Security%20Report">report an issue</a>).</li>
+        </ul>
+      </article>
+    </main>
+
+    <section class="bottom-cta">
+      <div>
+        <h3>Need to delete your account or export data?</h3>
+        <p>Use the in-app Settings deletion request or contact our support desk directly.</p>
+      </div>
+      <div class="bottom-cta-actions">
+        <a class="btn-link primary" href="./contact.html#data-deletion">Request Data Deletion</a>
+        <a class="btn-link" href="./terms.html">View Terms</a>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>AbhyasOS Education</h4>
+          <span>Offline-first notes, CBT mock tests, AI/OCR doubt tutor, and print-ready study sheets for Class 6–12 &amp; entrance exams.</span>
+          <span>Bihar, India</span>
+        </div>
+        <div class="footer-col">
+          <h4>Website</h4>
+          <a href="./">Homepage &amp; Sign In</a>
+          <a href="./about-us.html">About Us</a>
+          <a href="./contact.html">Contact &amp; Support</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="./privacy-policy.html">Privacy Policy</a>
+          <a href="./terms.html">Terms &amp; Refund Policy</a>
+          <a href="./robots.txt">robots.txt</a>
+        </div>
+        <div class="footer-col">
+          <h4>Help</h4>
+          <a href="mailto:admin.abhyasos@gmail.com">admin.abhyasos@gmail.com</a>
+          <a href="./contact.html#data-deletion">Data Deletion Request</a>
+        </div>
+      </div>
+      <div class="footer-bar">
+        <span>&copy; 2026 AbhyasOS Education · All rights reserved.</span>
+        <span>Independent study platform · Not affiliated with BSEB, CBSE, NTA, or NCERT.</span>
+      </div>
+    </footer>
+  </div>
 </body>
 </html>

@@ -24218,26 +24218,57 @@ function renderAuthGateHtml(): string {
 
         <div class="auth-gate-shell">
           <div class="auth-gate-hero">
-            <span class="auth-gate-badge">✨ ${ui('Class 6–12 · BSEB & CBSE · Offline + Cloud', 'कक्षा 6–12 · BSEB व CBSE · ऑफ़लाइन + क्लाउड')}</span>
-            <h1 class="auth-gate-headline">${ui('Master Your Board & Entrance Prep — Without Distractions.', 'बोर्ड और प्रवेश परीक्षा की पूरी तैयारी — बिना किसी भटकाव के।')}</h1>
-            <p class="auth-gate-lead">${ui('Structured NCERT & Bihar Board chapter notes, timed CBT mock exams, AI/OCR doubt solver, and print-ready PDF sheets in Hindi & English.', 'NCERT और बिहार बोर्ड के अध्यायवार नोट्स, टाइम्ड CBT मॉक टेस्ट, AI/OCR डाउट सॉल्वर और प्रिंट-रेडी PDF शीट्स हिंदी और अंग्रेजी में।')}</p>
+            <span class="auth-gate-badge">✨ ${ui("India's Offline-First Study OS · Class 6–12 & Entrances", 'भारत का ऑफ़लाइन-प्रथम स्टडी OS · कक्षा 6–12 व प्रवेश परीक्षा')}</span>
+            <h1 class="auth-gate-headline">${ui('Board &amp; Entrance Prep — <span class="auth-gate-hl-accent">Smarter, Faster, Distraction-Free.</span>', 'बोर्ड और प्रवेश परीक्षा की तैयारी — <span class="auth-gate-hl-accent">तेज़, साफ़ और बिना किसी भटकाव के।</span>')}</h1>
+            <p class="auth-gate-lead">${ui('Structured NCERT & Bihar Board chapter notes, timed CBT mock exams, AI/OCR doubt solver, and print-ready A4 PDF sheets in Hindi, English & Urdu.', 'NCERT और बिहार बोर्ड के अध्यायवार नोट्स, टाइम्ड CBT मॉक टेस्ट, AI/OCR डाउट सॉल्वर और प्रिंट-रेडी A4 PDF शीट्स हिंदी, अंग्रेजी व उर्दू में।')}</p>
+
+            <div class="auth-gate-stats">
+              <div class="auth-gate-stat">
+                <strong>${ui('Class 6–12', 'कक्षा 6–12')}</strong>
+                <span>${ui('BSEB & CBSE', 'BSEB व CBSE')}</span>
+              </div>
+              <div class="auth-gate-stat">
+                <strong>1,100+</strong>
+                <span>${ui('Notes & Banks', 'नोट्स व बैंक')}</span>
+              </div>
+              <div class="auth-gate-stat">
+                <strong>3 ${ui('Media', 'माध्यम')}</strong>
+                <span>EN · HI · UR</span>
+              </div>
+              <div class="auth-gate-stat">
+                <strong>100% ${ui('Free', 'निःशुल्क')}</strong>
+                <span>${ui('Zero Ads', 'बिना विज्ञापन')}</span>
+              </div>
+            </div>
 
             <div class="auth-gate-features">
               <div class="auth-gate-feature">
-                <div class="auth-gate-feature-title">📚 ${ui('Smart Notes & PYQs', 'स्मार्ट नोट्स व PYQs')}</div>
-                <div class="auth-gate-feature-desc">${ui('Bilingual chapter summaries, diagrams, formulas, and topic recall gates.', 'द्विभाषी अध्याय सारांश, आरेख, सूत्र और रिकॉल प्रश्न।')}</div>
+                <div class="auth-gate-feat-icon">📚</div>
+                <div>
+                  <div class="auth-gate-feature-title">${ui('Smart Notes & PYQs', 'स्मार्ट नोट्स व PYQs')}</div>
+                  <div class="auth-gate-feature-desc">${ui('Bilingual chapter summaries, diagrams, formulas, and topic recall gates.', 'द्विभाषी अध्याय सारांश, आरेख, सूत्र और रिकॉल प्रश्न।')}</div>
+                </div>
               </div>
               <div class="auth-gate-feature">
-                <div class="auth-gate-feature-title">⏱️ ${ui('Real CBT Mock Tests', 'असली CBT मॉक टेस्ट')}</div>
-                <div class="auth-gate-feature-desc">${ui('Timed model papers, live leaderboards, and weak-chapter analytics.', 'टाइम्ड मॉडल पेपर, लाइव लीडरबोर्ड और कमजोर अध्याय विश्लेषण।')}</div>
+                <div class="auth-gate-feat-icon">⏱️</div>
+                <div>
+                  <div class="auth-gate-feature-title">${ui('Real CBT Mock Tests', 'असली CBT मॉक टेस्ट')}</div>
+                  <div class="auth-gate-feature-desc">${ui('Timed model papers, live leaderboards, and weak-chapter analytics.', 'टाइम्ड मॉडल पेपर, लाइव लीडरबोर्ड और कमजोर अध्याय विश्लेषण।')}</div>
+                </div>
               </div>
               <div class="auth-gate-feature">
-                <div class="auth-gate-feature-title">🤖 ${ui('AI & OCR Doubt Tutor', 'AI व OCR डाउट ट्यूटर')}</div>
-                <div class="auth-gate-feature-desc">${ui('Snap a question or highlight text for step-by-step explanations.', 'सवाल स्कैन करें या टेक्स्ट चुनें और चरण-दर-चरण हल पाएं।')}</div>
+                <div class="auth-gate-feat-icon">🤖</div>
+                <div>
+                  <div class="auth-gate-feature-title">${ui('AI & OCR Doubt Tutor', 'AI व OCR डाउट ट्यूटर')}</div>
+                  <div class="auth-gate-feature-desc">${ui('Snap a question or highlight text for step-by-step explanations.', 'सवाल स्कैन करें या टेक्स्ट चुनें और चरण-दर-चरण हल पाएं।')}</div>
+                </div>
               </div>
               <div class="auth-gate-feature">
-                <div class="auth-gate-feature-title">🖨️ ${ui('Print Studio & Vault', 'प्रिंट स्टूडियो व वॉल्ट')}</div>
-                <div class="auth-gate-feature-desc">${ui('Export crisp A4 revision sheets and sync your streak across devices.', 'साफ़ A4 रिवीजन शीट प्रिंट करें और सभी डिवाइस पर स्ट्रीक सिंक रखें।')}</div>
+                <div class="auth-gate-feat-icon">🖨️</div>
+                <div>
+                  <div class="auth-gate-feature-title">${ui('Print Studio & Vault', 'प्रिंट स्टूडियो व वॉल्ट')}</div>
+                  <div class="auth-gate-feature-desc">${ui('Export crisp A4 revision sheets and sync your streak across devices.', 'साफ़ A4 रिवीजन शीट प्रिंट करें और सभी डिवाइस पर स्ट्रीक सिंक रखें।')}</div>
+                </div>
               </div>
             </div>
 
@@ -24289,17 +24320,52 @@ function renderAuthGateHtml(): string {
           </div>
         </div>
 
-        <section class="auth-gate-bottom-band" aria-label="${ui('Supported Courses & Platform Highlights', 'समर्थित कोर्स और प्लेटफ़ॉर्म विशेषताएं')}">
+        <section class="auth-gate-section-band" id="courses" aria-label="${ui('Explore Courses & Exam Tracks', 'कोर्स और परीक्षा ट्रैक')}">
           <div class="auth-gate-bottom-head">
-            <h2 class="auth-gate-bottom-title">🎯 ${ui('Exam Tracks & Syllabus Coverage', 'परीक्षा ट्रैक और पाठ्यक्रम कवरेज')}</h2>
-            <span style="font-size:12px;color:var(--text-secondary,var(--muted));font-weight:700;">${ui('100% Free · Bilingual · Offline-First', '100% निःशुल्क · द्विभाषी · ऑफ़लाइन-प्रथम')}</span>
+            <h2 class="auth-gate-bottom-title">🎯 ${ui('Explore Courses & Syllabus Coverage', 'कोर्स और पाठ्यक्रम कवरेज')}</h2>
+            <span style="font-size:12px;color:var(--text-secondary,#94a3b8);font-weight:700;">${ui('100% Free · Bilingual · Offline-First', '100% निःशुल्क · द्विभाषी · ऑफ़लाइन-प्रथम')}</span>
           </div>
-          <div class="auth-gate-tracks">
-            <span class="auth-gate-track-pill">🏫 ${ui('Class 6–12 (BSEB & CBSE)', 'कक्षा 6–12 (BSEB व CBSE)')}</span>
-            <span class="auth-gate-track-pill">🩺 NEET UG</span>
-            <span class="auth-gate-track-pill">⚙️ JEE Main</span>
-            <span class="auth-gate-track-pill">🎓 CUET UG &amp; IAT</span>
-            <span class="auth-gate-track-pill">🏅 ${ui('Navodaya · Sainik · Olympiads', 'नवोदय · सैनिक · ओलंपियाड')}</span>
+          <div class="auth-gate-course-grid">
+            <div class="auth-gate-course-card">
+              <strong>🏫 ${ui('School Boards (Class 6–12)', 'स्कूल बोर्ड (कक्षा 6–12)')}</strong>
+              <span>${ui('BSEB & CBSE · Science, Maths, SST, English, Hindi & Urdu chapter notes + model papers.', 'BSEB व CBSE · विज्ञान, गणित, सामाजिक विज्ञान, हिंदी, अंग्रेजी व उर्दू नोट्स और मॉडल पेपर।')}</span>
+            </div>
+            <div class="auth-gate-course-card">
+              <strong>🩺 ${ui('NEET UG & JEE Main', 'NEET UG व JEE Main')}</strong>
+              <span>${ui('High-yield Physics, Chemistry, Biology & Maths formula sheets, NCERT lines & PYQ drills.', 'भौतिकी, रसायन, जीव विज्ञान व गणित के सूत्र, NCERT पंक्तियाँ और PYQ अभ्यास।')}</span>
+            </div>
+            <div class="auth-gate-course-card">
+              <strong>🎓 ${ui('CUET UG & IAT (IISER)', 'CUET UG व IAT (IISER)')}</strong>
+              <span>${ui('Domain-subject concept boosters, timed mock tests, and instant accuracy analytics.', 'डोमेन विषय कॉन्सेप्ट बूस्टर, टाइम्ड मॉक टेस्ट और सटीकता विश्लेषण।')}</span>
+            </div>
+            <div class="auth-gate-course-card">
+              <strong>🏅 ${ui('Foundation & Scholarships', 'फाउंडेशन व छात्रवृत्ति')}</strong>
+              <span>${ui('Navodaya (JNVST), Sainik School (AISSEE), NMMS, RMS CET & Junior Olympiads.', 'नवोदय (JNVST), सैनिक स्कूल (AISSEE), NMMS, RMS CET और जूनियर ओलंपियाड।')}</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="auth-gate-section-band" id="features" aria-label="${ui('How AbhyasOS Works', 'AbhyasOS कैसे काम करता है')}">
+          <div class="auth-gate-bottom-head">
+            <h2 class="auth-gate-bottom-title">🚀 ${ui('How AbhyasOS Works', 'AbhyasOS कैसे काम करता है')}</h2>
+            <span style="font-size:12px;color:var(--text-secondary,#94a3b8);font-weight:700;">${ui('3 Simple Steps to Exam Readiness', 'परीक्षा तैयारी के 3 आसान चरण')}</span>
+          </div>
+          <div class="auth-gate-steps">
+            <div class="auth-gate-step">
+              <span class="auth-gate-step-num">STEP 01</span>
+              <strong>${ui('Pick Your Class & Board', 'अपनी कक्षा और बोर्ड चुनें')}</strong>
+              <span>${ui('Choose Class 6–12 (BSEB/CBSE) or your entrance target for an instant tailored syllabus.', 'तुरंत व्यक्तिगत पाठ्यक्रम के लिए कक्षा 6–12 (BSEB/CBSE) या प्रवेश परीक्षा चुनें।')}</span>
+            </div>
+            <div class="auth-gate-step">
+              <span class="auth-gate-step-num">STEP 02</span>
+              <strong>${ui('Study & Revise Offline', 'ऑफ़लाइन पढ़ें और दोहराएं')}</strong>
+              <span>${ui('Read structured notes, diagrams, flashcards, and export crisp A4 PDFs anytime.', 'संरचित नोट्स, आरेख, फ़्लैशकार्ड पढ़ें और कभी भी A4 PDF एक्सपोर्ट करें।')}</span>
+            </div>
+            <div class="auth-gate-step">
+              <span class="auth-gate-step-num">STEP 03</span>
+              <strong>${ui('Test, Track & Rank', 'टेस्ट दें, ट्रैक करें व रैंक पाएं')}</strong>
+              <span>${ui('Practice timed CBT papers, clear doubts with AI/OCR, and sync your streak to the cloud.', 'टाइम्ड CBT पेपर हल करें, AI/OCR से डाउट पूछें और क्लाउड पर स्ट्रीक सिंक रखें।')}</span>
+            </div>
           </div>
           <div class="auth-gate-trust-grid">
             <div class="auth-gate-trust-card">

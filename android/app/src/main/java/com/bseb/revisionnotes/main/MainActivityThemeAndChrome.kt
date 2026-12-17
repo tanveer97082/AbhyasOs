@@ -265,7 +265,14 @@ internal fun MainActivity.applyLiveThemeToUi(pushToWebViews: Boolean = true) {
     binding.notesReaderStage.btnNotesBackToUnits.strokeColor = ColorStateList.valueOf(borderColor)
     binding.notesReaderStage.btnToggleFullScreen.setTextColor(primaryInk)
     binding.notesReaderStage.btnToggleFullScreen.strokeColor = ColorStateList.valueOf(borderColor)
-    binding.notesReaderStage.btnChapterUnitPicker.setBackgroundColor(inputBg)
+    val pickerRadius = 10f * resources.displayMetrics.density
+    val pickerStroke = (1f * resources.displayMetrics.density).toInt().coerceAtLeast(1)
+    binding.notesReaderStage.btnChapterUnitPicker.background = GradientDrawable().apply {
+        shape = GradientDrawable.RECTANGLE
+        cornerRadius = pickerRadius
+        setColor(inputBg)
+        setStroke(pickerStroke, borderColor)
+    }
     binding.notesReaderStage.tvActiveChapterUnitLabel.setTextColor(primaryInk)
     binding.notesReaderStage.tvChapterPickerChevron.setTextColor(accentColor)
 

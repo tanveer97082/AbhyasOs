@@ -118,14 +118,15 @@ internal fun MainActivity.renderNotesSubjectsLanding() {
     val visible = visibleSubjectSummaries()
     if (visible.isEmpty()) return
 
+    val pal = resolveNativeThemePalette()
     val dark = AppPreferences.isDarkThemeActive(this)
     val isEn = printState.studyMedium == StudyMedium.ENGLISH
-    val cardBg = if (dark) Color.parseColor("#0B0C0E") else Color.WHITE
-    val cardStroke = if (dark) Color.parseColor("#222222") else ContextCompat.getColor(this, R.color.border_light)
-    val primaryInk = if (dark) Color.WHITE else ContextCompat.getColor(this, R.color.text_primary_light)
-    val secondaryInk = if (dark) Color.parseColor("#9CA3AF") else ContextCompat.getColor(this, R.color.text_secondary_light)
-    val accentInk = if (dark) Color.parseColor("#5EEAD4") else ContextCompat.getColor(this, R.color.brand_topbar)
-    val badgeBg = if (dark) Color.parseColor("#0F2E34") else ContextCompat.getColor(this, R.color.brand_teal_soft)
+    val cardBg = pal.panelBg
+    val cardStroke = pal.borderColor
+    val primaryInk = pal.primaryInk
+    val secondaryInk = pal.secondaryInk
+    val accentInk = pal.accentColor
+    val badgeBg = if (dark) Color.argb(38, Color.red(pal.accentColor), Color.green(pal.accentColor), Color.blue(pal.accentColor)) else Color.argb(24, Color.red(pal.brandSolid), Color.green(pal.brandSolid), Color.blue(pal.brandSolid))
 
     val dp = resources.displayMetrics.density
     val gap = (10 * dp).roundToInt()
@@ -134,6 +135,7 @@ internal fun MainActivity.renderNotesSubjectsLanding() {
     while (i < visible.size) {
         val row = LinearLayout(this).apply {
             orientation = LinearLayout.HORIZONTAL
+            isBaselineAligned = false
             layoutParams = LinearLayout.LayoutParams(
                 LinearLayout.LayoutParams.MATCH_PARENT,
                 LinearLayout.LayoutParams.WRAP_CONTENT
@@ -153,11 +155,11 @@ internal fun MainActivity.renderNotesSubjectsLanding() {
             }
 
             val card = MaterialCardView(this).apply {
-                layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f).apply {
+                layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.MATCH_PARENT, 1f).apply {
                     if (col == 1) marginStart = gap
                 }
-                radius = 12 * dp
-                cardElevation = 0f
+                radius = 14 * dp
+                cardElevation = 1.5f * dp
                 strokeWidth = (1 * dp).roundToInt().coerceAtLeast(1)
                 setCardBackgroundColor(cardBg)
                 strokeColor = cardStroke
@@ -179,10 +181,14 @@ internal fun MainActivity.renderNotesSubjectsLanding() {
             val codePill = TextView(this).apply {
                 text = sub.shortCode
                 setTextColor(accentInk)
-                setBackgroundColor(badgeBg)
+                background = GradientDrawable().apply {
+                    shape = GradientDrawable.RECTANGLE
+                    cornerRadius = 999f * dp
+                    setColor(badgeBg)
+                }
                 setTextSize(TypedValue.COMPLEX_UNIT_SP, 10.5f)
                 setTypeface(null, Typeface.BOLD)
-                setPadding((7 * dp).roundToInt(), (2 * dp).roundToInt(), (7 * dp).roundToInt(), (2 * dp).roundToInt())
+                setPadding((8 * dp).roundToInt(), (3 * dp).roundToInt(), (8 * dp).roundToInt(), (3 * dp).roundToInt())
                 layoutParams = LinearLayout.LayoutParams(
                     LinearLayout.LayoutParams.WRAP_CONTENT,
                     LinearLayout.LayoutParams.WRAP_CONTENT
@@ -597,10 +603,14 @@ internal fun MainActivity.renderNotesUnitsBrowser() {
                             else -> "✓ पूर्ण"
                         }
                         setTextColor(completeInk)
-                        setBackgroundColor(completeBadgeBg)
+                        background = GradientDrawable().apply {
+                            shape = GradientDrawable.RECTANGLE
+                            cornerRadius = 999f * dp
+                            setColor(completeBadgeBg)
+                        }
                         setTextSize(TypedValue.COMPLEX_UNIT_SP, 10.5f)
                         setTypeface(null, Typeface.BOLD)
-                        setPadding((8 * dp).roundToInt(), (2 * dp).roundToInt(), (8 * dp).roundToInt(), (2 * dp).roundToInt())
+                        setPadding((9 * dp).roundToInt(), (3 * dp).roundToInt(), (9 * dp).roundToInt(), (3 * dp).roundToInt())
                         layoutParams = LinearLayout.LayoutParams(
                             LinearLayout.LayoutParams.WRAP_CONTENT,
                             LinearLayout.LayoutParams.WRAP_CONTENT

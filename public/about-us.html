@@ -1,54 +1,117 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>About Us — AbhyasOS</title>
-<meta name="description" content="About AbhyasOS — Science & Entrance Operating System for Class 6-12 (BSEB/CBSE), NEET, JEE, IAT/IISER, and Foundation entrance exams." />
-<style>
-  * { box-sizing: border-box; }
-  body { margin: 0; background: #09090B; color: #E2E8F0; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; line-height: 1.65; }
-  .wrap { max-width: 820px; margin: 0 auto; padding: 40px 20px 64px; }
-  header { text-align: center; margin-bottom: 34px; }
-  h1 { color: #F8FAFC; font-size: 30px; margin: 16px 0 8px; }
-  .meta { color: #94A3B8; font-size: 14px; margin: 2px 0; }
-  .meta a { color: #60A5FA; text-decoration: none; }
-  .intro { color: #CBD5E1; font-size: 16px; border-top: 1px solid #1E293B; padding-top: 26px; }
-  h2 { color: #F8FAFC; font-size: 21px; margin: 32px 0 12px; }
-  ul { margin: 0; padding-left: 22px; }
-  li { margin-bottom: 10px; color: #CBD5E1; font-size: 15.5px; }
-  li strong { color: #F8FAFC; }
-  a { color: #60A5FA; }
-  footer { margin-top: 52px; padding-top: 20px; border-top: 1px solid #1E293B; color: #64748B; font-size: 13px; text-align: center; }
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — AbhyasOS</title>
+  <meta name="description" content="About AbhyasOS — Science &amp; Entrance Operating System for Class 6-12 (BSEB/CBSE), NEET, JEE, IAT/IISER, and Foundation entrance exams." />
+  <link rel="stylesheet" href="./pages.css" />
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <h1>About AbhyasOS</h1>
-    <p class="meta">Science &amp; Entrance Operating System · Offline-First Study Platform</p>
-    <p class="meta"><a href="./privacy-policy.html">Privacy Policy</a> · <a href="./terms.html">Terms &amp; Disclaimer</a> · <a href="./robots.txt">robots.txt</a></p>
-  </header>
-  <p class="intro">
-    AbhyasOS is built to give students across India fast, structured, bilingual (Hindi, English, and Urdu) study notes, NCERT line-by-line revision, timed CBT mock tests, and spaced-repetition flashcards — designed to work smoothly both online and offline.
-  </p>
-  <h2>Courses &amp; Coverage</h2>
-  <ul>
-    <li><strong>School Boards (Class 6 to 12):</strong> Complete chapter-wise NCERT &amp; State Board (BSEB, CBSE) notes, formulas, diagrams, and subjective/objective practice banks.</li>
-    <li><strong>Competitive Entrances:</strong> Targeted preparation tracks for NEET UG, JEE Main, IAT/IISER, and CUET UG.</li>
-    <li><strong>Foundation &amp; Scholarship Tracks:</strong> Navodaya (JNVST), Sainik School (AISSEE), RMS CET, NMMS, Simultala, AMU/JMI, and Junior Olympiads.</li>
-  </ul>
-  <h2>Core Philosophy</h2>
-  <ul>
-    <li><strong>Zero Distraction, Local-First:</strong> Core notes and practice banks run locally without requiring constant high-speed internet.</li>
-    <li><strong>Privacy &amp; Student Safety:</strong> Zero-PII public topper showcase, encrypted local vault options, and optional Focus Shield tools.</li>
-  </ul>
-  <h2>Publisher, Licensing &amp; Contact</h2>
-  <ul>
-    <li><strong>Publisher:</strong> AbhyasOS Education · Bihar, India (<a href="mailto:admin.abhyasos@gmail.com">admin.abhyasos@gmail.com</a>).</li>
-    <li><strong>Licensed Fonts &amp; Assets:</strong> Uses system UI fonts, SIL Open Font License (OFL) <code>NotoNastaliqUrdu</code> for Urdu script, and original inline SVG graphics.</li>
-  </ul>
-  <footer>&copy; 2026 AbhyasOS · <a href="./">Back to App</a></footer>
-</div>
+  <div class="site-shell">
+    <header class="site-topbar">
+      <a class="site-brand" href="./">
+        <svg viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AbhyasOS logo">
+          <rect x="8" y="8" width="496" height="496" rx="128" fill="#09090B" stroke="#1E293B" stroke-width="8" />
+          <path fill-rule="evenodd" d="M256 96 L360 352 H305.6 L286.4 288 H225.6 L206.4 352 H152 Z M256 192 L273.6 244 H238.4 Z" fill="#2563EB" />
+          <path d="M256 96 L360 352 H305.6 L286.4 288 H256 Z" fill="#10B981" />
+          <path d="M214.4 280 H297.6 L308.8 312 H203.2 Z" fill="#06B6D4" />
+          <path d="M72 360 C136 332 200 332 256 364 C312 332 376 332 440 360 V428 C376 400 312 400 256 432 C200 400 136 400 72 428 Z" fill="#2563EB" />
+          <path d="M248 366.4 H264 V425.6 H248 Z" fill="#06B6D4" />
+          <path d="M256 32 L267.2 68.8 L304 80 L267.2 91.2 L256 128 L244.8 91.2 L208 80 L244.8 68.8 Z" fill="#06B6D4" />
+        </svg>
+        <span>AbhyasOS</span>
+      </a>
+      <nav class="site-nav" aria-label="Site navigation">
+        <a href="./">Home</a>
+        <a href="./about-us.html" class="active">About</a>
+        <a href="./terms.html">Terms</a>
+        <a href="./privacy-policy.html">Privacy</a>
+        <a href="./contact.html">Contact</a>
+        <a href="./" class="cta">Open App</a>
+      </nav>
+    </header>
+
+    <section class="page-hero">
+      <span class="page-badge">About AbhyasOS</span>
+      <h1>Science &amp; Entrance Operating System</h1>
+      <p class="meta">Offline-First Study Platform · Class 6–12 Boards, NEET, JEE, CUET &amp; Foundation · Bihar, India</p>
+    </section>
+
+    <main class="content-grid">
+      <article class="info-card">
+        <h2>Our Mission</h2>
+        <p>AbhyasOS is built to give students across India fast, structured, bilingual (Hindi, English, and Urdu) study notes, NCERT line-by-line revision, timed CBT mock tests, and spaced-repetition flashcards — designed to work smoothly both online and offline.</p>
+      </article>
+
+      <article class="info-card">
+        <h2>Courses &amp; Coverage</h2>
+        <ul>
+          <li><strong>School Boards (Class 6 to 12):</strong> Complete chapter-wise NCERT &amp; State Board (BSEB, CBSE) notes, formulas, diagrams, and subjective/objective practice banks.</li>
+          <li><strong>Competitive Entrances:</strong> Targeted preparation tracks for NEET UG, JEE Main, IAT/IISER, and CUET UG.</li>
+          <li><strong>Foundation &amp; Scholarship Tracks:</strong> Navodaya (JNVST), Sainik School (AISSEE), RMS CET, NMMS, Simultala, AMU/JMI, and Junior Olympiads.</li>
+        </ul>
+      </article>
+
+      <article class="info-card">
+        <h2>Core Philosophy</h2>
+        <ul>
+          <li><strong>Zero Distraction, Local-First:</strong> Core notes and practice banks run locally without requiring constant high-speed internet.</li>
+          <li><strong>Privacy &amp; Student Safety:</strong> Zero-PII public topper showcase, encrypted local vault options, and optional Focus Shield tools.</li>
+          <li><strong>100% Free &amp; Ad-Free:</strong> No invasive ad networks, no dark patterns, and no hidden paywalls.</li>
+        </ul>
+      </article>
+
+      <article class="info-card">
+        <h2>Publisher, Licensing &amp; Contact</h2>
+        <ul>
+          <li><strong>Publisher:</strong> AbhyasOS Education · Bihar, India (<a href="mailto:admin.abhyasos@gmail.com">admin.abhyasos@gmail.com</a>).</li>
+          <li><strong>Licensed Fonts &amp; Assets:</strong> Uses system UI fonts, SIL Open Font License (OFL) <code>NotoNastaliqUrdu</code> for Urdu script, and original inline SVG graphics.</li>
+        </ul>
+      </article>
+    </main>
+
+    <section class="bottom-cta">
+      <div>
+        <h3>Ready to start studying with AbhyasOS?</h3>
+        <p>Sign in on the web or download the signed offline-first Android APK.</p>
+      </div>
+      <div class="bottom-cta-actions">
+        <a class="btn-link primary" href="./">Go to Homepage</a>
+        <a class="btn-link" href="./contact.html">Contact Support</a>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>AbhyasOS Education</h4>
+          <span>Offline-first notes, CBT mock tests, AI/OCR doubt tutor, and print-ready study sheets for Class 6–12 &amp; entrance exams.</span>
+          <span>Bihar, India</span>
+        </div>
+        <div class="footer-col">
+          <h4>Website</h4>
+          <a href="./">Homepage &amp; Sign In</a>
+          <a href="./about-us.html">About Us</a>
+          <a href="./contact.html">Contact &amp; Support</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="./privacy-policy.html">Privacy Policy</a>
+          <a href="./terms.html">Terms &amp; Refund Policy</a>
+          <a href="./robots.txt">robots.txt</a>
+        </div>
+        <div class="footer-col">
+          <h4>Help</h4>
+          <a href="mailto:admin.abhyasos@gmail.com">admin.abhyasos@gmail.com</a>
+          <a href="./contact.html#data-deletion">Data Deletion Request</a>
+        </div>
+      </div>
+      <div class="footer-bar">
+        <span>&copy; 2026 AbhyasOS Education · All rights reserved.</span>
+        <span>Independent study platform · Not affiliated with BSEB, CBSE, NTA, or NCERT.</span>
+      </div>
+    </footer>
+  </div>
 </body>
 </html>

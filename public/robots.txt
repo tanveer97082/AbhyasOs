@@ -3,6 +3,7 @@ Allow: /
 Allow: /privacy-policy.html
 Allow: /about-us.html
 Allow: /terms.html
+Allow: /contact.html
 
 Disallow: /api/
 Disallow: /notes_data/practice_bank/

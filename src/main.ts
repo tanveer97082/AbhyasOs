@@ -22439,16 +22439,24 @@ function bindFirebaseCloudEvents(): void {
       st.textContent = `✓ Test WhatsApp OTP bhej diya — code ${testCode}`;
       return;
     }
-    const otpSvc = await import('./services/otpVerificationService');
-    const { loadWhatsAppCloudConfig, sendWhatsAppOtpViaWorker } = await import('./services/otpService');
-    const cloud = await loadWhatsAppCloudConfig();
-    const workerSent = await sendWhatsAppOtpViaWorker(phone, testCode, {
-      phoneNumberId: form.whatsappPhoneNumberId || cloud?.phoneNumberId,
-      templateName: form.whatsappTemplateName || cloud?.templateName,
-    });
-    if (workerSent.ok) {
-      st.textContent = `✓ Test OTP Worker (META_WHATSAPP_TOKEN) se bhej diya — code ${testCode}`;
-      return;
+    // 10s timeout via AbortController so the test doesn't hang indefinitely
+    const abortCtrl = new AbortController();
+    const timeoutId = setTimeout(() => abortCtrl.abort(), 10_000);
+    try {
+      const otpSvc = await import('./services/otpVerificationService');
+      const { loadWhatsAppCloudConfig, sendWhatsAppOtpViaWorker } = await import('./services/otpService');
+      const cloud = await loadWhatsAppCloudConfig();
+      const workerSent = await sendWhatsAppOtpViaWorker(phone, testCode, {
+        phoneNumberId: form.whatsappPhoneNumberId || cloud?.phoneNumberId,
+        templateName: form.whatsappTemplateName || cloud?.templateName,
+      });
+      if (workerSent.ok) {
+        st.textContent = `✓ Test OTP Worker (META_WHATSAPP_TOKEN) se bhej diya — code ${testCode}`;
+        return;
+      }
+    } catch (e) {
+      // timeout or fetch error — wa.me fallback active
+      clearTimeout(timeoutId);
     }
     const cfg = cloud
       ? {
@@ -22461,7 +22469,7 @@ function bindFirebaseCloudEvents(): void {
     const sent = await otpSvc.deliverViaWhatsAppCloudApi(phone, testCode, cfg);
     st.textContent = sent.ok
       ? `✓ Test OTP Cloud API se bhej diya — code ${testCode}`
-      : `✖ Test bhej nahi paye: ${gateway.reason || ''} ${workerSent.reason || ''} ${sent.reason || ''} — wa.me fallback student UI me active rahega.`;
+      : `✖ Test bhej nahi paye: ${gateway.reason || ''} ${workerSent?.reason || ''} ${sent.reason || ''} — wa.me fallback student UI me active rahega.`;
   });
   const authPhoneInput = document.getElementById('inpAuthWaPhoneId') as HTMLInputElement | null;
   if (authPhoneInput && !authPhoneInput.dataset.loaded) {

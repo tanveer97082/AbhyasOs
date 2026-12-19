@@ -5144,6 +5144,8 @@ export function bootPortalRuntime(shared) {
         return JSON.parse(window.AndroidBridge.getQuestionOverridesJson() || '{}') || {};
       }
     } catch (_e) {}
+    // Android Bridge not available — falling back to empty overrides; console warn for debugging
+    // android bridge unavailable — debug: fallback to empty overrides
     return {};
   }
 

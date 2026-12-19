@@ -632,6 +632,39 @@ export async function fetchLiveCommunityStateRemote(): Promise<LiveCommunityStat
   return nextState;
 }
 
+function clampIsoString(value: string | undefined, fallbackIso: string): string {
+  const raw = typeof value === 'string' ? value.trim() : '';
+  if (!raw) return fallbackIso.slice(0, 64);
+  const parsed = Date.parse(raw);
+  return Number.isFinite(parsed) ? new Date(parsed).toISOString().slice(0, 64) : fallbackIso.slice(0, 64);
+}
+
+/**
+ * Clamp and whitelist community_config fields to match `isValidCommunityConfig`
+ * in firestore.rules (no extra keys, strict string lengths, valid numeric/date ranges).
+ */
+export function clampCommunityConfigPayload(
+  input: Partial<LiveMegaEvent> & { message?: string; is_active: boolean },
+  nowIso = new Date().toISOString(),
+): Record<string, string | number | boolean> {
+  const out: Record<string, string | number | boolean> = {
+    is_active: Boolean(input.is_active),
+  };
+  if (typeof input.id === 'string' && input.id.trim()) out.id = input.id.trim().slice(0, 64);
+  if (typeof input.title === 'string') out.title = input.title.trim().slice(0, 140);
+  if (typeof input.message === 'string') out.message = input.message.trim().slice(0, 500);
+  if (typeof input.subject_id === 'string') out.subject_id = input.subject_id.trim().slice(0, 32);
+  if (typeof input.pattern === 'string') out.pattern = input.pattern.trim().slice(0, 32);
+  if (typeof input.chapters_csv === 'string') out.chapters_csv = input.chapters_csv.trim().slice(0, 120);
+  if (typeof input.duration_minutes === 'number' && Number.isFinite(input.duration_minutes)) {
+    out.duration_minutes = Math.max(1, Math.min(300, Math.round(input.duration_minutes)));
+  }
+  if (input.starts_at !== undefined) out.starts_at = clampIsoString(input.starts_at, nowIso);
+  if (input.ends_at !== undefined) out.ends_at = clampIsoString(input.ends_at, nowIso);
+  out.updated_at = clampIsoString(input.updated_at, nowIso);
+  return out;
+}
+
 export async function publishSectionLiveTestRemote(opts: {
   title: string;
   subjectId: string;
@@ -641,18 +674,20 @@ export async function publishSectionLiveTestRemote(opts: {
   windowMinutes?: number;
 }): Promise<LiveMegaEvent> {
   const nowMs = Date.now();
+  const nowIso = new Date(nowMs).toISOString();
   const winMins = Math.max(15, Math.min(240, opts.windowMinutes || 90));
   const payload: LiveMegaEvent = {
-    id: `sec_${nowMs}`,
-    title: opts.title.trim().slice(0, 110) || `BSEB Live Section Test (${opts.subjectId.toUpperCase()})`,
-    subject_id: opts.subjectId,
-    pattern: opts.pattern || 'custom_35',
-    chapters_csv: opts.chapterIds.join(','),
-    duration_minutes: Math.max(10, Math.min(195, opts.durationMinutes || 35)),
-    starts_at: new Date(nowMs).toISOString(),
-    ends_at: new Date(nowMs + winMins * 60_000).toISOString(),
+    id: `sec_${nowMs}`.slice(0, 64),
+    title:
+      (opts.title.trim() || `BSEB Live Section Test (${opts.subjectId.toUpperCase()})`).slice(0, 140),
+    subject_id: opts.subjectId.trim().slice(0, 32),
+    pattern: (opts.pattern || 'custom_35').trim().slice(0, 32),
+    chapters_csv: opts.chapterIds.join(',').slice(0, 120),
+    duration_minutes: Math.max(1, Math.min(300, Math.round(opts.durationMinutes || 35))),
+    starts_at: nowIso.slice(0, 64),
+    ends_at: new Date(nowMs + winMins * 60_000).toISOString().slice(0, 64),
     is_active: true,
-    updated_at: new Date(nowMs).toISOString(),
+    updated_at: nowIso.slice(0, 64),
   };
 
   safeSet(KEY_LOCAL_LIVE_EVENT, JSON.stringify(payload));
@@ -666,7 +701,7 @@ export async function publishSectionLiveTestRemote(opts: {
   } else if (masterDb && masterAuth?.currentUser) {
     try {
       await setDoc(doc(masterDb, 'community_config', 'active_live_event'), {
-        ...payload,
+        ...clampCommunityConfigPayload(payload, nowIso),
         updatedAt: serverTimestamp(),
       });
     } catch {

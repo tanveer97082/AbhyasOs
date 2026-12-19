@@ -5,6 +5,7 @@ import {
   initializeAuth,
   indexedDBLocalPersistence,
   browserLocalPersistence,
+  browserPopupRedirectResolver,
   setPersistence,
   GoogleAuthProvider,
   signInWithPopup,
@@ -247,6 +248,7 @@ if (isMasterFirebaseConfigured()) {
   try {
     masterAuthInstance = initializeAuth(masterAppInstance, {
       persistence: [indexedDBLocalPersistence, browserLocalPersistence],
+      popupRedirectResolver: browserPopupRedirectResolver,
     });
   } catch {
     masterAuthInstance = getAuth(masterAppInstance);
@@ -517,7 +519,7 @@ export async function resolveGoogleRedirectResult(options?: {
 }): Promise<MasterSignInResult | null> {
   if (!masterAuth || !masterDb) return null;
   try {
-    const credResult = await getRedirectResult(masterAuth);
+    const credResult = await getRedirectResult(masterAuth, browserPopupRedirectResolver);
     if (!credResult || !credResult.user) return null;
     const oauthCred = GoogleAuthProvider.credentialFromResult(credResult);
     const oauthAccessToken = oauthCred?.accessToken || null;
@@ -559,17 +561,34 @@ export async function signInWithGoogleMaster(options?: {
 
   try {
     if (webView) {
-      throw new Error('auth/operation-not-supported-in-this-environment');
+      const webViewErr = new Error('Google sign-in is not supported in an embedded WebView.') as Error & {
+        code?: string;
+      };
+      webViewErr.code = 'auth/operation-not-supported-in-this-environment';
+      throw webViewErr;
     }
     await setPersistence(masterAuth, indexedDBLocalPersistence).catch(() =>
       setPersistence(masterAuth!, browserLocalPersistence).catch(() => undefined),
     );
-    credResult = await signInWithPopup(masterAuth, buildProvider());
+    credResult = await signInWithPopup(masterAuth, buildProvider(), browserPopupRedirectResolver);
   } catch (err) {
-    const code = (err as { code?: string })?.code || '';
-    if (code === 'auth/popup-blocked' && !webView) {
-      console.warn('[MasterFirebase] Popup blocked; falling back to signInWithRedirect');
-      await signInWithRedirect(masterAuth, buildProvider());
+    const code =
+      (err as { code?: string })?.code ||
+      (err instanceof Error && err.message.startsWith('auth/') ? err.message : '');
+    if (
+      !webView &&
+      (code === 'auth/popup-blocked' ||
+        code === 'auth/argument-error' ||
+        code === 'auth/operation-not-supported-in-this-environment')
+    ) {
+      console.warn(`[MasterFirebase] Popup unavailable (${code}); falling back to signInWithRedirect`);
+      try {
+        await signInWithRedirect(masterAuth, buildProvider(), browserPopupRedirectResolver);
+      } catch {
+        throw new Error(
+          'Google sign-in popup was blocked and redirect could not start. Please allow popups or use Email/Password sign-in. / Google साइन-इन पॉपअप ब्लॉक है और रीडायरेक्ट शुरू नहीं हो सका। कृपया पॉपअप की अनुमति दें या Email/Password का उपयोग करें।',
+        );
+      }
       throw new Error('auth/redirect-initiated');
     }
     if (
@@ -580,22 +599,22 @@ export async function signInWithGoogleMaster(options?: {
     }
     if (code === 'auth/unauthorized-domain') {
       throw new Error(
-        'This domain is not authorized in Firebase Auth. Ensure abhyasos.dpdns.org is added to Firebase Console → Authorized domains.',
+        'This domain is not authorized for Google sign-in. Please contact the admin or use Email/Password sign-in. / यह डोमेन Google साइन-इन के लिए अधिकृत नहीं है। कृपया एडमिन से संपर्क करें या Email/Password का उपयोग करें।',
       );
     }
     if (code === 'auth/account-exists-with-different-credential') {
       throw new Error(
-        'This Google account is already linked to a different sign-in method. Please sign in with that method instead, or contact your admin.',
+        'This Google account is already linked to a different sign-in method. Please sign in with that method instead. / यह Google खाता किसी अन्य साइन-इन विधि से जुड़ा है। कृपया उसी विधि से साइन-इन करें।',
       );
     }
     if (code === 'auth/requires-recent-login') {
       throw new Error(
-        'Google requires you to re-sign in for security. Please try signing in again.',
+        'Google requires you to re-sign in for security. Please try signing in again. / सुरक्षा कारणों से Google को दोबारा साइन-इन चाहिए। कृपया फिर से प्रयास करें।',
       );
     }
     if (authErrorIsRetryable(code) || webView) {
       throw new Error(
-        `Google sign-in is not available in this environment (${code || 'unknown'}). Use Email/Password sign-in or continue offline.`,
+        'Google sign-in is not available in this browser/app environment. Please use Email/Password sign-in or continue offline. / इस ब्राउज़र या ऐप में Google साइन-इन उपलब्ध नहीं है। कृपया Email/Password का उपयोग करें या ऑफ़लाइन जारी रखें।',
       );
     }
     throw err;

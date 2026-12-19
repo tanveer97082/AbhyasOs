@@ -22442,11 +22442,13 @@ function bindFirebaseCloudEvents(): void {
     // 10s timeout via AbortController so the test doesn't hang indefinitely
     const abortCtrl = new AbortController();
     const timeoutId = setTimeout(() => abortCtrl.abort(), 10_000);
+    const otpSvc = await import('./services/otpVerificationService');
+    let cloud: Awaited<ReturnType<typeof import('./services/otpService')['loadWhatsAppCloudConfig']>> = null;
+    let workerSent: { ok: boolean; reason?: string } | null = null;
     try {
-      const otpSvc = await import('./services/otpVerificationService');
       const { loadWhatsAppCloudConfig, sendWhatsAppOtpViaWorker } = await import('./services/otpService');
-      const cloud = await loadWhatsAppCloudConfig();
-      const workerSent = await sendWhatsAppOtpViaWorker(phone, testCode, {
+      cloud = await loadWhatsAppCloudConfig();
+      workerSent = await sendWhatsAppOtpViaWorker(phone, testCode, {
         phoneNumberId: form.whatsappPhoneNumberId || cloud?.phoneNumberId,
         templateName: form.whatsappTemplateName || cloud?.templateName,
       });
@@ -22454,8 +22456,9 @@ function bindFirebaseCloudEvents(): void {
         st.textContent = `✓ Test OTP Worker (META_WHATSAPP_TOKEN) se bhej diya — code ${testCode}`;
         return;
       }
-    } catch (e) {
+    } catch {
       // timeout or fetch error — wa.me fallback active
+    } finally {
       clearTimeout(timeoutId);
     }
     const cfg = cloud
@@ -24411,220 +24414,282 @@ function renderAuthGateHtml(): string {
   const consented = state.fb.guardianConsentChecked === true;
   const pendingCls = consented ? '' : ' auth-gate-btn-pending';
   const langBtnLabel = state.settings.studyMedium === 'en' ? 'हिंदी' : 'English';
+  const ico = (d: string, size = 18) =>
+    `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+  const iconBook = ico('<path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>', 20);
+  const iconTimer = ico('<line x1="10" y1="2" x2="14" y2="2"/><line x1="12" y1="14" x2="15" y2="11"/><circle cx="12" cy="14" r="8"/>', 20);
+  const iconSpark = ico('<path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"/>', 20);
+  const iconPrinter = ico('<polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/>', 20);
+  const iconWifiOff = ico('<path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/>', 18);
+  const iconShield = ico('<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>', 18);
+  const iconCloud = ico('<path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/>', 18);
+  const iconGlobe = ico('<circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>', 14);
+  const iconArrowRight = ico('<line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>', 15);
+  const iconGoogle = `<svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.49 12.27c0-.8-.07-1.57-.2-2.31H12v4.37h6.45a5.52 5.52 0 0 1-2.39 3.62v3h3.87c2.26-2.08 3.56-5.15 3.56-8.68Z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.07 7.93-2.91l-3.87-3c-1.07.72-2.45 1.15-4.06 1.15-3.12 0-5.77-2.11-6.72-4.95H1.29v3.1A12 12 0 0 0 12 24Z"/><path fill="#FBBC05" d="M5.28 14.29a7.2 7.2 0 0 1 0-4.58v-3.1H1.29a12 12 0 0 0 0 10.78l3.99-3.1Z"/><path fill="#EA4335" d="M12 4.76c1.76 0 3.34.61 4.58 1.8l3.44-3.44A11.96 11.96 0 0 0 12 0 12 12 0 0 0 1.29 6.61l3.99 3.1C6.23 6.87 8.88 4.76 12 4.76Z"/></svg>`;
   return `
     <div class="auth-gate no-print">
-      <div class="auth-gate-container">
-        <header class="auth-gate-topbar">
-          ${renderAbhyasOsLogoHtml({ size: 40, showWordmark: true, showTagline: true })}
+      <header class="auth-gate-topbar">
+        <div class="auth-gate-topbar-inner">
+          <a href="#" class="auth-gate-brand" aria-label="AbhyasOS Home">
+            ${renderAbhyasOsLogoHtml({ size: 32, showWordmark: true, showTagline: false })}
+          </a>
           <nav class="auth-gate-topbar-links" aria-label="${ui('Front page navigation', 'मुख्य पृष्ठ नेविगेशन')}">
             <a class="auth-gate-nav-link" href="#courses">${ui('Courses', 'कोर्स')}</a>
             <a class="auth-gate-nav-link" href="#features">${ui('How It Works', 'कैसे काम करता है')}</a>
             <a class="auth-gate-nav-link" href="./about-us.html">${ui('About', 'हमारे बारे में')}</a>
-            <a class="auth-gate-nav-link" href="./terms.html">${ui('Terms', 'शर्तें')}</a>
-            <a class="auth-gate-nav-link" href="./privacy-policy.html">${ui('Privacy', 'गोपनीयता')}</a>
             <a class="auth-gate-nav-link" href="./contact.html">${ui('Contact', 'संपर्क')}</a>
-            <button type="button" class="auth-gate-lang-btn" id="btnGateLangToggle" aria-label="${ui('Switch language', 'भाषा बदलें')}">🌐 ${langBtnLabel}</button>
           </nav>
-        </header>
+          <div class="auth-gate-topbar-actions">
+            <button type="button" class="auth-gate-lang-btn" id="btnGateLangToggle" aria-label="${ui('Switch language', 'भाषा बदलें')}">${iconGlobe}<span>${langBtnLabel}</span></button>
+            <a href="#authCard" class="auth-gate-signin-pill">${ui('Sign In', 'साइन इन')}</a>
+          </div>
+        </div>
+      </header>
 
-        <div class="auth-gate-shell">
-          <div class="auth-gate-hero">
-            <div class="auth-gate-hero-intro">
-              <span class="auth-gate-badge">✨ ${ui("India's Offline-First Study OS · Class 6–12 & Entrances", 'भारत का ऑफ़लाइन-प्रथम स्टडी OS · कक्षा 6–12 व प्रवेश परीक्षा')}</span>
-              <h1 class="auth-gate-headline">${ui('Board &amp; Entrance Prep — <span class="auth-gate-hl-accent">Smarter, Faster, Distraction-Free.</span>', 'बोर्ड और प्रवेश परीक्षा की तैयारी — <span class="auth-gate-hl-accent">तेज़, साफ़ और बिना किसी भटकाव के।</span>')}</h1>
-              <p class="auth-gate-lead">${ui('Structured NCERT & Bihar Board chapter notes, timed CBT mock exams, AI/OCR doubt solver, and print-ready A4 PDF sheets in Hindi, English & Urdu.', 'NCERT और बिहार बोर्ड के अध्यायवार नोट्स, टाइम्ड CBT मॉक टेस्ट, AI/OCR डाउट सॉल्वर और प्रिंट-रेडी A4 PDF शीट्स हिंदी, अंग्रेजी व उर्दू में।')}</p>
+      <main class="auth-gate-container">
+        <section class="auth-gate-shell" aria-label="${ui('Hero and Sign In', 'मुख्य भाग और साइन इन')}">
+          <div class="auth-gate-hero-intro">
+            <span class="auth-gate-badge">
+              <span class="auth-gate-badge-dot" aria-hidden="true"></span>
+              ${ui('Class 6–12 &amp; Entrances · Offline-First', 'कक्षा 6–12 व प्रवेश परीक्षा · ऑफ़लाइन-प्रथम')}
+            </span>
+            <h1 class="auth-gate-headline">${ui('Board &amp; Entrance Prep — <span class="auth-gate-hl-accent">Smarter, Faster, Distraction-Free.</span>', 'बोर्ड और प्रवेश परीक्षा की तैयारी — <span class="auth-gate-hl-accent">तेज़, साफ़ और बिना भटकाव के।</span>')}</h1>
+            <p class="auth-gate-lead">${ui('Structured NCERT & Bihar Board chapter notes, timed CBT mock exams, AI/OCR doubt solver, and print-ready A4 PDF sheets in Hindi, English & Urdu.', 'NCERT और बिहार बोर्ड के अध्यायवार नोट्स, टाइम्ड CBT मॉक टेस्ट, AI/OCR डाउट सॉल्वर और प्रिंट-रेडी A4 PDF शीट्स हिंदी, अंग्रेजी व उर्दू में।')}</p>
 
-              <div class="auth-gate-preview-row">
-                <button type="button" class="auth-gate-preview-btn" id="btnGatePreviewNotes">📖 ${ui('Preview Sample Notes', 'सैंपल नोट्स देखें')}</button>
-                <button type="button" class="auth-gate-preview-btn is-secondary" id="btnGateTryMock">📝 ${ui('Try 1 Free Mock Test (Without Login)', '1 फ्री मॉक टेस्ट आज़माएँ (बिना लॉगिन)')}</button>
-              </div>
-
-              <div class="auth-gate-stats">
-                <div class="auth-gate-stat">
-                  <strong>${ui('Class 6–12', 'कक्षा 6–12')}</strong>
-                  <span>${ui('BSEB & CBSE', 'BSEB व CBSE')}</span>
-                </div>
-                <div class="auth-gate-stat">
-                  <strong>1,100+</strong>
-                  <span>${ui('Notes & Banks', 'नोट्स व बैंक')}</span>
-                </div>
-                <div class="auth-gate-stat">
-                  <strong>3 ${ui('Media', 'माध्यम')}</strong>
-                  <span>EN · HI · UR</span>
-                </div>
-                <div class="auth-gate-stat">
-                  <strong>100% ${ui('Free', 'निःशुल्क')}</strong>
-                  <span>${ui('Zero Ads', 'बिना विज्ञापन')}</span>
-                </div>
-              </div>
+            <div class="auth-gate-preview-row">
+              <button type="button" class="auth-gate-preview-btn" id="btnGateTryMock">
+                <span>${ui('Try Free Mock Test', 'फ्री मॉक टेस्ट आज़माएँ')}</span>
+                ${iconArrowRight}
+              </button>
+              <button type="button" class="auth-gate-preview-btn is-secondary" id="btnGatePreviewNotes">${ui('Preview Sample Notes', 'सैंपल नोट्स देखें')}</button>
             </div>
 
-            <div class="auth-gate-features">
-              <div class="auth-gate-feature">
-                <div class="auth-gate-feat-icon">📚</div>
-                <div>
-                  <div class="auth-gate-feature-title">${ui('Smart Notes & PYQs', 'स्मार्ट नोट्स व PYQs')}</div>
-                  <div class="auth-gate-feature-desc">${ui('Bilingual chapter summaries, diagrams, formulas, and topic recall gates.', 'द्विभाषी अध्याय सारांश, आरेख, सूत्र और रिकॉल प्रश्न।')}</div>
-                </div>
+            <div class="auth-gate-stats" aria-label="${ui('Platform highlights', 'प्लेटफ़ॉर्म मुख्य आंकड़े')}">
+              <div class="auth-gate-stat">
+                <strong>${ui('Class 6–12', 'कक्षा 6–12')}</strong>
+                <span>${ui('BSEB &amp; CBSE', 'BSEB व CBSE')}</span>
               </div>
-              <div class="auth-gate-feature">
-                <div class="auth-gate-feat-icon">⏱️</div>
-                <div>
-                  <div class="auth-gate-feature-title">${ui('Real CBT Mock Tests', 'असली CBT मॉक टेस्ट')}</div>
-                  <div class="auth-gate-feature-desc">${ui('Timed model papers, live leaderboards, and weak-chapter analytics.', 'टाइम्ड मॉडल पेपर, लाइव लीडरबोर्ड और कमजोर अध्याय विश्लेषण।')}</div>
-                </div>
+              <div class="auth-gate-stat">
+                <strong>1,100+</strong>
+                <span>${ui('Notes &amp; Banks', 'नोट्स व बैंक')}</span>
               </div>
-              <div class="auth-gate-feature">
-                <div class="auth-gate-feat-icon">🤖</div>
-                <div>
-                  <div class="auth-gate-feature-title">${ui('AI & OCR Doubt Tutor', 'AI व OCR डाउट ट्यूटर')}</div>
-                  <div class="auth-gate-feature-desc">${ui('Snap a question or highlight text for step-by-step explanations.', 'सवाल स्कैन करें या टेक्स्ट चुनें और चरण-दर-चरण हल पाएं।')}</div>
-                </div>
+              <div class="auth-gate-stat">
+                <strong>EN · HI · UR</strong>
+                <span>${ui('3 Study Media', '3 अध्ययन माध्यम')}</span>
               </div>
-              <div class="auth-gate-feature">
-                <div class="auth-gate-feat-icon">🖨️</div>
-                <div>
-                  <div class="auth-gate-feature-title">${ui('Print Studio & Vault', 'प्रिंट स्टूडियो व वॉल्ट')}</div>
-                  <div class="auth-gate-feature-desc">${ui('Export crisp A4 revision sheets and sync your streak across devices.', 'साफ़ A4 रिवीजन शीट प्रिंट करें और सभी डिवाइस पर स्ट्रीक सिंक रखें।')}</div>
-                </div>
+              <div class="auth-gate-stat">
+                <strong>100% ${ui('Free', 'निःशुल्क')}</strong>
+                <span>${ui('Zero Ads', 'बिना विज्ञापन')}</span>
               </div>
-            </div>
-
-            <div class="auth-gate-app-wrap">
-              ${renderGetAndroidAppCardHtml()}
             </div>
           </div>
 
-          <div class="auth-gate-card">
+          <div class="auth-gate-card" id="authCard">
             <div class="auth-gate-card-head">
               <h2 class="auth-gate-card-title">${ui('Sign in to AbhyasOS', 'AbhyasOS में साइन इन करें')}</h2>
-              <p class="auth-gate-sub">${ui('Continue your study streak, rank list & personal cloud vault.', 'अपनी स्टडी स्ट्रीक, रैंक सूची और क्लाउड वॉल्ट के लिए साइन इन करें।')}</p>
+              <p class="auth-gate-sub">${ui('Continue your study streak, rank list &amp; cloud vault.', 'अपनी स्टडी स्ट्रीक, रैंक सूची और क्लाउड वॉल्ट के लिए साइन इन करें।')}</p>
             </div>
-            <label class="auth-guardian-consent" style="display:flex;align-items:flex-start;gap:8px;text-align:left;font-size:12px;line-height:1.45;padding:9px 10px;border-radius:10px;border:1px solid var(--border);background:var(--bg-elevated, var(--surface-subtle));margin-bottom:2px;cursor:pointer;">
-              <input type="checkbox" id="chkGateGuardianConsent" ${consented ? 'checked' : ''} style="margin-top:2px;flex-shrink:0;" />
-              <span>${ui('I am 18 or older, or I have parent/guardian permission to use cloud sync', 'मेरी उम्र 18 वर्ष या अधिक है, या मुझे क्लाउड सिंक उपयोग करने के लिए माता-पिता/अभिभावक की अनुमति है')}</span>
+
+            <label class="auth-guardian-consent">
+              <input type="checkbox" id="chkGateGuardianConsent" ${consented ? 'checked' : ''} />
+              <span>${ui('I am 18 or older, or have parent/guardian permission to use cloud sync', 'मेरी उम्र 18 वर्ष या अधिक है, या अभिभावक की अनुमति से क्लाउड सिंक उपयोग कर रहा हूँ')}</span>
             </label>
-            <button type="button" class="btn btn-primary${pendingCls}" id="btnAuthGateGoogle" style="width:100%;min-height:46px;font-weight:800;">☁️ ${ui('Sign in with Google', 'Google से Sign In करें')}</button>
-            <div class="auth-gate-divider">${ui('or with Email', 'या Email से')}</div>
-            <input type="email" id="inpGateEmail" class="fb-input" inputmode="email" placeholder="${ui('Email address', 'ईमेल पता')}" style="width:100%;" autocomplete="email" />
-            <input type="password" id="inpGatePassword" class="fb-input" placeholder="${ui('Password', 'पासवर्ड')}" style="width:100%;" autocomplete="current-password" />
-            <div style="display:flex;gap:8px;">
-              <button type="button" class="btn btn-primary btn-sm${pendingCls}" id="btnGateSignIn" style="flex:1;min-height:42px;">${ui('Sign In', 'साइन इन करें')}</button>
-              <button type="button" class="btn btn-sm${pendingCls}" id="btnGateSignUp" style="flex:1;min-height:42px;">${ui('Create Account', 'खाता बनाएँ')}</button>
+
+            <button type="button" class="auth-gate-google-btn${pendingCls}" id="btnAuthGateGoogle">
+              ${iconGoogle}
+              <span>${ui('Continue with Google', 'Google से जारी रखें')}</span>
+            </button>
+
+            <div class="auth-gate-divider"><span>${ui('or continue with email', 'या Email से')}</span></div>
+
+            <div class="auth-gate-field-group">
+              <input type="email" id="inpGateEmail" class="auth-gate-input" inputmode="email" placeholder="${ui('Email address', 'ईमेल पता')}" autocomplete="email" aria-label="${ui('Email address', 'ईमेल पता')}" />
+              <input type="password" id="inpGatePassword" class="auth-gate-input" placeholder="${ui('Password', 'पासवर्ड')}" autocomplete="current-password" aria-label="${ui('Password', 'पासवर्ड')}" />
             </div>
-            <button type="button" class="auth-gate-link" id="btnGateForgot">🔑 ${ui('Forgot Password?', 'पासवर्ड भूल गए?')}</button>
+
+            <button type="button" class="auth-gate-primary-btn${pendingCls}" id="btnGateSignIn">${ui('Sign In', 'साइन इन करें')}</button>
+
+            <div class="auth-gate-inline-links">
+              <button type="button" class="auth-gate-link${pendingCls}" id="btnGateSignUp">${ui('Create Account', 'खाता बनाएँ')}</button>
+              <span class="auth-gate-dot-sep" aria-hidden="true">·</span>
+              <button type="button" class="auth-gate-link" id="btnGateForgot">${ui('Forgot Password?', 'पासवर्ड भूल गए?')}</button>
+            </div>
+
             ${
               whatsappEnabled
                 ? `<div class="auth-gate-wa">
-                     <div style="display:flex;gap:8px;align-items:center;">
-                       <span class="fb-input" style="width:54px;text-align:center;font-weight:800;">+91</span>
-                       <input type="tel" id="inpGatePhone" class="fb-input" inputmode="tel" placeholder="${ui('10-digit mobile', '10-अंकों का मोबाइल')}" style="flex:1;" />
-                       <button type="button" class="btn btn-sm${pendingCls}" id="btnGateSendWa">💬 ${ui('Send OTP', 'OTP भेजें')}</button>
+                     <div class="auth-gate-wa-row">
+                       <span class="auth-gate-input auth-gate-wa-cc">+91</span>
+                       <input type="tel" id="inpGatePhone" class="auth-gate-input" inputmode="tel" placeholder="${ui('10-digit mobile', '10-अंकों का मोबाइल')}" style="flex:1;" />
+                       <button type="button" class="btn btn-sm${pendingCls}" id="btnGateSendWa">${ui('Send OTP', 'OTP भेजें')}</button>
                      </div>
-                     <div style="display:flex;gap:8px;align-items:center;margin-top:8px;">
-                       <input type="text" id="inpGateWaCode" class="fb-input" inputmode="numeric" maxlength="10" placeholder="######" style="width:140px;" />
-                       <button type="button" class="btn btn-sm${pendingCls}" id="btnGateVerifyWa">✓ ${ui('Verify WhatsApp', 'WhatsApp सत्यापित करें')}</button>
+                     <div class="auth-gate-wa-row" style="margin-top:8px;">
+                       <input type="text" id="inpGateWaCode" class="auth-gate-input" inputmode="numeric" maxlength="10" placeholder="######" style="width:130px;" />
+                       <button type="button" class="btn btn-sm${pendingCls}" id="btnGateVerifyWa">${ui('Verify WhatsApp', 'WhatsApp सत्यापित करें')}</button>
                      </div>
                    </div>`
                 : ''
             }
-            <div id="gateAuthStatus" class="fb-cell-sub${state.fb.authError ? ' is-error' : ''}" role="status" style="text-align:center;">${esc(state.fb.authError || '')}</div>
-            <button type="button" class="auth-gate-guest-btn" id="btnGateGuestBrowse">📖 ${ui('Browse Free Notes as Guest', 'गेस्ट के रूप में फ्री नोट्स देखें')}</button>
-            <p class="fb-cell-sub" style="text-align:center;margin:4px 0 0;font-size:11.5px;line-height:1.45;">
-              ${ui(
-                'By signing in, you agree to our <a href="./privacy-policy.html" target="_blank" rel="noopener noreferrer">Privacy Policy</a> &amp; <a href="./terms.html" target="_blank" rel="noopener noreferrer">Terms</a>. Students under 18 should use cloud sync with parent/guardian permission.',
-                'साइन इन करके आप हमारी <a href="./privacy-policy.html" target="_blank" rel="noopener noreferrer">गोपनीयता नीति</a> और <a href="./terms.html" target="_blank" rel="noopener noreferrer">शर्तों</a> से सहमत होते हैं। 18 वर्ष से कम उम्र के छात्र अभिभावक की अनुमति से क्लाउड सिंक उपयोग करें।',
-              )}
-            </p>
+
+            <div id="gateAuthStatus" class="auth-gate-status${state.fb.authError ? ' is-error' : ''}" role="status">${esc(state.fb.authError || '')}</div>
+
+            <div class="auth-gate-card-foot">
+              <button type="button" class="auth-gate-guest-btn" id="btnGateGuestBrowse">${ui('Browse as Guest', 'गेस्ट के रूप में देखें')}</button>
+              <p class="auth-gate-legal-note">
+                ${ui(
+                  'By signing in, you agree to our <a href="./privacy-policy.html" target="_blank" rel="noopener noreferrer">Privacy Policy</a> &amp; <a href="./terms.html" target="_blank" rel="noopener noreferrer">Terms</a>.',
+                  'साइन इन करके आप हमारी <a href="./privacy-policy.html" target="_blank" rel="noopener noreferrer">गोपनीयता नीति</a> और <a href="./terms.html" target="_blank" rel="noopener noreferrer">शर्तों</a> से सहमत होते हैं।',
+                )}
+              </p>
+            </div>
           </div>
-        </div>
+        </section>
+
+        <section class="auth-gate-section-band" aria-label="${ui('Core Features', 'मुख्य विशेषताएं')}">
+          <div class="auth-gate-features">
+            <article class="auth-gate-feature">
+              <div class="auth-gate-feat-icon">${iconBook}</div>
+              <h3 class="auth-gate-feature-title">${ui('Smart Notes &amp; PYQs', 'स्मार्ट नोट्स व PYQs')}</h3>
+              <p class="auth-gate-feature-desc">${ui('Bilingual chapter summaries, diagrams, formulas, and topic recall gates.', 'द्विभाषी अध्याय सारांश, आरेख, सूत्र और रिकॉल प्रश्न।')}</p>
+            </article>
+            <article class="auth-gate-feature">
+              <div class="auth-gate-feat-icon">${iconTimer}</div>
+              <h3 class="auth-gate-feature-title">${ui('CBT Mock Tests', 'CBT मॉक टेस्ट')}</h3>
+              <p class="auth-gate-feature-desc">${ui('Timed model papers, live leaderboards, and weak-chapter analytics.', 'टाइम्ड मॉडल पेपर, लाइव लीडरबोर्ड और कमजोर अध्याय विश्लेषण।')}</p>
+            </article>
+            <article class="auth-gate-feature">
+              <div class="auth-gate-feat-icon">${iconSpark}</div>
+              <h3 class="auth-gate-feature-title">${ui('AI &amp; OCR Doubt Tutor', 'AI व OCR डाउट ट्यूटर')}</h3>
+              <p class="auth-gate-feature-desc">${ui('Snap a question or highlight text for step-by-step explanations.', 'सवाल स्कैन करें या टेक्स्ट चुनें और चरण-दर-चरण हल पाएं।')}</p>
+            </article>
+            <article class="auth-gate-feature">
+              <div class="auth-gate-feat-icon">${iconPrinter}</div>
+              <h3 class="auth-gate-feature-title">${ui('Print Studio &amp; Vault', 'प्रिंट स्टूडियो व वॉल्ट')}</h3>
+              <p class="auth-gate-feature-desc">${ui('Export crisp A4 revision sheets and sync your streak across devices.', 'साफ़ A4 रिवीजन शीट प्रिंट करें और सभी डिवाइस पर स्ट्रीक सिंक रखें।')}</p>
+            </article>
+          </div>
+
+          <div class="auth-gate-app-wrap">
+            ${renderGetAndroidAppCardHtml()}
+          </div>
+        </section>
 
         <section class="auth-gate-section-band" id="courses" aria-label="${ui('Explore Courses & Exam Tracks', 'कोर्स और परीक्षा ट्रैक')}">
           <div class="auth-gate-bottom-head">
-            <h2 class="auth-gate-bottom-title">🎯 ${ui('Explore Courses & Syllabus Coverage', 'कोर्स और पाठ्यक्रम कवरेज')}</h2>
-            <span style="font-size:12px;color:var(--text-secondary,#94a3b8);font-weight:700;">${ui('100% Free · Bilingual · Offline-First', '100% निःशुल्क · द्विभाषी · ऑफ़लाइन-प्रथम')}</span>
+            <div>
+              <span class="auth-gate-eyebrow">${ui('SYLLABUS TRACKS', 'पाठ्यक्रम ट्रैक')}</span>
+              <h2 class="auth-gate-bottom-title">${ui('Explore Courses &amp; Exam Prep', 'कोर्स और परीक्षा की तैयारी')}</h2>
+            </div>
+            <span class="auth-gate-meta-chip">${ui('100% Free · Bilingual · Offline-First', '100% निःशुल्क · द्विभाषी · ऑफ़लाइन-प्रथम')}</span>
           </div>
           <div class="auth-gate-course-grid">
-            <div class="auth-gate-course-card">
-              <strong>🏫 ${ui('School Boards (Class 6–12)', 'स्कूल बोर्ड (कक्षा 6–12)')}</strong>
-              <span>${ui('BSEB & CBSE · Science, Maths, SST, English, Hindi & Urdu chapter notes + model papers.', 'BSEB व CBSE · विज्ञान, गणित, सामाजिक विज्ञान, हिंदी, अंग्रेजी व उर्दू नोट्स और मॉडल पेपर।')}</span>
-            </div>
-            <div class="auth-gate-course-card">
-              <strong>🩺 ${ui('NEET UG & JEE Main', 'NEET UG व JEE Main')}</strong>
-              <span>${ui('High-yield Physics, Chemistry, Biology & Maths formula sheets, NCERT lines & PYQ drills.', 'भौतिकी, रसायन, जीव विज्ञान व गणित के सूत्र, NCERT पंक्तियाँ और PYQ अभ्यास।')}</span>
-            </div>
-            <div class="auth-gate-course-card">
-              <strong>🎓 ${ui('CUET UG & IAT (IISER)', 'CUET UG व IAT (IISER)')}</strong>
-              <span>${ui('Domain-subject concept boosters, timed mock tests, and instant accuracy analytics.', 'डोमेन विषय कॉन्सेप्ट बूस्टर, टाइम्ड मॉक टेस्ट और सटीकता विश्लेषण।')}</span>
-            </div>
-            <div class="auth-gate-course-card">
-              <strong>🏅 ${ui('Foundation & Scholarships', 'फाउंडेशन व छात्रवृत्ति')}</strong>
-              <span>${ui('Navodaya (JNVST), Sainik School (AISSEE), NMMS, RMS CET & Junior Olympiads.', 'नवोदय (JNVST), सैनिक स्कूल (AISSEE), NMMS, RMS CET और जूनियर ओलंपियाड।')}</span>
-            </div>
+            <article class="auth-gate-course-card">
+              <span class="auth-gate-course-tag">${ui('Class 6–12', 'कक्षा 6–12')}</span>
+              <strong>${ui('School Boards', 'स्कूल बोर्ड')}</strong>
+              <p>${ui('BSEB &amp; CBSE · Science, Maths, SST, English, Hindi &amp; Urdu chapter notes + model papers.', 'BSEB व CBSE · विज्ञान, गणित, सामाजिक विज्ञान, हिंदी, अंग्रेजी व उर्दू नोट्स और मॉडल पेपर।')}</p>
+            </article>
+            <article class="auth-gate-course-card">
+              <span class="auth-gate-course-tag">${ui('Medical &amp; Engineering', 'मेडिकल व इंजीनियरिंग')}</span>
+              <strong>${ui('NEET / JEE', 'NEET / JEE')}</strong>
+              <p>${ui('High-yield Physics, Chemistry, Biology &amp; Maths formula sheets, NCERT lines &amp; PYQ drills.', 'भौतिकी, रसायन, जीव विज्ञान व गणित के सूत्र, NCERT पंक्तियाँ और PYQ अभ्यास।')}</p>
+            </article>
+            <article class="auth-gate-course-card">
+              <span class="auth-gate-course-tag">${ui('UG Entrances', 'स्नातक प्रवेश')}</span>
+              <strong>${ui('CUET / IAT', 'CUET / IAT')}</strong>
+              <p>${ui('Domain-subject concept boosters, timed mock tests, and instant accuracy analytics.', 'डोमेन विषय कॉन्सेप्ट बूस्टर, टाइम्ड मॉक टेस्ट और सटीकता विश्लेषण।')}</p>
+            </article>
+            <article class="auth-gate-course-card">
+              <span class="auth-gate-course-tag">${ui('Scholarships', 'छात्रवृत्ति')}</span>
+              <strong>${ui('Foundation', 'फाउंडेशन')}</strong>
+              <p>${ui('Navodaya (JNVST), Sainik School (AISSEE), NMMS, RMS CET &amp; Junior Olympiads.', 'नवोदय (JNVST), सैनिक स्कूल (AISSEE), NMMS, RMS CET और जूनियर ओलंपियाड।')}</p>
+            </article>
           </div>
         </section>
 
         <section class="auth-gate-section-band" id="features" aria-label="${ui('How AbhyasOS Works', 'AbhyasOS कैसे काम करता है')}">
           <div class="auth-gate-bottom-head">
-            <h2 class="auth-gate-bottom-title">🚀 ${ui('How AbhyasOS Works', 'AbhyasOS कैसे काम करता है')}</h2>
-            <span style="font-size:12px;color:var(--text-secondary,#94a3b8);font-weight:700;">${ui('3 Simple Steps to Exam Readiness', 'परीक्षा तैयारी के 3 आसान चरण')}</span>
+            <div>
+              <span class="auth-gate-eyebrow">${ui('WORKFLOW', 'कार्यप्रणाली')}</span>
+              <h2 class="auth-gate-bottom-title">${ui('How AbhyasOS Works', 'AbhyasOS कैसे काम करता है')}</h2>
+            </div>
+            <span class="auth-gate-meta-chip">${ui('3 Simple Steps to Exam Readiness', 'परीक्षा तैयारी के 3 आसान चरण')}</span>
           </div>
           <div class="auth-gate-steps">
             <div class="auth-gate-step">
-              <span class="auth-gate-step-num">STEP 01</span>
-              <strong>${ui('Pick Your Class & Board', 'अपनी कक्षा और बोर्ड चुनें')}</strong>
-              <span>${ui('Choose Class 6–12 (BSEB/CBSE) or your entrance target for an instant tailored syllabus.', 'तुरंत व्यक्तिगत पाठ्यक्रम के लिए कक्षा 6–12 (BSEB/CBSE) या प्रवेश परीक्षा चुनें।')}</span>
+              <div class="auth-gate-step-top">
+                <span class="auth-gate-step-num">01</span>
+                <span class="auth-gate-step-line" aria-hidden="true"></span>
+              </div>
+              <strong>${ui('Pick Your Class &amp; Board', 'अपनी कक्षा और बोर्ड चुनें')}</strong>
+              <p>${ui('Choose Class 6–12 (BSEB/CBSE) or your entrance target for an instant tailored syllabus.', 'तुरंत व्यक्तिगत पाठ्यक्रम के लिए कक्षा 6–12 (BSEB/CBSE) या प्रवेश परीक्षा चुनें।')}</p>
             </div>
             <div class="auth-gate-step">
-              <span class="auth-gate-step-num">STEP 02</span>
-              <strong>${ui('Study & Revise Offline', 'ऑफ़लाइन पढ़ें और दोहराएं')}</strong>
-              <span>${ui('Read structured notes, diagrams, flashcards, and export crisp A4 PDFs anytime.', 'संरचित नोट्स, आरेख, फ़्लैशकार्ड पढ़ें और कभी भी A4 PDF एक्सपोर्ट करें।')}</span>
+              <div class="auth-gate-step-top">
+                <span class="auth-gate-step-num">02</span>
+                <span class="auth-gate-step-line" aria-hidden="true"></span>
+              </div>
+              <strong>${ui('Study &amp; Revise Offline', 'ऑफ़लाइन पढ़ें और दोहराएं')}</strong>
+              <p>${ui('Read structured notes, diagrams, flashcards, and export crisp A4 PDFs anytime.', 'संरचित नोट्स, आरेख, फ़्लैशकार्ड पढ़ें और कभी भी A4 PDF एक्सपोर्ट करें।')}</p>
             </div>
             <div class="auth-gate-step">
-              <span class="auth-gate-step-num">STEP 03</span>
-              <strong>${ui('Test, Track & Rank', 'टेस्ट दें, ट्रैक करें व रैंक पाएं')}</strong>
-              <span>${ui('Practice timed CBT papers, clear doubts with AI/OCR, and sync your streak to the cloud.', 'टाइम्ड CBT पेपर हल करें, AI/OCR से डाउट पूछें और क्लाउड पर स्ट्रीक सिंक रखें।')}</span>
+              <div class="auth-gate-step-top">
+                <span class="auth-gate-step-num">03</span>
+              </div>
+              <strong>${ui('Test, Track &amp; Rank', 'टेस्ट दें, ट्रैक करें व रैंक पाएं')}</strong>
+              <p>${ui('Practice timed CBT papers, clear doubts with AI/OCR, and sync your streak to the cloud.', 'टाइम्ड CBT पेपर हल करें, AI/OCR से डाउट पूछें और क्लाउड पर स्ट्रीक सिंक रखें।')}</p>
             </div>
           </div>
+
           <div class="auth-gate-trust-grid">
-            <div class="auth-gate-trust-card">
-              <strong>⚡ ${ui('Works Smoothly Offline', 'ऑफ़लाइन भी तेज़ चले')}</strong>
-              <span>${ui('Read chapters, practice MCQs, and revise formulas even on slow or patchy connections.', 'धीमे नेटवर्क या बिना इंटरनेट के भी अध्याय पढ़ें, प्रश्न अभ्यास करें और सूत्र दोहराएं।')}</span>
+            <div class="auth-gate-trust-item">
+              <div class="auth-gate-trust-icon">${iconWifiOff}</div>
+              <div>
+                <strong>${ui('Works Offline', 'ऑफ़लाइन भी तेज़ चले')}</strong>
+                <p>${ui('Read chapters, practice MCQs, and revise formulas even on slow or patchy connections.', 'धीमे नेटवर्क या बिना इंटरनेट के भी अध्याय पढ़ें, प्रश्न अभ्यास करें और सूत्र दोहराएं।')}</p>
+              </div>
             </div>
-            <div class="auth-gate-trust-card">
-              <strong>🛡️ ${ui('Zero Ads · Student-Safe', 'बिना विज्ञापन · छात्र-सुरक्षित')}</strong>
-              <span>${ui('No ad trackers, no data selling, and optional parent/guardian consent for cloud sync.', 'कोई विज्ञापन ट्रैकर नहीं, डेटा बिक्री नहीं, और क्लाउड सिंक के लिए अभिभावक सहमति।')}</span>
+            <div class="auth-gate-trust-item">
+              <div class="auth-gate-trust-icon">${iconShield}</div>
+              <div>
+                <strong>${ui('Zero Ads', 'बिना विज्ञापन · सुरक्षित')}</strong>
+                <p>${ui('No ad trackers, no data selling, and parent/guardian consent for cloud sync.', 'कोई विज्ञापन ट्रैकर नहीं, डेटा बिक्री नहीं, और क्लाउड सिंक के लिए अभिभावक सहमति।')}</p>
+              </div>
             </div>
-            <div class="auth-gate-trust-card">
-              <strong>☁️ ${ui('Cloud Vault & Leaderboard', 'क्लाउड वॉल्ट व लीडरबोर्ड')}</strong>
-              <span>${ui('Sync your streak, bookmarks, and mock test rank securely across web and Android.', 'वेब और Android पर अपनी स्ट्रीक, बुकमार्क और मॉक टेस्ट रैंक सुरक्षित सिंक करें।')}</span>
+            <div class="auth-gate-trust-item">
+              <div class="auth-gate-trust-icon">${iconCloud}</div>
+              <div>
+                <strong>${ui('Cloud Vault Sync', 'क्लाउड वॉल्ट सिंक')}</strong>
+                <p>${ui('Sync your streak, bookmarks, and mock test rank securely across web and Android.', 'वेब और Android पर अपनी स्ट्रीक, बुकमार्क और मॉक टेस्ट रैंक सुरक्षित सिंक करें।')}</p>
+              </div>
             </div>
           </div>
         </section>
+      </main>
 
-        <footer class="auth-gate-footer">
+      <footer class="auth-gate-footer">
+        <div class="auth-gate-footer-inner">
           <div class="auth-gate-footer-grid">
             <div class="auth-gate-footer-col">
-              ${renderAbhyasOsLogoHtml({ size: 32, showWordmark: true, showTagline: false })}
-              <p style="margin:4px 0 0;line-height:1.5;max-width:34ch;">
-                ${ui('Science & Entrance Operating System for focused Class 6–12, BSEB/CBSE, NEET, JEE, and Foundation preparation.', 'कक्षा 6–12, BSEB/CBSE, NEET, JEE और फाउंडेशन की केंद्रित तैयारी के लिए निर्मित।')}
+              ${renderAbhyasOsLogoHtml({ size: 28, showWordmark: true, showTagline: false })}
+              <p class="auth-gate-footer-desc">
+                ${ui('Science &amp; Entrance Operating System for focused Class 6–12, BSEB/CBSE, NEET, JEE, and Foundation preparation.', 'कक्षा 6–12, BSEB/CBSE, NEET, JEE और फाउंडेशन की केंद्रित तैयारी के लिए निर्मित।')}
               </p>
-              <span style="font-size:11.5px;">AbhyasOS Education · Bihar, India</span>
+              <span class="auth-gate-footer-loc">AbhyasOS Education · Bihar, India</span>
             </div>
             <div class="auth-gate-footer-col">
               <h3>${ui('Platform', 'प्लेटफ़ॉर्म')}</h3>
-              <a href="#btnAuthGateGoogle">${ui('Sign In / Create Account', 'साइन इन / नया खाता')}</a>
+              <a href="#authCard">${ui('Sign In / Create Account', 'साइन इन / नया खाता')}</a>
               <a href="#btnWebDownloadApk">${ui('Download Android App', 'Android ऐप डाउनलोड')}</a>
-              <a href="./about-us.html">${ui('Courses & About Us', 'कोर्स व हमारे बारे में')}</a>
+              <a href="./about-us.html">${ui('Courses &amp; About Us', 'कोर्स व हमारे बारे में')}</a>
             </div>
             <div class="auth-gate-footer-col">
               <h3>${ui('Legal', 'कानूनी')}</h3>
               <a href="./privacy-policy.html">${ui('Privacy Policy', 'गोपनीयता नीति')}</a>
-              <a href="./terms.html">${ui('Terms & Refund Policy', 'शर्तें व रिफंड नीति')}</a>
+              <a href="./terms.html">${ui('Terms &amp; Refund Policy', 'शर्तें व रिफंड नीति')}</a>
             </div>
             <div class="auth-gate-footer-col">
               <h3>${ui('Support', 'सहायता')}</h3>
-              <a href="./contact.html">${ui('Contact & Help Center', 'संपर्क व सहायता केंद्र')}</a>
+              <a href="./contact.html">${ui('Contact &amp; Help Center', 'संपर्क व सहायता केंद्र')}</a>
               <a href="mailto:admin.abhyasos@gmail.com">admin.abhyasos@gmail.com</a>
               <a href="./contact.html#data-deletion">${ui('Data Deletion Request', 'डेटा हटाने का अनुरोध')}</a>
             </div>
@@ -24633,8 +24698,8 @@ function renderAuthGateHtml(): string {
             <span>&copy; 2026 AbhyasOS Education · ${ui('All rights reserved.', 'सर्वाधिकार सुरक्षित।')}</span>
             <span>${ui('Independent study platform · Not affiliated with BSEB/CBSE/NTA.', 'स्वतंत्र अध्ययन प्लेटफ़ॉर्म · BSEB/CBSE/NTA से संबद्ध नहीं।')}</span>
           </div>
-        </footer>
-      </div>
+        </div>
+      </footer>
     </div>
   `;
 }

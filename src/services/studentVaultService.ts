@@ -5,6 +5,7 @@ import {
   saveDiagnosticConsentToMaster,
   type StorageMode,
   type CompactTestScoreEntry,
+  type PersonalFirebaseConfig,
 } from './masterFirebase';
 import type { AttemptRecord, DualProgressSummary } from '../utils/examPackUiShared';
 
@@ -460,4 +461,45 @@ export function parseVaultBackupJson(rawText: string): StudentVaultSnapshot {
     storageMode: masterDb ? 'cloud_sync' : 'local_fallback',
     connected: Boolean(activeSyncUid),
   };
+}
+
+const ENCRYPTED_BYOB_CFG_KEY_PREFIX = 'bseb_encrypted_byob_cfg_v1_';
+
+function getLocalByobConfigKey(uid: string): string {
+  return `${ENCRYPTED_BYOB_CFG_KEY_PREFIX}${uid || 'guest'}`;
+}
+
+export async function saveEncryptedByobConfigLocally(
+  uid: string,
+  config: PersonalFirebaseConfig,
+): Promise<void> {
+  try {
+    const json = JSON.stringify(config);
+    const key = await getOrCreateAesKey(uid);
+    if (!key) {
+      localStorage.setItem(getLocalByobConfigKey(uid), json);
+      return;
+    }
+    const iv = crypto.getRandomValues(new Uint8Array(12));
+    const encoded = new TextEncoder().encode(json);
+    const cipherBuf = await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, key, encoded);
+    localStorage.setItem(
+      getLocalByobConfigKey(uid),
+      JSON.stringify({
+        v: 1,
+        iv: Array.from(iv),
+        data: Array.from(new Uint8Array(cipherBuf)),
+      }),
+    );
+  } catch {
+    // ignore storage errors
+  }
+}
+
+export function clearEncryptedByobConfigLocally(uid: string): void {
+  try {
+    localStorage.removeItem(getLocalByobConfigKey(uid));
+  } catch {
+    // ignore storage errors
+  }
 }

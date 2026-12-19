@@ -1443,10 +1443,44 @@ export async function fetchQuestionReports(maxCount = 50): Promise<QuestionRepor
   try {
     const q = query(collection(masterDb, 'question_reports'), orderBy('ts', 'desc'), firestoreLimit(maxCount));
     const snap = await getDocs(q);
-    return snap.docs.map((d) => ({ id: d.id, ...(d.data() as Record<string, unknown>) }) as QuestionReport);
+    return snap.docs.map((d) => {
+      const data = d.data() as Record<string, unknown>;
+      const rawStatus = data.status;
+      const status: QuestionReport['status'] =
+        rawStatus === 'reviewing' || rawStatus === 'resolved' || rawStatus === 'dismissed' ? rawStatus : 'open';
+      return { id: d.id, ...data, status } as QuestionReport;
+    });
   } catch (err) {
     console.warn('fetchQuestionReports failed:', err);
     return [];
+  }
+}
+
+export async function updateQuestionReportStatus(
+  reportId: string,
+  status: NonNullable<QuestionReport['status']>,
+  adminNote?: string,
+): Promise<boolean> {
+  if (!masterDb || !masterAuth?.currentUser || !reportId) return false;
+  try {
+    const payload: Record<string, unknown> = { status };
+    if (typeof adminNote === 'string') payload.adminNote = adminNote.trim().slice(0, 500);
+    await updateDoc(doc(masterDb, 'question_reports', reportId), payload);
+    return true;
+  } catch (err) {
+    console.warn('updateQuestionReportStatus failed:', err);
+    return false;
+  }
+}
+
+export async function deleteQuestionReport(reportId: string): Promise<boolean> {
+  if (!masterDb || !masterAuth?.currentUser || !reportId) return false;
+  try {
+    await deleteDoc(doc(masterDb, 'question_reports', reportId));
+    return true;
+  } catch (err) {
+    console.warn('deleteQuestionReport failed:', err);
+    return false;
   }
 }
 

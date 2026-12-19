@@ -541,10 +541,6 @@ export function renderAdminDashboardModalHtml(ctx: FirebaseUiContext): string {
                   </table>
                 </div>
 
-                <div style="display:flex;justify-content:flex-end;margin:6px 0;">
-                  <button type="button" class="btn btn-sm" id="btnBulkReleaseUninstall">🔓 ${escHtml(t(ctx.isEn, 'Bulk Release Uninstall Locks (this page)', 'इस पेज के सब लॉक हटाएँ'))}</button>
-                </div>
-
                 <div class="fb-pagination-bar">
                   <button type="button" class="btn btn-sm" id="btnAdminPrevPage" ${ctx.adminPageIndex <= 0 || ctx.adminLoading ? 'disabled' : ''}>← ${escHtml(t(ctx.isEn, 'Prev 20', 'पिछले 20'))}</button>
                   <span style="font-size:12px;font-weight:700;">${escHtml(t(ctx.isEn, `Page ${ctx.adminPageIndex + 1} · Showing ${ctx.adminUsers.length} users`, `पृष्ठ ${ctx.adminPageIndex + 1} · ${ctx.adminUsers.length} छात्र`))}</span>
@@ -583,12 +579,32 @@ function formatCrashTimestamp(ts: CrashReportRecord['createdAt']): string {
 function renderAdminCrashReportsPanelHtml(ctx: FirebaseUiContext): string {
   const openCount = ctx.adminCrashReports.filter((r) => r.status === 'open').length;
   const resolvedCount = ctx.adminCrashReports.length - openCount;
+  const crashFilter = ctx.adminCrashStatusFilter || 'all';
+  const filteredCrashes = ctx.adminCrashReports.filter((r) => {
+    if (crashFilter === 'all') return true;
+    return r.status === crashFilter;
+  });
+
+  const allQReports = ctx.adminQuestionReports || [];
+  const qrStatus = (r: { status?: string }) =>
+    r.status === 'reviewing' || r.status === 'resolved' || r.status === 'dismissed' ? r.status : 'open';
+  const qrCounts = {
+    all: allQReports.length,
+    open: allQReports.filter((r) => qrStatus(r) === 'open').length,
+    reviewing: allQReports.filter((r) => qrStatus(r) === 'reviewing').length,
+    resolved: allQReports.filter((r) => qrStatus(r) === 'resolved').length,
+    dismissed: allQReports.filter((r) => qrStatus(r) === 'dismissed').length,
+  };
+  const qrFilter = ctx.adminQuestionReportStatusFilter || 'all';
+  const filteredQReports = allQReports.filter((r) => qrFilter === 'all' || qrStatus(r) === qrFilter);
+  const qrBusyId = ctx.adminQuestionReportBusyId || '';
 
   return `
     <div class="fb-filter-bar" style="justify-content:space-between;align-items:center;">
-      <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
-        <span class="fb-tag-pill">🔴 ${openCount} ${escHtml(t(ctx.isEn, 'Open', 'खुले'))}</span>
-        <span class="fb-tag-pill">✅ ${resolvedCount} ${escHtml(t(ctx.isEn, 'Resolved', 'हल किए गए'))}</span>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+        <button type="button" class="btn btn-sm ${crashFilter === 'all' ? 'btn-primary' : ''}" data-admin-crash-filter="all">${escHtml(t(ctx.isEn, 'All', 'सभी'))} (${ctx.adminCrashReports.length})</button>
+        <button type="button" class="btn btn-sm ${crashFilter === 'open' ? 'btn-primary' : ''}" data-admin-crash-filter="open">🔴 ${escHtml(t(ctx.isEn, 'Open', 'खुले'))} (${openCount})</button>
+        <button type="button" class="btn btn-sm ${crashFilter === 'resolved' ? 'btn-primary' : ''}" data-admin-crash-filter="resolved">✅ ${escHtml(t(ctx.isEn, 'Resolved', 'हल'))} (${resolvedCount})</button>
       </div>
       <button type="button" class="btn btn-primary btn-sm" id="btnAdminRefreshCrashes" ${ctx.adminCrashLoading ? 'disabled' : ''}>
         🔄 ${escHtml(t(ctx.isEn, 'Refresh Reports', 'रीफ़्रेश करें'))}
@@ -604,9 +620,11 @@ function renderAdminCrashReportsPanelHtml(ctx: FirebaseUiContext): string {
           ? `<div class="fb-empty-box">${escHtml(t(ctx.isEn, 'Loading crash & glitch reports from Master Firestore...', 'मास्टर Firestore से क्रैश रिपोर्ट्स लोड हो रही हैं...'))}</div>`
           : ctx.adminCrashReports.length === 0
             ? `<div class="fb-empty-box">🎉 ${escHtml(t(ctx.isEn, 'Zero crash or glitch reports! Everything is running smoothly.', 'कोई क्रैश या ग्लिच रिपोर्ट नहीं! ऐप सुचारु रूप से चल रहा है।'))}</div>`
-            : `
+            : filteredCrashes.length === 0
+              ? `<div class="fb-empty-box">${escHtml(t(ctx.isEn, 'No crash reports match the selected status filter.', 'चयनित स्थिति फ़िल्टर से कोई क्रैश रिपोर्ट नहीं मिली।'))}</div>`
+              : `
           <div class="fb-crash-list">
-            ${ctx.adminCrashReports
+            ${filteredCrashes
               .map((r) => {
                 const isResolved = r.status === 'resolved';
                 const expanded = ctx.adminCrashExpandedId === r.id;
@@ -666,15 +684,64 @@ function renderAdminCrashReportsPanelHtml(ctx: FirebaseUiContext): string {
           </div>
         `
       }
-      <h4 style="margin:14px 0 6px;font-size:14px;font-weight:900;">🚩 ${escHtml(t(ctx.isEn, 'Question Reports', 'प्रश्न रिपोर्ट्स'))} (${(ctx.adminQuestionReports || []).length})</h4>
-      ${(ctx.adminQuestionReports || []).length === 0
-        ? `<div class="fb-empty-box">${escHtml(t(ctx.isEn, 'No question reports yet. Students can report any doubtful question from the 🚩 button on it.', 'अभी कोई प्रश्न रिपोर्ट नहीं। छात्र किसी भी संदिग्ध प्रश्न पर 🚩 बटन से रिपोर्ट कर सकते हैं।'))}</div>`
-        : `<div class="fb-crash-list">${(ctx.adminQuestionReports || [])
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin:16px 0 8px;">
+        <h4 style="margin:0;font-size:14px;font-weight:900;">🚩 ${escHtml(t(ctx.isEn, 'Question Reports', 'प्रश्न रिपोर्ट्स'))} (${allQReports.length})</h4>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;" role="group" aria-label="${escHtml(t(ctx.isEn, 'Question report status filter', 'प्रश्न रिपोर्ट स्थिति फ़िल्टर'))}">
+          ${([
+            ['all', t(ctx.isEn, 'All', 'सभी'), qrCounts.all],
+            ['open', t(ctx.isEn, 'Open', 'खुले'), qrCounts.open],
+            ['reviewing', t(ctx.isEn, 'Reviewing', 'समीक्षा में'), qrCounts.reviewing],
+            ['resolved', t(ctx.isEn, 'Resolved', 'हल'), qrCounts.resolved],
+            ['dismissed', t(ctx.isEn, 'Dismissed', 'खारिज'), qrCounts.dismissed],
+          ] as const)
             .map(
-              (r) =>
-                `<article class="fb-crash-card is-open"><div class="fb-crash-card-head"><div style="min-width:0;flex:1;"><div class="fb-crash-badges"><span class="fb-tag-pill">🚩 ${escHtml(r.reason)}</span><span class="fb-tag-pill">${escHtml(r.subject || '')}${r.chapter ? ' · ' + escHtml(r.chapter) : ''}</span><span class="fb-cell-sub">${escHtml(new Date(r.ts || 0).toLocaleString())}</span></div><h4 class="fb-crash-msg">${escHtml((r.questionText || '').slice(0, 160))}</h4><p class="fb-crash-note">💬 ${escHtml(r.details || '')}${r.expectedAnswer ? ` · ${escHtml(t(ctx.isEn, 'Expected', 'सही उत्तर'))}: ${escHtml(r.expectedAnswer)}` : ''}</p><div class="fb-cell-sub">👤 ${escHtml(r.reporterName || 'Student')}</div></div></div></article>`,
+              ([val, lbl, cnt]) =>
+                `<button type="button" class="btn btn-sm ${qrFilter === val ? 'btn-primary' : ''}" data-admin-qreport-filter="${val}">${escHtml(lbl)} (${cnt})</button>`,
             )
-            .join('')}</div>`}
+            .join('')}
+        </div>
+      </div>
+      ${allQReports.length === 0
+        ? `<div class="fb-empty-box">${escHtml(t(ctx.isEn, 'No question reports yet. Students can report any doubtful question from the 🚩 button on it.', 'अभी कोई प्रश्न रिपोर्ट नहीं। छात्र किसी भी संदिग्ध प्रश्न पर 🚩 बटन से रिपोर्ट कर सकते हैं।'))}</div>`
+        : filteredQReports.length === 0
+          ? `<div class="fb-empty-box">${escHtml(t(ctx.isEn, 'No question reports match the selected status.', 'चयनित स्थिति के लिए कोई प्रश्न रिपोर्ट नहीं मिली।'))}</div>`
+          : `<div class="fb-crash-list">${filteredQReports
+              .map((r) => {
+                const st = qrStatus(r);
+                const isDone = st === 'resolved' || st === 'dismissed';
+                const busy = qrBusyId === r.id;
+                const statusLabel =
+                  st === 'resolved'
+                    ? '✓ Resolved'
+                    : st === 'reviewing'
+                      ? '🔎 Reviewing'
+                      : st === 'dismissed'
+                        ? '✕ Dismissed'
+                        : '● Open';
+                return `<article class="fb-crash-card ${isDone ? 'is-resolved' : 'is-open'}">
+                  <div class="fb-crash-card-head">
+                    <div style="min-width:0;flex:1;">
+                      <div class="fb-crash-badges">
+                        <span class="fb-crash-status-pill ${isDone ? 'resolved' : 'open'}">${escHtml(statusLabel)}</span>
+                        <span class="fb-tag-pill">🚩 ${escHtml(r.reason)}</span>
+                        <span class="fb-tag-pill">${escHtml(r.subject || '')}${r.chapter ? ' · ' + escHtml(r.chapter) : ''}</span>
+                        <span class="fb-cell-sub">${escHtml(new Date(r.ts || 0).toLocaleString())}</span>
+                      </div>
+                      <h4 class="fb-crash-msg">${escHtml((r.questionText || '').slice(0, 160))}</h4>
+                      <p class="fb-crash-note">💬 ${escHtml(r.details || '')}${r.expectedAnswer ? ` · ${escHtml(t(ctx.isEn, 'Expected', 'सही उत्तर'))}: ${escHtml(r.expectedAnswer)}` : ''}</p>
+                      <div class="fb-cell-sub">👤 ${escHtml(r.reporterName || 'Student')}</div>
+                    </div>
+                  </div>
+                  <div class="fb-crash-actions">
+                    ${st !== 'reviewing' ? `<button type="button" class="btn btn-sm" data-admin-qreport-status="${escHtml(r.id)}" data-admin-qreport-next="reviewing" ${busy ? 'disabled' : ''}>🔎 ${escHtml(t(ctx.isEn, 'Reviewing', 'समीक्षा'))}</button>` : ''}
+                    ${st !== 'resolved' ? `<button type="button" class="btn btn-sm btn-primary" data-admin-qreport-status="${escHtml(r.id)}" data-admin-qreport-next="resolved" ${busy ? 'disabled' : ''}>✓ ${escHtml(t(ctx.isEn, 'Resolve', 'हल'))}</button>` : ''}
+                    ${st !== 'dismissed' ? `<button type="button" class="btn btn-sm" data-admin-qreport-status="${escHtml(r.id)}" data-admin-qreport-next="dismissed" ${busy ? 'disabled' : ''}>✕ ${escHtml(t(ctx.isEn, 'Dismiss', 'खारिज'))}</button>` : ''}
+                    ${st !== 'open' ? `<button type="button" class="btn btn-sm" data-admin-qreport-status="${escHtml(r.id)}" data-admin-qreport-next="open" ${busy ? 'disabled' : ''}>↩ ${escHtml(t(ctx.isEn, 'Reopen', 'फिर खोलें'))}</button>` : ''}
+                    <button type="button" class="btn btn-sm settings-danger-btn" data-admin-qreport-delete="${escHtml(r.id)}" ${busy ? 'disabled' : ''}>🗑️ ${escHtml(t(ctx.isEn, 'Delete', 'हटाएँ'))}</button>
+                  </div>
+                </article>`;
+              })
+              .join('')}</div>`}
     </div>
   `;
 }
@@ -772,6 +839,7 @@ function renderAdminQuestionsPanelHtml(ctx: FirebaseUiContext): string {
   const subFilter = ctx.adminQSubjectFilter || 'all';
   const chFilter = ctx.adminQChapterFilter || 'all';
   const srcFilter = ctx.adminQSourceFilter || 'all';
+  const typeFilter = ctx.adminQTypeFilter || 'all';
   const qSearch = (ctx.adminQSearch || '').trim().toLowerCase();
   const pageSize = 25;
 
@@ -783,23 +851,29 @@ function renderAdminQuestionsPanelHtml(ctx: FirebaseUiContext): string {
   const visibleChapters = selectedSubMeta ? selectedSubMeta.chapters : [];
 
   const filtered = allItems.filter((item) => {
+    const qtype = item.qtype || 'mcq';
     if (clsFilter !== 'all' && item.classTag !== clsFilter) return false;
     if (subFilter !== 'all' && item.subjectId !== subFilter) return false;
     if (chFilter !== 'all' && String(item.chapterId) !== chFilter) return false;
     if (srcFilter !== 'all' && item.source !== srcFilter) return false;
+    if (typeFilter === 'edited' && !item.isEdited) return false;
+    if ((typeFilter === 'mcq' || typeFilter === 'short' || typeFilter === 'long') && qtype !== typeFilter) return false;
     if (qSearch) {
-      const hay = `${item.id} ${item.question} ${item.chapterTitle} ${item.subjectLabel} ${item.explanation}`.toLowerCase();
+      const hay = `${item.id} ${item.bankKey || ''} ${item.question} ${item.chapterTitle} ${item.subjectLabel} ${item.explanation}`.toLowerCase();
       if (!hay.includes(qSearch)) return false;
     }
     return true;
   });
 
+  const editedCount = allItems.filter((i) => i.isEdited).length;
   const totalPages = Math.max(1, Math.ceil(filtered.length / pageSize));
   const curPage = Math.max(0, Math.min(totalPages - 1, ctx.adminQPage || 0));
   const pageItems = filtered.slice(curPage * pageSize, (curPage + 1) * pageSize);
   const countsByClass = ctx.adminQCountsByClass || {};
   const classTagsOrder = ['6', '7', '8', '9', '10', '11', '12', 'Exam Pack'];
   const editQ = ctx.adminQEditItem || null;
+  const editQType = editQ?.qtype || 'mcq';
+  const editIsSubjective = editQType === 'short' || editQType === 'long';
 
   return `
     <div class="fb-modal-body">
@@ -807,10 +881,10 @@ function renderAdminQuestionsPanelHtml(ctx: FirebaseUiContext): string {
         <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
           <span class="fb-tag-pill">📚 ${escHtml(t(ctx.isEn, `Total Synced: ${allItems.length} Qs`, `कुल सिंक प्रश्न: ${allItems.length}`))}</span>
           <span class="fb-tag-pill">🗂️ ${allSubjects.length} ${escHtml(t(ctx.isEn, 'Subjects', 'विषय'))}</span>
+          <span class="fb-tag-pill">✏️ ${editedCount} ${escHtml(t(ctx.isEn, 'Overrides', 'ओवरराइड'))}</span>
           <span class="fb-tag-pill">📥 ${importedCount} ${escHtml(t(ctx.isEn, 'Imported', 'इंपोर्टेड'))}</span>
           <span class="fb-tag-pill">🎯 NEET/JEE Bank: ${allItems.filter((i) => i.source === 'neet_jee_bank').length} Qs</span>
           <span class="fb-tag-pill">🏆 Competitive PYQ: ${allItems.filter((i) => i.source === 'competitive_pyq').length} Qs</span>
-          <span class="fb-tag-pill">🧪 Chemistry: ${allItems.filter((i) => i.subjectId.includes('chemistry')).length} Qs</span>
         </div>
         <div style="display:flex;gap:6px;flex-wrap:wrap;">
           <button type="button" class="btn btn-primary btn-sm" id="btnAdminSyncFullBank" ${ctx.adminQSyncing ? 'disabled' : ''}>
@@ -834,7 +908,7 @@ function renderAdminQuestionsPanelHtml(ctx: FirebaseUiContext): string {
       </div>
 
       <div class="fb-filter-bar" style="gap:6px;flex-wrap:wrap;">
-        <select id="selAdminQSubject" class="fb-input" style="min-width:170px;">
+        <select id="selAdminQSubject" class="fb-input" style="min-width:160px;">
           <option value="all">${escHtml(t(ctx.isEn, `All Subjects (${visibleSubjects.length})`, `सभी विषय (${visibleSubjects.length})`))}</option>
           ${visibleSubjects
             .map(
@@ -843,7 +917,7 @@ function renderAdminQuestionsPanelHtml(ctx: FirebaseUiContext): string {
             )
             .join('')}
         </select>
-        <select id="selAdminQChapter" class="fb-input" style="min-width:150px;">
+        <select id="selAdminQChapter" class="fb-input" style="min-width:140px;">
           <option value="all">${escHtml(t(ctx.isEn, 'All Chapters', 'सभी अध्याय'))}</option>
           ${visibleChapters
             .map(
@@ -854,7 +928,7 @@ function renderAdminQuestionsPanelHtml(ctx: FirebaseUiContext): string {
         </select>
         <select id="selAdminQSource" class="fb-input">
           <option value="all" ${srcFilter === 'all' ? 'selected' : ''}>${escHtml(t(ctx.isEn, 'All Sources', 'सभी स्रोत'))}</option>
-          <option value="chapter_mcq" ${srcFilter === 'chapter_mcq' ? 'selected' : ''}>Chapter MCQs</option>
+          <option value="chapter_mcq" ${srcFilter === 'chapter_mcq' ? 'selected' : ''}>Chapter Bank</option>
           <option value="expected_2027" ${srcFilter === 'expected_2027' ? 'selected' : ''}>Expected / VVI</option>
           <option value="practice_bank" ${srcFilter === 'practice_bank' ? 'selected' : ''}>Practice Extra Bank</option>
           <option value="neet_jee_bank" ${srcFilter === 'neet_jee_bank' ? 'selected' : ''}>NEET/JEE Banks</option>
@@ -863,35 +937,69 @@ function renderAdminQuestionsPanelHtml(ctx: FirebaseUiContext): string {
           <option value="imported_local" ${srcFilter === 'imported_local' ? 'selected' : ''}>Imported Bank</option>
           <option value="cloud_bank" ${srcFilter === 'cloud_bank' ? 'selected' : ''}>Cloud / Edited</option>
         </select>
-        <input type="search" id="inpAdminQSearch" class="fb-input" style="flex:1;min-width:180px;" value="${escHtml(ctx.adminQSearch || '')}" placeholder="${escHtml(t(ctx.isEn, 'Search ID, question, topic...', 'ID, प्रश्न या अध्याय खोजें...'))}" />
+        <select id="selAdminQType" class="fb-input">
+          <option value="all" ${typeFilter === 'all' ? 'selected' : ''}>${escHtml(t(ctx.isEn, 'All Types', 'सभी प्रकार'))}</option>
+          <option value="mcq" ${typeFilter === 'mcq' ? 'selected' : ''}>MCQ</option>
+          <option value="short" ${typeFilter === 'short' ? 'selected' : ''}>${escHtml(t(ctx.isEn, 'Short (2M)', 'लघु (2M)'))}</option>
+          <option value="long" ${typeFilter === 'long' ? 'selected' : ''}>${escHtml(t(ctx.isEn, 'Long (5M)', 'दीर्घ (5M)'))}</option>
+          <option value="edited" ${typeFilter === 'edited' ? 'selected' : ''}>${escHtml(t(ctx.isEn, 'Edited / Overrides', 'संपादित / ओवरराइड'))}</option>
+        </select>
+        <input type="search" id="inpAdminQSearch" class="fb-input" style="flex:1;min-width:170px;" value="${escHtml(ctx.adminQSearch || '')}" placeholder="${escHtml(t(ctx.isEn, 'Search ID, question, topic...', 'ID, प्रश्न या अध्याय खोजें...'))}" />
       </div>
 
       ${
         editQ
           ? `
         <div class="fb-crash-card is-open" style="margin:8px 0;border-color:#2563EB;">
-          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
-            <strong>✏️ ${escHtml(editQ.isCustom ? t(ctx.isEn, 'Add New Question', 'नया प्रश्न जोड़ें') : t(ctx.isEn, 'Edit & Sync Question', 'प्रश्न संपादित व सिंक करें'))}</strong>
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px;flex-wrap:wrap;">
+            <strong>✏️ ${escHtml(editQ.isCustom ? t(ctx.isEn, 'Add / Edit Custom Question', 'कस्टम प्रश्न जोड़ें / संपादित करें') : t(ctx.isEn, 'Edit & Sync Question', 'प्रश्न संपादित व सिंक करें'))}${editQ.bankKey ? ` <span class="fb-tag-pill">${escHtml(editQ.bankKey)}</span>` : ''}</strong>
             <button type="button" class="btn btn-sm" id="btnAdminQEditCancel">✕</button>
           </div>
           <div class="fb-admin-module-grid" style="margin-bottom:6px;">
             <label>Subject ID<input type="text" id="inpAdminQEditSub" class="fb-input" style="width:100%;" value="${escHtml(editQ.subjectId)}" ${editQ.isCustom ? '' : 'readonly'} /></label>
             <label>Question ID<input type="text" id="inpAdminQEditId" class="fb-input" style="width:100%;" value="${escHtml(editQ.id)}" ${editQ.isCustom ? '' : 'readonly'} /></label>
             <label>Chapter #<input type="number" id="inpAdminQEditCh" class="fb-input" style="width:100%;" min="1" value="${escHtml(String(editQ.chapterId || 1))}" /></label>
-            <label>Correct Option<select id="selAdminQEditAns" class="fb-input" style="width:100%;">${[0, 1, 2, 3].map((i) => `<option value="${i}" ${editQ.correctIndex === i ? 'selected' : ''}>Option ${String.fromCharCode(65 + i)}</option>`).join('')}</select></label>
+            <label>${escHtml(t(ctx.isEn, 'Question Type', 'प्रश्न प्रकार'))}
+              <select id="selAdminQEditType" class="fb-input" style="width:100%;">
+                <option value="mcq" ${editQType === 'mcq' ? 'selected' : ''}>MCQ</option>
+                <option value="short" ${editQType === 'short' ? 'selected' : ''}>${escHtml(t(ctx.isEn, 'Short Answer (2M)', 'लघु उत्तर (2M)'))}</option>
+                <option value="long" ${editQType === 'long' ? 'selected' : ''}>${escHtml(t(ctx.isEn, 'Long Answer (5M)', 'दीर्घ उत्तर (5M)'))}</option>
+              </select>
+            </label>
+            ${
+              editIsSubjective
+                ? ''
+                : `<label>Correct Option<select id="selAdminQEditAns" class="fb-input" style="width:100%;">${[0, 1, 2, 3].map((i) => `<option value="${i}" ${editQ.correctIndex === i ? 'selected' : ''}>Option ${String.fromCharCode(65 + i)}</option>`).join('')}</select></label>`
+            }
           </div>
-          <textarea id="txtAdminQEditText" class="fb-input fb-admin-module-textarea" rows="2" placeholder="Question text...">${escHtml(editQ.question)}</textarea>
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px;">
-            ${[0, 1, 2, 3]
-              .map(
-                (i) =>
-                  `<input type="text" id="inpAdminQEditOpt_${i}" class="fb-input" value="${escHtml(editQ.options[i] || '')}" placeholder="Option ${String.fromCharCode(65 + i)}" />`,
-              )
-              .join('')}
-          </div>
-          <input type="text" id="inpAdminQEditExp" class="fb-input" style="width:100%;margin-top:6px;" value="${escHtml(editQ.explanation || '')}" placeholder="Explanation..." />
-          <div style="margin-top:8px;display:flex;gap:8px;align-items:center;">
+          <textarea id="txtAdminQEditText" class="fb-input fb-admin-module-textarea" rows="2" placeholder="${escHtml(t(ctx.isEn, 'Question text...', 'प्रश्न लिखें...'))}">${escHtml(editQ.question)}</textarea>
+          ${
+            editIsSubjective
+              ? `
+            <label style="display:block;margin-top:6px;font-size:12px;font-weight:700;">
+              ${escHtml(t(ctx.isEn, 'Model Answer / Marking Points', 'मॉडल उत्तर / मुख्य बिंदु'))}
+              <textarea id="inpAdminQEditExp" class="fb-input fb-admin-module-textarea" rows="4" style="width:100%;margin-top:4px;" placeholder="${escHtml(t(ctx.isEn, 'Write complete answer or key marking points...', 'पूर्ण उत्तर या मुख्य बिंदु लिखें...'))}">${escHtml(editQ.explanation || '')}</textarea>
+            </label>
+          `
+              : `
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px;">
+              ${[0, 1, 2, 3]
+                .map(
+                  (i) =>
+                    `<input type="text" id="inpAdminQEditOpt_${i}" class="fb-input" value="${escHtml(editQ.options[i] || '')}" placeholder="Option ${String.fromCharCode(65 + i)}" />`,
+                )
+                .join('')}
+            </div>
+            <input type="text" id="inpAdminQEditExp" class="fb-input" style="width:100%;margin-top:6px;" value="${escHtml(editQ.explanation || '')}" placeholder="Explanation..." />
+          `
+          }
+          <div style="margin-top:8px;display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
             <button type="button" class="btn btn-primary btn-sm" id="btnAdminQEditSave">💾 ${escHtml(t(ctx.isEn, 'Save & Sync to Firestore + App', 'Firestore व ऐप में सेव करें'))}</button>
+            ${
+              editQ.isEdited
+                ? `<button type="button" class="btn btn-sm settings-danger-btn" id="btnAdminQEditRevert">↩ ${escHtml(editQ.isCustom ? t(ctx.isEn, 'Delete Override', 'ओवरराइड हटाएँ') : t(ctx.isEn, 'Revert to Original', 'मूल प्रश्न वापस लाएँ'))}</button>`
+                : ''
+            }
           </div>
         </div>
       `
@@ -909,27 +1017,37 @@ function renderAdminQuestionsPanelHtml(ctx: FirebaseUiContext): string {
             <button type="button" class="btn btn-sm" id="btnAdminQNextPage" ${curPage >= totalPages - 1 ? 'disabled' : ''}>Next →</button>
           </div>
         </div>
-        <div style="max-height:280px;overflow-y:auto;display:flex;flex-direction:column;gap:6px;">
+        <div style="max-height:360px;overflow-y:auto;display:flex;flex-direction:column;gap:6px;">
           ${pageItems
-            .map(
-              (q) => `
+            .map((q) => {
+              const qt = q.qtype || 'mcq';
+              const isSubj = qt === 'short' || qt === 'long';
+              const typeBadge = qt === 'long' ? 'Long 5M' : qt === 'short' ? 'Short 2M' : 'MCQ';
+              const answerPreview = isSubj
+                ? `📝 ${escHtml((q.explanation || 'No model answer yet').slice(0, 110))}`
+                : `✓ ${escHtml(String.fromCharCode(65 + Math.max(0, Math.min(3, q.correctIndex))))}: ${escHtml((q.options[q.correctIndex] || '').slice(0, 80))}`;
+              return `
             <div class="fb-crash-card" style="padding:8px 10px;">
               <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;">
                 <div style="min-width:0;flex:1;">
                   <div class="fb-crash-badges">
                     <span class="fb-tag-pill">${escHtml(q.id)}</span>
+                    <span class="fb-tag-pill">${escHtml(typeBadge)}</span>
                     <span class="fb-tag-pill">${escHtml(q.subjectLabel)}</span>
                     <span class="fb-tag-pill">Ch ${q.chapterId} · ${escHtml(q.source)}</span>
                     ${q.isEdited ? `<span class="fb-crash-status-pill resolved">✓ Cloud/Edited</span>` : ''}
                   </div>
                   <div style="font-size:12.5px;font-weight:700;margin-top:4px;line-height:1.35;">${escHtml(q.question.slice(0, 180))}${q.question.length > 180 ? '…' : ''}</div>
-                  <div class="fb-cell-sub" style="margin-top:3px;">✓ ${escHtml(String.fromCharCode(65 + Math.max(0, Math.min(3, q.correctIndex))))}: ${escHtml((q.options[q.correctIndex] || '').slice(0, 80))}</div>
+                  <div class="fb-cell-sub" style="margin-top:3px;">${answerPreview}</div>
                 </div>
-                <button type="button" class="btn btn-sm" data-admin-q-edit-uid="${escHtml(q.uid)}">✏️ ${escHtml(t(ctx.isEn, 'Edit', 'संपादित'))}</button>
+                <div style="display:flex;gap:6px;flex-shrink:0;">
+                  <button type="button" class="btn btn-sm" data-admin-q-edit-uid="${escHtml(q.uid)}">✏️ ${escHtml(t(ctx.isEn, 'Edit', 'संपादित'))}</button>
+                  ${q.isEdited ? `<button type="button" class="btn btn-sm settings-danger-btn" data-admin-q-revert-uid="${escHtml(q.uid)}" title="${escHtml(q.isCustom ? t(ctx.isEn, 'Delete override', 'ओवरराइड हटाएँ') : t(ctx.isEn, 'Revert to original', 'मूल वापस लाएँ'))}">↩</button>` : ''}
+                </div>
               </div>
             </div>
-          `,
-            )
+          `;
+            })
             .join('') || `<div class="fb-empty-box">${escHtml(t(ctx.isEn, 'No questions match the current filters.', 'चयनित फ़िल्टर से कोई प्रश्न नहीं मिला।'))}</div>`}
         </div>
       `
@@ -1285,15 +1403,17 @@ function renderAdminCloudOtpPanelHtml(ctx: FirebaseUiContext): string {
         <span id="authGatewayStatus" class="fb-cell-sub" role="status"></span>
       </div>
       <hr style="margin:14px 0;opacity:.25;" />
-      <div class="fb-filter-bar" style="align-items:center;margin-bottom:10px;">
-        <strong style="font-size:12px;">⚙️ ${escHtml(t(ctx.isEn, 'WhatsApp Cloud API (future)', 'WhatsApp Cloud API (भविष्य)'))}</strong>
-        <label style="font-size:11.5px;"><input type="checkbox" id="chkWaCloudEnabled" ${waCfg.enabled ? 'checked' : ''} /> ${escHtml(t(ctx.isEn, 'Enabled', 'चालू'))}</label>
-        <input type="text" id="inpWaPhoneNumberId" class="fb-input" placeholder="Phone Number ID" value="${escHtml(waCfg.phoneNumberId)}" />
-        <input type="password" id="inpWaAccessToken" class="fb-input" placeholder="Access Token" value="${escHtml(waCfg.accessToken)}" autocomplete="off" />
-        <input type="text" id="inpWaTemplateName" class="fb-input" placeholder="Template (abhyasos_otp)" value="${escHtml(waCfg.templateName)}" />
-        <button type="button" class="btn btn-sm" id="btnSaveWaCloudConfig">${escHtml(t(ctx.isEn, 'Save', 'सहेजें'))}</button>
-        <span id="waCloudStatus" class="fb-cell-sub" role="status">${waCfg.enabled ? '✓ ON' : escHtml(t(ctx.isEn, 'OFF — zero-cost wa.me active', 'OFF — wa.me active'))}</span>
-      </div>
+      <details style="margin-bottom:10px;">
+        <summary style="cursor:pointer;font-size:12px;font-weight:800;">⚙️ ${escHtml(t(ctx.isEn, 'Local Device WhatsApp Cloud API Override (Legacy / Testing)', 'लोकल डिवाइस WhatsApp Cloud API ओवरराइड (टेस्टिंग)'))}</summary>
+        <div class="fb-filter-bar" style="align-items:center;margin-top:8px;">
+          <label style="font-size:11.5px;"><input type="checkbox" id="chkWaCloudEnabled" ${waCfg.enabled ? 'checked' : ''} /> ${escHtml(t(ctx.isEn, 'Enabled', 'चालू'))}</label>
+          <input type="text" id="inpWaPhoneNumberId" class="fb-input" placeholder="Phone Number ID" value="${escHtml(waCfg.phoneNumberId)}" />
+          <input type="password" id="inpWaAccessToken" class="fb-input" placeholder="Access Token" value="${escHtml(waCfg.accessToken)}" autocomplete="off" />
+          <input type="text" id="inpWaTemplateName" class="fb-input" placeholder="Template (abhyasos_otp)" value="${escHtml(waCfg.templateName)}" />
+          <button type="button" class="btn btn-sm" id="btnSaveWaCloudConfig">${escHtml(t(ctx.isEn, 'Save', 'सहेजें'))}</button>
+          <span id="waCloudStatus" class="fb-cell-sub" role="status">${waCfg.enabled ? '✓ ON' : escHtml(t(ctx.isEn, 'OFF — zero-cost wa.me active', 'OFF — wa.me active'))}</span>
+        </div>
+      </details>
       <div class="fb-inline-ok" style="margin-bottom:8px;">☁️ ${escHtml(t(ctx.isEn, 'Config Firestore system_config/whatsapp_cloud me save hota hai (admin-only write). OFF/test mode me zero-cost Email OTP + wa.me deep-link fallback active rehta hai — dedicated cloud number par switch karne ke liye sirf yahan credentials bharo, code change nahi lagega.', 'Config Firestore में save होता है।'))}</div>
       <div class="fb-admin-module-grid">
         <label style="font-size:12px;"><input type="checkbox" id="chkCloudEnabled" /> ${escHtml(t(ctx.isEn, 'Enable WhatsApp Cloud API', 'WhatsApp Cloud API चालू करें'))}</label>
@@ -1615,7 +1735,7 @@ function renderStudentVaultInspectorPanelHtml(ctx: FirebaseUiContext): string {
           </div>
 
           <div class="fb-inspector-summary">
-            <div class="fb-inspector-kpi"><span>${escHtml(t(ctx.isEn, 'Student', 'छात्र'))}</span><strong>${escHtml(d.anonymized ? d.anonymizedLabel : d.student.name)}</strong><small>${escHtml(d.anonymized ? d.student.email : d.student.email)}</small></div>
+            <div class="fb-inspector-kpi"><span>${escHtml(t(ctx.isEn, 'Student', 'छात्र'))}</span><strong>${escHtml(d.anonymized ? d.anonymizedLabel : d.student.name)}</strong><small>${escHtml(d.student.email)}</small></div>
             <div class="fb-inspector-kpi"><span>${escHtml(t(ctx.isEn, 'Sync Source', 'सिंक स्रोत'))}</span><strong>${d.source === 'cloud_sync' || d.source === 'personal_firebase' ? (d.anonymized ? '☁️ Redacted Cloud' : '☁️ Central Cloud Sync') : '🔒 Local Fallback'}</strong><small>📍 ${escHtml(d.student.district)}</small></div>
             <div class="fb-inspector-kpi"><span>${escHtml(t(ctx.isEn, 'Avg Score', 'औसत स्कोर'))}</span><strong>${d.avgScorePct}%</strong><small>🔥 ${d.streakDays}d streak</small></div>
             <div class="fb-inspector-kpi"><span>${escHtml(t(ctx.isEn, 'Chapters Done', 'पूर्ण अध्याय'))}</span><strong>${d.completedChaptersCount}</strong><small>${d.testsCompletedCount} ${escHtml(t(ctx.isEn, 'Tests synced', 'टेस्ट सिंक'))} · 🔖 ${d.bookmarksCount}</small></div>

@@ -1,6 +1,0 @@
-# Copy to .dev.vars for local `npx wrangler dev` testing (never commit .dev.vars).
-# In production, set these via `npx wrangler secret put <NAME>`:
-#   npx wrangler secret put META_WHATSAPP_TOKEN
-#   npx wrangler secret put META_WHATSAPP_PHONE_ID
-META_WHATSAPP_TOKEN=
-META_WHATSAPP_PHONE_ID=

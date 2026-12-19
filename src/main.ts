@@ -71,7 +71,7 @@ import {
   type AppFeatureId,
   type FeatureControlsConfig,
 } from './services/featureControlService';
-import type { CompactSubjectSummary, SyncedAdminQuestion } from './services/adminQuestionSyncService';
+import type { AdminQuestionType, CompactSubjectSummary, SyncedAdminQuestion } from './services/adminQuestionSyncService';
 import {
   BIHAR_DISTRICTS,
   getOrCreateLocalDeviceUuid,
@@ -113,6 +113,8 @@ import {
   submitExamRoomResult,
   addQuestionReport,
   fetchQuestionReports,
+  updateQuestionReportStatus,
+  deleteQuestionReport,
   fetchExamRooms,
   deleteExamRoom,
   hasLocalGuardianConsent,
@@ -192,7 +194,7 @@ import {
 } from './utils/examUiShared';
 import { getExamTrackPackById } from './data/examTrackPacks';
 import { classifySyllabusScope } from './data/syllabusScope';
-import { renderExamPackHtml, bindExamPackEvents, renderJeeOfficialCardHtml, renderDualDashboardHtml, renderAnalysisDashboardHtml, renderTeamTestHubHtml, renderQuestionReportModalHtml, openQuestionReportModal, loadAttempts, recordAttempts, mergeAttempts, loadExamDates, getWeakestChapterGroups, type JeeOfficialFeed, type AttemptRecord, type DualProgressSummary, type TeamTransport, type QuestionReport, type TeamRoom } from './utils/examPackUiShared';
+import { renderExamPackHtml, bindExamPackEvents, renderJeeOfficialCardHtml, renderDualDashboardHtml, renderAnalysisDashboardHtml, renderTeamTestHubHtml, renderQuestionReportModalHtml, openQuestionReportModal, loadAttempts, recordAttempts, mergeAttempts, loadExamDates, getWeakestChapterGroups, type JeeOfficialFeed, type AttemptRecord, type DualProgressSummary, type TeamTransport, type QuestionReport, type QuestionReportStatus, type TeamRoom } from './utils/examPackUiShared';
 
 let firebaseCloudModalsCache: typeof import('./ui/firebaseCloudModals') | null = null;
 async function ensureFirebaseCloudModals(): Promise<typeof import('./ui/firebaseCloudModals')> {
@@ -1582,16 +1584,20 @@ const state = {
     adminQSubjectFilter: 'all',
     adminQChapterFilter: 'all',
     adminQSourceFilter: 'all',
+    adminQTypeFilter: 'all' as 'all' | 'mcq' | 'short' | 'long' | 'edited',
     adminQSearch: '',
     adminQPage: 0,
     adminQEditItem: null as {
       subjectId: string;
+      bankKey?: string;
       id: string;
       chapterId: number;
       question: string;
       options: string[];
       correctIndex: number;
       explanation: string;
+      qtype?: AdminQuestionType;
+      isEdited?: boolean;
       isCustom: boolean;
     } | null,
     adminQCountsByClass: {} as Record<string, number>,
@@ -1627,7 +1633,10 @@ const state = {
     adminRoleSavingUid: '',
     adminToast: '',
     adminCrashReports: [] as CrashReportRecord[],
+    adminCrashStatusFilter: 'all' as 'all' | 'open' | 'resolved',
     adminQuestionReports: [] as QuestionReport[],
+    adminQuestionReportStatusFilter: 'all' as 'all' | QuestionReportStatus,
+    adminQuestionReportBusyId: '',
     adminTeamRooms: [] as TeamRoom[],
     adminCrashLoading: false,
     adminCrashError: '',
@@ -13308,7 +13317,6 @@ function renderStudentProfileModalHtml(): string {
   // Class-driven subject chips: EVERY subject that exists for the selected
   // class (incl. Social Science/Sanskrit 6-10, Humanities 11-12 and the
   // Class 12 CBSE set) instead of a fixed 7-subject list.
-  const profSfx = classSubjectSuffix(d.classLevel, d.board === 'BSEB' ? 'BSEB' : 'CBSE');
   const draftBoard11 = d.board === 'BSEB' ? 'BSEB' : 'CBSE';
   const draftBoard12 = d.board === 'CBSE' ? 'CBSE' : 'BSEB';
   const subjectIconOf = (id: string): string => {
@@ -20305,6 +20313,7 @@ function buildFirebaseUiCtx(): FirebaseUiContext {
     adminQSubjectFilter: state.fb.adminQSubjectFilter,
     adminQChapterFilter: state.fb.adminQChapterFilter,
     adminQSourceFilter: state.fb.adminQSourceFilter,
+    adminQTypeFilter: state.fb.adminQTypeFilter,
     adminQSearch: state.fb.adminQSearch,
     adminQPage: state.fb.adminQPage,
     adminQEditItem: state.fb.adminQEditItem,
@@ -20323,7 +20332,10 @@ function buildFirebaseUiCtx(): FirebaseUiContext {
     adminRoleSavingUid: state.fb.adminRoleSavingUid,
     adminToast: state.fb.adminToast,
     adminCrashReports: state.fb.adminCrashReports,
+    adminCrashStatusFilter: state.fb.adminCrashStatusFilter,
     adminQuestionReports: state.fb.adminQuestionReports || [],
+    adminQuestionReportStatusFilter: state.fb.adminQuestionReportStatusFilter,
+    adminQuestionReportBusyId: state.fb.adminQuestionReportBusyId,
     adminTeamRooms: state.fb.adminTeamRooms || [],
     uninstallRequests: state.fb.uninstallRequests,
     customRoles: state.fb.customRoles,
@@ -22986,6 +22998,14 @@ function bindFirebaseCloudEvents(): void {
     state.fb.adminQPage = 0;
     renderApp();
   });
+  document.getElementById('selAdminQType')?.addEventListener('change', (ev) => {
+    const val = (ev.currentTarget as HTMLSelectElement).value || 'all';
+    state.fb.adminQTypeFilter = (
+      val === 'mcq' || val === 'short' || val === 'long' || val === 'edited' ? val : 'all'
+    );
+    state.fb.adminQPage = 0;
+    renderApp();
+  });
   document.getElementById('inpAdminQSearch')?.addEventListener('input', (ev) => {
     state.fb.adminQSearch = (ev.currentTarget as HTMLInputElement).value || '';
     state.fb.adminQPage = 0;
@@ -23011,6 +23031,8 @@ function bindFirebaseCloudEvents(): void {
       options: ['', '', '', ''],
       correctIndex: 0,
       explanation: '',
+      qtype: 'mcq',
+      isEdited: false,
       isCustom: true,
     };
     renderApp();
@@ -23020,47 +23042,113 @@ function bindFirebaseCloudEvents(): void {
       const uid = btn.dataset.adminQEditUid || '';
       const found = (state.fb.adminQItems || []).find((q) => q.uid === uid);
       if (!found) return;
+      const qtype: AdminQuestionType = found.qtype || 'mcq';
       state.fb.adminQEditItem = {
         subjectId: found.subjectId,
+        bankKey: found.bankKey,
         id: found.id,
         chapterId: found.chapterId,
         question: found.question,
-        options: [...found.options],
-        correctIndex: found.correctIndex,
+        options: qtype === 'mcq' ? [...found.options] : [],
+        correctIndex: qtype === 'mcq' ? Math.max(0, found.correctIndex) : -1,
         explanation: found.explanation,
+        qtype,
+        isEdited: Boolean(found.isEdited),
         isCustom: Boolean(found.isCustom),
       };
       renderApp();
     });
   });
+  const revertAdminQuestionOverride = async (subjectId: string, qId: string, bankKey?: string) => {
+    const targetNs = bankKey || subjectId;
+    try {
+      const svc = await import('./services/adminQuestionSyncService');
+      await svc.deleteAdminQuestionOverride(state.fb.profile, targetNs, qId, bankKey ? subjectId : undefined);
+      if (state.fb.adminQEditItem && state.fb.adminQEditItem.id === qId) {
+        state.fb.adminQEditItem = null;
+      }
+      state.fb.adminQSyncStatus = ui(
+        `↩ Reverted/deleted override for ${qId}. Re-syncing bank...`,
+        `↩ ${qId} का ओवरराइड हटा दिया गया। पुनः सिंक हो रहा है...`,
+      );
+      await runAdminFullQuestionSync();
+    } catch (err) {
+      state.fb.adminQSyncStatus = `Revert failed: ${err instanceof Error ? err.message : String(err)}`;
+      renderApp();
+    }
+  };
+  document.querySelectorAll<HTMLButtonElement>('[data-admin-q-revert-uid]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const uid = btn.dataset.adminQRevertUid || '';
+      const found = (state.fb.adminQItems || []).find((q) => q.uid === uid);
+      if (!found) return;
+      void revertAdminQuestionOverride(found.subjectId, found.id, found.bankKey);
+    });
+  });
+  document.getElementById('selAdminQEditType')?.addEventListener('change', (ev) => {
+    if (!state.fb.adminQEditItem) return;
+    const nextType = ((ev.currentTarget as HTMLSelectElement).value || 'mcq') as AdminQuestionType;
+    const curSub = ((document.getElementById('inpAdminQEditSub') as HTMLInputElement | null)?.value || state.fb.adminQEditItem.subjectId).trim();
+    const curId = ((document.getElementById('inpAdminQEditId') as HTMLInputElement | null)?.value || state.fb.adminQEditItem.id).trim();
+    const curCh = Number((document.getElementById('inpAdminQEditCh') as HTMLInputElement | null)?.value || state.fb.adminQEditItem.chapterId) || 1;
+    const curText = (document.getElementById('txtAdminQEditText') as HTMLTextAreaElement | null)?.value ?? state.fb.adminQEditItem.question;
+    const curExp = ((document.getElementById('inpAdminQEditExp') as HTMLInputElement | HTMLTextAreaElement | null)?.value) ?? state.fb.adminQEditItem.explanation;
+    const curOpts =
+      state.fb.adminQEditItem.qtype === 'mcq' || !state.fb.adminQEditItem.qtype
+        ? [0, 1, 2, 3].map((i) => (document.getElementById(`inpAdminQEditOpt_${i}`) as HTMLInputElement | null)?.value ?? state.fb.adminQEditItem?.options[i] ?? '')
+        : ['', '', '', ''];
+    const curAns = Number((document.getElementById('selAdminQEditAns') as HTMLSelectElement | null)?.value ?? state.fb.adminQEditItem.correctIndex) || 0;
+    state.fb.adminQEditItem = {
+      ...state.fb.adminQEditItem,
+      subjectId: curSub,
+      id: curId,
+      chapterId: curCh,
+      question: curText,
+      explanation: curExp,
+      qtype: nextType,
+      options: nextType === 'mcq' ? curOpts : [],
+      correctIndex: nextType === 'mcq' ? Math.max(0, curAns) : -1,
+    };
+    renderApp();
+  });
   document.getElementById('btnAdminQEditCancel')?.addEventListener('click', () => {
     state.fb.adminQEditItem = null;
     renderApp();
   });
+  document.getElementById('btnAdminQEditRevert')?.addEventListener('click', () => {
+    const ed = state.fb.adminQEditItem;
+    if (!ed) return;
+    void revertAdminQuestionOverride(ed.subjectId, ed.id, ed.bankKey);
+  });
   document.getElementById('btnAdminQEditSave')?.addEventListener('click', async () => {
+    const ed = state.fb.adminQEditItem;
     const subId = ((document.getElementById('inpAdminQEditSub') as HTMLInputElement | null)?.value || '').trim();
     const qId = ((document.getElementById('inpAdminQEditId') as HTMLInputElement | null)?.value || '').trim();
     const chId = Number((document.getElementById('inpAdminQEditCh') as HTMLInputElement | null)?.value || 1) || 1;
-    const ans = Number((document.getElementById('selAdminQEditAns') as HTMLSelectElement | null)?.value || 0) || 0;
+    const qtype = (((document.getElementById('selAdminQEditType') as HTMLSelectElement | null)?.value || ed?.qtype || 'mcq')) as AdminQuestionType;
+    const isSubj = qtype === 'short' || qtype === 'long';
+    const ans = isSubj ? -1 : Number((document.getElementById('selAdminQEditAns') as HTMLSelectElement | null)?.value || 0) || 0;
     const qText = ((document.getElementById('txtAdminQEditText') as HTMLTextAreaElement | null)?.value || '').trim();
-    const opts = [0, 1, 2, 3].map((i) => ((document.getElementById(`inpAdminQEditOpt_${i}`) as HTMLInputElement | null)?.value || '').trim());
-    const exp = ((document.getElementById('inpAdminQEditExp') as HTMLInputElement | null)?.value || '').trim();
+    const opts = isSubj ? [] : [0, 1, 2, 3].map((i) => ((document.getElementById(`inpAdminQEditOpt_${i}`) as HTMLInputElement | null)?.value || '').trim());
+    const exp = ((document.getElementById('inpAdminQEditExp') as HTMLInputElement | HTMLTextAreaElement | null)?.value || '').trim();
     if (!subId || !qId || !qText) {
       state.fb.adminQSyncStatus = 'Subject ID, Question ID, and question text are required.';
       renderApp();
       return;
     }
+    const saveNamespace = ed?.bankKey && subId === ed.subjectId ? ed.bankKey : subId;
     try {
       const svc = await import('./services/adminQuestionSyncService');
       await svc.saveAdminQuestionOverride(state.fb.profile, {
-        subjectId: subId,
+        subjectId: saveNamespace,
         questionId: qId,
         chapterId: chId,
         question: qText,
         options: opts,
         correctIndex: ans,
         explanation: exp,
-        isCustom: Boolean(state.fb.adminQEditItem?.isCustom),
+        qtype,
+        isCustom: Boolean(ed?.isCustom),
       });
       state.fb.adminQEditItem = null;
       state.fb.adminQSyncStatus = ui(`✓ Saved & synced ${qId} to Cloud & App.`, `✓ ${qId} क्लाउड व ऐप में सेव हो गया।`);
@@ -23255,6 +23343,75 @@ function bindFirebaseCloudEvents(): void {
   });
   document.getElementById('btnAdminRefreshCrashes')?.addEventListener('click', () => {
     void loadAdminCrashReports();
+  });
+  document.querySelectorAll<HTMLButtonElement>('[data-admin-crash-filter]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const v = btn.dataset.adminCrashFilter;
+      state.fb.adminCrashStatusFilter = v === 'open' || v === 'resolved' ? v : 'all';
+      renderApp();
+    });
+  });
+  document.querySelectorAll<HTMLButtonElement>('[data-admin-qreport-filter]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const v = btn.dataset.adminQreportFilter;
+      state.fb.adminQuestionReportStatusFilter =
+        v === 'open' || v === 'reviewing' || v === 'resolved' || v === 'dismissed' ? v : 'all';
+      renderApp();
+    });
+  });
+  document.querySelectorAll<HTMLButtonElement>('[data-admin-qreport-status]').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const id = btn.dataset.adminQreportStatus || '';
+      const next = btn.dataset.adminQreportNext as QuestionReportStatus | undefined;
+      if (!id || !next || !state.fb.profile) return;
+      state.fb.adminQuestionReportBusyId = id;
+      state.fb.adminCrashError = '';
+      renderApp();
+      try {
+        const ok = await updateQuestionReportStatus(id, next);
+        if (ok) {
+          state.fb.adminQuestionReports = (state.fb.adminQuestionReports || []).map((r) =>
+            r.id === id ? { ...r, status: next } : r,
+          );
+          state.fb.adminToast = ui(
+            `Question report marked as ${next}.`,
+            `प्रश्न रिपोर्ट की स्थिति ${next} कर दी गई।`,
+          );
+        } else {
+          state.fb.adminCrashError = ui(
+            'Failed to update question report status.',
+            'प्रश्न रिपोर्ट की स्थिति अपडेट नहीं हो सकी।',
+          );
+        }
+      } finally {
+        state.fb.adminQuestionReportBusyId = '';
+        renderApp();
+      }
+    });
+  });
+  document.querySelectorAll<HTMLButtonElement>('[data-admin-qreport-delete]').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const id = btn.dataset.adminQreportDelete || '';
+      if (!id || !state.fb.profile) return;
+      state.fb.adminQuestionReportBusyId = id;
+      state.fb.adminCrashError = '';
+      renderApp();
+      try {
+        const ok = await deleteQuestionReport(id);
+        if (ok) {
+          state.fb.adminQuestionReports = (state.fb.adminQuestionReports || []).filter((r) => r.id !== id);
+          state.fb.adminToast = ui('Question report deleted.', 'प्रश्न रिपोर्ट हटा दी गई।');
+        } else {
+          state.fb.adminCrashError = ui(
+            'Failed to delete question report.',
+            'प्रश्न रिपोर्ट हटाई नहीं जा सकी।',
+          );
+        }
+      } finally {
+        state.fb.adminQuestionReportBusyId = '';
+        renderApp();
+      }
+    });
   });
   document.querySelectorAll<HTMLButtonElement>('[data-admin-crash-toggle]').forEach((btn) => {
     btn.addEventListener('click', () => {

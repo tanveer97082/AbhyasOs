@@ -1243,6 +1243,8 @@ export function renderAnalysisDashboardHtml(props: AnalysisRenderProps): string 
 // jati hai (main: masterFirebase, portal: bridge upsert).
 // ---------------------------------------------------------------------------
 
+export type QuestionReportStatus = 'open' | 'reviewing' | 'resolved' | 'dismissed';
+
 export interface QuestionReport {
   id: string;
   ts: number;
@@ -1256,6 +1258,8 @@ export interface QuestionReport {
   details: string;
   expectedAnswer: string;
   reporterName: string;
+  status?: QuestionReportStatus;
+  adminNote?: string;
 }
 
 const QUESTION_REPORTS_KEY = 'abhyasos_question_reports_v1';

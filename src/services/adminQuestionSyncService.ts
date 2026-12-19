@@ -1,12 +1,19 @@
 import {
   collection,
+  deleteDoc,
   doc,
+  documentId,
   getDocs,
   limit,
   orderBy,
   query,
   serverTimestamp,
   setDoc,
+  startAfter,
+  type DocumentData,
+  type Query,
+  type QueryDocumentSnapshot,
+  type QuerySnapshot,
 } from 'firebase/firestore';
 import { masterDb, verifyMasterAdminAuth, type MasterUserProfile } from './masterFirebase';
 import { EXAM_TRACK_PACKS } from '../data/examTrackPacks';
@@ -24,10 +31,13 @@ export type QuestionSourceTag =
   | 'imported_local'
   | 'cloud_bank';
 
+export type AdminQuestionType = 'mcq' | 'short' | 'long';
+
 export interface SyncedAdminQuestion {
   uid: string; // unique composite key across bank
   id: string;
   subjectId: string;
+  bankKey?: string; // distinct bank namespace (e.g. 'neet-physics11' vs 'jee-physics11')
   subjectLabel: string;
   classTag: string; // '6'..'12' | 'Exam Pack' | 'Custom'
   boardTag: string; // 'CBSE' | 'BSEB' | 'All' | 'Entrance'
@@ -38,7 +48,7 @@ export interface SyncedAdminQuestion {
   correctIndex: number;
   explanation: string;
   source: QuestionSourceTag;
-  qtype?: string;
+  qtype?: AdminQuestionType;
   isEdited?: boolean;
   isCustom?: boolean;
 }
@@ -60,11 +70,86 @@ export interface QuestionOverrideRecord {
   options: string[];
   correctIndex: number;
   explanation: string;
+  qtype?: AdminQuestionType;
   isCustom: boolean;
   updatedAtIso?: string;
 }
 
 const LOCAL_OVERRIDES_KEY = 'abhyasos.questionOverrides.v1';
+const PAGINATED_BATCH_SIZE = 500;
+const PAGINATED_MAX_DOCS = 10000;
+
+function fnv1aHashHex(input: string): string {
+  let hash = 0x811c9dc5;
+  for (let i = 0; i < input.length; i++) {
+    hash ^= input.charCodeAt(i);
+    hash = Math.imul(hash, 0x01000193);
+  }
+  return (hash >>> 0).toString(16).padStart(8, '0');
+}
+
+function getLegacyOverrideDocId(subjectId: string, questionId: string): string {
+  return `${subjectId}__${questionId}`.replace(/[^a-zA-Z0-9_-]/g, '_').slice(0, 120);
+}
+
+export function getQuestionOverrideDocId(subjectId: string, questionId: string): string {
+  const raw = `${subjectId}__${questionId}`;
+  const isCleanShort = raw.length <= 120 && /^[a-zA-Z0-9_-]+$/.test(raw);
+  if (isCleanShort) return raw;
+  const hash = fnv1aHashHex(raw);
+  const sanitized = raw.replace(/[^a-zA-Z0-9_-]/g, '_').slice(0, 110);
+  return `${sanitized}_${hash}`;
+}
+
+function normalizeQuestionType(raw: unknown, correctIndex?: number, options?: string[]): AdminQuestionType {
+  if (raw === 'short' || raw === 'long' || raw === 'mcq') return raw;
+  if (typeof correctIndex === 'number' && correctIndex < 0 && (!options || options.length === 0)) {
+    return 'short';
+  }
+  return 'mcq';
+}
+
+function parseOverrideOptions(r: Record<string, unknown>, qtype: AdminQuestionType): string[] {
+  let opts: string[] | null = null;
+  if (Array.isArray(r.options)) {
+    opts = r.options.map((o) => String(o ?? ''));
+  } else if (typeof r.optionsJson === 'string') {
+    try {
+      const parsed = JSON.parse(r.optionsJson) as unknown;
+      if (Array.isArray(parsed)) opts = parsed.map((o) => String(o ?? ''));
+    } catch {
+      opts = null;
+    }
+  }
+  if (qtype !== 'mcq') return [];
+  if (!opts || opts.length === 0) return ['', '', '', ''];
+  return opts;
+}
+
+function parseOverrideCorrectIndex(raw: unknown, qtype: AdminQuestionType): number {
+  if (qtype !== 'mcq') return -1;
+  const num = Number(raw);
+  return Number.isInteger(num) && num >= 0 ? num : 0;
+}
+
+function parseOverrideRecord(sub: string, qid: string, raw: unknown): QuestionOverrideRecord {
+  const r = (raw || {}) as Record<string, unknown>;
+  const rawOpts = Array.isArray(r.options) ? r.options.map(String) : undefined;
+  const rawIdx = typeof r.correctIndex === 'number' ? r.correctIndex : Number(r.correctIndex);
+  const qtype = normalizeQuestionType(r.qtype, Number.isFinite(rawIdx) ? rawIdx : undefined, rawOpts);
+  return {
+    subjectId: sub,
+    questionId: qid,
+    chapterId: Number(r.chapterId) || 1,
+    question: String(r.question || ''),
+    options: parseOverrideOptions(r, qtype),
+    correctIndex: parseOverrideCorrectIndex(r.correctIndex, qtype),
+    explanation: String(r.explanation || ''),
+    qtype,
+    isCustom: Boolean(r.isCustom),
+    updatedAtIso: typeof r.updatedAtIso === 'string' ? r.updatedAtIso : undefined,
+  };
+}
 
 export function inferSubjectClassAndBoard(subjectId: string): { classTag: string; boardTag: string } {
   const s = String(subjectId || '').toLowerCase();
@@ -104,33 +189,19 @@ function expandSubjectIndexEntry(raw: Record<string, unknown>): CompactSubjectSu
 
 export function loadLocalQuestionOverrides(): Record<string, Record<string, QuestionOverrideRecord>> {
   const out: Record<string, Record<string, QuestionOverrideRecord>> = {};
-  try {
-    const raw = localStorage.getItem(LOCAL_OVERRIDES_KEY);
-    if (raw) {
-      const parsed = JSON.parse(raw) as Record<string, Record<string, unknown>>;
-      for (const [sub, qMap] of Object.entries(parsed || {})) {
-        if (!qMap || typeof qMap !== 'object') continue;
-        out[sub] = {};
-        for (const [qid, rec] of Object.entries(qMap)) {
-          const r = (rec || {}) as Record<string, unknown>;
-          const opts = Array.isArray(r.options)
-            ? r.options.map(String)
-            : typeof r.optionsJson === 'string'
-              ? (JSON.parse(r.optionsJson) as unknown[]).map(String)
-              : ['', '', '', ''];
-          out[sub][qid] = {
-            subjectId: sub,
-            questionId: qid,
-            chapterId: Number(r.chapterId) || 1,
-            question: String(r.question || ''),
-            options: opts,
-            correctIndex: Number(r.correctIndex) || 0,
-            explanation: String(r.explanation || ''),
-            isCustom: Boolean(r.isCustom),
-          };
-        }
+  const ingest = (rawText: string | null | undefined) => {
+    if (!rawText || !rawText.trim().startsWith('{')) return;
+    const parsed = JSON.parse(rawText) as Record<string, Record<string, unknown>>;
+    for (const [sub, qMap] of Object.entries(parsed || {})) {
+      if (!qMap || typeof qMap !== 'object') continue;
+      out[sub] = out[sub] || {};
+      for (const [qid, rec] of Object.entries(qMap)) {
+        out[sub][qid] = parseOverrideRecord(sub, qid, rec);
       }
     }
+  };
+  try {
+    ingest(localStorage.getItem(LOCAL_OVERRIDES_KEY));
   } catch {
     // ignore storage errors
   }
@@ -138,36 +209,37 @@ export function loadLocalQuestionOverrides(): Record<string, Record<string, Ques
     const w = window as unknown as {
       AndroidBridge?: { getQuestionOverridesJson?: () => string };
     };
-    const nativeRaw = w.AndroidBridge?.getQuestionOverridesJson?.();
-    if (nativeRaw && nativeRaw.trim().startsWith('{')) {
-      const parsed = JSON.parse(nativeRaw) as Record<string, Record<string, unknown>>;
-      for (const [sub, qMap] of Object.entries(parsed || {})) {
-        if (!qMap || typeof qMap !== 'object') continue;
-        out[sub] = out[sub] || {};
-        for (const [qid, rec] of Object.entries(qMap)) {
-          const r = (rec || {}) as Record<string, unknown>;
-          const opts = Array.isArray(r.options)
-            ? r.options.map(String)
-            : typeof r.optionsJson === 'string'
-              ? (JSON.parse(r.optionsJson) as unknown[]).map(String)
-              : ['', '', '', ''];
-          out[sub][qid] = {
-            subjectId: sub,
-            questionId: qid,
-            chapterId: Number(r.chapterId) || 1,
-            question: String(r.question || ''),
-            options: opts,
-            correctIndex: Number(r.correctIndex) || 0,
-            explanation: String(r.explanation || ''),
-            isCustom: Boolean(r.isCustom),
-          };
-        }
-      }
-    }
+    ingest(w.AndroidBridge?.getQuestionOverridesJson?.());
   } catch {
     // ignore native bridge error
   }
   return out;
+}
+
+async function fetchAllPaginatedDocs(
+  collectionName: string,
+  orderField: 'updatedAt' | 'docId',
+  maxDocs = PAGINATED_MAX_DOCS,
+): Promise<Array<QueryDocumentSnapshot<DocumentData>>> {
+  if (!masterDb) return [];
+  const results: Array<QueryDocumentSnapshot<DocumentData>> = [];
+  let cursor: QueryDocumentSnapshot<DocumentData> | null = null;
+  const orderClause =
+    orderField === 'updatedAt' ? orderBy('updatedAt', 'desc') : orderBy(documentId(), 'asc');
+
+  while (results.length < maxDocs) {
+    const remaining = maxDocs - results.length;
+    const batchLimit = Math.min(PAGINATED_BATCH_SIZE, remaining);
+    const pageQuery: Query<DocumentData> = cursor
+      ? query(collection(masterDb, collectionName), orderClause, startAfter(cursor), limit(batchLimit))
+      : query(collection(masterDb, collectionName), orderClause, limit(batchLimit));
+    const snap: QuerySnapshot<DocumentData> = await getDocs(pageQuery);
+    if (snap.empty) break;
+    results.push(...snap.docs);
+    if (snap.docs.length < batchLimit) break;
+    cursor = snap.docs[snap.docs.length - 1];
+  }
+  return results;
 }
 
 export async function syncCloudQuestionOverrides(): Promise<
@@ -176,34 +248,20 @@ export async function syncCloudQuestionOverrides(): Promise<
   const merged = loadLocalQuestionOverrides();
   if (!masterDb) return merged;
   try {
-    const snap = await getDocs(
-      query(collection(masterDb, 'question_overrides'), orderBy('updatedAt', 'desc'), limit(2000)),
-    );
-    snap.forEach((docSnap) => {
+    let docs: Array<QueryDocumentSnapshot<DocumentData>> = [];
+    try {
+      docs = await fetchAllPaginatedDocs('question_overrides', 'updatedAt');
+    } catch {
+      // Fallback for collections with docs missing updatedAt or without index support
+      docs = await fetchAllPaginatedDocs('question_overrides', 'docId');
+    }
+    docs.forEach((docSnap) => {
       const r = docSnap.data() as Record<string, unknown>;
       const sub = String(r.subjectId || '').trim();
       const qid = String(r.questionId || '').trim();
       if (!sub || !qid) return;
       merged[sub] = merged[sub] || {};
-      let opts: string[] = ['', '', '', ''];
-      if (Array.isArray(r.options)) opts = r.options.map(String);
-      else if (typeof r.optionsJson === 'string') {
-        try {
-          opts = (JSON.parse(r.optionsJson) as unknown[]).map(String);
-        } catch {
-          opts = ['', '', '', ''];
-        }
-      }
-      merged[sub][qid] = {
-        subjectId: sub,
-        questionId: qid,
-        chapterId: Number(r.chapterId) || 1,
-        question: String(r.question || ''),
-        options: opts,
-        correctIndex: Number(r.correctIndex) || 0,
-        explanation: String(r.explanation || ''),
-        isCustom: Boolean(r.isCustom),
-      };
+      merged[sub][qid] = parseOverrideRecord(sub, qid, r);
     });
     try {
       localStorage.setItem(LOCAL_OVERRIDES_KEY, JSON.stringify(merged));
@@ -223,22 +281,35 @@ export async function saveAdminQuestionOverride(
   const current = loadLocalQuestionOverrides();
   const sub = record.subjectId.trim();
   const qid = record.questionId.trim();
+  const qtype = normalizeQuestionType(record.qtype, record.correctIndex, record.options);
+  const normalizedOptions = qtype === 'mcq' ? record.options : [];
+  const normalizedCorrectIndex = qtype === 'mcq' ? Math.max(0, record.correctIndex) : -1;
+  const savedRecord: QuestionOverrideRecord = {
+    ...record,
+    subjectId: sub,
+    questionId: qid,
+    qtype,
+    options: normalizedOptions,
+    correctIndex: normalizedCorrectIndex,
+    updatedAtIso: new Date().toISOString(),
+  };
 
   if (masterDb && profile) {
     await verifyMasterAdminAuth(profile);
-    const safeDocId = `${sub}__${qid}`.replace(/[^a-zA-Z0-9_-]/g, '_').slice(0, 120);
+    const docId = getQuestionOverrideDocId(sub, qid);
     await setDoc(
-      doc(masterDb, 'question_overrides', safeDocId),
+      doc(masterDb, 'question_overrides', docId),
       {
         subjectId: sub,
         questionId: qid,
-        chapterId: record.chapterId,
-        question: record.question,
-        options: record.options,
-        optionsJson: JSON.stringify(record.options),
-        correctIndex: record.correctIndex,
-        explanation: record.explanation,
-        isCustom: record.isCustom,
+        chapterId: savedRecord.chapterId,
+        question: savedRecord.question,
+        options: savedRecord.options,
+        optionsJson: JSON.stringify(savedRecord.options),
+        correctIndex: savedRecord.correctIndex,
+        explanation: savedRecord.explanation,
+        qtype,
+        isCustom: savedRecord.isCustom,
         updatedBy: profile.email,
         updatedAt: serverTimestamp(),
       },
@@ -249,12 +320,7 @@ export async function saveAdminQuestionOverride(
   }
 
   current[sub] = current[sub] || {};
-  current[sub][qid] = {
-    ...record,
-    subjectId: sub,
-    questionId: qid,
-    updatedAtIso: new Date().toISOString(),
-  };
+  current[sub][qid] = savedRecord;
   try {
     localStorage.setItem(LOCAL_OVERRIDES_KEY, JSON.stringify(current));
   } catch {
@@ -265,7 +331,66 @@ export async function saveAdminQuestionOverride(
     const w = window as unknown as {
       AndroidBridge?: { adminSaveQuestionOverride?: (_json: string) => void };
     };
-    w.AndroidBridge?.adminSaveQuestionOverride?.(JSON.stringify(record));
+    w.AndroidBridge?.adminSaveQuestionOverride?.(JSON.stringify(savedRecord));
+  } catch {
+    // ignore native errors
+  }
+
+  return current;
+}
+
+export async function deleteAdminQuestionOverride(
+  profile: MasterUserProfile | null,
+  subjectId: string,
+  questionId: string,
+  legacySubjectId?: string,
+): Promise<Record<string, Record<string, QuestionOverrideRecord>>> {
+  const current = loadLocalQuestionOverrides();
+  const sub = subjectId.trim();
+  const qid = questionId.trim();
+  if (!sub || !qid) return current;
+
+  if (masterDb && profile) {
+    await verifyMasterAdminAuth(profile);
+  } else if (masterDb) {
+    await verifyMasterAdminAuth();
+  }
+
+  if (masterDb) {
+    const candidateIds = new Set<string>([
+      getQuestionOverrideDocId(sub, qid),
+      getLegacyOverrideDocId(sub, qid),
+    ]);
+    if (legacySubjectId && legacySubjectId.trim() && legacySubjectId.trim() !== sub) {
+      const legacy = legacySubjectId.trim();
+      candidateIds.add(getQuestionOverrideDocId(legacy, qid));
+      candidateIds.add(getLegacyOverrideDocId(legacy, qid));
+    }
+    await Promise.all(
+      Array.from(candidateIds).map((docId) =>
+        deleteDoc(doc(masterDb!, 'question_overrides', docId)).catch(() => undefined),
+      ),
+    );
+  }
+
+  for (const key of [sub, legacySubjectId?.trim() || '']) {
+    if (!key || !current[key]) continue;
+    delete current[key][qid];
+    if (Object.keys(current[key]).length === 0) {
+      delete current[key];
+    }
+  }
+  try {
+    localStorage.setItem(LOCAL_OVERRIDES_KEY, JSON.stringify(current));
+  } catch {
+    // ignore storage errors
+  }
+
+  try {
+    const w = window as unknown as {
+      AndroidBridge?: { adminDeleteQuestionOverride?: (_sub: string, _qid: string) => void };
+    };
+    w.AndroidBridge?.adminDeleteQuestionOverride?.(sub, qid);
   } catch {
     // ignore native errors
   }
@@ -300,10 +425,25 @@ export interface FullQuestionSyncResult {
 
 function normalizeOptionsList(raw: unknown): string[] {
   if (!Array.isArray(raw)) return ['', '', '', ''];
-  const list = raw.slice(0, 4).map((o) => String(o ?? '').trim());
+  const list = raw.map((o) => String(o ?? '').trim());
   while (list.length < 4) list.push('');
   return list;
 }
+
+const NEETJEE_BANK_FILES: Array<{ file: string; indexId: string; label: string; classTag: string; exam: string }> = [
+  { file: 'neet-physics11', indexId: 'physicscb11', label: 'NEET Physics 11', classTag: '11', exam: 'NEET' },
+  { file: 'neet-physics12', indexId: 'physics', label: 'NEET Physics 12', classTag: '12', exam: 'NEET' },
+  { file: 'neet-chemistry11', indexId: 'chemistrycb11', label: 'NEET Chemistry 11', classTag: '11', exam: 'NEET' },
+  { file: 'neet-chemistry12', indexId: 'chemistry', label: 'NEET Chemistry 12', classTag: '12', exam: 'NEET' },
+  { file: 'neet-biology11', indexId: 'biologycb11', label: 'NEET Biology 11', classTag: '11', exam: 'NEET' },
+  { file: 'neet-biology12', indexId: 'biology', label: 'NEET Biology 12', classTag: '12', exam: 'NEET' },
+  { file: 'jee-physics11', indexId: 'physicscb11', label: 'JEE Physics 11', classTag: '11', exam: 'JEE' },
+  { file: 'jee-physics12', indexId: 'physics', label: 'JEE Physics 12', classTag: '12', exam: 'JEE' },
+  { file: 'jee-chemistry11', indexId: 'chemistrycb11', label: 'JEE Chemistry 11', classTag: '11', exam: 'JEE' },
+  { file: 'jee-chemistry12', indexId: 'chemistry', label: 'JEE Chemistry 12', classTag: '12', exam: 'JEE' },
+  { file: 'jee-mathematics11', indexId: 'mathematicscb11', label: 'JEE Mathematics 11', classTag: '11', exam: 'JEE' },
+  { file: 'jee-mathematics12', indexId: 'mathematics', label: 'JEE Mathematics 12', classTag: '12', exam: 'JEE' },
+];
 
 export async function syncAllQuestionBanks(options?: {
   subjectIdsFilter?: string[];
@@ -321,26 +461,51 @@ export async function syncAllQuestionBanks(options?: {
 
   const out: SyncedAdminQuestion[] = [];
   const seenKeys = new Set<string>();
+  const matchedOverrideKeys = new Set<string>();
   const pushUnique = (item: SyncedAdminQuestion) => {
-    const ov = overridesMap[item.subjectId]?.[item.id];
+    const primaryNs = item.bankKey || item.subjectId;
+    const primaryOv = overridesMap[primaryNs]?.[item.id];
+    const fallbackOv = !primaryOv && item.bankKey ? overridesMap[item.subjectId]?.[item.id] : undefined;
+    const ov = primaryOv || fallbackOv;
+    if (ov) {
+      matchedOverrideKeys.add(`${primaryOv ? primaryNs : item.subjectId}::${item.id}`);
+    }
+    const baseQtype: AdminQuestionType = item.qtype || 'mcq';
+    const nextQtype: AdminQuestionType = ov?.qtype || baseQtype;
     const resolved: SyncedAdminQuestion = ov
       ? {
           ...item,
           chapterId: ov.chapterId || item.chapterId,
           question: ov.question || item.question,
-          options: ov.options.length === 4 ? ov.options : item.options,
-          correctIndex: Number.isInteger(ov.correctIndex) ? ov.correctIndex : item.correctIndex,
+          options:
+            nextQtype !== 'mcq'
+              ? []
+              : ov.options.length > 0
+                ? ov.options
+                : item.options,
+          correctIndex:
+            nextQtype !== 'mcq'
+              ? -1
+              : Number.isInteger(ov.correctIndex) && ov.correctIndex >= 0
+                ? ov.correctIndex
+                : item.correctIndex,
           explanation: ov.explanation ?? item.explanation,
+          qtype: nextQtype,
           isEdited: true,
         }
-      : item;
-    const key = `${resolved.subjectId}::${resolved.id}`;
-    if (seenKeys.has(key)) return;
-    seenKeys.add(key);
+      : {
+          ...item,
+          qtype: baseQtype,
+        };
+    // Deduplicate strictly on item.uid so NEET/JEE banks sharing subjectId never collide
+    const dedupKey = resolved.uid;
+    if (seenKeys.has(dedupKey)) return;
+    seenKeys.add(dedupKey);
     out.push(resolved);
   };
 
-  const totalSteps = targetSubjects.length + 4;
+  // Accurate total: subjects + exam packs (1) + each NEET/JEE bank file + competitive PYQs (1) + local/cloud bank (1)
+  const totalSteps = targetSubjects.length + 1 + NEETJEE_BANK_FILES.length + 1 + 1;
   let stepDone = 0;
 
   // 1. Load ALL chapters + practice_bank for every target subject (concurrency-bounded batches)
@@ -352,7 +517,6 @@ export async function syncAllQuestionBanks(options?: {
         const subPrefix = sub.id.slice(0, 4).toUpperCase();
         const subLabel = `${sub.nameEnglish} (${sub.classTag === '12' ? 'Class 12' : sub.classTag === '11' ? `Class 11 ${sub.boardTag}` : `Class ${sub.classTag}`})`;
 
-        // Fetch all chapters in parallel (NO chapter limit)
         const chPayloads = await Promise.all(
           sub.chapters.map((ch) => fetchEdgeContentJson<Record<string, unknown>>(ch.file).catch(() => null)),
         );
@@ -381,6 +545,7 @@ export async function syncAllQuestionBanks(options?: {
               correctIndex: Number(m.correctIndex ?? 0),
               explanation: String(m.explanationEn || m.explanation || ''),
               source: 'chapter_mcq',
+              qtype: 'mcq',
             });
           });
           (['shortQuestions', 'longQuestions'] as const).forEach((field, fi) => {
@@ -429,6 +594,7 @@ export async function syncAllQuestionBanks(options?: {
                 correctIndex: Number(m.correctIndex ?? 0),
                 explanation: String(m.explanationEn || m.explanation || ''),
                 source: 'expected_2027',
+                qtype: 'mcq',
               });
             });
           }
@@ -457,13 +623,14 @@ export async function syncAllQuestionBanks(options?: {
               correctIndex: Number(m.correctIndex ?? 0),
               explanation: String(m.explanationEn || m.explanation || ''),
               source: 'practice_bank',
+              qtype: 'mcq',
             });
           });
         }
       }),
     );
     stepDone += batch.length;
-    options?.onProgress?.(Math.min(stepDone, totalSteps), totalSteps, `Synced ${out.length} questions...`);
+    options?.onProgress?.(Math.min(stepDone, totalSteps), totalSteps, `Synced ${out.length} questions (${stepDone}/${totalSteps})...`);
   }
 
   // 2. Under-10 & Competition Exam Track Packs
@@ -485,27 +652,14 @@ export async function syncAllQuestionBanks(options?: {
         correctIndex: pq.answer,
         explanation: pq.explainEn || pq.explainHi,
         source: 'exam_pack',
+        qtype: 'mcq',
       });
     });
   }
   stepDone++;
   options?.onProgress?.(stepDone, totalSteps, `Included Exam Packs (${out.length} total)...`);
 
-  // 2b. NEET/JEE exam-specific banks (notes_data/neet_jee_bank/*.json) — complete, no skips
-  const NEETJEE_BANK_FILES: Array<{ file: string; indexId: string; label: string; classTag: string; exam: string }> = [
-    { file: 'neet-physics11', indexId: 'physicscb11', label: 'NEET Physics 11', classTag: '11', exam: 'NEET' },
-    { file: 'neet-physics12', indexId: 'physics', label: 'NEET Physics 12', classTag: '12', exam: 'NEET' },
-    { file: 'neet-chemistry11', indexId: 'chemistrycb11', label: 'NEET Chemistry 11', classTag: '11', exam: 'NEET' },
-    { file: 'neet-chemistry12', indexId: 'chemistry', label: 'NEET Chemistry 12', classTag: '12', exam: 'NEET' },
-    { file: 'neet-biology11', indexId: 'biologycb11', label: 'NEET Biology 11', classTag: '11', exam: 'NEET' },
-    { file: 'neet-biology12', indexId: 'biology', label: 'NEET Biology 12', classTag: '12', exam: 'NEET' },
-    { file: 'jee-physics11', indexId: 'physicscb11', label: 'JEE Physics 11', classTag: '11', exam: 'JEE' },
-    { file: 'jee-physics12', indexId: 'physics', label: 'JEE Physics 12', classTag: '12', exam: 'JEE' },
-    { file: 'jee-chemistry11', indexId: 'chemistrycb11', label: 'JEE Chemistry 11', classTag: '11', exam: 'JEE' },
-    { file: 'jee-chemistry12', indexId: 'chemistry', label: 'JEE Chemistry 12', classTag: '12', exam: 'JEE' },
-    { file: 'jee-mathematics11', indexId: 'mathematicscb11', label: 'JEE Mathematics 11', classTag: '11', exam: 'JEE' },
-    { file: 'jee-mathematics12', indexId: 'mathematics', label: 'JEE Mathematics 12', classTag: '12', exam: 'JEE' },
-  ];
+  // 2b. NEET/JEE exam-specific banks (namespaced with bankKey so NEET & JEE never collide)
   for (const bank of NEETJEE_BANK_FILES) {
     const data = await fetchEdgeContentJson<{ mcqs?: unknown[] }>(`neet_jee_bank/${bank.file}.json`).catch(() => null);
     if (data && Array.isArray(data.mcqs)) {
@@ -518,6 +672,7 @@ export async function syncAllQuestionBanks(options?: {
           uid: `${bank.file}::${qid}`,
           id: qid,
           subjectId: bank.indexId,
+          bankKey: bank.file,
           subjectLabel: bank.label,
           classTag: bank.classTag,
           boardTag: bank.exam,
@@ -528,6 +683,7 @@ export async function syncAllQuestionBanks(options?: {
           correctIndex: Number(m.correctIndex ?? 0),
           explanation: String(m.explanationEn || m.explanation || ''),
           source: 'neet_jee_bank',
+          qtype: 'mcq',
         });
       });
     }
@@ -556,9 +712,12 @@ export async function syncAllQuestionBanks(options?: {
         correctIndex: pq.answer,
         explanation: pq.explainEn || pq.explainHi,
         source: 'competitive_pyq',
+        qtype: 'mcq',
       });
     });
   }
+  stepDone++;
+  options?.onProgress?.(stepDone, totalSteps, `Included Competitive PYQs (${out.length} total)...`);
 
   // 3. Imported CSV/JSON/AI Bank & Custom Overrides
   const imported: BankQuestion[] = loadImportedQuestions();
@@ -580,18 +739,20 @@ export async function syncAllQuestionBanks(options?: {
       correctIndex: iq.answer,
       explanation: iq.explanation || '',
       source: 'imported_local',
+      qtype: 'mcq',
       isCustom: true,
     });
   });
 
-  // Any custom questions saved directly inside overrides
+  // Any custom questions saved directly inside overrides (skip overrides already merged onto a built-in item)
   let overridesCount = 0;
   for (const [subId, qMap] of Object.entries(overridesMap)) {
     for (const [qid, ov] of Object.entries(qMap)) {
       overridesCount++;
       const key = `${subId}::${qid}`;
-      if (!seenKeys.has(key)) {
+      if (!matchedOverrideKeys.has(key) && !seenKeys.has(key)) {
         const { classTag, boardTag } = inferSubjectClassAndBoard(subId);
+        const qtype = normalizeQuestionType(ov.qtype, ov.correctIndex, ov.options);
         pushUnique({
           uid: key,
           id: qid,
@@ -602,10 +763,11 @@ export async function syncAllQuestionBanks(options?: {
           chapterId: ov.chapterId || 1,
           chapterTitle: `Ch ${ov.chapterId || 1} (Custom)`,
           question: ov.question,
-          options: normalizeOptionsList(ov.options),
-          correctIndex: ov.correctIndex,
+          options: qtype === 'mcq' ? normalizeOptionsList(ov.options) : [],
+          correctIndex: qtype === 'mcq' ? ov.correctIndex : -1,
           explanation: ov.explanation,
           source: 'cloud_bank',
+          qtype,
           isEdited: true,
           isCustom: true,
         });
@@ -613,11 +775,11 @@ export async function syncAllQuestionBanks(options?: {
     }
   }
 
-  // Also load any custom docs from Firestore `question_bank` if signed in
+  // Also load any custom docs from Firestore `question_bank` (paginated, no 1000-doc truncation)
   if (masterDb) {
     try {
-      const qbSnap = await getDocs(query(collection(masterDb, 'question_bank'), limit(1000)));
-      qbSnap.forEach((d) => {
+      const qbDocs = await fetchAllPaginatedDocs('question_bank', 'docId');
+      qbDocs.forEach((d) => {
         const r = d.data() as Record<string, unknown>;
         const qText = String(r.question || '').trim();
         if (!qText) return;
@@ -637,6 +799,7 @@ export async function syncAllQuestionBanks(options?: {
           correctIndex: Number(r.answer ?? 0),
           explanation: String(r.explanation || ''),
           source: 'cloud_bank',
+          qtype: 'mcq',
           isCustom: true,
         });
       });

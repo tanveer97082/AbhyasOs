@@ -16,8 +16,8 @@ import type { FeatureGrantMap } from '../utils/featureEntitlementsShared';
 import type { AppFeatureId } from '../utils/profileBuilderShared';
 import type { CrashReportRecord } from '../services/crashReporterService';
 import type { FeatureControlsConfig } from '../services/featureControlService';
-import type { SyncedAdminQuestion } from '../services/adminQuestionSyncService';
-import type { QuestionReport, TeamRoom } from '../utils/examPackUiShared';
+import type { AdminQuestionType, SyncedAdminQuestion } from '../services/adminQuestionSyncService';
+import type { QuestionReport, QuestionReportStatus, TeamRoom } from '../utils/examPackUiShared';
 
 export interface FirebaseUiContext {
   isEn: boolean;
@@ -86,16 +86,20 @@ export interface FirebaseUiContext {
   adminQSubjectFilter?: string;
   adminQChapterFilter?: string;
   adminQSourceFilter?: string;
+  adminQTypeFilter?: 'all' | 'mcq' | 'short' | 'long' | 'edited';
   adminQSearch?: string;
   adminQPage?: number;
   adminQEditItem?: {
     subjectId: string;
+    bankKey?: string;
     id: string;
     chapterId: number;
     question: string;
     options: string[];
     correctIndex: number;
     explanation: string;
+    qtype?: AdminQuestionType;
+    isEdited?: boolean;
     isCustom: boolean;
   } | null;
   adminQCountsByClass?: Record<string, number>;
@@ -113,7 +117,10 @@ export interface FirebaseUiContext {
   adminRoleSavingUid: string;
   adminToast: string;
   adminCrashReports: CrashReportRecord[];
+  adminCrashStatusFilter?: 'all' | 'open' | 'resolved';
   adminQuestionReports?: QuestionReport[];
+  adminQuestionReportStatusFilter?: 'all' | QuestionReportStatus;
+  adminQuestionReportBusyId?: string;
   uninstallRequests: Array<Record<string, unknown>>;
   customRoles?: Array<Record<string, unknown>>;
   googleAuthEnabled?: boolean;

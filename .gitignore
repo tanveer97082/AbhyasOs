@@ -34,3 +34,6 @@ cloudflare_r2_content/
 __pycache__/
 *.pyc
 
+# Editor / scratch backups
+*.bak
+

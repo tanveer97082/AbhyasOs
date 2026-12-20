@@ -25,13 +25,15 @@ jobs:
         run: |
           node scripts/fetch-jee-official.mjs
           node scripts/fetch-neet-official.mjs
-      - name: Commit updated feed
+      - name: Re-sign OTA manifest
+        run: node scripts/sync-and-manifest.mjs
+      - name: Commit updated feed + manifest
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add public/notes_data/jee_official_feed.json android/app/src/main/assets/notes_data/jee_official_feed.json public/notes_data/neet_official_feed.json android/app/src/main/assets/notes_data/neet_official_feed.json
+          git add public/notes_data/jee_official_feed.json android/app/src/main/assets/notes_data/jee_official_feed.json public/notes_data/neet_official_feed.json android/app/src/main/assets/notes_data/neet_official_feed.json ota_manifest.json public/ota_manifest.json android/app/src/main/assets/ota_manifest.json
           if git diff --cached --quiet; then
-            echo "No JEE feed changes."
+            echo "No JEE feed or manifest changes."
           else
             git commit -m "chore: JEE+NEET official feed auto-sync [skip ci]"
             git push

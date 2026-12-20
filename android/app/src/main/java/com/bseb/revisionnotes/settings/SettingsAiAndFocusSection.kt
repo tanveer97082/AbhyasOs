@@ -1,7 +1,5 @@
 package com.bseb.revisionnotes
 
-import android.app.admin.DevicePolicyManager
-import android.content.ComponentName
 import android.content.ContentValues
 import android.content.Context
 import android.content.Intent
@@ -429,17 +427,7 @@ private fun SettingsActivity.showFocusShieldPinDialog() {
     builder.show()
 }
 
-private fun SettingsActivity.uninstallAdminComponent(): ComponentName =
-    ComponentName(this, AbhyasDeviceAdminReceiver::class.java)
-
-private fun SettingsActivity.uninstallDevicePolicyManager(): DevicePolicyManager =
-    getSystemService(Context.DEVICE_POLICY_SERVICE) as DevicePolicyManager
-
-private fun SettingsActivity.isUninstallProtectionActiveLocal(): Boolean = try {
-    uninstallDevicePolicyManager().isAdminActive(uninstallAdminComponent())
-} catch (_: Exception) {
-    false
-}
+private fun SettingsActivity.isUninstallProtectionActiveLocal(): Boolean = false
 
 private fun SettingsActivity.uninstallGuardEncryptedPrefs(): SharedPreferences? =
     com.bseb.revisionnotes.EncryptedAuthPrefs.openEncryptedPrefsSafely(this, "abhyasos_uninstall_guard")
@@ -460,131 +448,11 @@ private fun uninstallApprovalCodeFor(uid: String, date: Date): String {
 
 private fun SettingsActivity.handleUninstallGuardAction() {
     val isEn = AppPreferences.getStudyMedium(this) == StudyMedium.ENGLISH
-    val dpm = uninstallDevicePolicyManager()
-    val component = uninstallAdminComponent()
-    if (isUninstallProtectionActiveLocal()) {
-        val input = EditText(this).apply {
-            inputType = InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_VARIATION_PASSWORD
-            hint = if (isEn) "Admin/Parent PIN or 6-digit Approval Code" else "एडमिन/पैरेंट PIN या 6-अंकीय अप्रूवल कोड"
-        }
-        MaterialAlertDialogBuilder(this)
-            .setTitle(if (isEn) "Disable Uninstall Guard" else "अनइंस्टॉल गार्ड हटाएँ")
-            .setMessage(
-                if (isEn) "Enter the Admin/Parent Approval PIN or Owner approval code to deactivate Device Admin."
-                else "Device Admin हटाने के लिए एडमिन/पैरेंट अप्रूवल PIN या ओनर कोड दर्ज करें।"
-            )
-            .setView(input)
-            .setNegativeButton(if (isEn) "Cancel" else "रद्द करें", null)
-            .setPositiveButton(if (isEn) "Verify & Disable" else "सत्यापित करें") { _, _ ->
-                val entered = input.text?.toString()?.trim().orEmpty()
-                if (entered.isEmpty()) {
-                    Toast.makeText(this, if (isEn) "Enter approval PIN or code." else "PIN या कोड दर्ज करें।", Toast.LENGTH_SHORT).show()
-                    return@setPositiveButton
-                }
-                val prefs = uninstallGuardEncryptedPrefs()
-                val nowMs = System.currentTimeMillis()
-                val lockoutUntilMs = prefs?.getLong("lockout_until_ms", 0L) ?: 0L
-                if (lockoutUntilMs > nowMs) {
-                    Toast.makeText(
-                        this,
-                        if (isEn) "Too many failed attempts. Try again later." else "बहुत अधिक गलत प्रयास। कृपया बाद में प्रयास करें।",
-                        Toast.LENGTH_LONG
-                    ).show()
-                    return@setPositiveButton
-                }
-                val storedHash = prefs?.getString("admin_pin_hash", "").orEmpty()
-                val enteredHash = uninstallSha256Hex("pin:abhyasos-deviceadmin-v1:$entered")
-                val pinOk = storedHash.isNotBlank() && MessageDigest.isEqual(
-                    storedHash.toByteArray(Charsets.UTF_8),
-                    enteredHash.toByteArray(Charsets.UTF_8)
-                )
-                val serverCode = prefs?.getString("server_approval_code", "").orEmpty()
-                val serverCodeOk = serverCode.isNotBlank() && MessageDigest.isEqual(
-                    serverCode.toByteArray(Charsets.UTF_8),
-                    entered.toByteArray(Charsets.UTF_8)
-                )
-                val uid = prefs?.getString("approval_uid", "").orEmpty()
-                var codeOk = false
-                if (!pinOk && !serverCodeOk && uid.isNotBlank()) {
-                    for (dayOffset in listOf(0L, -86_400_000L)) {
-                        if (entered == uninstallApprovalCodeFor(uid, Date(nowMs + dayOffset))) {
-                            codeOk = true
-                        }
-                    }
-                }
-                if (!pinOk && !serverCodeOk && !codeOk) {
-                    if (prefs != null) {
-                        val nextAttempts = prefs.getInt("failed_attempts", 0) + 1
-                        val editor = prefs.edit().putInt("failed_attempts", nextAttempts)
-                        if (nextAttempts >= 5) {
-                            editor.putLong("lockout_until_ms", nowMs + 15L * 60L * 1000L)
-                                .putInt("failed_attempts", 0)
-                        }
-                        editor.apply()
-                    }
-                    Toast.makeText(
-                        this,
-                        if (isEn) "Invalid Admin PIN or approval code." else "गलत एडमिन PIN या अप्रूवल कोड।",
-                        Toast.LENGTH_LONG
-                    ).show()
-                    return@setPositiveButton
-                }
-                prefs?.edit()?.remove("failed_attempts")?.remove("lockout_until_ms")?.apply()
-                runCatching { dpm.removeActiveAdmin(component) }
-                refreshFocusShieldUi()
-                Toast.makeText(
-                    this,
-                    if (isEn) "Uninstall Guard disabled." else "अनइंस्टॉल गार्ड बंद किया गया।",
-                    Toast.LENGTH_SHORT
-                ).show()
-            }
-            .show()
-    } else {
-        val input = EditText(this).apply {
-            inputType = InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_VARIATION_PASSWORD
-            hint = if (isEn) "Set Admin/Parent PIN (min 4 chars)" else "एडमिन/पैरेंट PIN सेट करें (कम से कम 4 अक्षर)"
-        }
-        MaterialAlertDialogBuilder(this)
-            .setTitle(if (isEn) "Enable Uninstall Guard" else "अनइंस्टॉल गार्ड चालू करें")
-            .setMessage(
-                if (isEn) "Protects AbhyasOS from accidental uninstall. Set an Admin/Parent PIN required before removing Device Admin."
-                else "गलती से ऐप अनइंस्टॉल होने से बचाता है। Device Admin हटाने के लिए जरूरी एडमिन/पैरेंट PIN सेट करें।"
-            )
-            .setView(input)
-            .setNegativeButton(if (isEn) "Cancel" else "रद्द करें", null)
-            .setPositiveButton(if (isEn) "Continue" else "आगे बढ़ें") { _, _ ->
-                val rawPin = input.text?.toString()?.trim().orEmpty()
-                if (rawPin.length < 4) {
-                    Toast.makeText(
-                        this,
-                        if (isEn) "PIN must be at least 4 characters." else "PIN कम से कम 4 अक्षरों का होना चाहिए।",
-                        Toast.LENGTH_SHORT
-                    ).show()
-                    return@setPositiveButton
-                }
-                val pinHash = uninstallSha256Hex("pin:abhyasos-deviceadmin-v1:$rawPin")
-                val approvalUid = GoogleSignInManager.currentUser(this)?.uid.orEmpty()
-                uninstallGuardEncryptedPrefs()?.edit()
-                    ?.putString("admin_pin_hash", pinHash)
-                    ?.putString("approval_uid", approvalUid)
-                    ?.apply()
-                val intent = Intent(DevicePolicyManager.ACTION_ADD_DEVICE_ADMIN).apply {
-                    putExtra(DevicePolicyManager.EXTRA_DEVICE_ADMIN, component)
-                    putExtra(
-                        DevicePolicyManager.EXTRA_ADD_EXPLANATION,
-                        "AbhyasOS uninstall protection: app uninstall karne ke liye Admin/Parent Approval PIN ya Owner approval code lagega."
-                    )
-                }
-                runCatching { startActivity(intent) }.onFailure {
-                    Toast.makeText(
-                        this,
-                        if (isEn) "Device Admin screen unavailable on this device." else "इस डिवाइस पर Device Admin उपलब्ध नहीं है।",
-                        Toast.LENGTH_LONG
-                    ).show()
-                }
-            }
-            .show()
-    }
+    Toast.makeText(
+        this,
+        if (isEn) "Uninstall Guard via Device Admin is no longer available." else "Device Admin के माध्यम से अनइंस्टॉल गार्ड अब उपलब्ध नहीं है।",
+        Toast.LENGTH_LONG
+    ).show()
 }
 
 

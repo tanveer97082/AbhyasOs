@@ -1384,22 +1384,12 @@ class MainActivity : AppCompatActivity() {
             return String.format(java.util.Locale.US, "%06d", numeric)
         }
 
-        private fun uninstallAdminComponent() =
-            android.content.ComponentName(this@MainActivity, AbhyasDeviceAdminReceiver::class.java)
+        private fun uninstallAdminComponent() = null
 
-        private fun uninstallDevicePolicyManager() =
-            getSystemService(android.content.Context.DEVICE_POLICY_SERVICE)
-                as android.app.admin.DevicePolicyManager
+        private fun uninstallDevicePolicyManager() = null
 
         @JavascriptInterface
-        fun isUninstallProtectionActive(): Boolean {
-            if (!isTrustedBridgeWebViewSync(hostWebView)) return false
-            return try {
-                uninstallDevicePolicyManager().isAdminActive(uninstallAdminComponent())
-            } catch (_: Exception) {
-                false
-            }
-        }
+        fun isUninstallProtectionActive(): Boolean = false
 
         @JavascriptInterface
         fun enableUninstallProtection(adminPinHash: String) {
@@ -1423,37 +1413,34 @@ class MainActivity : AppCompatActivity() {
                 } catch (_: Exception) {
                     // Encrypted storage unavailable — still launch the admin consent flow.
                 }
-                val intent = android.content.Intent(
-                    android.app.admin.DevicePolicyManager.ACTION_ADD_DEVICE_ADMIN
-                )
-                intent.putExtra(
-                    android.app.admin.DevicePolicyManager.EXTRA_DEVICE_ADMIN,
-                    uninstallAdminComponent()
-                )
-                intent.putExtra(
-                    android.app.admin.DevicePolicyManager.EXTRA_ADD_EXPLANATION,
-                    "AbhyasOS uninstall protection: app uninstall karne ke liye " +
-                        "Admin/Parent Approval PIN ya Owner approval code lagega."
-                )
-                try {
-                    startActivity(intent)
-                } catch (_: Exception) {
-                    // Consent screen unavailable on this device build.
+                val component = uninstallAdminComponent()
+                if (component != null) {
+                    val intent = android.content.Intent(
+                        android.app.admin.DevicePolicyManager.ACTION_ADD_DEVICE_ADMIN
+                    )
+                    intent.putExtra(
+                        android.app.admin.DevicePolicyManager.EXTRA_DEVICE_ADMIN,
+                        component
+                    )
+                    intent.putExtra(
+                        android.app.admin.DevicePolicyManager.EXTRA_ADD_EXPLANATION,
+                        "AbhyasOS uninstall protection: app uninstall karne ke liye " +
+                            "Admin/Parent Approval PIN ya Owner approval code lagega."
+                    )
+                    try {
+                        startActivity(intent)
+                    } catch (_: Exception) {
+                        // Consent screen unavailable on this device build.
+                    }
                 }
             }
         }
 
         @JavascriptInterface
         fun requestAdminUninstallApproval(enteredPinOrToken: String): Boolean {
-            if (!isTrustedBridgeWebViewSync(hostWebView)) return false
-            val dpm = uninstallDevicePolicyManager()
-            val component = uninstallAdminComponent()
-            val active = try {
-                dpm.isAdminActive(component)
-            } catch (_: Exception) {
-                false
-            }
-            if (!active) return true
+            // Device Admin removed — uninstall protection via Device Admin is inactive.
+            return true
+        }
             val entered = enteredPinOrToken.trim()
             if (entered.isEmpty() || entered.length > 64) return false
 
@@ -1580,12 +1567,7 @@ class MainActivity : AppCompatActivity() {
                 runOnUiThread {
                     if (!isTrustedBridgeWebViewSync(hostWebView)) return@runOnUiThread
                     runCatching {
-                        val dpm = uninstallDevicePolicyManager()
-                        val component = uninstallAdminComponent()
-                        val wasActive = runCatching { dpm.isAdminActive(component) }.getOrDefault(false)
-                        if (wasActive) {
-                            runCatching { dpm.removeActiveAdmin(component) }
-                        }
+                        // Device Admin removed — nothing to deactivate.
                         showUninstallReleasedNotification()
                         val envJson = buildExamEnvironmentStatusJson()
                         dispatchNativeBridgeEvent("PROTECTION_STATE_CHANGED", envJson)

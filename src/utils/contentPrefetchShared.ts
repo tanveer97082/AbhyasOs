@@ -16,6 +16,16 @@ export interface OtaManifestFileEntry {
   size?: number;
 }
 
+export interface BundleCatalogFileEntry {
+  path?: string;
+  bytes?: number;
+  size?: number;
+}
+
+export interface BundleCatalogLike {
+  bundles?: Array<{ files?: BundleCatalogFileEntry[] }>;
+}
+
 export interface ContentPrefetchPlan {
   files: string[];
   totalFiles: number;
@@ -35,12 +45,25 @@ function buildOtaSizeMap(
   otaManifest:
     | OtaManifestFileEntry[]
     | { files?: OtaManifestFileEntry[] }
+    | BundleCatalogLike
     | Record<string, { size?: number }>
     | null
     | undefined,
 ): Map<string, number> {
   const sizes = new Map<string, number>();
   if (!otaManifest) return sizes;
+  const bundles = (otaManifest as BundleCatalogLike).bundles;
+  if (Array.isArray(bundles)) {
+    for (const bundle of bundles) {
+      for (const item of bundle?.files || []) {
+        if (!item || typeof item.path !== 'string') continue;
+        const norm = normalizePrefetchPath(item.path);
+        const sz = Number(item.bytes || item.size || 0);
+        if (norm && sz > 0) sizes.set(norm, sz);
+      }
+    }
+    return sizes;
+  }
   const list = Array.isArray(otaManifest)
     ? otaManifest
     : Array.isArray((otaManifest as { files?: OtaManifestFileEntry[] }).files)
@@ -66,7 +89,7 @@ function buildOtaSizeMap(
 
 /**
  * Builds a de-duplicated list of heavy content JSON paths for the enabled subjects
- * and estimates total download bytes using ota_manifest sizes when available.
+ * and estimates total download bytes using bundle-catalog sizes when available.
  */
 export function buildContentPrefetchPlan(params: {
   subjectsIndex: PrefetchSubjectEntry[] | null | undefined;
@@ -74,6 +97,7 @@ export function buildContentPrefetchPlan(params: {
   otaManifest?:
     | OtaManifestFileEntry[]
     | { files?: OtaManifestFileEntry[] }
+    | BundleCatalogLike
     | Record<string, { size?: number }>
     | null;
   modelPapersIndex?: PrefetchModelPaperEntry[] | null;

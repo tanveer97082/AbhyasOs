@@ -17,7 +17,7 @@ const { buildContentPrefetchPlan, formatBytesCompact } = await import(modUrl);
 
 const subjectsIndex = JSON.parse(fs.readFileSync(path.join(root, 'public/notes_data/subjects_index.json'), 'utf8'));
 const modelPapersIndex = JSON.parse(fs.readFileSync(path.join(root, 'public/notes_data/model_papers/index.json'), 'utf8'));
-const otaManifest = JSON.parse(fs.readFileSync(path.join(root, 'ota_manifest.json'), 'utf8'));
+const otaManifest = JSON.parse(fs.readFileSync(path.join(root, 'bundles/index.json'), 'utf8'));
 
 const pcmbPlan = buildContentPrefetchPlan({
   subjectsIndex,
@@ -32,7 +32,7 @@ assert.ok(pcmbPlan.files.includes('practice_bank/biology.json'), 'includes pract
 assert.ok(pcmbPlan.files.includes('biology/ch01.json'), 'includes biology/ch01.json');
 assert.ok(!pcmbPlan.files.some((f) => f.startsWith('history/')), 'excludes disabled subjects');
 assert.equal(new Set(pcmbPlan.files).size, pcmbPlan.files.length, 'de-duplicated file list');
-assert.ok(pcmbPlan.estimatedBytes > 0, 'computes positive byte estimate from ota_manifest');
+assert.ok(pcmbPlan.estimatedBytes > 0, 'computes positive byte estimate from bundle catalog');
 
 const allPlan = buildContentPrefetchPlan({
   subjectsIndex,

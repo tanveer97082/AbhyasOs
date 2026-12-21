@@ -20587,9 +20587,9 @@ function scheduleBackgroundContentPrefetch(uid: string): void {
         fetchEdgeContentJson<PrefetchModelPaperEntry[]>('model_papers/index.json', {
           signal: ctrl.signal,
         }).catch(() => []),
-        fetch('./ota_manifest.json', { signal: ctrl.signal })
-          .then((r) => (r.ok ? (r.json() as Promise<{ files?: OtaManifestFileEntry[] }>) : null))
-          .catch(() => null),
+        fetchEdgeContentJson<{ bundles?: Array<{ files?: Array<{ path?: string; bytes?: number }> }> }>('bundles/index.json', {
+          signal: ctrl.signal,
+        }).catch(() => null),
       ]);
       if (ctrl.signal.aborted || state.fb.profile?.uid !== cleanUid) return;
 
@@ -28155,7 +28155,7 @@ function bindEvents(): void {
     if (state.otaChecking) return;
     state.otaChecking = true;
     state.otaProgress = 25;
-    state.otaStatusText = ui('Checking live OTA bundle manifest...', 'लाइव OTA बंडल जांचा जा रहा है...');
+    state.otaStatusText = ui('Checking live content catalog...', 'लाइव कंटेंट कैटलॉग जांचा जा रहा है...');
     renderApp();
     const bridge = getNativeBridge();
     if (bridge && typeof bridge.applyOtaUpdate === 'function') {
@@ -28167,23 +28167,21 @@ function bindEvents(): void {
       }
     }
     try {
-      const resp = await fetch(`./ota_manifest.json?ts=${Date.now()}`, { cache: 'no-store' });
-      state.otaProgress = 70;
-      if (!resp.ok) {
-        state.otaStatusText = ui(`OTA check returned HTTP ${resp.status}.`, `OTA जांच में HTTP ${resp.status} त्रुटि।`);
-      } else {
-        const manifest = (await resp.json()) as { bundleVersion?: string; version?: string; fileCount?: number; generatedAt?: string };
-        state.otaProgress = 100;
-        const ver = manifest.bundleVersion || manifest.version || 'latest';
-        const cnt = manifest.fileCount || 0;
-        state.appVersion.otaBundleVersion = ver;
-        if (cnt > 0) state.appVersion.otaFileCount = cnt;
-        if (manifest.generatedAt) state.appVersion.otaGeneratedAt = manifest.generatedAt;
-        state.otaStatusText = ui(
-          `✓ Live OTA synced (Bundle ${ver} · ${cnt} offline files ready).`,
-          `✓ लाइव OTA सिंक पूर्ण (बंडल ${ver} · ${cnt} ऑफ़लाइन फ़ाइलें तैयार)।`,
-        );
-      }
+      const catalog = await fetchEdgeContentJson<{
+        version?: string;
+        generatedAt?: string;
+        totalFiles?: number;
+      }>('bundles/index.json');
+      state.otaProgress = 100;
+      const ver = String(catalog?.version || 'latest');
+      const cnt = Number(catalog?.totalFiles || 0);
+      state.appVersion.otaBundleVersion = ver;
+      if (cnt > 0) state.appVersion.otaFileCount = cnt;
+      if (catalog?.generatedAt) state.appVersion.otaGeneratedAt = catalog.generatedAt;
+      state.otaStatusText = ui(
+        `✓ Content catalog live (Bundle ${ver} · ${cnt} files on server).`,
+        `✓ कंटेंट कैटलॉग लाइव (बंडल ${ver} · ${cnt} फ़ाइलें सर्वर पर)।`,
+      );
     } catch {
       state.otaProgress = 0;
       state.otaStatusText = ui('Offline mode active — bundled study data is up to date.', 'ऑफ़लाइन मोड सक्रिय — स्थानीय अध्ययन डेटा तैयार है।');
@@ -33018,29 +33016,28 @@ function bindEvents(): void {
 }
 
 /**
- * Silent Background GitHub OTA Check (Post-Setup Only):
+ * Silent Background Content Catalog Check (Post-Setup Only):
  * Runs silently ONCE after initial onboarding completes, with ZERO page reloads and ZERO UI interruption.
+ * Content now comes from the live R2 bundle catalog (bundles/index.json),
+ * not the retired GitHub OTA manifest.
  */
 async function runSilentPostSetupOtaSync(): Promise<void> {
   if (state.silentOtaSyncedOnce || !isOnboardingDone() || state.onboardingOpen) return;
   state.silentOtaSyncedOnce = true;
   try {
-    const resp = await fetch(`./ota_manifest.json?ts=${Date.now()}`, { cache: 'no-store' });
-    if (!resp.ok) return;
-    const manifest = (await resp.json()) as {
-      bundleVersion?: string;
+    const catalog = await fetchEdgeContentJson<{
       version?: string;
       generatedAt?: string;
-      fileCount?: number;
-    };
-    const ver = (manifest.bundleVersion || manifest.version || '').trim();
+      totalFiles?: number;
+    }>('bundles/index.json');
+    const ver = String(catalog?.version || '').trim();
     if (ver) {
       state.appVersion.otaBundleVersion = ver;
       state.appVersion.otaLastSyncedMs = Date.now();
     }
-    if (manifest.generatedAt) state.appVersion.otaGeneratedAt = manifest.generatedAt;
-    if (typeof manifest.fileCount === 'number' && manifest.fileCount > 0) {
-      state.appVersion.otaFileCount = manifest.fileCount;
+    if (catalog?.generatedAt) state.appVersion.otaGeneratedAt = catalog.generatedAt;
+    if (typeof catalog?.totalFiles === 'number' && catalog.totalFiles > 0) {
+      state.appVersion.otaFileCount = catalog.totalFiles;
     }
   } catch {
     // Silent offline fallback — never interrupt study session
@@ -33082,18 +33079,16 @@ async function loadAppVersionInfo(): Promise<void> {
   if (appVersionInfoInFlight) return appVersionInfoInFlight;
   appVersionInfoInFlight = (async () => {
     try {
-      const resp = await fetch('./ota_manifest.json', { cache: 'no-store' });
-      if (resp.ok) {
-        const manifest = (await resp.json()) as {
-          bundleVersion?: string;
-          version?: string;
-          generatedAt?: string;
-          fileCount?: number;
-        };
-        const ver = manifest.bundleVersion || manifest.version || '';
+      const catalog = await fetchEdgeContentJson<{
+        version?: string;
+        generatedAt?: string;
+        totalFiles?: number;
+      }>('bundles/index.json').catch(() => null);
+      if (catalog) {
+        const ver = String(catalog.version || '');
         if (ver && !state.appVersion.otaBundleVersion) state.appVersion.otaBundleVersion = ver;
-        if (manifest.generatedAt) state.appVersion.otaGeneratedAt = manifest.generatedAt;
-        if (typeof manifest.fileCount === 'number') state.appVersion.otaFileCount = manifest.fileCount;
+        if (catalog.generatedAt) state.appVersion.otaGeneratedAt = catalog.generatedAt;
+        if (typeof catalog.totalFiles === 'number') state.appVersion.otaFileCount = catalog.totalFiles;
         appVersionManifestLoaded = true;
       }
     } catch {

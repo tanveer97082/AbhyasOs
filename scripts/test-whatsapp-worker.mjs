@@ -75,12 +75,17 @@ const workerMod = loadTsModule('cloudflare-worker/src/index.ts').default;
 
 // 4. sendWhatsAppOtpViaWorker returns {ok:false, reason:'whatsapp_not_configured'} on 503 so caller falls back to wa.me
 {
-  const otpSrc = fs.readFileSync(path.join(ROOT, 'src/services/otpService.ts'), 'utf8');
+  const otpSrc = fs.readFileSync(path.join(ROOT, 'src/services/otpService.ts'), 'utf8')
+    .replace(/import\s+.*from\s+['"]firebase\/firestore['"];?/g, '')
+    .replace(/import\s+.*from\s+['"]\.\/masterFirebase['"];?/g, '')
+    .replace(/import\s+.*from\s+['"]\.\/cloudflareContentService['"];?\n/g, '')
+    .replace(
+      /export interface WhatsAppCloudConfig/,
+      `const CDN_CONFIG_STORAGE_KEY = 'abhyasos_content_cdn_v1';\nexport interface WhatsAppCloudConfig`,
+    );
   const stripped = buildSync({
     stdin: {
-      contents: otpSrc
-        .replace(/import\s+.*from\s+['"]firebase\/firestore['"];?/g, '')
-        .replace(/import\s+.*from\s+['"]\.\/masterFirebase['"];?/g, ''),
+      contents: otpSrc,
       loader: 'ts',
     },
     bundle: false,

@@ -2286,7 +2286,7 @@ class MainActivity : AppCompatActivity() {
     }
 
 
-    inner class WebAppBridge(hostWebView: WebView) : this@MainActivity.TestsPortalBridge(hostWebView) {
+    inner class WebAppBridge(hostWebView: WebView) : TestsPortalBridge(hostWebView) {
         @JavascriptInterface
         fun setStudyMedium(mediumCode: String) {
             if (!isTrustedBridgeWebViewSync(hostWebView, requiredTabId = R.id.nav_dashboard)) return

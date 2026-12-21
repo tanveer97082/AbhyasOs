@@ -4,8 +4,8 @@ import http from 'node:http';
 import path from 'node:path';
 
 const ROOT = process.cwd();
-const DIST_DIR = path.resolve(ROOT, 'dist');
-const ASSETS_DIR = path.resolve(ROOT, 'android', 'app', 'src', 'main', 'assets');
+const DIST_DIR = path.resolve(ROOT, 'apps', 'web', 'dist');
+const ASSETS_DIR = path.resolve(ROOT, 'apps', 'android', 'app', 'src', 'main', 'assets');
 const PORT = Number(process.env.CI_TEST_PORT || 4173);
 
 const MIME_TYPES = {

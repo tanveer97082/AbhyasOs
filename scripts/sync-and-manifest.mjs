@@ -10,9 +10,6 @@ const ASSETS_DIR = path.join(ROOT, 'android', 'app', 'src', 'main', 'assets');
 const ANDROID_NOTES_DIR = path.join(ASSETS_DIR, 'notes_data');
 const CDN_NOTES_DIR = path.join(ROOT, 'cdn_content', 'notes_data');
 const PUBLIC_NOTES_DIR = path.join(ROOT, 'public', 'notes_data');
-const MANIFEST_PATH = path.join(ROOT, 'ota_manifest.json');
-const PUBLIC_MANIFEST_PATH = path.join(ROOT, 'public', 'ota_manifest.json');
-const ANDROID_MANIFEST_PATH = path.join(ASSETS_DIR, 'ota_manifest.json');
 const UPDATE_ROUTER_PATH = path.join(ROOT, 'update_router.json');
 const PUBLIC_UPDATE_ROUTER_PATH = path.join(ROOT, 'public', 'update_router.json');
 const ANDROID_UPDATE_ROUTER_PATH = path.join(ASSETS_DIR, 'update_router.json');
@@ -20,7 +17,6 @@ const CHECK_ONLY = process.argv.includes('--check');
 
 const SUBJECT_IDS = ['biology', 'physics', 'chemistry', 'mathematics', 'hindi', 'english', 'urdu'];
 const HUNDRED_MARK_SUBJECTS = new Set(['mathematics', 'hindi', 'english', 'urdu']);
-const OTA_ALLOWED_EXT = new Set(['.json', '.html', '.js', '.css', '.woff2', '.ttf']);
 
 function sha256File(filePath) {
   const buf = fs.readFileSync(filePath);
@@ -557,36 +553,6 @@ function syncOrCheckUpdateRouter() {
   }
 }
 
-function buildManifestFiles() {
-  const candidates = ['exam_portal.html'];
-  if (fs.existsSync(ANDROID_UPDATE_ROUTER_PATH)) {
-    candidates.push('update_router.json');
-  }
-  for (const rel of walkFiles(path.join(ASSETS_DIR, 'portal'))) {
-    candidates.push(`portal/${rel}`);
-  }
-  for (const rel of walkFiles(path.join(ASSETS_DIR, 'fonts'))) {
-    candidates.push(`fonts/${rel}`);
-  }
-  for (const rel of walkFiles(ANDROID_NOTES_DIR)) {
-    candidates.push(`notes_data/${rel}`);
-  }
-  const files = [];
-  for (const relPath of candidates.sort()) {
-    const ext = path.extname(relPath).toLowerCase();
-    if (!OTA_ALLOWED_EXT.has(ext)) continue;
-    const full = path.join(ASSETS_DIR, relPath);
-    const { sha256, size } = sha256File(full);
-    files.push({
-      path: relPath,
-      sourcePath: `android/app/src/main/assets/${relPath}`,
-      sha256,
-      size,
-    });
-  }
-  return files;
-}
-
 const DEFAULT_UPDATE_ROUTER = {
   globalOemRouterEnabled: false,
   stores: {
@@ -598,127 +564,9 @@ const DEFAULT_UPDATE_ROUTER = {
   },
 };
 
-function loadUpdateRouterMirror() {
-  try {
-    if (fs.existsSync(UPDATE_ROUTER_PATH)) {
-      const parsed = JSON.parse(fs.readFileSync(UPDATE_ROUTER_PATH, 'utf8'));
-      if (parsed && typeof parsed === 'object') return parsed;
-    }
-  } catch {
-    // fall through to hidden-by-default router config
-  }
-  return JSON.parse(JSON.stringify(DEFAULT_UPDATE_ROUTER));
-}
-
-// B5b: manifest signing removed (2026-12-21). App no longer fetches/syncs the
-// GitHub OTA manifest (B4 flag-off, then manager deleted in B5b-code); content
-// integrity now comes from bundles/index.json per-file SHA-256 over HTTPS
-// from our own Worker. Manifest generation stays for dist parity until the
-// seed-shrink slice removes it entirely.
-
-function syncOrCheckOtaManifest() {
-  const freshFiles = buildManifestFiles();
-  let existing = null;
-  if (fs.existsSync(MANIFEST_PATH)) {
-    try {
-      existing = JSON.parse(fs.readFileSync(MANIFEST_PATH, 'utf8'));
-    } catch {
-      existing = null;
-    }
-  }
-
-  if (CHECK_ONLY) {
-    if (!existing || !Array.isArray(existing.files)) {
-      fail('ota_manifest.json is missing or invalid. Run: npm run sync:android');
-    }
-    if (existing.files.length !== freshFiles.length) {
-      fail(`ota_manifest.json fileCount mismatch (${existing.files.length} vs ${freshFiles.length}). Run: npm run sync:android`);
-    }
-    const existingByPath = new Map(existing.files.map((f) => [f.path, f]));
-    for (const f of freshFiles) {
-      const prev = existingByPath.get(f.path);
-      if (!prev || prev.sha256 !== f.sha256 || prev.size !== f.size) {
-        fail(`ota_manifest.json out of date for ${f.path}. Run: npm run sync:android`);
-      }
-    }
-    if (JSON.stringify(existing.updateRouter || null) !== JSON.stringify(loadUpdateRouterMirror())) {
-      fail('ota_manifest.json updateRouter mirror out of date. Run: npm run sync:android');
-    }
-    if (!fs.existsSync(PUBLIC_MANIFEST_PATH) || sha256File(PUBLIC_MANIFEST_PATH).sha256 !== sha256File(MANIFEST_PATH).sha256) {
-      fail('public/ota_manifest.json is missing or out of sync with ota_manifest.json. Run: npm run sync:android');
-    }
-    if (!fs.existsSync(ANDROID_MANIFEST_PATH) || sha256File(ANDROID_MANIFEST_PATH).sha256 !== sha256File(MANIFEST_PATH).sha256) {
-      fail('android/app/src/main/assets/ota_manifest.json is missing or out of sync with ota_manifest.json. Run: npm run sync:android');
-    }
-    return { bundleVersion: existing.bundleVersion, fileCount: freshFiles.length, changed: false };
-  }
-
-  // Determine whether file hashes or updateRouter mirror changed relative to existing manifest
-  const nextRouterMirror = loadUpdateRouterMirror();
-  let changed =
-    !existing ||
-    !Array.isArray(existing.files) ||
-    existing.files.length !== freshFiles.length ||
-    JSON.stringify(existing.updateRouter || null) !== JSON.stringify(nextRouterMirror);
-  if (!changed) {
-    const prevMap = new Map(existing.files.map((f) => [f.path, f.sha256]));
-    for (const f of freshFiles) {
-      if (prevMap.get(f.path) !== f.sha256) {
-        changed = true;
-        break;
-      }
-    }
-  }
-
-  let nextVersion = existing?.bundleVersion || '2026.12.07-1';
-  if (changed) {
-    const m = /^(\d{4}\.\d{2}\.\d{2})-(\d+)$/.exec(String(existing?.bundleVersion || ''));
-    const today = new Date().toISOString().slice(0, 10).replace(/-/g, '.');
-    if (m && m[1] === today) {
-      nextVersion = `${today}-${Number(m[2]) + 1}`;
-    } else {
-      nextVersion = `${today}-1`;
-    }
-  }
-
-  // Byte-stable no-op when nothing changed: rewriting generatedAt here
-  // would churn ota_manifest.json on every standalone sync and instantly
-  // stale the dist/ copy produced by the preceding `vite build`.
-  if (!changed && existing && Array.isArray(existing.files) && existing.bundleVersion) {
-    const rootManifestSha = sha256File(MANIFEST_PATH).sha256;
-    for (const targetPath of [PUBLIC_MANIFEST_PATH, ANDROID_MANIFEST_PATH]) {
-      if (!fs.existsSync(targetPath) || sha256File(targetPath).sha256 !== rootManifestSha) {
-        fs.mkdirSync(path.dirname(targetPath), { recursive: true });
-        fs.copyFileSync(MANIFEST_PATH, targetPath);
-      }
-    }
-    return { bundleVersion: existing.bundleVersion, fileCount: freshFiles.length, changed: false };
-  }
-
-  const manifest = {
-    appName: 'AbhyasOS',
-    tagline: 'Science & Entrance Operating System',
-    bundleVersion: nextVersion,
-    generatedAt: new Date().toISOString().replace(/\.\d{3}Z$/, 'Z'),
-    repo: 'tanveer97082/AbhyasOs',
-    branch: 'main',
-    fileCount: freshFiles.length,
-    updateRouter: nextRouterMirror,
-    files: freshFiles,
-  };
-
-  const serialized = `${JSON.stringify(manifest, null, 2)}\n`;
-  fs.writeFileSync(MANIFEST_PATH, serialized, 'utf8');
-  fs.mkdirSync(path.dirname(PUBLIC_MANIFEST_PATH), { recursive: true });
-  fs.writeFileSync(PUBLIC_MANIFEST_PATH, serialized, 'utf8');
-  fs.mkdirSync(path.dirname(ANDROID_MANIFEST_PATH), { recursive: true });
-  fs.writeFileSync(ANDROID_MANIFEST_PATH, serialized, 'utf8');
-  return { bundleVersion: nextVersion, fileCount: freshFiles.length, changed };
-}
-
 // Web-preview parity guard (check mode only): dist/ must carry the exact
-// ota_manifest.json, update_router.json, compiled JS/CSS assets, and notes_data/
-// that were just synced into public/.
+// update_router.json, compiled JS/CSS assets, and notes_data/ that were just
+// synced into public/.
 function verifyDistParity() {
   const distIndexPath = path.join(DIST_DIR, 'index.html');
   if (!fs.existsSync(distIndexPath)) {
@@ -743,10 +591,6 @@ function verifyDistParity() {
   }
   if (!hasJsBundle || !hasCssBundle) {
     fail('dist/index.html is missing compiled JS or CSS asset references. Run: npm run build');
-  }
-  const distManifestPath = path.join(DIST_DIR, 'ota_manifest.json');
-  if (!fs.existsSync(distManifestPath) || sha256File(distManifestPath).sha256 !== sha256File(MANIFEST_PATH).sha256) {
-    fail('dist/ota_manifest.json is stale vs ota_manifest.json. Run: npm run build');
   }
   const distRouterPath = path.join(DIST_DIR, 'update_router.json');
   if (!fs.existsSync(distRouterPath) || sha256File(distRouterPath).sha256 !== sha256File(UPDATE_ROUTER_PATH).sha256) {
@@ -789,9 +633,8 @@ verifyPortalParity();
 verifyFeatureCatalogRulesParity();
 syncOrCheckUpdateRouter();
 const syncStats = syncOrCheckPublicNotes();
-const manifestStats = syncOrCheckOtaManifest();
 if (CHECK_ONLY) verifyDistParity();
 
 console.log(
-  `[sync-and-manifest] ${CHECK_ONLY ? 'CHECK PASSED' : 'SYNC COMPLETE'} | notes_data=${syncStats.total} files (copied=${syncStats.copied}, removed=${syncStats.removed}) | ota_manifest v${manifestStats.bundleVersion} (${manifestStats.fileCount} entries)`
+  `[sync-and-manifest] ${CHECK_ONLY ? 'CHECK PASSED' : 'SYNC COMPLETE'} | notes_data=${syncStats.total} files (copied=${syncStats.copied}, removed=${syncStats.removed})`
 );

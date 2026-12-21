@@ -59,22 +59,11 @@ jobs:
           # runner only. If the committed copies differ, the APK job (fresh
           # checkout) and OTA clients would ship the old UI while the web
           # preview (built from src/) shows the new one — fail here instead.
-          if ! git diff --exit-code -- android/app/src/main/assets/portal android/app/src/main/assets/notes_data android/app/src/main/assets/update_router.json android/app/src/main/assets/ota_manifest.json public/notes_data public/update_router.json public/ota_manifest.json; then
-            echo "::error::Android WebView assets are stale vs src/. Run 'npm run build' locally and commit the regenerated portal/notes_data/manifest assets."
-            git diff --stat -- android/app/src/main/assets/portal android/app/src/main/assets/notes_data android/app/src/main/assets/update_router.json android/app/src/main/assets/ota_manifest.json public/notes_data public/update_router.json public/ota_manifest.json
+          if ! git diff --exit-code -- android/app/src/main/assets/portal android/app/src/main/assets/notes_data android/app/src/main/assets/update_router.json public/notes_data public/update_router.json; then
+            echo "::error::Android WebView assets are stale vs src/. Run 'npm run build' locally and commit the regenerated portal/notes_data assets."
+            git diff --stat -- android/app/src/main/assets/portal android/app/src/main/assets/notes_data android/app/src/main/assets/update_router.json public/notes_data public/update_router.json
             exit 1
           fi
-          python3 - <<'PY'
-          import json, subprocess, sys
-          committed = json.loads(subprocess.check_output(["git", "show", "HEAD:ota_manifest.json"], text=True))
-          rebuilt = json.load(open("ota_manifest.json"))
-          if (
-              committed.get("files") != rebuilt.get("files")
-              or committed.get("bundleVersion") != rebuilt.get("bundleVersion")
-          ):
-              print("::error::ota_manifest.json is stale vs regenerated assets. Run 'npm run build' and commit.")
-              sys.exit(1)
-          PY
 
       - name: Run Browser UI & Mobile Glitch Scan (Playwright Chromium)
         run: |
@@ -320,13 +309,6 @@ jobs:
           path: android/app/build/outputs/apk/release/AbhyasOS-*.apk
           retention-days: 30
 
-      - name: Upload OTA Manifest Artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: abhyasos-ota-manifest
-          path: ota_manifest.json
-          retention-days: 30
-
   publish_release:
     name: Publish GitHub Release
     needs: build_native_android_apk
@@ -339,12 +321,6 @@ jobs:
         uses: actions/download-artifact@v4
         with:
           name: abhyasos-release-apk
-          path: release-artifacts
-
-      - name: Download OTA Manifest Artifact
-        uses: actions/download-artifact@v4
-        with:
-          name: abhyasos-ota-manifest
           path: release-artifacts
 
       - name: Publish GitHub Release with Downloadable APK
@@ -360,5 +336,4 @@ jobs:
             - Reading material ships bundled in the APK and syncs live from the content server; download full class packs anytime via Dashboard → Offline Library for offline study.
           files: |
             release-artifacts/AbhyasOS-v${{ needs.build_native_android_apk.outputs.version_name }}-android-universal-release.apk
-            release-artifacts/ota_manifest.json
           make_latest: true

@@ -1,5 +1,5 @@
 // OEM Store Update Router config (Firestore `app_config/update_router`,
-// mirrored into ota_manifest.json by scripts/sync-and-manifest.mjs from the
+// mirrored to public/ + android assets by scripts/sync-and-manifest.mjs from the
 // repo-root `update_router.json`).
 //
 // Strict hidden-until-published rule: unless the global router is enabled

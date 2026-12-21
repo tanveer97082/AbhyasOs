@@ -12,10 +12,8 @@
  *                   see the small-source guard in buildIndex()).
  * Output          : bundles/index.json  (committed; publish-r2 --full uploads
  *                   it to R2 as key `bundles/index.json`)
- * Version         : ota_manifest.json bundleVersion by default, so the
- *                   bundle catalog and the legacy OTA manifest stay in
- *                   lockstep during the dual-run migration. Override with
- *                   --version <v> once OTA is retired.
+ * Version         : --version <v> wins; otherwise the existing catalog
+ *                   version is kept (stable); otherwise today's date.
  *
  * Modes:
  *   node scripts/build-bundle-index.mjs           write bundles/index.json
@@ -37,14 +35,13 @@ const NOTES_DIR = process.env.BUNDLE_SOURCE_DIR
   ? path.resolve(process.env.BUNDLE_SOURCE_DIR)
   : path.join(ROOT, 'public', 'notes_data');
 const OUT_PATH = path.join(ROOT, 'bundles', 'index.json');
-const OTA_MANIFEST_PATH = path.join(ROOT, 'ota_manifest.json');
 const checkOnly = process.argv.includes('--check');
 const versionIdx = process.argv.indexOf('--version');
 
 let version = versionIdx >= 0 ? String(process.argv[versionIdx + 1] || '') : '';
 if (!version) {
   try {
-    version = JSON.parse(fs.readFileSync(OTA_MANIFEST_PATH, 'utf8')).bundleVersion || '';
+    version = JSON.parse(fs.readFileSync(OUT_PATH, 'utf8')).version || '';
   } catch {
     // fall through to date-based version
   }

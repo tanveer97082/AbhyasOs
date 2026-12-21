@@ -190,6 +190,8 @@ Time: 2–3 ghante | Priority: 🟠
 ### Phase 5 — Android App Link (APK → Worker/R2 + OTA)
 Time: 2–3 ghante | Priority: 🟠
 
+> **Decision update (2026-12-21):** Content OTA ki jagah **class-bundle download** aayega — poora design `docs/CLASS-BUNDLE-DESIGN.md` me hai (catalog: `bundles/index.json`, generator: `scripts/build-bundle-index.mjs`, migration steps B1–B5). Neeche wala OTA-based plan superseded hai. B4/B5 (OTA switch-off + delete, APK seed-shrink) Phase 2/3 live hone ke baad hi.
+
 - [ ] **`notes_data` APK se mat hatao abhi** — offline-first feature tootega. Pehle update channel banao:
   app start pe Worker se naya `ota_manifest.json` check → signature verify (EC P-256, existing `OtaBundleManager`) → changed files download → local store
 - [ ] Ek chapter R2 pe change karke test: bina naya APK, app me naya content dikhe

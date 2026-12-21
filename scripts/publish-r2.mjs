@@ -12,7 +12,7 @@
  *   node scripts/publish-r2.mjs --dry-run                 # list only, no upload
  *   node scripts/publish-r2.mjs --only physics            # one subject test
  *   node scripts/publish-r2.mjs --file physics/ch01.json  # single file
- *   node scripts/publish-r2.mjs --full                    # everything (notes + manifests)
+ *   node scripts/publish-r2.mjs --full                    # everything (notes + manifests + bundles/index.json)
  *
  * Env:
  *   CONTENT_API_BASE   default https://abhyasos.dpdns.org/api/content
@@ -33,6 +33,10 @@ const NOTES_DIR = path.join(ROOT, 'android', 'app', 'src', 'main', 'assets', 'no
 const MANIFESTS = [
   { local: path.join(ROOT, 'ota_manifest.json'), key: 'ota_manifest.json' },
   { local: path.join(ROOT, 'update_router.json'), key: 'update_router.json' },
+  // Class-bundle catalog (docs/CLASS-BUNDLE-DESIGN.md) — app fetches this
+  // index from the Worker and downloads only the bundles the student picks.
+  // Guarded by existsSync in --full mode, so a missing file never breaks publish.
+  { local: path.join(ROOT, 'bundles', 'index.json'), key: 'bundles/index.json' },
 ];
 
 const args = process.argv.slice(2);

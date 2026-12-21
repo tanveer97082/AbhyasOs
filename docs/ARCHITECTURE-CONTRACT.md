@@ -73,3 +73,8 @@ copy is the safety net (offline-first).
 - App checks Worker for new signed `ota_manifest.json` (EC P-256, verified
   natively by `OtaBundleManager`), downloads changed files, keeps bundled
   copy as offline fallback. New content must be visible without a new APK.
+- **Decision (2026-12-21):** content OTA retire hoga; uski jagah **class-bundle
+  download** aayega (catalog `bundles/index.json` via Worker, per-file SHA-256,
+  user-chosen per-class download). Full design + migration steps:
+  `docs/CLASS-BUNDLE-DESIGN.md`. Dual-run period me OTA aur bundles dono chalte
+  hain; switch-off tabhi jab Phase 2/3 (routing + R2 seed) live ho.

@@ -2,7 +2,7 @@
 
 Status: DECISION (2026-12-21) — B1 foundation + B3 portal (app) library implemented & shipped;
 B2 cancelled by owner decision (website has no download UI — it reads live from R2;
-IDB+CacheStorage cache system already in place). B4 OTA switch-off done; B5 pending (gated on device bundle-download test).
+IDB+CacheStorage cache system already in place). B4 OTA switch-off done; B5b code-cleanup done; APK seed-shrink pending (gated on device bundle-download test).
 Supersedes: `docs/SPLIT-ROADMAP.md` Phase 5 ka OTA-based approach.
 Decision: Jab saara course content Cloudflare (Worker/R2) par hai, GitHub-raw
 OTA sync ki zaroorat nahi. Student **apni class ka bundle download** karega —
@@ -187,13 +187,19 @@ offline, TTL expiry ke baad bhi step 4 stale fallback hai.
   manifests se `ota_manifest.json` hataya (app OTA band hai; web apna local
   `./ota_manifest.json` dist se padhta hai, R2 se nahi — generation abhi
   sync script me hai kyunki web + prefetch-estimate + CI stale-check use karte hain).
-- **B5b — Cleanup (pending, device test gate):** `OtaBundleManager` delete,
-  manifest signing CI + `OTA_REQUIRE_SIGNATURE` hataye, phir **APK seed-shrink**
-  (sirf `core` files assets me; APK ~164 MB halka). Seed-shrink alag release +
-  explicit rollback note ke saath, aur tabhi jab fresh-install bundle download
-  device par pass ho jaye.
+- **B5b — Code cleanup ✅ (2026-12-21), seed-shrink pending:** `OtaBundleManager`
+  delete kar diya gaya — baaki saare call-sites migrate: initial-setup gate ab
+  bundled `subjects_index.json` assets check hai, startup/popup OTA summary
+  static Offline-Library text hai, Settings manual check slim hai, bridge
+  `applyOtaUpdate` UP_TO_DATE payload deta hai, portal URL helper
+  `examPortalAssetUrl` (hamesha bundled asset), version strings
+  `AppPreferences.getOtaBundleVersion` se. `OtaBundleManagerSignatureTest`
+  bhi delete; `AppLaunchSmokeTest` assets check par. Kotlin compile sirf
+  Android CI par verify hoga. **APK seed-shrink abhi pending** (sirf `core`
+  files assets me; APK ~164 MB halka) — alag release + explicit rollback note
+  ke saath, tabhi jab fresh-install bundle download device par pass ho jaye.
 
-Rollback: B4 tak OTA flag wapas; B5 ke baad git revert.
+Rollback: is cleanup ke baad git revert hi rasta hai (flag ab raha nahi); seed-shrink ke baad bhi git revert.
 
 ## 9. Hard Dependencies
 

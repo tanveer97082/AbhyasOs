@@ -4,7 +4,7 @@ import esbuild from 'esbuild';
 
 const root = process.cwd();
 const out = esbuild.buildSync({
-  entryPoints: [path.join(root, 'src/utils/featureEntitlementsShared.ts')],
+  entryPoints: [path.join(root, 'packages/shared/utils/featureEntitlementsShared.ts')],
   bundle: true,
   write: false,
   format: 'esm',

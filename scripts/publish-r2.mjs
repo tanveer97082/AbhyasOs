@@ -2,9 +2,9 @@
 /**
  * publish-r2.mjs — Content Database (Cloudflare R2) publish pipeline.
  *
- * Source of truth : public/notes_data/ (core-only local copy after seed-shrink).
+ * Source of truth : apps/web/public/notes_data/ (core-only local copy after seed-shrink).
  * Full chapter updates: restore changed file(s) from git history into
- * public/notes_data/, publish with --file/--only, then remove restored files
+ * apps/web/public/notes_data/, publish with --file/--only, then remove restored files
  * and re-run npm run sync:android. Or set PUBLISH_SOURCE_DIR to a restored tree.
  * Target          : R2 bucket `abhyasos-content` via the Worker publish API
  *                   PUT https://abhyasos.dpdns.org/api/content/publish?path=<key>
@@ -34,7 +34,7 @@ import path from 'node:path';
 const ROOT = process.cwd();
 const NOTES_DIR = process.env.PUBLISH_SOURCE_DIR
   ? path.resolve(process.env.PUBLISH_SOURCE_DIR)
-  : path.join(ROOT, 'public', 'notes_data');
+  : path.join(ROOT, 'apps', 'web', 'public', 'notes_data');
 const MANIFESTS = [
   // ota_manifest.json yahan se hata diya gaya (B5a, 2026-12-21): app OTA sync band hai
   // (B4 flag); web apna local ./ota_manifest.json dist se padhta hai, R2 se nahi.

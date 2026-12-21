@@ -3,9 +3,9 @@
  * Generates complete full-length practice sets for the remaining under-10
  * exam tracks from content that already ships in the app:
  *  - Class 6/8/10 NCERT chapter MCQ banks (Maths, Science, English, Hindi, SST)
- *  - the JNVST Mental-Ability pool (src/data/jnvstPyqSets.ts)
+ *  - the JNVST Mental-Ability pool (packages/shared/data/jnvstPyqSets.ts)
  *
- * Output: src/data/under10PyqSets.ts (GENERATED - do not edit by hand)
+ * Output: packages/shared/data/under10PyqSets.ts (GENERATED - do not edit by hand)
  * exporting UNDER10_PYQ_SETS: Record<trackId, ExamPackPyqSet[]>; examTrackPacks.ts
  * spreads these into each track pack's optional pyqSets (interactive quizzes).
  *
@@ -16,11 +16,11 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
-import { JNVST_SET_A, JNVST_SET_9 } from '../src/data/jnvstPyqSets.ts';
+import { JNVST_SET_A, JNVST_SET_9 } from '../packages/shared/data/jnvstPyqSets.ts';
 
 const ROOT = process.cwd();
 const NOTES = path.join(ROOT, 'android', 'app', 'src', 'main', 'assets', 'notes_data');
-const OUT = path.join(ROOT, 'src', 'data', 'under10PyqSets.ts');
+const OUT = path.join(ROOT, 'packages', 'shared', 'data', 'under10PyqSets.ts');
 
 const readChapters = (dirs) => {
   const out = [];

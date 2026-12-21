@@ -5,13 +5,13 @@ import path from 'node:path';
 import vm from 'node:vm';
 
 const ROOT = process.cwd();
-const DIST_DIR = path.join(ROOT, 'dist');
+const DIST_DIR = path.join(ROOT, 'apps', 'web', 'dist');
 const ASSETS_DIR = path.join(ROOT, 'android', 'app', 'src', 'main', 'assets');
 const ANDROID_NOTES_DIR = path.join(ASSETS_DIR, 'notes_data');
 const CDN_NOTES_DIR = path.join(ROOT, 'cdn_content', 'notes_data');
-const PUBLIC_NOTES_DIR = path.join(ROOT, 'public', 'notes_data');
+const PUBLIC_NOTES_DIR = path.join(ROOT, 'apps', 'web', 'public', 'notes_data');
 const UPDATE_ROUTER_PATH = path.join(ROOT, 'update_router.json');
-const PUBLIC_UPDATE_ROUTER_PATH = path.join(ROOT, 'public', 'update_router.json');
+const PUBLIC_UPDATE_ROUTER_PATH = path.join(ROOT, 'apps', 'web', 'public', 'update_router.json');
 const ANDROID_UPDATE_ROUTER_PATH = path.join(ASSETS_DIR, 'update_router.json');
 const CHECK_ONLY = process.argv.includes('--check');
 
@@ -180,23 +180,23 @@ function verifyCoreAssets() {
   }
 }
 
-// Single-source-of-truth parity guard between Web (/src/) and Android Portal build outputs.
+// Single-source-of-truth parity guard between Web (/apps/web/src/) and Android Portal build outputs.
 function verifyPortalParity() {
   const portalJsPath = path.join(ASSETS_DIR, 'portal', 'exam_portal.js');
   const portalCssPath = path.join(ASSETS_DIR, 'portal', 'exam_portal.css');
-  const portalSrcEntry = path.join(ROOT, 'src', 'portal', 'index.ts');
-  const portalSrcRuntime = path.join(ROOT, 'src', 'portal', 'portalRuntime.js');
-  const tokensCssPath = path.join(ROOT, 'src', 'styles', '00-tokens-and-themes.css');
+  const portalSrcEntry = path.join(ROOT, 'apps', 'portal', 'index.ts');
+  const portalSrcRuntime = path.join(ROOT, 'apps', 'portal', 'portalRuntime.js');
+  const tokensCssPath = path.join(ROOT, 'apps', 'web', 'src', 'styles', '00-tokens-and-themes.css');
   if (!fs.existsSync(portalSrcEntry) || !fs.existsSync(portalSrcRuntime) || !fs.existsSync(tokensCssPath)) {
-    fail('Missing unified src/portal/ or src/styles/00-tokens-and-themes.css source files.');
+    fail('Missing unified apps/portal/ or apps/web/src/styles/00-tokens-and-themes.css source files.');
   }
 
   const portalJs = fs.readFileSync(portalJsPath, 'utf8');
   const portalCss = fs.readFileSync(portalCssPath, 'utf8');
-  const srcMain = fs.readFileSync(path.join(ROOT, 'src', 'main.ts'), 'utf8');
-  const styleFiles = fs.readdirSync(path.join(ROOT, 'src', 'styles'))
+  const srcMain = fs.readFileSync(path.join(ROOT, 'apps', 'web', 'src', 'main.ts'), 'utf8');
+  const styleFiles = fs.readdirSync(path.join(ROOT, 'apps', 'web', 'src', 'styles'))
     .filter((f) => f.endsWith('.css'))
-    .map((f) => fs.readFileSync(path.join(ROOT, 'src', 'styles', f), 'utf8'))
+    .map((f) => fs.readFileSync(path.join(ROOT, 'apps', 'web', 'src', 'styles', f), 'utf8'))
     .join('\n');
 
   const webCssClasses = new Set((styleFiles.match(/\.[a-zA-Z_-][a-zA-Z0-9_-]*/g) || []).map((c) => c.slice(1)));
@@ -206,11 +206,11 @@ function verifyPortalParity() {
   const webThemeOverrides = (styleFiles.match(/data-theme="/g) || []).length;
   const portalThemeOverrides = (portalCss.match(/data-theme="/g) || []).length;
 
-  // Shared-renderer CSS parity: every class emitted by *Shared.ts or src/data/*.ts
+  // Shared-renderer CSS parity: every class emitted by *Shared.ts or packages/shared/data/*.ts
   // that is styled on one shell must exist in BOTH web CSS and portal CSS.
   const sharedRendererFiles = [
-    ...fs.readdirSync(path.join(ROOT, 'src', 'utils')).filter((f) => f.endsWith('Shared.ts')).map((f) => path.join(ROOT, 'src', 'utils', f)),
-    ...fs.readdirSync(path.join(ROOT, 'src', 'data')).filter((f) => f.endsWith('.ts')).map((f) => path.join(ROOT, 'src', 'data', f)),
+    ...fs.readdirSync(path.join(ROOT, 'packages', 'shared', 'utils')).filter((f) => f.endsWith('Shared.ts')).map((f) => path.join(ROOT, 'packages', 'shared', 'utils', f)),
+    ...fs.readdirSync(path.join(ROOT, 'packages', 'shared', 'data')).filter((f) => f.endsWith('.ts')).map((f) => path.join(ROOT, 'packages', 'shared', 'data', f)),
   ];
   const sharedRenderedClasses = new Set();
   for (const sf of sharedRendererFiles) {
@@ -289,12 +289,12 @@ function verifyPortalParity() {
       const jsCorpus = [
         srcMain,
         portalJs,
-        fs.readFileSync(path.join(ROOT, 'src', 'portal', 'portalRuntime.js'), 'utf8'),
+        fs.readFileSync(path.join(ROOT, 'apps', 'portal', 'portalRuntime.js'), 'utf8'),
         fs.existsSync(printScriptPath) ? fs.readFileSync(printScriptPath, 'utf8') : '',
-        ...collectExt(path.join(ROOT, 'src', 'utils'), ['.ts']).map((f) => fs.readFileSync(f, 'utf8')),
-        ...collectExt(path.join(ROOT, 'src', 'ui'), ['.ts']).map((f) => fs.readFileSync(f, 'utf8')),
-        ...collectExt(path.join(ROOT, 'src', 'services'), ['.ts']).map((f) => fs.readFileSync(f, 'utf8')),
-        ...collectExt(path.join(ROOT, 'src', 'data'), ['.ts']).map((f) => fs.readFileSync(f, 'utf8')),
+        ...collectExt(path.join(ROOT, 'packages', 'shared', 'utils'), ['.ts']).map((f) => fs.readFileSync(f, 'utf8')),
+        ...collectExt(path.join(ROOT, 'apps', 'web', 'src', 'ui'), ['.ts']).map((f) => fs.readFileSync(f, 'utf8')),
+        ...collectExt(path.join(ROOT, 'apps', 'web', 'src', 'services'), ['.ts']).map((f) => fs.readFileSync(f, 'utf8')),
+        ...collectExt(path.join(ROOT, 'packages', 'shared', 'data'), ['.ts']).map((f) => fs.readFileSync(f, 'utf8')),
       ].join('\n');
       // Only sibling calls inside bridge inner classes count as alive-native-only
       // (same-named functions in AppPreferences/OfflineTtsManager/SettingsActivity do not).
@@ -351,14 +351,14 @@ function verifyPortalParity() {
   requireIn('portal/exam_portal.js', portalJs, 'Forgot Password');
   requireIn('portal/exam_portal.js', portalJs, 'btnPortalAuthForgot');
   requireIn('portal/exam_portal.js', portalJs, 'isPortalAuthGateRequired');
-  requireIn('src/main.ts', srcMain, 'Forgot Password');
-  requireIn('src/main.ts', srcMain, 'renderAuthGateHtml');
+  requireIn('apps/web/src/main.ts', srcMain, 'Forgot Password');
+  requireIn('apps/web/src/main.ts', srcMain, 'renderAuthGateHtml');
   forbidIn('portal/exam_portal.js', portalJs, 'Tanveer');
-  forbidIn('src/main.ts', srcMain, 'Tanveer');
+  forbidIn('apps/web/src/main.ts', srcMain, 'Tanveer');
 
   // 2. Setup wizard: 3 steps, no avatar picker, no theme picker, no AI download.
   requireIn('portal/exam_portal.js', portalJs, 'const totalSteps = 3');
-  requireIn('src/main.ts', srcMain, 'const totalSteps = 3');
+  requireIn('apps/web/src/main.ts', srcMain, 'const totalSteps = 3');
   forbidIn('portal/exam_portal.js', portalJs, 'data-p-ob-avatar');
   forbidIn('portal/exam_portal.js', portalJs, 'data-p-ob-theme');
   forbidIn('portal/exam_portal.js', portalJs, 'data-p-ob-ai-tier');
@@ -366,17 +366,17 @@ function verifyPortalParity() {
 
   // 3. Role front-pages, and no profile card on Home.
   requireIn('portal/exam_portal.js', portalJs, 'renderPortalRoleFrontPageHtml');
-  requireIn('src/main.ts', srcMain, 'renderRoleFrontPageHtml');
+  requireIn('apps/web/src/main.ts', srcMain, 'renderRoleFrontPageHtml');
   forbidIn('portal/exam_portal.js', portalJs, 'renderPortalGoogleAuthCardHtml');
 
   // 4. Native Android Focus Panel launch button.
   requireIn('portal/exam_portal.js', portalJs, 'btnPortalOpenPhoneFocusPanel');
   requireIn('portal/exam_portal.js', portalJs, 'openPhoneFocusSettings');
-  requireIn('src/main.ts', srcMain, 'btnOpenPhoneFocusPanelMain');
+  requireIn('apps/web/src/main.ts', srcMain, 'btnOpenPhoneFocusPanelMain');
 
   // 5. Diagram-safe luminance PDF night mode in unified tokens & compiled CSS.
   requireIn('portal/exam_portal.css', portalCss, 'hue-rotate(180deg)');
-  requireIn('src/styles/*.css', styleFiles, 'hue-rotate(180deg)');
+  requireIn('apps/web/src/styles/*.css', styleFiles, 'hue-rotate(180deg)');
 
   // 6. All 7 AbhyasOS themes present identically in unified tokens, portal CSS, and compiled portal JS.
   const themePairs = [
@@ -390,12 +390,12 @@ function verifyPortalParity() {
   ];
   for (const [themeId, bgHex] of themePairs) {
     requireIn('portal/exam_portal.css', portalCss, `html[data-theme="${themeId}"]`);
-    requireIn('src/styles/*.css', styleFiles, `html[data-theme="${themeId}"]`);
+    requireIn('apps/web/src/styles/*.css', styleFiles, `html[data-theme="${themeId}"]`);
     if (!portalCss.toLowerCase().includes(bgHex)) {
       fail(`Theme parity: portal/exam_portal.css is missing ${themeId} background token ${bgHex}`);
     }
     if (!styleFiles.toLowerCase().includes(bgHex)) {
-      fail(`Theme parity: src/styles/ is missing ${themeId} background token ${bgHex}`);
+      fail(`Theme parity: apps/web/src/styles/ is missing ${themeId} background token ${bgHex}`);
     }
     if (!portalJs.includes(`"${themeId}"`) && !portalJs.includes(`'${themeId}'`)) {
       fail(`Theme parity: portal/exam_portal.js is missing normalized theme preset "${themeId}"`);
@@ -404,9 +404,9 @@ function verifyPortalParity() {
 
   // 7. OEM store router + DeviceAdmin uninstall guard in both portal and src.
   requireIn('portal/exam_portal.js', portalJs, 'openOemStoreUpdate');
-  requireIn('src/main.ts', srcMain, 'openOemStoreUpdate');
+  requireIn('apps/web/src/main.ts', srcMain, 'openOemStoreUpdate');
   requireIn('portal/exam_portal.js', portalJs, 'enableUninstallProtection');
-  requireIn('src/main.ts', srcMain, 'enableUninstallProtection');
+  requireIn('apps/web/src/main.ts', srcMain, 'enableUninstallProtection');
 
   // 8. Required Kotlin WebView global callbacks, minimalist PDF viewer, podcast, roles, and hybrid auth.
   const requiredCallbacks = [
@@ -427,43 +427,43 @@ function verifyPortalParity() {
   for (const cb of requiredCallbacks) {
     requireIn('portal/exam_portal.js', portalJs, `window.${cb}`);
   }
-  requireIn('src/main.ts', srcMain, 'openUninstallApprovalDialog');
-  requireIn('src/main.ts', srcMain, 'openPortalAccountModal');
+  requireIn('apps/web/src/main.ts', srcMain, 'openUninstallApprovalDialog');
+  requireIn('apps/web/src/main.ts', srcMain, 'openPortalAccountModal');
   requireIn('portal/exam_portal.js', portalJs, 'inapp-pdf-bottom-pill');
   requireIn('portal/exam_portal.js', portalJs, 'podcast-player-card');
   requireIn('portal/exam_portal.js', portalJs, 'viewas-pill');
   requireIn('portal/exam_portal.js', portalJs, 'auth_settings');
 
   // 9. Shared exam-pack features compiled into BOTH runtimes from
-  // src/utils/examPackUiShared.ts (Team Test online rooms, question reports,
+  // packages/shared/utils/examPackUiShared.ts (Team Test online rooms, question reports,
   // dual dashboard, performance analysis, attempt history/sync). Guard the
   // shared source, the compiled portal bundle and the web-side imports so a
-  // one-sided edit to src/main.ts or src/portal/portalRuntime.js fails here
+  // one-sided edit to apps/web/src/main.ts or apps/portal/portalRuntime.js fails here
   // instead of silently shipping on only one platform.
-  const sharedSrc = fs.readFileSync(path.join(ROOT, 'src', 'utils', 'examPackUiShared.ts'), 'utf8');
-  requireIn('src/utils/examPackUiShared.ts', sharedSrc, 'renderTeamTestHubHtml');
-  requireIn('src/utils/examPackUiShared.ts', sharedSrc, 'abhyasos_attempt_history_v1');
-  requireIn('src/utils/examPackUiShared.ts', sharedSrc, 'abhyasos_question_reports_v1');
-  requireIn('src/utils/examPackUiShared.ts', sharedSrc, 'hostUid');
+  const sharedSrc = fs.readFileSync(path.join(ROOT, 'packages', 'shared', 'utils', 'examPackUiShared.ts'), 'utf8');
+  requireIn('packages/shared/utils/examPackUiShared.ts', sharedSrc, 'renderTeamTestHubHtml');
+  requireIn('packages/shared/utils/examPackUiShared.ts', sharedSrc, 'abhyasos_attempt_history_v1');
+  requireIn('packages/shared/utils/examPackUiShared.ts', sharedSrc, 'abhyasos_question_reports_v1');
+  requireIn('packages/shared/utils/examPackUiShared.ts', sharedSrc, 'hostUid');
   requireIn('portal/exam_portal.js', portalJs, 'data-team-host-end');
   requireIn('portal/exam_portal.js', portalJs, 'hostUid');
   requireIn('portal/exam_portal.js', portalJs, 'abhyasos_attempt_history_v1');
   requireIn('portal/exam_portal.js', portalJs, 'renderDualDashboardHtml');
   requireIn('portal/exam_portal.js', portalJs, 'renderAnalysisDashboardHtml');
   requireIn('portal/exam_portal.js', portalJs, 'question_reports');
-  requireIn('src/main.ts', srcMain, 'renderTeamTestHubHtml');
-  requireIn('src/main.ts', srcMain, 'renderDualDashboardHtml');
-  requireIn('src/main.ts', srcMain, 'renderAnalysisDashboardHtml');
-  requireIn('src/main.ts', srcMain, 'createExamRoom');
+  requireIn('apps/web/src/main.ts', srcMain, 'renderTeamTestHubHtml');
+  requireIn('apps/web/src/main.ts', srcMain, 'renderDualDashboardHtml');
+  requireIn('apps/web/src/main.ts', srcMain, 'renderAnalysisDashboardHtml');
+  requireIn('apps/web/src/main.ts', srcMain, 'createExamRoom');
 
   // 10. Notices own page (Board + JEE + NEET, full details + PDF source link)
   // exists as a first-class mode in both runtimes, not just a dropdown.
   requireIn('portal/exam_portal.js', portalJs, 'btnPortalNoticesRefresh');
-  requireIn('src/main.ts', srcMain, 'renderNoticesPageListHtml');
+  requireIn('apps/web/src/main.ts', srcMain, 'renderNoticesPageListHtml');
 }
 
 function syncOrCheckPublicNotes() {
-  // Seed-shrink (B5b, 2026-12-21): android assets AND public/notes_data are
+  // Seed-shrink (B5b, 2026-12-21): android assets AND apps/web/public/notes_data are
   // core-only (6 core files + model_papers/index.json listing). Full chapter
   // content lives on R2 (live seed) and in
   // git history. Android assets remain the copy source for core files only;
@@ -495,7 +495,7 @@ function syncOrCheckPublicNotes() {
     const srcInfo = sha256File(src);
     if (!fs.existsSync(dst) || sha256File(dst).sha256 !== srcInfo.sha256) {
       if (CHECK_ONLY) {
-        fail(`public/notes_data/${rel} is out of sync with android assets. Run: npm run sync:android`);
+        fail(`apps/web/public/notes_data/${rel} is out of sync with android assets. Run: npm run sync:android`);
       }
       fs.mkdirSync(path.dirname(dst), { recursive: true });
       fs.copyFileSync(src, dst);
@@ -600,19 +600,19 @@ function verifyDistParity() {
   const publicFiles = walkFiles(PUBLIC_NOTES_DIR);
   const distFiles = walkFiles(distNotesDir);
   if (distFiles.length !== publicFiles.length) {
-    fail(`dist/notes_data is stale (${distFiles.length} files vs ${publicFiles.length} in public/notes_data). Run: npm run build`);
+    fail(`dist/notes_data is stale (${distFiles.length} files vs ${publicFiles.length} in apps/web/public/notes_data). Run: npm run build`);
   }
   for (const rel of publicFiles) {
     const distFile = path.join(distNotesDir, rel);
     if (!fs.existsSync(distFile) || sha256File(distFile).sha256 !== sha256File(path.join(PUBLIC_NOTES_DIR, rel)).sha256) {
-      fail(`dist/notes_data/${rel} is stale vs public/notes_data. Run: npm run build`);
+      fail(`dist/notes_data/${rel} is stale vs apps/web/public/notes_data. Run: npm run build`);
     }
   }
 }
 
 function verifyFeatureCatalogRulesParity() {
   const rulesSrc = fs.readFileSync(path.join(ROOT, 'services', 'firebase', 'firestore.rules'), 'utf8');
-  const sharedSrc = fs.readFileSync(path.join(ROOT, 'src/utils/profileBuilderShared.ts'), 'utf8');
+  const sharedSrc = fs.readFileSync(path.join(ROOT, 'packages/shared/utils/profileBuilderShared.ts'), 'utf8');
   const rulesMatch = rulesSrc.match(/function\s+isValidFeatureId\s*\(\s*featureId\s*\)\s*\{[\s\S]*?return\s+featureId\s+in\s+\[([\s\S]*?)\]\s*;/);
   if (!rulesMatch) {
     fail('firestore.rules is missing isValidFeatureId(featureId) feature list');
@@ -620,7 +620,7 @@ function verifyFeatureCatalogRulesParity() {
   const rulesIds = Array.from(rulesMatch[1].matchAll(/'([a-z0-9_]+)'/g)).map((m) => m[1]).sort();
   const catalogBlock = sharedSrc.match(/export\s+const\s+APP_FEATURES_CATALOG\s*:[\s\S]*?=\s*\[([\s\S]*?)\];/);
   if (!catalogBlock) {
-    fail('src/utils/profileBuilderShared.ts is missing APP_FEATURES_CATALOG');
+    fail('packages/shared/utils/profileBuilderShared.ts is missing APP_FEATURES_CATALOG');
   }
   const catalogIds = Array.from(catalogBlock[1].matchAll(/id:\s*'([a-z0-9_]+)'/g)).map((m) => m[1]).sort();
   if (JSON.stringify(rulesIds) !== JSON.stringify(catalogIds)) {

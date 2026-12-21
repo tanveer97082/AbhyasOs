@@ -7,7 +7,7 @@
  * fetches this small index from Cloudflare and the student downloads only
  * the class bundle(s) they need, on demand.
  *
- * Source of truth : public/notes_data/ by default (core-only after seed-shrink;
+ * Source of truth : apps/web/public/notes_data/ by default (core-only after seed-shrink;
  *                   full regen needs a restored full tree via BUNDLE_SOURCE_DIR —
  *                   see the small-source guard in buildIndex()).
  * Output          : bundles/index.json  (committed; publish-r2 --full uploads
@@ -33,7 +33,7 @@ import path from 'node:path';
 const ROOT = process.cwd();
 const NOTES_DIR = process.env.BUNDLE_SOURCE_DIR
   ? path.resolve(process.env.BUNDLE_SOURCE_DIR)
-  : path.join(ROOT, 'public', 'notes_data');
+  : path.join(ROOT, 'apps', 'web', 'public', 'notes_data');
 const OUT_PATH = path.join(ROOT, 'bundles', 'index.json');
 const checkOnly = process.argv.includes('--check');
 const versionIdx = process.argv.indexOf('--version');
@@ -154,7 +154,7 @@ function buildIndex() {
     schema: 1,
     version,
     generatedAt: new Date().toISOString(),
-    source: process.env.BUNDLE_SOURCE_DIR ? path.relative(ROOT, NOTES_DIR) : 'public/notes_data',
+    source: process.env.BUNDLE_SOURCE_DIR ? path.relative(ROOT, NOTES_DIR) : 'apps/web/public/notes_data',
     totalFiles: bundles.reduce((s, b) => s + b.fileCount, 0),
     totalBytes: bundles.reduce((s, b) => s + b.totalBytes, 0),
     uncoveredFiles: uncovered,

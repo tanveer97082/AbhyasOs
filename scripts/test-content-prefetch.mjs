@@ -5,7 +5,7 @@ import esbuild from 'esbuild';
 
 const root = process.cwd();
 const out = esbuild.buildSync({
-  entryPoints: [path.join(root, 'src/utils/contentPrefetchShared.ts')],
+  entryPoints: [path.join(root, 'packages/shared/utils/contentPrefetchShared.ts')],
   bundle: true,
   write: false,
   format: 'esm',
@@ -15,8 +15,8 @@ const code = out.outputFiles[0].text;
 const modUrl = `data:text/javascript;base64,${Buffer.from(code, 'utf8').toString('base64')}`;
 const { buildContentPrefetchPlan, formatBytesCompact } = await import(modUrl);
 
-const subjectsIndex = JSON.parse(fs.readFileSync(path.join(root, 'public/notes_data/subjects_index.json'), 'utf8'));
-const modelPapersIndex = JSON.parse(fs.readFileSync(path.join(root, 'public/notes_data/model_papers/index.json'), 'utf8'));
+const subjectsIndex = JSON.parse(fs.readFileSync(path.join(root, 'apps/web/public/notes_data/subjects_index.json'), 'utf8'));
+const modelPapersIndex = JSON.parse(fs.readFileSync(path.join(root, 'apps/web/public/notes_data/model_papers/index.json'), 'utf8'));
 const otaManifest = JSON.parse(fs.readFileSync(path.join(root, 'bundles/index.json'), 'utf8'));
 
 const pcmbPlan = buildContentPrefetchPlan({

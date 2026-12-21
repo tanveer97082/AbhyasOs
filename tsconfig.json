@@ -6,8 +6,15 @@
     "strict": true,
     "noEmit": true,
     "isolatedModules": true,
+    "resolveJsonModule": true,
     "skipLibCheck": true,
-    "lib": ["ES2022", "DOM", "DOM.Iterable"]
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "baseUrl": ".",
+    "paths": {
+      "@shared/*": ["packages/shared/*"],
+      "@content-client/*": ["packages/content-client/*"],
+      "@web/*": ["apps/web/src/*"]
+    }
   },
-  "include": ["src"]
+  "include": ["apps/web/src", "apps/portal", "packages"]
 }

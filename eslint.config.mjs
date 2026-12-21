@@ -13,7 +13,7 @@ export default [
     // conditions, dup keys) while unused-var stays a warning so the gate
     // is signal without 32k-line-monolith noise. Portal JS runtime stays
     // out of scope until it is ported to TS (see docs/architecture-audit.md).
-    files: ['src/**/*.ts'],
+    files: ['apps/**/*.ts', 'packages/**/*.ts'],
     languageOptions: {
       parser: tsParser,
       parserOptions: { ecmaVersion: 'latest', sourceType: 'module' },

@@ -5,7 +5,7 @@ import vm from 'node:vm';
 import { build } from 'vite';
 
 const ROOT = process.cwd();
-const PORTAL_ENTRY = path.resolve(ROOT, 'src', 'portal', 'index.ts');
+const PORTAL_ENTRY = path.resolve(ROOT, 'apps', 'portal', 'index.ts');
 const PORTAL_OUT_DIR = path.resolve(ROOT, 'android', 'app', 'src', 'main', 'assets', 'portal');
 const PORTAL_JS_PATH = path.join(PORTAL_OUT_DIR, 'exam_portal.js');
 const PORTAL_CSS_PATH = path.join(PORTAL_OUT_DIR, 'exam_portal.css');
@@ -21,6 +21,13 @@ async function buildPortalBundle() {
     base: './',
     publicDir: false,
     logLevel: 'warn',
+    resolve: {
+      alias: {
+        '@shared': path.resolve(ROOT, 'packages', 'shared'),
+        '@content-client': path.resolve(ROOT, 'packages', 'content-client'),
+        '@web': path.resolve(ROOT, 'apps', 'web', 'src'),
+      },
+    },
     build: {
       outDir: PORTAL_OUT_DIR,
       emptyOutDir: true,
@@ -72,7 +79,7 @@ async function buildPortalBundle() {
 
   const jsKb = (Buffer.byteLength(jsText, 'utf8') / 1024).toFixed(1);
   const cssKb = (Buffer.byteLength(cssText, 'utf8') / 1024).toFixed(1);
-  console.log(`[build-portal] Compiled src/portal -> portal/exam_portal.js (${jsKb} KB IIFE) + portal/exam_portal.css (${cssKb} KB)`);
+  console.log(`[build-portal] Compiled apps/portal -> portal/exam_portal.js (${jsKb} KB IIFE) + portal/exam_portal.css (${cssKb} KB)`);
 }
 
 buildPortalBundle().catch((err) => {

@@ -11,7 +11,7 @@
  *
  * Usage: node scripts/generate-pcm-alltypes.mjs [--reset]
  *   --reset  remove previously generated '-at-' questions before regenerating
- * Writes both public/notes_data/practice_bank/<id>.json and the Android copy.
+ * Writes both apps/web/public/notes_data/practice_bank/<id>.json and the Android copy.
  *
  * NEET/JEE-only mode (questions live ONLY inside NEET/JEE sections):
  *   node scripts/generate-pcm-alltypes.mjs --neet-jee [--target-subject=3000]
@@ -25,7 +25,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const ROOT = process.cwd();
-const PUBLIC_DIR = path.join(ROOT, 'public', 'notes_data');
+const PUBLIC_DIR = path.join(ROOT, 'apps', 'web', 'public', 'notes_data');
 const ANDROID_DIR = path.join(ROOT, 'android', 'app', 'src', 'main', 'assets', 'notes_data');
 const TARGET_PER_CHAPTER = 105;
 const RESET = process.argv.includes('--reset');

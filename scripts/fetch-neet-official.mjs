@@ -8,7 +8,7 @@
  *     answer keys and notices published by NTA (NTA era: 2019-present).
  *
  * Output (merged, never wipes good data on a failed source):
- *   - public/notes_data/neet_official_feed.json
+ *   - apps/web/public/notes_data/neet_official_feed.json
  *   - android/app/src/main/assets/notes_data/neet_official_feed.json
  *
  * History for context: AIPMT (CBSE) ran from the late 1980s to 2015 (2014-15),
@@ -19,7 +19,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const ROOT = process.cwd();
-const OUT_PUBLIC = path.join(ROOT, 'public', 'notes_data', 'neet_official_feed.json');
+const OUT_PUBLIC = path.join(ROOT, 'apps', 'web', 'public', 'notes_data', 'neet_official_feed.json');
 const OUT_ANDROID = path.join(ROOT, 'android', 'app', 'src', 'main', 'assets', 'notes_data', 'neet_official_feed.json');
 const BASE = 'https://neet.nta.nic.in';
 const UA = 'Mozilla/5.0 (X11; Linux x86_64) AbhyasOS-NEET-Sync/1.0';

@@ -9,7 +9,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const ROOT = process.cwd();
-const PUBLIC_DIR = path.join(ROOT, 'public', 'notes_data', 'neet_jee_bank');
+const PUBLIC_DIR = path.join(ROOT, 'apps', 'web', 'public', 'notes_data', 'neet_jee_bank');
 const ANDROID_DIR = path.join(ROOT, 'android', 'app', 'src', 'main', 'assets', 'notes_data', 'neet_jee_bank');
 
 function mulberry32(seed) {
@@ -36,7 +36,7 @@ function shuffled(arr, rng) {
 }
 const fmt = (n) => String(parseFloat(Number(n).toFixed(3)));
 
-const index = JSON.parse(fs.readFileSync(path.join(ROOT, 'public', 'notes_data', 'subjects_index.json'), 'utf8'));
+const index = JSON.parse(fs.readFileSync(path.join(ROOT, 'apps', 'web', 'public', 'notes_data', 'subjects_index.json'), 'utf8'));
 const subs = Array.isArray(index) ? index : index.subjects || [];
 const byId = new Map(subs.map((s) => [s.i || s.id, s]));
 

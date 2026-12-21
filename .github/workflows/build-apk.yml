@@ -58,10 +58,10 @@ jobs:
           # `npm run build` above regenerates android portal assets in this
           # runner only. If the committed copies differ, the APK job (fresh
           # checkout) and OTA clients would ship the old UI while the web
-          # preview (built from src/) shows the new one — fail here instead.
-          if ! git diff --exit-code -- android/app/src/main/assets/portal android/app/src/main/assets/notes_data android/app/src/main/assets/update_router.json public/notes_data public/update_router.json; then
-            echo "::error::Android WebView assets are stale vs src/. Run 'npm run build' locally and commit the regenerated portal/notes_data assets."
-            git diff --stat -- android/app/src/main/assets/portal android/app/src/main/assets/notes_data android/app/src/main/assets/update_router.json public/notes_data public/update_router.json
+          # preview (built from apps/web/src/) shows the new one — fail here instead.
+          if ! git diff --exit-code -- android/app/src/main/assets/portal android/app/src/main/assets/notes_data android/app/src/main/assets/update_router.json apps/web/public/notes_data apps/web/public/update_router.json; then
+            echo "::error::Android WebView assets are stale vs apps/web/src/. Run 'npm run build' locally and commit the regenerated portal/notes_data assets."
+            git diff --stat -- android/app/src/main/assets/portal android/app/src/main/assets/notes_data android/app/src/main/assets/update_router.json apps/web/public/notes_data apps/web/public/update_router.json
             exit 1
           fi
 

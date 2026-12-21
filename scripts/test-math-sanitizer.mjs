@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// P0-1 executable test: allowlist sanitizer in src/utils/mathSanitizer.ts.
+// P0-1 executable test: allowlist sanitizer in packages/shared/utils/mathSanitizer.ts.
 // Transpiles the single self-contained TS module with the typescript package
 // (already a devDependency) and runs it in a vm context — no DOM required.
 import fs from 'node:fs';

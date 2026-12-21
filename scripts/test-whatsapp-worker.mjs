@@ -75,7 +75,7 @@ const workerMod = loadTsModule('services/content-api/src/index.ts').default;
 
 // 4. sendWhatsAppOtpViaWorker returns {ok:false, reason:'whatsapp_not_configured'} on 503 so caller falls back to wa.me
 {
-  const otpSrc = fs.readFileSync(path.join(ROOT, 'src/services/otpService.ts'), 'utf8')
+  const otpSrc = fs.readFileSync(path.join(ROOT, 'apps/web/src/services/otpService.ts'), 'utf8')
     .replace(/import\s+.*from\s+['"]firebase\/firestore['"];?/g, '')
     .replace(/import\s+.*from\s+['"]\.\/masterFirebase['"];?/g, '')
     .replace(/import\s+.*from\s+['"]\.\/cloudflareContentService['"];?\n/g, '')

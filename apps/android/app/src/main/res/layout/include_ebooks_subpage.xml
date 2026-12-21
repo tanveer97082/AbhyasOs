@@ -27,7 +27,7 @@
                 android:id="@+id/btnEbooksSubpageBack"
                 style="@style/Widget.Material3.Button.OutlinedButton"
                 android:layout_width="wrap_content"
-                android:layout_height="34dp"
+                android:layout_height="48dp"
                 android:contentDescription="@string/cd_back_all_subjects"
                 android:insetTop="0dp"
                 android:insetBottom="0dp"

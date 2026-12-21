@@ -692,12 +692,23 @@ html, body {
 }
 
 .page-wrap {
-  max-width: 980px;
+  max-width: 960px;
   width: 100%;
   overflow-x: hidden;
   margin: 0 auto;
-  padding: 14px 14px 32px;
+  padding: 16px 16px 32px;
 }
+
+.portal-offline-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: var(--ok-soft);
+  color: var(--ok-ink);
+  font-size: 12px;
+}
+.page-wrap :is(.btn, .subhdr-icon-btn, .bs-row) { min-height: 48px; }
 
 /* ==================== URDU RTL HIGH-LEGIBILITY TYPOGRAPHY ==================== */
 .urdu-text,

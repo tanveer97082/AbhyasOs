@@ -21543,6 +21543,7 @@ ${found}` : found;
       }
       return `
       <div class="subhdr-quick-actions">
+        <span class="portal-offline-badge">${t("Offline library", "ऑफ़लाइन लाइब्रेरी")}</span>
         <button type="button" class="subhdr-icon-btn" data-quick-open-drawer="1" aria-label="${t("Open Navigation Menu", "नेविगेशन मेन्यू खोलें")}">
           ☰${unread > 0 ? `<span class="subhdr-badge">${unread > 9 ? "9+" : unread}</span>` : ""}
         </button>

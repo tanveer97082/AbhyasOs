@@ -40,8 +40,8 @@ internal object NativeThemePaletteResolver {
         val customAccent = resolveCustomAccentOrNull(context)
 
         val topBarBg = when (themeKey) {
-            "abhyas-dark", "amoled", "forest" -> Color.parseColor("#09090B")
-            "cyber", "high-contrast" -> Color.parseColor("#050505")
+            "abhyas-dark", "amoled", "forest", "high-contrast" -> Color.parseColor("#09090B")
+            "cyber" -> Color.parseColor("#050505")
             "eye-shield" -> Color.parseColor("#080705")
             "midnight", "navy" -> Color.parseColor("#0B1120")
             "sepia" -> customAccent ?: Color.parseColor("#F4ECD8")
@@ -49,8 +49,8 @@ internal object NativeThemePaletteResolver {
             else -> customAccent ?: Color.parseColor("#FFFFFF")
         }
         val surfaceBg = when (themeKey) {
-            "abhyas-dark", "amoled", "forest" -> Color.parseColor("#09090B")
-            "cyber", "high-contrast" -> Color.parseColor("#050505")
+            "abhyas-dark", "amoled", "forest", "high-contrast" -> Color.parseColor("#09090B")
+            "cyber" -> Color.parseColor("#050505")
             "eye-shield" -> Color.parseColor("#080705")
             "midnight", "navy" -> Color.parseColor("#0B1120")
             "sepia" -> Color.parseColor("#F4ECD8")
@@ -58,8 +58,8 @@ internal object NativeThemePaletteResolver {
             else -> Color.parseColor("#F8FAFC")
         }
         val panelBg = when (themeKey) {
-            "abhyas-dark", "amoled", "forest" -> Color.parseColor("#111318")
-            "cyber", "high-contrast" -> Color.parseColor("#0D0D10")
+            "abhyas-dark", "amoled", "forest", "high-contrast" -> Color.parseColor("#111318")
+            "cyber" -> Color.parseColor("#0D0D10")
             "eye-shield" -> Color.parseColor("#12100C")
             "midnight", "navy" -> Color.parseColor("#131C31")
             "sepia" -> Color.parseColor("#FBF6EA")
@@ -67,8 +67,8 @@ internal object NativeThemePaletteResolver {
             else -> Color.parseColor("#FFFFFF")
         }
         val inputBg = when (themeKey) {
-            "abhyas-dark", "amoled", "forest" -> Color.parseColor("#181B22")
-            "cyber", "high-contrast" -> Color.parseColor("#141419")
+            "abhyas-dark", "amoled", "forest", "high-contrast" -> Color.parseColor("#181B22")
+            "cyber" -> Color.parseColor("#141419")
             "eye-shield" -> Color.parseColor("#1A1712")
             "midnight", "navy" -> Color.parseColor("#1B2742")
             "sepia" -> Color.parseColor("#EBE0C7")
@@ -76,8 +76,8 @@ internal object NativeThemePaletteResolver {
             else -> Color.parseColor("#F1F5F9")
         }
         val borderColor = when (themeKey) {
-            "abhyas-dark", "amoled", "forest" -> Color.parseColor("#1E2430")
-            "cyber", "high-contrast" -> Color.parseColor("#27272A")
+            "abhyas-dark", "amoled", "forest", "high-contrast" -> Color.parseColor("#1E2430")
+            "cyber" -> Color.parseColor("#27272A")
             "eye-shield" -> Color.parseColor("#262118")
             "midnight", "navy" -> Color.parseColor("#1E293B")
             "sepia" -> Color.parseColor("#DFD1B4")
@@ -85,24 +85,24 @@ internal object NativeThemePaletteResolver {
             else -> Color.parseColor("#E2E8F0")
         }
         val primaryInk = when (themeKey) {
-            "abhyas-dark", "amoled", "forest", "midnight", "navy" -> Color.parseColor("#F8FAFC")
-            "cyber", "high-contrast" -> Color.parseColor("#FFFFFF")
+            "abhyas-dark", "amoled", "forest", "high-contrast", "midnight", "navy" -> Color.parseColor("#F8FAFC")
+            "cyber" -> Color.parseColor("#FFFFFF")
             "eye-shield" -> Color.parseColor("#F5EFE6")
             "sepia" -> Color.parseColor("#3B2F2F")
             "editorial" -> Color.parseColor("#1C1917")
             else -> Color.parseColor("#0F172A")
         }
         val secondaryInk = when (themeKey) {
-            "abhyas-dark", "amoled", "forest", "midnight", "navy" -> Color.parseColor("#94A3B8")
-            "cyber", "high-contrast" -> Color.parseColor("#D4D4D8")
+            "abhyas-dark", "amoled", "forest", "high-contrast", "midnight", "navy" -> Color.parseColor("#94A3B8")
+            "cyber" -> Color.parseColor("#D4D4D8")
             "eye-shield" -> Color.parseColor("#C9BDA6")
             "sepia" -> Color.parseColor("#6B5748")
             "editorial" -> Color.parseColor("#57534E")
             else -> Color.parseColor("#475569")
         }
         val defaultAccent = when (themeKey) {
-            "abhyas-dark", "amoled", "forest" -> Color.parseColor("#2563EB")
-            "cyber", "high-contrast" -> Color.parseColor("#FACC15")
+            "abhyas-dark", "amoled", "forest", "high-contrast" -> Color.parseColor("#2563EB")
+            "cyber" -> Color.parseColor("#FACC15")
             "eye-shield" -> Color.parseColor("#D97706")
             "midnight", "navy" -> Color.parseColor("#3B82F6")
             "sepia" -> Color.parseColor("#1D4ED8")
@@ -110,7 +110,7 @@ internal object NativeThemePaletteResolver {
             else -> Color.parseColor("#2563EB")
         }
         val accentColor = customAccent ?: defaultAccent
-        val brandSolid = customAccent ?: Color.parseColor("#2563EB")
+        val brandSolid = accentColor
         return NativeThemePalette(
             topBarBg = topBarBg,
             surfaceBg = surfaceBg,

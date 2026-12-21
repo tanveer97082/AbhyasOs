@@ -146,15 +146,15 @@ internal fun MainActivity.showCustomPdfBuilderDialog(initialScopeMode: String = 
         else -> summary.nameHindi
     }
 
-    val dark = AppPreferences.isDarkThemeActive(this)
-    val panelBg = if (dark) Color.BLACK else Color.WHITE
-    val cardBg = if (dark) Color.parseColor("#111315") else ContextCompat.getColor(this, R.color.surface_light_alt)
-    val primaryInk = if (dark) Color.WHITE else ContextCompat.getColor(this, R.color.text_primary_light)
-    val secondaryInk = if (dark) Color.parseColor("#9CA3AF") else ContextCompat.getColor(this, R.color.text_secondary_light)
-    val brandInk = if (dark) Color.parseColor("#5EEAD4") else ContextCompat.getColor(this, R.color.brand_topbar)
-    val brandSolid = if (dark) Color.parseColor("#0F4C5C") else ContextCompat.getColor(this, R.color.brand_topbar)
-    val borderCol = if (dark) Color.parseColor("#262A30") else ContextCompat.getColor(this, R.color.border_light)
-    val softBg = if (dark) Color.parseColor("#0B262B") else Color.parseColor("#E6F2F5")
+    val palette = resolveNativeThemePalette()
+    val panelBg = palette.panelBg
+    val cardBg = palette.inputBg
+    val primaryInk = palette.primaryInk
+    val secondaryInk = palette.secondaryInk
+    val brandInk = palette.accentColor
+    val brandSolid = palette.brandSolid
+    val borderCol = palette.borderColor
+    val softBg = palette.inputBg
     val dp = resources.displayMetrics.density
     fun d(v: Int): Int = (v * dp).roundToInt()
 
@@ -681,16 +681,16 @@ internal fun MainActivity.showSearchableChapterUnitPicker(
     val pBind = DialogSearchablePickerBinding.inflate(layoutInflater)
     dialog.setContentView(pBind.root)
 
-    val dark = AppPreferences.isDarkThemeActive(this)
+    val palette = resolveNativeThemePalette()
     val isEn = printState.studyMedium == StudyMedium.ENGLISH
-    val panelBg = if (dark) Color.BLACK else Color.WHITE
-    val inputBg = if (dark) Color.parseColor("#111315") else ContextCompat.getColor(this, R.color.surface_light_alt)
-    val primaryInk = if (dark) Color.WHITE else ContextCompat.getColor(this, R.color.text_primary_light)
-    val secondaryInk = if (dark) Color.parseColor("#9CA3AF") else ContextCompat.getColor(this, R.color.text_secondary_light)
-    val brandInk = if (dark) Color.parseColor("#5EEAD4") else ContextCompat.getColor(this, R.color.brand_topbar)
-    val brandSolid = if (dark) Color.parseColor("#0F4C5C") else ContextCompat.getColor(this, R.color.brand_topbar)
-    val borderCol = if (dark) Color.parseColor("#222222") else ContextCompat.getColor(this, R.color.border_light)
-    val highlightBg = if (dark) Color.parseColor("#0B262B") else Color.parseColor("#E6F2F5")
+    val panelBg = palette.panelBg
+    val inputBg = palette.inputBg
+    val primaryInk = palette.primaryInk
+    val secondaryInk = palette.secondaryInk
+    val brandInk = palette.accentColor
+    val brandSolid = palette.brandSolid
+    val borderCol = palette.borderColor
+    val highlightBg = palette.inputBg
 
     pBind.pickerRoot.setBackgroundColor(panelBg)
     pBind.tvPickerTitle.setTextColor(primaryInk)

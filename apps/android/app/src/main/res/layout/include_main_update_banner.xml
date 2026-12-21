@@ -25,7 +25,7 @@
     <com.google.android.material.button.MaterialButton
         android:id="@+id/btnBannerInstallUpdate"
         android:layout_width="wrap_content"
-        android:layout_height="28dp"
+        android:layout_height="48dp"
         android:insetTop="0dp"
         android:insetBottom="0dp"
         android:minWidth="0dp"

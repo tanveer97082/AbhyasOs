@@ -323,13 +323,13 @@ internal fun MainActivity.showNotesUnavailableMessage() {
 
 
 internal fun MainActivity.applyThemeToPrintStudioModal(b: DialogPrintStudioBinding) {
-    val dark = AppPreferences.isDarkThemeActive(this)
-    val panelBg = if (dark) Color.BLACK else Color.WHITE
-    val borderCol = if (dark) Color.parseColor("#222222") else ContextCompat.getColor(this, R.color.border_light)
-    val primaryInk = if (dark) Color.WHITE else ContextCompat.getColor(this, R.color.text_primary_light)
-    val secondaryInk = if (dark) Color.parseColor("#9CA3AF") else ContextCompat.getColor(this, R.color.text_secondary_light)
-    val accentInk = if (dark) Color.parseColor("#5EEAD4") else ContextCompat.getColor(this, R.color.brand_topbar)
-    val accentSolid = if (dark) Color.parseColor("#0F4C5C") else ContextCompat.getColor(this, R.color.brand_topbar)
+    val palette = resolveNativeThemePalette()
+    val panelBg = palette.panelBg
+    val borderCol = palette.borderColor
+    val primaryInk = palette.primaryInk
+    val secondaryInk = palette.secondaryInk
+    val accentInk = palette.accentColor
+    val accentSolid = palette.brandSolid
 
     b.printStudioScroll.setBackgroundColor(panelBg)
     b.printStudioRoot.setBackgroundColor(panelBg)

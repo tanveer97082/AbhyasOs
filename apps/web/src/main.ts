@@ -3448,9 +3448,11 @@ function buildNotesReaderBarHtml(
         </button>
         <div class="reader-right-actions" dir="ltr">
           <button type="button" class="reader-fc-btn" id="btnOpenChapterFlashcards" aria-label="${ui('Swipeable Flashcards', 'फ्लैशकार्ड मोड')}" title="${ui('Quick Terminology Flashcards (Swipeable)', 'अध्याय शब्दावली स्वाइप फ्लैशकार्ड')}">🃏 <span class="reader-fc-label">${ui('Cards', 'कार्ड')}</span></button>
+          ${isFeatureActive('print_export') ? `<button type="button" class="reader-fc-btn" id="btnReaderPrintStudio" aria-label="${ui('Open in Print Studio', 'प्रिंट स्टूडियो में खोलें')}" title="${ui('Open in Print Studio', 'प्रिंट स्टूडियो में खोलें')}">🖨️ <span class="reader-fc-label">${ui('Print Studio', 'प्रिंट स्टूडियो')}</span></button>` : ''}
           ${isFeatureActive('quick_pdf_export') ? `<button type="button" class="reader-pdf-btn" id="btnQuickDownloadPdf" aria-label="${ui('Download PDF', 'PDF डाउनलोड करें')}" title="${ui('Save A4 PDF', 'A4 PDF सेव करें')}">📥 PDF</button>` : ''}
         </div>
       </div>
+      <div class="reader-meta-line">${esc(useEn ? sub.nameEnglish : sub.nameHindi)} · ${sub.chapters.length} ${ui('chapters', 'अध्याय')} · ${sub.units.length} ${ui('units', 'इकाइयाँ')}</div>
       ${state.pdfStatusToast ? `<div style="margin-top:6px;padding:6px 10px;border-radius:8px;background:var(--brand-soft);color:var(--brand-dark);font-size:11.6px;font-weight:700;">${esc(state.pdfStatusToast)}</div>` : ''}
       ${
         notesTopicBadges.length > 0
@@ -7439,6 +7441,21 @@ function renderDashboardTabHtml(): string {
   if (state.demoStudentMode && state.demoStudentProfile) {
     html += `<div class="settings-card" style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;">🎭 ${ui('Demo Student:', 'Demo Student:')} <strong>${esc(state.demoStudentProfile.name)}</strong> · Class ${esc(state.demoStudentProfile.classLevel)} · ${esc(getTrackMetaById(state.demoStudentProfile.trackId).shortName)} <button type="button" class="btn btn-sm" id="btnExitDemoStudent">✕ ${ui('Exit Demo', 'Demo बंद करें')}</button></div>`;
   }
+
+  html += `
+    <section class="dash-hero" aria-label="${ui('Study overview', 'अध्ययन सारांश')}">
+      <div class="dash-hero-text">
+        <h2>${ui('Welcome back', 'वापस स्वागत है')}, ${esc(getDisplayStudentName())}</h2>
+        <p>${esc(new Date().toLocaleDateString(isEn ? 'en-IN' : 'hi-IN', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }))} · ${ui('Target', 'लक्ष्य')} ${state.settings.targetBoardScore || 90}%+</p>
+      </div>
+      <button type="button" class="dash-hero-streak" id="btnDashHeroStreak" aria-label="${ui('Study Streak & Daily Goal Breakdown', 'अध्ययन स्ट्रीक और दैनिक लक्ष्य विवरण')}">🔥 ${kpi.streak}d · ${ui('day streak', 'दिन की स्ट्रीक')}</button>
+    </section>
+    <nav class="dash-quick-actions" aria-label="${ui('Quick actions', 'त्वरित कार्रवाइयाँ')}">
+      ${isFeatureActive('print_export') ? `<button type="button" id="btnDashPrintStudio">🖨️ ${ui('Print Studio', 'प्रिंट स्टूडियो')}</button>` : ''}
+      <button type="button" data-tab="tests">📝 ${ui('CBT / Quiz', 'सीबीटी / क्विज़')}</button>
+      <button type="button" data-tab="revision">⚡ ${ui('Quick Revision', 'त्वरित रिविज़न')}</button>
+      <button type="button" data-tab="notes">📚 ${ui('Library', 'लाइब्रेरी')}</button>
+    </nav>`;
 
   // 1. Live Subject-Wise Exam Countdown Card
   html += renderCountdownCardHtml({
@@ -16816,9 +16833,18 @@ function renderNavDrawerHtml(): string {
         </div>
 
         <div class="nav-drawer-body">
+          <div class="nav-drawer-section-label">${ui('Study tools', 'अध्ययन उपकरण')}</div>
+          <div class="drawer-study-grid">
+            <button type="button" class="nav-drawer-item" data-tab="dashboard">${ui('Dashboard', 'डैशबोर्ड')}</button>
+            <button type="button" class="nav-drawer-item" data-tab="notes">${ui('Revision notes', 'रिविज़न नोट्स')}</button>
+            ${isFeatureActive('print_export') ? `<button type="button" class="nav-drawer-item" id="btnDrawerPrint">${ui('Print Studio', 'प्रिंट स्टूडियो')}</button>` : ''}
+            <button type="button" class="nav-drawer-item" data-tab="tests">${ui('CBT / Quiz', 'सीबीटी / क्विज़')}</button>
+            <button type="button" class="nav-drawer-item" data-tab="revision">${ui('Quick Revision', 'त्वरित रिविज़न')}</button>
+            ${isFeatureActive('diagram_lab') ? `<button type="button" class="nav-drawer-item" data-tab="revision" data-diagram-shortcut>${ui('Diagram Lab', 'डायग्राम लैब')}</button>` : ''}
+          </div>
           ${renderNavDrawerCloudSectionHtml(buildFirebaseUiCtx())}
 
-          <div class="nav-drawer-section-label">${ui('Account & Study Tools', 'खाता एवं अध्ययन उपकरण')}</div>
+          <div class="nav-drawer-section-label">${ui('Notices', 'सूचनाएँ')}</div>
 
           <button type="button" class="nav-drawer-item" id="btnNavDrawerNotices">
             <span class="nav-drawer-item-left">
@@ -16830,6 +16856,7 @@ function renderNavDrawerHtml(): string {
             </span>
           </button>
 
+          <div class="nav-drawer-section-label">${ui('Account & Study Tools', 'खाता एवं अध्ययन उपकरण')}</div>
           ${isFeatureActive('ai_tutor') ? `<div class="nav-drawer-row-toggle">
             <button type="button" id="btnNavDrawerOpenTutor" class="nav-drawer-ai-open-btn">
               <span class="nav-drawer-ico nav-drawer-ai-ico">${renderCleanAiIconSvg(16)}</span>
@@ -25432,6 +25459,8 @@ function renderApp(): void {
           <button type="button" class="topbar-target-btn ${targetHeaderStatus.stepsDoneCount === 3 ? 'complete' : ''}" id="btnTopBarTarget" aria-label="${ui("Today's Target & Setup Wizard", 'आज का लक्ष्य व सेटअप विज़ार्ड')}" title="${ui("Tap to view or setup Today's 3-Step Target", 'आज का 3-चरणीय लक्ष्य देखने या सेटअप करने के लिए टैप करें')}">
             <span>🎯</span><span>${targetHeaderStatus.stepsDoneCount === 3 ? '✓' : `${targetHeaderStatus.stepsDoneCount}/3`}</span>
           </button>
+          ${isFeatureActive('theme_picker') ? `<button type="button" class="topbar-xp-btn" data-quick-cycle-theme aria-label="${ui('Switch theme', 'थीम बदलें')}" title="${ui('Switch theme', 'थीम बदलें')}">🎨</button>` : ''}
+          <button type="button" class="topbar-xp-btn" id="btnTopBarNotices" aria-label="${ui('Notices', 'सूचनाएँ')}" title="${ui('Notices', 'सूचनाएँ')}">🔔${unreadNotices > 0 ? `<span class="topbar-badge">${unreadNotices > 9 ? '9+' : unreadNotices}</span>` : ''}</button>
           <button type="button" class="topbar-streak-btn" id="btnTopBarStreak" aria-label="${ui('Study Streak & Daily Goal Breakdown', 'अध्ययन स्ट्रीक और दैनिक लक्ष्य विवरण')}" title="${ui('Tap for Streak, Freeze Shield & Daily Goal', 'स्ट्रीक, फ़्रीज़ शील्ड व दैनिक लक्ष्य देखने के लिए टैप करें')}">
             <span>🔥</span><span>${streakCountHeader}d</span>${(state.streakFreezeInfo?.state.freezesAvailable || 0) > 0 ? `<span class="topbar-freeze-dot" aria-hidden="true">❄️</span>` : ''}
           </button>
@@ -25947,6 +25976,12 @@ function bindEvents(): void {
   document.getElementById('btnCloseNavDrawer')?.addEventListener('click', closeNavDrawer);
   bindBackdropClose('navDrawerBackdrop', closeNavDrawer);
   document.getElementById('btnNavDrawerNotices')?.addEventListener('click', () => {
+    openExclusiveOverlay(() => {
+      state.noticesDrawerOpen = true;
+    });
+    void loadOfficialNotices(false);
+  });
+  document.getElementById('btnTopBarNotices')?.addEventListener('click', () => {
     openExclusiveOverlay(() => {
       state.noticesDrawerOpen = true;
     });
@@ -26952,6 +26987,23 @@ function bindEvents(): void {
     renderApp();
   };
   document.getElementById('btnCloseSettingsModal')?.addEventListener('click', closeSettings);
+  document.querySelectorAll<HTMLElement>('.settings-modal .settings-card').forEach((card) => {
+    const head = card.querySelector('.settings-card-head');
+    if (!head || head.querySelector('.settings-collapse-btn')) return;
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'settings-collapse-btn';
+    btn.textContent = '▾';
+    btn.setAttribute('aria-expanded', 'true');
+    btn.setAttribute('aria-label', ui('Collapse section', 'सेक्शन समेटें'));
+    btn.addEventListener('click', () => {
+      const collapsed = card.classList.toggle('settings-collapsed');
+      btn.textContent = collapsed ? '▸' : '▾';
+      btn.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
+      btn.setAttribute('aria-label', collapsed ? ui('Expand section', 'सेक्शन खोलें') : ui('Collapse section', 'सेक्शन समेटें'));
+    });
+    head.appendChild(btn);
+  });
   document.getElementById('settingsModalBackdrop')?.addEventListener('click', (e) => {
     if (e.target === e.currentTarget) closeSettings();
   });
@@ -28252,6 +28304,8 @@ function bindEvents(): void {
   document.querySelectorAll<HTMLButtonElement>('[data-tab]').forEach((btn) => {
     btn.addEventListener('click', async () => {
       const target = btn.dataset.tab as ActiveTab;
+      state.navDrawerOpen = false;
+      if (btn.hasAttribute('data-diagram-shortcut')) state.qrMode = 'diagram_quiz';
       if (state.tab !== target) {
         stopQrAutoPlay();
         state.qrSprintHandle = stopQrSprintTimer(state.qrSprintHandle);
@@ -28781,8 +28835,9 @@ function bindEvents(): void {
   document.getElementById('btnOpenNotesHierarchyPicker')?.addEventListener('click', () => {
     openNotesHierarchySheet({ lockedSubject: true, returnToPdfBuilder: false });
   });
-  document.getElementById('btnOpenNotesPdfBuilder')?.addEventListener('click', () => {
+  const openNotesPdfBuilder = () => {
     if (!isFeatureActive('print_export')) return;
+    state.navDrawerOpen = false;
     const subSum = state.subjectsIndex.find((s) => s.id === state.activeSubjectId);
     if (subSum) {
       const validIds = new Set(subSum.units.map((u) => u.id));
@@ -28793,7 +28848,11 @@ function bindEvents(): void {
     }
     state.printModalOpen = true;
     renderApp();
-  });
+  };
+  document.getElementById('btnOpenNotesPdfBuilder')?.addEventListener('click', openNotesPdfBuilder);
+  document.getElementById('btnDrawerPrint')?.addEventListener('click', openNotesPdfBuilder);
+  document.getElementById('btnDashPrintStudio')?.addEventListener('click', openNotesPdfBuilder);
+  document.getElementById('btnReaderPrintStudio')?.addEventListener('click', openNotesPdfBuilder);
   document.getElementById('btnToggleNotesFullScreen')?.addEventListener('click', () => {
     state.notesFullScreen = !state.notesFullScreen;
     if (state.notesFullScreen) state.notesPrintFriendly = false;
@@ -32553,6 +32612,9 @@ function bindEvents(): void {
 
   // Top-Right Streak Badge & Breakdown Modal
   document.getElementById('btnTopBarStreak')?.addEventListener('click', () => {
+    openModal('streak');
+  });
+  document.getElementById('btnDashHeroStreak')?.addEventListener('click', () => {
     openModal('streak');
   });
   document.getElementById('btnCloseStreakModal')?.addEventListener('click', () => {

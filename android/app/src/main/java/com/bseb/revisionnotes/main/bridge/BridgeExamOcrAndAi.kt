@@ -152,21 +152,15 @@ internal fun MainActivity.bridgeFetchOfficialBsebNoticesAsync(callbackId: String
 
 internal fun MainActivity.bridgeApplyOtaUpdate() {
     val host = this
-    lifecycleScope.launch(Dispatchers.IO) {
-        val res = OtaBundleManager.checkAndSyncOtaBundle(host, forceRefresh = true)
-        val payload = JSONObject().apply {
-            put("status", res.status.name)
-            put("message", res.message)
-            put("bundleVersion", res.bundleVersion)
-            put("updatedFileCount", res.updatedFileCount)
-        }.toString()
-        withContext(Dispatchers.Main) {
-            if (isFinishing || isDestroyed) return@withContext
-            if (res.status == OtaSyncResult.Status.UPDATED) {
-                reloadAllPortalsAfterOtaUpdate(res.bundleVersion, res.message)
-            } else {
-                Toast.makeText(host, res.message, Toast.LENGTH_SHORT).show()
-            }
+    // B5b: GitHub OTA removed — report up-to-date via Offline Library bundles.
+    val payload = JSONObject().apply {
+        put("status", "UP_TO_DATE")
+        put("message", "Content updates now arrive via Offline Library class bundles.")
+        put("bundleVersion", AppPreferences.getOtaBundleVersion(host).ifBlank { "Bundled" })
+        put("updatedFileCount", 0)
+    }.toString()
+    host.runOnUiThread {
+        if (!host.isFinishing && !host.isDestroyed) {
             broadcastJsEvent("if (window.onNativeOtaResult) window.onNativeOtaResult(${JSONObject.quote(payload)});")
             dispatchNativeBridgeEvent("OTA_UPDATE_RESULT", payload)
         }

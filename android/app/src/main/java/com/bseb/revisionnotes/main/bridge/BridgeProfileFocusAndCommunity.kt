@@ -235,7 +235,7 @@ internal fun MainActivity.bridgeGetAppVersionInfo(): String {
         JSONObject().apply {
             put("versionName", installed.name)
             put("versionCode", installed.code)
-            put("otaBundleVersion", OtaBundleManager.getInstalledBundleVersion(host))
+            put("otaBundleVersion", AppPreferences.getOtaBundleVersion(host).ifBlank { "Bundled (Offline APK)" })
             put("otaLastSyncedMs", AppPreferences.getOtaLastSyncedMs(host))
             put("readyApkTag", AppPreferences.getReadyApkTag(host))
             put("aiModelStatus", aiSnap.statusLabel)

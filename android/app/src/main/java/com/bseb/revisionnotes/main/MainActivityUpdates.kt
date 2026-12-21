@@ -205,25 +205,8 @@ internal fun MainActivity.launchReadyApkInstall(apkFile: File) {
 internal fun MainActivity.runUnifiedStartupUpdateCheck() {
     val hostActivity = this
     lifecycleScope.launch {
-        var otaSummary = "Notes & UI bundle checked"
-        try {
-            val otaResult = withContext(Dispatchers.IO) {
-                OtaBundleManager.checkAndSyncOtaBundle(hostActivity)
-            }
-            if (otaResult.status == OtaSyncResult.Status.UPDATED) {
-                otaSummary = "✓ Silent OTA updated (${otaResult.updatedFileCount} files synced to ${otaResult.bundleVersion})"
-                if (!isFinishing && !isDestroyed) {
-                    reloadAllPortalsAfterOtaUpdate(
-                        updatedBundleVersion = otaResult.bundleVersion,
-                        toastMessage = "Silent OTA applied (${otaResult.updatedFileCount} files synced)."
-                    )
-                }
-            } else if (otaResult.status == OtaSyncResult.Status.UP_TO_DATE) {
-                otaSummary = "✓ ${otaResult.message}"
-            }
-        } catch (ex: Exception) {
-            Log.d("MainActivity", "Silent OTA sync skipped: ${ex.message}")
-        }
+        // B5b: GitHub OTA gone — content comes from Offline Library packs / live Worker.
+        var otaSummary = "✓ Content via Offline Library packs & live server"
 
         if (!GitHubUpdater.shouldRunStartupCheck(hostActivity)) return@launch
         try {
@@ -271,17 +254,7 @@ internal fun MainActivity.showUnifiedUpdatePopup(release: GitHubReleaseInfo, ota
             dialog.dismiss()
         }
         .setNegativeButton("Content Updates") { _, _ ->
-            lifecycleScope.launch(Dispatchers.IO) {
-                val res = OtaBundleManager.checkAndSyncOtaBundle(hostActivity, forceRefresh = true)
-                withContext(Dispatchers.Main) {
-                    if (isFinishing || isDestroyed) return@withContext
-                    if (res.status == OtaSyncResult.Status.UPDATED) {
-                        reloadAllPortalsAfterOtaUpdate(res.bundleVersion, "OTA synced (${res.updatedFileCount} files).")
-                    } else {
-                        Toast.makeText(hostActivity, res.message, Toast.LENGTH_SHORT).show()
-                    }
-                }
-            }
+            Toast.makeText(hostActivity, "Open Dashboard → Offline Library to download class packs.", Toast.LENGTH_LONG).show()
         }
         .setPositiveButton("Download APK") { _, _ ->
             startBackgroundApkDownload(release)

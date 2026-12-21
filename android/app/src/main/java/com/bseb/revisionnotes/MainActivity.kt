@@ -505,23 +505,7 @@ class MainActivity : AppCompatActivity() {
         activeLanguageSubject = AppPreferences.getActiveLanguageSubject(this)
         appliedOtaBundleVersion = AppPreferences.getOtaBundleVersion(this)
 
-        // A newer APK must never load the previous build's OTA bundle: wipe
-        // ota_bundle/ + ota_staging/ (filesDir survives reinstalls) and clear
-        // the WebView cache before the first portal load of this build.
-        val otaWipedForApkUpgrade = runCatching {
-            OtaBundleManager.clearStaleOtaBundleOnApkUpgrade(this)
-        }.getOrDefault(false)
-
         runUiSafely("Initialize WebView") { configureWebViews() }
-        if (otaWipedForApkUpgrade) {
-            appliedOtaBundleVersion = ""
-            runCatching {
-                binding.dashboardWebView.clearCache(true)
-                binding.notesReaderStage.notesWebView.clearCache(true)
-                binding.revisionWebView.clearCache(true)
-                binding.testsWebView.clearCache(true)
-            }
-        }
         setupTopBar()
         setupNotesNavigationAndUtilities()
         setupBottomNavigation()
@@ -541,49 +525,15 @@ class MainActivity : AppCompatActivity() {
 
         lifecycleScope.launch {
             try {
-                if (!OtaBundleManager.hasLocalNotesData(this@MainActivity)) {
-                    val dp = resources.displayMetrics.density
-                    val pad = (20 * dp).roundToInt()
-                    val box = LinearLayout(this@MainActivity).apply {
-                        orientation = LinearLayout.VERTICAL
-                        setPadding(pad, pad, pad, pad)
-                    }
-                    val tvStatus = createInitialOtaSyncTextView()
-                    val progressBar = ProgressBar(this@MainActivity, null, android.R.attr.progressBarStyleHorizontal).apply {
-                        max = 100
-                        isIndeterminate = true
-                        layoutParams = LinearLayout.LayoutParams(
-                            LinearLayout.LayoutParams.MATCH_PARENT,
-                            LinearLayout.LayoutParams.WRAP_CONTENT
-                        ).apply { topMargin = (12 * dp).roundToInt() }
-                    }
-                    box.addView(tvStatus)
-                    box.addView(progressBar)
-                    val syncDialog = MaterialAlertDialogBuilder(this@MainActivity)
-                        .setTitle("Setting up Study Materials")
-                        .setView(box)
-                        .setCancelable(false)
-                        .create()
-                    syncDialog.show()
-                    val startMs = android.os.SystemClock.elapsedRealtime()
-                    val syncRes = withContext(Dispatchers.IO) {
-                        OtaBundleManager.checkAndSyncOtaBundle(this@MainActivity) { done, total, _ ->
-                            runOnUiThread {
-                                if (!isFinishing && !isDestroyed && total > 0) {
-                                    progressBar.isIndeterminate = false
-                                    val pct = ((done * 100) / total).coerceIn(0, 100)
-                                    progressBar.progress = pct
-                                    val elapsedSec = ((android.os.SystemClock.elapsedRealtime() - startMs) / 1000.0).coerceAtLeast(0.5)
-                                    val etaSec = if (done > 2) (((total - done) * elapsedSec) / done).roundToInt().coerceAtLeast(1) else 0
-                                    updateOtaSyncProgressLabel(tvStatus, done, total, pct, etaSec)
-                                }
-                            }
-                        }
-                    }
-                    runCatching { syncDialog.dismiss() }
-                    if (syncRes.status == OtaSyncResult.Status.FAILED) {
-                        showActionError("Initial study data download failed. Check internet & reopen app.")
-                    }
+                // B5b: bundled core index check only — content packs come from
+                // Offline Library (app-data bundles) or live Worker fetch.
+                val hasBundledIndex = try {
+                    this@MainActivity.assets.open("notes_data/subjects_index.json").use { true }
+                } catch (e: Exception) {
+                    false
+                }
+                if (!hasBundledIndex) {
+                    showActionError("Study materials not bundled in this build — open Dashboard → Offline Library to download your class pack.")
                 }
                 val summaries = withContext(Dispatchers.IO) {
                     repository.getSubjectSummaries()

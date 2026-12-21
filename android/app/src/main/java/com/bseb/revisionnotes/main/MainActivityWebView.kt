@@ -556,11 +556,26 @@ internal fun MainActivity.configureWebViews() {
 }
 
 
+internal fun MainActivity.examPortalAssetUrl(mode: String): String {
+    val safeMode = when (mode) {
+        "tests" -> "tests"
+        "revision" -> "revision"
+        "notices" -> "notices"
+        else -> "dashboard"
+    }
+    val installedOtaVersion = AppPreferences.getOtaBundleVersion(this)
+        .replace(Regex("[^A-Za-z0-9._-]"), "_")
+        .ifBlank { "bundled" }
+    val cacheBust = "v=${BuildConfig.VERSION_CODE}.$installedOtaVersion"
+    return "file:///android_asset/exam_portal.html?mode=$safeMode&$cacheBust"
+}
+
+
 internal fun MainActivity.loadDashboardPortal() {
     if (dashboardPortalLoaded || isFinishing || isDestroyed) return
     try {
         dashboardPortalLoaded = true
-        val url = OtaBundleManager.resolveExamPortalUrl(this, "dashboard")
+        val url = examPortalAssetUrl("dashboard")
         recordTrustedWebViewUrl(binding.dashboardWebView, url)
         binding.dashboardWebView.loadUrl(url)
     } catch (ex: Exception) {
@@ -582,7 +597,7 @@ internal fun MainActivity.loadRevisionPortal() {
             }
             if (isFinishing || isDestroyed) return@launch
             revisionPortalLoaded = true
-            val url = OtaBundleManager.resolveExamPortalUrl(hostActivity, "revision")
+            val url = examPortalAssetUrl("revision")
             recordTrustedWebViewUrl(binding.revisionWebView, url)
             binding.revisionWebView.loadUrl(url)
         } catch (ex: kotlinx.coroutines.CancellationException) {
@@ -608,7 +623,7 @@ internal fun MainActivity.loadTestsPortal() {
             }
             if (isFinishing || isDestroyed) return@launch
             testsPortalLoaded = true
-            val url = OtaBundleManager.resolveExamPortalUrl(hostActivity, "tests")
+            val url = examPortalAssetUrl("tests")
             recordTrustedWebViewUrl(binding.testsWebView, url)
             binding.testsWebView.loadUrl(url)
         } catch (ex: kotlinx.coroutines.CancellationException) {

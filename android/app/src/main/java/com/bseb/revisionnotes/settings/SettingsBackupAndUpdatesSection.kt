@@ -237,7 +237,7 @@ internal fun SettingsActivity.setupGitHubUpdaterCard() {
     binding.cardUpdates.tvInstalledVersion.text =
         "App APK: v${installedVersion.name.removePrefix("v").removePrefix("V")} (Build ${installedVersion.code})"
     binding.cardUpdates.tvOtaBundleVersion.text =
-        "Notes & UI Bundle: ${OtaBundleManager.getInstalledBundleVersion(this)}"
+        "Content (Offline Library): ${AppPreferences.getOtaBundleVersion(this).ifBlank { "Bundled (Offline APK)" }}"
     binding.cardUpdates.tvOtaLastSynced.text = formatOtaLastSynced()
     binding.cardUpdates.tvUpdateStatusBadge.text =
         if (AppPreferences.getOtaLastSyncedMs(this) > 0L) "OTA SYNCED" else "OFFLINE READY"
@@ -497,73 +497,11 @@ internal fun SettingsActivity.shareInstalledApk() {
 
 @SuppressLint("SetTextI18n")
 internal fun SettingsActivity.runManualOtaCheck() {
-    val hostActivity = this
-    binding.cardUpdates.btnCheckOtaUpdates.isEnabled = false
-    binding.cardUpdates.btnCheckOtaUpdates.text = "Syncing..."
-    binding.cardUpdates.tvUpdateStatusBadge.text = "SYNCING"
-    binding.cardUpdates.progressOtaSync.visibility = View.VISIBLE
-    binding.cardUpdates.progressOtaSync.isIndeterminate = true
-    binding.cardUpdates.progressOtaSync.progress = 0
+    // B5b: GitHub OTA sync removed. Content updates = Offline Library class packs.
     binding.cardUpdates.tvOtaStatus.visibility = View.VISIBLE
-    binding.cardUpdates.tvOtaStatus.text = "Content updates now arrive via Offline Library class bundles."
-
-    lifecycleScope.launch {
-        try {
-            val result = withContext(Dispatchers.IO) {
-                OtaBundleManager.checkAndSyncOtaBundle(hostActivity, forceRefresh = true) { done, total, currentFile ->
-                    runOnUiThread {
-                        if (!isFinishing && !isDestroyed) {
-                            if (total > 1) {
-                                binding.cardUpdates.progressOtaSync.isIndeterminate = false
-                                binding.cardUpdates.progressOtaSync.max = total
-                                binding.cardUpdates.progressOtaSync.progress = done.coerceIn(0, total)
-                                val pct = ((done * 100) / total).coerceIn(0, 100)
-                                binding.cardUpdates.tvOtaStatus.text = "$currentFile ($done/$total · $pct%)"
-                            } else {
-                                binding.cardUpdates.progressOtaSync.isIndeterminate = true
-                                binding.cardUpdates.tvOtaStatus.text = currentFile
-                            }
-                        }
-                    }
-                }
-            }
-            if (!isFinishing && !isDestroyed) {
-                binding.cardUpdates.progressOtaSync.isIndeterminate = false
-                binding.cardUpdates.progressOtaSync.max = 100
-                binding.cardUpdates.progressOtaSync.progress = if (result.status == OtaSyncResult.Status.FAILED) 0 else 100
-                if (result.status == OtaSyncResult.Status.FAILED) {
-                    binding.cardUpdates.progressOtaSync.visibility = View.GONE
-                    binding.cardUpdates.tvUpdateStatusBadge.text = "ERROR"
-                } else {
-                    binding.cardUpdates.tvUpdateStatusBadge.text =
-                        if (result.status == OtaSyncResult.Status.UPDATED) "UPDATED" else "UP TO DATE"
-                }
-                binding.cardUpdates.tvOtaBundleVersion.text =
-                    "Notes & UI Bundle: ${OtaBundleManager.getInstalledBundleVersion(hostActivity)}"
-                binding.cardUpdates.tvOtaLastSynced.text = formatOtaLastSynced()
-                binding.cardUpdates.tvOtaStatus.text = result.message
-                refreshOemStoreUpdateButton()
-                if (result.status == OtaSyncResult.Status.UPDATED) {
-                    Toast.makeText(hostActivity, result.message, Toast.LENGTH_LONG).show()
-                }
-            }
-        } catch (ex: kotlinx.coroutines.CancellationException) {
-            throw ex
-        } catch (ex: Exception) {
-            Log.e("SettingsActivity", "OTA check failed", ex)
-            if (!isFinishing && !isDestroyed) {
-                binding.cardUpdates.progressOtaSync.visibility = View.GONE
-                binding.cardUpdates.tvUpdateStatusBadge.text = "ERROR"
-                binding.cardUpdates.tvOtaStatus.text = "OTA sync failed. Please try again."
-            }
-        } finally {
-            if (!isFinishing && !isDestroyed) {
-                val isEn = AppPreferences.getStudyMedium(hostActivity) == StudyMedium.ENGLISH
-                binding.cardUpdates.btnCheckOtaUpdates.isEnabled = true
-                binding.cardUpdates.btnCheckOtaUpdates.text = if (isEn) "⚡ OTA Sync" else "⚡ OTA अपडेट"
-            }
-        }
-    }
+    binding.cardUpdates.tvOtaStatus.text = "Content updates now arrive via Offline Library class bundles (Dashboard → Offline Library)."
+    binding.cardUpdates.tvUpdateStatusBadge.text = "OFFLINE READY"
+    Toast.makeText(this, "Open Dashboard → Offline Library to download class packs.", Toast.LENGTH_LONG).show()
 }
 
 

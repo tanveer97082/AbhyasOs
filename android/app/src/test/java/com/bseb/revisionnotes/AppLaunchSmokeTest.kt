@@ -29,7 +29,7 @@ class AppLaunchSmokeTest {
     fun bundledNotesAndSubjectsIndexArePresentOffline() {
         assertTrue(
             "Bundled notes_data/subjects_index.json must exist inside the APK assets",
-            OtaBundleManager.hasLocalNotesData(context)
+            try { context.assets.open("notes_data/subjects_index.json").use { true } } catch (e: Exception) { false }
         )
         val repo = NotesRepository(context)
         val subjects = repo.getSubjectSummaries()

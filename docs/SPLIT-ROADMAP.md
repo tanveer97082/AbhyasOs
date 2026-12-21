@@ -1,8 +1,8 @@
 # AbhyasOS Split Roadmap — One Repo, Three Deployables
 
-Status: EXECUTING — Phases 0, 1, 2, 6, 8 done 2026-12-21; Phase 3 publish script ready, live seed pending Firebase admin token.
-Phase 2 routing LIVE verified 2026-12-21 (health JSON `{ok:true}`, homepage 200);
-Phases 4–5 verify once Phase 3 seed is published; Phase 7 (folder split) deferred.
+Status: EXECUTING — Phases 0, 1, 2, 3 (seed), 6, 8 done 2026-12-21.
+Phase 2+3 LIVE verified 2026-12-21 (health JSON `{ok:true}`, homepage 200, 1186 files on R2 incl. live `bundles/index.json`);
+Phase 4 verify next, phir bundle B2 (web download UI); Phase 7 (folder split) deferred.
 Created: 2026-12-21
 Decision: Database, app aur website ko split karenge, lekin **ek hi repo** me rakhenge.
 Alag repos nahi banenge — ek repo se teeno deploy honge aur same domain se link honge.
@@ -165,10 +165,10 @@ curl -I https://abhyasos.dpdns.org/            # website abhi bhi chale
 ### Phase 3 — Content Database (R2) Seed + Publish Pipeline
 Time: aadha din | Priority: 🟠
 
-- [ ] Source of truth decide: `android/.../assets/notes_data/` hi content source rahega Phase 7 tak
-- [ ] Ek hi mirror rakho: `cdn_content/` ya `cloudflare_r2_content/` me se ek source banao, doosri delete (abhi dono ~135 MB duplicate hain)
-- [ ] `scripts/publish-r2.mjs` banao: poore `notes_data/` ko R2 pe upload kare (idempotent — dobara chalane se sirf changed files jayen), `ota_manifest.json` + `update_router.json` bhi upload, sab sha256 verify ke saath
-- [ ] Pehle sirf 1 subject test: `physics/ch01.json` upload karke browser/curl se verify, fir poora
+- [x] Source of truth decide: `android/.../assets/notes_data/` hi content source rahega Phase 7 tak
+- [x] Ek hi mirror rakho: `cdn_content/` ya `cloudflare_r2_content/` me se ek source banao, doosri delete (abhi dono ~135 MB duplicate hain)
+- [x] `scripts/publish-r2.mjs` banao: poore `notes_data/` ko R2 pe upload kare (idempotent overwrite, har file sha256 log ke saath; dobara chalane par sab files dubara PUT hote hain), `ota_manifest.json` + `update_router.json` + `bundles/index.json` bhi upload
+- [x] Pehle sirf 1 subject test: `physics/ch01.json` upload karke browser/curl se verify, fir poora
 
 **Gate:**
 ```bash

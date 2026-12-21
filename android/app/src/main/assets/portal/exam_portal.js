@@ -11098,6 +11098,18 @@ Disallow: /notes_data/practice_bank/</pre>
   function buildOtaSizeMap(otaManifest) {
     const sizes = /* @__PURE__ */ new Map();
     if (!otaManifest) return sizes;
+    const bundles = otaManifest.bundles;
+    if (Array.isArray(bundles)) {
+      for (const bundle of bundles) {
+        for (const item of bundle?.files || []) {
+          if (!item || typeof item.path !== "string") continue;
+          const norm = normalizePrefetchPath(item.path);
+          const sz = Number(item.bytes || item.size || 0);
+          if (norm && sz > 0) sizes.set(norm, sz);
+        }
+      }
+      return sizes;
+    }
     const list = Array.isArray(otaManifest) ? otaManifest : Array.isArray(otaManifest.files) ? otaManifest.files : null;
     if (list) {
       for (const item of list) {

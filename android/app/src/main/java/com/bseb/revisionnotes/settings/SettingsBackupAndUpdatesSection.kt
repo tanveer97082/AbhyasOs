@@ -505,7 +505,7 @@ internal fun SettingsActivity.runManualOtaCheck() {
     binding.cardUpdates.progressOtaSync.isIndeterminate = true
     binding.cardUpdates.progressOtaSync.progress = 0
     binding.cardUpdates.tvOtaStatus.visibility = View.VISIBLE
-    binding.cardUpdates.tvOtaStatus.text = "Checking silent OTA manifest on GitHub..."
+    binding.cardUpdates.tvOtaStatus.text = "Content updates now arrive via Offline Library class bundles."
 
     lifecycleScope.launch {
         try {

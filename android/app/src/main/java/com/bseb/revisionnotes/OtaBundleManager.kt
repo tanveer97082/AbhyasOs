@@ -70,6 +70,13 @@ object OtaBundleManager {
     private const val STAGING_DIR_NAME = "ota_staging"
     private const val LOCAL_HASHES_FILE = ".ota_hashes.json"
 
+    // B4 switch-off (2026-12-21): GitHub-raw OTA sync disabled; content updates
+    // now flow via Cloudflare class bundles (portal Offline Library, B3).
+    // Read-fallback (readTextFromOtaOrAssets / hasLocalNotesData) stays intact
+    // this release so existing OTA users keep their downloaded data.
+    // B5 will delete this manager entirely. Rollback: set back to true.
+    private const val OTA_SYNC_ENABLED = false
+
     private fun bundleDir(context: Context): File = File(context.filesDir, BUNDLE_DIR_NAME)
     private fun legacyActiveDir(context: Context): File = File(context.filesDir, LEGACY_ACTIVE_DIR_NAME)
     private fun stagingDir(context: Context): File = File(context.filesDir, STAGING_DIR_NAME)
@@ -125,10 +132,12 @@ object OtaBundleManager {
     }
 
     /**
-     * Resolves exam_portal.html from the verified OTA bundle when available,
-     * falling back cleanly to the APK's bundled asset. A cache-busting
-     * version query (APK versionCode + installed OTA bundle version) is
+     * Resolves exam_portal.html. B4 (2026-12-21): portal-OTA shadow band —
+     * always serves the APK-bundled asset so a stale OTA copy can never shadow
+     * the shipped UI. A cache-busting version query (APK versionCode +
+     * installed OTA bundle version string, retained for cache diversity) is
      * appended so WebView never serves a previous build's HTML from cache.
+     * Notes OTA read-fallback (readTextFromOtaOrAssets) is unaffected.
      */
     fun resolveExamPortalUrl(context: Context, mode: String): String {
         val safeMode = when (mode) {
@@ -141,10 +150,6 @@ object OtaBundleManager {
             .replace(Regex("[^A-Za-z0-9._-]"), "_")
             .ifBlank { "bundled" }
         val cacheBust = "v=${BuildConfig.VERSION_CODE}.$installedOtaVersion"
-        val otaHtml = safeResolveFile(bundleDir(context), "exam_portal.html")
-        if (otaHtml != null && otaHtml.isFile && otaHtml.length() > 512) {
-            return "file://${otaHtml.absolutePath}?mode=$safeMode&$cacheBust"
-        }
         return "file:///android_asset/exam_portal.html?mode=$safeMode&$cacheBust"
     }
 
@@ -197,6 +202,13 @@ object OtaBundleManager {
         forceRefresh: Boolean = false,
         onProgress: ((done: Int, total: Int, currentFile: String) -> Unit)? = null
     ): OtaSyncResult {
+        if (!OTA_SYNC_ENABLED) {
+            return OtaSyncResult(
+                status = OtaSyncResult.Status.UP_TO_DATE,
+                message = "Content updates now arrive via Offline Library class bundles.",
+                bundleVersion = AppPreferences.getOtaBundleVersion(context).ifBlank { "Bundled" }
+            )
+        }
         val installedVer = AppPreferences.getOtaBundleVersion(context)
         return try {
             onProgress?.invoke(0, 1, "Checking ota_manifest.json...")

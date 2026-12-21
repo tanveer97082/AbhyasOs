@@ -219,7 +219,7 @@ internal fun MainActivity.runUnifiedStartupUpdateCheck() {
                     )
                 }
             } else if (otaResult.status == OtaSyncResult.Status.UP_TO_DATE) {
-                otaSummary = "✓ Notes & UI bundle is up to date (${otaResult.bundleVersion})"
+                otaSummary = "✓ ${otaResult.message}"
             }
         } catch (ex: Exception) {
             Log.d("MainActivity", "Silent OTA sync skipped: ${ex.message}")
@@ -257,7 +257,7 @@ internal fun MainActivity.showUnifiedUpdatePopup(release: GitHubReleaseInfo, ota
     }
     val notesPreview = release.releaseNotes.take(320)
     val message = buildString {
-        append("1. Silent OTA (Notes & UI):\n")
+        append("1. Study Content:\n")
         append(otaSummary)
         append("\n\n2. App APK Update (${release.tagName} · $sizeMb):\n")
         append(notesPreview)
@@ -270,7 +270,7 @@ internal fun MainActivity.showUnifiedUpdatePopup(release: GitHubReleaseInfo, ota
             AppPreferences.setDismissedApkTag(this, release.tagName)
             dialog.dismiss()
         }
-        .setNegativeButton("Sync OTA") { _, _ ->
+        .setNegativeButton("Content Updates") { _, _ ->
             lifecycleScope.launch(Dispatchers.IO) {
                 val res = OtaBundleManager.checkAndSyncOtaBundle(hostActivity, forceRefresh = true)
                 withContext(Dispatchers.Main) {

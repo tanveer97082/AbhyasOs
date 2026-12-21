@@ -22474,6 +22474,20 @@ ${found}` : found;
         if (r2Base) urls.push(r2Base + "/" + fullRel);
       }
       urls.push("./" + fullRel);
+      try {
+        const bridge = typeof window !== "undefined" ? window.AndroidBridge || window.NativeBridge : null;
+        const bundleId = portalBundleIdForPath(fullRel);
+        if (bundleId && bridge && typeof bridge.readClassBundleText === "function") {
+          const txt = bridge.readClassBundleText(bundleId, fullRel);
+          if (txt) {
+            try {
+              return JSON.parse(txt);
+            } catch (e) {
+            }
+          }
+        }
+      } catch (e) {
+      }
       for (let i = 0; i < urls.length; i++) {
         const url = urls[i];
         try {
@@ -22557,6 +22571,21 @@ ${found}` : found;
         return null;
       }
     }
+    function portalBundleIdForPath(relPath) {
+      const rel = String(relPath || "").replace(/^\.\//, "").replace(/^\/+/, "");
+      if (!rel.startsWith("notes_data/")) return null;
+      const rest = rel.slice("notes_data/".length);
+      const seg = rest.split("/")[0];
+      const coreFiles = ["subjects_index.json", "topic_taxonomy.json", "jee_official_feed.json", "neet_official_feed.json", "bseb_2027_notices.json", "official_ebooks.json"];
+      if (coreFiles.indexOf(rest) >= 0) return "core";
+      if (seg === "class12" || seg === "biology" || seg === "chemistry" || seg === "physics" || seg === "mathematics" || seg === "english" || seg === "hindi" || seg === "urdu" || rest === "subject_physics.json") return "class12";
+      if (seg === "practice_bank") return "practice-bank";
+      if (seg === "model_papers") return "model-papers";
+      if (seg === "neet_jee_bank") return "neet-jee-bank";
+      const known = ["class6", "class7", "class8", "class9", "class10", "class11", "class12cbse"];
+      if (known.indexOf(seg) >= 0) return seg;
+      return null;
+    }
     async function portalFetchBundleCatalog() {
       if (portalBundleCatalogMem) return portalBundleCatalogMem;
       const cfg = portalEdgeCdnConfig();
@@ -22620,7 +22649,7 @@ ${found}` : found;
       if (changedFiles === 0) return { state: "current", changedFiles: 0, changedBytes: 0 };
       return { state: "update", changedFiles, changedBytes };
     }
-    async function portalDownloadClassBundle(bundleId, catalog, onProgress) {
+    async function portalDownloadClassBundleViaCache(bundleId, catalog, onProgress) {
       if (portalBundleDownloadState) return { ok: false, failed: 0, cancelled: false, busy: true };
       const cat = catalog || portalBundleCatalogMem || await portalFetchBundleCatalog();
       const bundle = cat && (cat.bundles || []).find(function(b) {
@@ -22723,10 +22752,90 @@ ${found}` : found;
       portalBundlesSaveRecord(recAll);
       return { ok: failed === 0 && !cancelled, failed, cancelled, done, total };
     }
+    async function portalDownloadClassBundle(bundleId, catalog, onProgress) {
+      const cat = catalog || portalBundleCatalogMem || await portalFetchBundleCatalog();
+      const bundle = cat && (cat.bundles || []).find(function(b) {
+        return b.id === bundleId;
+      });
+      if (!bundle) return { ok: false, failed: 0, cancelled: false, error: "bundle_not_found" };
+      const cfg = portalEdgeCdnConfig();
+      const bridge = typeof window !== "undefined" ? window.AndroidBridge || window.NativeBridge : null;
+      if (bridge && typeof bridge.downloadClassBundle === "function" && cfg.enabled && cfg.workerBase) {
+        return await portalDownloadClassBundleViaBridge(bridge, bundle, cat, cfg, onProgress);
+      }
+      return portalDownloadClassBundleViaCache(bundleId, cat, onProgress);
+    }
+    function portalDownloadClassBundleViaBridge(bridge, bundle, catalog, cfg, onProgress) {
+      return new Promise(function(resolve) {
+        let settled = false;
+        const finish = function(result) {
+          if (settled) return;
+          settled = true;
+          try {
+            window.onNativeBundleProgress = null;
+          } catch (e) {
+          }
+          try {
+            window.onNativeBundleDone = null;
+          } catch (e) {
+          }
+          resolve(result);
+        };
+        window.onNativeBundleProgress = function(payloadJson) {
+          try {
+            const p = JSON.parse(payloadJson);
+            if (onProgress) onProgress({ done: p.done, total: p.total, bytesDone: p.bytesDone, totalBytes: bundle.totalBytes, path: p.path, failed: p.failed, cancelled: false });
+          } catch (e) {
+          }
+        };
+        window.onNativeBundleDone = function(payloadJson) {
+          let result = { ok: false, failed: 0, cancelled: false, done: 0, total: bundle.fileCount || 0 };
+          try {
+            const parsed = JSON.parse(payloadJson);
+            if (parsed && typeof parsed === "object") result = parsed;
+          } catch (e) {
+          }
+          try {
+            const recRaw = typeof bridge.classBundleRecordJson === "function" ? bridge.classBundleRecordJson(bundle.id) : "";
+            const nativeRec = recRaw ? JSON.parse(recRaw) : null;
+            if (nativeRec && nativeRec.hashes) {
+              const recAll = portalBundlesLoadRecord();
+              const entry = recAll[bundle.id] || { version: null, downloadedAt: 0, fileCount: 0, totalBytes: 0, hashes: {} };
+              entry.hashes = nativeRec.hashes;
+              if (result.ok) {
+                entry.version = nativeRec.version || catalog.version || null;
+                entry.downloadedAt = nativeRec.downloadedAt || Date.now();
+                entry.fileCount = bundle.fileCount;
+                entry.totalBytes = bundle.totalBytes;
+              }
+              recAll[bundle.id] = entry;
+              portalBundlesSaveRecord(recAll);
+            }
+          } catch (e) {
+          }
+          finish({ ok: !!result.ok, failed: result.failed || 0, cancelled: !!result.cancelled, done: result.done || 0, total: result.total || bundle.fileCount || 0 });
+        };
+        try {
+          bridge.downloadClassBundle(bundle.id, cfg.workerBase, String(catalog.version || ""), JSON.stringify(bundle.files || []));
+        } catch (e) {
+          finish({ ok: false, failed: 1, cancelled: false, done: 0, total: bundle.fileCount || 0 });
+        }
+      });
+    }
     function portalCancelBundleDownload() {
       if (portalBundleDownloadState) portalBundleDownloadState.cancelled = true;
+      try {
+        const bridge = typeof window !== "undefined" ? window.AndroidBridge || window.NativeBridge : null;
+        if (bridge && typeof bridge.cancelClassBundleDownload === "function") bridge.cancelClassBundleDownload();
+      } catch (e) {
+      }
     }
     async function portalDeleteClassBundle(bundleId, catalog) {
+      try {
+        const bridge = typeof window !== "undefined" ? window.AndroidBridge || window.NativeBridge : null;
+        if (bridge && typeof bridge.deleteClassBundle === "function") bridge.deleteClassBundle(bundleId);
+      } catch (e) {
+      }
       const cfg = portalEdgeCdnConfig();
       const recAll = portalBundlesLoadRecord();
       const entry = recAll[bundleId];
@@ -22860,6 +22969,27 @@ ${found}` : found;
           portalInitBundleLibrary();
         };
         return;
+      }
+      try {
+        const bridge = typeof window !== "undefined" ? window.AndroidBridge || window.NativeBridge : null;
+        if (bridge && typeof bridge.classBundleRecordJson === "function") {
+          const recAll = portalBundlesLoadRecord();
+          let changed = false;
+          (catalog.bundles || []).forEach(function(bundle) {
+            const raw = bridge.classBundleRecordJson(bundle.id);
+            if (!raw) return;
+            const nr = JSON.parse(raw);
+            if (nr && nr.hashes && Object.keys(nr.hashes).length) {
+              const cur = recAll[bundle.id];
+              if (!cur || JSON.stringify(cur.hashes || {}) !== JSON.stringify(nr.hashes)) {
+                recAll[bundle.id] = { version: nr.version || cur && cur.version || null, downloadedAt: nr.downloadedAt || cur && cur.downloadedAt || 0, fileCount: bundle.fileCount, totalBytes: bundle.totalBytes, hashes: nr.hashes };
+                changed = true;
+              }
+            }
+          });
+          if (changed) portalBundlesSaveRecord(recAll);
+        }
+      } catch (e) {
       }
       portalRenderBundleRows(catalog);
     }

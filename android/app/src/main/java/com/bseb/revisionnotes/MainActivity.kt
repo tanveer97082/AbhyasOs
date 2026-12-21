@@ -2402,6 +2402,35 @@ class MainActivity : AppCompatActivity() {
         }
 
         @JavascriptInterface
+        fun downloadClassBundle(bundleId: String?, baseUrl: String?, catalogVersion: String?, filesJson: String?) {
+            if (!isTrustedBridgeWebViewSync(hostWebView, requiredTabId = R.id.nav_dashboard)) return
+            bridgeDownloadClassBundle(bundleId, baseUrl, catalogVersion, filesJson)
+        }
+
+        @JavascriptInterface
+        fun cancelClassBundleDownload() {
+            ClassBundleManager.cancelDownload()
+        }
+
+        @JavascriptInterface
+        fun readClassBundleText(bundleId: String?, relPath: String?): String {
+            if (!isTrustedBridgeWebViewSync(hostWebView)) return ""
+            return ClassBundleManager.readBundleText(this@MainActivity, bundleId.orEmpty(), relPath.orEmpty()) ?: ""
+        }
+
+        @JavascriptInterface
+        fun deleteClassBundle(bundleId: String?): Boolean {
+            if (!isTrustedBridgeWebViewSync(hostWebView, requiredTabId = R.id.nav_dashboard)) return false
+            return ClassBundleManager.deleteBundle(this@MainActivity, bundleId.orEmpty())
+        }
+
+        @JavascriptInterface
+        fun classBundleRecordJson(bundleId: String?): String {
+            if (!isTrustedBridgeWebViewSync(hostWebView)) return ""
+            return ClassBundleManager.recordJson(this@MainActivity, bundleId.orEmpty())
+        }
+
+        @JavascriptInterface
         fun downloadAiModel(variant: String?) {
             if (!isTrustedBridgeWebViewSync(hostWebView, requiredTabId = R.id.nav_dashboard)) return
             val cleanVariant = variant.orEmpty().trim().lowercase(Locale.US)

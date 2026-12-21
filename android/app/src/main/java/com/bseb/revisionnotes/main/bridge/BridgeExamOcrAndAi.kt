@@ -173,6 +173,39 @@ internal fun MainActivity.bridgeApplyOtaUpdate() {
     }
 }
 
+internal fun MainActivity.bridgeDownloadClassBundle(bundleId: String?, baseUrl: String?, catalogVersion: String?, filesJson: String?) {
+    val host = this
+    val safeBundleId = bundleId.orEmpty().trim()
+    if (safeBundleId.isBlank()) return
+    lifecycleScope.launch(Dispatchers.IO) {
+        val result = ClassBundleManager.downloadBundle(
+            host,
+            safeBundleId,
+            baseUrl.orEmpty().trim(),
+            catalogVersion.orEmpty().trim(),
+            filesJson.orEmpty()
+        ) { done, total, bytesDone, failed, path ->
+            val payload = JSONObject().apply {
+                put("done", done)
+                put("total", total)
+                put("bytesDone", bytesDone)
+                put("failed", failed)
+                put("path", path)
+            }.toString()
+            host.runOnUiThread {
+                if (!host.isFinishing && !host.isDestroyed) {
+                    broadcastJsEvent("if (window.onNativeBundleProgress) window.onNativeBundleProgress(${JSONObject.quote(payload)});")
+                }
+            }
+        }
+        val payload = result.toString()
+        withContext(Dispatchers.Main) {
+            if (isFinishing || isDestroyed) return@withContext
+            broadcastJsEvent("if (window.onNativeBundleDone) window.onNativeBundleDone(${JSONObject.quote(payload)});")
+        }
+    }
+}
+
 internal fun MainActivity.bridgeDownloadOfflineAiModel(action: String?, tierId: String?) {
     val host = this
     val cmd = action.orEmpty().trim().lowercase(Locale.US).ifBlank { "download" }

@@ -165,11 +165,11 @@ async function mintViaServiceAccount(saFile) {
     uid,
     claims: { email: emailClaim, email_verified: true },
   };
-  constunsigned = `${b64url(JSON.stringify(header))}.${b64url(JSON.stringify(payload))}`;
+  const unsigned = `${b64url(JSON.stringify(header))}.${b64url(JSON.stringify(payload))}`;
   const signer = crypto.createSign('RSA-SHA256');
-  signer.update(constunsigned);
+  signer.update(unsigned);
   const signature = signer.sign(sa.private_key);
-  const customJwt = `${constunsigned}.${b64url(signature)}`;
+  const customJwt = `${unsigned}.${b64url(signature)}`;
   const body = await exchangeCustomToken(customJwt);
   return { idToken: body.idToken, uid: body.localId || uid, email: emailClaim, expiresIn: body.expiresIn, mode: 'service-account' };
 }

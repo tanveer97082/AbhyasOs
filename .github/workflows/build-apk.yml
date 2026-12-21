@@ -46,7 +46,7 @@ jobs:
           fi
           npx tsc --noEmit
           npm run lint
-          npx eslint src
+          npx eslint apps packages
           npm run build
           node scripts/sync-and-manifest.mjs --check
           npm run test:portal

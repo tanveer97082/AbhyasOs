@@ -434,7 +434,9 @@ test.describe('AbhyasOS Browser Glitch & UI Verification', () => {
     const btn = page.locator('#btnWebDownloadApk');
     await btn.waitFor({ state: 'visible', timeout: 15000 });
     await expect(page.locator('text=v9.9.9').first()).toBeVisible({ timeout: 10000 });
-    await expect(btn).toContainText('25.00 MB', { timeout: 10000 });
+    // Size lives in the version pill next to the title (e.g. "v9.9.9 · 25.00 MB"),
+    // not inside the download button label itself.
+    await expect(page.locator('.apk-version-pill')).toContainText('25.00 MB', { timeout: 10000 });
 
     await btn.click();
     const downloads = await page.evaluate(() => window.__downloadedAnchors);

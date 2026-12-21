@@ -31,7 +31,8 @@ import path from 'node:path';
 const ROOT = process.cwd();
 const NOTES_DIR = path.join(ROOT, 'android', 'app', 'src', 'main', 'assets', 'notes_data');
 const MANIFESTS = [
-  { local: path.join(ROOT, 'ota_manifest.json'), key: 'ota_manifest.json' },
+  // ota_manifest.json yahan se hata diya gaya (B5a, 2026-12-21): app OTA sync band hai
+  // (B4 flag); web apna local ./ota_manifest.json dist se padhta hai, R2 se nahi.
   { local: path.join(ROOT, 'update_router.json'), key: 'update_router.json' },
   // Class-bundle catalog (docs/CLASS-BUNDLE-DESIGN.md) — app fetches this
   // index from the Worker and downloads only the bundles the student picks.

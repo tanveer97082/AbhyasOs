@@ -168,7 +168,12 @@ class NotesRepository(appOrActivityContext: Context) {
         assetCache.get(key) ?: readAsset(assetPath).also { assetCache.put(key, it) }
 
     private fun readAsset(assetPath: String): String {
-        return OtaBundleManager.readTextFromOtaOrAssets(context, assetPath)
+        // B5a: OTA read-fallback hata diya — assets hi source (seed-shrink tak bundled).
+        context.assets.open(assetPath).use { stream ->
+            java.io.BufferedReader(java.io.InputStreamReader(stream, Charsets.UTF_8)).use { reader ->
+                return reader.readText()
+            }
+        }
     }
 
     private fun parseUnits(arr: JSONArray?): List<UnitModel> {

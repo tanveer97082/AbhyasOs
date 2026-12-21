@@ -115,7 +115,7 @@ import kotlin.math.roundToInt
 internal fun MainActivity.loadTopicTaxonomyJson(): JSONObject? {
     cachedTopicTaxonomyJson?.let { return it }
     return runCatching {
-        val raw = OtaBundleManager.readTextFromOtaOrAssets(this, "notes_data/topic_taxonomy.json")
+        val raw = this.assets.open("notes_data/topic_taxonomy.json").use { it.readBytes().toString(Charsets.UTF_8) }
         JSONObject(raw).also { cachedTopicTaxonomyJson = it }
     }.getOrNull()
 }

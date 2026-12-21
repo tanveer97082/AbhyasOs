@@ -1878,7 +1878,7 @@ class MainActivity : AppCompatActivity() {
             val saved = AppPreferences.getUpdateRouterJson(this@MainActivity)
             if (saved.isNotBlank()) return saved
             return runCatching {
-                OtaBundleManager.readTextFromOtaOrAssets(this@MainActivity, "update_router.json")
+                this@MainActivity.assets.open("update_router.json").use { it.readBytes().toString(Charsets.UTF_8) }
             }.getOrDefault("{}")
         }
 

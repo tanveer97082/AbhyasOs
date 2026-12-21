@@ -5,25 +5,33 @@ import path from 'node:path';
 
 const ROOT = process.cwd();
 
+// Post-split (Phase 7) paths: source lives in apps/ + packages/, not src/.
+// Playwright is opt-in because browsers are not runnable in every local sandbox;
+// CI runs it separately via `npm run test:e2e`.
 const steps = [
-  ['1/11 tsc --noEmit', ['node_modules/typescript/bin/tsc', '--noEmit'], process.env],
-  ['2/11 eslint src', ['node_modules/eslint/bin/eslint.js', 'src', '--quiet'], process.env],
-  ['3/11 build-portal', ['scripts/build-portal.mjs'], process.env],
-  ['4/11 vite build', ['node_modules/vite/bin/vite.js', 'build'], process.env],
-  ['5/11 sync-and-manifest --check', ['scripts/sync-and-manifest.mjs', '--check'], process.env],
-  ['6/11 test:portal', ['scripts/test-portal-boot.mjs'], process.env],
-  ['7/11 security:check', ['scripts/security-check.mjs'], process.env],
-  ['8/11 test-math-sanitizer', ['scripts/test-math-sanitizer.mjs'], process.env],
-  ['9/11 test-whatsapp-worker', ['scripts/test-whatsapp-worker.mjs'], process.env],
-  ['10/11 test-content-prefetch', ['scripts/test-content-prefetch.mjs'], process.env],
-  ['11/11 test-feature-entitlements', ['scripts/test-feature-entitlements.mjs'], process.env],
+  ['tsc --noEmit', ['node_modules/typescript/bin/tsc', '--noEmit']],
+  ['eslint apps packages', ['node_modules/eslint/bin/eslint.js', 'apps', 'packages', '--quiet']],
+  ['build-portal', ['scripts/build-portal.mjs']],
+  ['vite build apps/web', ['node_modules/vite/bin/vite.js', 'build', 'apps/web']],
+  ['sync-and-manifest --check', ['scripts/sync-and-manifest.mjs', '--check']],
+  ['test:portal', ['scripts/test-portal-boot.mjs']],
+  ['security:check', ['scripts/security-check.mjs']],
+  ['test-math-sanitizer', ['scripts/test-math-sanitizer.mjs']],
+  ['test-whatsapp-worker', ['scripts/test-whatsapp-worker.mjs']],
+  ['test-content-prefetch', ['scripts/test-content-prefetch.mjs']],
+  ['test-feature-entitlements', ['scripts/test-feature-entitlements.mjs']],
 ];
 
-for (const [label, args, env] of steps) {
-  console.log(`\n[verify] === ${label} ===`);
+if (process.env.VERIFY_E2E === '1') {
+  steps.push(['test:e2e (Playwright)', ['node_modules/@playwright/test/cli.js', 'test']]);
+}
+
+const total = steps.length;
+for (const [index, [label, args]] of steps.entries()) {
+  console.log(`\n[verify] === ${index + 1}/${total} ${label} ===`);
   const res = spawnSync(process.execPath, args, {
     cwd: ROOT,
-    env,
+    env: process.env,
     stdio: 'inherit',
   });
   if (res.status !== 0) {
@@ -45,4 +53,7 @@ for (const chunk of requiredLazyChunks) {
 }
 console.log('[verify] lazy chunks present: ' + requiredLazyChunks.join(', '));
 
-console.log('\n[verify] ALL 11 LOCAL GATES PASSED');
+if (process.env.VERIFY_E2E !== '1') {
+  console.log('[verify] e2e skipped (set VERIFY_E2E=1 npm run verify to include Playwright)');
+}
+console.log(`\n[verify] ALL ${total} LOCAL GATES PASSED`);

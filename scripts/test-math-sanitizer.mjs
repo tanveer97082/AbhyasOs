@@ -7,7 +7,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import ts from 'typescript';
 
-const srcPath = path.join(process.cwd(), 'src', 'utils', 'mathSanitizer.ts');
+const srcPath = path.join(process.cwd(), 'packages', 'shared', 'utils', 'mathSanitizer.ts');
 const source = fs.readFileSync(srcPath, 'utf8');
 const { outputText } = ts.transpileModule(source, {
   compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 },

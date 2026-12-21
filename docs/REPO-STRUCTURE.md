@@ -49,6 +49,15 @@ Everything else is a generated mirror:
 
 If CDN migration is ever revisited: start with PDFs/ebooks only (largest files), keep notes JSON bundled. The Cloudflare Worker (`cloudflare-worker/`) is already ready.
 
+## Namespace mismatch (cosmetic — do not change yet)
+
+| Item | Value |
+|------|-------|
+| Kotlin package | `com.bseb.revisionnotes` (`android/app/build.gradle.kts` line 64: `namespace = "com.bseb.revisionnotes"`) |
+| applicationId | `com.abhyasos.prep` (`android/app/build.gradle.kts` line 73: `applicationId = "com.abhyasos.prep"`) |
+
+This mismatch is **cosmetic only** — it does not affect builds, signing, or runtime. Do **not** change it unless you are also bumping the APK version, because changing `applicationId` after release creates signing/upgrade confusion (Google Play treats different applicationIds as different apps). If you do change it, update both sides together and bump `versionCode`/`versionName`.
+
 ## Ignored locally (not committed)
 
 - `node_modules/`, `dist/`, `*.bak`, `cdn_content/`, `cloudflare_r2_content/`, `.env*`, Gradle build outputs, APK/AAB/keystore files — see `.gitignore`.

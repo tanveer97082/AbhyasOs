@@ -31,35 +31,41 @@ class BridgeApiExistsTest {
         val activity = controller.get()
         assertTrue("MainActivity must launch", activity != null && !activity.isFinishing)
 
-        // Collect all @JavascriptInterface-annotated methods on MainActivity
-        val bridgeMethods = activity.javaClass.declaredMethods.filter { m ->
-            m.isAnnotationPresent(android.webkit.JavascriptInterface::class.java)
+        // Collect all @JavascriptInterface-annotated methods. The bridge API
+        // lives on MainActivity's inner classes (StudyPortalBridge /
+        // TestsPortalBridge / WebAppBridge / NotesReaderBridge), NOT on
+        // MainActivity itself — declaredMethods alone finds none.
+        fun collectBridgeMethods(clazz: Class<*>): List<Method> {
+            val own = clazz.declaredMethods.filter { m ->
+                m.isAnnotationPresent(android.webkit.JavascriptInterface::class.java)
+            }
+            val nested = clazz.declaredClasses.flatMap { collectBridgeMethods(it) }
+            return own + nested
         }
+        val bridgeMethods = collectBridgeMethods(activity.javaClass)
 
         assertTrue(
-            "MainActivity must expose at least one @JavascriptInterface bridge method",
+            "Bridge inner classes must expose @JavascriptInterface methods",
             bridgeMethods.isNotEmpty(),
         )
 
-        // Sanity-check that a few core bridge methods exist (portal JS depends on these)
+        // Sanity-check that a few core bridge methods exist (portal JS depends on these).
+        // Names verified against the actual bridge classes in MainActivity.kt.
         val expectedCore = listOf(
-            "refreshDashboard",
-            "openRevisionContext",
-            "startConfiguredTest",
-            "setAppTheme",
-            "syncFromNative",
-            "onNativeGoogleAuthResult",
-            "completeEmailLinkSignIn",
-            "onNativeCloudVaultSynced",
-            "openPortalAccountModal",
-            "openUninstallApprovalDialog",
-            "openTestHistoryHub",
-            "openFormulaPocketSheet",
-            "onNativeBridgeEvent",
+            "launchTestFromDashboard",
+            "setThemeMode",
+            "syncAppTheme",
+            "setStudyMedium",
+            "getStudentName",
+            "syncCloudVault",
+            "requestGoogleSignIn",
+            "openRevisionTab",
+            "openNotices",
+            "returnToDashboardFromDirectTest",
         )
         val methodNames = bridgeMethods.map { it.name }.toSet()
         for (name in expectedCore) {
-            assertTrue("Bridge method '$name' must exist on MainActivity", name in methodNames)
+            assertTrue("Bridge method '$name' must exist on a MainActivity bridge class", name in methodNames)
         }
 
         controller.pause().stop().destroy()

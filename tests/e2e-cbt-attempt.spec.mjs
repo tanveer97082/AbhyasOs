@@ -17,12 +17,26 @@ function loadPortalFixtures() {
   const chaptersBySub = {};
   const practiceBySub = {};
 
+  // Post-seed-shrink: chapter/practice bodies are no longer bundled in APK
+  // assets (they ship via Offline Library packs / live Worker). Fall back to
+  // committed fixtures (extracted from pre-shrink git history) where the
+  // local asset copy is absent; skip silently if neither exists.
+  const FIXTURES_DIR = path.join(ROOT, 'tests', 'fixtures', 'notes_data');
+  const readFixture = (rel) => {
+    const local = path.join(NOTES_DIR, rel);
+    if (fs.existsSync(local)) return fs.readFileSync(local, 'utf8');
+    const fixture = path.join(FIXTURES_DIR, rel);
+    if (fs.existsSync(fixture)) return fs.readFileSync(fixture, 'utf8');
+    return null;
+  };
+
   for (const s of subjectsIndex) {
     const sid = s.id || s.i;
-    practiceBySub[sid] = fs.readFileSync(path.join(NOTES_DIR, 'practice_bank', `${sid}.json`), 'utf8');
-    chaptersBySub[sid] = (s.c || []).slice(0, 2).map((ch) =>
-      JSON.parse(fs.readFileSync(path.join(NOTES_DIR, ch.f), 'utf8')),
-    );
+    practiceBySub[sid] = readFixture(path.join('practice_bank', `${sid}.json`)) || '[]';
+    chaptersBySub[sid] = (s.c || []).slice(0, 2).map((ch) => {
+      const raw = readFixture(ch.f);
+      return raw ? JSON.parse(raw) : null;
+    }).filter(Boolean);
   }
 
   return { subjectsIndexRaw, subjectsIndex, modelPapersRaw, topicTaxonomyRaw, chaptersBySub, practiceBySub };
@@ -35,8 +49,11 @@ async function routeEdgeContent(page) {
     const url = new URL(route.request().url());
     const rel = url.pathname.replace(/^\/(?:api\/content|r2)\//, '');
     const file = path.join(ASSETS_DIR, rel);
+    const fixtureFile = path.join(ROOT, 'tests', 'fixtures', rel);
     if (fs.existsSync(file)) {
       await route.fulfill({ status: 200, contentType: 'application/json', body: fs.readFileSync(file) });
+    } else if (fs.existsSync(fixtureFile)) {
+      await route.fulfill({ status: 200, contentType: 'application/json', body: fs.readFileSync(fixtureFile) });
     } else {
       await route.fulfill({ status: 404, contentType: 'application/json', body: '{}' });
     }

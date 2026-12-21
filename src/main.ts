@@ -155,7 +155,6 @@ import {
 import {
   buildContentPrefetchPlan,
   formatBytesCompact,
-  type OtaManifestFileEntry,
   type PrefetchModelPaperEntry,
   type PrefetchSubjectEntry,
 } from './utils/contentPrefetchShared';

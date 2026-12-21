@@ -4319,7 +4319,82 @@ export function bootPortalRuntime(shared) {
       if (MODE === 'dashboard') renderDashboard();
     };
     bindPortalPdfModalEvents();
+    bindPortalCourseChangerEvents();
     syncPortalOverlayScrollLockAndFocus();
+  }
+
+  // Course & class changer bindings. These must run AFTER overlays render:
+  // bindPortalCommunityEvents (dashboard bind phase) runs before
+  // renderPortalGlobalOverlays() injects the modal DOM, so its
+  // [data-course-pick] querySelectorAll found no chips and taps were dead.
+  // Rebinding here is idempotent (onclick assignments).
+  function bindPortalCourseChangerEvents() {
+    const btnClosePortalCourseChanger = document.getElementById('btnClosePortalCourseChanger');
+    if (btnClosePortalCourseChanger) btnClosePortalCourseChanger.onclick = function () {
+      portalCourseChangerOpen = false;
+      if (MODE === 'dashboard') renderDashboard();
+      else renderPortalGlobalOverlays();
+    };
+    document.querySelectorAll('[data-course-toggle-all]').forEach(function (btn) {
+      btn.onclick = function () {
+        portalCourseChangerShowAll = !portalCourseChangerShowAll;
+        if (MODE === 'dashboard') renderDashboard();
+        else renderPortalGlobalOverlays();
+      };
+    });
+    document.querySelectorAll('[data-course-pick]').forEach(function (btn) {
+      btn.onclick = function () {
+        const cls = this.getAttribute('data-course-class') || '';
+        const brd = this.getAttribute('data-course-board') || '';
+        const goal = this.getAttribute('data-course-goal') || '';
+        const track = this.getAttribute('data-course-track') || '';
+        const stream = this.getAttribute('data-course-stream') || '';
+        const med = this.getAttribute('data-course-medium') || '';
+        const lang = this.getAttribute('data-course-lang') || '';
+        if (med === 'en' || med === 'hi') {
+          studyMedium = med;
+          if (portalOnboardingDraft) portalOnboardingDraft.studyMedium = med;
+          if (window.AndroidBridge && window.AndroidBridge.setStudyMedium) {
+            try { window.AndroidBridge.setStudyMedium(med); } catch (_e) {}
+          }
+        }
+        if (lang === 'urdu' || lang === 'hindi') {
+          if (portalOnboardingDraft) portalOnboardingDraft.languageSubject = lang;
+          if (window.AndroidBridge && window.AndroidBridge.setActiveLanguageSubject) {
+            try { window.AndroidBridge.setActiveLanguageSubject(lang); } catch (_e) {}
+          }
+        }
+        if (portalOnboardingDraft) {
+          if (cls) portalOnboardingDraft.classLevel = _sharedNormalizeProfileClassLevel ? _sharedNormalizeProfileClassLevel(cls) : cls;
+          if (brd) portalOnboardingDraft.board = _sharedNormalizeProfileBoard ? _sharedNormalizeProfileBoard(brd) : brd;
+          if (goal) portalOnboardingDraft.goalCategory = _sharedNormalizeProfileGoalCategory ? _sharedNormalizeProfileGoalCategory(goal) : goal;
+          if (stream) portalOnboardingDraft.stream = _sharedNormalizeProfileStream ? _sharedNormalizeProfileStream(stream) : stream;
+          if (track) {
+            portalOnboardingDraft.targetTrackId = track;
+            portalExamPackTrackId = track;
+          }
+          try { portalSyncOnboardingSubjects(portalOnboardingDraft); } catch (_e) {}
+          try {
+            localStorage.setItem('bseb_onboarding_profile_v1', JSON.stringify({
+              goalCategory: portalOnboardingDraft.goalCategory,
+              board: portalOnboardingDraft.board,
+              classLevel: portalOnboardingDraft.classLevel,
+              stream: portalOnboardingDraft.stream || 'pcmb',
+              targetTrackId: portalOnboardingDraft.targetTrackId || '',
+              district: portalOnboardingDraft.studentDistrict || 'Patna',
+            }));
+          } catch (_e) {}
+          if (window.AndroidBridge && window.AndroidBridge.applyOnboardingWizardJson) {
+            try { window.AndroidBridge.applyOnboardingWizardJson(JSON.stringify(portalOnboardingDraft)); } catch (_e) {}
+          }
+        }
+        rawSubjectsIndex = [];
+        portalCourseChangerOpen = false;
+        triggerCompletionPop(t('✓ Course & Class switched!', '✓ कोर्स व कक्षा बदल गई!'));
+        if (MODE === 'dashboard') renderDashboard();
+        else renderPortalGlobalOverlays();
+      };
+    });
   }
 
   const PORTAL_STUDIO_RULES_TEMPLATES = {
@@ -9424,7 +9499,7 @@ export function bootPortalRuntime(shared) {
     if (sheetPicker.mode === 'bundleLibrary') {
       return renderPortalBottomSheetShellHtml(
         sheetPicker.title,
-        `<div id="bundleLibBody">
+        `<div id="bundleLibBody" style="display:flex;flex-direction:column;flex:1;min-height:0;">
           <div id="bundleLibProgress" style="display:none;margin:4px 0 10px;">
             <div style="height:8px;border-radius:999px;background:var(--border,#334155);overflow:hidden;"><div id="bundleLibBar" style="height:100%;width:0%;background:var(--brand,#f59e0b);transition:width .2s;"></div></div>
             <div style="display:flex;justify-content:space-between;align-items:center;margin-top:6px;">
@@ -9432,7 +9507,7 @@ export function bootPortalRuntime(shared) {
               <button type="button" class="btn btn-sm" id="btnBundleCancel">${t('Cancel', 'रद्द करें')}</button>
             </div>
           </div>
-          <div id="bundleLibList">${renderPortalEmptyStateHtml(t('Loading library…', 'लाइब्रेरी लोड हो रही है…'))}</div>
+          <div id="bundleLibList" class="bs-list" style="min-height:0;">${renderPortalEmptyStateHtml(t('Loading library…', 'लाइब्रेरी लोड हो रही है…'))}</div>
         </div>`
       );
     }

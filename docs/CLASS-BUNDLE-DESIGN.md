@@ -170,9 +170,14 @@ offline, TTL expiry ke baad bhi step 4 stale fallback hai.
   catalog fetch, per-class download (SHA-256 verify, resume via installed record,
   same CacheStorage jo reader padhta hai), update/delete states. Gates: portal
   build + boot/prefetch tests + sync/security PASS.
-- **B4 — OTA switch-off:** app-start OTA auto-check disable (flag),
-  Settings button → Class Bundles, portal-OTA shadow band. OTA read-fallback
-  is release me bhi rahega (existing OTA users ka data safe).
+- **B4 — OTA switch-off ✅ (2026-12-21):** `OTA_SYNC_ENABLED=false` flag in
+  `OtaBundleManager` — `checkAndSyncOtaBundle` instant UP_TO_DATE with
+  Offline-Library message (app-start, manual, bridge sab band). Portal-OTA
+  shadow band: `resolveExamPortalUrl` hamesha APK-bundled portal deta hai.
+  Settings/popup texts updated. OTA **read-fallback intact** (`readTextFromOtaOrAssets`,
+  `hasLocalNotesData`, `clearStaleOtaBundleOnApkUpgrade` unchanged) — existing
+  OTA users ka downloaded data safe. Kotlin compile sirf Android CI par verify hoga.
+  Rollback: flag `true` wapas.
 - **B5 — Cleanup:** `OtaBundleManager` delete, manifest signing CI +
   `OTA_REQUIRE_SIGNATURE` hataye, `publish-r2` manifests se `ota_manifest.json`
   hataye, phir **APK seed-shrink** (sirf `core` files assets me; APK ~164 MB

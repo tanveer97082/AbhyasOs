@@ -2580,7 +2580,6 @@ html[data-theme="amoled"] .d3-filter-chip.active {
   .proctor-warning-banner,
   .community-broadcast-banner,
   .live-mega-banner,
-  .phone-focus-gate-backdrop,
   .notes-reader-minimal-bar,
   .topic-stepper-card,
   .topic-fullscroll-bar,
@@ -2589,15 +2588,6 @@ html[data-theme="amoled"] .d3-filter-chip.active {
   .omr-drawer-backdrop,
   .notice-drawer-backdrop,
   .nav-drawer-backdrop,
-  .floating-ai-bubble,
-  .floating-ai-backdrop,
-  .floating-ai-drawer,
-  .onboarding-backdrop,
-  .screen-crop-overlay,
-  [class*="toast"],
-  .no-print {
-    display: none !important;
-  }
   mark.notes-search-mark {
     background: transparent !important;
     color: inherit !important;

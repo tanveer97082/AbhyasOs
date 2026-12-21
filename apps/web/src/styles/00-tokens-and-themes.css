@@ -165,52 +165,8 @@ html[data-theme="amoled"] .bs-sheet {
   color: #f8fafc;
 }
 
-/* Digital Wellbeing & Verdict Badges (.wb-verdict*, .wb-bar*, .diag-progress-pill) */
-.focus-shield-wellbeing {
-  margin-top: 10px;
-  padding: 10px;
-  border-radius: 14px;
-  border: 1px solid var(--border-subtle, var(--border));
-  background: var(--bg-elevated, var(--surface-subtle));
-  color: var(--text-primary, var(--ink));
-}
-.focus-shield-wellbeing-head {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 8px;
-  font-size: 12px;
-  font-weight: 800;
-  margin-bottom: 8px;
-}
-.wb-verdict {
-  display: inline-block;
-  border-radius: 999px;
-  padding: 4px 10px;
-  font-size: 11px;
-  font-weight: 800;
-  margin-bottom: 8px;
-}
-.wb-verdict.is-focused { background: rgba(16, 185, 129, 0.16); color: var(--ok-ink); }
-.wb-verdict.is-moderate { background: rgba(245, 158, 11, 0.16); color: var(--warn-ink); }
-.wb-verdict.is-alert { background: rgba(244, 63, 94, 0.18); color: var(--danger-ink); }
+/* Diagram progress pill */
 .diag-progress-pill { color: var(--ok-ink); }
-.wb-bars { display: flex; flex-direction: column; gap: 6px; }
-.wb-bar-row {
-  display: grid;
-  grid-template-columns: 126px 1fr 44px;
-  align-items: center;
-  gap: 8px;
-  font-size: 11px;
-}
-.wb-bar-track {
-  height: 9px;
-  border-radius: 999px;
-  background: var(--border-subtle, rgba(148, 163, 184, 0.18));
-  overflow: hidden;
-}
-.wb-bar-study { height: 100%; border-radius: 999px; background: #10b981; }
-.wb-bar-distraction { height: 100%; border-radius: 999px; background: #f43f5e; }
 
 /* Pre-Exam Protection, Integrity Badges & Test History Score Chips */
 @keyframes precheckSheetIn {

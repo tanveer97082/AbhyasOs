@@ -42,8 +42,8 @@ service cloud.firestore {
       return featureId in [
         'notes_reader', 'ebooks_pdf', 'ebook_download', 'print_export', 'quick_pdf_export',
         'revision_flashcards', 'diagram_lab', 'formula_sheet', 'practice_tests', 'cbt_model_papers',
-        'live_mega_test', 'exam_packs', 'ai_tutor', 'ai_model_download', 'ocr_tools',
-        'official_notices', 'leaderboard', 'focus_shield', 'voice_tts', 'bookmarks_notes',
+        'live_mega_test', 'exam_packs', 'ocr_tools',
+        'official_notices', 'leaderboard', 'voice_tts', 'bookmarks_notes',
         'theme_picker'
       ];
     }

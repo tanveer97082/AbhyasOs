@@ -24,8 +24,8 @@
     box-shadow: var(--shadow-card);
   }
   .main-viewport .cbt-q-card { border-radius: 16px; padding: 16px; }
-  .app-shell :is(.btn, .nav-drawer-item, .cbt-radio-card, .fai-icon-btn, .modal-close, .subhdr-icon-btn) { min-height: 48px; }
-  .app-shell :is(.modal-close, .subhdr-icon-btn, .fai-icon-btn) { min-width: 48px; }
+  .app-shell :is(.btn, .nav-drawer-item, .cbt-radio-card, .modal-close, .subhdr-icon-btn) { min-height: 48px; }
+  .app-shell :is(.modal-close, .subhdr-icon-btn) { min-width: 48px; }
   .app-shell .btn { border-radius: 10px; }
   .app-shell .btn-primary { background: var(--brand); color: var(--brand-ink); }
   .app-shell .fb-input { background: var(--bg-elevated); color: var(--ink); padding: 12px; border: 1px solid var(--border-subtle); border-radius: 10px; }
@@ -40,7 +40,6 @@
   .dash-quick-actions button { min-height: 48px; padding: 12px 8px; border-radius: 10px; border: 1px solid var(--border-subtle); background: var(--bg-elevated); color: var(--ink); font-weight: 700; }
   .reader-meta-line { margin-top: 6px; font-size: 12px; color: var(--text-secondary); }
   .main-viewport :is(.subhdr-sticky, .notes-subhdr-sticky) { background: var(--topbar-bg); color: var(--topbar-ink); }
-  .floating-ai-bubble { min-height: 48px; min-width: 48px; }
   .app-shell :is(.topbar-xp-btn, .topbar-streak-btn, .topbar-target-btn, .topbar-leaderboard-btn, .topbar-admin-btn, .topbar-menu-btn) { min-height: 48px; min-width: 48px; }
   .settings-collapse-btn { margin-left: auto; min-width: 48px; min-height: 48px; background: transparent; border: none; color: var(--text-secondary); font-size: 16px; cursor: pointer; flex-shrink: 0; }
   .settings-modal .settings-card.settings-collapsed > *:not(.settings-card-head) { display: none !important; }

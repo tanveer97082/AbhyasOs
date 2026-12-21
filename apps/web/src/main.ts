@@ -948,7 +948,6 @@ function loadSettings(): StoredSettings {
     studyMedium: 'hi',
     activeLanguageSubject: 'hindi',
     subjectiveEvaluator: 'rubric',
-    floatingAiBubbleEnabled: true,
     ttsSpeechRate: 1.0,
     useHandwrittenFont: false,
     pyqFilterMode: 'all',
@@ -956,15 +955,6 @@ function loadSettings(): StoredSettings {
     studentAvatar: 'scholar',
     dailyTargetGoal: 25,
     targetBoardScore: 90,
-    aiModelTier: 'lite',
-    focusShieldEnabled: false,
-    focusShieldBlockInstaReels: true,
-    focusShieldBlockYtShorts: true,
-    focusShieldBlockYtEntertainment: true,
-    focusShieldPinSet: false,
-    focusShieldAutoTimer: true,
-    focusShieldRequirePhoneFocus: false,
-    focusShieldStrictMode: false,
   };
   try {
     const raw = localStorage.getItem(PREFS_KEY);
@@ -975,7 +965,7 @@ function loadSettings(): StoredSettings {
     const scaleNum = Number(parsed.uiScale);
     const uiScale = [0.9, 1, 1.12, 1.25].includes(scaleNum) ? scaleNum : 1;
     const accent = typeof parsed.accentColor === 'string' && /^#[0-9a-fA-F]{6}$/.test(parsed.accentColor) ? parsed.accentColor : '';
-    const evalMode: 'rubric' | 'small_ai' = parsed.subjectiveEvaluator === 'small_ai' ? 'small_ai' : 'rubric';
+    const evalMode: 'rubric' = 'rubric';
     const rawRate = Number(parsed.ttsSpeechRate);
     const ttsRate = [0.85, 1.0, 1.25, 1.5].includes(rawRate) ? rawRate : 1.0;
     const savedName = typeof parsed.studentName === 'string' ? parsed.studentName.trim().slice(0, 48) : defaults.studentName;
@@ -984,7 +974,6 @@ function loadSettings(): StoredSettings {
     const dailyTargetGoal = Number.isFinite(rawGoal) && rawGoal >= 10 && rawGoal <= 100 ? Math.round(rawGoal) : 25;
     const rawTargetScore = Number(parsed.targetBoardScore);
     const targetBoardScore = [75, 85, 90, 95].includes(rawTargetScore) ? rawTargetScore : 90;
-    const aiModelTier: 'lite' | 'standard' = parsed.aiModelTier === 'standard' ? 'standard' : 'lite';
     return {
       ...defaults,
       ...parsed,
@@ -1000,21 +989,11 @@ function loadSettings(): StoredSettings {
       targetTrackId: typeof parsed.targetTrackId === 'string' && parsed.targetTrackId.trim() ? parsed.targetTrackId.trim() : defaults.targetTrackId,
       activeLanguageSubject: lang,
       subjectiveEvaluator: evalMode,
-      floatingAiBubbleEnabled: parsed.floatingAiBubbleEnabled !== false,
       ttsSpeechRate: ttsRate,
       studentName: savedName,
       studentAvatar: savedAvatar,
       dailyTargetGoal,
       targetBoardScore,
-      aiModelTier,
-      focusShieldEnabled: Boolean(parsed.focusShieldEnabled),
-      focusShieldBlockInstaReels: parsed.focusShieldBlockInstaReels !== false,
-      focusShieldBlockYtShorts: parsed.focusShieldBlockYtShorts !== false,
-      focusShieldBlockYtEntertainment: parsed.focusShieldBlockYtEntertainment !== false,
-      focusShieldPinSet: Boolean(parsed.focusShieldPinSet),
-      focusShieldAutoTimer: parsed.focusShieldAutoTimer !== false,
-      focusShieldRequirePhoneFocus: Boolean(parsed.focusShieldRequirePhoneFocus),
-      focusShieldStrictMode: Boolean(parsed.focusShieldStrictMode),
       enabledSubjects: Array.from(
         new Set(
           sanitizeEnabledSubjects(parsed.enabledSubjects, lang, normalizeClassLevel(parsed.classLevel), parsed.board11 === 'BSEB' || (Array.isArray(parsed.enabledSubjects) && parsed.enabledSubjects.some((x) => String(x).endsWith('bseb11'))) ? 'BSEB' : 'CBSE').map((id) => `${baseSubjectIdOf(id)}${classSubjectSuffix(normalizeClassLevel(parsed.classLevel), parsed.board11 === 'BSEB' || (Array.isArray(parsed.enabledSubjects) && parsed.enabledSubjects.some((x) => String(x).endsWith('bseb11'))) ? 'BSEB' : 'CBSE')}`),
@@ -1407,7 +1386,6 @@ const state = {
     classLevel: (initialSettings.classLevel || '12') as string,
     stream: normalizeProfileStream(initialSettings.stream || inferStreamFromSubjects(initialSettings.enabledSubjects)),
     targetBoardScore: initialSettings.targetBoardScore || 90,
-    aiModelTier: initialSettings.aiModelTier as 'lite' | 'standard',
   },
   leaderboardModalOpen: false,
   leaderboardScope: 'all' as LeaderboardScope,
@@ -1564,8 +1542,6 @@ const state = {
   otaProgress: 0,
   otaStatusText: '',
   backupStatusText: '',
-  focusShieldPinDraft: '',
-  focusShieldPinStatus: '',
   inAppPdfViewer: null as null | {
     ebookId: string;
     title: string;
@@ -1597,52 +1573,8 @@ const state = {
     isAndroidApp: false,
   } as AppVersionInfo,
   pdfStatusToast: '',
-  floatingAiOpen: initialSettings.floatingAiBubbleEnabled,
-  floatingAiMinimized: true,
-  floatingAiFullscreen: false,
-  floatingAiInput: '',
-  floatingAiOutput: '',
-  floatingAiBusy: false,
-  floatingAiStatus: '',
-  floatingAiMessages: [] as Array<{
-    id: string;
-    role: 'user' | 'ai';
-    text: string;
-    isUrdu?: boolean;
-    promptTag?: string;
-    savedCard?: boolean;
-    copied?: boolean;
-  }>,
-  floatingAiBubbleDock: (() => {
-    try {
-      const raw = localStorage.getItem('bseb_floating_ai_dock_v1');
-      if (raw) {
-        const parsed = JSON.parse(raw) as { side?: string; y?: number | null };
-        return {
-          side: (parsed.side === 'left' ? 'left' : 'right') as 'left' | 'right',
-          y: typeof parsed.y === 'number' && Number.isFinite(parsed.y) ? parsed.y : null,
-        };
-      }
-    } catch {
-      // ignore storage errors
-    }
-    return { side: 'right' as 'left' | 'right', y: null as number | null };
-  })(),
-  floatingAiVoiceListening: false,
-  floatingAiVoiceInterim: '',
-  floatingAiSpeakingMsgId: '',
-  floatingAiPos: null as null | { x: number; y: number },
-  floatingAiSize: null as null | { w: number; h: number },
-  floatingAiOpacityIdx: 0,
   navDrawerOpen: false,
   navDrawerBookmarksOpen: false,
-  screenCrop: {
-    active: false,
-    x: 24,
-    y: 120,
-    w: 280,
-    h: 180,
-  },
   ttsPlaying: false,
   ttsActiveSource: '' as string,
   notesAudioBarOpen: false,
@@ -1703,24 +1635,6 @@ const state = {
     running: false,
     handle: null as number | null,
   },
-  aiModelState: 'RULE_BASED_ACTIVE' as 'RULE_BASED_ACTIVE' | 'DOWNLOADING' | 'PAUSED' | 'SMALL_MODEL_ACTIVE',
-  aiModelStatusLabel: 'Not Downloaded',
-  aiModelProgress: 0,
-  aiModelDownloadedMb: 0,
-  aiModelTotalMb: initialSettings.aiModelTier === 'standard' ? 350 : 180,
-  aiModelTier: initialSettings.aiModelTier as 'lite' | 'standard',
-  focusShieldAccessibilityActive: false,
-  focusShieldBlockedCount: 0,
-  phoneFocusState: null as {
-    dndFilter: number;
-    focusOff: boolean;
-    nativeFocusActive?: boolean;
-    focusStatus?: string;
-  } | null,
-  digitalWellbeingReport: null as DigitalWellbeingReportView | null,
-  focusWarmupOpen: false,
-  focusWarmupSelections: [] as number[],
-  focusWarmupStatus: '',
   uninstallProtectionActive: null as boolean | null,
   uninstallDialogOpen: false,
   uninstallStatus: '',
@@ -7274,10 +7188,6 @@ function renderRoleFrontPageHtml(role: string): string {
           renderDashKpiCellHtml(String(mentors.length), 'Assigned Students', { skeleton: mentorStudentsLoading }),
           renderDashKpiCellHtml(String(lowStreak), 'Low-Streak Alerts'),
           renderDashKpiCellHtml(String(weakTopics.length), 'Weak Topics Flagged'),
-          renderDashKpiCellHtml(
-            state.digitalWellbeingReport ? `${state.digitalWellbeingReport.focusIndex24h}/100` : '—',
-            'Batch Focus Index',
-          ),
         ],
         'role',
       )}
@@ -7304,8 +7214,6 @@ function renderRoleFrontPageHtml(role: string): string {
       `WhatsApp OTP: ${waOn ? 'ON' : 'OFF (fallback)'}`,
       `Email Auth: ${state.fb.authSettings?.emailAuthEnabled !== false ? 'ON' : 'OFF'}`,
       `Google Auth: ${state.fb.authSettings?.googleAuthEnabled !== false ? 'ON' : 'OFF'}`,
-      `Require Phone Focus: ${state.settings.focusShieldRequirePhoneFocus ? 'ON' : 'OFF'}`,
-      `Strict Focus: ${state.settings.focusShieldStrictMode ? 'ON' : 'OFF'}`,
     ];
     body = `
       ${renderDashKpiGridHtml(
@@ -9341,8 +9249,7 @@ function evaluateSingleSubjectiveQuestion(
   const cid = q.chapterId || 1;
   const subTopic = resolveQuestionSubTopic(t.subjectId, cid, `${q.question} ${q.questionEn || ''}`, useEnSubj);
 
-  const smallAiReady = state.aiModelState === 'SMALL_MODEL_ACTIVE';
-  const engineLabel = smallAiReady ? 'On-Device AI Tutor' : 'Offline NCERT Rubric';
+  const engineLabel = 'Offline NCERT Rubric';
 
   const scoresMap = kind === 'short' ? t.shortScores : t.longScores;
   const revealedMap = kind === 'short' ? t.shortRevealed : t.longRevealed;
@@ -9383,18 +9290,6 @@ function evaluateSingleSubjectiveQuestion(
         lastSource: kind,
       });
       clearQuickRevMistake(subjMistakeId);
-    }
-  }
-
-  // Trigger native On-Device AI Tutor evaluation whenever installed & post-submit
-  if (smallAiReady && draft.length > 0) {
-    const bridge = getNativeBridge();
-    if (bridge && typeof bridge.evaluateSubjectiveAnswer === 'function') {
-      try {
-        bridge.evaluateSubjectiveAnswer(cbId, qText, draft, JSON.stringify(pts), maxMarks);
-      } catch {
-        // Keep instant 0.5-mark offline NCERT rubric score
-      }
     }
   }
 
@@ -11643,17 +11538,8 @@ function renderSettingsModalHtml(): string {
     ? `OTA Bundle: ${state.appVersion.otaBundleVersion}${state.appVersion.otaFileCount ? ` · ${state.appVersion.otaFileCount} files` : ''}`
     : ui('OTA Bundle: Offline Bundled', 'OTA बंडल: ऑफ़लाइन बंडल्ड');
 
-  const selectedTier = state.aiModelTier || s.aiModelTier || 'lite';
-  const tierSizeMb = selectedTier === 'standard' ? 350 : 180;
-  const tierShortLabel = selectedTier === 'standard' ? ui('Standard (~350 MB)', 'स्टैंडर्ड (~350 MB)') : ui('Ultra-Fast Lite (~180 MB)', 'अल्ट्रा-फ़ास्ट लाइट (~180 MB)');
-  const shieldActiveNow = s.focusShieldEnabled || (s.focusShieldAutoTimer && state.focusTimer.running);
   const authWhatsappEnabled = state.fb.authSettings?.whatsappOtpEnabled === true;
   const authEmailEnabled = state.fb.authSettings ? state.fb.authSettings.emailAuthEnabled !== false : true;
-  const wb = state.digitalWellbeingReport;
-  const wbFmt = (ms: number) =>
-    ms >= 3600000 ? `${(ms / 3600000).toFixed(1)}h` : `${Math.max(0, Math.round(ms / 60000))}m`;
-  const wbBarPct = (part: number, total: number) =>
-    total > 0 ? Math.max(2, Math.round((part / total) * 100)) : 0;
 
   return `
     <div class="modal-backdrop ${state.settingsModalOpen ? 'open' : ''}" id="settingsModalBackdrop">
@@ -11892,187 +11778,33 @@ function renderSettingsModalHtml(): string {
 
           <button type="button" class="settings-dd-trigger" data-toggle-settings-dd="evaluator">
             <span class="settings-dd-left">
-              <span><strong>${ui('2M/5M Evaluator:', '2M/5M मूल्यांकन:')}</strong> ${esc(
-                s.subjectiveEvaluator === 'small_ai'
-                  ? ui(
-                      state.aiModelState === 'SMALL_MODEL_ACTIVE'
-                        ? `On-Device AI (${tierShortLabel})`
-                        : 'On-Device AI (Fallback: Rubric)',
-                      state.aiModelState === 'SMALL_MODEL_ACTIVE'
-                        ? `ऑन-डिवाइस AI (${tierShortLabel})`
-                        : 'ऑन-डिवाइस AI (फ़ॉलबैक: रुब्रिक)',
-                    )
-                  : ui('NCERT Rubric (0 MB)', 'NCERT रुब्रिक (0 MB)'),
-              )}</span>
+              <span><strong>${ui('2M/5M Evaluator:', '2M/5M मूल्यांकन:')}</strong> ${esc(ui('NCERT Rubric (0 MB)', 'NCERT रुब्रिक (0 MB)'))}</span>
             </span>
             <span class="settings-dd-caret">${state.settingsDropdownOpen === 'evaluator' ? '▴' : '▾'}</span>
           </button>
           ${
             state.settingsDropdownOpen === 'evaluator'
               ? `<div class="settings-dd-panel">
-                  <button type="button" class="dd-choice-row ${s.subjectiveEvaluator !== 'small_ai' ? 'active' : ''}" data-def-evaluator="rubric">
+                  <button type="button" class="dd-choice-row active" data-def-evaluator="rubric">
                     <span style="text-align:left;">
                       ${ui('NCERT Rubric (0 MB)', 'NCERT रुब्रिक (0 MB)')}
                       <span class="settings-eval-meta">${ui('Instant offline keyword & concept marking for 2M/5M', '2M/5M के लिए तुरंत ऑफ़लाइन NCERT कुंजी मूल्यांकन')}</span>
                     </span>
-                    <span>${s.subjectiveEvaluator !== 'small_ai' ? '✓' : ''}</span>
-                  </button>
-                  <button type="button" class="dd-choice-row ${s.subjectiveEvaluator === 'small_ai' ? 'active' : ''}" data-def-evaluator="small_ai">
-                    <span style="text-align:left;">
-                      ${ui('On-Device AI Model (~180–350 MB)', 'ऑन-डिवाइस AI मॉडल (~180–350 MB)')}
-                      <span class="settings-eval-meta">${
-                        state.aiModelState === 'SMALL_MODEL_ACTIVE'
-                          ? ui('Active · Deep semantic feedback + rubric scoring', 'सक्रिय · गहरा AI मूल्यांकन + रुब्रिक अंकन')
-                          : ui('Download Lite or Standard model below (auto-falls back to Rubric)', 'नीचे लाइट या स्टैंडर्ड मॉडल डाउनलोड करें (तब तक रुब्रिक सक्रिय)')
-                      }</span>
-                    </span>
-                    <span>${s.subjectiveEvaluator === 'small_ai' ? '✓' : ''}</span>
+                    <span>✓</span>
                   </button>
                 </div>`
               : ''
           }
         </div>
 
-        <!-- 2B. Compact Offline AI Tutor & Model Tier Downloader -->
-        ${(isFeatureActive('ai_tutor') || isFeatureActive('ai_model_download')) ? `<div class="settings-card">
+        <!-- Native Android Focus Panel (Android Digital Wellbeing) -->
+        <div class="settings-card">
           <div class="settings-card-head">
-            <h3>🧠 ${ui('Offline AI Tutor & Model Tier', 'ऑफ़लाइन AI ट्यूटर व मॉडल चयन')}</h3>
-            <span class="ai-model-status-pill ${state.aiModelState === 'SMALL_MODEL_ACTIVE' ? 'active' : ''}">${esc(state.aiModelStatusLabel)}</span>
+            <h3>📱 ${ui('Phone Focus Mode', 'फ़ोन फ़ोकस मोड')}</h3>
           </div>
-          ${isFeatureActive('ai_tutor') ? `<label class="settings-toggle-row" for="switchSettingsFloatingAi">
-            <div class="settings-toggle-text">
-              <span class="settings-toggle-title" style="display:inline-flex;align-items:center;gap:6px;">${renderCleanAiIconSvg(16)} ${ui('Enable Floating AI Tutor Bubble', 'फ़्लोटिंग AI ट्यूटर बबल सक्रिय करें')}</span>
-              <span class="settings-toggle-sub">${ui('Turn ON for draggable AI + OCR bubble over Notes, Revision & Tests; OFF to hide.', 'ऑन करने पर ड्रैगेबल AI + OCR बबल दिखता है; ऑफ़ करने पर साफ़-सुथरा बंद हो जाता है।')}</span>
-            </div>
-            <span class="toggle-switch">
-              <input type="checkbox" id="switchSettingsFloatingAi" ${state.settings.floatingAiBubbleEnabled ? 'checked' : ''} />
-              <span class="toggle-slider"></span>
-            </span>
-          </label>` : ''}
-
-          ${isFeatureActive('ai_model_download') ? `<div class="ai-tier-grid" role="radiogroup" aria-label="${ui('Select Offline AI Model Tier', 'ऑफ़लाइन AI मॉडल चुनें')}">
-            <button type="button" class="ai-tier-card ${selectedTier === 'lite' ? 'active' : ''}" data-ai-tier="lite" ${state.aiModelState === 'DOWNLOADING' ? 'disabled' : ''}>
-              <div class="ai-tier-head">
-                <span class="ai-tier-title">⚡ ${ui('Ultra-Fast Lite', 'अल्ट्रा-फ़ास्ट लाइट')}</span>
-                <span class="ai-tier-rec">${ui('Recommended', 'अनुशंसित')}</span>
-              </div>
-              <div class="ai-tier-meta">~180 MB · Q4 Quantized · ${ui('Instant explanations', 'तुरंत आसान व्याख्या')}</div>
-            </button>
-            <button type="button" class="ai-tier-card ${selectedTier === 'standard' ? 'active' : ''}" data-ai-tier="standard" ${state.aiModelState === 'DOWNLOADING' ? 'disabled' : ''}>
-              <div class="ai-tier-head">
-                <span class="ai-tier-title">🧠 ${ui('Standard AI', 'स्टैंडर्ड AI')}</span>
-              </div>
-              <div class="ai-tier-meta">~350 MB · Q8 Precision · ${ui('Deeper derivations', 'गहन उत्तर व व्युत्पत्ति')}</div>
-            </button>
-          </div>
-
-          ${
-            state.aiModelState === 'DOWNLOADING' || state.aiModelState === 'PAUSED'
-              ? `<div class="ai-model-progress-track">
-                   <div class="ai-model-progress-fill" style="width:${Math.min(100, Math.max(4, state.aiModelProgress))}%;"></div>
-                 </div>
-                 <div style="font-size:11.2px;font-weight:700;color:var(--brand);margin-bottom:8px;">
-                   ${state.aiModelState === 'PAUSED' ? ui('Paused', 'रुका हुआ') : ui('Downloading', 'डाउनलोड हो रहा है')} · ${state.aiModelProgress}% (${state.aiModelDownloadedMb} / ${state.aiModelTotalMb || tierSizeMb} MB)
-                 </div>`
-              : ''
-          }` : ''}
-          <div class="settings-grid-2">
-            ${
-              !isFeatureActive('ai_model_download')
-                ? ''
-                : state.aiModelState === 'DOWNLOADING'
-                  ? `<button type="button" class="btn btn-sm" id="btnAiModelPause">⏸ ${ui('Pause', 'रोकें')}</button>
-                     <button type="button" class="btn btn-sm settings-danger-btn" id="btnAiModelRemove">🗑 ${ui('Cancel / Remove', 'रद्द करें')}</button>`
-                  : state.aiModelState === 'PAUSED'
-                    ? `<button type="button" class="btn btn-primary btn-sm" id="btnAiModelDownload">▶ ${ui(`Resume (~${tierSizeMb} MB)`, `जारी रखें (~${tierSizeMb} MB)`)}</button>
-                       <button type="button" class="btn btn-sm settings-danger-btn" id="btnAiModelRemove">🗑 ${ui('Remove', 'हटाएं')}</button>`
-                    : state.aiModelState === 'SMALL_MODEL_ACTIVE'
-                      ? `${isFeatureActive('ai_tutor') ? `<button type="button" class="btn btn-ok btn-sm" id="btnSettingsLaunchFloatingAi" style="display:inline-flex;align-items:center;justify-content:center;gap:6px;">${renderCleanAiIconSvg(15)} ${ui('Open AI Tutor', 'AI ट्यूटर खोलें')}</button>` : ''}
-                         <button type="button" class="btn btn-sm settings-danger-btn" id="btnAiModelRemove">🗑 ${ui(`Remove (~${state.aiModelTotalMb || tierSizeMb} MB)`, 'मॉडल हटाएं')}</button>`
-                      : `<button type="button" class="btn btn-primary btn-sm" style="grid-column:1/-1;" id="btnAiModelDownload">⬇️ ${ui(`Download ${tierShortLabel}`, `${tierShortLabel} डाउनलोड करें`)}</button>`
-            }
-            ${
-              isFeatureActive('ai_tutor') && state.aiModelState !== 'SMALL_MODEL_ACTIVE'
-                ? `<button type="button" class="btn btn-sm" style="grid-column:1/-1;display:inline-flex;align-items:center;justify-content:center;gap:6px;" id="btnSettingsLaunchFloatingAi">${renderCleanAiIconSvg(15)} ${ui('Launch Floating AI Explainer + OCR', 'फ़्लोटिंग AI एक्सप्लेनर + OCR खोलें')}</button>`
-                : ''
-            }
-          </div>
-        </div>` : ''}
-
-        <!-- 2C. Focus Shield (Compact Control Panel + Smart YouTube Entertainment Blocker + Study Unlock Key) -->
-        ${isFeatureActive('focus_shield') ? `<div class="settings-card focus-shield-card">
-          <div class="focus-shield-head">
-            <div class="focus-shield-title-wrap">
-              <h3>🛡️ ${ui('Focus Shield', 'फ़ोकस शील्ड')}</h3>
-              <span class="focus-shield-subline">${ui('Native Android Focus Mode Sync · Digital Wellbeing', 'Native Android Focus Mode Sync · Digital Wellbeing')}</span>
-            </div>
-            <div class="focus-shield-badges">
-              <span class="focus-shield-pill ${shieldActiveNow ? 'is-on' : 'is-off'}">
-                ${shieldActiveNow ? ui('Active', 'सक्रिय') : ui('Off', 'बंद')}
-              </span>
-              <span class="focus-shield-pill ${state.phoneFocusState ? (state.phoneFocusState.focusOff ? 'is-warn' : 'is-ok') : 'is-warn'}">
-                ${state.phoneFocusState ? (state.phoneFocusState.focusOff ? ui('📱 FOCUS_OFF', '📱 FOCUS_OFF') : ui('📱 FOCUS_ACTIVE', '📱 FOCUS_ACTIVE')) : ui('📱 Phone Focus: Refresh', '📱 फ़ोन फ़ोकस: Refresh')}
-              </span>
-            </div>
-          </div>
-
-          <div class="settings-card" style="margin:0 0 10px;">
-            <p style="font-size:12px;color:var(--muted);margin:0 0 8px;">🎯 ${ui('Phone Focus Mode Sync — blocking ab Android ke built-in Digital Wellbeing Focus se hota hai. Neeche wala button seedha phone ke native Focus panel ko kholta hai; wahan distracting apps select karke Focus ON karo. Custom Reels/Shorts accessibility blocker removed.', 'Phone Focus Mode Sync — blocking Android के built-in Focus से होता है।')}</p>
-            <button type="button" class="btn btn-primary btn-sm" id="btnOpenPhoneFocusPanelMain">⚙️ ${ui('Open Phone Focus Panel', 'Phone Focus Panel खोलें')}</button>
-          </div>
-
-          <div class="focus-shield-wellbeing">
-            <div class="focus-shield-wellbeing-head">
-              <span>📊 ${ui('Digital Wellbeing — Study vs Time-Pass', 'डिजिटल वेलबीइंग — पढ़ाई बनाम टाइम-पास')}</span>
-              <button type="button" class="btn btn-sm" id="btnRefreshWellbeing">🔄 ${ui('Refresh', 'रीफ़्रेश')}</button>
-            </div>
-            ${wb ? `
-              <div class="wb-verdict ${wb.focusIndex24h >= 60 ? 'is-focused' : wb.focusIndex24h >= 35 ? 'is-moderate' : 'is-alert'}">
-                ${wb.focusIndex24h >= 60 ? '🟢 Focused Learner' : wb.focusIndex24h >= 35 ? '🟡 Moderate Distraction' : '🔴 High Time-Pass Alert'} · ${ui('Focus Index', 'Focus Index')} ${wb.focusIndex24h}/100
-              </div>
-              <div class="wb-bars">
-                <div class="wb-bar-row"><span>📚 ${ui('Study (24h)', 'पढ़ाई (24घं)')}</span><div class="wb-bar-track"><div class="wb-bar-study" style="width:${wbBarPct(wb.studyMs24h, wb.studyMs24h + wb.distractionMs24h)}%"></div></div><strong>${wbFmt(wb.studyMs24h)}</strong></div>
-                <div class="wb-bar-row"><span>🎮 Time-Pass (24h)</span><div class="wb-bar-track"><div class="wb-bar-distraction" style="width:${wbBarPct(wb.distractionMs24h, wb.studyMs24h + wb.distractionMs24h)}%"></div></div><strong>${wbFmt(wb.distractionMs24h)}</strong></div>
-                <div class="fb-cell-sub">${ui('7-day Focus Index', '7-दिन Focus Index')}: ${wb.focusIndex7d}/100 · ${wbFmt(wb.studyMs7d)} study · ${wbFmt(wb.distractionMs7d)} time-pass${wb.hasUsageAccess ? '' : ' · ⚠ Usage Access permission nahi mila — Android Settings me Usage Access grant karo'}</div>
-              </div>
-              ${(wb.suspendedApps || []).length ? `
-              <div class="focus-shield-paused">
-                <div class="focus-shield-paused-title">🚫 ${ui('Currently Paused / Disabled in Focus Mode', 'अभी Focus Mode में रुके/बंद ऐप्स')}</div>
-                ${wb.suspendedApps.map((a) => `<div class="focus-shield-paused-row"><span>${esc(a.label)} <span class="fb-cell-sub">${esc(a.packageName)}</span></span><span>${wbFmt(a.dailyMs)} · ${a.suspended ? '🔒 Paused' : ''}${a.blockedByShield ? ' 🛡️ Shield' : ''}</span></div>`).join('')}
-              </div>` : `<div class="fb-cell-sub">🚫 ${ui('No apps currently paused by Focus Mode.', 'अभी कोई ऐप Focus Mode में रुका नहीं है।')}</div>`}
-            ` : `<div class="fb-cell-sub">${ui('Wellbeing report abhi load nahi hui — Refresh dabao (Android app me Usage Access permission chahiye).', 'वेलबीइंग रिपोर्ट लोड नहीं हुई — Refresh दबाएँ।')}</div>`}
-          </div>
-
-          <label class="settings-toggle-row" for="switchFocusShieldRequirePhoneFocus">
-            <div class="settings-toggle-text">
-              <span class="settings-toggle-title">🔒 ${ui('Require Phone Focus Mode to Use AbhyasOS', 'AbhyasOS उपयोग हेतु Phone Focus Mode आवश्यक')}</span>
-              <span class="settings-toggle-sub">${ui('Phone Focus/DND OFF hone par Focus Mode Required lock overlay dikhega.', 'फ़ोन Focus/DND बंद होने पर लॉक ओवरले दिखेगा।')}</span>
-            </div>
-            <span class="toggle-switch">
-              <input type="checkbox" id="switchFocusShieldRequirePhoneFocus" ${s.focusShieldRequirePhoneFocus ? 'checked' : ''} />
-              <span class="toggle-slider"></span>
-            </span>
-          </label>
-
-          <label class="settings-toggle-row" for="switchFocusShieldStrict">
-            <div class="settings-toggle-text">
-              <span class="settings-toggle-title">🧪 ${ui('Strict Mode (auto when time-pass exceeds study)', 'Strict Mode (समय बिगड़ने पर स्वतः)')}</span>
-              <span class="settings-toggle-sub">${ui('High time-pass par launch par 5-Question Warm-Up Sprint lagega.', 'अधिक टाइम-पास पर लॉन्च पर वार्म-अप स्प्रिंट लगेगा।')}</span>
-              ${s.focusShieldStrictMode ? `<span class="focus-shield-pill is-warn">${ui('Strict Active', 'Strict सक्रिय')}</span>` : ''}
-            </div>
-            <span class="toggle-switch">
-              <input type="checkbox" id="switchFocusShieldStrict" ${s.focusShieldStrictMode ? 'checked' : ''} />
-              <span class="toggle-slider"></span>
-            </span>
-          </label>
-
-
-
-          <div class="settings-grid-2" style="margin-top:8px;">
-            <button type="button" class="btn btn-primary btn-sm" id="btnSettingsOpenPhoneFocusSettings">⚙️ ${ui('Open Phone Focus Panel', 'Phone Focus Panel खोलें')}</button>
-            <button type="button" class="btn btn-sm" id="btnSettingsPinWidget">📌 ${ui('Add Home Widget', 'होम विजेट जोड़ें')}</button>
-          </div>
-        </div>` : ''}
+          <p style="font-size:11.5px;color:var(--muted);margin:4px 0 8px;">${ui('App blocking uses Android’s built-in Digital Wellbeing Focus. This button opens the native Focus panel.', 'ऐप ब्लॉकिंग Android के Digital Wellbeing Focus से होती है। यह बटन नेटिव Focus पैनल खोलता है।')}</p>
+          <button type="button" class="btn btn-primary btn-sm" id="btnOpenPhoneFocusPanelMain">⚙️ ${ui('Open Phone Focus Panel', 'Phone Focus Panel खोलें')}</button>
+        </div>
 
         <!-- Uninstall Prevention (Device Admin, Admin Approval required) -->
         <div class="settings-card">
@@ -12186,28 +11918,6 @@ function renderSettingsModalHtml(): string {
   `;
 }
 
-interface SuspendedAppView {
-  packageName: string;
-  label: string;
-  dailyMs: number;
-  suspended: boolean;
-  blockedByShield: boolean;
-}
-
-interface DigitalWellbeingReportView {
-  focusIndex24h: number;
-  focusIndex7d: number;
-  studyMs24h: number;
-  distractionMs24h: number;
-  studyMs7d: number;
-  distractionMs7d: number;
-  verdict: string;
-  hasUsageAccess: boolean;
-  suspendedApps: SuspendedAppView[];
-  nativeFocusActive?: boolean;
-  dndFilter?: number;
-}
-
 /** Top-bar sheets governed by the single-active-modal manager. */
 type TopBarSheetId = 'daily-goal' | 'streak' | 'xp' | 'leaderboard' | 'account' | 'profile' | 'admin';
 
@@ -12256,8 +11966,6 @@ function closeAllOverlays(): void {
   state.pendingExamSession = null;
   state.pendingSprintLaunch = null;
   state.topicRecallGate = null;
-  state.screenCrop.active = false;
-  if (state.floatingAiOpen) state.floatingAiMinimized = true;
   state.fb.adminModalOpen = false;
   state.fb.topperModalOpen = false;
   state.fb.mentorModalOpen = false;
@@ -12279,11 +11987,6 @@ function openExclusiveOverlay(applyOpen: () => void, shouldRender = true): void 
 /** Close the currently active dismissible overlay (used by Escape key). Returns true if closed. */
 function closeActiveOverlay(): boolean {
   if (hideViewAsMenu()) return true;
-  if (state.screenCrop.active) {
-    state.screenCrop.active = false;
-    renderApp();
-    return true;
-  }
   if (
     state.navDrawerOpen ||
     state.noticesDrawerOpen ||
@@ -12315,8 +12018,7 @@ function closeActiveOverlay(): boolean {
     state.fb.adminModalOpen ||
     state.fb.topperModalOpen ||
     state.fb.mentorModalOpen ||
-    state.fb.inspectorOpen ||
-    (state.floatingAiOpen && !state.floatingAiMinimized)
+    state.fb.inspectorOpen
   ) {
     closeAllOverlays();
     renderApp();
@@ -12357,12 +12059,10 @@ function syncOverlayScrollLockAndFocus(): void {
       state.chapterFlashcardsOpen ||
       state.chapterQuizModalOpen ||
       state.topicRecallGate ||
-      state.screenCrop.active ||
       state.fb.topperModalOpen ||
       state.fb.mentorModalOpen ||
       state.fb.adminModalOpen ||
-      state.fb.inspectorOpen ||
-      (state.floatingAiOpen && !state.floatingAiMinimized),
+      state.fb.inspectorOpen,
   );
   document.documentElement.classList.toggle('overlay-scroll-lock', overlayOpen);
   document.body.classList.toggle('overlay-scroll-lock', overlayOpen);
@@ -12458,7 +12158,6 @@ function openModal(id: TopBarSheetId): void {
   renderApp();
 }
 
-let digitalWellbeingBootstrapped = false;
 
 // --- View As perspectives (simulated only; never written to Firestore) ---
 interface ViewAsPerspective {
@@ -12589,154 +12288,6 @@ function renderViewAsPillHtml(placement: 'inline' | 'floating' = 'floating'): st
   `;
 }
 
-// --- Digital Wellbeing + phone Focus gate (native bridge, graceful web fallback) ---
-function refreshDigitalWellbeing(): void {
-  const bridge = getNativeBridge();
-  try {
-    const raw = bridge?.getNativeFocusReport?.() || bridge?.getDigitalWellbeingReport?.();
-    if (raw) {
-      const parsed = JSON.parse(raw) as DigitalWellbeingReportView;
-      state.digitalWellbeingReport = parsed;
-      applyAutoStrictnessFromWellbeing(parsed);
-    }
-  } catch {
-    // no native bridge (browser preview) — report stays null, card shows setup hint
-  }
-  try {
-    const rawFocus = bridge?.getPhoneFocusState?.();
-    if (rawFocus) {
-      const parsed = JSON.parse(rawFocus) as {
-        dndFilter?: number;
-        focusOff?: boolean;
-        nativeFocusActive?: boolean;
-      };
-      state.phoneFocusState = {
-        dndFilter: Number(parsed.dndFilter ?? 0),
-        focusOff:
-          parsed.nativeFocusActive !== undefined
-            ? !parsed.nativeFocusActive
-            : Boolean(parsed.focusOff),
-        nativeFocusActive: parsed.nativeFocusActive,
-        focusStatus:
-          parsed.nativeFocusActive !== undefined
-            ? parsed.nativeFocusActive
-              ? 'FOCUS_ACTIVE'
-              : 'FOCUS_OFF'
-            : Boolean(parsed.focusOff)
-              ? 'FOCUS_OFF'
-              : 'FOCUS_ACTIVE',
-      };
-    }
-  } catch {
-    // ignore
-  }
-}
-
-function focusWarmupPassedToday(): boolean {
-  try {
-    return localStorage.getItem('abhyasos.focusWarmupPassed.v1') === new Date().toDateString();
-  } catch {
-    return false;
-  }
-}
-
-function applyAutoStrictnessFromWellbeing(report: DigitalWellbeingReportView): void {
-  if (!report.hasUsageAccess) return;
-  const distractionMs = Number(report.distractionMs24h || 0);
-  const studyMs = Number(report.studyMs24h || 0);
-  const focusIndex = Number(report.focusIndex24h ?? 100);
-  if (distractionMs > studyMs && distractionMs >= 5 * 60 * 1000 && focusIndex < 35) {
-    if (!state.settings.focusShieldStrictMode) {
-      state.settings.focusShieldStrictMode = true;
-      // Mandatory native gate until phone Focus Mode is ON or warm-up is passed.
-      state.settings.focusShieldRequirePhoneFocus = true;
-      saveSettings(state.settings);
-    }
-    if (!focusWarmupPassedToday()) state.focusWarmupOpen = true;
-  }
-}
-
-const FOCUS_WARMUP_QUESTIONS: Array<{ q: string; options: string[]; answer: number }> = [
-  { q: 'Concentration tip: phone ko study table se door rakhna kyun help karta hai?', options: ['Notifications kam hote hain', 'Phone charge hota hai', 'Screen bright hoti hai'], answer: 0 },
-  { q: 'DNA → Protein ka sahi order?', options: ['Translation pehle', 'Transcription → Translation', 'Replication → Transcription → Translation'], answer: 1 },
-  { q: 'Ohm\'s Law kya hai?', options: ['V = I × R', 'V = I/R', 'P = V × I only'], answer: 0 },
-  { q: '30 minute focus session ke baad best reset?', options: ['Reels scroll', '2 min stretch + paani', 'Phone gaming'], answer: 1 },
-  { q: 'NEUTRAL solution ka pH (25°C)?', options: ['0', '7', '14'], answer: 1 },
-];
-
-function answerFocusWarmup(questionIndex: number, optionIndex: number): void {
-  const question = FOCUS_WARMUP_QUESTIONS[questionIndex];
-  if (!question) return;
-  const selections = [...state.focusWarmupSelections];
-  selections[questionIndex] = optionIndex;
-  state.focusWarmupSelections = selections;
-  if (optionIndex !== question.answer) {
-    state.focusWarmupStatus = ui(
-      'Galat jawab — sahi option dobara try karo. Sprint tabhi khulega jab sab sahi honge.',
-      'गलत जवाब — सही विकल्प फिर चुनें।'
-    );
-    renderApp();
-    return;
-  }
-  const allCorrect = FOCUS_WARMUP_QUESTIONS.every((q, i) => selections[i] === q.answer);
-  if (allCorrect) {
-    try {
-      localStorage.setItem('abhyasos.focusWarmupPassed.v1', new Date().toDateString());
-    } catch {
-      // storage unavailable
-    }
-    state.focusWarmupOpen = false;
-    state.focusWarmupSelections = [];
-    state.focusWarmupStatus = '';
-    state.settingsToastText = ui('✓ Focus Warm-Up Sprint complete — dashboard unlocked!', '✓ फ़ोकस वार्म-अप पूर्ण — डैशबोर्ड खुल गया!');
-    renderApp();
-    return;
-  }
-  state.focusWarmupStatus = ui('Sahi jawab! Agla question choose karo.', 'सही जवाब! अगला प्रश्न चुनें।');
-  renderApp();
-}
-
-function renderPhoneFocusGateHtml(): string {
-  if (!state.settings.focusShieldRequirePhoneFocus) return '';
-  if (state.activeTest) return '';
-  if (!state.phoneFocusState?.focusOff) return '';
-  if (focusWarmupPassedToday()) return '';
-  return `
-    <div class="focus-gate-overlay no-print" id="phoneFocusGate" role="alertdialog" aria-label="${ui('Focus Mode Required', 'फ़ोकस मोड आवश्यक')}">
-      <div class="focus-gate-card">
-        <h3>🔒 ${ui('Focus Mode Required', 'फ़ोकस मोड आवश्यक')}</h3>
-        <p>${ui('AbhyasOS kholne se pehle phone ka Focus / Do-Not-Disturb mode ON karo, taaki distraction-free study ho.', 'AbhyasOS खोलने से पहले फोन का Focus / DND मोड चालू करें।')}</p>
-        <div class="focus-gate-actions">
-          <button type="button" class="btn btn-primary btn-sm" id="btnOpenPhoneFocusSettings">⚙️ ${ui('Open Phone Focus Mode', 'Phone Focus Mode खोलें')}</button>
-        </div>
-      </div>
-    </div>
-  `;
-}
-
-function renderFocusWarmupHtml(): string {
-  if (!state.focusWarmupOpen || state.activeTest) return '';
-  if (focusWarmupPassedToday()) return '';
-  const answered = FOCUS_WARMUP_QUESTIONS.filter((q, i) => state.focusWarmupSelections[i] === q.answer).length;
-  return `
-    <div class="focus-gate-overlay no-print" id="focusWarmupGate" role="alertdialog" aria-label="${ui('Focus Warm-Up Sprint', 'फ़ोकस वार्म-अप स्प्रिंट')}">
-      <div class="focus-gate-card">
-        <h3>🧪 ${ui('5-Question Focus Warm-Up Sprint', '5-प्रश्न फ़ोकस वार्म-अप स्प्रिंट')}</h3>
-        <p>${ui('Recent time-pass usage study se zyada hai — pehle ye chhota sprint complete karo, phir dashboard khulega.', 'हाल का टाइम-पास उपयोग पढ़ाई से अधिक है — पहले यह स्प्रिंट पूरा करें।')} (${answered}/5)</p>
-        <div class="focus-warmup-list">
-          ${FOCUS_WARMUP_QUESTIONS.map((item, qi) => `
-            <div class="focus-warmup-q">
-              <div class="focus-warmup-qtext">Q${qi + 1}. ${esc(item.q)}</div>
-              <div class="focus-warmup-opts">
-                ${item.options.map((opt, oi) => `<button type="button" class="btn btn-sm ${state.focusWarmupSelections[qi] === oi ? 'btn-primary' : ''}" data-warmup-q="${qi}" data-warmup-opt="${oi}">${esc(opt)}</button>`).join('')}
-              </div>
-            </div>`).join('')}
-        </div>
-        ${state.focusWarmupStatus ? `<div class="focus-shield-pin-msg">${esc(state.focusWarmupStatus)}</div>` : ''}
-      </div>
-    </div>
-  `;
-}
 
 let uninstallLockListenerStarted = false;
 let adminUninstallQueueStarted = false;
@@ -13171,13 +12722,6 @@ function renderStudentProfileModalHtml(): string {
       done: savedEmailVerifiedFlag,
       actionId: 'pendingGoVerify',
       actionLabel: ui('Verify Now', 'अभी सत्यापित करें'),
-    },
-    {
-      icon: '🎯',
-      label: ui('Link Phone Focus Mode', 'Phone Focus Mode लिंक करें'),
-      done: Boolean(state.phoneFocusState && !state.phoneFocusState.focusOff),
-      actionId: 'pendingOpenFocusPanel',
-      actionLabel: ui('Open Focus Panel', 'Focus Panel खोलें'),
     },
     {
       icon: '🔒',
@@ -14519,21 +14063,11 @@ interface NativeAndroidBridge {
   getAppVersionInfo?: () => string;
   syncAppTheme?: (themeId: string, statusBarHex: string, isLightTheme: boolean) => string;
   setThemeMode?: (mode: string) => string;
-  toggleFloatingAiTutor?: (action?: string) => void;
   openSettings?: () => void;
-  isFloatingAiBubbleEnabled?: () => boolean;
-  setFloatingAiBubbleEnabled?: (enabled: boolean) => void;
   speakText?: (text: string, langCode?: string, rate?: number) => void;
   stopSpeaking?: () => void;
   getCustomFlashcardsJson?: () => string;
   saveCustomFlashcardsJson?: (json: string) => void;
-  downloadOfflineAiModel?: (action?: string, tierId?: string) => void;
-  getOfflineAiModelStatus?: () => string;
-  getAiModelStatus?: () => string;
-  downloadAiModel?: (variant?: string) => void;
-  getAiModelTier?: () => string;
-  setAiModelTier?: (tierId: string) => void;
-  explainInAasanBhasha?: (text: string, medium: string, requestId: string) => void;
   captureAndRecognizeAnswer?: (callbackId?: string) => void;
   captureScreenAreaOcr?: (leftRatio: number, topRatio: number, widthRatio: number, heightRatio: number) => void;
   getStudentName?: () => string;
@@ -14548,20 +14082,10 @@ interface NativeAndroidBridge {
   updateTopBarTargetBadge?: (done: number, total: number) => void;
   updateTopBarStreakBadge?: (days: number) => void;
   updateTopBarXpBadge?: (totalXp: number) => void;
-  getFocusShieldConfigJson?: () => string;
-  getFocusShieldState?: () => string;
-  setFocusShieldConfig?: (enabled: boolean, blockInsta: boolean, blockYt: boolean, autoTimer: boolean) => string;
-  setFocusShieldBlockYtEntertainment?: (enabled: boolean) => string;
-  setFocusShieldPin?: (rawPin: string) => boolean;
-  openFocusShieldAccessibilitySettings?: () => void;
   setFocusTimerActive?: (active: boolean) => void;
   getUpdateRouterConfigJson?: () => string;
   getDeviceOemInfo?: () => string;
   openOemStoreUpdate?: (storePackage: string, storeDeepLink: string) => void;
-  getDigitalWellbeingReport?: () => string;
-  getNativeFocusReport?: () => string;
-  getPhoneFocusState?: () => string;
-  openPhoneFocusSettings?: () => void;
   isUninstallProtectionActive?: () => boolean;
   enableUninstallProtection?: (adminPinHash: string, approvalUid?: string) => void;
   requestAdminUninstallApproval?: (enteredPinOrToken: string) => boolean;
@@ -14569,13 +14093,6 @@ interface NativeAndroidBridge {
   // Legacy BYOB bridge methods removed (replaced by studentVaultService local AES-GCM + master cloud sync).
   getBookmarksJson?: () => string;
   getCompletedChaptersJson?: () => string;
-  evaluateSubjectiveAnswer?: (
-    callbackId: string,
-    questionText: string,
-    studentAnswer: string,
-    modelPointsJson: string,
-    maxMarks: number,
-  ) => void;
   downloadOfficialEbook?: (ebookId: string, url: string, title?: string) => void;
   isEbookDownloaded?: (ebookId: string) => boolean;
   openDownloadedEbook?: (ebookId: string) => boolean;
@@ -14726,203 +14243,12 @@ function callNativeSyncCountdownWidget(payload: {
   }
 }
 
-function callNativeGetFocusShieldStateRaw(): string {
-  const bridge = getNativeBridge();
-  if (!bridge) return '';
-  try {
-    if (typeof bridge.getFocusShieldState === 'function') {
-      return bridge.getFocusShieldState() || '';
-    }
-    if (typeof bridge.getFocusShieldConfigJson === 'function') {
-      return bridge.getFocusShieldConfigJson() || '';
-    }
-  } catch {
-    // ignore
-  }
-  return '';
-}
 
-let webAiModelSimTimer: number | null = null;
 let lastSyncedWidgetTargetCount = -1;
 
-function stopWebAiModelSimTimer(): void {
-  if (webAiModelSimTimer !== null) {
-    window.clearInterval(webAiModelSimTimer);
-    webAiModelSimTimer = null;
-  }
-}
 
-function applyAiModelStatusPayload(raw: unknown): void {
-  try {
-    const data = (typeof raw === 'string' ? JSON.parse(raw) : raw) as {
-      state?: string;
-      statusLabel?: string;
-      progress?: number | string;
-      downloadedMb?: number | string;
-      totalMb?: number | string;
-      modelTier?: string;
-      approxMb?: number | string;
-    };
-    if (!data || typeof data !== 'object') return;
-    const st = data.state;
-    if (st === 'RULE_BASED_ACTIVE' || st === 'DOWNLOADING' || st === 'PAUSED' || st === 'SMALL_MODEL_ACTIVE') {
-      state.aiModelState = st;
-    }
-    if (data.statusLabel) state.aiModelStatusLabel = String(data.statusLabel);
-    const prog = Number(data.progress);
-    if (Number.isFinite(prog)) state.aiModelProgress = Math.max(0, Math.min(100, Math.round(prog)));
-    const dlMb = Number(data.downloadedMb);
-    if (Number.isFinite(dlMb)) state.aiModelDownloadedMb = Math.max(0, Math.round(dlMb));
-    const totMb = Number(data.totalMb || data.approxMb);
-    if (Number.isFinite(totMb) && totMb > 0) state.aiModelTotalMb = Math.round(totMb);
-    if (data.modelTier === 'lite' || data.modelTier === 'standard') {
-      state.aiModelTier = data.modelTier;
-      state.settings.aiModelTier = data.modelTier;
-    }
-  } catch {
-    // ignore malformed bridge payloads
-  }
-}
 
-function controlOfflineAiModelDownload(action: 'start' | 'pause' | 'remove', tierOverride?: 'lite' | 'standard'): void {
-  const tier: 'lite' | 'standard' = tierOverride || state.aiModelTier || state.settings.aiModelTier || 'lite';
-  state.aiModelTier = tier;
-  state.settings.aiModelTier = tier;
-  state.onboardingDraft.aiModelTier = tier;
-  saveSettings(state.settings);
 
-  const bridge = getNativeBridge();
-  if (bridge && (typeof bridge.downloadOfflineAiModel === 'function' || typeof bridge.downloadAiModel === 'function')) {
-    try {
-      if (typeof bridge.downloadOfflineAiModel === 'function') {
-        bridge.downloadOfflineAiModel(action, tier);
-      } else {
-        bridge.downloadAiModel?.(action === 'start' ? tier : action);
-      }
-      const statusRaw = bridge.getOfflineAiModelStatus?.() || bridge.getAiModelStatus?.();
-      if (statusRaw) applyAiModelStatusPayload(statusRaw);
-    } catch {
-      state.settingsToastText = ui('Could not update Android model download.', 'मॉडल डाउनलोड अपडेट नहीं हो सका।');
-    }
-    renderApp();
-    return;
-  }
-
-  // Interactive Web Preview Downloader (supports Start, Pause, Resume, Remove with live progress)
-  const targetMb = tier === 'standard' ? 350 : 180;
-  state.aiModelTotalMb = targetMb;
-
-  if (action === 'pause') {
-    stopWebAiModelSimTimer();
-    state.aiModelState = 'PAUSED';
-    state.aiModelStatusLabel = ui(`Paused (${state.aiModelProgress}%)`, `रुका हुआ (${state.aiModelProgress}%)`);
-    renderApp();
-    return;
-  }
-
-  if (action === 'remove') {
-    stopWebAiModelSimTimer();
-    state.aiModelState = 'RULE_BASED_ACTIVE';
-    state.aiModelStatusLabel = ui('Not Downloaded', 'डाउनलोड नहीं');
-    state.aiModelProgress = 0;
-    state.aiModelDownloadedMb = 0;
-    state.settingsToastText = ui(
-      'AI model removed. Instant offline NCERT simplifier remains active.',
-      'AI मॉडल हटा दिया गया। ऑफ़लाइन NCERT सिम्प्लिफ़ायर सक्रिय है।',
-    );
-    renderApp();
-    return;
-  }
-
-  // action === 'start' (or resume)
-  stopWebAiModelSimTimer();
-  state.aiModelState = 'DOWNLOADING';
-  if (state.aiModelProgress >= 100) {
-    state.aiModelProgress = 0;
-    state.aiModelDownloadedMb = 0;
-  }
-  state.aiModelStatusLabel = ui(
-    `Downloading ${tier === 'standard' ? 'Standard' : 'Lite'} (${state.aiModelProgress}%)`,
-    `डाउनलोड (${state.aiModelProgress}%)`,
-  );
-  renderApp();
-
-  webAiModelSimTimer = window.setInterval(() => {
-    if (state.aiModelState !== 'DOWNLOADING') {
-      stopWebAiModelSimTimer();
-      return;
-    }
-    const stepMb = tier === 'standard' ? 22 : 18;
-    state.aiModelDownloadedMb = Math.min(targetMb, state.aiModelDownloadedMb + stepMb);
-    state.aiModelProgress = Math.min(100, Math.round((state.aiModelDownloadedMb / targetMb) * 100));
-    if (state.aiModelProgress >= 100) {
-      stopWebAiModelSimTimer();
-      state.aiModelState = 'SMALL_MODEL_ACTIVE';
-      state.aiModelStatusLabel = tier === 'standard' ? ui('Standard Ready (350 MB)', 'स्टैंडर्ड तैयार (350 MB)') : ui('Lite Ready (180 MB)', 'लाइट तैयार (180 MB)');
-      triggerCompletionPop(
-        tier === 'standard'
-          ? ui('✓ Standard Offline AI Model Ready!', '✓ स्टैंडर्ड ऑफ़लाइन AI मॉडल तैयार!')
-          : ui('⚡ Ultra-Fast Lite AI Model Ready!', '⚡ अल्ट्रा-फ़ास्ट लाइट AI मॉडल तैयार!'),
-      );
-    } else {
-      state.aiModelStatusLabel = ui(
-        `Downloading (${state.aiModelProgress}%)`,
-        `डाउनलोड (${state.aiModelProgress}%)`,
-      );
-    }
-    renderApp();
-  }, 260);
-}
-
-function syncFocusShieldConfigWithNative(push: boolean): void {
-  const bridge = getNativeBridge();
-  if (!bridge) return;
-  try {
-    if (push && typeof bridge.setFocusShieldBlockYtEntertainment === 'function') {
-      bridge.setFocusShieldBlockYtEntertainment(state.settings.focusShieldBlockYtEntertainment);
-    }
-    const raw =
-      push && typeof bridge.setFocusShieldConfig === 'function'
-        ? bridge.setFocusShieldConfig(
-            state.settings.focusShieldEnabled,
-            state.settings.focusShieldBlockInstaReels,
-            state.settings.focusShieldBlockYtShorts,
-            state.settings.focusShieldAutoTimer,
-          )
-        : callNativeGetFocusShieldStateRaw();
-    if (!raw) return;
-    const parsed = JSON.parse(raw) as {
-      enabled?: boolean;
-      blockInstaReels?: boolean;
-      blockYtShorts?: boolean;
-      blockYtEntertainment?: boolean;
-      hasPin?: boolean;
-      autoTimer?: boolean;
-      accessibilityActive?: boolean;
-      blockedCount?: number;
-    };
-    if (!push && typeof parsed.enabled === 'boolean') {
-      state.settings.focusShieldEnabled = parsed.enabled;
-      if (typeof parsed.blockInstaReels === 'boolean') state.settings.focusShieldBlockInstaReels = parsed.blockInstaReels;
-      if (typeof parsed.blockYtShorts === 'boolean') state.settings.focusShieldBlockYtShorts = parsed.blockYtShorts;
-      if (typeof parsed.blockYtEntertainment === 'boolean') {
-        state.settings.focusShieldBlockYtEntertainment = parsed.blockYtEntertainment;
-      }
-      if (typeof parsed.autoTimer === 'boolean') state.settings.focusShieldAutoTimer = parsed.autoTimer;
-    }
-    if (typeof parsed.hasPin === 'boolean') {
-      state.settings.focusShieldPinSet = parsed.hasPin;
-    }
-    if (typeof parsed.accessibilityActive === 'boolean') {
-      state.focusShieldAccessibilityActive = parsed.accessibilityActive;
-    }
-    if (typeof parsed.blockedCount === 'number') {
-      state.focusShieldBlockedCount = parsed.blockedCount;
-    }
-  } catch {
-    // ignore bridge sync errors on web
-  }
-}
 
 const webPdfViewerAdapter: PdfViewerHostAdapter = {
   getViewer: () => state.inAppPdfViewer as InAppPdfViewerState | null,
@@ -14973,19 +14299,6 @@ function triggerPinCountdownWidget(targetToast: 'profile' | 'settings'): void {
  * truncate at the first stop sequence, so raw `<|im_start|>` scaffolding,
  * fake User:/System: turns, or runaway continuations never reach the UI.
  */
-function sanitizeAasanBhashaReply(raw: string): string {
-  let text = String(raw || '');
-  const stops = ['<|im_start|>', '<|im_end|>', '</s>', '\nUser:', '\nAssistant:', '\nSystem:', '\nHuman:'];
-  let cut = text.length;
-  for (const stop of stops) {
-    const idx = text.indexOf(stop);
-    if (idx >= 0 && idx < cut) cut = idx;
-  }
-  text = text.slice(0, cut);
-  text = text.replace(/<\|im_(start|end)\|>/g, '').replace(/<\/?s>/g, '');
-  text = text.replace(/^\s*(user|assistant|system|human)\s*:\s*/i, '');
-  return text.replace(/\n{3,}/g, '\n\n').trim();
-}
 
 function explainConceptOfflineAasanBhasha(rawText: string, medium: StudyMedium): string {
   const clean = rawText.replace(/\s+/g, ' ').trim();
@@ -15080,36 +14393,6 @@ function explainConceptOfflineAasanBhasha(rawText: string, medium: StudyMedium):
   );
 }
 
-function captureVisibleScreenTextForTutor(): string {
-  const sel = window.getSelection?.()?.toString().trim();
-  if (sel && sel.length >= 3) return sel.slice(0, 420);
-
-  const viewport = document.getElementById('mainViewport');
-  if (!viewport) return '';
-  const prioritySelectors = [
-    '.q-card-title',
-    '.fc-front',
-    '.fc-back',
-    '.ch-banner h1',
-    '.ch-banner h2',
-    '.formula-box',
-    '.notes-body-source h2',
-    '.notes-body-source h3',
-    '.notes-body-source p',
-  ];
-  const snippets: string[] = [];
-  for (const selector of prioritySelectors) {
-    const el = viewport.querySelector(selector);
-    const txt = el?.textContent?.replace(/\s+/g, ' ').trim() || '';
-    if (txt.length >= 6) {
-      snippets.push(txt);
-      if (snippets.join(' — ').length > 260) break;
-    }
-  }
-  if (snippets.length > 0) return snippets.join(' — ').slice(0, 420);
-  const fallback = viewport.textContent?.replace(/\s+/g, ' ').trim() || '';
-  return fallback.slice(0, 260);
-}
 
 async function openFormulaPocketSheet(subjectId?: string, unitId = 'all'): Promise<void> {
   const candidate = subjectId || state.qrSubjectId || state.activeSubjectId || 'physics';
@@ -15137,9 +14420,7 @@ function registerNativeAiCallbacks(): void {
   if (aiCallbacksRegistered) return;
   aiCallbacksRegistered = true;
   const win = window as unknown as {
-    onOfflineAiModelStatus?: (_payload: string) => void;
     onNativeOcrResult?: (_callbackId: string, _recognizedText: string) => void;
-    onNativeSubjectiveEvalResult?: (_callbackId: string, _payloadJson: string) => void;
     onNativeVoiceDictationState?: (_callbackId: string, _status: string, _detail?: string) => void;
     onNativeVoiceDictationResult?: (_callbackId: string, _transcript: string, _isFinal?: boolean) => void;
     onNativeExamBackPressed?: () => void;
@@ -15165,7 +14446,6 @@ function registerNativeAiCallbacks(): void {
     setAppTheme?: (_darkOrTheme: boolean | string) => void;
     setStudyMedium?: (_mediumCode: string) => void;
     setActiveLanguageSubject?: (_langCode: string) => void;
-    onAasanBhashaResult?: (_requestId: string, _answer: string) => void;
     onOfficialEbookStatus?: (_ebookId: string, _status: string, _detail?: string) => void;
     onNativeOtaResult?: (_payload: string) => void;
     onNativeTtsState?: (_speaking: boolean, _status?: string) => void;
@@ -15212,7 +14492,6 @@ function registerNativeAiCallbacks(): void {
       state.bookmarks = loadBookmarks();
     }
     state.analytics = loadAnalytics();
-    refreshDigitalWellbeing();
     if (!state.activeTest || state.activeTest.submitted) {
       renderApp();
     }
@@ -15416,9 +14695,6 @@ function registerNativeAiCallbacks(): void {
           // ignore malformed featureControlsJson
         }
       }
-      if (typeof payload.floatingAiBubbleEnabled === 'boolean') {
-        state.settings.floatingAiBubbleEnabled = payload.floatingAiBubbleEnabled;
-      }
       const rawRate = Number(payload.ttsSpeechRate);
       if (Number.isFinite(rawRate) && rawRate >= 0.75 && rawRate <= 1.75) {
         state.settings.ttsSpeechRate = rawRate;
@@ -15537,9 +14813,6 @@ function registerNativeAiCallbacks(): void {
           String(parsed.text || parsed.recognizedText || ''),
         );
         break;
-      case 'AI_DOWNLOAD_PROGRESS':
-        win.onOfflineAiModelStatus?.(typeof payloadJson === 'string' ? payloadJson : JSON.stringify(parsed));
-        break;
       case 'EXAM_FOCUS_LOST':
         win.onNativeExamFocusLost?.(String(parsed.reason || 'app_switched'));
         break;
@@ -15606,10 +14879,6 @@ function registerNativeAiCallbacks(): void {
     state.testHistoryHubOpen = true;
     renderApp();
   };
-  win.onOfflineAiModelStatus = (payload: string) => {
-    applyAiModelStatusPayload(payload);
-    renderApp();
-  };
   win.onNativeTtsState = (speaking: boolean) => {
     const wasPodcast = state.ttsActiveSource === 'chapter_podcast';
     state.ttsPlaying = Boolean(speaking);
@@ -15652,23 +14921,6 @@ function registerNativeAiCallbacks(): void {
     }
   };
   win.onNativeVoiceDictationState = (callbackId: string, status: string, detail?: string) => {
-    if (callbackId === 'floating_tutor') {
-      if (status === 'listening') {
-        state.floatingAiVoiceListening = true;
-        state.floatingAiVoiceInterim = '';
-        state.floatingAiStatus = ui('🎙️ Listening… speak in Hindi, English, or Urdu', '🎙️ सुन रहे हैं… हिंदी, English या उर्दू में बोलें');
-      } else if (status === 'stopped') {
-        state.floatingAiVoiceListening = false;
-        state.floatingAiVoiceInterim = '';
-        state.floatingAiStatus = '';
-      } else if (status === 'error') {
-        state.floatingAiVoiceListening = false;
-        state.floatingAiVoiceInterim = '';
-        state.floatingAiStatus = detail || ui('Voice input paused — tap 🎙️ to retry.', 'वॉइस इनपुट रुका — पुनः बोलने के लिए 🎙️ दबाएँ।');
-      }
-      renderApp();
-      return;
-    }
     if (status === 'listening') {
       state.cbtVoiceActiveKey = callbackId || state.cbtVoiceActiveKey;
       state.cbtVoiceStatus = ui('Listening… tap again to stop', 'सुन रहे हैं… रोकने के लिए फिर टैप करें');
@@ -15686,20 +14938,6 @@ function registerNativeAiCallbacks(): void {
   win.onNativeVoiceDictationResult = (callbackId: string, transcript: string, isFinal?: boolean) => {
     const text = String(transcript || '').trim();
     if (!text) return;
-    if (callbackId === 'floating_tutor') {
-      if (isFinal) {
-        state.floatingAiVoiceListening = false;
-        state.floatingAiVoiceInterim = '';
-        state.floatingAiInput = state.floatingAiInput.trim() ? `${state.floatingAiInput.trim()} ${text}` : text;
-        state.floatingAiStatus = ui('✓ Voice captured! Tap ➤ to ask.', '✓ आवाज़ लिख ली गई! पूछने के लिए ➤ दबाएँ।');
-        renderApp();
-      } else {
-        state.floatingAiVoiceInterim = text;
-        const stEl = document.getElementById('faiStatusBar');
-        if (stEl) stEl.textContent = `🎙️ ${text}`;
-      }
-      return;
-    }
     if (isFinal) {
       state.cbtVoiceInterim = '';
       appendDictatedTranscriptToDraft(callbackId || state.cbtVoiceActiveKey, text);
@@ -15791,90 +15029,13 @@ function registerNativeAiCallbacks(): void {
         return;
       }
     }
-    if (callbackId === 'screen_crop_tutor' || callbackId === 'floating_tutor' || !callbackId) {
-      state.screenCrop.active = false;
-      state.floatingAiOpen = true;
-      state.floatingAiMinimized = false;
-      if (cleaned) {
-        state.floatingAiInput = '';
-        state.floatingAiStatus = '';
-        sendFloatingAiMessage(cleaned, 'ocr');
-        return;
-      } else {
-        state.floatingAiStatus = ui('No text detected — try clearer lighting.', 'टेक्स्ट नहीं मिला — कृपया स्पष्ट फ़ोटो लें।');
-      }
-      renderApp();
-      return;
-    }
     if (typeof prevOcr === 'function') prevOcr(callbackId, recognizedText);
-  };
-  win.onNativeSubjectiveEvalResult = (callbackId: string, payloadJson: string) => {
-    const t = state.activeTest;
-    if (!t || !callbackId) return;
-    try {
-      const parsed = (typeof payloadJson === 'string' ? JSON.parse(payloadJson) : payloadJson) as {
-        score?: number;
-        feedback?: string;
-        missedPoints?: string[];
-        engine?: string;
-      };
-      const isShort = callbackId.startsWith('short_');
-      const isLong = callbackId.startsWith('long_');
-      if (!isShort && !isLong) return;
-      const idx = Number(callbackId.slice(isShort ? 6 : 5));
-      const maxMarks = isShort ? 2 : 5;
-      const prevDet = state.autoGradeDetails[callbackId];
-      const sc = Math.max(0, Math.min(maxMarks, Math.round(Number(parsed?.score ?? prevDet?.score ?? 0) * 2) / 2));
-      const pct = Math.round((sc / maxMarks) * 100);
-      if (isShort) t.shortScores[idx] = sc;
-      else t.longScores[idx] = sc;
-      if (prevDet) {
-        state.autoGradeDetails[callbackId] = {
-          ...prevDet,
-          score: sc,
-          percentage: pct,
-          feedback: parsed?.feedback ? String(parsed.feedback) : prevDet.feedback,
-          missedPoints: Array.isArray(parsed?.missedPoints) ? parsed.missedPoints.map(String) : prevDet.missedPoints,
-          engine: parsed?.engine === 'small_ai' ? 'On-Device AI Tutor' : prevDet.engine,
-          weakTagged: pct < 60,
-        };
-      }
-      state.autoGradeFeedback[callbackId] = `[On-Device AI Tutor] ${formatHalfMark(sc)}/${maxMarks} (${pct}%) · ${parsed?.feedback || ''}`;
-      if (t.submitted && t.resultSummary) {
-        recalculateSubmittedSummary(t);
-      } else {
-        state.analytics.resumableTest = t;
-      }
-      persistAnalytics();
-      renderApp();
-    } catch {
-      // ignore malformed payload
-    }
   };
   (window as unknown as { openUninstallApprovalDialog?: () => void }).openUninstallApprovalDialog =
     () => {
       state.uninstallDialogOpen = true;
       renderApp();
     };
-  win.onAasanBhashaResult = (_requestId: string, answer: string) => {
-    state.floatingAiBusy = false;
-    const reply = sanitizeAasanBhashaReply(String(answer || ''));
-    if (reply) {
-      state.floatingAiOutput = reply;
-      state.floatingAiMessages.push({
-        id: `ai_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
-        role: 'ai',
-        text: reply,
-        isUrdu: containsUrduScript(reply),
-      });
-      if (state.floatingAiMessages.length > 40) {
-        state.floatingAiMessages = state.floatingAiMessages.slice(-40);
-      }
-    }
-    state.floatingAiStatus = '';
-    renderApp();
-    scrollFloatingAiFeedToBottom();
-  };
 }
 
 function createNativeNoticeFetcher(bridge: NativeAndroidBridge | null | undefined): (() => Promise<string>) | undefined {
@@ -16102,93 +15263,9 @@ function renderNoticeDrawerHtml(): string {
   });
 }
 
-let activeFloatingAiSpeechRec: WebSpeechRecognitionLike | null = null;
 
-interface FloatingAiActiveContext {
-  subjectId: string;
-  subjectName: string;
-  chapterId: number;
-  chapterTitle: string;
-  chapterObj: ChapterModel | null;
-  activeTopicOrQuestion: string;
-  isUrdu: boolean;
-}
 
-function persistFloatingAiDock(): void {
-  try {
-    localStorage.setItem('bseb_floating_ai_dock_v1', JSON.stringify(state.floatingAiBubbleDock));
-  } catch {
-    // ignore storage errors
-  }
-}
 
-function scrollFloatingAiFeedToBottom(): void {
-  requestAnimationFrame(() => {
-    const feed = document.getElementById('faiChatFeed');
-    if (feed) feed.scrollTop = feed.scrollHeight;
-  });
-}
-
-function getActiveFloatingAiContext(): FloatingAiActiveContext {
-  const isEn = state.settings.studyMedium === 'en';
-  let subjectId = state.activeSubjectId || state.settings.defaultSubjectId || 'biology';
-  let chapterId = state.activeChapterId || 1;
-  if (state.tab === 'revision') {
-    subjectId = state.qrSubjectId || subjectId;
-    chapterId = state.qrChapterId || 1;
-  } else if (state.tab === 'tests') {
-    subjectId = state.activeTest?.subjectId || state.testHubSubjectId || subjectId;
-    chapterId = 1;
-  }
-  const subSummary = state.subjectsIndex.find((s) => s.id === subjectId) || state.subjectsIndex[0];
-  if (subSummary) subjectId = subSummary.id;
-  const fullSub = state.subjectCache.get(subjectId) || null;
-  const chapterObj =
-    fullSub?.chapters.find((c) => c.id === chapterId) || fullSub?.chapters[0] || null;
-  const chSum =
-    subSummary?.chapterSummaries.find((c) => c.id === chapterId) ||
-    subSummary?.chapterSummaries[0] ||
-    null;
-  const isUrdu = isUrduSubjectId(subjectId);
-  const subjectName = subSummary
-    ? isUrdu
-      ? subSummary.nameHindi || 'اردو'
-      : isEn
-        ? subSummary.nameEnglish
-        : subSummary.nameHindi
-    : subjectId;
-  const chapterTitle = chapterObj
-    ? isUrdu
-      ? chapterObj.titleHindi || chapterObj.titleEnglish
-      : isEn
-        ? chapterObj.titleEnglish || chapterObj.titleHindi
-        : chapterObj.titleHindi || chapterObj.titleEnglish
-    : chSum
-      ? isUrdu
-        ? chSum.titleHindi || chSum.titleEnglish
-        : isEn
-          ? chSum.titleEnglish || chSum.titleHindi
-          : chSum.titleHindi || chSum.titleEnglish
-      : '';
-  let activeTopicOrQuestion = '';
-  if (chapterObj) {
-    const firstDef = chapterObj.definitions?.[0];
-    if (firstDef) {
-      activeTopicOrQuestion = isEn ? firstDef.englishTerm || firstDef.term : firstDef.term || firstDef.englishTerm;
-    } else {
-      activeTopicOrQuestion = chapterTitle;
-    }
-  }
-  return {
-    subjectId,
-    subjectName,
-    chapterId: chapterObj?.id || chSum?.id || chapterId || 1,
-    chapterTitle,
-    chapterObj,
-    activeTopicOrQuestion,
-    isUrdu,
-  };
-}
 
 function formatAiInlineMarkdown(raw: string): string {
   // Convert vector notations (\vec{E}, E⃗, F⃗, etc.) before escaping
@@ -16260,386 +15337,13 @@ function formatAiChatMarkdownHtml(rawText: string): string {
   return out.join('') || `<p>${escMath(rawText)}</p>`;
 }
 
-function generateContextAwareOfflineAiReply(
-  query: string,
-  modeTag: string | undefined,
-  ctx: FloatingAiActiveContext,
-): string {
-  const isEn = state.settings.studyMedium === 'en' && !ctx.isUrdu;
-  const isUr = ctx.isUrdu || containsUrduScript(query);
-  const ch = ctx.chapterObj;
-  const chLabel = ctx.chapterTitle || ctx.subjectName;
-  const defs = ch?.definitions || [];
-  const facts = (isEn && ch?.importantFactsEn?.length ? ch.importantFactsEn : ch?.importantFacts) || [];
-  const kpGroups = (isEn && ch?.keyPointGroupsEn?.length ? ch.keyPointGroupsEn : ch?.keyPointGroups) || [];
-  const flatPoints = kpGroups.flatMap((g) => g.points || []).filter(Boolean);
-  const shorts = ch?.shortQuestions || [];
-  const longs = ch?.longQuestions || [];
-  const mcqs = ch?.mcqs || [];
 
-  if (modeTag === 'two_mark') {
-    const sample = shorts[0];
-    if (sample) {
-      const qTxt = (isEn && sample.questionEn) || sample.question;
-      const pts = (isEn && sample.answerPointsEn?.length ? sample.answerPointsEn : sample.answerPoints) || [];
-      const ans = (isEn && sample.answerEn) || sample.answer || '';
-      if (isUr) {
-        return `### ✍️ 2 نمبر کا بورڈ جواب (${chLabel})\n**سوال:** ${qTxt}\n\n${pts.length ? pts.slice(0, 3).map((p, i) => `${i + 1}. ${p}`).join('\n') : ans}\n\n**🎯 BSEB بورڈ ٹپ:** 2 نمبر کے سوال میں 2–3 مختصر اور واضح نکات یا فارمولا ضرور لکھیں۔`;
-      }
-      return isEn
-        ? `### ✍️ 2-Mark BSEB Answer — ${chLabel}\n**Q:** ${qTxt}\n\n${pts.length ? pts.slice(0, 3).map((p, i) => `${i + 1}. ${p}`).join('\n') : ans}\n\n**🎯 Board Tip:** Keep 2-mark answers within 35–45 words with 1 crisp definition + 1 formula or example.`
-        : `### ✍️ 2-अंक का BSEB बोर्ड उत्तर — ${chLabel}\n**प्रश्न:** ${qTxt}\n\n${pts.length ? pts.slice(0, 3).map((p, i) => `${i + 1}. ${p}`).join('\n') : ans}\n\n**🎯 बोर्ड टिप:** 2-अंक के उत्तर 35–45 शब्दों में 2–3 बुलेट पॉइंट्स और 1 सूत्र/उदाहरण के साथ लिखें।`;
-    }
-    const baseDef = defs[0];
-    if (baseDef) {
-      return isEn
-        ? `### ✍️ 2-Mark Answer Format (${chLabel})\n**Definition (${baseDef.englishTerm || baseDef.term}):** ${baseDef.definition}\n- **Key Point:** ${facts[0] || flatPoints[0] || 'Write the governing NCERT law/formula with SI units.'}\n- **Exam Tip:** Underline the key term and box the final formula.`
-        : `### ✍️ 2-अंक का बोर्ड उत्तर (${chLabel})\n**परिभाषा (${baseDef.term}):** ${baseDef.definition}\n- **मुख्य बिंदु:** ${facts[0] || flatPoints[0] || 'संबंधित NCERT नियम/सूत्र और SI मात्रक स्पष्ट लिखें।'}\n- **बोर्ड टिप:** मुख्य शब्द को रेखांकित करें और सूत्र को बॉक्स में बंद करें।`;
-    }
-  }
 
-  if (modeTag === 'five_mark') {
-    const sample = longs[0];
-    if (sample) {
-      const qTxt = (isEn && sample.questionEn) || sample.question;
-      const pts = (isEn && sample.answerPointsEn?.length ? sample.answerPointsEn : sample.answerPoints) || [];
-      const ans = (isEn && sample.answerEn) || sample.answer || '';
-      if (isUr) {
-        return `### 📝 5 نمبر کا مکمل بورڈ فارمیٹ (${chLabel})\n**سوال:** ${qTxt}\n\n1. **تعارف / اصول:** ${pts[0] || ans.slice(0, 140)}\n2. **تفصیلی وضاحت:** ${pts[1] || flatPoints[0] || 'NCERT کے اہم مراحل ترتیب سے لکھیں۔'}\n3. **اہم نکات / مثال:** ${pts[2] || facts[0] || 'مناسب خاکہ (Diagram) یا مساوات شامل کریں۔'}\n4. **نتیجہ:** آخری جواب یا فارمولا واضح طور پر نمایاں کریں۔`;
-      }
-      return isEn
-        ? `### 📝 5-Mark Board Format — ${chLabel}\n**Q:** ${qTxt}\n\n1. **Introduction & Principle:** ${pts[0] || ans.slice(0, 150) || 'Define the core NCERT principle clearly.'}\n2. **Step-by-Step Derivation / Process:**\n${(pts.slice(1, 4).length ? pts.slice(1, 4) : flatPoints.slice(0, 3)).map((p) => `- ${p}`).join('\n') || '- Present numbered steps with clean equations.'}\n3. **Diagram & Labelling:** Draw a neat labelled pencil diagram (carries 1–1.5 marks).\n4. **Conclusion / SI Unit:** Box the final relation or summary line.`
-        : `### 📝 5-अंक का BSEB बोर्ड उत्तर फॉर्मेट — ${chLabel}\n**प्रश्न:** ${qTxt}\n\n1. **परिचय व सिद्धांत:** ${pts[0] || ans.slice(0, 150) || 'मुख्य NCERT सिद्धांत की सटीक परिभाषा लिखें।'}\n2. **क्रमबद्ध व्याख्या / व्युत्पत्ति:**\n${(pts.slice(1, 4).length ? pts.slice(1, 4) : flatPoints.slice(0, 3)).map((p) => `- ${p}`).join('\n') || '- मुख्य चरणों को क्रमांकित बिंदुओं में लिखें।'}\n3. **नामांकित चित्र (Diagram):** पेंसिल से स्वच्छ नामांकित चित्र बनाएँ (1–1.5 अंक सुरक्षित)।\n4. **अंतिम निष्कर्ष / SI मात्रक:** अंतिम सूत्र या परिणाम को बॉक्स में लिखें।`;
-    }
-  }
 
-  if (modeTag === 'trick') {
-    const picks = (facts.length ? facts : flatPoints).slice(0, 3);
-    if (isUr) {
-      return `### ⚡ یاد رکھنے کی آسان ٹرک (${chLabel})\n${picks.length ? picks.map((p, i) => `${i + 1}. **کلیدی نکتہ:** ${p}`).join('\n') : '- مشکل تصور کو **سبب → عمل → نتیجہ** کے 3 حصوں میں تقسیم کریں۔'}\n\n**🧠 میموری ہیک:** باب کے اہم اصطلاحات کے پہلے حروف سے ایک مختصر کوڈ بنائیں اور سونے سے پہلے 60 سیکنڈ دہرائیں۔`;
-    }
-    return isEn
-      ? `### ⚡ Memory Trick — ${chLabel}\n${picks.length ? picks.map((p, i) => `${i + 1}. **Anchor:** ${p}`).join('\n') : '- Break the topic into **Cause → Mechanism → Result**.'}\n\n**🧠 Quick Recall Hack:** Turn the key terms into a 3-word story hook, recall the formula from units (` + '`Unit → Formula`' + `), and do a 60-second eyes-closed recall.`
-      : `### ⚡ याद रखने की आसान ट्रिक — ${chLabel}\n${picks.length ? picks.map((p, i) => `${i + 1}. **मुख्य सूत्र/तथ्य:** ${p}`).join('\n') : '- किसी भी कठिन विषय को **कारण → प्रक्रिया → परिणाम** में बाँटकर याद करें।'}\n\n**🧠 मेमोरी हैक:** मुख्य शब्दों के पहले अक्षरों से छोटा कोड बनाएँ और रात में 60 सेकंड आँखें बंद कर दोहराएँ।`;
-  }
 
-  if (modeTag === 'mcqs') {
-    const picked = mcqs.slice(0, 3);
-    if (picked.length > 0) {
-      const letters = ['A', 'B', 'C', 'D'];
-      const blocks = picked.map((m, idx) => {
-        const qTxt = (isEn && m.questionEn) || m.question;
-        const opts = (isEn && m.optionsEn?.length ? m.optionsEn : m.options) || [];
-        const ansLetter = letters[m.correctIndex] || 'A';
-        const ansVal = opts[m.correctIndex] || '';
-        return `${idx + 1}. **${qTxt}**\n   - ${opts.map((o, oi) => `(${letters[oi] || oi + 1}) ${o}`).join(' · ')}\n   - **${isUr ? 'جواب' : isEn ? 'Answer' : 'उत्तर'}:** (${ansLetter}) ${ansVal}`;
-      });
-      return `### ❓ 3 Quick Practice MCQs — ${chLabel}\n${blocks.join('\n\n')}`;
-    }
-    return isEn
-      ? `### ❓ 3 Quick Revision Check Questions — ${chLabel}\n1. What is the core NCERT definition/law of **${chLabel}**?\n2. Write the SI unit and governing formula/example from **${chLabel}**.\n3. Name one high-frequency board application of **${chLabel}** for ${resolveActiveExamYear()}.\n\n*Tip: Open any chapter in Notes to load its full MCQ bank automatically.*`
-      : `### ❓ 3 त्वरित अभ्यास प्रश्न — ${chLabel}\n1. **${chLabel}** का मुख्य NCERT नियम या परिभाषा क्या है?\n2. **${chLabel}** से संबंधित प्रमुख सूत्र/SI मात्रक या उदाहरण लिखें।\n3. **${chLabel}** का ${resolveActiveExamYear()} बोर्ड परीक्षा में संभावित मुख्य अनुप्रयोग कौन-सा है?\n\n*टिप: अध्याय के वास्तविक MCQs लोड करने के लिए Notes में अध्याय खोलें।*`;
-  }
 
-  if (modeTag === 'explain' && ch) {
-    const overview = (isEn && ch.overviewEn) || ch.overview || '';
-    const topPts = (flatPoints.length ? flatPoints : facts).slice(0, 3);
-    if (overview || topPts.length) {
-      if (isUr) {
-        return `### 💡 آسان زبان میں خلاصہ — ${chLabel}\n${overview ? overview.slice(0, 260) : ''}\n\n${topPts.map((p, i) => `${i + 1}. ${p}`).join('\n')}\n\n**🎯 بورڈ ٹپ:** اس باب سے مختصر تعریفیں اور اہم نکات امتحان میں بار بار آتے ہیں۔`;
-      }
-      return isEn
-        ? `### 💡 Simple Explanation — ${chLabel}\n${overview ? overview.slice(0, 280) : `Let's break down **${chLabel}** in plain steps.`}\n\n**🪜 Key Takeaways:**\n${topPts.map((p, i) => `${i + 1}. ${p}`).join('\n')}\n\n**🎯 BSEB Tip:** Revise the bold definitions and formulas here for guaranteed 2-mark & objective questions.`
-        : `### 💡 आसान भाषा में समझें — ${chLabel}\n${overview ? overview.slice(0, 280) : `आइए **${chLabel}** को सरल चरणों में समझते हैं।`}\n\n**🪜 मुख्य बिंदु:**\n${topPts.map((p, i) => `${i + 1}. ${p}`).join('\n')}\n\n**🎯 बोर्ड टिप:** इस अध्याय की मुख्य परिभाषाएँ और सूत्र 1-अंक व 2-अंक प्रश्नों के लिए अति महत्वपूर्ण हैं।`;
-    }
-  }
 
-  // Freeform or OCR question: check chapter definitions/questions first for direct match
-  const qLower = query.toLowerCase();
-  if (ch) {
-    const matchedDef = defs.find(
-      (d) =>
-        (d.term && qLower.includes(d.term.toLowerCase())) ||
-        (d.englishTerm && qLower.includes(d.englishTerm.toLowerCase())),
-    );
-    if (matchedDef) {
-      return isEn
-        ? `### 💡 ${matchedDef.englishTerm || matchedDef.term}\n**Simple Definition:** ${matchedDef.definition}\n\n**📚 Chapter:** ${chLabel}\n**🎯 Exam Tip:** Write this exact NCERT wording + 1 supporting example or formula for full marks.`
-        : `### 💡 ${matchedDef.term} (${matchedDef.englishTerm || ''})\n**आसान परिभाषा:** ${matchedDef.definition}\n\n**📚 अध्याय:** ${chLabel}\n**🎯 बोर्ड टिप:** पूर्ण अंकों के लिए परिभाषा के साथ 1 उदाहरण या सूत्र अवश्य लिखें।`;
-    }
-  }
 
-  return explainConceptOfflineAasanBhasha(query, isUr ? 'hi' : state.settings.studyMedium);
-}
-
-function sendFloatingAiMessage(rawQuery: string, modeTag?: string): void {
-  const query = String(rawQuery || '').trim();
-  const ctx = getActiveFloatingAiContext();
-  const effectiveQuery =
-    query ||
-    (modeTag === 'explain'
-      ? ui(`Explain ${ctx.chapterTitle || ctx.subjectName} simply`, `${ctx.chapterTitle || ctx.subjectName} को आसान भाषा में समझाओ`)
-      : modeTag === 'two_mark'
-        ? ui(`Write a 2-mark board answer from ${ctx.chapterTitle || ctx.subjectName}`, `${ctx.chapterTitle || ctx.subjectName} से 2-अंक का बोर्ड उत्तर लिखो`)
-        : modeTag === 'five_mark'
-          ? ui(`Write a 5-mark board format answer from ${ctx.chapterTitle || ctx.subjectName}`, `${ctx.chapterTitle || ctx.subjectName} से 5-अंक का बोर्ड उत्तर फॉर्मेट लिखो`)
-          : modeTag === 'trick'
-            ? ui(`Give a memory trick for ${ctx.chapterTitle || ctx.subjectName}`, `${ctx.chapterTitle || ctx.subjectName} की याद रखने की ट्रिक बताओ`)
-            : modeTag === 'mcqs'
-              ? ui(`Ask 3 practice MCQs on ${ctx.chapterTitle || ctx.subjectName}`, `${ctx.chapterTitle || ctx.subjectName} पर 3 अभ्यास MCQ पूछो`)
-              : '');
-  if (!effectiveQuery) return;
-
-  const isUr = ctx.isUrdu || containsUrduScript(effectiveQuery);
-  const userMsgId = `u_${Date.now()}_${Math.random().toString(36).slice(2, 5)}`;
-  state.floatingAiMessages.push({
-    id: userMsgId,
-    role: 'user',
-    text: modeTag === 'ocr' ? `📷 ${effectiveQuery}` : effectiveQuery,
-    isUrdu: isUr,
-    promptTag: modeTag,
-  });
-  if (state.floatingAiMessages.length > 40) {
-    state.floatingAiMessages = state.floatingAiMessages.slice(-40);
-  }
-  state.floatingAiInput = '';
-  state.floatingAiStatus = '';
-
-  const bridge = getNativeBridge();
-  const shouldUseLocalModel =
-    state.aiModelState === 'SMALL_MODEL_ACTIVE' &&
-    bridge &&
-    typeof bridge.explainInAasanBhasha === 'function' &&
-    (!modeTag || modeTag === 'ocr' || modeTag === 'explain');
-
-  if (shouldUseLocalModel && bridge?.explainInAasanBhasha) {
-    state.floatingAiBusy = true;
-    renderApp();
-    scrollFloatingAiFeedToBottom();
-    try {
-      const reqId = `req_${Date.now()}`;
-      const promptWithCtx = ctx.chapterTitle
-        ? `[${ctx.subjectName} - ${ctx.chapterTitle}] ${effectiveQuery}`
-        : effectiveQuery;
-      bridge.explainInAasanBhasha(promptWithCtx, isUr ? 'ur' : state.settings.studyMedium, reqId);
-      return;
-    } catch {
-      state.floatingAiBusy = false;
-    }
-  }
-
-  const reply = sanitizeAasanBhashaReply(
-    generateContextAwareOfflineAiReply(effectiveQuery, modeTag, ctx)
-  );
-  state.floatingAiBusy = false;
-  state.floatingAiOutput = reply;
-  state.floatingAiMessages.push({
-    id: `ai_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
-    role: 'ai',
-    text: reply,
-    isUrdu: containsUrduScript(reply) || isUr,
-    promptTag: modeTag,
-  });
-  renderApp();
-  scrollFloatingAiFeedToBottom();
-}
-
-function stopFloatingAiVoiceInput(silent = false): void {
-  const wasActive = state.floatingAiVoiceListening;
-  state.floatingAiVoiceListening = false;
-  state.floatingAiVoiceInterim = '';
-  if (activeFloatingAiSpeechRec) {
-    try {
-      activeFloatingAiSpeechRec.onend = null;
-      activeFloatingAiSpeechRec.stop();
-    } catch {
-      // ignore
-    }
-    activeFloatingAiSpeechRec = null;
-  }
-  try {
-    getNativeBridge()?.stopVoiceDictation?.();
-  } catch {
-    // ignore
-  }
-  if (!silent && wasActive) {
-    state.floatingAiStatus = '';
-    renderApp();
-  }
-}
-
-function toggleFloatingAiVoiceInput(): void {
-  if (state.floatingAiVoiceListening) {
-    stopFloatingAiVoiceInput(false);
-    return;
-  }
-  const ctx = getActiveFloatingAiContext();
-  const langCode = ctx.isUrdu ? 'ur-IN' : state.settings.studyMedium === 'en' ? 'en-IN' : 'hi-IN';
-  const bridge = getNativeBridge();
-  if (bridge && typeof bridge.startVoiceDictation === 'function') {
-    state.floatingAiVoiceListening = true;
-    state.floatingAiStatus = ui('🎙️ Listening… tap 🎙️ again to stop', '🎙️ सुन रहे हैं… रोकने के लिए 🎙️ फिर दबाएँ');
-    renderApp();
-    try {
-      bridge.startVoiceDictation('floating_tutor', langCode);
-      return;
-    } catch {
-      state.floatingAiVoiceListening = false;
-    }
-  }
-
-  const winSpeech = window as unknown as {
-    SpeechRecognition?: new () => WebSpeechRecognitionLike;
-    webkitSpeechRecognition?: new () => WebSpeechRecognitionLike;
-  };
-  const Ctor = winSpeech.SpeechRecognition || winSpeech.webkitSpeechRecognition;
-  if (!Ctor) {
-    state.floatingAiStatus = ui(
-      'Voice Ask requires Chrome/Edge or the Android app — type or use 📷 OCR instead.',
-      'वॉइस इनपुट के लिए Chrome/Edge या Android ऐप चाहिए — टाइप करें या 📷 OCR उपयोग करें।',
-    );
-    renderApp();
-    return;
-  }
-
-  try {
-    const rec = new Ctor();
-    rec.lang = langCode;
-    rec.continuous = false;
-    rec.interimResults = true;
-    rec.onstart = () => {
-      state.floatingAiVoiceListening = true;
-      state.floatingAiStatus = ui('🎙️ Listening… speak your doubt clearly', '🎙️ सुन रहे हैं… अपना प्रश्न स्पष्ट बोलें');
-      renderApp();
-    };
-    rec.onresult = (ev) => {
-      let interim = '';
-      let finalChunk = '';
-      for (let i = ev.resultIndex; i < ev.results.length; i++) {
-        const res = ev.results[i];
-        const seg = res?.[0]?.transcript || '';
-        if (res.isFinal) finalChunk += `${seg} `;
-        else interim += seg;
-      }
-      if (finalChunk.trim()) {
-        state.floatingAiInput = state.floatingAiInput.trim()
-          ? `${state.floatingAiInput.trim()} ${finalChunk.trim()}`
-          : finalChunk.trim();
-      }
-      state.floatingAiVoiceInterim = interim.trim();
-      const inp = document.getElementById('floatingAiInput') as HTMLTextAreaElement | null;
-      if (inp && finalChunk.trim()) {
-        inp.value = state.floatingAiInput;
-      }
-      const stEl = document.getElementById('faiStatusBar');
-      if (stEl && interim.trim()) stEl.textContent = `🎙️ ${interim.trim()}`;
-    };
-    rec.onerror = () => {
-      state.floatingAiVoiceListening = false;
-      activeFloatingAiSpeechRec = null;
-      state.floatingAiStatus = ui('Voice paused — tap 🎙️ to retry.', 'आवाज़ नहीं मिली — पुनः 🎙️ दबाएँ।');
-      renderApp();
-    };
-    rec.onend = () => {
-      state.floatingAiVoiceListening = false;
-      activeFloatingAiSpeechRec = null;
-      if (state.floatingAiInput.trim()) {
-        state.floatingAiStatus = ui('✓ Voice captured! Tap ➤ to ask.', '✓ प्रश्न लिख लिया गया! भेजने के लिए ➤ दबाएँ।');
-      } else {
-        state.floatingAiStatus = '';
-      }
-      renderApp();
-    };
-    activeFloatingAiSpeechRec = rec;
-    rec.start();
-  } catch {
-    state.floatingAiVoiceListening = false;
-    state.floatingAiStatus = ui('Could not start microphone.', 'माइक्रोफ़ोन प्रारंभ नहीं हो सका।');
-    renderApp();
-  }
-}
-
-function saveAiMessageToFlashcards(msgId: string, _anchorEl?: HTMLElement | null): void {
-  const idx = state.floatingAiMessages.findIndex((m) => m.id === msgId);
-  if (idx < 0) return;
-  const aiMsg = state.floatingAiMessages[idx];
-  const prevUser = [...state.floatingAiMessages.slice(0, idx)].reverse().find((m) => m.role === 'user');
-  const ctx = getActiveFloatingAiContext();
-  const cleanFront = (prevUser?.text || ctx.chapterTitle || ctx.subjectName)
-    .replace(/^📷\s*/, '')
-    .replace(/\s+/g, ' ')
-    .trim()
-    .slice(0, 140);
-  const cleanBack = aiMsg.text
-    .replace(/[#*`]/g, '')
-    .trim()
-    .slice(0, 650);
-  const newCard: CustomSnapFlashcard = {
-    id: `ai_fc_${Date.now()}`,
-    subjectId: ctx.subjectId,
-    chapterId: ctx.chapterId,
-    front: cleanFront || ctx.subjectName,
-    back: cleanBack,
-    isUrdu: Boolean(aiMsg.isUrdu || containsUrduScript(`${cleanFront} ${cleanBack}`)),
-    createdAt: Date.now(),
-  };
-  state.customFlashcards = [newCard, ...state.customFlashcards].slice(0, 120);
-  saveCustomSnapFlashcards(state.customFlashcards);
-  aiMsg.savedCard = true;
-  state.floatingAiStatus = ui(
-    `✓ Saved to Flashcards (${ctx.subjectName})!`,
-    `✓ फ़्लैशकार्ड में सहेजा गया (${ctx.subjectName})!`,
-  );
-  triggerCompletionPop(ui('Saved to Flashcards!', 'फ़्लैशकार्ड में सहेजा गया!'));
-  renderApp();
-}
-
-function copyAiMessageText(msgId: string): void {
-  const msg = state.floatingAiMessages.find((m) => m.id === msgId);
-  if (!msg) return;
-  const plain = msg.text.replace(/^#{1,4}\s+/gm, '').replace(/\*\*/g, '').trim();
-  const markCopied = () => {
-    msg.copied = true;
-    renderApp();
-    window.setTimeout(() => {
-      msg.copied = false;
-      if (state.floatingAiOpen && !state.floatingAiMinimized) renderApp();
-    }, 1800);
-  };
-  if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
-    navigator.clipboard.writeText(plain).then(markCopied).catch(markCopied);
-  } else {
-    markCopied();
-  }
-}
-
-function toggleSpeakAiMessage(msgId: string): void {
-  const msg = state.floatingAiMessages.find((m) => m.id === msgId);
-  if (!msg) return;
-  const srcKey = `floating_ai_${msgId}`;
-  if (state.ttsPlaying && state.ttsActiveSource === srcKey) {
-    state.floatingAiSpeakingMsgId = '';
-    stopSpeechReadAloud();
-    return;
-  }
-  const plain = msg.text.replace(/[#*`]/g, '').replace(/\s+/g, ' ').trim();
-  if (!plain) return;
-  state.floatingAiSpeakingMsgId = msgId;
-  speakTextOffline(plain, msg.isUrdu ? 'ur' : '', srcKey);
-}
-
-function triggerFloatingAiExplainCurrentQuery(): void {
-  const q = state.floatingAiInput.trim();
-  if (!q) {
-    state.floatingAiStatus = ui(
-      'Type a doubt, snap a question with 📷, or tap a quick chip below.',
-      'अपना प्रश्न लिखें, 📷 से स्कैन करें या नीचे दिए गए क्विक चिप दबाएँ।',
-    );
-    renderApp();
-    return;
-  }
-  sendFloatingAiMessage(q);
-}
 
 function extractTextInsideScreenRect(crop: { x: number; y: number; w: number; h: number }): string {
   const left = crop.x;
@@ -16753,59 +15457,8 @@ function extractTextInsideScreenRect(crop: { x: number; y: number; w: number; h:
   return lines.join('\n').trim().slice(0, 1400);
 }
 
-function startScreenAreaCropSelection(): void {
-  const vw = window.innerWidth || 360;
-  const vh = window.innerHeight || 640;
-  const w = Math.round(Math.min(Math.max(vw * 0.78, 220), vw - 32));
-  const h = Math.round(Math.min(Math.max(vh * 0.28, 130), vh - 160));
-  const x = Math.round((vw - w) / 2);
-  const y = Math.round(Math.max(72, (vh - h) / 2 - 24));
-  state.screenCrop = { active: true, x, y, w, h };
-  state.navDrawerOpen = false;
-  renderApp();
-}
 
-function renderScreenCropOverlayHtml(): string {
-  if (!state.screenCrop.active) return '';
-  const { x, y, w, h } = state.screenCrop;
-  const vw = window.innerWidth || 360;
-  const vh = window.innerHeight || 640;
-  const rightX = Math.min(vw, x + w);
-  const bottomY = Math.min(vh, y + h);
 
-  return `
-    <div class="screen-crop-overlay no-print" id="screenCropOverlay" role="dialog" aria-modal="true" aria-label="${ui('Select Screen Area for AI Tutor', 'AI ट्यूटर के लिए स्क्रीन क्षेत्र चुनें')}">
-      <div class="screen-crop-shade" data-crop-shade="top" style="left:0;top:0;width:100vw;height:${Math.max(0, y)}px;"></div>
-      <div class="screen-crop-shade" data-crop-shade="bottom" style="left:0;top:${bottomY}px;width:100vw;height:${Math.max(0, vh - bottomY)}px;"></div>
-      <div class="screen-crop-shade" data-crop-shade="left" style="left:0;top:${y}px;width:${Math.max(0, x)}px;height:${Math.max(0, h)}px;"></div>
-      <div class="screen-crop-shade" data-crop-shade="right" style="left:${rightX}px;top:${y}px;width:${Math.max(0, vw - rightX)}px;height:${Math.max(0, h)}px;"></div>
-
-      <div class="screen-crop-hint" id="screenCropHint">
-        ✂️ ${ui('Drag box or handles to frame text', 'टेक्स्ट चुनने के लिए बॉक्स या कोने खींचें')} · <span id="screenCropDims">${Math.round(w)} × ${Math.round(h)} px</span>
-      </div>
-
-      <div class="screen-crop-box" id="screenCropBox" style="left:${x}px;top:${y}px;width:${w}px;height:${h}px;">
-        <div class="screen-crop-grid-h1"></div>
-        <div class="screen-crop-grid-h2"></div>
-        <div class="screen-crop-grid-v1"></div>
-        <div class="screen-crop-grid-v2"></div>
-        <div class="screen-crop-handle" data-handle="nw" aria-label="Resize top-left"></div>
-        <div class="screen-crop-handle" data-handle="ne" aria-label="Resize top-right"></div>
-        <div class="screen-crop-handle" data-handle="sw" aria-label="Resize bottom-left"></div>
-        <div class="screen-crop-handle" data-handle="se" aria-label="Resize bottom-right"></div>
-        <div class="screen-crop-handle" data-handle="n" aria-label="Resize top"></div>
-        <div class="screen-crop-handle" data-handle="s" aria-label="Resize bottom"></div>
-        <div class="screen-crop-handle" data-handle="w" aria-label="Resize left"></div>
-        <div class="screen-crop-handle" data-handle="e" aria-label="Resize right"></div>
-      </div>
-
-      <div class="screen-crop-toolbar">
-        <button type="button" class="btn btn-sm" id="btnScreenCropCancel">${ui('Cancel', 'रद्द करें')}</button>
-        <button type="button" class="btn btn-primary btn-sm" id="btnScreenCropConfirm">✓ ${ui('Ask AI About Selection', 'चयनित भाग AI से पूछें')}</button>
-      </div>
-    </div>
-  `;
-}
 
 function renderCleanAiIconSvg(size = 18): string {
   return `<svg class="ai-clean-icon" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2.4L14.42 9.08L21.1 11.5L14.42 13.92L12 20.6L9.58 13.92L2.9 11.5L9.58 9.08L12 2.4Z" fill="currentColor"/><path d="M18.9 3.4L19.78 5.62L22 6.5L19.78 7.38L18.9 9.6L18.02 7.38L15.8 6.5L18.02 5.62L18.9 3.4Z" fill="currentColor" opacity="0.88"/></svg>`;
@@ -16857,16 +15510,6 @@ function renderNavDrawerHtml(): string {
           </button>
 
           <div class="nav-drawer-section-label">${ui('Account & Study Tools', 'खाता एवं अध्ययन उपकरण')}</div>
-          ${isFeatureActive('ai_tutor') ? `<div class="nav-drawer-row-toggle">
-            <button type="button" id="btnNavDrawerOpenTutor" class="nav-drawer-ai-open-btn">
-              <span class="nav-drawer-ico nav-drawer-ai-ico">${renderCleanAiIconSvg(16)}</span>
-              <span class="nav-drawer-ai-open-label">${ui('Floating AI Tutor', 'फ़्लोटिंग AI ट्यूटर')}</span>
-            </button>
-            <label class="toggle-switch" title="${ui('Enable Floating AI Tutor Bubble', 'फ़्लोटिंग AI ट्यूटर चालू/बंद करें')}">
-              <input type="checkbox" role="switch" id="switchNavDrawerFloatingAi" aria-label="${ui('Enable Floating AI Tutor Bubble', 'फ़्लोटिंग AI ट्यूटर चालू/बंद करें')}" aria-checked="${state.settings.floatingAiBubbleEnabled || state.floatingAiOpen ? 'true' : 'false'}" ${state.settings.floatingAiBubbleEnabled || state.floatingAiOpen ? 'checked' : ''} />
-              <span class="toggle-slider" aria-hidden="true"></span>
-            </label>
-          </div>` : ''}
 
           <button type="button" class="nav-drawer-item" id="btnNavDrawerTestHistory">
             <span class="nav-drawer-item-left">
@@ -17643,7 +16286,7 @@ function renderHistoryAttemptReviewHtml(entry: TestHistoryEntry): string {
             ${
               aiDet
                 ? `<div class="th-review-ai-remark">
-                     <div><strong style="display:inline-flex;align-items:center;gap:5px;">${renderCleanAiIconSvg(14)} ${esc(aiDet.engine || 'AI Evaluator')}:</strong> ${esc(aiDet.feedback)}</div>
+                     <div><strong>${esc(aiDet.engine || 'Evaluator')}:</strong> ${esc(aiDet.feedback)}</div>
                      ${aiDet.missedPoints?.length ? `<div style="margin-top:4px;color:var(--danger);font-size:11.6px;"><strong>${ui('Missed Key Points:', 'छूटे मुख्य बिंदु:')}</strong> ${aiDet.missedPoints.map((p) => esc(p)).join(' · ')}</div>` : ''}
                    </div>`
                 : ''
@@ -18111,80 +16754,7 @@ function renderTestHistoryAnalyticsModalHtml(): string {
   `;
 }
 
-let floatingAiTutorModule: typeof import('./ui/floatingAiTutorModal') | null = null;
-let floatingAiTutorLoading = false;
 
-function renderFloatingAiTutorHtml(): string {
-  if (!state.floatingAiOpen || state.screenCrop.active) return '';
-  const isLocalReady = state.aiModelState === 'SMALL_MODEL_ACTIVE';
-
-  if (state.floatingAiMinimized) {
-    const dock = state.floatingAiBubbleDock;
-    const dockClass = dock.side === 'left' ? 'docked-left' : 'docked-right';
-    const horizStyle = dock.side === 'left' ? 'left:10px;right:auto;' : 'right:10px;left:auto;';
-    const vertStyle =
-      typeof dock.y === 'number' && Number.isFinite(dock.y)
-        ? `top:${Math.round(dock.y)}px;bottom:auto;`
-        : '';
-    const statusTitle = isLocalReady
-      ? ui('On-device Lite AI ready — tap to ask', 'ऑन-डिवाइस Lite AI तैयार — पूछने के लिए टैप करें')
-      : ui('Fast Offline Smart Engine — tap to ask', 'तेज़ ऑफ़लाइन स्मार्ट इंजन — पूछने के लिए टैप करें');
-    return `
-      <button type="button" class="floating-ai-bubble ${dockClass} no-print" id="floatingAiBubble" style="${horizStyle}${vertStyle}" aria-label="${ui('Open BSEB AI Tutor', 'BSEB AI ट्यूटर खोलें')}" title="${esc(statusTitle)}">
-        <span class="floating-ai-bubble-emoji" aria-hidden="true">🤖</span>
-        <span class="floating-ai-bubble-label">AI</span>
-        <span class="floating-ai-status-dot ${isLocalReady ? 'is-local' : 'is-smart'}" aria-hidden="true"></span>
-      </button>
-    `;
-  }
-
-  if (!floatingAiTutorModule) {
-    if (!floatingAiTutorLoading) {
-      floatingAiTutorLoading = true;
-      void import('./ui/floatingAiTutorModal')
-        .then((mod) => {
-          floatingAiTutorModule = mod;
-        })
-        .finally(() => {
-          floatingAiTutorLoading = false;
-          if (state.floatingAiOpen && !state.floatingAiMinimized) renderApp();
-        });
-    }
-    return `
-      <div class="floating-ai-backdrop no-print" id="floatingAiBackdrop"></div>
-      <section class="floating-ai-drawer no-print" id="floatingAiPanel" role="dialog" aria-modal="true" aria-label="${ui('BSEB AI Tutor', 'BSEB AI ट्यूटर')}">
-        <header class="fai-drawer-head">
-          <div class="fai-head-left"><span class="fai-head-title">🤖 ${ui('Loading AI Tutor…', 'AI ट्यूटर लोड हो रहा है…')}</span></div>
-          <div class="fai-head-actions"><button type="button" class="fai-icon-btn" id="btnFloatingAiMin" aria-label="${ui('Minimize', 'छोटा करें')}">✕</button></div>
-        </header>
-      </section>
-    `;
-  }
-
-  const ctx = getActiveFloatingAiContext();
-  const contextLabel = ctx.chapterTitle
-    ? `${ctx.subjectName} · Ch ${ctx.chapterId}: ${ctx.chapterTitle}`
-    : ctx.subjectName;
-  const isInputUrdu = containsUrduScript(state.floatingAiInput) || ctx.isUrdu;
-  return floatingAiTutorModule.renderFloatingAiTutorDrawerHtml({
-    isLocalReady,
-    contextLabel,
-    chapterOrSubjectName: ctx.chapterTitle || ctx.subjectName,
-    isInputUrdu,
-    floatingAiInput: state.floatingAiInput,
-    floatingAiBusy: state.floatingAiBusy,
-    floatingAiFullscreen: state.floatingAiFullscreen,
-    floatingAiStatus: state.floatingAiStatus,
-    floatingAiVoiceListening: state.floatingAiVoiceListening,
-    ttsPlaying: state.ttsPlaying,
-    ttsActiveSource: state.ttsActiveSource,
-    allowModelDownload: isFeatureActive('ai_model_download'),
-    allowOcr: isFeatureActive('ocr_tools'),
-    messages: state.floatingAiMessages,
-    ui,
-    formatAiChatMarkdownHtml,
-  });
-}
 
 function renderSnapFlashcardModalHtml(): string {
   if (!state.snapFlashcardModalOpen) return '';
@@ -19812,8 +18382,7 @@ function isAnyModalOrInteractiveOverlayOpen(): boolean {
       state.fb.topperModalOpen ||
       state.fb.mentorModalOpen ||
       state.fb.adminModalOpen ||
-      state.fb.inspectorOpen ||
-      (state.floatingAiOpen && !state.floatingAiMinimized),
+      state.fb.inspectorOpen,
   );
 }
 
@@ -20467,7 +19036,6 @@ function clearUserLocalDataOnSignOut(): void {
     classLevel: state.settings.classLevel || '12',
     stream: 'pcmb',
     targetBoardScore: state.settings.targetBoardScore,
-    aiModelTier: state.settings.aiModelTier,
   };
 
   // 4) Reset user-scoped in-memory slices.
@@ -20500,9 +19068,6 @@ function clearUserLocalDataOnSignOut(): void {
   state.cbtOmrMode = false;
   state.targetPlan = loadDailyTargetPlan(state.settings.dailyTargetGoal);
   state.activeTrackId = loadSelectedTrackId();
-  state.floatingAiMessages = [];
-  state.floatingAiInput = '';
-  state.floatingAiOutput = '';
   state.activeTest = null;
   state.pendingExamSession = null;
   state.pendingSprintLaunch = null;
@@ -21187,61 +19752,11 @@ function bindFirebaseCloudEvents(): void {
       applyViewAsPerspective(btn.dataset.setViewAsPerspective || '');
     });
   });
-  // Phone Focus gate + warm-up sprint + wellbeing bootstrap.
-  document.getElementById('btnOpenPhoneFocusSettings')?.addEventListener('click', () => {
-    const bridge = getNativeBridge();
-    try {
-      bridge?.openPhoneFocusSettings?.();
-    } catch {
-      // fall through — re-check below anyway
-    }
-    window.setTimeout(() => {
-      refreshDigitalWellbeing();
-      renderApp();
-    }, 1500);
-  });
-  document.getElementById('btnEnableAbhyasFocusLock')?.addEventListener('click', () => {
-    state.settings.focusShieldEnabled = true;
-    state.settings.focusShieldStrictMode = true;
-    state.phoneFocusState = { dndFilter: 1, focusOff: false };
-    saveSettings(state.settings);
-    state.settingsToastText = ui('🛡️ AbhyasOS Focus Lock enabled.', '🛡️ AbhyasOS फ़ोकस लॉक चालू हो गया।');
-    syncFocusShieldConfigWithNative(true);
-    renderApp();
-  });
-  document.getElementById('btnRefreshWellbeing')?.addEventListener('click', () => {
-    refreshDigitalWellbeing();
-    renderApp();
-  });
   document.getElementById('btnCloseUninstallPopup')?.addEventListener('click', () => {
     state.uninstallReleasePopup = null;
     renderApp();
   });
-  document.getElementById('btnSettingsOpenPhoneFocusSettings')?.addEventListener('click', () => {
-    const bridge = getNativeBridge();
-    try {
-      bridge?.openPhoneFocusSettings?.();
-    } catch {
-      // re-check below anyway
-    }
-    window.setTimeout(() => {
-      refreshDigitalWellbeing();
-      renderApp();
-    }, 1500);
-  });
-  document.querySelectorAll<HTMLButtonElement>('[data-warmup-option]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      answerFocusWarmup(Number(btn.dataset.warmupQ || 0), Number(btn.dataset.warmupOpt || 0));
-    });
-  });
-  if (!digitalWellbeingBootstrapped) {
-    digitalWellbeingBootstrapped = true;
-    (window as unknown as { refreshPhoneFocusGate?: () => void }).refreshPhoneFocusGate = () => {
-      refreshDigitalWellbeing();
-      renderApp();
-    };
-    refreshDigitalWellbeing();
-    void bootstrapPublicAppConfigOnce();
+  void bootstrapPublicAppConfigOnce();
     try {
       const demoRaw = localStorage.getItem('abhyasos.demoStudentProfile.v1');
       if (demoRaw) state.demoStudentProfile = JSON.parse(demoRaw);
@@ -21273,8 +19788,6 @@ function bindFirebaseCloudEvents(): void {
         }
       })();
     }
-    if (state.focusWarmupOpen) renderApp();
-  }
 
   // Dashboard Pure Science & Entrance Track Selector
   document.getElementById('btnToggleTrackPicker')?.addEventListener('click', () => {
@@ -21469,18 +19982,6 @@ function bindFirebaseCloudEvents(): void {
     } catch {
       if (st) st.textContent = 'Simulation failed — storage unavailable.';
     }
-  });
-  document.getElementById('btnOpenPhoneFocusPanelMain')?.addEventListener('click', () => {
-    const bridge = getNativeBridge() as unknown as { openPhoneFocusSettings?: () => void } | null;
-    try {
-      bridge?.openPhoneFocusSettings?.();
-    } catch {
-      // re-check below anyway
-    }
-    window.setTimeout(() => {
-      refreshDigitalWellbeing();
-      renderApp();
-    }, 1500);
   });
   document.querySelectorAll<HTMLButtonElement>('[data-select-abhyas-track]').forEach((btn) => {
     btn.addEventListener('click', () => {
@@ -25449,7 +23950,7 @@ function renderApp(): void {
       ? `
       <header class="top-bar no-print">
         <div class="top-bar-left" style="display:flex;align-items:center;gap:9px;min-width:0;flex:1;">
-          <button type="button" class="topbar-menu-btn" id="btnOpenNavDrawer" aria-label="${ui('Open Navigation Menu', 'नेविगेशन मेन्यू खोलें')}" title="${ui('Menu, Notices, AI Tutor & Settings', 'मेन्यू, सूचनाएँ, AI ट्यूटर और सेटिंग्स')}">
+          <button type="button" class="topbar-menu-btn" id="btnOpenNavDrawer" aria-label="${ui('Open Navigation Menu', 'नेविगेशन मेन्यू खोलें')}" title="${ui('Menu, Notices & Settings', 'मेन्यू, सूचनाएँ और सेटिंग्स')}">
             ☰${unreadNotices > 0 ? `<span class="topbar-badge">${unreadNotices > 9 ? '9+' : unreadNotices}</span>` : ''}
           </button>
           ${frontRoleHeader === 'student' || frontRoleHeader === 'topper' ? '' : renderAbhyasOsLogoHtml({ size: 28, showWordmark: true, compact: true })}
@@ -25493,8 +23994,6 @@ function renderApp(): void {
       ${topBarHtml}
       ${viewAsBannerHtml}
       ${isLiveExamActive || showRoleTopBarInlineViewAs || Boolean(viewAsBannerHtml) ? '' : renderViewAsPillHtml('floating')}
-      ${renderPhoneFocusGateHtml()}
-      ${renderFocusWarmupHtml()}
       ${renderUninstallReleasePopupHtml()}
 
       ${
@@ -25576,10 +24075,8 @@ function renderApp(): void {
       ${isLiveExamActive || !firebaseCloudModalsCache ? '' : firebaseCloudModalsCache.renderTopperLoungeModalHtml(buildFirebaseUiCtx())}
       ${isLiveExamActive || !firebaseCloudModalsCache ? '' : firebaseCloudModalsCache.renderMentorHubModalHtml(buildFirebaseUiCtx())}
       ${isLiveExamActive || !firebaseCloudModalsCache ? '' : firebaseCloudModalsCache.renderAdminDashboardModalHtml(buildFirebaseUiCtx())}
-      ${isLiveExamActive || !isFeatureActive('ai_tutor') ? '' : renderFloatingAiTutorHtml()}
       ${isLiveExamActive ? '' : renderCookieConsentBannerHtml()}
       ${isLiveExamActive ? '' : renderGuardianConsentPromptModalHtml()}
-      ${isLiveExamActive ? '' : renderScreenCropOverlayHtml()}
       ${isLiveExamActive || !isFeatureActive('ebooks_pdf') ? '' : renderInAppPdfModalHtml()}
       ${isLiveExamActive || !isFeatureActive('bookmarks_notes') ? '' : renderSavedBookmarksDrawerHtml()}
       ${renderCrashReporterUiHtml()}
@@ -25987,37 +24484,6 @@ function bindEvents(): void {
     });
     void loadOfficialNotices(false);
   });
-  document.getElementById('btnNavDrawerOpenTutor')?.addEventListener('click', () => {
-    state.navDrawerOpen = false;
-    state.settings.floatingAiBubbleEnabled = true;
-    saveSettings(state.settings);
-    openOrToggleFloatingAi(true);
-  });
-  document.getElementById('switchNavDrawerFloatingAi')?.addEventListener('change', (ev) => {
-    const checked = Boolean((ev.currentTarget as HTMLInputElement).checked);
-    state.settings.floatingAiBubbleEnabled = checked;
-    saveSettings(state.settings);
-    const bridge = getNativeBridge();
-    if (bridge && typeof bridge.setFloatingAiBubbleEnabled === 'function') {
-      try {
-        bridge.setFloatingAiBubbleEnabled(checked);
-      } catch {
-        // fallback to in-app floating widget
-      }
-    }
-    if (checked) {
-      state.floatingAiOpen = true;
-      state.floatingAiMinimized = false;
-      state.navDrawerOpen = false;
-      triggerCompletionPop(ui('Floating AI Tutor ON', 'फ़्लोटिंग AI ट्यूटर चालू'));
-    } else {
-      state.floatingAiOpen = false;
-      state.floatingAiMinimized = false;
-      stopSpeechReadAloud(true);
-      triggerCompletionPop(ui('Floating AI Tutor OFF', 'फ़्लोटिंग AI ट्यूटर बंद'));
-    }
-    renderApp();
-  });
   document.getElementById('btnNavDrawerTestHistory')?.addEventListener('click', () => {
     state.navDrawerOpen = false;
     state.reviewingHistoryId = null;
@@ -26420,7 +24886,6 @@ function bindEvents(): void {
   });
   document.getElementById('btnNavDrawerSettings')?.addEventListener('click', () => {
     closeAllTopBarSheets();
-    syncFocusShieldConfigWithNative(false);
     state.settingsModalOpen = true;
     renderApp();
   });
@@ -26447,21 +24912,7 @@ function bindEvents(): void {
   });
   document.querySelectorAll<HTMLButtonElement>('[data-pending-action]').forEach((btn) => {
     btn.addEventListener('click', () => {
-      const action = btn.dataset.pendingAction || '';
       state.profileModalOpen = false;
-      if (action === 'pendingOpenFocusPanel') {
-        const bridge = getNativeBridge();
-        try {
-          bridge?.openPhoneFocusSettings?.();
-        } catch {
-          // re-check below anyway
-        }
-        window.setTimeout(() => {
-          refreshDigitalWellbeing();
-          renderApp();
-        }, 1500);
-        return;
-      }
       openModal('account');
     });
   });
@@ -26812,7 +25263,6 @@ function bindEvents(): void {
   });
   document.getElementById('btnProfileOpenSettings')?.addEventListener('click', () => {
     closeAllTopBarSheets();
-    syncFocusShieldConfigWithNative(false);
     state.settingsModalOpen = true;
     renderApp();
   });
@@ -27016,21 +25466,10 @@ function bindEvents(): void {
   });
   document.querySelectorAll<HTMLButtonElement>('[data-def-evaluator]').forEach((btn) => {
     btn.addEventListener('click', () => {
-      const nextEval = btn.dataset.defEvaluator === 'small_ai' ? 'small_ai' : 'rubric';
-      state.settings.subjectiveEvaluator = nextEval;
+      state.settings.subjectiveEvaluator = 'rubric';
       state.settingsDropdownOpen = null;
       saveSettings(state.settings);
-      if (nextEval === 'small_ai' && state.aiModelState !== 'SMALL_MODEL_ACTIVE') {
-        state.settingsToastText = ui(
-          'Small AI Evaluator selected. Download the ~350 MB model below (NCERT Rubric used until ready).',
-          'स्मॉल AI मूल्यांकन चुना गया। नीचे ~350 MB मॉडल डाउनलोड करें (तब तक NCERT रुब्रिक सक्रिय रहेगा)।',
-        );
-      } else {
-        state.settingsToastText =
-          nextEval === 'small_ai'
-            ? ui('2M/5M Evaluator set to Small On-Device AI Model.', '2M/5M मूल्यांकन: स्मॉल ऑन-डिवाइस AI मॉडल सक्रिय।')
-            : ui('2M/5M Evaluator set to NCERT Rubric (0 MB).', '2M/5M मूल्यांकन: NCERT रुब्रिक (0 MB) सक्रिय।');
-      }
+      state.settingsToastText = ui('2M/5M Evaluator set to NCERT Rubric (0 MB).', '2M/5M मूल्यांकन: NCERT रुब्रिक (0 MB) सक्रिय।');
       renderApp();
     });
   });
@@ -27364,43 +25803,6 @@ function bindEvents(): void {
     renderApp();
   });
 
-  // Floating AI Explainer + Offline AI Model Controls
-  const openOrToggleFloatingAi = (forceOpen = false): void => {
-    const bridge = getNativeBridge();
-    if (bridge && typeof bridge.toggleFloatingAiTutor === 'function') {
-      try {
-        bridge.toggleFloatingAiTutor(forceOpen ? 'open' : 'toggle');
-      } catch {
-        // fallback to in-app floating card below
-      }
-    }
-    if (forceOpen) {
-      closeAllOverlays();
-      state.floatingAiOpen = true;
-      state.floatingAiMinimized = false;
-    } else if (!state.floatingAiOpen) {
-      closeAllOverlays();
-      state.floatingAiOpen = true;
-      state.floatingAiMinimized = false;
-    } else if (state.floatingAiMinimized) {
-      closeAllOverlays();
-      state.floatingAiMinimized = false;
-    } else {
-      state.floatingAiOpen = false;
-    }
-    renderApp();
-    if (state.floatingAiOpen && !state.floatingAiMinimized) {
-      const ctx = getActiveFloatingAiContext();
-      if (!state.subjectCache.has(ctx.subjectId)) {
-        void ensureSubjectLoaded(ctx.subjectId)
-          .then(() => {
-            if (state.floatingAiOpen) renderApp();
-          })
-          .catch(() => undefined);
-      }
-    }
-  };
-
   document.getElementById('btnOpenNoticeDrawer')?.addEventListener('click', () => {
     openExclusiveOverlay(() => {
       state.noticesDrawerOpen = true;
@@ -27554,117 +25956,6 @@ function bindEvents(): void {
   // In-App NCERT PDF Reader Modal controls (shared with Portal)
   bindInAppPdfModalEventsShared(webPdfViewerAdapter);
 
-  document.getElementById('btnToggleFloatingAi')?.addEventListener('click', () => {
-    openOrToggleFloatingAi(false);
-  });
-
-  document.getElementById('switchSettingsFloatingAi')?.addEventListener('change', (ev) => {
-    const checked = Boolean((ev.currentTarget as HTMLInputElement).checked);
-    state.settings.floatingAiBubbleEnabled = checked;
-    saveSettings(state.settings);
-    const bridge = getNativeBridge();
-    if (bridge && typeof bridge.setFloatingAiBubbleEnabled === 'function') {
-      try {
-        bridge.setFloatingAiBubbleEnabled(checked);
-      } catch {
-        // fallback to in-app floating widget
-      }
-    }
-    if (checked) {
-      state.floatingAiOpen = true;
-      state.floatingAiMinimized = true;
-      triggerCompletionPop(ui('Floating AI Bubble ON', 'फ़्लोटिंग AI बबल चालू'));
-    } else {
-      state.floatingAiOpen = false;
-      state.floatingAiMinimized = false;
-      stopSpeechReadAloud(true);
-      triggerCompletionPop(ui('Floating AI Bubble OFF', 'फ़्लोटिंग AI बबल बंद'));
-    }
-    renderApp();
-  });
-
-  document.getElementById('btnSettingsLaunchFloatingAi')?.addEventListener('click', () => {
-    state.settingsModalOpen = false;
-    state.settings.floatingAiBubbleEnabled = true;
-    saveSettings(state.settings);
-    openOrToggleFloatingAi(true);
-  });
-
-  document.querySelectorAll<HTMLButtonElement>('[data-ai-tier]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      if (!isFeatureActive('ai_model_download')) return;
-      const tier: 'lite' | 'standard' = btn.dataset.aiTier === 'standard' ? 'standard' : 'lite';
-      state.aiModelTier = tier;
-      state.settings.aiModelTier = tier;
-      state.aiModelTotalMb = tier === 'standard' ? 350 : 180;
-      saveSettings(state.settings);
-      try {
-        const bridge = getNativeBridge();
-        bridge?.setAiModelTier?.(tier);
-        const statusRaw = bridge?.getOfflineAiModelStatus?.() || bridge?.getAiModelStatus?.();
-        if (statusRaw) applyAiModelStatusPayload(statusRaw);
-      } catch {
-        // ignore bridge error
-      }
-      renderApp();
-    });
-  });
-
-  document.getElementById('btnAiModelDownload')?.addEventListener('click', () => {
-    if (!isFeatureActive('ai_model_download')) return;
-    controlOfflineAiModelDownload('start');
-  });
-
-  document.getElementById('btnAiModelPause')?.addEventListener('click', () => {
-    controlOfflineAiModelDownload('pause');
-  });
-
-  document.getElementById('btnAiModelRemove')?.addEventListener('click', () => {
-    controlOfflineAiModelDownload('remove');
-  });
-
-  // Focus Shield Settings (Reels, Shorts, YouTube Entertainment Blocker & Study Unlock Key)
-  const applyFocusShieldToggle = () => {
-    saveSettings(state.settings);
-    syncFocusShieldConfigWithNative(true);
-    renderApp();
-  };
-  document.getElementById('switchFocusShieldMaster')?.addEventListener('change', (ev) => {
-    state.settings.focusShieldEnabled = Boolean((ev.currentTarget as HTMLInputElement).checked);
-    state.settingsToastText = state.settings.focusShieldEnabled
-      ? ui('🛡️ Focus Shield active for Reels, Shorts & non-study YouTube videos.', '🛡️ फ़ोकस शील्ड सक्रिय हो गया है।')
-      : ui('Focus Shield paused.', 'फ़ोकस शील्ड बंद किया गया।');
-    applyFocusShieldToggle();
-  });
-  document.getElementById('switchFocusShieldInsta')?.addEventListener('change', (ev) => {
-    state.settings.focusShieldBlockInstaReels = Boolean((ev.currentTarget as HTMLInputElement).checked);
-    applyFocusShieldToggle();
-  });
-  document.getElementById('switchFocusShieldYt')?.addEventListener('change', (ev) => {
-    state.settings.focusShieldBlockYtShorts = Boolean((ev.currentTarget as HTMLInputElement).checked);
-    applyFocusShieldToggle();
-  });
-  document.getElementById('switchFocusShieldYtEnt')?.addEventListener('change', (ev) => {
-    state.settings.focusShieldBlockYtEntertainment = Boolean((ev.currentTarget as HTMLInputElement).checked);
-    applyFocusShieldToggle();
-  });
-  document.getElementById('switchFocusShieldAutoTimer')?.addEventListener('change', (ev) => {
-    state.settings.focusShieldAutoTimer = Boolean((ev.currentTarget as HTMLInputElement).checked);
-    applyFocusShieldToggle();
-  });
-  document.getElementById('switchFocusShieldRequirePhoneFocus')?.addEventListener('change', (ev) => {
-    state.settings.focusShieldRequirePhoneFocus = Boolean(
-      (ev.currentTarget as HTMLInputElement).checked
-    );
-    saveSettings(state.settings);
-    refreshDigitalWellbeing();
-    renderApp();
-  });
-  document.getElementById('switchFocusShieldStrict')?.addEventListener('change', (ev) => {
-    state.settings.focusShieldStrictMode = Boolean((ev.currentTarget as HTMLInputElement).checked);
-    saveSettings(state.settings);
-    applyFocusShieldToggle();
-  });
   // Uninstall Prevention (native Device Admin; PIN hash encrypted on-device).
   const uninstallBridge = () => getNativeBridge();
   if (state.uninstallProtectionActive === null) {
@@ -27678,6 +25969,14 @@ function bindEvents(): void {
       // browser preview — badge stays at Checking/Unprotected
     }
   }
+  document.getElementById('btnOpenPhoneFocusPanelMain')?.addEventListener('click', () => {
+    const bridge = getNativeBridge() as unknown as { openPhoneFocusSettings?: () => void } | null;
+    try {
+      bridge?.openPhoneFocusSettings?.();
+    } catch {
+      // browser preview — no native bridge
+    }
+  });
   document.getElementById('btnEnableUninstallProtection')?.addEventListener('click', async () => {
     const st = document.getElementById('uninstallStatus');
     const pin =
@@ -27768,440 +26067,10 @@ function bindEvents(): void {
       st.textContent = '✖ Galat PIN/approval code. Dobara try karo.';
     }
   });
-  document.getElementById('inputFocusShieldPin')?.addEventListener('input', (ev) => {
-    const raw = (ev.currentTarget as HTMLInputElement).value.replace(/\D/g, '').slice(0, 8);
-    (ev.currentTarget as HTMLInputElement).value = raw;
-    state.focusShieldPinDraft = raw;
-  });
-  document.getElementById('btnSaveFocusShieldPin')?.addEventListener('click', () => {
-    const cleanPin = state.focusShieldPinDraft.replace(/\D/g, '').trim();
-    if (cleanPin.length < 4 || cleanPin.length > 8) {
-      state.focusShieldPinStatus = ui('Enter a 4 to 8 digit numeric PIN.', '4 से 8 अंकों का संख्यात्मक PIN दर्ज करें।');
-      renderApp();
-      return;
-    }
-    const bridge = getNativeBridge();
-    if (bridge && typeof bridge.setFocusShieldPin === 'function') {
-      try {
-        bridge.setFocusShieldPin(cleanPin);
-      } catch {
-        // ignore bridge error
-      }
-    }
-    state.settings.focusShieldPinSet = true;
-    saveSettings(state.settings);
-    state.focusShieldPinDraft = '';
-    state.focusShieldPinStatus = ui(
-      '✓ Study Unlock Key saved securely. Non-study YouTube videos now require this PIN to unlock.',
-      '✓ स्टडी अनलॉक कुंजी सुरक्षित सहेजी गई। गैर-शैक्षणिक YouTube वीडियो अब इस PIN से ही खुलेंगे।',
-    );
-    renderApp();
-  });
-  document.getElementById('btnSettingsEnableFocusShieldPerm')?.addEventListener('click', () => {
-    const bridge = getNativeBridge();
-    if (bridge && typeof bridge.openFocusShieldAccessibilitySettings === 'function') {
-      try {
-        bridge.openFocusShieldAccessibilitySettings();
-        return;
-      } catch {
-        // fallback toast below
-      }
-    }
-    state.settingsToastText = ui(
-      'On Android APK: Opens Settings → Accessibility → Installed Apps → "BSEB Focus Shield".',
-      'Android APK में: सेटिंग्स → Accessibility → "BSEB Focus Shield" चालू करें।',
-    );
-    renderApp();
-  });
   document.getElementById('btnSettingsPinWidget')?.addEventListener('click', () => {
     triggerPinCountdownWidget('settings');
   });
 
-  const minimizeFloatingAiDrawer = () => {
-    stopFloatingAiVoiceInput(true);
-    state.floatingAiMinimized = true;
-    state.floatingAiFullscreen = false;
-    renderApp();
-  };
-  document.getElementById('floatingAiBackdrop')?.addEventListener('click', minimizeFloatingAiDrawer);
-  document.getElementById('btnFloatingAiMin')?.addEventListener('click', minimizeFloatingAiDrawer);
-  document.getElementById('btnFloatingAiExpand')?.addEventListener('click', () => {
-    state.floatingAiFullscreen = !state.floatingAiFullscreen;
-    renderApp();
-    scrollFloatingAiFeedToBottom();
-  });
-  document.getElementById('btnFloatingAiClear')?.addEventListener('click', () => {
-    stopSpeechReadAloud(true);
-    stopFloatingAiVoiceInput(true);
-    state.floatingAiMessages = [];
-    state.floatingAiOutput = '';
-    state.floatingAiStatus = '';
-    renderApp();
-  });
-  document.getElementById('btnFloatingAiSetupModel')?.addEventListener('click', () => {
-    const bridge = getNativeBridge();
-    if (bridge && typeof bridge.openSettings === 'function') {
-      try {
-        bridge.openSettings();
-        return;
-      } catch {
-        // fallback to web Settings modal
-      }
-    }
-    state.floatingAiMinimized = true;
-    state.floatingAiFullscreen = false;
-    state.settingsModalOpen = true;
-    renderApp();
-  });
-
-  document.querySelectorAll<HTMLButtonElement>('[data-fai-chip]').forEach((chipBtn) => {
-    chipBtn.addEventListener('click', () => {
-      const modeTag = chipBtn.dataset.faiChip || 'explain';
-      sendFloatingAiMessage(state.floatingAiInput.trim(), modeTag);
-    });
-  });
-
-  document.querySelectorAll<HTMLButtonElement>('[data-fai-speak]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const id = btn.dataset.faiSpeak || '';
-      if (id) toggleSpeakAiMessage(id);
-    });
-  });
-  document.querySelectorAll<HTMLButtonElement>('[data-fai-copy]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const id = btn.dataset.faiCopy || '';
-      if (id) copyAiMessageText(id);
-    });
-  });
-  document.querySelectorAll<HTMLButtonElement>('[data-fai-save-fc]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const id = btn.dataset.faiSaveFc || '';
-      if (id) saveAiMessageToFlashcards(id, btn);
-    });
-  });
-
-  const floatingAiInputEl = document.getElementById('floatingAiInput') as HTMLTextAreaElement | null;
-  if (floatingAiInputEl) {
-    const autoResizeFaiInput = () => {
-      floatingAiInputEl.style.height = 'auto';
-      floatingAiInputEl.style.height = `${Math.min(112, Math.max(40, floatingAiInputEl.scrollHeight))}px`;
-    };
-    autoResizeFaiInput();
-    floatingAiInputEl.addEventListener('input', () => {
-      state.floatingAiInput = floatingAiInputEl.value;
-      autoResizeFaiInput();
-    });
-    floatingAiInputEl.addEventListener('keydown', (ev) => {
-      if (ev.key === 'Enter' && !ev.shiftKey) {
-        ev.preventDefault();
-        triggerFloatingAiExplainCurrentQuery();
-      }
-    });
-  }
-
-  const floatingAiFileInput = document.getElementById('floatingAiWebOcrInput') as HTMLInputElement | null;
-  if (floatingAiFileInput) {
-    floatingAiFileInput.addEventListener('change', async () => {
-      const file = floatingAiFileInput.files?.[0];
-      if (!file) return;
-      state.floatingAiStatus = ui('📷 Scanning question with OCR...', '📷 प्रश्न को OCR से स्कैन किया जा रहा है...');
-      renderApp();
-      let extracted = '';
-      try {
-        const winAny = window as unknown as {
-          TextDetector?: new () => { detect: (_src: ImageBitmap) => Promise<Array<{ rawValue?: string }>> };
-        };
-        if (typeof winAny.TextDetector === 'function' && typeof createImageBitmap === 'function') {
-          const bmp = await createImageBitmap(file);
-          const detector = new winAny.TextDetector();
-          const blocks = await detector.detect(bmp);
-          extracted = blocks.map((b) => String(b.rawValue || '').trim()).filter(Boolean).join('\n').trim();
-        }
-      } catch {
-        // fallback below
-      }
-      if (extracted) {
-        state.floatingAiStatus = '';
-        sendFloatingAiMessage(extracted, 'ocr');
-      } else {
-        state.floatingAiStatus = ui(
-          `📷 Photo loaded (${file.name}). Full ML Kit Hindi+English+Urdu OCR runs in the Android app — or type/speak your question below.`,
-          `📷 फ़ोटो लोड हुई (${file.name})। पूर्ण ML Kit हिंदी+English+उर्दू OCR Android ऐप में चलता है — या नीचे लिखें/बोलें।`,
-        );
-        renderApp();
-      }
-    });
-  }
-
-  document.getElementById('btnFloatingAiOcr')?.addEventListener('click', () => {
-    const bridge = getNativeBridge();
-    if (bridge && typeof bridge.captureAndRecognizeAnswer === 'function') {
-      state.floatingAiStatus = ui(
-        '📷 Opening ML Kit OCR Scanner (Hindi + English + Urdu)...',
-        '📷 ML Kit OCR स्कैनर खुल रहा है (हिंदी + English + उर्दू)...',
-      );
-      renderApp();
-      try {
-        bridge.captureAndRecognizeAnswer('floating_tutor');
-        return;
-      } catch {
-        // fallback to Web photo OCR picker
-      }
-    }
-    if (floatingAiFileInput) {
-      floatingAiFileInput.value = '';
-      floatingAiFileInput.click();
-      return;
-    }
-    const captured = captureVisibleScreenTextForTutor();
-    if (captured) {
-      sendFloatingAiMessage(captured, 'ocr');
-    }
-  });
-  document.getElementById('btnFloatingAiSelectArea')?.addEventListener('click', () => {
-    startScreenAreaCropSelection();
-  });
-  document.getElementById('btnFloatingAiVoice')?.addEventListener('click', () => {
-    toggleFloatingAiVoiceInput();
-  });
-  document.getElementById('btnFloatingAiExplain')?.addEventListener('click', () => {
-    triggerFloatingAiExplainCurrentQuery();
-  });
-
-  // Interactive Screen-Area Crop Box Overlay: smooth 60fps drag & 8-handle resize
-  if (state.screenCrop.active) {
-    const cropBox = document.getElementById('screenCropBox') as HTMLElement | null;
-    const cropDims = document.getElementById('screenCropDims') as HTMLElement | null;
-    const shadeTop = document.querySelector<HTMLElement>('[data-crop-shade="top"]');
-    const shadeBottom = document.querySelector<HTMLElement>('[data-crop-shade="bottom"]');
-    const shadeLeft = document.querySelector<HTMLElement>('[data-crop-shade="left"]');
-    const shadeRight = document.querySelector<HTMLElement>('[data-crop-shade="right"]');
-
-    const syncCropDom = () => {
-      const { x, y, w, h } = state.screenCrop;
-      const vw = window.innerWidth || 360;
-      const vh = window.innerHeight || 640;
-      if (cropBox) {
-        cropBox.style.left = `${x}px`;
-        cropBox.style.top = `${y}px`;
-        cropBox.style.width = `${w}px`;
-        cropBox.style.height = `${h}px`;
-      }
-      if (shadeTop) shadeTop.style.height = `${Math.max(0, y)}px`;
-      if (shadeBottom) {
-        shadeBottom.style.top = `${Math.min(vh, y + h)}px`;
-        shadeBottom.style.height = `${Math.max(0, vh - (y + h))}px`;
-      }
-      if (shadeLeft) {
-        shadeLeft.style.top = `${y}px`;
-        shadeLeft.style.width = `${Math.max(0, x)}px`;
-        shadeLeft.style.height = `${Math.max(0, h)}px`;
-      }
-      if (shadeRight) {
-        shadeRight.style.left = `${Math.min(vw, x + w)}px`;
-        shadeRight.style.top = `${y}px`;
-        shadeRight.style.width = `${Math.max(0, vw - (x + w))}px`;
-        shadeRight.style.height = `${Math.max(0, h)}px`;
-      }
-      if (cropDims) {
-        cropDims.textContent = `${Math.round(w)} × ${Math.round(h)} px`;
-      }
-    };
-
-    if (cropBox) {
-      let mode: '' | 'move' | string = '';
-      let startX = 0;
-      let startY = 0;
-      let orig = { x: 0, y: 0, w: 0, h: 0 };
-
-      cropBox.addEventListener('pointerdown', (ev) => {
-        const handleEl = (ev.target as HTMLElement | null)?.closest<HTMLElement>('[data-handle]');
-        mode = handleEl?.dataset.handle || 'move';
-        startX = ev.clientX;
-        startY = ev.clientY;
-        orig = { ...state.screenCrop };
-        try {
-          cropBox.setPointerCapture(ev.pointerId);
-        } catch {
-          // ignore
-        }
-        ev.preventDefault();
-      });
-
-      cropBox.addEventListener('pointermove', (ev) => {
-        if (!mode) return;
-        const dx = ev.clientX - startX;
-        const dy = ev.clientY - startY;
-        const vw = window.innerWidth || 360;
-        const vh = window.innerHeight || 640;
-        const minW = 72;
-        const minH = 44;
-        const pad = 8;
-
-        let { x, y, w, h } = orig;
-        if (mode === 'move') {
-          x = Math.max(pad, Math.min(vw - w - pad, orig.x + dx));
-          y = Math.max(pad, Math.min(vh - h - pad, orig.y + dy));
-        } else {
-          if (mode.includes('e')) {
-            w = Math.max(minW, Math.min(vw - orig.x - pad, orig.w + dx));
-          }
-          if (mode.includes('s')) {
-            h = Math.max(minH, Math.min(vh - orig.y - pad, orig.h + dy));
-          }
-          if (mode.includes('w')) {
-            const maxX = orig.x + orig.w - minW;
-            x = Math.max(pad, Math.min(maxX, orig.x + dx));
-            w = orig.x + orig.w - x;
-          }
-          if (mode.includes('n')) {
-            const maxY = orig.y + orig.h - minH;
-            y = Math.max(pad, Math.min(maxY, orig.y + dy));
-            h = orig.y + orig.h - y;
-          }
-        }
-        state.screenCrop.x = Math.round(x);
-        state.screenCrop.y = Math.round(y);
-        state.screenCrop.w = Math.round(w);
-        state.screenCrop.h = Math.round(h);
-        syncCropDom();
-      });
-
-      const endCropDrag = () => {
-        mode = '';
-      };
-      cropBox.addEventListener('pointerup', endCropDrag);
-      cropBox.addEventListener('pointercancel', endCropDrag);
-    }
-
-    document.getElementById('btnScreenCropCancel')?.addEventListener('click', () => {
-      state.screenCrop.active = false;
-      state.floatingAiOpen = true;
-      state.floatingAiMinimized = false;
-      renderApp();
-    });
-
-    document.getElementById('btnScreenCropConfirm')?.addEventListener('click', () => {
-      const rect = {
-        x: state.screenCrop.x,
-        y: state.screenCrop.y,
-        w: state.screenCrop.w,
-        h: state.screenCrop.h,
-      };
-      const vw = Math.max(1, window.innerWidth || 360);
-      const vh = Math.max(1, window.innerHeight || 640);
-      const extracted = extractTextInsideScreenRect(rect);
-
-      state.screenCrop.active = false;
-      state.floatingAiOpen = true;
-      state.floatingAiMinimized = false;
-
-      if (extracted) {
-        state.floatingAiInput = extracted;
-        state.floatingAiStatus = ui(
-          '✓ Cropped area extracted — explaining in Aasan Bhasha...',
-          '✓ चयनित क्षेत्र निकाला गया — आसान भाषा में समझाया जा रहा है...',
-        );
-        triggerFloatingAiExplainCurrentQuery();
-        return;
-      }
-
-      // If no DOM text was inside (e.g., diagram / PDF canvas), invoke Android native crop OCR when available
-      const bridge = getNativeBridge();
-      if (bridge && typeof bridge.captureScreenAreaOcr === 'function') {
-        state.floatingAiStatus = ui(
-          '🔍 Running ML Kit / Urdu OCR on selected screen area...',
-          '🔍 चयनित स्क्रीन भाग पर ML Kit / उर्दू OCR चल रहा है...',
-        );
-        renderApp();
-        try {
-          bridge.captureScreenAreaOcr(rect.x / vw, rect.y / vh, rect.w / vw, rect.h / vh);
-          return;
-        } catch {
-          // fallback message below
-        }
-      }
-
-      state.floatingAiStatus = ui(
-        'No selectable text found inside that region. Frame a text paragraph or use 📷 OCR Scan.',
-        'इस क्षेत्र में टेक्स्ट नहीं मिला। कृपया किसी पैराग्राफ़ को फ्रेम करें या 📷 OCR Scan उपयोग करें।',
-      );
-      renderApp();
-    });
-  }
-
-  // Smooth pointer drag & resize for Floating AI bubble and expanded card
-  const attachFloatingDrag = (handleEl: HTMLElement | null, boxEl: HTMLElement | null, isBubble: boolean): void => {
-    if (!handleEl || !boxEl) return;
-    let dragging = false;
-    let moved = false;
-    let startX = 0;
-    let startY = 0;
-    let origX = 0;
-    let origY = 0;
-    handleEl.addEventListener('pointerdown', (ev) => {
-      if ((ev.target as HTMLElement | null)?.closest('button') && !isBubble) return;
-      dragging = true;
-      moved = false;
-      const rect = boxEl.getBoundingClientRect();
-      startX = ev.clientX;
-      startY = ev.clientY;
-      origX = rect.left;
-      origY = rect.top;
-      try {
-        handleEl.setPointerCapture(ev.pointerId);
-      } catch {
-        // ignore pointer capture failure
-      }
-    });
-    handleEl.addEventListener('pointermove', (ev) => {
-      if (!dragging) return;
-      const dx = ev.clientX - startX;
-      const dy = ev.clientY - startY;
-      if (Math.abs(dx) > 5 || Math.abs(dy) > 5) moved = true;
-      if (!moved) return;
-      boxEl.classList.remove('is-snapping');
-      const maxX = Math.max(10, window.innerWidth - boxEl.offsetWidth - 10);
-      const minY = 14;
-      const maxY = Math.max(minY, window.innerHeight - boxEl.offsetHeight - 84);
-      const nx = Math.min(maxX, Math.max(10, origX + dx));
-      const ny = Math.min(maxY, Math.max(minY, origY + dy));
-      boxEl.style.left = `${Math.round(nx)}px`;
-      boxEl.style.top = `${Math.round(ny)}px`;
-      boxEl.style.right = 'auto';
-      boxEl.style.bottom = 'auto';
-    });
-    const endDrag = () => {
-      if (!dragging) return;
-      dragging = false;
-      if (isBubble && !moved) {
-        state.floatingAiMinimized = false;
-        renderApp();
-        scrollFloatingAiFeedToBottom();
-        return;
-      }
-      if (isBubble && moved) {
-        const rect = boxEl.getBoundingClientRect();
-        const centerX = rect.left + rect.width / 2;
-        const snapSide: 'left' | 'right' = centerX < window.innerWidth / 2 ? 'left' : 'right';
-        const targetLeft = snapSide === 'left' ? 10 : Math.max(10, window.innerWidth - rect.width - 10);
-        const clampedY = Math.min(Math.max(14, rect.top), Math.max(14, window.innerHeight - rect.height - 84));
-        boxEl.classList.add('is-snapping');
-        boxEl.classList.toggle('docked-left', snapSide === 'left');
-        boxEl.classList.toggle('docked-right', snapSide === 'right');
-        boxEl.style.left = `${Math.round(targetLeft)}px`;
-        boxEl.style.top = `${Math.round(clampedY)}px`;
-        boxEl.style.right = 'auto';
-        boxEl.style.bottom = 'auto';
-        state.floatingAiBubbleDock = { side: snapSide, y: Math.round(clampedY) };
-        persistFloatingAiDock();
-      }
-    };
-    handleEl.addEventListener('pointerup', endDrag);
-    handleEl.addEventListener('pointercancel', endDrag);
-  };
-  const bubbleEl = document.getElementById('floatingAiBubble');
-  if (bubbleEl) attachFloatingDrag(bubbleEl, bubbleEl, true);
   const triggerLiveOtaSync = async (): Promise<void> => {
     if (state.otaChecking) return;
     state.otaChecking = true;
@@ -32720,7 +30589,6 @@ function bindEvents(): void {
       classLevel: state.settings.classLevel || '12',
       stream: normalizeProfileStream(state.settings.stream || inferStreamFromSubjects(state.settings.enabledSubjects)),
       targetBoardScore: state.settings.targetBoardScore || 90,
-      aiModelTier: state.settings.aiModelTier || 'lite',
     };
     state.onboardingOpen = true;
     renderApp();
@@ -32784,35 +30652,6 @@ function bindEvents(): void {
       }
     });
   });
-  document.querySelectorAll<HTMLButtonElement>('[data-ob-ai-tier]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const tier: 'lite' | 'standard' = btn.dataset.obAiTier === 'standard' ? 'standard' : 'lite';
-      state.onboardingDraft.aiModelTier = tier;
-      state.aiModelTier = tier;
-      state.settings.aiModelTier = tier;
-      state.aiModelTotalMb = tier === 'standard' ? 350 : 180;
-      saveSettings(state.settings);
-      try {
-        const bridge = getNativeBridge();
-        bridge?.setAiModelTier?.(tier);
-        const statusRaw = bridge?.getOfflineAiModelStatus?.() || bridge?.getAiModelStatus?.();
-        if (statusRaw) applyAiModelStatusPayload(statusRaw);
-      } catch {
-        // ignore bridge error
-      }
-      renderApp();
-    });
-  });
-  document.getElementById('btnObAiStart')?.addEventListener('click', () => {
-    controlOfflineAiModelDownload('start', state.onboardingDraft.aiModelTier || 'lite');
-  });
-  document.getElementById('btnObAiPause')?.addEventListener('click', () => {
-    controlOfflineAiModelDownload('pause', state.onboardingDraft.aiModelTier || 'lite');
-  });
-  document.getElementById('btnObAiRemove')?.addEventListener('click', () => {
-    controlOfflineAiModelDownload('remove', state.onboardingDraft.aiModelTier || 'lite');
-  });
-
   const syncObSliderPreview = () => {
     const isEnDraft = state.onboardingDraft.studyMedium === 'en';
     const qVal = Math.max(10, Math.min(60, state.onboardingDraft.dailyTargetGoal || 25));
@@ -32917,7 +30756,6 @@ function bindEvents(): void {
           ? state.settings.themeMode
           : 'abhyas-dark';
     state.settings.dailyTargetGoal = d.dailyTargetGoal;
-    state.settings.aiModelTier = d.aiModelTier || 'lite';
     state.targetDailyGoal = d.dailyTargetGoal;
     try {
       localStorage.setItem(
@@ -33109,14 +30947,10 @@ function syncNativeAppVersionInfo(): void {
   registerNativeAiCallbacks();
   try {
     const bridge = getNativeBridge();
-    if (bridge && typeof bridge.getOfflineAiModelStatus === 'function') {
-      applyAiModelStatusPayload(bridge.getOfflineAiModelStatus());
-    }
     if (bridge && typeof bridge.getTargetBoardScore === 'function') {
       const sc = Number(bridge.getTargetBoardScore());
       if ([75, 85, 90, 95].includes(sc)) state.settings.targetBoardScore = sc;
     }
-    syncFocusShieldConfigWithNative(false);
     if (bridge && typeof bridge.getAppVersionInfo === 'function') {
       const parsed = JSON.parse(bridge.getAppVersionInfo() || '{}') as Partial<AppVersionInfo>;
       if (parsed.versionName) state.appVersion.versionName = String(parsed.versionName);

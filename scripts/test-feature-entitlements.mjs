@@ -28,7 +28,7 @@ const controls = {
   restrictionMessageHi: '',
   scopes: {
     class_12: {
-      ai_tutor: false,
+      exam_packs: false,
       notes_reader: true,
     },
   },
@@ -36,8 +36,8 @@ const controls = {
 
 // 1. Admin bypass (even if explicit false grant exists)
 assert.equal(
-  resolveFeatureAccess('ai_tutor', {
-    grants: { ai_tutor: { featureId: 'ai_tutor', enabled: false } },
+  resolveFeatureAccess('exam_packs', {
+    grants: { exam_packs: { featureId: 'exam_packs', enabled: false } },
     profileScope: scope,
     controls,
     role: 'admin',
@@ -49,8 +49,8 @@ assert.equal(
 
 // 2. Admin previewing as student obeys grant + scope
 assert.equal(
-  resolveFeatureAccess('ai_tutor', {
-    grants: { ai_tutor: { featureId: 'ai_tutor', enabled: false } },
+  resolveFeatureAccess('exam_packs', {
+    grants: { exam_packs: { featureId: 'exam_packs', enabled: false } },
     profileScope: scope,
     controls,
     role: 'admin',
@@ -62,8 +62,8 @@ assert.equal(
 
 // 3. Per-user explicit ON overrides scope OFF
 assert.equal(
-  resolveFeatureAccess('ai_tutor', {
-    grants: { ai_tutor: { featureId: 'ai_tutor', enabled: true } },
+  resolveFeatureAccess('exam_packs', {
+    grants: { exam_packs: { featureId: 'exam_packs', enabled: true } },
     profileScope: scope,
     controls,
     role: 'student',
@@ -86,7 +86,7 @@ assert.equal(
 
 // 5. Another student without grant falls back to scope controls
 assert.equal(
-  resolveFeatureAccess('ai_tutor', {
+  resolveFeatureAccess('exam_packs', {
     grants: {},
     profileScope: scope,
     controls,
@@ -110,11 +110,11 @@ assert.equal(
 
 // 7. Sanitizer drops unknown feature IDs & non-boolean enabled
 const sanitized = sanitizeFeatureGrantsMap({
-  ai_tutor: { enabled: true, grantedBy: 'admin1', note: 'x'.repeat(200) },
+  exam_packs: { enabled: true, grantedBy: 'admin1', note: 'x'.repeat(200) },
   bogus_feat: { enabled: true },
   notes_reader: { enabled: 'yes' },
 });
-assert.ok(sanitized.ai_tutor && sanitized.ai_tutor.note.length === 120);
+assert.ok(sanitized.exam_packs && sanitized.exam_packs.note.length === 120);
 assert.equal(sanitized.bogus_feat, undefined);
 assert.equal(sanitized.notes_reader, undefined);
 

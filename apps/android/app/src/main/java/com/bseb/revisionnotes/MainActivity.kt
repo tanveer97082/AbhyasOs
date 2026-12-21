@@ -1274,20 +1274,6 @@ class MainActivity : AppCompatActivity() {
         }
 
         @JavascriptInterface
-        fun toggleFloatingAiTutor() = toggleFloatingAiTutor("")
-
-        @JavascriptInterface
-        fun toggleFloatingAiTutor(initialText: String?) {
-            if (!isTrustedBridgeWebViewSync(hostWebView)) return
-            val raw = initialText.orEmpty().trim()
-            val normalizedText = if (raw.equals("toggle", ignoreCase = true) || raw.equals("open", ignoreCase = true)) "" else raw
-            runOnUiThread {
-                if (!isTrustedBridgeWebViewSync(hostWebView)) return@runOnUiThread
-                runUiSafely("Toggle Floating AI Explainer") { handleToggleFloatingAiTutor(normalizedText) }
-            }
-        }
-
-        @JavascriptInterface
         fun getOfflineAiModelStatus(): String {
             if (!isTrustedBridgeWebViewSync(hostWebView)) return "{}"
             return try {
@@ -1296,9 +1282,6 @@ class MainActivity : AppCompatActivity() {
                 """{"state":"RULE_BASED_ACTIVE","statusLabel":"Ready · Rule-Based Active","progress":0}"""
             }
         }
-
-        @JavascriptInterface
-        fun getAiModelStatus(): String = getOfflineAiModelStatus()
 
         @JavascriptInterface
         fun getAiModelTier(): String {
@@ -1691,16 +1674,6 @@ class MainActivity : AppCompatActivity() {
         }
 
         @JavascriptInterface
-        fun setFloatingAiBubbleEnabled(enabled: Boolean) {
-            if (!isTrustedBridgeWebViewSync(hostWebView)) return
-            runOnUiThread {
-                if (isTrustedBridgeWebViewSync(hostWebView)) {
-                    bridgeSetFloatingAiBubbleEnabled(enabled)
-                }
-            }
-        }
-
-        @JavascriptInterface
         fun getCustomFlashcardsJson(): String {
             if (!isTrustedBridgeWebViewSync(hostWebView)) return "[]"
             return AppPreferences.getCustomFlashcardsJson(this@MainActivity)
@@ -1798,22 +1771,6 @@ class MainActivity : AppCompatActivity() {
         fun getTargetBoardScore(): Int {
             if (!isTrustedBridgeWebViewSync(hostWebView)) return 90
             return AppPreferences.getTargetBoardScore(this@MainActivity)
-        }
-
-        @JavascriptInterface
-        fun getFocusShieldState(): String = getFocusShieldConfigJson()
-
-        @JavascriptInterface
-        fun getFocusShieldConfigJson(): String {
-            if (!isTrustedBridgeWebViewSync(hostWebView)) return "{}"
-            return AppPreferences.getFocusShieldConfigJson(this@MainActivity)
-        }
-
-        @JavascriptInterface
-        fun openFocusShieldAccessibilitySettings() {
-            // Native-first Focus Shield: legacy name kept for JS compatibility,
-            // but it now opens Android's built-in Focus Mode / DND settings.
-            openPhoneFocusSettings()
         }
 
         @JavascriptInterface
@@ -2381,55 +2338,6 @@ class MainActivity : AppCompatActivity() {
         }
 
         @JavascriptInterface
-        fun downloadAiModel(variant: String?) {
-            if (!isTrustedBridgeWebViewSync(hostWebView, requiredTabId = R.id.nav_dashboard)) return
-            val cleanVariant = variant.orEmpty().trim().lowercase(Locale.US)
-            if (cleanVariant == "pause" || cleanVariant == "remove" || cleanVariant == "status") {
-                downloadOfflineAiModel(cleanVariant, AppPreferences.getAiModelTier(this@MainActivity))
-            } else {
-                val tier = if (cleanVariant.isBlank()) AppPreferences.getAiModelTier(this@MainActivity) else cleanVariant
-                downloadOfflineAiModel("download", tier)
-            }
-        }
-
-        @JavascriptInterface
-        fun downloadOfflineAiModel() = downloadOfflineAiModel("download", AppPreferences.getAiModelTier(this@MainActivity))
-
-        @JavascriptInterface
-        fun downloadOfflineAiModel(action: String?) = downloadOfflineAiModel(action, AppPreferences.getAiModelTier(this@MainActivity))
-
-        @JavascriptInterface
-        fun downloadOfflineAiModel(action: String?, tierId: String?) {
-            if (!isTrustedBridgeWebViewSync(hostWebView, requiredTabId = R.id.nav_dashboard)) return
-            val cmd = action.orEmpty().trim().lowercase(Locale.US)
-            if (cmd == "remove") {
-                confirmSensitiveBridgeAction(
-                    webView = hostWebView,
-                    requiredTabId = R.id.nav_dashboard,
-                    title = "Remove Offline AI Model",
-                    message = "Delete downloaded offline AI model weights from this device?",
-                    positiveLabel = "Remove",
-                    onCancelled = { pushAiModelStatusToWebViews() }
-                ) {
-                    bridgeDownloadOfflineAiModel(action, tierId)
-                }
-            } else {
-                runOnUiThread {
-                    if (isTrustedBridgeWebViewSync(hostWebView, requiredTabId = R.id.nav_dashboard)) {
-                        bridgeDownloadOfflineAiModel(action, tierId)
-                    }
-                }
-            }
-        }
-
-        @JavascriptInterface
-        fun setAiModelTier(tier: String?) {
-            if (!isTrustedBridgeWebViewSync(hostWebView, requiredTabId = R.id.nav_dashboard)) return
-            OfflineAiTutorEngine.setSelectedTier(this@MainActivity, AiModelTier.fromId(tier))
-            pushAiModelStatusToWebViews()
-        }
-
-        @JavascriptInterface
         fun setStudentName(name: String?) {
             if (!isTrustedBridgeWebViewSync(hostWebView, requiredTabId = R.id.nav_dashboard)) return
             AppPreferences.setStudentName(this@MainActivity, name?.trim().orEmpty().take(36))
@@ -2462,41 +2370,6 @@ class MainActivity : AppCompatActivity() {
             if (!isTrustedBridgeWebViewSync(hostWebView, requiredTabId = R.id.nav_dashboard)) return
             if (!isValidJsonStructure(payloadJson.orEmpty(), 16_384, expectArray = false)) return
             bridgeSyncCountdownWidget(payloadJson)
-        }
-
-        @JavascriptInterface
-        fun setFocusShieldConfig(
-            enabled: Boolean,
-            blockInsta: Boolean,
-            blockYt: Boolean,
-            autoTimer: Boolean
-        ): String {
-            if (!isTrustedBridgeWebViewSync(hostWebView, requiredTabId = R.id.nav_dashboard)) return "{}"
-            AppPreferences.setFocusShieldEnabled(this@MainActivity, enabled)
-            AppPreferences.setBlockInstaReelsEnabled(this@MainActivity, blockInsta)
-            AppPreferences.setBlockYtShortsEnabled(this@MainActivity, blockYt)
-            AppPreferences.setFocusShieldAutoTimerEnabled(this@MainActivity, autoTimer)
-            return AppPreferences.getFocusShieldConfigJson(this@MainActivity)
-        }
-
-        @JavascriptInterface
-        fun setFocusShieldConfig(configJson: String?) {
-            if (!isTrustedBridgeWebViewSync(hostWebView, requiredTabId = R.id.nav_dashboard)) return
-            if (!isValidJsonStructure(configJson.orEmpty(), 16_384, expectArray = false)) return
-            bridgeSetFocusShieldConfigJson(configJson)
-        }
-
-        @JavascriptInterface
-        fun setFocusShieldBlockYtEntertainment(enabled: Boolean): String {
-            if (!isTrustedBridgeWebViewSync(hostWebView, requiredTabId = R.id.nav_dashboard)) return "{}"
-            AppPreferences.setBlockYtEntertainmentEnabled(this@MainActivity, enabled)
-            return AppPreferences.getFocusShieldConfigJson(this@MainActivity)
-        }
-
-        @JavascriptInterface
-        fun setFocusShieldPin(rawPin: String?): Boolean {
-            if (!isTrustedBridgeWebViewSync(hostWebView, requiredTabId = R.id.nav_dashboard)) return false
-            return AppPreferences.setFocusShieldPin(this@MainActivity, rawPin)
         }
 
         @JavascriptInterface

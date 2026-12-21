@@ -23,7 +23,7 @@ export interface UnifiedStudentProfile {
   cardsGoal: number;
   chaptersGoal: number;
   themeMode: string;
-  aiModelTier: 'lite' | 'standard';
+  aiModelTier?: 'lite' | 'standard';
 }
 
 export const PROFILE_CLASSES: ProfileClassLevel[] = ['6', '7', '8', '9', '10', '11', '12'];
@@ -250,12 +250,9 @@ export type AppFeatureId =
   | 'cbt_model_papers'
   | 'live_mega_test'
   | 'exam_packs'
-  | 'ai_tutor'
-  | 'ai_model_download'
   | 'ocr_tools'
   | 'official_notices'
   | 'leaderboard'
-  | 'focus_shield'
   | 'voice_tts'
   | 'bookmarks_notes'
   | 'theme_picker';
@@ -281,13 +278,10 @@ export const APP_FEATURES_CATALOG: AppFeatureMeta[] = [
   { id: 'cbt_model_papers', icon: '🖥️', labelEn: 'Full CBT Mock & Model Papers', labelHi: 'पूर्ण CBT मॉक व मॉडल पेपर', group: 'practice' },
   { id: 'live_mega_test', icon: '🔴', labelEn: 'Simultaneous Live Mega Tests', labelHi: 'लाइव मेगा टेस्ट', group: 'practice' },
   { id: 'exam_packs', icon: '🏅', labelEn: 'Competition / Under-10 Exam Packs', labelHi: 'प्रतियोगी / अंडर-10 परीक्षा पैक', group: 'practice' },
-  { id: 'ai_tutor', icon: '🤖', labelEn: 'Floating & Offline AI Tutor', labelHi: 'फ़्लोटिंग व ऑफ़लाइन AI ट्यूटर', group: 'tools' },
-  { id: 'ai_model_download', icon: '🧠', labelEn: 'Offline AI Model Download', labelHi: 'ऑफ़लाइन AI मॉडल डाउनलोड', group: 'tools' },
-  { id: 'ocr_tools', icon: '📷', labelEn: 'Camera / Gallery / Screen-Crop OCR', labelHi: 'कैमरा / गैलरी / स्क्रीन-क्रॉप OCR', group: 'tools' },
+      { id: 'ocr_tools', icon: '📷', labelEn: 'Camera / Gallery / Screen-Crop OCR', labelHi: 'कैमरा / गैलरी / स्क्रीन-क्रॉप OCR', group: 'tools' },
   { id: 'official_notices', icon: '🔔', labelEn: 'Official Notices Auto-Fetch', labelHi: 'आधिकारिक सूचना ऑटो-फ़ेच', group: 'community' },
   { id: 'leaderboard', icon: '🏆', labelEn: 'District & All-India Leaderboard', labelHi: 'ज़िला व ऑल-इंडिया लीडरबोर्ड', group: 'community' },
-  { id: 'focus_shield', icon: '🛡️', labelEn: 'Focus Shield & Reels Blocker', labelHi: 'फ़ोकस शील्ड व रील्स ब्लॉकर', group: 'tools' },
-  { id: 'voice_tts', icon: '🔊', labelEn: 'Read Aloud / Audio Revision', labelHi: 'ऑडियो रिवीज़न (TTS)', group: 'tools' },
+    { id: 'voice_tts', icon: '🔊', labelEn: 'Read Aloud / Audio Revision', labelHi: 'ऑडियो रिवीज़न (TTS)', group: 'tools' },
   { id: 'bookmarks_notes', icon: '🔖', labelEn: 'Bookmarks, Pinned & Snap Cards', labelHi: 'बुकमार्क, पिन व स्नैप कार्ड', group: 'tools' },
   { id: 'theme_picker', icon: '🎨', labelEn: 'Theme & Accent Picker', labelHi: 'थीम व एक्सेंट चयनकर्ता', group: 'tools' },
 ];

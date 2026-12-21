@@ -265,29 +265,6 @@ html[data-theme="high-contrast"] .test-panel-seg-btn.active {
   font-weight: 800;
 }
 
-html[data-theme="cyber"] .floating-ai-bubble,
-html[data-theme="cyber"] .fai-msg-row.user .fai-msg-bubble,
-html[data-theme="cyber"] .fai-send-btn,
-html[data-theme="high-contrast"] .floating-ai-bubble,
-html[data-theme="high-contrast"] .fai-msg-row.user .fai-msg-bubble,
-html[data-theme="high-contrast"] .fai-send-btn {
-  background: #facc15;
-  color: #000000;
-  border-color: #fef08a;
-}
-
-html[data-theme="cyber"] .fai-icon-btn,
-html[data-theme="cyber"] .fai-prompt-chip,
-html[data-theme="cyber"] .fai-tool-btn,
-html[data-theme="cyber"] .fai-composer-btn,
-html[data-theme="high-contrast"] .fai-icon-btn,
-html[data-theme="high-contrast"] .fai-prompt-chip,
-html[data-theme="high-contrast"] .fai-tool-btn,
-html[data-theme="high-contrast"] .fai-composer-btn {
-  border-color: rgba(250, 204, 21, 0.55);
-  color: #ffffff;
-}
-
 html[data-theme="cyber"] .notes-stage-wrap,
 html[data-theme="high-contrast"] .notes-stage-wrap {
   background: #050505;

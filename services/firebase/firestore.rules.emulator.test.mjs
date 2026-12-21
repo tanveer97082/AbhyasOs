@@ -491,11 +491,11 @@ console.log('admin_audit + role-change mirror:');
 console.log('per-user feature_grants:');
 {
   const dbA = studentA.firestore(), dbB = studentB.firestore(), dbAdm = admin1.firestore();
-  await check('admin grants feature_grants doc for studentA', setDoc(doc(dbAdm, 'users', 'studentA', 'feature_grants', 'ai_tutor'), {
+  await check('admin grants feature_grants doc for studentA', setDoc(doc(dbAdm, 'users', 'studentA', 'feature_grants', 'exam_packs'), {
     enabled: true, grantedBy: 'admin1', grantedAt: serverTimestamp(), note: 'VIP unlock', updatedAt: serverTimestamp(),
   }), true);
-  await check('studentA reads own feature_grant', getDoc(doc(dbA, 'users', 'studentA', 'feature_grants', 'ai_tutor')), true);
-  await check('studentB cannot read studentA feature_grant', getDoc(doc(dbB, 'users', 'studentA', 'feature_grants', 'ai_tutor')), false);
+  await check('studentA reads own feature_grant', getDoc(doc(dbA, 'users', 'studentA', 'feature_grants', 'exam_packs')), true);
+  await check('studentB cannot read studentA feature_grant', getDoc(doc(dbB, 'users', 'studentA', 'feature_grants', 'exam_packs')), false);
   await check('studentA cannot self-grant feature', setDoc(doc(dbA, 'users', 'studentA', 'feature_grants', 'print_export'), {
     enabled: true, grantedBy: 'studentA', grantedAt: serverTimestamp(), updatedAt: serverTimestamp(),
   }), false);
@@ -505,7 +505,7 @@ console.log('per-user feature_grants:');
   await check('admin cannot write spoofed grantedBy', setDoc(doc(dbAdm, 'users', 'studentA', 'feature_grants', 'print_export'), {
     enabled: true, grantedBy: 'other_admin', grantedAt: serverTimestamp(), updatedAt: serverTimestamp(),
   }), false);
-  await check('admin deletes feature_grant', deleteDoc(doc(dbAdm, 'users', 'studentA', 'feature_grants', 'ai_tutor')), true);
+  await check('admin deletes feature_grant', deleteDoc(doc(dbAdm, 'users', 'studentA', 'feature_grants', 'exam_packs')), true);
 }
 
 // ---------- guardian consent + in-app data_deletion_requests ----------
@@ -561,7 +561,7 @@ console.log('guardian consent & data_deletion_requests:');
     allowedThemes: ['abhyas-dark'],
     scopes: {},
   }), false);
-  for (const newFeatId of ['theme_picker', 'quick_pdf_export', 'ebook_download', 'ocr_tools', 'ai_model_download']) {
+  for (const newFeatId of ['theme_picker', 'quick_pdf_export', 'ebook_download', 'ocr_tools', 'exam_packs']) {
     await check(`admin grants new feature ${newFeatId}`, setDoc(doc(dbAdm, 'users', 'studentA', 'feature_grants', newFeatId), {
       enabled: false,
       grantedBy: 'admin1',

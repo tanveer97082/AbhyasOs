@@ -721,8 +721,7 @@ export interface StoredSettings {
   defaultPrintPreset: PresetPref;
   studyMedium: StudyMedium;
   activeLanguageSubject: ActiveLanguageSubject;
-  subjectiveEvaluator: 'rubric' | 'small_ai';
-  floatingAiBubbleEnabled: boolean;
+  subjectiveEvaluator: 'rubric';
   ttsSpeechRate: number;
   useHandwrittenFont: boolean;
   pyqFilterMode: PyqFilterMode;
@@ -730,15 +729,6 @@ export interface StoredSettings {
   studentAvatar: string;
   dailyTargetGoal: number;
   targetBoardScore: number;
-  aiModelTier: 'lite' | 'standard';
-  focusShieldEnabled: boolean;
-  focusShieldBlockInstaReels: boolean;
-  focusShieldBlockYtShorts: boolean;
-  focusShieldBlockYtEntertainment: boolean;
-  focusShieldPinSet: boolean;
-  focusShieldAutoTimer: boolean;
-  focusShieldRequirePhoneFocus: boolean;
-  focusShieldStrictMode: boolean;
 }
 
 export interface CustomSnapFlashcard {

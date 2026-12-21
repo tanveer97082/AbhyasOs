@@ -2,7 +2,7 @@
 
 Status: DECISION (2026-12-21) — B1 foundation + B3 portal (app) library implemented & shipped;
 B2 cancelled by owner decision (website has no download UI — it reads live from R2;
-IDB+CacheStorage cache system already in place). B4–B5 pending.
+IDB+CacheStorage cache system already in place). B4 OTA switch-off done; B5 pending (gated on device bundle-download test).
 Supersedes: `docs/SPLIT-ROADMAP.md` Phase 5 ka OTA-based approach.
 Decision: Jab saara course content Cloudflare (Worker/R2) par hai, GitHub-raw
 OTA sync ki zaroorat nahi. Student **apni class ka bundle download** karega —
@@ -116,24 +116,27 @@ States: `Not downloaded [Download]` → `Downloading… 42/118 files · 2.1 MB
 
 ## 5. Download Flow — Android App (B3)
 
-- Engine **portal JS me mirror** hoga (`portalDownloadClassBundle`, bases
-  `portalEdgeCdnConfig()` se) — web wala hi flow, CacheStorage
-  `abhyasos-edge-content-v1` me. Koi naya native downloader nahi chahiye
-  kyunki content-prefetch (`schedulePortalContentPrefetch` — 190 se 1,251
-  files tak silent download) pehle se WebView CacheStorage bulk-fill prove
-  kar chuka hai; wahi sizing par bundle download chalega.
-- Silent prefetch band nahi hoga, par library state ka source sirf
-  `abhyasos_class_bundles_v1` record hai: prefetch-cache files ko bundle
-  "installed" mark karne ke liye download flow unhe raw-verify karke record
-  me daal dega (online par fast; offline par record nahi banta, files phir
-  bhi cache se padhe jayenge — read path cache-first hai hi).
+- Engine **native `ClassBundleManager`** hai (owner decision 2026-12-21: data
+  app ke andar save hoga, browser cache me nahi). Files `filesDir/class_bundles/
+  <bundleId>/` me `notes_data/...` paths mirror karke store hote hain, har
+  bundle ki `.hashes.json` record file ke saath. Portal JS `AndroidBridge.
+  downloadClassBundle` se download start karta hai (progress/done JS
+  callbacks `window.onNativeBundleProgress/Done` par); read path pehle
+  bridge se app-data file padhta hai (`readClassBundleText`), phir
+  CacheStorage → Worker → R2 → bundled assets. CacheStorage download
+  sirf fallback hai jab native bridge absent ho (desktop test).
+- Silent prefetch band nahi hoga, par library state ka source native
+  record (`.hashes.json` in filesDir) hai; JS `abhyasos_class_bundles_v1`
+  record usi se sync hota hai (library open par `classBundleRecordJson`).
+  Prefetch-cache files bundle "installed" nahi maane jate — download flow
+  har file raw-verify (SHA-256) karke filesDir me likhta hai, isliye app
+  data cache-clear par bhi safe rehta hai.
 - Android-native Settings ka maujuda "Notes & UI Bundle sync" button
   (OTA, `SettingsBackupAndUpdatesSection`) B4 par "Class Bundles" entry se
   replace hoga jo portal library screen kholega.
-- **Open decision (quota test):** agar low-end WebView storage quota bulk
-  bundle reject kare, tabhi B4 me native `ContentBundleManager`
-  (filesDir per-class dirs) + bridge read fallback (`readTextFromOtaOrAssets`
-  precedent) aayega. Pehle test, phir native code.
+- **Storage decision RESOLVED (2026-12-21, owner):** native `ClassBundleManager`
+  (filesDir per-class dirs) + bridge read implemented — quota decision ki
+  zaroorat hi nahi padi kyunki owner ne seedha app-data storage chuna.
 
 ## 6. Update Flow
 
@@ -142,7 +145,7 @@ App start / Library open
   → fetch bundles/index.json (228 KB)
   → har installed bundle: index.files vs installed.hashes diff
   → badge: "Class 10 update available — 3 files, 0.4 MB"
-  → [Update] → sirf changed files raw-fetch + verify + cache overwrite
+  → [Update] → sirf changed files raw-fetch + verify + filesDir overwrite
   → record version/hash update
 ```
 
@@ -150,7 +153,7 @@ OTA-delta jaisa hi fayda, bina poore-bundle re-download aur bina signing CI ke.
 
 ## 7. Read Path (fetch order — contract isi order par)
 
-1. Installed bundle / edge cache (IDB web; CacheStorage portal), TTL fresh
+1. Installed bundle / edge cache (IDB web; app-data files via bridge + CacheStorage portal), TTL fresh
 2. Worker `/api/content/<key>` → R2 `/r2/<key>`
 3. Bundled assets (APK / web `./notes_data/`) — migration period tak
 4. Stale cache (koi bhi age) network-fail par
@@ -168,7 +171,7 @@ offline, TTL expiry ke baad bhi step 4 stale fallback hai.
   pehle se hai (IDB + CacheStorage, `fetchEdgeContentJson`).
 - **B3 — Portal engine + UI ✅ (2026-12-21):** dashboard par Offline Library entry,
   catalog fetch, per-class download (SHA-256 verify, resume via installed record,
-  same CacheStorage jo reader padhta hai), update/delete states. Gates: portal
+  app-data (filesDir) storage via native bridge, CacheStorage sirf fallback), update/delete states. Gates: portal
   build + boot/prefetch tests + sync/security PASS.
 - **B4 — OTA switch-off ✅ (2026-12-21):** `OTA_SYNC_ENABLED=false` flag in
   `OtaBundleManager` — `checkAndSyncOtaBundle` instant UP_TO_DATE with

@@ -134,7 +134,16 @@ for (const mode of ['dashboard', 'revision', 'tests', 'notices', 'notices-sync-f
         const chapters = chList
           .filter((c) => idSet.size === 0 || idSet.has(c.i))
           .slice(0, 3)
-          .map((c) => JSON.parse(fs.readFileSync(path.join(ASSETS_DIR, 'notes_data', c.f), 'utf8')));
+          .map((c) => {
+            try {
+              return JSON.parse(fs.readFileSync(path.join(ASSETS_DIR, 'notes_data', c.f), 'utf8'));
+            } catch {
+              // Post-seed-shrink: chapter bodies ship via bundles/live Worker,
+              // not APK assets — missing locally is expected, skip silently.
+              return null;
+            }
+          })
+          .filter(Boolean);
         return JSON.stringify({
           id: sid,
           nameHindi: sub.h,
@@ -142,8 +151,14 @@ for (const mode of ['dashboard', 'revision', 'tests', 'notices', 'notices-sync-f
           chapters,
         });
       },
-      getPracticeBankJson: (sid) =>
-        fs.readFileSync(path.join(ASSETS_DIR, 'notes_data', 'practice_bank', `${sid}.json`), 'utf8'),
+      getPracticeBankJson: (sid) => {
+        try {
+          return fs.readFileSync(path.join(ASSETS_DIR, 'notes_data', 'practice_bank', `${sid}.json`), 'utf8');
+        } catch {
+          // Post-seed-shrink: practice banks ship via bundles/live Worker, not APK assets.
+          return '[]';
+        }
+      },
       getModelPapersJson: () =>
         fs.readFileSync(path.join(ASSETS_DIR, 'notes_data', 'model_papers', 'index.json'), 'utf8'),
       getTopicTaxonomyJson: () =>

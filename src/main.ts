@@ -225,6 +225,18 @@ import {
   type DiagramLabMode,
   type DiagramQuizEntry,
 } from './data/examMasteryTools';
+import { QUICK_REV_KEY, loadQuickRevState, saveQuickRevState, stopQrSprintTimer } from './ui/revisionPage';
+import { CBT_EXAM_THEME_KEY, loadCbtExamTheme, saveCbtExamTheme } from './ui/cbtPage';
+import {
+  ONBOARDING_DONE_KEY,
+  isOnboardingDone,
+  markOnboardingDone,
+  IN_PROGRESS_NOTES_KEY,
+  IN_PROGRESS_REV_KEY,
+  loadInProgressNotes,
+  saveInProgressNotes,
+  loadInProgressRevision,
+} from './ui/settingsPage';
 import {
   type TopicTaxonomyMap,
   getChapterNcertTopics,
@@ -316,6 +328,7 @@ import type {
   InProgressNoteEntry,
   InProgressRevisionEntry,
 } from './types/appTypes';
+import { computeDashboardStats } from './ui/dashboardPage';
 import {
   sanitizeMathText,
   sanitizeMathHtml,
@@ -437,12 +450,10 @@ const ANALYTICS_KEY = 'bseb_notes_studio_analytics_v2';
 const PREFS_KEY = 'bseb_notes_studio_settings_v1';
 const BOOKMARKS_KEY = 'bseb_notes_studio_bookmarks_v1';
 const COMPLETED_CHAPTERS_KEY = 'bseb_notes_studio_completed_chapters_v1';
-const QUICK_REV_KEY = 'bseb_quick_revision_v1';
 const ACTIVE_DATES_KEY = 'bseb_active_study_dates_v1';
 const SEEN_NOTICES_KEY = 'bseb_seen_notices_v1';
 const DL_EBOOKS_KEY = 'bseb_downloaded_ebooks_v1';
 const SEEN_HISTORY_KEY = 'bseb_seen_history_v1';
-const ONBOARDING_DONE_KEY = 'bseb_onboarding_done';
 
 // ==================== SMART ANTI-REPETITION HISTORY ENGINE ====================
 type SeenHistoryMap = Record<string, number>;
@@ -520,21 +531,7 @@ function resetSeenHistoryForScope(scopePrefix: string): void {
   saveSeenHistory(state.seenHistory);
 }
 
-function isOnboardingDone(): boolean {
-  try {
-    return localStorage.getItem(ONBOARDING_DONE_KEY) === '1';
-  } catch {
-    return true;
-  }
-}
-
-function markOnboardingDone(): void {
-  try {
-    localStorage.setItem(ONBOARDING_DONE_KEY, '1');
-  } catch {
-    // ignore
-  }
-}
+// isOnboardingDone() / markOnboardingDone() moved to src/ui/settingsPage.ts
 
 function getTodayIsoLocal(): string {
   const d = new Date();
@@ -603,48 +600,7 @@ function saveDownloadedEbooks(map: Record<string, boolean>): void {
   }
 }
 
-function loadQuickRevState(): QuickRevState {
-  const todayKey = getLocalDateKey();
-  const defaults: QuickRevState = {
-    cardMastery: {},
-    mistakes: [],
-    sprintBestScore: 0,
-    sprintsCompleted: 0,
-    topicStats: {},
-    dailyProgress: { date: todayKey, chaptersDone: [], cardsReviewed: 0, testsDone: 0 },
-  };
-  try {
-    const raw = localStorage.getItem(QUICK_REV_KEY);
-    if (!raw) return defaults;
-    const parsed = JSON.parse(raw) as Partial<QuickRevState>;
-    const dp = parsed.dailyProgress && parsed.dailyProgress.date === todayKey
-      ? {
-          date: todayKey,
-          chaptersDone: Array.isArray(parsed.dailyProgress.chaptersDone) ? parsed.dailyProgress.chaptersDone : [],
-          cardsReviewed: Number(parsed.dailyProgress.cardsReviewed || 0),
-          testsDone: Number(parsed.dailyProgress.testsDone || 0),
-        }
-      : defaults.dailyProgress;
-    return {
-      cardMastery: parsed.cardMastery && typeof parsed.cardMastery === 'object' ? parsed.cardMastery : {},
-      mistakes: Array.isArray(parsed.mistakes) ? parsed.mistakes : [],
-      sprintBestScore: Number(parsed.sprintBestScore || 0),
-      sprintsCompleted: Number(parsed.sprintsCompleted || 0),
-      topicStats: parsed.topicStats && typeof parsed.topicStats === 'object' ? parsed.topicStats : {},
-      dailyProgress: dp,
-    };
-  } catch {
-    return defaults;
-  }
-}
 
-function saveQuickRevState(qr: QuickRevState): void {
-  try {
-    localStorage.setItem(QUICK_REV_KEY, JSON.stringify(qr));
-  } catch {
-    // ignore storage errors
-  }
-}
 
 const SAVED_QUESTIONS_KEY = 'bseb_saved_questions_v1';
 
@@ -1122,26 +1078,9 @@ function saveDailyTargetPlan(plan: DailyTargetPlan): void {
   }
 }
 
-const IN_PROGRESS_NOTES_KEY = 'bseb_in_progress_notes_v1';
-const IN_PROGRESS_REV_KEY = 'bseb_in_progress_rev_v1';
+// loadInProgressNotes() / saveInProgressNotes() / loadInProgressRevision() moved to src/ui/settingsPage.ts
 
-function loadInProgressNotes(): InProgressNoteEntry[] {
-  try {
-    const raw = localStorage.getItem(IN_PROGRESS_NOTES_KEY);
-    const parsed = raw ? JSON.parse(raw) : [];
-    return Array.isArray(parsed) ? parsed.slice(0, 5) : [];
-  } catch {
-    return [];
-  }
-}
 
-function saveInProgressNotes(items: InProgressNoteEntry[]): void {
-  try {
-    localStorage.setItem(IN_PROGRESS_NOTES_KEY, JSON.stringify(items.slice(0, 5)));
-  } catch {
-    // ignore storage errors
-  }
-}
 
 function recordInProgressNote(subjectId: string, chapterId: number, subjectName: string, chapterTitle: string): void {
   if (!subjectId || !chapterId || isChapterCompleted(subjectId, chapterId)) return;
@@ -1162,35 +1101,8 @@ function clearInProgressNote(subjectId: string, chapterId: number): void {
   }
 }
 
-function loadInProgressRevision(): InProgressRevisionEntry | null {
-  try {
-    const raw = localStorage.getItem(IN_PROGRESS_REV_KEY);
-    if (!raw) return null;
-    const p = JSON.parse(raw) as InProgressRevisionEntry;
-    return p && p.subjectId && p.total > 1 ? p : null;
-  } catch {
-    return null;
-  }
-}
-
-function recordInProgressRevision(entry: InProgressRevisionEntry): void {
-  state.inProgressRevision = entry;
-  try {
-    localStorage.setItem(IN_PROGRESS_REV_KEY, JSON.stringify(entry));
-  } catch {
-    // ignore
-  }
-}
-
-function clearInProgressRevision(): void {
-  if (!state.inProgressRevision) return;
-  state.inProgressRevision = null;
-  try {
-    localStorage.removeItem(IN_PROGRESS_REV_KEY);
-  } catch {
-    // ignore
-  }
-}
+// loadInProgressRevision() moved to src/ui/settingsPage.ts
+// recordInProgressRevision() / clearInProgressRevision() stay in main.ts (mutate state.inProgressRevision)
 
 function getAutoShuffledTargetSubject(subs: SubjectSummary[]): SubjectSummary | undefined {
   if (!subs.length) return undefined;
@@ -1312,27 +1224,9 @@ function applyDocumentTheme(mode: ThemeMode, accentHex = '', uiScale = 1, notify
   }
 }
 
-const CBT_EXAM_THEME_KEY = 'bseb_cbt_exam_theme_v1';
 const ENCRYPTED_VAULT_PREFIX = 'bseb_encrypted_local_vault_v1_';
 
-function loadCbtExamTheme(): 'light' | 'dark' {
-  try {
-    const saved = localStorage.getItem(CBT_EXAM_THEME_KEY);
-    if (saved === 'light' || saved === 'dark') return saved;
-  } catch {
-    // ignore storage errors
-  }
-  const docTheme = typeof document !== 'undefined' ? document.documentElement.getAttribute('data-theme') || '' : '';
-  return ['abhyas-dark', 'amoled', 'dark', 'midnight', 'cyber', 'navy', 'forest', 'high-contrast'].includes(docTheme) ? 'dark' : 'light';
-}
-
-function saveCbtExamTheme(mode: 'light' | 'dark'): void {
-  try {
-    localStorage.setItem(CBT_EXAM_THEME_KEY, mode);
-  } catch {
-    // ignore storage errors
-  }
-}
+// loadCbtExamTheme() / saveCbtExamTheme() moved to src/ui/cbtPage.ts
 
 function applyCbtExamThemeInPlace(mode: 'light' | 'dark', notifyNative = true): void {
   if (typeof document === 'undefined') return;
@@ -4202,41 +4096,12 @@ function renderNotesTabHtml(): string {
   `;
 }
 
+
 // ==================== DASHBOARD TAB RENDERER ====================
-function computeDashboardStats() {
-  const hist = state.analytics.history || [];
-  const totalTests = hist.length;
-  const avgAccuracy = totalTests
-    ? Math.round(hist.reduce((acc, h) => acc + (h.accuracyPct ?? h.percentage ?? 0), 0) / totalTests)
-    : 0;
-  const avgScorePct = totalTests
-    ? Math.round(hist.reduce((acc, h) => acc + (h.percentage || 0), 0) / totalTests)
-    : 0;
-  const totalSolved = hist.reduce((acc, h) => acc + h.questionsAttempted, 0);
-  let mastered = 0;
-  Object.values(state.analytics.chapterStats || {}).forEach((st) => {
-    mastered += st.correct || 0;
-  });
-  const effectiveStreak = Math.max(
-    state.analytics.streakDays || 1,
-    state.streakFreezeInfo?.effectiveStreakDays || 1,
-  );
-  return {
-    totalTests,
-    avgAccuracy,
-    avgScorePct,
-    masteredQ: Math.max(mastered, totalSolved),
-    streak: effectiveStreak,
-  };
-}
+// computeDashboardStats() moved to src/ui/dashboardPage.ts
 
 // ==================== SMART QUICK REVISION STUDIO (WEB) ====================
-function stopQrSprintTimer(): void {
-  if (state.qrSprintHandle !== null) {
-    window.clearInterval(state.qrSprintHandle);
-    state.qrSprintHandle = null;
-  }
-}
+// stopQrSprintTimer() moved to src/ui/revisionPage.ts
 
 function resolveQuestionSubTopic(
   subjectId: string,
@@ -4870,7 +4735,7 @@ function buildWebFillBlankItems(subjectId: string, chapters: ChapterModel[], top
 }
 
 async function startWebRapidFireSprint(subjectId: string, chapterIds: number[]): Promise<void> {
-  stopQrSprintTimer();
+  state.qrSprintHandle = stopQrSprintTimer(state.qrSprintHandle);
   const sub = await ensureSubjectLoaded(subjectId);
   const chosenChapters = chapterIds.length
     ? sub.chapters.filter((c) => chapterIds.includes(c.id))
@@ -4940,7 +4805,7 @@ async function startWebRapidFireSprint(subjectId: string, chapterIds: number[]):
   };
   state.qrSprintHandle = window.setInterval(() => {
     if (!state.qrSprint || state.qrSprint.finished) {
-      stopQrSprintTimer();
+      state.qrSprintHandle = stopQrSprintTimer(state.qrSprintHandle);
       return;
     }
     state.qrSprint.remainingSec = Math.max(0, state.qrSprint.remainingSec - 1);
@@ -4955,7 +4820,7 @@ async function startWebRapidFireSprint(subjectId: string, chapterIds: number[]):
 }
 
 function finishWebRapidFireSprint(): void {
-  stopQrSprintTimer();
+  state.qrSprintHandle = stopQrSprintTimer(state.qrSprintHandle);
   const sp = state.qrSprint;
   if (!sp || sp.finished) return;
   sp.finished = true;
@@ -7529,7 +7394,12 @@ function renderDashboardTabHtml(): string {
     state.countdownSubjectId = countdownSlots[0].subjectId;
   }
   const activeSlot = countdownSlots.find((slot) => slot.subjectId === state.countdownSubjectId) || countdownSlots[0];
-  const kpi = computeDashboardStats();
+  const kpi = computeDashboardStats({
+    history: state.analytics.history || [],
+    chapterStats: state.analytics.chapterStats || {},
+    streakDays: state.analytics.streakDays || 1,
+    effectiveStreakDays: state.streakFreezeInfo?.effectiveStreakDays || 1,
+  });
   const resumable = state.analytics.resumableTest;
   const chProg = getOverallChapterCompletionProgress();
   const isEn = state.settings.studyMedium === 'en';
@@ -13235,7 +13105,12 @@ function renderStudentProfileModalHtml(): string {
   }
   const d = state.profileDraft;
   const isEn = state.settings.studyMedium === 'en';
-  const kpi = computeDashboardStats();
+  const kpi = computeDashboardStats({
+    history: state.analytics.history || [],
+    chapterStats: state.analytics.chapterStats || {},
+    streakDays: state.analytics.streakDays || 1,
+    effectiveStreakDays: state.streakFreezeInfo?.effectiveStreakDays || 1,
+  });
   const chProg = getOverallChapterCompletionProgress(d.enabledSubjects);
   const streak = Math.max(1, kpi.streak || 1);
   const testsTaken = (state.analytics.history || []).length;
@@ -13971,7 +13846,7 @@ async function applyBottomSheetSingleChoice(target: string, val: string): Promis
     state.builderChapterSearch = '';
   } else if (target === 'qrSubject') {
     stopQrAutoPlay();
-    stopQrSprintTimer();
+    state.qrSprintHandle = stopQrSprintTimer(state.qrSprintHandle);
     state.qrSubjectId = val;
     warmRevisionAssets(val);
     const loaded = await ensureSubjectLoaded(val);
@@ -24129,7 +24004,12 @@ function renderLeaderboardModalHtml(): string {
 
 function renderStreakBreakdownModalHtml(): string {
   if (!state.streakModalOpen) return '';
-  const kpi = computeDashboardStats();
+  const kpi = computeDashboardStats({
+    history: state.analytics.history || [],
+    chapterStats: state.analytics.chapterStats || {},
+    streakDays: state.analytics.streakDays || 1,
+    effectiveStreakDays: state.streakFreezeInfo?.effectiveStreakDays || 1,
+  });
   const isEn = state.settings.studyMedium === 'en';
   const freezeInfo = state.streakFreezeInfo || syncStreakFreezeShield(state.activeStudyDates);
   const frozenDates = freezeInfo.state.frozenDates || [];
@@ -25477,7 +25357,14 @@ function renderApp(): void {
   }
   const unreadNotices = getUnreadNoticesCount();
 
-  const dashKpiForHeader = isStudentFacingHeader ? computeDashboardStats() : null;
+  const dashKpiForHeader = isStudentFacingHeader
+    ? computeDashboardStats({
+        history: state.analytics.history || [],
+        chapterStats: state.analytics.chapterStats || {},
+        streakDays: state.analytics.streakDays || 1,
+        effectiveStreakDays: state.streakFreezeInfo?.effectiveStreakDays || 1,
+      })
+    : null;
   const streakCountHeader = dashKpiForHeader ? Math.max(1, dashKpiForHeader.streak || 1) : 1;
   const topBarXp = isStudentFacingHeader ? computeWebStudyXp() : { totalXp: 0 };
   const targetHeaderStatus = isStudentFacingHeader ? getTodayTargetStatus() : { stepsDoneCount: 0 };
@@ -28342,7 +28229,7 @@ function bindEvents(): void {
       const target = btn.dataset.tab as ActiveTab;
       if (state.tab !== target) {
         stopQrAutoPlay();
-        stopQrSprintTimer();
+        state.qrSprintHandle = stopQrSprintTimer(state.qrSprintHandle);
         stopSpeechReadAloud(true);
         if (state.topicRecallTimerHandle !== null) {
           window.clearInterval(state.topicRecallTimerHandle);
@@ -28624,7 +28511,7 @@ function bindEvents(): void {
     }
     if (sp.target === 'qrHierarchy') {
       stopQrAutoPlay();
-      stopQrSprintTimer();
+      state.qrSprintHandle = stopQrSprintTimer(state.qrSprintHandle);
       state.qrSubjectId = subId;
       await ensureSubjectLoaded(subId);
       state.qrSelectedChapters = new Set(picked);
@@ -30436,7 +30323,7 @@ function bindEvents(): void {
       const qrTabBtn = rawTarget.closest('[data-web-qr-tab]') as HTMLElement | null;
       if (qrTabBtn) {
         const next = (qrTabBtn.getAttribute('data-web-qr-tab') as QrMode) || 'flashcards';
-        if (state.qrMode === 'sprint' && next !== 'sprint') stopQrSprintTimer();
+        if (state.qrMode === 'sprint' && next !== 'sprint') state.qrSprintHandle = stopQrSprintTimer(state.qrSprintHandle);
         if (state.qrMode === 'autoplay' && next !== 'autoplay') stopQrAutoPlay();
         state.qrMode = next;
         renderApp();
@@ -30819,7 +30706,7 @@ function bindEvents(): void {
             return;
           }
           case 'sprint-cancel': {
-            stopQrSprintTimer();
+            state.qrSprintHandle = stopQrSprintTimer(state.qrSprintHandle);
             state.qrSprint = null;
             exitExamLockShield();
             renderApp();
@@ -33367,7 +33254,7 @@ async function init(): Promise<void> {
       window.clearInterval(communityPollHandle);
       window.clearInterval(examCountdownHandle);
       stopQrAutoPlay();
-      stopQrSprintTimer();
+      state.qrSprintHandle = stopQrSprintTimer(state.qrSprintHandle);
       stopFocusTimerInterval();
       stopSpeechReadAloud(true);
       if (state.topicRecallTimerHandle !== null) {

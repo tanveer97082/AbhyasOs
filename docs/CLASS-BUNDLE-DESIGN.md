@@ -181,10 +181,17 @@ offline, TTL expiry ke baad bhi step 4 stale fallback hai.
   `hasLocalNotesData`, `clearStaleOtaBundleOnApkUpgrade` unchanged) — existing
   OTA users ka downloaded data safe. Kotlin compile sirf Android CI par verify hoga.
   Rollback: flag `true` wapas.
-- **B5 — Cleanup:** `OtaBundleManager` delete, manifest signing CI +
-  `OTA_REQUIRE_SIGNATURE` hataye, `publish-r2` manifests se `ota_manifest.json`
-  hataye, phir **APK seed-shrink** (sirf `core` files assets me; APK ~164 MB
-  halka). Seed-shrink alag release + explicit rollback note ke saath.
+- **B5a — Readers + publish trim ✅ (2026-12-21):** `readTextFromOtaOrAssets`
+  ke teeno callers assets-only kar diye (`NotesRepository.readAsset`,
+  `loadTopicTaxonomyJson`, `getUpdateRouterConfigJson` fallback); `publish-r2`
+  manifests se `ota_manifest.json` hataya (app OTA band hai; web apna local
+  `./ota_manifest.json` dist se padhta hai, R2 se nahi — generation abhi
+  sync script me hai kyunki web + prefetch-estimate + CI stale-check use karte hain).
+- **B5b — Cleanup (pending, device test gate):** `OtaBundleManager` delete,
+  manifest signing CI + `OTA_REQUIRE_SIGNATURE` hataye, phir **APK seed-shrink**
+  (sirf `core` files assets me; APK ~164 MB halka). Seed-shrink alag release +
+  explicit rollback note ke saath, aur tabhi jab fresh-install bundle download
+  device par pass ho jaye.
 
 Rollback: B4 tak OTA flag wapas; B5 ke baad git revert.
 

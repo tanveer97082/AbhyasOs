@@ -121,6 +121,66 @@ const hash = (s) => { let h = 2166136261 >>> 0; for (let i = 0; i < s.length; i+
 
 const serialize = (v) => JSON.stringify(v);
 
+
+// ---------- Level-2 format practice transforms ----------
+// Converts a slice of plain MCQs into Assertion-Reason and Match-the-Following
+// items using only data already in the pool item (question + correct option +
+// explanation), so no invented facts are introduced.
+const AR_OPTIONS = [
+  'Both A and R are true and R is the correct explanation of A · दोनों सही हैं और R, A की सही व्याख्या है',
+  'Both A and R are true but R is NOT the correct explanation of A · दोनों सही हैं पर R, A की व्याख्या नहीं है',
+  'A is true but R is false · A सही है, R गलत है',
+  'A is false but R is true · A गलत है, R सही है',
+];
+function toAdvancedQuestions(questions) {
+  const out = [];
+  const roman = ['i', 'ii', 'iii', 'iv'];
+  const code = (perm) => perm.map((src, idx) => `${'abcd'[idx]}-${roman[src]}`).join(', ');
+  for (let i = 0; i < questions.length;) {
+    const q = questions[i];
+    if (i % 10 === 7 && i + 3 < questions.length && questions.slice(i, i + 4).every((x) => x.subject === q.subject)) {
+      const grp = questions.slice(i, i + 4);
+      out.push({
+        qEn: 'Match Column A with Column B and choose the correct code.',
+        qHi: 'स्तंभ A का स्तंभ B से मिलान कीजिए और सही कोड चुनिए।',
+        options: [code([0, 1, 2, 3]), code([1, 2, 3, 0]), code([3, 0, 1, 2]), code([2, 3, 0, 1])],
+        answer: 0,
+        subject: q.subject,
+        type: 'match_following',
+        matchPairs: grp.map((g) => ({
+          left: g.qHi || g.qEn,
+          leftEn: g.qEn || g.qHi,
+          right: (g.options || [])[g.answer] || '',
+          rightEn: (g.options || [])[g.answer] || '',
+        })),
+        explainEn: 'Correct pairs: ' + grp.map((g, k) => `${'abcd'[k]}-${roman[k]}`).join(', ') + '.',
+        explainHi: 'सही मिलान: ' + grp.map((g, k) => `${'abcd'[k]}-${roman[k]}`).join(', ') + '।',
+      });
+      i += 4;
+      continue;
+    }
+    if (i % 5 === 4) {
+      out.push({
+        ...q,
+        type: 'assertion_reason',
+        assertionEn: q.qEn,
+        assertionHi: q.qHi,
+        reasonEn: q.explainEn,
+        reasonHi: q.explainHi,
+        qEn: 'Choose the correct Assertion-Reason option.',
+        qHi: 'सही अभिकथन-कारण विकल्प चुनिए।',
+        options: AR_OPTIONS.slice(),
+        answer: 0,
+      });
+      i += 1;
+      continue;
+    }
+    out.push(q);
+    i += 1;
+  }
+  return out;
+}
+
 const outSets = {};
 for (const track of TRACKS) {
   const questions = [];
@@ -134,12 +194,13 @@ for (const track of TRACKS) {
     }
     offset += count + 7;
   }
+  const advancedQuestions = toAdvancedQuestions(questions);
   outSets[track.id] = [{
     titleEn: track.titleEn,
     titleHi: track.titleHi,
-    noteEn: track.noteEn,
-    noteHi: track.noteHi,
-    questions,
+    noteEn: track.noteEn + ' Includes Level-2 format practice: Assertion-Reason and Match-the-Following questions (built from the same verified pool items; total may be slightly below the headline pattern count after match groups merge).',
+    noteHi: track.noteHi + ' इसमें Level-2 प्रारूप अभ्यास भी है: अभिकथन-कारण और मिलान प्रश्न (इन्हीं सत्यापित प्रश्नों से बने हैं; मिलान समूहों के बाद कुल संख्या मुख्य पैटर्न-संख्या से थोड़ी कम हो सकती है)।',
+    questions: advancedQuestions,
   }];
   console.log(`[under10-sets] ${track.id}: ${questions.length} questions`);
 }

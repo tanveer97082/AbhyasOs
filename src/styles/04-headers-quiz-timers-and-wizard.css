@@ -3545,3 +3545,13 @@ html[data-theme="high-contrast"] .dash-ambient-canvas::before {
   }
 }
 
+
+/* Level-2 advanced question bodies (Assertion-Reason / Match / Statement / Case-study) */
+.adv-q-container{background:var(--brand-soft,#1294e01a);border:1px solid var(--border-subtle,#e2e8f0);border-left:4px solid var(--brand,#2563eb);border-radius:10px;padding:9px 11px;margin:0 0 9px;font-size:13.5px;line-height:1.55;color:var(--text-primary,#0f172a)}
+.adv-q-assertion,.adv-q-reason{margin:3px 0}
+.adv-label{font-weight:900}
+.match-grid{display:flex;flex-direction:column;gap:4px;margin-top:4px}
+.match-row{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:5px 7px;background:var(--bg-elevated,#fff);border:1px solid var(--border-subtle,#e2e8f0);border-radius:7px;font-size:13px}
+.match-col.right{text-align:right}
+.case-study-context{white-space:pre-line}
+.stat-line{margin:2px 0}

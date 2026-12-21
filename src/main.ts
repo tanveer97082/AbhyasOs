@@ -357,6 +357,7 @@ import {
   resolveMcqQuestion,
   resolveMcqOptions,
   resolveMcqExplanation,
+  buildAdvancedMcqHtml,
   hashStr,
   seededShuffle,
   normalizeSubjectsIndex,
@@ -2277,6 +2278,7 @@ function buildInteractiveMcqQuizHtml(
                   }</div>`,
               )
               .join('');
+      const advHtml = buildAdvancedMcqHtml(m, useEn, isUrdu);
 
       const optsHtml = opts
         .map((opt, oi) => {
@@ -2352,6 +2354,7 @@ function buildInteractiveMcqQuizHtml(
 
       return `
         <div class="notes-quiz-card ${isUrdu ? 'urdu-text rtl-urdu' : ''} ${isAnswered ? (isRight ? 'answered-correct' : 'answered-wrong') : ''}" ${isUrdu ? 'dir="rtl" lang="ur"' : ''}>
+          ${advHtml}
           <div class="notes-quiz-q">${qPrefix}${idx + 1}. ${escMath(resolveMcqQuestion(m, useEn))} ${
             yrTag ? `<span class="yr-tag">${yrTag}</span>` : ''
           }</div>
@@ -3334,6 +3337,7 @@ function renderTopicRecallGateModalHtml(): string {
           <div class="recall-bar-fill" id="recallTimerBarFill" data-urgency="${urgency}" style="width:${pct}%;"></div>
         </div>
 
+        ${buildAdvancedMcqHtml(cur.mcq, useEn, isUrdu)}
         <div class="recall-q-text">${escMath(qText)}</div>
 
         <div class="recall-opts-list">
@@ -19368,6 +19372,8 @@ function renderChapterQuizBodyHtml(session: ChapterQuizSession, isModal: boolean
   if (session.finished) {
     const finalPct = Math.round((correctSoFar / total) * 100);
     const wrongCount = total - correctSoFar;
+    const wrongAttempted = Math.max(0, answeredCount - correctSoFar);
+    const netMarks = Math.max(0, Math.round((correctSoFar - 0.25 * wrongAttempted) * 100) / 100);
     const elapsedSec = Math.max(1, Math.round(((session.finishedAt || Date.now()) - session.startedAt) / 1000));
     const mins = Math.floor(elapsedSec / 60);
     const secs = elapsedSec % 60;
@@ -19408,6 +19414,10 @@ function renderChapterQuizBodyHtml(session: ChapterQuizSession, isModal: boolean
         <div class="cq-metric-cell">
           <div class="cq-metric-label">${ui('Standing', 'मूल्यांकन')}</div>
           <div class="cq-metric-val" style="font-size:15.5px;padding-top:3px;">${esc(masteryLabel)}</div>
+        </div>
+        <div class="cq-metric-cell">
+          <div class="cq-metric-label">${ui('Net Marks (-0.25/wrong)', 'नेट अंक (-0.25/गलत)')}</div>
+          <div class="cq-metric-val">${netMarks} / ${total}</div>
         </div>
         <div class="cq-metric-cell">
           <div class="cq-metric-label">${ui('Time Taken', 'समय')}</div>
@@ -19524,6 +19534,7 @@ function renderChapterQuizBodyHtml(session: ChapterQuizSession, isModal: boolean
         <span>${ui(`Question ${curIdx + 1} of ${total}`, `प्रश्न ${curIdx + 1} / ${total}`)} · ${esc(curQ.subTopicLabel)}${curQ.year ? ` · BSEB ${esc(curQ.year)}` : ''}</span>
         <button type="button" class="btn btn-sm" id="btnCqListenQ" data-rev-action="cq-listen">${isSpeakingExp ? `⏹ ${ui('Stop', 'रोकें')}` : `🔊 ${ui('Listen', 'सुनें')}`}</button>
       </div>
+      ${buildAdvancedMcqHtml(curQ.rawMcq, state.settings.studyMedium === 'en' && !session.isUrdu, session.isUrdu)}
       <div class="cq-q-text">${escMath(curQ.question)}</div>
       <div class="cq-options-list">
         ${curQ.options

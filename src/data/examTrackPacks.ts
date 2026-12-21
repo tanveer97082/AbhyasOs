@@ -14,6 +14,15 @@ export interface ExamPackQuestion {
   subject: string;
   explainEn: string;
   explainHi: string;
+  /** Level-2 advanced kind; absent => plain MCQ. */
+  type?: 'mcq' | 'assertion_reason' | 'match_following' | 'statement_based' | 'case_study';
+  assertionEn?: string;
+  assertionHi?: string;
+  reasonEn?: string;
+  reasonHi?: string;
+  matchPairs?: Array<{ left: string; leftEn?: string; right: string; rightEn?: string }>;
+  caseStudyContextEn?: string;
+  caseStudyContextHi?: string;
 }
 
 export interface ExamPackNote {

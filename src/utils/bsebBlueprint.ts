@@ -126,6 +126,63 @@ export function resolveMcqExplanation(m: McqItem, useEn: boolean): string {
   return useEn && m.explanationEn && m.explanationEn.trim() ? m.explanationEn : m.explanation || '';
 }
 
+function escAdv(s: string): string {
+  return String(s || '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+/**
+ * Level-2 advanced question body (Assertion-Reason, Match-the-Following,
+ * Statement-based, Case-study). Returns '' for plain MCQs (legacy banks have
+ * no `type`). Callers place this BEFORE the standard question line, so for
+ * advanced items the generator keeps `question` as the short instruction
+ * (e.g. "सही विकल्प चुनिए") and the real content lives in these fields.
+ */
+export function buildAdvancedMcqHtml(m: McqItem, useEn: boolean, isUrdu = false): string {
+  const urduAttr = isUrdu ? ' dir="rtl" lang="ur"' : '';
+  const urduCls = isUrdu ? ' urdu-text rtl-urdu' : '';
+  if (m.type === 'assertion_reason') {
+    const a = useEn && m.assertionEn ? m.assertionEn : m.assertion || resolveMcqQuestion(m, useEn);
+    const r = useEn && m.reasonEn ? m.reasonEn : m.reason || '';
+    return `<div class="adv-q-container${urduCls}"${urduAttr}>
+      <div class="adv-q-assertion"><span class="adv-label">${useEn && !isUrdu ? 'Assertion (A):' : 'अभिकथन (A):'}</span><span class="adv-text"> ${escAdv(a)}</span></div>
+      <div class="adv-q-reason"><span class="adv-label">${useEn && !isUrdu ? 'Reason (R):' : 'कारण (R):'}</span><span class="adv-text"> ${escAdv(r)}</span></div>
+    </div>`;
+  }
+  if (m.type === 'match_following') {
+    const pairs = Array.isArray(m.matchPairs) ? m.matchPairs : [];
+    if (!pairs.length) return '';
+    const rows = pairs
+      .map((p) => {
+        const left = useEn && p.leftEn ? p.leftEn : p.left || '';
+        const right = useEn && p.rightEn ? p.rightEn : p.right || '';
+        return `<div class="match-row"><div class="match-col left">${escAdv(left)}</div><div class="match-col right">${escAdv(right)}</div></div>`;
+      })
+      .join('');
+    return `<div class="adv-q-container match-following${urduCls}"${urduAttr}><div class="match-grid">${rows}</div></div>`;
+  }
+  if (m.type === 'statement_based') {
+    const ctx = useEn && m.caseStudyContextEn ? m.caseStudyContextEn : m.caseStudyContext || '';
+    if (!ctx) return '';
+    const lines = ctx
+      .split('\n')
+      .map((line) => line.trim())
+      .filter(Boolean)
+      .map((line) => `<div class="stat-line">${escAdv(line)}</div>`)
+      .join('');
+    return `<div class="adv-q-container statement-list${urduCls}"${urduAttr}>${lines}</div>`;
+  }
+  if (m.type === 'case_study') {
+    const ctx = useEn && m.caseStudyContextEn ? m.caseStudyContextEn : m.caseStudyContext || '';
+    if (!ctx) return '';
+    return `<div class="adv-q-container case-study-box${urduCls}"${urduAttr}><div class="case-study-context">${escAdv(ctx)}</div></div>`;
+  }
+  return '';
+}
+
 export function hashStr(str: string): number {
   let h = 2166136261;
   for (let i = 0; i < str.length; i++) {

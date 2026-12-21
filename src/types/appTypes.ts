@@ -41,7 +41,8 @@ export type QuestionType = 'mcq' | 'assertion_reason' | 'match_following' | 'sta
 
 export interface McqItem {
   id: string;
-  type: QuestionType;
+  /** Advanced question kind (Level 2). Absent in legacy JSON banks => treated as 'mcq'. */
+  type?: QuestionType;
   year: string;
   question: string;
   questionEn?: string;

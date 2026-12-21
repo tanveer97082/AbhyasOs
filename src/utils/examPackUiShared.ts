@@ -1,4 +1,5 @@
 import { esc } from './mathSanitizer';
+import { buildAdvancedMcqHtml } from './bsebBlueprint';
 import { EXAM_TRACK_PACKS, type ExamTrackPack, type ExamPackQuestion } from '../data/examTrackPacks';
 import { getCompetitivePyqSet, countBySyllabusStatus, type CompetitivePyq } from '../data/competitivePyqSets';
 import { getSyllabusScope, classifySyllabusScope, type CompetitiveExamId } from '../data/syllabusScope';
@@ -26,6 +27,12 @@ const STYLE = `<style>
 .ep-openbtn{border:1.5px solid #0f172a;background:#0f172a;color:#fff;font-weight:700;font-size:12.5px;border-radius:10px;padding:8px 12px;cursor:pointer;margin-top:6px}
 .ep-q{background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:11px;margin:9px 0}
 .ep-qtext{font-weight:700;font-size:13.5px;margin:0 0 8px}
+.adv-q-container{background:#eff6ff;border:1px solid #bfdbfe;border-left:4px solid #2563eb;border-radius:10px;padding:9px 11px;margin:0 0 9px;font-size:13.5px;line-height:1.55;color:#0f172a}
+.adv-label{font-weight:900}
+.match-grid{display:flex;flex-direction:column;gap:4px;margin-top:4px}
+.match-row{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:5px 7px;background:#fff;border:1px solid #e2e8f0;border-radius:7px;font-size:13px}
+.match-col.right{text-align:right}
+.case-study-context{white-space:pre-line}
 .ep-subj{font-size:10.5px;font-weight:900;color:#b45309;text-transform:uppercase;letter-spacing:.04em}
 .ep-opts{display:grid;gap:6px}
 .ep-opt{text-align:left;border:1.5px solid #cbd5e1;background:#fff;border-radius:10px;padding:8px 10px;font-size:13px;cursor:pointer;color:#0f172a}
@@ -53,8 +60,20 @@ function questionHtml(qItem: ExamPackQuestion, isEn: boolean, idx: number): stri
         `<button type="button" class="ep-opt" data-ep-opt data-correct="${oi === qItem.answer ? '1' : '0'}">${String.fromCharCode(65 + oi)}. ${esc(op)}</button>`,
     )
     .join('');
+  const advHtml = buildAdvancedMcqHtml(
+    {
+      id: '', year: '', type: qItem.type, question: qText, options: qItem.options,
+      correctIndex: qItem.answer, explanation: explain,
+      assertion: qItem.assertionHi, assertionEn: qItem.assertionEn,
+      reason: qItem.reasonHi, reasonEn: qItem.reasonEn,
+      matchPairs: qItem.matchPairs,
+      caseStudyContext: qItem.caseStudyContextHi, caseStudyContextEn: qItem.caseStudyContextEn,
+    },
+    isEn,
+  );
   return `<div class="ep-q" data-ep-question>
     <div class="ep-subj">${esc(qItem.subject)} · Q${idx + 1}</div>
+    ${advHtml}
     <p class="ep-qtext">${esc(qText)}</p>
     <div class="ep-opts">${opts}</div>
     <div class="ep-explain" data-ep-explain>${esc(explain)}</div>
@@ -230,7 +249,8 @@ function updatePyqScore(quizEl: Element): void {
     const extraWrap = qEl.closest<HTMLElement>('[data-syllabus-extra]');
     if (!extraWrap || extraWrap.style.display !== 'none') total += 1;
   });
-  scoreEl.textContent = `${correct} / ${total} · Attempted: ${attempted}`;
+  const netMarks = Math.max(0, Math.round((correct - 0.25 * Math.max(0, attempted - correct)) * 100) / 100);
+  scoreEl.textContent = `${correct} / ${total} · Attempted: ${attempted} · Net: ${netMarks}`;
 }
 
 function submitEpTest(quizEl: Element, root: ParentNode): void {
@@ -256,7 +276,8 @@ function submitEpTest(quizEl: Element, root: ParentNode): void {
   const total = quizEl.querySelectorAll('[data-ep-question]').length;
   const resultEl = root.querySelector('[data-ep-result]') as HTMLElement | null;
   if (resultEl) {
-    resultEl.textContent = `Score: ${correct} / ${total} · Attempted: ${attempted} · ${Math.round((correct / Math.max(1, total)) * 100)}%`;
+    const netMarks2 = Math.max(0, Math.round((correct - 0.25 * Math.max(0, attempted - correct)) * 100) / 100);
+    resultEl.textContent = `Score: ${correct} / ${total} · Attempted: ${attempted} · Net (-0.25/wrong): ${netMarks2} · Accuracy: ${attempted ? Math.round((correct / attempted) * 100) : 0}%`;
     resultEl.classList.add('ep-show');
   }
 }

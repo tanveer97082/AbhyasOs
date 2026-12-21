@@ -27,6 +27,8 @@ playwright-artifacts/
 .dev.vars.*
 
 # R2/CDN staging trees (large local content mirrors)
+# NOTE (2026-12-21): stale mirrors deleted; publish-r2.mjs reads source from
+# android/.../assets/notes_data directly. Do not recreate mirrors by hand.
 cdn_content/
 cloudflare_r2_content/
 

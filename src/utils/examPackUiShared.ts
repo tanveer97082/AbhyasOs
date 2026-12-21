@@ -1701,6 +1701,9 @@ function teamLevelOfBankItem(item: AbhyasBankQuestion & { difficulty?: string; l
 async function fetchEdgeJsonPortalSafe<T>(relPath: string): Promise<T | null> {
   const clean = relPath.replace(/^\.\//, '').replace(/^\/+/, '');
   const fullRel = clean.startsWith('notes_data/') ? clean : `notes_data/${clean}`;
+  // Default must match cloudflareContentService DEFAULT_WORKER_API_URL
+  // (single source of truth). Runtime config in localStorage/Firestore
+  // `app_config/content_cdn` overrides this.
   let workerBase = 'https://abhyasos.dpdns.org/api/content';
   let r2Base = '';
   let enabled = true;

@@ -18,9 +18,30 @@ export interface ContentCdnConfig {
   updatedBy?: string;
 }
 
-export const DEFAULT_WORKER_API_URL = 'https://abhyasos.dpdns.org/api/content';
-export const DEFAULT_R2_PUBLIC_URL = 'https://abhyasos.dpdns.org/r2';
-const CDN_CONFIG_STORAGE_KEY = 'abhyasos_content_cdn_v1';
+/**
+ * Single source of truth for content CDN endpoints (web + portal + app).
+ * Priority: build-time env (VITE_CONTENT_API_URL / VITE_R2_PUBLIC_URL)
+ * > Firestore `app_config/content_cdn` runtime override (admin panel)
+ * > hardcoded production defaults below.
+ */
+const envWorkerUrl =
+  typeof import.meta !== 'undefined' && import.meta.env?.VITE_CONTENT_API_URL
+    ? String(import.meta.env.VITE_CONTENT_API_URL).trim()
+    : '';
+const envR2Url =
+  typeof import.meta !== 'undefined' && import.meta.env?.VITE_R2_PUBLIC_URL
+    ? String(import.meta.env.VITE_R2_PUBLIC_URL).trim()
+    : '';
+
+export const DEFAULT_WORKER_API_URL =
+  envWorkerUrl && /^https:\/\//i.test(envWorkerUrl)
+    ? envWorkerUrl.replace(/\/+$/, '')
+    : 'https://abhyasos.dpdns.org/api/content';
+export const DEFAULT_R2_PUBLIC_URL =
+  envR2Url && /^https:\/\//i.test(envR2Url)
+    ? envR2Url.replace(/\/+$/, '')
+    : 'https://abhyasos.dpdns.org/r2';
+export const CDN_CONFIG_STORAGE_KEY = 'abhyasos_content_cdn_v1';
 const EDGE_IDB_NAME = 'abhyasos_edge_content_v1';
 const EDGE_IDB_STORE = 'assets';
 const EDGE_CACHE_STORAGE = 'abhyasos-edge-cdn-v1';

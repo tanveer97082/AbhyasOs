@@ -7,6 +7,7 @@
 
 import { doc, getDoc, serverTimestamp, setDoc } from 'firebase/firestore';
 import { masterAuth, masterDb, verifyMasterAdminAuth, type MasterUserProfile } from './masterFirebase';
+import { CDN_CONFIG_STORAGE_KEY } from './cloudflareContentService';
 
 export interface WhatsAppCloudConfig {
   enabled: boolean;
@@ -54,6 +55,22 @@ export async function loadWhatsAppCloudConfig(): Promise<WhatsAppCloudConfig | n
 export const DEFAULT_WHATSAPP_OTP_WORKER_ENDPOINT =
   'https://abhyasos.dpdns.org/api/content/otp/whatsapp';
 
+/** Worker base URL derived from the single CDN config (see cloudflareContentService). */
+export function getWhatsAppOtpWorkerEndpoint(): string {
+  try {
+    const raw =
+      typeof localStorage !== 'undefined' ? localStorage.getItem(CDN_CONFIG_STORAGE_KEY) : null;
+    if (raw) {
+      const parsed = JSON.parse(raw) as { workerApiUrl?: string };
+      const base = String(parsed.workerApiUrl || '').trim().replace(/\/+$/, '');
+      if (/^https:\/\//i.test(base)) return `${base}/otp/whatsapp`;
+    }
+  } catch {
+    // fall through to default
+  }
+  return DEFAULT_WHATSAPP_OTP_WORKER_ENDPOINT;
+}
+
 /**
  * Send a WhatsApp OTP via the Cloudflare Worker endpoint (`META_WHATSAPP_TOKEN`
  * lives only as a Worker secret via `wrangler secret put META_WHATSAPP_TOKEN`,
@@ -64,7 +81,7 @@ export async function sendWhatsAppOtpViaWorker(
   codeOrToken: string,
   opts?: { endpoint?: string; phoneNumberId?: string; templateName?: string; languageCode?: string }
 ): Promise<{ ok: boolean; reason?: string }> {
-  const endpoint = (opts?.endpoint || DEFAULT_WHATSAPP_OTP_WORKER_ENDPOINT).trim();
+  const endpoint = (opts?.endpoint || getWhatsAppOtpWorkerEndpoint()).trim();
   if (!endpoint.startsWith('https://')) {
     return { ok: false, reason: 'WhatsApp Worker endpoint must use HTTPS (wa.me fallback active).' };
   }

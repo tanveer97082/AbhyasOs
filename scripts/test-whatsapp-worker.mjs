@@ -21,7 +21,7 @@ function loadTsModule(relPath) {
   return mod.exports;
 }
 
-const workerMod = loadTsModule('cloudflare-worker/src/index.ts').default;
+const workerMod = loadTsModule('services/content-api/src/index.ts').default;
 
 // 1. Health endpoint reports whatsappConfigured=false when secrets unset
 {

@@ -11,7 +11,7 @@
  *   Project settings → Service accounts → Generate new private key).
  *   The script signs a custom token (uid from FIREBASE_SA_TOKEN_UID or
  *   "r2-seed-admin", email claim = allowlisted ADMIN_EMAILS first entry
- *   from cloudflare-worker/wrangler.toml, overridable via
+ *   from services/content-api/wrangler.toml, overridable via
  *   FIREBASE_TOKEN_EMAIL) and exchanges it for an ID token. The Worker
  *   accepts it via the ADMIN_EMAILS allowlist branch.
  *
@@ -33,7 +33,7 @@ import path from 'node:path';
 const ROOT = process.cwd();
 const ENV_LOCAL = path.join(ROOT, '.env.local');
 const APPLET_CONFIG = path.join(ROOT, 'firebase-applet-config.json');
-const WRANGLER_TOML = path.join(ROOT, 'cloudflare-worker', 'wrangler.toml');
+const WRANGLER_TOML = path.join(ROOT, 'services', 'content-api', 'wrangler.toml');
 
 function readEnvFile(file) {
   const map = {};

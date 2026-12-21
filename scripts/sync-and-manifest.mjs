@@ -611,7 +611,7 @@ function verifyDistParity() {
 }
 
 function verifyFeatureCatalogRulesParity() {
-  const rulesSrc = fs.readFileSync(path.join(ROOT, 'firestore.rules'), 'utf8');
+  const rulesSrc = fs.readFileSync(path.join(ROOT, 'services', 'firebase', 'firestore.rules'), 'utf8');
   const sharedSrc = fs.readFileSync(path.join(ROOT, 'src/utils/profileBuilderShared.ts'), 'utf8');
   const rulesMatch = rulesSrc.match(/function\s+isValidFeatureId\s*\(\s*featureId\s*\)\s*\{[\s\S]*?return\s+featureId\s+in\s+\[([\s\S]*?)\]\s*;/);
   if (!rulesMatch) {

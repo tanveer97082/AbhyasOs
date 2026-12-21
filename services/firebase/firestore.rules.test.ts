@@ -129,7 +129,7 @@ export const DIRTY_DOZEN_CASES: DirtyDozenCase[] = [
   },
 ];
 
-export function verifyRulesStaticAudit(rulesFilePath = path.resolve(process.cwd(), 'firestore.rules')): {
+export function verifyRulesStaticAudit(rulesFilePath = path.resolve(process.cwd(), 'services', 'firebase', 'firestore.rules')): {
   passed: number;
   failed: string[];
 } {

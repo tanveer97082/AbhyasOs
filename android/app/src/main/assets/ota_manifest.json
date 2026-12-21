@@ -1,13 +1,13 @@
 {
   "appName": "AbhyasOS",
   "tagline": "Science & Entrance Operating System",
-  "bundleVersion": "2026.12.21-1",
-  "generatedAt": "2026-12-21T05:57:38Z",
+  "bundleVersion": "2026.12.21-2",
+  "generatedAt": "2026-12-21T05:58:45Z",
   "repo": "tanveer97082/AbhyasOs",
   "branch": "main",
   "fileCount": 1190,
   "signatureAlg": "SHA256withECDSA",
-  "signature": "MEYCIQD26oQTII9X3Uzj48T2k2RvZOE02fMPyE/Ehu5QAkZpFQIhAP/QdgwB1lMTt7TOiBNcClq39qZL6YVstFAF2GKCtV3h",
+  "signature": "MEUCIQDjqiQlL1bpj+9tGXNQIC2ejqrWmBMMPUy+xNUq+8knYAIgB4BSQBcDggdeE65WNjOi6zAEXS8/RYtdozUDvhSmkSc=",
   "updateRouter": {
     "globalOemRouterEnabled": false,
     "stores": {
@@ -6096,7 +6096,7 @@
     {
       "path": "notes_data/jee_official_feed.json",
       "sourcePath": "android/app/src/main/assets/notes_data/jee_official_feed.json",
-      "sha256": "0f03fc7ec79af39156e37077bde5689ce228d96dc79861a343f47be6e5fddfcd",
+      "sha256": "01befb2eea14c4b183c2f3118eda0aa899012148f89fe70c1f81812734e13b23",
       "size": 23891
     },
     {
@@ -6438,7 +6438,7 @@
     {
       "path": "notes_data/neet_official_feed.json",
       "sourcePath": "android/app/src/main/assets/notes_data/neet_official_feed.json",
-      "sha256": "6914f4ef0a4ca7302b7aad5ea3e6c5549b7ad93a7435ac15a989ccc02063b138",
+      "sha256": "21e8167b2072048f55943bb2b02e97b38c5eb55c5ed4fea1ff74dae5bc55cd90",
       "size": 34388
     },
     {

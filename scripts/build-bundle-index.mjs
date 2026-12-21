@@ -7,8 +7,9 @@
  * fetches this small index from Cloudflare and the student downloads only
  * the class bundle(s) they need, on demand.
  *
- * Source of truth : android/app/src/main/assets/notes_data/
- *                   (same source publish-r2.mjs uploads to R2)
+ * Source of truth : public/notes_data/ by default (core-only after seed-shrink;
+ *                   full regen needs a restored full tree via BUNDLE_SOURCE_DIR —
+ *                   see the small-source guard in buildIndex()).
  * Output          : bundles/index.json  (committed; publish-r2 --full uploads
  *                   it to R2 as key `bundles/index.json`)
  * Version         : ota_manifest.json bundleVersion by default, so the
@@ -32,7 +33,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const ROOT = process.cwd();
-const NOTES_DIR = path.join(ROOT, 'android', 'app', 'src', 'main', 'assets', 'notes_data');
+const NOTES_DIR = process.env.BUNDLE_SOURCE_DIR
+  ? path.resolve(process.env.BUNDLE_SOURCE_DIR)
+  : path.join(ROOT, 'public', 'notes_data');
 const OUT_PATH = path.join(ROOT, 'bundles', 'index.json');
 const OTA_MANIFEST_PATH = path.join(ROOT, 'ota_manifest.json');
 const checkOnly = process.argv.includes('--check');
@@ -122,6 +125,9 @@ function bundleOf(key) {
 function buildIndex() {
   if (!fs.existsSync(NOTES_DIR)) fail(`notes_data not found at ${NOTES_DIR}`);
   const relFiles = walk(NOTES_DIR);
+  if (relFiles.length < 500 && !checkOnly) {
+    fail(`source tree has only ${relFiles.length} files — local copies are core-only after seed-shrink. To regenerate the catalog, restore the full notes_data tree from git history into a temp dir and set BUNDLE_SOURCE_DIR=<dir>. The committed bundles/index.json remains authoritative for downloads.`);
+  }
   const byBundle = new Map(BUNDLES.map((d) => [d.id, []]));
   const uncovered = [];
   for (const rel of relFiles) {
@@ -151,7 +157,7 @@ function buildIndex() {
     schema: 1,
     version,
     generatedAt: new Date().toISOString(),
-    source: 'android/app/src/main/assets/notes_data',
+    source: process.env.BUNDLE_SOURCE_DIR ? path.relative(ROOT, NOTES_DIR) : 'public/notes_data',
     totalFiles: bundles.reduce((s, b) => s + b.fileCount, 0),
     totalBytes: bundles.reduce((s, b) => s + b.totalBytes, 0),
     uncoveredFiles: uncovered,
@@ -168,6 +174,30 @@ const index = buildIndex();
 if (checkOnly) {
   if (!fs.existsSync(OUT_PATH)) fail(`missing ${path.relative(ROOT, OUT_PATH)} — run: node scripts/build-bundle-index.mjs`);
   const committed = JSON.parse(fs.readFileSync(OUT_PATH, 'utf8'));
+  if (index.totalFiles < 500) {
+    // Core-only local source (post-seed-shrink): validate committed catalog
+    // structure only; full regeneration requires a restored source tree.
+    const probs = [];
+    if (!Array.isArray(committed.bundles) || committed.bundles.length === 0) probs.push('catalog has no bundles');
+    let sum = 0;
+    for (const b of committed.bundles || []) {
+      sum += b.fileCount || 0;
+      const expected = (b.files || []).length;
+      if (b.fileCount !== expected) probs.push(`bundle ${b.id}: fileCount ${b.fileCount} != files ${expected}`);
+      for (const f of b.files || []) {
+        if (!f.path || !/^[0-9a-f]{64}$/.test(f.sha256 || '') || !(f.bytes > 0)) probs.push(`bundle ${b.id}: bad file entry ${f.path}`);
+      }
+    }
+    if (committed.totalFiles !== sum) probs.push(`totalFiles ${committed.totalFiles} != bundle sum ${sum}`);
+    if ((committed.uncoveredFiles || []).length) probs.push(`uncovered files present: ${committed.uncoveredFiles.join(', ')}`);
+    if (probs.length) {
+      console.error('[build-bundle-index] CHECK FAILED (catalog structure):');
+      for (const p of probs) console.error(`  - ${p}`);
+      process.exit(1);
+    }
+    console.log(`[build-bundle-index] CHECK PASSED (committed catalog structure; core-only local source, ${index.totalFiles} files) | version ${committed.version} | ${committed.totalFiles} files | ${fmtMB(committed.totalBytes)}`);
+    process.exit(0);
+  }
   const probs = [];
   if (committed.version !== index.version) probs.push(`version: committed ${committed.version} != generated ${index.version}`);
   const committedById = new Map((committed.bundles || []).map((b) => [b.id, b]));

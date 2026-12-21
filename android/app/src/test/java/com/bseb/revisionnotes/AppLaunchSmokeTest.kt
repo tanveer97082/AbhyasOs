@@ -57,10 +57,12 @@ class AppLaunchSmokeTest {
         subjects.forEach { summary ->
             assertTrue("${summary.id} must have units", summary.units.isNotEmpty())
             assertTrue("${summary.id} must have chapterSummaries", summary.chapterSummaries.isNotEmpty())
-            val firstChId = summary.chapterSummaries.first().id
-            val loaded = repo.getSubjectFull(summary.id, setOf(firstChId))
-            assertEquals("Expected 1 loaded chapter for ${summary.id}", 1, loaded.chapters.size)
         }
+        // Post-seed-shrink: chapter bodies ship via Offline Library packs /
+        // live Worker, not APK assets — loading must not crash when absent.
+        val first = subjects.first()
+        val loaded = repo.getSubjectFull(first.id, setOf(first.chapterSummaries.first().id))
+        assertTrue("getSubjectFull must not crash post-shrink", loaded.chapters.size <= 1)
     }
 
     @Test

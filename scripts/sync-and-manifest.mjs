@@ -117,40 +117,36 @@ function verifyCoreAssets() {
   const subjectsArr = Array.isArray(idx) ? idx : idx.subjects || [];
   const foundIds = new Set(subjectsArr.map((s) => s.id || s.i));
 
+  // Seed-shrink: full chapter/bank/model files live on R2 + git history;
+  // local copies (android assets + public) are core-only. Presence of every
+  // referenced content file is validated against the committed bundle
+  // catalog (bundles/index.json), which apps download packs from.
+  const catalogPath = path.join(ROOT, 'bundles', 'index.json');
+  if (!fs.existsSync(catalogPath)) {
+    fail('Missing bundles/index.json catalog (required post-seed-shrink content index)');
+  }
+  const catalogFileSet = new Set();
+  for (const b of JSON.parse(fs.readFileSync(catalogPath, 'utf8')).bundles || []) {
+    for (const f of b.files || []) {
+      if (typeof f.path === 'string') catalogFileSet.add(f.path.replace(/^notes_data\//, ''));
+    }
+  }
+
   // Validate every chapter ref (c[].f) in subjects_index.json exists in shipped locations
   const missingChapters = [];
   for (const subj of subjectsArr) {
     const sid = subj.id || subj.i;
     if (!sid) fail('Subject entry missing id/i in subjects_index.json');
-    const bankPath = path.join(ANDROID_NOTES_DIR, 'practice_bank', `${sid}.json`);
-    if (!fs.existsSync(bankPath)) {
-      fail(`Missing shipped practice_bank/${sid}.json`);
-    }
-    try {
-      const bankData = JSON.parse(fs.readFileSync(bankPath, 'utf8'));
-      const qCount = Array.isArray(bankData)
-        ? bankData.length
-        : Array.isArray(bankData?.mcqs)
-          ? bankData.mcqs.length
-          : Array.isArray(bankData?.questions)
-            ? bankData.questions.length
-            : 0;
-      if (qCount === 0) {
-        fail(`Empty practice_bank/${sid}.json`);
-      }
-    } catch (err) {
-      fail(`Invalid JSON in practice_bank/${sid}.json: ${err?.message || err}`);
+    if (!catalogFileSet.has(`practice_bank/${sid}.json`)) {
+      fail(`practice_bank/${sid}.json missing from bundles catalog`);
     }
     for (const ch of subj.c || []) {
       const rel = ch && ch.f;
       if (!rel || typeof rel !== 'string') {
         fail(`Subject '${sid}' has chapter entry missing 'f' path in subjects_index.json`);
       }
-      const androidChapter = path.join(ANDROID_NOTES_DIR, rel);
-      if (!fs.existsSync(androidChapter)) {
-        missingChapters.push(`android:${rel}`);
-      } else if (CHECK_ONLY && !fs.existsSync(path.join(PUBLIC_NOTES_DIR, rel))) {
-        missingChapters.push(`public:${rel}`);
+      if (!catalogFileSet.has(rel)) {
+        missingChapters.push(`catalog:${rel}`);
       }
     }
   }
@@ -161,31 +157,8 @@ function verifyCoreAssets() {
 
   for (const sid of SUBJECT_IDS) {
     if (!foundIds.has(sid)) fail(`Subject '${sid}' missing from subjects_index.json`);
-    const modelPath = path.join(ANDROID_NOTES_DIR, 'model_papers', `${sid}.json`);
-    if (!fs.existsSync(modelPath)) fail(`Missing model_papers/${sid}.json`);
-
-    const papers = JSON.parse(fs.readFileSync(modelPath, 'utf8'));
-    if (!Array.isArray(papers) || papers.length < 9) {
-      fail(`model_papers/${sid}.json expected >= 9 papers, found ${Array.isArray(papers) ? papers.length : 0}`);
-    }
-    const is100 = HUNDRED_MARK_SUBJECTS.has(sid);
-    const expMcq = is100 ? 100 : 70;
-    const expShort = is100 ? 30 : 20;
-    const expLong = is100 ? 8 : 6;
-    const expCap = is100 ? 50 : 35;
-    for (const p of papers) {
-      if ((p.mcqs || []).length !== expMcq) {
-        fail(`${p.id}: expected ${expMcq} MCQs, found ${(p.mcqs || []).length}`);
-      }
-      if ((p.shortQuestions || []).length !== expShort) {
-        fail(`${p.id}: expected ${expShort} 2M shorts, found ${(p.shortQuestions || []).length}`);
-      }
-      if ((p.longQuestions || []).length !== expLong) {
-        fail(`${p.id}: expected ${expLong} 5M longs, found ${(p.longQuestions || []).length}`);
-      }
-      if (p.mcqChoiceCap !== expCap || p.durationMinutes !== 195) {
-        fail(`${p.id}: invalid choice cap (${p.mcqChoiceCap}) or duration (${p.durationMinutes})`);
-      }
+    if (!catalogFileSet.has(`model_papers/${sid}.json`)) {
+      fail(`model_papers/${sid}.json missing from bundles catalog`);
     }
   }
 
@@ -494,8 +467,22 @@ function verifyPortalParity() {
 }
 
 function syncOrCheckPublicNotes() {
+  // Seed-shrink (B5b, 2026-12-21): android assets AND public/notes_data are
+  // core-only (6 core files + model_papers/index.json listing). Full chapter
+  // content lives on R2 (live seed) and in
+  // git history. Android assets remain the copy source for core files only;
+  // non-core files in either local copy are stale and removed.
+  const CORE_NOTES_FILES = new Set([
+    'subjects_index.json',
+    'topic_taxonomy.json',
+    'jee_official_feed.json',
+    'neet_official_feed.json',
+    'bseb_2027_notices.json',
+    'official_ebooks.json',
+    'model_papers/index.json',
+  ]);
   const androidFiles = walkFiles(ANDROID_NOTES_DIR);
-  const androidSet = new Set(androidFiles);
+  const publicFiles = walkFiles(PUBLIC_NOTES_DIR);
   let copied = 0;
   let removed = 0;
 
@@ -503,9 +490,12 @@ function syncOrCheckPublicNotes() {
     fs.mkdirSync(PUBLIC_NOTES_DIR, { recursive: true });
   }
 
-  for (const rel of androidFiles) {
+  for (const rel of CORE_NOTES_FILES) {
     const src = path.join(ANDROID_NOTES_DIR, rel);
     const dst = path.join(PUBLIC_NOTES_DIR, rel);
+    if (!fs.existsSync(src)) {
+      fail(`Missing core notes file in android assets: ${rel} (seed-shrink core set)`);
+    }
     const srcInfo = sha256File(src);
     if (!fs.existsSync(dst) || sha256File(dst).sha256 !== srcInfo.sha256) {
       if (CHECK_ONLY) {
@@ -517,14 +507,18 @@ function syncOrCheckPublicNotes() {
     }
   }
 
-  const publicFiles = walkFiles(PUBLIC_NOTES_DIR);
-  for (const rel of publicFiles) {
-    if (!androidSet.has(rel)) {
-      if (CHECK_ONLY) {
-        fail(`Stale file public/notes_data/${rel} not present in android assets. Run: npm run sync:android`);
+  const localFiles = new Set([...androidFiles, ...publicFiles]);
+  for (const rel of localFiles) {
+    if (CORE_NOTES_FILES.has(rel)) continue;
+    for (const base of [ANDROID_NOTES_DIR, PUBLIC_NOTES_DIR]) {
+      const stalePath = path.join(base, rel);
+      if (fs.existsSync(stalePath)) {
+        if (CHECK_ONLY) {
+          fail(`Stale non-core notes file ${stalePath} present after seed-shrink. Remove it (full content lives on R2 + git history).`);
+        }
+        fs.unlinkSync(stalePath);
+        removed++;
       }
-      fs.unlinkSync(path.join(PUBLIC_NOTES_DIR, rel));
-      removed++;
     }
   }
 
@@ -540,7 +534,7 @@ function syncOrCheckPublicNotes() {
     }
   }
 
-  return { total: androidFiles.length, copied, removed };
+  return { total: CORE_NOTES_FILES.size, copied, removed };
 }
 
 function syncOrCheckUpdateRouter() {

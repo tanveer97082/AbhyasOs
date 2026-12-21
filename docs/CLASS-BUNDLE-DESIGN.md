@@ -1,7 +1,8 @@
 # Class Bundle Design — OTA ki jagah class-wise bundle download
 
-Status: DECISION (2026-12-21) — is design ke foundation steps (index generator +
-publish wiring) implemented; UI/engine steps B2–B5 pending.
+Status: DECISION (2026-12-21) — B1 foundation + B3 portal (app) library implemented & shipped;
+B2 cancelled by owner decision (website has no download UI — it reads live from R2;
+IDB+CacheStorage cache system already in place). B4–B5 pending.
 Supersedes: `docs/SPLIT-ROADMAP.md` Phase 5 ka OTA-based approach.
 Decision: Jab saara course content Cloudflare (Worker/R2) par hai, GitHub-raw
 OTA sync ki zaroorat nahi. Student **apni class ka bundle download** karega —
@@ -162,9 +163,13 @@ offline, TTL expiry ke baad bhi step 4 stale fallback hai.
 - **B1 — Foundation ✅ (2026-12-21):** `build-bundle-index.mjs` +
   `bundles/index.json` generated/committed + verified (disjoint, uncovered=0);
   `publish-r2 --full` wiring. OTA bilkul untouched.
-- **B2 — Web engine + UI:** `cloudflareContentService` bundle APIs + Offline
-  Library UI. Test Phase 2/3 live hone ke baad real R2 se.
-- **B3 — Portal engine + UI:** portal mirror + library screen; prefetch merge.
+- **B2 — Web engine + UI: CANCELLED (owner decision 2026-12-21).** Website par download UI
+  nahi hoga — website seedha R2/Worker database se padhegi; cookies/cache persistence
+  pehle se hai (IDB + CacheStorage, `fetchEdgeContentJson`).
+- **B3 — Portal engine + UI ✅ (2026-12-21):** dashboard par Offline Library entry,
+  catalog fetch, per-class download (SHA-256 verify, resume via installed record,
+  same CacheStorage jo reader padhta hai), update/delete states. Gates: portal
+  build + boot/prefetch tests + sync/security PASS.
 - **B4 — OTA switch-off:** app-start OTA auto-check disable (flag),
   Settings button → Class Bundles, portal-OTA shadow band. OTA read-fallback
   is release me bhi rahega (existing OTA users ka data safe).

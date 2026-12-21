@@ -1,8 +1,8 @@
 # AbhyasOS Split Roadmap — One Repo, Three Deployables
 
-Status: EXECUTING — Phases 0, 1, 2, 3 (seed), 6, 8 done 2026-12-21.
+Status: EXECUTING — Phases 0, 1, 2, 3 (seed), 6, 8 done 2026-12-21; bundle B3 (app library) done, B2 cancelled by owner decision.
 Phase 2+3 LIVE verified 2026-12-21 (health JSON `{ok:true}`, homepage 200, 1186 files on R2 incl. live `bundles/index.json`);
-Phase 4 verify next, phir bundle B2 (web download UI); Phase 7 (folder split) deferred.
+Phase 4 items 1–2 verified live (R2-first order + fresh-without-redeploy probe, restored clean); TTL manual browser test pending; B4 (OTA switch-off) next; Phase 7 (folder split) deferred.
 Created: 2026-12-21
 Decision: Database, app aur website ko split karenge, lekin **ek hi repo** me rakhenge.
 Alag repos nahi banenge — ek repo se teeno deploy honge aur same domain se link honge.
@@ -180,8 +180,8 @@ curl https://abhyasos.dpdns.org/r2/ebooks/<ek-pdf> -I                       # 20
 ### Phase 4 — Website Link (Pages → Worker/R2 first)
 Time: 2–3 ghante | Priority: 🟠
 
-- [ ] `fetchEdgeContentJson` ka order confirm: Worker → R2 → local bundled (code already aisa hai — verify karo, badlo mat)
-- [ ] Ek chapter R2 pe change karke dekho: website bina redeploy fresh content dikhaye
+- [x] `fetchEdgeContentJson` ka order confirm: Worker → R2 → local bundled (code already aisa hai — verify karo, badlo mat)
+- [x] Ek chapter R2 pe change karke dekho: website bina redeploy fresh content dikhaye
 - [ ] Purana cached IDB/CacheStorage purani copy to nahi de raha — TTL test karo
 
 **Gate:** Internet ON = R2 se fresh; Internet OFF = bundled fallback. Dono manual test.

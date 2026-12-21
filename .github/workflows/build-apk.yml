@@ -75,10 +75,8 @@ jobs:
           if (
               committed.get("files") != rebuilt.get("files")
               or committed.get("bundleVersion") != rebuilt.get("bundleVersion")
-              or not rebuilt.get("signature")
-              or rebuilt.get("signatureAlg") != "SHA256withECDSA"
           ):
-              print("::error::ota_manifest.json is stale or missing ECDSA signature vs regenerated assets. Run 'npm run build' with OTA_MANIFEST_PRIVATE_KEY and commit.")
+              print("::error::ota_manifest.json is stale vs regenerated assets. Run 'npm run build' and commit.")
               sys.exit(1)
           PY
 
@@ -365,9 +363,9 @@ jobs:
           body: |
             100% Native Android (Kotlin + Java + XML + Gradle) offline APK build for **AbhyasOS — Science & Entrance Operating System** (`com.abhyasos.prep`), shipped as `AbhyasOS-v${{ needs.build_native_android_apk.outputs.version_name }}-android-universal-release.apk`.
             - All 7 Class 12 Bihar Board subjects (Biology, Physics, Chemistry, Mathematics, Hindi, English, and authentic Nastaliq RTL Urdu) with Hindi/English study medium, Hindi/Urdu toggle, 2011–2026 PYQs, and 63 full-length 70M/100M BSEB Model Sets (strict 35/70 & 50/100 choice rules).
-            - Compact mobile-first Test Dashboard, Quick Revision Studio, Pure-White Print Optimizer Studio, Direct APK Sharing, and Live OTA Push Updates with instant reload.
+            - Compact mobile-first Test Dashboard, Quick Revision Studio, Pure-White Print Optimizer Studio, Direct APK Sharing, and Offline Library class-pack downloads.
             - Single universal APK for real phones only: `arm64-v8a` + `armeabi-v7a` together in one APK (no `x86`/`x86_64` emulator payloads, no per-ABI split APKs).
-            - Reading material syncs via OTA on first launch (a few seconds with progress), and manual refresh is available anytime via Settings → OTA Sync / Check & Apply OTA Update.
+            - Reading material ships bundled in the APK and syncs live from the content server; download full class packs anytime via Dashboard → Offline Library for offline study.
           files: |
             release-artifacts/AbhyasOS-v${{ needs.build_native_android_apk.outputs.version_name }}-android-universal-release.apk
             release-artifacts/ota_manifest.json

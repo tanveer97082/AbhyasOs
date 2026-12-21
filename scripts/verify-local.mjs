@@ -4,21 +4,13 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const ROOT = process.cwd();
-const TMP_PUB = process.env.TMPDIR
-  ? path.join(process.env.TMPDIR, 'ota_manifest_public.pem')
-  : '';
-
-const envWithPub =
-  !process.env.OTA_MANIFEST_PUBLIC_KEY && TMP_PUB && fs.existsSync(TMP_PUB)
-    ? { ...process.env, OTA_MANIFEST_PUBLIC_KEY: TMP_PUB }
-    : process.env;
 
 const steps = [
   ['1/11 tsc --noEmit', ['node_modules/typescript/bin/tsc', '--noEmit'], process.env],
   ['2/11 eslint src', ['node_modules/eslint/bin/eslint.js', 'src', '--quiet'], process.env],
   ['3/11 build-portal', ['scripts/build-portal.mjs'], process.env],
   ['4/11 vite build', ['node_modules/vite/bin/vite.js', 'build'], process.env],
-  ['5/11 sync-and-manifest --check', ['scripts/sync-and-manifest.mjs', '--check'], envWithPub],
+  ['5/11 sync-and-manifest --check', ['scripts/sync-and-manifest.mjs', '--check'], process.env],
   ['6/11 test:portal', ['scripts/test-portal-boot.mjs'], process.env],
   ['7/11 security:check', ['scripts/security-check.mjs'], process.env],
   ['8/11 test-math-sanitizer', ['scripts/test-math-sanitizer.mjs'], process.env],

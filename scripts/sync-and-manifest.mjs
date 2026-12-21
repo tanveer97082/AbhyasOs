@@ -616,56 +616,11 @@ function loadUpdateRouterMirror() {
   return JSON.parse(JSON.stringify(DEFAULT_UPDATE_ROUTER));
 }
 
-function canonicalManifestPayload(bundleVersion, files) {
-  const lines = files
-    .slice()
-    .sort((a, b) => (a.path < b.path ? -1 : a.path > b.path ? 1 : 0))
-    .map((f) => `${f.path}:${String(f.sha256).toLowerCase()}`);
-  return `v1|${bundleVersion}|${files.length}|${lines.join('\n')}`;
-}
-
-function signManifestIfConfigured(bundleVersion, files) {
-  const rawKey = (process.env.OTA_MANIFEST_PRIVATE_KEY || '').trim();
-  if (!rawKey) return null;
-  const pem = rawKey.includes('BEGIN ') ? rawKey : fs.readFileSync(rawKey, 'utf8');
-  const payload = canonicalManifestPayload(bundleVersion, files);
-  const sig = crypto.sign('sha256', Buffer.from(payload, 'utf8'), pem);
-  return { signatureAlg: 'SHA256withECDSA', signature: sig.toString('base64') };
-}
-
-function hasEmbeddedOtaPubKey() {
-  const ktPath = path.join(ROOT, 'android', 'app', 'src', 'main', 'java', 'com', 'bseb', 'revisionnotes', 'OtaBundleManager.kt');
-  if (!fs.existsSync(ktPath)) return false;
-  const src = fs.readFileSync(ktPath, 'utf8');
-  const m = src.match(/OTA_MANIFEST_PUBLIC_KEY_B64\s*=\s*"([^"]*)"/);
-  return Boolean(m && m[1].trim().length > 0);
-}
-
-function verifyManifestSignatureIfPresent(manifest) {
-  const rawPub = (process.env.OTA_MANIFEST_PUBLIC_KEY || '').trim();
-  const hasPrivKey = Boolean((process.env.OTA_MANIFEST_PRIVATE_KEY || '').trim());
-  const forceRequired = (process.env.OTA_REQUIRE_SIGNATURE || '').trim() === 'true';
-  const requireSigned = Boolean(rawPub) || hasPrivKey || forceRequired;
-  if (!requireSigned) {
-    // No signing context (e.g. web/Pages CI build): do not require a signature.
-    return;
-  }
-  if (!manifest.signature || manifest.signatureAlg !== 'SHA256withECDSA') {
-    fail('ota_manifest.json is missing a valid SHA256withECDSA signature (signing context was enabled).');
-  }
-  if (!rawPub) return;
-  const pem = rawPub.includes('BEGIN ') ? rawPub : fs.readFileSync(rawPub, 'utf8');
-  const payload = canonicalManifestPayload(manifest.bundleVersion, manifest.files || []);
-  const ok = crypto.verify(
-    'sha256',
-    Buffer.from(payload, 'utf8'),
-    pem,
-    Buffer.from(String(manifest.signature), 'base64'),
-  );
-  if (!ok) {
-    fail('ota_manifest.json signature verification failed.');
-  }
-}
+// B5b: manifest signing removed (2026-12-21). App no longer fetches/syncs the
+// GitHub OTA manifest (B4 flag-off, then manager deleted in B5b-code); content
+// integrity now comes from bundles/index.json per-file SHA-256 over HTTPS
+// from our own Worker. Manifest generation stays for dist parity until the
+// seed-shrink slice removes it entirely.
 
 function syncOrCheckOtaManifest() {
   const freshFiles = buildManifestFiles();
@@ -701,7 +656,6 @@ function syncOrCheckOtaManifest() {
     if (!fs.existsSync(ANDROID_MANIFEST_PATH) || sha256File(ANDROID_MANIFEST_PATH).sha256 !== sha256File(MANIFEST_PATH).sha256) {
       fail('android/app/src/main/assets/ota_manifest.json is missing or out of sync with ota_manifest.json. Run: npm run sync:android');
     }
-    verifyManifestSignatureIfPresent(existing);
     return { bundleVersion: existing.bundleVersion, fileCount: freshFiles.length, changed: false };
   }
 
@@ -736,8 +690,7 @@ function syncOrCheckOtaManifest() {
   // Byte-stable no-op when nothing changed: rewriting generatedAt here
   // would churn ota_manifest.json on every standalone sync and instantly
   // stale the dist/ copy produced by the preceding `vite build`.
-  const hasPrivKey = Boolean((process.env.OTA_MANIFEST_PRIVATE_KEY || '').trim());
-  if (!changed && existing && Array.isArray(existing.files) && existing.bundleVersion && (!hasPrivKey || existing.signature)) {
+  if (!changed && existing && Array.isArray(existing.files) && existing.bundleVersion) {
     const rootManifestSha = sha256File(MANIFEST_PATH).sha256;
     for (const targetPath of [PUBLIC_MANIFEST_PATH, ANDROID_MANIFEST_PATH]) {
       if (!fs.existsSync(targetPath) || sha256File(targetPath).sha256 !== rootManifestSha) {
@@ -748,7 +701,6 @@ function syncOrCheckOtaManifest() {
     return { bundleVersion: existing.bundleVersion, fileCount: freshFiles.length, changed: false };
   }
 
-  const sigInfo = signManifestIfConfigured(nextVersion, freshFiles);
   const manifest = {
     appName: 'AbhyasOS',
     tagline: 'Science & Entrance Operating System',
@@ -757,7 +709,6 @@ function syncOrCheckOtaManifest() {
     repo: 'tanveer97082/AbhyasOs',
     branch: 'main',
     fileCount: freshFiles.length,
-    ...(sigInfo ? sigInfo : {}),
     updateRouter: nextRouterMirror,
     files: freshFiles,
   };

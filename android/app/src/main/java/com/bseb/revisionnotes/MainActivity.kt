@@ -1384,7 +1384,7 @@ class MainActivity : AppCompatActivity() {
             return String.format(java.util.Locale.US, "%06d", numeric)
         }
 
-        private fun uninstallAdminComponent() = null
+        private fun uninstallAdminComponent(): android.content.ComponentName? = null
 
         private fun uninstallDevicePolicyManager() = null
 
@@ -2286,7 +2286,7 @@ class MainActivity : AppCompatActivity() {
     }
 
 
-    class WebAppBridge(hostWebView: WebView) : TestsPortalBridge(hostWebView) {
+    inner class WebAppBridge(hostWebView: WebView) : this@MainActivity.TestsPortalBridge(hostWebView) {
         @JavascriptInterface
         fun setStudyMedium(mediumCode: String) {
             if (!isTrustedBridgeWebViewSync(hostWebView, requiredTabId = R.id.nav_dashboard)) return

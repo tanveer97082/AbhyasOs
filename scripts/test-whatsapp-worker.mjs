@@ -81,7 +81,7 @@ const workerMod = loadTsModule('cloudflare-worker/src/index.ts').default;
     .replace(/import\s+.*from\s+['"]\.\/cloudflareContentService['"];?\n/g, '')
     .replace(
       /export interface WhatsAppCloudConfig/,
-      `const CDN_CONFIG_STORAGE_KEY = 'abhyasos_content_cdn_v1';\nexport interface WhatsAppCloudConfig`,
+      `const CDN_CONFIG_STORAGE_KEY = 'abhyasos_content_cdn_v1';\nconst DEFAULT_WORKER_API_URL = 'https://abhyasos.dpdns.org/api/content';\nexport interface WhatsAppCloudConfig`,
     );
   const stripped = buildSync({
     stdin: {

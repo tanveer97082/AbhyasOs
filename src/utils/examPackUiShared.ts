@@ -1722,11 +1722,13 @@ function teamLevelOfBankItem(item: AbhyasBankQuestion & { difficulty?: string; l
 async function fetchEdgeJsonPortalSafe<T>(relPath: string): Promise<T | null> {
   const clean = relPath.replace(/^\.\//, '').replace(/^\/+/, '');
   const fullRel = clean.startsWith('notes_data/') ? clean : `notes_data/${clean}`;
-  // Default must match cloudflareContentService DEFAULT_WORKER_API_URL
-  // (single source of truth). Runtime config in localStorage/Firestore
-  // `app_config/content_cdn` overrides this.
+  // Defaults must match cloudflareContentService DEFAULT_WORKER_API_URL /
+  // DEFAULT_R2_PUBLIC_URL (single source of truth, docs/ARCHITECTURE-CONTRACT.md).
+  // Kept as literals: this file also bundles into the Android portal, which
+  // must not pull in the Firebase-backed content service. Runtime config in
+  // localStorage/Firestore `app_config/content_cdn` overrides these.
   let workerBase = 'https://abhyasos.dpdns.org/api/content';
-  let r2Base = '';
+  let r2Base = 'https://abhyasos.dpdns.org/r2';
   let enabled = true;
   let ttlMs = 168 * 3600 * 1000;
   try {

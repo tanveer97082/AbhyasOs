@@ -10820,7 +10820,7 @@ export function bootPortalRuntime(shared) {
               try {
                 let hit = null;
                 if (cache) {
-                  hit = await cache.match('https://abhyasos.dpdns.org/api/content/notes_data/' + f).catch(function () { return null; });
+                  hit = await cache.match(portalEdgeCdnConfig().workerBase + '/notes_data/' + f).catch(function () { return null; });
                 }
                 if (!hit) {
                   const res = await portalFetchEdgeJson('notes_data/' + f, ctrl ? ctrl.signal : undefined);
@@ -10856,10 +10856,14 @@ export function bootPortalRuntime(shared) {
     }, 1500);
   }
 
-  async function portalFetchEdgeJson(relPath, externalSignal) {
-    const fullRel = String(relPath || '').replace(/^\.\//, '').replace(/^\/+/, '');
+  // Content CDN config for the portal: defaults must equal
+  // cloudflareContentService DEFAULT_WORKER_API_URL / DEFAULT_R2_PUBLIC_URL
+  // (single source of truth — docs/ARCHITECTURE-CONTRACT.md). Runtime config
+  // cached in localStorage (written from Firestore `app_config/content_cdn`)
+  // overrides these defaults. Shared by portalFetchEdgeJson + content prefetch.
+  function portalEdgeCdnConfig() {
     let workerBase = 'https://abhyasos.dpdns.org/api/content';
-    let r2Base = '';
+    let r2Base = 'https://abhyasos.dpdns.org/r2';
     let enabled = true;
     let ttlMs = 168 * 3600 * 1000;
     try {
@@ -10878,6 +10882,16 @@ export function bootPortalRuntime(shared) {
         }
       }
     } catch (e) {}
+    return { workerBase: workerBase, r2Base: r2Base, enabled: enabled, ttlMs: ttlMs };
+  }
+
+  async function portalFetchEdgeJson(relPath, externalSignal) {
+    const fullRel = String(relPath || '').replace(/^\.\//, '').replace(/^\/+/, '');
+    const cfg = portalEdgeCdnConfig();
+    const workerBase = cfg.workerBase;
+    const r2Base = cfg.r2Base;
+    const enabled = cfg.enabled;
+    const ttlMs = cfg.ttlMs;
     const urls = [];
     if (enabled) {
       if (workerBase) urls.push(workerBase + '/' + fullRel);

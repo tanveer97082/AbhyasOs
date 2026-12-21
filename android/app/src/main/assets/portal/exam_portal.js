@@ -9001,7 +9001,7 @@
     const clean = relPath.replace(/^\.\//, "").replace(/^\/+/, "");
     const fullRel = clean.startsWith("notes_data/") ? clean : `notes_data/${clean}`;
     let workerBase = "https://abhyasos.dpdns.org/api/content";
-    let r2Base = "";
+    let r2Base = "https://abhyasos.dpdns.org/r2";
     let enabled = true;
     let ttlMs = 168 * 3600 * 1e3;
     try {
@@ -22377,7 +22377,7 @@ ${found}` : found;
                 try {
                   let hit = null;
                   if (cache) {
-                    hit = await cache.match("https://abhyasos.dpdns.org/api/content/notes_data/" + f).catch(function() {
+                    hit = await cache.match(portalEdgeCdnConfig().workerBase + "/notes_data/" + f).catch(function() {
                       return null;
                     });
                   }
@@ -22418,10 +22418,9 @@ ${found}` : found;
         }
       }, 1500);
     }
-    async function portalFetchEdgeJson(relPath, externalSignal) {
-      const fullRel = String(relPath || "").replace(/^\.\//, "").replace(/^\/+/, "");
+    function portalEdgeCdnConfig() {
       let workerBase = "https://abhyasos.dpdns.org/api/content";
-      let r2Base = "";
+      let r2Base = "https://abhyasos.dpdns.org/r2";
       let enabled = true;
       let ttlMs = 168 * 3600 * 1e3;
       try {
@@ -22439,6 +22438,15 @@ ${found}` : found;
         }
       } catch (e) {
       }
+      return { workerBase, r2Base, enabled, ttlMs };
+    }
+    async function portalFetchEdgeJson(relPath, externalSignal) {
+      const fullRel = String(relPath || "").replace(/^\.\//, "").replace(/^\/+/, "");
+      const cfg = portalEdgeCdnConfig();
+      const workerBase = cfg.workerBase;
+      const r2Base = cfg.r2Base;
+      const enabled = cfg.enabled;
+      const ttlMs = cfg.ttlMs;
       const urls = [];
       if (enabled) {
         if (workerBase) urls.push(workerBase + "/" + fullRel);

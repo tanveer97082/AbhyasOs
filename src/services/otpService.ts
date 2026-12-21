@@ -7,7 +7,7 @@
 
 import { doc, getDoc, serverTimestamp, setDoc } from 'firebase/firestore';
 import { masterAuth, masterDb, verifyMasterAdminAuth, type MasterUserProfile } from './masterFirebase';
-import { CDN_CONFIG_STORAGE_KEY } from './cloudflareContentService';
+import { CDN_CONFIG_STORAGE_KEY, DEFAULT_WORKER_API_URL } from './cloudflareContentService';
 
 export interface WhatsAppCloudConfig {
   enabled: boolean;
@@ -52,8 +52,10 @@ export async function loadWhatsAppCloudConfig(): Promise<WhatsAppCloudConfig | n
   }
 }
 
-export const DEFAULT_WHATSAPP_OTP_WORKER_ENDPOINT =
-  'https://abhyasos.dpdns.org/api/content/otp/whatsapp';
+// Derived from the single CDN config source (see cloudflareContentService):
+// respects VITE_CONTENT_API_URL at build time; runtime Firestore override is
+// applied in getWhatsAppOtpWorkerEndpoint() below.
+export const DEFAULT_WHATSAPP_OTP_WORKER_ENDPOINT = `${DEFAULT_WORKER_API_URL}/otp/whatsapp`;
 
 /** Worker base URL derived from the single CDN config (see cloudflareContentService). */
 export function getWhatsAppOtpWorkerEndpoint(): string {

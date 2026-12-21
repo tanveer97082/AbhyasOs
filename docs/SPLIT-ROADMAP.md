@@ -138,11 +138,11 @@ Time: ~1 ghanta | Priority: 🔴
 ### Phase 1 — Contracts + Single Config Source (code move nahi)
 Time: 2–3 ghante | Priority: 🔴
 
-- [ ] Ek hi jagah config fix karo: Worker URL + R2 URL = `https://abhyasos.dpdns.org/api/content` aur `/r2`
+- [x] Ek hi jagah config fix karo: Worker URL + R2 URL = `https://abhyasos.dpdns.org/api/content` aur `/r2`
   - Web: `src/services/cloudflareContentService.ts` (already defaults hai + Firestore `app_config/content_cdn` runtime override)
   - App: `portalRuntime.js` / `examPackUiShared.ts` ke hardcoded `workerBase` ko isi config se lo
-- [ ] `.env.example` me saare variables document karo (`VITE_CONTENT_API_URL`, `VITE_R2_PUBLIC_URL`, OTA keys, Android signing keys) — abhi file khaali hai
-- [ ] Ek `docs/ARCHITECTURE-CONTRACT.md` banao: endpoints table, key format (`biology/ch01.json` = `notes_data/biology/ch01.json`), cache TTL, offline fallback order
+- [x] `.env.example` me saare variables document karo (`VITE_CONTENT_API_URL`, `VITE_R2_PUBLIC_URL`, OTA keys, Android signing keys)
+- [x] Ek `docs/ARCHITECTURE-CONTRACT.md` banao: endpoints table, key format (`biology/ch01.json` = `notes_data/biology/ch01.json`), cache TTL, offline fallback order
 
 **Gate:** Teeno feets (web/app/worker) ek hi URL set use karein; koi hardcoded doosra domain na rahe.
 **Rollback:** config commit revert.

@@ -281,6 +281,7 @@ internal fun MainActivity.configureWebViews() {
     // Returning null lets the request proceed; everything else gets the
     // empty 200 stub below. Main-frame navigations stay governed by
     // handleSafeWebViewOverride (external Intent), never in-page loads.
+    // Host literal below must match the single config source (docs/ARCHITECTURE-CONTRACT.md).
     fun isAllowedEdgeContentUrl(rawUrl: String): Boolean {
         val parsed = runCatching { Uri.parse(rawUrl) }.getOrNull() ?: return false
         if (!parsed.scheme.equals("https", ignoreCase = true)) return false

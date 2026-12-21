@@ -24,8 +24,11 @@ Priority (highest first):
 3. Hardcoded production defaults:
    `https://abhyasos.dpdns.org/api/content` + `https://abhyasos.dpdns.org/r2`
 
-Portal/App copies of defaults (`examPackUiShared.ts`, `portalRuntime.js`,
-`otpService.ts`) must always equal the defaults above. When changing a
+`otpService.ts` imports `DEFAULT_WORKER_API_URL` directly (WhatsApp OTP
+endpoint is derived from it). Portal/App copies of the defaults
+(`examPackUiShared.ts`, `portalRuntime.js` via `portalEdgeCdnConfig()`) are
+literals that must always equal the defaults above — they cannot import the
+Firebase-backed content service (portal bundle constraint). When changing a
 default, change it everywhere and re-run `sync-and-manifest --check`.
 
 ## R2 key format
@@ -42,6 +45,21 @@ default, change it everywhere and re-run `sync-and-manifest --check`.
 
 Apps must never hard-fail when the network or Worker is down — bundled
 copy is the safety net (offline-first).
+
+## Cache TTL
+
+- Default: `cacheTtlHours = 168` (7 days) — `DEFAULT_CONTENT_CDN_CONFIG` in
+  `cloudflareContentService.ts`; admin override via Firestore
+  `app_config/content_cdn.cacheTtlHours`; every consumer clamps to **1–720 h**.
+- Web stores hits in IndexedDB (`abhyasos_edge_content_v1`) and CacheStorage
+  (`abhyasos-edge-cdn-v1`, `X-Abhyas-Cached-At` header); portal copies use
+  CacheStorage (`abhyasos-edge-content-v1`, same header).
+- Fresh (< TTL): served from cache, no network. Expired/absent: refetch
+  Worker → R2 → local and re-cache.
+- All network candidates fail: stale cached copy (any age) is served if one
+  exists — the offline safety net; otherwise the fetch fails/returns null.
+- `enableEdgeCache: false` (Firestore) skips cache reads/writes entirely
+  (portal copies then go straight to the local bundled copy).
 
 ## Publish
 

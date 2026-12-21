@@ -1441,60 +1441,6 @@ class MainActivity : AppCompatActivity() {
             // Device Admin removed — uninstall protection via Device Admin is inactive.
             return true
         }
-            val entered = enteredPinOrToken.trim()
-            if (entered.isEmpty() || entered.length > 64) return false
-
-            val prefs = try {
-                uninstallGuardPrefs() ?: return false
-            } catch (_: Exception) {
-                return false
-            }
-            val nowMs = System.currentTimeMillis()
-            val lockoutUntilMs = prefs.getLong("lockout_until_ms", 0L)
-            if (lockoutUntilMs > nowMs) {
-                return false
-            }
-
-            val storedHash = prefs.getString("admin_pin_hash", "") ?: ""
-            val enteredHash = uninstallSha256Hex("pin:abhyasos-deviceadmin-v1:" + entered)
-            val pinOk = storedHash.isNotBlank() && java.security.MessageDigest.isEqual(
-                storedHash.toByteArray(Charsets.UTF_8),
-                enteredHash.toByteArray(Charsets.UTF_8)
-            )
-
-            val serverCode = prefs.getString("server_approval_code", "") ?: ""
-            val serverCodeOk = serverCode.isNotBlank() && java.security.MessageDigest.isEqual(
-                serverCode.toByteArray(Charsets.UTF_8),
-                entered.toByteArray(Charsets.UTF_8)
-            )
-
-            var codeOk = false
-            val uid = prefs.getString("approval_uid", "") ?: ""
-            if (!pinOk && !serverCodeOk && uid.isNotBlank()) {
-                for (dayOffset in listOf(0L, -86_400_000L)) {
-                    if (entered == uninstallApprovalCodeFor(uid, java.util.Date(nowMs + dayOffset))) {
-                        codeOk = true
-                    }
-                }
-            }
-            if (!pinOk && !serverCodeOk && !codeOk) {
-                val nextAttempts = prefs.getInt("failed_attempts", 0) + 1
-                val editor = prefs.edit().putInt("failed_attempts", nextAttempts)
-                if (nextAttempts >= 5) {
-                    editor.putLong("lockout_until_ms", nowMs + 15L * 60L * 1000L)
-                        .putInt("failed_attempts", 0)
-                }
-                editor.apply()
-                return false
-            }
-            prefs.edit().remove("failed_attempts").remove("lockout_until_ms").apply()
-            return try {
-                dpm.removeActiveAdmin(component)
-                true
-            } catch (_: Exception) {
-                false
-            }
-        }
 
         private fun showUninstallReleasedNotification() {
             try {
@@ -2340,7 +2286,7 @@ class MainActivity : AppCompatActivity() {
     }
 
 
-    inner class WebAppBridge(hostWebView: WebView) : TestsPortalBridge(hostWebView) {
+    class WebAppBridge(hostWebView: WebView) : TestsPortalBridge(hostWebView) {
         @JavascriptInterface
         fun setStudyMedium(mediumCode: String) {
             if (!isTrustedBridgeWebViewSync(hostWebView, requiredTabId = R.id.nav_dashboard)) return

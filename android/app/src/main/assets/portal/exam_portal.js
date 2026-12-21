@@ -22649,17 +22649,21 @@ ${found}` : found;
       return null;
     }
     function portalBundleStatusOf(bundle, entry) {
-      if (!entry || !entry.hashes || !Object.keys(entry.hashes).length) return { state: "none", changedFiles: 0, changedBytes: 0 };
+      const total = (bundle.files || []).length;
+      if (!entry || !entry.hashes || !Object.keys(entry.hashes).length) return { state: "none", matched: 0, total, changedFiles: 0, changedBytes: 0 };
+      let matched = 0;
       let changedFiles = 0;
       let changedBytes = 0;
       (bundle.files || []).forEach(function(f) {
-        if (entry.hashes[f.path] !== f.sha256) {
+        if (entry.hashes[f.path] === f.sha256) matched++;
+        else {
           changedFiles++;
           changedBytes += f.bytes || 0;
         }
       });
-      if (changedFiles === 0) return { state: "current", changedFiles: 0, changedBytes: 0 };
-      return { state: "update", changedFiles, changedBytes };
+      if (changedFiles === 0) return { state: "current", matched, total, changedFiles: 0, changedBytes: 0 };
+      if (!entry.version || !entry.downloadedAt) return { state: "partial", matched, total, changedFiles, changedBytes };
+      return { state: "update", matched, total, changedFiles, changedBytes };
     }
     async function portalDownloadClassBundleViaCache(bundleId, catalog, onProgress) {
       if (portalBundleDownloadState) return { ok: false, failed: 0, cancelled: false, busy: true };
@@ -22813,7 +22817,7 @@ ${found}` : found;
             if (nativeRec && nativeRec.hashes) {
               const recAll = portalBundlesLoadRecord();
               const entry = recAll[bundle.id] || { version: null, downloadedAt: 0, fileCount: 0, totalBytes: 0, hashes: {} };
-              entry.hashes = nativeRec.hashes;
+              entry.hashes = Object.assign({}, entry.hashes || {}, nativeRec.hashes);
               if (result.ok) {
                 entry.version = nativeRec.version || catalog.version || null;
                 entry.downloadedAt = nativeRec.downloadedAt || Date.now();
@@ -22886,19 +22890,25 @@ ${found}` : found;
       if (!listEl || !catalog) return;
       const recAll = portalBundlesLoadRecord();
       const html = (catalog.bundles || []).map(function(bundle) {
-        const st = portalBundleStatusOf(bundle, recAll[bundle.id]);
+        const isCore = bundle.id === "core";
+        const st = isCore ? { state: "current", matched: bundle.fileCount || 0, total: bundle.fileCount || 0, changedFiles: 0 } : portalBundleStatusOf(bundle, recAll[bundle.id]);
         let badge = "";
         let action = "";
-        if (st.state === "current") {
+        if (isCore) {
+          badge = `<span style="color:#22c55e;font-weight:700;">✓ ${t("Bundled in app", "ऐप में शामिल है")}</span>`;
+        } else if (st.state === "current") {
           badge = `<span style="color:#22c55e;font-weight:700;">✓ ${t("Downloaded", "डाउनलोड है")}</span>`;
         } else if (st.state === "update") {
           badge = `<span style="color:var(--brand,#f59e0b);font-weight:700;">${t("Update available", "अपडेट उपलब्ध")} (${st.changedFiles})</span>`;
           action = `<button type="button" class="btn btn-primary btn-sm" data-bundle-dl="${esc2(bundle.id)}">${t("Update", "अपडेट करें")}</button>`;
+        } else if (st.state === "partial") {
+          badge = `<span style="color:var(--brand,#f59e0b);font-weight:700;">${t("Download incomplete", "डाउनलोड अधूरा है")} (${st.matched}/${st.total})</span>`;
+          action = `<button type="button" class="btn btn-primary btn-sm" data-bundle-dl="${esc2(bundle.id)}">${t("Resume download", "डाउनलोड जारी रखें")}</button>`;
         } else {
           badge = `<span style="color:var(--muted);">${t("Not downloaded", "डाउनलोड नहीं है")}</span>`;
           action = `<button type="button" class="btn btn-primary btn-sm" data-bundle-dl="${esc2(bundle.id)}">${t("Download", "डाउनलोड करें")}</button>`;
         }
-        const del = st.state !== "none" ? ` <button type="button" class="btn btn-sm" data-bundle-del="${esc2(bundle.id)}">${t("Delete", "हटाएं")}</button>` : "";
+        const del = !isCore && st.state !== "none" ? ` <button type="button" class="btn btn-sm" data-bundle-del="${esc2(bundle.id)}">${t("Delete", "हटाएं")}</button>` : "";
         const title = bundle.titleHi && bundle.title ? `${esc2(bundle.title)} · ${esc2(bundle.titleHi)}` : esc2(bundle.title || bundle.id);
         return `<div style="border:1px solid var(--border,#334155);border-radius:10px;padding:10px 12px;margin-bottom:8px;">
         <div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start;">
@@ -22993,8 +23003,9 @@ ${found}` : found;
             const nr = JSON.parse(raw);
             if (nr && nr.hashes && Object.keys(nr.hashes).length) {
               const cur = recAll[bundle.id];
-              if (!cur || JSON.stringify(cur.hashes || {}) !== JSON.stringify(nr.hashes)) {
-                recAll[bundle.id] = { version: nr.version || cur && cur.version || null, downloadedAt: nr.downloadedAt || cur && cur.downloadedAt || 0, fileCount: bundle.fileCount, totalBytes: bundle.totalBytes, hashes: nr.hashes };
+              const mergedHashes = Object.assign({}, cur && cur.hashes || {}, nr.hashes);
+              if (!cur || JSON.stringify(cur.hashes || {}) !== JSON.stringify(mergedHashes)) {
+                recAll[bundle.id] = { version: nr.version || cur && cur.version || null, downloadedAt: nr.downloadedAt || cur && cur.downloadedAt || 0, fileCount: bundle.fileCount, totalBytes: bundle.totalBytes, hashes: mergedHashes };
                 changed = true;
               }
             }

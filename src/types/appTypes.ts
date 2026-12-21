@@ -37,8 +37,11 @@ export interface QuestionVariant {
   year: string;
 }
 
+export type QuestionType = 'mcq' | 'assertion_reason' | 'match_following' | 'statement_based' | 'case_study';
+
 export interface McqItem {
   id: string;
+  type: QuestionType;
   year: string;
   question: string;
   questionEn?: string;
@@ -60,6 +63,14 @@ export interface McqItem {
   topicEn?: string;
   _source?: string;
   _difficulty?: string;
+  // Specialized fields for advanced types
+  assertion?: string;
+  assertionEn?: string;
+  reason?: string;
+  reasonEn?: string;
+  matchPairs?: Array<{ left: string; leftEn?: string; right: string; rightEn?: string }>;
+  caseStudyContext?: string;
+  caseStudyContextEn?: string;
 }
 
 export interface BankFlashcardItem {

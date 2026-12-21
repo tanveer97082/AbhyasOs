@@ -228,7 +228,6 @@ import {
 import { QUICK_REV_KEY, loadQuickRevState, saveQuickRevState, stopQrSprintTimer } from './ui/revisionPage';
 import { CBT_EXAM_THEME_KEY, loadCbtExamTheme, saveCbtExamTheme } from './ui/cbtPage';
 import {
-  ONBOARDING_DONE_KEY,
   isOnboardingDone,
   markOnboardingDone,
   IN_PROGRESS_NOTES_KEY,
@@ -289,7 +288,6 @@ import type {
   StudyMedium,
   ActiveLanguageSubject,
   PyqFilterMode,
-  QuickRevState,
   RapidSprintSession,
   PracticeCatalogItem,
   SubjectiveItem,
@@ -1101,8 +1099,24 @@ function clearInProgressNote(subjectId: string, chapterId: number): void {
   }
 }
 
-// loadInProgressRevision() moved to src/ui/settingsPage.ts
-// recordInProgressRevision() / clearInProgressRevision() stay in main.ts (mutate state.inProgressRevision)
+function recordInProgressRevision(entry: InProgressRevisionEntry): void {
+  state.inProgressRevision = entry;
+  try {
+    localStorage.setItem(IN_PROGRESS_REV_KEY, JSON.stringify(entry));
+  } catch {
+    // ignore
+  }
+}
+
+function clearInProgressRevision(): void {
+  if (!state.inProgressRevision) return;
+  state.inProgressRevision = null;
+  try {
+    localStorage.removeItem(IN_PROGRESS_REV_KEY);
+  } catch {
+    // ignore
+  }
+}
 
 function getAutoShuffledTargetSubject(subs: SubjectSummary[]): SubjectSummary | undefined {
   if (!subs.length) return undefined;
@@ -3114,6 +3128,7 @@ function buildTopicRecallQuestions(
       chosen.push({
         id: `recall-syn-${sub.id}-${ch.id}-${topic.index}-${i}`,
         year: 'NCERT Recall',
+        type: 'mcq',
         question: `निम्न परिभाषा किस पद से संबंधित है: "${d.definition.slice(0, 110)}"?`,
         questionEn: `Which NCERT concept matches: "${d.definition.slice(0, 110)}"?`,
         options: [`${d.term} (${d.englishTerm})`, ...distractors],
@@ -4757,6 +4772,7 @@ async function startWebRapidFireSprint(subjectId: string, chapterIds: number[]):
         {
           id: mk.id,
           year: mk.year || '',
+          type: 'mcq',
           question: mk.question,
           questionEn: mk.questionEn,
           options: mk.options,
@@ -19215,6 +19231,7 @@ function buildChapter10QuestionQuiz(subjectId: string, chapter: ChapterModel): C
       addMcq({
         id: `synth_${chapter.id}_${rawPool.length}`,
         year: '',
+        type: 'mcq',
         question: pair.prompt,
         questionEn: pair.prompt,
         options: synthOpts,
@@ -31581,6 +31598,7 @@ function bindEvents(): void {
       .map((q, i) => ({
         id: `saved-m-${i}`,
         year: q.year || 'Saved',
+        type: 'mcq',
         question: q.question,
         questionEn: q.questionEn,
         options: q.options || [],

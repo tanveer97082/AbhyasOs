@@ -17,6 +17,7 @@ import org.junit.runner.RunWith
 import org.robolectric.Robolectric
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
+import java.io.File
 
 /**
  * JVM + Robolectric XML layout inflation, 7-theme palette, 164-chapter sanitizer,
@@ -93,8 +94,54 @@ class XmlAndGlitchRegressionTest {
         controller.pause().stop().destroy()
     }
 
+    private fun bundleIdForTestPath(assetPath: String): String? {
+        // Mirrors NotesRepository.bundleIdForPath (bundle catalog grouping).
+        val rel = assetPath.removePrefix("notes_data/")
+        if (rel == assetPath) return null
+        val seg = rel.substringBefore('/')
+        val coreFiles = setOf(
+            "subjects_index.json", "topic_taxonomy.json", "jee_official_feed.json",
+            "neet_official_feed.json", "bseb_2027_notices.json", "official_ebooks.json"
+        )
+        if (rel in coreFiles) return "core"
+        if (seg == "class12" || seg == "biology" || seg == "chemistry" || seg == "physics" ||
+            seg == "mathematics" || seg == "english" || seg == "hindi" || seg == "urdu" ||
+            rel == "subject_physics.json"
+        ) return "class12"
+        return when (seg) {
+            "practice_bank" -> "practice-bank"
+            "model_papers" -> "model-papers"
+            "neet_jee_bank" -> "neet-jee-bank"
+            "class6", "class7", "class8", "class9", "class10", "class11", "class12cbse" -> seg
+            else -> null
+        }
+    }
+
     @Test
     fun all164ChaptersSanitizeWithoutEscapedTagsOrUnbalancedHtml() {
+        // Post-seed-shrink: chapter bodies ship via Offline Library packs /
+        // live Worker, not APK assets. Seed app-data bundle dirs from the
+        // committed test fixtures (first-2 chapters per subject, extracted
+        // from pre-shrink git history) so the real parse+sanitize pipeline
+        // is exercised end-to-end.
+        val fixturesRoot = listOf(
+            File("../tests/fixtures/notes_data"),
+            File("tests/fixtures/notes_data"),
+            File("../../tests/fixtures/notes_data"),
+            File("../../../tests/fixtures/notes_data")
+        ).firstOrNull { it.isDirectory }
+        assertTrue("tests/fixtures/notes_data must exist for sanitizer regression", fixturesRoot != null)
+        val bundlesRoot = File(context.filesDir, "class_bundles")
+        fixturesRoot!!.walkTopDown().filter { it.isFile && it.extension == "json" }.forEach { src ->
+            val rel = src.relativeTo(fixturesRoot!!).path.replace('\\', '/')
+            val assetPath = "notes_data/$rel"
+            val bundleId = bundleIdForTestPath(assetPath)
+            if (bundleId != null) {
+                val dest = File(File(bundlesRoot, bundleId), assetPath)
+                dest.parentFile?.mkdirs()
+                src.copyTo(dest, overwrite = true)
+            }
+        }
         val repo = NotesRepository(context)
         val summaries = repo.getSubjectSummaries()
         var totalChaptersChecked = 0
@@ -102,8 +149,8 @@ class XmlAndGlitchRegressionTest {
         summaries.forEach { summary ->
             val full = repo.getSubjectFull(summary.id)
             assertEquals(
-                "Loaded chapters count must match index for ${summary.id}",
-                summary.chapterSummaries.size,
+                "Loaded chapters count must match seeded fixtures for ${summary.id}",
+                minOf(2, summary.chapterSummaries.size),
                 full.chapters.size
             )
             full.chapters.forEach { ch ->

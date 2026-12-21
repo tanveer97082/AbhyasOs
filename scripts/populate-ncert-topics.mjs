@@ -2,7 +2,7 @@
 /**
  * Populates 100% OFFICIAL NCERT Class 12 / BSEB Class 12 numbered section headings
  * and granular Sub-Topics across ALL 78 chapter JSON files in
- * android/app/src/main/assets/notes_data/ and generates notes_data/topic_taxonomy.json.
+ * apps/android/app/src/main/assets/notes_data/ and generates notes_data/topic_taxonomy.json.
  *
  * Strictly matches official NCERT Class 12 textbook section numbers & headings
  * (including all BSEB-retained NCERT chapters: Biology Ch 1, 9, 16; Physics Ch 15;
@@ -13,7 +13,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const ROOT = process.cwd();
-const NOTES_DIR = path.join(ROOT, 'android', 'app', 'src', 'main', 'assets', 'notes_data');
+const NOTES_DIR = path.join(ROOT, 'apps', 'android', 'app', 'src', 'main', 'assets', 'notes_data');
 
 function T(code, titleEn, titleHi, subTopics) {
   return {

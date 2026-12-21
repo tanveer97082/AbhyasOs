@@ -10,7 +10,7 @@ import path from 'node:path';
 
 const ROOT = process.cwd();
 const PUBLIC_DIR = path.join(ROOT, 'apps', 'web', 'public', 'notes_data', 'neet_jee_bank');
-const ANDROID_DIR = path.join(ROOT, 'android', 'app', 'src', 'main', 'assets', 'notes_data', 'neet_jee_bank');
+const ANDROID_DIR = path.join(ROOT, 'apps', 'android', 'app', 'src', 'main', 'assets', 'notes_data', 'neet_jee_bank');
 
 function mulberry32(seed) {
   let a = seed >>> 0;

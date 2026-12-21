@@ -15,7 +15,7 @@ import { BIOLOGY10 } from './lib/class10-biology.mjs';
 import { LANGUAGES10 } from './lib/class10-languages.mjs';
 
 const ROOT = process.cwd();
-const ASSETS_NOTES = path.join(ROOT, 'android', 'app', 'src', 'main', 'assets', 'notes_data');
+const ASSETS_NOTES = path.join(ROOT, 'apps', 'android', 'app', 'src', 'main', 'assets', 'notes_data');
 const SUBJECTS = [...SCIENCE10, BIOLOGY10, ...LANGUAGES10];
 const CLASS10_IDS = new Set(SUBJECTS.map((s) => s.id));
 

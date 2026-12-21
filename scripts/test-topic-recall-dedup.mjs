@@ -4,7 +4,7 @@ import path from 'node:path';
 
 const ROOT = process.cwd();
 const ch01 = JSON.parse(
-  fs.readFileSync(path.join(ROOT, 'android/app/src/main/assets/notes_data/biology/ch01.json'), 'utf8'),
+  fs.readFileSync(path.join(ROOT, 'apps/android/app/src/main/assets/notes_data/biology/ch01.json'), 'utf8'),
 );
 
 function questionKey(m) {

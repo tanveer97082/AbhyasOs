@@ -19,7 +19,7 @@ import path from 'node:path';
 import { JNVST_SET_A, JNVST_SET_9 } from '../packages/shared/data/jnvstPyqSets.ts';
 
 const ROOT = process.cwd();
-const NOTES = path.join(ROOT, 'android', 'app', 'src', 'main', 'assets', 'notes_data');
+const NOTES = path.join(ROOT, 'apps', 'android', 'app', 'src', 'main', 'assets', 'notes_data');
 const OUT = path.join(ROOT, 'packages', 'shared', 'data', 'under10PyqSets.ts');
 
 const readChapters = (dirs) => {

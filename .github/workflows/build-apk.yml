@@ -59,9 +59,9 @@ jobs:
           # runner only. If the committed copies differ, the APK job (fresh
           # checkout) and OTA clients would ship the old UI while the web
           # preview (built from apps/web/src/) shows the new one — fail here instead.
-          if ! git diff --exit-code -- android/app/src/main/assets/portal android/app/src/main/assets/notes_data android/app/src/main/assets/update_router.json apps/web/public/notes_data apps/web/public/update_router.json; then
+          if ! git diff --exit-code -- apps/android/app/src/main/assets/portal apps/android/app/src/main/assets/notes_data apps/android/app/src/main/assets/update_router.json apps/web/public/notes_data apps/web/public/update_router.json; then
             echo "::error::Android WebView assets are stale vs apps/web/src/. Run 'npm run build' locally and commit the regenerated portal/notes_data assets."
-            git diff --stat -- android/app/src/main/assets/portal android/app/src/main/assets/notes_data android/app/src/main/assets/update_router.json apps/web/public/notes_data apps/web/public/update_router.json
+            git diff --stat -- apps/android/app/src/main/assets/portal apps/android/app/src/main/assets/notes_data apps/android/app/src/main/assets/update_router.json apps/web/public/notes_data apps/web/public/update_router.json
             exit 1
           fi
 
@@ -149,7 +149,7 @@ jobs:
           gradle-version: '8.13'
 
       - name: Ensure Gradle Wrapper
-        working-directory: android
+        working-directory: apps/android
         run: |
           gradle --version
           if [ ! -f gradle/wrapper/gradle-wrapper.jar ]; then
@@ -190,11 +190,11 @@ jobs:
           node scripts/sync-and-manifest.mjs --check
 
       - name: Lint & Build Signed Native Release APK
-        working-directory: android
+        working-directory: apps/android
         env:
           ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
-          KEYSTORE_FILE: ${{ github.workspace }}/android/app/release.jks
-          GOOGLE_SERVICES_FILE: ${{ github.workspace }}/android/app/google-services.json
+          KEYSTORE_FILE: ${{ github.workspace }}/apps/android/app/release.jks
+          GOOGLE_SERVICES_FILE: ${{ github.workspace }}/apps/android/app/google-services.json
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
           ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
           ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
@@ -289,7 +289,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: android-unit-launch-test-report
-          path: android/app/build/reports/tests/testDebugUnitTest/
+          path: apps/android/app/build/reports/tests/testDebugUnitTest/
           if-no-files-found: ignore
           retention-days: 14
 
@@ -298,7 +298,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: android-lint-release-report
-          path: android/app/build/reports/lint-results-release.*
+          path: apps/android/app/build/reports/lint-results-release.*
           if-no-files-found: ignore
           retention-days: 14
 
@@ -306,7 +306,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: abhyasos-release-apk
-          path: android/app/build/outputs/apk/release/AbhyasOS-*.apk
+          path: apps/android/app/build/outputs/apk/release/AbhyasOS-*.apk
           retention-days: 30
 
   publish_release:

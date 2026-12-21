@@ -33,7 +33,7 @@ function walkSourceFiles(dirRel, extensions) {
 }
 
 function checkManifestAndXml() {
-  const manifest = readText('android/app/src/main/AndroidManifest.xml');
+  const manifest = readText('apps/android/app/src/main/AndroidManifest.xml');
   if (manifest) {
     if (!/android:usesCleartextTraffic="false"/.test(manifest)) {
       failures.push('AndroidManifest.xml must declare android:usesCleartextTraffic="false"');
@@ -52,7 +52,7 @@ function checkManifestAndXml() {
     }
   }
 
-  const netSec = readText('android/app/src/main/res/xml/network_security_config.xml');
+  const netSec = readText('apps/android/app/src/main/res/xml/network_security_config.xml');
   if (netSec) {
     if (!/cleartextTrafficPermitted="false"/.test(netSec)) {
       failures.push('network_security_config.xml must set cleartextTrafficPermitted="false"');
@@ -62,7 +62,7 @@ function checkManifestAndXml() {
     }
   }
 
-  const filePaths = readText('android/app/src/main/res/xml/file_paths.xml');
+  const filePaths = readText('apps/android/app/src/main/res/xml/file_paths.xml');
   if (filePaths) {
     if (/<root-path/i.test(filePaths)) {
       failures.push('file_paths.xml must not expose <root-path>');
@@ -74,13 +74,13 @@ function checkManifestAndXml() {
 }
 
 function checkGradleAndCi() {
-  const gradle = readText('android/app/build.gradle.kts');
+  const gradle = readText('apps/android/app/build.gradle.kts');
   if (gradle) {
     if (!/isMinifyEnabled\s*=\s*true/.test(gradle)) {
-      failures.push('android/app/build.gradle.kts release build must set isMinifyEnabled = true');
+      failures.push('apps/android/app/build.gradle.kts release build must set isMinifyEnabled = true');
     }
     if (!/isShrinkResources\s*=\s*true/.test(gradle)) {
-      failures.push('android/app/build.gradle.kts release build must set isShrinkResources = true');
+      failures.push('apps/android/app/build.gradle.kts release build must set isShrinkResources = true');
     }
   }
 
@@ -105,10 +105,10 @@ function checkGradleAndCi() {
 }
 
 function checkAndroidAndWebCode() {
-  const androidFiles = walkSourceFiles('android/app/src/main/java', ['.kt', '.java']);
+  const androidFiles = walkSourceFiles('apps/android/app/src/main/java', ['.kt', '.java']);
   const webFiles = walkSourceFiles('src', ['.ts', '.tsx', '.js', '.mjs']);
-  const portalRel = 'android/app/src/main/assets/exam_portal.html';
-  const portalAssetFiles = walkSourceFiles('android/app/src/main/assets/portal', ['.js', '.css', '.html']);
+  const portalRel = 'apps/android/app/src/main/assets/exam_portal.html';
+  const portalAssetFiles = walkSourceFiles('apps/android/app/src/main/assets/portal', ['.js', '.css', '.html']);
   const allCodeFiles = [...androidFiles, ...webFiles, ...portalAssetFiles];
   if (fs.existsSync(path.join(ROOT, portalRel))) {
     allCodeFiles.push(portalRel);
@@ -145,7 +145,7 @@ function checkAndroidAndWebCode() {
   }
 
   // Check offline asset font external dependencies in Android HTML/Kotlin
-  const printMgr = readText('android/app/src/main/java/com/bseb/revisionnotes/PrintOptimizerManager.kt');
+  const printMgr = readText('apps/android/app/src/main/java/com/bseb/revisionnotes/PrintOptimizerManager.kt');
   if (printMgr && /fonts\.googleapis\.com/.test(printMgr)) {
     failures.push('PrintOptimizerManager.kt must use bundled local asset fonts instead of fonts.googleapis.com');
   }

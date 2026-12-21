@@ -1,7 +1,7 @@
 # Gradle & Android build outputs
 android/.gradle/
 android/build/
-android/app/build/
+apps/android/app/build/
 android/local.properties
 android/keystore.properties
 android/.idea/

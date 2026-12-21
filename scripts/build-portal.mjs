@@ -6,7 +6,7 @@ import { build } from 'vite';
 
 const ROOT = process.cwd();
 const PORTAL_ENTRY = path.resolve(ROOT, 'apps', 'portal', 'index.ts');
-const PORTAL_OUT_DIR = path.resolve(ROOT, 'android', 'app', 'src', 'main', 'assets', 'portal');
+const PORTAL_OUT_DIR = path.resolve(ROOT, 'apps', 'android', 'app', 'src', 'main', 'assets', 'portal');
 const PORTAL_JS_PATH = path.join(PORTAL_OUT_DIR, 'exam_portal.js');
 const PORTAL_CSS_PATH = path.join(PORTAL_OUT_DIR, 'exam_portal.css');
 

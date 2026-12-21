@@ -3,7 +3,7 @@ import path from 'node:path';
 import { test, expect } from '@playwright/test';
 
 const ROOT = process.cwd();
-const ASSETS_DIR = path.join(ROOT, 'android', 'app', 'src', 'main', 'assets');
+const ASSETS_DIR = path.join(ROOT, 'apps', 'android', 'app', 'src', 'main', 'assets');
 const NOTES_DIR = path.join(ASSETS_DIR, 'notes_data');
 const SCREENSHOTS_DIR = path.join(ROOT, 'playwright-artifacts', 'screenshots');
 

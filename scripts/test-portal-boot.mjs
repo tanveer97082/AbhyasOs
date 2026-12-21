@@ -4,7 +4,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 
 const ROOT = process.cwd();
-const ASSETS_DIR = path.join(ROOT, 'android', 'app', 'src', 'main', 'assets');
+const ASSETS_DIR = path.join(ROOT, 'apps', 'android', 'app', 'src', 'main', 'assets');
 const PORTAL_JS_PATH = path.join(ASSETS_DIR, 'portal', 'exam_portal.js');
 const SUBJECTS_INDEX_PATH = path.join(ASSETS_DIR, 'notes_data', 'subjects_index.json');
 

@@ -8,7 +8,7 @@
  *
  * Output (merged, never wipes good data on a failed source):
  *  - apps/web/public/notes_data/jee_official_feed.json
- *  - android/app/src/main/assets/notes_data/jee_official_feed.json
+ *  - apps/android/app/src/main/assets/notes_data/jee_official_feed.json
  *
  * Run manually:  node scripts/fetch-jee-official.mjs
  * Scheduled:     .github/workflows/jee-official-sync.yml (daily)
@@ -18,7 +18,7 @@ import path from 'node:path';
 
 const ROOT = process.cwd();
 const OUT_PUBLIC = path.join(ROOT, 'apps', 'web', 'public', 'notes_data', 'jee_official_feed.json');
-const OUT_ANDROID = path.join(ROOT, 'android', 'app', 'src', 'main', 'assets', 'notes_data', 'jee_official_feed.json');
+const OUT_ANDROID = path.join(ROOT, 'apps', 'android', 'app', 'src', 'main', 'assets', 'notes_data', 'jee_official_feed.json');
 
 const UA = 'Mozilla/5.0 (X11; Linux x86_64) AbhyasOS-JEE-Sync/1.0';
 const TIMEOUT_MS = 20000;

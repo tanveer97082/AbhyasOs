@@ -18,7 +18,7 @@ import { generateHindiBank, generateEnglishBank, generateUrduBank } from './lib/
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
-const NOTES_DIR = path.join(ROOT, 'android', 'app', 'src', 'main', 'assets', 'notes_data');
+const NOTES_DIR = path.join(ROOT, 'apps', 'android', 'app', 'src', 'main', 'assets', 'notes_data');
 const PB_DIR = path.join(NOTES_DIR, 'practice_bank');
 const TAXONOMY_PATH = path.join(NOTES_DIR, 'topic_taxonomy.json');
 

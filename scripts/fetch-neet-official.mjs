@@ -9,7 +9,7 @@
  *
  * Output (merged, never wipes good data on a failed source):
  *   - apps/web/public/notes_data/neet_official_feed.json
- *   - android/app/src/main/assets/notes_data/neet_official_feed.json
+ *   - apps/android/app/src/main/assets/notes_data/neet_official_feed.json
  *
  * History for context: AIPMT (CBSE) ran from the late 1980s to 2015 (2014-15),
  * NEET-UG was first held in 2013 (CBSE 2013-2018), NTA conducts NEET since 2019.
@@ -20,7 +20,7 @@ import path from 'node:path';
 
 const ROOT = process.cwd();
 const OUT_PUBLIC = path.join(ROOT, 'apps', 'web', 'public', 'notes_data', 'neet_official_feed.json');
-const OUT_ANDROID = path.join(ROOT, 'android', 'app', 'src', 'main', 'assets', 'notes_data', 'neet_official_feed.json');
+const OUT_ANDROID = path.join(ROOT, 'apps', 'android', 'app', 'src', 'main', 'assets', 'notes_data', 'neet_official_feed.json');
 const BASE = 'https://neet.nta.nic.in';
 const UA = 'Mozilla/5.0 (X11; Linux x86_64) AbhyasOS-NEET-Sync/1.0';
 const TIMEOUT_MS = 20000;

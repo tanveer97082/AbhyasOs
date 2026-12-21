@@ -24,7 +24,7 @@ import { BIOLOGY9 } from './lib/class9-biology.mjs';
 import { LANGUAGES9 } from './lib/class9-languages.mjs';
 
 const ROOT = process.cwd();
-const ASSETS_NOTES = path.join(ROOT, 'android', 'app', 'src', 'main', 'assets', 'notes_data');
+const ASSETS_NOTES = path.join(ROOT, 'apps', 'android', 'app', 'src', 'main', 'assets', 'notes_data');
 const BY_CLASS = {
   6: [...SCIENCE6, BIOLOGY6, ...LANGUAGES6],
   7: [...SCIENCE7, BIOLOGY7, ...LANGUAGES7],

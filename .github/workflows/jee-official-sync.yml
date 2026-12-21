@@ -31,7 +31,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add apps/web/public/notes_data/jee_official_feed.json android/app/src/main/assets/notes_data/jee_official_feed.json apps/web/public/notes_data/neet_official_feed.json android/app/src/main/assets/notes_data/neet_official_feed.json apps/web/public/update_router.json android/app/src/main/assets/update_router.json
+          git add apps/web/public/notes_data/jee_official_feed.json apps/android/app/src/main/assets/notes_data/jee_official_feed.json apps/web/public/notes_data/neet_official_feed.json apps/android/app/src/main/assets/notes_data/neet_official_feed.json apps/web/public/update_router.json apps/android/app/src/main/assets/update_router.json
           if git diff --cached --quiet; then
             echo "No JEE feed changes."
           else

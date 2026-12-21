@@ -6,7 +6,7 @@ import vm from 'node:vm';
 
 const ROOT = process.cwd();
 const DIST_DIR = path.join(ROOT, 'apps', 'web', 'dist');
-const ASSETS_DIR = path.join(ROOT, 'android', 'app', 'src', 'main', 'assets');
+const ASSETS_DIR = path.join(ROOT, 'apps', 'android', 'app', 'src', 'main', 'assets');
 const ANDROID_NOTES_DIR = path.join(ASSETS_DIR, 'notes_data');
 const CDN_NOTES_DIR = path.join(ROOT, 'cdn_content', 'notes_data');
 const PUBLIC_NOTES_DIR = path.join(ROOT, 'apps', 'web', 'public', 'notes_data');
@@ -47,19 +47,19 @@ function fail(msg) {
 function verifyCoreAssets() {
   const portalPath = path.join(ASSETS_DIR, 'exam_portal.html');
   if (!fs.existsSync(portalPath) || fs.statSync(portalPath).size < 512) {
-    fail('Missing or empty android/app/src/main/assets/exam_portal.html');
+    fail('Missing or empty apps/android/app/src/main/assets/exam_portal.html');
   }
   const portalCssPath = path.join(ASSETS_DIR, 'portal', 'exam_portal.css');
   if (!fs.existsSync(portalCssPath) || fs.statSync(portalCssPath).size < 1024) {
-    fail('Missing or empty android/app/src/main/assets/portal/exam_portal.css. Run: npm run build');
+    fail('Missing or empty apps/android/app/src/main/assets/portal/exam_portal.css. Run: npm run build');
   }
   const portalJsPath = path.join(ASSETS_DIR, 'portal', 'exam_portal.js');
   if (!fs.existsSync(portalJsPath) || fs.statSync(portalJsPath).size < 1024) {
-    fail('Missing or empty android/app/src/main/assets/portal/exam_portal.js. Run: npm run build');
+    fail('Missing or empty apps/android/app/src/main/assets/portal/exam_portal.js. Run: npm run build');
   }
   const urduFontPath = path.join(ASSETS_DIR, 'fonts', 'NotoNastaliqUrdu.ttf');
   if (!fs.existsSync(urduFontPath) || fs.statSync(urduFontPath).size < 1024) {
-    fail('Missing or empty android/app/src/main/assets/fonts/NotoNastaliqUrdu.ttf');
+    fail('Missing or empty apps/android/app/src/main/assets/fonts/NotoNastaliqUrdu.ttf');
   }
 
   // Verify all asset references in exam_portal.html resolve cleanly offline (no module scripts or remote CDNs)
@@ -257,7 +257,7 @@ function verifyPortalParity() {
       .map((k) => `${k}=${wtMap[k] || 0}/${ptMap[k] || 0}`)
       .join(' ');
     console.log(`[sync-and-manifest] CSS THEME-DELTAS (web/portal; deltas are web-only admin/print/floating-ai/notes-browser) | ${themeSummary}`);
-    const maPath = path.join(ROOT, 'android', 'app', 'src', 'main', 'java', 'com', 'bseb', 'revisionnotes', 'MainActivity.kt');
+    const maPath = path.join(ROOT, 'apps', 'android', 'app', 'src', 'main', 'java', 'com', 'bseb', 'revisionnotes', 'MainActivity.kt');
     if (fs.existsSync(maPath)) {
       const maLines = fs.readFileSync(maPath, 'utf8').split('\n');
       const bridgeNames = new Set();
@@ -285,7 +285,7 @@ function verifyPortalParity() {
         return out;
       };
       const bridgeStart = maLines.findIndex((l) => l.includes('inner class NotesReaderBridge'));
-      const printScriptPath = path.join(ROOT, 'android', 'app', 'src', 'main', 'java', 'com', 'bseb', 'revisionnotes', 'print', 'PrintScriptBuilder.kt');
+      const printScriptPath = path.join(ROOT, 'apps', 'android', 'app', 'src', 'main', 'java', 'com', 'bseb', 'revisionnotes', 'print', 'PrintScriptBuilder.kt');
       const jsCorpus = [
         srcMain,
         portalJs,
@@ -524,7 +524,7 @@ function syncOrCheckPublicNotes() {
   for (const rel of portalFiles) {
     if (!expectedPortalFiles.has(rel)) {
       if (CHECK_ONLY) {
-        fail(`Stale file android/app/src/main/assets/portal/${rel}. Run: npm run build`);
+        fail(`Stale file apps/android/app/src/main/assets/portal/${rel}. Run: npm run build`);
       }
       fs.unlinkSync(path.join(ASSETS_DIR, 'portal', rel));
     }
@@ -541,7 +541,7 @@ function syncOrCheckUpdateRouter() {
   const rootSha = sha256File(UPDATE_ROUTER_PATH).sha256;
   for (const [label, targetPath] of [
     ['public/update_router.json', PUBLIC_UPDATE_ROUTER_PATH],
-    ['android/app/src/main/assets/update_router.json', ANDROID_UPDATE_ROUTER_PATH],
+    ['apps/android/app/src/main/assets/update_router.json', ANDROID_UPDATE_ROUTER_PATH],
   ]) {
     if (!fs.existsSync(targetPath) || sha256File(targetPath).sha256 !== rootSha) {
       if (CHECK_ONLY) {

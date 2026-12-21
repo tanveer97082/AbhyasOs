@@ -20,7 +20,7 @@ import { ENGLISH12CBSE } from './lib/class12cb-english.mjs';
 import { URDU12CBSE } from './lib/class12cb-urdu.mjs';
 
 const ROOT = process.cwd();
-const ASSETS_NOTES = path.join(ROOT, 'android', 'app', 'src', 'main', 'assets', 'notes_data');
+const ASSETS_NOTES = path.join(ROOT, 'apps', 'android', 'app', 'src', 'main', 'assets', 'notes_data');
 const escHtml = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const pad2 = (n) => String(n).padStart(2, '0');
 function fail(msg) { console.error(`[generate-class12-cbse] ERROR: ${msg}`); process.exit(1); }

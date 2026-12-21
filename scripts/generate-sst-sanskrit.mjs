@@ -25,7 +25,7 @@ import { SANSKRIT9 } from './lib/class9-sanskrit.mjs';
 import { SANSKRIT10 } from './lib/class10-sanskrit.mjs';
 
 const ROOT = process.cwd();
-const ASSETS_NOTES = path.join(ROOT, 'android', 'app', 'src', 'main', 'assets', 'notes_data');
+const ASSETS_NOTES = path.join(ROOT, 'apps', 'android', 'app', 'src', 'main', 'assets', 'notes_data');
 const BY_CLASS = {
   6: [SOCIALSCIENCE6, SANSKRIT6],
   7: [SOCIALSCIENCE7, SANSKRIT7],

@@ -26,7 +26,7 @@ import path from 'node:path';
 
 const ROOT = process.cwd();
 const PUBLIC_DIR = path.join(ROOT, 'apps', 'web', 'public', 'notes_data');
-const ANDROID_DIR = path.join(ROOT, 'android', 'app', 'src', 'main', 'assets', 'notes_data');
+const ANDROID_DIR = path.join(ROOT, 'apps', 'android', 'app', 'src', 'main', 'assets', 'notes_data');
 const TARGET_PER_CHAPTER = 105;
 const RESET = process.argv.includes('--reset');
 const NEETJEE_MODE = process.argv.includes('--neet-jee');

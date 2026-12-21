@@ -26,7 +26,7 @@ import { ECONOMICS11 } from './lib/class11-economics.mjs';
 import { ECONOMICS12 } from './lib/class12-economics.mjs';
 
 const ROOT = process.cwd();
-const ASSETS_NOTES = path.join(ROOT, 'android', 'app', 'src', 'main', 'assets', 'notes_data');
+const ASSETS_NOTES = path.join(ROOT, 'apps', 'android', 'app', 'src', 'main', 'assets', 'notes_data');
 const BY_CLASS = {
   11: [HISTORY11, POLITICALSCIENCE11, ECONOMICS11],
   12: [HISTORY12, POLITICALSCIENCE12, ECONOMICS12],

@@ -19,7 +19,7 @@ import { BSEB_LANG11 } from './lib/class11-bseb-languages.mjs';
 import { CBSE_URDU11 } from './lib/class11-cbse-urdu.mjs';
 
 const ROOT = process.cwd();
-const ASSETS_NOTES = path.join(ROOT, 'android', 'app', 'src', 'main', 'assets', 'notes_data');
+const ASSETS_NOTES = path.join(ROOT, 'apps', 'android', 'app', 'src', 'main', 'assets', 'notes_data');
 const PCMB_BASES = [...SCIENCE11, BIOLOGY11];
 const HINDI_CB_RAW = LANGUAGES11.find((s) => s.base === 'hindi');
 const ENGLISH_CB_RAW = LANGUAGES11.find((s) => s.base === 'english');

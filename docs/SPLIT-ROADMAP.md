@@ -1,8 +1,8 @@
 # AbhyasOS Split Roadmap — One Repo, Three Deployables
 
-Status: EXECUTING — Phases 0, 1, 2, 3 (seed), 6, 8 done 2026-12-21; bundle B3 (app library) + B4 (OTA switch-off) done, B2 cancelled by owner decision.
+Status: EXECUTING — Phases 0, 1, 2, 3 (seed), 6, 7, 8 done 2026-12-21; bundle B3 (app library) + B4 (OTA switch-off) done, B2 cancelled by owner decision.
 Phase 2+3 LIVE verified 2026-12-21 (health JSON `{ok:true}`, homepage 200, 1186 files on R2 incl. live `bundles/index.json`);
-Phase 4 items 1–2 verified live (R2-first order + fresh-without-redeploy probe, restored clean); TTL manual browser test pending; B4 (OTA switch-off) done 2026-12-21, bundle storage app-data (filesDir) via native bridge; B5a (OTA readers assets-only + publish manifests trim) done 2026-12-21, manager deleted + call-sites migrated + manifest signing removed (B5b done 2026-12-21), APK seed-shrink done 2026-12-21 (owner-directed; android+public core-only 1.3MB, full source = R2 + git history); Phase 7 (folder split) deferred.
+Phase 4 items 1–2 verified live (R2-first order + fresh-without-redeploy probe, restored clean); TTL manual browser test pending; B4 (OTA switch-off) done 2026-12-21, bundle storage app-data (filesDir) via native bridge; B5a (OTA readers assets-only + publish manifests trim) done 2026-12-21, manager deleted + call-sites migrated + manifest signing removed (B5b done 2026-12-21), APK seed-shrink done 2026-12-21 (owner-directed; android+public core-only 1.3MB, full source = R2 + git history); Phase 7 (folder split) done 2026-12-21 (apps/packages/services; step 8 superseded by bundle design).
 Created: 2026-12-21
 Decision: Database, app aur website ko split karenge, lekin **ek hi repo** me rakhenge.
 Alag repos nahi banenge — ek repo se teeno deploy honge aur same domain se link honge.
@@ -214,14 +214,18 @@ Time: 1–2 din, chhote steps me | Priority: 🟢 (optional, risk zyada)
 
 Ek saath sab move **mat** karo. Order:
 
-1. `cloudflare-worker/` → `services/content-api/` (sabse kam coupling, pehle)
-2. `firestore.rules` + `firebase.json` + rules tests → `services/firebase/` (scripts ke paths update)
-3. `src/utils/*Shared` + `src/data/` + `src/types/` → `packages/shared/` (web aur portal dono import karen — dono ke build configs update)
-4. `cloudflareContentService.ts` → `packages/content-client/`
-5. `src/portal/` → `apps/portal/` phir `apps/android/webview-portal/` (build-portal script ka path update)
-6. `src/` (baaki web) → `apps/web/` (vite config, index.html, public/ saath)
-7. `android/` → `apps/android/` (CI workflow paths sabse aakhri me — yahan sabse zyada tootne ka risk)
-8. `content/notes_data/` — Phase 3 ke baad hi, jab publish script naye path pe stable ho jaye; tab tak android assets source of truth
+DONE 2026-12-21 (commits 11fc0ad, c62d074, 9e6bd62 + CI fixes d5bcec5, 0726ec1; final CI run 50820569010 green):
+
+1. [x] `cloudflare-worker/` → `services/content-api/` (sabse kam coupling, pehle)
+2. [x] `firestore.rules` + `firebase.json` + rules tests → `services/firebase/` (scripts ke paths update)
+3. [x] `src/utils/*Shared` + `src/data/` + `src/types/` → `packages/shared/` (web aur portal dono import karen — dono ke build configs update)
+4. [x] `cloudflareContentService.ts` → `packages/content-client/`
+5. [x] `src/portal/` → `apps/portal/`
+6. [x] `src/` (baaki web) → `apps/web/` (vite config, index.html, public/ saath)
+7. [x] `android/` → `apps/android/` (CI workflow paths sabse aakhri me)
+8. [x] ~~`content/notes_data/`~~ SUPERSEDED: content source of truth ab R2 (live seed) + git history hai; android assets APK ke liye core-only zaroori hain, isliye alag content/ tree nahi banaya (bundle design dekho).
+
+Aliases `@shared` / `@content-client` / `@web` (tsconfig paths + vite/vite-portal resolve.alias) se cross-package imports clean hain.
 
 **Har step ka gate:** poori build (`npm run build`) + `sync-and-manifest --check` + ek debug APK boot test. Ek step fail = wahi step revert, aage mat badho.
 **Rollback:** har step alag commit, `git revert` se wapas.

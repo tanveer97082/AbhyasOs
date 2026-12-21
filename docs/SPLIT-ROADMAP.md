@@ -2,7 +2,7 @@
 
 Status: EXECUTING — Phases 0, 1, 2, 3 (seed), 6, 8 done 2026-12-21; bundle B3 (app library) + B4 (OTA switch-off) done, B2 cancelled by owner decision.
 Phase 2+3 LIVE verified 2026-12-21 (health JSON `{ok:true}`, homepage 200, 1186 files on R2 incl. live `bundles/index.json`);
-Phase 4 items 1–2 verified live (R2-first order + fresh-without-redeploy probe, restored clean); TTL manual browser test pending; B4 (OTA switch-off) done 2026-12-21, bundle storage app-data (filesDir) via native bridge; B5a (OTA readers assets-only + publish manifests trim) done 2026-12-21, manager deleted + call-sites migrated (B5b-code done 2026-12-21), APK seed-shrink gated on bundle-download device test; Phase 7 (folder split) deferred.
+Phase 4 items 1–2 verified live (R2-first order + fresh-without-redeploy probe, restored clean); TTL manual browser test pending; B4 (OTA switch-off) done 2026-12-21, bundle storage app-data (filesDir) via native bridge; B5a (OTA readers assets-only + publish manifests trim) done 2026-12-21, manager deleted + call-sites migrated + manifest signing removed (B5b done 2026-12-21), APK seed-shrink gated on bundle-download device test; Phase 7 (folder split) deferred.
 Created: 2026-12-21
 Decision: Database, app aur website ko split karenge, lekin **ek hi repo** me rakhenge.
 Alag repos nahi banenge — ek repo se teeno deploy honge aur same domain se link honge.

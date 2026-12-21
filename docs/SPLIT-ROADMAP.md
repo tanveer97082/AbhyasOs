@@ -1,8 +1,8 @@
 # AbhyasOS Split Roadmap — One Repo, Three Deployables
 
-Status: EXECUTING — Phases 0, 1, 3 (script), 6, 8 (cleanup) done 2026-12-21.
-Phase 2 blocked on Cloudflare dashboard (see CLOUDFLARE-ROUTING-CHECKLIST.md);
-Phases 4–5 verify automatically once Phase 2 routes are live; Phase 7 (folder split) deferred.
+Status: EXECUTING — Phases 0, 1, 2, 6, 8 done 2026-12-21; Phase 3 publish script ready, live seed pending Firebase admin token.
+Phase 2 routing LIVE verified 2026-12-21 (health JSON `{ok:true}`, homepage 200);
+Phases 4–5 verify once Phase 3 seed is published; Phase 7 (folder split) deferred.
 Created: 2026-12-21
 Decision: Database, app aur website ko split karenge, lekin **ek hi repo** me rakhenge.
 Alag repos nahi banenge — ek repo se teeno deploy honge aur same domain se link honge.
@@ -150,8 +150,8 @@ Time: 2–3 ghante | Priority: 🔴
 ### Phase 2 — Cloudflare Routing Fix (live site)
 Time: 30–60 min (dashboard) | Priority: 🔴
 
-- [ ] Pages project pe `/api/content/*` aur `/r2/*` ko SPA fallback se bahar nikalo
-- [ ] Worker route confirm karo: `abhyasos.dpdns.org/api/content/*`, `abhyasos.dpdns.org/r2/*` (`wrangler.toml` me already hai — dashboard me effective hai ya nahi, verify karo)
+- [x] Pages project pe `/api/content/*` aur `/r2/*` ko SPA fallback se bahar nikalo
+- [x] Worker route confirm karo: `abhyasos.dpdns.org/api/content/*`, `abhyasos.dpdns.org/r2/*` (`wrangler.toml` me already hai — dashboard me effective hai ya nahi, verify karo)
 - [ ] Secrets check: `META_WHATSAPP_TOKEN`, `META_WHATSAPP_PHONE_ID` Worker me set hain ya nahi (`wrangler secret list`, values kabhi repo me nahi)
 
 **Gate (sabse important verification):**

@@ -1,5 +1,7 @@
 # Cloudflare Routing Checklist — Phase 2 (Owner action, ~10 min)
 
+Status: DONE 2026-12-21 — R2 enable (dashboard) + bucket/Worker deploy (API) + 4 routes (dashboard). Verified: `/api/content/health` → JSON `{ok:true}`, homepage 200. META WhatsApp secrets abhi pending (optional).
+
 Problem (verified 2026-12-21): `GET https://abhyasos.dpdns.org/api/content/health`
 JSON ki jagah website ka HTML de raha hai. Pages ka SPA fallback
 `/api/content/*` traffic ko bhi catch kar raha hai, isliye Worker route

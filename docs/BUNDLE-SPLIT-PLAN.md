@@ -188,11 +188,17 @@ Per tab, same gates as 1.3 plus Playwright tab-navigation specs, and update
 `sync-and-manifest` parity needles in the same commit when a shared import
 moves (notices page is currently a needle).
 
-## Phase 3 — Only if measurements demand it
+## Phase 3 — DECIDED: deferred (2026-12-22)
 
-Split `vendor-firebase` per SDK entry (auth vs firestore vs app-check) via
-`manualChunks`. YAGNI until Phase 1 shows auth-only users still dragging
-Firestore bytes; decide from the post-Phase-1 chunk report, not upfront.
+Measurement after Phases 1–2: entry 506 kB gzip; `vendor-firebase` is one
+deferred chunk (988 kB / 242 kB gzip) fetched on first cloud need. Splitting
+it per SDK entry (auth vs firestore vs app-check) has no user-facing win
+today: the loader initializes auth and Firestore together, and any signed-in
+flow touches Firestore immediately (`ensureMasterUserProfile` does a
+`getDoc`). An auth-only download split would only help the signed-out gate →
+sign-in moment, which is followed by Firestore use anyway. Revisit only if
+Firestore init itself is deferred behind a getter (deeper `masterDb`
+refactor), which is out of scope here.
 
 ## Non-goals
 

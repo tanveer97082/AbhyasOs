@@ -193,3 +193,9 @@ Screenshot feedback ke hisaab se guest preview ab minimal shell hai:
 - **Consent behavior:** buttons ab consent ki wajah se pre-disabled nahi hote (busy par hi disable); action handlers pehle ki tarah consent missing par inline error dikhate hain.
 - **Palette sync:** portal apni base themes shared `theme-palette.css` se import karta hai, isliye rebuild ke baad emerald tokens automatically aa gaye (no blue).
 - **Verify:** `node scripts/build-portal.mjs` pass · `node --check exam_portal.js` OK · compiled CSS/JS me `.portal-auth-*` classes + `btnPortalAuthPwEye` maujood · web `tsc` clean + Vite build pass.
+
+## 16. Guest picker always on + Back walks Home first (2026-12-22)
+
+- Onboarding open hone par bhi guest picker ab skip nahi hota; guest preview me onboarding wizard suppress hota hai (sign-in ke baad available).
+- Guest preview history: entry par Home entry neeche rakhi jati hai, isliye Back: previewed tab → Home → gate. Window entries (sign-in/picker) Back se band hote hain.
+- jsdom smoke test (deployed build) se verify: Sign In click se card khulta hai, picker aata hai, Class 10 pick par class save + 2-tab guest nav.

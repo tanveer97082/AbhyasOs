@@ -22879,6 +22879,23 @@ function pushGuestTabHistory(tab: ActiveTab): void {
     // history unavailable
   }
 }
+// Entering the preview keeps the Home tab one step under the requested tab,
+// so Back walks: previewed tab → Home → gate.
+function enterGuestHistory(tab: ActiveTab): void {
+  try {
+    const cur = window.history.state as { abhyasGateWindow?: string; abhyasGuestTab?: string } | null;
+    if (cur?.abhyasGateWindow) {
+      // The open gate window becomes the Home entry.
+      window.history.replaceState({ abhyasGuestTab: 'dashboard' }, '');
+      if (tab !== 'dashboard') window.history.pushState({ abhyasGuestTab: tab }, '');
+      return;
+    }
+    window.history.pushState({ abhyasGuestTab: 'dashboard' }, '');
+    if (tab !== 'dashboard') window.history.pushState({ abhyasGuestTab: tab }, '');
+  } catch {
+    // history unavailable
+  }
+}
 
 function renderAuthGateHtml(): string {
   const effectiveGateTheme = resolveEffectiveThemeId(state.settings.themeMode);
@@ -23354,15 +23371,11 @@ function bindAuthGateEvents(): void {
   const enterGuestPreview = (targetTab: ActiveTab) => {
     state.guestPreview = true;
     state.tab = targetTab;
-    pushGuestTabHistory(targetTab);
+    enterGuestHistory(targetTab);
     renderApp();
   };
   // Ask class/board before opening class-specific sample content.
   const openGuestPicker = (targetTab: ActiveTab) => {
-    if (state.onboardingOpen) {
-      enterGuestPreview(targetTab);
-      return;
-    }
     pushOrReplaceGateWindow('guest-picker');
     gateAuthCardOpen = false;
     guestPickerTargetTab = targetTab;
@@ -23410,12 +23423,8 @@ function bindAuthGateEvents(): void {
       guestPickerOpen = false;
       state.guestPreview = true;
       state.tab = guestPickerTargetTab;
-      // Reuse the picker's history entry for the guest tab it opens.
-      try {
-        window.history.replaceState({ abhyasGuestTab: guestPickerTargetTab }, '');
-      } catch {
-        // history unavailable
-      }
+      // Reuse the picker's history entry for the guest preview it opens.
+      enterGuestHistory(guestPickerTargetTab);
       const firstVisible = getVisibleSubjects()[0]?.id;
       if (firstVisible && !isSubjectEnabled(state.activeSubjectId)) {
         state.activeSubjectId = firstVisible;
@@ -23602,6 +23611,9 @@ function bindAuthGateEvents(): void {
 
 function renderOnboardingWizardModalHtml(): string {
   if (!state.onboardingOpen) return '';
+  // Guest preview stays lightweight: the gate picker asks class/board instead,
+  // and the full wizard is still available after sign-in.
+  if (state.guestPreview && !state.fb.profile) return '';
   const step = state.onboardingStep;
   const draft = state.onboardingDraft;
   const isEn = draft.studyMedium === 'en';

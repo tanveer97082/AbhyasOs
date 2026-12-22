@@ -124,10 +124,7 @@ html[data-theme="amoled"] .utility-btn.completed {
   border-color: #10B981;
 }
 
-html[data-theme="amoled"] .utility-btn.medium-en {
-  color: #38BDF8;
-  border-color: #38BDF8;
-}
+
 
 html[data-theme="amoled"] .resume-banner {
   background: #07191D;
@@ -371,29 +368,11 @@ html[data-theme="high-contrast"] .tree-ch-btn:hover {
   color: var(--text-primary);
 }
 
-.settings-badge {
-  display: inline-flex;
-  align-items: center;
-  padding: 3px 9px;
-  border-radius: 999px;
-  background: rgba(15, 76, 92, 0.1);
-  color: var(--brand);
-  font-size: 10.5px;
-  font-weight: 800;
-  white-space: nowrap;
-  flex-shrink: 0;
-}
 
-.settings-helper {
-  font-size: 11.6px;
-  color: var(--muted);
-  margin-top: 5px;
-  line-height: 1.45;
-}
 
-.settings-field-block {
-  margin-top: 12px;
-}
+
+
+
 
 .settings-field-label {
   display: block;
@@ -403,37 +382,11 @@ html[data-theme="high-contrast"] .tree-ch-btn:hover {
   margin-bottom: 6px;
 }
 
-.settings-seg-2 {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 4px;
-  padding: 4px;
-  background: var(--bg);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-}
 
-.settings-seg-btn {
-  min-height: 42px;
-  border: none;
-  border-radius: 9px;
-  background: transparent;
-  color: var(--ink);
-  font-family: inherit;
-  font-size: 12.2px;
-  font-weight: 800;
-  cursor: pointer;
-  padding: 6px 10px;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  transition: background 0.15s ease, color 0.15s ease;
-}
 
-.settings-seg-btn.active {
-  background: var(--brand);
-  color: var(--brand-ink);
-}
+
+
+
 
 .settings-version-box {
   margin-top: 10px;
@@ -461,21 +414,9 @@ html[data-theme="high-contrast"] .tree-ch-btn:hover {
   line-height: 1.4;
 }
 
-.settings-action-stack {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  margin-top: 12px;
-}
 
-.settings-action-stack .btn {
-  width: 100%;
-  min-height: 44px;
-  border-radius: 10px;
-  font-size: 12.8px;
-  font-weight: 800;
-  justify-content: center;
-}
+
+
 
 .settings-danger-btn {
   background: var(--bg-elevated) !important;
@@ -500,19 +441,7 @@ html[data-theme="high-contrast"] .tree-ch-btn:hover {
   border-color: var(--brand);
 }
 
-.topbar-icon-btn {
-  width: 32px;
-  height: 32px;
-  border-radius: 8px;
-  border: 1px solid var(--topbar-chip-border, var(--border-subtle));
-  background: var(--topbar-chip-bg, var(--bg-elevated));
-  color: var(--topbar-ink, var(--text-primary));
-  font-size: 16px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-}
+
 
 * {
   box-sizing: border-box;
@@ -561,56 +490,17 @@ html, body {
   flex: 1;
 }
 
-.top-bar-title {
-  font-size: 14.5px;
-  font-weight: 800;
-  color: var(--topbar-ink, var(--text-primary));
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
 
-.top-bar-right {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  flex-shrink: 0;
-}
 
-.topbar-btn-outline {
-  height: 32px;
-  padding: 0 10px;
-  border-radius: 6px;
-  border: 1px solid var(--topbar-chip-border, var(--border-subtle));
-  background: var(--topbar-chip-bg, transparent);
-  color: var(--topbar-ink, var(--text-primary));
-  font-size: 11.8px;
-  font-weight: 700;
-  cursor: pointer;
-  white-space: nowrap;
-}
 
-.topbar-btn-outline:hover {
-  background: var(--brand-soft);
-  border-color: var(--brand);
-}
 
-.topbar-btn-solid {
-  height: 32px;
-  padding: 0 11px;
-  border-radius: 6px;
-  border: none;
-  background: var(--brand);
-  color: var(--brand-ink, #ffffff);
-  font-size: 11.8px;
-  font-weight: 800;
-  cursor: pointer;
-  white-space: nowrap;
-}
 
-.topbar-btn-solid:hover {
-  background: var(--brand-dark);
-}
+
+
+
+
+
+
 
 /* Main Content Area (90%+ dedicated to Dashboard / A4 Notes / Live Tests) */
 .main-viewport {
@@ -671,20 +561,11 @@ html, body {
   gap: 7px;
 }
 
-.notes-dropdown-row {
-  display: grid;
-  grid-template-columns: minmax(150px, 1.05fr) minmax(150px, 1fr) minmax(220px, 1.75fr);
-  gap: 7px;
-  align-items: center;
-}
+
 
 @media (max-width: 780px) {
-  .notes-dropdown-row {
-    grid-template-columns: 1fr 1fr;
-  }
-  .chapter-picker-wrap {
-    grid-column: 1 / -1;
-  }
+  
+  
 }
 
 .notes-select {
@@ -701,9 +582,7 @@ html, body {
   cursor: pointer;
 }
 
-.chapter-picker-wrap {
-  position: relative;
-}
+
 
 .chapter-picker-btn {
   width: 100%;
@@ -760,24 +639,11 @@ html, body {
   font-family: inherit;
 }
 
-.chapter-picker-list {
-  flex: 1;
-  overflow-y: auto;
-  padding: 2px 6px 8px;
-}
 
-.notes-utility-row {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  overflow-x: auto;
-  scrollbar-width: none;
-  padding-bottom: 1px;
-}
 
-.notes-utility-row::-webkit-scrollbar {
-  display: none;
-}
+
+
+
 
 .utility-btn {
   height: 30px;
@@ -829,10 +695,7 @@ html, body {
   font-weight: 800;
 }
 
-.utility-btn.medium-en {
-  color: #0369A1;
-  border-color: #0369A1;
-}
+
 
 .chapter-search-bar {
   display: flex;
@@ -866,22 +729,9 @@ mark.notes-search-mark.current {
   color: #FFFFFF;
 }
 
-.tree-unit-btn {
-  width: 100%;
-  text-align: left;
-  border: none;
-  background: transparent;
-  color: var(--brand);
-  font-size: 11.6px;
-  font-weight: 800;
-  padding: 8px 6px 4px;
-  cursor: pointer;
-  border-radius: 6px;
-}
 
-.tree-unit-btn.active {
-  background: var(--brand-soft);
-}
+
+
 
 .tree-ch-btn {
   width: 100%;
@@ -1020,7 +870,7 @@ body.overlay-scroll-lock .main-viewport {
 }
 
 .btn-row-2 { grid-template-columns: repeat(2, 1fr); }
-.btn-row-3 { grid-template-columns: repeat(3, 1fr); }
+
 
 .opt-chip-btn {
   border: 1px solid var(--border-subtle);
@@ -1535,20 +1385,7 @@ body.overlay-scroll-lock .main-viewport {
   overflow: auto;
 }
 
-.ruler-meta-bar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 6px;
-  background: var(--brand);
-  color: #FFFFFF;
-  padding: 6px 11px;
-  border-radius: 7px;
-  margin-bottom: 8px;
-  font-size: 11.5px;
-  font-weight: 700;
-}
+
 
 .ruler-grid-shell {
   display: inline-grid;
@@ -1571,27 +1408,11 @@ body.overlay-scroll-lock .main-viewport {
   justify-content: center;
 }
 
-.ruler-top-wrap {
-  grid-column: 2;
-  grid-row: 1;
-  background: #F8FAFC;
-  border-bottom: 1px solid #94A3B8;
-  overflow: hidden;
-}
 
-.ruler-left-wrap {
-  grid-column: 1;
-  grid-row: 2;
-  background: #F8FAFC;
-  border-right: 1px solid #94A3B8;
-  overflow: hidden;
-}
 
-.physical-sheet-host {
-  grid-column: 2;
-  grid-row: 2;
-  background: #FFFFFF;
-}
+
+
+
 
 .fit-stage-frame {
   display: flex;
@@ -2496,101 +2317,25 @@ html[data-theme="amoled"] .dash-utility-bar {
 }
 
 /* ==================== INLINE A4 PRINT CONTROL BAR ==================== */
-.inline-print-bar {
-  margin-top: 7px;
-  padding: 8px 9px;
-  border-radius: 9px;
-  border: 1px solid var(--border);
-  background: var(--bg);
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
 
-.inline-print-row {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  flex-wrap: nowrap;
-  overflow-x: auto;
-  scrollbar-width: none;
-}
 
-.inline-print-row::-webkit-scrollbar {
-  display: none;
-}
 
-.inline-seg-group {
-  display: inline-flex;
-  align-items: center;
-  border: 1px solid var(--border);
-  border-radius: 7px;
-  overflow: hidden;
-  background: var(--card);
-  flex-shrink: 0;
-}
 
-.inline-seg-btn {
-  border: none;
-  border-right: 1px solid var(--border);
-  background: transparent;
-  color: var(--ink);
-  font-size: 11px;
-  font-weight: 700;
-  padding: 5px 9px;
-  cursor: pointer;
-  white-space: nowrap;
-  font-family: inherit;
-}
 
-.inline-seg-btn:last-child {
-  border-right: none;
-}
 
-.inline-seg-btn.active {
-  background: var(--brand);
-  color: #FFFFFF;
-}
 
-.inline-size-val {
-  font-size: 11px;
-  font-weight: 800;
-  font-variant-numeric: tabular-nums;
-  padding: 0 7px;
-  color: var(--ink);
-  border-right: 1px solid var(--border);
-}
 
-.inline-toggle-btn {
-  flex-shrink: 0;
-  border: 1px solid var(--border);
-  background: var(--card);
-  color: var(--muted);
-  border-radius: 7px;
-  padding: 4px 9px;
-  font-size: 11px;
-  font-weight: 700;
-  cursor: pointer;
-  white-space: nowrap;
-  font-family: inherit;
-}
 
-.inline-toggle-btn.active {
-  border-color: var(--brand);
-  background: var(--brand-soft);
-  color: var(--brand-dark);
-}
 
-.inline-more-btn {
-  flex-shrink: 0;
-  border: none;
-  background: transparent;
-  color: var(--brand);
-  font-size: 11px;
-  font-weight: 800;
-  padding: 4px 7px;
-  cursor: pointer;
-  white-space: nowrap;
-  font-family: inherit;
-}
+
+
+
+
+
+
+
+
+
+
+
 

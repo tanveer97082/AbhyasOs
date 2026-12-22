@@ -1,50 +1,15 @@
 /* ==================== 3-CATEGORY DASHBOARD ARCHITECTURE ==================== */
-.dash-category {
-  margin-top: 18px;
-  padding-top: 14px;
-  border-top: 1px solid var(--border);
-}
 
-.dash-cat-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  margin-bottom: 10px;
-  flex-wrap: wrap;
-}
 
-.dash-cat-title-wrap {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  min-width: 0;
-}
 
-.dash-cat-num {
-  font-size: 11px;
-  font-weight: 800;
-  font-variant-numeric: tabular-nums;
-  color: var(--brand);
-  background: var(--brand-soft);
-  padding: 3px 7px;
-  border-radius: 6px;
-  letter-spacing: 0.04em;
-  flex-shrink: 0;
-}
 
-.dash-cat-title {
-  margin: 0;
-  font-size: 15.5px;
-  font-weight: 800;
-  color: var(--ink);
-  letter-spacing: -0.01em;
-}
 
-.dash-cat-sub {
-  font-size: 11.5px;
-  color: var(--muted);
-}
+
+
+
+
+
+
 
 .board-sets-grid {
   display: grid;
@@ -85,16 +50,9 @@
   flex-wrap: wrap;
 }
 
-html[data-theme="amoled"] .inline-toggle-btn.active {
-  color: #5EEAD4;
-  border-color: #5EEAD4;
-  background: rgba(94, 234, 212, 0.12);
-}
 
-html[data-theme="amoled"] .dash-cat-num {
-  color: #5EEAD4;
-  background: rgba(94, 234, 212, 0.14);
-}
+
+
 
 /* ==================== COMPACT MOBILE-FIRST DASHBOARD & CBT CHOICE CAPS ==================== */
 .kpi-strip-4 {
@@ -849,14 +807,7 @@ html[data-theme="amoled"] .bs-option.selected {
   gap: 6px;
 }
 
-.notes-browse-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  flex-wrap: wrap;
-  margin-bottom: 12px;
-}
+
 
 .unit-accordion {
   background: var(--card);
@@ -912,50 +863,17 @@ html[data-theme="amoled"] .bs-option.selected {
   border-radius: 0 0 12px 12px;
 }
 
-.unit-ch-item {
-  width: 100%;
-  min-height: 44px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  background: var(--card);
-  border: 1px solid var(--border);
-  border-radius: 9px;
-  padding: 9px 11px;
-  margin-bottom: 6px;
-  font-family: inherit;
-  font-size: 12.8px;
-  font-weight: 700;
-  color: var(--ink);
-  text-align: left;
-  cursor: pointer;
-}
 
-.unit-ch-item:last-child {
-  margin-bottom: 0;
-}
 
-.unit-ch-item:hover {
-  border-color: var(--brand);
-}
 
-.unit-ch-item.completed {
-  border-color: #A7F3D0;
-  background: #F0FDF4;
-}
 
-.unit-ch-label {
-  min-width: 0;
-  flex: 1;
-}
 
-.unit-ch-right {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  flex-shrink: 0;
-}
+
+
+
+
+
+
 
 .ch-check-icon {
   color: #059669;
@@ -1370,23 +1288,9 @@ html[data-theme="amoled"] .bs-option.selected {
 }
 
 /* ==================== PRINT STUDIO TOP BAR ACTIONS ==================== */
-.print-modal-topbar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  flex-wrap: wrap;
-  padding-bottom: 10px;
-  margin-bottom: 10px;
-  border-bottom: 1px solid var(--border);
-}
 
-.print-topbar-actions {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  flex-wrap: wrap;
-}
+
+
 
 /* ==================== DEDICATED QUICK REVISION 6-MODE STUDIO ==================== */
 .rev-mode-strip {
@@ -1622,38 +1526,11 @@ html[data-theme="high-contrast"] .match-item.wrong {
 }
 
 /* ==================== SETTINGS SEGMENTED THEME & OTA CARD ==================== */
-.theme-pill-group {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 4px;
-  padding: 4px;
-  background: var(--bg);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  margin-top: 10px;
-}
 
-.theme-pill-btn {
-  min-height: 42px;
-  border: none;
-  border-radius: 9px;
-  background: transparent;
-  color: var(--muted);
-  font-family: inherit;
-  font-size: 11.6px;
-  font-weight: 800;
-  cursor: pointer;
-  padding: 6px 6px;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  transition: background 0.15s ease, color 0.15s ease;
-}
 
-.theme-pill-btn.active {
-  background: var(--brand);
-  color: #FFFFFF;
-}
+
+
+
 
 .ota-progress-track {
   width: 100%;
@@ -1694,10 +1571,7 @@ html[data-theme="amoled"] .settings-version-main {
   color: #5EEAD4;
 }
 
-html[data-theme="amoled"] .settings-badge {
-  background: #0F2E34;
-  color: #5EEAD4;
-}
+
 
 html[data-theme="amoled"] .unit-acc-body,
 html[data-theme="amoled"] .autoplay-card,
@@ -1708,9 +1582,7 @@ html[data-theme="amoled"] .settings-seg-2 {
   border-color: #222222;
 }
 
-html[data-theme="amoled"] .settings-seg-btn {
-  color: #CBD5E1;
-}
+
 
 html[data-theme="amoled"] .rev-mode-btn.active,
 html[data-theme="amoled"] .theme-pill-btn.active,
@@ -1720,10 +1592,7 @@ html[data-theme="amoled"] .settings-seg-btn.active {
   border-color: #14B8A6;
 }
 
-html[data-theme="amoled"] .unit-ch-item.completed {
-  background: #041F17;
-  border-color: #065F46;
-}
+
 
 html[data-theme="amoled"] .ch-complete-badge {
   background: #064E3B;
@@ -2238,18 +2107,7 @@ html[data-theme="amoled"] .notes-sub-progress-track {
   border-bottom: 1px solid rgba(255, 255, 255, 0.16);
 }
 
-.update-ready-banner-btn {
-  min-height: 34px;
-  padding: 5px 12px;
-  border-radius: 7px;
-  border: none;
-  background: #F59E0B;
-  color: #111827;
-  font-family: inherit;
-  font-size: 12px;
-  font-weight: 800;
-  cursor: pointer;
-}
+
 
 html[data-theme="amoled"] .test-sub-card,
 html[data-theme="amoled"] .test-hub-header {

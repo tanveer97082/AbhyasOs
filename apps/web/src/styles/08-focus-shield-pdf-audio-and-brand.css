@@ -786,19 +786,7 @@ html.eye-shield-active body::after {
   color: var(--ag-ink);
 }
 
-.guest-preview-banner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  flex-wrap: wrap;
-  padding: 8px 14px;
-  background: color-mix(in srgb, var(--ag-brand) 14%, transparent);
-  border-bottom: 1px solid rgba(59, 130, 246, 0.3);
-  font-size: 12px;
-  font-weight: 700;
-  color: var(--text-primary, #f8fafc);
-}
+
 
 /* Content section bands (generous vertical rhythm, clean dividers) */
 .auth-gate-section-band {
@@ -2062,12 +2050,7 @@ select {
   font-weight: 700;
 }
 
-.fb-admin-tabs {
-  display: flex;
-  gap: 8px;
-  padding: 10px 14px 0;
-  border-bottom: 1px solid var(--border-subtle, var(--border));
-}
+
 
 .fb-admin-tab-btn {
   display: inline-flex;
@@ -2817,67 +2800,18 @@ select {
   text-overflow: ellipsis;
 }
 
-.abhyas-topbar-brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  padding: 2px 6px 2px 2px;
-  border-radius: 10px;
-  text-decoration: none;
-  flex-shrink: 0;
-}
 
-.abhyas-topbar-divider {
-  width: 1px;
-  height: 18px;
-  background: var(--border-subtle, var(--border));
-  flex-shrink: 0;
-  opacity: 0.8;
-}
+
+
 
 /* Pure Science PCMB + Entrance Track Strip */
-.abhyas-track-card {
-  background: var(--bg-card, var(--card));
-  border: 1px solid var(--border-subtle, var(--border));
-  border-radius: 14px;
-  padding: 12px 14px;
-  margin-bottom: 12px;
-  box-shadow: var(--shadow-card);
-}
 
-.abhyas-track-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  flex-wrap: wrap;
-}
 
-.abhyas-track-active-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 4px 10px;
-  border-radius: 999px;
-  font-size: 11.5px;
-  font-weight: 800;
-  background: var(--badge-bg, rgba(37, 99, 235, 0.14));
-  color: var(--accent-primary, #2563eb);
-  border: 1px solid rgba(37, 99, 235, 0.35);
-}
 
-.abhyas-track-pcmb-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-  padding: 3px 9px;
-  border-radius: 999px;
-  font-size: 10.6px;
-  font-weight: 800;
-  background: rgba(16, 185, 129, 0.14);
-  color: var(--accent-secondary, #10b981);
-  border: 1px solid rgba(16, 185, 129, 0.32);
-}
+
+
+
+
 
 .abhyas-track-groups {
   display: flex;
@@ -2970,18 +2904,7 @@ select {
   color: #ffffff;
 }
 
-.abhyas-viewas-strip {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  flex-wrap: wrap;
-  padding: 8px 12px;
-  margin: 0 0 10px;
-  border-radius: 10px;
-  background: var(--bg-elevated, var(--surface-subtle));
-  border: 1px solid var(--border-subtle, var(--border));
-}
+
 
 [data-theme="abhyas-dark"] .streak-freeze-pill.ready {
   color: #38bdf8;

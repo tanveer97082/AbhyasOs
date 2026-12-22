@@ -1,0 +1,13 @@
+# HTML shell ko kabhi cache mat karo: naya deploy purane bundle ka reference nahi rakhega.
+/
+  Cache-Control: no-store
+/index.html
+  Cache-Control: no-store
+/about-us.html
+  Cache-Control: no-store
+/contact.html
+  Cache-Control: no-store
+/terms.html
+  Cache-Control: no-store
+/privacy-policy.html
+  Cache-Control: no-store

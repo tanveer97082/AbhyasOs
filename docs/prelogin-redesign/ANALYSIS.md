@@ -210,3 +210,9 @@ Screenshot feedback ke hisaab se guest preview ab minimal shell hai:
 - `index.html`: inline guard — agar hashed bundle load fail ho (deploy ke baad purana cached HTML deleted asset ko point kare), ek baar `location.reload()` (sessionStorage loop guard). Isse "buttons dead" wala stale-cache symptom khud theek ho jata hai.
 - `init()`: reload par previous session ka `history.state` (`abhyasGateWindow`) clear hota hai, taaki Back / ✕ kabhi pichle page par na le jaye.
 - Verify: tsc clean · Vite build pass · jsdom smoke test pass · live deploy (version d88bdb83).
+
+## 19. Stale-cache hardening + real-browser verification (2026-12-22)
+
+- `_headers` (public → dist root) se HTML shell (`/`, index, about, contact, terms, privacy) ab `Cache-Control: no-store` - purana HTML naye deploy ke baad kabhi stale bundle ko point nahi karega. Live verify: `cache-control: no-store`.
+- Reload guard ab sirf main bundle (`/assets/index-*.js`) par trigger hota hai - Cloudflare beacon/analytics block hone par spurious reload nahi.
+- **Real Chromium (Playwright) test live site par:** gate ✓ · Sign In window open/close ✓ · guest picker ✓ · Class 10 pick → Home+Notes tabs ✓ · Back → Home → gate ✓ · zero page errors.

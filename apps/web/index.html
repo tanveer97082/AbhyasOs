@@ -22,6 +22,8 @@
         window.addEventListener('error', function (e) {
           var el = e.target;
           if (!el || el.tagName !== 'SCRIPT') return;
+          // Sirf main app bundle ke liye (analytics/beacon failures par reload nahi).
+          if (!/\/assets\/index-[^/]+\.js$/.test(el.src || '')) return;
           try {
             if (sessionStorage.getItem('abhyas_asset_reload')) return;
             sessionStorage.setItem('abhyas_asset_reload', '1');

@@ -166,8 +166,14 @@ Order by coupling, easiest first:
    2,342 kB (533 → 528 kB gzip). Gates: tsc clean, eslint 0 errors, portal
    boot PASS, parity CHECK PASSED. Runtime covered by the existing
    dashboard→notes Playwright spec in CI.
-4. **Revision** — largest single render fn (~80 kB source); its local helpers
-   already live in `src/ui/revisionPage.ts`.
+4. **Revision** ✅ DONE (2026-12-22) — moved verbatim to
+   `src/ui/revisionTab.ts` (verified byte-identical, 1,315/1,315 body lines
+   vs HEAD). Same DI contract (`RevisionTabShellFns` typeof-derived +
+   `state: Pick<AppState, 44 fields>`); 18 shared imports moved with it and
+   the now-unused main.ts import names were pruned. Measured:
+   `revisionTab` chunk 61.00 kB / 16.37 kB gzip; entry 2,342 → 2,283 kB
+   (528 → 514 kB gzip). Gates: tsc clean, eslint 0 errors, portal boot
+   PASS, parity CHECK PASSED.
 5. **Tests/CBT** — last: session/timer state is the most coupled to globals.
 
 Per tab, same gates as 1.3 plus Playwright tab-navigation specs, and update

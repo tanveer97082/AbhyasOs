@@ -22,6 +22,8 @@ import {
   roleBadgeMeta,
   type FirebaseUiContext,
 } from './firebaseCloudPanels';
+// Admin Workspace CSS ships with this lazy chunk (not the first-paint stylesheet).
+import '../styles/11-admin-workspace.css';
 
 function t(isEn: boolean, en: string, hi: string): string {
   return isEn ? en : hi;

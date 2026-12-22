@@ -28,8 +28,26 @@ export default defineConfig({
     rollupOptions: {
       output: {
         manualChunks(id) {
+          // Keep the Firebase SDK split by feature so the auth-only path never
+          // downloads Firestore: auth boot loads vendor-firebase-auth (app,
+          // auth and shared internals), while Firestore is a separate chunk
+          // fetched only by ensureFirebaseDb(). App Check stays its own chunk
+          // because it is imported by the auth loader only when configured.
+          if (
+            id.includes('node_modules/firebase/firestore') ||
+            id.includes('node_modules/@firebase/firestore') ||
+            id.includes('node_modules/@firebase/webchannel-wrapper')
+          ) {
+            return 'vendor-firebase-firestore';
+          }
+          if (
+            id.includes('node_modules/firebase/app-check') ||
+            id.includes('node_modules/@firebase/app-check')
+          ) {
+            return 'vendor-firebase-appcheck';
+          }
           if (id.includes('node_modules/firebase') || id.includes('node_modules/@firebase')) {
-            return 'vendor-firebase';
+            return 'vendor-firebase-auth';
           }
           if (id.includes('node_modules/d3')) {
             return 'vendor-d3';

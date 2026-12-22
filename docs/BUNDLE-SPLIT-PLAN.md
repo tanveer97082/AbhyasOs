@@ -174,7 +174,15 @@ Order by coupling, easiest first:
    `revisionTab` chunk 61.00 kB / 16.37 kB gzip; entry 2,342 → 2,283 kB
    (528 → 514 kB gzip). Gates: tsc clean, eslint 0 errors, portal boot
    PASS, parity CHECK PASSED.
-5. **Tests/CBT** — last: session/timer state is the most coupled to globals.
+5. **Tests** ✅ DONE (2026-12-22) — `renderTestsTabHtml` (683 lines) moved
+   verbatim to `src/ui/testsTab.ts` (verified byte-identical, 681/681 body
+   lines vs HEAD). Deliberately scoped: the live CBT exam chain
+   (`renderLiveCbtHtml`/`renderActiveCbtFullscreenHtml`/palette/submit/
+   analytics, ~890 lines) stays in main.ts eagerly because it is the most
+   critical runtime path and only runs during an active exam; the tests tab
+   receives `renderLiveCbtHtml` as a dep. Measured: `testsTab` chunk
+   35.52 kB / 9.46 kB gzip; entry 2,283 → 2,249 kB (514 → 506 kB gzip).
+   Gates: tsc clean, eslint 0 errors, portal boot PASS, parity PASSED.
 
 Per tab, same gates as 1.3 plus Playwright tab-navigation specs, and update
 `sync-and-manifest` parity needles in the same commit when a shared import

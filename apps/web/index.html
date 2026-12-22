@@ -15,6 +15,21 @@
       property="og:description"
       content="AbhyasOS — Science &amp; Entrance Operating System: Pure PCMB Science notes, A4 print-ready revision sheets, Quick Revision studio, PYQs, and timed CBT mocks for Boards, NEET, JEE, IISER &amp; Foundation Entrances."
     />
+    <script>
+      // Deployment ke baad cached HTML kabhi deleted hashed bundle ko point karta hai,
+      // jisse buttons dead lagte hain. Ek baar fresh reload karo (loop guard ke saath).
+      (function () {
+        window.addEventListener('error', function (e) {
+          var el = e.target;
+          if (!el || el.tagName !== 'SCRIPT') return;
+          try {
+            if (sessionStorage.getItem('abhyas_asset_reload')) return;
+            sessionStorage.setItem('abhyas_asset_reload', '1');
+            location.reload();
+          } catch (_e) { /* ignore */ }
+        }, true);
+      })();
+    </script>
   </head>
   <body data-theme="abhyas-dark" class="theme-abhyas-dark dark">
     <div id="app"></div>

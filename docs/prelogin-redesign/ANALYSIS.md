@@ -204,3 +204,9 @@ Screenshot feedback ke hisaab se guest preview ab minimal shell hai:
 
 - Sign In click par CTA ab busy state dikhata hai ("साइन इन हो रहा है…", disabled) aur 25s me jawab na aane par timeout error deta hai (Firebase call cancel nahi hoti, par UI kabhi frozen nahi lagti). Offline hone par turant message. `finally` me button/label restore.
 - jsdom test (network hang simulate karke): busy label ✓, 25s timeout message ✓, button re-enabled ✓.
+
+## 18. Stale-deploy guard + history state sanitize (2026-12-22)
+
+- `index.html`: inline guard — agar hashed bundle load fail ho (deploy ke baad purana cached HTML deleted asset ko point kare), ek baar `location.reload()` (sessionStorage loop guard). Isse "buttons dead" wala stale-cache symptom khud theek ho jata hai.
+- `init()`: reload par previous session ka `history.state` (`abhyasGateWindow`) clear hota hai, taaki Back / ✕ kabhi pichle page par na le jaye.
+- Verify: tsc clean · Vite build pass · jsdom smoke test pass · live deploy (version d88bdb83).

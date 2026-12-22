@@ -31470,6 +31470,14 @@ async function init(): Promise<void> {
         renderApp();
       },
     });
+    // A reload restores history.state from the previous session's gate window;
+    // clear it so Back / close behave predictably in this session.
+    try {
+      const savedHist = window.history.state as { abhyasGateWindow?: string } | null;
+      if (savedHist?.abhyasGateWindow) window.history.replaceState(null, '');
+    } catch {
+      // history unavailable
+    }
     // Browser/Android Back: close gate windows, walk guest tabs, or leave only
     // when there is nothing left to go back to.
     window.addEventListener('popstate', (ev) => {

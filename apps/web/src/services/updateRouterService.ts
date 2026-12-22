@@ -8,8 +8,15 @@
 // through the standard GitHub OTA path. Values are cached in localStorage
 // and replayed synchronously on offline launches.
 
-import { doc, getDoc, onSnapshot, serverTimestamp, setDoc } from 'firebase/firestore';
-import { masterAuth, masterDb, verifyMasterAdminAuth, type MasterUserProfile } from './masterFirebase';
+import type { Unsubscribe } from 'firebase/firestore';
+import {
+  masterAuth,
+  masterDb,
+  ensureFirebaseDb,
+  subscribeSignedInMasterDb,
+  verifyMasterAdminAuth,
+  type MasterUserProfile,
+} from './masterFirebase';
 
 export type OemStoreKey = 'vivo' | 'xiaomi' | 'samsung' | 'oppo_realme_oneplus' | 'indus';
 
@@ -110,18 +117,19 @@ function writeCachedUpdateRouter(config: UpdateRouterConfig): void {
   }
 }
 
-function routerDocRef() {
-  if (!masterDb) throw new Error('Master Firestore unavailable.');
-  return doc(masterDb, 'app_config', 'update_router');
-}
-
 export async function loadUpdateRouterConfig(): Promise<UpdateRouterConfig> {
   const cached = readCachedUpdateRouter();
-  if (!masterDb || (typeof navigator !== 'undefined' && navigator.onLine === false)) {
+  // Signed-out/guest sessions use the cached (or default) config: never pull
+  // the Firestore SDK just to read a public config document.
+  if (!masterAuth?.currentUser || (typeof navigator !== 'undefined' && navigator.onLine === false)) {
     return cached ?? normalizeUpdateRouterConfig(null);
   }
   try {
-    const snap = await getDoc(routerDocRef());
+    if (!(await ensureFirebaseDb()) || !masterDb) {
+      return cached ?? normalizeUpdateRouterConfig(null);
+    }
+    const { doc, getDoc } = await import('firebase/firestore');
+    const snap = await getDoc(doc(masterDb, 'app_config', 'update_router'));
     const fresh = normalizeUpdateRouterConfig(
       snap.exists() ? (snap.data() as Record<string, unknown>) : null
     );
@@ -134,22 +142,15 @@ export async function loadUpdateRouterConfig(): Promise<UpdateRouterConfig> {
 
 export function listenUpdateRouterConfig(
   callback: (_config: UpdateRouterConfig) => void
-): () => void {
+): Unsubscribe {
   const cached = readCachedUpdateRouter();
-  if (cached) callback(cached);
-  if (!masterDb || !masterAuth?.currentUser) {
-    if (!cached) callback(normalizeUpdateRouterConfig(null));
-    return () => undefined;
-  }
-
-  let unsubSnap: (() => void) | null = null;
-  let onlineHandler: (() => void) | null = null;
-  let disposed = false;
-
-  const attach = () => {
-    if (disposed || !masterDb || !masterAuth?.currentUser) return;
-    unsubSnap = onSnapshot(
-      routerDocRef(),
+  callback(cached ?? normalizeUpdateRouterConfig(null));
+  // Attach the snapshot listener only for a signed-in session so guest /
+  // signed-out boots never download the Firestore SDK.
+  return subscribeSignedInMasterDb(async (db) => {
+    const { doc, onSnapshot } = await import('firebase/firestore');
+    return onSnapshot(
+      doc(db, 'app_config', 'update_router'),
       (snap) => {
         const fresh = normalizeUpdateRouterConfig(
           snap.exists() ? (snap.data() as Record<string, unknown>) : null
@@ -162,25 +163,7 @@ export function listenUpdateRouterConfig(
         if (offline) callback(offline);
       }
     );
-  };
-
-  if (typeof window !== 'undefined' && typeof navigator !== 'undefined' && navigator.onLine === false) {
-    onlineHandler = () => {
-      onlineHandler = null;
-      attach();
-    };
-    window.addEventListener('online', onlineHandler, { once: true });
-  } else {
-    attach();
-  }
-
-  return () => {
-    disposed = true;
-    if (onlineHandler && typeof window !== 'undefined') {
-      window.removeEventListener('online', onlineHandler);
-    }
-    if (unsubSnap) unsubSnap();
-  };
+  });
 }
 
 /** Admin-only save (mirrored by firestore.rules `app_config` admin write). */
@@ -189,9 +172,11 @@ export async function saveUpdateRouterConfig(
   config: UpdateRouterConfig
 ): Promise<void> {
   const verified = await verifyMasterAdminAuth(caller);
+  if (!masterDb) throw new Error('Master Firestore unavailable.');
   const normalized = normalizeUpdateRouterConfig(config as unknown as Record<string, unknown>);
+  const { doc, serverTimestamp, setDoc } = await import('firebase/firestore');
   await setDoc(
-    routerDocRef(),
+    doc(masterDb, 'app_config', 'update_router'),
     {
       ...normalized,
       updatedBy: verified.uid,

@@ -14,8 +14,15 @@
 // token server-side. With `meta_cloud_api` the token comes from the separate
 // admin-only `system_config/whatsapp_cloud` document (otpService).
 
-import { doc, getDoc, onSnapshot, serverTimestamp, setDoc } from 'firebase/firestore';
-import { masterAuth, masterDb, verifyMasterAdminAuth, type MasterUserProfile } from './masterFirebase';
+import type { Unsubscribe } from 'firebase/firestore';
+import {
+  masterAuth,
+  masterDb,
+  ensureFirebaseDb,
+  subscribeSignedInMasterDb,
+  verifyMasterAdminAuth,
+  type MasterUserProfile,
+} from './masterFirebase';
 
 export type WhatsAppProvider = 'meta_cloud_api' | 'webhook';
 
@@ -75,23 +82,22 @@ function writeCachedAuthSettings(settings: AuthSettings): void {
   }
 }
 
-function authSettingsRef() {
-  if (!masterDb) throw new Error('Master Firestore unavailable.');
-  return doc(masterDb, 'app_config', 'auth_settings');
-}
-
 /**
- * One-time load. Returns the localStorage cache immediately when the
- * network read fails (offline first launch), otherwise fresh Firestore
- * values (which refresh the cache).
+ * One-time load. Returns the localStorage cache immediately when signed out
+ * or offline (first launch), otherwise fresh Firestore values (which refresh
+ * the cache). Never downloads the Firestore SDK for a signed-out session.
  */
 export async function loadAuthSettings(): Promise<AuthSettings> {
   const cached = readCachedAuthSettings();
-  if (!masterDb || (typeof navigator !== 'undefined' && navigator.onLine === false)) {
+  if (!masterAuth?.currentUser || (typeof navigator !== 'undefined' && navigator.onLine === false)) {
     return cached ?? { ...DEFAULT_AUTH_SETTINGS };
   }
   try {
-    const snap = await getDoc(authSettingsRef());
+    if (!(await ensureFirebaseDb()) || !masterDb) {
+      return cached ?? { ...DEFAULT_AUTH_SETTINGS };
+    }
+    const { doc, getDoc } = await import('firebase/firestore');
+    const snap = await getDoc(doc(masterDb, 'app_config', 'auth_settings'));
     const fresh = normalizeAuthSettings(
       snap.exists() ? (snap.data() as Record<string, unknown>) : null
     );
@@ -110,21 +116,15 @@ export async function loadAuthSettings(): Promise<AuthSettings> {
  */
 export function listenAuthSettings(
   callback: (_settings: AuthSettings) => void
-): () => void {
+): Unsubscribe {
   const cached = readCachedAuthSettings();
   callback(cached ?? { ...DEFAULT_AUTH_SETTINGS });
-  if (!masterDb || !masterAuth?.currentUser) {
-    return () => undefined;
-  }
-
-  let unsubSnap: (() => void) | null = null;
-  let onlineHandler: (() => void) | null = null;
-  let disposed = false;
-
-  const attach = () => {
-    if (disposed || !masterDb || !masterAuth?.currentUser) return;
-    unsubSnap = onSnapshot(
-      authSettingsRef(),
+  // Attach the snapshot listener only for a signed-in session so guest /
+  // signed-out boots never download the Firestore SDK.
+  return subscribeSignedInMasterDb(async (db) => {
+    const { doc, onSnapshot } = await import('firebase/firestore');
+    return onSnapshot(
+      doc(db, 'app_config', 'auth_settings'),
       (snap) => {
         const fresh = normalizeAuthSettings(
           snap.exists() ? (snap.data() as Record<string, unknown>) : null
@@ -136,25 +136,7 @@ export function listenAuthSettings(
         callback(readCachedAuthSettings() ?? { ...DEFAULT_AUTH_SETTINGS });
       }
     );
-  };
-
-  if (typeof window !== 'undefined' && typeof navigator !== 'undefined' && navigator.onLine === false) {
-    onlineHandler = () => {
-      onlineHandler = null;
-      attach();
-    };
-    window.addEventListener('online', onlineHandler, { once: true });
-  } else {
-    attach();
-  }
-
-  return () => {
-    disposed = true;
-    if (onlineHandler && typeof window !== 'undefined') {
-      window.removeEventListener('online', onlineHandler);
-    }
-    if (unsubSnap) unsubSnap();
-  };
+  });
 }
 
 /** Save hybrid-auth settings (admin-only; mirrored by Firestore rules). */
@@ -163,8 +145,10 @@ export async function saveAuthSettings(
   settings: AuthSettings
 ): Promise<void> {
   const verified = await verifyMasterAdminAuth(caller);
+  if (!masterDb) throw new Error('Master Firestore unavailable.');
+  const { doc, serverTimestamp, setDoc } = await import('firebase/firestore');
   await setDoc(
-    authSettingsRef(),
+    doc(masterDb, 'app_config', 'auth_settings'),
     {
       ...settings,
       updatedBy: verified.uid,

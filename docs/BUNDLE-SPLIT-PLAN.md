@@ -1,7 +1,7 @@
 # AbhyasOS — Bundle Code-Splitting Plan (2026-12-22)
 
 Goal: cut first-load cost of the web SPA without a big-bang rewrite of
-`apps/web/src/main.ts` (31,578 lines). Every step lands as its own commit,
+`apps/web/src/main.ts` (28,242 lines after the extractions below). Every step lands as its own commit,
 gated by a fresh build. Numbers below were measured from a real
 `vite build apps/web` on 2026-12-22, not estimated.
 
@@ -196,6 +196,16 @@ Order by coupling, easiest first:
    signature. Measured: `cbtExam` chunk 41.41 kB / 11.29 kB gzip; entry
    2,249 → 2,209 kB (506 → 494 kB gzip). All 11 local gates PASSED.
 
+7. **Print/PDF exports** ✅ DONE (2026-12-22) — `printTestSessionAsA4Paper`
+   and `exportHistoryScorecardPdf` moved verbatim to
+   `src/ui/printExports.ts` (`PrintExportsDeps` = typeof-derived shell fns +
+   `state: Pick<AppState, 'analytics' | 'settings'>`). Wrappers keep the
+   original sync `void` signatures and queue the action on the cached import
+   promise (retry on failure); pre-warmed from the Tests tab / test-history
+   hub and `launchSession()`, never from dashboard first paint. Measured:
+   `printExports` chunk 23.86 kB / 6.31 kB gzip; entry 2,210 → 2,188 kB
+   (497 → 492 kB gzip). All 11 local gates PASSED.
+
 Per tab, same gates as 1.3 plus Playwright tab-navigation specs, and update
 `sync-and-manifest` parity needles in the same commit when a shared import
 moves (notices page is currently a needle).
@@ -211,6 +221,21 @@ flow touches Firestore immediately (`ensureMasterUserProfile` does a
 sign-in moment, which is followed by Firestore use anyway. Revisit only if
 Firestore init itself is deferred behind a getter (deeper `masterDb`
 refactor), which is out of scope here.
+
+**UPDATE (2026-12-22, later the same day): implemented.** `masterFirebase.ts`
+now exposes `ensureFirebaseAuth()` (app + auth, env-gated app-check) and
+`ensureFirebaseDb()` (Firestore, after auth), each with its own
+retry-clearing memo; `subscribeSignedInMasterDb()` attaches boot listeners
+only while signed in. `vite.config.ts` emits `vendor-firebase-auth`
+(260.52 kB / 52.90 kB gzip), `vendor-firebase-firestore` (692.31 kB /
+180.93 kB gzip) and `vendor-firebase-appcheck` (35.20 kB / 8.81 kB gzip)
+instead of one 988 kB chunk. `updateRouterService`/`authConfigService` lost
+their static `firebase/firestore` imports (lazy SDK + signed-in-only remote
+reads with cached fallback), so a signed-out boot or guest session downloads
+only the auth chunk — verified in a real Chromium run on this device (auth at
+~2.4 s, Firestore never requested until an actual signed-in cloud read).
+`tests/e2e-lazy-firebase.spec.mjs` asserts the signed-out boot never requests
+the Firestore chunk. All 11 local gates PASSED after each commit.
 
 ## Phase 4 — renderApp() targeting (incremental, 2026-12-22)
 
@@ -232,13 +257,35 @@ sites. Replace only the hottest triggers, one patch per commit:
    `dashChSearch` binder is dead (its element is never rendered) — remove in a
    cleanup pass.
 
+## Phase 5 — CSS audit (2026-12-22)
+
+- **190 verified-dead rules removed** across 8 files (28.0 kB source) plus one
+  duplicate `@keyframes precheckSheetIn`. Evidence: every selector required a
+  class with zero literal references across 567 source files (web TS, portal
+  runtime, shared package, Android Kotlin/assets, content JSON, scripts),
+  separately checked against dynamic class composition (`st-${status}`,
+  `theme-${name}`, id templates). 46 repeated-selector groups with differing
+  declarations were kept (cascade is intentional).
+- **Admin-workspace CSS lazy split:** 245 lines moved verbatim to
+  `11-admin-workspace.css`, imported by the lazy `firebaseCloudModals` chunk.
+  No FOUC: the admin HTML is only produced by that chunk and Vite loads a
+  dynamic chunk's CSS before executing it; topbar/pill/overlay styles stayed
+  in the initial sheet.
+- Measured: index CSS **411.60 → 383.86 kB raw** (64.68 → 60.85 kB gzip,
+  −6.7% / −5.9%); the admin chunk gains 3.86 kB / 1.24 kB gzip of lazy CSS.
+  Portal CSS unchanged (00-tokens was never edited).
+- Reported, not changed: infinite `box-shadow` animation on the always-visible
+  topbar streak button; permanent `will-change` on usually-closed drawers;
+  remaining `backdrop-filter` on overlays and in-app PDF bars; 466
+  `!important` declarations and zero `@layer`.
+
 ## Non-goals
 
 - No big-bang rewrite/split of main.ts in one change (audit backlog #1:
   extract incrementally, DI-shim style).
 - No portal (`portalRuntime.js`) changes except parity-gated shared files.
-- CSS splitting is out of scope (single 412 kB / 65 kB gzip stylesheet is
-  acceptable; revisit only with a measured paint problem).
+- No CSS redesign: only verified-dead rule removal and the measured
+  admin-workspace lazy split above.
 
 ## Done alongside this plan (2026-12-22)
 

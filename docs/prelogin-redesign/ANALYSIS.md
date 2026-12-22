@@ -199,3 +199,8 @@ Screenshot feedback ke hisaab se guest preview ab minimal shell hai:
 - Onboarding open hone par bhi guest picker ab skip nahi hota; guest preview me onboarding wizard suppress hota hai (sign-in ke baad available).
 - Guest preview history: entry par Home entry neeche rakhi jati hai, isliye Back: previewed tab → Home → gate. Window entries (sign-in/picker) Back se band hote hain.
 - jsdom smoke test (deployed build) se verify: Sign In click se card khulta hai, picker aata hai, Class 10 pick par class save + 2-tab guest nav.
+
+## 17. Sign-in busy state + timeout (2026-12-22)
+
+- Sign In click par CTA ab busy state dikhata hai ("साइन इन हो रहा है…", disabled) aur 25s me jawab na aane par timeout error deta hai (Firebase call cancel nahi hoti, par UI kabhi frozen nahi lagti). Offline hone par turant message. `finally` me button/label restore.
+- jsdom test (network hang simulate karke): busy label ✓, 25s timeout message ✓, button re-enabled ✓.

@@ -23502,30 +23502,64 @@ function bindAuthGateEvents(): void {
       setGateStatus('Valid email aur kam-se-kam 6 character password dalo.');
       return;
     }
+    if (typeof navigator !== 'undefined' && navigator.onLine === false) {
+      setGateStatus(ui('You are offline — connect to the internet and try again.', 'आप ऑफ़लाइन हैं — इंटरनेट से जुड़कर दोबारा कोशिश करें।'), true);
+      return;
+    }
+    // Busy state + timeout so a slow/unreachable auth server never looks like a frozen page.
+    const cta = document.getElementById('btnGateSignIn') as HTMLButtonElement | null;
+    const labelEl = document.getElementById('gatePrimaryLabel');
+    const prevLabel = labelEl?.textContent || '';
+    if (cta) cta.disabled = true;
+    if (labelEl) labelEl.textContent = ui('Signing in…', 'साइन इन हो रहा है…');
+    setGateStatus('');
+    let timedOut = false;
+    let timeoutHandle = 0;
     try {
-      const { masterAuth } = await import('./services/masterFirebase');
-      if (!masterAuth) throw new Error('auth unavailable');
-      const fbAuth = await import('firebase/auth');
-      const cred = signUp
-        ? await fbAuth.createUserWithEmailAndPassword(masterAuth, email, password)
-        : await fbAuth.signInWithEmailAndPassword(masterAuth, email, password);
-      if (signUp) {
-        try {
-          await fbAuth.sendEmailVerification(cred.user);
-        } catch {
-          // verification email best-effort; OTP path remains available
+      const authWork = (async () => {
+        const { masterAuth } = await import('./services/masterFirebase');
+        if (!masterAuth) throw new Error('auth unavailable');
+        const fbAuth = await import('firebase/auth');
+        const cred = signUp
+          ? await fbAuth.createUserWithEmailAndPassword(masterAuth, email, password)
+          : await fbAuth.signInWithEmailAndPassword(masterAuth, email, password);
+        if (signUp) {
+          try {
+            await fbAuth.sendEmailVerification(cred.user);
+          } catch {
+            // verification email best-effort; OTP path remains available
+          }
         }
-      }
+        return cred;
+      })();
+      const timeoutWork = new Promise<never>((_, reject) => {
+        timeoutHandle = window.setTimeout(() => {
+          timedOut = true;
+          reject(new Error('auth-timeout'));
+        }, 25000);
+      });
+      const cred = await Promise.race([authWork, timeoutWork]);
       setGateStatus(`✓ ${signUp ? 'Account ban gaya' : 'Signed in'}: ${cred.user.email || email}`);
     } catch (err) {
       const code = (err as { code?: string })?.code || '';
-      setGateStatus(
-        code === 'auth/operation-not-allowed'
-          ? 'Email sign-in Firebase Console me disabled hai — Google Sign-In use karo.'
-          : code === 'auth/invalid-credential' || code === 'auth/wrong-password'
-            ? 'Email ya password galat hai. Dobara try karo ya Forgot Password use karo.'
-            : 'Sign-in fail ho gaya. Dobara try karo.'
-      );
+      if (timedOut) {
+        setGateStatus(ui('Server ne 25 second me jawab nahi diya. Internet check karke dobara try karo.', 'सर्वर ने 25 सेकंड में जवाब नहीं दिया। इंटरनेट जाँचकर दोबारा कोशिश करें।'), true);
+      } else {
+        setGateStatus(
+          code === 'auth/operation-not-allowed'
+            ? 'Email sign-in Firebase Console me disabled hai — Google Sign-In use karo.'
+            : code === 'auth/invalid-credential' || code === 'auth/wrong-password'
+              ? 'Email ya password galat hai. Dobara try karo ya Forgot Password use karo.'
+              : code === 'auth/network-request-failed'
+                ? ui('Network error — internet check karke dobara try karo.', 'नेटवर्क त्रुटि — इंटरनेट जाँचकर दोबारा कोशिश करें।')
+                : 'Sign-in fail ho gaya. Dobara try karo.',
+          true,
+        );
+      }
+    } finally {
+      window.clearTimeout(timeoutHandle);
+      if (cta) cta.disabled = false;
+      if (labelEl) labelEl.textContent = prevLabel || (gateAuthMode === 'signup' ? ui('Create Account', 'खाता बनाएँ') : ui('Sign In', 'साइन इन करें'));
     }
   };
   // Sign In / Create Account tabs: DOM-only switch so typed email/password survive.

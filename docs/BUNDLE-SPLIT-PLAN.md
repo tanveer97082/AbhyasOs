@@ -212,6 +212,26 @@ sign-in moment, which is followed by Firestore use anyway. Revisit only if
 Firestore init itself is deferred behind a getter (deeper `masterDb`
 refactor), which is out of scope here.
 
+## Phase 4 — renderApp() targeting (incremental, 2026-12-22)
+
+`renderApp()` is a full innerHTML teardown + re-bind; it is called from 600+
+sites. Replace only the hottest triggers, one patch per commit:
+
+1. **CBT MCQ option pick** ✅ DONE (2026-12-22) — the exam's hottest
+   interaction now calls `syncCbtMcqSelectionUi()` instead of `renderApp()`:
+   it patches the option buttons of that question (selected/aria-checked, OMR
+   bubble glyph + lock tag + locked-dim), the Section A attempt badge and the
+   palette counter. Full re-render is kept for the rare cases (palette drawer
+   open, clearing a visible choice-limit notice). Timer ticks were already
+   targeted (`#webLiveTimer` textContent). Entry 2,209 → 2,210 kB raw
+   (494 → 495 kB gzip). All 11 local gates PASSED.
+2. Remaining audit notes: bottom-sheet search and flashcard search already do
+   targeted container re-renders (`rerenderPreservingScroll`,
+   `#qrFcDeckArea`); `[data-save-cbt-q]` bookmark toggles and modal open/close
+   still full-render but are single-tap actions, not typing paths.
+   `dashChSearch` binder is dead (its element is never rendered) — remove in a
+   cleanup pass.
+
 ## Non-goals
 
 - No big-bang rewrite/split of main.ts in one change (audit backlog #1:

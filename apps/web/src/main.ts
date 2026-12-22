@@ -8395,6 +8395,63 @@ function renderLiveCbtHtml(t: ActiveTestSession): string {
   return getCbtExamModule()?.renderLiveCbtHtml(cbtExamDeps(), t) ?? renderCbtExamLoadingHtml();
 }
 
+/**
+ * Targeted DOM patch for an MCQ option pick inside the live exam: updates only
+ * the option buttons of that question (selected/aria-checked/OMR bubble state),
+ * the Section A attempt badge and the palette counter. Avoids the full
+ * renderApp() innerHTML teardown (scroll/focus loss, full re-bind) on the
+ * hottest exam interaction. Callers fall back to renderApp() for the rare
+ * cases this does not cover (palette drawer open, visible choice notice).
+ */
+function syncCbtMcqSelectionUi(t: ActiveTestSession, qi: number): void {
+  const picked = t.mcqAnswers[qi];
+  const isOmrMode = t.omrBubbleMode ?? state.cbtOmrMode;
+  const isOmrLocked = Boolean(isOmrMode && t.omrLockedMcqs?.[qi] && picked !== undefined);
+  const isUrdu = isUrduSubjectId(t.subjectId);
+  const labels = isUrdu ? ['الف', 'ب', 'ج', 'د'] : ['A', 'B', 'C', 'D'];
+  const omrCircles = isUrdu ? ['الف', 'ب', 'ج', 'د'] : ['Ⓐ', 'Ⓑ', 'Ⓒ', 'Ⓓ'];
+
+  document.querySelectorAll<HTMLButtonElement>(`[data-mcq-q="${qi}"]`).forEach((btn) => {
+    const oi = Number(btn.dataset.mcqO);
+    const isSelected = picked === oi;
+    btn.classList.toggle('selected', isSelected);
+    btn.setAttribute('aria-checked', isSelected ? 'true' : 'false');
+    if (!isOmrMode) return;
+    btn.classList.toggle('locked-dim', isOmrLocked && !isSelected);
+    const circle = btn.querySelector<HTMLElement>('.omr-bubble-circle');
+    if (circle) {
+      circle.classList.toggle('filled', isSelected);
+      circle.textContent = isSelected ? '●' : (omrCircles[oi] || labels[oi] || String.fromCharCode(65 + oi));
+    }
+    const lockTag = btn.querySelector('.omr-opt-lock-tag');
+    if (isSelected && isOmrLocked && !lockTag) {
+      const tag = document.createElement('span');
+      tag.className = 'omr-opt-lock-tag';
+      tag.setAttribute('aria-hidden', 'true');
+      tag.textContent = '🔒';
+      btn.appendChild(tag);
+    } else if ((!isSelected || !isOmrLocked) && lockTag) {
+      lockTag.remove();
+    }
+  });
+
+  const badgeEl = document.querySelector<HTMLElement>('[data-sec-badge="A"]');
+  if (badgeEl) {
+    const att = getCbtSectionAttemptedCount(t, 'A');
+    badgeEl.textContent = `${ui('Attempted', 'हल')}: ${att} / ${t.mcqChoiceCap} max`;
+    badgeEl.classList.toggle('at-cap', att >= t.mcqChoiceCap);
+  }
+  const palCountEl = document.querySelector<HTMLElement>('.cbt-palette-count');
+  if (palCountEl) {
+    const totalAtt =
+      getCbtSectionAttemptedCount(t, 'A') +
+      getCbtSectionAttemptedCount(t, 'B') +
+      getCbtSectionAttemptedCount(t, 'C');
+    const totalAll = t.mcqs.length + t.shortQuestions.length + t.longQuestions.length;
+    palCountEl.textContent = `${totalAtt}/${totalAll}`;
+  }
+}
+
 // ==================== SETTINGS & PURE WHITE PRINT MODAL ====================
 function formatFileBytes(bytes: number): string {
   if (!bytes || bytes <= 0) return 'Unknown size';
@@ -27354,6 +27411,7 @@ function bindEvents(): void {
     btn.addEventListener('click', () => {
       const t = state.activeTest;
       if (!t || t.submitted) return;
+      const hadNotice = Boolean(state.cbtChoiceNotice);
       ensureCbtSessionMeta(t);
       const qi = Number(btn.dataset.mcqQ);
       const oi = Number(btn.dataset.mcqO);
@@ -27392,7 +27450,8 @@ function bindEvents(): void {
       t.visited!.A[qi] = true;
       state.analytics.resumableTest = t;
       persistAnalytics();
-      renderApp();
+      if (hadNotice || state.cbtPaletteOpen) renderApp();
+      else syncCbtMcqSelectionUi(t, qi);
     });
   });
 

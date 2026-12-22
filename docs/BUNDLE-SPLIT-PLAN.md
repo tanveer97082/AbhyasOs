@@ -184,6 +184,18 @@ Order by coupling, easiest first:
    35.52 kB / 9.46 kB gzip; entry 2,283 → 2,249 kB (514 → 506 kB gzip).
    Gates: tsc clean, eslint 0 errors, portal boot PASS, parity PASSED.
 
+6. **Live CBT exam chain** ✅ DONE (2026-12-22) — the fullscreen question
+   view, palette drawer, submit-confirm modal and post-submit analytics
+   (`renderLiveCbtHtml` → end of `renderPostSubmitAnalyticsHtml`, 899 lines)
+   moved verbatim to `src/ui/cbtExam.ts` behind a cached loader with a
+   loading placeholder + re-render on arrival. `CbtExamDeps` is
+   `CbtExamShellFns` (typeof-derived) plus `state: Pick<AppState, 13 fields>`.
+   Pre-warmed when the Tests tab opens and on every test launch
+   (`launchSession`), so an active exam never waits on the chunk; the Tests
+   tab keeps receiving the same synchronous `renderLiveCbtHtml(t)` wrapper
+   signature. Measured: `cbtExam` chunk 41.41 kB / 11.29 kB gzip; entry
+   2,249 → 2,209 kB (506 → 494 kB gzip). All 11 local gates PASSED.
+
 Per tab, same gates as 1.3 plus Playwright tab-navigation specs, and update
 `sync-and-manifest` parity needles in the same commit when a shared import
 moves (notices page is currently a needle).

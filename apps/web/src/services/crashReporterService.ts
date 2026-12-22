@@ -1,12 +1,8 @@
-import {
-  doc,
-  setDoc,
-  serverTimestamp,
-  type Timestamp,
-} from 'firebase/firestore';
+import type { Timestamp } from 'firebase/firestore';
 import {
   masterDb,
   masterAuth,
+  ensureMasterFirebaseReady,
   OperationType,
   handleFirestoreError,
   type MasterUserProfile,
@@ -383,6 +379,7 @@ export async function submitCrashReportToMasterVault(params: {
   userNote: string;
   profile: MasterUserProfile | null;
 }): Promise<{ ok: boolean; reportId?: string; savedLocally?: boolean; message: string }> {
+  await ensureMasterFirebaseReady();
   const cleanNote = sanitizeText(params.userNote, 600);
   const cleanMessage = sanitizeText(
     params.draft.source === 'manual' && cleanNote ? cleanNote.slice(0, 180) : params.draft.message,
@@ -416,6 +413,7 @@ export async function submitCrashReportToMasterVault(params: {
   const userName = sanitizeText(params.profile?.name || authUser.displayName || 'BSEB Student', 64);
 
   try {
+    const { doc, serverTimestamp, setDoc } = await import('firebase/firestore');
     await setDoc(doc(masterDb, 'crash_reports', reportId), {
       id: reportId,
       uid: authUser.uid,

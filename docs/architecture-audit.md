@@ -43,7 +43,7 @@ below, not by reading alone.
                     lightweight progress on sign-in).
 ```
 
-- **Asset cleanup (2026-12-16):** The 4 legacy `public/assets/aistudio/*.jpg` screenshots were intentionally removed (replaced by `abhyasos-logo-512.svg` and the `docs/store-screenshots/*.png` gallery).
+- **Asset cleanup (2026-12-16, executed 2026-12-22):** The 4 legacy `public/assets/aistudio/*.jpg` screenshots were intentionally removed (replaced by `abhyasos-logo-512.svg` and the `docs/store-screenshots/*.png` gallery). Note: the 2026-12-16 entry predated the actual deletion — the files stayed git-tracked and kept copying into `dist/` until 2026-12-22, when they were deleted and a fresh build verified `assets/aistudio/` is gone.
 
 ## 2. Sync contract (how drift is prevented)
 
@@ -148,7 +148,9 @@ below, not by reading alone.
    hashing already supports external hosting.
 3. **Web bundle**: index chunk ~1.5MB (420KB gzip). Admin/cloud code and
    now d3 dashboard charts are lazy-imported; push more (AI tutor, print
-   studio) behind dynamic imports incrementally.
+   studio) behind dynamic imports incrementally. Superseded 2026-12-22 by
+   `docs/BUNDLE-SPLIT-PLAN.md` (measured plan: lazy Firebase init first —
+   vendor-firebase 933 kB is still modulepreloaded — then tab-wise chunks).
 
 Done in the follow-up round (same day): ESLint wired for `src/**/*.ts`
 (parser + core error rules, CI step added, intentional Indic/emoji/control

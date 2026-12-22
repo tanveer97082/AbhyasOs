@@ -1,5 +1,4 @@
-import { doc, getDoc, onSnapshot, setDoc, serverTimestamp } from 'firebase/firestore';
-import { masterAuth, masterDb, OperationType, handleFirestoreError, verifyMasterAdminAuth } from '@web/services/masterFirebase';
+import { masterAuth, masterDb, ensureMasterFirebaseReady, OperationType, handleFirestoreError, verifyMasterAdminAuth } from '@web/services/masterFirebase';
 
 export interface ContentCdnPublishedKeyEntry {
   key: string;
@@ -90,8 +89,10 @@ function cacheContentCdnConfigLocally(cfg: ContentCdnConfig): void {
 
 export async function loadContentCdnConfig(): Promise<ContentCdnConfig> {
   const local = getContentCdnConfigSync();
+  await ensureMasterFirebaseReady();
   if (!masterDb) return local;
   try {
+    const { doc, getDoc } = await import('firebase/firestore');
     const snap = await getDoc(doc(masterDb, 'app_config', 'content_cdn'));
     if (!snap.exists()) return local;
     const d = snap.data() as Record<string, unknown>;
@@ -118,10 +119,13 @@ export function subscribeContentCdnConfig(
   callback: (_cfg: ContentCdnConfig) => void,
 ): () => void {
   callback(getContentCdnConfigSync());
-  if (!masterDb) return () => {};
   let unsubSnap: (() => void) | null = null;
   let disposed = false;
-  if (!disposed) {
+  void (async () => {
+    await ensureMasterFirebaseReady();
+    if (disposed || !masterDb) return;
+    const { doc, onSnapshot } = await import('firebase/firestore');
+    if (disposed || !masterDb) return;
     unsubSnap = onSnapshot(
       doc(masterDb, 'app_config', 'content_cdn'),
       (snap) => {
@@ -149,7 +153,7 @@ export function subscribeContentCdnConfig(
         callback(getContentCdnConfigSync());
       },
     );
-  }
+  })().catch(() => undefined);
   return () => {
     disposed = true;
     if (unsubSnap) unsubSnap();
@@ -157,6 +161,7 @@ export function subscribeContentCdnConfig(
 }
 
 export async function saveContentCdnConfig(cfg: Partial<ContentCdnConfig>): Promise<ContentCdnConfig> {
+  await ensureMasterFirebaseReady();
   const verified = await verifyMasterAdminAuth();
   const current = getContentCdnConfigSync();
   const next: ContentCdnConfig = {
@@ -169,6 +174,7 @@ export async function saveContentCdnConfig(cfg: Partial<ContentCdnConfig>): Prom
   };
   if (masterDb) {
     try {
+      const { doc, serverTimestamp, setDoc } = await import('firebase/firestore');
       await setDoc(
         doc(masterDb, 'app_config', 'content_cdn'),
         {
@@ -209,9 +215,12 @@ interface CachedEdgeEntry {
   cachedAt: number;
 }
 
+let edgeIdbPromise: Promise<IDBDatabase | null> | null = null;
+
 function openEdgeIdb(): Promise<IDBDatabase | null> {
   if (typeof indexedDB === 'undefined') return Promise.resolve(null);
-  return new Promise((resolve) => {
+  if (edgeIdbPromise) return edgeIdbPromise;
+  edgeIdbPromise = new Promise((resolve) => {
     try {
       const req = indexedDB.open(EDGE_IDB_NAME, 1);
       req.onupgradeneeded = () => {
@@ -220,12 +229,31 @@ function openEdgeIdb(): Promise<IDBDatabase | null> {
           db.createObjectStore(EDGE_IDB_STORE, { keyPath: 'key' });
         }
       };
-      req.onsuccess = () => resolve(req.result);
-      req.onerror = () => resolve(null);
+      req.onsuccess = () => {
+        const db = req.result;
+        db.onversionchange = () => {
+          try {
+            db.close();
+          } catch {
+            // ignore close errors
+          }
+          edgeIdbPromise = null;
+        };
+        db.onclose = () => {
+          edgeIdbPromise = null;
+        };
+        resolve(db);
+      };
+      req.onerror = () => {
+        edgeIdbPromise = null;
+        resolve(null);
+      };
     } catch {
+      edgeIdbPromise = null;
       resolve(null);
     }
   });
+  return edgeIdbPromise;
 }
 
 async function readIdbEntry(key: string, maxAgeMs: number): Promise<unknown | null> {
@@ -335,6 +363,8 @@ export async function isEdgeContentCached(relativePath: string): Promise<boolean
   return csHit !== null;
 }
 
+const edgeFetchInFlight = new Map<string, Promise<unknown>>();
+
 export async function fetchEdgeContentJson<T>(
   relativePath: string,
   options?: { forceRefresh?: boolean; signal?: AbortSignal },
@@ -342,58 +372,83 @@ export async function fetchEdgeContentJson<T>(
   if (options?.signal?.aborted) {
     throw new DOMException('Aborted', 'AbortError');
   }
-  const cfg = getContentCdnConfigSync();
   const clean = normalizeContentPath(relativePath);
-  const workerUrl = `${cfg.workerApiUrl}/${clean}`;
-  const r2Url = `${cfg.r2PublicUrl}/${clean}`;
-  const localUrl = `./notes_data/${clean}`;
-  const maxAgeMs = Math.max(1, cfg.cacheTtlHours) * 3600 * 1000;
-
-  if (!options?.forceRefresh && cfg.enableEdgeCache) {
-    const idbHit = await readIdbEntry(clean, maxAgeMs);
-    if (idbHit !== null) return idbHit as T;
-    const csHit = await readCacheStorageJson(workerUrl, maxAgeMs);
-    if (csHit !== null) {
-      await writeIdbEntry(clean, csHit);
-      return csHit as T;
-    }
+  const canDedupe = !options?.forceRefresh && !options?.signal;
+  if (canDedupe) {
+    const existing = edgeFetchInFlight.get(clean);
+    if (existing) return existing as Promise<T>;
   }
 
-  const candidates = [workerUrl, r2Url, localUrl];
-  let lastErr: unknown = null;
-  for (const url of candidates) {
-    if (options?.signal?.aborted) {
-      throw new DOMException('Aborted', 'AbortError');
-    }
-    try {
-      const resp = await fetchWithTimeout(
-        url,
-        { cache: options?.forceRefresh ? 'no-store' : 'default' },
-        8000,
-        options?.signal,
-      );
-      if (!resp.ok) {
-        lastErr = new Error(`HTTP ${resp.status} for ${url}`);
-        continue;
+  const run = (async (): Promise<T> => {
+    const cfg = getContentCdnConfigSync();
+    const workerUrl = `${cfg.workerApiUrl}/${clean}`;
+    const r2Url = `${cfg.r2PublicUrl}/${clean}`;
+    const localUrl = `./notes_data/${clean}`;
+    const maxAgeMs = Math.max(1, cfg.cacheTtlHours) * 3600 * 1000;
+
+    if (!options?.forceRefresh && cfg.enableEdgeCache) {
+      const idbHit = await readIdbEntry(clean, maxAgeMs);
+      if (idbHit !== null) return idbHit as T;
+      const csHit = await readCacheStorageJson(workerUrl, maxAgeMs);
+      if (csHit !== null) {
+        // Backfill IDB in background so callers receive cached data immediately.
+        void writeIdbEntry(clean, csHit).catch(() => undefined);
+        return csHit as T;
       }
-      const data = (await resp.json()) as T;
-      if (cfg.enableEdgeCache) {
-        await writeIdbEntry(clean, data);
-        await writeCacheStorageJson(workerUrl, data);
-      }
-      return data;
-    } catch (err) {
-      lastErr = err;
     }
+
+    const candidates = [workerUrl, r2Url, localUrl];
+    let lastErr: unknown = null;
+    for (const url of candidates) {
+      if (options?.signal?.aborted) {
+        throw new DOMException('Aborted', 'AbortError');
+      }
+      try {
+        const resp = await fetchWithTimeout(
+          url,
+          { cache: options?.forceRefresh ? 'no-store' : 'default' },
+          url === workerUrl ? 6000 : 8000,
+          options?.signal,
+        );
+        if (!resp.ok) {
+          lastErr = new Error(`HTTP ${resp.status} for ${url}`);
+          continue;
+        }
+        const data = (await resp.json()) as T;
+        if (cfg.enableEdgeCache) {
+          // Persist cache in background without blocking UI render.
+          void Promise.allSettled([
+            writeIdbEntry(clean, data),
+            writeCacheStorageJson(workerUrl, data),
+          ]);
+        }
+        return data;
+      } catch (err) {
+        if ((err as { name?: string })?.name === 'AbortError' && options?.signal?.aborted) {
+          throw err;
+        }
+        lastErr = err;
+      }
+    }
+
+    // Offline fallback: return stale IDB/CacheStorage copy if network failed
+    const staleIdb = await readIdbEntry(clean, Number.MAX_SAFE_INTEGER);
+    if (staleIdb !== null) return staleIdb as T;
+    const staleCs = await readCacheStorageJson(workerUrl, Number.MAX_SAFE_INTEGER);
+    if (staleCs !== null) return staleCs as T;
+
+    throw lastErr instanceof Error ? lastErr : new Error(`Failed to load edge content: ${clean}`);
+  })();
+
+  if (canDedupe) {
+    edgeFetchInFlight.set(clean, run);
+    void run.finally(() => {
+      if (edgeFetchInFlight.get(clean) === run) {
+        edgeFetchInFlight.delete(clean);
+      }
+    });
   }
-
-  // Offline fallback: return stale IDB/CacheStorage copy if network failed
-  const staleIdb = await readIdbEntry(clean, Number.MAX_SAFE_INTEGER);
-  if (staleIdb !== null) return staleIdb as T;
-  const staleCs = await readCacheStorageJson(workerUrl, Number.MAX_SAFE_INTEGER);
-  if (staleCs !== null) return staleCs as T;
-
-  throw lastErr instanceof Error ? lastErr : new Error(`Failed to load edge content: ${clean}`);
+  return run;
 }
 
 export async function publishContentToCloudflare(params: {

@@ -236,9 +236,9 @@ html[data-theme="dark"] .cbt-nav-mark {
 .exam-precheck-backdrop {
   z-index: 99999;
   padding: 12px 0;
-  background: rgba(9, 13, 24, 0.64);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+  background: rgba(9, 13, 24, 0.68);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
 }
 
 .exam-precheck-modal {

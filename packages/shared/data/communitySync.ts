@@ -1,17 +1,7 @@
 import {
-  collection,
-  doc,
-  getDoc,
-  getDocs,
-  limit,
-  query,
-  setDoc,
-  where,
-  serverTimestamp,
-} from 'firebase/firestore';
-import {
   masterAuth,
   masterDb,
+  ensureMasterFirebaseReady,
   isMasterFirebaseConfigured,
 } from '@web/services/masterFirebase';
 
@@ -493,11 +483,13 @@ export async function fetchLeaderboardRemote(
   studentName: string,
 ): Promise<LeaderboardSnapshot> {
   const fallback = buildLocalLeaderboardSnapshot(scope, districtFilter, eventId, studentName);
+  await ensureMasterFirebaseReady();
   if (!masterDb) {
     return fallback;
   }
 
   try {
+    const { collection, getDocs, limit, query, where } = await import('firebase/firestore');
     const q = query(
       collection(masterDb, 'topper_showcase'),
       where('badgeUnlocked', '==', true),
@@ -592,9 +584,11 @@ export function saveCachedCommunityState(state: LiveCommunityState): void {
 
 export async function fetchLiveCommunityStateRemote(): Promise<LiveCommunityState> {
   const cached = loadCachedCommunityState();
+  await ensureMasterFirebaseReady();
   if (!masterDb || !masterAuth?.currentUser) {
     return cached;
   }
+  const { doc, getDoc } = await import('firebase/firestore');
   let liveEvent = cached.activeLiveEvent;
   let broadcastNotice = cached.broadcastNotice;
   let anySuccess = false;
@@ -700,6 +694,7 @@ export async function publishSectionLiveTestRemote(opts: {
     bridge.publishSectionLiveTest(JSON.stringify(payload));
   } else if (masterDb && masterAuth?.currentUser) {
     try {
+      const { doc, serverTimestamp, setDoc } = await import('firebase/firestore');
       await setDoc(doc(masterDb, 'community_config', 'active_live_event'), {
         ...clampCommunityConfigPayload(payload, nowIso),
         updatedAt: serverTimestamp(),
@@ -723,6 +718,7 @@ export async function closeActiveLiveEventRemote(): Promise<void> {
     bridge.closeActiveLiveTest();
   } else if (masterDb && masterAuth?.currentUser) {
     try {
+      const { doc, serverTimestamp, setDoc } = await import('firebase/firestore');
       await setDoc(
         doc(masterDb, 'community_config', 'active_live_event'),
         { is_active: false, updatedAt: serverTimestamp() },

@@ -1,5 +1,4 @@
-import { doc, getDoc, onSnapshot, serverTimestamp, setDoc } from 'firebase/firestore';
-import { masterAuth, masterDb, verifyMasterAdminAuth, type MasterUserProfile } from './masterFirebase';
+import { masterAuth, masterDb, ensureMasterFirebaseReady, verifyMasterAdminAuth, type MasterUserProfile } from './masterFirebase';
 import {
   APP_FEATURES_CATALOG,
   FEATURE_CONTROL_SCOPES,
@@ -92,18 +91,21 @@ export function writeCachedFeatureControls(config: FeatureControlsConfig): void 
   }
 }
 
-function featureControlsRef() {
+async function featureControlsRef() {
+  const { doc } = await import('firebase/firestore');
   if (!masterDb) throw new Error('Master Firestore unavailable.');
   return doc(masterDb, 'app_config', 'feature_controls');
 }
 
 export async function loadFeatureControls(): Promise<FeatureControlsConfig> {
   const cached = readCachedFeatureControls();
+  await ensureMasterFirebaseReady();
   if (!masterDb || (typeof navigator !== 'undefined' && navigator.onLine === false)) {
     return cached;
   }
   try {
-    const snap = await getDoc(featureControlsRef());
+    const { getDoc } = await import('firebase/firestore');
+    const snap = await getDoc(await featureControlsRef());
     const fresh = normalizeFeatureControls(snap.exists() ? snap.data() : null);
     writeCachedFeatureControls(fresh);
     return fresh;
@@ -117,15 +119,16 @@ export function listenFeatureControls(
 ): () => void {
   const cached = readCachedFeatureControls();
   callback(cached);
-  if (!masterDb || !masterAuth?.currentUser) {
-    return () => undefined;
-  }
   let unsubSnap: (() => void) | null = null;
   let disposed = false;
-  const attach = () => {
+  void (async () => {
+    await ensureMasterFirebaseReady();
     if (disposed || !masterDb || !masterAuth?.currentUser) return;
+    const { onSnapshot } = await import('firebase/firestore');
+    const ref = await featureControlsRef();
+    if (disposed) return;
     unsubSnap = onSnapshot(
-      featureControlsRef(),
+      ref,
       (snap) => {
         const fresh = normalizeFeatureControls(snap.exists() ? snap.data() : null);
         writeCachedFeatureControls(fresh);
@@ -135,8 +138,7 @@ export function listenFeatureControls(
         callback(readCachedFeatureControls());
       },
     );
-  };
-  attach();
+  })().catch(() => undefined);
   return () => {
     disposed = true;
     if (unsubSnap) unsubSnap();
@@ -147,14 +149,16 @@ export async function saveFeatureControls(
   profile: MasterUserProfile | null,
   config: FeatureControlsConfig,
 ): Promise<FeatureControlsConfig> {
+  await ensureMasterFirebaseReady();
   const norm: FeatureControlsConfig = {
     ...normalizeFeatureControls(config),
     updatedAtIso: new Date().toISOString(),
   };
   if (masterDb && profile) {
     await verifyMasterAdminAuth(profile);
+    const { serverTimestamp, setDoc } = await import('firebase/firestore');
     await setDoc(
-      featureControlsRef(),
+      await featureControlsRef(),
       {
         ...norm,
         updatedBy: profile.email,

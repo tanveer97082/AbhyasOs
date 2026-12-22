@@ -1,12 +1,5 @@
-import {
-  doc,
-  getDoc,
-  onSnapshot,
-  serverTimestamp,
-  setDoc,
-  type Unsubscribe,
-} from 'firebase/firestore';
-import { masterDb, verifyMasterAdminAuth } from './masterFirebase';
+import type { Unsubscribe } from 'firebase/firestore';
+import { masterDb, ensureMasterFirebaseReady, verifyMasterAdminAuth } from './masterFirebase';
 
 export interface LeaderboardDisplayConfig {
   enabled: boolean;
@@ -78,8 +71,10 @@ export function saveLocalLeaderboardConfig(
 }
 
 export async function fetchLeaderboardConfig(): Promise<LeaderboardDisplayConfig> {
+  await ensureMasterFirebaseReady();
   if (!masterDb) return loadLocalLeaderboardConfig();
   try {
+    const { doc, getDoc } = await import('firebase/firestore');
     const snap = await getDoc(doc(masterDb, 'app_config', 'leaderboard_config'));
     if (!snap.exists()) return loadLocalLeaderboardConfig();
     return saveLocalLeaderboardConfig(snap.data() as Partial<LeaderboardDisplayConfig>);
@@ -91,33 +86,44 @@ export async function fetchLeaderboardConfig(): Promise<LeaderboardDisplayConfig
 export function listenLeaderboardConfig(
   onUpdate: (_cfg: LeaderboardDisplayConfig) => void,
 ): Unsubscribe {
-  if (!masterDb) {
-    onUpdate(loadLocalLeaderboardConfig());
-    return () => {};
-  }
-  return onSnapshot(
-    doc(masterDb, 'app_config', 'leaderboard_config'),
-    (snap) => {
-      if (snap.exists()) {
-        onUpdate(saveLocalLeaderboardConfig(snap.data() as Partial<LeaderboardDisplayConfig>));
-      } else {
+  onUpdate(loadLocalLeaderboardConfig());
+  let unsub: Unsubscribe = () => {};
+  let cancelled = false;
+  void (async () => {
+    await ensureMasterFirebaseReady();
+    if (cancelled || !masterDb) return;
+    const { doc, onSnapshot } = await import('firebase/firestore');
+    if (cancelled || !masterDb) return;
+    unsub = onSnapshot(
+      doc(masterDb, 'app_config', 'leaderboard_config'),
+      (snap) => {
+        if (snap.exists()) {
+          onUpdate(saveLocalLeaderboardConfig(snap.data() as Partial<LeaderboardDisplayConfig>));
+        } else {
+          onUpdate(loadLocalLeaderboardConfig());
+        }
+      },
+      () => {
         onUpdate(loadLocalLeaderboardConfig());
-      }
-    },
-    () => {
-      onUpdate(loadLocalLeaderboardConfig());
-    },
-  );
+      },
+    );
+  })().catch(() => undefined);
+  return () => {
+    cancelled = true;
+    unsub();
+  };
 }
 
 export async function saveLeaderboardConfig(
   cfg: Partial<LeaderboardDisplayConfig>,
 ): Promise<LeaderboardDisplayConfig> {
+  await ensureMasterFirebaseReady();
   await verifyMasterAdminAuth();
   if (!masterDb) {
     throw new Error('Master Firebase is not configured.');
   }
   const normalized = normalizeLeaderboardConfig(cfg);
+  const { doc, serverTimestamp, setDoc } = await import('firebase/firestore');
   await setDoc(
     doc(masterDb, 'app_config', 'leaderboard_config'),
     {

@@ -910,9 +910,9 @@ mark.notes-search-mark.current {
 .modal-backdrop {
   position: fixed;
   inset: 0;
-  background: rgba(9, 13, 24, 0.58);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+  background: rgba(9, 13, 24, 0.64);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
   z-index: 1450;
   display: none;
   align-items: center;
@@ -1916,6 +1916,7 @@ body.overlay-scroll-lock .main-viewport {
   font-weight: 400 700;
   font-style: normal;
   font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF;
 }
 
 .urdu-text,

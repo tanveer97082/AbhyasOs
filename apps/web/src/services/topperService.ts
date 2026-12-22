@@ -1,17 +1,7 @@
 import {
-  collection,
-  doc,
-  query,
-  where,
-  orderBy,
-  limit,
-  getDocs,
-  setDoc,
-  serverTimestamp,
-} from 'firebase/firestore';
-import {
   masterDb,
   masterAuth,
+  ensureMasterFirebaseReady,
   OperationType,
   handleFirestoreError,
   syncTopperShowcaseEntry,
@@ -122,9 +112,11 @@ export function computeRoadToTopperProgress(metrics: {
  * `topper_showcase` collection (bounded to top 25 toppers to protect quota).
  */
 export async function fetchAllIndiaTopperLeaderboard(maxEntries = 25): Promise<TopperShowcaseEntry[]> {
+  await ensureMasterFirebaseReady();
   if (!masterDb) return [];
   const colPath = 'topper_showcase';
   try {
+    const { collection, getDocs, limit, query, where } = await import('firebase/firestore');
     // SEC-15: also constrain publicNotesConfig == null — the showcase list rule
     // requires this constraint to be query-provable, and it excludes legacy docs
     // that still carry a personal config (owner/admin-readable only).
@@ -220,9 +212,11 @@ export async function publishTopperStrategyNote(params: {
     source: 'local_fallback',
   };
 
-  const db = getActiveStudentVaultDb();
+  await ensureMasterFirebaseReady();
+  const db = await getActiveStudentVaultDb();
   if (db && masterAuth?.currentUser?.uid === profile.uid) {
     try {
+      const { doc, serverTimestamp, setDoc } = await import('firebase/firestore');
       await setDoc(doc(db, 'public_notes', noteId), {
         authorUid: profile.uid,
         authorName: note.authorName,
@@ -257,8 +251,10 @@ export async function publishTopperStrategyNote(params: {
 export async function fetchStrategyNotesFromTopper(
   topper: TopperShowcaseEntry,
 ): Promise<TopperStrategyNote[]> {
+  await ensureMasterFirebaseReady();
   if (masterDb && topper.uid) {
     try {
+      const { collection, getDocs, limit, query, where } = await import('firebase/firestore');
       const q = query(
         collection(masterDb, 'public_notes'),
         where('authorUid', '==', topper.uid),
@@ -307,6 +303,7 @@ export async function fetchMentorDistrictStudents(params: {
   if (callerProfile.role !== 'mentor' && callerProfile.role !== 'admin') {
     throw new Error('District student roster is restricted to Mentors and Admins.');
   }
+  await ensureMasterFirebaseReady();
   if (!masterDb || !masterAuth?.currentUser) return [];
 
   const targetDistrict =
@@ -316,6 +313,7 @@ export async function fetchMentorDistrictStudents(params: {
 
   const colPath = 'district_roster';
   try {
+    const { collection, getDocs, limit, orderBy, query, where } = await import('firebase/firestore');
     const q =
       callerProfile.role === 'admin' && (!districtFilter || districtFilter === 'all')
         ? query(collection(masterDb, colPath), orderBy('avgScore', 'desc'), limit(50))

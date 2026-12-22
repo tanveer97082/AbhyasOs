@@ -1,5 +1,6 @@
 import {
   masterDb,
+  ensureMasterFirebaseReady,
   queueLightweightProgressSync,
   flushLightweightProgressSync,
   saveDiagnosticConsentToMaster,
@@ -104,7 +105,8 @@ export function getActiveStudentVaultSnapshot(): StudentVaultSnapshot {
   return currentSnapshot;
 }
 
-export function getActiveStudentVaultDb() {
+export async function getActiveStudentVaultDb() {
+  await ensureMasterFirebaseReady();
   return masterDb;
 }
 
@@ -241,6 +243,7 @@ export async function connectStudentVault(
   },
   callbacks: StudentVaultSyncCallbacks,
 ): Promise<StudentVaultSnapshot> {
+  await ensureMasterFirebaseReady();
   activeSyncUid = params.uid;
   const localSnap = await loadEncryptedLocalSnapshot(params.uid);
   const rp = params.remoteProfile;
@@ -380,6 +383,7 @@ function buildCompactProgressPatch(payload: VaultPushPayload) {
 
 export function pushVaultProgressNow(payload: VaultPushPayload): Promise<StudentVaultSnapshot> {
   const run = pushQueue.then(async () => {
+    await ensureMasterFirebaseReady();
     const sig = JSON.stringify({
       u: payload.uid,
       s: payload.streakDays,

@@ -1,0 +1,207 @@
+# AbhyasOS — Bundle Code-Splitting Plan (2026-12-22)
+
+Goal: cut first-load cost of the web SPA without a big-bang rewrite of
+`apps/web/src/main.ts` (31,578 lines). Every step lands as its own commit,
+gated by a fresh build. Numbers below were measured from a real
+`vite build apps/web` on 2026-12-22, not estimated.
+
+## 0. Verified current state
+
+| Chunk | Raw | Gzip | Loaded |
+|---|---|---|---|
+| `assets/index-*.js` (entry: main.ts graph) | 2,364 kB | 534 kB | eagerly, blocks first paint |
+| `assets/vendor-firebase-*.js` | 933 kB | 230 kB | **eagerly — `<link rel=modulepreload>` in index.html** |
+| `assets/vendor-d3-*.js` | 57 kB | 18 kB | lazy (dashboard charts) |
+| `assets/firebaseCloudModals-*.js` | 164 kB | 36 kB | lazy (`ensureFirebaseCloudModals()`) |
+| 15 service/modal chunks (admin, OTP, print studio, AI tutor, notices drawer…) | 0.7–14 kB each | — | lazy via dynamic `import()` |
+
+So "everything is in the initial chunk" is only half true anymore: d3, admin
+services, print studio, AI tutor and the notices drawer are already split.
+What is **not** split:
+
+1. **`vendor-firebase` (933 kB) downloads and evaluates before first paint**,
+   because the entry statically reaches the Firebase SDK through 8 edges:
+   `services/masterFirebase` (direct, main.ts), `studentVaultService`,
+   `crashReporterService`, `leaderboardConfigService`,
+   `featureControlService`, `topperService`, `@shared/data/communitySync`,
+   `@content-client/cloudflareContentService` (direct `firebase/firestore`
+   import — note: other services import only `{ masterAuth, masterDb }`).
+   Vite itself warns: *"masterFirebase is dynamically imported by main.ts but
+   also statically imported by … dynamic import will not move module into
+   another chunk."* The existing `await import('./services/masterFirebase')`
+   sites in auth handlers therefore save nothing today.
+2. **`main.ts` tab code**: `renderNotesTabHtml` (line 3558, ~28 kB source to
+   next top-level fn), `renderRevisionTabHtml` (5436, ~80 kB),
+   `renderDashboardTabHtml` (7328, ~37 kB), `renderTestsTabHtml` (9881,
+   ~42 kB + CBT renders from 10573). Tab event handling lives in delegated
+   handlers/`renderApp()` (24124), all sharing the one global `state` object.
+
+Boot constraint that shapes Phase 1: `init()` renders the signed-out gate
+immediately, fetches `subjects_index.json`, then calls
+`startMasterFirebaseAuthListener()` (resolve redirect result + subscribe auth
+state). `state.fb.authReady` is only set inside those callbacks, and the auth
+gate waits on it. Any lazy-Firebase design must preserve: loader failure ⇒
+`authReady = true` + visible error + `renderApp()` (same shape as the existing
+redirect-failure catch), never a stuck gate.
+
+## Phase 1 — Lazy Firebase init ✅ DONE (2026-12-22)
+
+Implemented as designed below (Option B: the SDK boundary lives inside
+`masterFirebase.ts`, so zero main.ts call sites changed):
+
+- `masterFirebase.ts`: all `firebase/*` imports are now `import type`-only;
+  the SDK is loaded by a cached `ensureMasterFirebaseReady()` (dynamic
+  `import('firebase/app'|'auth'|'firestore'|'app-check')`), `masterApp/
+  masterAuth/masterDb` are live `let` bindings, and every exported async
+  cloud function awaits the loader first. Top-level connection/persistence
+  side effects moved into the loader.
+- `subscribeMasterAuth` keeps its sync signature (defers the subscription
+  until the SDK is ready); `initResilientFirestore` has no external callers.
+- The 6 direct `firebase/firestore` importers were rewritten to
+  `await import('firebase/firestore')` inside their async cloud paths
+  (leaderboardConfig, featureControl, crashReporter, topper,
+  `@shared/data/communitySync`, `@content-client/cloudflareContentService`).
+  Sync/local exports stay static; listeners attach after the SDK is ready.
+- `studentVaultService.getActiveStudentVaultDb()` is now async (awaits the
+  loader); its only caller (topperService) awaits it.
+
+Verified (2026-12-22, Termux): `tsc --noEmit` clean; `eslint apps packages`
+0 errors; static-import graph from the entry has **0 firebase importers**;
+`vite build apps/web` → `index.html` has **no vendor-firebase
+modulepreload** (only the entry script), vendor-firebase is now a deferred
+988 kB / 242 kB gzip chunk loaded on first cloud need; portal build + boot
+test 5/5 PASS; `sync-and-manifest --check` PASSED; prefetch and
+feature-entitlements tests PASS.
+
+Runtime coverage: `tests/e2e-lazy-firebase.spec.mjs` (CI Playwright) asserts
+(a) the HTML shell never references vendor-firebase while the lazy path
+still fetches it after boot, and (b) the shell renders with no unhandled
+errors when the SDK chunk is blocked. The existing dashboard→notes e2e spec
+runs against the same build. Sign-in popup/redirect, session restore and
+device flows still need a real browser/device run. A transient SDK load
+failure is retried on the next call (the loader memo clears on failure)
+instead of disabling cloud features until reload.
+
+## Phase 1 design (as executed)
+
+Defer the 933 kB vendor-firebase download/eval until first actual need
+(auth listener start after first paint). Signed-out/guest first paint then
+needs only index + CSS.
+
+- **1.1 Loader shim in main.ts.** Add cached `ensureMasterFirebase()` mirroring
+  the existing `ensureFirebaseCloudModals()` pattern (main.ts ~line 198).
+  Convert `startMasterFirebaseAuthListener()` to `await` it before
+  `resolveGoogleRedirectResult`/`subscribeMasterAuth`, with the failure path
+  above. Kick the import off right after the first `renderApp()` in `init()`
+  (not at module top level) so first paint precedes the fetch. Sign-in
+  handlers (`signInWithGoogleMaster` call sites) await the same cached loader.
+- **1.2 Break the transitive static edges one service at a time**, in this
+  order (lowest risk first). For each: keep purely local/sync exports static
+  (localStorage caches, constants/catalogs), move cloud calls behind dynamic
+  import inside the already-async functions, and convert main.ts call sites
+  that run at boot to fire-and-forget dynamic imports:
+  1. `leaderboardConfigService` — `listenLeaderboardConfig` at boot becomes
+     lazy-after-auth; local cached reads used by render stay sync.
+  2. `featureControlService` — catalog/constants/`readCachedFeatureControls`
+     stay static; the `onSnapshot` listener starts after auth.
+  3. `crashReporterService` — `installGlobalCrashCapture` at boot must keep
+     working with zero Firebase loaded; cloud submit dynamic-imports on first
+     crash/sign-in.
+  4. `topperService` — all cloud reads already happen in async modal
+     handlers; call sites just `await import(...)`.
+  5. `studentVaultService` — `connectStudentVault` runs post-auth
+     (`mountStudentVaultForProfile`), so dynamic-import there;
+     `scheduleVaultProgressPush` internals dynamic-import fire-and-forget.
+  6. `@shared/data/communitySync` — local-cache exports
+     (`loadCachedCommunityState`, XP calc) stay static; remote fetch/listen
+     dynamic. **Verify portal parity** (`verifyPortalParity` needles +
+     `build-portal` + `test-portal-boot`) in the same commit — this file is
+     shared with the Android WebView runtime.
+  7. `@content-client/cloudflareContentService` — **last**: it directly
+     imports `firebase/firestore` and is under active owner WIP. Split the
+     CDN-config `onSnapshot` listener out; keep `fetchEdgeContentJson`
+     (IDB/cache-backed) static.
+- **1.3 Acceptance gate (all must hold):**
+  - Fresh build `index.html` no longer modulepreloads `vendor-firebase`;
+    entry gzip stays ≈534 kB, ~230 kB gzip moves to a deferred chunk.
+  - `tsc --noEmit` clean, `eslint apps packages` clean.
+  - `build-portal` + portal boot test pass; sync-and-manifest parity clean.
+  - Playwright CI: auth-gate, guest-picker and lazy-chunk specs pass.
+  - Manual (device/browser): signed-out gate paints before Firebase loads;
+    Google popup + redirect-result sign-in still work; reload keeps session;
+    guest preview + offline work with Firebase never loaded.
+
+Sequencing: land the current uncommitted WIP first (main.ts,
+cloudflareContentService.ts, vite.config.ts, styles) — Phase 1 touches the
+same files.
+
+## Phase 2 — Tab-wise lazy chunks (incremental, one tab per commit)
+
+Dependency-injection pattern already proven by the portal shim
+(`src/portal/index.ts`, ~85 deps): each tab becomes a module under
+`src/ui/tabs/<tab>.ts` exporting `render<Name>TabHtml(deps)` + its delegated
+event binder, where `deps` carries `{ state, ui, esc, renderApp, … }`
+getters/callbacks instead of closure access to main.ts globals. main.ts keeps
+a small registry: `ensureNotesTab()` etc. (same cached-loader pattern),
+`renderApp()` awaits the active tab's module.
+
+Order by coupling, easiest first:
+
+1. **Notices** ✅ DONE (2026-12-22) — already extracted to
+   `src/ui/noticesPage.ts`; now behind a cached loader
+   (`getNoticesPageModule()` + loading placeholder + re-render on arrival,
+   same pattern as the notices drawer). Measured: `noticesPage` is its own
+   7.46 kB / 2.61 kB gzip chunk; entry 2,370 → 2,362 kB (535 → 533 kB gzip).
+   Gates: tsc clean, eslint 0 errors, portal boot PASS, parity CHECK PASSED.
+2. ~~**Dashboard**~~ **SKIPPED** (2026-12-22) — dashboard is the default tab,
+   needed on first paint: lazy-loading it adds a roundtrip instead of saving
+   one. Its d3 charts are already a separate lazy chunk.
+3. **Notes** ✅ DONE (2026-12-22) — moved verbatim to `src/ui/notesTab.ts`
+   (verified byte-identical, 492/492 body lines vs HEAD) behind the same
+   cached loader. DI contract: `NotesTabDeps extends NotesTabShellFns`
+   (`typeof` the real shell fns, so strict tsc rejects any signature drift)
+   plus `state: Pick<AppState, …>` (only the 20 fields the view touches;
+   `AppState = typeof state`, type-only imports are erased at build time).
+   Measured: `notesTab` chunk 21.64 kB / 6.08 kB gzip; entry 2,362 →
+   2,342 kB (533 → 528 kB gzip). Gates: tsc clean, eslint 0 errors, portal
+   boot PASS, parity CHECK PASSED. Runtime covered by the existing
+   dashboard→notes Playwright spec in CI.
+4. **Revision** — largest single render fn (~80 kB source); its local helpers
+   already live in `src/ui/revisionPage.ts`.
+5. **Tests/CBT** — last: session/timer state is the most coupled to globals.
+
+Per tab, same gates as 1.3 plus Playwright tab-navigation specs, and update
+`sync-and-manifest` parity needles in the same commit when a shared import
+moves (notices page is currently a needle).
+
+## Phase 3 — Only if measurements demand it
+
+Split `vendor-firebase` per SDK entry (auth vs firestore vs app-check) via
+`manualChunks`. YAGNI until Phase 1 shows auth-only users still dragging
+Firestore bytes; decide from the post-Phase-1 chunk report, not upfront.
+
+## Non-goals
+
+- No big-bang rewrite/split of main.ts in one change (audit backlog #1:
+  extract incrementally, DI-shim style).
+- No portal (`portalRuntime.js`) changes except parity-gated shared files.
+- CSS splitting is out of scope (single 412 kB / 65 kB gzip stylesheet is
+  acceptable; revisit only with a measured paint problem).
+
+## Done alongside this plan (2026-12-22)
+
+- Deleted the 4 dead `apps/web/public/assets/aistudio/Screenshot_20261210_*.jpg`
+  (1.6 MB, zero code references; replaced by `docs/store-screenshots/*.png`).
+  Verified: fresh `vite build` output no longer contains `assets/aistudio/`.
+  (docs/architecture-audit.md had claimed this removal since 2026-12-16; the
+  files were in fact still git-tracked until now.)
+
+## Expected impact (honest bounds)
+
+- Phase 1: first paint no longer waits on 933 kB raw / 230 kB gzip of SDK;
+  total bytes for signed-in users unchanged, just deferred. Guest/offline
+  sessions may never download it.
+- Phase 2: entry chunk shrinks by each tab's extracted share (measure per
+  commit from the build report; render-fn source sizes above are lower
+  bounds, since binders/helpers move too). First load on dashboard — the
+  default tab — benefits least; notes/revision/tests benefit most.

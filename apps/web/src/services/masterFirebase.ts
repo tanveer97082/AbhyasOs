@@ -1,48 +1,7 @@
-import { initializeApp, getApps, getApp, type FirebaseApp } from 'firebase/app';
-import { initializeAppCheck, ReCaptchaV3Provider } from 'firebase/app-check';
-import {
-  getAuth,
-  initializeAuth,
-  indexedDBLocalPersistence,
-  browserLocalPersistence,
-  browserPopupRedirectResolver,
-  setPersistence,
-  GoogleAuthProvider,
-  signInWithPopup,
-  signInWithRedirect,
-  getRedirectResult,
-  signInWithEmailAndPassword,
-  createUserWithEmailAndPassword,
-  sendPasswordResetEmail,
-  updateProfile,
-  signOut,
-  onAuthStateChanged,
-  type Auth,
-  type User,
-} from 'firebase/auth';
-import {
-  getFirestore,
-  initializeFirestore,
-  persistentLocalCache,
-  persistentMultipleTabManager,
-  memoryLocalCache,
-  doc,
-  getDoc,
-  getDocFromServer,
-  deleteDoc,
-  getDocs,
-  setDoc,
-  updateDoc,
-  serverTimestamp,
-  collection,
-  query,
-  orderBy,
-  limit as firestoreLimit,
-  CACHE_SIZE_UNLIMITED,
-  type Firestore,
-  type FirestoreSettings,
-  type Timestamp,
-} from 'firebase/firestore';
+import type { FirebaseApp } from 'firebase/app';
+import type { Auth, User } from 'firebase/auth';
+import type { Firestore, FirestoreSettings, Timestamp } from 'firebase/firestore';
+
 import provisionedAppletConfig from '../../../../firebase-applet-config.json';
 import type { QuestionReport, TeamRoom } from '@shared/utils/examPackUiShared';
 
@@ -215,12 +174,104 @@ export function initResilientFirestore(app: FirebaseApp, databaseId?: string): F
   }
 }
 
-let masterAppInstance: FirebaseApp | null = null;
-let masterAuthInstance: Auth | null = null;
-let masterDbInstance: Firestore | null = null;
+export let masterApp: FirebaseApp | null = null;
+export let masterAuth: Auth | null = null;
+export let masterDb: Firestore | null = null;
 
-if (isMasterFirebaseConfigured()) {
-  masterAppInstance = getApps().some((a) => a.name === '[DEFAULT]')
+// Firebase SDK bindings, assigned by ensureMasterFirebaseReady() on first use.
+// Module-scope `let`s keep every existing call site unchanged while the SDK
+// itself stays out of the entry chunk (no static firebase/* imports above).
+type FirebaseAppSdk = typeof import('firebase/app');
+type FirebaseAppCheckSdk = typeof import('firebase/app-check');
+type FirebaseAuthSdk = typeof import('firebase/auth');
+type FirebaseFirestoreSdk = typeof import('firebase/firestore');
+let initializeApp!: FirebaseAppSdk['initializeApp'];
+let getApps!: FirebaseAppSdk['getApps'];
+let getApp!: FirebaseAppSdk['getApp'];
+let initializeAppCheck!: FirebaseAppCheckSdk['initializeAppCheck'];
+let ReCaptchaV3Provider!: FirebaseAppCheckSdk['ReCaptchaV3Provider'];
+let getAuth!: FirebaseAuthSdk['getAuth'];
+let initializeAuth!: FirebaseAuthSdk['initializeAuth'];
+let indexedDBLocalPersistence!: FirebaseAuthSdk['indexedDBLocalPersistence'];
+let browserLocalPersistence!: FirebaseAuthSdk['browserLocalPersistence'];
+let browserPopupRedirectResolver!: FirebaseAuthSdk['browserPopupRedirectResolver'];
+let setPersistence!: FirebaseAuthSdk['setPersistence'];
+let GoogleAuthProvider!: FirebaseAuthSdk['GoogleAuthProvider'];
+let signInWithPopup!: FirebaseAuthSdk['signInWithPopup'];
+let signInWithRedirect!: FirebaseAuthSdk['signInWithRedirect'];
+let getRedirectResult!: FirebaseAuthSdk['getRedirectResult'];
+let signInWithEmailAndPassword!: FirebaseAuthSdk['signInWithEmailAndPassword'];
+let createUserWithEmailAndPassword!: FirebaseAuthSdk['createUserWithEmailAndPassword'];
+let sendPasswordResetEmail!: FirebaseAuthSdk['sendPasswordResetEmail'];
+let updateProfile!: FirebaseAuthSdk['updateProfile'];
+let signOut!: FirebaseAuthSdk['signOut'];
+let onAuthStateChanged!: FirebaseAuthSdk['onAuthStateChanged'];
+let getFirestore!: FirebaseFirestoreSdk['getFirestore'];
+let initializeFirestore!: FirebaseFirestoreSdk['initializeFirestore'];
+let persistentLocalCache!: FirebaseFirestoreSdk['persistentLocalCache'];
+let persistentMultipleTabManager!: FirebaseFirestoreSdk['persistentMultipleTabManager'];
+let memoryLocalCache!: FirebaseFirestoreSdk['memoryLocalCache'];
+let doc!: FirebaseFirestoreSdk['doc'];
+let getDoc!: FirebaseFirestoreSdk['getDoc'];
+let getDocFromServer!: FirebaseFirestoreSdk['getDocFromServer'];
+let deleteDoc!: FirebaseFirestoreSdk['deleteDoc'];
+let getDocs!: FirebaseFirestoreSdk['getDocs'];
+let setDoc!: FirebaseFirestoreSdk['setDoc'];
+let updateDoc!: FirebaseFirestoreSdk['updateDoc'];
+let serverTimestamp!: FirebaseFirestoreSdk['serverTimestamp'];
+let collection!: FirebaseFirestoreSdk['collection'];
+let query!: FirebaseFirestoreSdk['query'];
+let orderBy!: FirebaseFirestoreSdk['orderBy'];
+let firestoreLimit!: FirebaseFirestoreSdk['limit'];
+let CACHE_SIZE_UNLIMITED!: FirebaseFirestoreSdk['CACHE_SIZE_UNLIMITED'];
+
+let masterSdkPromise: Promise<boolean> | null = null;
+let masterSdkSideEffectsRegistered = false;
+
+async function loadMasterFirebaseSdkOnce(): Promise<boolean> {
+  if (!isMasterFirebaseConfigured()) return false;
+  const appSdk = await import('firebase/app');
+  initializeApp = appSdk.initializeApp;
+  getApps = appSdk.getApps;
+  getApp = appSdk.getApp;
+  const authSdk = await import('firebase/auth');
+  getAuth = authSdk.getAuth;
+  initializeAuth = authSdk.initializeAuth;
+  indexedDBLocalPersistence = authSdk.indexedDBLocalPersistence;
+  browserLocalPersistence = authSdk.browserLocalPersistence;
+  browserPopupRedirectResolver = authSdk.browserPopupRedirectResolver;
+  setPersistence = authSdk.setPersistence;
+  GoogleAuthProvider = authSdk.GoogleAuthProvider;
+  signInWithPopup = authSdk.signInWithPopup;
+  signInWithRedirect = authSdk.signInWithRedirect;
+  getRedirectResult = authSdk.getRedirectResult;
+  signInWithEmailAndPassword = authSdk.signInWithEmailAndPassword;
+  createUserWithEmailAndPassword = authSdk.createUserWithEmailAndPassword;
+  sendPasswordResetEmail = authSdk.sendPasswordResetEmail;
+  updateProfile = authSdk.updateProfile;
+  signOut = authSdk.signOut;
+  onAuthStateChanged = authSdk.onAuthStateChanged;
+  const fsSdk = await import('firebase/firestore');
+  getFirestore = fsSdk.getFirestore;
+  initializeFirestore = fsSdk.initializeFirestore;
+  persistentLocalCache = fsSdk.persistentLocalCache;
+  persistentMultipleTabManager = fsSdk.persistentMultipleTabManager;
+  memoryLocalCache = fsSdk.memoryLocalCache;
+  doc = fsSdk.doc;
+  getDoc = fsSdk.getDoc;
+  getDocFromServer = fsSdk.getDocFromServer;
+  deleteDoc = fsSdk.deleteDoc;
+  getDocs = fsSdk.getDocs;
+  setDoc = fsSdk.setDoc;
+  updateDoc = fsSdk.updateDoc;
+  serverTimestamp = fsSdk.serverTimestamp;
+  collection = fsSdk.collection;
+  query = fsSdk.query;
+  orderBy = fsSdk.orderBy;
+  firestoreLimit = fsSdk.limit;
+  CACHE_SIZE_UNLIMITED = fsSdk.CACHE_SIZE_UNLIMITED;
+
+  masterApp = getApps().some((a) => a.name === '[DEFAULT]')
     ? getApp('[DEFAULT]')
     : initializeApp(MASTER_FIREBASE_CONFIG);
   // Firebase App Check (web): env-gated and fail-open while console
@@ -236,7 +287,10 @@ if (isMasterFirebaseConfigured()) {
       if (viteEnv?.DEV) {
         (window as unknown as Record<string, unknown>).FIREBASE_APPCHECK_DEBUG_TOKEN = true;
       }
-      initializeAppCheck(masterAppInstance, {
+      const appCheckSdk = await import('firebase/app-check');
+      initializeAppCheck = appCheckSdk.initializeAppCheck;
+      ReCaptchaV3Provider = appCheckSdk.ReCaptchaV3Provider;
+      initializeAppCheck(masterApp, {
         provider: new ReCaptchaV3Provider(appCheckSiteKey),
         isTokenAutoRefreshEnabled: true,
       });
@@ -246,26 +300,71 @@ if (isMasterFirebaseConfigured()) {
     // a failed init must never break auth/Firestore startup.
   }
   try {
-    masterAuthInstance = initializeAuth(masterAppInstance, {
+    masterAuth = initializeAuth(masterApp, {
       persistence: [indexedDBLocalPersistence, browserLocalPersistence],
       popupRedirectResolver: browserPopupRedirectResolver,
     });
   } catch {
-    masterAuthInstance = getAuth(masterAppInstance);
+    masterAuth = getAuth(masterApp);
   }
-  void setPersistence(masterAuthInstance, indexedDBLocalPersistence).catch(() => {
-    if (!masterAuthInstance) return;
-    void setPersistence(masterAuthInstance, browserLocalPersistence).catch(() => undefined);
+  void setPersistence(masterAuth, indexedDBLocalPersistence).catch(() => {
+    if (!masterAuth) return;
+    void setPersistence(masterAuth, browserLocalPersistence).catch(() => undefined);
   });
-  masterDbInstance = initResilientFirestore(
-    masterAppInstance,
+  masterDb = initResilientFirestore(
+    masterApp,
     MASTER_FIRESTORE_DATABASE_ID || undefined,
   );
+
+  if (!masterSdkSideEffectsRegistered) {
+    masterSdkSideEffectsRegistered = true;
+    if (typeof window !== 'undefined' && masterDb) {
+      if (typeof navigator !== 'undefined' && navigator.onLine === false) {
+        window.addEventListener('online', () => {
+          void testConnection();
+        }, { once: true });
+      } else {
+        void testConnection();
+      }
+    }
+    if (typeof window !== 'undefined') {
+      window.addEventListener('online', () => {
+        const uid = masterAuth?.currentUser?.uid;
+        if (uid) void flushLightweightProgressSync(uid);
+      });
+    }
+  }
+  return true;
 }
 
-export const masterApp = masterAppInstance;
-export const masterAuth = masterAuthInstance;
-export const masterDb = masterDbInstance;
+/**
+ * Lazily loads the Firebase SDKs and initializes app/auth/db exactly once.
+ * Resolves false when Firebase is unconfigured or the load/init fails;
+ * callers keep their existing `if (!masterDb)` guards, which then behave
+ * exactly like the previous unconfigured case. This keeps the ~933 kB
+ * vendor-firebase chunk out of first paint: it downloads on first actual
+ * cloud need (auth listener, sign-in, any cloud service call), which the
+ * boot sequence only reaches after the first render.
+ */
+export function ensureMasterFirebaseReady(): Promise<boolean> {
+  if (masterApp && masterAuth && masterDb) return Promise.resolve(true);
+  if (!isMasterFirebaseConfigured()) return Promise.resolve(false);
+  if (!masterSdkPromise) {
+    masterSdkPromise = loadMasterFirebaseSdkOnce()
+      .catch((err) => {
+        console.warn('[MasterFirebase] Lazy SDK load/init failed:', err);
+        return false;
+      })
+      .then((ok) => {
+        // A transient failure (offline chunk fetch, flaky init) must not
+        // disable cloud features until reload: clear the memo so the next
+        // caller retries. Success stays memoized.
+        if (!ok && masterSdkPromise) masterSdkPromise = null;
+        return ok;
+      });
+  }
+  return masterSdkPromise;
+}
 
 export function handleFirestoreError(
   error: unknown,
@@ -360,6 +459,7 @@ export function formatFirestoreErrorForUser(
 }
 
 async function testConnection(): Promise<void> {
+  await ensureMasterFirebaseReady();
   if (!masterDb) return;
   if (typeof navigator !== 'undefined' && navigator.onLine === false) {
     return;
@@ -373,16 +473,6 @@ async function testConnection(): Promise<void> {
   }
 }
 
-if (typeof window !== 'undefined' && masterDb) {
-  if (typeof navigator !== 'undefined' && navigator.onLine === false) {
-    window.addEventListener('online', () => {
-      void testConnection();
-    }, { once: true });
-  } else {
-    void testConnection();
-  }
-}
-
 export function isMasterAdminEmail(email: string | null | undefined): boolean {
   if (!email) return false;
   return MASTER_ADMIN_EMAILS.includes(email.trim().toLowerCase());
@@ -393,6 +483,7 @@ export function isMasterAdminEmail(email: string | null | undefined): boolean {
  * When `forceRefresh` is true, refreshes claims from Firebase Auth before returning.
  */
 export async function getFirebaseIdToken(forceRefresh = false): Promise<string | null> {
+  await ensureMasterFirebaseReady();
   const user = masterAuth?.currentUser;
   if (!user) return null;
   try {
@@ -411,6 +502,7 @@ export async function getFirebaseIdToken(forceRefresh = false): Promise<string |
 export async function verifyMasterAdminAuth(
   caller?: MasterUserProfile | null,
 ): Promise<{ uid: string; email: string; idToken: string }> {
+  await ensureMasterFirebaseReady();
   if (!masterAuth || !masterDb) {
     throw new Error('Master Firebase is unavailable.');
   }
@@ -495,7 +587,7 @@ function authErrorIsRetryable(code: string): boolean {
   );
 }
 
-function buildProvider(): GoogleAuthProvider {
+function buildProvider(): InstanceType<FirebaseAuthSdk['GoogleAuthProvider']> {
   const provider = new GoogleAuthProvider();
   provider.addScope('email');
   provider.addScope('profile');
@@ -506,17 +598,35 @@ function buildProvider(): GoogleAuthProvider {
 }
 
 export function subscribeMasterAuth(callback: (_user: User | null) => void): () => void {
-  if (!masterAuth) {
+  if (!isMasterFirebaseConfigured()) {
     callback(null);
     return () => {};
   }
-  return onAuthStateChanged(masterAuth, callback);
+  let cancelled = false;
+  let unsub: (() => void) | null = null;
+  void ensureMasterFirebaseReady()
+    .then((ready) => {
+      if (cancelled) return;
+      if (!ready || !masterAuth) {
+        callback(null);
+        return;
+      }
+      unsub = onAuthStateChanged(masterAuth, callback);
+    })
+    .catch(() => {
+      if (!cancelled) callback(null);
+    });
+  return () => {
+    cancelled = true;
+    if (unsub) unsub();
+  };
 }
 
 export async function resolveGoogleRedirectResult(options?: {
   district?: string;
   state?: string;
 }): Promise<MasterSignInResult | null> {
+  await ensureMasterFirebaseReady();
   if (!masterAuth || !masterDb) return null;
   try {
     const credResult = await getRedirectResult(masterAuth, browserPopupRedirectResolver);
@@ -552,6 +662,7 @@ export async function signInWithGoogleMaster(options?: {
   state?: string;
   requestByobScopes?: boolean;
 }): Promise<MasterSignInResult> {
+  await ensureMasterFirebaseReady();
   if (!masterAuth || !masterDb) {
     throw new Error('Master Firebase is not configured. Check firebase-applet-config.json.');
   }
@@ -644,6 +755,7 @@ export async function signInWithEmailMaster(params: {
   district?: string;
   state?: string;
 }): Promise<MasterSignInResult> {
+  await ensureMasterFirebaseReady();
   if (!masterAuth || !masterDb) {
     throw new Error('Master Firebase is not configured. Check firebase-applet-config.json.');
   }
@@ -672,6 +784,7 @@ export async function signUpWithEmailMaster(params: {
   district?: string;
   state?: string;
 }): Promise<MasterSignInResult> {
+  await ensureMasterFirebaseReady();
   if (!masterAuth || !masterDb) {
     throw new Error('Master Firebase is not configured. Check firebase-applet-config.json.');
   }
@@ -699,6 +812,7 @@ export async function signUpWithEmailMaster(params: {
 }
 
 export async function sendPasswordResetMaster(email: string): Promise<void> {
+  await ensureMasterFirebaseReady();
   if (!masterAuth) {
     throw new Error('Master Firebase Auth is unavailable.');
   }
@@ -793,6 +907,7 @@ export async function ensureMasterUserProfile(
   user: User,
   defaults?: { district?: string; state?: string },
 ): Promise<{ profile: MasterUserProfile; createdNew: boolean }> {
+  await ensureMasterFirebaseReady();
   if (!masterDb) {
     throw new Error('Master Firestore is unavailable.');
   }
@@ -956,6 +1071,7 @@ export async function savePersonalVaultConfigToMaster(
   config: PersonalFirebaseConfig | null,
   storageMode: StorageMode,
 ): Promise<void> {
+  await ensureMasterFirebaseReady();
   if (!masterDb) return;
   const cleanConfig = storageMode === 'personal_firebase' ? sanitizePersonalConfig(config) : null;
   const finalMode: StorageMode = cleanConfig ? 'personal_firebase' : 'local_fallback';
@@ -983,6 +1099,7 @@ export async function saveDiagnosticConsentToMaster(
   uid: string,
   granted: boolean,
 ): Promise<string> {
+  await ensureMasterFirebaseReady();
   const iso = new Date().toISOString();
   if (!masterDb || !masterAuth?.currentUser || masterAuth.currentUser.uid !== uid) {
     return iso;
@@ -1013,6 +1130,7 @@ export async function loadRawPersonalVaultConfigFromMaster(
   district: string;
   storageMode: StorageMode;
 }> {
+  await ensureMasterFirebaseReady();
   if (!masterDb) {
     return { config: null, diagnosticConsent: false, email: '', name: 'Student', district: 'Patna', storageMode: 'local_fallback' };
   }
@@ -1040,6 +1158,7 @@ export async function updateMasterUserLocation(
   district: string,
   state = 'Bihar',
 ): Promise<void> {
+  await ensureMasterFirebaseReady();
   if (!masterDb) return;
   const cleanName = name.trim().slice(0, 64) || 'Student';
   const cleanDistrict = district.trim().slice(0, 48) || 'Patna';
@@ -1149,6 +1268,7 @@ function sanitizeProgressPatch(patch: LightweightProgressPatch): Record<string, 
 const progressFlushInFlight = new Map<string, Promise<boolean>>();
 
 export async function flushLightweightProgressSync(uid: string): Promise<boolean> {
+  await ensureMasterFirebaseReady();
   if (!uid || !masterDb || !masterAuth?.currentUser || masterAuth.currentUser.uid !== uid) {
     return false;
   }
@@ -1228,13 +1348,6 @@ export function queueLightweightProgressSync(uid: string, patch: LightweightProg
   return true;
 }
 
-if (typeof window !== 'undefined') {
-  window.addEventListener('online', () => {
-    const uid = masterAuth?.currentUser?.uid;
-    if (uid) void flushLightweightProgressSync(uid);
-  });
-}
-
 export interface DualProgressRosterSummary {
   boardPct: number;
   neetPct: number;
@@ -1249,6 +1362,7 @@ export async function updateMasterTopperMilestone(
   nextStats: TopperStats,
   extras?: { completedChapters?: number; testsCount?: number; notesCount?: number; dualProgress?: DualProgressRosterSummary },
 ): Promise<boolean> {
+  await ensureMasterFirebaseReady();
   if (!masterDb) return false;
   const sanitized: TopperStats = {
     avgScore: Math.max(0, Math.min(100, Math.round(nextStats.avgScore))),
@@ -1297,6 +1411,7 @@ export async function syncDistrictRosterSummary(
   testsCount = 0,
   dualProgress?: DualProgressRosterSummary | null,
 ): Promise<void> {
+  await ensureMasterFirebaseReady();
   if (!masterDb || !masterAuth?.currentUser) return;
   if (masterAuth.currentUser.uid !== profile.uid && !isMasterAdminEmail(masterAuth.currentUser.email)) {
     return;
@@ -1345,6 +1460,7 @@ export async function syncTopperShowcaseEntry(
   profile: MasterUserProfile,
   notesCount?: number,
 ): Promise<void> {
+  await ensureMasterFirebaseReady();
   if (!masterDb || !masterAuth?.currentUser) return;
   const payload: Record<string, unknown> = {
     uid: profile.uid,
@@ -1369,6 +1485,7 @@ export async function syncTopperShowcaseEntry(
 }
 
 export async function signOutMaster(): Promise<void> {
+  await ensureMasterFirebaseReady();
   if (!masterAuth) return;
   await signOut(masterAuth);
 }
@@ -1379,6 +1496,7 @@ export async function signOutMaster(): Promise<void> {
 // only; code itself is the capability, rooms expire after 24h (checked in app).
 
 export async function createExamRoom(room: TeamRoom): Promise<boolean> {
+  await ensureMasterFirebaseReady();
   if (!masterDb || !masterAuth?.currentUser) return false;
   try {
     await setDoc(doc(masterDb, 'exam_rooms', room.code), { ...room });
@@ -1390,6 +1508,7 @@ export async function createExamRoom(room: TeamRoom): Promise<boolean> {
 }
 
 export async function fetchExamRoom(code: string): Promise<TeamRoom | null> {
+  await ensureMasterFirebaseReady();
   if (!masterDb || !masterAuth?.currentUser) return null;
   try {
     const snap = await getDoc(doc(masterDb, 'exam_rooms', code));
@@ -1402,6 +1521,7 @@ export async function fetchExamRoom(code: string): Promise<TeamRoom | null> {
 }
 
 export async function updateExamRoom(code: string, partial: Partial<TeamRoom>): Promise<boolean> {
+  await ensureMasterFirebaseReady();
   if (!masterDb || !masterAuth?.currentUser) return false;
   try {
     await setDoc(doc(masterDb, 'exam_rooms', code), partial as Record<string, unknown>, { merge: true });
@@ -1417,6 +1537,7 @@ export async function submitExamRoomResult(
   uid: string,
   result: { name: string; score: number; correct: number; wrong: number; skipped: number; total: number; timeSec: number },
 ): Promise<boolean> {
+  await ensureMasterFirebaseReady();
   if (!masterDb || !masterAuth?.currentUser) return false;
   try {
     await updateDoc(doc(masterDb, 'exam_rooms', code), {
@@ -1444,6 +1565,7 @@ export async function submitExamRoomResult(
 // ==================== QUESTION REPORTS (admin triage) ====================
 
 export async function addQuestionReport(report: QuestionReport): Promise<boolean> {
+  await ensureMasterFirebaseReady();
   if (!masterDb || !masterAuth?.currentUser) return false;
   try {
     await setDoc(doc(masterDb, 'question_reports', report.id), {
@@ -1458,6 +1580,7 @@ export async function addQuestionReport(report: QuestionReport): Promise<boolean
 }
 
 export async function fetchQuestionReports(maxCount = 50): Promise<QuestionReport[]> {
+  await ensureMasterFirebaseReady();
   if (!masterDb || !masterAuth?.currentUser) return [];
   try {
     const q = query(collection(masterDb, 'question_reports'), orderBy('ts', 'desc'), firestoreLimit(maxCount));
@@ -1480,6 +1603,7 @@ export async function updateQuestionReportStatus(
   status: NonNullable<QuestionReport['status']>,
   adminNote?: string,
 ): Promise<boolean> {
+  await ensureMasterFirebaseReady();
   if (!masterDb || !masterAuth?.currentUser || !reportId) return false;
   try {
     const payload: Record<string, unknown> = { status };
@@ -1493,6 +1617,7 @@ export async function updateQuestionReportStatus(
 }
 
 export async function deleteQuestionReport(reportId: string): Promise<boolean> {
+  await ensureMasterFirebaseReady();
   if (!masterDb || !masterAuth?.currentUser || !reportId) return false;
   try {
     await deleteDoc(doc(masterDb, 'question_reports', reportId));
@@ -1505,6 +1630,7 @@ export async function deleteQuestionReport(reportId: string): Promise<boolean> {
 
 
 export async function fetchExamRooms(maxCount = 30): Promise<TeamRoom[]> {
+  await ensureMasterFirebaseReady();
   if (!masterDb || !masterAuth?.currentUser) return [];
   try {
     const q = query(collection(masterDb, 'exam_rooms'), orderBy('createdAt', 'desc'), firestoreLimit(maxCount));
@@ -1517,6 +1643,7 @@ export async function fetchExamRooms(maxCount = 30): Promise<TeamRoom[]> {
 }
 
 export async function deleteExamRoom(code: string): Promise<boolean> {
+  await ensureMasterFirebaseReady();
   if (!masterDb || !masterAuth?.currentUser) return false;
   try {
     await deleteDoc(doc(masterDb, 'exam_rooms', code));
@@ -1548,6 +1675,7 @@ export function markLocalGuardianConsent(uid?: string): void {
 }
 
 export async function recordGuardianConsentOnProfile(uid: string): Promise<void> {
+  await ensureMasterFirebaseReady();
   markLocalGuardianConsent(uid);
   if (!masterDb || !masterAuth?.currentUser || masterAuth.currentUser.uid !== uid) return;
   const userPath = `users/${uid}`;
@@ -1577,6 +1705,7 @@ export interface DataDeletionRequestDoc {
 export async function fetchOwnDataDeletionRequest(
   uid: string,
 ): Promise<DataDeletionRequestDoc | null> {
+  await ensureMasterFirebaseReady();
   if (!masterDb || !masterAuth?.currentUser || masterAuth.currentUser.uid !== uid) return null;
   try {
     const snap = await getDoc(doc(masterDb, 'data_deletion_requests', uid));
@@ -1594,6 +1723,7 @@ export async function submitDataDeletionRequest(params: {
   name?: string;
   reason?: string;
 }): Promise<DataDeletionRequestDoc> {
+  await ensureMasterFirebaseReady();
   if (!masterDb || !masterAuth?.currentUser || masterAuth.currentUser.uid !== params.uid) {
     throw new Error('Sign in required before requesting account deletion.');
   }

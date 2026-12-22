@@ -236,20 +236,15 @@ internal fun SettingsActivity.setupGitHubUpdaterCard() {
     val installedVersion = getInstalledAppVersion()
     binding.cardUpdates.tvInstalledVersion.text =
         "App APK: v${installedVersion.name.removePrefix("v").removePrefix("V")} (Build ${installedVersion.code})"
-    binding.cardUpdates.tvOtaBundleVersion.text =
-        "Content (Offline Library): ${AppPreferences.getOtaBundleVersion(this).ifBlank { "Bundled (Offline APK)" }}"
-    binding.cardUpdates.tvOtaLastSynced.text = formatOtaLastSynced()
-    binding.cardUpdates.tvUpdateStatusBadge.text =
-        if (AppPreferences.getOtaLastSyncedMs(this) > 0L) "OTA SYNCED" else "OFFLINE READY"
+    binding.cardUpdates.tvOtaBundleVersion.visibility = android.view.View.GONE
+    binding.cardUpdates.tvOtaLastSynced.visibility = android.view.View.GONE
+    binding.cardUpdates.btnCheckOtaUpdates.visibility = android.view.View.GONE
+    binding.cardUpdates.tvUpdateStatusBadge.text = "OFFLINE READY"
 
     // Hidden 7-tap debug/crash trigger intentionally removed; user crash reports route to Admin Vault.
     binding.cardBackupStorage.btnViewCrashLog.visibility = View.GONE
     binding.cardUpdates.layoutVersionSummary.isClickable = false
     binding.cardUpdates.layoutVersionSummary.setOnClickListener(null)
-
-    binding.cardUpdates.btnCheckOtaUpdates.setOnClickListener {
-        runUiSafely("Check OTA updates") { runManualOtaCheck() }
-    }
     refreshOemStoreUpdateButton()
 
     binding.cardUpdates.btnGoogleAuth.setOnClickListener {

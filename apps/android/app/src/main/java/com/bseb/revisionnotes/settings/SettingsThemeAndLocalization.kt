@@ -97,9 +97,9 @@ internal fun SettingsActivity.applyMediumLocalization() {
     binding.cardBackupStorage.btnClearPdfCache.text = if (isEn) "🧹 Clear Cache" else "🧹 कैश साफ़ करें"
     binding.cardBackupStorage.btnResetAnalytics.text = if (isEn) "🗑 Reset Stats" else "🗑 प्रगति रीसेट"
 
-    binding.cardUpdates.tvUpdatesHeading.text = if (isEn) "App Share & Live Updates" else "ऐप शेयर एवं लाइव अपडेट"
+    binding.cardUpdates.tvUpdatesHeading.text = if (isEn) "App Share & Updates" else "ऐप शेयर एवं अपडेट"
     binding.cardUpdates.btnShareAppApk.text = if (isEn) "📤 Share Offline App (APK)" else "📤 ऑफलाइन ऐप शेयर करें (APK)"
-    binding.cardUpdates.btnCheckOtaUpdates.text = if (isEn) "⚡ OTA Sync" else "⚡ OTA अपडेट"
+    binding.cardUpdates.btnCheckOtaUpdates.visibility = android.view.View.GONE
     binding.cardUpdates.btnCheckUpdates.text = if (isEn) "📦 APK Update" else "📦 APK अपडेट"
     refreshOemStoreUpdateButton()
 }

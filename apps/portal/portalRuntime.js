@@ -3377,7 +3377,6 @@ export function bootPortalRuntime(shared) {
   let portalRequirePhoneFocus = (function () {
     try { return localStorage.getItem(PORTAL_REQUIRE_FOCUS_KEY) === '1'; } catch (_e) { return false; }
   })();
-  let portalOtaStatusText = '';
   const PORTAL_EBOOKS_STORAGE_KEY = 'bseb_downloaded_ebooks_v1';
   let portalEbooksCatalog = null;
   let portalEbooksModalOpen = false;
@@ -20737,8 +20736,6 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
         window.onNativeExamFocusLost(String(p.reason || 'app_switched'));
       } else if (type === 'PROTECTION_STATE_CHANGED' && window.onNativeExamEnvStatus) {
         window.onNativeExamEnvStatus(typeof payloadJson === 'string' ? payloadJson : JSON.stringify(p));
-      } else if (type === 'OTA_UPDATE_RESULT' && window.onNativeOtaResult) {
-        window.onNativeOtaResult(typeof payloadJson === 'string' ? payloadJson : JSON.stringify(p));
       }
     };
     window.__portalPostJump = function (mode) {
@@ -20813,19 +20810,7 @@ ${subjKeyHtml ? `<div class="ans-key"><strong>${isUrdu ? 'مختصر اور طو
       renderPortalGlobalOverlays();
       if (MODE === 'dashboard') renderDashboard();
     };
-    window.onNativeOtaResult = function (payloadJson) {
-      try {
-        const data = typeof payloadJson === 'string' ? JSON.parse(payloadJson || '{}') : (payloadJson || {});
-        const msg = String(data.message || t('✓ Live OTA check completed.', '✓ लाइव OTA जांच पूर्ण।'));
-        portalOtaStatusText = msg;
-        const st = String(data.status || '').toUpperCase();
-        showPortalToast(msg, (st === 'ERROR' || st === 'FAILED' || st === 'CANCELLED') ? 'warn' : 'ok');
-      } catch (_e) {
-        portalOtaStatusText = t('✓ Live OTA check completed.', '✓ लाइव OTA जांच पूर्ण।');
-        showPortalToast(portalOtaStatusText, 'ok');
-      }
-      if (MODE === 'dashboard') renderDashboard();
-    };
+
     window.onOfficialEbookStatus = function (ebookId, status, detail) {
       const id = String(ebookId || '').trim();
       const st = String(status || '').trim().toLowerCase();

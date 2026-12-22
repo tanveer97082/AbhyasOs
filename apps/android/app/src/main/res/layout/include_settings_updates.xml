@@ -80,7 +80,8 @@
                     android:layout_marginTop="2dp"
                     android:text="@string/ota_bundle_default"
                     android:textColor="@color/text_secondary_light"
-                    android:textSize="11.5sp" />
+                    android:textSize="11.5sp"
+                    android:visibility="gone" />
 
                 <TextView
                     android:id="@+id/tvOtaLastSynced"
@@ -89,7 +90,8 @@
                     android:layout_marginTop="1dp"
                     android:text="@string/ota_last_synced_never"
                     android:textColor="@color/text_secondary_light"
-                    android:textSize="11sp" />
+                    android:textSize="11sp"
+                    android:visibility="gone" />
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 
@@ -131,7 +133,8 @@
                 android:textSize="12sp"
                 android:textStyle="bold"
                 app:cornerRadius="10dp"
-                app:strokeColor="@color/brand_topbar" />
+                app:strokeColor="@color/brand_topbar"
+                android:visibility="gone" />
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnCheckUpdates"

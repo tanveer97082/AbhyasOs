@@ -1,6 +1,6 @@
 # Phase 10 — Missing Items Closure Plan
 
-Status: **PLAN** (2026-12-21)  
+Status: **10A DONE** (2026-12-22) · 10B–10G pending  
 Depends on: Phase 9 release rehearsal (commit `8465e57`) + last green Android CI run `50756839290`.  
 Rule: **pehle verify, phir code** — koi bhi chapter, PDF code ya Urdu book mapping guess se nahi banayenge.
 
@@ -10,7 +10,7 @@ Rule: **pehle verify, phir code** — koi bhi chapter, PDF code ya Urdu book map
 
 | ID | Gap | Current state | Input / blocker | Priority |
 |---|---|---|---|---|
-| G0 | Release + local gate hygiene | Local HEAD `0ba205a` (UI spec commit) `origin/main` se 1 ahead hai. `scripts/verify-local.mjs` abhi bhi split-se-pehle paths (`eslint src`, `vite build`) use karta hai — `npm run verify` local par stale hai. CI `npm run lint/build` theek hai. | Owner push approval | P0 |
+| G0 | Release + local gate hygiene | ~~Local HEAD `0ba205a` … `npm run verify` local par stale hai.~~ **DONE**: `verify-local.mjs` post-split paths (`eslint apps packages`, `vite build apps/web`, opt-in `VERIFY_E2E=1`); `test-math-sanitizer.mjs` path bhi fix; full `npm run verify` 11/11 green; pushed + CI green (`50839345856`, `50850155883`). | — | P0 |
 | G1 | Seed-shrink content availability | Source `notes_data/class*/` core-only hai; full 1183 files R2 + git history (`115cd8d^`) me. `tests/fixtures/notes_data` me sirf 229 files hain (2 chapters/subject + practice banks). Koi single gate nahi jo `bundles/index.json` SHA ko R2 se compare kare. | Decision: R2 canonical rahega ya source restore | P0 |
 | G2 | Class 11 ebook maps missing | `official_ebooks.json` me 77 subjects hain; `hindibseb11` aur `englishbseb11` ke maps nahi hain. Chapter files aur practice bank maujood hain. | Official BSEB Class 11 Hindi/English book chapter list ya PDF | P1 |
 | G3 | Urdu Elective (003) + Class 11 CBSE Urdu mapping | `class11/cb-urdu` + `urducb11` list hai; CBSE rationalisation ke hisaab se kaunsa hissa retained/deleted hai wo verify nahi. | Official CBSE Class 11 Urdu Elective 003 syllabus + in-book list | P1 |
@@ -19,7 +19,7 @@ Rule: **pehle verify, phir code** — koi bhi chapter, PDF code ya Urdu book map
 
 ---
 
-## Phase 10A — Gate repair + baseline (P0, ~0.5 day)
+## Phase 10A — Gate repair + baseline (P0, ~0.5 day) ✅ DONE
 
 1. `0ba205a` ko push karo ya `origin/main` se rebase karo; GitHub Actions Build APK green confirm karo.
 2. `scripts/verify-local.mjs` paths fix karo:

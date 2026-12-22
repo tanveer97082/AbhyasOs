@@ -1,4 +1,4 @@
-import { masterAuth, masterDb, ensureMasterFirebaseReady, OperationType, handleFirestoreError, verifyMasterAdminAuth } from '@web/services/masterFirebase';
+import { masterAuth, masterDb, ensureFirebaseDb, subscribeSignedInMasterDb, OperationType, handleFirestoreError, verifyMasterAdminAuth } from '@web/services/masterFirebase';
 
 export interface ContentCdnPublishedKeyEntry {
   key: string;
@@ -89,7 +89,7 @@ function cacheContentCdnConfigLocally(cfg: ContentCdnConfig): void {
 
 export async function loadContentCdnConfig(): Promise<ContentCdnConfig> {
   const local = getContentCdnConfigSync();
-  await ensureMasterFirebaseReady();
+  await ensureFirebaseDb();
   if (!masterDb) return local;
   try {
     const { doc, getDoc } = await import('firebase/firestore');
@@ -119,15 +119,12 @@ export function subscribeContentCdnConfig(
   callback: (_cfg: ContentCdnConfig) => void,
 ): () => void {
   callback(getContentCdnConfigSync());
-  let unsubSnap: (() => void) | null = null;
-  let disposed = false;
-  void (async () => {
-    await ensureMasterFirebaseReady();
-    if (disposed || !masterDb) return;
+  // Attach the snapshot listener only for a signed-in session so guest /
+  // signed-out boots never download the Firestore SDK.
+  return subscribeSignedInMasterDb(async (db) => {
     const { doc, onSnapshot } = await import('firebase/firestore');
-    if (disposed || !masterDb) return;
-    unsubSnap = onSnapshot(
-      doc(masterDb, 'app_config', 'content_cdn'),
+    return onSnapshot(
+      doc(db, 'app_config', 'content_cdn'),
       (snap) => {
         if (!snap.exists()) {
           callback(getContentCdnConfigSync());
@@ -153,15 +150,11 @@ export function subscribeContentCdnConfig(
         callback(getContentCdnConfigSync());
       },
     );
-  })().catch(() => undefined);
-  return () => {
-    disposed = true;
-    if (unsubSnap) unsubSnap();
-  };
+  });
 }
 
 export async function saveContentCdnConfig(cfg: Partial<ContentCdnConfig>): Promise<ContentCdnConfig> {
-  await ensureMasterFirebaseReady();
+  await ensureFirebaseDb();
   const verified = await verifyMasterAdminAuth();
   const current = getContentCdnConfigSync();
   const next: ContentCdnConfig = {

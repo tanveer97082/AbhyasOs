@@ -1,5 +1,5 @@
 import type { Unsubscribe } from 'firebase/firestore';
-import { masterDb, ensureMasterFirebaseReady, verifyMasterAdminAuth } from './masterFirebase';
+import { masterDb, ensureFirebaseDb, subscribeSignedInMasterDb, verifyMasterAdminAuth } from './masterFirebase';
 
 export interface LeaderboardDisplayConfig {
   enabled: boolean;
@@ -71,7 +71,7 @@ export function saveLocalLeaderboardConfig(
 }
 
 export async function fetchLeaderboardConfig(): Promise<LeaderboardDisplayConfig> {
-  await ensureMasterFirebaseReady();
+  await ensureFirebaseDb();
   if (!masterDb) return loadLocalLeaderboardConfig();
   try {
     const { doc, getDoc } = await import('firebase/firestore');
@@ -87,15 +87,12 @@ export function listenLeaderboardConfig(
   onUpdate: (_cfg: LeaderboardDisplayConfig) => void,
 ): Unsubscribe {
   onUpdate(loadLocalLeaderboardConfig());
-  let unsub: Unsubscribe = () => {};
-  let cancelled = false;
-  void (async () => {
-    await ensureMasterFirebaseReady();
-    if (cancelled || !masterDb) return;
+  // Attach the snapshot listener only for a signed-in session so guest /
+  // signed-out boots never download the Firestore SDK.
+  return subscribeSignedInMasterDb(async (db) => {
     const { doc, onSnapshot } = await import('firebase/firestore');
-    if (cancelled || !masterDb) return;
-    unsub = onSnapshot(
-      doc(masterDb, 'app_config', 'leaderboard_config'),
+    return onSnapshot(
+      doc(db, 'app_config', 'leaderboard_config'),
       (snap) => {
         if (snap.exists()) {
           onUpdate(saveLocalLeaderboardConfig(snap.data() as Partial<LeaderboardDisplayConfig>));
@@ -107,17 +104,13 @@ export function listenLeaderboardConfig(
         onUpdate(loadLocalLeaderboardConfig());
       },
     );
-  })().catch(() => undefined);
-  return () => {
-    cancelled = true;
-    unsub();
-  };
+  });
 }
 
 export async function saveLeaderboardConfig(
   cfg: Partial<LeaderboardDisplayConfig>,
 ): Promise<LeaderboardDisplayConfig> {
-  await ensureMasterFirebaseReady();
+  await ensureFirebaseDb();
   await verifyMasterAdminAuth();
   if (!masterDb) {
     throw new Error('Master Firebase is not configured.');

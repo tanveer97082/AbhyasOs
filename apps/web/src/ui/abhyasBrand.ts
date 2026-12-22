@@ -5,17 +5,29 @@ export interface AbhyasLogoOptions {
   compact?: boolean;
 }
 
+let abhyasEmblemSeq = 0;
+
 export function renderAbhyasOsEmblemSvg(size: number = 32): string {
-  const rx = Math.round(size * 0.25 * 10) / 10;
+  const rx = Math.max(12, Math.round(Math.round(size * 0.25 * 10) / 10 * 1.9));
+  // Unique gradient id per instance (a page can render several logos at once).
+  const gradId = `abh-emblem-g${++abhyasEmblemSeq}`;
   return `
     <svg class="abhyas-logo-svg" width="${size}" height="${size}" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <rect x="1" y="1" width="62" height="62" rx="${Math.max(12, Math.round(rx * 1.9))}" fill="#09090B" stroke="#1E293B" stroke-width="2" />
-      <path fill-rule="evenodd" d="M32 12L45 44H38.2L35.8 36H28.2L25.8 44H19L32 12ZM32 24L34.2 30.5H29.8L32 24Z" fill="#2563EB" />
-      <path d="M32 12L45 44H38.2L35.8 36H32V12Z" fill="#10B981" />
-      <path d="M26.8 35H37.2L38.6 39H25.4L26.8 35Z" fill="#06B6D4" />
-      <path d="M9 45C17 41.5 25 41.5 32 45.5C39 41.5 47 41.5 55 45V53.5C47 50 39 50 32 54C25 50 17 50 9 53.5V45Z" fill="#2563EB" />
-      <path d="M31 45.8H33V53.2H31V45.8Z" fill="#06B6D4" />
-      <path d="M32 4L33.4 8.6L38 10L33.4 11.4L32 16L30.6 11.4L26 10L30.6 8.6L32 4Z" fill="#06B6D4" />
+      <defs>
+        <linearGradient id="${gradId}" x1="10" y1="6" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+          <stop stop-color="var(--ag-brand, var(--brand, #10B981))" />
+          <stop offset="1" stop-color="var(--ag-accent-spark, var(--accent-spark, #06B6D4))" />
+        </linearGradient>
+      </defs>
+      <rect x="1" y="1" width="62" height="62" rx="${rx}" fill="var(--ag-bg, var(--bg, #09090B))" stroke="var(--ag-border, var(--border, #1E293B))" stroke-width="2" />
+      <!-- Open book base -->
+      <path d="M9 45C17 41.5 25 41.5 32 45.5C39 41.5 47 41.5 55 45V53.5C47 50 39 50 32 54C25 50 17 50 9 53.5V45Z" fill="url(#${gradId})" />
+      <path d="M31 45.8H33V53.2H31V45.8Z" fill="var(--ag-accent-spark, var(--accent-spark, #06B6D4))" />
+      <!-- Letter A -->
+      <path fill-rule="evenodd" d="M32 12L45 44H38.2L35.8 36H28.2L25.8 44H19L32 12ZM32 24L34.2 30.5H29.8L32 24Z" fill="url(#${gradId})" />
+      <path d="M26.8 35H37.2L38.6 39H25.4L26.8 35Z" fill="var(--ag-accent-spark, var(--accent-spark, #06B6D4))" />
+      <!-- Spark -->
+      <path d="M32 4L33.4 8.6L38 10L33.4 11.4L32 16L30.6 11.4L26 10L30.6 8.6L32 4Z" fill="var(--ag-accent-spark, var(--accent-spark, #06B6D4))" />
     </svg>
   `.trim();
 }

@@ -446,6 +446,7 @@ let qrMatchWrongResetTimer: number | null = null;
 
 const ANALYTICS_KEY = 'bseb_notes_studio_analytics_v2';
 const PREFS_KEY = 'bseb_notes_studio_settings_v1';
+const EYE_SHIELD_KEY = 'abhyas_eye_shield';
 const BOOKMARKS_KEY = 'bseb_notes_studio_bookmarks_v1';
 const COMPLETED_CHAPTERS_KEY = 'bseb_notes_studio_completed_chapters_v1';
 const ACTIVE_DATES_KEY = 'bseb_active_study_dates_v1';
@@ -1008,6 +1009,25 @@ function loadSettings(): StoredSettings {
 function saveSettings(s: StoredSettings): void {
   try {
     localStorage.setItem(PREFS_KEY, JSON.stringify(s));
+  } catch {
+    // ignore storage errors
+  }
+}
+
+// Eye Shield is a warm comfort layer over whatever theme is active — it never
+// switches Dark/Light (unlike the "Eye-Shield" palette inside Settings).
+function isEyeShieldOn(): boolean {
+  try {
+    return localStorage.getItem(EYE_SHIELD_KEY) === '1';
+  } catch {
+    return false;
+  }
+}
+
+function applyEyeShield(on: boolean): void {
+  document.documentElement.classList.toggle('eye-shield-active', on);
+  try {
+    localStorage.setItem(EYE_SHIELD_KEY, on ? '1' : '0');
   } catch {
     // ignore storage errors
   }
@@ -22840,11 +22860,29 @@ function renderAuthProfileRetryHtml(): string {
   `;
 }
 
-function renderAuthCheckingSplashHtml(): string {
-  return `<div style="position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#09090B;color:#FAFAFA;font-family:system-ui,sans-serif;text-align:center;padding:24px;"><div style="font-size:22px;font-weight:800;letter-spacing:.02em;">AbhyasOS</div><div style="width:38px;height:38px;border-radius:50%;border:4px solid #27272A;border-top-color:#2DD4BF;animation:abhyasos-spin 0.8s linear infinite;"></div><style>@keyframes abhyasos-spin{to{transform:rotate(360deg)}}</style><div style="font-size:14px;color:#A1A1AA;">Checking session… / सत्र जांचा जा रहा है…</div></div>`;
+// Sign-in card stays collapsed on the gate until the top-bar Sign In button is pressed.
+let gateAuthCardOpen = false;
+// Sign In / Create Account tab inside the card (persists across re-renders).
+let gateAuthMode: 'signin' | 'signup' = 'signin';
+// Guest preview: the hero buttons ask class & board instead of silently
+// opening the last-saved (or default Class 12) syllabus.
+let guestPickerOpen = false;
+let guestPickerBoard: 'BSEB' | 'CBSE' = 'BSEB';
+let guestPickerTargetTab: ActiveTab = 'notes';
+// One browser-history entry per guest tab / gate window, so Back navigates
+// inside the app instead of leaving the site.
+let suppressNextPopstate = false;
+function pushGuestTabHistory(tab: ActiveTab): void {
+  try {
+    window.history.pushState({ abhyasGuestTab: tab }, '');
+  } catch {
+    // history unavailable
+  }
 }
 
 function renderAuthGateHtml(): string {
+  const effectiveGateTheme = resolveEffectiveThemeId(state.settings.themeMode);
+  const gateIsLight = getThemePresetMeta(effectiveGateTheme).isLight;
   const whatsappEnabled = state.fb.authSettings?.whatsappOtpEnabled === true;
   const consented = state.fb.guardianConsentChecked === true;
   const pendingCls = consented ? '' : ' auth-gate-btn-pending';
@@ -22862,7 +22900,7 @@ function renderAuthGateHtml(): string {
   const iconArrowRight = ico('<line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>', 15);
   const iconGoogle = `<svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.49 12.27c0-.8-.07-1.57-.2-2.31H12v4.37h6.45a5.52 5.52 0 0 1-2.39 3.62v3h3.87c2.26-2.08 3.56-5.15 3.56-8.68Z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.07 7.93-2.91l-3.87-3c-1.07.72-2.45 1.15-4.06 1.15-3.12 0-5.77-2.11-6.72-4.95H1.29v3.1A12 12 0 0 0 12 24Z"/><path fill="#FBBC05" d="M5.28 14.29a7.2 7.2 0 0 1 0-4.58v-3.1H1.29a12 12 0 0 0 0 10.78l3.99-3.1Z"/><path fill="#EA4335" d="M12 4.76c1.76 0 3.34.61 4.58 1.8l3.44-3.44A11.96 11.96 0 0 0 12 0 12 12 0 0 0 1.29 6.61l3.99 3.1C6.23 6.87 8.88 4.76 12 4.76Z"/></svg>`;
   return `
-    <div class="auth-gate no-print">
+    <div class="auth-gate no-print${gateAuthCardOpen ? ' auth-card-open' : ''}">
       <header class="auth-gate-topbar">
         <div class="auth-gate-topbar-inner">
           <a href="#" class="auth-gate-brand" aria-label="AbhyasOS Home">
@@ -22876,8 +22914,16 @@ function renderAuthGateHtml(): string {
           </nav>
           <div class="auth-gate-topbar-actions">
             <button type="button" class="auth-gate-lang-btn" id="btnGateLangToggle" aria-label="${ui('Switch language', 'भाषा बदलें')}">${iconGlobe}<span>${langBtnLabel}</span></button>
-            <a href="#authCard" class="auth-gate-signin-pill">${ui('Sign In', 'साइन इन')}</a>
+            <a href="#authCard" class="auth-gate-signin-pill" id="btnGateSignInPill">${ui('Sign In', 'साइन इन')}</a>
           </div>
+        </div>
+        <div class="auth-gate-palette-row">
+          <span class="auth-gate-palette-label">${ui('Theme', 'थीम')}</span>
+          <button type="button" class="auth-gate-theme-toggle" id="btnGateThemeToggle" role="switch" aria-checked="${gateIsLight}" aria-label="${ui('Dark or light theme', 'डार्क या लाइट थीम')}">
+            <span class="auth-gate-theme-track" aria-hidden="true"><span class="auth-gate-theme-thumb">${gateIsLight ? '☀️' : '🌙'}</span></span>
+            <span>${gateIsLight ? ui('Light', 'लाइट') : ui('Dark', 'डार्क')}</span>
+          </button>
+          <button type="button" class="auth-gate-eye-shield-btn${isEyeShieldOn() ? ' active' : ''}" id="btnGateEyeShield" aria-pressed="${isEyeShieldOn()}">${iconShield}<span>${ui('Eye Shield', 'आँख सुरक्षा')}</span></button>
         </div>
       </header>
 
@@ -22890,6 +22936,16 @@ function renderAuthGateHtml(): string {
             </span>
             <h1 class="auth-gate-headline">${ui('Board &amp; Entrance Prep — <span class="auth-gate-hl-accent">Smarter, Faster, Distraction-Free.</span>', 'बोर्ड और प्रवेश परीक्षा की तैयारी — <span class="auth-gate-hl-accent">तेज़, साफ़ और बिना भटकाव के।</span>')}</h1>
             <p class="auth-gate-lead">${ui('Structured NCERT & Bihar Board chapter notes, timed CBT mock exams, AI/OCR doubt solver, and print-ready A4 PDF sheets in Hindi, English & Urdu.', 'NCERT और बिहार बोर्ड के अध्यायवार नोट्स, टाइम्ड CBT मॉक टेस्ट, AI/OCR डाउट सॉल्वर और प्रिंट-रेडी A4 PDF शीट्स हिंदी, अंग्रेजी व उर्दू में।')}</p>
+
+            <div class="auth-gate-subj-chips" aria-label="${ui('Subjects', 'विषय')}">
+              <span class="auth-gate-subj-chip">⚛️ ${ui('Physics', 'भौतिकी')}</span>
+              <span class="auth-gate-subj-chip">⚗️ ${ui('Chemistry', 'रसायन विज्ञान')}</span>
+              <span class="auth-gate-subj-chip">📐 ${ui('Maths', 'गणित')}</span>
+              <span class="auth-gate-subj-chip">🧬 ${ui('Biology', 'जीव विज्ञान')}</span>
+              <span class="auth-gate-subj-chip">📘 English</span>
+              <span class="auth-gate-subj-chip">📙 हिंदी</span>
+              <span class="auth-gate-subj-chip">📗 اردو</span>
+            </div>
 
             <div class="auth-gate-preview-row">
               <button type="button" class="auth-gate-preview-btn" id="btnGateTryMock">
@@ -22919,40 +22975,61 @@ function renderAuthGateHtml(): string {
             </div>
           </div>
 
-          <div class="auth-gate-card" id="authCard">
+          <button type="button" class="auth-gate-card-backdrop" id="btnGateAuthBackdrop" tabindex="-1" aria-hidden="true"></button>
+          <div class="auth-gate-card" id="authCard" role="dialog" aria-modal="true" aria-labelledby="gateCardTitle">
+            <button type="button" class="auth-gate-card-close" id="btnGateAuthClose" aria-label="${ui('Close sign in', 'साइन इन बंद करें')}">✕</button>
+
             <div class="auth-gate-card-head">
-              <h2 class="auth-gate-card-title">${ui('Sign in to AbhyasOS', 'AbhyasOS में साइन इन करें')}</h2>
-              <p class="auth-gate-sub">${ui('Continue your study streak, rank list &amp; cloud vault.', 'अपनी स्टडी स्ट्रीक, रैंक सूची और क्लाउड वॉल्ट के लिए साइन इन करें।')}</p>
+              <span class="auth-gate-card-emblem" aria-hidden="true">${renderAbhyasOsLogoHtml({ size: 40, showWordmark: false })}</span>
+              <span class="auth-gate-card-eyebrow">${ui('Welcome to AbhyasOS', 'AbhyasOS में आपका स्वागत है')}</span>
+              <h2 class="auth-gate-card-title" id="gateCardTitle">${gateAuthMode === 'signup' ? ui('Create your account', 'अपना खाता बनाएँ') : ui('Sign in to continue', 'जारी रखने के लिए साइन इन करें')}</h2>
+              <p class="auth-gate-sub" id="gateCardSub">${gateAuthMode === 'signup' ? ui('Free forever · notes, mocks, streak &amp; cloud vault.', 'हमेशा मुफ़्त · नोट्स, मॉक, स्ट्रीक व क्लाउड वॉल्ट।') : ui('Pick up your streak, rank list &amp; cloud vault.', 'अपनी स्टडी स्ट्रीक, रैंक सूची और क्लाउड वॉल्ट से जुड़ें।')}</p>
             </div>
 
-            <label class="auth-guardian-consent">
-              <input type="checkbox" id="chkGateGuardianConsent" ${consented ? 'checked' : ''} />
-              <span>${ui('I am 18 or older, or have parent/guardian permission to use cloud sync', 'मेरी उम्र 18 वर्ष या अधिक है, या अभिभावक की अनुमति से क्लाउड सिंक उपयोग कर रहा हूँ')}</span>
-            </label>
+            <div class="auth-gate-auth-tabs" role="tablist" aria-label="${ui('Sign in or create account', 'साइन इन या खाता बनाएँ')}">
+              <button type="button" role="tab" id="btnGateTabSignIn" aria-selected="${gateAuthMode !== 'signup'}">${ui('Sign In', 'साइन इन')}</button>
+              <button type="button" role="tab" id="btnGateSignUp" aria-selected="${gateAuthMode === 'signup'}">${ui('Create Account', 'खाता बनाएँ')}</button>
+            </div>
+
+            <div class="auth-gate-field-group">
+              <div class="auth-gate-field">
+                <label class="auth-gate-field-label" for="inpGateEmail">${ui('Email address', 'ईमेल पता')}</label>
+                <span class="auth-gate-input-wrap">
+                  <span class="auth-gate-input-ico" aria-hidden="true">${ico('<rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/>', 16)}</span>
+                  <input type="email" id="inpGateEmail" class="auth-gate-input" inputmode="email" placeholder="you@example.com" autocomplete="email" aria-label="${ui('Email address', 'ईमेल पता')}" />
+                </span>
+              </div>
+              <div class="auth-gate-field">
+                <span class="auth-gate-field-row">
+                  <label class="auth-gate-field-label" for="inpGatePassword">${ui('Password', 'पासवर्ड')}</label>
+                  <button type="button" class="auth-gate-link auth-gate-link-inline" id="btnGateForgot">${ui('Forgot password?', 'पासवर्ड भूल गए?')}</button>
+                </span>
+                <span class="auth-gate-input-wrap">
+                  <span class="auth-gate-input-ico" aria-hidden="true">${ico('<rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>', 16)}</span>
+                  <input type="password" id="inpGatePassword" class="auth-gate-input" placeholder="${ui('At least 6 characters', 'कम से कम 6 अक्षर')}" autocomplete="current-password" aria-label="${ui('Password', 'पासवर्ड')}" />
+                  <button type="button" class="auth-gate-pw-eye" id="btnGatePwEye" aria-label="${ui('Show password', 'पासवर्ड दिखाएँ')}">${ui('Show', 'दिखाएँ')}</button>
+                </span>
+              </div>
+            </div>
+
+            <button type="button" class="auth-gate-primary-btn${pendingCls}" id="btnGateSignIn">
+              <span id="gatePrimaryLabel">${gateAuthMode === 'signup' ? ui('Create Account', 'खाता बनाएँ') : ui('Sign In', 'साइन इन करें')}</span>
+              ${iconArrowRight}
+            </button>
+
+            <div id="gateAuthStatus" class="auth-gate-status${state.fb.authError ? ' is-error' : ''}" role="status">${esc(state.fb.authError || '')}</div>
+
+            <div class="auth-gate-divider"><span>${ui('or continue with', 'या जारी रखें')}</span></div>
 
             <button type="button" class="auth-gate-google-btn${pendingCls}" id="btnAuthGateGoogle">
               ${iconGoogle}
               <span>${ui('Continue with Google', 'Google से जारी रखें')}</span>
             </button>
 
-            <div class="auth-gate-divider"><span>${ui('or continue with email', 'या Email से')}</span></div>
-
-            <div class="auth-gate-field-group">
-              <input type="email" id="inpGateEmail" class="auth-gate-input" inputmode="email" placeholder="${ui('Email address', 'ईमेल पता')}" autocomplete="email" aria-label="${ui('Email address', 'ईमेल पता')}" />
-              <input type="password" id="inpGatePassword" class="auth-gate-input" placeholder="${ui('Password', 'पासवर्ड')}" autocomplete="current-password" aria-label="${ui('Password', 'पासवर्ड')}" />
-            </div>
-
-            <button type="button" class="auth-gate-primary-btn${pendingCls}" id="btnGateSignIn">${ui('Sign In', 'साइन इन करें')}</button>
-
-            <div class="auth-gate-inline-links">
-              <button type="button" class="auth-gate-link${pendingCls}" id="btnGateSignUp">${ui('Create Account', 'खाता बनाएँ')}</button>
-              <span class="auth-gate-dot-sep" aria-hidden="true">·</span>
-              <button type="button" class="auth-gate-link" id="btnGateForgot">${ui('Forgot Password?', 'पासवर्ड भूल गए?')}</button>
-            </div>
-
             ${
               whatsappEnabled
                 ? `<div class="auth-gate-wa">
+                     <div class="auth-gate-wa-title">💬 ${ui('WhatsApp OTP', 'WhatsApp OTP')}</div>
                      <div class="auth-gate-wa-row">
                        <span class="auth-gate-input auth-gate-wa-cc">+91</span>
                        <input type="tel" id="inpGatePhone" class="auth-gate-input" inputmode="tel" placeholder="${ui('10-digit mobile', '10-अंकों का मोबाइल')}" style="flex:1;" />
@@ -22966,18 +23043,44 @@ function renderAuthGateHtml(): string {
                 : ''
             }
 
-            <div id="gateAuthStatus" class="auth-gate-status${state.fb.authError ? ' is-error' : ''}" role="status">${esc(state.fb.authError || '')}</div>
+            <label class="auth-guardian-consent">
+              <input type="checkbox" id="chkGateGuardianConsent" ${consented ? 'checked' : ''} />
+              <span>${ui('I am 18+ or have parent/guardian permission for cloud sync', 'मेरी उम्र 18+ है या मेरे पास क्लाउड सिंक के लिए अभिभावक की अनुमति है')}</span>
+            </label>
 
             <div class="auth-gate-card-foot">
-              <button type="button" class="auth-gate-guest-btn" id="btnGateGuestBrowse">${ui('Browse as Guest', 'गेस्ट के रूप में देखें')}</button>
+              <button type="button" class="auth-gate-guest-btn" id="btnGateGuestBrowse">${ui('Continue as guest', 'गेस्ट के रूप में जारी रखें')} →</button>
               <p class="auth-gate-legal-note">
                 ${ui(
-                  'By signing in, you agree to our <a href="./privacy-policy.html" target="_blank" rel="noopener noreferrer">Privacy Policy</a> &amp; <a href="./terms.html" target="_blank" rel="noopener noreferrer">Terms</a>.',
-                  'साइन इन करके आप हमारी <a href="./privacy-policy.html" target="_blank" rel="noopener noreferrer">गोपनीयता नीति</a> और <a href="./terms.html" target="_blank" rel="noopener noreferrer">शर्तों</a> से सहमत होते हैं।',
+                  'By continuing, you agree to our <a href="./privacy-policy.html" target="_blank" rel="noopener noreferrer">Privacy Policy</a> &amp; <a href="./terms.html" target="_blank" rel="noopener noreferrer">Terms</a>.',
+                  'जारी रखकर आप हमारी <a href="./privacy-policy.html" target="_blank" rel="noopener noreferrer">गोपनीयता नीति</a> और <a href="./terms.html" target="_blank" rel="noopener noreferrer">शर्तों</a> से सहमत होते हैं।',
                 )}
               </p>
             </div>
           </div>
+
+          ${
+            guestPickerOpen
+              ? `
+          <button type="button" class="auth-gate-card-backdrop" id="btnGuestPickerBackdrop" tabindex="-1" aria-hidden="true"></button>
+          <div class="auth-gate-card auth-gate-guest-card" id="guestPickerCard" role="dialog" aria-modal="true" aria-labelledby="guestPickerTitle">
+            <button type="button" class="auth-gate-card-close" id="btnGuestPickerClose" aria-label="${ui('Close', 'बंद करें')}">✕</button>
+            <div class="auth-gate-card-head">
+              <span class="auth-gate-card-emblem" aria-hidden="true">${renderAbhyasOsLogoHtml({ size: 40, showWordmark: false })}</span>
+              <span class="auth-gate-card-eyebrow">${ui('Guest preview', 'गेस्ट प्रीव्यू')}</span>
+              <h2 class="auth-gate-card-title" id="guestPickerTitle">${ui('Which class are you in?', 'आप किस कक्षा में हैं?')}</h2>
+              <p class="auth-gate-sub">${ui('Sample notes &amp; mock tests open for your class and board.', 'आपकी कक्षा व बोर्ड के सैंपल नोट्स और मॉक टेस्ट खुलेंगे।')}</p>
+            </div>
+            <div class="auth-gate-guest-board" role="group" aria-label="${ui('Board', 'बोर्ड')}">
+              <button type="button" data-guest-board="BSEB" class="${guestPickerBoard === 'BSEB' ? 'active' : ''}" aria-pressed="${guestPickerBoard === 'BSEB'}">BSEB</button>
+              <button type="button" data-guest-board="CBSE" class="${guestPickerBoard === 'CBSE' ? 'active' : ''}" aria-pressed="${guestPickerBoard === 'CBSE'}">CBSE</button>
+            </div>
+            <div class="auth-gate-guest-class-grid">
+              ${[6, 7, 8, 9, 10, 11, 12].map((c) => `<button type="button" data-guest-class="${c}" class="${String(c) === state.settings.classLevel ? 'active' : ''}">${ui('Class', 'कक्षा')} ${c}</button>`).join('')}
+            </div>
+          </div>`
+              : ''
+          }
         </section>
 
         <section class="auth-gate-section-band" aria-label="${ui('Core Features', 'मुख्य विशेषताएं')}">
@@ -23182,14 +23285,151 @@ function bindAuthGateEvents(): void {
     saveSettings(state.settings);
     renderApp();
   });
+  // Pre-login Dark/Light toggle switch — same flow as Settings theme pills.
+  // (Full 7-palette picker stays inside the app; the gate offers one toggle.)
+  document.getElementById('btnGateThemeToggle')?.addEventListener('click', () => {
+    const isLight = getThemePresetMeta(resolveEffectiveThemeId(state.settings.themeMode)).isLight;
+    const nextMode = normalizeThemeMode(isLight ? 'abhyas-dark' : 'abhyas-light');
+    state.settings.themeMode = nextMode;
+    saveSettings(state.settings);
+    applyDocumentTheme(nextMode, state.settings.accentColor, state.settings.uiScale, true);
+    renderApp();
+  });
+  // Eye Shield is a comfort layer, not a theme: it never flips Dark/Light.
+  document.getElementById('btnGateEyeShield')?.addEventListener('click', (ev) => {
+    const next = !document.documentElement.classList.contains('eye-shield-active');
+    applyEyeShield(next);
+    const btn = ev.currentTarget as HTMLButtonElement;
+    btn.classList.toggle('active', next);
+    btn.setAttribute('aria-pressed', String(next));
+  });
+  // Sign-in card is collapsed by default; the top-bar Sign In button opens it as a centered window.
+  // Each gate window owns one history entry so Back closes it instead of leaving the site.
+  const pushOrReplaceGateWindow = (name: 'auth' | 'guest-picker') => {
+    try {
+      const st = window.history.state as { abhyasGateWindow?: string } | null;
+      if (st?.abhyasGateWindow) window.history.replaceState({ abhyasGateWindow: name }, '');
+      else window.history.pushState({ abhyasGateWindow: name }, '');
+    } catch {
+      // history unavailable
+    }
+  };
+  const openAuthCard = () => {
+    if (!gateAuthCardOpen) pushOrReplaceGateWindow('auth');
+    gateAuthCardOpen = true;
+    guestPickerOpen = false;
+    document.querySelector('.auth-gate')?.classList.add('auth-card-open');
+    (document.getElementById('inpGateEmail') as HTMLInputElement | null)?.focus({ preventScroll: true });
+  };
+  const closeAuthCard = (fromPop = false) => {
+    gateAuthCardOpen = false;
+    document.querySelector('.auth-gate')?.classList.remove('auth-card-open');
+    if (!fromPop && (window.history.state as { abhyasGateWindow?: string } | null)?.abhyasGateWindow === 'auth') {
+      suppressNextPopstate = true;
+      window.history.back();
+    }
+  };
+  document.querySelectorAll<HTMLAnchorElement>('.auth-gate a[href="#authCard"]').forEach((link) => {
+    link.addEventListener('click', (ev) => {
+      ev.preventDefault();
+      openAuthCard();
+    });
+  });
+  document.getElementById('btnGateAuthClose')?.addEventListener('click', () => closeAuthCard());
+  document.getElementById('btnGateAuthBackdrop')?.addEventListener('click', () => closeAuthCard());
+  document.querySelector('.auth-gate')?.addEventListener('keydown', (ev) => {
+    if ((ev as KeyboardEvent).key !== 'Escape') return;
+    if (gateAuthCardOpen) closeAuthCard();
+    if (guestPickerOpen) closeGuestPicker();
+  });
+  document.getElementById('btnGatePwEye')?.addEventListener('click', (ev) => {
+    const inp = document.getElementById('inpGatePassword') as HTMLInputElement | null;
+    if (!inp) return;
+    const btn = ev.currentTarget as HTMLButtonElement;
+    const show = inp.type === 'password';
+    inp.type = show ? 'text' : 'password';
+    btn.textContent = show ? ui('Hide', 'छिपाएँ') : ui('Show', 'दिखाएँ');
+    btn.setAttribute('aria-label', show ? ui('Hide password', 'पासवर्ड छिपाएँ') : ui('Show password', 'पासवर्ड दिखाएँ'));
+  });
   const enterGuestPreview = (targetTab: ActiveTab) => {
     state.guestPreview = true;
     state.tab = targetTab;
+    pushGuestTabHistory(targetTab);
     renderApp();
   };
-  document.getElementById('btnGatePreviewNotes')?.addEventListener('click', () => enterGuestPreview('notes'));
-  document.getElementById('btnGateGuestBrowse')?.addEventListener('click', () => enterGuestPreview('notes'));
-  document.getElementById('btnGateTryMock')?.addEventListener('click', () => enterGuestPreview('tests'));
+  // Ask class/board before opening class-specific sample content.
+  const openGuestPicker = (targetTab: ActiveTab) => {
+    if (state.onboardingOpen) {
+      enterGuestPreview(targetTab);
+      return;
+    }
+    pushOrReplaceGateWindow('guest-picker');
+    gateAuthCardOpen = false;
+    guestPickerTargetTab = targetTab;
+    guestPickerBoard = state.settings.board === 'CBSE' ? 'CBSE' : 'BSEB';
+    guestPickerOpen = true;
+    renderApp();
+  };
+  const closeGuestPicker = (fromPop = false) => {
+    if (!guestPickerOpen) return;
+    guestPickerOpen = false;
+    renderApp();
+    if (!fromPop && (window.history.state as { abhyasGateWindow?: string } | null)?.abhyasGateWindow === 'guest-picker') {
+      suppressNextPopstate = true;
+      window.history.back();
+    }
+  };
+  document.getElementById('btnGatePreviewNotes')?.addEventListener('click', () => openGuestPicker('notes'));
+  document.getElementById('btnGateGuestBrowse')?.addEventListener('click', () => openGuestPicker('notes'));
+  document.getElementById('btnGateTryMock')?.addEventListener('click', () => openGuestPicker('tests'));
+  document.querySelectorAll<HTMLButtonElement>('[data-guest-board]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      guestPickerBoard = btn.dataset.guestBoard === 'CBSE' ? 'CBSE' : 'BSEB';
+      document.querySelectorAll<HTMLButtonElement>('[data-guest-board]').forEach((b) => {
+        const on = b === btn;
+        b.classList.toggle('active', on);
+        b.setAttribute('aria-pressed', String(on));
+      });
+    });
+  });
+  document.querySelectorAll<HTMLButtonElement>('[data-guest-class]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const cls = normalizeClassLevel(btn.dataset.guestClass || '12');
+      state.settings.classLevel = cls;
+      state.settings.board = guestPickerBoard;
+      state.settings.board11 = guestPickerBoard;
+      state.settings.board12 = guestPickerBoard;
+      state.settings.enabledSubjects = resolveSubjectsForStream({
+        classLevel: cls,
+        board: guestPickerBoard,
+        stream: normalizeProfileStream(state.settings.stream),
+        activeLanguage: state.settings.activeLanguageSubject,
+        customSubjects: state.settings.enabledSubjects,
+      });
+      saveSettings(state.settings);
+      guestPickerOpen = false;
+      state.guestPreview = true;
+      state.tab = guestPickerTargetTab;
+      // Reuse the picker's history entry for the guest tab it opens.
+      try {
+        window.history.replaceState({ abhyasGuestTab: guestPickerTargetTab }, '');
+      } catch {
+        // history unavailable
+      }
+      const firstVisible = getVisibleSubjects()[0]?.id;
+      if (firstVisible && !isSubjectEnabled(state.activeSubjectId)) {
+        state.activeSubjectId = firstVisible;
+        state.qrSubjectId = firstVisible;
+        state.boardSubId = firstVisible;
+        state.builderSubjectId = firstVisible;
+        state.pyqSubjectId = firstVisible;
+        state.testHubSubjectId = firstVisible;
+      }
+      renderApp();
+    });
+  });
+  document.getElementById('btnGuestPickerBackdrop')?.addEventListener('click', () => closeGuestPicker());
+  document.getElementById('btnGuestPickerClose')?.addEventListener('click', () => closeGuestPicker());
 
   const setGateStatus = (msg: string, isError = false) => {
     const el = document.getElementById('gateAuthStatus');
@@ -23215,7 +23455,7 @@ function bindAuthGateEvents(): void {
   };
   const syncGateConsentButtons = () => {
     const ok = state.fb.guardianConsentChecked === true;
-    ['btnAuthGateGoogle', 'btnGateSignIn', 'btnGateSignUp', 'btnGateSendWa', 'btnGateVerifyWa'].forEach((id) => {
+    ['btnAuthGateGoogle', 'btnGateSignIn', 'btnGateSendWa', 'btnGateVerifyWa'].forEach((id) => {
       const btn = document.getElementById(id) as HTMLButtonElement | null;
       if (btn) btn.classList.toggle('auth-gate-btn-pending', !ok);
     });
@@ -23279,12 +23519,30 @@ function bindAuthGateEvents(): void {
       );
     }
   };
+  // Sign In / Create Account tabs: DOM-only switch so typed email/password survive.
+  const applyGateAuthMode = () => {
+    const isUp = gateAuthMode === 'signup';
+    document.getElementById('btnGateTabSignIn')?.setAttribute('aria-selected', String(!isUp));
+    document.getElementById('btnGateSignUp')?.setAttribute('aria-selected', String(isUp));
+    const title = document.getElementById('gateCardTitle');
+    if (title) title.textContent = isUp ? ui('Create your account', 'अपना खाता बनाएँ') : ui('Sign in to continue', 'जारी रखने के लिए साइन इन करें');
+    const sub = document.getElementById('gateCardSub');
+    if (sub) sub.textContent = isUp ? ui('Free forever · notes, mocks, streak & cloud vault.', 'हमेशा मुफ़्त · नोट्स, मॉक, स्ट्रीक व क्लाउड वॉल्ट।') : ui('Pick up your streak, rank list & cloud vault.', 'अपनी स्टडी स्ट्रीक, रैंक सूची और क्लाउड वॉल्ट से जुड़ें।');
+    const label = document.getElementById('gatePrimaryLabel');
+    if (label) label.textContent = isUp ? ui('Create Account', 'खाता बनाएँ') : ui('Sign In', 'साइन इन करें');
+    const pw = document.getElementById('inpGatePassword');
+    if (pw instanceof HTMLInputElement) pw.autocomplete = isUp ? 'new-password' : 'current-password';
+  };
+  const setGateAuthMode = (mode: 'signin' | 'signup') => {
+    gateAuthMode = mode;
+    applyGateAuthMode();
+  };
+  document.getElementById('btnGateTabSignIn')?.addEventListener('click', () => setGateAuthMode('signin'));
+  document.getElementById('btnGateSignUp')?.addEventListener('click', () => setGateAuthMode('signup'));
   document.getElementById('btnGateSignIn')?.addEventListener('click', () => {
-    void runGateAuth(false);
+    void runGateAuth(gateAuthMode === 'signup');
   });
-  document.getElementById('btnGateSignUp')?.addEventListener('click', () => {
-    void runGateAuth(true);
-  });
+  applyGateAuthMode();
   document.getElementById('btnGateForgot')?.addEventListener('click', async () => {
     const email = gateEmail();
     if (!email) {
@@ -23836,6 +24094,9 @@ function renderApp(): void {
   const isDirectExam = Boolean(state.activeTest?.directFromDashboard);
   const isLiveExamActive =
     Boolean(state.activeTest && !state.activeTest.submitted) && (state.tab === 'tests' || isDirectExam);
+  // Guest preview keeps the shell minimal: no streak/XP/leaderboard clutter and
+  // only the tab the visitor asked to preview (plus Home).
+  const isGuestMode = state.guestPreview && !state.fb.profile;
   if (lastSyncedNativeExamMode !== isLiveExamActive) {
     lastSyncedNativeExamMode = isLiveExamActive;
     if (!isLiveExamActive) {
@@ -23848,8 +24109,12 @@ function renderApp(): void {
     }
   }
 
-  if (!state.fb.authReady) {
-    root.innerHTML = renderAuthCheckingSplashHtml();
+  // No blocking "Checking session…" splash: the gate renders instantly and the
+  // Firebase session resolves in the background (signed-in users land on the
+  // dashboard as soon as the profile arrives, same as before but without the spinner).
+  if (!state.fb.authReady && !state.guestPreview) {
+    root.innerHTML = renderAuthGateHtml();
+    bindAuthGateEvents();
     return;
   }
 
@@ -23946,7 +24211,7 @@ function renderApp(): void {
     !(isDirectExam && state.activeTest) &&
     !isStudentFacingHeader;
   const topBarHtml =
-    !isLiveExamActive && state.tab === 'dashboard' && !(isDirectExam && state.activeTest)
+    !isLiveExamActive && (state.tab === 'dashboard' || isGuestMode) && !(isDirectExam && state.activeTest)
       ? `
       <header class="top-bar no-print">
         <div class="top-bar-left" style="display:flex;align-items:center;gap:9px;min-width:0;flex:1;">
@@ -23956,6 +24221,9 @@ function renderApp(): void {
           ${frontRoleHeader === 'student' || frontRoleHeader === 'topper' ? '' : renderAbhyasOsLogoHtml({ size: 28, showWordmark: true, compact: true })}
         </div>
         <div class="topbar-right-actions">
+          ${isGuestMode ? `
+          <button type="button" class="topbar-guest-signin" id="btnGuestTopSignIn">${ui('Sign In', 'साइन इन')}</button>
+          ` : `
           ${frontRoleHeader === 'student' || frontRoleHeader === 'topper' ? `
           <button type="button" class="topbar-target-btn ${targetHeaderStatus.stepsDoneCount === 3 ? 'complete' : ''}" id="btnTopBarTarget" aria-label="${ui("Today's Target & Setup Wizard", 'आज का लक्ष्य व सेटअप विज़ार्ड')}" title="${ui("Tap to view or setup Today's 3-Step Target", 'आज का 3-चरणीय लक्ष्य देखने या सेटअप करने के लिए टैप करें')}">
             <span>🎯</span><span>${targetHeaderStatus.stepsDoneCount === 3 ? '✓' : `${targetHeaderStatus.stepsDoneCount}/3`}</span>
@@ -23972,7 +24240,7 @@ function renderApp(): void {
             <span>🏆</span>
           </button>` : ''}` : renderViewAsPillHtml('inline')}
           ${state.fb.profile?.role === 'admin' ? `<button type="button" class="topbar-admin-btn" id="btnTopBarAdminConsole" aria-label="${ui('Admin Console', 'एडमिन कंसोल')}" title="${ui('Admin Console', 'एडमिन कंसोल')}">🛡️</button>` : ''}
-          ${!getNativeBridge() ? `<button type="button" class="topbar-xp-btn" id="btnHeaderDownloadApk" aria-label="${ui('Download Android App (.apk)', 'Android ऐप डाउनलोड करें (.apk)')}" title="${ui('Download AbhyasOS Android APK', 'AbhyasOS Android APK डाउनलोड करें')}">⬇ App</button>` : ''}
+          `}
         </div>
       </header>
       `
@@ -23980,20 +24248,29 @@ function renderApp(): void {
 
   const viewAsBannerHtml = isLiveExamActive ? '' : renderViewAsRoleBannerHtml(buildFirebaseUiCtx());
 
-  const guestBannerHtml =
-    state.guestPreview && !state.fb.profile && !isLiveExamActive
-      ? `<div class="guest-preview-banner no-print">
-           <span>👀 ${ui('Guest Preview Mode — Notes & sample mock tests are unlocked. Sign in to save cloud progress & ranks.', 'गेस्ट प्रीव्यू मोड — नोट्स व सैंपल मॉक टेस्ट खुले हैं। क्लाउड प्रोग्रेस और रैंक सेव करने के लिए साइन इन करें।')}</span>
-           <button type="button" class="btn btn-primary btn-sm" id="btnExitGuestPreview">${ui('Sign In / Create Account', 'साइन इन / नया खाता')}</button>
-         </div>`
-      : '';
+  // Bottom navigation: respects the guest preview scope and drops the Notices
+  // tab (notices stay reachable from the top-bar bell / nav drawer).
+  const bottomNavTabs: Array<{ id: ActiveTab; ico: string; label: string }> = isGuestMode
+    ? [
+        { id: 'dashboard', ico: '📊', label: 'Home' },
+        {
+          id: guestPickerTargetTab,
+          ico: guestPickerTargetTab === 'tests' ? '📝' : '📖',
+          label: guestPickerTargetTab === 'tests' ? 'Tests' : 'Notes',
+        },
+      ]
+    : [
+        { id: 'dashboard', ico: '📊', label: 'Home' },
+        { id: 'notes', ico: '📖', label: 'Notes' },
+        { id: 'revision', ico: '⚡', label: 'Revise' },
+        { id: 'tests', ico: '📝', label: 'Tests' },
+      ];
 
   root.innerHTML = `
     <div class="app-shell${fullScreenCls}${printFriendlyCls}${examFullscreenCls}">
-      ${guestBannerHtml}
       ${topBarHtml}
       ${viewAsBannerHtml}
-      ${isLiveExamActive || showRoleTopBarInlineViewAs || Boolean(viewAsBannerHtml) ? '' : renderViewAsPillHtml('floating')}
+      ${isLiveExamActive || isGuestMode || showRoleTopBarInlineViewAs || Boolean(viewAsBannerHtml) ? '' : renderViewAsPillHtml('floating')}
       ${renderUninstallReleasePopupHtml()}
 
       ${
@@ -24012,27 +24289,15 @@ function renderApp(): void {
       ${
         isLiveExamActive || !isStudentFacingHeader
           ? ''
-          : `<nav class="bottom-nav grid grid-cols-5 whitespace-nowrap text-[10px] no-print" aria-label="Primary Tabs">
-              <button type="button" class="bottom-tab ${state.tab === 'dashboard' ? 'active' : ''}" data-tab="dashboard">
-                <span class="tab-ico">📊</span>
-                <span>Home</span>
-              </button>
-              <button type="button" class="bottom-tab ${state.tab === 'notes' ? 'active' : ''}" data-tab="notes">
-                <span class="tab-ico">📖</span>
-                <span>Notes</span>
-              </button>
-              <button type="button" class="bottom-tab ${state.tab === 'revision' ? 'active' : ''}" data-tab="revision">
-                <span class="tab-ico">⚡</span>
-                <span>Revise</span>
-              </button>
-              <button type="button" class="bottom-tab ${state.tab === 'tests' ? 'active' : ''}" data-tab="tests">
-                <span class="tab-ico">📝</span>
-                <span>Tests</span>
-              </button>
-              <button type="button" class="bottom-tab ${state.tab === 'notices' ? 'active' : ''}" data-tab="notices">
-                <span class="tab-ico">🔔</span>
-                <span>Notices</span>
-              </button>
+          : `<nav class="bottom-nav no-print${isGuestMode ? ' bottom-nav--guest' : ''}" aria-label="Primary Tabs">
+              ${bottomNavTabs
+                .map(
+                  (bt) => `<button type="button" class="bottom-tab ${state.tab === bt.id ? 'active' : ''}" data-tab="${bt.id}">
+                <span class="tab-ico">${bt.ico}</span>
+                <span>${bt.label}</span>
+              </button>`,
+                )
+                .join('')}
             </nav>`
       }
 
@@ -24100,10 +24365,17 @@ function renderApp(): void {
   }
   restoreHorizontalScrolls(prevHorizontalRails, root);
 
-  document.getElementById('btnExitGuestPreview')?.addEventListener('click', () => {
+  document.getElementById('btnGuestTopSignIn')?.addEventListener('click', () => {
     state.guestPreview = false;
+    gateAuthCardOpen = true;
+    try {
+      window.history.replaceState({ abhyasGateWindow: 'auth' }, '');
+    } catch {
+      // history unavailable
+    }
     renderApp();
   });
+
 
   document.querySelectorAll<HTMLInputElement>('input[type="checkbox"][data-indeterminate="true"]').forEach((cb) => {
     cb.indeterminate = true;
@@ -26195,8 +26467,11 @@ function bindEvents(): void {
       if (target !== 'notes') {
         state.notesFullScreen = false;
       }
+      const tabChanged = state.tab !== target;
       state.tab = target;
       state.sheetPicker = null;
+      // Guest preview: every tab hop gets a history entry so Back stays in-app.
+      if (tabChanged && state.guestPreview && !state.fb.profile) pushGuestTabHistory(target);
       try {
         if (target === 'notes') {
           warmTopicTaxonomyIfNeeded();
@@ -30996,10 +31271,9 @@ async function loadAppVersionInfo(): Promise<void> {
 }
 
 async function init(): Promise<void> {
-  const rootEl = document.getElementById('app');
-  if (rootEl) {
-    rootEl.innerHTML = `<div style="position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#09090B;color:#FAFAFA;font-family:system-ui,sans-serif;text-align:center;padding:24px;"><div style="font-size:22px;font-weight:800;letter-spacing:.02em;">AbhyasOS</div><div style="width:38px;height:38px;border-radius:50%;border:4px solid #27272A;border-top-color:#2DD4BF;animation:abhyasos-spin 0.8s linear infinite;"></div><style>@keyframes abhyasos-spin{to{transform:rotate(360deg)}}</style><div style="font-size:14px;color:#A1A1AA;">Loading AbhyasOS… / लोड हो रहा है…</div></div>`;
-  }
+  // No blocking "Loading AbhyasOS…" screen: the signed-out gate needs none of the
+  // startup data, so render it immediately and refresh once init finishes.
+  renderApp();
   try {
     state.subjectsIndex = normalizeSubjectsIndex(
       await fetchJson<unknown>('./notes_data/subjects_index.json'),
@@ -31149,6 +31423,52 @@ async function init(): Promise<void> {
         state.crashBannerDraft = draft;
         renderApp();
       },
+    });
+    // Browser/Android Back: close gate windows, walk guest tabs, or leave only
+    // when there is nothing left to go back to.
+    window.addEventListener('popstate', (ev) => {
+      if (suppressNextPopstate) {
+        suppressNextPopstate = false;
+        return;
+      }
+      if (gateAuthCardOpen || guestPickerOpen) {
+        gateAuthCardOpen = false;
+        guestPickerOpen = false;
+        renderApp();
+        return;
+      }
+      if (!state.guestPreview || state.fb.profile) return;
+      const hist = ev.state as { abhyasGuestTab?: ActiveTab; abhyasGateWindow?: string } | null;
+      if (hist?.abhyasGuestTab) {
+        state.tab = hist.abhyasGuestTab;
+        renderApp();
+      } else if (!hist?.abhyasGateWindow) {
+        state.guestPreview = false;
+        renderApp();
+      }
+    });
+    // Restore the Eye Shield comfort layer (independent of the Dark/Light theme).
+    document.documentElement.classList.toggle('eye-shield-active', isEyeShieldOn());
+    // Live sync: the static pages (about/contact/terms/privacy) write the same
+    // appearance preferences, so follow changes made in another tab.
+    window.addEventListener('storage', (ev) => {
+      if (ev.key === EYE_SHIELD_KEY) {
+        const on = ev.newValue === '1';
+        document.documentElement.classList.toggle('eye-shield-active', on);
+        const eyeBtn = document.getElementById('btnGateEyeShield');
+        if (eyeBtn) {
+          eyeBtn.classList.toggle('active', on);
+          eyeBtn.setAttribute('aria-pressed', String(on));
+        }
+        return;
+      }
+      if (ev.key !== null && ev.key !== PREFS_KEY) return;
+      const next = loadSettings();
+      state.settings.themeMode = next.themeMode;
+      state.settings.accentColor = next.accentColor;
+      state.settings.uiScale = next.uiScale;
+      applyDocumentTheme(next.themeMode, next.accentColor, next.uiScale, false);
+      renderApp();
     });
     renderApp();
     const communityPollHandle = window.setInterval(() => {

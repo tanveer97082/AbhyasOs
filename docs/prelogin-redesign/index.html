@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="abhyas-dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="theme-color" content="#09090B" />
+<title>AbhyasOS — Pre-Login Rebuild Prototype (Obsidian + Palette Switcher)</title>
+<meta name="description" content="Standalone prototype of the AbhyasOS pre-login (auth gate) page rebuilt on the 7 production colour palettes. Demo only — no Firebase." />
+<style>
+/* ============ TOKENS — condensed copy of apps/web/public/theme-palette.css (same names/values) ============ */
+:root, html[data-theme="abhyas-dark"]{
+  --bg:#09090B; --card:#111318; --elev:#181B22; --ink:#F8FAFC; --muted:#94A3B8; --border:#1E2430;
+  --brand:#10B981; --brand-dark:#34D399; --brand-soft:rgba(16,185,129,.16); --brand-ink:#FFFFFF;
+  --ok:#10B981; --ok-soft:rgba(16,185,129,.14); --warn:#F59E0B; --warn-soft:rgba(245,158,11,.15);
+  --danger:#EF4444; --danger-soft:rgba(239,68,68,.16); --topbar:rgba(9,9,11,.86);
+  --shadow:0 24px 60px rgba(0,0,0,.45); --err-bg:rgba(37,99,235,.12); --err-bd:rgba(37,99,235,.35); --err-ink:#BFDBFE;
+}
+html[data-theme="abhyas-light"]{
+  --bg:#F8FAFC; --card:#FFFFFF; --elev:#F1F5F9; --ink:#0F172A; --muted:#475569; --border:#E2E8F0;
+  --brand:#059669; --brand-dark:#047857; --brand-soft:#ECFDF5; --brand-ink:#FFFFFF;
+  --ok:#059669; --ok-soft:#ECFDF5; --warn:#B45309; --warn-soft:#FEF3C7;
+  --danger:#B91C1C; --danger-soft:#FEE2E2; --topbar:rgba(255,255,255,.9);
+  --shadow:0 24px 50px rgba(15,23,42,.12); --err-bg:#ECFDF5; --err-bd:#A7F3D0; --err-ink:#065F46;
+}
+html[data-theme="cyber"]{
+  --bg:#050505; --card:#0D0D10; --elev:#141419; --ink:#FFFFFF; --muted:#D4D4D8; --border:#27272A;
+  --brand:#FACC15; --brand-dark:#22D3EE; --brand-soft:rgba(250,204,21,.14); --brand-ink:#050505;
+  --ok:#22D3EE; --ok-soft:rgba(34,211,238,.14); --warn:#FACC15; --warn-soft:rgba(250,204,21,.14);
+  --danger:#F43F5E; --danger-soft:rgba(244,63,94,.16); --topbar:rgba(5,5,5,.88);
+  --shadow:0 24px 60px rgba(0,0,0,.7); --err-bg:rgba(244,63,94,.14); --err-bd:rgba(244,63,94,.4); --err-ink:#FDA4AF;
+}
+html[data-theme="eye-shield"]{
+  --bg:#080705; --card:#12100C; --elev:#1A1712; --ink:#F5EFE6; --muted:#C9BDA6; --border:#262118;
+  --brand:#D97706; --brand-dark:#F59E0B; --brand-soft:rgba(217,119,6,.16); --brand-ink:#FFF7ED;
+  --ok:#F59E0B; --ok-soft:rgba(245,158,11,.14); --warn:#F59E0B; --warn-soft:rgba(245,158,11,.16);
+  --danger:#B91C1C; --danger-soft:rgba(185,28,28,.18); --topbar:rgba(8,7,5,.88);
+  --shadow:0 24px 60px rgba(0,0,0,.55); --err-bg:rgba(217,119,6,.14); --err-bd:rgba(217,119,6,.4); --err-ink:#FCD34D;
+}
+html[data-theme="editorial"]{
+  --bg:#FAF8F5; --card:#FFFFFF; --elev:#F3EFE8; --ink:#1C1917; --muted:#57534E; --border:#E7E5E4;
+  --brand:#2563EB; --brand-dark:#1D4ED8; --brand-soft:#EFF6FF; --brand-ink:#FFFFFF;
+  --ok:#059669; --ok-soft:#ECFDF5; --warn:#B45309; --warn-soft:#FEF3C7;
+  --danger:#B91C1C; --danger-soft:#FEE2E2; --topbar:rgba(250,248,245,.9);
+  --shadow:0 20px 45px rgba(28,25,23,.12); --err-bg:#EFF6FF; --err-bd:#BFDBFE; --err-ink:#1D4ED8;
+}
+html[data-theme="sepia"]{
+  --bg:#F4ECD8; --card:#FBF6EA; --elev:#EBE0C7; --ink:#3B2F2F; --muted:#6B5748; --border:#DFD1B4;
+  --brand:#1D4ED8; --brand-dark:#1E40AF; --brand-soft:rgba(29,78,216,.1); --brand-ink:#FFFFFF;
+  --ok:#059669; --ok-soft:#DCFCE7; --warn:#B45309; --warn-soft:#FEF3C7;
+  --danger:#B91C1C; --danger-soft:#FEE2E2; --topbar:rgba(244,236,216,.9);
+  --shadow:0 20px 45px rgba(59,47,47,.16); --err-bg:rgba(29,78,216,.09); --err-bd:rgba(29,78,216,.3); --err-ink:#1D4ED8;
+}
+html[data-theme="midnight"]{
+  --bg:#0B1120; --card:#131C31; --elev:#1B2742; --ink:#F8FAFC; --muted:#94A3B8; --border:#1E293B;
+  --brand:#3B82F6; --brand-dark:#60A5FA; --brand-soft:rgba(59,130,246,.18); --brand-ink:#FFFFFF;
+  --ok:#10B981; --ok-soft:rgba(16,185,129,.16); --warn:#FBBF24; --warn-soft:rgba(251,191,36,.12);
+  --danger:#F87171; --danger-soft:rgba(248,113,113,.16); --topbar:rgba(11,17,32,.88);
+  --shadow:0 24px 55px rgba(2,6,23,.5); --err-bg:rgba(59,130,246,.16); --err-bd:rgba(59,130,246,.4); --err-ink:#BFDBFE;
+}
+
+/* ============ BASE ============ */
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari",sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;transition:background-color .35s ease,color .35s ease}
+html[data-theme="editorial"] h1,html[data-theme="editorial"] h2,html[data-theme="editorial"] .card-title{font-family:Georgia,"Cambria","Noto Serif","Noto Serif Devanagari",serif;letter-spacing:-.015em}
+a{color:var(--brand)}
+button{font:inherit}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:var(--brand-ink);padding:10px 16px;z-index:200;border-radius:0 0 10px 0}
+.skip:focus{left:0}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+
+/* ============ TOPBAR ============ */
+.topbar{position:sticky;top:0;z-index:60;background:var(--topbar);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+.topbar-in{display:flex;align-items:center;gap:18px;padding:12px 0;flex-wrap:wrap}
+.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand-name{font-size:19px;font-weight:900;letter-spacing:-.02em;line-height:1}
+.brand-name b{color:var(--brand)}
+.brand-tag{display:block;font-size:10px;font-weight:600;color:var(--muted);letter-spacing:.02em;margin-top:2px}
+.topnav{display:flex;gap:4px;margin-inline:auto}
+.topnav a{color:var(--muted);text-decoration:none;font-size:13.5px;font-weight:600;padding:8px 12px;border-radius:9px}
+.topnav a:hover{color:var(--ink);background:var(--elev)}
+.top-actions{display:flex;align-items:center;gap:10px;margin-left:auto}
+.lang-btn{display:inline-flex;align-items:center;gap:6px;background:var(--card);border:1px solid var(--border);color:var(--ink);border-radius:999px;padding:7px 13px;font-size:12.5px;font-weight:800;cursor:pointer}
+.lang-btn:hover{border-color:var(--brand)}
+.signin-pill{background:var(--brand);color:var(--brand-ink);text-decoration:none;font-size:13px;font-weight:800;padding:9px 18px;border-radius:999px}
+.signin-pill:hover{filter:brightness(1.1)}
+@media(max-width:860px){.topnav{display:none}}
+
+/* palette switcher */
+.palette-bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 0 0}
+.palette-label{font-size:11px;font-weight:800;letter-spacing:.06em;color:var(--muted);text-transform:uppercase}
+.swatches{display:flex;gap:6px;flex-wrap:wrap}
+.sw{display:inline-flex;align-items:center;gap:7px;border:1.5px solid var(--border);background:var(--card);color:var(--muted);border-radius:999px;padding:5px 11px 5px 6px;font-size:11.5px;font-weight:700;cursor:pointer;transition:border-color .15s,color .15s}
+.sw:hover{color:var(--ink)}
+.sw[aria-pressed="true"]{border-color:var(--brand);color:var(--ink);background:var(--brand-soft)}
+.sw i{width:16px;height:16px;border-radius:50%;border:1.5px solid rgba(128,128,128,.5);display:inline-block;position:relative;overflow:hidden}
+.sw i::after{content:"";position:absolute;inset:0;left:50%;background:var(--sw2)}
+.palette-note{font-size:11.5px;color:var(--muted)}
+
+/* ============ HERO ============ */
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;padding:52px 0 30px;align-items:start}
+@media(max-width:940px){.hero{grid-template-columns:1fr}}
+.badge{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--border);background:var(--card);color:var(--muted);font-size:12px;font-weight:700;padding:7px 14px;border-radius:999px}
+.badge-dot{width:8px;height:8px;border-radius:50%;background:var(--ok);animation:pulse 2.2s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+h1{font-size:clamp(2rem,4.4vw,3.3rem);line-height:1.08;font-weight:900;letter-spacing:-.03em;margin:20px 0 16px}
+.hl{position:relative;white-space:nowrap;color:var(--brand-dark)}
+.hl svg{position:absolute;left:0;right:0;bottom:-.18em;width:100%;height:.32em}
+.hl svg path{stroke:var(--ok);stroke-width:5;fill:none;stroke-linecap:round;stroke-dasharray:300;stroke-dashoffset:300;animation:draw 1.1s .35s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.lead{font-size:clamp(1rem,1.6vw,1.15rem);color:var(--muted);max-width:56ch;margin:0 0 24px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:12px;border:1.5px solid var(--border);background:var(--card);color:var(--ink);font-weight:800;font-size:14px;padding:12px 20px;cursor:pointer;min-height:44px;transition:filter .15s,border-color .15s,transform .1s}
+.btn:hover{border-color:var(--brand)}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--brand);border-color:var(--brand);color:var(--brand-ink)}
+.btn-primary:hover{filter:brightness(1.12)}
+.btn-secondary{background:transparent}
+.btn-ghost{background:transparent;border-color:transparent;color:var(--muted)}
+.btn-ghost:hover{color:var(--ink);background:var(--elev)}
+.btn-sm{padding:9px 16px;font-size:13px;min-height:38px;border-radius:10px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 26px}
+.chip{font-size:12px;font-weight:700;border:1px solid var(--border);background:var(--card);color:var(--muted);padding:6px 12px;border-radius:999px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;border-top:1px solid var(--border);padding-top:22px}
+@media(max-width:560px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat strong{display:block;font-size:clamp(1.05rem,2vw,1.35rem);font-weight:900;letter-spacing:-.01em}
+.stat span{font-size:12px;color:var(--muted);font-weight:600}
+.preview-card{margin-top:24px;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px 18px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.ring{position:relative;width:58px;height:58px;flex:none}
+.ring svg{transform:rotate(-90deg)}
+.ring b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:12px}
+.preview-card h3{margin:0 0 2px;font-size:14px}
+.preview-card p{margin:0;font-size:12.5px;color:var(--muted)}
+.preview-meta{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+.pill{font-size:11.5px;font-weight:800;padding:6px 11px;border-radius:999px;background:var(--brand-soft);color:var(--brand-dark)}
+.pill.ok{background:var(--ok-soft);color:var(--ok)}
+.pill.warn{background:var(--warn-soft);color:var(--warn)}
+
+/* ============ AUTH CARD ============ */
+.auth-card{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:26px;box-shadow:var(--shadow)}
+.mode-seg{display:grid;grid-template-columns:1fr 1fr;background:var(--elev);border:1px solid var(--border);border-radius:12px;padding:4px;gap:4px;margin-bottom:18px}
+.mode-seg button{border:none;background:transparent;color:var(--muted);font-weight:800;font-size:13.5px;padding:9px;border-radius:9px;cursor:pointer}
+.mode-seg button[aria-selected="true"]{background:var(--card);color:var(--ink);box-shadow:0 2px 8px rgba(0,0,0,.18)}
+.top-mode-seg{display:inline-flex;margin:0}
+.top-mode-seg button{padding:6px 14px}
+.top-mode-seg button[aria-pressed="true"]{background:var(--brand);color:var(--brand-ink)}
+.auth-card h2{margin:0 0 6px;font-size:1.35rem;font-weight:900;letter-spacing:-.02em}
+.auth-sub{margin:0 0 15px;color:var(--muted);font-size:13.5px}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:12.5px;color:var(--muted);border:1px dashed var(--border);border-radius:12px;padding:11px 13px;margin-bottom:14px;cursor:pointer}
+.consent input{width:17px;height:17px;accent-color:var(--brand);margin-top:1px;flex:none}
+.consent:has(input:checked){border-style:solid;border-color:var(--ok);background:var(--ok-soft);color:var(--ink)}
+.google-btn{width:100%;display:inline-flex;align-items:center;justify-content:center;gap:10px;background:#fff;color:#1f2937;border:1.5px solid var(--border);border-radius:12px;font-weight:800;font-size:14px;padding:12px;cursor:pointer;min-height:46px}
+.google-btn:hover{border-color:var(--brand)}
+.divider{display:flex;align-items:center;gap:12px;color:var(--muted);font-size:11.5px;font-weight:700;margin:15px 0}
+.divider::before,.divider::after{content:"";height:1px;background:var(--border);flex:1}
+.field{margin-bottom:10px}
+.field label{display:block;font-size:11.5px;font-weight:800;color:var(--muted);margin-bottom:5px}
+.input{width:100%;background:var(--bg);border:1.5px solid var(--border);color:var(--ink);border-radius:11px;padding:11px 13px;font:inherit;font-size:14px;font-weight:600}
+.input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft)}
+.input::placeholder{color:var(--muted);font-weight:500}
+.pw-wrap{position:relative}
+.pw-eye{position:absolute;right:8px;top:50%;transform:translateY(-50%);background:none;border:none;color:var(--muted);font-size:11.5px;font-weight:800;cursor:pointer;padding:6px 8px}
+.primary-btn{width:100%;background:var(--brand);color:var(--brand-ink);border:1.5px solid var(--brand);border-radius:12px;font-weight:900;font-size:15px;padding:13px;cursor:pointer;min-height:48px;margin-top:4px}
+.primary-btn:hover{filter:brightness(1.12)}
+.pending{opacity:.45;pointer-events:none;filter:saturate(.4)}
+.inline-links{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:12px;font-size:13px;flex-wrap:wrap}
+.link-btn{background:none;border:none;color:var(--brand-dark);font-weight:700;font-size:13px;cursor:pointer;padding:4px 2px}
+.link-btn:hover{text-decoration:underline}
+.dot-sep{color:var(--muted)}
+.otp-toggle{width:100%;margin-top:14px}
+.otp-panel{border:1px solid var(--border);background:var(--bg);border-radius:14px;padding:14px;margin-top:10px}
+.otp-panel[hidden]{display:none}
+.otp-row{display:flex;gap:8px;align-items:stretch;margin-bottom:8px}
+.cc{display:inline-flex;align-items:center;padding:0 12px;border:1.5px solid var(--border);border-radius:11px;background:var(--elev);font-weight:800;font-size:13px}
+.status{font-size:13px;line-height:1.5;border-radius:11px;padding:0;text-align:center;margin-top:12px}
+.status:not(:empty){padding:10px 13px}
+.status.is-error{background:var(--err-bg);border:1px solid var(--err-bd);color:var(--err-ink);font-weight:600}
+.status.is-ok{background:var(--ok-soft);border:1px solid var(--ok);color:var(--ink);font-weight:600}
+.card-foot{border-top:1px solid var(--border);margin-top:16px;padding-top:14px;display:flex;flex-direction:column;gap:10px;align-items:stretch}
+.legal{margin:0;font-size:11.5px;line-height:1.55;color:var(--muted);text-align:center}
+.onload-btn[hidden]{display:none}
+.demo-tag{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;background:var(--warn-soft);color:var(--warn);border-radius:999px;padding:3px 9px;margin-bottom:10px}
+
+/* ============ SECTIONS ============ */
+.band{padding:56px 0;border-top:1px solid var(--border)}
+.band-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:26px}
+.eyebrow{display:block;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--brand-dark);margin-bottom:6px}
+.band h2{margin:0;font-size:clamp(1.4rem,2.6vw,1.9rem);font-weight:900;letter-spacing:-.02em}
+.meta-chip{font-size:12.5px;color:var(--muted);font-weight:700}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media(max-width:980px){.grid4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.grid4{grid-template-columns:1fr}}
+.fcard{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:22px;transition:border-color .18s,transform .18s}
+.fcard:hover{border-color:var(--brand);transform:translateY(-3px)}
+.ficon{width:44px;height:44px;border-radius:12px;background:var(--brand-soft);color:var(--brand-dark);display:flex;align-items:center;justify-content:center;margin-bottom:13px}
+.fcard h3{margin:0 0 7px;font-size:15.5px;font-weight:800}
+.fcard p{margin:0;font-size:13.5px;color:var(--muted)}
+.app-strip{margin-top:20px;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px 22px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.app-strip h3{margin:0 0 3px;font-size:15.5px}
+.app-strip p{margin:0;font-size:13px;color:var(--muted)}
+.app-strip .btn{margin-left:auto}
+.ccard{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px}
+.ctag{display:inline-block;font-size:11px;font-weight:800;background:var(--brand-soft);color:var(--brand-dark);border-radius:999px;padding:4px 11px;margin-bottom:11px}
+.ccard strong{display:block;font-size:16px;margin-bottom:6px}
+.ccard p{margin:0;font-size:13.5px;color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:860px){.steps{grid-template-columns:1fr}}
+.step{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:22px}
+.step-top{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.step-num{font-size:1.3rem;font-weight:900;color:var(--brand);font-variant-numeric:tabular-nums}
+.step-line{height:2px;background:var(--brand-soft);flex:1;border-radius:2px;position:relative;overflow:hidden}
+.step-line::after{content:"";position:absolute;inset:0;right:auto;width:55%;background:var(--brand)}
+.step strong{display:block;font-size:15.5px;margin-bottom:6px}
+.step p{margin:0;font-size:13.5px;color:var(--muted)}
+.trust{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+@media(max-width:700px){.trust{grid-template-columns:1fr}}
+.trust-item{display:flex;gap:13px;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:17px 19px}
+.trust-item .ficon{margin:0;flex:none;width:38px;height:38px;border-radius:10px;background:var(--ok-soft);color:var(--ok)}
+.trust-item strong{display:block;font-size:14px;margin-bottom:3px}
+.trust-item p{margin:0;font-size:12.8px;color:var(--muted)}
+footer{border-top:1px solid var(--border);padding:34px 0 44px}
+.foot-in{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.foot-links{display:flex;gap:16px;margin-left:auto;flex-wrap:wrap}
+.foot-links a{color:var(--muted);text-decoration:none;font-size:12.8px;font-weight:600}
+.foot-links a:hover{color:var(--ink)}
+.foot-note{width:100%;font-size:11.8px;color:var(--muted);margin-top:10px}
+
+/* ============ ONBOARDING MODAL ============ */
+.backdrop{position:fixed;inset:0;z-index:120;background:rgba(2,6,23,.72);backdrop-filter:blur(5px);display:flex;align-items:center;justify-content:center;padding:16px}
+.backdrop[hidden]{display:none}
+.modal{width:min(560px,100%);max-height:min(92vh,760px);overflow-y:auto;background:var(--card);color:var(--ink);border:1px solid var(--border);border-radius:20px;box-shadow:var(--shadow);padding:22px;animation:pop .22s ease}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.985)}to{opacity:1;transform:none}}
+.modal-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+.step-meta{font-size:11.5px;font-weight:900;color:var(--brand-dark);letter-spacing:.03em;margin-bottom:6px}
+.track{height:7px;background:var(--elev);border:1px solid var(--border);border-radius:999px;overflow:hidden;margin-bottom:18px}
+.fill{height:100%;background:var(--brand);border-radius:999px;transition:width .35s ease}
+.panel[hidden]{display:none}
+.panel h3{margin:0 0 5px;font-size:1.25rem;font-weight:900;letter-spacing:-.01em}
+.panel .sub{margin:0 0 15px;color:var(--muted);font-size:13.5px}
+.avatars{display:flex;gap:8px;margin-bottom:14px}
+.av{width:48px;height:48px;border-radius:50%;border:2px solid var(--border);background:var(--elev);font-size:22px;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.av[aria-pressed="true"]{border-color:var(--brand);background:var(--brand-soft)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+@media(max-width:520px){.two{grid-template-columns:1fr}}
+.flabel{display:block;font-size:11.5px;font-weight:800;color:var(--muted);margin-bottom:5px}
+.choice-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
+.choice{text-align:left;padding:12px;border-radius:12px;border:1.5px solid var(--border);background:var(--elev);color:var(--ink);cursor:pointer}
+.choice b{display:block;font-size:13.5px;font-weight:900}
+.choice span{display:block;font-size:11px;color:var(--muted);margin-top:2px}
+.choice[aria-pressed="true"]{border-color:var(--brand);background:var(--brand-soft)}
+.choice.sm{padding:10px}
+.choice.sm b{font-size:12.5px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-bottom:12px}
+@media(max-width:520px){.three{grid-template-columns:1fr}}
+.subj-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px;margin-bottom:12px}
+.notice-note{font-size:12px;padding:8px 11px;border-radius:10px;border:1px solid var(--border);color:var(--brand-dark);background:var(--brand-soft)}
+.score-row{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-bottom:14px}
+.score-row .btn[aria-pressed="true"]{background:var(--brand);color:var(--brand-ink);border-color:var(--brand)}
+.slider-card{border:1px solid var(--border);background:var(--elev);border-radius:14px;padding:15px}
+.tier{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;background:var(--brand-soft);color:var(--brand-dark);font-weight:900;font-size:13px;border-radius:10px;padding:9px 12px;margin-bottom:14px}
+.sgroup{margin-bottom:13px}
+.sgroup:last-child{margin-bottom:0}
+.shead{display:flex;justify-content:space-between;gap:10px;font-size:13px;font-weight:800;margin-bottom:6px}
+.sval{background:var(--card);border:1px solid var(--border);border-radius:999px;padding:2px 11px;font-size:12px;font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;accent-color:var(--brand);height:26px}
+.modal-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:18px;padding-top:15px;border-top:1px solid var(--border)}
+.success-box{text-align:center;padding:10px 0 4px}
+.success-box .big{width:64px;height:64px;margin:0 auto 14px;border-radius:50%;background:var(--ok-soft);color:var(--ok);display:flex;align-items:center;justify-content:center}
+.sum-list{text-align:left;background:var(--elev);border:1px solid var(--border);border-radius:12px;padding:13px 15px;font-size:13px;margin:14px 0}
+.sum-list div{display:flex;justify-content:space-between;gap:12px;padding:4px 0}
+.sum-list span{color:var(--muted)}
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,16px);background:var(--card);color:var(--ink);border:1px solid var(--brand);border-radius:12px;padding:12px 18px;font-size:13.5px;font-weight:700;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:150;max-width:min(92vw,480px);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.hl svg path{stroke-dashoffset:0}}
+</style>
+</head>
+<body>
+<a class="skip" href="#authCard" data-en="Skip to sign in" data-hi="साइन इन पर जाएँ">Skip to sign in</a>
+
+<!-- ================= TOPBAR ================= -->
+<header class="topbar">
+  <div class="wrap">
+    <div class="topbar-in">
+      <a class="brand" href="#" aria-label="AbhyasOS Home">
+        <svg width="36" height="36" viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect x="1" y="1" width="62" height="62" rx="14" fill="#09090B" stroke="#1E293B" stroke-width="2"/><path fill-rule="evenodd" d="M32 12L45 44H38.2L35.8 36H28.2L25.8 44H19L32 12ZM32 24L34.2 30.5H29.8L32 24Z" fill="#2563EB"/><path d="M32 12L45 44H38.2L35.8 36H32V12Z" fill="#10B981"/><path d="M26.8 35H37.2L38.6 39H25.4L26.8 35Z" fill="#06B6D4"/><path d="M9 45C17 41.5 25 41.5 32 45.5C39 41.5 47 41.5 55 45V53.5C47 50 39 50 32 54C25 50 17 50 9 53.5V45Z" fill="#2563EB"/><path d="M31 45.8H33V53.2H31V45.8Z" fill="#06B6D4"/><path d="M32 4L33.4 8.6L38 10L33.4 11.4L32 16L30.6 11.4L26 10L30.6 8.6L32 4Z" fill="#06B6D4"/></svg>
+        <span><span class="brand-name">Abhyas<b>OS</b></span><span class="brand-tag">Science &amp; Entrance Operating System</span></span>
+      </a>
+      <nav class="topnav" aria-label="Front page navigation">
+        <a href="#courses" data-en="Courses" data-hi="कोर्स">Courses</a>
+        <a href="#features" data-en="How It Works" data-hi="कैसे काम करता है">How It Works</a>
+        <a href="#trust" data-en="Why AbhyasOS" data-hi="AbhyasOS क्यों">Why AbhyasOS</a>
+        <a href="#footer" data-en="About" data-hi="हमारे बारे में">About</a>
+      </nav>
+      <div class="top-actions">
+        <button type="button" class="lang-btn" id="btnGateLangToggle" aria-label="Switch language">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/><path d="M2 12h20"/></svg>
+          <span id="langBtnLabel">हिंदी</span>
+        </button>
+        <a class="signin-pill" href="#authCard" data-en="Sign In" data-hi="साइन इन">Sign In</a>
+      </div>
+    </div>
+    <!-- Palette switcher: production theme-palette.css ke 7 palettes, live -->
+    <div class="palette-bar" role="group" aria-label="Colour palette">
+      <span class="palette-label" data-en="Theme" data-hi="थीम">Theme</span>
+      <span class="mode-seg top-mode-seg" role="group" aria-label="Dark or light theme">
+        <button type="button" data-set-mode="abhyas-dark" aria-pressed="true">🌙 <span data-en="Dark" data-hi="डार्क">Dark</span></button>
+        <button type="button" data-set-mode="abhyas-light" aria-pressed="false">☀️ <span data-en="Light" data-hi="लाइट">Light</span></button>
+      </span>
+      <span class="palette-note" data-en="Dark / Light switcher (emerald, no blue) — full 7 palettes stay inside app Settings." data-hi="डार्क / लाइट स्विचर (एमरल्ड, बिना नीला) — पूरे 7 पैलेट ऐप Settings में मिलेंगे।">Dark / Light switcher (emerald, no blue) — full 7 palettes stay inside app Settings.</span>
+    </div>
+    <div style="height:12px"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <!-- ================= HERO + AUTH ================= -->
+  <section class="hero" aria-label="Hero and Sign In">
+    <div class="hero-intro">
+      <span class="badge"><span class="badge-dot" aria-hidden="true"></span><span data-en="Class 6–12 &amp; Entrances · Offline-First" data-hi="कक्षा 6–12 व प्रवेश परीक्षा · ऑफ़लाइन-प्रथम">Class 6–12 &amp; Entrances · Offline-First</span></span>
+      <h1><span data-en="Board &amp; Entrance Prep —" data-hi="बोर्ड और प्रवेश परीक्षा की तैयारी —">Board &amp; Entrance Prep —</span>
+        <span class="hl"><span data-en="Smarter, Faster," data-hi="तेज़, साफ़ और">Smarter, Faster,</span><svg viewBox="0 0 220 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 10 C 40 3, 80 12, 112 7 C 145 2, 185 11, 217 6"/></svg></span>
+        <span data-en="Distraction-Free." data-hi="बिना भटकाव के।">Distraction-Free.</span></h1>
+      <p class="lead" data-en="Structured NCERT &amp; Bihar Board chapter notes, timed CBT mock exams, AI/OCR doubt solver, and print-ready A4 PDF sheets in Hindi, English &amp; Urdu." data-hi="NCERT और बिहार बोर्ड के अध्यायवार नोट्स, टाइम्ड CBT मॉक टेस्ट, AI/OCR डाउट सॉल्वर और प्रिंट-रेडी A4 PDF शीट्स हिंदी, अंग्रेजी व उर्दू में।">Structured NCERT &amp; Bihar Board chapter notes, timed CBT mock exams, AI/OCR doubt solver, and print-ready A4 PDF sheets in Hindi, English &amp; Urdu.</p>
+
+      <div class="cta-row">
+        <button type="button" class="btn btn-primary" id="btnGateTryMock"><span data-en="Try Free Mock Test" data-hi="फ्री मॉक टेस्ट आज़माएँ">Try Free Mock Test</span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button>
+        <button type="button" class="btn btn-secondary" id="btnGatePreviewNotes" data-en="Preview Sample Notes" data-hi="सैंपल नोट्स देखें">Preview Sample Notes</button>
+      </div>
+
+      <div class="chips" aria-label="Subjects">
+        <span class="chip">⚛️ Physics · भौतिकी</span><span class="chip">⚗️ Chemistry · रसायन</span><span class="chip">📐 Maths · गणित</span><span class="chip">🧬 Biology · जीव विज्ञान</span><span class="chip">📘 English</span><span class="chip">📙 हिंदी</span><span class="chip">📗 اردو</span>
+      </div>
+
+      <div class="stats" aria-label="Platform highlights">
+        <div class="stat"><strong data-en="Class 6–12" data-hi="कक्षा 6–12">Class 6–12</strong><span data-en="BSEB &amp; CBSE" data-hi="BSEB व CBSE">BSEB &amp; CBSE</span></div>
+        <div class="stat"><strong>1,100+</strong><span data-en="Notes &amp; Question Banks" data-hi="नोट्स व प्रश्न बैंक">Notes &amp; Question Banks</span></div>
+        <div class="stat"><strong>EN · HI · UR</strong><span data-en="3 Study Media" data-hi="3 अध्ययन माध्यम">3 Study Media</span></div>
+        <div class="stat"><strong data-en="100% Free" data-hi="100% निःशुल्क">100% Free</strong><span data-en="Zero Ads" data-hi="बिना विज्ञापन">Zero Ads</span></div>
+      </div>
+
+      <div class="preview-card" aria-label="After sign in preview">
+        <div class="ring" role="img" aria-label="Syllabus 68 percent complete">
+          <svg width="58" height="58" viewBox="0 0 58 58"><circle cx="29" cy="29" r="24" fill="none" stroke="var(--border)" stroke-width="6"/><circle cx="29" cy="29" r="24" fill="none" stroke="var(--ok)" stroke-width="6" stroke-linecap="round" stroke-dasharray="150.8" stroke-dashoffset="48"/></svg>
+          <b>68%</b>
+        </div>
+        <div>
+          <h3 data-en="Your syllabus, tracked daily" data-hi="आपका सिलेबस, रोज़ ट्रैक">Your syllabus, tracked daily</h3>
+          <p data-en="Sign in and your streak, weak chapters and cloud vault follow you on every device." data-hi="साइन इन करें — स्ट्रीक, कमज़ोर अध्याय और क्लाउड वॉल्ट हर डिवाइस पर साथ चलेंगे।">Sign in and your streak, weak chapters and cloud vault follow you on every device.</p>
+        </div>
+        <div class="preview-meta"><span class="pill ok">🔥 12 <span data-en="day streak" data-hi="दिन स्ट्रीक">day streak</span></span><span class="pill warn">⏱ Physics mock · Sun 10 AM</span></div>
+      </div>
+    </div>
+
+    <!-- ============ AUTH CARD (production ids preserved) ============ -->
+    <div class="auth-card" id="authCard">
+      <span class="demo-tag" data-en="Rebuild prototype · demo only" data-hi="रीबिल्ड प्रोटोटाइप · केवल डेमो">Rebuild prototype · demo only</span>
+      <div class="mode-seg" role="tablist" aria-label="Sign in or create account">
+        <button type="button" role="tab" id="modeSignIn" aria-selected="true" data-en="Sign In" data-hi="साइन इन">Sign In</button>
+        <button type="button" role="tab" id="modeSignUp" aria-selected="false" data-en="Create Account" data-hi="खाता बनाएँ">Create Account</button>
+      </div>
+      <h2 id="authTitle" data-en="Sign in to AbhyasOS" data-hi="AbhyasOS में साइन इन करें">Sign in to AbhyasOS</h2>
+      <p class="auth-sub" id="authSub" data-en="Continue your study streak, rank list &amp; cloud vault." data-hi="अपनी स्टडी स्ट्रीक, रैंक सूची और क्लाउड वॉल्ट के लिए साइन इन करें।">Continue your study streak, rank list &amp; cloud vault.</p>
+
+      <label class="consent">
+        <input type="checkbox" id="chkGateGuardianConsent" />
+        <span data-en="I am 18 or older, or have parent/guardian permission to use cloud sync" data-hi="मेरी उम्र 18 वर्ष या अधिक है, या अभिभावक की अनुमति से क्लाउड सिंक उपयोग कर रहा हूँ">I am 18 or older, or have parent/guardian permission to use cloud sync</span>
+      </label>
+
+      <button type="button" class="google-btn pending" id="btnAuthGateGoogle" data-needs-consent>
+        <svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.49 12.27c0-.8-.07-1.57-.2-2.31H12v4.37h6.45a5.52 5.52 0 0 1-2.39 3.62v3h3.87c2.26-2.08 3.56-5.15 3.56-8.68Z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.07 7.93-2.91l-3.87-3c-1.07.72-2.45 1.15-4.06 1.15-3.12 0-5.77-2.11-6.72-4.95H1.29v3.1A12 12 0 0 0 12 24Z"/><path fill="#FBBC05" d="M5.28 14.29a7.2 7.2 0 0 1 0-4.58v-3.1H1.29a12 12 0 0 0 0 10.78l3.99-3.1Z"/><path fill="#EA4335" d="M12 4.76c1.76 0 3.34.61 4.58 1.8l3.44-3.44A11.96 11.96 0 0 0 12 0 12 12 0 0 0 1.29 6.61l3.99 3.1C6.23 6.87 8.88 4.76 12 4.76Z"/></svg>
+        <span data-en="Continue with Google" data-hi="Google से जारी रखें">Continue with Google</span>
+      </button>
+
+      <div class="divider"><span id="dividerLabel" data-en="or continue with email" data-hi="या Email से जारी रखें">or continue with email</span></div>
+
+      <div class="field">
+        <label for="inpGateEmail" data-en="Email address" data-hi="ईमेल पता">Email address</label>
+        <input type="email" id="inpGateEmail" class="input" inputmode="email" autocomplete="email" data-en-ph="you@example.com" data-hi-ph="आपका ईमेल पता" placeholder="you@example.com" />
+      </div>
+      <div class="field">
+        <label for="inpGatePassword" data-en="Password" data-hi="पासवर्ड">Password</label>
+        <div class="pw-wrap">
+          <input type="password" id="inpGatePassword" class="input" autocomplete="current-password" data-en-ph="Your password" data-hi-ph="आपका पासवर्ड" placeholder="Your password" />
+          <button type="button" class="pw-eye" id="pwEye" aria-label="Show password" data-en="Show" data-hi="दिखाएँ">Show</button>
+        </div>
+      </div>
+
+      <button type="button" class="primary-btn pending" id="btnGateSignIn" data-needs-consent><span id="primaryBtnLabel" data-en="Sign In" data-hi="साइन इन करें">Sign In</span></button>
+
+      <div class="inline-links">
+        <button type="button" class="link-btn pending" id="btnGateSignUp" data-needs-consent data-en="Create Account" data-hi="खाता बनाएँ">Create Account</button>
+        <span class="dot-sep" aria-hidden="true">·</span>
+        <button type="button" class="link-btn" id="btnGateForgot" data-en="Forgot Password?" data-hi="पासवर्ड भूल गए?">Forgot Password?</button>
+      </div>
+
+      <button type="button" class="btn btn-ghost btn-sm otp-toggle" id="otpToggle" aria-expanded="false" aria-controls="waPanel">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+        <span data-en="Use WhatsApp OTP instead" data-hi="WhatsApp OTP से जारी रखें">Use WhatsApp OTP instead</span>
+      </button>
+      <div class="otp-panel" id="waPanel" hidden>
+        <div class="otp-row">
+          <span class="cc">+91</span>
+          <input type="tel" id="inpGatePhone" class="input" inputmode="tel" maxlength="10" data-en-ph="10-digit mobile" data-hi-ph="10-अंकों का मोबाइल" placeholder="10-digit mobile" aria-label="Mobile number" style="flex:1" />
+          <button type="button" class="btn btn-sm pending" id="btnGateSendWa" data-needs-consent data-en="Send OTP" data-hi="OTP भेजें">Send OTP</button>
+        </div>
+        <div class="otp-row" style="margin-bottom:0">
+          <input type="text" id="inpGateWaCode" class="input" inputmode="numeric" maxlength="6" placeholder="123456" aria-label="OTP code" style="width:140px" />
+          <button type="button" class="btn btn-sm btn-primary pending" id="btnGateVerifyWa" data-needs-consent data-en="Verify WhatsApp" data-hi="WhatsApp सत्यापित करें">Verify WhatsApp</button>
+        </div>
+      </div>
+
+      <div id="gateAuthStatus" class="status" role="status" aria-live="polite"></div>
+
+      <button type="button" class="btn btn-primary onload-btn" id="btnOpenOnboarding" hidden>✨ <span data-en="Preview the 3-step onboarding wizard" data-hi="3-स्टेप ऑनबोर्डिंग विज़ार्ड देखें">Preview the 3-step onboarding wizard</span></button>
+
+      <div class="card-foot">
+        <button type="button" class="btn btn-secondary btn-sm" id="btnGateGuestBrowse" style="width:100%">📖 <span data-en="Browse as Guest — offline notes, no sign-in" data-hi="गेस्ट के रूप में देखें — बिना साइन-इन ऑफ़लाइन नोट्स">Browse as Guest — offline notes, no sign-in</span></button>
+        <p class="legal"><span data-en="By signing in, you agree to our" data-hi="साइन इन करके आप हमारी">By signing in, you agree to our</span> <a href="#" class="demo-link" data-en="Privacy Policy" data-hi="गोपनीयता नीति">Privacy Policy</a> <span data-en="&amp;" data-hi="और">&amp;</span> <a href="#" class="demo-link" data-en="Terms" data-hi="शर्तों">Terms</a>.<br>
+        <span data-en="Prototype only — nothing here connects to Firebase or leaves this page." data-hi="केवल प्रोटोटाइप — यहाँ कुछ भी Firebase से नहीं जुड़ता और यह पेज नहीं छोड़ता।">Prototype only — nothing here connects to Firebase or leaves this page.</span></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FEATURES ================= -->
+  <section class="band" id="features" aria-label="Core Features">
+    <div class="band-head"><div><span class="eyebrow" data-en="Core Features" data-hi="मुख्य विशेषताएँ">Core Features</span><h2 data-en="Everything for boards &amp; entrances, in one place" data-hi="बोर्ड व प्रवेश परीक्षाओं के लिए सब कुछ, एक जगह">Everything for boards &amp; entrances, in one place</h2></div><span class="meta-chip" data-en="Offline-first · EN / HI / UR" data-hi="ऑफ़लाइन-प्रथम · EN / HI / UR">Offline-first · EN / HI / UR</span></div>
+    <div class="grid4">
+      <article class="fcard"><div class="ficon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div><h3 data-en="Smart Notes &amp; PYQs" data-hi="स्मार्ट नोट्स व PYQs">Smart Notes &amp; PYQs</h3><p data-en="Bilingual chapter summaries, diagrams, formulas, and topic recall gates." data-hi="द्विभाषी अध्याय सारांश, आरेख, सूत्र और रिकॉल प्रश्न।">Bilingual chapter summaries, diagrams, formulas, and topic recall gates.</p></article>
+      <article class="fcard"><div class="ficon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="10" y1="2" x2="14" y2="2"/><line x1="12" y1="14" x2="15" y2="11"/><circle cx="12" cy="14" r="8"/></svg></div><h3 data-en="CBT Mock Tests" data-hi="CBT मॉक टेस्ट">CBT Mock Tests</h3><p data-en="Timed model papers, live leaderboards, and weak-chapter analytics." data-hi="टाइम्ड मॉडल पेपर, लाइव लीडरबोर्ड और कमजोर अध्याय विश्लेषण।">Timed model papers, live leaderboards, and weak-chapter analytics.</p></article>
+      <article class="fcard"><div class="ficon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"/></svg></div><h3 data-en="AI &amp; OCR Doubt Tutor" data-hi="AI व OCR डाउट ट्यूटर">AI &amp; OCR Doubt Tutor</h3><p data-en="Snap a question or highlight text for step-by-step explanations." data-hi="सवाल स्कैन करें या टेक्स्ट चुनें और चरण-दर-चरण हल पाएं।">Snap a question or highlight text for step-by-step explanations.</p></article>
+      <article class="fcard"><div class="ficon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg></div><h3 data-en="Print Studio &amp; Vault" data-hi="प्रिंट स्टूडियो व वॉल्ट">Print Studio &amp; Vault</h3><p data-en="Export crisp A4 revision sheets and sync your streak across devices." data-hi="साफ़ A4 रिवीजन शीट प्रिंट करें और सभी डिवाइस पर स्ट्रीक सिंक रखें।">Export crisp A4 revision sheets and sync your streak across devices.</p></article>
+    </div>
+    <div class="app-strip">
+      <div><h3 data-en="Prefer studying on your phone?" data-hi="फ़ोन पर पढ़ना पसंद है?">Prefer studying on your phone?</h3><p data-en="The free Android app keeps every note offline — no login needed to start." data-hi="मुफ़्त Android ऐप हर नोट ऑफ़लाइन रखता है — शुरू करने के लिए लॉगिन ज़रूरी नहीं।">The free Android app keeps every note offline — no login needed to start.</p></div>
+      <button type="button" class="btn btn-primary btn-sm demo-apk">⬇ <span data-en="Download Android App" data-hi="Android ऐप डाउनलोड करें">Download Android App</span></button>
+    </div>
+  </section>
+
+  <!-- ================= COURSES ================= -->
+  <section class="band" id="courses" aria-label="Explore Courses and Exam Tracks">
+    <div class="band-head"><div><span class="eyebrow" data-en="Syllabus Tracks" data-hi="पाठ्यक्रम ट्रैक">Syllabus Tracks</span><h2 data-en="Explore Courses &amp; Exam Prep" data-hi="कोर्स और परीक्षा की तैयारी">Explore Courses &amp; Exam Prep</h2></div><span class="meta-chip" data-en="100% Free · Bilingual · Offline-First" data-hi="100% निःशुल्क · द्विभाषी · ऑफ़लाइन-प्रथम">100% Free · Bilingual · Offline-First</span></div>
+    <div class="grid4">
+      <article class="ccard"><span class="ctag" data-en="Class 6–12" data-hi="कक्षा 6–12">Class 6–12</span><strong data-en="School Boards" data-hi="स्कूल बोर्ड">School Boards</strong><p data-en="BSEB &amp; CBSE · Science, Maths, English, Hindi &amp; Urdu chapter notes + model papers." data-hi="BSEB व CBSE · विज्ञान, गणित, अंग्रेज़ी, हिंदी व उर्दू नोट्स और मॉडल पेपर।">BSEB &amp; CBSE · Science, Maths, English, Hindi &amp; Urdu chapter notes + model papers.</p></article>
+      <article class="ccard"><span class="ctag" data-en="Medical &amp; Engineering" data-hi="मेडिकल व इंजीनियरिंग">Medical &amp; Engineering</span><strong>NEET / JEE</strong><p data-en="High-yield Physics, Chemistry, Biology &amp; Maths formula sheets, NCERT lines &amp; PYQ drills." data-hi="भौतिकी, रसायन, जीव विज्ञान व गणित के सूत्र, NCERT पंक्तियाँ और PYQ अभ्यास।">High-yield Physics, Chemistry, Biology &amp; Maths formula sheets, NCERT lines &amp; PYQ drills.</p></article>
+      <article class="ccard"><span class="ctag" data-en="UG Entrances" data-hi="स्नातक प्रवेश">UG Entrances</span><strong>CUET / IAT</strong><p data-en="Domain-subject concept boosters, timed mock tests, and instant accuracy analytics." data-hi="डोमेन विषय कॉन्सेप्ट बूस्टर, टाइम्ड मॉक टेस्ट और सटीकता विश्लेषण।">Domain-subject concept boosters, timed mock tests, and instant accuracy analytics.</p></article>
+      <article class="ccard"><span class="ctag" data-en="Scholarships" data-hi="छात्रवृत्ति">Scholarships</span><strong data-en="Foundation" data-hi="फाउंडेशन">Foundation</strong><p data-en="Navodaya (JNVST), Sainik School (AISSEE), NMMS, RMS CET &amp; Junior Olympiads." data-hi="नवोदय (JNVST), सैनिक स्कूल (AISSEE), NMMS, RMS CET और जूनियर ओलंपियाड।">Navodaya (JNVST), Sainik School (AISSEE), NMMS, RMS CET &amp; Junior Olympiads.</p></article>
+    </div>
+  </section>
+
+  <!-- ================= HOW IT WORKS + TRUST ================= -->
+  <section class="band" id="how" aria-label="How AbhyasOS Works">
+    <div class="band-head"><div><span class="eyebrow" data-en="Workflow" data-hi="कार्यप्रणाली">Workflow</span><h2 data-en="How AbhyasOS Works" data-hi="AbhyasOS कैसे काम करता है">How AbhyasOS Works</h2></div><span class="meta-chip" data-en="3 simple steps to exam readiness" data-hi="परीक्षा तैयारी के 3 आसान चरण">3 simple steps to exam readiness</span></div>
+    <div class="steps">
+      <div class="step"><div class="step-top"><span class="step-num">01</span><span class="step-line" aria-hidden="true"></span></div><strong data-en="Pick Your Class &amp; Board" data-hi="अपनी कक्षा और बोर्ड चुनें">Pick Your Class &amp; Board</strong><p data-en="Choose Class 6–12 (BSEB/CBSE) or your entrance target for an instant tailored syllabus." data-hi="तुरंत व्यक्तिगत पाठ्यक्रम के लिए कक्षा 6–12 (BSEB/CBSE) या प्रवेश परीक्षा चुनें।">Choose Class 6–12 (BSEB/CBSE) or your entrance target for an instant tailored syllabus.</p></div>
+      <div class="step"><div class="step-top"><span class="step-num">02</span><span class="step-line" aria-hidden="true"></span></div><strong data-en="Study &amp; Revise Offline" data-hi="ऑफ़लाइन पढ़ें और दोहराएं">Study &amp; Revise Offline</strong><p data-en="Read structured notes, diagrams, flashcards, and export crisp A4 PDFs anytime." data-hi="संरचित नोट्स, आरेख, फ़्लैशकार्ड पढ़ें और कभी भी A4 PDF एक्सपोर्ट करें।">Read structured notes, diagrams, flashcards, and export crisp A4 PDFs anytime.</p></div>
+      <div class="step"><div class="step-top"><span class="step-num">03</span></div><strong data-en="Test, Track &amp; Rank" data-hi="टेस्ट दें, ट्रैक करें व रैंक पाएं">Test, Track &amp; Rank</strong><p data-en="Practice timed CBT papers, clear doubts with AI/OCR, and sync your streak to the cloud." data-hi="टाइम्ड CBT पेपर हल करें, AI/OCR से डाउट पूछें और क्लाउड पर स्ट्रीक सिंक रखें।">Practice timed CBT papers, clear doubts with AI/OCR, and sync your streak to the cloud.</p></div>
+    </div>
+    <div class="trust" id="trust" style="margin-top:18px">
+      <div class="trust-item"><div class="ficon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg></div><div><strong data-en="Works Offline" data-hi="ऑफ़लाइन भी तेज़ चले">Works Offline</strong><p data-en="Read chapters, practice MCQs, and revise formulas even on slow or patchy connections." data-hi="धीमे नेटवर्क या बिना इंटरनेट के भी अध्याय पढ़ें, प्रश्न अभ्यास करें और सूत्र दोहराएं।">Read chapters, practice MCQs, and revise formulas even on slow or patchy connections.</p></div></div>
+      <div class="trust-item"><div class="ficon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div><div><strong data-en="Private by Design" data-hi="गोपनीयता पहले">Private by Design</strong><p data-en="Your vault is encrypted on-device; cloud sync is optional and you stay in control." data-hi="आपका वॉल्ट डिवाइस पर एन्क्रिप्ट रहता है; क्लाउड सिंक वैकल्पिक है और नियंत्रण आपके पास है।">Your vault is encrypted on-device; cloud sync is optional and you stay in control.</p></div></div>
+      <div class="trust-item"><div class="ficon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/><path d="M2 12h20"/></svg></div><div><strong data-en="Hindi, English &amp; Urdu" data-hi="हिंदी, अंग्रेज़ी व उर्दू">Hindi, English &amp; Urdu</strong><p data-en="Full RTL Urdu layout with bundled Nastaliq font — every subject, every medium." data-hi="बंडल Nastaliq फ़ॉन्ट के साथ पूर्ण RTL उर्दू लेआउट — हर विषय, हर माध्यम।">Full RTL Urdu layout with bundled Nastaliq font — every subject, every medium.</p></div></div>
+      <div class="trust-item"><div class="ficon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg></div><div><strong data-en="Free Forever, Zero Ads" data-hi="हमेशा मुफ़्त, बिना विज्ञापन">Free Forever, Zero Ads</strong><p data-en="No paywalls on notes, mocks or print studio. Study first, distractions never." data-hi="नोट्स, मॉक या प्रिंट स्टूडियो पर कोई पेवॉल नहीं। पहले पढ़ाई, भटकाव कभी नहीं।">No paywalls on notes, mocks or print studio. Study first, distractions never.</p></div></div>
+    </div>
+  </section>
+</main>
+
+<footer id="footer">
+  <div class="wrap foot-in">
+    <span class="brand-name" style="font-size:16px">Abhyas<b style="color:var(--brand)">OS</b></span>
+    <nav class="foot-links" aria-label="Footer">
+      <a href="#" class="demo-link" data-en="Privacy Policy" data-hi="गोपनीयता नीति">Privacy Policy</a>
+      <a href="#" class="demo-link" data-en="Terms" data-hi="शर्तें">Terms</a>
+      <a href="#" class="demo-link" data-en="Contact" data-hi="संपर्क">Contact</a>
+      <a href="#" class="demo-link" data-en="About Us" data-hi="हमारे बारे में">About Us</a>
+    </nav>
+    <p class="foot-note"><span data-en="Pre-login rebuild prototype · Production auth gate lives in apps/web/src/main.ts (renderAuthGateHtml) — this page changes nothing in the live app." data-hi="प्री-लॉगिन रीबिल्ड प्रोटोटाइप · प्रोडक्शन ऑथ गेट apps/web/src/main.ts में है — यह पेज लाइव ऐप में कुछ नहीं बदलता।">Pre-login rebuild prototype · Production auth gate lives in apps/web/src/main.ts (renderAuthGateHtml) — this page changes nothing in the live app.</span> © <span id="yr"></span> AbhyasOS.</p>
+  </div>
+</footer>
+
+<!-- ================= ONBOARDING MODAL (preview) ================= -->
+<div class="backdrop" id="obBackdrop" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="obTitle">
+    <div class="modal-head">
+      <span class="brand" style="cursor:default">
+        <svg width="30" height="30" viewBox="0 0 64 64" fill="none" aria-hidden="true"><rect x="1" y="1" width="62" height="62" rx="14" fill="#09090B" stroke="#1E293B" stroke-width="2"/><path fill-rule="evenodd" d="M32 12L45 44H38.2L35.8 36H28.2L25.8 44H19L32 12ZM32 24L34.2 30.5H29.8L32 24Z" fill="#2563EB"/><path d="M32 12L45 44H38.2L35.8 36H32V12Z" fill="#10B981"/><path d="M26.8 35H37.2L38.6 39H25.4L26.8 35Z" fill="#06B6D4"/><path d="M9 45C17 41.5 25 41.5 32 45.5C39 41.5 47 41.5 55 45V53.5C47 50 39 50 32 54C25 50 17 50 9 53.5V45Z" fill="#2563EB"/><path d="M31 45.8H33V53.2H31V45.8Z" fill="#06B6D4"/><path d="M32 4L33.4 8.6L38 10L33.4 11.4L32 16L30.6 11.4L26 10L30.6 8.6L32 4Z" fill="#06B6D4"/></svg>
+        <span class="brand-name" style="font-size:16px">Abhyas<b>OS</b></span>
+      </span>
+      <button type="button" class="btn btn-sm" id="obSkip"><span data-en="Skip →" data-hi="छोड़ें →">Skip →</span></button>
+    </div>
+    <div class="step-meta" id="obStepMeta">Step 1 of 3 · 33%</div>
+    <div class="track"><div class="fill" id="obFill" style="width:33%"></div></div>
+
+    <section class="panel" id="obPanel1">
+      <h3 id="obTitle" data-en="Welcome to AbhyasOS! Build your profile" data-hi="AbhyasOS में स्वागत है! प्रोफ़ाइल बनाएँ">Welcome to AbhyasOS! Build your profile</h3>
+      <p class="sub" data-en="Set your name, district, study medium &amp; language." data-hi="अपना नाम, ज़िला, अध्ययन माध्यम व भाषा चुनें।">Set your name, district, study medium &amp; language.</p>
+      <div class="avatars" role="group" aria-label="Avatar">
+        <button type="button" class="av" data-av="🎓" aria-pressed="true">🎓</button>
+        <button type="button" class="av" data-av="🦉" aria-pressed="false">🦉</button>
+        <button type="button" class="av" data-av="🌱" aria-pressed="false">🌱</button>
+        <button type="button" class="av" data-av="🚀" aria-pressed="false">🚀</button>
+      </div>
+      <div class="two">
+        <div><label class="flabel" for="obName" data-en="Full Name" data-hi="पूरा नाम">Full Name</label><input id="obName" class="input" maxlength="48" data-en-ph="Your full name" data-hi-ph="आपका पूरा नाम" placeholder="Your full name" /></div>
+        <div><label class="flabel" for="obDistrict" data-en="District (Leaderboard)" data-hi="ज़िला (रैंक सूची)">District (Leaderboard)</label>
+          <select id="obDistrict" class="input"><option>Patna</option><option>Gaya</option><option>Muzaffarpur</option><option>Bhagalpur</option><option>Darbhanga</option><option>Purnia</option><option>Nalanda</option><option>Begusarai</option><option>Araria</option><option>Chapra</option></select></div>
+      </div>
+      <span class="flabel" data-en="Study Medium &amp; Language (sample)" data-hi="अध्ययन माध्यम व भाषा (सैंपल)">Study Medium &amp; Language (sample)</span>
+      <div class="choice-grid">
+        <button type="button" class="choice" data-ob="medium" data-val="en" aria-pressed="true"><b>English Medium</b><span>NCERT Science &amp; Entrance Notes</span></button>
+        <button type="button" class="choice" data-ob="medium" data-val="hi" aria-pressed="false"><b>हिंदी माध्यम</b><span>हिंदी साइंस नोट्स व PYQ</span></button>
+        <button type="button" class="choice sm" data-ob="lang" data-val="hindi" aria-pressed="true"><b>📙 Hindi (हिंदी)</b></button>
+        <button type="button" class="choice sm" data-ob="lang" data-val="urdu" aria-pressed="false"><b>📗 Urdu (اردو)</b></button>
+      </div>
+    </section>
+
+    <section class="panel" id="obPanel2" hidden>
+      <h3 data-en="Class, Board, Track &amp; Stream" data-hi="कक्षा, बोर्ड, ट्रैक व स्ट्रीम">Class, Board, Track &amp; Stream</h3>
+      <p class="sub" data-en="Tailors subjects, tests &amp; official notices to your exact level." data-hi="आपकी कक्षा, बोर्ड और प्रतियोगी परीक्षा के अनुसार पूरा ऐप सेट होता है।">Tailors subjects, tests &amp; official notices to your exact level.</p>
+      <div class="three">
+        <button type="button" class="choice sm" data-ob="goal" data-val="School Board · Class 6–12" aria-pressed="true"><b>🏫 <span data-en="School Board" data-hi="स्कूल बोर्ड">School Board</span></b><span>Class 6–12</span></button>
+        <button type="button" class="choice sm" data-ob="goal" data-val="Under-10 Exam · JNVST/AISSEE" aria-pressed="false"><b>🏛️ <span data-en="Under-10 Exam" data-hi="अंडर-10 परीक्षा">Under-10 Exam</span></b><span>JNVST · Sainik · NMMS</span></button>
+        <button type="button" class="choice sm" data-ob="goal" data-val="NEET / JEE" aria-pressed="false"><b>🔬 NEET / JEE</b><span>NTA · IAT · Olympiad</span></button>
+      </div>
+      <div class="two" style="grid-template-columns:1fr 1fr 1fr">
+        <div><label class="flabel" for="obBoard" data-en="Board" data-hi="बोर्ड">Board</label><select id="obBoard" class="input"><option>BSEB</option><option>CBSE</option><option>ICSE</option><option>State Board</option></select></div>
+        <div><label class="flabel" for="obClass" data-en="Class" data-hi="कक्षा">Class</label><select id="obClass" class="input"><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option selected>12</option></select></div>
+        <div><label class="flabel" for="obStream" data-en="Stream" data-hi="स्ट्रीम">Stream</label><select id="obStream" class="input"><option>PCMB</option><option>PCM</option><option>PCB</option></select></div>
+      </div>
+      <label class="flabel" for="obTrack" data-en="Target Exam Track (sample)" data-hi="लक्ष्य परीक्षा ट्रैक (सैंपल)">Target Exam Track (sample)</label>
+      <select id="obTrack" class="input" style="margin-bottom:12px"><option>⚡ BSEB Science (PCMB)</option><option>📗 CBSE Science (PCMB)</option><option>🧬 NEET UG</option><option>⚛️ JEE Main &amp; Adv</option><option>🏫 Navodaya JNVST</option><option>🔀 Board + NEET/JEE (Dual)</option></select>
+      <span class="flabel" data-en="Active Subjects" data-hi="सक्रिय विषय">Active Subjects</span>
+      <div class="subj-grid" id="obSubjects">
+        <button type="button" class="choice sm" aria-pressed="true">✓ ⚛️ Physics</button>
+        <button type="button" class="choice sm" aria-pressed="true">✓ ⚗️ Chemistry</button>
+        <button type="button" class="choice sm" aria-pressed="true">✓ 📐 Maths</button>
+        <button type="button" class="choice sm" aria-pressed="true">✓ 🧬 Biology</button>
+        <button type="button" class="choice sm" aria-pressed="false">📘 English</button>
+        <button type="button" class="choice sm" aria-pressed="false">📙 Hindi</button>
+        <button type="button" class="choice sm" aria-pressed="false">📗 Urdu</button>
+      </div>
+      <p class="notice-note" style="margin:0">🔔 <span data-en="Official Notices Auto-Fetch ON (Class 9–12, CBSE, BSEB &amp; Competition)" data-hi="आधिकारिक सूचना ऑटो-फ़ेच चालू (कक्षा 9–12, CBSE, BSEB व प्रतियोगी)">Official Notices Auto-Fetch ON (Class 9–12, CBSE, BSEB &amp; Competition)</span></p>
+    </section>
+
+    <section class="panel" id="obPanel3" hidden>
+      <h3 data-en="Target Score &amp; Daily Goal" data-hi="परीक्षा लक्ष्य व दैनिक अभ्यास">Target Score &amp; Daily Goal</h3>
+      <p class="sub" data-en="Pick your target exam percentage and daily study pace." data-hi="अपना लक्ष्य प्रतिशत और दैनिक अध्ययन गति चुनें।">Pick your target exam percentage and daily study pace.</p>
+      <div class="score-row" id="obScores">
+        <button type="button" class="btn btn-sm" data-score="75" aria-pressed="false">75%+</button>
+        <button type="button" class="btn btn-sm" data-score="85" aria-pressed="true">85%+</button>
+        <button type="button" class="btn btn-sm" data-score="90" aria-pressed="false">90%+</button>
+        <button type="button" class="btn btn-sm" data-score="95" aria-pressed="false">95%+</button>
+      </div>
+      <div class="slider-card">
+        <div class="tier"><span id="obTier">🎯 Board 85%+</span><span id="obEst">⏱ ~50 min / day</span></div>
+        <div class="sgroup"><div class="shead"><span>🎯 <span data-en="Daily Practice Questions" data-hi="दैनिक अभ्यास प्रश्न">Daily Practice Questions</span></span><span class="sval" id="obValQ">35 Qs</span></div><input type="range" id="obRangeQ" min="10" max="60" step="5" value="35" aria-label="Daily practice questions" /></div>
+        <div class="sgroup"><div class="shead"><span>🃏 <span data-en="Daily Revision Flashcards" data-hi="दैनिक रिवीज़न कार्ड">Daily Revision Flashcards</span></span><span class="sval" id="obValC">10 cards</span></div><input type="range" id="obRangeC" min="5" max="40" step="5" value="10" aria-label="Daily revision flashcards" /></div>
+        <div class="sgroup"><div class="shead"><span>📖 <span data-en="Unread Chapters / Day" data-hi="नए अध्याय / दिन">Unread Chapters / Day</span></span><span class="sval" id="obValCh">1 Ch</span></div><input type="range" id="obRangeCh" min="1" max="3" step="1" value="1" aria-label="Chapters per day" /></div>
+      </div>
+    </section>
+
+    <section class="panel" id="obPanelDone" hidden>
+      <div class="success-box">
+        <div class="big"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div>
+        <h3 id="obDoneTitle" data-en="You are all set!" data-hi="आप तैयार हैं!">You are all set!</h3>
+        <p class="sub" data-en="In production this profile saves to Firebase and tailors the whole dashboard. Here is your demo summary:" data-hi="प्रोडक्शन में यह प्रोफ़ाइल Firebase में सेव होकर पूरा डैशबोर्ड सेट करती है। यह आपका डेमो सारांश है:">In production this profile saves to Firebase and tailors the whole dashboard. Here is your demo summary:</p>
+        <div class="sum-list" id="obSummary"></div>
+      </div>
+    </section>
+
+    <div class="modal-foot">
+      <button type="button" class="btn btn-sm" id="obPrev" hidden>← <span data-en="Back" data-hi="पीछे">Back</span></button>
+      <span></span>
+      <button type="button" class="btn btn-primary btn-sm" id="obNext"><span data-en="Continue →" data-hi="आगे बढ़ें →">Continue →</span></button>
+      <button type="button" class="btn btn-primary btn-sm" id="obFinish" hidden>✓ <span data-en="Start Studying" data-hi="पढ़ाई शुरू करें">Start Studying</span></button>
+      <button type="button" class="btn btn-primary btn-sm" id="obCloseDone" hidden><span data-en="Back to Sign In" data-hi="साइन इन पर लौटें">Back to Sign In</span></button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var $ = function(id){ return document.getElementById(id); };
+  var html = document.documentElement;
+  var lang = "en";
+  var mode = "signin";
+  var toastTimer = null;
+
+  function t(en, hi){ return lang === "en" ? en : hi; }
+  function toast(msg){
+    var el = $("toast"); el.textContent = msg; el.classList.add("show");
+    clearTimeout(toastTimer); toastTimer = setTimeout(function(){ el.classList.remove("show"); }, 3200);
+  }
+  function setStatus(msg, isError){
+    var el = $("gateAuthStatus");
+    el.textContent = msg || "";
+    el.className = "status" + (msg ? (isError ? " is-error" : " is-ok") : "");
+  }
+
+  /* ---------- Language toggle (EN <-> HI), mirrors production ---------- */
+  function applyLang(){
+    document.querySelectorAll("[data-en]").forEach(function(el){ el.textContent = (lang === "en" ? el.getAttribute("data-en") : el.getAttribute("data-hi")); });
+    document.querySelectorAll("[data-en-ph]").forEach(function(el){ el.placeholder = (lang === "en" ? el.getAttribute("data-en-ph") : el.getAttribute("data-hi-ph")); });
+    $("langBtnLabel").textContent = lang === "en" ? "हिंदी" : "English";
+    html.lang = lang === "en" ? "en" : "hi";
+    syncModeLabels(); updateTier();
+  }
+  $("btnGateLangToggle").addEventListener("click", function(){ lang = lang === "en" ? "hi" : "en"; applyLang(); });
+
+  /* ---------- Palette switcher (7 production palettes) ---------- */
+  function setTheme(name){
+    html.setAttribute("data-theme", name);
+    document.querySelectorAll("[data-set-mode]").forEach(function(b){ b.setAttribute("aria-pressed", String(b.getAttribute("data-set-mode") === name)); });
+    try { localStorage.setItem("prelogin-prototype-theme", name); } catch(e){}
+    var meta = document.querySelector('meta[name="theme-color"]');
+    var bg = getComputedStyle(html).getPropertyValue("--bg").trim();
+    if (meta && bg) meta.setAttribute("content", bg);
+  }
+  document.querySelectorAll("[data-set-mode]").forEach(function(b){
+    b.addEventListener("click", function(){ setTheme(b.getAttribute("data-set-mode")); });
+  });
+  try { var savedMode = localStorage.getItem("prelogin-prototype-theme"); if (savedMode === "abhyas-light" || savedMode === "abhyas-dark") setTheme(savedMode); } catch(e){}
+
+  /* ---------- Consent gating (production: .auth-gate-btn-pending) ---------- */
+  var consent = $("chkGateGuardianConsent");
+  function syncConsent(){
+    document.querySelectorAll("[data-needs-consent]").forEach(function(el){
+      el.classList.toggle("pending", !consent.checked);
+      if ("disabled" in el) el.disabled = !consent.checked;
+    });
+  }
+  consent.addEventListener("change", syncConsent); syncConsent();
+
+  /* ---------- Mode toggle: Sign In / Create Account ---------- */
+  function syncModeLabels(){
+    var isIn = mode === "signin";
+    $("authTitle").textContent = isIn ? t("Sign in to AbhyasOS","AbhyasOS में साइन इन करें") : t("Create your free account","अपना मुफ़्त खाता बनाएँ");
+    $("authSub").textContent = isIn ? t("Continue your study streak, rank list & cloud vault.","अपनी स्टडी स्ट्रीक, रैंक सूची और क्लाउड वॉल्ट के लिए साइन इन करें।") : t("One free account — notes, mocks, print studio & cloud vault.","एक मुफ़्त खाता — नोट्स, मॉक, प्रिंट स्टूडियो और क्लाउड वॉल्ट।");
+    $("primaryBtnLabel").textContent = isIn ? t("Sign In","साइन इन करें") : t("Create Account","खाता बनाएँ");
+    $("dividerLabel").textContent = t(isIn ? "or continue with email" : "or sign up with email", "या Email से जारी रखें");
+    $("modeSignIn").setAttribute("aria-selected", String(isIn));
+    $("modeSignUp").setAttribute("aria-selected", String(!isIn));
+  }
+  function setMode(m){ mode = m; syncModeLabels(); }
+  $("modeSignIn").addEventListener("click", function(){ setMode("signin"); });
+  $("modeSignUp").addEventListener("click", function(){ setMode("signup"); });
+  $("btnGateSignUp").addEventListener("click", function(){ setMode(mode === "signin" ? "signup" : "signin"); $("authCard").scrollIntoView({behavior:"smooth", block:"center"}); });
+
+  /* ---------- Password eye ---------- */
+  $("pwEye").addEventListener("click", function(){
+    var inp = $("inpGatePassword"); var show = inp.type === "password";
+    inp.type = show ? "text" : "password";
+    this.textContent = show ? t("Hide","छिपाएँ") : t("Show","दिखाएँ");
+    this.setAttribute("aria-label", show ? t("Hide password","पासवर्ड छिपाएँ") : t("Show password","पासवर्ड दिखाएँ"));
+  });
+
+  /* ---------- Demo auth actions ---------- */
+  function demoSuccess(msg){
+    setStatus(msg, false);
+    $("btnOpenOnboarding").hidden = false;
+  }
+  function validateCreds(){
+    if (!consent.checked) { setStatus(t("Please tick the consent box first — cloud sync needs it.","पहले सहमति बॉक्स टिक करें — क्लाउड सिंक के लिए ज़रूरी है।"), true); consent.focus(); return false; }
+    var em = $("inpGateEmail").value.trim(), pw = $("inpGatePassword").value;
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)) { setStatus(t("Enter a valid email address.","मान्य ईमेल पता डालें।"), true); $("inpGateEmail").focus(); return false; }
+    if (pw.length < 6) { setStatus(t("Password must be at least 6 characters (demo rule, same as Firebase).","पासवर्ड कम से कम 6 अक्षर का हो (डेमो नियम, Firebase जैसा ही)।"), true); $("inpGatePassword").focus(); return false; }
+    return true;
+  }
+  $("btnAuthGateGoogle").addEventListener("click", function(){
+    if (!consent.checked) return;
+    demoSuccess(t("Demo: Google sign-in would open here (Firebase popup) and land on the onboarding wizard.","डेमो: यहाँ Google साइन-इन खुलेगा (Firebase पॉपअप) और ऑनबोर्डिंग विज़ार्ड पर जाएगा।"));
+    openOnboarding();
+  });
+  $("btnGateSignIn").addEventListener("click", function(){
+    if (!validateCreds()) return;
+    demoSuccess(t("Demo sign-in successful — no data left this page. Next: preview onboarding.","डेमो साइन-इन सफल — कोई डेटा इस पेज से बाहर नहीं गया। अगला: ऑनबोर्डिंग प्रीव्यू।"));
+    openOnboarding();
+  });
+  $("btnGateForgot").addEventListener("click", function(){
+    var em = $("inpGateEmail").value.trim();
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)) { setStatus(t("Type your email above first — we would send a reset link there.","पहले ऊपर ईमेल डालें — रीसेट लिंक वहीं भेजा जाएगा।"), true); return; }
+    setStatus(t("Demo: password-reset email sent to " + em + ".","डेमो: पासवर्ड-रीसेट ईमेल " + em + " पर भेजा गया।"), false);
+  });
+  $("btnGateGuestBrowse").addEventListener("click", function(){
+    setStatus(t("Guest mode (demo): offline notes open instantly — sign in later anytime from Settings.","गेस्ट मोड (डेमो): ऑफ़लाइन नोट्स तुरंत खुलेंगे — बाद में Settings से कभी भी साइन इन करें।"), false);
+    toast(t("👋 Browsing as guest — same as production.","👋 गेस्ट के रूप में देख रहे हैं — प्रोडक्शन जैसा ही।"));
+  });
+
+  /* ---------- WhatsApp OTP (demo) ---------- */
+  var otpOpen = false;
+  $("otpToggle").addEventListener("click", function(){
+    otpOpen = !otpOpen;
+    $("waPanel").hidden = !otpOpen;
+    this.setAttribute("aria-expanded", String(otpOpen));
+  });
+  var otpTimer = null;
+  $("btnGateSendWa").addEventListener("click", function(){
+    var ph = $("inpGatePhone").value.replace(/\D/g,"");
+    if (ph.length !== 10) { setStatus(t("Enter a 10-digit mobile number.","10-अंकों का मोबाइल नंबर डालें।"), true); return; }
+    setStatus(t("Demo OTP sent to +91 " + ph + " — use code 123456.","डेमो OTP +91 " + ph + " पर भेजा गया — कोड 123456 डालें।"), false);
+    var btn = this, left = 30;
+    btn.disabled = true; btn.textContent = left + "s";
+    clearInterval(otpTimer);
+    otpTimer = setInterval(function(){ left--; if (left <= 0){ clearInterval(otpTimer); btn.disabled = !consent.checked; btn.textContent = t("Send OTP","OTP भेजें"); } else btn.textContent = left + "s"; }, 1000);
+  });
+  $("btnGateVerifyWa").addEventListener("click", function(){
+    var code = $("inpGateWaCode").value.trim();
+    if (code !== "123456") { setStatus(t("That OTP does not match the demo code (123456).","यह OTP डेमो कोड (123456) से मेल नहीं खाता।"), true); return; }
+    demoSuccess(t("WhatsApp verified (demo) — next, preview the onboarding wizard.","WhatsApp सत्यापित (डेमो) — अगला, ऑनबोर्डिंग विज़ार्ड प्रीव्यू देखें।"));
+    openOnboarding();
+  });
+
+  /* ---------- Hero CTAs / misc demo links ---------- */
+  $("btnGateTryMock").addEventListener("click", function(){ toast(t("🧪 Demo: in production this opens a free timed CBT mock — no sign-in needed.","🧪 डेमो: प्रोडक्शन में यह मुफ़्त टाइम्ड CBT मॉक खोलेगा — साइन-इन ज़रूरी नहीं।")); $("authCard").scrollIntoView({behavior:"smooth",block:"center"}); });
+  $("btnGatePreviewNotes").addEventListener("click", function(){ toast(t("📚 Demo: sample A4 notes preview would open here.","📚 डेमो: यहाँ सैंपल A4 नोट्स प्रीव्यू खुलेगा।")); });
+  document.querySelectorAll(".demo-link, .demo-apk").forEach(function(a){ a.addEventListener("click", function(e){ e.preventDefault(); toast(t("Prototype link — production opens the real page.","प्रोटोटाइप लिंक — प्रोडक्शन में असली पेज खुलेगा।")); }); });
+
+  /* ---------- Onboarding wizard (3 steps + done) ---------- */
+  var obStep = 1, obDone = false;
+  var obState = { avatar:"🎓", medium:"en", lang:"hindi", goal:"School Board · Class 6–12", score:85 };
+  function openOnboarding(){ obStep = 1; obDone = false; $("obBackdrop").hidden = false; renderOb(); setTimeout(function(){ $("obName").focus(); }, 60); }
+  function closeOnboarding(){ $("obBackdrop").hidden = true; }
+  function renderOb(){
+    [1,2,3].forEach(function(n){ $("obPanel"+n).hidden = obDone || obStep !== n; });
+    $("obPanelDone").hidden = !obDone;
+    var pct = obDone ? 100 : Math.round((obStep/3)*100);
+    $("obFill").style.width = pct + "%";
+    $("obStepMeta").textContent = obDone ? t("Setup complete · 100%","सेटअप पूरा · 100%") : (t("Step " + obStep + " of 3 · " + pct + "%","चरण " + obStep + " / 3 · " + pct + "%"));
+    $("obPrev").hidden = obDone || obStep === 1;
+    $("obNext").hidden = obDone || obStep === 3;
+    $("obFinish").hidden = obDone || obStep !== 3;
+    $("obCloseDone").hidden = !obDone;
+    $("obSkip").hidden = obDone;
+  }
+  $("btnOpenOnboarding").addEventListener("click", openOnboarding);
+  $("obSkip").addEventListener("click", function(){ closeOnboarding(); toast(t("Skipped (demo) — production would mark onboarding done.","छोड़ा गया (डेमो) — प्रोडक्शन में onboarding-done मार्क होता।")); });
+  $("obPrev").addEventListener("click", function(){ if (obStep > 1){ obStep--; renderOb(); } });
+  $("obNext").addEventListener("click", function(){ if (obStep < 3){ obStep++; renderOb(); } });
+  $("obCloseDone").addEventListener("click", closeOnboarding);
+  $("obBackdrop").addEventListener("click", function(e){ if (e.target === this) closeOnboarding(); });
+  document.addEventListener("keydown", function(e){ if (e.key === "Escape" && !$("obBackdrop").hidden) closeOnboarding(); });
+
+  /* single-choice groups */
+  document.querySelectorAll("[data-ob]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var group = btn.getAttribute("data-ob");
+      document.querySelectorAll('[data-ob="' + group + '"]').forEach(function(b){ b.setAttribute("aria-pressed", "false"); });
+      btn.setAttribute("aria-pressed", "true");
+      obState[group] = btn.getAttribute("data-val");
+      if (group === "medium") { lang = obState.medium === "hi" ? "hi" : "en"; applyLang(); }
+    });
+  });
+  /* avatars */
+  document.querySelectorAll(".av").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      document.querySelectorAll(".av").forEach(function(b){ b.setAttribute("aria-pressed","false"); });
+      btn.setAttribute("aria-pressed","true"); obState.avatar = btn.getAttribute("data-av");
+    });
+  });
+  /* subjects multi-toggle */
+  $("obSubjects").addEventListener("click", function(e){
+    var b = e.target.closest("button"); if(!b) return;
+    var on = b.getAttribute("aria-pressed") !== "true";
+    b.setAttribute("aria-pressed", String(on));
+    var label = b.textContent.replace(/^✓\s*/,"").trim();
+    b.textContent = (on ? "✓ " : "") + label;
+  });
+  /* score pills */
+  $("obScores").addEventListener("click", function(e){
+    var b = e.target.closest("[data-score]"); if(!b) return;
+    this.querySelectorAll("[data-score]").forEach(function(x){ x.setAttribute("aria-pressed","false"); });
+    b.setAttribute("aria-pressed","true"); obState.score = Number(b.getAttribute("data-score"));
+  });
+  /* sliders -> tier + estimate (same formula as production) */
+  function updateTier(){
+    var q = Number($("obRangeQ").value), c = Number($("obRangeC").value), ch = Number($("obRangeCh").value);
+    $("obValQ").textContent = q + " Qs";
+    $("obValC").textContent = c + " " + t("cards","कार्ड");
+    $("obValCh").textContent = ch + " Ch";
+    var mins = Math.round(q*1.1 + c*0.5 + ch*15);
+    $("obEst").textContent = "⏱ ~" + mins + " " + t("min / day","मिनट / दिन");
+    $("obTier").textContent = q >= 50 ? t("🏆 Rank-1 Sprint","🏆 रैंक-1 स्प्रिंट") : q >= 35 ? t("🔥 Topper 90%+","🔥 टॉपर 90%+") : q >= 20 ? t("🎯 Board 85%+","🎯 बोर्ड 85%+") : t("🌱 Gentle Starter","🌱 हल्की शुरुआत");
+  }
+  ["obRangeQ","obRangeC","obRangeCh"].forEach(function(id){ $(id).addEventListener("input", updateTier); });
+  updateTier();
+
+  /* finish -> summary */
+  $("obFinish").addEventListener("click", function(){
+    var name = $("obName").value.trim() || t("(no name)","(कोई नाम नहीं)");
+    var subs = Array.prototype.slice.call(document.querySelectorAll("#obSubjects [aria-pressed='true']")).map(function(b){ return b.textContent.replace(/^✓\s*/,"").trim(); }).join(", ") || "—";
+    var rows = [
+      [t("Name","नाम"), obState.avatar + " " + name],
+      [t("District","ज़िला"), $("obDistrict").value],
+      [t("Board · Class · Stream","बोर्ड · कक्षा · स्ट्रीम"), $("obBoard").value + " · Class " + $("obClass").value + " · " + $("obStream").value],
+      [t("Goal","लक्ष्य"), obState.goal],
+      [t("Track","ट्रैक"), $("obTrack").value],
+      [t("Subjects","विषय"), subs],
+      [t("Target score","लक्ष्य स्कोर"), obState.score + "%+"],
+      [t("Daily plan","दैनिक योजना"), $("obValQ").textContent + " · " + $("obValC").textContent + " · " + $("obValCh").textContent + " · " + $("obEst").textContent.replace("⏱ ","")]
+    ];
+    $("obSummary").innerHTML = rows.map(function(r){ return "<div><span>" + r[0] + "</span><b>" + r[1] + "</b></div>"; }).join("");
+    $("obDoneTitle").textContent = t("Namaste, " + name.split(" ")[0] + "! You are all set.","नमस्ते, " + name.split(" ")[0] + "! आप तैयार हैं!");
+    obDone = true; renderOb();
+    toast(t("🎉 Demo profile complete — production saves this to Firebase.","🎉 डेमो प्रोफ़ाइल पूरी — प्रोडक्शन में यह Firebase में सेव होगी।"));
+  });
+
+  $("yr").textContent = new Date().getFullYear();
+  syncModeLabels();
+})();
+</script>
+</body>
+</html>

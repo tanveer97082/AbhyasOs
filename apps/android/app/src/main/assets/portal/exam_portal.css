@@ -1,7 +1,7 @@
 /* ==================== AbhyasOS UNIFIED LOGO-MATCHED THEME SYSTEM ==================== */
 /* Single Source of Truth shared by Web SPA (dist/) and Android Portal (exam_portal.css). */
 
-/* 1. AbhyasOS Obsidian Dark (Default — Obsidian #09090B + Electric Cobalt #2563EB + Neon Emerald #10B981 + Cyan #06B6D4) */
+/* 1. AbhyasOS Obsidian Dark (Default — Obsidian #09090B + Emerald #10B981 primary + Cyan #06B6D4 spark; no blue, 2026-12-22) */
 :root,
 html[data-theme="abhyas-dark"],
 html[data-theme="amoled"],
@@ -17,15 +17,15 @@ body.theme-amoled {
   --text-primary: #f8fafc;
   --text-secondary: #94a3b8;
   --border-subtle: #1e2430;
-  --accent-primary: #2563eb;
-  --accent-secondary: #10b981;
+  --accent-primary: #10b981;
+  --accent-secondary: #06b6d4;
   --accent-spark: #06b6d4;
-  --badge-bg: rgba(37, 99, 235, 0.16);
+  --badge-bg: rgba(16, 185, 129, 0.16);
   --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.55);
 
-  --brand: #2563eb;
-  --brand-dark: #3b82f6;
-  --brand-soft: rgba(37, 99, 235, 0.16);
+  --brand: #10b981;
+  --brand-dark: #34d399;
+  --brand-soft: rgba(16, 185, 129, 0.16);
   --brand-ink: #ffffff;
   --bg: #09090b;
   --card: #111318;
@@ -51,7 +51,7 @@ body.theme-amoled {
   --danger-ink: #fb7185;
 }
 
-/* 2. AbhyasOS Studio Light (Crisp White #FFFFFF / #F8FAFC + Electric Cobalt #2563EB + Emerald #059669 + Cyan #0891B2) */
+/* 2. AbhyasOS Studio Light (Crisp White #FFFFFF / #F8FAFC + Emerald #059669 primary + Cyan #0891B2 spark; no blue, 2026-12-22) */
 html[data-theme="abhyas-light"],
 html[data-theme="light"],
 body[data-theme="abhyas-light"],
@@ -64,15 +64,15 @@ body.theme-light {
   --text-primary: #0f172a;
   --text-secondary: #475569;
   --border-subtle: #e2e8f0;
-  --accent-primary: #2563eb;
-  --accent-secondary: #059669;
+  --accent-primary: #059669;
+  --accent-secondary: #0891b2;
   --accent-spark: #0891b2;
-  --badge-bg: #eff6ff;
+  --badge-bg: #ecfdf5;
   --shadow-card: 0 2px 12px rgba(15, 23, 42, 0.06);
 
-  --brand: #2563eb;
-  --brand-dark: #1d4ed8;
-  --brand-soft: #eff6ff;
+  --brand: #059669;
+  --brand-dark: #047857;
+  --brand-soft: #ecfdf5;
   --brand-ink: #ffffff;
   --bg: #f8fafc;
   --card: #ffffff;
@@ -5827,3 +5827,273 @@ html[data-theme="cyber"] .fb-inline-err {
   gap: 4px;
   white-space: nowrap;
 }
+
+/* ==================== PRE-LOGIN AUTH MODAL (2026-12-22 rebuild) ==================== */
+.portal-auth-modal {
+  position: relative;
+  max-width: 430px;
+  width: 100%;
+  border-radius: 20px;
+  padding: 24px 22px;
+  background:
+    radial-gradient(120% 70% at 100% 0%, color-mix(in srgb, var(--brand) 9%, transparent), transparent 60%),
+    var(--card);
+  border: 1px solid var(--border);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.4);
+}
+
+.portal-auth-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  z-index: 2;
+}
+
+.portal-auth-close:hover { color: var(--ink); border-color: var(--brand); }
+
+.portal-auth-head { display: flex; flex-direction: column; gap: 5px; margin-bottom: 14px; }
+
+.portal-auth-emblem {
+  width: 44px;
+  height: 44px;
+  border-radius: 13px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  margin-bottom: 6px;
+  background: color-mix(in srgb, var(--brand) 14%, transparent);
+  border: 1px solid color-mix(in srgb, var(--brand) 32%, transparent);
+}
+
+.portal-auth-eyebrow {
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--brand);
+}
+
+.portal-auth-title {
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: var(--ink);
+  line-height: 1.2;
+}
+
+.portal-auth-sub { font-size: 13px; color: var(--muted); line-height: 1.5; }
+
+.portal-auth-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  padding: 3px;
+  margin-bottom: 12px;
+}
+
+.portal-auth-tabs button {
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  font-size: 12.5px;
+  font-weight: 700;
+  padding: 8px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.portal-auth-tabs button[aria-selected="true"] {
+  background: var(--card);
+  color: var(--ink);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+}
+
+.portal-auth-channels { margin-bottom: 12px; }
+
+.portal-auth-label {
+  display: block;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.portal-auth-label-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.portal-auth-inline-link {
+  border: none;
+  background: none;
+  color: var(--brand);
+  font-size: 11.5px;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 0;
+  font-family: inherit;
+}
+
+.portal-auth-input-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  background: var(--bg);
+  padding: 0 11px;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.portal-auth-input-wrap:focus-within {
+  border-color: var(--brand);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--brand) 18%, transparent);
+}
+
+.portal-auth-input-wrap > span { color: var(--muted); font-size: 13px; flex-shrink: 0; }
+
+.portal-auth-input-wrap input {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: 13.5px;
+  padding: 11px 0;
+  min-height: 44px;
+}
+
+.portal-auth-input-wrap input::placeholder { color: var(--muted); }
+
+.portal-auth-eye {
+  border: none;
+  background: none;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 800;
+  cursor: pointer;
+  padding: 5px 6px;
+  border-radius: 7px;
+  flex-shrink: 0;
+  font-family: inherit;
+}
+
+.portal-auth-eye:hover { color: var(--ink); background: color-mix(in srgb, var(--ink) 6%, transparent); }
+
+.portal-auth-submit {
+  width: 100%;
+  margin-top: 12px;
+  min-height: 46px;
+  border-radius: 11px;
+  font-weight: 700;
+  font-size: 14px;
+  box-shadow: 0 8px 22px color-mix(in srgb, var(--brand) 30%, transparent);
+}
+
+.portal-auth-linkbtn { width: 100%; margin-top: 8px; }
+
+.portal-auth-divider {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 14px 0 10px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.portal-auth-divider::before,
+.portal-auth-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+.portal-auth-google {
+  width: 100%;
+  min-height: 46px;
+  border-radius: 11px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #ffffff;
+  color: #111827;
+  border: 1px solid var(--border);
+  font-weight: 700;
+  font-size: 13.5px;
+}
+
+.portal-auth-google:hover { background: #f3f4f6; }
+
+.portal-auth-alert {
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.45;
+  padding: 9px 11px;
+  border-radius: 10px;
+  margin: 10px 0;
+}
+
+.portal-auth-alert.is-error {
+  color: var(--danger);
+  background: color-mix(in srgb, var(--danger) 10%, transparent);
+  border: 1px solid color-mix(in srgb, var(--danger) 32%, transparent);
+}
+
+.portal-auth-alert.is-ok {
+  color: var(--ok);
+  background: var(--ok-soft);
+  border: 1px solid color-mix(in srgb, var(--ok) 35%, transparent);
+}
+
+.portal-auth-consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  font-size: 11.5px;
+  line-height: 1.45;
+  color: var(--muted);
+  padding: 9px 11px;
+  border-radius: 11px;
+  border: 1px solid var(--border);
+  background: color-mix(in srgb, var(--brand) 4%, var(--bg));
+  cursor: pointer;
+  margin-top: 12px;
+}
+
+.portal-auth-consent input { margin-top: 2px; accent-color: var(--brand); flex-shrink: 0; }
+
+.portal-auth-foot {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.portal-auth-links { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }

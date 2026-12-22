@@ -10,7 +10,7 @@
       shortHi: "ऑब्सीडियन",
       bgHex: "#09090B",
       cardHex: "#111318",
-      accentPrimary: "#2563EB",
+      accentPrimary: "#10B981",
       accentSecondary: "#10B981",
       statusBarHex: "#09090B",
       isLight: false
@@ -24,7 +24,7 @@
       shortHi: "स्टूडियो लाइट",
       bgHex: "#FFFFFF",
       cardHex: "#F8FAFC",
-      accentPrimary: "#2563EB",
+      accentPrimary: "#059669",
       accentSecondary: "#059669",
       statusBarHex: "#FFFFFF",
       isLight: true
@@ -17177,7 +17177,6 @@ ${found}` : found;
       const isSignup = portalAuthMode === "signup";
       const busy = portalAuthBusy;
       const inputStyle = "width:100%;padding:10px 12px;border-radius:10px;border:1.5px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:13.5px;";
-      const labelStyle = "display:block;font-size:11.5px;font-weight:800;color:var(--muted);margin-bottom:5px;";
       let body = "";
       if (a.signedIn) {
         const nm = a.displayName || a.email || t("Student", "छात्र");
@@ -17287,49 +17286,83 @@ ${found}` : found;
         const showSms = authCfg.phoneSmsEnabled !== false;
         const authTab = portalAuthSignInTab === "phone" && showSms ? "phone" : portalAuthSignInTab === "otp" ? "otp" : "email";
         const consentOk = portalGuardianConsentChecked === true;
-        const actionDisabled = busy || !consentOk ? "disabled" : "";
+        const actionDisabled = busy ? "disabled" : "";
+        const channelCount = (showEmail ? 1 : 0) + (showSms ? 1 : 0) + 1;
+        const googleLogoSvg = `<svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.49 12.27c0-.8-.07-1.57-.2-2.31H12v4.37h6.45a5.52 5.52 0 0 1-2.39 3.62v3h3.87c2.26-2.08 3.56-5.15 3.56-8.68Z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.07 7.93-2.91l-3.87-3c-1.07.72-2.45 1.15-4.06 1.15-3.12 0-5.77-2.11-6.72-4.95H1.29v3.1A12 12 0 0 0 12 24Z"/><path fill="#FBBC05" d="M5.28 14.29a7.2 7.2 0 0 1 0-4.58v-3.1H1.29a12 12 0 0 0 0 10.78l3.99-3.1Z"/><path fill="#EA4335" d="M12 4.76c1.76 0 3.34.61 4.58 1.8l3.44-3.44A11.96 11.96 0 0 0 12 0 12 12 0 0 0 1.29 6.61l3.99 3.1C6.23 6.87 8.88 4.76 12 4.76Z"/></svg>`;
         body = `
-        <label style="display:flex;align-items:flex-start;gap:8px;text-align:left;font-size:12px;line-height:1.45;padding:9px 10px;border-radius:10px;border:1px solid var(--border);background:var(--bg-elevated, var(--surface-subtle));margin-bottom:10px;cursor:pointer;">
-          <input type="checkbox" id="chkPortalGuardianConsent" ${consentOk ? "checked" : ""} style="margin-top:2px;flex-shrink:0;" />
-          <span>${t("I am 18 or older, or I have parent/guardian permission to use cloud sync", "मेरी उम्र 18 वर्ष या अधिक है, या मुझे क्लाउड सिंक उपयोग करने के लिए माता-पिता/अभिभावक की अनुमति है")}</span>
-        </label>
-        ${showGoogle ? `<button type="button" class="btn btn-primary" id="btnPortalAuthGoogle" style="width:100%;margin-bottom:10px;" ${actionDisabled}>🔐 ${t("Continue with Google", "Google से जारी रखें")}</button>` : ""}
-        <div class="otp-channel-tabs" style="margin-bottom:10px;">
+        <div class="portal-auth-head">
+          <span class="portal-auth-emblem" aria-hidden="true">🔐</span>
+          <span class="portal-auth-eyebrow">${t("Welcome to AbhyasOS", "AbhyasOS में आपका स्वागत है")}</span>
+          <div class="portal-auth-title">${isSignup ? t("Create your account", "अपना खाता बनाएँ") : t("Sign in to continue", "जारी रखने के लिए साइन इन करें")}</div>
+          <div class="portal-auth-sub">${t("Your streak, rank list & cloud vault stay in sync.", "आपकी स्ट्रीक, रैंक सूची व क्लाउड वॉल्ट सिंक रहते हैं।")}</div>
+        </div>
+
+        <div class="portal-auth-tabs" role="tablist" aria-label="${t("Sign in or create account", "साइन इन या खाता बनाएँ")}">
+          <button type="button" role="tab" id="btnPortalAuthTabSignIn" data-portal-auth-mode="signin" aria-selected="${!isSignup}">${t("Sign In", "साइन इन")}</button>
+          <button type="button" role="tab" id="btnPortalAuthToggleMode" data-portal-auth-mode="signup" aria-selected="${isSignup}">${t("Create Account", "खाता बनाएँ")}</button>
+        </div>
+
+        ${channelCount > 1 ? `
+        <div class="otp-channel-tabs portal-auth-channels">
           ${showEmail ? `<button type="button" class="btn btn-sm otp-channel-tab ${authTab === "email" ? "btn-primary" : ""}" data-portal-auth-tab="email">📧 ${t("Email", "ईमेल")}</button>` : ""}
           ${showSms ? `<button type="button" class="btn btn-sm otp-channel-tab ${authTab === "phone" ? "btn-primary" : ""}" data-portal-auth-tab="phone">📱 ${t("Mobile OTP", "मोबाइल OTP")}</button>` : ""}
           <button type="button" class="btn btn-sm otp-channel-tab ${authTab === "otp" ? "btn-primary" : ""}" data-portal-auth-tab="otp">🔐 ${t("Quick OTP", "त्वरित OTP")}</button>
-        </div>
+        </div>` : ""}
+
+        ${portalAuthError ? `<div class="portal-auth-alert is-error" role="alert">${esc2(portalAuthError)}</div>` : ""}
+
         ${authTab === "email" && showEmail ? `
-          <label style="${labelStyle}">${t("Email", "ईमेल")}</label>
-          <input type="email" id="portalAuthEmail" value="${esc2(portalAuthEmailVal || "")}" placeholder="you@example.com" autocomplete="email" style="${inputStyle}" />
-          <label style="${labelStyle}margin-top:10px;">${t("Password", "पासवर्ड")}</label>
-          <input type="password" id="portalAuthPassword" placeholder="••••••••" autocomplete="${isSignup ? "new-password" : "current-password"}" style="${inputStyle}" />
-          ${portalAuthError ? `<div style="margin-top:10px;padding:9px 11px;border-radius:10px;background:rgba(220,38,38,0.10);border:1px solid rgba(220,38,38,0.35);color:#dc2626;font-size:12px;font-weight:700;">${esc2(portalAuthError)}</div>` : ""}
-          <button type="button" class="btn btn-primary" id="btnPortalAuthSubmit" style="width:100%;margin-top:12px;" ${actionDisabled}>${busy ? t("Please wait…", "रुकें…") : isSignup ? t("Create Account", "खाता बनाएं") : t("Sign In with Email", "ईमेल से साइन इन करें")}</button>
-          <div style="display:flex;gap:8px;margin-top:8px;">
-            <button type="button" class="btn btn-sm" id="btnPortalAuthToggleMode" style="flex:1;">${isSignup ? t("Sign In", "साइन इन") : t("Create Account", "नया खाता")}</button>
-            <button type="button" class="btn btn-sm" id="btnPortalAuthForgot" style="flex:1;" ${busy ? "disabled" : ""}>🔑 ${t("Forgot?", "पासवर्ड भूल गए?")}</button>
+          <label class="portal-auth-label" for="portalAuthEmail">${t("Email address", "ईमेल पता")}</label>
+          <div class="portal-auth-input-wrap">
+            <span aria-hidden="true">✉️</span>
+            <input type="email" id="portalAuthEmail" value="${esc2(portalAuthEmailVal || "")}" placeholder="you@example.com" autocomplete="email" />
           </div>
-          <button type="button" class="btn btn-sm" id="btnPortalEmailLink" style="width:100%;margin-top:8px;" ${actionDisabled}>📧 ${t("Email me a sign-in link (2FA friendly)", "ईमेल साइन-इन लिंक भेजें")}</button>
+          <div class="portal-auth-label-row">
+            <label class="portal-auth-label" for="portalAuthPassword" style="margin-bottom:0;">${t("Password", "पासवर्ड")}</label>
+            <button type="button" class="portal-auth-inline-link" id="btnPortalAuthForgot" ${busy ? "disabled" : ""}>${t("Forgot password?", "पासवर्ड भूल गए?")}</button>
+          </div>
+          <div class="portal-auth-input-wrap" style="margin-top:6px;">
+            <span aria-hidden="true">🔒</span>
+            <input type="password" id="portalAuthPassword" placeholder="${t("At least 6 characters", "कम से कम 6 अक्षर")}" autocomplete="${isSignup ? "new-password" : "current-password"}" />
+            <button type="button" class="portal-auth-eye" id="btnPortalAuthPwEye" aria-label="${t("Show password", "पासवर्ड दिखाएँ")}">${t("Show", "दिखाएँ")}</button>
+          </div>
+          <button type="button" class="btn btn-primary portal-auth-submit" id="btnPortalAuthSubmit" ${actionDisabled}>${busy ? t("Please wait…", "रुकें…") : isSignup ? t("Create Account", "खाता बनाएं") : t("Sign In", "साइन इन करें")} →</button>
+          <button type="button" class="btn btn-sm portal-auth-linkbtn" id="btnPortalEmailLink" ${actionDisabled}>📧 ${t("Email me a sign-in link", "ईमेल साइन-इन लिंक भेजें")}</button>
         ` : authTab === "phone" && showSms ? `
-          <label style="${labelStyle}">${t("Mobile number", "मोबाइल नंबर")}</label>
-          <input type="tel" id="portalAuthPhone" value="${esc2(portalPhoneNumberVal || "")}" placeholder="+91 98765 43210" autocomplete="tel" style="${inputStyle}" />
+          <label class="portal-auth-label" for="portalAuthPhone">${t("Mobile number", "मोबाइल नंबर")}</label>
+          <div class="portal-auth-input-wrap">
+            <span aria-hidden="true">📱</span>
+            <input type="tel" id="portalAuthPhone" value="${esc2(portalPhoneNumberVal || "")}" placeholder="+91 98765 43210" autocomplete="tel" />
+          </div>
           ${portalPhoneStage === "code" ? `
-          <input type="text" inputmode="numeric" id="portalAuthPhoneCode" placeholder="${t("Enter OTP", "OTP डालें")}" style="${inputStyle}margin-top:10px;" />
-          <button type="button" class="btn btn-primary" id="btnPortalPhoneVerify" style="width:100%;margin-top:10px;" ${actionDisabled}>${t("Verify OTP", "OTP जांचें")}</button>
-          <button type="button" class="btn btn-sm" id="btnPortalPhoneResend" style="width:100%;margin-top:8px;" ${actionDisabled}>${t("Resend OTP on Mobile", "मोबाइल पर OTP दोबारा भेजें")}</button>
+          <div class="portal-auth-input-wrap" style="margin-top:10px;">
+            <span aria-hidden="true">🔢</span>
+            <input type="text" inputmode="numeric" id="portalAuthPhoneCode" placeholder="${t("Enter OTP", "OTP डालें")}" />
+          </div>
+          <button type="button" class="btn btn-primary portal-auth-submit" id="btnPortalPhoneVerify" ${actionDisabled}>${t("Verify OTP", "OTP जांचें")}</button>
+          <button type="button" class="btn btn-sm portal-auth-linkbtn" id="btnPortalPhoneResend" ${actionDisabled}>${t("Resend OTP on Mobile", "मोबाइल पर OTP दोबारा भेजें")}</button>
           ` : `
-          <button type="button" class="btn btn-primary" id="btnPortalPhoneSend" style="width:100%;margin-top:10px;" ${actionDisabled}>📱 ${t("Send OTP on Mobile", "मोबाइल पर OTP भेजें")}</button>
+          <button type="button" class="btn btn-primary portal-auth-submit" id="btnPortalPhoneSend" ${actionDisabled}>📱 ${t("Send OTP on Mobile", "मोबाइल पर OTP भेजें")}</button>
           `}
-          ${portalAuthError ? `<div style="margin-top:10px;padding:9px 11px;border-radius:10px;background:rgba(220,38,38,0.10);border:1px solid rgba(220,38,38,0.35);color:#dc2626;font-size:12px;font-weight:700;">${esc2(portalAuthError)}</div>` : ""}
         ` : `
           ${renderPortalDualOtpCardHtml(portalAuthEmailVal || "", portalPhoneNumberVal || "")}
-          ${portalAuthError ? `<div style="margin-top:10px;padding:9px 11px;border-radius:10px;background:rgba(220,38,38,0.10);border:1px solid rgba(220,38,38,0.35);color:#dc2626;font-size:12px;font-weight:700;">${esc2(portalAuthError)}</div>` : ""}
         `}
-        ${portalAuthNotice ? `<div style="margin-top:10px;padding:9px 11px;border-radius:10px;background:rgba(22,163,74,0.12);border:1px solid rgba(22,163,74,0.40);color:#16a34a;font-size:12px;font-weight:700;">${esc2(portalAuthNotice)}</div>` : ""}
-        <div style="margin-top:12px;padding-top:10px;border-top:1px solid var(--border);display:flex;flex-direction:column;gap:8px;">
+
+        ${showGoogle ? `
+        <div class="portal-auth-divider"><span>${t("or continue with", "या जारी रखें")}</span></div>
+        <button type="button" class="btn portal-auth-google" id="btnPortalAuthGoogle" ${actionDisabled}>${googleLogoSvg}<span>${t("Continue with Google", "Google से जारी रखें")}</span></button>
+        ` : ""}
+
+        ${portalAuthNotice ? `<div class="portal-auth-alert is-ok" role="status">${esc2(portalAuthNotice)}</div>` : ""}
+
+        <label class="portal-auth-consent">
+          <input type="checkbox" id="chkPortalGuardianConsent" ${consentOk ? "checked" : ""} />
+          <span>${t("I am 18+ or have parent/guardian permission for cloud sync", "मेरी उम्र 18+ है या मेरे पास क्लाउड सिंक के लिए अभिभावक की अनुमति है")}</span>
+        </label>
+
+        <div class="portal-auth-foot">
           ${portalLeaderboardConfig.enabled !== false && portalLeaderboardConfig.allowGuestView !== false ? `<button type="button" class="btn btn-sm" id="btnPortalAuthOpenLb" style="width:100%;">🏆 ${t("View Leaderboard (Without Login)", "बिना लॉगिन लीडरबोर्ड देखें")}</button>` : ""}
-          <div style="display:flex;flex-wrap:wrap;gap:6px;justify-content:center;">
+          <div class="portal-auth-links">
             <button type="button" class="btn btn-sm" data-portal-open-info="privacy">🔒 ${t("Privacy Policy", "गोपनीयता")}</button>
             <button type="button" class="btn btn-sm" data-portal-open-info="about">ℹ️ ${t("About Us", "हमारे बारे में")}</button>
             <button type="button" class="btn btn-sm" data-portal-open-info="terms">📜 ${t("Terms", "नियम")}</button>
@@ -17341,11 +17374,8 @@ ${found}` : found;
       }
       return `
       <div class="onboarding-backdrop" id="portalAuthBackdrop" style="z-index:1700;">
-        <div class="onboarding-modal" style="max-width:430px;width:100%;">
-          <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px;">
-            <div style="font-weight:900;font-size:15.5px;color:var(--ink);">🔐 ${t("Account", "खाता")}</div>
-            <button type="button" class="btn btn-sm" id="btnClosePortalAuth" aria-label="Close">✕</button>
-          </div>
+        <div class="onboarding-modal portal-auth-modal">
+          <button type="button" class="portal-auth-close" id="btnClosePortalAuth" aria-label="Close">✕</button>
           ${body}
         </div>
       </div>
@@ -17450,7 +17480,7 @@ ${found}` : found;
       if (chkPortalGuardian) {
         chkPortalGuardian.onchange = function() {
           portalGuardianConsentChecked = !!chkPortalGuardian.checked;
-          const disable = portalAuthBusy || !portalGuardianConsentChecked;
+          const disable = portalAuthBusy;
           ["btnPortalAuthGoogle", "btnPortalAuthSubmit", "btnPortalPhoneSend", "btnPortalPhoneVerify", "btnPortalPhoneResend", "btnPortalEmailLink"].forEach(function(bid) {
             const b = document.getElementById(bid);
             if (b) b.disabled = disable;
@@ -17546,13 +17576,22 @@ ${found}` : found;
         refreshAuthUi();
         if (window.AndroidBridge && window.AndroidBridge.unlinkProvider) window.AndroidBridge.unlinkProvider("phone");
       };
-      const btnPortalAuthToggleMode = document.getElementById("btnPortalAuthToggleMode");
-      if (btnPortalAuthToggleMode) btnPortalAuthToggleMode.onclick = function() {
-        const em = document.getElementById("portalAuthEmail");
-        if (em) portalAuthEmailVal = em.value || "";
-        portalAuthMode = portalAuthMode === "signup" ? "signin" : "signup";
-        portalAuthError = "";
-        refreshAuthUi();
+      document.querySelectorAll("[data-portal-auth-mode]").forEach(function(b) {
+        b.onclick = function() {
+          const em = document.getElementById("portalAuthEmail");
+          if (em) portalAuthEmailVal = em.value || "";
+          portalAuthMode = b.getAttribute("data-portal-auth-mode") === "signup" ? "signup" : "signin";
+          portalAuthError = "";
+          refreshAuthUi();
+        };
+      });
+      const btnPortalAuthPwEye = document.getElementById("btnPortalAuthPwEye");
+      if (btnPortalAuthPwEye) btnPortalAuthPwEye.onclick = function() {
+        const inp = document.getElementById("portalAuthPassword");
+        if (!inp) return;
+        const show = inp.type === "password";
+        inp.type = show ? "text" : "password";
+        btnPortalAuthPwEye.textContent = show ? t("Hide", "छिपाएँ") : t("Show", "दिखाएँ");
       };
       const btnPortalAuthSubmit = document.getElementById("btnPortalAuthSubmit");
       if (btnPortalAuthSubmit) btnPortalAuthSubmit.onclick = function() {

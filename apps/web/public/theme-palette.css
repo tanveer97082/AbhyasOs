@@ -1,7 +1,7 @@
 /* ==================== AbhyasOS UNIFIED LOGO-MATCHED THEME SYSTEM ==================== */
 /* Single Source of Truth shared by Web SPA (dist/) and Android Portal (exam_portal.css). */
 
-/* 1. AbhyasOS Obsidian Dark (Default — Obsidian #09090B + Electric Cobalt #2563EB + Neon Emerald #10B981 + Cyan #06B6D4) */
+/* 1. AbhyasOS Obsidian Dark (Default — Obsidian #09090B + Emerald #10B981 primary + Cyan #06B6D4 spark; no blue, 2026-12-22) */
 :root,
 html[data-theme="abhyas-dark"],
 html[data-theme="amoled"],
@@ -17,15 +17,15 @@ body.theme-amoled {
   --text-primary: #f8fafc;
   --text-secondary: #94a3b8;
   --border-subtle: #1e2430;
-  --accent-primary: #2563eb;
-  --accent-secondary: #10b981;
+  --accent-primary: #10b981;
+  --accent-secondary: #06b6d4;
   --accent-spark: #06b6d4;
-  --badge-bg: rgba(37, 99, 235, 0.16);
+  --badge-bg: rgba(16, 185, 129, 0.16);
   --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.55);
 
-  --brand: #2563eb;
-  --brand-dark: #3b82f6;
-  --brand-soft: rgba(37, 99, 235, 0.16);
+  --brand: #10b981;
+  --brand-dark: #34d399;
+  --brand-soft: rgba(16, 185, 129, 0.16);
   --brand-ink: #ffffff;
   --bg: #09090b;
   --card: #111318;
@@ -51,7 +51,7 @@ body.theme-amoled {
   --danger-ink: #fb7185;
 }
 
-/* 2. AbhyasOS Studio Light (Crisp White #FFFFFF / #F8FAFC + Electric Cobalt #2563EB + Emerald #059669 + Cyan #0891B2) */
+/* 2. AbhyasOS Studio Light (Crisp White #FFFFFF / #F8FAFC + Emerald #059669 primary + Cyan #0891B2 spark; no blue, 2026-12-22) */
 html[data-theme="abhyas-light"],
 html[data-theme="light"],
 body[data-theme="abhyas-light"],
@@ -64,15 +64,15 @@ body.theme-light {
   --text-primary: #0f172a;
   --text-secondary: #475569;
   --border-subtle: #e2e8f0;
-  --accent-primary: #2563eb;
-  --accent-secondary: #059669;
+  --accent-primary: #059669;
+  --accent-secondary: #0891b2;
   --accent-spark: #0891b2;
-  --badge-bg: #eff6ff;
+  --badge-bg: #ecfdf5;
   --shadow-card: 0 2px 12px rgba(15, 23, 42, 0.06);
 
-  --brand: #2563eb;
-  --brand-dark: #1d4ed8;
-  --brand-soft: #eff6ff;
+  --brand: #059669;
+  --brand-dark: #047857;
+  --brand-soft: #ecfdf5;
   --brand-ink: #ffffff;
   --bg: #f8fafc;
   --card: #ffffff;

@@ -43,7 +43,20 @@ for (const [index, [label, args]] of steps.entries()) {
 // Lazy UI chunks must stay split out of the main bundle (behavioural proof for
 // the modals whose e2e can only run in a signed-in shell).
 const distAssets = path.join(ROOT, 'apps', 'web', 'dist', 'assets');
-const requiredLazyChunks = ['printStudioModal', 'noticesDrawerModal'];
+const requiredLazyChunks = [
+  'printStudioModal',
+  'noticesDrawerModal',
+  'dashboardCharts',
+  'notesTab',
+  'revisionTab',
+  'testsTab',
+  'cbtExam',
+  'printExports',
+  'settingsModals',
+  'studentProfileModals',
+  'roleFrontPage',
+  'bottomSheetPicker',
+];
 for (const chunk of requiredLazyChunks) {
   const found = fs.existsSync(distAssets) && fs.readdirSync(distAssets).some((f) => f.startsWith(chunk) && f.endsWith('.js'));
   if (!found) {

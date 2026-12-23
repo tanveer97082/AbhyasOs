@@ -314,6 +314,24 @@ never loads these chunks.
    uses them too) and arrive via deps. Measured: `roleFrontPage` chunk
    10.92 kB / 4.09 kB gzip; entry 2,135.58 → 2,125.66 kB raw
    (479.37 → 476.33 kB gzip). All 11 local gates PASSED.
+4. **Bottom-sheet picker** ✅ DONE (2026-12-23) — `renderBottomSheetPickerHtml`
+   moved verbatim to `src/ui/bottomSheetPicker.ts` (315 body lines). Low
+   coupling (7 shell fns) and a single open entry point
+   (`openBottomSheet()` via `[data-open-sheet]`), so the chunk extracts
+   cleanly; the existing binder pre-warms it on `pointerdown` of any sheet
+   button, and the wrapper triggers the import only while a sheet is open,
+   showing the real sheet shell with a loading body meanwhile. Measured:
+   `bottomSheetPicker` chunk 10.66 kB / 3.18 kB gzip; entry
+   2,125.66 → 2,115.86 kB raw (476.33 → 473.91 kB gzip). All 11 local
+   gates PASSED.
+
+Part 2 totals: entry 2,188.74 → 2,115.86 kB raw (−72.88 kB, −3.3%) and
+491.99 → 473.91 kB gzip (−18.08 kB, −3.7%); `main.ts` 28,244 → 26,946 lines
+(−1,298). New lazy chunks: `settingsModals` 33.63/8.91, `studentProfileModals`
+22.99/6.47, `roleFrontPage` 10.92/4.09, `bottomSheetPicker` 10.66/3.18 kB
+raw/gzip. `scripts/verify-local.mjs` now asserts all Part 1 + Part 2 lazy
+chunks stay split. The default student dashboard (`renderDashboardTabHtml`)
+is unchanged and still eager.
 
 ## Non-goals
 

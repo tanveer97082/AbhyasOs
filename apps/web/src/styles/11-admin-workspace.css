@@ -201,6 +201,13 @@
 .fb-skel-line.w-50 { width: 50%; }
 .fb-skel-pill { width: 84px; height: 22px; border-radius: 999px; }
 
+@media (prefers-reduced-motion: reduce) {
+  .fb-skel-line,
+  .fb-skel-pill {
+    animation: none !important;
+  }
+}
+
 @keyframes fb-skel-shimmer {
   0% { background-position: 200% 0; }
   100% { background-position: -200% 0; }

@@ -1317,6 +1317,7 @@ html[data-theme="high-contrast"] .topbar-menu-btn {
 
 .nav-drawer-backdrop.open .nav-drawer-panel {
   transform: translate3d(0, 0, 0);
+  will-change: transform;
 }
 
 .nav-drawer-head {
@@ -2875,19 +2876,43 @@ html[data-theme="high-contrast"] .dash-ambient-canvas::before {
 
 
 /* Glowing Streak Indicators */
+/* Compositor-only pulse: the ring is a pseudo-element animated with
+   opacity/transform, never box-shadow (which repaints every frame). */
 @keyframes streakAuraPulse {
   0%, 100% {
-    box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.35), 0 0 14px rgba(245, 158, 11, 0.42);
+    opacity: 0.4;
+    transform: scale(1);
   }
   50% {
-    box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.08), 0 0 22px rgba(251, 146, 60, 0.65);
+    opacity: 0.9;
+    transform: scale(1.06);
   }
 }
 
 .topbar-streak-btn {
+  position: relative;
   border-color: rgba(251, 191, 36, 0.62);
   background: linear-gradient(135deg, rgba(245, 158, 11, 0.34), rgba(234, 88, 12, 0.26));
+}
+
+.topbar-streak-btn::after {
+  content: '';
+  position: absolute;
+  inset: -3px;
+  border-radius: inherit;
+  border: 2px solid rgba(245, 158, 11, 0.55);
+  box-shadow: 0 0 12px rgba(245, 158, 11, 0.35);
+  pointer-events: none;
+  opacity: 0.4;
   animation: streakAuraPulse 2.8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .topbar-streak-btn::after {
+    animation: none !important;
+    opacity: 1;
+    transform: none;
+  }
 }
 
 .dash-streak-glow-pill {

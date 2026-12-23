@@ -2962,6 +2962,12 @@ select {
   animation: liveHistPulse 1.5s infinite;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .live-hist-dot.pulsing {
+    animation: none !important;
+  }
+}
+
 @keyframes liveHistPulse {
   0% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.55); }
   70% { box-shadow: 0 0 0 7px rgba(239, 68, 68, 0); }

@@ -11951,6 +11951,13 @@ function loadChapterQuizModule(): Promise<typeof import('./ui/chapterQuiz') | nu
       })
       .finally(() => {
         chapterQuizModuleLoadingPromise = null;
+        if (chapterQuizModule && chapterQuizPendingBuild) {
+          const pending = chapterQuizPendingBuild;
+          chapterQuizPendingBuild = null;
+          if (state.chapterQuiz === pending.placeholder) {
+            state.chapterQuiz = chapterQuizModule.buildChapter10QuestionQuiz(chapterQuizDeps(), pending.subjectId, pending.chapter);
+          }
+        }
         if ((chapterQuizModule || chapterQuizModuleError) && (state.chapterQuizModalOpen || state.qrMode === 'chapter_quiz')) renderApp();
       });
   }
@@ -11969,10 +11976,16 @@ function retryChapterQuizModule(): void {
   renderApp();
 }
 
+let chapterQuizPendingBuild: {
+  subjectId: string;
+  chapter: ChapterModel;
+  placeholder: ChapterQuizSession;
+} | null = null;
+
 function buildChapter10QuestionQuiz(subjectId: string, chapter: ChapterModel): ChapterQuizSession {
   const mod = getChapterQuizModule();
   if (mod) return mod.buildChapter10QuestionQuiz(chapterQuizDeps(), subjectId, chapter);
-  return {
+  const placeholder: ChapterQuizSession = {
     subjectId,
     chapterId: chapter.id,
     chapterTitle: '',
@@ -11985,6 +11998,8 @@ function buildChapter10QuestionQuiz(subjectId: string, chapter: ChapterModel): C
     finished: false,
     reviewFilter: 'all',
   };
+  chapterQuizPendingBuild = { subjectId, chapter, placeholder };
+  return placeholder;
 }
 
 function evaluateChapterQuizPick(session: ChapterQuizSession, qIdx: number, optIdx: number): void {

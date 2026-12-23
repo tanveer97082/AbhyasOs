@@ -290,6 +290,137 @@ sites. Replace only the hottest triggers, one patch per commit:
   remaining `backdrop-filter` on overlays and in-app PDF bars; 466
   `!important` declarations and zero `@layer`.
 
+## Phase 5b / Part 4 — `!important` audit + `@layer` assessment (2026-12-23)
+
+### Where `!important` is concentrated (466 → 456)
+
+| File | Before | After | What it defends |
+|---|---|---|---|
+| `01-theme-and-base-shell.css` | 161 | 160 | ~130 are Urdu/RTL typography (Nastaliq font, `line-height: 2.2`, `word-spacing`, `direction`, padding for `.a4-sheet.rtl-urdu` / `.urdu-text`); the rest are print-sheet toggles (`.hide-*`), `bw-mode`, `overlay-scroll-lock` |
+| `02-dashboard-notes-and-print.css` | 145 | 144 | print pipelines: `@media print` blocks, `.notes-print-friendly`, `.print-paper-only`, `body.printing-test-paper`; plus theme-token overrides for the A4 sheet |
+| `06-diagram-lab-and-cbt-exam.css` | 98 | 96 | diagram-lab / quiz state colors (`.is-selected`, `.is-matched`, `.is-wrong-shake`, `.correct`, `.wrong`) that must beat later theme-specific selectors |
+| `05-mobile-responsive-and-reader.css` | 32 | 27 | mobile A4 fit (`:not(.real-1to1)`), progressive topic sheet, `@media print` |
+| `03-math-settings-ai-and-notices.css` | 10 | 9 | extra q-card, formula pills |
+| `04`, `07`, `08` | 7 / 7 / 5 | unchanged | reduced-motion, CBT voice, gold button |
+| `10-study-layout.css` | 1 | 1 | `@media screen` collapsed settings card |
+| `00`, `09`, `11` | 0 | 0 | — |
+
+So 87% (404/466) sit in three files, and nearly all of those are deliberate
+RTL/Urdu, print, or post-theme state-color overrides where a same-property rule
+exists later or with equal specificity.
+
+### Method
+
+A postcss audit parsed all 12 files as one cascade and checked every
+`!important` declaration against **every** same-property declaration of the
+same shorthand family: a candidate must overlap on the rightmost simple
+selector, be in a compatible media context, and be able to win (later-or-equal
+specificity after it, or higher specificity anywhere). Only declarations with
+zero possible competitors were touched.
+
+### Removed (10 declarations, 5 files) — each provably redundant
+
+- `01:1948` `.a4-sheet.rtl-urdu .notes-quiz-opt { text-align }` — `05:2381`
+  repeats the same selector later in the cascade with the same value.
+- `02:324` `.bottom-nav { grid-template-columns }` — the only other
+  declaration is `01:520`, earlier and lower specificity.
+- `03:1110` `.q-card.q-card-extra { border-style }` — the only competing rule
+  is the `01:1289` `.q-card` shorthand, earlier and lower specificity.
+- `05:1714-1715` progressive-sheet `column-count` / `columns` and
+  `05:1811-1813` mobile `column-count` / `columns` / `column-rule` — the only
+  multicol rules are `01:1488-1496`, earlier and lower specificity.
+- `06:619-620` `.diag-pin-chip.active-inspect .diag-pin-badge`
+  `background` / `color` — the same selector appears earlier at `06:174`.
+
+Kept on purpose: everything in RTL/Urdu blocks, print blocks,
+`prefers-reduced-motion` (accessibility), and the diagram/CBT state colors.
+`00-tokens-and-themes.css` was not touched (it feeds `exam_portal.css`).
+
+### `@layer` migration plan (proposed, NOT applied)
+
+Why not now: `@layer` changes precedence globally, and **unlayered rules beat
+layered ones**. Wrapping only part of the 11 files would invert today's
+order-dependent cascade in ways only per-theme visual regression can catch
+(15 themes × web + portal). Zero-regression is not provable here today.
+
+Minimal safe order, one step per commit, each gated by the 11 local gates and
+portal parity:
+
+1. Declare the order once at the top of `style.css`:
+   `@layer base, components, state, a11y;` (tokens stay unlayered).
+2. `@layer a11y` for the `prefers-reduced-motion` blocks, last in the order
+   (they must always win; provable by definition).
+3. `@layer base` for `01-theme-and-base-shell.css` only after a per-theme
+   screenshot diff (auth gate, dashboard, notes A4, CBT, print preview).
+4. Move the `02` print blocks into `@layer print` last, so print still wins.
+5. Never layer `00-tokens-and-themes.css` (shared with the portal).
+
+Do not do a global rewrite of all 11 files in one shot.
+
+### dist/assets check (2026-12-23)
+
+32 files in `apps/web/dist/assets`: every JS/CSS chunk is reachable from
+`index.html` (no orphans, no exact-duplicate files). The three top-level page
+assets (`page-theme.js`, `pages.css`, `theme-palette.css`) are not referenced
+by the SPA but are entry assets of the standalone public pages
+(`about-us.html`, `terms.html`, …), so they are not dead.
+
+## Final before → after (baseline 2026-12-22 → 2026-12-23)
+
+Measured with `vite build apps/web` on the final tree (2026-12-23).
+
+| Metric | Original baseline | Final |
+|---|---|---|
+| Entry JS `assets/index-*.js` | 2,364 kB / 534 kB gz | **2,116.22 kB / 474.03 kB gz** |
+| Firebase eager before first paint | 933 kB / 230 kB gz (`modulepreload`) | **0 kB eager**; `vendor-firebase-auth` 260.52 / 52.90 kB gz after first paint; `vendor-firebase-firestore` 692.31 / 180.93 kB gz only on signed-in cloud use; `vendor-firebase-appcheck` 35.20 / 8.81 kB gz only when configured |
+| Index CSS | 411.60 kB / 64.68 kB gz | **383.76 kB / 60.84 kB gz** (+ lazy admin CSS 3.86 / 1.24 kB gz) |
+| `!important` (web styles) | 466 | **456** |
+| `@layer` (web styles) | 0 | 0 (migration plan above) |
+
+Lazy chunks now emitted (asserted by `verify-local`): printStudioModal,
+noticesDrawerModal, dashboardCharts, notesTab, revisionTab, testsTab, cbtExam,
+printExports, settingsModals, studentProfileModals, roleFrontPage,
+bottomSheetPicker.
+
+### Final verification record (2026-12-23)
+
+- `npm run verify` → **all 11 local gates PASSED**.
+- Playwright on this device (system Chromium 159 through the Playwright
+  shim): **13 passed, 2 skipped** (pre-existing skips: content-prefetch
+  warm-cache and feature_controls gating), including
+  `tests/e2e-lazy-firebase.spec.mjs` (no SDK preload; signed-out boot never
+  requests the Firestore chunk; shell survives a blocked SDK) and the CBT
+  attempt/submit spec.
+- Runtime flow checks on the built SPA in guest mode: signed-out auth gate,
+  guest preview, Dashboard/Notes tabs, Tests tab, Live CBT start → MCQ toggle
+  (`aria-checked=true`, palette `0/20 → 1/20` through the targeted update) →
+  bookmark (`aria-pressed=true`) → submit → analytics render, **zero page
+  errors**. Notices is not reachable in the guest shell (covered by the
+  portal boot tests).
+- Mobile-throttled capture (Slow 4G, 4× CPU, 390×844, Chromium 159):
+
+  | Scenario | FCP | LCP | CLS | TBT (5 s after FCP) | INP proxy | JS/CSS before first paint |
+  |---|---|---|---|---|---|---|
+  | Signed-out auth gate | ~15.5 s | ~15.8 s | 0 | ~100 ms | ~0.5 s | 2,066.9 kB JS / 375.1 kB CSS |
+  | Guest preview | ~15.1 s | ~15.5 s | 0 | ~1.62 s | ~0.87 s | 2,066.9 kB JS / 375.1 kB CSS |
+
+  The auth SDK chunk (254.7 kB) lands **after** first paint (~16 s in the
+  trace) in both scenarios, and the Firestore chunk is never requested.
+  Absolute times are pessimistic because of the phone + 4× CPU throttle;
+  compare them only relatively.
+
+**Not runtime-verified here:** the signed-in dashboard (no real Google
+sign-in is possible in this sandbox, so the demo-student shell stays on the
+auth gate until `authReady`), and the Revision tab in the *web* guest shell
+(it is only in the signed-in bottom nav; the portal boot test renders it).
+The `!important` removals were verified by cascade analysis plus the full
+gate set, not by pixel-diffing every theme.
+
+Environment note: system Chromium auto-requests `/favicon.ico`, which the
+static test server does not serve; that single 404 was the only cause of two
+e2e failures in the first run, and both specs pass against a server that
+answers it. The CI headless shell does not request it.
+
 ## Phase 6 — Secondary modals & views (Part 2, 2026-12-23)
 
 Baseline before Part 2: entry `index-*.js` 2,188.74 kB raw / 491.99 kB gzip;
@@ -349,8 +480,9 @@ is unchanged and still eager.
 - No big-bang rewrite/split of main.ts in one change (audit backlog #1:
   extract incrementally, DI-shim style).
 - No portal (`portalRuntime.js`) changes except parity-gated shared files.
-- No CSS redesign: only verified-dead rule removal and the measured
-  admin-workspace lazy split above.
+- No CSS redesign: only verified-dead rule removal, the measured
+  admin-workspace lazy split, and provably redundant `!important` removal
+  (Phase 5b) above.
 
 ## Done alongside this plan (2026-12-22)
 

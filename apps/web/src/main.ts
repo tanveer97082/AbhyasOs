@@ -196,7 +196,6 @@ import {
   renderCbtSubmitSummaryTableHtml,
   renderHistoryAttemptCardHtml,
 } from '@shared/utils/examUiShared';
-import { getExamTrackPackById } from '@shared/data/examTrackPacks';
 import { classifySyllabusScope } from '@shared/data/syllabusScope';
 import type { JeeOfficialFeed, AttemptRecord, DualProgressSummary, TeamTransport, QuestionReport, QuestionReportStatus, TeamRoom, WeakChapterGroup, ExamDateKey, ExamPackBindCallbacks } from '@shared/utils/examPackUiShared';
 
@@ -5552,7 +5551,9 @@ function ensureLatestReleaseLoadedSilent(): void {
     return;
   }
   latestReleaseAutoChecked = true;
-  queueMicrotask(() => {
+  // Defer the GitHub Releases API call off the critical gate-render path: it
+  // only matters for the APK download CTA, not for signing in or browsing.
+  const scheduleReleaseCheck = () => {
     void (async () => {
       state.updateChecking = true;
       try {
@@ -5574,7 +5575,12 @@ function ensureLatestReleaseLoadedSilent(): void {
         renderApp();
       }
     })();
-  });
+  };
+  if (typeof requestIdleCallback !== 'undefined') {
+    requestIdleCallback(scheduleReleaseCheck, { timeout: 2500 });
+  } else {
+    setTimeout(scheduleReleaseCheck, 0);
+  }
 }
 
 function renderGetAndroidAppCardHtml(): string {
@@ -5683,15 +5689,18 @@ function renderDashboardTabHtml(): string {
 
   // 2B. Exam-Based Track Pack (under-10 exam tracks): Notes + PYQ + Revision + Mock Test
   {
-    const examPack = getExamTrackPackById(state.activeTrackId);
+    const isSpecialExamTrack =
+      state.activeTrackId === 'jee_main_adv' ||
+      state.activeTrackId === 'neet_ug' ||
+      state.activeTrackId === 'board_neet_jee';
+    const examPackUiForLookup = isSpecialExamTrack ? null : getExamPackUiModule();
+    const examPack = examPackUiForLookup ? examPackUiForLookup.getExamTrackPackById(state.activeTrackId) : undefined;
     if (examPack) {
       if (isFeatureActive('exam_packs')) {
-        const examPackUi = getExamPackUiModule();
-        if (examPackUi) html += examPackUi.renderExamPackHtml(examPack, {
+        html += examPackUiForLookup!.renderExamPackHtml(examPack, {
           isEn: state.settings.studyMedium === 'en',
           selectedTrackId: state.activeTrackId,
         });
-        else html += renderExamPackUiLoadingHtml();
       } else {
         html += renderFeatureRestrictedCardHtml('exam_packs');
       }
@@ -14921,6 +14930,7 @@ function startMasterFirebaseAuthListener(): void {
       state.fb.emailVerified = Boolean(res.user.emailVerified);
       state.fb.lastOauthAccessToken = res.oauthAccessToken;
       rehydrateViewAsRoleFromStorage();
+      void ensureSubjectsIndexLoaded();
       renderApp();
     })
     .catch((err) => {
@@ -14959,6 +14969,7 @@ function startMasterFirebaseAuthListener(): void {
         state.fb.authProfileFetchFailed = false;
         state.fb.authError = '';
         state.fb.profile = profile;
+        void ensureSubjectsIndexLoaded();
         state.fb.emailVerified = Boolean(user.emailVerified);
         rehydrateViewAsRoleFromStorage();
         if (createdNew && !isOnboardingDone()) {
@@ -18982,7 +18993,7 @@ function bindAuthGateEvents(): void {
     });
   });
   document.querySelectorAll<HTMLButtonElement>('[data-guest-class]').forEach((btn) => {
-    btn.addEventListener('click', () => {
+    btn.addEventListener('click', async () => {
       const cls = normalizeClassLevel(btn.dataset.guestClass || '12');
       state.settings.classLevel = cls;
       state.settings.board = guestPickerBoard;
@@ -18996,6 +19007,7 @@ function bindAuthGateEvents(): void {
         customSubjects: state.settings.enabledSubjects,
       });
       saveSettings(state.settings);
+      await ensureSubjectsIndexLoaded();
       guestPickerOpen = false;
       state.guestPreview = true;
       state.tab = guestPickerTargetTab;
@@ -19789,9 +19801,10 @@ function renderAppInner(): void {
       renderApp();
       startMasterFirebaseAuthListener();
     });
-    document.getElementById('btnRetryAuthGuest')?.addEventListener('click', () => {
+    document.getElementById('btnRetryAuthGuest')?.addEventListener('click', async () => {
       state.guestPreview = true;
       state.tab = 'notes';
+      await ensureSubjectsIndexLoaded();
       renderApp();
     });
     document.getElementById('btnRetryAuthSignOut')?.addEventListener('click', () => {
@@ -26940,14 +26953,52 @@ async function loadAppVersionInfo(): Promise<void> {
   return appVersionInfoInFlight;
 }
 
+let subjectsIndexLoaded = false;
+let subjectsIndexInFlight: Promise<void> | null = null;
+
+// notes_data/subjects_index.json (308 KB raw / 53.5 KB gzip) is NOT needed by
+// the signed-out auth gate. Load it lazily only after sign-in or when a
+// guest/study view opens; keep default subject ids until then.
+async function ensureSubjectsIndexLoaded(): Promise<void> {
+  if (subjectsIndexLoaded) return;
+  if (subjectsIndexInFlight) return subjectsIndexInFlight;
+  subjectsIndexInFlight = (async () => {
+    try {
+      state.subjectsIndex = normalizeSubjectsIndex(
+        await fetchJson<unknown>('./notes_data/subjects_index.json'),
+      );
+      const validSub = state.subjectsIndex.some(
+        (s) => s.id === state.activeSubjectId && isSubjectEnabled(s.id),
+      )
+        ? state.activeSubjectId
+        : (state.subjectsIndex.find((s) => isSubjectEnabled(s.id))?.id || 'biology');
+      state.activeSubjectId = validSub;
+      state.builderSubjectId = validSub;
+      state.qrSubjectId = validSub;
+      state.boardSubId = validSub;
+      state.pyqSubjectId = validSub;
+      renderApp();
+    } catch {
+      // Offline / corrupt index: keep defaults; subject views still render.
+    } finally {
+      subjectsIndexLoaded = true;
+      subjectsIndexInFlight = null;
+    }
+  })();
+  return subjectsIndexInFlight;
+}
+
 async function init(): Promise<void> {
   // No blocking "Loading AbhyasOS…" screen: the signed-out gate needs none of the
   // startup data, so render it immediately and refresh once init finishes.
   renderApp();
   try {
-    state.subjectsIndex = normalizeSubjectsIndex(
-      await fetchJson<unknown>('./notes_data/subjects_index.json'),
-    );
+    // subjects_index.json is fetched lazily (see ensureSubjectsIndexLoaded); the
+    // signed-out gate renders without it. Only pre-warm when already signed-in
+    // or a guest/study view is open.
+    if (state.fb.profile || state.guestPreview) {
+      await ensureSubjectsIndexLoaded();
+    }
     const validSub = state.subjectsIndex.some(
       (s) => s.id === state.activeSubjectId && isSubjectEnabled(s.id),
     )

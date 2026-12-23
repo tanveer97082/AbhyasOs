@@ -305,6 +305,15 @@ never loads these chunks.
    is set. Measured: `studentProfileModals` chunk 22.99 kB / 6.47 kB gzip;
    entry 2,157.07 → 2,135.58 kB raw (484.23 → 479.37 kB gzip). All 11 local
    gates PASSED.
+3. **Role front page** ✅ DONE (2026-12-23) — `renderRoleFrontPageHtml`
+   moved verbatim to `src/ui/roleFrontPage.ts` (287 body lines). Its only
+   call site is the `renderDashboardTabHtml` guard for non-student /
+   non-topper front roles, so the default student dashboard first paint
+   never triggers the chunk (verified by that guard remaining the sole
+   caller). The KPI/card helpers stay in main.ts (the student dashboard
+   uses them too) and arrive via deps. Measured: `roleFrontPage` chunk
+   10.92 kB / 4.09 kB gzip; entry 2,135.58 → 2,125.66 kB raw
+   (479.37 → 476.33 kB gzip). All 11 local gates PASSED.
 
 ## Non-goals
 

@@ -41,13 +41,11 @@ import {
 } from '@shared/data/noticeSyncManager';
 import {
   PROFILE_CLASSES,
-  PROFILE_BOARDS,
   normalizeProfileBoard,
   normalizeProfileClassLevel,
   normalizeProfileGoalCategory,
   normalizeProfileStream,
   resolveSubjectsForStream,
-  getTracksForProfile,
   pickDefaultTrackForProfile,
   inferStreamFromSubjects,
   isOfficialNoticeAutofetchEligible,
@@ -219,8 +217,16 @@ function ensureExamPackUiLoaded(): Promise<typeof import('@shared/utils/examPack
   if (examPackUiModule) return Promise.resolve(examPackUiModule);
   if (!examPackUiLoading) {
     examPackUiLoading = import('@shared/utils/examPackUiShared')
-      .then((mod) => {
+      .then(async (mod) => {
         examPackUiModule = mod;
+        // Heavy PYQ pools (jnvst + under-10, ~860 KB source) load as their own
+        // lazy chunk and attach before the .finally re-render, so the first
+        // exam-pack paint already carries its questions. Failure degrades to
+        // notes/revision with empty PYQ sections instead of blocking the UI.
+        try {
+          const pyqMod = await import('@shared/data/examPackPyqData');
+          mod.attachExamPackPyqData(pyqMod.getExamPackPyqDataBundle());
+        } catch { /* pools unavailable: render notes/revision only */ }
         bindExamPackDocEvents();
         return mod;
       })
@@ -11338,7 +11344,11 @@ function renderNavDrawerHtml(): string {
   const studentDisplay = getDisplayStudentName();
   const unreadNotices = getTotalUnreadNoticesCount();
   const visibleBookmarks = state.bookmarks.filter((bm) => isSubjectEnabled(bm.subjectId));
-  const mediumText = state.settings.studyMedium === 'en' ? `Target ${state.settings.targetBoardScore || 90}%+ · English Medium` : `लक्ष्य ${state.settings.targetBoardScore || 90}%+ · हिंदी माध्यम`;
+  const drawerClassLabel =
+    normalizeProfileGoalCategory(state.settings.goalCategory) === 'competitive'
+      ? ui('Competitive · NEET/JEE', 'प्रतियोगी · NEET/JEE')
+      : ui(`Class ${normalizeProfileClassLevel(state.settings.classLevel)}`, `कक्षा ${normalizeProfileClassLevel(state.settings.classLevel)}`);
+  const mediumText = `${drawerClassLabel} · ${state.settings.studyMedium === 'en' ? `Target ${state.settings.targetBoardScore || 90}%+ · English Medium` : `लक्ष्य ${state.settings.targetBoardScore || 90}%+ · हिंदी माध्यम`}`;
 
   return `
     <div class="nav-drawer-backdrop ${state.navDrawerOpen ? 'open' : ''} no-print" id="navDrawerBackdrop" aria-hidden="${state.navDrawerOpen ? 'false' : 'true'}">
@@ -11354,6 +11364,8 @@ function renderNavDrawerHtml(): string {
           </button>
           <button type="button" class="btn btn-sm" id="btnCloseNavDrawer" aria-label="${ui('Close Menu', 'मेन्यू बंद करें')}">✕</button>
         </div>
+
+        ${renderClassSwitchChipsHtml()}
 
         <div class="nav-drawer-body">
           <div class="nav-drawer-section-label">${ui('Study tools', 'अध्ययन उपकरण')}</div>
@@ -18460,225 +18472,173 @@ function bindAuthGateEvents(): void {
   });
 }
 
+/**
+ * Instant Class Switch (Navigation Drawer profile section):
+ * Remaps subjects/track to the picked class (or the Competitive
+ * NEET/JEE preset), persists to settings/localStorage, syncs the
+ * native bridge, and re-renders with a valid active subject.
+ * No setup wizard needed.
+ */
+function applyClassSwitch(value: string): void {
+  const competitive = value === 'competitive';
+  const curClass = normalizeProfileClassLevel(state.settings.classLevel);
+  const curGoal = normalizeProfileGoalCategory(state.settings.goalCategory);
+  const nextClass = competitive
+    ? Number(curClass) >= 11
+      ? curClass
+      : normalizeProfileClassLevel('12')
+    : normalizeProfileClassLevel(value);
+  const nextGoal: 'board' | 'competitive' = competitive ? 'competitive' : 'board';
+  if (nextClass === curClass && nextGoal === curGoal) return;
+
+  const board = normalizeProfileBoard(state.settings.board);
+  const langSub: ActiveLanguageSubject = state.settings.activeLanguageSubject === 'urdu' ? 'urdu' : 'hindi';
+  state.settings.classLevel = nextClass;
+  state.settings.goalCategory = nextGoal;
+  state.settings.board = board;
+  state.settings.board11 = board === 'BSEB' ? 'BSEB' : 'CBSE';
+  state.settings.board12 = board === 'CBSE' ? 'CBSE' : 'BSEB';
+
+  const mappedSubjects = resolveSubjectsForStream({
+    classLevel: nextClass,
+    board,
+    stream: 'custom',
+    activeLanguage: langSub,
+    customSubjects: state.settings.enabledSubjects,
+  });
+  const enabled = sanitizeEnabledSubjects(mappedSubjects, langSub, nextClass, state.settings.board11);
+  state.settings.enabledSubjects = enabled;
+  const trackId = pickDefaultTrackForProfile(nextGoal, board, nextClass);
+  state.settings.targetTrackId = trackId;
+  state.activeTrackId = saveSelectedTrackId(trackId);
+
+  // Keep the profile-modal draft in sync with the live settings.
+  state.profileDraft.classLevel = nextClass;
+  state.profileDraft.goalCategory = nextGoal;
+  state.profileDraft.board = board;
+  state.profileDraft.board11 = state.settings.board11;
+  state.profileDraft.targetTrackId = trackId;
+  state.profileDraft.enabledSubjects = [...enabled];
+  state.profileDraft.stream = normalizeProfileStream(state.settings.stream);
+
+  if (!isSubjectEnabled(state.activeSubjectId)) {
+    const firstVisible = getVisibleSubjects()[0]?.id || enabled[0] || 'biology';
+    state.activeSubjectId = firstVisible;
+    state.qrSubjectId = firstVisible;
+    state.boardSubId = firstVisible;
+    state.builderSubjectId = firstVisible;
+    state.pyqSubjectId = firstVisible;
+    state.testHubSubjectId = firstVisible;
+    state.countdownSubjectId = firstVisible;
+  }
+  saveSettings(state.settings);
+  try {
+    localStorage.setItem(
+      'abhyasos.onboardingBoardClass.v1',
+      JSON.stringify({
+        goalCategory: nextGoal,
+        board,
+        classLevel: nextClass,
+        stream: state.settings.stream,
+        targetTrackId: state.activeTrackId,
+      }),
+    );
+  } catch {
+    // storage unavailable — settings already saved above
+  }
+  try {
+    getNativeBridge()?.applyOnboardingWizardJson?.(
+      JSON.stringify({
+        studentName: state.settings.studentName,
+        studentDistrict: getLocalStudentDistrict(),
+        studentAvatar: state.settings.studentAvatar,
+        studyMedium: state.settings.studyMedium,
+        activeLanguageSubject: langSub,
+        goalCategory: nextGoal,
+        board,
+        classLevel: nextClass,
+        stream: state.settings.stream,
+        targetTrackId: state.activeTrackId,
+        targetBoardScore: state.settings.targetBoardScore,
+        dailyTargetGoal: state.settings.dailyTargetGoal,
+        enabledSubjects: enabled,
+      }),
+    );
+  } catch {
+    // ignore bridge error (web preview)
+  }
+  state.navDrawerOpen = false;
+  if (isNoticeAutofetchActive()) {
+    void loadOfficialNotices(false);
+  } else {
+    state.notices = [];
+    noticeSyncManager.stopBackgroundPolling();
+  }
+  triggerCompletionPop(
+    competitive
+      ? ui('Switched to Competitive (NEET / JEE)', 'प्रतियोगी (NEET / JEE) पर स्विच किया')
+      : ui(`Switched to Class ${nextClass}`, `कक्षा ${nextClass} पर स्विच किया`),
+  );
+  renderApp();
+  void ensureSubjectsIndexLoaded();
+}
+
+function renderClassSwitchChipsHtml(): string {
+  const curClass = normalizeProfileClassLevel(state.settings.classLevel);
+  const isCompetitive = normalizeProfileGoalCategory(state.settings.goalCategory) === 'competitive';
+  const chip = (value: string, label: string, active: boolean): string =>
+    `<button type="button" class="class-switch-chip${active ? ' active' : ''}" data-class-switch="${esc(value)}" aria-pressed="${active}">${esc(label)}</button>`;
+  return `
+    <div class="class-switch-wrap">
+      <div class="nav-drawer-section-label class-switch-label">🎓 ${ui('Class Switch — tap to change instantly', 'कक्षा बदलें — तुरंत स्विच करें')}</div>
+      <div class="class-switch-grid" role="group" aria-label="${ui('Switch class', 'कक्षा बदलें')}">
+        ${PROFILE_CLASSES.map((c) => chip(c, `Class ${c}`, !isCompetitive && curClass === c)).join('')}
+        ${chip('competitive', ui('🔬 Competitive', '🔬 प्रतियोगी'), isCompetitive)}
+      </div>
+    </div>`;
+}
+
 function renderOnboardingWizardModalHtml(): string {
   if (!state.onboardingOpen) return '';
   // Guest preview stays lightweight: the gate picker asks class/board instead,
-  // and the full wizard is still available after sign-in.
+  // and this setup card is still available after sign-in.
   if (state.guestPreview && !state.fb.profile) return '';
-  const step = state.onboardingStep;
   const draft = state.onboardingDraft;
   const isEn = draft.studyMedium === 'en';
   const t = (en: string, hi: string) => (isEn ? en : hi);
-  const totalSteps = 3;
-  const progressPct = Math.round((step / totalSteps) * 100);
-  const stageDirCls = state.onboardingStepDir === 'prev' ? 'dir-prev' : 'dir-next';
-
-  const normGoal = normalizeProfileGoalCategory(draft.goalCategory);
-  const normBoard = normalizeProfileBoard(draft.board);
   const normClass = normalizeProfileClassLevel(draft.classLevel);
-  const obSfx = classSubjectSuffix(normClass, normBoard === 'BSEB' ? 'BSEB' : 'CBSE');
-  const subjectOptions = [
-    { id: `physics${obSfx}`, label: t('⚛️ Physics', '⚛️ भौतिकी'), sub: 'PCMB' },
-    { id: `chemistry${obSfx}`, label: t('⚗️ Chemistry', '⚗️ रसायन विज्ञान'), sub: 'PCMB' },
-    { id: `mathematics${obSfx}`, label: t('📐 Mathematics', '📐 गणित'), sub: 'Maths' },
-    { id: `biology${obSfx}`, label: t('🧬 Biology', '🧬 जीव विज्ञान'), sub: 'Bio' },
-    { id: `english${obSfx}`, label: t('📘 English', '📘 अंग्रेज़ी'), sub: 'Lang' },
-    { id: `hindi${obSfx}`, label: t('📙 Hindi', '📙 हिंदी'), sub: 'Lang' },
-    { id: `urdu${obSfx}`, label: t('📗 Urdu (اردو)', '📗 उर्दू (اردو)'), sub: 'Lang' },
-  ];
-  const filteredTracks = getTracksForProfile(normGoal, normClass, normBoard);
-  const noticeAutofetchOn = isOfficialNoticeAutofetchEligible({
-    classLevel: normClass,
-    board: normBoard,
-    goalCategory: normGoal,
-    targetTrackId: draft.targetTrackId,
-  });
-
-  const qGoal = Math.max(10, Math.min(60, draft.dailyTargetGoal || 10));
-  const cGoal = Math.max(5, Math.min(40, draft.cardsGoal || 5));
-  const chGoal = Math.max(1, Math.min(3, draft.chaptersGoal || 1));
-  const estMins = Math.round(qGoal * 1.1 + cGoal * 0.5 + chGoal * 15);
-  const tierLabel =
-    qGoal >= 50
-      ? t('🏆 Rank-1 Sprint', '🏆 रैंक-1 स्प्रिंट')
-      : qGoal >= 35
-        ? t('🔥 Topper 90%+', '🔥 टॉपर 90%+')
-        : qGoal >= 20
-          ? t('🎯 Board 85%+', '🎯 बोर्ड 85%+')
-          : t('🌱 Gentle Starter', '🌱 हल्की शुरुआत');
-
-  let stepContent = '';
-  if (step === 1) {
-    stepContent = `
-      <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px;">
-        ${renderStudentAvatarSvg(draft.studentAvatar || 'scholar')}
-        <div style="min-width:0;">
-          <div class="onboarding-title" style="margin-bottom:2px;">${t('Welcome to AbhyasOS! Profile Builder', 'AbhyasOS में स्वागत है! प्रोफ़ाइल बनाएँ')}</div>
-          <div class="onboarding-sub" style="margin-bottom:0;">${t('Set your name, district, study medium & language.', 'अपना नाम, ज़िला, अध्ययन माध्यम व भाषा चुनें।')}</div>
-        </div>
-      </div>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px;">
-        <div>
-          <label style="display:block;font-size:11.2px;font-weight:800;color:var(--muted);margin-bottom:4px;">${t('Full Name', 'पूरा नाम')}</label>
-          <input
-            type="text"
-            id="inputOnboardingName"
-            maxlength="48"
-            value="${esc(draft.studentName)}"
-            placeholder="${t('Your full name', 'आपका पूरा नाम')}"
-            style="width:100%;min-height:40px;padding:8px 10px;border-radius:10px;border:1.5px solid var(--brand);background:var(--bg);color:var(--ink);font:inherit;font-size:14px;font-weight:700;"
-          />
-        </div>
-        <div>
-          <label style="display:block;font-size:11.2px;font-weight:800;color:var(--muted);margin-bottom:4px;">${t('District (Leaderboard)', 'ज़िला (रैंक सूची)')}</label>
-          <select id="selectOnboardingDistrict" style="width:100%;min-height:40px;padding:8px 8px;border-radius:10px;border:1.5px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:13px;font-weight:700;">
-            ${BIHAR_DISTRICTS.map((dist) => `<option value="${esc(dist)}" ${(draft.studentDistrict || 'Patna') === dist ? 'selected' : ''}>📍 ${esc(dist)}</option>`).join('')}
-          </select>
-        </div>
-      </div>
-      <div style="font-size:11.2px;font-weight:800;color:var(--muted);margin-bottom:4px;">${t('Study Medium & Language', 'अध्ययन माध्यम व भाषा')}</div>
-      <div class="onboarding-choice-grid">
-        <button type="button" class="onboarding-choice-btn ${draft.studyMedium === 'en' ? 'active' : ''}" data-ob-medium="en">
-          <div style="font-size:13.5px;font-weight:900;">English Medium</div>
-          <div style="font-size:10.5px;color:var(--muted);margin-top:2px;">NCERT Science &amp; Entrance Notes</div>
-        </button>
-        <button type="button" class="onboarding-choice-btn ${draft.studyMedium === 'hi' ? 'active' : ''}" data-ob-medium="hi">
-          <div style="font-size:13.5px;font-weight:900;">हिंदी माध्यम</div>
-          <div style="font-size:10.5px;color:var(--muted);margin-top:2px;">हिंदी साइंस नोट्स व PYQ</div>
-        </button>
-        <button type="button" class="onboarding-choice-btn ${draft.activeLanguageSubject !== 'urdu' ? 'active' : ''}" data-ob-lang="hindi">
-          <div style="font-size:13px;font-weight:800;">📙 Hindi (हिंदी)</div>
-        </button>
-        <button type="button" class="onboarding-choice-btn ${draft.activeLanguageSubject === 'urdu' ? 'active' : ''}" data-ob-lang="urdu">
-          <div style="font-size:13px;font-weight:800;">📗 Urdu (اردو)</div>
-        </button>
-      </div>
-    `;
-  } else if (step === 2) {
-    stepContent = `
-      <div class="onboarding-title">🎯 ${t('Class, Board, Track & Stream', 'कक्षा, बोर्ड, ट्रैक व स्ट्रीम')}</div>
-      <div class="onboarding-sub">${t('Tailors subjects, tests & official notices to your exact level.', 'आपकी कक्षा, बोर्ड और प्रतियोगी परीक्षा के अनुसार पूरा ऐप सेट होता है।')}</div>
-      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:10px;">
-        <button type="button" class="onboarding-choice-btn ${normGoal === 'board' ? 'active' : ''}" data-ob-goal-category="board">
-          <div style="font-size:12.5px;font-weight:900;">🏫 ${t('School Board', 'स्कूल बोर्ड')}</div>
-          <div style="font-size:10px;color:var(--muted);">Class 6–12</div>
-        </button>
-        <button type="button" class="onboarding-choice-btn ${normGoal === 'entrance' ? 'active' : ''}" data-ob-goal-category="entrance">
-          <div style="font-size:12.5px;font-weight:900;">🏛️ ${t('Under-10 Exam', 'अंडर-10 परीक्षा')}</div>
-          <div style="font-size:10px;color:var(--muted);">JNVST · Sainik · NMMS</div>
-        </button>
-        <button type="button" class="onboarding-choice-btn ${normGoal === 'competitive' ? 'active' : ''}" data-ob-goal-category="competitive">
-          <div style="font-size:12.5px;font-weight:900;">🔬 ${t('NEET / JEE', 'NEET / JEE')}</div>
-          <div style="font-size:10px;color:var(--muted);">NTA · IAT · Olympiad</div>
-        </button>
-      </div>
-      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-bottom:8px;">
-        <label style="display:block;">
-          <span style="display:block;font-size:11px;font-weight:800;color:var(--muted);margin-bottom:4px;">${t('Board', 'बोर्ड')}</span>
-          <select id="selObBoard" style="width:100%;min-height:38px;padding:6px 8px;border-radius:9px;border:1.5px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12.5px;font-weight:700;">
-            ${PROFILE_BOARDS.map((b) => `<option value="${esc(b)}" ${normBoard === b ? 'selected' : ''}>${esc(b)}</option>`).join('')}
-          </select>
-        </label>
-        <label style="display:block;">
-          <span style="display:block;font-size:11px;font-weight:800;color:var(--muted);margin-bottom:4px;">${t('Class', 'कक्षा')}</span>
-          <select id="selObClass" style="width:100%;min-height:38px;padding:6px 8px;border-radius:9px;border:1.5px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12.5px;font-weight:700;">
-            ${PROFILE_CLASSES.map((c) => `<option value="${c}" ${normClass === c ? 'selected' : ''}>Class ${c}</option>`).join('')}
-          </select>
-        </label>
-        <label style="display:block;">
-          <span style="display:block;font-size:11px;font-weight:800;color:var(--muted);margin-bottom:4px;">${t('Stream', 'स्ट्रीम')}</span>
-          <select id="selObStream" style="width:100%;min-height:38px;padding:6px 8px;border-radius:9px;border:1.5px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12.5px;font-weight:700;">
-            ${(['pcmb', 'pcm', 'pcb', 'custom'] as const).map((st) => `<option value="${st}" ${draft.stream === st ? 'selected' : ''}>${st.toUpperCase()}</option>`).join('')}
-          </select>
-        </label>
-      </div>
-      <label style="display:block;margin-bottom:8px;">
-        <span style="display:block;font-size:11px;font-weight:800;color:var(--muted);margin-bottom:4px;">${t('Target Exam Track', 'लक्ष्य परीक्षा ट्रैक')}</span>
-        <select id="selObTrack" style="width:100%;min-height:38px;padding:6px 8px;border-radius:9px;border:1.5px solid var(--border);background:var(--bg);color:var(--ink);font:inherit;font-size:12.5px;font-weight:700;">
-          ${filteredTracks.map((tr) => `<option value="${esc(tr.id)}" ${draft.targetTrackId === tr.id ? 'selected' : ''}>${esc(tr.badge)} ${esc(tr.name)} — ${esc(isEn ? tr.focusEn : tr.focusHi)}</option>`).join('')}
-        </select>
-      </label>
-      <div style="font-size:11px;font-weight:800;color:var(--muted);margin-bottom:4px;">⚛️ ${t(`Class ${normClass} (${normBoard}) Active Subjects`, `कक्षा ${normClass} (${normBoard}) सक्रिय विषय`)}</div>
-      <div class="onboarding-choice-grid" style="grid-template-columns:repeat(auto-fill,minmax(125px,1fr));margin-bottom:8px;">
-        ${subjectOptions
-          .map((so) => {
-            const on = draft.enabledSubjects.includes(so.id);
-            return `
-              <button type="button" class="onboarding-choice-btn ${on ? 'active' : ''}" data-ob-sub="${so.id}" style="padding:7px 8px;">
-                <div style="font-weight:800;font-size:12px;">${on ? '✓ ' : ''}${esc(so.label)}</div>
-              </button>`;
-          })
-          .join('')}
-      </div>
-      <div style="font-size:11px;padding:6px 9px;border-radius:8px;border:1px solid var(--border);color:${noticeAutofetchOn ? 'var(--brand)' : 'var(--muted)'};">
-        ${noticeAutofetchOn
-          ? `🔔 ${t('Official Notices Auto-Fetch ON (Class 9–12, CBSE, BSEB & Competition)', 'आधिकारिक सूचना ऑटो-फ़ेच चालू (कक्षा 9–12, CBSE, BSEB व प्रतियोगी)')}`
-          : `🔕 ${t('Official Notices Auto-Fetch OFF for regular Class 6–8', 'नियमित कक्षा 6–8 के लिए आधिकारिक सूचना ऑटो-फ़ेच बंद')}`}
-      </div>
-    `;
-  } else {
-    stepContent = `
-      <div class="onboarding-title">🌱 ${t('Target Score & Daily Goal', 'परीक्षा लक्ष्य व दैनिक अभ्यास')}</div>
-      <div class="onboarding-sub">${t('Pick your target exam percentage and daily study pace.', 'अपना लक्ष्य प्रतिशत और दैनिक अध्ययन गति चुनें।')}</div>
-      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:10px;">
-        ${[75, 85, 90, 95].map((sc) => `<button type="button" class="btn btn-sm ${draft.targetBoardScore === sc ? 'btn-primary' : ''}" data-ob-score="${sc}">${sc}%+</button>`).join('')}
-      </div>
-      <div class="ob-slider-card">
-        <div class="ob-tier-banner" id="obTierBanner">
-          <span id="obTierLabel">${esc(tierLabel)}</span>
-          <span id="obEstTime">⏱ ~${estMins} ${t('min / day', 'मिनट / दिन')}</span>
-        </div>
-        <div class="ob-slider-group">
-          <div class="ob-slider-head">
-            <span>🎯 ${t('Daily Practice Questions', 'दैनिक अभ्यास प्रश्न')}</span>
-            <span class="ob-slider-val" id="obValQuestions">${qGoal} Qs</span>
-          </div>
-          <input type="range" class="ob-range-input" id="sliderObQuestions" min="10" max="60" step="5" value="${qGoal}" />
-        </div>
-        <div class="ob-slider-group">
-          <div class="ob-slider-head">
-            <span>🃏 ${t('Daily Revision Flashcards', 'दैनिक रिवीज़न कार्ड')}</span>
-            <span class="ob-slider-val" id="obValCards">${cGoal} ${t('cards', 'कार्ड')}</span>
-          </div>
-          <input type="range" class="ob-range-input" id="sliderObCards" min="5" max="40" step="5" value="${cGoal}" />
-        </div>
-        <div class="ob-slider-group">
-          <div class="ob-slider-head">
-            <span>📖 ${t('Unread Chapters / Day', 'नए अध्याय / दिन')}</span>
-            <span class="ob-slider-val" id="obValChapters">${chGoal} Ch</span>
-          </div>
-          <input type="range" class="ob-range-input" id="sliderObChapters" min="1" max="3" step="1" value="${chGoal}" />
-        </div>
-      </div>
-    `;
-  }
+  const isCompetitive = normalizeProfileGoalCategory(draft.goalCategory) === 'competitive';
 
   return `
-    <div class="onboarding-backdrop no-print" id="onboardingWizardBackdrop" role="dialog" aria-modal="true" aria-label="${t('Quick Personalization Setup', 'त्वरित पर्सनलाइजेशन सेटअप')}">
-      <div class="onboarding-modal">
-        <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;">
+    <div class="onboarding-backdrop no-print" id="onboardingWizardBackdrop" role="dialog" aria-modal="true" aria-label="${t('Quick Setup', 'त्वरित सेटअप')}">
+      <div class="onboarding-modal onboarding-modal--simple">
+        <div class="ob-simple-head">
           ${renderAbhyasOsLogoHtml({ size: 32, showWordmark: true, showTagline: true })}
-          <button type="button" class="btn btn-sm" id="btnOnboardingSkip" style="padding:8px 16px;min-height:36px;font-size:12.5px;font-weight:700;">${t('Skip →', 'छोड़ें →')}</button>
+          <button type="button" class="btn btn-sm" id="btnOnboardingSkip">${t('Skip →', 'छोड़ें →')}</button>
         </div>
-        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:6px;">
-          <span style="font-size:11.4px;font-weight:900;color:var(--brand);letter-spacing:0.03em;">${t(`Step ${step} of ${totalSteps}`, `चरण ${step} / ${totalSteps}`)} · ${progressPct}%</span>
+        <div class="ob-simple-title">${t('Welcome to AbhyasOS!', 'AbhyasOS में स्वागत है!')}</div>
+        <div class="ob-simple-sub">${t('Enter your name and pick your class — that is all we need. Board, medium, stream, subjects and daily goal start with smart defaults and can be changed anytime in Settings.', 'अपना नाम लिखें और कक्षा चुनें — बस इतना ही चाहिए। बोर्ड, माध्यम, स्ट्रीम, विषय व दैनिक लक्ष्य स्मार्ट डिफ़ॉल्ट से सेट होंगे और बाद में सेटिंग्स से कभी भी बदले जा सकते हैं।')}</div>
+
+        <label class="ob-field-label" for="inputOnboardingName">${t('Student Name', 'छात्र का नाम')}</label>
+        <input
+          type="text"
+          id="inputOnboardingName"
+          class="ob-name-input"
+          maxlength="48"
+          value="${esc(draft.studentName)}"
+          placeholder="${t('Your full name', 'आपका पूरा नाम')}"
+          autocomplete="name"
+        />
+
+        <div class="ob-field-label">${t('Class', 'कक्षा')}</div>
+        <div class="ob-class-grid" role="group" aria-label="${t('Select your class', 'अपनी कक्षा चुनें')}">
+          ${PROFILE_CLASSES.map((c) => `<button type="button" class="ob-class-chip ${!isCompetitive && normClass === c ? 'active' : ''}" data-ob-class-chip="${c}" aria-pressed="${!isCompetitive && normClass === c}">${t(`Class ${c}`, `कक्षा ${c}`)}</button>`).join('')}
+          <button type="button" class="ob-class-chip ${isCompetitive ? 'active' : ''}" data-ob-class-chip="competitive" aria-pressed="${isCompetitive}" title="${t('NEET / JEE aspirants (Class 11–12 subjects)', 'NEET / JEE अभ्यर्थी (कक्षा 11–12 विषय)')}">🔬 ${t('Competitive', 'प्रतियोगी')}</button>
         </div>
-        <div class="onboarding-progress-track">
-          <div class="onboarding-progress-fill" style="width:${progressPct}%;"></div>
-        </div>
-        <div class="onboarding-step-stage ${stageDirCls}">
-          ${stepContent}
-        </div>
-        <div class="onboarding-footer">
-          ${step > 1 ? `<button type="button" class="btn btn-sm" id="btnOnboardingPrev">← ${t('Back', 'पीछे')}</button>` : '<span></span>'}
-          <div style="display:flex;gap:8px;align-items:center;">
-            ${
-              step < totalSteps
-                ? `<button type="button" class="btn btn-primary btn-sm" id="btnOnboardingNext">${t('Continue →', 'आगे बढ़ें →')}</button>`
-                : `<button type="button" class="btn btn-primary btn-sm" id="btnOnboardingFinish">✓ ${t('Start Studying', 'पढ़ाई शुरू करें')}</button>`
-            }
-          </div>
-        </div>
+
+        <div class="ob-simple-note">💡 ${t('Tip: you can switch class anytime later from the ☰ menu — no need to redo setup.', 'सुझाव: बाद में ☰ मेन्यू से कभी भी कक्षा बदल सकते हैं — सेटअप दोबारा करने की ज़रूरत नहीं।')}</div>
+
+        <button type="button" class="btn btn-primary onboarding-start-btn" id="btnOnboardingFinish">${t('Start Studying →', 'पढ़ाई शुरू करें →')}</button>
       </div>
     </div>
   `;
@@ -19647,6 +19607,12 @@ function bindEvents(): void {
     btn.addEventListener('click', openNavDrawer);
   });
   document.getElementById('btnCloseNavDrawer')?.addEventListener('click', closeNavDrawer);
+  document.querySelectorAll<HTMLButtonElement>('[data-class-switch]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const v = btn.dataset.classSwitch || '';
+      if (v) applyClassSwitch(v);
+    });
+  });
   bindBackdropClose('navDrawerBackdrop', closeNavDrawer);
   document.getElementById('btnNavDrawerNotices')?.addEventListener('click', () => {
     openExclusiveOverlay(() => {
@@ -25758,7 +25724,7 @@ function bindEvents(): void {
     });
   });
 
-  // 3-Step First-Time Onboarding Wizard (Profile & Medium + Goal/Board/Class/Subjects + Daily Starter Target)
+  // 1-Step Setup Wizard (Student Name + Class chips; everything else uses smart defaults from Settings)
   document.getElementById('btnRelaunchOnboardingWizard')?.addEventListener('click', () => {
     state.settingsModalOpen = false;
     state.onboardingStep = 1;
@@ -25784,126 +25750,42 @@ function bindEvents(): void {
     state.onboardingOpen = true;
     renderApp();
   });
-  const obDistSelect = document.getElementById('selectOnboardingDistrict') as HTMLSelectElement | null;
-  if (obDistSelect) {
-    obDistSelect.addEventListener('change', () => {
-      state.onboardingDraft.studentDistrict = obDistSelect.value || 'Patna';
-    });
-  }
   const obNameInput = document.getElementById('inputOnboardingName') as HTMLInputElement | null;
   if (obNameInput) {
     obNameInput.addEventListener('input', () => {
       state.onboardingDraft.studentName = obNameInput.value.slice(0, 48);
     });
   }
-  document.querySelectorAll<HTMLButtonElement>('[data-ob-avatar]').forEach((btn) => {
+  document.querySelectorAll<HTMLButtonElement>('[data-ob-class-chip]').forEach((btn) => {
     btn.addEventListener('click', () => {
-      const avId = btn.dataset.obAvatar || 'scholar';
-      state.onboardingDraft.studentAvatar = avId;
+      const v = btn.dataset.obClassChip || '';
+      if (!v) return;
+      const competitive = v === 'competitive';
+      const curClass = normalizeProfileClassLevel(state.onboardingDraft.classLevel);
+      const nextClass = competitive
+        ? Number(curClass) >= 11
+          ? curClass
+          : normalizeProfileClassLevel('12')
+        : normalizeProfileClassLevel(v);
+      state.onboardingDraft.classLevel = nextClass;
+      state.onboardingDraft.goalCategory = competitive ? 'competitive' : 'board';
+      state.onboardingDraft.targetTrackId = pickDefaultTrackForProfile(
+        state.onboardingDraft.goalCategory,
+        normalizeProfileBoard(state.onboardingDraft.board),
+        nextClass,
+      );
+      // Remap subjects to the picked class (keeps Social Science/Sanskrit etc.).
+      state.onboardingDraft.enabledSubjects = resolveSubjectsForStream({
+        classLevel: nextClass,
+        board: state.onboardingDraft.board,
+        stream: 'custom',
+        activeLanguage: state.onboardingDraft.activeLanguageSubject,
+        customSubjects: state.onboardingDraft.enabledSubjects,
+      });
       renderApp();
     });
   });
-  document.querySelectorAll<HTMLButtonElement>('[data-ob-medium]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      state.onboardingDraft.studyMedium = btn.dataset.obMedium === 'en' ? 'en' : 'hi';
-      renderApp();
-    });
-  });
-  document.querySelectorAll<HTMLButtonElement>('[data-ob-track]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const tid = btn.dataset.obTrack || '';
-      if (!tid) return;
-      state.onboardingDraft.targetTrackId = saveSelectedTrackId(tid);
-      const trackMeta = getTrackMetaById(state.onboardingDraft.targetTrackId);
-      state.onboardingDraft.enabledSubjects = [...trackMeta.recommendedSubjects];
-      renderApp();
-    });
-  });
-  document.querySelectorAll<HTMLButtonElement>('[data-ob-sub]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const sid = btn.dataset.obSub || '';
-      if (!sid) return;
-      const cur = new Set(state.onboardingDraft.enabledSubjects);
-      if (cur.has(sid)) {
-        if (cur.size > 1) cur.delete(sid);
-      } else {
-        cur.add(sid);
-      }
-      state.onboardingDraft.enabledSubjects = Array.from(cur);
-      renderApp();
-    });
-  });
-  document.querySelectorAll<HTMLButtonElement>('[data-ob-theme]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const tm = btn.dataset.obTheme as ThemeMode;
-      if (tm) {
-        state.onboardingDraft.themeMode = tm;
-        applyDocumentTheme(tm, state.settings.accentColor, state.settings.uiScale);
-        renderApp();
-      }
-    });
-  });
-  const syncObSliderPreview = () => {
-    const isEnDraft = state.onboardingDraft.studyMedium === 'en';
-    const qVal = Math.max(10, Math.min(60, state.onboardingDraft.dailyTargetGoal || 25));
-    const cVal = Math.max(10, Math.min(40, state.onboardingDraft.cardsGoal || 5));
-    const chVal = Math.max(1, Math.min(3, state.onboardingDraft.chaptersGoal || 1));
-    const estMins = Math.round(qVal * 1.1 + cVal * 0.5 + chVal * 15);
-    const tierLbl =
-      qVal >= 50
-        ? isEnDraft ? '🏆 Rank-1 Sprint' : '🏆 रैंक-1 स्प्रिंट'
-        : qVal >= 35
-          ? isEnDraft ? '🔥 Topper 90%+' : '🔥 टॉपर 90%+'
-          : qVal >= 20
-            ? isEnDraft ? '🎯 Board 85%+' : '🎯 बोर्ड 85%+'
-            : isEnDraft ? '⚡ Steady Starter' : '⚡ संतुलित शुरुआत';
-    const elQ = document.getElementById('obValQuestions');
-    const elC = document.getElementById('obValCards');
-    const elCh = document.getElementById('obValChapters');
-    const elTier = document.getElementById('obTierLabel');
-    const elEst = document.getElementById('obEstTime');
-    if (elQ) elQ.textContent = `${qVal} Qs`;
-    if (elC) elC.textContent = `${cVal} ${isEnDraft ? 'cards' : 'कार्ड'}`;
-    if (elCh) elCh.textContent = `${chVal} Ch`;
-    if (elTier) elTier.textContent = tierLbl;
-    if (elEst) elEst.textContent = `⏱ ~${estMins} ${isEnDraft ? 'min / day' : 'मिनट / दिन'}`;
-  };
-  const slQ = document.getElementById('sliderObQuestions') as HTMLInputElement | null;
-  if (slQ) {
-    slQ.addEventListener('input', () => {
-      state.onboardingDraft.dailyTargetGoal = Number(slQ.value || 25);
-      syncObSliderPreview();
-    });
-  }
-  const slC = document.getElementById('sliderObCards') as HTMLInputElement | null;
-  if (slC) {
-    slC.addEventListener('input', () => {
-      state.onboardingDraft.cardsGoal = Number(slC.value || 5);
-      syncObSliderPreview();
-    });
-  }
-  const slCh = document.getElementById('sliderObChapters') as HTMLInputElement | null;
-  if (slCh) {
-    slCh.addEventListener('input', () => {
-      state.onboardingDraft.chaptersGoal = Number(slCh.value || 1);
-      syncObSliderPreview();
-    });
-  }
 
-  document.getElementById('btnOnboardingPrev')?.addEventListener('click', () => {
-    if (state.onboardingStep > 1) {
-      state.onboardingStepDir = 'prev';
-      state.onboardingStep = (state.onboardingStep - 1) as 1 | 2 | 3;
-      renderApp();
-    }
-  });
-  document.getElementById('btnOnboardingNext')?.addEventListener('click', () => {
-    if (state.onboardingStep < 3) {
-      state.onboardingStepDir = 'next';
-      state.onboardingStep = (state.onboardingStep + 1) as 1 | 2 | 3;
-      renderApp();
-    }
-  });
   document.getElementById('btnOnboardingSkip')?.addEventListener('click', () => {
     markOnboardingDone();
     state.onboardingOpen = false;
@@ -26018,91 +25900,6 @@ function bindEvents(): void {
     void runSilentPostSetupOtaSync();
   };
   document.getElementById('btnOnboardingFinish')?.addEventListener('click', finishOnboardingSetup);
-  document.querySelectorAll<HTMLButtonElement>('[data-ob-lang]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const lang: ActiveLanguageSubject = btn.dataset.obLang === 'urdu' ? 'urdu' : 'hindi';
-      state.onboardingDraft.activeLanguageSubject = lang;
-      state.onboardingDraft.enabledSubjects = resolveSubjectsForStream({
-        classLevel: state.onboardingDraft.classLevel,
-        board: state.onboardingDraft.board,
-        stream: normalizeProfileStream(state.onboardingDraft.stream),
-        activeLanguage: lang,
-        customSubjects: state.onboardingDraft.enabledSubjects,
-      });
-      renderApp();
-    });
-  });
-  document.querySelectorAll<HTMLButtonElement>('[data-ob-score]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const sc = Number(btn.dataset.obScore || 90);
-      if ([75, 85, 90, 95].includes(sc)) {
-        state.onboardingDraft.targetBoardScore = sc;
-        renderApp();
-      }
-    });
-  });
-  document.querySelectorAll<HTMLButtonElement>('[data-ob-goal-category]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const category = normalizeProfileGoalCategory(btn.dataset.obGoalCategory);
-      state.onboardingDraft.goalCategory = category;
-      state.onboardingDraft.targetTrackId = pickDefaultTrackForProfile(
-        category,
-        normalizeProfileBoard(state.onboardingDraft.board),
-        normalizeProfileClassLevel(state.onboardingDraft.classLevel),
-      );
-      renderApp();
-    });
-  });
-  document.getElementById('selObBoard')?.addEventListener('change', (ev) => {
-    const nextBoard = normalizeProfileBoard((ev.currentTarget as HTMLSelectElement).value);
-    state.onboardingDraft.board = nextBoard;
-    state.onboardingDraft.enabledSubjects = resolveSubjectsForStream({
-      classLevel: state.onboardingDraft.classLevel,
-      board: nextBoard,
-      stream: normalizeProfileStream(state.onboardingDraft.stream),
-      activeLanguage: state.onboardingDraft.activeLanguageSubject,
-      customSubjects: state.onboardingDraft.enabledSubjects,
-    });
-    if (state.onboardingDraft.goalCategory === 'board') {
-      state.onboardingDraft.targetTrackId = pickDefaultTrackForProfile(
-        'board',
-        nextBoard,
-        normalizeProfileClassLevel(state.onboardingDraft.classLevel),
-      );
-    }
-    renderApp();
-  });
-  document.getElementById('selObClass')?.addEventListener('change', (ev) => {
-    const nextClass = normalizeProfileClassLevel((ev.currentTarget as HTMLSelectElement).value);
-    state.onboardingDraft.classLevel = nextClass;
-    // Remap the current selection to the new class so the subject list really
-    // follows the class (keeps extra subjects like Social Science/Sanskrit).
-    state.onboardingDraft.enabledSubjects = resolveSubjectsForStream({
-      classLevel: nextClass,
-      board: state.onboardingDraft.board,
-      stream: 'custom',
-      activeLanguage: state.onboardingDraft.activeLanguageSubject,
-      customSubjects: state.onboardingDraft.enabledSubjects,
-    });
-    renderApp();
-  });
-  document.getElementById('selObStream')?.addEventListener('change', (ev) => {
-    const st = normalizeProfileStream((ev.currentTarget as HTMLSelectElement).value);
-    state.onboardingDraft.stream = st;
-    state.onboardingDraft.enabledSubjects = resolveSubjectsForStream({
-      classLevel: state.onboardingDraft.classLevel,
-      board: state.onboardingDraft.board,
-      stream: st,
-      activeLanguage: state.onboardingDraft.activeLanguageSubject,
-      customSubjects: state.onboardingDraft.enabledSubjects,
-    });
-    renderApp();
-  });
-  document.getElementById('selObTrack')?.addEventListener('change', (ev) => {
-    state.onboardingDraft.targetTrackId = (ev.currentTarget as HTMLSelectElement).value || 'bseb_science';
-    renderApp();
-  });
-  document.getElementById('btnOnboardingAiSkipFinish')?.addEventListener('click', finishOnboardingSetup);
 }
 
 /**

@@ -71,6 +71,21 @@ import {
   saveSeenHistory,
   saveSeenNoticeIds,
 } from './services/storage/progressStore';
+import {
+  ANALYTICS_KEY,
+  defaultAnalytics,
+  loadAnalytics,
+  persistAnalytics as persistAnalyticsStored,
+  syncNativeCompletedTestsCount as syncNativeCompletedTestsCountStored,
+} from './services/storage/analyticsStore';
+
+function syncNativeCompletedTestsCount(): void {
+  syncNativeCompletedTestsCountStored(state.analytics, (count) => getNativeBridge()?.syncCompletedTestsCount?.(count));
+}
+
+function persistAnalytics(): void {
+  persistAnalyticsStored(state.analytics, { syncNativeCompletedTestsCount, onSaved: queueFirebaseVaultSync });
+}
 
 // Vault-sync-coupled saves keep their original names/signatures in the
 // shell; the store implementations receive the sync hook as a callback.
@@ -507,7 +522,6 @@ let qrDelegatedClickBound = false;
 let qrDiagWrongResetTimer: number | null = null;
 let qrMatchWrongResetTimer: number | null = null;
 
-const ANALYTICS_KEY = 'bseb_notes_studio_analytics_v2';
 
 
 function recordSeenItem(scopeKey: string, itemId: string): void {
@@ -1474,61 +1488,6 @@ const state = {
   analytics: loadAnalytics(),
 };
 
-function defaultAnalytics(): AnalyticsState {
-  return {
-    history: [],
-    streakDays: 1,
-    lastPracticeDate: new Date().toISOString().slice(0, 10),
-    chapterStats: {},
-    subjectStats: {},
-    resumableTest: null,
-  };
-}
-
-function loadAnalytics(): AnalyticsState {
-  try {
-    const raw = localStorage.getItem(ANALYTICS_KEY);
-    if (!raw) return defaultAnalytics();
-    return { ...defaultAnalytics(), ...JSON.parse(raw) };
-  } catch {
-    return defaultAnalytics();
-  }
-}
-
-function syncNativeCompletedTestsCount(): void {
-  try {
-    getNativeBridge()?.syncCompletedTestsCount?.(state.analytics.history.length);
-  } catch {
-    // ignore bridge errors in web preview
-  }
-}
-
-function persistAnalytics(): void {
-  // Cap full Q-by-Q review snapshots to the 25 most recent attempts to stay fast & quota-safe
-  state.analytics.history.forEach((entry, idx) => {
-    if (idx >= 25 && entry.reviewSnapshot) {
-      delete entry.reviewSnapshot;
-    }
-  });
-  try {
-    localStorage.setItem(ANALYTICS_KEY, JSON.stringify(state.analytics));
-  } catch {
-    // Quota fallback: progressively drop older reviewSnapshots so summary metrics always persist
-    for (let i = state.analytics.history.length - 1; i >= 0; i--) {
-      if (state.analytics.history[i].reviewSnapshot) {
-        delete state.analytics.history[i].reviewSnapshot;
-        try {
-          localStorage.setItem(ANALYTICS_KEY, JSON.stringify(state.analytics));
-          break;
-        } catch {
-          // keep trimming older snapshots
-        }
-      }
-    }
-  }
-  syncNativeCompletedTestsCount();
-  queueFirebaseVaultSync();
-}
 
 function ui(en: string, hi: string): string {
   return state.settings.studyMedium === 'en' ? en : hi;

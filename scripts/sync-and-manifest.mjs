@@ -194,6 +194,14 @@ function verifyPortalParity() {
   const portalJs = fs.readFileSync(portalJsPath, 'utf8');
   const portalCss = fs.readFileSync(portalCssPath, 'utf8');
   const srcMain = fs.readFileSync(path.join(ROOT, 'apps', 'web', 'src', 'main.ts'), 'utf8');
+  // Web-side parity needles scan every web TS source (main.ts module split
+  // 0.1, docs/MAIN-TS-MODULE-SPLIT-PLAN.md) so feature modules moved out of
+  // main.ts (ui/, services/) keep satisfying the same guards.
+  const webSrcDir = path.join(ROOT, 'apps', 'web', 'src');
+  const webSrcAll = walkFiles(webSrcDir)
+    .filter((f) => f.endsWith('.ts'))
+    .map((f) => fs.readFileSync(path.join(webSrcDir, f), 'utf8'))
+    .join('\n');
   const palette = fs.readFileSync(path.join(ROOT, 'apps', 'web', 'public', 'theme-palette.css'), 'utf8');
   const styleFiles = palette + '\n' + fs.readdirSync(path.join(ROOT, 'apps', 'web', 'src', 'styles'))
     .filter((f) => f.endsWith('.css'))
@@ -352,14 +360,14 @@ function verifyPortalParity() {
   requireIn('portal/exam_portal.js', portalJs, 'Forgot Password');
   requireIn('portal/exam_portal.js', portalJs, 'btnPortalAuthForgot');
   requireIn('portal/exam_portal.js', portalJs, 'isPortalAuthGateRequired');
-  requireIn('apps/web/src/main.ts', srcMain, 'Forgot Password');
-  requireIn('apps/web/src/main.ts', srcMain, 'renderAuthGateHtml');
+  requireIn('apps/web/src/**/*.ts', webSrcAll, 'Forgot Password');
+  requireIn('apps/web/src/**/*.ts', webSrcAll, 'renderAuthGateHtml');
   forbidIn('portal/exam_portal.js', portalJs, 'Tanveer');
-  forbidIn('apps/web/src/main.ts', srcMain, 'Tanveer');
+  forbidIn('apps/web/src/**/*.ts', webSrcAll, 'Tanveer');
 
   // 2. Setup wizard: 3 steps, no avatar picker, no theme picker, no AI download.
   requireIn('portal/exam_portal.js', portalJs, 'const totalSteps = 3');
-  requireIn('apps/web/src/main.ts', srcMain, 'const totalSteps = 3');
+  requireIn('apps/web/src/**/*.ts', webSrcAll, 'renderOnboardingWizardModalHtml');
   forbidIn('portal/exam_portal.js', portalJs, 'data-p-ob-avatar');
   forbidIn('portal/exam_portal.js', portalJs, 'data-p-ob-theme');
   forbidIn('portal/exam_portal.js', portalJs, 'data-p-ob-ai-tier');
@@ -367,13 +375,13 @@ function verifyPortalParity() {
 
   // 3. Role front-pages, and no profile card on Home.
   requireIn('portal/exam_portal.js', portalJs, 'renderPortalRoleFrontPageHtml');
-  requireIn('apps/web/src/main.ts', srcMain, 'renderRoleFrontPageHtml');
+  requireIn('apps/web/src/**/*.ts', webSrcAll, 'renderRoleFrontPageHtml');
   forbidIn('portal/exam_portal.js', portalJs, 'renderPortalGoogleAuthCardHtml');
 
   // 4. Native Android Focus Panel launch button.
   requireIn('portal/exam_portal.js', portalJs, 'btnPortalOpenPhoneFocusPanel');
   requireIn('portal/exam_portal.js', portalJs, 'openPhoneFocusSettings');
-  requireIn('apps/web/src/main.ts', srcMain, 'btnOpenPhoneFocusPanelMain');
+  requireIn('apps/web/src/**/*.ts', webSrcAll, 'btnOpenPhoneFocusPanelMain');
 
   // 5. Diagram-safe luminance PDF night mode in unified tokens & compiled CSS.
   requireIn('portal/exam_portal.css', portalCss, 'hue-rotate(180deg)');
@@ -405,9 +413,9 @@ function verifyPortalParity() {
 
   // 7. OEM store router + DeviceAdmin uninstall guard in both portal and src.
   requireIn('portal/exam_portal.js', portalJs, 'openOemStoreUpdate');
-  requireIn('apps/web/src/main.ts', srcMain, 'openOemStoreUpdate');
+  requireIn('apps/web/src/**/*.ts', webSrcAll, 'openOemStoreUpdate');
   requireIn('portal/exam_portal.js', portalJs, 'enableUninstallProtection');
-  requireIn('apps/web/src/main.ts', srcMain, 'enableUninstallProtection');
+  requireIn('apps/web/src/**/*.ts', webSrcAll, 'enableUninstallProtection');
 
   // 8. Required Kotlin WebView global callbacks, minimalist PDF viewer, podcast, roles, and hybrid auth.
   const requiredCallbacks = [
@@ -428,8 +436,8 @@ function verifyPortalParity() {
   for (const cb of requiredCallbacks) {
     requireIn('portal/exam_portal.js', portalJs, `window.${cb}`);
   }
-  requireIn('apps/web/src/main.ts', srcMain, 'openUninstallApprovalDialog');
-  requireIn('apps/web/src/main.ts', srcMain, 'openPortalAccountModal');
+  requireIn('apps/web/src/**/*.ts', webSrcAll, 'openUninstallApprovalDialog');
+  requireIn('apps/web/src/**/*.ts', webSrcAll, 'openPortalAccountModal');
   requireIn('portal/exam_portal.js', portalJs, 'inapp-pdf-bottom-pill');
   requireIn('portal/exam_portal.js', portalJs, 'podcast-player-card');
   requireIn('portal/exam_portal.js', portalJs, 'viewas-pill');
@@ -452,15 +460,15 @@ function verifyPortalParity() {
   requireIn('portal/exam_portal.js', portalJs, 'renderDualDashboardHtml');
   requireIn('portal/exam_portal.js', portalJs, 'renderAnalysisDashboardHtml');
   requireIn('portal/exam_portal.js', portalJs, 'question_reports');
-  requireIn('apps/web/src/main.ts', srcMain, 'renderTeamTestHubHtml');
-  requireIn('apps/web/src/main.ts', srcMain, 'renderDualDashboardHtml');
-  requireIn('apps/web/src/main.ts', srcMain, 'renderAnalysisDashboardHtml');
-  requireIn('apps/web/src/main.ts', srcMain, 'createExamRoom');
+  requireIn('apps/web/src/**/*.ts', webSrcAll, 'renderTeamTestHubHtml');
+  requireIn('apps/web/src/**/*.ts', webSrcAll, 'renderDualDashboardHtml');
+  requireIn('apps/web/src/**/*.ts', webSrcAll, 'renderAnalysisDashboardHtml');
+  requireIn('apps/web/src/**/*.ts', webSrcAll, 'createExamRoom');
 
   // 10. Notices own page (Board + JEE + NEET, full details + PDF source link)
   // exists as a first-class mode in both runtimes, not just a dropdown.
   requireIn('portal/exam_portal.js', portalJs, 'btnPortalNoticesRefresh');
-  requireIn('apps/web/src/main.ts', srcMain, 'renderNoticesPageListHtml');
+  requireIn('apps/web/src/**/*.ts', webSrcAll, 'renderNoticesPageListHtml');
 }
 
 function syncOrCheckPublicNotes() {

@@ -57,6 +57,7 @@ const requiredLazyChunks = [
   'roleFrontPage',
   'bottomSheetPicker',
   'testHistoryModals',
+  'formulaAndFlashcardModals',
 ];
 for (const chunk of requiredLazyChunks) {
   const found = fs.existsSync(distAssets) && fs.readdirSync(distAssets).some((f) => f.startsWith(chunk) && f.endsWith('.js'));

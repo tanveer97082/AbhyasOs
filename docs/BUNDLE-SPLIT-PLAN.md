@@ -298,6 +298,13 @@ never loads these chunks.
    triggers on a pending crash banner. Measured: `settingsModals` chunk
    33.63 kB / 8.91 kB gzip; entry 2,188.74 → 2,157.07 kB raw
    (491.99 → 484.23 kB gzip). All 11 local gates PASSED.
+2. **Student profile modal & saved-bookmarks drawer** ✅ DONE (2026-12-23) —
+   `renderStudentProfileModalHtml` and `renderSavedBookmarksDrawerHtml` moved
+   verbatim to `src/ui/studentProfileModals.ts` (434 body lines). Wrappers
+   trigger the import only while `profileModalOpen`/`bookmarksDrawerOpen`
+   is set. Measured: `studentProfileModals` chunk 22.99 kB / 6.47 kB gzip;
+   entry 2,157.07 → 2,135.58 kB raw (484.23 → 479.37 kB gzip). All 11 local
+   gates PASSED.
 
 ## Non-goals
 

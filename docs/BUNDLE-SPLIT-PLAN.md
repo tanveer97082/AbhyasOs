@@ -257,11 +257,16 @@ sites. Replace only the hottest triggers, one patch per commit:
    through `toggleSavedQuestion()` → localStorage. Full `renderApp()` remains
    the fallback path (early-return if there is no active test session).
    Prevents scroll jump & flicker during exams.
-3. Remaining audit notes: bottom-sheet search and flashcard search already do
-   targeted container re-renders (`rerenderPreservingScroll`,
-   `#qrFcDeckArea`); modal open/close still full-render but is a single-tap
-   action, not a typing path. `dashChSearch` binder is dead (its element is
-   never rendered) — remove in a cleanup pass.
+3. **Dead `dashChSearch` search binder** ✅ REMOVED (2026-12-23) — `#dashChSearch`
+   is never rendered in any template, so its `bindImeSafeSearchInput` handler
+   (which called `renderApp()` on every keystroke, then re-focused and restored
+   caret) was dead code. Removed; `bindImeSafeSearchInput` stays in use by the
+   live bottom-sheet (`.bs-list`) and flashcard (`#qrFcDeckArea`) search inputs,
+   which already do targeted container re-renders via `rerenderPreservingScroll`.
+4. Remaining audit notes: bottom-sheet search and flashcard search already do
+   targeted container re-renders (`rerenderPreservingScroll`, `.bs-list`,
+   `#qrFcDeckArea`); modal open/close still full-renders but is a single-tap
+   action, not a typing path.
 
 ## Phase 5 — CSS audit (2026-12-22)
 

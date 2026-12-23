@@ -25361,6 +25361,7 @@ function bindEvents(): void {
       if (!t) return;
       const kind = (btn.dataset.saveCbtQ as 'mcq' | 'short' | 'long') || 'mcq';
       const idx = Number(btn.dataset.qIdx || 0);
+      let savedNow = false;
       if (kind === 'mcq') {
         const m = t.mcqs[idx];
         if (!m) return;
@@ -25381,6 +25382,7 @@ function bindEvents(): void {
           year: m.year,
           savedAt: Date.now(),
         });
+        savedNow = isQuestionSaved(t.subjectId, 'mcq', m.question);
       } else {
         const arr = kind === 'short' ? t.shortQuestions : t.longQuestions;
         const q = arr[idx];
@@ -25399,8 +25401,23 @@ function bindEvents(): void {
           year: q.year,
           savedAt: Date.now(),
         });
+        savedNow = isQuestionSaved(t.subjectId, kind, q.question);
       }
-      renderApp();
+      // Targeted bookmark-button patch: toggle only the clicked button's
+      // aria-pressed, active class, icon/label instead of a full renderApp()
+      // teardown (prevents scroll jump & flicker during exams). The `btn` is
+      // the clicked element so it always exists; if there is no active test
+      // session we already returned above, keeping renderApp() as the fallback
+      // path for any structural-layout case this patch does not cover.
+      btn.classList.toggle('saved', savedNow);
+      btn.setAttribute('aria-pressed', savedNow ? 'true' : 'false');
+      const savedAriaLabel = savedNow
+        ? ui(`Remove bookmark for Question ${idx + 1}`, `प्रश्न ${idx + 1} का बुकमार्क हटाएँ`)
+        : ui(`Bookmark Question ${idx + 1}`, `प्रश्न ${idx + 1} बुकमार्क करें`);
+      const savedTitle = savedNow ? ui('Remove bookmark', 'बुकमार्क हटाएँ') : ui('Bookmark question', 'प्रश्न बुकमार्क करें');
+      btn.setAttribute('aria-label', esc(savedAriaLabel));
+      btn.setAttribute('title', esc(savedTitle));
+      btn.textContent = savedNow ? '★' : '🔖';
     });
   });
 

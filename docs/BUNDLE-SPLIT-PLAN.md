@@ -279,6 +279,26 @@ sites. Replace only the hottest triggers, one patch per commit:
   remaining `backdrop-filter` on overlays and in-app PDF bars; 466
   `!important` declarations and zero `@layer`.
 
+## Phase 6 — Secondary modals & views (Part 2, 2026-12-23)
+
+Baseline before Part 2: entry `index-*.js` 2,188.74 kB raw / 491.99 kB gzip;
+`main.ts` 28,244 lines. Same typed-DI pattern as Phases 1–2: `*ShellFns`
+derived via `typeof` + `state: Pick<AppState, …>` + cached dynamic loader
+with retry on failure + loading placeholder + re-render on arrival. Wrappers
+keep the original synchronous signatures and only trigger the import while
+the view is actually visible, so the default student dashboard first paint
+never loads these chunks.
+
+1. **Settings, Share-APK & crash-reporter modals** ✅ DONE (2026-12-23) —
+   `renderShareApkModalHtml`, `renderSettingsModalHtml` and
+   `renderCrashReporterUiHtml` moved verbatim to
+   `src/ui/settingsModals.ts` (528 body lines). The settings/share wrappers
+   return `''` until first open (and trigger the import only while
+   `settingsModalOpen`/`shareApkModalOpen` is set); the crash wrapper also
+   triggers on a pending crash banner. Measured: `settingsModals` chunk
+   33.63 kB / 8.91 kB gzip; entry 2,188.74 → 2,157.07 kB raw
+   (491.99 → 484.23 kB gzip). All 11 local gates PASSED.
+
 ## Non-goals
 
 - No big-bang rewrite/split of main.ts in one change (audit backlog #1:

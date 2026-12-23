@@ -73,6 +73,9 @@ import {
   readCachedFeatureControls,
   writeCachedFeatureControls,
   getFeatureRestrictionReason,
+  listenFeatureControls,
+  loadFeatureControls,
+  saveFeatureControls,
   type AppFeatureId,
   type FeatureControlsConfig,
 } from './services/featureControlService';
@@ -126,6 +129,8 @@ import {
   recordGuardianConsentOnProfile,
   fetchOwnDataDeletionRequest,
   submitDataDeletionRequest,
+  getCachedMasterProfile,
+  masterAuth,
   type DataDeletionRequestDoc,
   type MasterUserProfile,
   type UserRole,
@@ -402,11 +407,7 @@ import {
   getChapterTopicListShared,
   inferTopicForTextShared,
 } from '@shared/utils/topicInferenceShared';
-import {
-  CURATED_FORMULA_BANK,
-  FORMULA_SUBJECT_TABS,
-  type FormulaPocketEntry,
-} from '@shared/data/formulaPocketSheet';
+import type { FormulaPocketEntry } from '@shared/data/formulaPocketSheet';
 import {
   openInAppPdfViewerShared,
   renderInAppPdfModalHtmlShared,
@@ -9037,10 +9038,9 @@ async function startFeatureControlsListener(): Promise<void> {
   } catch {
     // ignore native read errors
   }
-  const svc = await import('./services/featureControlService');
   if (!featureControlsListenerStarted || !state.fb.profile?.uid) return;
   try { unsubFeatureControls?.(); } catch { /* ignore */ }
-  unsubFeatureControls = svc.listenFeatureControls((cfg) => {
+  unsubFeatureControls = listenFeatureControls((cfg) => {
     const prevSig = JSON.stringify({
       scopes: state.featureControls.scopes || {},
       allowedThemes: state.featureControls.allowedThemes || [],
@@ -10235,6 +10235,7 @@ function explainConceptOfflineAasanBhasha(rawText: string, medium: StudyMedium):
 
 async function openFormulaPocketSheet(subjectId?: string, unitId = 'all'): Promise<void> {
   getFormulaAndFlashcardModalsModule();
+  getFormulaPocketModule();
   const candidate = subjectId || state.qrSubjectId || state.activeSubjectId || 'physics';
   const resolvedSub = ['physics', 'chemistry', 'biology', 'mathematics'].includes(candidate)
     ? candidate
@@ -11863,6 +11864,26 @@ let formulaAndFlashcardModalsModule: typeof import('./ui/formulaAndFlashcardModa
 let formulaAndFlashcardModalsModuleLoading = false;
 let formulaAndFlashcardModalsModuleError = false;
 
+// Formula pocket data (39 KB) loads with the formula-sheet modal, never at boot.
+let formulaPocketModule: typeof import('@shared/data/formulaPocketSheet') | null = null;
+let formulaPocketModuleLoading = false;
+
+function getFormulaPocketModule(): typeof import('@shared/data/formulaPocketSheet') | null {
+  if (!formulaPocketModule && !formulaPocketModuleLoading) {
+    formulaPocketModuleLoading = true;
+    void import('@shared/data/formulaPocketSheet')
+      .then((mod) => {
+        formulaPocketModule = mod;
+      })
+      .catch(() => undefined)
+      .finally(() => {
+        formulaPocketModuleLoading = false;
+        if (formulaPocketModule && state.formulaSheetModalOpen) renderApp();
+      });
+  }
+  return formulaPocketModule;
+}
+
 function getFormulaAndFlashcardModalsModule(): typeof import('./ui/formulaAndFlashcardModals') | null {
   if (!formulaAndFlashcardModalsModule && !formulaAndFlashcardModalsModuleLoading && !formulaAndFlashcardModalsModuleError) {
     formulaAndFlashcardModalsModuleLoading = true;
@@ -12222,7 +12243,7 @@ function getActiveFormulaSheetData(): {
   const fullSub = state.subjectCache.get(activeSubId);
   const isUrdu = isUrduSubjectId(activeSubId);
   const useEn = useEnglishFor(activeSubId);
-  const curatedAll = CURATED_FORMULA_BANK[activeSubId] || [];
+  const curatedAll = getFormulaPocketModule()?.CURATED_FORMULA_BANK[activeSubId] || [];
 
   const unitMap = new Map<string, string>();
   if (curatedAll.length) {
@@ -14609,7 +14630,6 @@ function bindFirebaseCloudEvents(): void {
     if (!state.fb.profile) {
       void (async () => {
         try {
-          const { getCachedMasterProfile } = await import('./services/masterFirebase');
           const cachedProfile = getCachedMasterProfile();
           if (cachedProfile && !state.fb.profile) {
             state.fb.profile = cachedProfile;
@@ -16250,7 +16270,7 @@ function bindFirebaseCloudEvents(): void {
         void runAdminFullQuestionSync();
       }
       if (nextTab === 'features') {
-        void import('./services/featureControlService').then((svc) => svc.loadFeatureControls()).then((cfg) => {
+        loadFeatureControls().then((cfg) => {
           state.featureControls = cfg;
           state.fb.adminFeatureControls = cfg;
           renderApp();
@@ -16587,8 +16607,7 @@ function bindFirebaseCloudEvents(): void {
     state.fb.adminFeatureStatus = '';
     renderApp();
     try {
-      const svc = await import('./services/featureControlService');
-      const saved = await svc.saveFeatureControls(state.fb.profile, nextCfg);
+      const saved = await saveFeatureControls(state.fb.profile, nextCfg);
       state.fb.adminFeatureControls = saved;
       state.featureControls = saved;
       enforceAllowedThemeIfNeeded();
@@ -16622,8 +16641,7 @@ function bindFirebaseCloudEvents(): void {
     state.featureControls = resetCfg;
     writeCachedFeatureControls(resetCfg);
     try {
-      const svc = await import('./services/featureControlService');
-      await svc.saveFeatureControls(state.fb.profile, resetCfg);
+      await saveFeatureControls(state.fb.profile, resetCfg);
       state.fb.adminFeatureStatus = ui('✓ All features unlocked across all classes & exams.', '✓ सभी स्तरों पर सभी फ़ीचर अनलॉक हो गए।');
     } catch {
       state.fb.adminFeatureStatus = ui('✓ Reset locally.', '✓ लोकल स्तर पर रीसेट हो गया।');
@@ -18346,7 +18364,6 @@ function bindAuthGateEvents(): void {
     let timeoutHandle = 0;
     try {
       const authWork = (async () => {
-        const { masterAuth } = await import('./services/masterFirebase');
         if (!masterAuth) throw new Error('auth unavailable');
         const fbAuth = await import('firebase/auth');
         const cred = signUp
@@ -18422,7 +18439,6 @@ function bindAuthGateEvents(): void {
       return;
     }
     try {
-      const { masterAuth } = await import('./services/masterFirebase');
       if (!masterAuth) throw new Error('auth unavailable');
       const { sendPasswordResetEmail } = await import('firebase/auth');
       await sendPasswordResetEmail(masterAuth, email);
@@ -20209,7 +20225,6 @@ function bindEvents(): void {
       return;
     }
     try {
-      const { masterAuth } = await import('./services/masterFirebase');
       if (!masterAuth) throw new Error('auth unavailable');
       const { sendPasswordResetEmail } = await import('firebase/auth');
       await sendPasswordResetEmail(masterAuth, email);
@@ -20229,7 +20244,6 @@ function bindEvents(): void {
       return;
     }
     try {
-      const { masterAuth } = await import('./services/masterFirebase');
       if (!masterAuth) throw new Error('auth unavailable');
       const fbAuth = await import('firebase/auth');
       const cred = signUp
@@ -20252,7 +20266,6 @@ function bindEvents(): void {
     const st = otpStatusEl();
     if (!st) return;
     try {
-      const { masterAuth } = await import('./services/masterFirebase');
       const currentUser = masterAuth?.currentUser;
       if (currentUser) {
         const { sendEmailVerification } = await import('firebase/auth');
@@ -22298,7 +22311,7 @@ function bindEvents(): void {
   });
   document.getElementById('btnPrintFormulaPocketSheet')?.addEventListener('click', () => {
     const data = getActiveFormulaSheetData();
-    const tabMeta = FORMULA_SUBJECT_TABS.find((t) => t.id === data.subjectId);
+    const tabMeta = getFormulaPocketModule()?.FORMULA_SUBJECT_TABS.find((t) => t.id === data.subjectId);
     const fullSub = state.subjectCache.get(data.subjectId);
     const subjectTitle = tabMeta
       ? (data.useEn ? tabMeta.labelEn : tabMeta.labelHi)
@@ -26102,7 +26115,15 @@ async function init(): Promise<void> {
     registerNativeAiCallbacks();
     syncNativeCompletedTestsCount();
     getOrCreateLocalDeviceUuid();
-    startMasterFirebaseAuthListener();
+    // Defer the Firebase auth-state check until after the signed-out gate's
+    // first paint: the gate renders instantly (renderApp above), then the
+    // session resolves in idle time. Signed-in users land on the dashboard
+    // as soon as the profile arrives (same as the no-spinner design).
+    if (typeof requestIdleCallback !== 'undefined') {
+      requestIdleCallback(() => startMasterFirebaseAuthListener(), { timeout: 1500 });
+    } else {
+      setTimeout(() => startMasterFirebaseAuthListener(), 0);
+    }
     subscribeContentCdnConfig(() => {});
     listenLeaderboardConfig((cfg) => {
       state.fb.leaderboardConfig = cfg;

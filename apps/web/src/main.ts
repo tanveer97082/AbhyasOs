@@ -23664,24 +23664,6 @@ function bindEvents(): void {
     });
   });
 
-  const dashChSearchEl = document.getElementById('dashChSearch') as HTMLInputElement | null;
-  if (dashChSearchEl) {
-    bindImeSafeSearchInput(dashChSearchEl, (val) => {
-      const pos = dashChSearchEl.selectionStart ?? val.length;
-      state.builderChapterSearch = val;
-      renderApp();
-      const refreshed = document.getElementById('dashChSearch') as HTMLInputElement | null;
-      if (refreshed) {
-        refreshed.focus({ preventScroll: true });
-        try {
-          refreshed.setSelectionRange(pos, pos);
-        } catch {
-          // ignore
-        }
-      }
-    });
-  }
-
   document.querySelectorAll<HTMLButtonElement>('[data-dash-ch-chip]').forEach((btn) => {
     btn.addEventListener('click', () => {
       const id = Number(btn.dataset.dashChChip || 0);

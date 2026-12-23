@@ -52,6 +52,12 @@ export default defineConfig({
           if (id.includes('node_modules/d3')) {
             return 'vendor-d3';
           }
+          // NOTE: exam-pack UI (packages/shared/utils/examPackUiShared) is NOT
+          // forced into a manual chunk. It is lazy-imported by main.ts, and a
+          // manualChunks rule made Rollup pull its shared deps (bsebBlueprint,
+          // examTrackPacks, mathSanitizer, …) into that chunk too, turning it
+          // into a static dependency of the entry (fetched at boot no matter
+          // what). Rollup keeps it as a plain dynamic chunk instead.
         },
       },
     },

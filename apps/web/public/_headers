@@ -11,6 +11,20 @@
   Cache-Control: no-store
 /privacy-policy.html
   Cache-Control: no-store
+/store_screenshots.html
+  Cache-Control: no-store
+
+# Extension-less HTML shell URLs (Pages serves the .html files via these paths).
+/about-us
+  Cache-Control: no-store
+/contact
+  Cache-Control: no-store
+/terms
+  Cache-Control: no-store
+/privacy-policy
+  Cache-Control: no-store
+/store_screenshots
+  Cache-Control: no-store
 
 # Hashed build assets kabhi nahi badalte (naya build = naya hash) → hamesha cache.
 /assets/*

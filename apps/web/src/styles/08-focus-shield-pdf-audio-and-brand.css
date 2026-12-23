@@ -797,6 +797,17 @@ html.eye-shield-active body::after {
   gap: 28px;
 }
 
+/* Below-fold gate sections skip layout/paint until they scroll near the
+   viewport (measured −34% biggest long task in A/B profiling; see
+   docs/PERF-NEXT-STEPS-2026-12-23.md). `auto` in contain-intrinsic-size
+   remembers the real rendered height after the first reveal, so the estimate
+   only exists for content that was never rendered. */
+.auth-gate-section-band,
+.auth-gate-footer {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 640px;
+}
+
 .auth-gate-bottom-head {
   display: flex;
   align-items: flex-end;

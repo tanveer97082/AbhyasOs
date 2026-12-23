@@ -1733,7 +1733,7 @@ body.overlay-scroll-lock .main-viewport {
 /* ==================== URDU NASTALIQ FONT & AUTOMATIC RTL SUPPORT ==================== */
 @font-face {
   font-family: 'Noto Nastaliq Urdu';
-  src: url('/fonts/NotoNastaliqUrdu.ttf') format('truetype');
+  src: url('/fonts/NotoNastaliqUrdu.woff2') format('woff2');
   font-weight: 400 700;
   font-style: normal;
   font-display: swap;

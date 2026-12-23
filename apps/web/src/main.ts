@@ -198,7 +198,7 @@ import {
 } from '@shared/utils/examUiShared';
 import { getExamTrackPackById } from '@shared/data/examTrackPacks';
 import { classifySyllabusScope } from '@shared/data/syllabusScope';
-import { renderExamPackHtml, bindExamPackEvents, renderJeeOfficialCardHtml, renderDualDashboardHtml, renderAnalysisDashboardHtml, renderTeamTestHubHtml, renderQuestionReportModalHtml, openQuestionReportModal, loadAttempts, recordAttempts, mergeAttempts, loadExamDates, getWeakestChapterGroups, type JeeOfficialFeed, type AttemptRecord, type DualProgressSummary, type TeamTransport, type QuestionReport, type QuestionReportStatus, type TeamRoom } from '@shared/utils/examPackUiShared';
+import type { JeeOfficialFeed, AttemptRecord, DualProgressSummary, TeamTransport, QuestionReport, QuestionReportStatus, TeamRoom, WeakChapterGroup, ExamDateKey, ExamPackBindCallbacks } from '@shared/utils/examPackUiShared';
 
 let firebaseCloudModalsCache: typeof import('./ui/firebaseCloudModals') | null = null;
 async function ensureFirebaseCloudModals(): Promise<typeof import('./ui/firebaseCloudModals')> {
@@ -206,6 +206,144 @@ async function ensureFirebaseCloudModals(): Promise<typeof import('./ui/firebase
     firebaseCloudModalsCache = await import('./ui/firebaseCloudModals');
   }
   return firebaseCloudModalsCache;
+}
+
+// Exam-pack UI (exam cards, team-test hub, dual dashboard, question-report
+// modal) is a heavy shared module (~1.08 MB raw / ~187 KB gzip) that no boot
+// path needs synchronously. It loads on first demand and the shell re-renders
+// once it arrives, mirroring the notesTab / noticesPage lazy pattern.
+let examPackUiModule: typeof import('@shared/utils/examPackUiShared') | null = null;
+let examPackUiLoading: Promise<typeof import('@shared/utils/examPackUiShared')> | null = null;
+function ensureExamPackUiLoaded(): Promise<typeof import('@shared/utils/examPackUiShared')> {
+  if (examPackUiModule) return Promise.resolve(examPackUiModule);
+  if (!examPackUiLoading) {
+    examPackUiLoading = import('@shared/utils/examPackUiShared')
+      .then((mod) => {
+        examPackUiModule = mod;
+        bindExamPackDocEvents();
+        return mod;
+      })
+      .finally(() => {
+        examPackUiLoading = null;
+        // Only re-render on success; a failed import retries on the next render
+        // instead of looping render → import-fail → render forever.
+        if (examPackUiModule) renderApp();
+      });
+  }
+  return examPackUiLoading;
+}
+// Sync accessor for the synchronous HTML builders: returns the cached module
+// (null until loaded) and kicks off the lazy load on first need, so loading
+// placeholders resolve on the next render. The load is async and happens after
+// first paint; the auth gate never renders these sections, so it never fetches
+// the chunk.
+function getExamPackUiModule(): typeof import('@shared/utils/examPackUiShared') | null {
+  if (!examPackUiModule) void ensureExamPackUiLoaded().catch(() => undefined);
+  return examPackUiModule;
+}
+function renderExamPackUiLoadingHtml(): string {
+  return `<div class="portal-wrap"><div class="panel-card">⏳ ${ui('Loading exam-pack UI…', 'एक्ज़ाम-पैक UI लोड हो रहा है…')}</div></div>`;
+}
+// bindExamPackEvents(document, …) binds delegated listeners on the document
+// root; it needs the lazily imported module. Register the callbacks and bind
+// as soon as the module arrives (never kick off the chunk load here).
+let examPackDocBindCallbacks: ExamPackBindCallbacks | null = null;
+let examPackDocBindCallbacksBound = false;
+function bindExamPackDocEvents(): void {
+  if (examPackDocBindCallbacksBound || !examPackDocBindCallbacks || !examPackUiModule) return;
+  examPackUiModule.bindExamPackEvents(document, examPackDocBindCallbacks);
+  examPackDocBindCallbacksBound = true;
+}
+function requestExamPackDocBind(callbacks: ExamPackBindCallbacks): void {
+  examPackDocBindCallbacks = callbacks;
+  bindExamPackDocEvents();
+}
+
+// ---- Tiny sync storage mirrors (logic-identical copies of the storage
+// helpers in packages/shared/utils/examPackUiShared.ts: ATTEMPT_HISTORY_KEY /
+// EXAM_DATES_KEY section, getWeakestChapterGroups and mergeAttempts).
+// These run on synchronous boot paths (vault push payload, dashboard
+// counters, dual-progress summary), so they cannot live in the lazily
+// imported exam-pack UI chunk.
+const ATTEMPT_HISTORY_KEY = 'abhyasos_attempt_history_v1';
+
+function loadAttempts(): AttemptRecord[] {
+  try {
+    const parsed = JSON.parse(localStorage.getItem(ATTEMPT_HISTORY_KEY) || '[]') as unknown;
+    return Array.isArray(parsed) ? (parsed as AttemptRecord[]) : [];
+  } catch {
+    return [];
+  }
+}
+
+function recordAttempts(items: AttemptRecord[]): void {
+  if (!items || items.length === 0) return;
+  try {
+    const all = [...loadAttempts(), ...items].slice(-800);
+    localStorage.setItem(ATTEMPT_HISTORY_KEY, JSON.stringify(all));
+  } catch {
+    /* storage unavailable */
+  }
+}
+
+function getWeakestChapterGroups(attempts: AttemptRecord[], scope: 'all' | 'NEET' | 'JEE' | 'board'): WeakChapterGroup[] {
+  const filtered = (scope === 'all' ? attempts : attempts.filter((a) => a.scope === scope)).filter((a) => a.attempted);
+  const map = new Map<string, WeakChapterGroup & { chapterTitle: string }>();
+  for (const a of filtered) {
+    const key = `${a.subjectId || a.subject}|${a.chapterId ?? a.chapterTitle}`;
+    const g = map.get(key) || {
+      subject: a.subject,
+      subjectId: a.subjectId,
+      chapterId: a.chapterId,
+      label: a.chapterTitle,
+      chapterTitle: a.chapterTitle,
+      total: 0,
+      correct: 0,
+      acc: 0,
+    };
+    g.total += 1;
+    if (a.correct) g.correct += 1;
+    map.set(key, g);
+  }
+  return [...map.values()]
+    .map((g) => ({ ...g, acc: g.total > 0 ? Math.round((g.correct / g.total) * 100) : 0 }))
+    .sort((x, y) => x.acc - y.acc || y.total - x.total);
+}
+
+function mergeAttempts(remote: AttemptRecord[]): number {
+  if (!Array.isArray(remote) || remote.length === 0) return 0;
+  const existing = loadAttempts();
+  const byId = new Map(existing.map((a) => [a.id, a]));
+  let added = 0;
+  for (const item of remote) {
+    if (!item || typeof item !== 'object' || !item.id || byId.has(item.id)) continue;
+    byId.set(item.id, item);
+    added += 1;
+  }
+  if (added > 0) {
+    const merged = [...byId.values()].sort((a, b) => (a.ts || 0) - (b.ts || 0)).slice(-800);
+    try {
+      localStorage.setItem(ATTEMPT_HISTORY_KEY, JSON.stringify(merged));
+    } catch {
+      /* storage unavailable */
+    }
+  }
+  return added;
+}
+
+const EXAM_DATES_KEY = 'abhyasos_exam_dates_v1';
+
+function loadExamDates(): Record<ExamDateKey, string> {
+  try {
+    const parsed = JSON.parse(localStorage.getItem(EXAM_DATES_KEY) || '{}') as Record<string, unknown>;
+    return {
+      board: typeof parsed.board === 'string' ? parsed.board : '',
+      neet: typeof parsed.neet === 'string' ? parsed.neet : '',
+      jee: typeof parsed.jee === 'string' ? parsed.jee : '',
+    };
+  } catch {
+    return { board: '', neet: '', jee: '' };
+  }
 }
 import {
   renderAbhyasOsLogoHtml,
@@ -5538,7 +5676,9 @@ function renderDashboardTabHtml(): string {
   // 2A. Team Test hub (prominent, outside deep cards — visible for every track)
   if (isFeatureActive('practice_tests')) {
     const teamPreset = state.activeTrackId.startsWith('neet') ? 'NEET' : state.activeTrackId.startsWith('jee') ? 'JEE' : state.activeTrackId === 'board_neet_jee' ? 'board' : 'competitive';
-    html += renderTeamTestHubHtml({ isEn: state.settings.studyMedium === 'en', presetExam: teamPreset });
+    const examPackUi = getExamPackUiModule();
+    if (examPackUi) html += examPackUi.renderTeamTestHubHtml({ isEn: state.settings.studyMedium === 'en', presetExam: teamPreset });
+    else html += renderExamPackUiLoadingHtml();
   }
 
   // 2B. Exam-Based Track Pack (under-10 exam tracks): Notes + PYQ + Revision + Mock Test
@@ -5546,22 +5686,28 @@ function renderDashboardTabHtml(): string {
     const examPack = getExamTrackPackById(state.activeTrackId);
     if (examPack) {
       if (isFeatureActive('exam_packs')) {
-        html += renderExamPackHtml(examPack, {
+        const examPackUi = getExamPackUiModule();
+        if (examPackUi) html += examPackUi.renderExamPackHtml(examPack, {
           isEn: state.settings.studyMedium === 'en',
           selectedTrackId: state.activeTrackId,
         });
+        else html += renderExamPackUiLoadingHtml();
       } else {
         html += renderFeatureRestrictedCardHtml('exam_packs');
       }
     } else if (state.activeTrackId === 'jee_main_adv') {
       if (isFeatureActive('exam_packs')) {
-        html += renderJeeOfficialCardHtml(jeeOfficialFeedCache, state.settings.studyMedium === 'en', 'JEE', { attempts: loadAttempts(), completedKeys: Object.keys(state.completedChapters), examDates: loadExamDates() });
+        const examPackUi = getExamPackUiModule();
+        if (examPackUi) html += examPackUi.renderJeeOfficialCardHtml(jeeOfficialFeedCache, state.settings.studyMedium === 'en', 'JEE', { attempts: loadAttempts(), completedKeys: Object.keys(state.completedChapters), examDates: loadExamDates() });
+        else html += renderExamPackUiLoadingHtml();
       } else {
         html += renderFeatureRestrictedCardHtml('exam_packs');
       }
     } else if (state.activeTrackId === 'neet_ug') {
       if (isFeatureActive('exam_packs')) {
-        html += renderJeeOfficialCardHtml(neetOfficialFeedCache, state.settings.studyMedium === 'en', 'NEET', { attempts: loadAttempts(), completedKeys: Object.keys(state.completedChapters), examDates: loadExamDates() });
+        const examPackUi = getExamPackUiModule();
+        if (examPackUi) html += examPackUi.renderJeeOfficialCardHtml(neetOfficialFeedCache, state.settings.studyMedium === 'en', 'NEET', { attempts: loadAttempts(), completedKeys: Object.keys(state.completedChapters), examDates: loadExamDates() });
+        else html += renderExamPackUiLoadingHtml();
       } else {
         html += renderFeatureRestrictedCardHtml('exam_packs');
       }
@@ -5656,7 +5802,8 @@ function renderDashboardTabHtml(): string {
             detailHi: `${todayProg.cardsReviewed}/${state.targetPlan.cardsGoal} cards`,
           },
         ];
-        html += renderDualDashboardHtml({
+        const examPackUi = getExamPackUiModule();
+        if (examPackUi) html += examPackUi.renderDualDashboardHtml({
           isEn: state.settings.studyMedium === 'en',
           overallPct: dualTotal > 0 ? Math.round((dualDone / dualTotal) * 100) : 0,
           overallDone: dualDone,
@@ -5668,6 +5815,7 @@ function renderDashboardTabHtml(): string {
           completedKeys: Object.keys(state.completedChapters),
           examDates: loadExamDates(),
         });
+        else html += renderExamPackUiLoadingHtml();
       } else {
         html += renderFeatureRestrictedCardHtml('exam_packs');
       }
@@ -10875,7 +11023,9 @@ async function fetchOfficialFeedJson(kind: 'JEE' | 'NEET'): Promise<JeeOfficialF
 
 function renderBoardAnalysisHtml(): string {
   if (!isFeatureActive('practice_tests')) return '';
-  return renderAnalysisDashboardHtml({
+  const examPackUi = getExamPackUiModule();
+  if (!examPackUi) return renderExamPackUiLoadingHtml();
+  return examPackUi.renderAnalysisDashboardHtml({
     isEn: state.settings.studyMedium === 'en',
     scope: 'board',
     attempts: loadAttempts(),
@@ -15427,7 +15577,7 @@ function bindFirebaseCloudEvents(): void {
       renderApp();
     });
   });
-  bindExamPackEvents(document, {
+  const examPackDocBindCallbacks: ExamPackBindCallbacks = {
     onTrackChange: (tid) => {
       state.activeTrackId = saveSelectedTrackId(tid);
       state.onboardingDraft.targetTrackId = state.activeTrackId;
@@ -15478,23 +15628,28 @@ function bindFirebaseCloudEvents(): void {
     onSubmitReport: (report) => {
       void addQuestionReport(report);
     },
-  });
+  };
+  // bindExamPackEvents needs the lazily imported module; bind once it loads.
+  requestExamPackDocBind(examPackDocBindCallbacks);
   document.querySelectorAll<HTMLElement>('[data-official-feed-card]').forEach((el) => {
     if (el.dataset.jeeFeedLoaded) return;
     el.dataset.jeeFeedLoaded = '1';
     const kind = el.dataset.kind === 'NEET' ? 'NEET' : 'JEE';
     void (async () => {
       try {
+        // The exam-pack chunk must be here before the card can render; wait
+        // for the lazy load (the feed fetch result is cached).
+        const examPackUi = await ensureExamPackUiLoaded();
         let feed = kind === 'NEET' ? neetOfficialFeedCache : jeeOfficialFeedCache;
         if (!feed) {
           feed = await fetchOfficialFeedJson(kind);
           if (kind === 'NEET') neetOfficialFeedCache = feed;
           else jeeOfficialFeedCache = feed;
         }
-        el.outerHTML = renderJeeOfficialCardHtml(feed, state.settings.studyMedium === 'en', kind, { attempts: loadAttempts(), completedKeys: Object.keys(state.completedChapters), examDates: loadExamDates() });
+        el.outerHTML = examPackUi.renderJeeOfficialCardHtml(feed, state.settings.studyMedium === 'en', kind, { attempts: loadAttempts(), completedKeys: Object.keys(state.completedChapters), examDates: loadExamDates() });
         const newCard = document.querySelector<HTMLElement>('[data-official-feed-card]');
         if (newCard) {
-          bindExamPackEvents(newCard, {
+          examPackUi.bindExamPackEvents(newCard, {
             onOpenTab: (tab) => {
               state.tab = tab === 'tests' ? 'tests' : tab === 'revision' ? 'revision' : 'notes';
               renderApp();
@@ -15618,14 +15773,23 @@ function bindFirebaseCloudEvents(): void {
       const idx = Number(btn.dataset.reportCbt || 0);
       const m = t.mcqs[idx];
       if (!m) return;
-      openQuestionReportModal(document, {
-        subjectId: t.subjectId,
-        subject: t.subjectHindi || t.subjectId,
-        chapterId: m.chapterId || 1,
-        chapter: m.chapterTitle || '',
-        qtype: 'mcq',
-        questionText: state.settings.studyMedium === 'en' ? m.questionEn || m.question : m.question,
-      });
+      const openReport = (examPackUi: typeof import('@shared/utils/examPackUiShared')) => {
+        examPackUi.openQuestionReportModal(document, {
+          subjectId: t.subjectId,
+          subject: t.subjectHindi || t.subjectId,
+          chapterId: m.chapterId || 1,
+          chapter: m.chapterTitle || '',
+          qtype: 'mcq',
+          questionText: state.settings.studyMedium === 'en' ? m.questionEn || m.question : m.question,
+        });
+      };
+      if (examPackUiModule) {
+        openReport(examPackUiModule);
+      } else {
+        // ensureExamPackUiLoaded() re-renders once the chunk arrives (so the
+        // modal markup exists), then this trailing open runs.
+        void ensureExamPackUiLoaded().then(openReport).catch(() => undefined);
+      }
     });
   });
   document.querySelectorAll<HTMLButtonElement>('[data-dual-rev-subject]').forEach((btn) => {
@@ -19533,7 +19697,37 @@ function rerenderPreservingScroll(selector: string): void {
   }
 }
 
+// ---------------------------------------------------------------------------
+// renderApp re-entrancy coalescing guard
+// A single event path can trigger renderApp() several times synchronously.
+// Instead of tearing the DOM down and re-binding N times, a nested call is
+// coalesced into ONE trailing re-render (queued, never dropped, so the final
+// DOM always reflects the latest state). No render is lost.
+// ---------------------------------------------------------------------------
+let renderAppInFlight = false;
+let renderAppQueued = false;
+// Last XP value pushed to the native top-bar badge; guards the JNI bridge call
+// so it only fires when the value actually changes (not on every dashboard render).
+let lastSyncedTopBarXp: number | null = null;
+
 function renderApp(): void {
+  if (renderAppInFlight) {
+    renderAppQueued = true;
+    return;
+  }
+  renderAppInFlight = true;
+  try {
+    renderAppInner();
+  } finally {
+    renderAppInFlight = false;
+  }
+  if (renderAppQueued) {
+    renderAppQueued = false;
+    renderApp();
+  }
+}
+
+function renderAppInner(): void {
   const root = document.getElementById('app');
   if (!root) return;
 
@@ -19661,10 +19855,13 @@ function renderApp(): void {
         studyMedium: state.settings.studyMedium,
       });
     }
-    try {
-      getNativeBridge()?.updateTopBarXpBadge?.(topBarXp.totalXp);
-    } catch {
-      // ignore native top bar XP sync errors
+    if (topBarXp.totalXp !== lastSyncedTopBarXp) {
+      lastSyncedTopBarXp = topBarXp.totalXp;
+      try {
+        getNativeBridge()?.updateTopBarXpBadge?.(topBarXp.totalXp);
+      } catch {
+        // ignore native top bar XP sync errors
+      }
     }
   }
 
@@ -19787,7 +19984,7 @@ function renderApp(): void {
       ${isLiveExamActive ? '' : renderUnifiedUpdateModalHtml()}
       ${isLiveExamActive ? '' : renderBottomSheetPickerHtml()}
       ${isLiveExamActive ? '' : renderNoticeDrawerHtml()}
-      ${isLiveExamActive ? '' : renderQuestionReportModalHtml(state.settings.studyMedium === 'en')}
+      ${isLiveExamActive ? '' : (examPackUiModule ? examPackUiModule.renderQuestionReportModalHtml(state.settings.studyMedium === 'en') : renderExamPackUiLoadingHtml())}
       ${isLiveExamActive || !isFeatureActive('bookmarks_notes') ? '' : renderSnapFlashcardModalHtml()}
       ${isLiveExamActive || !isFeatureActive('formula_sheet') ? '' : renderFormulaPocketSheetModalHtml()}
       ${isLiveExamActive || !isFeatureActive('revision_flashcards') ? '' : renderChapterFlashcardsModalHtml()}

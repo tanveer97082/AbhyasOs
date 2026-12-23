@@ -285,10 +285,31 @@ sites. Replace only the hottest triggers, one patch per commit:
 - Measured: index CSS **411.60 → 383.86 kB raw** (64.68 → 60.85 kB gzip,
   −6.7% / −5.9%); the admin chunk gains 3.86 kB / 1.24 kB gzip of lazy CSS.
   Portal CSS unchanged (00-tokens was never edited).
-- Reported, not changed: infinite `box-shadow` animation on the always-visible
-  topbar streak button; permanent `will-change` on usually-closed drawers;
-  remaining `backdrop-filter` on overlays and in-app PDF bars; 466
-  `!important` declarations and zero `@layer`.
+- Reported, not changed: remaining `backdrop-filter` on overlays and in-app
+  PDF bars; 466 `!important` declarations and zero `@layer`. The infinite
+  streak `box-shadow` animation and the permanent `will-change` rules were
+  fixed on `main` on 2026-12-23 (see the paint/GPU follow-up below).
+
+### Paint/GPU follow-up (2026-12-23)
+
+The CSS hunks of `8c98096` (`perf/web-paint-churn`) are now on `main`; its
+`dashChSearch` removal had already landed separately as `a48142a` (Phase 4).
+
+- **Topbar streak aura:** infinite `box-shadow` keyframes (repaint every frame
+  on an always-visible button) replaced by a `::after` ring animated with
+  `opacity`/`transform` only (compositor-friendly), same 2.8 s cadence and
+  amber glow, disabled under `prefers-reduced-motion: reduce`.
+- **`will-change` scoped to active states:** nav drawer panel only while
+  `.nav-drawer-backdrop.open`; swipeable flashcard shells only for
+  `.is-dragging` / `.fly-right` / `.fly-left`. Closed/hidden elements no
+  longer hold compositor layers.
+- **Reduced-motion coverage completed** for the remaining infinite
+  animations: `liveMegaPulse`, `liveHistPulse` and `fb-skel-shimmer`.
+  `streakAuraPulse`, `diagPulseAnim`, `cbtMicPulse` and `abhyasKpiShimmer`
+  were already covered.
+- Measured on `main` (local `gzip -c`): index CSS 383,756 → 384,305 B raw
+  (60,703 → 60,737 B gzip); lazy `firebaseCloudModals` CSS 3,858 → 3,950 B raw
+  (1,273 → 1,310 B gzip). All 11 local gates PASSED.
 
 ## Phase 5b / Part 4 — `!important` audit + `@layer` assessment (2026-12-23)
 

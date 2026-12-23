@@ -1646,6 +1646,12 @@ html[data-theme="amoled"] .exam-precheck-modal {
   animation: liveMegaPulse 1.5s ease-in-out infinite;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .live-mega-pulse {
+    animation: none !important;
+  }
+}
+
 .live-mega-timer {
   font-size: 11.2px;
   font-weight: 800;

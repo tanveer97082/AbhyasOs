@@ -8193,25 +8193,50 @@ function settingsModalsDeps(): SettingsModalsDeps {
 
 let settingsModalsModule: typeof import('./ui/settingsModals') | null = null;
 let settingsModalsModuleLoading = false;
+let settingsModalsModuleError = false;
 
 function getSettingsModalsModule(): typeof import('./ui/settingsModals') | null {
-  if (!settingsModalsModule && !settingsModalsModuleLoading) {
+  if (!settingsModalsModule && !settingsModalsModuleLoading && !settingsModalsModuleError) {
     settingsModalsModuleLoading = true;
     void import('./ui/settingsModals')
       .then((mod) => {
         settingsModalsModule = mod;
       })
-      .catch(() => undefined)
+      .catch(() => {
+        settingsModalsModuleError = true;
+      })
       .finally(() => {
         settingsModalsModuleLoading = false;
-        if (settingsModalsModule && (state.settingsModalOpen || state.shareApkModalOpen || state.crashModalOpen || state.crashBannerDraft)) renderApp();
+        if ((settingsModalsModule || settingsModalsModuleError) && (state.settingsModalOpen || state.shareApkModalOpen || state.crashModalOpen || state.crashBannerDraft)) renderApp();
       });
   }
   return settingsModalsModule;
 }
 
+/** Close every overlay served by the settings-modals chunk and clear its load error. */
+function closeSettingsModalsLoading(): void {
+  if (state.crashBannerDraft?.source === 'android_native') clearPendingNativeCrashOnDevice();
+  state.settingsModalOpen = false;
+  state.shareApkModalOpen = false;
+  state.crashModalOpen = false;
+  state.crashBannerDraft = null;
+  settingsModalsModuleError = false;
+  renderApp();
+}
+
+/** Retry the failed settings-modals chunk import. */
+function retrySettingsModalsModule(): void {
+  settingsModalsModuleError = false;
+  renderApp();
+}
+
 function renderSettingsModalsLoadingHtml(): string {
-  return `<div class="modal-backdrop open no-print"><div class="settings-modal" role="dialog" aria-label="${ui('Loading settings…', 'सेटिंग्स लोड हो रही हैं…')}"><div class="panel-card">⏳ ${ui('Loading…', 'लोड हो रहा है…')}</div></div></div>`;
+  const failed = settingsModalsModuleError;
+  const title = failed ? `⚠ ${ui('Could not load this panel', 'यह पैनल लोड नहीं हो सका')}` : `⚙ ${ui('Loading settings…', 'सेटिंग्स लोड हो रही हैं…')}`;
+  const body = failed
+    ? `${ui('Check your connection and try again.', 'कनेक्शन जाँचें और फिर कोशिश करें।')} <button type="button" class="btn btn-primary btn-sm" id="btnRetrySettingsModalsModule">🔄 ${ui('Retry', 'फिर कोशिश करें')}</button>`
+    : `⏳ ${ui('Loading…', 'लोड हो रहा है…')}`;
+  return `<div class="modal-backdrop open no-print" id="settingsModalsLoadingBackdrop"><div class="settings-modal" role="dialog" aria-modal="true" aria-label="${title}"><div class="modal-head" style="margin-bottom:8px;"><div class="modal-title">${title}</div><button type="button" class="modal-close" id="btnCloseSettingsModalsLoading" aria-label="${ui('Close', 'बंद करें')}">✕</button></div><div class="panel-card">${body}</div></div></div>`;
 }
 
 function renderCrashReporterLoadingHtml(): string {
@@ -8289,6 +8314,9 @@ function closeAllOverlays(): void {
   state.fb.mentorModalOpen = false;
   state.fb.inspectorOpen = false;
   hideViewAsMenu();
+  // Clear lazy-chunk load errors so reopening a modal retries its import.
+  settingsModalsModuleError = false;
+  studentProfileModalsModuleError = false;
 }
 
 function closeAllTopBarSheets(): void {
@@ -9011,25 +9039,47 @@ function studentProfileModalsDeps(): StudentProfileModalsDeps {
 
 let studentProfileModalsModule: typeof import('./ui/studentProfileModals') | null = null;
 let studentProfileModalsModuleLoading = false;
+let studentProfileModalsModuleError = false;
 
 function getStudentProfileModalsModule(): typeof import('./ui/studentProfileModals') | null {
-  if (!studentProfileModalsModule && !studentProfileModalsModuleLoading) {
+  if (!studentProfileModalsModule && !studentProfileModalsModuleLoading && !studentProfileModalsModuleError) {
     studentProfileModalsModuleLoading = true;
     void import('./ui/studentProfileModals')
       .then((mod) => {
         studentProfileModalsModule = mod;
       })
-      .catch(() => undefined)
+      .catch(() => {
+        studentProfileModalsModuleError = true;
+      })
       .finally(() => {
         studentProfileModalsModuleLoading = false;
-        if (studentProfileModalsModule && (state.profileModalOpen || state.bookmarksDrawerOpen)) renderApp();
+        if ((studentProfileModalsModule || studentProfileModalsModuleError) && (state.profileModalOpen || state.bookmarksDrawerOpen)) renderApp();
       });
   }
   return studentProfileModalsModule;
 }
 
+/** Close the profile modal / bookmarks drawer and clear the chunk load error. */
+function closeStudentProfileModalsLoading(): void {
+  state.profileModalOpen = false;
+  state.bookmarksDrawerOpen = false;
+  studentProfileModalsModuleError = false;
+  renderApp();
+}
+
+/** Retry the failed student-profile-modals chunk import. */
+function retryStudentProfileModalsModule(): void {
+  studentProfileModalsModuleError = false;
+  renderApp();
+}
+
 function renderStudentProfileModalsLoadingHtml(): string {
-  return `<div class="modal-backdrop open no-print"><div class="settings-modal" role="dialog" aria-label="${ui('Loading profile…', 'प्रोफ़ाइल लोड हो रही है…')}"><div class="panel-card">⏳ ${ui('Loading…', 'लोड हो रहा है…')}</div></div></div>`;
+  const failed = studentProfileModalsModuleError;
+  const title = failed ? `⚠ ${ui('Could not load this panel', 'यह पैनल लोड नहीं हो सका')}` : `👤 ${ui('Loading profile…', 'प्रोफ़ाइल लोड हो रही है…')}`;
+  const body = failed
+    ? `${ui('Check your connection and try again.', 'कनेक्शन जाँचें और फिर कोशिश करें।')} <button type="button" class="btn btn-primary btn-sm" id="btnRetryStudentProfileModalsModule">🔄 ${ui('Retry', 'फिर कोशिश करें')}</button>`
+    : `⏳ ${ui('Loading…', 'लोड हो रहा है…')}`;
+  return `<div class="modal-backdrop open no-print" id="studentProfileModalsLoadingBackdrop"><div class="settings-modal" role="dialog" aria-modal="true" aria-label="${title}"><div class="modal-head" style="margin-bottom:8px;"><div class="modal-title">${title}</div><button type="button" class="modal-close" id="btnCloseStudentProfileModalsLoading" aria-label="${ui('Close', 'बंद करें')}">✕</button></div><div class="panel-card">${body}</div></div></div>`;
 }
 
 function renderStudentProfileModalHtml(): string {
@@ -20586,6 +20636,9 @@ function bindEvents(): void {
   document.getElementById('studentProfileBackdrop')?.addEventListener('click', (e) => {
     if (e.target === e.currentTarget) closeStudentProfile();
   });
+  document.getElementById('btnCloseStudentProfileModalsLoading')?.addEventListener('click', closeStudentProfileModalsLoading);
+  document.getElementById('btnRetryStudentProfileModalsModule')?.addEventListener('click', retryStudentProfileModalsModule);
+  bindBackdropClose('studentProfileModalsLoadingBackdrop', closeStudentProfileModalsLoading);
   document.getElementById('btnProfileSwitchStudentView')?.addEventListener('click', () => {
     state.forceStudentProfileView = true;
     renderApp();
@@ -21144,6 +21197,9 @@ function bindEvents(): void {
   document.getElementById('settingsModalBackdrop')?.addEventListener('click', (e) => {
     if (e.target === e.currentTarget) closeSettings();
   });
+  document.getElementById('btnCloseSettingsModalsLoading')?.addEventListener('click', closeSettingsModalsLoading);
+  document.getElementById('btnRetrySettingsModalsModule')?.addEventListener('click', retrySettingsModalsModule);
+  bindBackdropClose('settingsModalsLoadingBackdrop', closeSettingsModalsLoading);
   document.querySelectorAll<HTMLButtonElement>('[data-toggle-settings-dd]').forEach((btn) => {
     btn.addEventListener('click', () => {
       const target = btn.dataset.toggleSettingsDd as 'theme' | 'medium' | 'subjects' | 'evaluator' | 'target' | 'track';
@@ -25397,8 +25453,8 @@ function bindEvents(): void {
         ? ui(`Remove bookmark for Question ${idx + 1}`, `प्रश्न ${idx + 1} का बुकमार्क हटाएँ`)
         : ui(`Bookmark Question ${idx + 1}`, `प्रश्न ${idx + 1} बुकमार्क करें`);
       const savedTitle = savedNow ? ui('Remove bookmark', 'बुकमार्क हटाएँ') : ui('Bookmark question', 'प्रश्न बुकमार्क करें');
-      btn.setAttribute('aria-label', esc(savedAriaLabel));
-      btn.setAttribute('title', esc(savedTitle));
+      btn.setAttribute('aria-label', savedAriaLabel);
+      btn.setAttribute('title', savedTitle);
       btn.textContent = savedNow ? '★' : '🔖';
     });
   });

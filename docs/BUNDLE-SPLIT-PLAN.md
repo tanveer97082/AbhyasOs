@@ -250,12 +250,18 @@ sites. Replace only the hottest triggers, one patch per commit:
    open, clearing a visible choice-limit notice). Timer ticks were already
    targeted (`#webLiveTimer` textContent). Entry 2,209 → 2,210 kB raw
    (494 → 495 kB gzip). All 11 local gates PASSED.
-2. Remaining audit notes: bottom-sheet search and flashcard search already do
+2. **CBT bookmark toggle (`[data-save-cbt-q]`)** ✅ DONE (2026-12-23) — the
+   click handler no longer full-renders the live exam screen. It toggles only
+   the clicked button's `saved` class, `aria-pressed`, `aria-label`, `title`
+   and icon textContent (★/🔖) via `isQuestionSaved()`, keeping state local
+   through `toggleSavedQuestion()` → localStorage. Full `renderApp()` remains
+   the fallback path (early-return if there is no active test session).
+   Prevents scroll jump & flicker during exams.
+3. Remaining audit notes: bottom-sheet search and flashcard search already do
    targeted container re-renders (`rerenderPreservingScroll`,
-   `#qrFcDeckArea`); `[data-save-cbt-q]` bookmark toggles and modal open/close
-   still full-render but are single-tap actions, not typing paths.
-   `dashChSearch` binder is dead (its element is never rendered) — remove in a
-   cleanup pass.
+   `#qrFcDeckArea`); modal open/close still full-render but is a single-tap
+   action, not a typing path. `dashChSearch` binder is dead (its element is
+   never rendered) — remove in a cleanup pass.
 
 ## Phase 5 — CSS audit (2026-12-22)
 

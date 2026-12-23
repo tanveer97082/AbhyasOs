@@ -616,8 +616,8 @@ html[data-theme="editorial"] .diag-pin-chip.active-inspect {
 }
 
 .diag-pin-chip.active-inspect .diag-pin-badge {
-  background: #3b82f6 !important;
-  color: #ffffff !important;
+  background: #3b82f6;
+  color: #ffffff;
 }
 
 .diag-pin-group.is-wrong {

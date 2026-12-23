@@ -1945,7 +1945,7 @@ body.overlay-scroll-lock .main-viewport {
 
 .a4-sheet.rtl-urdu .notes-quiz-opt {
   direction: rtl !important;
-  text-align: right !important;
+  text-align: right;
   padding: 12px 14px !important;
   font-family: 'Noto Nastaliq Urdu', 'Noto Naskh Arabic', 'Nafees Web Naskh', serif !important;
   font-size: 17.5px !important;

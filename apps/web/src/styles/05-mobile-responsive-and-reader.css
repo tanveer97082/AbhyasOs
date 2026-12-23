@@ -1711,8 +1711,8 @@ html[data-theme="high-contrast"] .topic-pill-btn.active {
 }
 
 .a4-sheet.topic-progressive-sheet .notes-body-source {
-  column-count: 1 !important;
-  columns: 1 !important;
+  column-count: 1;
+  columns: 1;
 }
 
 
@@ -1808,9 +1808,9 @@ html[data-theme="high-contrast"] .topic-nav-next {
   .notes-stage-wrap:not(.real-1to1) .a4-sheet.cols-2 .notes-body-source,
   .notes-stage-wrap:not(.real-1to1) .a4-sheet.cols-3 .notes-body-source,
   .notes-stage-wrap:not(.real-1to1) .a4-sheet .notes-body-source {
-    column-count: 1 !important;
-    columns: 1 !important;
-    column-rule: none !important;
+    column-count: 1;
+    columns: 1;
+    column-rule: none;
   }
 
   .notes-stage-wrap:not(.real-1to1) .notes-body-source p,

@@ -1107,7 +1107,7 @@ html[data-theme="forest"] .ebook-rationalized-tag {
 
 .q-card.q-card-extra {
   border-color: #D97706 !important;
-  border-style: dashed !important;
+  border-style: dashed;
 }
 
 .opt-choice.extra-sel {

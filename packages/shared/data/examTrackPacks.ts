@@ -47,6 +47,14 @@ export interface ExamPackPyqSet {
   questions: ExamPackQuestion[];
 }
 
+/** Lazy PYQ data bundle loaded on demand by the exam-pack UI (never at boot). */
+export interface ExamPackPyqDataBundle {
+  jnvstA: ExamPackQuestion[];
+  jnvstB: ExamPackQuestion[];
+  jnvst9: ExamPackQuestion[];
+  under10: Record<string, ExamPackPyqSet[]>;
+}
+
 export interface ExamTrackPack {
   trackId: string;
   level: 'top' | 'foundation';

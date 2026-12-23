@@ -1,6 +1,7 @@
 import { esc } from './mathSanitizer';
 import { buildAdvancedMcqHtml } from './bsebBlueprint';
-import { EXAM_TRACK_PACKS, type ExamTrackPack, type ExamPackQuestion } from '../data/examTrackPacks';
+import { EXAM_TRACK_PACKS, getExamTrackPackById, type ExamTrackPack, type ExamPackQuestion, type ExamPackPyqDataBundle } from '../data/examTrackPacks';
+export { getExamTrackPackById };
 import { getCompetitivePyqSet, countBySyllabusStatus, type CompetitivePyq } from '../data/competitivePyqSets';
 import { getSyllabusScope, classifySyllabusScope, type CompetitiveExamId } from '../data/syllabusScope';
 
@@ -3229,4 +3230,14 @@ export function renderJeeOfficialCardHtml(
   ${analysisOpts?.attempts ? renderAnalysisDashboardHtml({ isEn, scope: examId, attempts: analysisOpts.attempts, completedKeys: analysisOpts.completedKeys }) : ''}
   ${sourceLine ? `<p class="ep-note">Sources: ${sourceLine}</p>` : ''}
 </section>`;
+}
+
+// Lazy PYQ bundle attached after the exam-pack UI module loads (never at boot).
+// Populated by main.ts via dynamic import of @shared/data/examPackPyqData.
+let examPackPyqBundle: ExamPackPyqDataBundle | null = null;
+export function attachExamPackPyqData(bundle: ExamPackPyqDataBundle): void {
+  examPackPyqBundle = bundle;
+}
+export function getExamPackPyqBundle(): ExamPackPyqDataBundle | null {
+  return examPackPyqBundle;
 }

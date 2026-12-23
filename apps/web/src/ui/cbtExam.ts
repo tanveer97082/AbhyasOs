@@ -20,6 +20,10 @@ import { esc, escMath } from '@shared/utils/mathSanitizer';
 import { isUrduSubjectId } from '@shared/utils/subjectScopeShared';
 import type { AppState, CbtExamShellFns } from '../main';
 
+// Deferred feature CSS: loaded only when the CBT exam view is opened.
+void import('../styles/06-diagram-lab-and-cbt-exam.css');
+void import('../styles/07-cbt-themes-history-and-firebase.css');
+
 export type CbtExamState = Pick<
   AppState,
   | 'activeSection'

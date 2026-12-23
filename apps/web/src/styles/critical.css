@@ -1,0 +1,1589 @@
+/* AbhyasOS Critical CSS — render-blocking entry for the signed-out auth gate.
+   Only tokens, core shell, and auth-gate bands are here. Heavy post-login /
+   feature styles (06, 07, 09, 11, print studio) are dynamically imported by
+   their view modules. */
+@import './00-tokens-and-themes.css';
+@import './01-theme-and-base-shell.css';
+
+/* ==================== AUTH GATE BANDS (signed-out) ==================== */
+/* Extracted from 08-focus-shield-pdf-audio-and-brand.css (pre-login rebuild,
+   2026-12-22). Scoped --ag-* vars alias the active theme-palette tokens. */
+/* ==================== FULL-SCREEN AUTH GATE / LANDING (signed-out) ==================== */
+/* Palette-tokenized (2026-12-22 pre-login rebuild): scoped --ag-* vars alias the
+   active theme-palette.css tokens, so switching the app theme re-skins the gate.
+   Fallbacks = previous Obsidian values, identical look when tokens are absent. */
+.auth-gate {
+  --ag-bg: var(--bg-app, #09090b);
+  --ag-card: var(--bg-card, #18181b);
+  --ag-elev: var(--bg-elevated, #1c1c21);
+  --ag-ink: var(--text-primary, #fafafa);
+  --ag-muted: var(--text-secondary, #a1a1aa);
+  --ag-border: var(--border-subtle, #27272a);
+  --ag-border-strong: var(--border, #3f3f46);
+  --ag-brand: var(--brand, #2563eb);
+  --ag-brand-dark: var(--brand-dark, #60a5fa);
+  --ag-brand-hover: var(--brand-dark, #1d4ed8);
+  --ag-ok: var(--ok, #10b981);
+  --ag-warn: var(--warn, #f59e0b);
+  --ag-danger: var(--danger, #ef4444);
+  --ag-accent-spark: var(--accent-spark, #06b6d4);
+  position: fixed;
+  inset: 0;
+  z-index: 3000;
+  background:
+    radial-gradient(900px 420px at 15% -6%, color-mix(in srgb, var(--ag-brand) 12%, transparent), transparent 60%),
+    var(--ag-bg);
+  color: var(--ag-ink);
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  overflow-y: auto;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Pre-login direction (2026-12-22): NO blue on the gate — emerald primary that
+   matches the logo's green half and cyan spark, in both Dark and Light modes.
+   Explicit values (not var(--brand)) so a custom accent colour still can't
+   bring blue back onto the signed-out page. */
+html[data-theme="abhyas-dark"] .auth-gate,
+html[data-theme="amoled"] .auth-gate {
+  --ag-brand: #10b981;
+  --ag-brand-dark: #34d399;
+  --ag-brand-hover: #34d399;
+}
+html[data-theme="abhyas-light"] .auth-gate,
+html[data-theme="light"] .auth-gate {
+  --ag-brand: #059669;
+  --ag-brand-dark: #047857;
+  --ag-brand-hover: #065f46;
+}
+
+.auth-gate *,
+.auth-gate *::before,
+.auth-gate *::after {
+  box-sizing: border-box;
+}
+
+/* Sticky minimal blurred navbar */
+.auth-gate-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  width: 100%;
+  background: color-mix(in srgb, var(--ag-bg) 88%, transparent);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--ag-border);
+  padding-top: env(safe-area-inset-top);
+}
+
+.auth-gate-topbar-inner {
+  width: min(1160px, 100%);
+  margin: 0 auto;
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.auth-gate-brand {
+  text-decoration: none;
+  color: inherit;
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.auth-gate-topbar-links {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.auth-gate-nav-link {
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--ag-muted);
+  text-decoration: none;
+  padding: 7px 12px;
+  border-radius: 8px;
+  transition: color 0.15s ease, background 0.15s ease;
+}
+
+.auth-gate-nav-link:hover {
+  color: var(--ag-ink);
+  background: color-mix(in srgb, var(--ag-ink) 5%, transparent);
+}
+
+.auth-gate-topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.auth-gate-lang-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid var(--ag-border);
+  background: var(--ag-card);
+  color: var(--ag-ink);
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.auth-gate-lang-btn:hover {
+  border-color: var(--ag-border-strong);
+  background: var(--ag-elev);
+}
+
+/* Eye Shield button – same style as language button */
+.auth-gate-eye-shield-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid var(--ag-border);
+  background: var(--ag-card);
+  color: var(--ag-ink);
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.auth-gate-eye-shield-btn:hover {
+  border-color: var(--ag-border-strong);
+  background: var(--ag-elev);
+}
+
+.auth-gate-eye-shield-btn.active {
+  border-color: var(--ag-brand);
+  background: color-mix(in srgb, var(--ag-brand) 14%, transparent);
+  color: var(--ag-ink);
+}
+
+/* Guest preview shell: minimal topbar and a bottom nav scoped to the preview */
+.topbar-guest-signin {
+  border: 1px solid var(--brand, #10b981);
+  background: var(--brand, #10b981);
+  color: var(--brand-ink, #ffffff);
+  border-radius: 8px;
+  padding: 7px 14px;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: filter 0.15s ease;
+}
+
+.topbar-guest-signin:hover {
+  filter: brightness(1.06);
+}
+
+.bottom-nav.bottom-nav--guest {
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+}
+
+/* Eye Shield comfort layer: warm amber tint over the active theme. It is an
+   overlay only (pointer-events none), so Dark/Light never changes underneath. */
+html.eye-shield-active body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: 2147483646;
+  pointer-events: none;
+  background: rgba(255, 160, 60, 0.15);
+}
+
+.auth-gate-signin-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--brand-ink, #ffffff);
+  background: var(--ag-brand);
+  border: 1px solid var(--ag-brand);
+  padding: 7px 14px;
+  border-radius: 8px;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.auth-gate-signin-pill:hover {
+  border-color: var(--ag-brand-hover);
+  background: var(--ag-brand-hover);
+}
+
+.auth-gate-container {
+  width: min(1160px, 100%);
+  margin: 0 auto;
+  padding: 0 24px 64px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+/* Hero (above the fold) */
+.auth-gate-shell {
+  display: grid;
+  grid-template-columns: minmax(0, 1.18fr) minmax(0, 410px);
+  gap: 56px;
+  align-items: center;
+  padding: 64px 0 72px;
+}
+
+.auth-gate-hero-intro {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+
+.auth-gate-badge {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 13px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: var(--ag-brand-dark);
+  background: color-mix(in srgb, var(--ag-brand) 12%, transparent);
+  border: 1px solid color-mix(in srgb, var(--ag-brand) 28%, transparent);
+}
+
+.auth-gate-badge-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--ag-brand-dark);
+  flex-shrink: 0;
+}
+
+.auth-gate-headline {
+  margin: 0;
+  font-size: clamp(2.05rem, 4vw, 3.15rem);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+  color: var(--ag-ink);
+  max-width: 18ch;
+}
+
+.auth-gate-hl-accent {
+  color: var(--ag-brand-dark);
+}
+
+.auth-gate-lead {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--ag-muted);
+  max-width: 52ch;
+}
+
+.auth-gate-preview-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 6px;
+}
+
+.auth-gate-preview-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid var(--ag-brand);
+  background: var(--ag-brand);
+  color: var(--brand-ink, #ffffff);
+  transition: background 0.15s ease, border-color 0.15s ease, transform 0.12s ease;
+}
+
+.auth-gate-preview-btn:hover {
+  background: var(--ag-brand-hover);
+  border-color: var(--ag-brand-hover);
+  transform: translateY(-1px);
+}
+
+.auth-gate-preview-btn.is-secondary {
+  background: var(--ag-card);
+  border-color: var(--ag-border);
+  color: var(--ag-ink);
+}
+
+.auth-gate-preview-btn.is-secondary:hover {
+  background: var(--ag-border);
+  border-color: var(--ag-border-strong);
+}
+
+/* Clean 4-stat bar with thin vertical dividers */
+.auth-gate-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-top: 16px;
+  padding-top: 22px;
+  border-top: 1px solid var(--ag-border);
+}
+
+.auth-gate-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding-right: 16px;
+}
+
+.auth-gate-stat + .auth-gate-stat {
+  padding-left: 16px;
+  border-left: 1px solid var(--ag-border);
+}
+
+.auth-gate-stat strong {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ag-ink);
+  letter-spacing: -0.01em;
+}
+
+.auth-gate-stat span {
+  font-size: 12px;
+  color: var(--ag-muted);
+  font-weight: 500;
+}
+
+/* Refined compact Auth Card */
+.auth-gate-card {
+  width: 100%;
+  max-width: 410px;
+  justify-self: end;
+  background:
+    radial-gradient(120% 70% at 100% 0%, color-mix(in srgb, var(--ag-brand) 9%, transparent), transparent 60%),
+    var(--ag-card);
+  border: 1px solid var(--ag-border);
+  border-radius: 20px;
+  padding: 26px 24px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.4);
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+@keyframes auth-gate-card-in {
+  from { opacity: 0; transform: translate(-50%, calc(-50% + 10px)) scale(0.985); }
+  to { opacity: 1; transform: translate(-50%, -50%); }
+}
+
+.auth-gate-card-head {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-bottom: 2px;
+}
+
+.auth-gate-card-emblem {
+  display: inline-flex;
+  margin-bottom: 6px;
+}
+
+.auth-gate-card-eyebrow {
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--ag-brand-dark);
+}
+
+.auth-gate-card-title {
+  margin: 0;
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: var(--ag-ink);
+}
+
+/* Sign In / Create Account tabs */
+.auth-gate-auth-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3px;
+  background: var(--ag-bg);
+  border: 1px solid var(--ag-border);
+  border-radius: 11px;
+  padding: 3px;
+}
+
+.auth-gate-auth-tabs button {
+  border: none;
+  background: transparent;
+  color: var(--ag-muted);
+  font-size: 12.5px;
+  font-weight: 700;
+  padding: 8px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.auth-gate-auth-tabs button:hover {
+  color: var(--ag-ink);
+}
+
+.auth-gate-auth-tabs button[aria-selected="true"] {
+  background: var(--ag-card);
+  color: var(--ag-ink);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+}
+
+.auth-gate-sub {
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--ag-muted);
+  margin: 0;
+}
+
+.auth-guardian-consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  text-align: left;
+  font-size: 11.5px;
+  line-height: 1.45;
+  color: var(--ag-muted);
+  padding: 9px 11px;
+  border-radius: 11px;
+  border: 1px solid var(--ag-border);
+  background: color-mix(in srgb, var(--ag-brand) 4%, var(--ag-bg));
+  cursor: pointer;
+}
+
+.auth-guardian-consent input {
+  margin-top: 2px;
+  accent-color: var(--ag-brand);
+  flex-shrink: 0;
+}
+
+.auth-guardian-consent.needs-attention {
+  border-color: var(--ag-brand-dark) !important;
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--ag-brand) 22%, transparent);
+}
+
+.auth-gate-google-btn {
+  width: 100%;
+  min-height: 46px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border-radius: 11px;
+  border: 1px solid var(--ag-border-strong);
+  /* Stay classic Google white in every palette (brand button, not theme surface) */
+  background: #ffffff;
+  color: #111827;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.12s ease;
+}
+
+.auth-gate-google-btn:hover {
+  background: #f3f4f6;
+}
+
+.auth-gate-divider {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ag-muted);
+  margin: 2px 0;
+}
+
+.auth-gate-divider::before,
+.auth-gate-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--ag-border);
+}
+
+.auth-gate-field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.auth-gate-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.auth-gate-field-label {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--ag-muted);
+  letter-spacing: 0.01em;
+}
+
+.auth-gate-field-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.auth-gate-link-inline {
+  font-size: 11.5px;
+  padding: 0;
+}
+
+.auth-gate-input-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid var(--ag-border);
+  border-radius: 11px;
+  background: var(--ag-bg);
+  padding: 0 11px;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.auth-gate-input-wrap:focus-within {
+  border-color: var(--ag-brand);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--ag-brand) 18%, transparent);
+}
+
+.auth-gate-input-ico {
+  display: inline-flex;
+  color: var(--ag-muted);
+  flex-shrink: 0;
+}
+
+.auth-gate-input {
+  width: 100%;
+  min-height: 42px;
+  padding: 9px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--ag-border);
+  background: var(--ag-bg);
+  color: var(--ag-ink);
+  font-size: 13.5px;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.auth-gate-input-wrap .auth-gate-input {
+  border: none;
+  background: transparent;
+  box-shadow: none;
+  padding: 10px 0;
+  min-height: 44px;
+  flex: 1;
+  min-width: 0;
+  border-radius: 0;
+}
+
+.auth-gate-input-wrap .auth-gate-input:focus,
+.auth-gate-input-wrap .auth-gate-input:focus-visible {
+  border: none;
+  box-shadow: none;
+  /* The wrapper already shows the focus ring; avoid a second inner rectangle. */
+  outline: none;
+}
+
+.auth-gate-input::placeholder {
+  color: var(--ag-muted);
+}
+
+.auth-gate-input:focus {
+  border-color: var(--ag-brand);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--ag-brand) 20%, transparent);
+}
+
+.auth-gate-primary-btn {
+  width: 100%;
+  min-height: 46px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: none;
+  border-radius: 11px;
+  background: var(--ag-brand);
+  color: var(--brand-ink, #ffffff);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 22px color-mix(in srgb, var(--ag-brand) 30%, transparent);
+  transition: background 0.15s ease, transform 0.12s ease, box-shadow 0.15s ease;
+}
+
+.auth-gate-primary-btn:hover {
+  background: var(--ag-brand-hover);
+  transform: translateY(-1px);
+}
+
+.auth-gate-primary-btn:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+.auth-gate-btn-pending {
+  opacity: 0.72;
+}
+
+.auth-gate-link {
+  background: none;
+  border: none;
+  color: var(--ag-brand-dark);
+  font-weight: 500;
+  font-size: 12.5px;
+  cursor: pointer;
+  padding: 4px 2px;
+  transition: color 0.15s ease;
+}
+
+.auth-gate-link:hover {
+  color: var(--ag-brand-dark);
+  text-decoration: underline;
+}
+
+.auth-gate-wa {
+  border: 1px solid var(--ag-border);
+  border-radius: 12px;
+  padding: 12px;
+  background: var(--ag-bg);
+}
+
+.auth-gate-wa-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.auth-gate-wa-cc {
+  width: 54px;
+  flex-shrink: 0;
+  text-align: center;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.auth-gate-status {
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--ag-muted);
+  text-align: center;
+  min-height: 0;
+}
+
+.auth-gate-status:empty {
+  display: none;
+}
+
+#gateAuthStatus.is-error {
+  color: var(--ag-danger);
+  font-weight: 500;
+  background: color-mix(in srgb, var(--ag-danger) 10%, transparent);
+  border: 1px solid color-mix(in srgb, var(--ag-danger) 32%, transparent);
+  border-radius: 10px;
+  padding: 9px 12px;
+}
+
+.auth-gate-card-foot {
+  padding-top: 12px;
+  border-top: 1px solid var(--ag-border);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.auth-gate-guest-btn {
+  width: 100%;
+  min-height: 38px;
+  border-radius: 10px;
+  border: 1px dashed var(--ag-border);
+  background: transparent;
+  color: var(--ag-muted);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+}
+
+.auth-gate-guest-btn:hover {
+  color: var(--ag-ink);
+  background: color-mix(in srgb, var(--ag-ink) 4%, transparent);
+  border-color: var(--ag-border-strong);
+}
+
+.auth-gate-wa-title {
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: var(--ag-muted);
+  margin-bottom: 8px;
+}
+
+.auth-gate-legal-note {
+  margin: 0;
+  font-size: 11.5px;
+  line-height: 1.5;
+  color: var(--ag-muted);
+  text-align: center;
+}
+
+.auth-gate-legal-note a {
+  color: var(--ag-muted);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.auth-gate-legal-note a:hover {
+  color: var(--ag-ink);
+}
+
+
+
+/* Content section bands (generous vertical rhythm, clean dividers) */
+.auth-gate-section-band {
+  padding: 64px 0;
+  border-top: 1px solid var(--ag-border);
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+/* Below-fold gate sections skip layout/paint until they scroll near the
+   viewport (measured −34% biggest long task in A/B profiling; see
+   docs/PERF-NEXT-STEPS-2026-12-23.md). `auto` in contain-intrinsic-size
+   remembers the real rendered height after the first reveal, so the estimate
+   only exists for content that was never rendered. */
+.auth-gate-section-band,
+.auth-gate-footer {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 640px;
+}
+
+.auth-gate-bottom-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.auth-gate-eyebrow {
+  display: block;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ag-brand-dark);
+  margin-bottom: 6px;
+}
+
+.auth-gate-bottom-title {
+  margin: 0;
+  font-size: clamp(1.35rem, 2.4vw, 1.85rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ag-ink);
+}
+
+.auth-gate-meta-chip {
+  font-size: 12.5px;
+  color: var(--ag-muted);
+  font-weight: 500;
+}
+
+/* 4-column feature bento grid */
+.auth-gate-features {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.auth-gate-feature {
+  background: var(--ag-card);
+  border: 1px solid var(--ag-border);
+  border-radius: 14px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  transition: border-color 0.18s ease, transform 0.18s ease, background 0.18s ease;
+}
+
+.auth-gate-feature:hover {
+  border-color: var(--ag-border-strong);
+  background: var(--ag-elev);
+  transform: translateY(-2px);
+}
+
+.auth-gate-feat-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--ag-brand) 12%, transparent);
+  border: 1px solid color-mix(in srgb, var(--ag-brand) 25%, transparent);
+  color: var(--ag-brand-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.auth-gate-feature-title {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ag-ink);
+  letter-spacing: -0.01em;
+}
+
+.auth-gate-feature-desc {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--ag-muted);
+}
+
+/* Sleek horizontal Android APK banner */
+.auth-gate-app-wrap {
+  min-width: 0;
+}
+
+.apk-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 24px 28px;
+  border-radius: 16px;
+  background: var(--ag-card);
+  border: 1px solid var(--ag-border);
+}
+
+.apk-banner-main {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 0;
+  flex: 1;
+}
+
+.apk-banner-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--ag-brand) 14%, transparent);
+  border: 1px solid color-mix(in srgb, var(--ag-brand) 28%, transparent);
+  color: var(--ag-brand-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.apk-banner-copy {
+  min-width: 0;
+}
+
+.apk-banner-title-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 4px;
+}
+
+.apk-banner-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ag-ink);
+}
+
+.apk-version-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--ag-brand-dark);
+  background: color-mix(in srgb, var(--ag-brand) 14%, transparent);
+  border: 1px solid color-mix(in srgb, var(--ag-brand) 28%, transparent);
+}
+
+.apk-banner-desc {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--ag-muted);
+  max-width: 58ch;
+}
+
+.apk-banner-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.apk-dl-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: 1px solid var(--ag-brand);
+  background: var(--ag-brand);
+  color: var(--brand-ink, #ffffff);
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.apk-dl-btn:hover {
+  background: var(--ag-brand-hover);
+  border-color: var(--ag-brand-hover);
+}
+
+.apk-dl-btn:disabled {
+  opacity: 0.65;
+  cursor: default;
+}
+
+.apk-banner-sublinks {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  font-size: 12px;
+}
+
+.apk-releases-link {
+  color: var(--ag-muted);
+  text-decoration: none;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.apk-releases-link:hover {
+  color: var(--ag-ink);
+  text-decoration: underline;
+}
+
+.apk-install-help {
+  font-size: 12px;
+  color: var(--ag-muted);
+}
+
+.apk-install-help summary {
+  cursor: pointer;
+  font-weight: 500;
+  color: var(--ag-brand-dark);
+  list-style: none;
+  user-select: none;
+  white-space: nowrap;
+}
+
+.apk-install-help summary::-webkit-details-marker {
+  display: none;
+}
+
+.apk-install-help summary:hover {
+  text-decoration: underline;
+}
+
+.apk-install-steps {
+  margin-top: 8px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--ag-bg);
+  border: 1px solid var(--ag-border);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--ag-muted);
+}
+
+.apk-install-steps strong {
+  color: var(--ag-brand-dark);
+  margin-right: 4px;
+}
+
+/* Courses grid */
+.auth-gate-course-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.auth-gate-course-card {
+  padding: 24px;
+  border-radius: 14px;
+  background: var(--ag-card);
+  border: 1px solid var(--ag-border);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: border-color 0.18s ease;
+}
+
+.auth-gate-course-card:hover {
+  border-color: var(--ag-border-strong);
+}
+
+.auth-gate-course-tag {
+  align-self: flex-start;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: var(--ag-muted);
+  background: var(--ag-bg);
+  border: 1px solid var(--ag-border);
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+
+.auth-gate-course-card strong {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ag-ink);
+  letter-spacing: -0.01em;
+}
+
+.auth-gate-course-card p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: var(--ag-muted);
+}
+
+/* Clean 3-step horizontal timeline without nested boxes */
+.auth-gate-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.auth-gate-step {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.auth-gate-step-top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 4px;
+}
+
+.auth-gate-step-num {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--ag-brand-dark);
+  background: color-mix(in srgb, var(--ag-brand) 12%, transparent);
+  border: 1px solid color-mix(in srgb, var(--ag-brand) 30%, transparent);
+  flex-shrink: 0;
+}
+
+.auth-gate-step-line {
+  flex: 1;
+  height: 1px;
+  background: var(--ag-border);
+}
+
+.auth-gate-step strong {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ag-ink);
+}
+
+.auth-gate-step p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--ag-muted);
+  max-width: 38ch;
+}
+
+/* Concise trust highlights row */
+.auth-gate-trust-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 12px;
+  padding-top: 32px;
+  border-top: 1px solid var(--ag-border);
+}
+
+.auth-gate-trust-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.auth-gate-trust-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+  background: var(--ag-card);
+  border: 1px solid var(--ag-border);
+  color: var(--ag-brand-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.auth-gate-trust-item strong {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ag-ink);
+  margin-bottom: 4px;
+}
+
+.auth-gate-trust-item p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--ag-muted);
+}
+
+/* 4-column clean footer */
+.auth-gate-footer {
+  margin-top: auto;
+  border-top: 1px solid var(--ag-border);
+  background: var(--ag-bg);
+  padding: 48px 0 calc(28px + env(safe-area-inset-bottom));
+  font-size: 13px;
+  color: var(--ag-muted);
+}
+
+.auth-gate-footer-inner {
+  width: min(1160px, 100%);
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+
+.auth-gate-footer-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) repeat(3, minmax(0, 1fr));
+  gap: 32px;
+}
+
+.auth-gate-footer-col {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.auth-gate-footer-desc {
+  margin: 4px 0 0;
+  line-height: 1.6;
+  max-width: 34ch;
+  color: var(--ag-muted);
+}
+
+.auth-gate-footer-loc {
+  font-size: 12px;
+  color: var(--ag-muted);
+}
+
+.auth-gate-footer-col h3 {
+  margin: 0 0 4px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ag-ink);
+}
+
+.auth-gate-footer-col a {
+  color: var(--ag-muted);
+  text-decoration: none;
+  font-weight: 500;
+  width: fit-content;
+  transition: color 0.15s ease;
+}
+
+.auth-gate-footer-col a:hover {
+  color: var(--ag-ink);
+  text-decoration: underline;
+}
+
+.auth-gate-footer-bar {
+  padding-top: 20px;
+  border-top: 1px solid var(--ag-border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: var(--ag-muted);
+}
+
+/* ---- Pre-login rebuild additions (2026-12-22): palette switcher, subject chips,
+   after-sign-in preview strip, password visibility toggle ---- */
+.auth-gate-palette-row {
+  width: min(1160px, 100%);
+  margin: 0 auto;
+  padding: 0 24px 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.auth-gate-palette-row::-webkit-scrollbar { display: none; }
+.auth-gate-palette-label {
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ag-muted);
+  flex-shrink: 0;
+}
+/* Single Dark/Light toggle switch (replaces the two-pill segmented control) */
+.auth-gate-theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  border: 1px solid var(--ag-border);
+  background: var(--ag-card);
+  color: var(--ag-ink);
+  border-radius: 999px;
+  padding: 5px 13px 5px 6px;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: border-color 0.15s ease;
+}
+.auth-gate-theme-toggle:hover { border-color: var(--ag-border-strong); }
+.auth-gate-theme-track {
+  position: relative;
+  width: 38px;
+  height: 22px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--ag-ink) 14%, transparent);
+  display: inline-flex;
+  align-items: center;
+  padding: 2px;
+  transition: background 0.18s ease;
+  flex-shrink: 0;
+}
+.auth-gate-theme-toggle[aria-checked="true"] .auth-gate-theme-track {
+  background: color-mix(in srgb, var(--ag-brand) 55%, transparent);
+}
+.auth-gate-theme-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--ag-card);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  line-height: 1;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+  transition: transform 0.18s ease;
+}
+.auth-gate-theme-toggle[aria-checked="true"] .auth-gate-theme-thumb { transform: translateX(16px); }
+
+/* Sign-in window: hidden until the top-bar Sign In button opens it (centered modal) */
+.auth-gate:not(.auth-card-open) #authCard,
+.auth-gate:not(.auth-card-open) #btnGateAuthBackdrop { display: none; }
+.auth-gate:not(.auth-card-open) .auth-gate-shell { grid-template-columns: minmax(0, 1fr); }
+.auth-gate.auth-card-open { overflow: hidden; }
+.auth-gate-card-backdrop {
+  display: block;
+  position: fixed;
+  inset: 0;
+  z-index: 45;
+  border: none;
+  padding: 0;
+  background: color-mix(in srgb, var(--ag-bg) 62%, transparent);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  cursor: default;
+}
+.auth-gate.auth-card-open #authCard {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 46;
+  max-width: min(430px, calc(100vw - 32px));
+  max-height: calc(100vh - 32px);
+  max-height: calc(100dvh - 32px);
+  overflow-y: auto;
+  justify-self: auto;
+  animation: auth-gate-card-in 0.22s ease;
+}
+.auth-gate-card { position: relative; }
+
+/* Guest class/board picker (opens from the hero preview buttons) */
+.auth-gate-guest-card {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 46;
+  max-width: min(430px, calc(100vw - 32px));
+  max-height: calc(100vh - 32px);
+  max-height: calc(100dvh - 32px);
+  overflow-y: auto;
+  justify-self: auto;
+  animation: auth-gate-card-in 0.22s ease;
+}
+.auth-gate-guest-board {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+.auth-gate-guest-board button {
+  border: 1px solid var(--ag-border);
+  background: var(--ag-bg);
+  color: var(--ag-muted);
+  border-radius: 10px;
+  padding: 9px 10px;
+  font-size: 12.5px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+}
+.auth-gate-guest-board button:hover { color: var(--ag-ink); }
+.auth-gate-guest-board button.active {
+  border-color: var(--ag-brand);
+  background: color-mix(in srgb, var(--ag-brand) 13%, transparent);
+  color: var(--ag-ink);
+}
+.auth-gate-guest-class-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+.auth-gate-guest-class-grid button {
+  border: 1px solid var(--ag-border);
+  background: var(--ag-bg);
+  color: var(--ag-ink);
+  border-radius: 10px;
+  padding: 13px 4px;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+.auth-gate-guest-class-grid button:hover,
+.auth-gate-guest-class-grid button.active {
+  border-color: var(--ag-brand);
+  background: color-mix(in srgb, var(--ag-brand) 10%, transparent);
+}
+.auth-gate-card-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  border: 1px solid var(--ag-border);
+  background: var(--ag-bg);
+  color: var(--ag-muted);
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+.auth-gate-card-close:hover {
+  color: var(--ag-ink);
+  border-color: var(--ag-border-strong);
+}
+.auth-gate-subj-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.auth-gate-subj-chip {
+  font-size: 12px;
+  font-weight: 700;
+  border: 1px solid var(--ag-border);
+  background: var(--ag-card);
+  color: var(--ag-muted);
+  padding: 6px 12px;
+  border-radius: 999px;
+}
+.auth-gate-pw-eye {
+  background: none;
+  border: none;
+  color: var(--ag-muted);
+  font-size: 11px;
+  font-weight: 800;
+  cursor: pointer;
+  padding: 5px 7px;
+  border-radius: 7px;
+  flex-shrink: 0;
+}
+.auth-gate-pw-eye:hover { color: var(--ag-ink); background: color-mix(in srgb, var(--ag-ink) 6%, transparent); }
+.auth-gate :focus-visible { outline: 3px solid var(--ag-brand); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  .auth-gate, .auth-gate * { transition: none !important; animation: none !important; }
+}
+
+/* Responsive breakpoints */
+@media (max-width: 1024px) {
+  .auth-gate-shell {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 36px;
+    padding: 44px 0 56px;
+  }
+
+  .auth-gate-card {
+    max-width: 440px;
+    justify-self: start;
+  }
+
+  .auth-gate-features,
+  .auth-gate-course-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .apk-banner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .apk-banner-actions {
+    align-items: flex-start;
+    width: 100%;
+  }
+
+  .auth-gate-steps,
+  .auth-gate-trust-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .auth-gate-step-line {
+    display: none;
+  }
+
+  .auth-gate-footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .auth-gate-topbar-inner {
+    padding: 10px 16px;
+    gap: 10px;
+  }
+
+  .auth-gate-topbar-links {
+    display: none;
+  }
+
+  .auth-gate-container {
+    padding: 0 16px 40px;
+  }
+
+  .auth-gate-shell {
+    padding: 32px 0 40px;
+    gap: 28px;
+  }
+
+  .auth-gate-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px 0;
+  }
+
+  .auth-gate-stat:nth-child(3) {
+    padding-left: 0;
+    border-left: none;
+  }
+
+  .auth-gate-card {
+    max-width: 100%;
+    justify-self: stretch;
+    padding: 24px 20px;
+  }
+
+  .auth-gate-section-band {
+    padding: 44px 0;
+  }
+
+  .auth-gate-features,
+  .auth-gate-course-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .apk-banner {
+    padding: 20px;
+  }
+
+  .apk-dl-btn {
+    width: 100%;
+  }
+
+  .auth-gate-footer-inner {
+    padding: 0 16px;
+  }
+
+  .auth-gate-footer-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+}
+

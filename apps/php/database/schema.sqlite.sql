@@ -1,0 +1,122 @@
+-- AbhyasOS SQLite 3 Schema (auto-applied on first boot by src/Config/Database.php)
+
+CREATE TABLE IF NOT EXISTS users (
+  id              INTEGER PRIMARY KEY AUTOINCREMENT,
+  name            TEXT NOT NULL,
+  email           TEXT NOT NULL UNIQUE,
+  password_hash   TEXT NOT NULL,
+  role            TEXT NOT NULL DEFAULT 'student' CHECK (role IN ('student', 'admin')),
+  student_class   TEXT NOT NULL DEFAULT 'class12',
+  board           TEXT NOT NULL DEFAULT 'bseb',
+  medium          TEXT NOT NULL DEFAULT 'hi' CHECK (medium IN ('hi', 'en')),
+  created_at      TEXT NOT NULL DEFAULT (datetime('now')),
+  updated_at      TEXT NOT NULL DEFAULT (datetime('now'))
+);
+CREATE INDEX IF NOT EXISTS idx_users_role ON users(role);
+
+CREATE TABLE IF NOT EXISTS user_progress (
+  id              INTEGER PRIMARY KEY AUTOINCREMENT,
+  user_id         INTEGER NOT NULL,
+  topic_id        TEXT NOT NULL,
+  subject_id      TEXT NOT NULL,
+  class_id        TEXT NOT NULL DEFAULT 'class12',
+  chapter_id      INTEGER NOT NULL DEFAULT 0,
+  mastery_score   INTEGER NOT NULL DEFAULT 0,
+  attempts_count  INTEGER NOT NULL DEFAULT 0,
+  correct_count   INTEGER NOT NULL DEFAULT 0,
+  is_bookmarked   INTEGER NOT NULL DEFAULT 0,
+  last_seen_at    TEXT NOT NULL DEFAULT (datetime('now')),
+  UNIQUE (user_id, topic_id),
+  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+);
+CREATE INDEX IF NOT EXISTS idx_progress_user_subject ON user_progress(user_id, subject_id);
+
+CREATE TABLE IF NOT EXISTS user_bookmarks (
+  id              INTEGER PRIMARY KEY AUTOINCREMENT,
+  user_id         INTEGER NOT NULL,
+  item_key        TEXT NOT NULL,
+  class_id        TEXT NOT NULL DEFAULT 'class12',
+  subject_id      TEXT NOT NULL,
+  chapter_id      INTEGER NOT NULL,
+  title           TEXT NOT NULL,
+  created_at      TEXT NOT NULL DEFAULT (datetime('now')),
+  UNIQUE (user_id, item_key),
+  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+);
+
+CREATE TABLE IF NOT EXISTS quiz_attempts (
+  id               TEXT PRIMARY KEY,
+  user_id          INTEGER NOT NULL,
+  team_id          INTEGER NULL,
+  class_id         TEXT NOT NULL,
+  subject_id       TEXT NOT NULL,
+  tier             TEXT NOT NULL DEFAULT 'board',
+  chapter_ids_json TEXT NOT NULL,
+  topic_ids_json   TEXT NOT NULL,
+  answer_key_json  TEXT NOT NULL,
+  total_questions  INTEGER NOT NULL DEFAULT 0,
+  correct_count    INTEGER NOT NULL DEFAULT 0,
+  wrong_count      INTEGER NOT NULL DEFAULT 0,
+  skipped_count    INTEGER NOT NULL DEFAULT 0,
+  score            REAL NOT NULL DEFAULT 0,
+  max_score        REAL NOT NULL DEFAULT 0,
+  accuracy_pct     REAL NOT NULL DEFAULT 0,
+  duration_sec     INTEGER NOT NULL DEFAULT 0,
+  status           TEXT NOT NULL DEFAULT 'active' CHECK (status IN ('active', 'submitted')),
+  created_at       TEXT NOT NULL DEFAULT (datetime('now')),
+  submitted_at     TEXT NULL,
+  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+);
+CREATE INDEX IF NOT EXISTS idx_attempts_user ON quiz_attempts(user_id, created_at);
+CREATE INDEX IF NOT EXISTS idx_attempts_team ON quiz_attempts(team_id, score);
+
+CREATE TABLE IF NOT EXISTS quiz_analytics (
+  id              INTEGER PRIMARY KEY AUTOINCREMENT,
+  attempt_id      TEXT NOT NULL,
+  user_id         INTEGER NOT NULL,
+  subject_id      TEXT NOT NULL,
+  topic_id        TEXT NOT NULL,
+  tier            TEXT NOT NULL,
+  is_correct      INTEGER NOT NULL DEFAULT 0,
+  is_skipped      INTEGER NOT NULL DEFAULT 0,
+  recorded_at     TEXT NOT NULL DEFAULT (datetime('now')),
+  FOREIGN KEY (attempt_id) REFERENCES quiz_attempts(id) ON DELETE CASCADE,
+  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+);
+CREATE INDEX IF NOT EXISTS idx_analytics_user_topic ON quiz_analytics(user_id, topic_id);
+CREATE INDEX IF NOT EXISTS idx_analytics_attempt ON quiz_analytics(attempt_id);
+
+CREATE TABLE IF NOT EXISTS teams (
+  id              INTEGER PRIMARY KEY AUTOINCREMENT,
+  code            TEXT NOT NULL UNIQUE,
+  name            TEXT NOT NULL,
+  class_id        TEXT NOT NULL DEFAULT 'class12',
+  subject_id      TEXT NOT NULL DEFAULT 'physics',
+  tier            TEXT NOT NULL DEFAULT 'board',
+  owner_user_id   INTEGER NOT NULL,
+  max_members     INTEGER NOT NULL DEFAULT 50,
+  created_at      TEXT NOT NULL DEFAULT (datetime('now')),
+  FOREIGN KEY (owner_user_id) REFERENCES users(id) ON DELETE CASCADE
+);
+CREATE INDEX IF NOT EXISTS idx_teams_owner ON teams(owner_user_id);
+
+CREATE TABLE IF NOT EXISTS team_members (
+  id              INTEGER PRIMARY KEY AUTOINCREMENT,
+  team_id         INTEGER NOT NULL,
+  user_id         INTEGER NOT NULL,
+  role            TEXT NOT NULL DEFAULT 'member' CHECK (role IN ('owner', 'member')),
+  best_score      REAL NOT NULL DEFAULT 0,
+  tests_taken     INTEGER NOT NULL DEFAULT 0,
+  joined_at       TEXT NOT NULL DEFAULT (datetime('now')),
+  UNIQUE (team_id, user_id),
+  FOREIGN KEY (team_id) REFERENCES teams(id) ON DELETE CASCADE,
+  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+);
+
+CREATE TABLE IF NOT EXISTS rate_limits (
+  bucket_key      TEXT NOT NULL,
+  window_start    INTEGER NOT NULL,
+  hits            INTEGER NOT NULL DEFAULT 1,
+  PRIMARY KEY (bucket_key, window_start)
+);
+CREATE INDEX IF NOT EXISTS idx_rate_window ON rate_limits(window_start);

@@ -1,0 +1,38 @@
+<?php
+declare(strict_types=1);
+
+namespace App\Controllers;
+
+use App\Support\Http;
+use App\Support\NotesRepository;
+
+/**
+ * Renders modular PHP templates (`views/*.php`) with zero frontend build step.
+ */
+final class PageController
+{
+    public function render(string $page): never
+    {
+        Http::securityHeaders(true);
+        $allowed = ['dashboard', 'notes', 'cbt', 'team', 'admin'];
+        $activePage = in_array($page, $allowed, true) ? $page : 'dashboard';
+
+        $notes = new NotesRepository();
+        $subjects = $notes->subjectsIndex();
+        $teamCode = strtoupper(preg_replace('/[^A-Z0-9]/', '', strtoupper((string) ($_GET['team'] ?? ''))) ?? '');
+
+        $pageTitle = match ($activePage) {
+            'notes' => 'Notes Reader — AbhyasOS',
+            'cbt' => 'CBT Exam Studio — AbhyasOS',
+            'team' => 'Team Hub — AbhyasOS',
+            'admin' => 'Admin Console — AbhyasOS',
+            default => 'Dashboard — AbhyasOS',
+        };
+
+        $viewsDir = dirname(__DIR__, 2) . '/views';
+        $contentView = $viewsDir . '/' . $activePage . '.php';
+
+        require $viewsDir . '/layout.php';
+        exit;
+    }
+}

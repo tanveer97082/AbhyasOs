@@ -1,0 +1,125 @@
+-- AbhyasOS MySQL 8.0+ Schema (InnoDB, utf8mb4)
+-- Import on Oracle Cloud Ubuntu VM:
+--   mysql -u abhyasos -p abhyasos < database/schema.sql
+-- For SQLite deployments, Database.php auto-loads database/schema.sqlite.sql.
+
+CREATE TABLE IF NOT EXISTS users (
+  id              BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  name            VARCHAR(120) NOT NULL,
+  email           VARCHAR(190) NOT NULL UNIQUE,
+  password_hash   VARCHAR(255) NOT NULL,
+  role            ENUM('student', 'admin') NOT NULL DEFAULT 'student',
+  student_class   VARCHAR(24) NOT NULL DEFAULT 'class12',
+  board           VARCHAR(24) NOT NULL DEFAULT 'bseb',
+  medium          ENUM('hi', 'en') NOT NULL DEFAULT 'hi',
+  created_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  updated_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  INDEX idx_users_role (role)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS user_progress (
+  id              BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  user_id         BIGINT UNSIGNED NOT NULL,
+  topic_id        VARCHAR(120) NOT NULL,
+  subject_id      VARCHAR(64) NOT NULL,
+  class_id        VARCHAR(24) NOT NULL DEFAULT 'class12',
+  chapter_id      INT UNSIGNED NOT NULL DEFAULT 0,
+  mastery_score   TINYINT UNSIGNED NOT NULL DEFAULT 0,
+  attempts_count  INT UNSIGNED NOT NULL DEFAULT 0,
+  correct_count   INT UNSIGNED NOT NULL DEFAULT 0,
+  is_bookmarked   TINYINT(1) NOT NULL DEFAULT 0,
+  last_seen_at    DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  UNIQUE KEY uq_user_topic (user_id, topic_id),
+  INDEX idx_progress_user_subject (user_id, subject_id),
+  CONSTRAINT fk_progress_user FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS user_bookmarks (
+  id              BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  user_id         BIGINT UNSIGNED NOT NULL,
+  item_key        VARCHAR(160) NOT NULL,
+  class_id        VARCHAR(24) NOT NULL DEFAULT 'class12',
+  subject_id      VARCHAR(64) NOT NULL,
+  chapter_id      INT UNSIGNED NOT NULL,
+  title           VARCHAR(255) NOT NULL,
+  created_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  UNIQUE KEY uq_user_bookmark (user_id, item_key),
+  CONSTRAINT fk_bookmarks_user FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS quiz_attempts (
+  id              CHAR(36) PRIMARY KEY,
+  user_id         BIGINT UNSIGNED NOT NULL,
+  team_id         BIGINT UNSIGNED NULL,
+  class_id        VARCHAR(24) NOT NULL,
+  subject_id      VARCHAR(64) NOT NULL,
+  tier            VARCHAR(24) NOT NULL DEFAULT 'board',
+  chapter_ids_json JSON NOT NULL,
+  topic_ids_json  JSON NOT NULL,
+  answer_key_json JSON NOT NULL,
+  total_questions SMALLINT UNSIGNED NOT NULL DEFAULT 0,
+  correct_count   SMALLINT UNSIGNED NOT NULL DEFAULT 0,
+  wrong_count     SMALLINT UNSIGNED NOT NULL DEFAULT 0,
+  skipped_count   SMALLINT UNSIGNED NOT NULL DEFAULT 0,
+  score           DECIMAL(8,2) NOT NULL DEFAULT 0.00,
+  max_score       DECIMAL(8,2) NOT NULL DEFAULT 0.00,
+  accuracy_pct    DECIMAL(5,2) NOT NULL DEFAULT 0.00,
+  duration_sec    INT UNSIGNED NOT NULL DEFAULT 0,
+  status          ENUM('active', 'submitted') NOT NULL DEFAULT 'active',
+  created_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  submitted_at    DATETIME NULL,
+  INDEX idx_attempts_user (user_id, created_at),
+  INDEX idx_attempts_team (team_id, score),
+  CONSTRAINT fk_attempts_user FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS quiz_analytics (
+  id              BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  attempt_id      CHAR(36) NOT NULL,
+  user_id         BIGINT UNSIGNED NOT NULL,
+  subject_id      VARCHAR(64) NOT NULL,
+  topic_id        VARCHAR(120) NOT NULL,
+  tier            VARCHAR(24) NOT NULL,
+  is_correct      TINYINT(1) NOT NULL DEFAULT 0,
+  is_skipped      TINYINT(1) NOT NULL DEFAULT 0,
+  recorded_at     DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  INDEX idx_analytics_user_topic (user_id, topic_id),
+  INDEX idx_analytics_attempt (attempt_id),
+  CONSTRAINT fk_analytics_attempt FOREIGN KEY (attempt_id) REFERENCES quiz_attempts(id) ON DELETE CASCADE,
+  CONSTRAINT fk_analytics_user FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS teams (
+  id              BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  code            VARCHAR(12) NOT NULL UNIQUE,
+  name            VARCHAR(120) NOT NULL,
+  class_id        VARCHAR(24) NOT NULL DEFAULT 'class12',
+  subject_id      VARCHAR(64) NOT NULL DEFAULT 'physics',
+  tier            VARCHAR(24) NOT NULL DEFAULT 'board',
+  owner_user_id   BIGINT UNSIGNED NOT NULL,
+  max_members     SMALLINT UNSIGNED NOT NULL DEFAULT 50,
+  created_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  INDEX idx_teams_owner (owner_user_id),
+  CONSTRAINT fk_teams_owner FOREIGN KEY (owner_user_id) REFERENCES users(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS team_members (
+  id              BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  team_id         BIGINT UNSIGNED NOT NULL,
+  user_id         BIGINT UNSIGNED NOT NULL,
+  role            ENUM('owner', 'member') NOT NULL DEFAULT 'member',
+  best_score      DECIMAL(8,2) NOT NULL DEFAULT 0.00,
+  tests_taken     INT UNSIGNED NOT NULL DEFAULT 0,
+  joined_at       DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  UNIQUE KEY uq_team_user (team_id, user_id),
+  CONSTRAINT fk_tm_team FOREIGN KEY (team_id) REFERENCES teams(id) ON DELETE CASCADE,
+  CONSTRAINT fk_tm_user FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS rate_limits (
+  bucket_key      CHAR(64) NOT NULL,
+  window_start    INT UNSIGNED NOT NULL,
+  hits            INT UNSIGNED NOT NULL DEFAULT 1,
+  PRIMARY KEY (bucket_key, window_start),
+  INDEX idx_rate_window (window_start)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

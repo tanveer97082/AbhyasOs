@@ -92,4 +92,19 @@ use App\Support\Http;
   </div>
 
   <div id="cbtResult" hidden class="card stack"></div>
+
+  <div class="card stack section">
+    <div class="section-head">
+      <div>
+        <h2>Official Model Papers &amp; Exam Packs</h2>
+        <p class="muted">Browse BSEB 2027 blueprint sets and launch matching timed CBT mocks.</p>
+      </div>
+      <div class="toolbar">
+        <input type="text" id="papersSearchInput" class="select-sm" placeholder="Filter subject..." aria-label="Filter model papers" />
+        <a class="btn btn-ghost btn-sm" href="/analytics">View Analytics</a>
+      </div>
+    </div>
+    <p id="papersStatus" class="status" role="status"></p>
+    <div id="cbtPapersGrid" class="subject-grid"></div>
+  </div>
 </section>

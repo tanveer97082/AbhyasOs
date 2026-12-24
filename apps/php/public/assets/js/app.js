@@ -86,6 +86,7 @@
         authToken = null;
         currentUser = null;
         updateSessionUi();
+        window.dispatchEvent(new CustomEvent('abhyas:auth', { detail: { user: null } }));
         if (document.body.dataset.page === 'dashboard') initDashboard();
         if (document.body.dataset.page === 'admin') initAdmin();
       } else {
@@ -129,6 +130,7 @@
         currentUser = res.user;
         updateSessionUi();
         closeAuthModal();
+        window.dispatchEvent(new CustomEvent('abhyas:auth', { detail: { user: currentUser } }));
         const page = document.body.dataset.page;
         if (page === 'dashboard') initDashboard();
         if (page === 'admin') initAdmin();
@@ -137,6 +139,16 @@
       }
     });
   }
+
+  window.AbhyasApp = {
+    api,
+    el,
+    clear,
+    setStatus,
+    openAuthModal,
+    hasToken: () => Boolean(authToken),
+    getUser: () => currentUser,
+  };
 
   // ---------------- Dashboard ----------------
   async function initDashboard() {

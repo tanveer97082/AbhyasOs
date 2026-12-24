@@ -8,9 +8,13 @@ use App\Support\Http;
 /** @var string $contentView */
 $navItems = [
     ['id' => 'dashboard', 'href' => '/dashboard', 'label' => 'Dashboard'],
-    ['id' => 'notes', 'href' => '/notes', 'label' => 'Notes Reader'],
-    ['id' => 'cbt', 'href' => '/cbt', 'label' => 'CBT Exam'],
-    ['id' => 'team', 'href' => '/team', 'label' => 'Team Hub'],
+    ['id' => 'notes', 'href' => '/notes', 'label' => 'Notes'],
+    ['id' => 'flashcards', 'href' => '/flashcards', 'label' => 'Flashcards'],
+    ['id' => 'revision', 'href' => '/revision', 'label' => 'Revision'],
+    ['id' => 'cbt', 'href' => '/cbt', 'label' => 'CBT'],
+    ['id' => 'analytics', 'href' => '/analytics', 'label' => 'Analytics'],
+    ['id' => 'feeds', 'href' => '/feeds', 'label' => 'Feeds'],
+    ['id' => 'team', 'href' => '/team', 'label' => 'Team'],
     ['id' => 'admin', 'href' => '/admin', 'label' => 'Admin'],
 ];
 ?>
@@ -39,6 +43,17 @@ $navItems = [
         <?php endforeach; ?>
       </nav>
       <div class="topbar-actions">
+        <select id="quickClassSwitcher" class="select-sm class-switcher" aria-label="Quick class switcher">
+          <option value="class6">Class 6</option>
+          <option value="class7">Class 7</option>
+          <option value="class8">Class 8</option>
+          <option value="class9">Class 9</option>
+          <option value="class10">Class 10</option>
+          <option value="class11">Class 11</option>
+          <option value="class12" selected>Class 12 BSEB</option>
+          <option value="class12cbse">Class 12 CBSE</option>
+          <option value="neet_jee">NEET / JEE</option>
+        </select>
         <button type="button" id="themeToggle" class="btn btn-ghost btn-sm">Theme</button>
         <button type="button" id="authBtn" class="btn btn-primary btn-sm">Sign In</button>
       </div>
@@ -109,6 +124,38 @@ $navItems = [
     </div>
   </div>
 
+  <!-- Lightweight First-Visit Setup Wizard (Name + Class only) -->
+  <div id="setupWizardModal" class="modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="setupWizardTitle">
+      <div class="modal-head">
+        <h2 id="setupWizardTitle">Quick Setup</h2>
+      </div>
+      <p class="muted">Tell us your name and class to personalize notes, flashcards, and tests. You can switch anytime from the top bar.</p>
+      <form id="setupWizardForm" class="stack">
+        <label class="field">
+          <span>Your Name</span>
+          <input type="text" name="studentName" required maxlength="60" placeholder="Enter your name" />
+        </label>
+        <label class="field">
+          <span>Class / Exam Track</span>
+          <select name="studentClass" required>
+            <option value="class6">Class 6</option>
+            <option value="class7">Class 7</option>
+            <option value="class8">Class 8</option>
+            <option value="class9">Class 9</option>
+            <option value="class10">Class 10</option>
+            <option value="class11">Class 11</option>
+            <option value="class12" selected>Class 12 BSEB</option>
+            <option value="class12cbse">Class 12 CBSE</option>
+            <option value="neet_jee">NEET / JEE</option>
+          </select>
+        </label>
+        <button type="submit" class="btn btn-primary">Start Studying</button>
+      </form>
+    </div>
+  </div>
+
   <script src="/assets/js/app.js" defer></script>
+  <script src="/assets/js/features.js" defer></script>
 </body>
 </html>

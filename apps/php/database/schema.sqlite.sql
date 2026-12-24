@@ -120,3 +120,31 @@ CREATE TABLE IF NOT EXISTS rate_limits (
   PRIMARY KEY (bucket_key, window_start)
 );
 CREATE INDEX IF NOT EXISTS idx_rate_window ON rate_limits(window_start);
+
+CREATE TABLE IF NOT EXISTS flashcard_mastery (
+  id              INTEGER PRIMARY KEY AUTOINCREMENT,
+  user_id         INTEGER NOT NULL,
+  card_key        TEXT NOT NULL,
+  class_id        TEXT NOT NULL DEFAULT 'class12',
+  subject_id      TEXT NOT NULL,
+  chapter_id      INTEGER NOT NULL DEFAULT 0,
+  card_type       TEXT NOT NULL DEFAULT 'point' CHECK (card_type IN ('formula', 'definition', 'fact', 'point')),
+  is_mastered     INTEGER NOT NULL DEFAULT 1,
+  updated_at      TEXT NOT NULL DEFAULT (datetime('now')),
+  UNIQUE (user_id, card_key),
+  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+);
+CREATE INDEX IF NOT EXISTS idx_fc_user_subj ON flashcard_mastery(user_id, subject_id, chapter_id);
+
+CREATE TABLE IF NOT EXISTS pinned_topics (
+  id              INTEGER PRIMARY KEY AUTOINCREMENT,
+  user_id         INTEGER NOT NULL,
+  topic_id        TEXT NOT NULL,
+  class_id        TEXT NOT NULL DEFAULT 'class12',
+  subject_id      TEXT NOT NULL,
+  chapter_id      INTEGER NOT NULL DEFAULT 0,
+  title           TEXT NOT NULL,
+  created_at      TEXT NOT NULL DEFAULT (datetime('now')),
+  UNIQUE (user_id, topic_id),
+  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+);

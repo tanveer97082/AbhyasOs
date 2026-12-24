@@ -10,11 +10,14 @@ require_once dirname(__DIR__) . '/autoload.php';
 
 use App\Config\Env;
 use App\Controllers\AdminController;
+use App\Controllers\AnalyticsController;
 use App\Controllers\AuthController;
+use App\Controllers\FeedsController;
 use App\Controllers\NotesController;
 use App\Controllers\PageController;
 use App\Controllers\ProgressController;
 use App\Controllers\QuizController;
+use App\Controllers\RevisionController;
 use App\Controllers\TeamController;
 use App\Middleware\CorsMiddleware;
 use App\Middleware\RateLimitMiddleware;
@@ -75,6 +78,18 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
         $method === 'POST' && $path === '/api/team/join' => (new TeamController())->join(),
         $method === 'GET' && preg_match('#^/api/team/([A-Za-z0-9]{4,12})$#', $path, $m) === 1 => (new TeamController())->show($m[1]),
 
+        // Study, Revision & Analytics
+        $method === 'GET' && $path === '/api/revision/flashcards' => (new RevisionController())->flashcards(),
+        $method === 'POST' && $path === '/api/revision/flashcards/master' => (new RevisionController())->toggleMastered(),
+        $method === 'GET' && $path === '/api/revision/mistakes' => (new RevisionController())->mistakes(),
+        $method === 'POST' && $path === '/api/revision/bookmark' => (new RevisionController())->bookmark(),
+        $method === 'GET' && $path === '/api/analytics/history' => (new AnalyticsController())->history(),
+
+        // Official Feeds, Ebooks & Model Papers
+        $method === 'GET' && $path === '/api/feeds/official' => (new FeedsController())->official(),
+        $method === 'GET' && $path === '/api/papers/list' => (new FeedsController())->listPapers(),
+        $method === 'GET' && $path === '/api/papers/get' => (new FeedsController())->getPaper(),
+
         // Admin
         $method === 'GET' && $path === '/api/admin/overview' => (new AdminController())->overview(),
 
@@ -91,7 +106,11 @@ if (isset($_GET['team']) && $_GET['team'] !== '' && $path === '/') {
 match ($path) {
     '/', '/dashboard' => $pages->render('dashboard'),
     '/notes' => $pages->render('notes'),
+    '/flashcards' => $pages->render('flashcards'),
+    '/revision' => $pages->render('revision'),
     '/cbt' => $pages->render('cbt'),
+    '/analytics' => $pages->render('analytics'),
+    '/feeds' => $pages->render('feeds'),
     '/team' => $pages->render('team'),
     '/admin' => $pages->render('admin'),
     default => $pages->render('dashboard'),

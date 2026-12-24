@@ -14,7 +14,7 @@ final class PageController
     public function render(string $page): never
     {
         Http::securityHeaders(true);
-        $allowed = ['dashboard', 'notes', 'cbt', 'team', 'admin'];
+        $allowed = ['dashboard', 'notes', 'flashcards', 'revision', 'cbt', 'analytics', 'feeds', 'team', 'admin'];
         $activePage = in_array($page, $allowed, true) ? $page : 'dashboard';
 
         $notes = new NotesRepository();
@@ -23,7 +23,11 @@ final class PageController
 
         $pageTitle = match ($activePage) {
             'notes' => 'Notes Reader — AbhyasOS',
+            'flashcards' => 'Flashcards & Formula Pocket — AbhyasOS',
+            'revision' => 'Quick Revision & Mistake Book — AbhyasOS',
             'cbt' => 'CBT Exam Studio — AbhyasOS',
+            'analytics' => 'Test History & Analytics — AbhyasOS',
+            'feeds' => 'Official Notices & Ebooks — AbhyasOS',
             'team' => 'Team Hub — AbhyasOS',
             'admin' => 'Admin Console — AbhyasOS',
             default => 'Dashboard — AbhyasOS',

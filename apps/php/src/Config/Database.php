@@ -88,10 +88,10 @@ final class Database
         }
 
         $exists = $pdo->query(
-            "SELECT name FROM sqlite_master WHERE type = 'table' AND name = 'users' LIMIT 1"
+            "SELECT COUNT(*) FROM sqlite_master WHERE type = 'table' AND name IN ('users', 'flashcard_mastery', 'pinned_topics')"
         )->fetchColumn();
 
-        if ($exists !== false) {
+        if ((int) $exists >= 3) {
             return;
         }
 

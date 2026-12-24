@@ -60,6 +60,35 @@ $subjectCount = count($subjects);
 
 <section class="section">
   <div class="section-head">
+    <h2>Quick Revision</h2>
+    <span id="dashWelcomeName" class="muted"></span>
+  </div>
+  <div class="quick-rev-grid">
+    <a class="card quick-rev-card" href="/flashcards">
+      <span class="badge">Active Recall</span>
+      <h3>Formula Pocket &amp; Flashcards</h3>
+      <p class="muted">Flip formulas, definitions, and facts with mastered tracking.</p>
+    </a>
+    <a class="card quick-rev-card" href="/revision">
+      <span class="badge">Recovery</span>
+      <h3>Mistake Book &amp; Pinned Topics</h3>
+      <p class="muted">Revisit missed questions, bookmarks, and high-priority topics.</p>
+    </a>
+    <a class="card quick-rev-card" href="/analytics">
+      <span class="badge">Insights</span>
+      <h3>Test History &amp; Analytics</h3>
+      <p class="muted">Check chapter-wise accuracy bars and weak areas.</p>
+    </a>
+    <a class="card quick-rev-card" href="/feeds">
+      <span class="badge">Official</span>
+      <h3>Notices, JEE/NEET &amp; Ebooks</h3>
+      <p class="muted">BSEB 2027 updates, NTA notices, and NCERT PDF links.</p>
+    </a>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head">
     <h2>Recent CBT Attempts</h2>
     <a class="btn btn-ghost btn-sm" href="/cbt">New Test</a>
   </div>

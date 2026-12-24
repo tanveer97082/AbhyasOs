@@ -123,3 +123,31 @@ CREATE TABLE IF NOT EXISTS rate_limits (
   PRIMARY KEY (bucket_key, window_start),
   INDEX idx_rate_window (window_start)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS flashcard_mastery (
+  id              BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  user_id         BIGINT UNSIGNED NOT NULL,
+  card_key        VARCHAR(180) NOT NULL,
+  class_id        VARCHAR(24) NOT NULL DEFAULT 'class12',
+  subject_id      VARCHAR(64) NOT NULL,
+  chapter_id      INT UNSIGNED NOT NULL DEFAULT 0,
+  card_type       ENUM('formula', 'definition', 'fact', 'point') NOT NULL DEFAULT 'point',
+  is_mastered     TINYINT(1) NOT NULL DEFAULT 1,
+  updated_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  UNIQUE KEY uq_user_card (user_id, card_key),
+  INDEX idx_fc_user_subj (user_id, subject_id, chapter_id),
+  CONSTRAINT fk_fc_user FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+CREATE TABLE IF NOT EXISTS pinned_topics (
+  id              BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  user_id         BIGINT UNSIGNED NOT NULL,
+  topic_id        VARCHAR(120) NOT NULL,
+  class_id        VARCHAR(24) NOT NULL DEFAULT 'class12',
+  subject_id      VARCHAR(64) NOT NULL,
+  chapter_id      INT UNSIGNED NOT NULL DEFAULT 0,
+  title           VARCHAR(255) NOT NULL,
+  created_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  UNIQUE KEY uq_user_pinned_topic (user_id, topic_id),
+  CONSTRAINT fk_pin_user FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

@@ -196,4 +196,47 @@ th { color: var(--muted); font-size: 0.78rem; text-transform: uppercase; letter-
 
 @media (max-width: 860px) {
   .hero, .grid-2, .cbt-layout { grid-template-columns: 1fr; }
+  .kpi-grid-4, .quick-rev-grid, .tabs-4 { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Extension: Quick Class Switcher, Quick Revision, Flip Cards, Progress Bars */
+.class-switcher { width: auto; min-width: 132px; background: var(--elev); font-weight: 700; }
+.kpi-grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.quick-rev-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.quick-rev-card { display: flex; flex-direction: column; gap: 6px; color: var(--ink); text-decoration: none; transition: border-color 0.15s; }
+.quick-rev-card:hover { border-color: var(--brand); text-decoration: none; }
+.quick-rev-card h3 { margin: 4px 0 0; font-size: 1rem; }
+.tabs-4 { grid-template-columns: repeat(4, 1fr); }
+
+.row-item {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 12px; padding: 10px 12px; border: 1px solid var(--border);
+  border-radius: 10px; background: var(--bg); flex-wrap: wrap;
+}
+.row-item p { margin: 2px 0 0; font-size: 0.82rem; }
+
+/* Flashcard Flip */
+.fc-stage { display: flex; flex-direction: column; align-items: center; gap: 16px; }
+.fc-card { width: min(620px, 100%); height: 260px; perspective: 1000px; cursor: pointer; }
+.fc-inner { position: relative; width: 100%; height: 100%; transition: transform 0.45s ease; transform-style: preserve-3d; }
+.fc-card.is-flipped .fc-inner { transform: rotateY(180deg); }
+.fc-face {
+  position: absolute; inset: 0; backface-visibility: hidden;
+  border: 1px solid var(--border); border-radius: 16px; padding: 24px;
+  background: var(--surface); display: flex; flex-direction: column;
+  justify-content: center; align-items: center; text-align: center; gap: 12px;
+}
+.fc-back { transform: rotateY(180deg); background: var(--elev); }
+.fc-answer { margin: 0; font-size: 1rem; line-height: 1.6; max-height: 170px; overflow-y: auto; }
+.fc-controls { justify-content: center; }
+
+/* Progress Bars */
+.progress-row { display: flex; flex-direction: column; gap: 6px; }
+.progress-label { display: flex; justify-content: space-between; font-size: 0.88rem; }
+.progress-track { width: 100%; height: 10px; background: var(--elev); border-radius: 999px; overflow: hidden; }
+.progress-fill { height: 100%; background: var(--brand); border-radius: 999px; transition: width 0.3s ease; }
+.progress-fill.is-warn { background: var(--warn); }
+
+@media (max-width: 560px) {
+  .kpi-grid-4, .quick-rev-grid, .tabs-4 { grid-template-columns: 1fr; }
 }

@@ -292,6 +292,50 @@ final class NotesRepository
     }
 
     /**
+     * Public safe JSON reader strictly confined inside `NOTES_DATA_DIR`.
+     *
+     * @return array<mixed>|null
+     */
+    public function readSafeJson(string $relativePath): ?array
+    {
+        return $this->readJson($relativePath);
+    }
+
+    /**
+     * Lists safe JSON pack filenames (without `.json`) inside an allowlisted subdirectory.
+     *
+     * @return array<int, string>
+     */
+    public function listJsonPackIds(string $subdir): array
+    {
+        $cleanSub = trim(str_replace('\\', '/', $subdir), '/');
+        if (!in_array($cleanSub, ['model_papers', 'neet_jee_bank'], true)) {
+            return [];
+        }
+        $baseReal = realpath($this->baseDir);
+        if ($baseReal === false) {
+            return [];
+        }
+        $dirReal = realpath($baseReal . DIRECTORY_SEPARATOR . $cleanSub);
+        if ($dirReal === false || !is_dir($dirReal) || !str_starts_with($dirReal, $baseReal . DIRECTORY_SEPARATOR)) {
+            return [];
+        }
+        $files = glob($dirReal . DIRECTORY_SEPARATOR . '*.json');
+        if ($files === false) {
+            return [];
+        }
+        $ids = [];
+        foreach ($files as $f) {
+            $name = basename($f, '.json');
+            if ($name !== 'index' && preg_match('/^[A-Za-z0-9_\-]+$/', $name) === 1) {
+                $ids[] = $name;
+            }
+        }
+        sort($ids);
+        return $ids;
+    }
+
+    /**
      * Reads JSON strictly inside `$this->baseDir` with realpath boundary validation.
      *
      * @return array<mixed>|null

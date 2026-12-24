@@ -15,7 +15,7 @@ $subjectCount = count($subjects);
       Browse bilingual Class 6–12 BSEB &amp; CBSE notes, practice only the MCQs tied to your current topic and exam tier,
       and run shared team mock tests with server-side scoring.
     </p>
-    <div class="actions">
+    <div class="actions no-print">
       <a class="btn btn-primary" href="/notes">Open Notes Reader</a>
       <a class="btn" href="/cbt">Start CBT Exam</a>
       <a class="btn btn-ghost" href="/team">Join Team Hub</a>
@@ -58,7 +58,11 @@ $subjectCount = count($subjects);
 <section class="section">
   <div class="section-head">
     <h2>Quick Revision</h2>
-    <span id="dashWelcomeName" class="muted"></span>
+    <div class="actions">
+      <span id="dashWelcomeName" class="muted"></span>
+      <a class="btn btn-ghost btn-sm" href="/syllabus">Syllabus &amp; Calendar</a>
+      <a class="btn btn-ghost btn-sm" href="/leaderboard">Leaderboard</a>
+    </div>
   </div>
   <div class="quick-rev-grid">
     <a class="card quick-rev-card" href="/flashcards">
@@ -95,7 +99,10 @@ $subjectCount = count($subjects);
 <section class="section">
   <div class="section-head">
     <h2>Exam Countdown</h2>
-    <a class="btn btn-ghost btn-sm" href="/syllabus">Full Calendar</a>
+    <div class="actions no-print">
+      <a class="btn btn-ghost btn-sm" href="/syllabus">Full Calendar</a>
+      <a class="btn btn-ghost btn-sm" href="/leaderboard">Topper Leaderboard</a>
+    </div>
   </div>
   <div class="card stack exam-countdown-widget">
     <div id="dashCountdown" class="muted" style="font-size:13px;">Loading upcoming exams…</div>
@@ -111,57 +118,36 @@ $subjectCount = count($subjects);
       <p class="muted">Install the Android APK for offline notes, flashcards, and CBT practice on your phone.</p>
     </div>
   </div>
-  <div class="card apk-download-card stack">
-    <div class="apk-brand-row" style="display:flex; align-items:center; gap:12px; margin-bottom:10px;">
-      <span class="brand-emblem"><?= portalSvg('brand', 'abhyas-logo-svg') ?></span>
-      <div>
-        <div style="font-weight:700; font-size:14px;">AbhyasOS Android</div>
-        <div class="muted" style="font-size:12px;">v1.0.0 · APK · Class 6–12 · BSEB/CBSE &amp; NEET/JEE</div>
+  <div class="card apk-download-card apk-banner stack">
+    <div class="apk-banner-main">
+      <div class="apk-brand-row" style="display:flex; align-items:center; gap:12px;">
+        <span class="brand-emblem"><?= portalSvg('brand', 'abhyas-logo-svg') ?></span>
+        <div class="apk-banner-copy">
+          <div class="apk-banner-title-row" style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+            <h3 class="apk-banner-title" style="margin:0; font-size:15px;">Get the AbhyasOS Android App</h3>
+            <span class="badge apk-version-pill" id="apkReleaseBadge">Android 7.0+</span>
+          </div>
+          <p class="apk-banner-desc muted" style="margin:4px 0 0; font-size:13px;">
+            Offline notes, timed CBT exams, AI/OCR tutor and print studio — one signed universal APK for Android phones.
+          </p>
+        </div>
       </div>
     </div>
-    <p class="muted" style="margin:0 0 14px;">Study offline with synced notes, flashcards, formula pocket, and timed CBT mocks. Install the APK from the link below.</p>
-    <a class="btn btn-primary" id="apkDownloadBtn" href="https://github.com/abhyasos/abhyasos/releases/latest" target="_blank" rel="noopener noreferrer" style="width:100%;">
-      Download APK (latest)
-    </a>
-    <p class="muted" style="font-size:12px; margin:10px 0 0;">No account required. The APK opens AbhyasOS offline and syncs progress when you sign in.</p>
+    <div class="apk-banner-actions">
+      <a class="btn btn-primary apk-dl-btn" id="apkDownloadBtn" href="https://github.com/abhyasos/abhyasos/releases/latest" target="_blank" rel="noopener noreferrer">
+        Download APK
+      </a>
+      <div class="apk-banner-sublinks">
+        <details class="apk-install-help">
+          <summary>How to install</summary>
+          <ol class="apk-install-steps">
+            <li><strong>01</strong> <span>Tap Download APK above</span></li>
+            <li><strong>02</strong> <span>Allow “Install via browser” &amp; open</span></li>
+          </ol>
+        </details>
+        <a href="https://github.com/abhyasos/abhyasos/releases" target="_blank" rel="noopener noreferrer" class="apk-releases-link">All releases ↗</a>
+      </div>
+    </div>
+    <p class="muted" style="font-size:12px; margin:0;">No account required. The APK opens AbhyasOS offline and syncs progress when you sign in.</p>
   </div>
 </section>
-
-<script>
-(() => {
-  'use strict';
-  const daysNode = document.getElementById('dashCountdownDays');
-  const targetNode = document.getElementById('dashCountdownTarget');
-  const statusNode = document.getElementById('dashCountdown');
-  if (!daysNode) return;
-  const isHi = typeof AbhyasApp !== 'undefined' && AbhyasApp.getLang && AbhyasApp.getLang() === 'hi';
-  async function load() {
-    try {
-      const res = await fetch('/api/feeds/exam-calendar', { credentials: 'same-origin', headers: { 'X-Requested-With': 'XMLHttpRequest' } });
-      const data = await res.json();
-      if (!data.ok) throw new Error(data.error || 'Failed to load exams.');
-      const exams = (data.calendar || {}).exams || [];
-      const now = new Date();
-      let nearest = null;
-      let nearestDays = Infinity;
-      for (const e of exams) {
-        const days = Math.ceil((new Date(e.date) - now) / (86400 * 1000));
-        if (days >= 0 && days < nearestDays) { nearestDays = days; nearest = e; }
-      }
-      if (nearest) {
-        daysNode.textContent = nearestDays;
-        targetNode.textContent = nearest.title + ' · ' + nearest.date;
-        if (statusNode) { statusNode.textContent = isHi ? 'आगामी परीक्षा' : 'Next exam'; statusNode.className = 'muted'; }
-      } else {
-        daysNode.textContent = '—';
-        targetNode.textContent = isHi ? 'कोई आगामी परीक्षा नहीं।' : 'No upcoming exams.';
-        if (statusNode) statusNode.textContent = '';
-      }
-    } catch (err) {
-      if (statusNode) { statusNode.textContent = err.message; statusNode.className = 'status is-error'; }
-    }
-  }
-  load();
-})();
-</script>
-

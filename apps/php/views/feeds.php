@@ -9,11 +9,11 @@ declare(strict_types=1);
     </div>
   </div>
 
-  <div class="tabs tabs-4" role="tablist">
-    <button type="button" class="tab is-active" data-feed-tab="notices">BSEB 2027 Notices</button>
-    <button type="button" class="tab" data-feed-tab="jee">JEE Official Feed</button>
-    <button type="button" class="tab" data-feed-tab="neet">NEET Official Feed</button>
-    <button type="button" class="tab" data-feed-tab="ebooks">Official Ebooks</button>
+  <div class="tabs tabs-4" role="tablist" aria-label="Official Feeds">
+    <button type="button" class="tab is-active" data-feed-tab="notices" role="tab" aria-selected="true" tabindex="0">BSEB 2027 Notices</button>
+    <button type="button" class="tab" data-feed-tab="jee" role="tab" aria-selected="false" tabindex="-1">JEE Official Feed</button>
+    <button type="button" class="tab" data-feed-tab="neet" role="tab" aria-selected="false" tabindex="-1">NEET Official Feed</button>
+    <button type="button" class="tab" data-feed-tab="ebooks" role="tab" aria-selected="false" tabindex="-1">Official Ebooks</button>
   </div>
 
   <p id="feedsStatus" class="status" role="status"></p>

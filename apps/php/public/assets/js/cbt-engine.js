@@ -3,29 +3,138 @@
     let currentIdx = 0;
     let answers = {};
     let reviewed = new Set();
+    let visited = new Set([0]);
     let timerId = null;
     let remainingSec = 0;
     let isPaused = false;
+    let cachedSubjects = [];
+    let subjectsAbort = null;
+    let saveStateTimer = null;
+    let quotaToastShown = false;
 
+    const ACTIVE_CBT_KEY = 'abhyas_cbt_active';
+    const CBT_TTL_MS = 86400 * 1000;
     const timerNode = document.getElementById('cbtTimer');
+    const activeBar = document.getElementById('cbtActiveBar');
+    const stickyProgress = document.getElementById('cbtStickyProgress');
+    const stickyAnswered = document.getElementById('cbtStickyAnswered');
+    const mobilePalToggle = document.getElementById('cbtMobilePalToggle');
+    const palAside = document.getElementById('cbtPaletteAside');
+    const palBackdrop = document.getElementById('cbtPalBackdrop');
+    const palCloseBtn = document.getElementById('cbtPalCloseBtn');
+    const setupForm = document.getElementById('cbtSetupForm');
+    const toggleSetupBtn = document.getElementById('cbtToggleSetupBtn');
     const workspace = document.getElementById('cbtWorkspace');
     const resultBox = document.getElementById('cbtResult');
+
+    function setSetupCollapsed(collapsed) {
+      if (setupForm) setupForm.hidden = collapsed;
+      if (toggleSetupBtn) {
+        toggleSetupBtn.hidden = false;
+        toggleSetupBtn.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
+        toggleSetupBtn.textContent = collapsed
+          ? (medium === 'hi' ? 'टेस्ट सेटिंग्स बदलें' : 'Change Test Settings')
+          : (medium === 'hi' ? 'सेटिंग्स छिपाएँ' : 'Hide Test Settings');
+      }
+    }
+
+    toggleSetupBtn?.addEventListener('click', () => {
+      if (!setupForm) return;
+      setSetupCollapsed(!setupForm.hidden);
+    });
+
+    function openMobilePalette() {
+      if (!palAside || !window.matchMedia('(max-width: 860px)').matches) return;
+      palAside.classList.add('is-open');
+      if (palBackdrop) palBackdrop.hidden = false;
+      if (mobilePalToggle) mobilePalToggle.setAttribute('aria-expanded', 'true');
+      ctx().activateFocusTrap?.(palAside, {
+        initialFocus: palCloseBtn || palAside.querySelector('.pal-btn'),
+        onClose: closeMobilePalette,
+      });
+    }
+
+    function closeMobilePalette() {
+      if (!palAside) return;
+      const wasOpen = palAside.classList.contains('is-open');
+      palAside.classList.remove('is-open');
+      if (palBackdrop) palBackdrop.hidden = true;
+      if (mobilePalToggle) mobilePalToggle.setAttribute('aria-expanded', 'false');
+      if (wasOpen) ctx().deactivateFocusTrap?.(palAside);
+    }
+
+    mobilePalToggle?.addEventListener('click', () => {
+      if (palAside?.classList.contains('is-open')) closeMobilePalette();
+      else openMobilePalette();
+    });
+    palCloseBtn?.addEventListener('click', closeMobilePalette);
+    palBackdrop?.addEventListener('click', closeMobilePalette);
+
+    function openCbtConfirmModal({ title, message, stats = [], confirmText, cancelText }) {
+      const modal = document.getElementById('cbtConfirmModal');
+      const titleEl = document.getElementById('cbtConfirmTitle');
+      const msgEl = document.getElementById('cbtConfirmMessage');
+      const statsEl = document.getElementById('cbtConfirmStats');
+      const okBtn = document.getElementById('cbtConfirmOkBtn');
+      const cancelBtn = document.getElementById('cbtConfirmCancelBtn');
+      const closeBtn = document.getElementById('cbtConfirmCloseBtn');
+      if (!modal || !okBtn || !cancelBtn) return Promise.resolve(true);
+
+      if (titleEl) titleEl.textContent = title || (medium === 'hi' ? 'पुष्टि करें' : 'Confirm');
+      if (msgEl) msgEl.textContent = message || '';
+      if (statsEl) {
+        clear(statsEl);
+        statsEl.hidden = stats.length === 0;
+        for (const st of stats) {
+          statsEl.appendChild(el('div', { class: 'cbt-confirm-stat' },
+            el('strong', { text: String(st.value) }),
+            el('span', { text: String(st.label) })
+          ));
+        }
+      }
+      okBtn.textContent = confirmText || (medium === 'hi' ? 'पुष्टि करें' : 'Confirm');
+      cancelBtn.textContent = cancelText || (medium === 'hi' ? 'रद्द करें' : 'Cancel');
+
+      return new Promise((resolve) => {
+        let settled = false;
+        const finish = (val) => {
+          if (settled) return;
+          settled = true;
+          okBtn.removeEventListener('click', onOk);
+          cancelBtn.removeEventListener('click', onCancel);
+          closeBtn?.removeEventListener('click', onCancel);
+          modal.removeEventListener('click', onBackdrop);
+          modal.hidden = true;
+          ctx().deactivateFocusTrap?.(modal);
+          resolve(val);
+        };
+        const onOk = () => finish(true);
+        const onCancel = () => finish(false);
+        const onBackdrop = (e) => { if (e.target === modal) finish(false); };
+
+        okBtn.addEventListener('click', onOk);
+        cancelBtn.addEventListener('click', onCancel);
+        closeBtn?.addEventListener('click', onCancel);
+        modal.addEventListener('click', onBackdrop);
+        modal.hidden = false;
+        ctx().activateFocusTrap?.(modal, {
+          initialFocus: cancelBtn,
+          onClose: () => finish(false),
+        });
+      });
+    }
 
     const cbtParams = new URLSearchParams(window.location.search);
     const cbtClass = document.getElementById('cbtClass');
     const cbtSubj = document.getElementById('cbtSubject');
+    const cbtChapSel = document.getElementById('cbtChapter');
+    const cbtChapIdsInput = document.querySelector('#cbtSetupForm input[name="chapterIds"]');
     const cbtTier = document.querySelector('#cbtSetupForm select[name="tier"]');
     const cbtTeam = document.querySelector('#cbtSetupForm input[name="teamCode"]');
     if (cbtParams.get('class') && cbtClass && Array.from(cbtClass.options).some((o) => o.value === cbtParams.get('class'))) {
       cbtClass.value = cbtParams.get('class');
     }
-    const cbtUrlSubj = cbtParams.get('subject');
-    if (cbtUrlSubj && cbtSubj) {
-      if (!Array.from(cbtSubj.options).some((o) => o.value === cbtUrlSubj)) {
-        cbtSubj.appendChild(el('option', { value: cbtUrlSubj, text: cbtUrlSubj }));
-      }
-      cbtSubj.value = cbtUrlSubj;
-    }
+    const cbtUrlSubj = cbtParams.get('subject') || '';
     if (cbtParams.get('tier') && cbtTier && Array.from(cbtTier.options).some((o) => o.value === cbtParams.get('tier'))) {
       cbtTier.value = cbtParams.get('tier');
     }
@@ -33,46 +142,174 @@
       cbtTeam.value = String(cbtParams.get('team')).toUpperCase();
     }
 
-    // Auto-start a CBT session from a model paper (generate-from-paper)
-    window.addEventListener('abhyas:paper-session', async () => {
-      const sess = ctx().consumePendingPaperSession();
-      if (!sess || !sess.ok) return;
-      const setupForm = document.getElementById('cbtSetupForm');
-      if (setupForm) {
-        const setupCard = setupForm.closest('.card');
-        if (setupCard) setupCard.hidden = true;
-        setupForm.hidden = true;
+    function refreshCbtChapters(preferredChapter = '') {
+      if (!cbtChapSel) return;
+      const subjId = cbtSubj?.value || '';
+      const subjObj = cachedSubjects.find((s) => s.i === subjId);
+      const chapters = Array.isArray(subjObj?.c) ? subjObj.c : [];
+      const prev = preferredChapter || cbtChapSel.value || '';
+      clear(cbtChapSel);
+      cbtChapSel.appendChild(el('option', { value: '', text: medium === 'hi' ? 'सभी अध्याय / कस्टम ID' : 'All / Custom Chapter IDs' }));
+      for (const ch of chapters) {
+        if (!ch || typeof ch !== 'object') continue;
+        const lbl = medium === 'hi' ? (ch.h || ch.e) : (ch.e || ch.h);
+        cbtChapSel.appendChild(el('option', { value: String(ch.i), text: `Ch ${ch.i}: ${lbl || ''}` }));
       }
-      session = {
-        attemptId: sess.attemptId,
-        questions: sess.questions,
-        durationSec: sess.durationSec,
-        persisted: sess.persisted,
-      };
-      const resumed = maybeResumeSaved(session);
-      if (!resumed) {
-        answers = {};
-        currentIdx = 0;
-        remainingSec = sess.durationSec;
+      if (prev && Array.from(cbtChapSel.options).some((o) => o.value === String(prev))) {
+        cbtChapSel.value = String(prev);
       }
-      const timerNode = document.getElementById('cbtTimer');
+    }
+
+    async function refreshCbtSubjects(preferredSubject = '') {
+      if (!cbtClass || !cbtSubj) return;
+      if (subjectsAbort) subjectsAbort.abort();
+      subjectsAbort = new AbortController();
+      try {
+        const res = await api(`/api/subjects?class=${encodeURIComponent(cbtClass.value)}&compact=1&withChapters=1`, { signal: subjectsAbort.signal });
+        cachedSubjects = res.subjects || [];
+        if (cachedSubjects.length > 0) {
+          const prev = preferredSubject || cbtSubj.value;
+          clear(cbtSubj);
+          for (const s of cachedSubjects) {
+            const label = medium === 'hi' ? `${s.h || s.e} (${s.e || s.i})` : `${s.e || s.h}`;
+            cbtSubj.appendChild(el('option', { value: s.i, text: label }));
+          }
+          if (prev && Array.from(cbtSubj.options).some((o) => o.value === prev)) {
+            cbtSubj.value = prev;
+          }
+        }
+        ctx().ensureUrduFontLoaded?.(cbtSubj.value);
+      } catch (_e) { /* keep existing options */ }
+      refreshCbtChapters();
+    }
+
+    cbtClass?.addEventListener('change', () => refreshCbtSubjects());
+    cbtSubj?.addEventListener('change', () => {
+      ctx().ensureUrduFontLoaded?.(cbtSubj.value);
+      refreshCbtChapters();
+      if (cbtChapIdsInput && cbtChapSel && cbtChapSel.value) {
+        cbtChapIdsInput.value = cbtChapSel.value;
+      }
+    });
+    cbtChapSel?.addEventListener('change', () => {
+      if (cbtChapIdsInput) {
+        cbtChapIdsInput.value = cbtChapSel.value || '';
+      }
+    });
+    window.addEventListener('abhyas:lang', async () => {
+      refreshCbtSubjects();
+      if (toggleSetupBtn && !toggleSetupBtn.hidden && setupForm) {
+        setSetupCollapsed(setupForm.hidden);
+      }
+      if (session) {
+        const q0 = session.questions[0];
+        const missingTarget = (medium === 'hi' && q0 && !q0.question) || (medium === 'en' && q0 && !q0.questionEn);
+        if (missingTarget && session.lang && session.lang !== medium) {
+          try {
+            const loc = await api('/api/quiz/localize', {
+              method: 'POST',
+              body: {
+                class: session.class || cbtClass?.value || 'class12',
+                subject: session.subjectId || cbtSubj?.value || 'physics',
+                paperId: session.paperId || '',
+                questionIds: session.questions.map((qq) => qq.id),
+                lang: medium,
+              },
+            });
+            if (loc && loc.questions) {
+              session.questions = session.questions.map((qq) => loc.questions[qq.id] ? Object.assign({}, qq, loc.questions[qq.id]) : qq);
+              session.lang = loc.lang || medium;
+              saveCbtQuestionsOnce(session);
+            }
+          } catch { /* keep loaded language on failure */ }
+        }
+        renderQuestionOnly();
+        renderPalette();
+      }
+    });
+
+    function renderPaperBanner(sess) {
+      const banner = document.getElementById('cbtPaperBanner');
+      if (!banner) return;
+      clear(banner);
+      const isHi = medium === 'hi';
+      const hasPaperMeta = Boolean(sess && (sess.paperId || sess.patternLabel || sess.totalMarks || sess.source === 'practice_bank_fallback'));
+      if (!hasPaperMeta) {
+        banner.hidden = true;
+        return;
+      }
+      const parts = [];
+      if (sess.patternLabel) parts.push(sess.patternLabel);
+      if (sess.totalMarks) parts.push(`${sess.totalMarks} ${isHi ? 'अंक' : 'Marks'}`);
+      if (sess.paperId) parts.push(sess.paperId);
+      banner.appendChild(el('div', { class: 'actions', style: 'justify-content:space-between;' },
+        el('strong', { text: parts.join(' · ') || (isHi ? 'मॉडल पेपर मॉक' : 'Model Paper Mock') }),
+        sess.source === 'practice_bank_fallback'
+          ? el('span', { class: 'badge badge-spark', text: isHi ? 'प्रैक्टिस बैंक फ़ॉलबैक (ब्लूप्रिंट मिलान)' : 'Practice Bank Fallback (Blueprint Matched)' })
+          : el('span', { class: 'badge is-ok', text: isHi ? 'पूर्ण पेपर पैक' : 'Full Paper Pack' })
+      ));
+      banner.hidden = false;
+    }
+
+    function startTimer() {
+      if (timerId) clearInterval(timerId);
+      if (activeBar) activeBar.hidden = false;
       if (timerNode) {
         timerNode.hidden = false;
         timerNode.textContent = fmtTime(remainingSec);
       }
-      if (timerId) clearInterval(timerId);
       timerId = setInterval(() => {
+        if (isPaused) return;
         remainingSec = Math.max(0, remainingSec - 1);
         if (timerNode) timerNode.textContent = fmtTime(remainingSec);
         if (remainingSec === 0) submitTest();
       }, 1000);
-      const workspace = document.getElementById('cbtWorkspace');
-      const resultBox = document.getElementById('cbtResult');
+    }
+
+    // Auto-start a CBT session from a model paper (generate-from-paper)
+    window.addEventListener('abhyas:paper-session', async () => {
+      const sess = ctx().consumePendingPaperSession();
+      if (!sess || !sess.ok) return;
+      setSetupCollapsed(true);
+      session = {
+        attemptId: sess.attemptId,
+        questions: sess.questions || [],
+        durationSec: sess.durationSec,
+        persisted: sess.persisted,
+        class: sess.class,
+        subjectId: sess.subjectId,
+        tier: sess.tier,
+        lang: sess.lang || medium,
+        paperId: sess.paperId || null,
+        source: sess.source || null,
+        patternLabel: sess.patternLabel || '',
+        totalMarks: sess.totalMarks || null,
+      };
+      ctx().ensureUrduFontLoaded?.(session.subjectId);
+      const resumed = await maybeResumeSaved(session);
+      if (!resumed) {
+        answers = {};
+        reviewed = new Set();
+        visited = new Set([0]);
+        currentIdx = 0;
+        remainingSec = sess.durationSec;
+      }
+      isPaused = false;
+      renderPauseBtn();
+      hidePauseOverlay();
+      renderPaperBanner(session);
+      startTimer();
       if (workspace) workspace.hidden = false;
       if (resultBox) resultBox.hidden = true;
+      saveCbtQuestionsOnce(session);
+      saveCbtState();
       renderQuestion();
+      renderPalette();
       const status = document.getElementById('cbtStatus');
-      if (status) setStatus('cbtStatus', sess.persisted ? 'Live test active (server-scored).' : 'Guest preview active. Sign in to persist score.', 'ok');
+      if (status) {
+        const fallbackNote = sess.source === 'practice_bank_fallback' ? ' (Practice Bank fallback)' : '';
+        setStatus('cbtStatus', (sess.persisted ? 'Live test active (server-scored).' : 'Guest preview active. Sign in to persist score.') + fallbackNote, 'ok');
+      }
     });
 
     function fmtTime(sec) {
@@ -81,26 +318,108 @@
       return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
     }
 
-    // ---------------- CBT auto-save / resume (localStorage keyed by attemptId) ----------------
+    // ---------------- CBT auto-save / resume (localStorage) ----------------
+    // ---------------- CBT auto-save / resume (lightweight localStorage) ----------------
     function cbtStorageKey(attemptId) {
       return `abhyas_cbt_${attemptId}`;
     }
 
+    function cbtQuestionsKey(attemptId) {
+      return `abhyas_cbt_q_${attemptId}`;
+    }
+
+    function isQuotaExceeded(err) {
+      return Boolean(err && (err.name === 'QuotaExceededError' || err.name === 'NS_ERROR_DOM_QUOTA_REACHED' || err.code === 22));
+    }
+
+    function pruneExpiredCbtStorage() {
+      const now = Date.now();
+      try {
+        const toRemove = [];
+        for (let i = 0; i < localStorage.length; i++) {
+          const k = localStorage.key(i);
+          if (!k || !k.startsWith('abhyas_cbt_')) continue;
+          try {
+            const parsed = JSON.parse(localStorage.getItem(k) || 'null');
+            const ts = parsed && (parsed.updatedAt || parsed.createdAt);
+            if (!parsed || (ts && (now - ts) > CBT_TTL_MS)) {
+              toRemove.push(k);
+            }
+          } catch {
+            toRemove.push(k);
+          }
+        }
+        for (const k of toRemove) localStorage.removeItem(k);
+      } catch { /* ignore */ }
+    }
+
+    function writeStorageWithPrune(key, jsonStr) {
+      try {
+        localStorage.setItem(key, jsonStr);
+        return true;
+      } catch (err) {
+        if (isQuotaExceeded(err)) {
+          pruneExpiredCbtStorage();
+          try {
+            localStorage.setItem(key, jsonStr);
+            return true;
+          } catch (err2) {
+            if (isQuotaExceeded(err2) && !quotaToastShown) {
+              quotaToastShown = true;
+              ctx().toast?.(medium === 'hi' ? 'ब्राउज़र स्टोरेज भर गया है — स्थानीय ऑटो-सेव सीमित है।' : 'Browser storage full — CBT auto-save is limited.', 'error');
+            }
+          }
+        }
+        return false;
+      }
+    }
+
+    function saveCbtQuestionsOnce(sess) {
+      if (!sess || !sess.attemptId || !Array.isArray(sess.questions)) return;
+      const metaPayload = {
+        attemptId: sess.attemptId,
+        questions: sess.questions,
+        durationSec: sess.durationSec,
+        persisted: sess.persisted,
+        class: sess.class || '',
+        subjectId: sess.subjectId || '',
+        tier: sess.tier || '',
+        lang: sess.lang || medium,
+        paperId: sess.paperId || null,
+        source: sess.source || null,
+        patternLabel: sess.patternLabel || '',
+        totalMarks: sess.totalMarks || null,
+        createdAt: Date.now(),
+      };
+      writeStorageWithPrune(cbtQuestionsKey(sess.attemptId), JSON.stringify(metaPayload));
+    }
+
     function saveCbtState() {
       if (!session || !session.attemptId) return;
-      try {
-        const payload = {
-          attemptId: session.attemptId,
-          answers,
-          reviewed: Array.from(reviewed),
-          currentIdx,
-          remainingSec,
-          durationSec: session.durationSec,
-          persisted: session.persisted,
-          updatedAt: Date.now(),
-        };
-        localStorage.setItem(cbtStorageKey(session.attemptId), JSON.stringify(payload));
-      } catch { /* ignore quota errors */ }
+      if (saveStateTimer) {
+        clearTimeout(saveStateTimer);
+        saveStateTimer = null;
+      }
+      const now = Date.now();
+      const lightState = {
+        attemptId: session.attemptId,
+        answers,
+        reviewed: Array.from(reviewed),
+        visited: Array.from(visited),
+        currentIdx,
+        remainingSec,
+        updatedAt: now,
+      };
+      writeStorageWithPrune(cbtStorageKey(session.attemptId), JSON.stringify(lightState));
+      writeStorageWithPrune(ACTIVE_CBT_KEY, JSON.stringify({ attemptId: session.attemptId, updatedAt: now }));
+    }
+
+    function scheduleSaveCbtState() {
+      if (saveStateTimer) clearTimeout(saveStateTimer);
+      saveStateTimer = setTimeout(() => {
+        saveStateTimer = null;
+        saveCbtState();
+      }, 400);
     }
 
     function loadCbtState(attemptId) {
@@ -109,34 +428,150 @@
         if (!raw) return null;
         const payload = JSON.parse(raw);
         if (!payload || payload.attemptId !== attemptId) return null;
+        if (!Array.isArray(payload.questions)) {
+          const qRaw = localStorage.getItem(cbtQuestionsKey(attemptId));
+          if (qRaw) {
+            const qMeta = JSON.parse(qRaw);
+            if (qMeta && qMeta.attemptId === attemptId) {
+              Object.assign(payload, {
+                questions: qMeta.questions,
+                durationSec: qMeta.durationSec,
+                persisted: qMeta.persisted,
+                class: qMeta.class,
+                subjectId: qMeta.subjectId,
+                tier: qMeta.tier,
+                lang: qMeta.lang,
+                paperId: qMeta.paperId,
+                source: qMeta.source,
+                patternLabel: qMeta.patternLabel,
+                totalMarks: qMeta.totalMarks,
+              });
+            }
+          }
+        }
         return payload;
       } catch { return null; }
     }
 
     function clearCbtState(attemptId) {
-      try { localStorage.removeItem(cbtStorageKey(attemptId)); } catch { /* ignore */ }
+      if (saveStateTimer) {
+        clearTimeout(saveStateTimer);
+        saveStateTimer = null;
+      }
+      try {
+        if (attemptId) {
+          localStorage.removeItem(cbtStorageKey(attemptId));
+          localStorage.removeItem(cbtQuestionsKey(attemptId));
+        }
+        localStorage.removeItem(ACTIVE_CBT_KEY);
+      } catch { /* ignore */ }
     }
 
     /**
      * If a saved in-progress state exists for this attempt, ask the user whether
-     * to resume it. Restores answers, reviewed flags, current index, and timer.
+     * to resume it. Restores answers, reviewed flags, visited indices, current index, and timer.
      * Returns true if resumed; false if starting fresh (and clears stale state).
      */
-    function maybeResumeSaved(sess) {
+    async function maybeResumeSaved(sess) {
       const saved = loadCbtState(sess.attemptId);
       if (!saved) return false;
       const answeredCount = Array.isArray(saved.answers) ? saved.answers.length : Object.keys(saved.answers || {}).length;
-      const want = confirm(`${medium === 'hi' ? 'सेव किया गया टेस्ट दोबारा शुरू करें?' : 'Resume saved in-progress test?'}\n${answeredCount} answer(s) saved · Question ${(saved.currentIdx ?? 0) + 1} of ${sess.questions.length}`);
+      const isHi = medium === 'hi';
+      const want = await openCbtConfirmModal({
+        title: isHi ? 'सेव किया गया टेस्ट दोबारा शुरू करें?' : 'Resume Saved Test?',
+        message: isHi
+          ? `पिछला सत्र मिला। प्रश्न ${(saved.currentIdx ?? 0) + 1} / ${sess.questions.length} से जारी रखें?`
+          : `Saved progress found. Resume from Question ${(saved.currentIdx ?? 0) + 1} of ${sess.questions.length}?`,
+        stats: [
+          { label: isHi ? 'उत्तरित' : 'Answered', value: answeredCount },
+          { label: isHi ? 'समीक्षा' : 'Marked', value: Array.isArray(saved.reviewed) ? saved.reviewed.length : 0 },
+          { label: isHi ? 'शेष समय' : 'Time Left', value: fmtTime(saved.remainingSec ?? sess.durationSec) },
+        ],
+        confirmText: isHi ? 'जारी रखें' : 'Resume Test',
+        cancelText: isHi ? 'नया शुरू करें' : 'Start Fresh',
+      });
       if (!want) {
         clearCbtState(sess.attemptId);
         return false;
       }
       answers = { ...(saved.answers || {}) };
       reviewed = new Set(saved.reviewed || []);
+      visited = new Set(Array.isArray(saved.visited) && saved.visited.length ? saved.visited : [saved.currentIdx ?? 0]);
       currentIdx = Math.max(0, Math.min(saved.currentIdx ?? 0, sess.questions.length - 1));
       remainingSec = Math.max(0, Math.min(saved.remainingSec ?? sess.durationSec, sess.durationSec));
       saveCbtState();
       return true;
+    }
+
+    async function checkAndOfferPageReloadResume() {
+      if (session || ctx().getPendingPaperSession?.()) return;
+      let activeRef = null;
+      try {
+        activeRef = JSON.parse(localStorage.getItem(ACTIVE_CBT_KEY) || 'null');
+      } catch { activeRef = null; }
+      if (!activeRef || !activeRef.attemptId) return;
+      if (activeRef.updatedAt && (Date.now() - activeRef.updatedAt) > CBT_TTL_MS) {
+        clearCbtState(activeRef.attemptId);
+        return;
+      }
+      const saved = Array.isArray(activeRef.questions) ? activeRef : loadCbtState(activeRef.attemptId);
+      if (!saved || !saved.attemptId || !Array.isArray(saved.questions) || saved.questions.length === 0) return;
+      // Ignore sessions older than 24 hours
+      if (saved.updatedAt && (Date.now() - saved.updatedAt) > CBT_TTL_MS) {
+        clearCbtState(saved.attemptId);
+        return;
+      }
+      const answeredCount = Object.keys(saved.answers || {}).length;
+      const isHi = medium === 'hi';
+      const want = await openCbtConfirmModal({
+        title: isHi ? 'पिछला अधूरा टेस्ट जारी रखें?' : 'Resume In-Progress Test?',
+        message: isHi
+          ? `प्रश्न ${(saved.currentIdx ?? 0) + 1} / ${saved.questions.length} पर सहेजा गया सत्र मिला।`
+          : `Found an unfinished attempt at Question ${(saved.currentIdx ?? 0) + 1} of ${saved.questions.length}.`,
+        stats: [
+          { label: isHi ? 'उत्तरित' : 'Answered', value: answeredCount },
+          { label: isHi ? 'समीक्षा' : 'Marked', value: Array.isArray(saved.reviewed) ? saved.reviewed.length : 0 },
+          { label: isHi ? 'शेष समय' : 'Time Left', value: fmtTime(saved.remainingSec ?? saved.durationSec ?? 600) },
+        ],
+        confirmText: isHi ? 'टेस्ट जारी रखें' : 'Resume Test',
+        cancelText: isHi ? 'हटाएँ' : 'Discard',
+      });
+      if (!want) {
+        clearCbtState(saved.attemptId);
+        return;
+      }
+      session = {
+        attemptId: saved.attemptId,
+        questions: saved.questions,
+        durationSec: saved.durationSec || 600,
+        persisted: Boolean(saved.persisted),
+        class: saved.class || '',
+        subjectId: saved.subjectId || '',
+        tier: saved.tier || '',
+        lang: saved.lang || '',
+        paperId: saved.paperId || null,
+        source: saved.source || null,
+        patternLabel: saved.patternLabel || '',
+        totalMarks: saved.totalMarks || null,
+      };
+      ctx().ensureUrduFontLoaded?.(session.subjectId);
+      answers = { ...(saved.answers || {}) };
+      reviewed = new Set(saved.reviewed || []);
+      visited = new Set(Array.isArray(saved.visited) && saved.visited.length ? saved.visited : [saved.currentIdx ?? 0]);
+      currentIdx = Math.max(0, Math.min(saved.currentIdx ?? 0, session.questions.length - 1));
+      remainingSec = Math.max(1, Math.min(saved.remainingSec ?? session.durationSec, session.durationSec));
+      isPaused = false;
+      setSetupCollapsed(true);
+      renderPauseBtn();
+      hidePauseOverlay();
+      renderPaperBanner(session);
+      startTimer();
+      if (workspace) workspace.hidden = false;
+      if (resultBox) resultBox.hidden = true;
+      saveCbtQuestionsOnce(session);
+      renderQuestion();
+      renderPalette();
+      setStatus('cbtStatus', medium === 'hi' ? 'अधूरा टेस्ट पुनः लोड किया गया।' : 'In-progress test resumed.', 'ok');
     }
 
     function renderPauseBtn() {
@@ -147,12 +582,19 @@
 
     function showPauseOverlay() {
       const ov = document.getElementById('cbtPauseOverlay');
-      if (ov) ov.hidden = false;
+      if (!ov || !ov.hidden) return;
+      ov.hidden = false;
+      ctx().activateFocusTrap?.(ov, {
+        initialFocus: document.getElementById('cbtResumeBtn'),
+        onClose: resumeTest,
+      });
     }
 
     function hidePauseOverlay() {
       const ov = document.getElementById('cbtPauseOverlay');
-      if (ov) ov.hidden = true;
+      if (!ov || ov.hidden) return;
+      ov.hidden = true;
+      ctx().deactivateFocusTrap?.(ov);
     }
 
     function pauseTest() {
@@ -181,23 +623,113 @@
       setStatus('cbtStatus', medium === 'hi' ? 'परीक्षा पुनः शुरू हुई।' : 'Test resumed.', 'ok');
     }
 
-    function renderPalette() {
-      const pal = document.getElementById('cbtPalette');
-      clear(pal);
-      session.questions.forEach((q, i) => {
-        const isRev = reviewed.has(q.id);
-        const cls = 'pal-btn' + (i === currentIdx ? ' is-current' : '') + (answers[q.id] !== undefined ? ' is-answered' : '') + (isRev ? ' is-reviewed' : '');
-        pal.appendChild(el('button', {
-          type: 'button',
-          class: cls,
-          text: isRev ? '★' : String(i + 1),
-          title: isRev ? `Question ${i + 1} — Marked for Review` : `Question ${i + 1}`,
-          onclick: () => { currentIdx = i; renderQuestion(); },
-        }));
-      });
+    function paletteButtonState(i) {
+      const q = session.questions[i];
+      const isAns = answers[q.id] !== undefined;
+      const isRev = reviewed.has(q.id);
+      const isVis = visited.has(i);
+      const isSkp = isVis && !isAns && !isRev;
+      const cls = 'pal-btn'
+        + (i === currentIdx ? ' is-current' : '')
+        + (isAns ? ' is-answered' : '')
+        + (isRev ? ' is-reviewed' : '')
+        + (isSkp ? ' is-skipped' : '')
+        + (isVis && !isAns && !isRev && !isSkp ? ' is-visited' : '');
+      return { isAns, isRev, isVis, isSkp, cls };
     }
 
-    function renderQuestion() {
+    function updatePaletteButton(i) {
+      const pal = document.getElementById('cbtPalette');
+      if (!pal || !session || i < 0 || i >= session.questions.length) return;
+      const btn = pal.querySelector(`.pal-btn[data-idx="${i}"]`);
+      if (!btn) return;
+      const st = paletteButtonState(i);
+      btn.className = st.cls;
+      btn.textContent = st.isRev ? `★${i + 1}` : String(i + 1);
+      btn.title = st.isRev ? `Question ${i + 1} — Marked for Review` : `Question ${i + 1}`;
+    }
+
+    function updatePaletteSummary() {
+      if (!session) return;
+      const countsBox = document.getElementById('cbtPalCounts');
+      let answeredCount = 0;
+      let markedCount = 0;
+      let notVisitedCount = 0;
+      let skippedCount = 0;
+
+      session.questions.forEach((q, i) => {
+        const isAns = answers[q.id] !== undefined;
+        const isRev = reviewed.has(q.id);
+        const isVis = visited.has(i);
+        const isSkp = isVis && !isAns && !isRev;
+        if (isAns) answeredCount++;
+        if (isRev) markedCount++;
+        if (!isVis && !isAns) notVisitedCount++;
+        else if (isSkp) skippedCount++;
+      });
+
+      const totalCount = session.questions.length;
+      if (stickyProgress) stickyProgress.textContent = `Q ${currentIdx + 1} / ${totalCount}`;
+      if (stickyAnswered) stickyAnswered.textContent = `${answeredCount} ${medium === 'hi' ? 'उत्तरित' : 'answered'}`;
+      if (mobilePalToggle) {
+        mobilePalToggle.textContent = `${medium === 'hi' ? 'प्रश्न ग्रिड' : 'Question Grid'} (${answeredCount}/${totalCount})`;
+      }
+
+      if (countsBox) {
+        clear(countsBox);
+        const isHi = medium === 'hi';
+        const items = [
+          ['is-answered', `${isHi ? 'उत्तरित' : 'Answered'}: ${answeredCount}`],
+          ['is-reviewed', `${isHi ? 'समीक्षा' : 'Marked'}: ${markedCount}`],
+          ['', `${isHi ? 'अनदेखे' : 'Not Visited'}: ${notVisitedCount}`],
+          ['is-skipped', `${isHi ? 'छोड़े गए' : 'Skipped'}: ${skippedCount}`],
+        ];
+        for (const [dotCls, text] of items) {
+          countsBox.appendChild(el('span', { class: 'cbt-pal-legend-item' },
+            el('span', { class: `cbt-pal-dot${dotCls ? ` ${dotCls}` : ''}` }),
+            el('span', { text })
+          ));
+        }
+      }
+    }
+
+    function navigateToQuestion(nextIdx) {
+      if (!session || nextIdx < 0 || nextIdx >= session.questions.length) return;
+      const prevIdx = currentIdx;
+      currentIdx = nextIdx;
+      visited.add(currentIdx);
+      renderQuestionOnly();
+      if (prevIdx !== currentIdx) updatePaletteButton(prevIdx);
+      updatePaletteButton(currentIdx);
+      updatePaletteSummary();
+      saveCbtState();
+    }
+
+    function renderPalette() {
+      const pal = document.getElementById('cbtPalette');
+      if (!pal || !session) return;
+      clear(pal);
+
+      session.questions.forEach((_q, i) => {
+        const st = paletteButtonState(i);
+        pal.appendChild(el('button', {
+          type: 'button',
+          class: st.cls,
+          'data-idx': String(i),
+          text: st.isRev ? `★${i + 1}` : String(i + 1),
+          title: st.isRev ? `Question ${i + 1} — Marked for Review` : `Question ${i + 1}`,
+          onclick: () => {
+            navigateToQuestion(i);
+            closeMobilePalette();
+          },
+        }));
+      });
+
+      updatePaletteSummary();
+    }
+
+    function renderQuestionOnly() {
+      visited.add(currentIdx);
       const q = session.questions[currentIdx];
       document.getElementById('cbtQMeta').textContent = `Question ${currentIdx + 1} of ${session.questions.length}${q.topicCode ? ` · Topic ${q.topicCode}` : ''}`;
       const qTextNode = document.getElementById('cbtQuestionText');
@@ -209,12 +741,30 @@
         const btn = el('button', {
           type: 'button',
           class: 'opt-btn' + (answers[q.id] === oi ? ' is-selected' : ''),
-          onclick: () => { answers[q.id] = oi; saveCbtState(); renderQuestion(); },
+          onclick: () => {
+            answers[q.id] = oi;
+            Array.from(optsWrap.querySelectorAll('.opt-btn')).forEach((b, bi) => {
+              b.classList.toggle('is-selected', bi === oi);
+            });
+            updatePaletteButton(currentIdx);
+            updatePaletteSummary();
+            scheduleSaveCbtState();
+          },
         });
         renderSafeInline(btn, `${String.fromCharCode(65 + oi)}. ${opt}`);
         optsWrap.appendChild(btn);
       });
-      renderPalette();
+    }
+
+    function renderQuestion() {
+      renderQuestionOnly();
+      const pal = document.getElementById('cbtPalette');
+      if (!pal || pal.children.length !== (session?.questions?.length || 0)) {
+        renderPalette();
+      } else {
+        updatePaletteButton(currentIdx);
+        updatePaletteSummary();
+      }
     }
 
     async function submitTest() {
@@ -235,13 +785,25 @@
         clearCbtState(session.attemptId);
         isPaused = false;
         hidePauseOverlay();
+        closeMobilePalette();
+        if (activeBar) activeBar.hidden = true;
+        if (timerNode) timerNode.hidden = true;
 
         workspace.hidden = true;
         resultBox.hidden = false;
         clear(resultBox);
 
         const isHi = medium === 'hi';
-        resultBox.appendChild(el('h2', { text: `Score: ${res.score} / ${res.maxScore} (${res.accuracyPct}% accuracy)` }));
+        resultBox.appendChild(el('div', { class: 'actions', style: 'justify-content:space-between;' },
+          el('h2', { style: 'margin:0;', text: `Score: ${res.score} / ${res.maxScore} (${res.accuracyPct}% accuracy)` }),
+          el('button', {
+            type: 'button',
+            id: 'cbtPrintResultBtn',
+            class: 'btn btn-sm no-print',
+            text: isHi ? 'स्कोरकार्ड प्रिंट करें' : 'Print Scorecard',
+            onclick: () => window.print(),
+          })
+        ));
         resultBox.appendChild(el('p', {
           class: 'muted',
           text: `Correct: ${res.correct} · Wrong: ${res.wrong} · Skipped: ${res.skipped} · Time: ${fmtTime(res.durationSec)}`,
@@ -249,7 +811,7 @@
 
         // ---- Review filter tabs + list ----
         const filterBar = el('div', { class: 'stack', style: 'margin:10px 0 8px;' });
-        const filterWrap = el('div', { class: 'stack', style: 'display:flex; gap:6px; flex-wrap:wrap; align-items:center;' });
+        const filterWrap = el('div', { class: 'stack', role: 'tablist', 'aria-label': 'Review filter', style: 'display:flex; flex-direction:row; gap:6px; flex-wrap:wrap; align-items:center;' });
         let filter = 'all';
         const filterBtns = [];
         const tabs = [
@@ -260,13 +822,22 @@
         ];
         const setFilter = (f) => {
           filter = f;
-          filterBtns.forEach((b) => b.classList.toggle('is-active', b.dataset.f === f));
+          filterBtns.forEach((b) => {
+            const act = b.dataset.f === f;
+            b.classList.toggle('is-active', act);
+            b.setAttribute('aria-selected', act ? 'true' : 'false');
+            b.setAttribute('tabindex', act ? '0' : '-1');
+          });
           renderReview();
         };
         for (const t of tabs) {
+          const isAct = filter === t.key;
           const b = el('button', {
             type: 'button',
-            class: 'btn btn-sm btn-ghost' + (filter === t.key ? ' is-active' : ''),
+            class: 'btn btn-sm btn-ghost' + (isAct ? ' is-active' : ''),
+            role: 'tab',
+            'aria-selected': isAct ? 'true' : 'false',
+            tabindex: isAct ? '0' : '-1',
             text: t.label,
             'data-f': t.key,
             onclick: () => setFilter(t.key),
@@ -295,7 +866,8 @@
           for (const r of pred) {
             const chip = el('span', { class: 'badge' + (r.outcome === 'correct' ? ' is-ok' : r.outcome === 'wrong' ? ' is-error' : ''), text: r.outcome.toUpperCase() });
             const title = el('strong');
-            renderSafeInline(title, `${r.questionEn || r.question || r.id} · Correct: ${String.fromCharCode(65 + r.correctIndex)}`);
+            const qLabel = isHi ? (r.question || r.questionEn || r.id) : (r.questionEn || r.question || r.id);
+            renderSafeInline(title, `${qLabel} · Correct: ${String.fromCharCode(65 + r.correctIndex)}`);
             const sel = r.selectedIndex !== null ? String.fromCharCode(65 + r.selectedIndex) : '—';
             const meta = el('p', { class: 'muted', text: `Your answer: ${sel}` });
             const exp = el('p', { class: 'muted' });
@@ -323,7 +895,7 @@
             const pct = d.total > 0 ? Math.round((d.correct / d.total) * 100) : 0;
             const row = el('div', { class: 'stack', style: 'display:flex; align-items:center; gap:8px;' });
             row.appendChild(el('span', { style: 'min-width:90px; font-size:0.85rem;', text: `Chapter ${cid}` }));
-            const barWrap = el('div', { style: 'flex:1; height:10px; background:#eee; border-radius:5px; overflow:hidden;' });
+            const barWrap = el('div', { style: 'flex:1; height:10px; background:var(--elev); border-radius:5px; overflow:hidden;' });
             const bar = el('div', { style: `height:100%; width:${pct}%; background:${pct >= 70 ? '#22c55e' : pct >= 40 ? '#eab308' : '#ef4444'};` });
             barWrap.appendChild(bar);
             row.appendChild(barWrap);
@@ -359,48 +931,89 @@
             tier: String(fd.get('tier')),
             count: Number(fd.get('count') || 10),
             teamCode: String(fd.get('teamCode') || '').trim(),
+            lang: medium,
           },
         });
-        const resumed = maybeResumeSaved(session);
+        ctx().ensureUrduFontLoaded?.(session.subjectId);
+        const resumed = await maybeResumeSaved(session);
         if (!resumed) {
           answers = {};
+          reviewed = new Set();
+          visited = new Set([0]);
           currentIdx = 0;
           remainingSec = session.durationSec;
         }
-        timerNode.hidden = false;
-        timerNode.textContent = fmtTime(remainingSec);
-        if (timerId) clearInterval(timerId);
-        timerId = setInterval(() => {
-          remainingSec = Math.max(0, remainingSec - 1);
-          timerNode.textContent = fmtTime(remainingSec);
-          if (remainingSec === 0) submitTest();
-        }, 1000);
+        isPaused = false;
+        setSetupCollapsed(true);
+        renderPauseBtn();
+        hidePauseOverlay();
+        renderPaperBanner(session);
+        startTimer();
         workspace.hidden = false;
+        saveCbtQuestionsOnce(session);
+        saveCbtState();
         renderQuestion();
+        renderPalette();
         setStatus('cbtStatus', session.persisted ? 'Live test active (server-scored).' : 'Guest preview active. Sign in to persist score.', 'ok');
       } catch (err) {
         setStatus('cbtStatus', err.message, 'error');
       }
     });
 
-    document.getElementById('cbtPrevBtn')?.addEventListener('click', () => { if (session && currentIdx > 0) { currentIdx--; renderQuestion(); saveCbtState(); } });
-    document.getElementById('cbtNextBtn')?.addEventListener('click', () => { if (session && currentIdx < session.questions.length - 1) { currentIdx++; renderQuestion(); saveCbtState(); } });
-    document.getElementById('cbtClearBtn')?.addEventListener('click', () => { if (session) { delete answers[session.questions[currentIdx].id]; saveCbtState(); renderQuestion(); } });
+    async function confirmAndSubmit() {
+      if (!session) return;
+      const total = session.questions.length;
+      let answeredCount = 0;
+      let markedCount = 0;
+      for (const q of session.questions) {
+        if (answers[q.id] !== undefined) answeredCount++;
+        if (reviewed.has(q.id)) markedCount++;
+      }
+      const unansweredCount = Math.max(0, total - answeredCount);
+      const isHi = medium === 'hi';
+      const confirmed = await openCbtConfirmModal({
+        title: isHi ? 'क्या आप टेस्ट सबमिट करना चाहते हैं?' : 'Submit Test?',
+        message: isHi
+          ? `शेष समय: ${fmtTime(remainingSec)}। सबमिट करने के बाद आप उत्तर नहीं बदल सकेंगे।`
+          : `Time remaining: ${fmtTime(remainingSec)}. You cannot change answers after submitting.`,
+        stats: [
+          { label: isHi ? 'उत्तरित' : 'Answered', value: answeredCount },
+          { label: isHi ? 'समीक्षा' : 'Marked', value: markedCount },
+          { label: isHi ? 'अनुत्तरित' : 'Unanswered', value: unansweredCount },
+        ],
+        confirmText: isHi ? 'टेस्ट सबमिट करें' : 'Submit Test',
+        cancelText: isHi ? 'टेस्ट जारी रखें' : 'Continue Test',
+      });
+      if (!confirmed) return;
+      hidePauseOverlay();
+      await submitTest();
+    }
+
+    document.getElementById('cbtPrevBtn')?.addEventListener('click', () => { if (session && currentIdx > 0) navigateToQuestion(currentIdx - 1); });
+    document.getElementById('cbtNextBtn')?.addEventListener('click', () => { if (session && currentIdx < session.questions.length - 1) navigateToQuestion(currentIdx + 1); });
+    document.getElementById('cbtClearBtn')?.addEventListener('click', () => {
+      if (!session) return;
+      delete answers[session.questions[currentIdx].id];
+      document.querySelectorAll('#cbtOptions .opt-btn').forEach((b) => b.classList.remove('is-selected'));
+      updatePaletteButton(currentIdx);
+      updatePaletteSummary();
+      scheduleSaveCbtState();
+    });
     document.getElementById('cbtReviewBtn')?.addEventListener('click', () => {
       if (!session) return;
       const q = session.questions[currentIdx];
       if (reviewed.has(q.id)) reviewed.delete(q.id); else reviewed.add(q.id);
-      saveCbtState();
-      renderPalette();
-      renderQuestion();
+      updatePaletteButton(currentIdx);
+      updatePaletteSummary();
+      scheduleSaveCbtState();
       toast(reviewed.has(q.id) ? (medium === 'hi' ? 'समीक्षा के लिए चिह्नित' : 'Marked for review') : (medium === 'hi' ? 'समीक्षा चिह्न हटाया गया' : 'Review mark removed'), 'info');
     });
     document.getElementById('cbtPauseBtn')?.addEventListener('click', () => {
       if (isPaused) resumeTest(); else pauseTest();
     });
     document.getElementById('cbtResumeBtn')?.addEventListener('click', resumeTest);
-    document.getElementById('cbtSubmitPausedBtn')?.addEventListener('click', () => { hidePauseOverlay(); submitTest(); });
-    document.getElementById('cbtSubmitBtn')?.addEventListener('click', submitTest);
+    document.getElementById('cbtSubmitPausedBtn')?.addEventListener('click', confirmAndSubmit);
+    document.getElementById('cbtSubmitBtn')?.addEventListener('click', confirmAndSubmit);
 
     // Auto-save on page refresh / close so a live test is not lost
     window.addEventListener('beforeunload', () => {
@@ -411,10 +1024,21 @@
     const subjModal = document.getElementById('cbtSubjectiveModal');
     const subjContent = document.getElementById('cbtSubjContent');
     const subjTitle = document.getElementById('cbtSubjTitle');
-    function closeSubjectiveView() { if (subjModal) subjModal.hidden = true; }
+    function closeSubjectiveView() {
+      if (!subjModal || subjModal.hidden) return;
+      subjModal.hidden = true;
+      document.body.classList.remove('printing-subjective');
+      ctx().deactivateFocusTrap?.(subjModal);
+    }
+    window.addEventListener('afterprint', () => {
+      document.body.classList.remove('printing-subjective');
+    });
     if (subjModal) {
       document.getElementById('cbtSubjClose')?.addEventListener('click', closeSubjectiveView);
-      document.getElementById('cbtSubjPrint')?.addEventListener('click', () => { window.print(); });
+      document.getElementById('cbtSubjPrint')?.addEventListener('click', () => {
+        document.body.classList.add('printing-subjective');
+        window.print();
+      });
       subjModal.querySelector('.cbt-subjective-backdrop')?.addEventListener('click', closeSubjectiveView);
     }
     function openSubjectiveView(paper) {
@@ -454,8 +1078,245 @@
       renderBlock(isHi ? 'लघु उत्तरीय प्रश्न (2 अंक)' : 'Short Answer Questions (2M)', p.shortQuestions, 2);
       renderBlock(isHi ? 'दीर्घ उत्तरीय प्रश्न (5 अंक)' : 'Long Answer Questions (5M)', p.longQuestions, 5);
       subjModal.hidden = false;
+      ctx().activateFocusTrap?.(subjModal, {
+        initialFocus: document.getElementById('cbtSubjClose'),
+        onClose: closeSubjectiveView,
+      });
     }
     window.AbhyasApp.openSubjectiveView = openSubjectiveView;
+    pruneExpiredCbtStorage();
+    initCbtPapers();
+    initPyqPacks();
+    refreshCbtSubjects(cbtUrlSubj).then(() => checkAndOfferPageReloadResume());
+  }
+
+  // ---------------- Model Papers Browser inside CBT ----------------
+  function initCbtPapers() {
+    const { api, el, clear, setStatus } = ctx();
+    const grid = document.getElementById('cbtPapersGrid');
+    const search = document.getElementById('papersSearchInput');
+    if (!grid) return;
+
+    let cached = [];
+    let searchTimer = null;
+    let paperDetailAbort = null;
+
+    function render(filter = '') {
+      clear(grid);
+      const lang = ctx().getLang ? ctx().getLang() : 'en';
+      const isHi = lang === 'hi';
+      const q = filter.trim().toLowerCase();
+      const rows = cached.filter((p) => !q || String(p.subjectEnglish || p.subjectHindi || p.subjectId || p.title || '').toLowerCase().includes(q)).slice(0, 24);
+      for (const p of rows) {
+        grid.appendChild(el('div', { class: 'card subject-card' },
+          el('div', { class: 'actions', style: 'justify-content:space-between;' },
+            el('span', { class: 'badge', text: `${p.year || 2027} · ${p.totalMarks || 70}M` }),
+            el('span', { class: 'badge badge-spark', text: p.hasFullQuestions ? (isHi ? 'पूर्ण पैक' : 'Full Pack') : (isHi ? 'ब्लूप्रिंट' : 'Blueprint') })
+          ),
+          el('h3', { text: isHi ? (p.subjectHindi || p.subjectEnglish || p.title) : (p.subjectEnglish || p.subjectId || p.title) }),
+          el('p', { class: 'muted', text: `${p.mcqCount || p.mcqChoiceCap || 0} MCQs · ${p.durationMinutes || 180} min${p.patternLabel ? ` · ${p.patternLabel}` : ''}` }),
+          el('div', { class: 'actions no-print' },
+            el('button', {
+              type: 'button',
+              class: 'btn btn-sm btn-primary',
+              text: isHi ? 'CBT शुरू करें' : 'Start CBT',
+              onclick: async () => {
+                setStatus('papersStatus', isHi ? 'पेपर CBT तैयार हो रहा है...' : 'Launching paper CBT...');
+                try {
+                  const res = await api('/api/quiz/generate-from-paper', {
+                    method: 'POST',
+                    body: { paperId: p.id, lang },
+                  });
+                  ctx().setPendingPaperSession(res);
+                  window.dispatchEvent(new CustomEvent('abhyas:paper-session'));
+                } catch (err) {
+                  setStatus('papersStatus', err.message, 'error');
+                }
+              },
+            }),
+            el('button', {
+              type: 'button',
+              class: 'btn btn-sm',
+              text: isHi ? 'पेपर जानकारी / वर्णनात्मक' : 'Paper Info / Subjective',
+              onclick: async () => {
+                if (paperDetailAbort) paperDetailAbort.abort();
+                paperDetailAbort = new AbortController();
+                try {
+                  const detail = await api(`/api/papers/get?id=${encodeURIComponent(p.id)}`, { signal: paperDetailAbort.signal });
+                  if (window.AbhyasApp && typeof window.AbhyasApp.openSubjectiveView === 'function') {
+                    window.AbhyasApp.openSubjectiveView(detail);
+                  } else {
+                    setStatus('papersStatus', `${p.title} — ${detail.hasFullQuestions ? 'Full pack ready' : 'Blueprint metadata loaded (' + (p.patternLabel || '') + ')'}`, 'ok');
+                  }
+                  const subjSel = document.getElementById('cbtSubject');
+                  if (subjSel && p.subjectId) {
+                    if (!Array.from(subjSel.options).some((o) => o.value === p.subjectId)) {
+                      subjSel.appendChild(el('option', { value: p.subjectId, text: p.subjectEnglish || p.subjectId }));
+                    }
+                    subjSel.value = p.subjectId;
+                  }
+                } catch (err) {
+                  if (err && err.name === 'AbortError') return;
+                  setStatus('papersStatus', err.message, 'error');
+                }
+              },
+            })
+          )
+        ));
+      }
+    }
+
+    search?.addEventListener('input', () => {
+      const val = search.value;
+      clearTimeout(searchTimer);
+      searchTimer = setTimeout(() => render(val), 180);
+    });
+    window.addEventListener('abhyas:lang', () => render(search?.value || ''));
+    api('/api/papers/list')
+      .then((res) => {
+        cached = res.papers || [];
+        render('');
+        setStatus('papersStatus', `${res.count || cached.length} official model papers indexed.`, 'ok');
+      })
+      .catch((err) => setStatus('papersStatus', err.message, 'error'));
+  }
+
+  // ---------------- Competitive, JNVST, Under-10 & Exam-Track PYQ Packs ----------------
+  function initPyqPacks() {
+    const { api, el, clear, setStatus } = ctx();
+    const grid = document.getElementById('cbtPyqGrid');
+    const tabs = document.querySelectorAll('[data-pyq-pack]');
+    if (!grid || tabs.length === 0) return;
+
+    let activePack = tabs[0].dataset.pyqPack || 'competitive';
+    let pyqAbort = null;
+
+    async function loadPack(packName) {
+      activePack = packName;
+      if (pyqAbort) pyqAbort.abort();
+      pyqAbort = new AbortController();
+      const { signal } = pyqAbort;
+      const lang = ctx().getLang ? ctx().getLang() : 'en';
+      const isHi = lang === 'hi';
+      tabs.forEach((b) => {
+        const active = b.dataset.pyqPack === packName;
+        b.classList.toggle('is-active', active);
+        b.setAttribute('aria-selected', active ? 'true' : 'false');
+        b.setAttribute('tabindex', active ? '0' : '-1');
+      });
+      clear(grid);
+      setStatus('cbtPyqStatus', isHi ? 'PYQ पैक लोड हो रहा है...' : 'Loading PYQ pack...');
+      try {
+        const res = await api(`/api/papers/${encodeURIComponent(packName)}`, { signal });
+        if (signal.aborted) return;
+        const pack = res.pack || {};
+        const items = Array.isArray(pack.sets) ? pack.sets : (Array.isArray(pack.tracks) ? pack.tracks : []);
+        if (items.length === 0) {
+          grid.appendChild(el('div', { class: 'card empty-state', text: isHi ? 'इस श्रेणी में कोई पैक उपलब्ध नहीं है।' : 'No packs available in this category.' }));
+          setStatus('cbtPyqStatus', isHi ? 'कोई सेट नहीं मिला।' : 'No sets found.');
+          return;
+        }
+        for (const item of items) {
+          const mcqs = Array.isArray(item.mcqs) ? item.mcqs : [];
+          const shortQs = Array.isArray(item.shortQuestions) ? item.shortQuestions : [];
+          const longQs = Array.isArray(item.longQuestions) ? item.longQuestions : [];
+          const title = isHi ? (item.titleHi || item.title || pack.titleHi || pack.title) : (item.title || item.titleHi || pack.title);
+          const subjId = item.subjectId || pack.subjectId || 'physics';
+          const clsId = item.classId || pack.classId || 'class12';
+          const tier = item.tier || pack.tier || 'board';
+          const totalMarks = item.totalMarks || pack.totalMarks || 70;
+          const durMin = item.durationMinutes || pack.durationMinutes || 60;
+
+          grid.appendChild(el('div', { class: 'card subject-card' },
+            el('div', { class: 'actions', style: 'justify-content:space-between;' },
+              el('span', { class: 'badge', text: `${item.year || 2026} · ${totalMarks}M` }),
+              el('span', { class: 'badge badge-spark', text: item.source || String(tier).toUpperCase() })
+            ),
+            el('h3', { text: title }),
+            el('p', { class: 'muted', text: `${mcqs.length} MCQs · ${shortQs.length + longQs.length} Subjective · ${durMin} min` }),
+            el('div', { class: 'actions no-print' },
+              el('button', {
+                type: 'button',
+                class: 'btn btn-sm btn-primary',
+                text: isHi ? 'अभ्यास / CBT शुरू करें' : 'Start Practice',
+                onclick: async () => {
+                  try {
+                    const chIds = Array.isArray(item.chapters) && item.chapters.length ? item.chapters : (item.chapterId ? [item.chapterId] : [1]);
+                    const resQuiz = await api('/api/quiz/generate', {
+                      method: 'POST',
+                      body: {
+                        class: clsId,
+                        subject: subjId,
+                        chapterIds: chIds,
+                        tier,
+                        count: Math.min(30, item.mcqChoiceCap || mcqs.length || 10),
+                        lang,
+                      },
+                    });
+                    resQuiz.patternLabel = title;
+                    resQuiz.totalMarks = totalMarks;
+                    ctx().setPendingPaperSession(resQuiz);
+                    window.dispatchEvent(new CustomEvent('abhyas:paper-session'));
+                  } catch (_err) {
+                    if (mcqs.length > 0) {
+                      ctx().setPendingPaperSession({
+                        ok: true,
+                        attemptId: `pyq-${item.id || Date.now()}`,
+                        persisted: false,
+                        class: clsId,
+                        subjectId: subjId,
+                        tier,
+                        paperId: item.id || packName,
+                        source: 'pyq_pack_preview',
+                        patternLabel: title,
+                        totalMarks,
+                        durationSec: Math.max(180, durMin * 60),
+                        questions: mcqs.map((m, idx) => ({
+                          id: m.id || `pyq-q-${idx}`,
+                          chapterId: m.chapterId || 1,
+                          topicId: m.topicId || '',
+                          topicCode: m.topicCode || '',
+                          question: m.question || '',
+                          questionEn: m.questionEn || '',
+                          options: Array.isArray(m.options) ? m.options : [],
+                          optionsEn: Array.isArray(m.optionsEn) ? m.optionsEn : [],
+                        })),
+                      });
+                      window.dispatchEvent(new CustomEvent('abhyas:paper-session'));
+                    } else {
+                      setStatus('cbtPyqStatus', isHi ? 'इस सेट के लिए प्रश्न उपलब्ध नहीं हैं।' : 'No questions available for this set.', 'error');
+                    }
+                  }
+                },
+              }),
+              (shortQs.length > 0 || longQs.length > 0) ? el('button', {
+                type: 'button',
+                class: 'btn btn-sm',
+                text: isHi ? 'वर्णनात्मक प्रश्न' : 'Subjective Qs',
+                onclick: () => {
+                  if (window.AbhyasApp && typeof window.AbhyasApp.openSubjectiveView === 'function') {
+                    window.AbhyasApp.openSubjectiveView({
+                      meta: { title, patternLabel: item.source || pack.title, totalMarks, durationMinutes: durMin },
+                      paper: { title, totalMarks, durationMinutes: durMin, shortQuestions: shortQs, longQuestions: longQs },
+                    });
+                  }
+                },
+              }) : null
+            )
+          ));
+        }
+        setStatus('cbtPyqStatus', `${items.length} ${isHi ? 'सेट लोड हुए' : 'pack set(s) loaded'}: ${isHi ? (pack.titleHi || pack.title) : (pack.title || packName)}`, 'ok');
+      } catch (err) {
+        if (err && err.name === 'AbortError') return;
+        setStatus('cbtPyqStatus', err.message, 'error');
+      }
+    }
+
+    tabs.forEach((btn) => {
+      btn.addEventListener('click', () => loadPack(btn.dataset.pyqPack));
+    });
+    window.addEventListener('abhyas:lang', () => loadPack(activePack));
+    loadPack(activePack);
   }
 
   // ---------------- Team Hub & Lobby Invite Card ----------------

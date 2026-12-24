@@ -1,5 +1,8 @@
 <?php
 declare(strict_types=1);
+
+use App\Support\Catalog;
+use App\Support\Http;
 ?>
 <section class="section">
   <div class="section-head">
@@ -14,32 +17,25 @@ declare(strict_types=1);
     <label class="field">
       <span>Class</span>
       <select id="fcClass" data-class-sync>
-        <option value="class12">Class 12 BSEB</option>
-        <option value="class12cbse">Class 12 CBSE</option>
-        <option value="class11">Class 11 BSEB</option>
-        <option value="class11cbse">Class 11 CBSE</option>
-        <option value="class10">Class 10</option>
-        <option value="class9">Class 9</option>
-        <option value="class8">Class 8</option>
-        <option value="class7">Class 7</option>
-        <option value="class6">Class 6</option>
+        <?php foreach (Catalog::all() as $cls): ?>
+          <option value="<?= Http::esc($cls['id']) ?>"<?= $cls['id'] === 'class12' ? ' selected' : '' ?>>
+            <?= Http::esc($cls['label']) ?>
+          </option>
+        <?php endforeach; ?>
       </select>
     </label>
     <label class="field">
       <span>Subject</span>
       <select id="fcSubject">
-        <option value="physics">Physics</option>
-        <option value="chemistry">Chemistry</option>
-        <option value="biology">Biology</option>
-        <option value="mathematics">Mathematics</option>
-        <option value="hindi">Hindi</option>
-        <option value="english">English</option>
-        <option value="urdu">Urdu</option>
+        <option value="">Select subject…</option>
       </select>
     </label>
     <label class="field">
-      <span>Chapter ID</span>
-      <input type="number" id="fcChapterId" min="1" max="50" value="1" />
+      <span>Chapter</span>
+      <select id="fcChapterSelect">
+        <option value="1">Chapter 1</option>
+      </select>
+      <input type="hidden" id="fcChapterId" value="1" />
     </label>
     <label class="field">
       <span>Card Type</span>
@@ -71,7 +67,7 @@ declare(strict_types=1);
       </div>
     </div>
 
-    <div class="actions fc-controls">
+    <div class="actions fc-controls no-print">
       <button type="button" id="fcPrevBtn" class="btn btn-ghost">Previous</button>
       <button type="button" id="fcFlipBtn" class="btn">Flip Card</button>
       <button type="button" id="fcMasterBtn" class="btn btn-primary">Mark as Mastered</button>

@@ -70,4 +70,27 @@ console.log('[verify] lazy chunks present: ' + requiredLazyChunks.join(', '));
 if (process.env.VERIFY_E2E !== '1') {
   console.log('[verify] e2e skipped (set VERIFY_E2E=1 npm run verify to include Playwright)');
 }
+
+// Lightweight PHP portal checks (always syntax-check JS; run php -l when PHP CLI is available)
+const phpJsDir = path.join(ROOT, 'apps', 'php', 'public', 'assets', 'js');
+if (fs.existsSync(phpJsDir)) {
+  for (const f of fs.readdirSync(phpJsDir).filter((n) => n.endsWith('.js')).sort()) {
+    const chk = spawnSync(process.execPath, ['--check', path.join(phpJsDir, f)], { cwd: ROOT, stdio: 'inherit' });
+    if (chk.status !== 0) {
+      console.error(`[verify] FAILED: PHP JS syntax check failed for ${f}`);
+      process.exit(chk.status ?? 1);
+    }
+  }
+  console.log('[verify] php JS syntax checks passed');
+}
+const hasPhp = spawnSync('php', ['-v'], { stdio: 'ignore' }).status === 0;
+if (hasPhp) {
+  const phpVerify = spawnSync('php', ['scripts/verify-php-data.php'], { cwd: ROOT, stdio: 'inherit' });
+  if (phpVerify.status !== 0) {
+    console.error('[verify] FAILED: scripts/verify-php-data.php returned non-zero');
+    process.exit(phpVerify.status ?? 1);
+  }
+} else {
+  console.log('[verify] php CLI not installed; skipping verify-php-data.php');
+}
 console.log(`\n[verify] ALL ${total} LOCAL GATES PASSED`);

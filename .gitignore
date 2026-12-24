@@ -42,3 +42,14 @@ __pycache__/
 # Editor / scratch backups
 *.bak
 
+# PHP portal local runtime artifacts (keep tracked core JSONs in apps/php/data/notes_data/)
+apps/php/.env
+apps/php/database/*.sqlite
+apps/php/database/*.sqlite-wal
+apps/php/database/*.sqlite-shm
+apps/php/database/.jwt_secret
+apps/php/database/cache/
+apps/php/database/backups/
+apps/php/public/uploads/*
+!apps/php/public/uploads/.gitkeep
+

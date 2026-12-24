@@ -66,12 +66,12 @@ $classes = Catalog::all();
     <form id="teamJoinForm" class="card stack">
       <span class="badge badge-spark">JOIN BY CODE</span>
       <h2>Join or View Lobby</h2>
-      <p class="muted">Enter a 6-character room code or open an invite link (`/?team=CODE`) to enter the lobby and leaderboard.</p>
+      <p class="muted">Enter a 6-character room code or open an invite link (<code>/?team=CODE</code>) to enter the lobby and leaderboard.</p>
       <label class="field">
         <span>Team Invite Code</span>
         <input type="text" name="code" id="teamCodeInput" required maxlength="12" value="<?= Http::esc($teamCode) ?>" placeholder="ABC234" style="font-family:'JetBrains Mono',monospace;text-transform:uppercase;letter-spacing:0.08em;" />
       </label>
-      <div class="actions">
+      <div class="actions no-print">
         <button type="submit" class="btn btn-primary">Join Room</button>
         <button type="button" id="teamLookupBtn" class="btn">View Lobby &amp; Leaderboard</button>
       </div>

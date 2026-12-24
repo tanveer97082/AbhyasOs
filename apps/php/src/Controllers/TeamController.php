@@ -205,11 +205,31 @@ final class TeamController
 
     private function resolveOrigin(): string
     {
-        foreach (['APP_URL', 'INVITE_BASE_URL'] as $envKey) {
-            $raw = rtrim(trim(Env::get($envKey, '')), '/');
-            if ($raw !== '' && preg_match('#^https?://[a-zA-Z0-9.\-:]+$#', $raw) === 1) {
-                return $raw;
+        $validateOrigin = static function (string $raw): ?string {
+            $clean = rtrim(trim($raw), '/');
+            if ($clean !== '' && preg_match('#^https?://[a-zA-Z0-9.\-:]+(/[^\s]*)?$#', $clean) === 1) {
+                return $clean;
             }
+            return null;
+        };
+
+        if (($envInvite = $validateOrigin(Env::get('INVITE_BASE_URL', ''))) !== null) {
+            return $envInvite;
+        }
+
+        try {
+            $stmt = Database::pdo()->prepare('SELECT setting_value FROM site_settings WHERE setting_key = :k LIMIT 1');
+            $stmt->execute([':k' => 'invite_base_url']);
+            $dbInvite = $stmt->fetchColumn();
+            if ($dbInvite !== false && ($validDb = $validateOrigin((string) $dbInvite)) !== null) {
+                return $validDb;
+            }
+        } catch (\Throwable) {
+            // site_settings table may not exist yet
+        }
+
+        if (($appUrl = $validateOrigin(Env::get('APP_URL', ''))) !== null) {
+            return $appUrl;
         }
 
         $host = trim((string) ($_SERVER['HTTP_HOST'] ?? ''));

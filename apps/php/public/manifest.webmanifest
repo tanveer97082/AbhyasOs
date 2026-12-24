@@ -4,7 +4,7 @@
   "description": "Class 6–12 BSEB/CBSE + NEET/JEE bilingual study portal — notes, topic-scoped MCQs, CBT mocks, flashcards, and team rooms.",
   "start_url": "/dashboard",
   "display": "standalone",
-  "orientation": "portrait",
+  "orientation": "any",
   "background_color": "#09090B",
   "theme_color": "#10B981",
   "id": "/",
@@ -14,9 +14,81 @@
   "icons": [
     {
       "src": "/favicon.svg",
-      "sizes": "512x512",
+      "sizes": "any",
       "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Notes Reader",
+      "short_name": "Notes",
+      "description": "Open bilingual chapter notes and topic-scoped MCQs",
+      "url": "/notes",
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "CBT Mock Test",
+      "short_name": "CBT Mock",
+      "description": "Start a timed BSEB, CBSE, or NEET/JEE CBT mock exam",
+      "url": "/cbt",
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Formula Flashcards",
+      "short_name": "Flashcards",
+      "description": "Revise key formulas and definitions with flashcards",
+      "url": "/flashcards",
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Official Feeds & Notices",
+      "short_name": "Feeds",
+      "description": "Check BSEB, CBSE, NEET, and JEE notices and ebooks",
+      "url": "/feeds",
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
     }
   ],
   "categories": ["education", "reference", "student"],

@@ -19,14 +19,22 @@ final class PageController
     public function render(string $page): never
     {
         Http::securityHeaders(true);
-        $allowed = ['dashboard', 'notes', 'flashcards', 'revision', 'cbt', 'analytics', 'feeds', 'team', 'settings', 'leaderboard', 'syllabus', 'admin'];
+        $allowed = ['dashboard', 'notes', 'flashcards', 'revision', 'cbt', 'analytics', 'feeds', 'team', 'settings', 'leaderboard', 'syllabus', 'print', 'admin'];
         $activePage = in_array($page, $allowed, true) ? $page : 'dashboard';
 
         $siteSettings = $this->loadSiteSettings();
         $siteTitle = $siteSettings['site_title'] ?? 'AbhyasOS';
+        $guestAccessEnabled = ((string) ($siteSettings['guest_access_enabled'] ?? '1') !== '0');
 
         // Maintenance mode blocks public routes; admin is always reachable.
         $maintenanceMode = ((string) ($siteSettings['maintenance_mode'] ?? '0') === '1') && $activePage !== 'admin';
+        $maintenanceBannerText = trim((string) ($siteSettings['countdown_banner_text'] ?? ''));
+        if ($maintenanceBannerText === '') {
+            $maintenanceBannerText = 'Site is under maintenance. Please check back shortly.';
+        }
+        if ($maintenanceMode && trim((string) ($siteSettings['countdown_banner_text'] ?? '')) === '') {
+            $siteSettings['countdown_banner_text'] = $maintenanceBannerText;
+        }
 
         $notes = new NotesRepository();
         $subjects = $notes->subjectsIndex();
@@ -40,6 +48,10 @@ final class PageController
             'analytics' => 'Test History & Analytics — ' . $siteTitle,
             'feeds' => 'Official Notices & Ebooks — ' . $siteTitle,
             'team' => 'Team Hub — ' . $siteTitle,
+            'settings' => 'Settings & Profile — ' . $siteTitle,
+            'leaderboard' => 'Topper Leaderboard — ' . $siteTitle,
+            'syllabus' => 'Syllabus & Exam Calendar — ' . $siteTitle,
+            'print' => 'Print Studio — ' . $siteTitle,
             'admin' => 'Admin Console — ' . $siteTitle,
             default => $siteTitle . ' — Dashboard',
         };
@@ -52,6 +64,10 @@ final class PageController
             exit;
         }
         $contentView = $viewsDir . '/' . $activePage . '.php';
+        if (!is_file($contentView)) {
+            $activePage = 'dashboard';
+            $contentView = $viewsDir . '/dashboard.php';
+        }
 
         require $viewsDir . '/layout.php';
         exit;

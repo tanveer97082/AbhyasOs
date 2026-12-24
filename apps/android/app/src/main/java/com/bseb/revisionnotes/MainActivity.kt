@@ -37,8 +37,6 @@ import android.net.Uri
 import android.os.Build
 import android.os.Bundle
 import com.google.firebase.appcheck.FirebaseAppCheck
-import com.google.firebase.appcheck.debug.DebugAppCheckProviderFactory
-import com.google.firebase.appcheck.playintegrity.PlayIntegrityAppCheckProviderFactory
 import android.os.Environment
 import android.os.ParcelFileDescriptor
 import android.provider.MediaStore
@@ -484,12 +482,7 @@ class MainActivity : AppCompatActivity() {
         // Firebase Console — this only makes tokens available. Failures
         // are swallowed so App Check setup can never break app startup.
         runCatching {
-            val appCheck = FirebaseAppCheck.getInstance()
-            if (BuildConfig.DEBUG) {
-                appCheck.installAppCheckProviderFactory(DebugAppCheckProviderFactory.getInstance())
-            } else {
-                appCheck.installAppCheckProviderFactory(PlayIntegrityAppCheckProviderFactory.getInstance())
-            }
+            AppCheckInstaller.install(FirebaseAppCheck.getInstance())
         }
         CrashLog.install(this)
         binding = ActivityMainBinding.inflate(layoutInflater)

@@ -55,17 +55,29 @@ use App\Support\Http;
       </label>
       <label class="field">
         <span>Bihar District</span>
-        <input type="text" name="biharDistrict" maxlength="80" placeholder="e.g. Patna, Muzaffarpur" />
+        <select name="biharDistrict" id="biharDistrictSelect">
+          <option value="">Select Bihar District…</option>
+          <?php foreach (Catalog::biharDistricts() as $dist): ?>
+            <option value="<?= Http::esc($dist) ?>"><?= Http::esc($dist) ?></option>
+          <?php endforeach; ?>
+        </select>
       </label>
       <label class="field">
         <span>Daily Goal (minutes)</span>
-        <input type="number" name="dailyGoal" min="0" max="20" placeholder="60" />
-        <p class="muted" style="font-size:12px; margin:4px 0 0;">Daily study goal in minutes (0–20 for UI cap).</p>
+        <input type="number" name="dailyGoal" min="0" max="600" placeholder="60" />
+        <p class="muted" style="font-size:12px; margin:4px 0 0;">Daily study goal in minutes (0–600).</p>
       </label>
       <label class="field">
-        <span>Avatar URL</span>
-        <input type="url" name="avatar" maxlength="255" placeholder="https://..." />
-        <p class="muted" style="font-size:12px; margin:4px 0 0;">Profile picture URL.</p>
+        <span>Appearance Theme</span>
+        <select id="settingsThemeSelect">
+          <option value="light">Studio Light</option>
+          <option value="dark">Obsidian Dark</option>
+          <option value="sepia">Warm Sepia</option>
+          <option value="editorial">Editorial Paper</option>
+          <option value="midnight">Midnight Slate</option>
+          <option value="cyber">Cyber High-Contrast</option>
+          <option value="eye-shield">Amber Eye-Shield</option>
+        </select>
       </label>
       <label class="field">
         <span>Phone</span>
@@ -77,7 +89,37 @@ use App\Support\Http;
       </label>
     </div>
 
-    <div class="actions" style="margin-top:12px;">
+    <div class="field" style="margin-top:6px;">
+      <span>Student Avatar</span>
+      <input type="hidden" name="avatar" id="avatarInput" value="scholar" />
+      <div id="avatarPicker" class="avatar-picker" role="radiogroup" aria-label="Choose Student Avatar">
+        <?php foreach (Catalog::studentAvatars() as $av): ?>
+          <?php $isDefaultAvatar = ($av['id'] === 'scholar'); ?>
+          <button type="button"
+                  class="avatar-option<?= $isDefaultAvatar ? ' is-selected' : '' ?>"
+                  data-avatar-id="<?= Http::esc($av['id']) ?>"
+                  role="radio"
+                  aria-checked="<?= $isDefaultAvatar ? 'true' : 'false' ?>"
+                  tabindex="<?= $isDefaultAvatar ? '0' : '-1' ?>"
+                  title="<?= Http::esc($av['labelEn']) ?>"
+                  aria-label="<?= Http::esc($av['labelEn']) ?>">
+            <svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true">
+              <defs>
+                <linearGradient id="av-g-<?= Http::esc($av['id']) ?>" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="<?= Http::esc($av['bgA']) ?>" />
+                  <stop offset="100%" stop-color="<?= Http::esc($av['bgB']) ?>" />
+                </linearGradient>
+              </defs>
+              <circle cx="20" cy="20" r="19" fill="url(#av-g-<?= Http::esc($av['id']) ?>)" />
+              <g color="<?= Http::esc($av['fg']) ?>"><?= $av['glyph'] ?></g>
+            </svg>
+            <span><?= Http::esc($av['labelEn']) ?></span>
+          </button>
+        <?php endforeach; ?>
+      </div>
+    </div>
+
+    <div class="actions no-print" style="margin-top:12px;">
       <button type="submit" id="profileSaveBtn" class="btn btn-primary">Save Profile</button>
       <button type="button" id="profileResetBtn" class="btn btn-ghost">Reset Form</button>
     </div>
@@ -88,7 +130,7 @@ use App\Support\Http;
   <section class="section" style="margin-top:26px;">
     <div class="section-head"><h2>Change Password</h2></div>
     <div class="card stack">
-      <p class="muted">Forgot your password? Request a reset token (emailed to you in production; shown inline here for local testing).</p>
+      <p class="muted">Request a password reset token. In production, tokens are delivered securely (never exposed publicly in the API response).</p>
       <form id="resetRequestForm" class="stack" novalidate>
         <label class="field">
           <span>Email</span>
@@ -122,19 +164,37 @@ use App\Support\Http;
         <p class="muted">Install the APK for offline notes, flashcards, and CBT practice.</p>
       </div>
     </div>
-    <div class="card apk-download-card stack">
-      <div class="apk-brand-row" style="display:flex; align-items:center; gap:12px; margin-bottom:10px;">
-        <span class="brand-emblem"><?= portalSvg('brand', 'abhyas-logo-svg') ?></span>
-        <div>
-          <div style="font-weight:700; font-size:14px;">AbhyasOS Android</div>
-          <div class="muted" style="font-size:12px;">v1.0.0 · APK · Class 6–12 · BSEB/CBSE &amp; NEET/JEE</div>
+    <div class="card apk-download-card apk-banner stack">
+      <div class="apk-banner-main">
+        <div class="apk-brand-row" style="display:flex; align-items:center; gap:12px;">
+          <span class="brand-emblem"><?= portalSvg('brand', 'abhyas-logo-svg') ?></span>
+          <div class="apk-banner-copy">
+            <div class="apk-banner-title-row" style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+              <h3 class="apk-banner-title" style="margin:0; font-size:15px;">Get the AbhyasOS Android App</h3>
+              <span class="badge apk-version-pill" id="apkReleaseBadgeSettings">Android 7.0+</span>
+            </div>
+            <p class="apk-banner-desc muted" style="margin:4px 0 0; font-size:13px;">
+              Offline notes, timed CBT exams, AI/OCR tutor and print studio — one signed universal APK for Android phones.
+            </p>
+          </div>
         </div>
       </div>
-      <p class="muted" style="margin:0 0 14px;">Study offline with synced notes, flashcards, formula pocket, and timed CBT mocks.</p>
-      <a class="btn btn-primary" id="apkDownloadBtnSettings" href="https://github.com/abhyasos/abhyasos/releases/latest" target="_blank" rel="noopener noreferrer" style="width:100%;">
-        Download APK (latest)
-      </a>
-      <p class="muted" style="font-size:12px; margin:10px 0 0;">No account required. The APK opens AbhyasOS offline and syncs progress when you sign in.</p>
+      <div class="apk-banner-actions">
+        <a class="btn btn-primary apk-dl-btn" id="apkDownloadBtnSettings" href="https://github.com/abhyasos/abhyasos/releases/latest" target="_blank" rel="noopener noreferrer">
+          Download APK
+        </a>
+        <div class="apk-banner-sublinks">
+          <details class="apk-install-help">
+            <summary>How to install</summary>
+            <ol class="apk-install-steps">
+              <li><strong>01</strong> <span>Tap Download APK above</span></li>
+              <li><strong>02</strong> <span>Allow “Install via browser” &amp; open</span></li>
+            </ol>
+          </details>
+          <a href="https://github.com/abhyasos/abhyasos/releases" target="_blank" rel="noopener noreferrer" class="apk-releases-link">All releases ↗</a>
+        </div>
+      </div>
+      <p class="muted" style="font-size:12px; margin:0;">No account required. The APK opens AbhyasOS offline and syncs progress when you sign in.</p>
     </div>
   </section>
 </section>

@@ -8,6 +8,7 @@ use App\Config\Env;
 use App\Middleware\AuthMiddleware;
 use App\Middleware\RateLimitMiddleware;
 use App\Middleware\RoleMiddleware;
+use App\Support\Catalog;
 use App\Support\Http;
 use App\Support\SessionService;
 use App\Support\TokenService;
@@ -39,8 +40,7 @@ final class AuthController
             Http::error('Password must be at least 8 characters long.', 422);
         }
 
-        $allowedClasses = ['class6', 'class7', 'class8', 'class9', 'class10', 'class11', 'class11cbse', 'class12', 'class12cbse'];
-        if (!in_array($studentClass, $allowedClasses, true)) {
+        if (!Catalog::isValid($studentClass)) {
             $studentClass = 'class12';
         }
         $allowedBoards = ['bseb', 'cbse', 'neet', 'jee'];

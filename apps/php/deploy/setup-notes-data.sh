@@ -115,7 +115,8 @@ for b in d.get('bundles',[]):
   while IFS=$'\t' read -r path sha byt; do
     [ -z "$path" ] && continue
     TOTAL=$((TOTAL+1))
-    dest="$DEST/$path"
+    rel="${path#notes_data/}"
+    dest="$DEST/$rel"
     url="$R2_BASE_URL/$path"
 
     # Skip re-download if already present and sha256-verified
@@ -151,7 +152,7 @@ fi
 if [ -n "$SOURCE_CHAPTERS" ] && [ -d "$SOURCE_CHAPTERS" ]; then
   echo "==> Local copy mode: $SOURCE_CHAPTERS -> $DEST"
   for folder in \
-    class6 class7 class8 class9 class10 class11 class12 class12cbse \
+    class6 class7 class8 class9 class10 class11 class11cbse class12 class12cbse \
     physics chemistry biology mathematics hindi english urdu \
     practice_bank neet_jee_bank model_papers
   do

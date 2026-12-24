@@ -1,44 +1,43 @@
 <?php
 declare(strict_types=1);
 
+use App\Support\Catalog;
 use App\Support\Http;
 
 /** @var string $teamCode */
 ?>
-<section class="section">
+<section class="section cbt-page-section">
   <div class="section-head">
     <div>
       <p class="eyebrow">Server-Scored Simulator</p>
       <h1>CBT Exam Studio</h1>
     </div>
-    <div id="cbtTimer" class="timer" hidden>00:00</div>
+    <div class="toolbar no-print">
+      <button type="button" id="cbtToggleSetupBtn" class="btn btn-sm btn-ghost" hidden aria-expanded="false" aria-controls="cbtSetupForm">Change Test Settings</button>
+    </div>
   </div>
 
   <form id="cbtSetupForm" class="card filter-bar">
     <label class="field">
       <span>Class</span>
       <select name="class" id="cbtClass">
-        <option value="class12">Class 12 BSEB</option>
-        <option value="class12cbse">Class 12 CBSE</option>
-        <option value="class11">Class 11 BSEB</option>
-        <option value="class11cbse">Class 11 CBSE</option>
-        <option value="class10">Class 10</option>
-        <option value="class9">Class 9</option>
-        <option value="class8">Class 8</option>
-        <option value="class7">Class 7</option>
-        <option value="class6">Class 6</option>
+        <?php foreach (Catalog::all() as $cls): ?>
+          <option value="<?= Http::esc($cls['id']) ?>"<?= $cls['id'] === 'class12' ? ' selected' : '' ?>>
+            <?= Http::esc($cls['label']) ?>
+          </option>
+        <?php endforeach; ?>
       </select>
     </label>
     <label class="field">
       <span>Subject</span>
       <select name="subject" id="cbtSubject">
-        <option value="physics">Physics</option>
-        <option value="chemistry">Chemistry</option>
-        <option value="biology">Biology</option>
-        <option value="mathematics">Mathematics</option>
-        <option value="hindi">Hindi</option>
-        <option value="english">English</option>
-        <option value="urdu">Urdu</option>
+        <option value="">Select subject…</option>
+      </select>
+    </label>
+    <label class="field">
+      <span>Chapter</span>
+      <select id="cbtChapter" name="chapterSelect">
+        <option value="">All / Custom</option>
       </select>
     </label>
     <label class="field">
@@ -71,24 +70,47 @@ use App\Support\Http;
 
   <p id="cbtStatus" class="status" role="status"></p>
 
+  <div id="cbtActiveBar" class="cbt-sticky-bar no-print" hidden>
+    <div class="cbt-sticky-meta">
+      <span id="cbtStickyProgress" class="cbt-sticky-progress">Q 1 / 1</span>
+      <span id="cbtStickyAnswered" class="muted cbt-sticky-answered">0 answered</span>
+    </div>
+    <div class="cbt-sticky-actions">
+      <button type="button" id="cbtMobilePalToggle" class="btn btn-sm cbt-pal-fab" aria-expanded="false" aria-controls="cbtPaletteAside">Question Grid (0/0)</button>
+      <div id="cbtTimer" class="timer" hidden>00:00</div>
+    </div>
+  </div>
+
   <div id="cbtWorkspace" hidden class="cbt-layout">
     <div class="card stack">
       <div class="cbt-q-head">
         <span id="cbtQMeta" class="muted">Question 1</span>
       </div>
+      <div id="cbtPaperBanner" class="status" hidden></div>
       <h2 id="cbtQuestionText"></h2>
       <div id="cbtOptions" class="stack"></div>
-      <div class="actions">
-        <button type="button" id="cbtPrevBtn" class="btn btn-ghost">Previous</button>
-        <button type="button" id="cbtClearBtn" class="btn btn-ghost">Clear</button>
-        <button type="button" id="cbtReviewBtn" class="btn btn-ghost" title="Mark for Review">★ Review</button>
-        <button type="button" id="cbtPauseBtn" class="btn btn-ghost" title="Pause / Resume">⏸ Pause</button>
-        <button type="button" id="cbtNextBtn" class="btn">Next</button>
-        <button type="button" id="cbtSubmitBtn" class="btn btn-primary">Submit Test</button>
+      <div class="cbt-action-bar no-print">
+        <div class="actions cbt-nav-actions">
+          <button type="button" id="cbtPrevBtn" class="btn btn-ghost">Previous</button>
+          <button type="button" id="cbtClearBtn" class="btn btn-ghost">Clear</button>
+          <button type="button" id="cbtReviewBtn" class="btn btn-ghost" title="Mark for Review">★ Review</button>
+          <button type="button" id="cbtPauseBtn" class="btn btn-ghost" title="Pause / Resume">⏸ Pause</button>
+          <button type="button" id="cbtNextBtn" class="btn">Next</button>
+        </div>
+        <div class="cbt-submit-actions">
+          <button type="button" id="cbtSubmitBtn" class="btn btn-primary">Submit Test</button>
+        </div>
       </div>
     </div>
-    <aside class="card stack">
-      <h3>Question Palette</h3>
+    <div id="cbtPalBackdrop" class="cbt-pal-backdrop no-print" hidden aria-hidden="true"></div>
+    <aside id="cbtPaletteAside" class="card stack cbt-palette-aside no-print" aria-label="Question Palette">
+      <div class="cbt-palette-head">
+        <h3>Question Palette</h3>
+        <button type="button" id="cbtPalCloseBtn" class="icon-btn cbt-pal-close" aria-label="Close Question Grid">
+          <?= portalSvg('x', 'ui-svg ui-svg-sm') ?>
+        </button>
+      </div>
+      <div id="cbtPalCounts" class="cbt-pal-legend"></div>
       <div id="cbtPalette" class="palette-grid"></div>
     </aside>
   </div>
@@ -96,19 +118,37 @@ use App\Support\Http;
   <div id="cbtResult" hidden class="card stack"></div>
 
   <!-- Pause / Resume overlay -->
-  <div id="cbtPauseOverlay" hidden class="cbt-pause-overlay">
+  <div id="cbtPauseOverlay" hidden class="cbt-pause-overlay" role="dialog" aria-modal="true" aria-labelledby="cbtPauseTitle">
     <div class="cbt-pause-card card stack">
-      <h2>Test Paused</h2>
+      <h2 id="cbtPauseTitle">Test Paused</h2>
       <p class="muted" id="cbtPauseMsg">Your timer is stopped. Resume when you are ready to continue.</p>
-      <div class="actions" style="justify-content:center; gap:8px; margin-top:12px;">
+      <div class="actions no-print" style="justify-content:center; gap:8px; margin-top:12px;">
         <button type="button" id="cbtResumeBtn" class="btn btn-primary">Resume Test</button>
         <button type="button" id="cbtSubmitPausedBtn" class="btn btn-ghost">Submit &amp; Score</button>
       </div>
     </div>
   </div>
 
+  <!-- CBT Submit / Resume Confirmation Modal -->
+  <div id="cbtConfirmModal" class="modal no-print" hidden role="dialog" aria-modal="true" aria-labelledby="cbtConfirmTitle">
+    <div class="modal-card stack">
+      <div class="modal-head">
+        <h2 id="cbtConfirmTitle">Submit Test?</h2>
+        <button type="button" id="cbtConfirmCloseBtn" class="icon-btn" aria-label="Close">
+          <?= portalSvg('x', 'ui-svg ui-svg-sm') ?>
+        </button>
+      </div>
+      <p id="cbtConfirmMessage" class="muted" style="margin:0;"></p>
+      <div id="cbtConfirmStats" class="cbt-confirm-stats"></div>
+      <div class="actions" style="justify-content:flex-end; margin-top:8px;">
+        <button type="button" id="cbtConfirmCancelBtn" class="btn btn-ghost">Continue Test</button>
+        <button type="button" id="cbtConfirmOkBtn" class="btn btn-primary">Submit Test</button>
+      </div>
+    </div>
+  </div>
+
   <!-- Subjective Paper View (printable) -->
-  <div id="cbtSubjectiveModal" hidden class="cbt-subjective-modal">
+  <div id="cbtSubjectiveModal" hidden class="cbt-subjective-modal" role="dialog" aria-modal="true" aria-labelledby="cbtSubjTitle">
     <div class="cbt-subjective-backdrop"></div>
     <div class="cbt-subjective-panel card stack">
       <div class="cbt-subjective-head">
@@ -120,7 +160,7 @@ use App\Support\Http;
     </div>
   </div>
 
-  <div class="card stack section">
+  <div id="cbtPapersSection" class="card stack section no-print">
     <div class="section-head">
       <div>
         <h2>Official Model Papers &amp; Exam Packs</h2>
@@ -133,5 +173,22 @@ use App\Support\Http;
     </div>
     <p id="papersStatus" class="status" role="status"></p>
     <div id="cbtPapersGrid" class="subject-grid"></div>
+  </div>
+
+  <div id="cbtPyqSection" class="card stack section no-print">
+    <div class="section-head">
+      <div>
+        <h2>PYQ &amp; Exam Track Packs</h2>
+        <p class="muted">Launch curated previous-year question banks for competitive, JNVST, and Class 6–10 entrance tracks.</p>
+      </div>
+    </div>
+    <div class="tabs tabs-4" role="tablist" aria-label="PYQ Packs">
+      <button type="button" class="tab is-active" data-pyq-pack="competitive" role="tab" aria-selected="true" tabindex="0">Competitive PYQs</button>
+      <button type="button" class="tab" data-pyq-pack="jnvst" role="tab" aria-selected="false" tabindex="-1">JNVST PYQs</button>
+      <button type="button" class="tab" data-pyq-pack="under10" role="tab" aria-selected="false" tabindex="-1">Class 6–10 PYQs</button>
+      <button type="button" class="tab" data-pyq-pack="exam-track" role="tab" aria-selected="false" tabindex="-1">Exam Tracks</button>
+    </div>
+    <p id="cbtPyqStatus" class="status" role="status"></p>
+    <div id="cbtPyqGrid" class="subject-grid"></div>
   </div>
 </section>

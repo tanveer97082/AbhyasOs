@@ -177,20 +177,53 @@ final class NotesRepository
         // Synthesize chapter -> ncertTopics map from subject index + chapter JSONs when missing in topic_taxonomy.json
         $entry = $this->findSubjectEntry($resolvedId);
         if (!is_array($chapters) && $entry !== null && is_array($entry['c'] ?? null)) {
-            $synthesized = [];
+            $maxMtime = 0;
+            $subjectsPath = $this->resolveSafeFilePath('subjects_index.json');
+            if ($subjectsPath !== null) {
+                $mt = @filemtime($subjectsPath);
+                if ($mt !== false && $mt > $maxMtime) {
+                    $maxMtime = $mt;
+                }
+            }
+            $chapterFiles = [];
             foreach ($entry['c'] as $chMeta) {
                 if (!is_array($chMeta) || !isset($chMeta['i'], $chMeta['f'])) {
                     continue;
                 }
                 $cid = (string) (int) $chMeta['i'];
-                $chData = $this->readJson((string) $chMeta['f']);
-                if (is_array($chData) && is_array($chData['ncertTopics'] ?? null) && $chData['ncertTopics'] !== []) {
-                    $synthesized[$cid] = $chData['ncertTopics'];
-                } else {
-                    $synthesized[$cid] = [];
+                $rel = (string) $chMeta['f'];
+                $abs = $this->resolveSafeFilePath($rel);
+                if ($abs !== null) {
+                    $mt = @filemtime($abs);
+                    if ($mt !== false && $mt > $maxMtime) {
+                        $maxMtime = $mt;
+                    }
                 }
+                $chapterFiles[$cid] = $rel;
             }
-            $chapters = $synthesized;
+
+            $safeId = preg_replace('/[^A-Za-z0-9_\-]/', '_', $resolvedId) ?: 'subject';
+            $cacheFile = "taxonomy_{$safeId}.json";
+            $cached = $this->readCacheJson($cacheFile);
+            if (is_array($cached) && (int) ($cached['maxMtime'] ?? -1) === $maxMtime && is_array($cached['chapters'] ?? null)) {
+                $chapters = $cached['chapters'];
+            } else {
+                $synthesized = [];
+                foreach ($chapterFiles as $cid => $rel) {
+                    $chData = $this->readJson($rel);
+                    if (is_array($chData) && is_array($chData['ncertTopics'] ?? null) && $chData['ncertTopics'] !== []) {
+                        $synthesized[$cid] = $chData['ncertTopics'];
+                    } else {
+                        $synthesized[$cid] = [];
+                    }
+                }
+                $chapters = $synthesized;
+                $this->writeCacheJson($cacheFile, [
+                    'subjectId' => $resolvedId,
+                    'maxMtime' => $maxMtime,
+                    'chapters' => $synthesized,
+                ]);
+            }
         }
 
         $chapterMeta = [];
@@ -530,11 +563,9 @@ final class NotesRepository
     }
 
     /**
-     * Reads JSON strictly inside `$this->baseDir` with realpath boundary validation.
-     *
-     * @return array<mixed>|null
+     * Resolves the realpath of a JSON file strictly inside `NOTES_DATA_DIR`, or null if missing/unsafe.
      */
-    private function readJson(string $relativePath): ?array
+    public function resolveSafeFilePath(string $relativePath): ?string
     {
         $cleanRel = ltrim(str_replace('\\', '/', $relativePath), '/');
         if ($cleanRel === '' || str_contains($cleanRel, '..') || str_contains($cleanRel, "\0")) {
@@ -552,6 +583,130 @@ final class NotesRepository
         }
 
         if (!str_starts_with($targetReal, $baseReal . DIRECTORY_SEPARATOR)) {
+            return null;
+        }
+
+        return $targetReal;
+    }
+
+    /**
+     * Resolves the absolute realpath for a chapter JSON, or null if not found.
+     */
+    public function chapterFilePath(string $class, string $subject, int $chapterId): ?string
+    {
+        $rel = $this->chapterRelativePath($class, $subject, $chapterId);
+        return $rel !== null ? $this->resolveSafeFilePath($rel) : null;
+    }
+
+    /**
+     * Resolves the writable cache directory (`database/cache` with temp-dir fallback).
+     */
+    public function cacheDir(): string
+    {
+        $cacheDir = Env::resolvePath('database/cache');
+        if (!is_dir($cacheDir)) {
+            @mkdir($cacheDir, 0750, true);
+        }
+        if (is_dir($cacheDir) && is_writable($cacheDir)) {
+            return $cacheDir;
+        }
+        return rtrim(sys_get_temp_dir(), '/\\');
+    }
+
+    /**
+     * @return array<mixed>|null
+     */
+    public function readCacheJson(string $filename): ?array
+    {
+        $clean = basename($filename);
+        if ($clean === '' || !str_ends_with($clean, '.json')) {
+            return null;
+        }
+        $path = $this->cacheDir() . DIRECTORY_SEPARATOR . $clean;
+        if (!is_file($path) || !is_readable($path)) {
+            return null;
+        }
+        $raw = @file_get_contents($path);
+        if ($raw === false) {
+            return null;
+        }
+        $decoded = json_decode($raw, true);
+        return is_array($decoded) ? $decoded : null;
+    }
+
+    /**
+     * @param array<mixed> $payload
+     */
+    public function writeCacheJson(string $filename, array $payload): bool
+    {
+        $clean = basename($filename);
+        if ($clean === '' || !str_ends_with($clean, '.json')) {
+            return false;
+        }
+        $dir = $this->cacheDir();
+        if (!is_dir($dir) || !is_writable($dir)) {
+            return false;
+        }
+        $target = $dir . DIRECTORY_SEPARATOR . $clean;
+        $encoded = json_encode($payload, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+        if ($encoded === false) {
+            return false;
+        }
+        $tmp = $target . '.tmp.' . bin2hex(random_bytes(4));
+        if (@file_put_contents($tmp, $encoded, LOCK_EX) === false) {
+            @unlink($tmp);
+            return false;
+        }
+        if (!@rename($tmp, $target)) {
+            @unlink($tmp);
+            return false;
+        }
+        return true;
+    }
+
+    /**
+     * Lists safe JSON pack file paths inside an allowlisted subdirectory.
+     *
+     * @return array<int, string>
+     */
+    public function listJsonPackFiles(string $subdir): array
+    {
+        $cleanSub = trim(str_replace('\\', '/', $subdir), '/');
+        if (!in_array($cleanSub, ['model_papers', 'neet_jee_bank'], true)) {
+            return [];
+        }
+        $baseReal = realpath($this->baseDir);
+        if ($baseReal === false) {
+            return [];
+        }
+        $dirReal = realpath($baseReal . DIRECTORY_SEPARATOR . $cleanSub);
+        if ($dirReal === false || !is_dir($dirReal) || !str_starts_with($dirReal, $baseReal . DIRECTORY_SEPARATOR)) {
+            return [];
+        }
+        $files = glob($dirReal . DIRECTORY_SEPARATOR . '*.json');
+        if ($files === false) {
+            return [];
+        }
+        $out = [];
+        foreach ($files as $f) {
+            $name = basename($f, '.json');
+            if ($name !== 'index' && preg_match('/^[A-Za-z0-9_\-]+$/', $name) === 1 && is_file($f)) {
+                $out[] = $f;
+            }
+        }
+        sort($out);
+        return $out;
+    }
+
+    /**
+     * Reads JSON strictly inside `$this->baseDir` with realpath boundary validation.
+     *
+     * @return array<mixed>|null
+     */
+    private function readJson(string $relativePath): ?array
+    {
+        $targetReal = $this->resolveSafeFilePath($relativePath);
+        if ($targetReal === null) {
             return null;
         }
 

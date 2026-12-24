@@ -6,6 +6,7 @@ namespace App\Controllers;
 use App\Config\Database;
 use App\Middleware\AuthMiddleware;
 use App\Middleware\RateLimitMiddleware;
+use App\Support\Catalog;
 use App\Support\Http;
 use App\Support\NotesRepository;
 
@@ -34,6 +35,10 @@ final class QuizController
         $tier = strtolower(trim((string) ($body['tier'] ?? 'board')));
         $count = max(1, min(60, (int) ($body['count'] ?? 15)));
         $teamCode = strtoupper(trim((string) ($body['teamCode'] ?? '')));
+        $lang = strtolower(trim((string) ($_GET['lang'] ?? $body['lang'] ?? '')));
+        if (!in_array($lang, ['hi', 'en'], true)) {
+            $lang = '';
+        }
 
         if (!in_array($tier, ['foundation', 'board', 'neet', 'jee'], true)) {
             $tier = 'board';
@@ -92,20 +97,7 @@ final class QuizController
             ];
 
             // Strip answer keys & explanations before sending to client
-            $publicQuestions[] = [
-                'id' => $qid,
-                'chapterId' => (int) ($mcq['chapterId'] ?? 0),
-                'topicId' => (string) ($mcq['topicId'] ?? ''),
-                'topicCode' => (string) ($mcq['topicCode'] ?? ''),
-                'level' => (string) ($mcq['level'] ?? ''),
-                'difficulty' => (string) ($mcq['difficulty'] ?? ''),
-                'source' => (string) ($mcq['source'] ?? ''),
-                'year' => (string) ($mcq['year'] ?? ''),
-                'question' => (string) ($mcq['question'] ?? ''),
-                'questionEn' => (string) ($mcq['questionEn'] ?? ''),
-                'options' => array_values(is_array($mcq['options'] ?? null) ? $mcq['options'] : []),
-                'optionsEn' => array_values(is_array($mcq['optionsEn'] ?? null) ? $mcq['optionsEn'] : []),
-            ];
+            $publicQuestions[] = $this->buildPublicQuestion($mcq, $qid, $lang);
         }
 
         $teamId = null;
@@ -151,6 +143,7 @@ final class QuizController
             'class' => $class,
             'subjectId' => $subjectId,
             'tier' => $tier,
+            'lang' => $lang !== '' ? $lang : 'bilingual',
             'marking' => $marking,
             'durationSec' => max(180, count($publicQuestions) * $marking['secondsPerQuestion']),
             'questions' => $publicQuestions,
@@ -170,6 +163,10 @@ final class QuizController
 
         $paperId = strtolower(trim((string) ($body['paperId'] ?? '')));
         $teamCode = strtoupper(trim((string) ($body['teamCode'] ?? '')));
+        $lang = strtolower(trim((string) ($_GET['lang'] ?? $body['lang'] ?? '')));
+        if (!in_array($lang, ['hi', 'en'], true)) {
+            $lang = '';
+        }
 
         if ($paperId === '') {
             Http::error('paperId is required.', 422);
@@ -177,10 +174,10 @@ final class QuizController
 
         // Load full pack JSON from model_papers/ or neet_jee_bank/
         $fullPaper = $this->notes->readSafeJson("model_papers/{$paperId}.json");
-        $source = 'model_papers';
+        $fileSource = 'model_paper';
         if ($fullPaper === null) {
             $fullPaper = $this->notes->readSafeJson("neet_jee_bank/{$paperId}.json");
-            $source = 'neet_jee_bank';
+            $fileSource = 'neet_jee_bank';
         }
 
         // Match metadata from model_papers/index.json
@@ -197,31 +194,48 @@ final class QuizController
             Http::error('Model paper or bank pack not found.', 404);
         }
 
-        $patternLabel = $meta['patternLabel'] ?? ($fullPaper['patternLabel'] ?? '');
-        $totalMarks = (int) ($meta['totalMarks'] ?? $fullPaper['totalMarks'] ?? 70);
-        $durationMinutes = (int) ($meta['durationMinutes'] ?? $fullPaper['durationMinutes'] ?? 180);
-        $mcqChoiceCap = (int) ($meta['mcqChoiceCap'] ?? $fullPaper['mcqChoiceCap'] ?? 35);
+        $patternLabel = (string) ($meta['patternLabel'] ?? ($fullPaper['patternLabel'] ?? ''));
         $subjectId = (string) ($meta['subjectId'] ?? $fullPaper['subjectId'] ?? 'physics');
-        $class = $this->classForSubject($subjectId);
+        $class = Catalog::classForSubject($subjectId);
 
-        // Determine tier from subject/paper
-        $tier = 'board';
-        if (in_array($subjectId, ['physics', 'chemistry', 'biology', 'mathematics'], true)) {
+        $baseSubj = strtolower((string) preg_replace('/(10|[6-9]|(cb|bseb)?1[12])$/', '', $subjectId));
+        $is100Mark = in_array($baseSubj, ['mathematics', 'hindi', 'english', 'urdu'], true) || str_ends_with(strtolower($subjectId), '10');
+        $defaultTotalMarks = $is100Mark ? 100 : 70;
+        $defaultMcqCap = $is100Mark ? 50 : 35;
+
+        $totalMarks = (int) ($meta['totalMarks'] ?? $fullPaper['totalMarks'] ?? $defaultTotalMarks);
+        $durationMinutes = (int) ($meta['durationMinutes'] ?? $fullPaper['durationMinutes'] ?? 195);
+        $mcqChoiceCap = (int) ($meta['mcqChoiceCap'] ?? $fullPaper['mcqChoiceCap'] ?? $defaultMcqCap);
+
+        // Determine tier strictly from paper/exam/category (never force +4/-1 NEET marking on BSEB board papers)
+        $exam = strtoupper((string) ($meta['exam'] ?? $fullPaper['exam'] ?? ''));
+        $category = strtoupper((string) ($meta['category'] ?? $fullPaper['category'] ?? ''));
+        $isNeetJeeBankFile = ($fullPaper !== null && $fileSource === 'neet_jee_bank');
+
+        if (str_contains($paperId, 'jee') || str_contains($exam, 'JEE') || str_contains($category, 'JEE')) {
+            $tier = 'jee';
+        } elseif (str_contains($paperId, 'neet') || str_contains($exam, 'NEET') || str_contains($category, 'NEET') || $isNeetJeeBankFile) {
             $tier = 'neet';
+        } else {
+            $tier = 'board';
         }
 
         $marking = $this->markingScheme($tier);
 
         // Build question pool from full paper questions, else fallback to practice_bank
         $pool = [];
-        $questionsSource = 'paper_pack';
-        if ($fullPaper !== null && is_array($fullPaper['mcqs'] ?? null) && count($fullPaper['mcqs']) > 0) {
-            $pool = $fullPaper['mcqs'];
+        $questionsSource = $fileSource;
+        $rawMcqs = is_array($fullPaper['mcqs'] ?? null)
+            ? $fullPaper['mcqs']
+            : (is_array($fullPaper['questions'] ?? null) ? $fullPaper['questions'] : []);
+        if ($fullPaper !== null && count($rawMcqs) > 0) {
+            $pool = $rawMcqs;
         } else {
             $questionsSource = 'practice_bank_fallback';
-            $chapterIds = [];
-            $topicIds = [];
-            $pool = $this->notes->collectQuizPool($class, $subjectId, $chapterIds, $topicIds, $tier);
+            $pool = $this->notes->collectQuizPool($class, $subjectId, [], [], $tier);
+            if ($pool === [] && $tier === 'board') {
+                $pool = $this->notes->collectQuizPool($class, $subjectId, [], [], '');
+            }
         }
 
         if ($pool === []) {
@@ -254,20 +268,7 @@ final class QuizController
                 'explanationEn' => (string) ($mcq['explanationEn'] ?? ''),
             ];
 
-            $publicQuestions[] = [
-                'id' => $qid,
-                'chapterId' => (int) ($mcq['chapterId'] ?? 0),
-                'topicId' => (string) ($mcq['topicId'] ?? ''),
-                'topicCode' => (string) ($mcq['topicCode'] ?? ''),
-                'level' => (string) ($mcq['level'] ?? ''),
-                'difficulty' => (string) ($mcq['difficulty'] ?? ''),
-                'source' => (string) ($mcq['source'] ?? ''),
-                'year' => (string) ($mcq['year'] ?? ''),
-                'question' => (string) ($mcq['question'] ?? ''),
-                'questionEn' => (string) ($mcq['questionEn'] ?? ''),
-                'options' => array_values(is_array($mcq['options'] ?? null) ? $mcq['options'] : []),
-                'optionsEn' => array_values(is_array($mcq['optionsEn'] ?? null) ? $mcq['optionsEn'] : []),
-            ];
+            $publicQuestions[] = $this->buildPublicQuestion($mcq, $qid, $lang);
         }
 
         $teamId = null;
@@ -313,28 +314,16 @@ final class QuizController
             'class' => $class,
             'subjectId' => $subjectId,
             'tier' => $tier,
+            'lang' => $lang !== '' ? $lang : 'bilingual',
             'paperId' => $paperId,
             'source' => $questionsSource,
             'patternLabel' => $patternLabel,
             'marking' => $marking,
             'durationSec' => $durationSec,
             'totalMarks' => $totalMarks,
+            'mcqChoiceCap' => $mcqChoiceCap,
             'questions' => $publicQuestions,
         ]);
-    }
-
-    private function classForSubject(string $subjectId): string
-    {
-        $map = [
-            'physics' => 'class12',
-            'chemistry' => 'class12',
-            'biology' => 'class12',
-            'mathematics' => 'class12',
-            'hindi' => 'class12',
-            'english' => 'class12',
-            'urdu' => 'class12',
-        ];
-        return $map[$subjectId] ?? 'class12';
     }
 
     /**
@@ -549,6 +538,114 @@ final class QuizController
             'accuracyPct' => $accuracy,
             'durationSec' => $durationSec,
             'review' => $review,
+        ]);
+    }
+
+    /**
+     * Builds a sanitized client question payload, stripping inactive-language fields when requested.
+     *
+     * @param array<string, mixed> $mcq
+     * @return array<string, mixed>
+     */
+    private function buildPublicQuestion(array $mcq, string $qid, string $lang): array
+    {
+        $qHi = (string) ($mcq['question'] ?? '');
+        $qEn = (string) ($mcq['questionEn'] ?? '');
+        $optsHi = array_values(is_array($mcq['options'] ?? null) ? $mcq['options'] : []);
+        $optsEn = array_values(is_array($mcq['optionsEn'] ?? null) ? $mcq['optionsEn'] : []);
+
+        $item = [
+            'id' => $qid,
+            'chapterId' => (int) ($mcq['chapterId'] ?? 0),
+            'topicId' => (string) ($mcq['topicId'] ?? ''),
+            'topicCode' => (string) ($mcq['topicCode'] ?? ''),
+            'level' => (string) ($mcq['level'] ?? ''),
+            'difficulty' => (string) ($mcq['difficulty'] ?? ''),
+            'source' => (string) ($mcq['source'] ?? ''),
+            'year' => (string) ($mcq['year'] ?? ''),
+        ];
+
+        if ($lang === 'en' && $qEn !== '') {
+            $item['questionEn'] = $qEn;
+            $item['optionsEn'] = $optsEn !== [] ? $optsEn : $optsHi;
+        } elseif ($lang === 'hi' && $qHi !== '') {
+            $item['question'] = $qHi;
+            $item['options'] = $optsHi !== [] ? $optsHi : $optsEn;
+        } else {
+            $item['question'] = $qHi;
+            $item['questionEn'] = $qEn;
+            $item['options'] = $optsHi;
+            $item['optionsEn'] = $optsEn;
+        }
+
+        return $item;
+    }
+
+    /**
+     * POST /api/quiz/localize
+     * Body: { class, subject, paperId?, questionIds: [], lang: 'hi'|'en' }
+     * Refetches localized question/option text for an active CBT session without creating a new attempt.
+     */
+    public function localize(): never
+    {
+        RateLimitMiddleware::check('quiz_localize', 60);
+        $body = Http::jsonBody();
+
+        $class = trim((string) ($body['class'] ?? 'class12'));
+        $subject = trim((string) ($body['subject'] ?? 'physics'));
+        $paperId = strtolower(trim((string) ($body['paperId'] ?? '')));
+        $lang = strtolower(trim((string) ($_GET['lang'] ?? $body['lang'] ?? '')));
+        if (!in_array($lang, ['hi', 'en'], true)) {
+            $lang = '';
+        }
+
+        $rawIds = is_array($body['questionIds'] ?? null) ? $body['questionIds'] : [];
+        $wantIds = [];
+        foreach ($rawIds as $qid) {
+            if (is_string($qid) && $qid !== '') {
+                $wantIds[$qid] = true;
+            }
+        }
+        if ($wantIds === []) {
+            Http::error('questionIds is required.', 422);
+        }
+
+        $pool = [];
+        if ($paperId !== '' && preg_match('/^[A-Za-z0-9_\-]{2,120}$/', $paperId) === 1) {
+            $fullPaper = $this->notes->readSafeJson("model_papers/{$paperId}.json")
+                ?? $this->notes->readSafeJson("neet_jee_bank/{$paperId}.json");
+            if (is_array($fullPaper)) {
+                $rawMcqs = is_array($fullPaper['mcqs'] ?? null)
+                    ? $fullPaper['mcqs']
+                    : (is_array($fullPaper['questions'] ?? null) ? $fullPaper['questions'] : []);
+                if ($rawMcqs !== []) {
+                    $pool = $rawMcqs;
+                }
+            }
+        }
+        if ($pool === []) {
+            $pool = $this->notes->collectQuizPool($class, $subject);
+        }
+
+        $byId = [];
+        foreach ($pool as $idx => $mcq) {
+            if (!is_array($mcq)) {
+                continue;
+            }
+            $id = (string) ($mcq['id'] ?? '');
+            if ($id !== '' && isset($wantIds[$id])) {
+                $byId[$id] = $this->buildPublicQuestion($mcq, $id, $lang);
+            }
+            $paperFallbackId = $paperId !== '' ? "{$paperId}-q{$idx}" : '';
+            if ($paperFallbackId !== '' && isset($wantIds[$paperFallbackId])) {
+                $byId[$paperFallbackId] = $this->buildPublicQuestion($mcq, $paperFallbackId, $lang);
+            }
+        }
+
+        Http::json([
+            'ok' => true,
+            'lang' => $lang !== '' ? $lang : 'bilingual',
+            'questions' => $byId,
         ]);
     }
 

@@ -3,6 +3,8 @@ declare(strict_types=1);
 
 namespace App\Support;
 
+use App\Config\Env;
+
 /**
  * HTTP request/response utilities with gzip + ETag/304 caching and safe HTML escaping.
  */
@@ -42,7 +44,13 @@ final class Http
 
     public static function clientIp(): string
     {
-        // Only trust direct REMOTE_ADDR unless Nginx sets a trusted proxy header.
+        if (Env::get('TRUST_CF_HEADER', '0') === '1') {
+            $cfIp = trim((string) ($_SERVER['HTTP_CF_CONNECTING_IP'] ?? ''));
+            if ($cfIp !== '' && filter_var($cfIp, FILTER_VALIDATE_IP) !== false) {
+                return $cfIp;
+            }
+        }
+        // Only trust direct REMOTE_ADDR unless trusted Cloudflare proxy header is enabled.
         $ip = trim((string) ($_SERVER['REMOTE_ADDR'] ?? '0.0.0.0'));
         return filter_var($ip, FILTER_VALIDATE_IP) !== false ? $ip : '0.0.0.0';
     }
@@ -50,6 +58,7 @@ final class Http
     public static function securityHeaders(bool $isHtml = false): void
     {
         header('X-Content-Type-Options: nosniff');
+        header('X-Frame-Options: SAMEORIGIN');
         header('Referrer-Policy: strict-origin-when-cross-origin');
         header('Permissions-Policy: camera=(), microphone=(), geolocation=()');
         if ($isHtml) {
@@ -81,7 +90,7 @@ final class Http
      *
      * @param array<mixed> $payload
      */
-    public static function cachedJson(array $payload, int $maxAgeSeconds = 300): never
+    public static function cachedJson(array $payload, int $maxAgeSeconds = 300, ?string $etagOverride = null): never
     {
         self::securityHeaders(false);
         $json = json_encode(
@@ -92,9 +101,56 @@ final class Http
             self::error('Failed to serialize JSON payload.', 500);
         }
 
-        $etag = '"' . hash('sha256', $json) . '"';
-        $ifNoneMatch = self::header('If-None-Match');
+        $etag = $etagOverride ?? ('"' . hash('sha256', $json) . '"');
+        self::sendCachedHeadersAndMaybe304($etag, $maxAgeSeconds);
+        self::sendJsonPayload($json);
+    }
 
+    /**
+     * Checks a lightweight file-backed ETag (`md5(mtime . size . query)`) before invoking
+     * `$buildPayload`, avoiding decoding/re-encoding large JSON files on 304 responses.
+     *
+     * @param string|array<int, string> $filePaths
+     * @param callable(): array<mixed> $buildPayload
+     */
+    public static function cachedFileJson(
+        string|array $filePaths,
+        callable $buildPayload,
+        int $maxAgeSeconds = 300,
+        string $queryKey = ''
+    ): never {
+        $paths = is_array($filePaths) ? $filePaths : [$filePaths];
+        $sigParts = [];
+        foreach ($paths as $path) {
+            if ($path !== '' && is_file($path)) {
+                $mtime = @filemtime($path);
+                $size = @filesize($path);
+                $sigParts[] = $path . ':' . ($mtime !== false ? $mtime : 0) . ':' . ($size !== false ? $size : 0);
+            }
+        }
+
+        if ($sigParts === []) {
+            self::cachedJson($buildPayload(), $maxAgeSeconds);
+        }
+
+        self::securityHeaders(false);
+        $etag = '"' . md5(implode('|', $sigParts) . '|' . $queryKey) . '"';
+        self::sendCachedHeadersAndMaybe304($etag, $maxAgeSeconds);
+
+        $payload = $buildPayload();
+        $json = json_encode(
+            $payload,
+            JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_INVALID_UTF8_SUBSTITUTE
+        );
+        if ($json === false) {
+            self::error('Failed to serialize JSON payload.', 500);
+        }
+        self::sendJsonPayload($json);
+    }
+
+    private static function sendCachedHeadersAndMaybe304(string $etag, int $maxAgeSeconds): void
+    {
+        $ifNoneMatch = self::header('If-None-Match');
         header('Content-Type: application/json; charset=utf-8');
         header('ETag: ' . $etag);
         header("Cache-Control: public, max-age={$maxAgeSeconds}, stale-while-revalidate=600");
@@ -104,7 +160,10 @@ final class Http
             http_response_code(304);
             exit;
         }
+    }
 
+    private static function sendJsonPayload(string $json): never
+    {
         $acceptEncoding = self::header('Accept-Encoding');
         if (str_contains(strtolower($acceptEncoding), 'gzip') && function_exists('gzencode') && strlen($json) > 512) {
             $compressed = gzencode($json, 6);

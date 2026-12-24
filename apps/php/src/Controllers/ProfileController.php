@@ -4,11 +4,11 @@ declare(strict_types=1);
 namespace App\Controllers;
 
 use App\Config\Database;
+use App\Config\Env;
 use App\Middleware\AuthMiddleware;
 use App\Middleware\RateLimitMiddleware;
+use App\Support\Catalog;
 use App\Support\Http;
-use App\Support\SessionService;
-use App\Support\TokenService;
 
 /**
  * Student profile management (DB-backed with localStorage guest fallback on the client)
@@ -16,6 +16,15 @@ use App\Support\TokenService;
  */
 final class ProfileController
 {
+    public function options(): never
+    {
+        Http::cachedJson([
+            'ok' => true,
+            'avatars' => Catalog::studentAvatars(),
+            'biharDistricts' => Catalog::biharDistricts(),
+        ], 3600);
+    }
+
     public function getProfile(): never
     {
         $user = AuthMiddleware::requireUser();
@@ -52,18 +61,24 @@ final class ProfileController
         $studentClass = strtolower(trim((string) ($body['studentClass'] ?? $body['class'] ?? '')));
         $board = strtolower(trim((string) ($body['board'] ?? 'bseb')));
         $medium = strtolower(trim((string) ($body['medium'] ?? 'hi'))) === 'en' ? 'en' : 'hi';
+        $hasAvatar = array_key_exists('avatar', $body);
+        $hasDistrict = array_key_exists('biharDistrict', $body);
+        $hasTargetExam = array_key_exists('targetExam', $body);
+        $hasDailyGoal = array_key_exists('dailyGoal', $body);
+        $hasPhone = array_key_exists('phone', $body);
+        $hasCity = array_key_exists('city', $body);
+
         $avatar = trim((string) ($body['avatar'] ?? ''));
         $biharDistrict = trim((string) ($body['biharDistrict'] ?? ''));
         $targetExam = trim((string) ($body['targetExam'] ?? ''));
-        $dailyGoal = $body['dailyGoal'] !== null && $body['dailyGoal'] !== '' ? max(0, min(20, (int) $body['dailyGoal'])) : null;
+        $dailyGoal = isset($body['dailyGoal']) && $body['dailyGoal'] !== '' ? max(0, min(600, (int) $body['dailyGoal'])) : null;
         $phone = trim((string) ($body['phone'] ?? ''));
         $city = trim((string) ($body['city'] ?? ''));
 
         if ($name !== '' && (mb_strlen($name) < 2 || mb_strlen($name) > 120)) {
             Http::error('Name must be 2-120 characters.', 422);
         }
-        $allowedClasses = ['class6', 'class7', 'class8', 'class9', 'class10', 'class11', 'class11cbse', 'class12', 'class12cbse'];
-        if ($studentClass !== '' && !in_array($studentClass, $allowedClasses, true)) {
+        if ($studentClass !== '' && !Catalog::isValid($studentClass)) {
             $studentClass = (string) ($user['student_class'] ?? 'class12');
         }
         $allowedBoards = ['bseb', 'cbse', 'neet', 'jee'];
@@ -97,12 +112,12 @@ final class ProfileController
         if ($hasProfile) {
             $fields = [];
             $pvals = [':uid' => $userId];
-            if ($avatar !== '') { $fields[] = 'avatar = :avatar'; $pvals[':avatar'] = $avatar === '' ? null : $avatar; }
-            if ($biharDistrict !== '') { $fields[] = 'bihar_district = :bihar'; $pvals[':bihar'] = $biharDistrict; }
-            if ($targetExam !== '') { $fields[] = 'target_exam = :exam'; $pvals[':exam'] = $targetExam; }
-            if ($dailyGoal !== null) { $fields[] = 'daily_goal = :goal'; $pvals[':goal'] = $dailyGoal; }
-            if ($phone !== '') { $fields[] = 'phone = :phone'; $pvals[':phone'] = $phone; }
-            if ($city !== '') { $fields[] = 'city = :city'; $pvals[':city'] = $city; }
+            if ($hasAvatar) { $fields[] = 'avatar = :avatar'; $pvals[':avatar'] = $avatar === '' ? null : mb_substr($avatar, 0, 64); }
+            if ($hasDistrict) { $fields[] = 'bihar_district = :bihar'; $pvals[':bihar'] = $biharDistrict === '' ? null : mb_substr($biharDistrict, 0, 80); }
+            if ($hasTargetExam) { $fields[] = 'target_exam = :exam'; $pvals[':exam'] = $targetExam === '' ? null : mb_substr($targetExam, 0, 80); }
+            if ($hasDailyGoal) { $fields[] = 'daily_goal = :goal'; $pvals[':goal'] = $dailyGoal; }
+            if ($hasPhone) { $fields[] = 'phone = :phone'; $pvals[':phone'] = $phone === '' ? null : mb_substr($phone, 0, 32); }
+            if ($hasCity) { $fields[] = 'city = :city'; $pvals[':city'] = $city === '' ? null : mb_substr($city, 0, 80); }
             if ($fields !== []) {
                 $fields[] = 'updated_at = ' . ($isMysql ? 'NOW()' : "datetime('now')");
                 $pdo->prepare('UPDATE user_profiles SET ' . implode(', ', $fields) . ' WHERE user_id = :uid')->execute($pvals);
@@ -113,18 +128,18 @@ final class ProfileController
                  VALUES (:uid, :avatar, :bihar, :exam, :goal, :phone, :city)'
             )->execute([
                 ':uid' => $userId,
-                ':avatar' => $avatar === '' ? null : $avatar,
-                ':bihar' => $biharDistrict === '' ? null : $biharDistrict,
-                ':exam' => $targetExam === '' ? null : $targetExam,
+                ':avatar' => $avatar === '' ? null : mb_substr($avatar, 0, 64),
+                ':bihar' => $biharDistrict === '' ? null : mb_substr($biharDistrict, 0, 80),
+                ':exam' => $targetExam === '' ? null : mb_substr($targetExam, 0, 80),
                 ':goal' => $dailyGoal,
-                ':phone' => $phone === '' ? null : $phone,
-                ':city' => $city === '' ? null : $city,
+                ':phone' => $phone === '' ? null : mb_substr($phone, 0, 32),
+                ':city' => $city === '' ? null : mb_substr($city, 0, 80),
             ]);
         }
 
         // Refresh profile for response
         $row = $pdo->prepare(
-            "SELECT u.name, u.email, u.student_class, u.board, u.medium, u.role,
+            "SELECT u.id, u.name, u.email, u.student_class, u.board, u.medium, u.role,
                     p.avatar, p.bihar_district, p.target_exam, p.daily_goal, p.phone, p.city
              FROM users u
              LEFT JOIN user_profiles p ON p.user_id = u.id
@@ -162,16 +177,22 @@ final class ProfileController
         }
 
         $token = bin2hex(random_bytes(24));
-        $expires = date('Y-m-d H:i:s', time() + 3600); // 1 hour
+        $expires = gmdate('Y-m-d H:i:s', time() + 1800); // 30 minutes (UTC)
         $pdo->prepare('UPDATE users SET reset_token = :tok, reset_expires = :exp WHERE id = :uid')
             ->execute([':tok' => $token, ':exp' => $expires, ':uid' => (int) $user['id']]);
 
-        Http::json([
+        $payload = [
             'ok' => true,
-            'message' => 'Reset token issued.',
-            'reset_token' => $token,
+            'message' => 'If an account exists for this email, a reset link has been issued.',
             'reset_expires' => $expires,
-        ]);
+        ];
+        if (
+            strtolower(Env::get('APP_ENV', 'production')) === 'local'
+            && Env::get('PASSWORD_RESET_DEV_RETURN_TOKEN', '0') === '1'
+        ) {
+            $payload['dev_reset_token'] = $token;
+        }
+        Http::json($payload);
     }
 
     /**
@@ -194,11 +215,12 @@ final class ProfileController
         $nowSql = $isMysql ? 'NOW()' : "datetime('now')";
 
         $stmt = $pdo->prepare(
-            "SELECT id FROM users WHERE reset_token = :tok AND reset_expires > $nowSql LIMIT 1"
+            'SELECT id, reset_expires FROM users WHERE reset_token = :tok LIMIT 1'
         );
         $stmt->execute([':tok' => $token]);
         $user = $stmt->fetch();
-        if (!is_array($user)) {
+        $nowUtc = gmdate('Y-m-d H:i:s');
+        if (!is_array($user) || empty($user['reset_expires']) || (string) $user['reset_expires'] <= $nowUtc) {
             Http::error('Invalid or expired reset token.', 401);
         }
 

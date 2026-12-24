@@ -195,9 +195,8 @@ android {
         buildConfig = true
     }
 
-    // Bundle notes_data directly inside the APK (~4.24 MB compressed) so every
-    // fresh install or upgrade launches instantaneously and 100% offline without
-    // blocking startup on 167 network requests. OTA still syncs updates silently.
+    // Core-only notes_data (~1.3 MB) ships inside the APK for instant offline launch;
+    // full class bundles download on demand via ClassBundleManager (R2 / Worker API).
     testOptions {
         unitTests {
             isIncludeAndroidResources = true
@@ -249,9 +248,9 @@ dependencies {
     implementation("com.google.firebase:firebase-firestore")
     // Firebase App Check providers (versions managed by firebase-bom above).
     // Play Integrity is the production Android provider; the debug provider
-    // class is only *installed* at runtime in DEBUG builds (BuildConfig.DEBUG).
+    // ships ONLY in debug builds via src/debug/.../AppCheckInstaller.kt.
     implementation("com.google.firebase:firebase-appcheck-playintegrity")
-    implementation("com.google.firebase:firebase-appcheck-debug-testing")
+    debugImplementation("com.google.firebase:firebase-appcheck-debug-testing")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-play-services:1.8.1")
 
     // On-device OCR (Unbundled Google Play Services ML Kit: Latin + Hindi Devanagari, zero base APK bloat)

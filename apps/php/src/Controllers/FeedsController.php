@@ -3,6 +3,10 @@ declare(strict_types=1);
 
 namespace App\Controllers;
 
+use App\Config\Database;
+use App\Config\Env;
+use App\Middleware\AuthMiddleware;
+use App\Support\Catalog;
 use App\Support\Http;
 use App\Support\NotesRepository;
 
@@ -18,7 +22,7 @@ final class FeedsController
     }
 
     /**
-     * GET /api/feeds/official[?type=notices|jee|neet|ebooks]
+     * GET /api/feeds/official[?type=bseb|notices|jee|neet|ebooks]
      */
     public function official(): never
     {
@@ -26,25 +30,48 @@ final class FeedsController
 
         $files = [
             'notices' => 'bseb_2027_notices.json',
+            'bseb' => 'bseb_2027_notices.json',
             'jee' => 'jee_official_feed.json',
             'neet' => 'neet_official_feed.json',
             'ebooks' => 'official_ebooks.json',
         ];
 
         if ($type !== 'all' && isset($files[$type])) {
-            $data = $this->notes->readSafeJson($files[$type]);
-            if ($data === null) {
-                Http::error("Feed file {$files[$type]} not found in NOTES_DATA_DIR.", 404);
+            $rel = $files[$type];
+            $filePath = $this->notes->resolveSafeFilePath($rel);
+            if ($filePath === null) {
+                Http::error("Feed file {$rel} not found in NOTES_DATA_DIR.", 404);
             }
-            Http::cachedJson(['ok' => true, 'type' => $type, 'data' => $data], 1800);
+            Http::cachedFileJson($filePath, function () use ($rel, $type): array {
+                $data = $this->notes->readSafeJson($rel);
+                if ($data === null) {
+                    Http::error("Feed file {$rel} not found in NOTES_DATA_DIR.", 404);
+                }
+                return ['ok' => true, 'type' => $type, 'data' => $data];
+            }, 1800, "official:{$type}");
         }
 
-        $bundle = [];
-        foreach ($files as $key => $file) {
-            $bundle[$key] = $this->notes->readSafeJson($file) ?? [];
+        $bundleFiles = [
+            'notices' => 'bseb_2027_notices.json',
+            'jee' => 'jee_official_feed.json',
+            'neet' => 'neet_official_feed.json',
+            'ebooks' => 'official_ebooks.json',
+        ];
+        $paths = [];
+        foreach ($bundleFiles as $rel) {
+            $p = $this->notes->resolveSafeFilePath($rel);
+            if ($p !== null) {
+                $paths[] = $p;
+            }
         }
 
-        Http::cachedJson(['ok' => true, 'feeds' => $bundle], 1800);
+        Http::cachedFileJson($paths, function () use ($bundleFiles): array {
+            $bundle = [];
+            foreach ($bundleFiles as $key => $file) {
+                $bundle[$key] = $this->notes->readSafeJson($file) ?? [];
+            }
+            return ['ok' => true, 'feeds' => $bundle];
+        }, 1800, 'official:all');
     }
 
     /**
@@ -55,33 +82,97 @@ final class FeedsController
         $subjectFilter = strtolower(trim((string) ($_GET['subject'] ?? '')));
         $yearFilter = (int) ($_GET['year'] ?? 0);
 
-        $index = $this->notes->readSafeJson('model_papers/index.json') ?? [];
-        if ($subjectFilter !== '' || $yearFilter > 0) {
-            $index = array_values(array_filter(
-                $index,
-                static function (mixed $item) use ($subjectFilter, $yearFilter): bool {
-                    if (!is_array($item)) {
-                        return false;
-                    }
-                    if ($subjectFilter !== '' && stripos((string) ($item['subjectId'] ?? ''), $subjectFilter) === false) {
-                        return false;
-                    }
-                    if ($yearFilter > 0 && (int) ($item['year'] ?? 0) !== $yearFilter) {
-                        return false;
-                    }
-                    return true;
-                }
-            ));
+        $indexPath = $this->notes->resolveSafeFilePath('model_papers/index.json');
+        $modelPackFiles = $this->notes->listJsonPackFiles('model_papers');
+        $neetPackFiles = $this->notes->listJsonPackFiles('neet_jee_bank');
+        $statFiles = array_values(array_filter(array_merge(
+            $indexPath !== null ? [$indexPath] : [],
+            $modelPackFiles,
+            $neetPackFiles
+        )));
+
+        $maxMtime = 0;
+        foreach ($statFiles as $f) {
+            $mt = @filemtime($f);
+            if ($mt !== false && $mt > $maxMtime) {
+                $maxMtime = $mt;
+            }
         }
 
-        $neetJeePacks = $this->notes->listJsonPackIds('neet_jee_bank');
+        Http::cachedFileJson($statFiles, function () use ($subjectFilter, $yearFilter, $maxMtime): array {
+            $cached = $this->notes->readCacheJson('papers_meta_cache.json');
+            if (
+                is_array($cached)
+                && (int) ($cached['maxMtime'] ?? -1) === $maxMtime
+                && is_array($cached['papers'] ?? null)
+                && is_array($cached['neetJeeBank'] ?? null)
+            ) {
+                $index = $cached['papers'];
+                $neetJeePacks = $cached['neetJeeBank'];
+            } else {
+                $index = $this->notes->readSafeJson('model_papers/index.json') ?? [];
+                $modelPaperPacks = $this->notes->listJsonPackIds('model_papers');
+                $neetJeePacks = $this->notes->listJsonPackIds('neet_jee_bank');
+                $modelPaperSet = array_flip($modelPaperPacks);
+                $neetJeeSet = array_flip($neetJeePacks);
 
-        Http::cachedJson([
-            'ok' => true,
-            'count' => count($index),
-            'papers' => $index,
-            'neetJeeBank' => $neetJeePacks,
-        ], 1800);
+                foreach ($index as &$item) {
+                    if (!is_array($item)) {
+                        continue;
+                    }
+                    $id = (string) ($item['id'] ?? '');
+                    $hasFull = false;
+                    if ($id !== '' && preg_match('/^[A-Za-z0-9_\-]{2,120}$/', $id) === 1) {
+                        $pack = null;
+                        if (isset($modelPaperSet[$id])) {
+                            $pack = $this->notes->readSafeJson("model_papers/{$id}.json");
+                        } elseif (isset($neetJeeSet[$id])) {
+                            $pack = $this->notes->readSafeJson("neet_jee_bank/{$id}.json");
+                        }
+                        if (is_array($pack)) {
+                            $hasFull = (is_array($pack['mcqs'] ?? null) && $pack['mcqs'] !== [])
+                                || (is_array($pack['questions'] ?? null) && $pack['questions'] !== [])
+                                || (is_array($pack['shortQuestions'] ?? null) && $pack['shortQuestions'] !== [])
+                                || (is_array($pack['longQuestions'] ?? null) && $pack['longQuestions'] !== []);
+                        }
+                    }
+                    $item['hasFullQuestions'] = $hasFull;
+                    $item['canLaunchCbt'] = true;
+                }
+                unset($item);
+
+                $this->notes->writeCacheJson('papers_meta_cache.json', [
+                    'maxMtime' => $maxMtime,
+                    'papers' => $index,
+                    'neetJeeBank' => $neetJeePacks,
+                ]);
+            }
+
+            if ($subjectFilter !== '' || $yearFilter > 0) {
+                $index = array_values(array_filter(
+                    $index,
+                    static function (mixed $item) use ($subjectFilter, $yearFilter): bool {
+                        if (!is_array($item)) {
+                            return false;
+                        }
+                        if ($subjectFilter !== '' && stripos((string) ($item['subjectId'] ?? ''), $subjectFilter) === false) {
+                            return false;
+                        }
+                        if ($yearFilter > 0 && (int) ($item['year'] ?? 0) !== $yearFilter) {
+                            return false;
+                        }
+                        return true;
+                    }
+                ));
+            }
+
+            return [
+                'ok' => true,
+                'count' => count($index),
+                'papers' => $index,
+                'neetJeeBank' => $neetJeePacks,
+            ];
+        }, 1800, "papers:{$subjectFilter}:{$yearFilter}");
     }
 
     /**
@@ -94,36 +185,43 @@ final class FeedsController
             Http::error('Invalid paper id.', 422);
         }
 
-        // First look up full pack JSON inside model_papers/ or neet_jee_bank/
-        $fullPaper = $this->notes->readSafeJson("model_papers/{$rawId}.json");
-        $source = 'model_papers';
-        if ($fullPaper === null) {
-            $fullPaper = $this->notes->readSafeJson("neet_jee_bank/{$rawId}.json");
-            $source = 'neet_jee_bank';
-        }
+        $packPath = $this->notes->resolveSafeFilePath("model_papers/{$rawId}.json")
+            ?? $this->notes->resolveSafeFilePath("neet_jee_bank/{$rawId}.json");
+        $indexPath = $this->notes->resolveSafeFilePath('model_papers/index.json');
+        $statFiles = array_values(array_filter([$packPath, $indexPath]));
 
-        // Always match metadata from model_papers/index.json
-        $meta = null;
-        $index = $this->notes->readSafeJson('model_papers/index.json') ?? [];
-        foreach ($index as $row) {
-            if (is_array($row) && ($row['id'] ?? '') === $rawId) {
-                $meta = $row;
-                break;
+        Http::cachedFileJson($statFiles, function () use ($rawId): array {
+            // First look up full pack JSON inside model_papers/ or neet_jee_bank/
+            $fullPaper = $this->notes->readSafeJson("model_papers/{$rawId}.json");
+            $source = 'model_papers';
+            if ($fullPaper === null) {
+                $fullPaper = $this->notes->readSafeJson("neet_jee_bank/{$rawId}.json");
+                $source = 'neet_jee_bank';
             }
-        }
 
-        if ($fullPaper === null && $meta === null) {
-            Http::error('Model paper or bank pack not found.', 404);
-        }
+            // Always match metadata from model_papers/index.json
+            $meta = null;
+            $index = $this->notes->readSafeJson('model_papers/index.json') ?? [];
+            foreach ($index as $row) {
+                if (is_array($row) && ($row['id'] ?? '') === $rawId) {
+                    $meta = $row;
+                    break;
+                }
+            }
 
-        Http::cachedJson([
-            'ok' => true,
-            'id' => $rawId,
-            'source' => $fullPaper !== null ? $source : 'index_meta',
-            'hasFullQuestions' => $fullPaper !== null,
-            'meta' => $meta,
-            'paper' => $fullPaper,
-        ], 1800);
+            if ($fullPaper === null && $meta === null) {
+                Http::error('Model paper or bank pack not found.', 404);
+            }
+
+            return [
+                'ok' => true,
+                'id' => $rawId,
+                'source' => $fullPaper !== null ? $source : 'index_meta',
+                'hasFullQuestions' => $fullPaper !== null,
+                'meta' => $meta,
+                'paper' => $fullPaper,
+            ];
+        }, 1800, "paper:{$rawId}");
     }
 
     /**
@@ -131,11 +229,7 @@ final class FeedsController
      */
     public function competitivePyq(): never
     {
-        $data = $this->notes->readSafeJson('competitive_pyq_sets.json');
-        if ($data === null) {
-            Http::error('Competitive PYQ pack not found.', 404);
-        }
-        Http::cachedJson(['ok' => true, 'pack' => $data], 3600);
+        $this->serveCachedPackFile('competitive_pyq_sets.json', 'Competitive PYQ pack not found.');
     }
 
     /**
@@ -143,11 +237,7 @@ final class FeedsController
      */
     public function jnvstPyq(): never
     {
-        $data = $this->notes->readSafeJson('jnvst_pyq_sets.json');
-        if ($data === null) {
-            Http::error('JNVST PYQ pack not found.', 404);
-        }
-        Http::cachedJson(['ok' => true, 'pack' => $data], 3600);
+        $this->serveCachedPackFile('jnvst_pyq_sets.json', 'JNVST PYQ pack not found.');
     }
 
     /**
@@ -155,11 +245,7 @@ final class FeedsController
      */
     public function under10Pyq(): never
     {
-        $data = $this->notes->readSafeJson('under10_pyq_sets.json');
-        if ($data === null) {
-            Http::error('Under-10 PYQ pack not found.', 404);
-        }
-        Http::cachedJson(['ok' => true, 'pack' => $data], 3600);
+        $this->serveCachedPackFile('under10_pyq_sets.json', 'Under-10 PYQ pack not found.');
     }
 
     /**
@@ -167,11 +253,22 @@ final class FeedsController
      */
     public function examTrackPacks(): never
     {
-        $data = $this->notes->readSafeJson('exam_track_packs.json');
-        if ($data === null) {
-            Http::error('Exam track pack not found.', 404);
+        $this->serveCachedPackFile('exam_track_packs.json', 'Exam track pack not found.');
+    }
+
+    private function serveCachedPackFile(string $relativePath, string $notFoundMessage): never
+    {
+        $filePath = $this->notes->resolveSafeFilePath($relativePath);
+        if ($filePath === null) {
+            Http::error($notFoundMessage, 404);
         }
-        Http::cachedJson(['ok' => true, 'pack' => $data], 3600);
+        Http::cachedFileJson($filePath, function () use ($relativePath, $notFoundMessage): array {
+            $data = $this->notes->readSafeJson($relativePath);
+            if ($data === null) {
+                Http::error($notFoundMessage, 404);
+            }
+            return ['ok' => true, 'pack' => $data];
+        }, 3600, "pack:{$relativePath}");
     }
 
     /**
@@ -179,28 +276,348 @@ final class FeedsController
      */
     public function examCalendar(): never
     {
-        $data = $this->notes->readSafeJson('exam_calendar.json');
-        if ($data === null) {
+        $filePath = $this->notes->resolveSafeFilePath('exam_calendar.json');
+        if ($filePath === null) {
             Http::error('Exam calendar not found.', 404);
         }
-        $today = new DateTime('today');
-        foreach ($data['exams'] as &$exam) {
-            $d = new DateTime((string) $exam['date']);
-            $exam['daysFromNow'] = (int) $today->diff($d)->format('%R%a');
-        }
-        unset($exam);
-        Http::cachedJson(['ok' => true, 'calendar' => $data], 3600);
+        $todayKey = (new \DateTime('today'))->format('Y-m-d');
+        Http::cachedFileJson($filePath, function (): array {
+            $data = $this->notes->readSafeJson('exam_calendar.json');
+            if ($data === null) {
+                Http::error('Exam calendar not found.', 404);
+            }
+            $today = new \DateTime('today');
+            if (is_array($data['exams'] ?? null)) {
+                foreach ($data['exams'] as &$exam) {
+                    if (!is_array($exam) || empty($exam['date'])) {
+                        continue;
+                    }
+                    try {
+                        $d = new \DateTime((string) $exam['date']);
+                        $exam['daysFromNow'] = (int) $today->diff($d)->format('%R%a');
+                    } catch (\Throwable) {
+                        $exam['daysFromNow'] = null;
+                    }
+                }
+                unset($exam);
+            }
+            return ['ok' => true, 'calendar' => $data];
+        }, 3600, "calendar:{$todayKey}");
     }
 
     /**
-     * GET /api/feeds/syllabus-scope — Syllabus scope per subject with chapter coverage.
+     * GET /api/feeds/syllabus-scope[?class=...] — Syllabus scope per subject with chapter coverage.
      */
     public function syllabusScope(): never
     {
-        $data = $this->notes->readSafeJson('syllabus_scope.json');
-        if ($data === null) {
-            Http::error('Syllabus scope not found.', 404);
+        $classFilter = strtolower(trim((string) ($_GET['class'] ?? '')));
+        $allowedIds = null;
+        if ($classFilter !== '' && $classFilter !== 'all' && Catalog::isValid($classFilter)) {
+            $allowedIds = array_flip(Catalog::subjectIds($classFilter));
         }
-        Http::cachedJson(['ok' => true, 'syllabus' => $data], 3600);
+
+        $rawScope = $this->notes->readSafeJson('syllabus_scope.json');
+        $scopeBySubject = [];
+        if (is_array($rawScope) && is_array($rawScope['subjects'] ?? null)) {
+            foreach ($rawScope['subjects'] as $s) {
+                if (is_array($s) && !empty($s['subjectId'])) {
+                    $scopeBySubject[(string) $s['subjectId']] = $s;
+                }
+            }
+        }
+
+        $user = AuthMiddleware::optionalUser();
+        $progressMap = [];
+        if ($user !== null) {
+            try {
+                $stmt = Database::pdo()->prepare(
+                    'SELECT subject_id, chapter_id, MAX(mastery_score) AS best_mastery, SUM(attempts_count) AS total_attempts
+                     FROM user_progress
+                     WHERE user_id = :uid AND chapter_id > 0
+                     GROUP BY subject_id, chapter_id'
+                );
+                $stmt->execute([':uid' => (int) $user['id']]);
+                foreach ($stmt->fetchAll() as $pRow) {
+                    $sid = (string) ($pRow['subject_id'] ?? '');
+                    $cid = (int) ($pRow['chapter_id'] ?? 0);
+                    if ($sid !== '' && $cid > 0) {
+                        $best = (int) ($pRow['best_mastery'] ?? 0);
+                        $att = (int) ($pRow['total_attempts'] ?? 0);
+                        $progressMap[$sid][$cid] = $best > 0 ? min(100, $best) : ($att > 0 ? 10 : 0);
+                    }
+                }
+            } catch (\Throwable) {
+                // Keep static coverage if DB query fails
+            }
+        }
+
+        $subjects = [];
+        foreach ($this->notes->subjectsIndex() as $row) {
+            if (!is_array($row) || empty($row['i'])) {
+                continue;
+            }
+            $sid = (string) $row['i'];
+            if ($allowedIds !== null && !isset($allowedIds[$sid])) {
+                continue;
+            }
+
+            $scopeSubj = $scopeBySubject[$sid] ?? [];
+            $scopeChapters = [];
+            if (is_array($scopeSubj['chapters'] ?? null)) {
+                foreach ($scopeSubj['chapters'] as $sc) {
+                    if (is_array($sc) && isset($sc['chapterId'])) {
+                        $scopeChapters[(int) $sc['chapterId']] = $sc;
+                    }
+                }
+            }
+
+            $chapters = [];
+            if (is_array($row['c'] ?? null)) {
+                foreach ($row['c'] as $ch) {
+                    if (!is_array($ch) || !isset($ch['i'])) {
+                        continue;
+                    }
+                    $cid = (int) $ch['i'];
+                    $sc = $scopeChapters[$cid] ?? [];
+                    $cov = $progressMap[$sid][$cid] ?? (int) ($sc['coveragePct'] ?? 0);
+                    $chapters[] = [
+                        'chapterId' => $cid,
+                        'title' => (string) ($ch['e'] ?? ($sc['title'] ?? '')),
+                        'titleHi' => (string) ($ch['h'] ?? ($sc['titleHi'] ?? '')),
+                        'marks' => (string) ($ch['m'] ?? ''),
+                        'coveragePct' => $cov,
+                    ];
+                }
+            }
+
+            $totalChapters = count($chapters);
+            $completedChapters = count(array_filter(
+                $chapters,
+                static fn (array $c): bool => ($c['coveragePct'] ?? 0) > 0
+            ));
+            $coveragePct = $totalChapters > 0 ? (int) round(($completedChapters / $totalChapters) * 100) : 0;
+
+            $subjects[] = [
+                'subjectId' => $sid,
+                'subjectEnglish' => (string) ($row['e'] ?? ($scopeSubj['subjectEnglish'] ?? $sid)),
+                'subjectHindi' => (string) ($row['h'] ?? ($scopeSubj['subjectHindi'] ?? $sid)),
+                'classId' => Catalog::classForSubject($sid),
+                'totalChapters' => $totalChapters,
+                'completedChapters' => $completedChapters,
+                'coveragePct' => $coveragePct,
+                'chapters' => $chapters,
+            ];
+        }
+
+        $syllabusPayload = [
+            'updatedAt' => is_array($rawScope) ? (string) ($rawScope['updatedAt'] ?? gmdate('Y-m-d')) : gmdate('Y-m-d'),
+            'class' => $classFilter !== '' ? $classFilter : 'all',
+            'authenticated' => $user !== null,
+            'subjects' => $subjects,
+        ];
+
+        if ($user !== null) {
+            Http::json(['ok' => true, 'syllabus' => $syllabusPayload], 200, ['Cache-Control' => 'private, no-store']);
+        }
+        Http::cachedJson(['ok' => true, 'syllabus' => $syllabusPayload], 3600);
+    }
+
+    /**
+     * GET /api/feeds/bseb-blueprint[?subject=...] — BSEB 100M/70M exam blueprint rules.
+     */
+    public function bsebBlueprint(): never
+    {
+        $subject = strtolower(trim((string) ($_GET['subject'] ?? '')));
+
+        $buildBlueprint = static function (string $subjectId): array {
+            $base = preg_match(
+                '/^(physics|chemistry|mathematics|biology|english|hindi|urdu|socialscience|sanskrit|history|politicalscience|economics)(10|[6-9]|(cb|bseb)?1[12])$/',
+                $subjectId,
+                $m
+            ) === 1 ? $m[1] : $subjectId;
+
+            $is100 = in_array($base, ['mathematics', 'hindi', 'english', 'urdu'], true);
+            return $is100
+                ? [
+                    'is100' => true,
+                    'totalMarks' => 100,
+                    'durationMin' => 195,
+                    'mcqTotal' => 100,
+                    'mcqCap' => 50,
+                    'shortTotal' => 30,
+                    'shortCap' => 15,
+                    'longTotal' => 8,
+                    'longCap' => 4,
+                ]
+                : [
+                    'is100' => false,
+                    'totalMarks' => 70,
+                    'durationMin' => 195,
+                    'mcqTotal' => 70,
+                    'mcqCap' => 35,
+                    'shortTotal' => 20,
+                    'shortCap' => 10,
+                    'longTotal' => 6,
+                    'longCap' => 3,
+                ];
+        };
+
+        if ($subject !== '') {
+            Http::cachedJson([
+                'ok' => true,
+                'subjectId' => $subject,
+                'blueprint' => $buildBlueprint($subject),
+            ], 3600);
+        }
+
+        $blueprints = [];
+        foreach ($this->notes->subjectsIndex() as $row) {
+            if (is_array($row) && !empty($row['i'])) {
+                $sid = (string) $row['i'];
+                $blueprints[$sid] = $buildBlueprint($sid);
+            }
+        }
+
+        Http::cachedJson([
+            'ok' => true,
+            'patterns' => [
+                '100M' => $buildBlueprint('mathematics'),
+                '70M' => $buildBlueprint('physics'),
+            ],
+            'blueprints' => $blueprints,
+        ], 3600);
+    }
+
+    /**
+     * GET /api/feeds/app-release — Cached GitHub latest Android APK release metadata (1h TTL).
+     */
+    public function appRelease(): never
+    {
+        $fallback = [
+            'ok' => true,
+            'tag' => 'Android 7.0+',
+            'url' => 'https://github.com/abhyasos/abhyasos/releases/latest',
+            'htmlUrl' => 'https://github.com/abhyasos/abhyasos/releases/latest',
+            'releasesUrl' => 'https://github.com/abhyasos/abhyasos/releases',
+            'isFallback' => true,
+            'source' => 'fallback',
+        ];
+
+        $ttl = 3600;
+        $cacheDir = Env::resolvePath('database/cache');
+        if (!is_dir($cacheDir)) {
+            @mkdir($cacheDir, 0750, true);
+        }
+        $cacheFile = (is_dir($cacheDir) && is_writable($cacheDir))
+            ? $cacheDir . '/app_release.json'
+            : rtrim(sys_get_temp_dir(), '/\\') . '/abhyasos_app_release.json';
+
+        $stale = null;
+        if (is_file($cacheFile) && is_readable($cacheFile)) {
+            $rawCached = @file_get_contents($cacheFile);
+            if ($rawCached !== false) {
+                $decodedCached = json_decode($rawCached, true);
+                if (is_array($decodedCached) && !empty($decodedCached['tag']) && !empty($decodedCached['url'])) {
+                    $stale = $decodedCached;
+                    $mtime = @filemtime($cacheFile);
+                    $age = $mtime !== false ? (time() - $mtime) : $ttl;
+                    $effectiveTtl = !empty($decodedCached['isFallback']) ? 300 : $ttl;
+                    if ($age >= 0 && $age < $effectiveTtl) {
+                        Http::cachedJson($decodedCached, 1800);
+                    }
+                }
+            }
+        }
+
+        $apiUrl = 'https://api.github.com/repos/abhyasos/abhyasos/releases/latest';
+        $body = null;
+        if (function_exists('curl_init')) {
+            $ch = curl_init($apiUrl);
+            if ($ch !== false) {
+                curl_setopt_array($ch, [
+                    CURLOPT_RETURNTRANSFER => true,
+                    CURLOPT_TIMEOUT => 4,
+                    CURLOPT_CONNECTTIMEOUT => 3,
+                    CURLOPT_FOLLOWLOCATION => true,
+                    CURLOPT_HTTPHEADER => [
+                        'Accept: application/vnd.github+json',
+                        'User-Agent: AbhyasOS-PHP/1.0',
+                    ],
+                ]);
+                $resp = curl_exec($ch);
+                $code = (int) curl_getinfo($ch, CURLINFO_HTTP_CODE);
+                unset($ch);
+                if (is_string($resp) && $code >= 200 && $code < 300) {
+                    $body = $resp;
+                }
+            }
+        } elseif (filter_var((string) ini_get('allow_url_fopen'), FILTER_VALIDATE_BOOLEAN)) {
+            $ctx = stream_context_create([
+                'http' => [
+                    'method' => 'GET',
+                    'timeout' => 4,
+                    'header' => "Accept: application/vnd.github+json\r\nUser-Agent: AbhyasOS-PHP/1.0\r\n",
+                ],
+            ]);
+            $resp = @file_get_contents($apiUrl, false, $ctx);
+            if (is_string($resp) && $resp !== '') {
+                $body = $resp;
+            }
+        }
+
+        if (is_string($body)) {
+            $data = json_decode($body, true);
+            if (is_array($data)) {
+                $apkUrl = '';
+                if (is_array($data['assets'] ?? null)) {
+                    foreach ($data['assets'] as $asset) {
+                        if (!is_array($asset)) {
+                            continue;
+                        }
+                        $name = (string) ($asset['name'] ?? '');
+                        $dlUrl = (string) ($asset['browser_download_url'] ?? '');
+                        if ($name !== '' && str_ends_with(strtolower($name), '.apk') && preg_match('#^https://#i', $dlUrl) === 1) {
+                            $apkUrl = $dlUrl;
+                            break;
+                        }
+                    }
+                }
+                $tag = trim((string) ($data['tag_name'] ?? ''));
+                if ($tag === '') {
+                    $tag = $fallback['tag'];
+                }
+                $htmlUrl = trim((string) ($data['html_url'] ?? ''));
+                if (preg_match('#^https://#i', $htmlUrl) !== 1) {
+                    $htmlUrl = $fallback['url'];
+                }
+                $payload = [
+                    'ok' => true,
+                    'tag' => $tag,
+                    'url' => $apkUrl !== '' ? $apkUrl : $htmlUrl,
+                    'htmlUrl' => $htmlUrl,
+                    'releasesUrl' => $fallback['releasesUrl'],
+                    'isFallback' => false,
+                    'source' => 'github',
+                    'cachedAt' => gmdate('c'),
+                ];
+                $encoded = json_encode($payload, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+                if ($encoded !== false) {
+                    @file_put_contents($cacheFile, $encoded, LOCK_EX);
+                }
+                Http::cachedJson($payload, 1800);
+            }
+        }
+
+        if (is_array($stale)) {
+            $stale['stale'] = true;
+            @touch($cacheFile);
+            Http::cachedJson($stale, 300);
+        }
+
+        $fallbackEncoded = json_encode($fallback, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+        if ($fallbackEncoded !== false) {
+            @file_put_contents($cacheFile, $fallbackEncoded, LOCK_EX);
+        }
+        Http::cachedJson($fallback, 300);
     }
 }

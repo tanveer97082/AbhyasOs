@@ -3,7 +3,7 @@ import tsParser from '@typescript-eslint/parser';
 
 export default [
   {
-    ignores: ['dist/**/*', 'node_modules/**/*', 'android/**/*', 'public/**/*'],
+    ignores: ['**/dist/**/*', 'node_modules/**/*', 'apps/android/**/*', 'apps/web/public/**/*', 'apps/php/public/**/*', 'apps/php/data/**/*'],
   },
   firebaseRulesPlugin.configs['flat/recommended'],
   {

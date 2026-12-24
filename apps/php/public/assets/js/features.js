@@ -1,19 +1,6 @@
 (() => {
   'use strict';
 
-  const PROFILE_KEY = 'abhyas_php_profile';
-  const CLASS_LABELS = {
-    class6: 'Class 6',
-    class7: 'Class 7',
-    class8: 'Class 8',
-    class9: 'Class 9',
-    class10: 'Class 10',
-    class11: 'Class 11',
-    class12: 'Class 12 BSEB',
-    class12cbse: 'Class 12 CBSE',
-    neet_jee: 'NEET / JEE',
-  };
-
   function ctx() {
     return window.AbhyasApp;
   }
@@ -28,84 +15,12 @@
     }
   }
 
-  function readProfile() {
-    try {
-      const parsed = JSON.parse(localStorage.getItem(PROFILE_KEY) || 'null');
-      if (parsed && typeof parsed.name === 'string' && typeof parsed.studentClass === 'string') {
-        return parsed;
-      }
-    } catch (_e) { /* ignore */ }
-    return null;
-  }
-
-  function saveProfile(profile) {
-    try {
-      localStorage.setItem(PROFILE_KEY, JSON.stringify({
-        name: String(profile.name || '').trim().slice(0, 60),
-        studentClass: CLASS_LABELS[profile.studentClass] ? profile.studentClass : 'class12',
-      }));
-    } catch (_e) { /* ignore */ }
-  }
-
-  function effectiveApiClass(track) {
-    return track === 'neet_jee' ? 'class12' : (track || 'class12');
-  }
-
-  function applyClassSelection(track) {
-    const apiClass = effectiveApiClass(track);
-    const switcher = document.getElementById('quickClassSwitcher');
-    if (switcher) switcher.value = CLASS_LABELS[track] ? track : 'class12';
-
-    for (const id of ['dashClassFilter', 'notesClass', 'cbtClass', 'fcClass']) {
-      const sel = document.getElementById(id);
-      if (!sel) continue;
-      if (Array.from(sel.options).some((o) => o.value === apiClass)) {
-        sel.value = apiClass;
-        sel.dispatchEvent(new Event('change'));
-      }
-    }
-  }
-
-  function initOnboardingAndSwitcher() {
-    const switcher = document.getElementById('quickClassSwitcher');
-    const wizardModal = document.getElementById('setupWizardModal');
-    const wizardForm = document.getElementById('setupWizardForm');
-    const welcome = document.getElementById('dashWelcomeName');
-
-    const profile = readProfile();
-    if (profile) {
-      if (welcome) welcome.textContent = `Welcome, ${profile.name} · ${CLASS_LABELS[profile.studentClass] || ''}`;
-      applyClassSelection(profile.studentClass);
-    } else if (wizardModal) {
-      wizardModal.hidden = false;
-    }
-
-    wizardForm?.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const fd = new FormData(wizardForm);
-      const name = String(fd.get('studentName') || '').trim();
-      const studentClass = String(fd.get('studentClass') || 'class12');
-      if (!name) return;
-      saveProfile({ name, studentClass });
-      if (wizardModal) wizardModal.hidden = true;
-      if (welcome) welcome.textContent = `Welcome, ${name} · ${CLASS_LABELS[studentClass] || ''}`;
-      applyClassSelection(studentClass);
-    });
-
-    switcher?.addEventListener('change', () => {
-      const next = switcher.value;
-      const cur = readProfile() || { name: 'Student', studentClass: next };
-      saveProfile({ name: cur.name, studentClass: next });
-      if (welcome) welcome.textContent = `Welcome, ${cur.name} · ${CLASS_LABELS[next] || ''}`;
-      applyClassSelection(next);
-    });
-  }
-
   // ---------------- Flashcards & Formula Pocket ----------------
   function initFlashcards() {
     const { api, el, clear, setStatus, hasToken, openAuthModal } = ctx();
     const cls = document.getElementById('fcClass');
     const subj = document.getElementById('fcSubject');
+    const chSel = document.getElementById('fcChapterSelect');
     const chInput = document.getElementById('fcChapterId');
     const typeSel = document.getElementById('fcTypeFilter');
     const stage = document.getElementById('fcStage');
@@ -116,6 +31,57 @@
     let allCards = [];
     let deck = [];
     let idx = 0;
+    let cachedSubjects = [];
+    let fcSubjectsAbort = null;
+    let fcDeckAbort = null;
+
+    function refreshFcChapters() {
+      if (!chSel) return;
+      const subjObj = cachedSubjects.find((s) => s.i === subj?.value);
+      const chapters = Array.isArray(subjObj?.c) ? subjObj.c : [];
+      const lang = ctx().getLang ? ctx().getLang() : 'en';
+      const curId = String(chInput?.value || chSel.value || '1');
+      clear(chSel);
+      if (chapters.length === 0) {
+        chSel.appendChild(el('option', { value: curId, text: `Chapter ${curId}` }));
+        return;
+      }
+      for (const ch of chapters) {
+        if (!ch || typeof ch !== 'object') continue;
+        const lbl = lang === 'hi' ? (ch.h || ch.e) : (ch.e || ch.h);
+        chSel.appendChild(el('option', { value: String(ch.i), text: `Ch ${ch.i}: ${lbl || ''}` }));
+      }
+      if (Array.from(chSel.options).some((o) => o.value === curId)) {
+        chSel.value = curId;
+      } else if (chSel.options.length > 0) {
+        chSel.value = chSel.options[0].value;
+        if (chInput) chInput.value = chSel.value;
+      }
+    }
+
+    async function refreshFcSubjects() {
+      if (!cls || !subj) return;
+      if (fcSubjectsAbort) fcSubjectsAbort.abort();
+      fcSubjectsAbort = new AbortController();
+      const lang = ctx().getLang ? ctx().getLang() : 'en';
+      try {
+        const res = await api(`/api/subjects?class=${encodeURIComponent(cls.value)}&compact=1&withChapters=1`, { signal: fcSubjectsAbort.signal });
+        cachedSubjects = res.subjects || [];
+        if (cachedSubjects.length > 0) {
+          const prev = subj.value;
+          clear(subj);
+          for (const s of cachedSubjects) {
+            const label = lang === 'hi' ? `${s.h || s.e} (${s.e || s.i})` : `${s.e || s.h}`;
+            subj.appendChild(el('option', { value: s.i, text: label }));
+          }
+          if (prev && Array.from(subj.options).some((o) => o.value === prev)) {
+            subj.value = prev;
+          }
+        }
+        ctx().ensureUrduFontLoaded?.(subj.value);
+      } catch { /* keep existing options */ }
+      refreshFcChapters();
+    }
 
     function updateBadge() {
       const mastered = allCards.filter((c) => c.mastered).length;
@@ -183,6 +149,10 @@
     }
 
     async function loadDeck() {
+      if (fcDeckAbort) fcDeckAbort.abort();
+      fcDeckAbort = new AbortController();
+      const { signal } = fcDeckAbort;
+      ctx().ensureUrduFontLoaded?.(subj?.value || '');
       setStatus('fcStatus', 'Loading flashcards...');
       try {
         const qs = new URLSearchParams({
@@ -190,13 +160,15 @@
           subject: subj.value,
           chapterId: String(Number(chInput.value || 1)),
         });
-        const data = await api(`/api/revision/flashcards?${qs.toString()}`);
+        const data = await api(`/api/revision/flashcards?${qs.toString()}`, { signal });
+        if (signal.aborted) return;
         allCards = data.cards || [];
         updateBadge();
         applyTypeFilter();
         renderPocket();
         setStatus('fcStatus', `Loaded ${allCards.length} cards from ${data.chapterTitle}.`, 'ok');
       } catch (err) {
+        if (err && err.name === 'AbortError') return;
         stage.hidden = true;
         clear(pocket);
         setStatus('fcStatus', err.message, 'error');
@@ -211,6 +183,21 @@
     document.getElementById('fcNextBtn')?.addEventListener('click', () => { if (deck.length) { idx = (idx + 1) % deck.length; renderCard(); } });
     typeSel?.addEventListener('change', applyTypeFilter);
     document.getElementById('fcLoadBtn')?.addEventListener('click', loadDeck);
+    cls?.addEventListener('change', async () => { await refreshFcSubjects(); await loadDeck(); });
+    subj?.addEventListener('change', async () => {
+      refreshFcChapters();
+      if (chSel && chInput && chSel.value) chInput.value = chSel.value;
+      await loadDeck();
+    });
+    chSel?.addEventListener('change', () => {
+      if (chInput) chInput.value = chSel.value;
+      loadDeck();
+    });
+    chInput?.addEventListener('change', () => {
+      if (chSel && Array.from(chSel.options).some((o) => o.value === String(chInput.value))) {
+        chSel.value = String(chInput.value);
+      }
+    });
 
     document.getElementById('fcMasterBtn')?.addEventListener('click', async () => {
       if (!deck.length) return;
@@ -243,8 +230,12 @@
       }
     });
 
-    window.addEventListener('abhyas:lang', () => { renderCard(); renderPocket(); });
-    loadDeck();
+    window.addEventListener('abhyas:lang', async () => {
+      await refreshFcSubjects();
+      renderCard();
+      renderPocket();
+    });
+    refreshFcSubjects().then(() => loadDeck());
   }
 
   // ---------------- Revision: Mistake Book, Bookmarks & Pinned Topics ----------------
@@ -454,21 +445,37 @@
     const { api, el, clear, setStatus } = ctx();
     const box = document.getElementById('feedsContent');
     let activeTab = 'notices';
+    let feedsAbort = null;
+    const tabCache = {};
 
     async function loadTab(tab) {
       activeTab = tab;
-      document.querySelectorAll('[data-feed-tab]').forEach((b) => b.classList.toggle('is-active', b.dataset.feedTab === tab));
+      if (feedsAbort) feedsAbort.abort();
+      feedsAbort = new AbortController();
+      const { signal } = feedsAbort;
+
+      document.querySelectorAll('[data-feed-tab]').forEach((b) => {
+        const active = b.dataset.feedTab === tab;
+        b.classList.toggle('is-active', active);
+        b.setAttribute('aria-selected', active ? 'true' : 'false');
+        b.setAttribute('tabindex', active ? '0' : '-1');
+      });
       clear(box);
       setStatus('feedsStatus', 'Loading official feed...');
       try {
-        const res = await api(`/api/feeds/official?type=${encodeURIComponent(tab)}`);
+        let res = tabCache[tab];
+        if (!res) {
+          res = await api(`/api/feeds/official?type=${encodeURIComponent(tab)}`, { signal });
+          if (signal.aborted) return;
+          tabCache[tab] = res;
+        }
         const d = res.data;
 
         const lang = ctx().getLang ? ctx().getLang() : 'en';
-        if (tab === 'notices' && Array.isArray(d)) {
+        if ((tab === 'notices' || tab === 'bseb') && Array.isArray(d)) {
           for (const n of d) {
             const href = safeUrl(n.pdfUrl || n.url);
-            box.appendChild(el('div', { class: 'card stack' },
+            box.appendChild(el('div', { class: 'card notice-card stack' },
               el('div', { class: 'actions' },
                 el('span', { class: 'badge', text: n.category || 'Notice' }),
                 el('span', { class: 'muted', text: `${n.issuedDate || ''} · ${n.circularNo || ''}` })
@@ -485,7 +492,7 @@
           }
           for (const item of (d.notifications || []).slice(0, 30)) {
             const href = safeUrl(item.url);
-            box.appendChild(el('div', { class: 'card row-item' },
+            box.appendChild(el('div', { class: 'card notice-card row-item' },
               el('div', {}, el('strong', { text: item.title || 'Official Notice' }), el('p', { class: 'muted', text: `${item.year || ''} · ${item.source || ''}` })),
               href ? el('a', { class: 'btn btn-sm btn-primary', href, target: '_blank', rel: 'noopener noreferrer', text: 'Open PDF' }) : null
             ));
@@ -498,13 +505,13 @@
               const enUrl = safeUrl(ch.urlEn);
               list.appendChild(el('div', { class: 'row-item' },
                 el('span', { text: `Ch ${ch.ch}: ${lang === 'hi' ? (ch.titleHi || ch.titleEn || '') : (ch.titleEn || ch.titleHi || '')}` }),
-                el('div', { class: 'actions' },
+                el('div', { class: 'actions no-print' },
                   hiUrl ? el('a', { class: 'btn btn-sm btn-ghost', href: hiUrl, target: '_blank', rel: 'noopener noreferrer', text: 'Hindi PDF' }) : null,
                   enUrl ? el('a', { class: 'btn btn-sm', href: enUrl, target: '_blank', rel: 'noopener noreferrer', text: 'English PDF' }) : null
                 )
               ));
             }
-            box.appendChild(el('div', { class: 'card stack' },
+            box.appendChild(el('div', { class: 'card notice-card stack' },
               el('h3', { text: lang === 'hi' ? (info.bookTitleHi || info.bookTitleEn || subjId) : (info.bookTitleEn || info.bookTitleHi || subjId) }),
               list
             ));
@@ -512,6 +519,7 @@
         }
         setStatus('feedsStatus', 'Loaded with ETag/gzip caching.', 'ok');
       } catch (err) {
+        if (err && err.name === 'AbortError') return;
         setStatus('feedsStatus', err.message, 'error');
       }
     }
@@ -523,77 +531,178 @@
     loadTab(activeTab);
   }
 
-  // ---------------- Model Papers Browser inside CBT ----------------
-  function initCbtPapers() {
+  // ---------------- Exam Calendar, Syllabus Tracker & BSEB Blueprint ----------------
+  function initSyllabus() {
     const { api, el, clear, setStatus } = ctx();
-    const grid = document.getElementById('cbtPapersGrid');
-    const search = document.getElementById('papersSearchInput');
-    if (!grid) return;
+    const calGrid = document.getElementById('examCalendarGrid');
+    const syllabusGrid = document.getElementById('syllabusGrid');
+    const blueprintGrid = document.getElementById('syllabusBlueprintGrid');
+    const classFilter = document.getElementById('syllabusClassFilter');
+    const countdownDays = document.getElementById('countdownDays');
+    const countdownTarget = document.getElementById('countdownTarget');
+    if (!calGrid && !syllabusGrid && !blueprintGrid) return;
 
-    let cached = [];
-    function render(filter = '') {
-      clear(grid);
-      const q = filter.trim().toLowerCase();
-      const rows = cached.filter((p) => !q || String(p.subjectEnglish || p.subjectId || p.title || '').toLowerCase().includes(q)).slice(0, 24);
-      for (const p of rows) {
-        grid.appendChild(el('div', { class: 'card subject-card' },
-          el('span', { class: 'badge', text: `${p.year || 2027} · ${p.totalMarks || 70}M` }),
-          el('h3', { text: p.subjectEnglish || p.subjectId || p.title }),
-          el('p', { class: 'muted', text: `${p.mcqCount || 0} MCQs · ${p.durationMinutes || 180} min` }),
-          el('button', {
-            type: 'button',
-            class: 'btn btn-sm btn-primary',
-            text: p.hasFullQuestions ? 'Start Paper Test' : 'Inspect Paper',
-            onclick: async () => {
-              try {
-                if (p.hasFullQuestions) {
-                  const res = await api('/api/quiz/generate-from-paper', {
-                    method: 'POST',
-                    body: { paperId: p.id },
-                  });
-                  ctx().setPendingPaperSession(res);
-                  window.dispatchEvent(new CustomEvent('abhyas:paper-session'));
-                  return;
-                }
-                const detail = await api(`/api/papers/get?id=${encodeURIComponent(p.id)}`);
-                // Open blueprint metadata + subjective (short/long) paper view in the printable modal
-                if (window.AbhyasApp && typeof window.AbhyasApp.openSubjectiveView === 'function') {
-                  window.AbhyasApp.openSubjectiveView(detail);
-                } else {
-                  setStatus('papersStatus', `${p.title} — ${detail.hasFullQuestions ? 'Full pack ready' : 'Blueprint metadata loaded (' + (p.patternLabel || '') + ')'}`, 'ok');
-                }
-                const subjSel = document.getElementById('cbtSubject');
-                if (subjSel && p.subjectId) {
-                  if (!Array.from(subjSel.options).some((o) => o.value === p.subjectId)) {
-                    subjSel.appendChild(el('option', { value: p.subjectId, text: p.subjectEnglish || p.subjectId }));
-                  }
-                  subjSel.value = p.subjectId;
-                }
-              } catch (err) {
-                setStatus('papersStatus', err.message, 'error');
-              }
-            },
-          })
-        ));
+    let syllabusAbort = null;
+    async function load() {
+      if (syllabusAbort) syllabusAbort.abort();
+      syllabusAbort = new AbortController();
+      const { signal } = syllabusAbort;
+      const lang = ctx().getLang ? ctx().getLang() : 'en';
+      const isHi = lang === 'hi';
+      const clsParam = classFilter && classFilter.value ? `?class=${encodeURIComponent(classFilter.value)}` : '';
+      try {
+        const [calData, syData, bpData] = await Promise.all([
+          api('/api/feeds/exam-calendar', { signal }),
+          api(`/api/feeds/syllabus-scope${clsParam}`, { signal }),
+          blueprintGrid ? api('/api/feeds/bseb-blueprint', { signal }).catch(() => null) : Promise.resolve(null),
+        ]);
+        if (signal.aborted) return;
+
+        const exams = (calData.calendar || {}).exams || [];
+        const now = new Date();
+        let nearest = null;
+        let nearestDays = Infinity;
+
+        if (calGrid) {
+          clear(calGrid);
+          const sorted = [...exams].sort((a, b) => new Date(a.date) - new Date(b.date));
+          for (const e of sorted) {
+            const days = typeof e.daysFromNow === 'number'
+              ? e.daysFromNow
+              : Math.ceil((new Date(e.date) - now) / (86400 * 1000));
+            if (days >= 0 && days < nearestDays) { nearestDays = days; nearest = e; }
+            calGrid.appendChild(el('div', { class: 'card subject-card exam-card' },
+              el('span', { class: 'badge', text: e.type || 'Exam' }),
+              el('h3', { text: isHi ? (e.titleHi || e.title) : e.title }),
+              el('p', { class: 'muted', text: `${e.date} · ${e.subject || ''}` }),
+              el('div', { class: 'muted', style: 'font-size:12.5px;', text: days > 0 ? `${days} ${isHi ? 'दिन शेष' : 'days left'}` : (days === 0 ? (isHi ? 'आज!' : 'Today!') : (isHi ? 'संपन्न' : 'Passed')) })
+            ));
+          }
+        }
+
+        if (nearest) {
+          if (countdownDays) countdownDays.textContent = String(nearestDays);
+          if (countdownTarget) countdownTarget.textContent = `${isHi ? (nearest.titleHi || nearest.title) : nearest.title} · ${nearest.date}`;
+        } else {
+          if (countdownDays) countdownDays.textContent = '—';
+          if (countdownTarget) countdownTarget.textContent = isHi ? 'कोई आगामी परीक्षा नहीं।' : 'No upcoming exams.';
+        }
+
+        if (syllabusGrid) {
+          clear(syllabusGrid);
+          const subjects = (syData.syllabus || {}).subjects || [];
+          if (subjects.length === 0) {
+            syllabusGrid.appendChild(el('div', { class: 'card empty-state', text: isHi ? 'चयनित कक्षा के लिए कोई विषय नहीं मिला।' : 'No subjects found for this class.' }));
+          } else {
+            for (const s of subjects) {
+              const total = s.chapters ? s.chapters.length : (s.totalChapters || 0);
+              const covered = s.chapters ? s.chapters.filter((c) => (c.coveragePct || 0) > 0).length : (s.completedChapters || 0);
+              const pct = total > 0 ? Math.round((covered / total) * 100) : 0;
+              const fill = el('div', { class: 'progress-fill' + (pct < 40 ? ' is-warn' : '') });
+              fill.style.width = `${pct}%`;
+              syllabusGrid.appendChild(el('div', { class: 'card stack', style: 'padding:12px 16px;' },
+                el('div', { style: 'display:flex; justify-content:space-between; align-items:baseline; gap:8px;' },
+                  el('strong', { text: isHi ? (s.subjectHindi || s.subjectEnglish) : s.subjectEnglish }),
+                  el('span', { class: 'badge', style: 'font-size:11px;', text: `${pct}% ${isHi ? 'पूर्ण' : 'covered'}` })
+                ),
+                el('div', { class: 'progress-track' }, fill),
+                el('div', { class: 'progress-label muted', style: 'font-size:12px;', text: `${covered} / ${total} ${isHi ? 'अध्याय' : 'chapters'} · ${s.classId || ''}` })
+              ));
+            }
+          }
+        }
+
+        if (blueprintGrid && bpData && bpData.patterns) {
+          clear(blueprintGrid);
+          const p100 = bpData.patterns['100M'];
+          const p70 = bpData.patterns['70M'];
+          for (const [label, bp] of [
+            [isHi ? 'BSEB 100 अंक पैटर्न (गणित, हिंदी, अंग्रेज़ी, उर्दू)' : 'BSEB 100-Mark Pattern (Maths, Languages)', p100],
+            [isHi ? 'BSEB 70 अंक पैटर्न (भौतिकी, रसायन, जीव विज्ञान)' : 'BSEB 70-Mark Pattern (Physics, Chemistry, Biology)', p70],
+          ]) {
+            if (!bp) continue;
+            blueprintGrid.appendChild(el('div', { class: 'card stack' },
+              el('span', { class: 'badge', text: `${bp.totalMarks} Marks · ${bp.durationMin} min` }),
+              el('h3', { text: label }),
+              el('p', { class: 'muted', text: `MCQ: Attempt ${bp.mcqCap} of ${bp.mcqTotal} (1M each)` }),
+              el('p', { class: 'muted', text: `Short (2M): Attempt ${bp.shortCap} of ${bp.shortTotal} · Long (5M): Attempt ${bp.longCap} of ${bp.longTotal}` })
+            ));
+          }
+        }
+
+        setStatus('syllabusStatus', isHi ? 'कैलेंडर और पाठ्यक्रम लोड हुआ।' : 'Calendar and syllabus loaded.', 'ok');
+      } catch (err) {
+        if (err && err.name === 'AbortError') return;
+        setStatus('syllabusStatus', err.message, 'error');
       }
     }
 
-    search?.addEventListener('input', () => render(search.value));
-    api('/api/papers/list')
-      .then((res) => {
-        cached = res.papers || [];
-        render('');
-        setStatus('papersStatus', `${res.count || cached.length} official model papers indexed.`, 'ok');
-      })
-      .catch((err) => setStatus('papersStatus', err.message, 'error'));
+    if (classFilter && !classFilter.dataset.bound) {
+      classFilter.dataset.bound = '1';
+      classFilter.addEventListener('change', load);
+    }
+    window.addEventListener('abhyas:lang', load);
+    load();
   }
 
-  // Boot
-  initOnboardingAndSwitcher();
-  const page = document.body.dataset.page;
-  if (page === 'flashcards') initFlashcards();
-  else if (page === 'revision') initRevision();
-  else if (page === 'analytics') initAnalytics();
-  else if (page === 'feeds') initFeeds();
-  else if (page === 'cbt') initCbtPapers();
+  // ---------------- Public Topper Leaderboard ----------------
+  function initLeaderboard() {
+    const { api, el, clear, setStatus } = ctx();
+    const body = document.getElementById('leaderboardBody');
+    const empty = document.getElementById('leaderboardEmpty');
+    if (!body) return;
+
+    async function load() {
+      const lang = ctx().getLang ? ctx().getLang() : 'en';
+      const isHi = lang === 'hi';
+      try {
+        const data = await api('/api/leaderboard');
+        const rows = data.leaderboard || [];
+        clear(body);
+        if (rows.length === 0) {
+          if (empty) empty.hidden = false;
+          setStatus('leaderboardStatus', isHi ? 'अभी कोई प्रयास दर्ज नहीं है।' : 'No attempts recorded yet.');
+          return;
+        }
+        if (empty) empty.hidden = true;
+        for (const r of rows) {
+          const dt = r.lastTest ? new Date(r.lastTest).toLocaleDateString(undefined, { dateStyle: 'medium' }) : '—';
+          body.appendChild(el('tr', {},
+            el('td', { class: 'num', text: String(r.rank) }),
+            el('td', {}, el('strong', { text: r.handle })),
+            el('td', { class: 'num', text: r.classId || '' }),
+            el('td', { class: 'num', text: Number(r.bestScore || 0).toFixed(2) }),
+            el('td', { class: 'num', text: String(r.testsTaken) }),
+            el('td', { class: 'num', text: `${Number(r.avgAccuracyPct || 0).toFixed(1)}%` }),
+            el('td', { text: dt })
+          ));
+        }
+        setStatus('leaderboardStatus', `${rows.length} ${isHi ? 'रैंक किए गए छात्र।' : 'ranked students.'}`, 'ok');
+      } catch (err) {
+        setStatus('leaderboardStatus', err.message, 'error');
+      }
+    }
+    window.addEventListener('abhyas:lang', load);
+    load();
+  }
+
+  function bootFeatures() {
+    if (window.AbhyasApp) {
+      window.AbhyasApp.initSyllabus = initSyllabus;
+      window.AbhyasApp.initLeaderboard = initLeaderboard;
+    }
+    const page = document.body.dataset.page;
+    if (page === 'flashcards') initFlashcards();
+    else if (page === 'revision') initRevision();
+    else if (page === 'analytics') initAnalytics();
+    else if (page === 'feeds') initFeeds();
+    else if (page === 'syllabus') initSyllabus();
+    else if (page === 'leaderboard') initLeaderboard();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', bootFeatures);
+  } else {
+    bootFeatures();
+  }
 })();

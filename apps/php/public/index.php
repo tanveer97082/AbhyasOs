@@ -6,8 +6,25 @@ declare(strict_types=1);
  * Handles both `/api/*` JSON endpoints and modular PHP page views.
  */
 
+if (PHP_SAPI === 'cli-server') {
+    $reqPath = (string) (parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?: '/');
+    if ($reqPath !== '/' && !str_ends_with(strtolower($reqPath), '.php')) {
+        $realPublic = realpath(__DIR__);
+        $realFile = realpath(__DIR__ . $reqPath);
+        if (
+            $realPublic !== false
+            && $realFile !== false
+            && str_starts_with($realFile, $realPublic . DIRECTORY_SEPARATOR)
+            && is_file($realFile)
+        ) {
+            return false;
+        }
+    }
+}
+
 require_once dirname(__DIR__) . '/autoload.php';
 
+use App\Config\Database;
 use App\Config\Env;
 use App\Controllers\AdminController;
 use App\Controllers\AnalyticsController;
@@ -53,6 +70,21 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
     CorsMiddleware::handle();
     RateLimitMiddleware::check('api_global');
 
+    $isMaintenanceBypass = $path === '/api/health'
+        || str_starts_with($path, '/api/auth/')
+        || str_starts_with($path, '/api/admin/');
+    if (!$isMaintenanceBypass) {
+        try {
+            $mStmt = Database::pdo()->prepare('SELECT setting_value FROM site_settings WHERE setting_key = :k LIMIT 1');
+            $mStmt->execute([':k' => 'maintenance_mode']);
+            if ((string) $mStmt->fetchColumn() === '1') {
+                Http::error('Site is under maintenance. Please check back shortly.', 503);
+            }
+        } catch (\Throwable) {
+            // site_settings table may not exist yet on fresh install
+        }
+    }
+
     match (true) {
         $method === 'GET' && $path === '/api/health' => Http::json(['ok' => true, 'service' => 'abhyasos-php', 'php' => PHP_VERSION]),
 
@@ -69,6 +101,7 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
         $method === 'GET' && $path === '/api/auth/admin-status' => (new AuthController())->adminSetupStatus(),
         $method === 'POST' && $path === '/api/auth/claim-admin' => (new AuthController())->claimAdmin(),
         $method === 'GET' && $path === '/api/profile' => (new ProfileController())->getProfile(),
+        $method === 'GET' && $path === '/api/profile/options' => (new ProfileController())->options(),
         $method === 'PUT' && $path === '/api/profile' => (new ProfileController())->updateProfile(),
         $method === 'POST' && $path === '/api/auth/password-reset-request' => (new ProfileController())->passwordResetRequest(),
         $method === 'POST' && $path === '/api/auth/password-reset' => (new ProfileController())->passwordReset(),
@@ -80,6 +113,7 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
         // CBT Quiz
         $method === 'POST' && $path === '/api/quiz/generate' => (new QuizController())->generate(),
         $method === 'POST' && $path === '/api/quiz/generate-from-paper' => (new QuizController())->generateFromPaper(),
+        $method === 'POST' && $path === '/api/quiz/localize' => (new QuizController())->localize(),
         $method === 'POST' && $path === '/api/quiz/submit' => (new QuizController())->submit(),
 
         // Team Hub
@@ -99,6 +133,8 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
         $method === 'GET' && $path === '/api/feeds/official' => (new FeedsController())->official(),
         $method === 'GET' && $path === '/api/feeds/exam-calendar' => (new FeedsController())->examCalendar(),
         $method === 'GET' && $path === '/api/feeds/syllabus-scope' => (new FeedsController())->syllabusScope(),
+        $method === 'GET' && $path === '/api/feeds/bseb-blueprint' => (new FeedsController())->bsebBlueprint(),
+        $method === 'GET' && $path === '/api/feeds/app-release' => (new FeedsController())->appRelease(),
         $method === 'GET' && $path === '/api/papers/list' => (new FeedsController())->listPapers(),
         $method === 'GET' && $path === '/api/papers/get' => (new FeedsController())->getPaper(),
         $method === 'GET' && $path === '/api/papers/competitive' => (new FeedsController())->competitivePyq(),
@@ -161,6 +197,20 @@ match ($path) {
     '/analytics' => $pages->render('analytics'),
     '/feeds' => $pages->render('feeds'),
     '/team' => $pages->render('team'),
+    '/settings' => $pages->render('settings'),
+    '/leaderboard' => $pages->render('leaderboard'),
+    '/syllabus' => $pages->render('syllabus'),
+    '/print' => $pages->render('print'),
+    '/privacy' => (static function () use ($pages): void {
+        $privacyFile = dirname(__DIR__) . '/public/privacy-policy.html';
+        if (is_file($privacyFile)) {
+            Http::securityHeaders(true);
+            header('Content-Type: text/html; charset=utf-8');
+            readfile($privacyFile);
+            exit;
+        }
+        $pages->render('dashboard');
+    })(),
     '/admin' => $pages->render('admin'),
     default => $pages->render('dashboard'),
 };

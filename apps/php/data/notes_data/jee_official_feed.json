@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T10:20:34.630Z",
+  "generatedAt": "2026-12-20T09:22:22.158Z",
   "history": {
     "jeeMain": "AIEEE 2002-2012, renamed JEE (Main) in 2013 (first JEE Main exam 2013)",
     "jeeAdvanced": "IIT-JEE first conducted 1961, renamed JEE (Advanced) in 2013 (official online archive 2007-present)",
@@ -186,12 +186,6 @@
       "title": "Release of Admit Cards for the Candidates of JEE(Main)-2025 Session-2 (April 2025) scheduled to appear on 07, 08 and 09 April 2025-Reg.",
       "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025040359.pdf",
       "source": "JEE Main Public Notices 2025"
-    },
-    {
-      "year": 2026,
-      "title": "Re-opening of Correction Window for Category Correction for Eligible Candidates of Himachal Pradesh for JEE (Main) &#8211; 2027 (Session 1)",
-      "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/12/202612221466224312.pdf",
-      "source": "JEE Main (NTA)"
     },
     {
       "year": 2026,
@@ -679,7 +673,7 @@
       "name": "JEE Main notifications/papers (NTA categories)",
       "url": "https://jeemain.nta.nic.in/",
       "status": "ok",
-      "count": 56
+      "count": 55
     }
   ]
 }

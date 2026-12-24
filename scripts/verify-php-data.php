@@ -18,6 +18,7 @@ $root = __DIR__ . '/..';
 $phpRoot = "$root/apps/php";
 
 $notesDataDir = null;
+$cliNotesDataDir = false;
 $verifySha256 = null;
 
 $args = $_SERVER['argv'] ?? [];
@@ -26,6 +27,7 @@ for ($i = 0; $i < count($args); $i++) {
     $a = $args[$i];
     if ($a === '--notes-data-dir' && isset($args[$i + 1])) {
         $notesDataDir = $args[++$i];
+        $cliNotesDataDir = true;
         continue;
     }
     if ($a === '--verify-sha256' && isset($args[$i + 1])) {
@@ -56,10 +58,26 @@ if ($notesDataDir === null) {
     }
     $notesDataDir = $notesDataDir ?? 'data/notes_data';
 }
-if (!is_string($notesDataDir) || $notesDataDir === '' || $notesDataDir[0] !== '/') {
-    $notesDataDir = "$phpRoot/$notesDataDir";
+if (!is_string($notesDataDir) || $notesDataDir === '') {
+    $notesDataDir = "$phpRoot/data/notes_data";
+} elseif ($notesDataDir[0] !== '/') {
+    if ($cliNotesDataDir) {
+        $cwd = getcwd();
+        if ($cwd !== false && is_dir("$cwd/$notesDataDir")) {
+            $notesDataDir = "$cwd/$notesDataDir";
+        } elseif (is_dir("$root/$notesDataDir")) {
+            $notesDataDir = "$root/$notesDataDir";
+        } else {
+            $notesDataDir = "$phpRoot/$notesDataDir";
+        }
+    } else {
+        $notesDataDir = "$phpRoot/$notesDataDir";
+    }
 }
-$notesDataDir = realpath($notesDataDir) ?? $notesDataDir;
+$resolved = realpath($notesDataDir);
+if ($resolved !== false) {
+    $notesDataDir = $resolved;
+}
 
 $failures = 0;
 $checks = 0;
@@ -157,7 +175,8 @@ if ($verifySha256 !== null && is_file($verifySha256)) {
             if ($path === '' || $sha === '') {
                 continue;
             }
-            $fullPath = rtrim($notesDataDir, '/') . '/' . ltrim($path, '/');
+            $relPath = preg_replace('#^notes_data/#', '', ltrim($path, '/')) ?? ltrim($path, '/');
+            $fullPath = rtrim($notesDataDir, '/') . '/' . $relPath;
             if (!is_file($fullPath)) {
                 continue; // reported missing above
             }
@@ -204,10 +223,31 @@ if (is_file($mpIndexPath)) {
 $mpDir = "$notesDataDir/model_papers";
 $mpPresent = 0;
 $mpMissing = [];
+$packedIds = [];
 $indexIds = [];
 if (is_array($mpIndex)) {
     foreach ($mpIndex as $entry) {
-        $indexIds[] = (string) ($entry['id'] ?? $entry['file'] ?? '');
+        if (!is_array($entry)) {
+            continue;
+        }
+        $id = (string) ($entry['id'] ?? $entry['file'] ?? '');
+        $subjectId = (string) ($entry['subjectId'] ?? '');
+        if ($id !== '') {
+            $indexIds[] = $id;
+        }
+        if ($subjectId !== '' && is_file("$mpDir/$subjectId.json")) {
+            if (!isset($packedIds[$subjectId])) {
+                $packedIds[$subjectId] = [];
+                $decoded = json_decode((string) file_get_contents("$mpDir/$subjectId.json"), true);
+                if (is_array($decoded)) {
+                    foreach ($decoded as $paper) {
+                        if (is_array($paper) && isset($paper['id'])) {
+                            $packedIds[$subjectId][(string) $paper['id']] = true;
+                        }
+                    }
+                }
+            }
+        }
     }
 }
 if (is_dir($mpDir)) {
@@ -217,25 +257,33 @@ if (is_dir($mpDir)) {
             continue;
         }
         $mpPresent++;
-        if ($indexIds !== [] && !in_array($base, $indexIds, true)) {
-            note("model paper not in index: $base");
-        }
     }
-    if ($mpExpected > 0 && $indexIds !== []) {
-        foreach ($indexIds as $id) {
-            if ($id === '' || !is_file("$mpDir/$id.json")) {
-                $mpMissing[] = $id;
+    if ($mpExpected > 0 && is_array($mpIndex)) {
+        foreach ($mpIndex as $entry) {
+            if (!is_array($entry)) {
+                continue;
+            }
+            $id = (string) ($entry['id'] ?? $entry['file'] ?? '');
+            $subjectId = (string) ($entry['subjectId'] ?? '');
+            if ($id === '') {
+                $mpMissing[] = '<empty-id>';
+                continue;
+            }
+            $hasSingle = is_file("$mpDir/$id.json");
+            $hasPacked = $subjectId !== '' && isset($packedIds[$subjectId][$id]);
+            if (!$hasSingle && !$hasPacked) {
+                $mpMissing[] = $subjectId !== '' ? "$subjectId.json#$id" : "$id.json";
             }
         }
     }
 }
-echo "model_papers present: $mpPresent\n";
+echo "model_papers files: $mpPresent (indexed sets: $mpExpected)\n";
 if ($mpMissing !== []) {
     foreach ($mpMissing as $id) {
-        miss("model paper missing: $id.json");
+        miss("model paper missing: $id");
     }
 } elseif ($mpExpected > 0) {
-    ok("all $mpExpected model papers present");
+    ok("all $mpExpected indexed model papers present");
 }
 
 // ------------------------------------------------------------------

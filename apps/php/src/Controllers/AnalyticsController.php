@@ -132,23 +132,7 @@ final class AnalyticsController
     public function leaderboard(): never
     {
         $pdo = Database::pdo();
-        $isMysql = Database::driver() === 'mysql';
-        $nowSql = $isMysql ? 'NOW()' : "datetime('now')";
 
-        $rows = $pdo->query(
-            'SELECT u.id, u.name, u.student_class,
-                    MAX(qa.score) AS best_score,
-                    COUNT(qa.id) AS tests_taken,
-                    ROUND(AVG(qa.accuracy_pct), 1) AS avg_accuracy,
-                    MAX(qa.submitted_at) AS last_test
-             FROM quiz_attempts qa
-             JOIN users u ON u.id = qa.user_id
-             WHERE qa.status = :status AND u.is_banned = 0
-             GROUP BY u.id, u.name, u.student_class
-             ORDER BY best_score DESC, tests_taken DESC, avg_accuracy DESC
-             LIMIT 100'
-        );
-        // PDO::query with bound param not supported directly; redo with prepare
         $stmt = $pdo->prepare(
             'SELECT u.id, u.name, u.student_class,
                     MAX(qa.score) AS best_score,

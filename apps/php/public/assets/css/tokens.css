@@ -1,0 +1,380 @@
+/* ==================== AbhyasOS UNIFIED DESIGN TOKENS & 7-THEME SYSTEM ==================== */
+/* Single Source of Truth shared with apps/web/public/theme-palette.css & 10-study-layout.css */
+
+:root {
+  --radius-card: 16px;
+  --radius-modal: 20px;
+  --radius-control: 10px;
+  --touch-target: 48px;
+  --study-max-width: 960px;
+}
+
+/* 1. Studio Light (Default) */
+:root,
+html[data-theme="light"],
+html[data-theme="abhyas-light"],
+body[data-theme="light"],
+body[data-theme="abhyas-light"],
+body.theme-light,
+body.theme-abhyas-light {
+  --bg-app: #f8fafc;
+  --bg-card: #ffffff;
+  --bg-elevated: #f1f5f9;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --border-subtle: #e2e8f0;
+  --accent-primary: #059669;
+  --accent-secondary: #0891b2;
+  --accent-spark: #0891b2;
+  --badge-bg: #ecfdf5;
+  --shadow-card: 0 2px 12px rgba(15, 23, 42, 0.06);
+
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --card: #ffffff;
+  --elev: #f1f5f9;
+  --surface-subtle: #f1f5f9;
+  --surface-2: #f1f5f9;
+  --ink: #0f172a;
+  --ink-2: #334155;
+  --muted: #475569;
+  --border: #e2e8f0;
+  --border-strong: #cbd5e1;
+  --brand: #059669;
+  --brand-hover: #047857;
+  --brand-dark: #047857;
+  --brand-ink: #ffffff;
+  --brand-soft: #ecfdf5;
+  --topbar-bg: #ffffff;
+  --topbar-ink: #0f172a;
+  --topbar-border: #e2e8f0;
+  --topbar-chip-bg: #f1f5f9;
+  --topbar-chip-border: #cbd5e1;
+  --ok: #059669;
+  --ok-soft: #ecfdf5;
+  --ok-ink: #047857;
+  --warn: #b45309;
+  --warn-soft: #fef3c7;
+  --warn-ink: #b45309;
+  --danger: #b91c1c;
+  --danger-soft: #fee2e2;
+  --danger-ink: #be123c;
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.09);
+  --ring: rgba(5, 150, 105, 0.24);
+}
+
+/* 2. Obsidian Dark */
+html[data-theme="dark"],
+html[data-theme="abhyas-dark"],
+html[data-theme="amoled"],
+html[data-theme="forest"],
+html[data-theme="high-contrast"],
+body[data-theme="dark"],
+body[data-theme="abhyas-dark"],
+body[data-theme="amoled"],
+body.theme-dark,
+body.theme-abhyas-dark,
+body.theme-amoled {
+  --bg-app: #09090b;
+  --bg-card: #111318;
+  --bg-elevated: #181b22;
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --border-subtle: #1e2430;
+  --accent-primary: #10b981;
+  --accent-secondary: #06b6d4;
+  --accent-spark: #06b6d4;
+  --badge-bg: rgba(16, 185, 129, 0.16);
+  --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.55);
+
+  --bg: #09090b;
+  --surface: #111318;
+  --card: #111318;
+  --elev: #181b22;
+  --surface-subtle: #181b22;
+  --surface-2: #181b22;
+  --ink: #f8fafc;
+  --ink-2: #e2e8f0;
+  --muted: #94a3b8;
+  --border: #1e2430;
+  --border-strong: #2d3748;
+  --brand: #10b981;
+  --brand-hover: #34d399;
+  --brand-dark: #34d399;
+  --brand-ink: #06281e;
+  --brand-soft: rgba(16, 185, 129, 0.16);
+  --topbar-bg: #09090b;
+  --topbar-ink: #f8fafc;
+  --topbar-border: #1e2430;
+  --topbar-chip-bg: #141821;
+  --topbar-chip-border: #262f40;
+  --ok: #10b981;
+  --ok-soft: rgba(16, 185, 129, 0.14);
+  --ok-ink: #34d399;
+  --warn: #f59e0b;
+  --warn-soft: rgba(245, 158, 11, 0.15);
+  --warn-ink: #fbbf24;
+  --danger: #ef4444;
+  --danger-soft: rgba(239, 68, 68, 0.16);
+  --danger-ink: #fb7185;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.55);
+  --ring: rgba(16, 185, 129, 0.3);
+}
+
+/* 3. Warm Sepia (Eye-comfort parchment, #1d4ed8 brand) */
+html[data-theme="sepia"],
+body[data-theme="sepia"],
+body.theme-sepia {
+  --bg-app: #f4ecd8;
+  --bg-card: #fbf6ea;
+  --bg-elevated: #ebe0c7;
+  --text-primary: #3b2f2f;
+  --text-secondary: #6b5748;
+  --border-subtle: #dfd1b4;
+  --accent-primary: #1d4ed8;
+  --accent-secondary: #059669;
+  --accent-spark: #0e7490;
+  --badge-bg: rgba(29, 78, 216, 0.1);
+  --shadow-card: 0 2px 10px rgba(59, 47, 47, 0.07);
+
+  --bg: #f4ecd8;
+  --surface: #fbf6ea;
+  --card: #fbf6ea;
+  --elev: #ebe0c7;
+  --surface-subtle: #ebe0c7;
+  --surface-2: #ebe0c7;
+  --ink: #3b2f2f;
+  --ink-2: #52423a;
+  --muted: #6b5748;
+  --border: #dfd1b4;
+  --border-strong: #d1bfa0;
+  --brand: #1d4ed8;
+  --brand-hover: #1e40af;
+  --brand-dark: #1e40af;
+  --brand-ink: #ffffff;
+  --brand-soft: rgba(29, 78, 216, 0.11);
+  --topbar-bg: #f4ecd8;
+  --topbar-ink: #3b2f2f;
+  --topbar-border: #dfd1b4;
+  --topbar-chip-bg: #ebe0c7;
+  --topbar-chip-border: #d1bfa0;
+  --ok: #059669;
+  --ok-soft: #dcfce7;
+  --ok-ink: #047857;
+  --warn: #b45309;
+  --warn-soft: #fef3c7;
+  --warn-ink: #b45309;
+  --danger: #b91c1c;
+  --danger-soft: #fee2e2;
+  --danger-ink: #be123c;
+  --shadow-sm: 0 1px 2px rgba(44, 36, 30, 0.06);
+  --shadow-md: 0 8px 24px rgba(44, 36, 30, 0.1);
+  --ring: rgba(29, 78, 216, 0.24);
+}
+
+/* 4. Editorial Paper */
+html[data-theme="editorial"],
+body[data-theme="editorial"],
+body.theme-editorial {
+  --bg-app: #faf8f5;
+  --bg-card: #ffffff;
+  --bg-elevated: #f3efe8;
+  --text-primary: #1c1917;
+  --text-secondary: #57534e;
+  --border-subtle: #e7e5e4;
+  --accent-primary: #2563eb;
+  --accent-secondary: #059669;
+  --accent-spark: #0891b2;
+  --badge-bg: #eff6ff;
+  --shadow-card: 0 2px 12px rgba(28, 25, 23, 0.06);
+
+  --bg: #faf8f5;
+  --surface: #ffffff;
+  --card: #ffffff;
+  --elev: #f3efe8;
+  --surface-subtle: #f3efe8;
+  --surface-2: #f3efe8;
+  --ink: #1c1917;
+  --ink-2: #44403c;
+  --muted: #57534e;
+  --border: #e7e5e4;
+  --border-strong: #d6d3d1;
+  --brand: #2563eb;
+  --brand-hover: #1d4ed8;
+  --brand-dark: #1d4ed8;
+  --brand-ink: #ffffff;
+  --brand-soft: #eff6ff;
+  --topbar-bg: #faf8f5;
+  --topbar-ink: #1c1917;
+  --topbar-border: #e7e5e4;
+  --topbar-chip-bg: #f3efe8;
+  --topbar-chip-border: #d6d3d1;
+  --ok: #059669;
+  --ok-soft: #ecfdf5;
+  --ok-ink: #047857;
+  --warn: #b45309;
+  --warn-soft: #fef3c7;
+  --warn-ink: #b45309;
+  --danger: #b91c1c;
+  --danger-soft: #fee2e2;
+  --danger-ink: #be123c;
+  --shadow-sm: 0 1px 3px rgba(28, 25, 23, 0.06);
+  --shadow-md: 0 8px 24px rgba(28, 25, 23, 0.09);
+  --ring: rgba(37, 99, 235, 0.24);
+}
+
+/* 5. Midnight Slate */
+html[data-theme="midnight"],
+html[data-theme="navy"],
+body[data-theme="midnight"],
+body.theme-midnight {
+  --bg-app: #0b1120;
+  --bg-card: #131c31;
+  --bg-elevated: #1b2742;
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --border-subtle: #1e293b;
+  --accent-primary: #2563eb;
+  --accent-secondary: #10b981;
+  --accent-spark: #06b6d4;
+  --badge-bg: rgba(37, 99, 235, 0.18);
+  --shadow-card: 0 4px 18px rgba(2, 6, 23, 0.45);
+
+  --bg: #0b1120;
+  --surface: #131c31;
+  --card: #131c31;
+  --elev: #1b2742;
+  --surface-subtle: #1b2742;
+  --surface-2: #1b2742;
+  --ink: #f8fafc;
+  --ink-2: #cbd5e1;
+  --muted: #94a3b8;
+  --border: #1e293b;
+  --border-strong: #334155;
+  --brand: #3b82f6;
+  --brand-hover: #60a5fa;
+  --brand-dark: #60a5fa;
+  --brand-ink: #ffffff;
+  --brand-soft: rgba(59, 130, 246, 0.18);
+  --topbar-bg: #0b1120;
+  --topbar-ink: #f8fafc;
+  --topbar-border: #1e293b;
+  --topbar-chip-bg: rgba(255, 255, 255, 0.08);
+  --topbar-chip-border: rgba(148, 163, 184, 0.32);
+  --ok: #10b981;
+  --ok-soft: rgba(16, 185, 129, 0.16);
+  --ok-ink: #34d399;
+  --warn: #fbbf24;
+  --warn-soft: #312307;
+  --warn-ink: #fbbf24;
+  --danger: #f87171;
+  --danger-soft: #450a0a;
+  --danger-ink: #fb7185;
+  --shadow-sm: 0 1px 3px rgba(2, 6, 23, 0.4);
+  --shadow-md: 0 10px 30px rgba(2, 6, 23, 0.55);
+  --ring: rgba(59, 130, 246, 0.3);
+}
+
+/* 6. Cyber High-Contrast */
+html[data-theme="cyber"],
+body[data-theme="cyber"],
+body.theme-cyber {
+  --bg-app: #050505;
+  --bg-card: #0d0d10;
+  --bg-elevated: #141419;
+  --text-primary: #ffffff;
+  --text-secondary: #d4d4d8;
+  --border-subtle: #27272a;
+  --accent-primary: #facc15;
+  --accent-secondary: #22d3ee;
+  --accent-spark: #f43f5e;
+  --badge-bg: rgba(250, 204, 21, 0.14);
+  --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.7);
+
+  --bg: #050505;
+  --surface: #0d0d10;
+  --card: #0d0d10;
+  --elev: #141419;
+  --surface-subtle: #141419;
+  --surface-2: #141419;
+  --ink: #ffffff;
+  --ink-2: #e4e4e7;
+  --muted: #d4d4d8;
+  --border: #27272a;
+  --border-strong: #3f3f46;
+  --brand: #facc15;
+  --brand-hover: #fde047;
+  --brand-dark: #22d3ee;
+  --brand-ink: #050505;
+  --brand-soft: rgba(250, 204, 21, 0.14);
+  --topbar-bg: #050505;
+  --topbar-ink: #ffffff;
+  --topbar-border: #27272a;
+  --topbar-chip-bg: #111116;
+  --topbar-chip-border: #3f3f46;
+  --ok: #22d3ee;
+  --ok-soft: rgba(34, 211, 238, 0.14);
+  --ok-ink: #34d399;
+  --warn: #facc15;
+  --warn-soft: rgba(250, 204, 21, 0.14);
+  --warn-ink: #fbbf24;
+  --danger: #f43f5e;
+  --danger-soft: rgba(244, 63, 94, 0.16);
+  --danger-ink: #fb7185;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.55);
+  --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.7);
+  --ring: rgba(250, 204, 21, 0.35);
+}
+
+/* 7. Amber Eye-Shield (Zero-Blue-Light) */
+html[data-theme="eye-shield"],
+body[data-theme="eye-shield"],
+body.theme-eye-shield {
+  --bg-app: #080705;
+  --bg-card: #12100c;
+  --bg-elevated: #1a1712;
+  --text-primary: #f5efe6;
+  --text-secondary: #c9bda6;
+  --border-subtle: #262118;
+  --accent-primary: #d97706;
+  --accent-secondary: #f59e0b;
+  --accent-spark: #f59e0b;
+  --badge-bg: rgba(217, 119, 6, 0.16);
+  --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.55);
+
+  --bg: #080705;
+  --surface: #12100c;
+  --card: #12100c;
+  --elev: #1a1712;
+  --surface-subtle: #1a1712;
+  --surface-2: #1a1712;
+  --ink: #f5efe6;
+  --ink-2: #e6dac6;
+  --muted: #c9bda6;
+  --border: #262118;
+  --border-strong: #3a3226;
+  --brand: #d97706;
+  --brand-hover: #f59e0b;
+  --brand-dark: #f59e0b;
+  --brand-ink: #fff7ed;
+  --brand-soft: rgba(217, 119, 6, 0.16);
+  --topbar-bg: #080705;
+  --topbar-ink: #f5efe6;
+  --topbar-border: #262118;
+  --topbar-chip-bg: #171410;
+  --topbar-chip-border: #3a3226;
+  --ok: #f59e0b;
+  --ok-soft: rgba(245, 158, 11, 0.14);
+  --ok-ink: #34d399;
+  --warn: #f59e0b;
+  --warn-soft: rgba(245, 158, 11, 0.16);
+  --warn-ink: #fbbf24;
+  --danger: #b91c1c;
+  --danger-soft: rgba(185, 28, 28, 0.16);
+  --danger-ink: #fb7185;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.45);
+  --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.6);
+  --ring: rgba(217, 119, 6, 0.32);
+}

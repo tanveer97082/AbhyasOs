@@ -1,7 +1,9 @@
 <?php
 declare(strict_types=1);
+
+use App\Support\Catalog;
+use App\Support\Http;
 ?>
-<?php use App\Support\Catalog; ?>
 <section class="section">
   <div class="section-head">
     <div>
@@ -13,10 +15,18 @@ declare(strict_types=1);
       <button type="button" id="langToggleBtn" class="btn btn-ghost btn-sm">Medium: Hindi / English</button>
       <button type="button" id="bookmarkChapterBtn" class="btn btn-sm">Bookmark Chapter</button>
       <button type="button" id="notesPrintBtn" class="btn btn-sm btn-ghost no-print">Print</button>
+      <a href="/print" id="notesPrintStudioBtn" class="btn btn-sm btn-ghost no-print">PDF Studio</a>
     </div>
   </div>
 
-  <div class="card filter-bar">
+  <div id="notesFilterSummary" class="notes-filter-summary no-print" hidden>
+    <button type="button" id="notesFilterToggleBtn" class="btn btn-sm notes-filter-pill" aria-expanded="false" aria-controls="notesFilterBar">
+      <span id="notesFilterSummaryText" class="notes-filter-summary-text">Filters</span>
+      <span id="notesFilterSummaryAction" class="badge">Change</span>
+    </button>
+  </div>
+
+  <div id="notesFilterBar" class="card filter-bar no-print">
     <label class="field">
       <span>Class</span>
       <select id="notesClass">

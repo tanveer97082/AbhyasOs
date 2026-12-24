@@ -12,6 +12,8 @@ CREATE TABLE IF NOT EXISTS users (
   student_class   TEXT NOT NULL DEFAULT 'class12',
   board           TEXT NOT NULL DEFAULT 'bseb',
   medium          TEXT NOT NULL DEFAULT 'hi' CHECK (medium IN ('hi', 'en')),
+  reset_token     TEXT NULL,
+  reset_expires   TEXT NULL,
   created_at      TEXT NOT NULL DEFAULT (datetime('now')),
   updated_at      TEXT NOT NULL DEFAULT (datetime('now'))
 );
@@ -202,4 +204,19 @@ CREATE TABLE IF NOT EXISTS site_settings (
   setting_value     TEXT NOT NULL,
   updated_by        INTEGER NULL,
   updated_at        TEXT NOT NULL DEFAULT (datetime('now'))
+);
+
+-- Student profile extension (avatar, Bihar district, target exam, daily goal, etc.)
+CREATE TABLE IF NOT EXISTS user_profiles (
+  id              INTEGER PRIMARY KEY AUTOINCREMENT,
+  user_id         INTEGER NOT NULL UNIQUE,
+  avatar          TEXT NULL DEFAULT NULL,
+  bihar_district  TEXT NULL DEFAULT NULL,
+  target_exam     TEXT NULL DEFAULT NULL,
+  daily_goal      INTEGER NULL DEFAULT NULL,
+  phone           TEXT NULL DEFAULT NULL,
+  city            TEXT NULL DEFAULT NULL,
+  created_at      TEXT NOT NULL DEFAULT (datetime('now')),
+  updated_at      TEXT NOT NULL DEFAULT (datetime('now')),
+  FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
 );

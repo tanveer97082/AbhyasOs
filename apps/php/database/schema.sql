@@ -15,6 +15,8 @@ CREATE TABLE IF NOT EXISTS users (
   student_class   VARCHAR(24) NOT NULL DEFAULT 'class12',
   board           VARCHAR(24) NOT NULL DEFAULT 'bseb',
   medium          ENUM('hi', 'en') NOT NULL DEFAULT 'hi',
+  reset_token     VARCHAR(255) NULL,
+  reset_expires   DATETIME NULL,
   created_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
   updated_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   INDEX idx_users_role (role),
@@ -205,4 +207,19 @@ CREATE TABLE IF NOT EXISTS site_settings (
   setting_value     TEXT NOT NULL,
   updated_by        BIGINT UNSIGNED NULL,
   updated_at        DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+-- Student profile extension (avatar, Bihar district, target exam, daily goal, etc.)
+CREATE TABLE IF NOT EXISTS user_profiles (
+  id              BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  user_id         BIGINT UNSIGNED NOT NULL UNIQUE,
+  avatar          VARCHAR(255) NULL DEFAULT NULL,
+  bihar_district  VARCHAR(80) NULL DEFAULT NULL,
+  target_exam     VARCHAR(80) NULL DEFAULT NULL,
+  daily_goal      INT UNSIGNED NULL DEFAULT NULL,
+  phone           VARCHAR(30) NULL DEFAULT NULL,
+  city            VARCHAR(80) NULL DEFAULT NULL,
+  created_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  updated_at      DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  CONSTRAINT fk_profiles_user FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

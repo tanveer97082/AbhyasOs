@@ -543,11 +543,25 @@
           el('button', {
             type: 'button',
             class: 'btn btn-sm btn-primary',
-            text: 'Inspect Paper',
+            text: p.hasFullQuestions ? 'Start Paper Test' : 'Inspect Paper',
             onclick: async () => {
               try {
+                if (p.hasFullQuestions) {
+                  const res = await api('/api/quiz/generate-from-paper', {
+                    method: 'POST',
+                    body: { paperId: p.id },
+                  });
+                  ctx().setPendingPaperSession(res);
+                  window.dispatchEvent(new CustomEvent('abhyas:paper-session'));
+                  return;
+                }
                 const detail = await api(`/api/papers/get?id=${encodeURIComponent(p.id)}`);
-                setStatus('papersStatus', `${p.title} — ${detail.hasFullQuestions ? 'Full pack ready' : 'Blueprint metadata loaded (' + (p.patternLabel || '') + ')'}`, 'ok');
+                // Open blueprint metadata + subjective (short/long) paper view in the printable modal
+                if (window.AbhyasApp && typeof window.AbhyasApp.openSubjectiveView === 'function') {
+                  window.AbhyasApp.openSubjectiveView(detail);
+                } else {
+                  setStatus('papersStatus', `${p.title} — ${detail.hasFullQuestions ? 'Full pack ready' : 'Blueprint metadata loaded (' + (p.patternLabel || '') + ')'}`, 'ok');
+                }
                 const subjSel = document.getElementById('cbtSubject');
                 if (subjSel && p.subjectId) {
                   if (!Array.from(subjSel.options).some((o) => o.value === p.subjectId)) {

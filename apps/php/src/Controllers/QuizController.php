@@ -158,6 +158,186 @@ final class QuizController
     }
 
     /**
+     * POST /api/quiz/generate-from-paper
+     * Body: { paperId, teamCode? }
+     * Launches a timed CBT session from a full model paper / bank pack.
+     */
+    public function generateFromPaper(): never
+    {
+        RateLimitMiddleware::check('quiz_generate_from_paper', 30);
+        $user = AuthMiddleware::optionalUser();
+        $body = Http::jsonBody();
+
+        $paperId = strtolower(trim((string) ($body['paperId'] ?? '')));
+        $teamCode = strtoupper(trim((string) ($body['teamCode'] ?? '')));
+
+        if ($paperId === '') {
+            Http::error('paperId is required.', 422);
+        }
+
+        // Load full pack JSON from model_papers/ or neet_jee_bank/
+        $fullPaper = $this->notes->readSafeJson("model_papers/{$paperId}.json");
+        $source = 'model_papers';
+        if ($fullPaper === null) {
+            $fullPaper = $this->notes->readSafeJson("neet_jee_bank/{$paperId}.json");
+            $source = 'neet_jee_bank';
+        }
+
+        // Match metadata from model_papers/index.json
+        $meta = null;
+        $index = $this->notes->readSafeJson('model_papers/index.json') ?? [];
+        foreach ($index as $row) {
+            if (is_array($row) && (string) ($row['id'] ?? '') === $paperId) {
+                $meta = $row;
+                break;
+            }
+        }
+
+        if ($fullPaper === null && $meta === null) {
+            Http::error('Model paper or bank pack not found.', 404);
+        }
+
+        $patternLabel = $meta['patternLabel'] ?? ($fullPaper['patternLabel'] ?? '');
+        $totalMarks = (int) ($meta['totalMarks'] ?? $fullPaper['totalMarks'] ?? 70);
+        $durationMinutes = (int) ($meta['durationMinutes'] ?? $fullPaper['durationMinutes'] ?? 180);
+        $mcqChoiceCap = (int) ($meta['mcqChoiceCap'] ?? $fullPaper['mcqChoiceCap'] ?? 35);
+        $subjectId = (string) ($meta['subjectId'] ?? $fullPaper['subjectId'] ?? 'physics');
+        $class = $this->classForSubject($subjectId);
+
+        // Determine tier from subject/paper
+        $tier = 'board';
+        if (in_array($subjectId, ['physics', 'chemistry', 'biology', 'mathematics'], true)) {
+            $tier = 'neet';
+        }
+
+        $marking = $this->markingScheme($tier);
+
+        // Build question pool from full paper questions, else fallback to practice_bank
+        $pool = [];
+        $questionsSource = 'paper_pack';
+        if ($fullPaper !== null && is_array($fullPaper['mcqs'] ?? null) && count($fullPaper['mcqs']) > 0) {
+            $pool = $fullPaper['mcqs'];
+        } else {
+            $questionsSource = 'practice_bank_fallback';
+            $chapterIds = [];
+            $topicIds = [];
+            $pool = $this->notes->collectQuizPool($class, $subjectId, $chapterIds, $topicIds, $tier);
+        }
+
+        if ($pool === []) {
+            Http::error(
+                'No questions available for this paper. Sync full notes data into data/notes_data if needed.',
+                404
+            );
+        }
+
+        // Respect mcqChoiceCap: if paper says attempt N out of M, randomly pick N
+        $selectedCount = $mcqChoiceCap > 0 && $mcqChoiceCap < count($pool) ? $mcqChoiceCap : count($pool);
+        shuffle($pool);
+        $selected = array_slice($pool, 0, $selectedCount);
+
+        $attemptId = Http::uuidV4();
+        $publicQuestions = [];
+        $answerKey = [];
+
+        foreach ($selected as $idx => $mcq) {
+            $qid = (string) ($mcq['id'] ?? "{$paperId}-q{$idx}");
+            $correctIdx = (int) ($mcq['correctIndex'] ?? 0);
+
+            $answerKey[$qid] = [
+                'correctIndex' => $correctIdx,
+                'topicId' => (string) ($mcq['topicId'] ?? "{$subjectId}-ch" . (int) ($mcq['chapterId'] ?? 0)),
+                'chapterId' => (int) ($mcq['chapterId'] ?? 0),
+                'question' => (string) ($mcq['question'] ?? ''),
+                'questionEn' => (string) ($mcq['questionEn'] ?? ''),
+                'explanation' => (string) ($mcq['explanation'] ?? ''),
+                'explanationEn' => (string) ($mcq['explanationEn'] ?? ''),
+            ];
+
+            $publicQuestions[] = [
+                'id' => $qid,
+                'chapterId' => (int) ($mcq['chapterId'] ?? 0),
+                'topicId' => (string) ($mcq['topicId'] ?? ''),
+                'topicCode' => (string) ($mcq['topicCode'] ?? ''),
+                'level' => (string) ($mcq['level'] ?? ''),
+                'difficulty' => (string) ($mcq['difficulty'] ?? ''),
+                'source' => (string) ($mcq['source'] ?? ''),
+                'year' => (string) ($mcq['year'] ?? ''),
+                'question' => (string) ($mcq['question'] ?? ''),
+                'questionEn' => (string) ($mcq['questionEn'] ?? ''),
+                'options' => array_values(is_array($mcq['options'] ?? null) ? $mcq['options'] : []),
+                'optionsEn' => array_values(is_array($mcq['optionsEn'] ?? null) ? $mcq['optionsEn'] : []),
+            ];
+        }
+
+        $teamId = null;
+        if ($teamCode !== '') {
+            $tStmt = Database::pdo()->prepare('SELECT id FROM teams WHERE code = :code LIMIT 1');
+            $tStmt->execute([':code' => $teamCode]);
+            $found = $tStmt->fetchColumn();
+            if ($found !== false) {
+                $teamId = (int) $found;
+            }
+        }
+
+        $durationSec = max(60, $durationMinutes * 60);
+
+        // Persist server-side attempt & answer key when signed in
+        if ($user !== null) {
+            $stmt = Database::pdo()->prepare(
+                'INSERT INTO quiz_attempts
+                   (id, user_id, team_id, class_id, subject_id, tier, chapter_ids_json, topic_ids_json, answer_key_json, total_questions, max_score, status)
+                 VALUES
+                   (:id, :uid, :teamId, :cid, :sid, :tier, :chIds, :tIds, :key, :total, :maxScore, :status)'
+            );
+            $stmt->execute([
+                ':id' => $attemptId,
+                ':uid' => (int) $user['id'],
+                ':teamId' => $teamId,
+                ':cid' => substr($class, 0, 24),
+                ':sid' => substr($subjectId, 0, 64),
+                ':tier' => $tier,
+                ':chIds' => json_encode([]),
+                ':tIds' => json_encode([]),
+                ':key' => json_encode($answerKey, JSON_UNESCAPED_UNICODE),
+                ':total' => count($publicQuestions),
+                ':maxScore' => count($publicQuestions) * $marking['correct'],
+                ':status' => 'active',
+            ]);
+        }
+
+        Http::json([
+            'ok' => true,
+            'attemptId' => $attemptId,
+            'persisted' => $user !== null,
+            'class' => $class,
+            'subjectId' => $subjectId,
+            'tier' => $tier,
+            'paperId' => $paperId,
+            'source' => $questionsSource,
+            'patternLabel' => $patternLabel,
+            'marking' => $marking,
+            'durationSec' => $durationSec,
+            'totalMarks' => $totalMarks,
+            'questions' => $publicQuestions,
+        ]);
+    }
+
+    private function classForSubject(string $subjectId): string
+    {
+        $map = [
+            'physics' => 'class12',
+            'chemistry' => 'class12',
+            'biology' => 'class12',
+            'mathematics' => 'class12',
+            'hindi' => 'class12',
+            'english' => 'class12',
+            'urdu' => 'class12',
+        ];
+        return $map[$subjectId] ?? 'class12';
+    }
+
+    /**
      * POST /api/quiz/submit
      * Body: { attemptId, answers: { [questionId]: selectedIndex }, durationSec }
      */

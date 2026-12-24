@@ -125,4 +125,82 @@ final class FeedsController
             'paper' => $fullPaper,
         ], 1800);
     }
+
+    /**
+     * GET /api/papers/competitive — Competitive exam PYQ sets (NEET/JEE/NTSE/Olympiad).
+     */
+    public function competitivePyq(): never
+    {
+        $data = $this->notes->readSafeJson('competitive_pyq_sets.json');
+        if ($data === null) {
+            Http::error('Competitive PYQ pack not found.', 404);
+        }
+        Http::cachedJson(['ok' => true, 'pack' => $data], 3600);
+    }
+
+    /**
+     * GET /api/papers/jnvst — JNVST (Jawahar Navodaya Vidyalaya) PYQ sets.
+     */
+    public function jnvstPyq(): never
+    {
+        $data = $this->notes->readSafeJson('jnvst_pyq_sets.json');
+        if ($data === null) {
+            Http::error('JNVST PYQ pack not found.', 404);
+        }
+        Http::cachedJson(['ok' => true, 'pack' => $data], 3600);
+    }
+
+    /**
+     * GET /api/papers/under10 — Under-10 / Foundation PYQ sets.
+     */
+    public function under10Pyq(): never
+    {
+        $data = $this->notes->readSafeJson('under10_pyq_sets.json');
+        if ($data === null) {
+            Http::error('Under-10 PYQ pack not found.', 404);
+        }
+        Http::cachedJson(['ok' => true, 'pack' => $data], 3600);
+    }
+
+    /**
+     * GET /api/papers/exam-track — Exam track packs (board & competitive).
+     */
+    public function examTrackPacks(): never
+    {
+        $data = $this->notes->readSafeJson('exam_track_packs.json');
+        if ($data === null) {
+            Http::error('Exam track pack not found.', 404);
+        }
+        Http::cachedJson(['ok' => true, 'pack' => $data], 3600);
+    }
+
+    /**
+     * GET /api/feeds/exam-calendar — Upcoming exam calendar (BSEB, NEET, JEE, CBSE, JNVST).
+     */
+    public function examCalendar(): never
+    {
+        $data = $this->notes->readSafeJson('exam_calendar.json');
+        if ($data === null) {
+            Http::error('Exam calendar not found.', 404);
+        }
+        $today = new DateTime('today');
+        foreach ($data['exams'] as &$exam) {
+            $d = new DateTime((string) $exam['date']);
+            $exam['daysFromNow'] = (int) $today->diff($d)->format('%R%a');
+        }
+        unset($exam);
+        Http::cachedJson(['ok' => true, 'calendar' => $data], 3600);
+    }
+
+    /**
+     * GET /api/feeds/syllabus-scope — Syllabus scope per subject with chapter coverage.
+     */
+    public function syllabusScope(): never
+    {
+        $data = $this->notes->readSafeJson('syllabus_scope.json');
+        if ($data === null) {
+            Http::error('Syllabus scope not found.', 404);
+        }
+        Http::cachedJson(['ok' => true, 'syllabus' => $data], 3600);
+    }
 }

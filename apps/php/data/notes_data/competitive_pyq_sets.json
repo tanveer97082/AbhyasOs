@@ -1,0 +1,86 @@
+{
+  "packId": "competitive_pyq_sets",
+  "title": "Competitive Exam PYQ Sets",
+  "titleHi": "प्रतियोगी परीक्षाओं के पिछले वर्ष प्रश्न सेट",
+  "description": "NEET, JEE, NTSE, Olympiad and other competitive PYQ chapter-wise sets.",
+  "descriptionHi": "NEET, JEE, NTSE, ओलंपियाड और अन्य प्रतियोगी परीक्षाओं के टॉपिक-वार पिछले वर्ष प्रश्न सेट।",
+  "subjectId": "physics",
+  "classId": "class11cbse",
+  "tier": "neet",
+  "totalMarks": 70,
+  "durationMinutes": 180,
+  "mcqChoiceCap": 35,
+  "updatedAt": "2026-12-01",
+  "sets": [
+    {
+      "id": "comp-phy-mechanics-2025",
+      "title": "Mechanics PYQ 2025",
+      "titleHi": "यांत्रिकी PYQ 2025",
+      "subjectId": "physics",
+      "chapterId": 1,
+      "year": 2025,
+      "source": "NEET PYQ",
+      "totalMarks": 35,
+      "durationMinutes": 45,
+      "mcqChoiceCap": 35,
+      "mcqs": [
+        {
+          "id": "comp-phy-m-2025-q1",
+          "chapterId": 1,
+          "topicId": "physics-1-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "NEET",
+          "year": 2025,
+          "question": "A projectile is fired at an angle of 45° with the horizontal. Neglecting air resistance, the horizontal range is maximum when the angle of projection is:",
+          "questionEn": "A projectile is fired at an angle of 45° with the horizontal. Neglecting air resistance, the horizontal range is maximum when the angle of projection is:",
+          "options": ["30°", "45°", "60°", "90°"],
+          "optionsEn": ["30°", "45°", "60°", "90°"],
+          "correctIndex": 1,
+          "explanation": "Range R = u²sin(2θ)/g is maximum when sin(2θ) = 1, i.e. θ = 45°.",
+          "explanationEn": "Range R = u²sin(2θ)/g is maximum when sin(2θ) = 1, i.e. θ = 45°."
+        },
+        {
+          "id": "comp-phy-m-2025-q2",
+          "chapterId": 1,
+          "topicId": "physics-1-t2",
+          "topicCode": "T2",
+          "level": "L3",
+          "difficulty": "hard",
+          "source": "JEE Advanced",
+          "year": 2025,
+          "question": "A block of mass m slides down a frictionless incline of angle θ. The acceleration of the block is:",
+          "questionEn": "A block of mass m slides down a frictionless incline of angle θ. The acceleration of the block is:",
+          "options": ["g", "g sin θ", "g cos θ", "g tan θ"],
+          "optionsEn": ["g", "g sin θ", "g cos θ", "g tan θ"],
+          "correctIndex": 1,
+          "explanation": "Along the incline, the component of gravity is mg sin θ, so a = g sin θ.",
+          "explanationEn": "Along the incline, the component of gravity is mg sin θ, so a = g sin θ."
+        }
+      ],
+      "shortQuestions": [
+        {
+          "id": "comp-phy-m-2025-sq1",
+          "marks": 2,
+          "year": 2025,
+          "question": "State the work-energy theorem.",
+          "questionEn": "State the work-energy theorem.",
+          "answerPoints": ["Work done by net force equals change in kinetic energy.", "W_net = ΔK = K_f - K_i."],
+          "answerPointsEn": ["Work done by net force equals change in kinetic energy.", "W_net = ΔK = K_f - K_i."]
+        }
+      ],
+      "longQuestions": [
+        {
+          "id": "comp-phy-m-2025-lq1",
+          "marks": 5,
+          "year": 2025,
+          "question": "Derive the expression for the time of flight of a projectile.",
+          "questionEn": "Derive the expression for the time of flight of a projectile.",
+          "answerPoints": ["Vertical component u_y = u sin θ.", "Time to reach max height t = u sin θ / g.", "Total time of flight T = 2u sin θ / g."],
+          "answerPointsEn": ["Vertical component u_y = u sin θ.", "Time to reach max height t = u sin θ / g.", "Total time of flight T = 2u sin θ / g."]
+        }
+      ]
+    }
+  ]
+}

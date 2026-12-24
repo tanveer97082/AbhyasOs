@@ -3,35 +3,48 @@ declare(strict_types=1);
 
 namespace App\Controllers;
 
+use App\Config\Database;
+use App\Support\Catalog;
 use App\Support\Http;
 use App\Support\NotesRepository;
 
 /**
  * Renders modular PHP templates (`views/*.php`) with zero frontend build step.
+ * Loads `site_settings` once per request and exposes feature flags
+ * (maintenance_mode, guest_access_enabled, site_title, countdown banner) to
+ * the public layout and views.
  */
 final class PageController
 {
     public function render(string $page): never
     {
         Http::securityHeaders(true);
-        $allowed = ['dashboard', 'notes', 'flashcards', 'revision', 'cbt', 'analytics', 'feeds', 'team', 'admin'];
+        $allowed = ['dashboard', 'notes', 'flashcards', 'revision', 'cbt', 'analytics', 'feeds', 'team', 'settings', 'leaderboard', 'syllabus', 'admin'];
         $activePage = in_array($page, $allowed, true) ? $page : 'dashboard';
+
+        $siteSettings = $this->loadSiteSettings();
+        $siteTitle = $siteSettings['site_title'] ?? 'AbhyasOS';
+
+        // Maintenance mode blocks public routes; admin is always reachable.
+        $maintenanceMode = ((string) ($siteSettings['maintenance_mode'] ?? '0') === '1') && $activePage !== 'admin';
 
         $notes = new NotesRepository();
         $subjects = $notes->subjectsIndex();
         $teamCode = strtoupper(preg_replace('/[^A-Z0-9]/', '', strtoupper((string) ($_GET['team'] ?? ''))) ?? '');
 
         $pageTitle = match ($activePage) {
-            'notes' => 'Notes Reader — AbhyasOS',
-            'flashcards' => 'Flashcards & Formula Pocket — AbhyasOS',
-            'revision' => 'Quick Revision & Mistake Book — AbhyasOS',
-            'cbt' => 'CBT Exam Studio — AbhyasOS',
-            'analytics' => 'Test History & Analytics — AbhyasOS',
-            'feeds' => 'Official Notices & Ebooks — AbhyasOS',
-            'team' => 'Team Hub — AbhyasOS',
-            'admin' => 'Admin Console — AbhyasOS',
-            default => 'Dashboard — AbhyasOS',
+            'notes' => 'Notes Reader — ' . $siteTitle,
+            'flashcards' => 'Flashcards & Formula Pocket — ' . $siteTitle,
+            'revision' => 'Quick Revision & Mistake Book — ' . $siteTitle,
+            'cbt' => 'CBT Exam Studio — ' . $siteTitle,
+            'analytics' => 'Test History & Analytics — ' . $siteTitle,
+            'feeds' => 'Official Notices & Ebooks — ' . $siteTitle,
+            'team' => 'Team Hub — ' . $siteTitle,
+            'admin' => 'Admin Console — ' . $siteTitle,
+            default => $siteTitle . ' — Dashboard',
         };
+
+        $classes = Catalog::all();
 
         $viewsDir = dirname(__DIR__, 2) . '/views';
         if ($activePage === 'admin') {
@@ -42,5 +55,36 @@ final class PageController
 
         require $viewsDir . '/layout.php';
         exit;
+    }
+
+    /**
+     * Reads `site_settings` from the database with safe default fallbacks.
+     * Never throws: if the table is missing (fresh install) defaults are used.
+     *
+     * @return array<string, string>
+     */
+    private function loadSiteSettings(): array
+    {
+        $defaults = [
+            'site_title' => 'AbhyasOS',
+            'maintenance_mode' => '0',
+            'guest_access_enabled' => '1',
+            'countdown_banner_enabled' => '0',
+            'countdown_banner_text' => '',
+            'invite_base_url' => '',
+        ];
+        try {
+            $pdo = Database::pdo();
+            $rows = $pdo->query('SELECT setting_key, setting_value FROM site_settings')->fetchAll();
+            foreach ($rows as $r) {
+                $k = (string) ($r['setting_key'] ?? '');
+                if ($k !== '') {
+                    $defaults[$k] = (string) ($r['setting_value'] ?? '');
+                }
+            }
+        } catch (\Throwable $e) {
+            // site_settings table may not exist yet; fall back to defaults.
+        }
+        return $defaults;
     }
 }

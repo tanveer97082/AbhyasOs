@@ -113,6 +113,32 @@ final class Database
         if (!in_array('banned_at', $colNames, true)) {
             $pdo->exec('ALTER TABLE users ADD COLUMN banned_at TEXT NULL');
         }
+        if (!in_array('reset_token', $colNames, true)) {
+            $pdo->exec('ALTER TABLE users ADD COLUMN reset_token TEXT NULL');
+        }
+        if (!in_array('reset_expires', $colNames, true)) {
+            $pdo->exec('ALTER TABLE users ADD COLUMN reset_expires TEXT NULL');
+        }
+
+        // Ensure user_profiles table exists (idempotent)
+        $profileExists = (int) $pdo->query(
+            "SELECT COUNT(*) FROM sqlite_master WHERE type = 'table' AND name = 'user_profiles'"
+        )->fetchColumn();
+        if ((int) $profileExists === 0) {
+            $pdo->exec('CREATE TABLE IF NOT EXISTS user_profiles (
+              id              INTEGER PRIMARY KEY AUTOINCREMENT,
+              user_id         INTEGER NOT NULL UNIQUE,
+              avatar          TEXT NULL DEFAULT NULL,
+              bihar_district  TEXT NULL DEFAULT NULL,
+              target_exam     TEXT NULL DEFAULT NULL,
+              daily_goal      INTEGER NULL DEFAULT NULL,
+              phone           TEXT NULL DEFAULT NULL,
+              city            TEXT NULL DEFAULT NULL,
+              created_at      TEXT NOT NULL DEFAULT (datetime(\'now\')),
+              updated_at      TEXT NOT NULL DEFAULT (datetime(\'now\')),
+              FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+            )');
+        }
 
         self::seedDefaults($pdo, $driver);
     }

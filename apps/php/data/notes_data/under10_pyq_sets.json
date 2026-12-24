@@ -1,0 +1,69 @@
+{
+  "packId": "under10_pyq_sets",
+  "title": "Under-10 / Foundation PYQ Sets",
+  "titleHi": "अंडर-10 / फाउंडेशन पिछले वर्ष प्रश्न सेट",
+  "description": "Foundational olympiad and school-level PYQ packs for Classes 6–8 (Science, Maths, English, Hindi).",
+  "descriptionHi": "कक्षाएं 6–8 के लिए मूलभूत ओलंपियाड और स्कूल-स्तरीय पिछले वर्ष प्रश्न पैक (विज्ञान, गणित, अंग्रेज़ी, हिंदी)।",
+  "subjectId": "science",
+  "classId": "class8",
+  "tier": "foundation",
+  "totalMarks": 60,
+  "durationMinutes": 90,
+  "mcqChoiceCap": 40,
+  "updatedAt": "2026-10-20",
+  "sets": [
+    {
+      "id": "under10-sci-class8-2025",
+      "title": "Class 8 Science Foundation PYQ 2025",
+      "titleHi": "कक्षा 8 विज्ञान फाउंडेशन PYQ 2025",
+      "subjectId": "science",
+      "chapterId": 1,
+      "year": 2025,
+      "source": "School Olympiad",
+      "totalMarks": 30,
+      "durationMinutes": 40,
+      "mcqChoiceCap": 30,
+      "mcqs": [
+        {
+          "id": "u10-c8-s-2025-q1",
+          "chapterId": 1,
+          "topicId": "sci-8-1-t1",
+          "topicCode": "T1",
+          "level": "L1",
+          "difficulty": "easy",
+          "source": "Olympiad",
+          "year": 2025,
+          "question": "Which of the following is a physical change?",
+          "questionEn": "Which of the following is a physical change?",
+          "options": ["Burning of paper", "Rusting of iron", "Melting of ice", "Cooking of food"],
+          "optionsEn": ["Burning of paper", "Rusting of iron", "Melting of ice", "Cooking of food"],
+          "correctIndex": 2,
+          "explanation": "Melting of ice changes state only; no new substance is formed, so it is a physical change.",
+          "explanationEn": "Melting of ice changes state only; no new substance is formed, so it is a physical change."
+        }
+      ],
+      "shortQuestions": [
+        {
+          "id": "u10-c8-s-2025-sq1",
+          "marks": 2,
+          "year": 2025,
+          "question": "What is a cell?",
+          "questionEn": "What is a cell?",
+          "answerPoints": ["The cell is the basic structural and functional unit of life.", "All living organisms are made of cells."],
+          "answerPointsEn": ["The cell is the basic structural and functional unit of life.", "All living organisms are made of cells."]
+        }
+      ],
+      "longQuestions": [
+        {
+          "id": "u10-c8-s-2025-lq1",
+          "marks": 5,
+          "year": 2025,
+          "question": "Describe the structure of a plant cell.",
+          "questionEn": "Describe the structure of a plant cell.",
+          "answerPoints": ["Cell wall, cell membrane, cytoplasm, nucleus, chloroplasts, large central vacuole.", "Chloroplasts and large vacuole are unique to plant cells."],
+          "answerPointsEn": ["Cell wall, cell membrane, cytoplasm, nucleus, chloroplasts, large central vacuole.", "Chloroplasts and large vacuole are unique to plant cells."]
+        }
+      ]
+    }
+  ]
+}

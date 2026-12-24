@@ -124,4 +124,66 @@ final class AnalyticsController
             'weakAreas' => array_slice($weakAreas, 0, 20),
         ]);
     }
+
+    /**
+     * GET /api/leaderboard — Public aggregate rankings from quiz_attempts (no PII).
+     * Returns top students by best score with tests taken and average accuracy.
+     */
+    public function leaderboard(): never
+    {
+        $pdo = Database::pdo();
+        $isMysql = Database::driver() === 'mysql';
+        $nowSql = $isMysql ? 'NOW()' : "datetime('now')";
+
+        $rows = $pdo->query(
+            'SELECT u.id, u.name, u.student_class,
+                    MAX(qa.score) AS best_score,
+                    COUNT(qa.id) AS tests_taken,
+                    ROUND(AVG(qa.accuracy_pct), 1) AS avg_accuracy,
+                    MAX(qa.submitted_at) AS last_test
+             FROM quiz_attempts qa
+             JOIN users u ON u.id = qa.user_id
+             WHERE qa.status = :status AND u.is_banned = 0
+             GROUP BY u.id, u.name, u.student_class
+             ORDER BY best_score DESC, tests_taken DESC, avg_accuracy DESC
+             LIMIT 100'
+        );
+        // PDO::query with bound param not supported directly; redo with prepare
+        $stmt = $pdo->prepare(
+            'SELECT u.id, u.name, u.student_class,
+                    MAX(qa.score) AS best_score,
+                    COUNT(qa.id) AS tests_taken,
+                    ROUND(AVG(qa.accuracy_pct), 1) AS avg_accuracy,
+                    MAX(qa.submitted_at) AS last_test
+             FROM quiz_attempts qa
+             JOIN users u ON u.id = qa.user_id
+             WHERE qa.status = :status AND u.is_banned = 0
+             GROUP BY u.id, u.name, u.student_class
+             ORDER BY best_score DESC, tests_taken DESC, avg_accuracy DESC
+             LIMIT 100'
+        );
+        $stmt->execute([':status' => 'submitted']);
+        $rows = $stmt->fetchAll();
+
+        $leaderboard = [];
+        $rank = 0;
+        foreach ($rows as $row) {
+            $rank++;
+
+            // Pseudonymous handle — no PII (no email/phone/district)
+            $handle = 'Std-' . strtoupper(substr(hash('md5', 'abhyasos-' . (int) $row['id']), 0, 6));
+
+            $leaderboard[] = [
+                'rank' => $rank,
+                'handle' => $handle,
+                'classId' => (string) ($row['student_class'] ?? ''),
+                'bestScore' => (float) $row['best_score'],
+                'testsTaken' => (int) $row['tests_taken'],
+                'avgAccuracyPct' => (float) ($row['avg_accuracy'] ?? 0),
+                'lastTest' => (string) ($row['last_test'] ?? ''),
+            ];
+        }
+
+        Http::cachedJson(['ok' => true, 'count' => count($leaderboard), 'leaderboard' => $leaderboard], 300);
+    }
 }

@@ -1,9 +1,11 @@
 <?php
 declare(strict_types=1);
 
+use App\Support\Catalog;
 use App\Support\Http;
 
 /** @var string $teamCode */
+$classes = Catalog::all();
 ?>
 <section class="section">
   <div class="section-head">
@@ -24,23 +26,17 @@ use App\Support\Http;
       </label>
       <div class="grid-2">
         <label class="field">
-          <span>Class</span>
+          <span>Class / Exam Track</span>
           <select name="class" id="teamCreateClass">
-            <option value="class12">Class 12 BSEB</option>
-            <option value="class12cbse">Class 12 CBSE</option>
-            <option value="class11">Class 11</option>
-            <option value="class10">Class 10</option>
-            <option value="class9">Class 9</option>
-            <option value="neet_jee">NEET / JEE</option>
+            <?php foreach ($classes as $cls): ?>
+              <option value="<?= Http::esc($cls['id']) ?>"><?= Http::esc($cls['label']) ?></option>
+            <?php endforeach; ?>
           </select>
         </label>
         <label class="field">
           <span>Subject</span>
           <select name="subject" id="teamCreateSubject">
-            <option value="physics">Physics</option>
-            <option value="chemistry">Chemistry</option>
-            <option value="biology">Biology</option>
-            <option value="mathematics">Mathematics</option>
+            <option value="">Select subject…</option>
           </select>
         </label>
       </div>

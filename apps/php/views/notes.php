@@ -1,6 +1,7 @@
 <?php
 declare(strict_types=1);
 ?>
+<?php use App\Support\Catalog; ?>
 <section class="section">
   <div class="section-head">
     <div>
@@ -11,6 +12,7 @@ declare(strict_types=1);
       <button type="button" id="notesModeToggleBtn" class="btn btn-sm" aria-pressed="true">Topic-by-Topic</button>
       <button type="button" id="langToggleBtn" class="btn btn-ghost btn-sm">Medium: Hindi / English</button>
       <button type="button" id="bookmarkChapterBtn" class="btn btn-sm">Bookmark Chapter</button>
+      <button type="button" id="notesPrintBtn" class="btn btn-sm btn-ghost no-print">Print</button>
     </div>
   </div>
 
@@ -18,27 +20,17 @@ declare(strict_types=1);
     <label class="field">
       <span>Class</span>
       <select id="notesClass">
-        <option value="class12">Class 12 BSEB</option>
-        <option value="class12cbse">Class 12 CBSE</option>
-        <option value="class11">Class 11 BSEB</option>
-        <option value="class11cbse">Class 11 CBSE</option>
-        <option value="class10">Class 10</option>
-        <option value="class9">Class 9</option>
-        <option value="class8">Class 8</option>
-        <option value="class7">Class 7</option>
-        <option value="class6">Class 6</option>
+        <?php foreach (Catalog::all() as $cls): ?>
+          <option value="<?= Http::esc($cls['id']) ?>"<?= $cls['id'] === 'class12' ? ' selected' : '' ?>>
+            <?= Http::esc($cls['label']) ?>
+          </option>
+        <?php endforeach; ?>
       </select>
     </label>
     <label class="field">
       <span>Subject</span>
       <select id="notesSubject">
-        <option value="physics">Physics</option>
-        <option value="chemistry">Chemistry</option>
-        <option value="biology">Biology</option>
-        <option value="mathematics">Mathematics</option>
-        <option value="hindi">Hindi</option>
-        <option value="english">English</option>
-        <option value="urdu">Urdu</option>
+        <option value="">Select subject…</option>
       </select>
     </label>
     <label class="field">

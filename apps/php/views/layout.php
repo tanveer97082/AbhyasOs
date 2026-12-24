@@ -1,11 +1,16 @@
 <?php
 declare(strict_types=1);
 
-use App\Support\Http;
+use App\Support\Catalog;
 
+use App\Support\Http;
 /** @var string $activePage */
 /** @var string $pageTitle */
 /** @var string $contentView */
+/** @var array<string, string> $siteSettings */
+/** @var string $siteTitle */
+/** @var array<int, array<string, string>> $classes */
+/** @var bool $maintenanceMode */
 
 function portalSvg(string $name, string $class = 'ui-svg'): string
 {
@@ -77,6 +82,8 @@ $bottomTabs = [
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
   <link rel="stylesheet" href="/assets/css/app.css" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 </head>
 <body data-page="<?= Http::esc($activePage) ?>">
   <header class="topbar">
@@ -101,16 +108,15 @@ $bottomTabs = [
         <?php endforeach; ?>
       </nav>
       <div class="topbar-actions">
+        <button type="button" id="globalSearchBtn" class="icon-btn" title="Global Search (chapters, topics, formulas, notices)" aria-label="Global Search">
+          <?= portalSvg('globe', 'ui-svg ui-svg-sm') ?>
+        </button>
         <select id="quickClassSwitcher" class="select-sm class-switcher" aria-label="Quick class switcher">
-          <option value="class6">Class 6</option>
-          <option value="class7">Class 7</option>
-          <option value="class8">Class 8</option>
-          <option value="class9">Class 9</option>
-          <option value="class10">Class 10</option>
-          <option value="class11">Class 11</option>
-          <option value="class12" selected>Class 12 BSEB</option>
-          <option value="class12cbse">Class 12 CBSE</option>
-          <option value="neet_jee">NEET / JEE</option>
+          <?php foreach (Catalog::all() as $cls): ?>
+            <option value="<?= Http::esc($cls['id']) ?>"<?= $cls['id'] === 'class12' ? ' selected' : '' ?>>
+              <?= Http::esc($cls['label']) ?>
+            </option>
+          <?php endforeach; ?>
         </select>
         <button type="button" id="globalLangToggle" class="btn btn-ghost btn-sm" title="Switch language (Hindi / English)">
           <?= portalSvg('globe', 'ui-svg ui-svg-sm') ?>
@@ -157,8 +163,50 @@ $bottomTabs = [
 
   <div id="appToastRegion" class="toast-region" aria-live="polite" aria-atomic="true"></div>
 
+  <!-- Global Search Modal (chapters, topics, formulas, notices) -->
+  <div id="globalSearchModal" class="modal" hidden role="dialog" aria-modal="true" aria-label="Global Search">
+    <div class="modal-card stack" style="width:min(520px,92vw); max-height:82vh; display:flex; flex-direction:column;">
+      <div class="modal-head" style="margin-bottom:10px;">
+        <h2 id="searchModalTitle" style="margin:0;">Global Search</h2>
+        <button type="button" id="searchModalClose" class="icon-btn" aria-label="Close"><?= portalSvg('x', 'ui-svg ui-svg-sm') ?></button>
+      </div>
+      <label class="field" style="margin:0 0 10px;">
+        <span style="font-size:12px;">Search chapters, topics, formulas, notices</span>
+        <input type="text" id="globalSearchInput" placeholder="e.g. Electrostatics, Photosynthesis, BSEB notice" autocomplete="off" />
+      </label>
+      <div id="globalSearchResults" style="flex:1; overflow-y:auto; gap:8px;"></div>
+      <p id="globalSearchEmpty" class="muted empty-state" hidden style="padding:16px; text-align:center;">No results found.</p>
+    </div>
+  </div>
+
+  <!-- Cookie / Privacy Consent Banner (dismissible, stored in localStorage) -->
+  <div id="cookieBanner" class="cookie-banner" hidden role="dialog" aria-modal="true" aria-label="Cookie consent">
+    <div class="cookie-banner-card card stack">
+      <p class="cookie-text">
+        AbhyasOS uses essential cookies to keep your session, test progress, and preferences (language, theme) working.
+        No personal data is shared with third parties. <a href="/privacy" id="cookiePrivacyLink" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+      </p>
+      <div class="actions" style="justify-content:flex-end; gap:8px; margin-top:8px;">
+        <button type="button" id="cookieAcceptBtn" class="btn btn-primary btn-sm">I Agree</button>
+      </div>
+    </div>
+  </div>
+
+  <?php if (!empty($siteSettings['countdown_banner_enabled']) && $siteSettings['countdown_banner_text'] !== ''): ?>
+    <div class="countdown-banner" role="status" aria-live="polite">
+      <?= Http::esc($siteSettings['countdown_banner_text']) ?>
+    </div>
+  <?php endif; ?>
+
   <main class="container main-content">
-    <?php require $contentView; ?>
+    <?php if (!empty($maintenanceMode)): ?>
+      <div class="card empty-state">
+        <h2>Maintenance</h2>
+        <p><?= Http::esc($siteSettings['countdown_banner_text'] ?? 'Site is under maintenance. Please check back shortly.') ?></p>
+      </div>
+    <?php else: ?>
+      <?php require $contentView; ?>
+    <?php endif; ?>
   </main>
 
   <footer class="footer">
@@ -210,15 +258,11 @@ $bottomTabs = [
           <label class="field">
             <span>Class</span>
             <select name="class">
-              <option value="class12">Class 12 BSEB</option>
-              <option value="class12cbse">Class 12 CBSE</option>
-              <option value="class11">Class 11 BSEB</option>
-              <option value="class11cbse">Class 11 CBSE</option>
-              <option value="class10">Class 10</option>
-              <option value="class9">Class 9</option>
-              <option value="class8">Class 8</option>
-              <option value="class7">Class 7</option>
-              <option value="class6">Class 6</option>
+              <?php foreach (Catalog::all() as $cls): ?>
+                <option value="<?= Http::esc($cls['id']) ?>">
+                  <?= Http::esc($cls['label']) ?>
+                </option>
+              <?php endforeach; ?>
             </select>
           </label>
           <label class="field">
@@ -250,15 +294,11 @@ $bottomTabs = [
         <label class="field">
           <span>Class / Exam Track</span>
           <select name="studentClass" required>
-            <option value="class6">Class 6</option>
-            <option value="class7">Class 7</option>
-            <option value="class8">Class 8</option>
-            <option value="class9">Class 9</option>
-            <option value="class10">Class 10</option>
-            <option value="class11">Class 11</option>
-            <option value="class12" selected>Class 12 BSEB</option>
-            <option value="class12cbse">Class 12 CBSE</option>
-            <option value="neet_jee">NEET / JEE</option>
+            <?php foreach (Catalog::all() as $cls): ?>
+              <option value="<?= Http::esc($cls['id']) ?>"<?= $cls['id'] === 'class12' ? ' selected' : '' ?>>
+                <?= Http::esc($cls['label']) ?>
+              </option>
+            <?php endforeach; ?>
           </select>
         </label>
         <button type="submit" class="btn btn-primary">Start Studying</button>
@@ -268,7 +308,10 @@ $bottomTabs = [
 
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
-  <script src="/assets/js/app.js" defer></script>
+  <script src="/assets/js/core.js" defer></script>
+  <script src="/assets/js/notes-reader.js" defer></script>
+  <script src="/assets/js/cbt-engine.js" defer></script>
   <script src="/assets/js/features.js" defer></script>
+  <script src="/assets/js/print.js" defer></script>
 </body>
 </html>

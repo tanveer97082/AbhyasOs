@@ -478,6 +478,15 @@ th { background: var(--elev); color: var(--muted); font-size: 12px; font-weight:
   display: flex; flex-direction: column; gap: 8px;
   max-width: min(360px, calc(100vw - 32px)); pointer-events: none;
 }
+
+/* Cookie / Privacy Consent Banner */
+.cookie-banner {
+  position: fixed; inset: auto auto 16px 16px; z-index: 150;
+  max-width: min(420px, calc(100vw - 32px));
+}
+.cookie-banner-card { padding: 16px 18px; }
+.cookie-text { margin: 0 0 10px; font-size: 13.5px; line-height: 1.5; color: var(--ink-2); }
+.cookie-text a { color: var(--brand); text-decoration: underline; }
 .toast {
   pointer-events: auto;
   padding: 11px 14px; border-radius: 8px;
@@ -510,6 +519,120 @@ th { background: var(--elev); color: var(--muted); font-size: 12px; font-weight:
   .kpi-grid-4, .quick-rev-grid, .tabs-4 { grid-template-columns: 1fr; }
   .class-switcher { min-width: 104px; max-width: 126px; font-size: 12px; }
 }
+/* Chapter Section Tabs */
+.chapter-tabs {
+  display: flex; gap: 4px; overflow-x: auto; padding-bottom: 4px;
+  scrollbar-width: thin; margin-bottom: 14px; border-bottom: 1px solid var(--border);
+}
+.tab-btn {
+  padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border);
+  background: var(--elev); color: var(--ink-2); font: inherit; font-size: 12.5px; font-weight: 600;
+  cursor: pointer; white-space: nowrap; flex-shrink: 0; transition: all 140ms ease;
+}
+.tab-btn:hover { border-color: var(--brand); color: var(--ink); background: var(--surface); }
+.tab-btn.is-active { background: var(--brand); border-color: var(--brand); color: var(--brand-ink); }
+
+.chapter-panel { animation: panelFade 220ms ease; }
+@keyframes panelFade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+
+/* Definitions */
+.def-item { padding: 12px 14px; border: 1px solid var(--border); border-radius: 10px; background: var(--elev); }
+.def-item strong { display: block; font-size: 13.5px; margin-bottom: 4px; color: var(--ink); }
+.def-item p { margin: 0; font-size: 13px; color: var(--ink-2); }
+
+/* Tables inside chapter */
+.table-item { margin: 12px 0; }
+.table-item h4 { margin: 0 0 8px; font-size: 13px; color: var(--brand); font-weight: 800; }
+
+/* Diagram */
+.diagram-wrap { display: flex; flex-direction: column; gap: 10px; align-items: center; padding: 14px; background: var(--elev); border: 1px solid var(--border); border-radius: 12px; overflow-x: auto; }
+.diagram-wrap h4 { margin: 0; font-size: 15px; color: var(--ink); }
+.diagram-wrap p { margin: 0; font-size: 12.5px; color: var(--muted); text-align: center; }
+.diagram-wrap svg { max-width: 100%; height: auto; display: block; margin-inline: auto; }
+
+/* Subjective (Short & Long Questions) */
+.subjective-card { border-color: var(--border); }
+.subjective-card strong { display: block; font-size: 14px; margin-bottom: 8px; color: var(--ink); line-height: 1.5; }
+.subjective-answer { margin-top: 10px; padding: 12px 14px; border-radius: 10px; background: var(--brand-soft); border: 1px solid var(--border); }
+.subjective-answer h5 { margin: 0 0 6px; font-size: 12.5px; font-weight: 800; color: var(--brand); text-transform: uppercase; letter-spacing: 0.05em; }
+.subjective-answer ul { margin: 0; padding-left: 20px; }
+.subjective-answer li { margin-bottom: 5px; font-size: 13.5px; color: var(--ink-2); }
+
+/* Expected 2027 */
+.expected-mcq-box { display: flex; flex-direction: column; gap: 10px; }
+
+/* All MCQs grid */
+.all-mcqs-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+
+/* Responsive */
+@media (max-width: 860px) {
+  .chapter-tabs { gap: 2px; }
+  .tab-btn { padding: 7px 10px; font-size: 11.5px; }
+  .diagram-wrap { padding: 10px; }
+  .subjective-answer { padding: 10px 12px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }
+
+/* ============ Print Studio: @media print ============ */
+@media print {
+  * { box-shadow: none !important; border-radius: 0 !important; }
+  body { background: #fff !important; color: #000 !important; font-size: 11pt; line-height: 1.4; }
+  a { color: #000 !important; text-decoration: underline; }
+  a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 8pt; color: #666; }
+
+  /* Hide UI chrome during print */
+  .no-print, .topbar, .nav-drawer-backdrop, .nav-drawer-panel, .bottom-nav, .footer,
+  .toast-region, .cookie-banner, .modal, .btn, .icon-btn, .select-sm, .class-switcher,
+  .cbtSetupForm, #cbtSetupForm, #cbtPrevBtn, #cbtNextBtn, #cbtClearBtn, #cbtSubmitBtn,
+  #cbtReviewBtn, #cbtPauseBtn, #cbtTimer, .actions, .toolbar, .chapter-tabs,
+  .topic-bottom-nav, .apk-download-card .btn {
+    display: none !important;
+  }
+
+  /* Keep print-only helpers */
+  .print-only { display: block !important; }
+
+  .main-content { padding: 0 !important; }
+  .container { width: 100% !important; max-width: 100% !important; margin: 0 !important; padding: 0 !important; }
+
+  .card {
+    border: 1px solid #999 !important;
+    background: #fff !important;
+    box-shadow: none !important;
+    page-break-inside: avoid;
+    margin-bottom: 14px;
+    padding: 14px;
+  }
+  .card h1, .card h2, .card h3 { color: #000 !important; page-break-after: avoid; }
+  .muted { color: #444 !important; }
+
+  /* Notes reader print */
+  .notes-prose, .subjective-card, .def-item, .table-item { page-break-inside: avoid; }
+  .notes-prose h2, .notes-prose h3 { page-break-after: avoid; }
+  table { page-break-inside: auto; }
+  tr { page-break-inside: avoid; }
+
+  /* CBT result print */
+  .mcq-card { page-break-inside: avoid; border: 1px solid #999 !important; padding: 10px; margin-bottom: 8px; }
+  .badge { border: 1px solid #666 !important; background: #fff !important; color: #000 !important; }
+
+  /* KPI / grid */
+  .kpi-grid, .subject-grid, .quick-rev-grid { display: block !important; }
+  .kpi, .subject-card, .quick-rev-card { page-break-inside: avoid; margin-bottom: 10px; }
+
+  .section { margin-top: 16px !important; page-break-inside: avoid; }
+  .section-head { margin-bottom: 10px !important; }
+
+  @page { margin: 18mm 16mm; }
+  @page :first { margin-top: 14mm; }
+}
+
+/* Print helper: force a page break before an element */
+.print-page-break { page-break-before: always; }
+
+/* Small utility for print controls shown only on screen */
+.no-print-on-screen { display: none; }
+

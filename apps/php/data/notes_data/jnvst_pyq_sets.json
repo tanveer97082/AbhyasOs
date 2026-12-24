@@ -1,0 +1,59 @@
+{
+  "packId": "jnvst_pyq_sets",
+  "title": "JNVST (Jawahar Navodaya Vidyalaya) PYQ Sets",
+  "titleHi": "जेएनवीएसटी पिछले वर्ष प्रश्न सेट",
+  "description": "JNVST Class 6 and Class 9 lateral entry previous year question packs (Mental Ability, Arithmetic, Language Test).",
+  "descriptionHi": "जेएनवीएसटी कक्षा 6 और कक्षा 9 पार्श्व प्रवेश पिछले वर्ष प्रश्न पैक (मानसिक योग्यता, अंकगणित, भाषा परीक्षण)।",
+  "subjectId": "mathematics",
+  "classId": "class6",
+  "tier": "foundation",
+  "totalMarks": 100,
+  "durationMinutes": 120,
+  "mcqChoiceCap": 80,
+  "updatedAt": "2026-11-15",
+  "sets": [
+    {
+      "id": "jnvst-class6-math-2025",
+      "title": "JNVST Class 6 Mathematics PYQ 2025",
+      "titleHi": "जेएनवीएसटी कक्षा 6 गणित PYQ 2025",
+      "subjectId": "mathematics",
+      "chapterId": 1,
+      "year": 2025,
+      "source": "JNVST",
+      "totalMarks": 50,
+      "durationMinutes": 60,
+      "mcqChoiceCap": 50,
+      "mcqs": [
+        {
+          "id": "jnvst-c6-m-2025-q1",
+          "chapterId": 1,
+          "topicId": "math-6-1-t1",
+          "topicCode": "T1",
+          "level": "L1",
+          "difficulty": "easy",
+          "source": "JNVST",
+          "year": 2025,
+          "question": "The smallest 6-digit number formed by using the digits 4, 0, 2, 7, 5, 1 (each only once) is:",
+          "questionEn": "The smallest 6-digit number formed by using the digits 4, 0, 2, 7, 5, 1 (each only once) is:",
+          "options": ["102457", "102547", "104257", "012457"],
+          "optionsEn": ["102457", "102547", "104257", "012457"],
+          "correctIndex": 0,
+          "explanation": "Arrange digits in ascending order but do not start with 0: 1,0,2,4,5,7 → 102457.",
+          "explanationEn": "Arrange digits in ascending order but do not start with 0: 1,0,2,4,5,7 → 102457."
+        }
+      ],
+      "shortQuestions": [
+        {
+          "id": "jnvst-c6-m-2025-sq1",
+          "marks": 2,
+          "year": 2025,
+          "question": "Find the LCM of 12 and 18.",
+          "questionEn": "Find the LCM of 12 and 18.",
+          "answerPoints": ["Multiples of 18: 18, 36, ...", "36 is divisible by 12.", "LCM = 36."],
+          "answerPointsEn": ["Multiples of 18: 18, 36, ...", "36 is divisible by 12.", "LCM = 36."]
+        }
+      ],
+      "longQuestions": []
+    }
+  ]
+}

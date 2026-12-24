@@ -17,6 +17,7 @@ use App\Controllers\FeedsController;
 use App\Controllers\NotesController;
 use App\Controllers\PageController;
 use App\Controllers\ProgressController;
+use App\Controllers\ProfileController;
 use App\Controllers\QuizController;
 use App\Controllers\RevisionController;
 use App\Controllers\RolesAndSettingsController;
@@ -67,6 +68,10 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
         $method === 'GET' && $path === '/api/auth/me' => (new AuthController())->me(),
         $method === 'GET' && $path === '/api/auth/admin-status' => (new AuthController())->adminSetupStatus(),
         $method === 'POST' && $path === '/api/auth/claim-admin' => (new AuthController())->claimAdmin(),
+        $method === 'GET' && $path === '/api/profile' => (new ProfileController())->getProfile(),
+        $method === 'PUT' && $path === '/api/profile' => (new ProfileController())->updateProfile(),
+        $method === 'POST' && $path === '/api/auth/password-reset-request' => (new ProfileController())->passwordResetRequest(),
+        $method === 'POST' && $path === '/api/auth/password-reset' => (new ProfileController())->passwordReset(),
 
         // Progress & Bookmarks
         $method === 'GET' && $path === '/api/progress' => (new ProgressController())->index(),
@@ -74,6 +79,7 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
 
         // CBT Quiz
         $method === 'POST' && $path === '/api/quiz/generate' => (new QuizController())->generate(),
+        $method === 'POST' && $path === '/api/quiz/generate-from-paper' => (new QuizController())->generateFromPaper(),
         $method === 'POST' && $path === '/api/quiz/submit' => (new QuizController())->submit(),
 
         // Team Hub
@@ -87,11 +93,18 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
         $method === 'GET' && $path === '/api/revision/mistakes' => (new RevisionController())->mistakes(),
         $method === 'POST' && $path === '/api/revision/bookmark' => (new RevisionController())->bookmark(),
         $method === 'GET' && $path === '/api/analytics/history' => (new AnalyticsController())->history(),
+        $method === 'GET' && $path === '/api/leaderboard' => (new AnalyticsController())->leaderboard(),
 
         // Official Feeds, Ebooks & Model Papers
         $method === 'GET' && $path === '/api/feeds/official' => (new FeedsController())->official(),
+        $method === 'GET' && $path === '/api/feeds/exam-calendar' => (new FeedsController())->examCalendar(),
+        $method === 'GET' && $path === '/api/feeds/syllabus-scope' => (new FeedsController())->syllabusScope(),
         $method === 'GET' && $path === '/api/papers/list' => (new FeedsController())->listPapers(),
         $method === 'GET' && $path === '/api/papers/get' => (new FeedsController())->getPaper(),
+        $method === 'GET' && $path === '/api/papers/competitive' => (new FeedsController())->competitivePyq(),
+        $method === 'GET' && $path === '/api/papers/jnvst' => (new FeedsController())->jnvstPyq(),
+        $method === 'GET' && $path === '/api/papers/under10' => (new FeedsController())->under10Pyq(),
+        $method === 'GET' && $path === '/api/papers/exam-track' => (new FeedsController())->examTrackPacks(),
 
         // Moderation Reports (user submission)
         $method === 'POST' && $path === '/api/reports/submit' => (new AdminController())->submitReport(),

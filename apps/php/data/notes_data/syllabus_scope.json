@@ -1,0 +1,43 @@
+{
+  "updatedAt": "2026-12-24",
+  "note": "Syllabus scope per subject with chapter coverage. Populate completion from user progress.",
+  "subjects": [
+    {
+      "subjectId": "physics",
+      "subjectEnglish": "Physics",
+      "subjectHindi": "भौतिकी",
+      "classId": "class12",
+      "totalChapters": 14,
+      "chapters": [
+        { "chapterId": 1, "title": "Electric Charges and Fields", "titleHi": "विद्युत आवेश तथा क्षेत्र", "coveragePct": 0 },
+        { "chapterId": 2, "title": "Electrostatic Potential and Capacitance", "titleHi": "स्थिरवैद्युतिक विभव तथा धारिता", "coveragePct": 0 },
+        { "chapterId": 3, "title": "Current Electricity", "titleHi": "धारा विद्युत", "coveragePct": 0 },
+        { "chapterId": 4, "title": "Moving Charges and Magnetism", "titleHi": "गतिशील आवेश तथा चुम्बकत्व", "coveragePct": 0 },
+        { "chapterId": 5, "title": "Magnetism and Matter", "titleHi": "चुम्बकत्व तथा पदार्थ", "coveragePct": 0 }
+      ]
+    },
+    {
+      "subjectId": "chemistry",
+      "subjectEnglish": "Chemistry",
+      "subjectHindi": "रसायन विज्ञान",
+      "classId": "class12",
+      "totalChapters": 16,
+      "chapters": [
+        { "chapterId": 1, "title": "Solutions", "titleHi": "घोल", "coveragePct": 0 },
+        { "chapterId": 2, "title": "Electrochemistry", "titleHi": "विद्युत रसायन विज्ञान", "coveragePct": 0 },
+        { "chapterId": 3, "title": "Chemical Kinetics", "titleHi": "रासायनिक गतिकी", "coveragePct": 0 }
+      ]
+    },
+    {
+      "subjectId": "mathematics",
+      "subjectEnglish": "Mathematics",
+      "subjectHindi": "गणित",
+      "classId": "class12",
+      "totalChapters": 13,
+      "chapters": [
+        { "chapterId": 1, "title": "Relations and Functions", "titleHi": "संबंध तथा फलन", "coveragePct": 0 },
+        { "chapterId": 2, "title": "Inverse Trigonometric Functions", "titleHi": "व्युत्क्रम त्रिकोणमितीय फलन", "coveragePct": 0 }
+      ]
+    }
+  ]
+}

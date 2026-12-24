@@ -1,0 +1,72 @@
+{
+  "packId": "exam_track_packs",
+  "title": "Exam Track Packs (Board & Competitive)",
+  "titleHi": "परीक्षा ट्रैक पैक (बोर्ड और प्रतियोगी)",
+  "description": "Chapter-wise full-syllabus packs mapped to BSEB/CBSE board tracks and NEET/JEE exam tracks.",
+  "descriptionHi": "बीएसईबी/सीबीएसई बोर्ड ट्रैक और नीट/जेईई परीक्षा ट्रैक से मैप किए गए टॉपिक-वार पूर्ण पाठ्यक्रम पैक।",
+  "subjectId": "physics",
+  "classId": "class12",
+  "tier": "board",
+  "totalMarks": 70,
+  "durationMinutes": 180,
+  "mcqChoiceCap": 35,
+  "updatedAt": "2026-12-10",
+  "tracks": [
+    {
+      "id": "track-phy-board-class12",
+      "title": "Class 12 Physics — Board Track Full Pack",
+      "titleHi": "कक्षा 12 भौतिकी — बोर्ड ट्रैक पूर्ण पैक",
+      "subjectId": "physics",
+      "classId": "class12",
+      "tier": "board",
+      "year": 2027,
+      "totalMarks": 70,
+      "durationMinutes": 180,
+      "mcqChoiceCap": 35,
+      "shortChoiceCap": 10,
+      "longChoiceCap": 3,
+      "chapters": [1, 2, 3, 4, 5],
+      "mcqs": [
+        {
+          "id": "track-phy-b-c12-q1",
+          "chapterId": 1,
+          "topicId": "physics-12-1-t1",
+          "topicCode": "T1",
+          "level": "L2",
+          "difficulty": "medium",
+          "source": "BSEB Board",
+          "year": 2027,
+          "question": "Coulomb's law gives the force between two point charges as:",
+          "questionEn": "Coulomb's law gives the force between two point charges as:",
+          "options": ["F = kq₁q₂/r", "F = kq₁q₂/r²", "F = kq₁q₂/r³", "F = k(q₁+q₂)/r²"],
+          "optionsEn": ["F = kq₁q₂/r", "F = kq₁q₂/r²", "F = kq₁q₂/r³", "F = k(q₁+q₂)/r²"],
+          "correctIndex": 1,
+          "explanation": "Coulomb's law: F = (1/4πε₀) · q₁q₂/r² = kq₁q₂/r².",
+          "explanationEn": "Coulomb's law: F = (1/4πε₀) · q₁q₂/r² = kq₁q₂/r²."
+        }
+      ],
+      "shortQuestions": [
+        {
+          "id": "track-phy-b-c12-sq1",
+          "marks": 2,
+          "year": 2027,
+          "question": "Define one coulomb of charge.",
+          "questionEn": "Define one coulomb of charge.",
+          "answerPoints": ["One coulomb is the charge that, when placed 1 m from an identical charge in vacuum, repels it with a force of 9 × 10⁹ N."],
+          "answerPointsEn": ["One coulomb is the charge that, when placed 1 m from an identical charge in vacuum, repels it with a force of 9 × 10⁹ N."]
+        }
+      ],
+      "longQuestions": [
+        {
+          "id": "track-phy-b-c12-lq1",
+          "marks": 5,
+          "year": 2027,
+          "question": "Derive the expression for electric field due to an electric dipole at a point on its axial line.",
+          "questionEn": "Derive the expression for electric field due to an electric dipole at a point on its axial line.",
+          "answerPoints": ["Dipole moment p = q × 2a.", "Field at axial point: E = (1/4πε₀) · 2pr/(r² - a²)².", "For short dipole (r >> a): E ≈ (1/4πε₀) · 2p/r³."],
+          "answerPointsEn": ["Dipole moment p = q × 2a.", "Field at axial point: E = (1/4πε₀) · 2pr/(r² - a²)².", "For short dipole (r >> a): E ≈ (1/4πε₀) · 2p/r³."]
+        }
+      ]
+    }
+  ]
+}

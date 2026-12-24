@@ -1,0 +1,59 @@
+{
+  "updatedAt": "2026-12-24",
+  "exams": [
+    {
+      "id": "bseb-2027-board",
+      "title": "BSEB Class 12 Board Exam 2027",
+      "titleHi": "बीएसईबी कक्षा 12 बोर्ड परीक्षा 2027",
+      "date": "2027-02-02",
+      "subject": "All Subjects",
+      "type": "Board",
+      "daysFromNow": null
+    },
+    {
+      "id": "bseb-2027-class10",
+      "title": "BSEB Class 10 Board Exam 2027",
+      "titleHi": "बीएसईबी कक्षा 10 बोर्ड परीक्षा 2027",
+      "date": "2027-02-10",
+      "subject": "All Subjects",
+      "type": "Board",
+      "daysFromNow": null
+    },
+    {
+      "id": "neet-2027",
+      "title": "NEET (UG) 2027",
+      "titleHi": "नीट (यूजी) 2027",
+      "date": "2027-05-03",
+      "subject": "Physics, Chemistry, Biology",
+      "type": "Competitive",
+      "daysFromNow": null
+    },
+    {
+      "id": "jee-main-2027",
+      "title": "JEE Main 2027 (Session 1)",
+      "titleHi": "जेईई मेन 2027 (सत्र 1)",
+      "date": "2027-01-20",
+      "subject": "Physics, Chemistry, Mathematics",
+      "type": "Competitive",
+      "daysFromNow": null
+    },
+    {
+      "id": "cbse-2027-board",
+      "title": "CBSE Class 12 Board Exam 2027",
+      "titleHi": "सीबीएसई कक्षा 12 बोर्ड परीक्षा 2027",
+      "date": "2027-02-15",
+      "subject": "All Subjects",
+      "type": "Board",
+      "daysFromNow": null
+    },
+    {
+      "id": "jnvst-2027",
+      "title": "JNVST Class 6 Selection Test 2027",
+      "titleHi": "जेएनवीएसटी कक्षा 6 चयन परीक्षा 2027",
+      "date": "2027-04-15",
+      "subject": "Mental Ability, Arithmetic, Language",
+      "type": "School",
+      "daysFromNow": null
+    }
+  ]
+}

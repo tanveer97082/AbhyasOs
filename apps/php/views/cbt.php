@@ -81,6 +81,8 @@ use App\Support\Http;
       <div class="actions">
         <button type="button" id="cbtPrevBtn" class="btn btn-ghost">Previous</button>
         <button type="button" id="cbtClearBtn" class="btn btn-ghost">Clear</button>
+        <button type="button" id="cbtReviewBtn" class="btn btn-ghost" title="Mark for Review">★ Review</button>
+        <button type="button" id="cbtPauseBtn" class="btn btn-ghost" title="Pause / Resume">⏸ Pause</button>
         <button type="button" id="cbtNextBtn" class="btn">Next</button>
         <button type="button" id="cbtSubmitBtn" class="btn btn-primary">Submit Test</button>
       </div>
@@ -92,6 +94,31 @@ use App\Support\Http;
   </div>
 
   <div id="cbtResult" hidden class="card stack"></div>
+
+  <!-- Pause / Resume overlay -->
+  <div id="cbtPauseOverlay" hidden class="cbt-pause-overlay">
+    <div class="cbt-pause-card card stack">
+      <h2>Test Paused</h2>
+      <p class="muted" id="cbtPauseMsg">Your timer is stopped. Resume when you are ready to continue.</p>
+      <div class="actions" style="justify-content:center; gap:8px; margin-top:12px;">
+        <button type="button" id="cbtResumeBtn" class="btn btn-primary">Resume Test</button>
+        <button type="button" id="cbtSubmitPausedBtn" class="btn btn-ghost">Submit &amp; Score</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Subjective Paper View (printable) -->
+  <div id="cbtSubjectiveModal" hidden class="cbt-subjective-modal">
+    <div class="cbt-subjective-backdrop"></div>
+    <div class="cbt-subjective-panel card stack">
+      <div class="cbt-subjective-head">
+        <h2 id="cbtSubjTitle">Subjective Paper</h2>
+        <button type="button" id="cbtSubjClose" class="btn btn-ghost btn-sm">Close</button>
+        <button type="button" id="cbtSubjPrint" class="btn btn-primary btn-sm">Print</button>
+      </div>
+      <div id="cbtSubjContent" class="cbt-subjective-content stack"></div>
+    </div>
+  </div>
 
   <div class="card stack section">
     <div class="section-head">

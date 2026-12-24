@@ -63,23 +63,27 @@
       const ncertTopics = Array.isArray(ch.ncertTopics) ? ch.ncertTopics : [];
       const topics = [];
 
-      const matchTaxonomyForHeading = (headingText, fallbackIdx) => {
+      const matchTaxonomyForHeading = (headingText) => {
         const codeMatch = String(headingText || '').match(/\b(\d+\.\d+)\b/);
         const code = codeMatch ? codeMatch[1] : '';
         if (code) {
-          const hit = ncertTopics.find((nt) => String(nt.code || '') === code || String(headingText).toLowerCase().includes(String(nt.titleEn || '').toLowerCase()));
-          if (hit) return { topicId: hit.id, topicCode: hit.code || code };
-          return { topicId: '', topicCode: code };
+          const hit = ncertTopics.find((nt) => String(nt.code || '') === code);
+          return hit ? { topicId: hit.id, topicCode: hit.code || code } : { topicId: '', topicCode: code };
         }
-        const byIdx = ncertTopics[fallbackIdx];
-        return byIdx ? { topicId: byIdx.id || '', topicCode: byIdx.code || '' } : { topicId: '', topicCode: '' };
+        const lower = String(headingText || '').toLowerCase();
+        const byTitle = ncertTopics.find((nt) => {
+          const en = String(nt.titleEn || '').trim().toLowerCase();
+          const hi = String(nt.titleHi || '').trim().toLowerCase();
+          return (en.length >= 5 && lower.includes(en)) || (hi.length >= 4 && lower.includes(hi));
+        });
+        return byTitle ? { topicId: byTitle.id || '', topicCode: byTitle.code || '' } : { topicId: '', topicCode: '' };
       };
 
       if (sections.length > 0) {
         sections.forEach((sec, idx) => {
           const headingEl = sec.querySelector('h2, h3');
           const title = (headingEl?.textContent || '').replace(/\s+/g, ' ').trim() || `${isHi ? 'टॉपिक' : 'Topic'} ${idx + 1}`;
-          const taxMeta = matchTaxonomyForHeading(title, idx);
+          const taxMeta = matchTaxonomyForHeading(title);
           topics.push({
             index: idx,
             title,
@@ -96,7 +100,7 @@
           if (currentWrap.childNodes.length === 0) return;
           const idx = topics.length;
           const title = currentTitle || `${isHi ? 'अध्याय' : 'Topic'} ${idx + 1}`;
-          const taxMeta = matchTaxonomyForHeading(title, idx);
+          const taxMeta = matchTaxonomyForHeading(title);
           topics.push({ index: idx, title, topicId: taxMeta.topicId, topicCode: taxMeta.topicCode, fragmentNode: currentWrap });
           currentWrap = document.createElement('div');
         };
@@ -133,22 +137,52 @@
       return 'board';
     }
 
+    const PHP_TOPIC_STOPWORDS = new Set([
+      'the', 'and', 'for', 'with', 'from', 'that', 'this', 'what', 'which', 'when', 'where', 'how', 'why',
+      'unit', 'units', 'formula', 'value', 'following', 'dimensional', 'dimension', 'properties', 'property',
+      'introduction', 'overview', 'example', 'examples', 'solved', 'exercise', 'final', 'law', 'type', 'types',
+      'topic', 'chapter', 'ncert', 'bseb', 'between', 'due', 'body', 'point', 'space', 'free', 'form', 'placed',
+      'एवं', 'और', 'के', 'का', 'की', 'में', 'पर', 'से', 'को', 'द्वारा', 'एक', 'तथा', 'है', 'हैं', 'होता', 'होती',
+      'क्या', 'कौन', 'क्यों', 'निम्न', 'निम्नलिखित', 'मात्रक', 'विमा', 'विमीय', 'सूत्र', 'मान', 'अध्याय', 'टॉपिक',
+      'भूमिका', 'परिचय', 'उदाहरण', 'अभ्यास', 'प्रश्न', 'गुण', 'नियम', 'परिभाषा', 'सही', 'बीच', 'क्रमशः', 'अंतिम',
+    ]);
+
+    function topicTokensOf(raw) {
+      return String(raw || '')
+        .replace(/<[^>]*>/g, ' ')
+        .toLowerCase()
+        .replace(/[^\p{L}\p{N}\s]/gu, ' ')
+        .split(/\s+/)
+        .filter((w) => w.length >= 3 && !PHP_TOPIC_STOPWORDS.has(w));
+    }
+
     function filterInlineMcqs(allMcqs, topicObj, wantTier) {
       let pool = Array.isArray(allMcqs) ? allMcqs.slice() : [];
       if (topicSel.value) {
         const want = topicSel.value;
         pool = pool.filter((m) => String(m.topicId || '') === want || String(m.subTopicId || '') === want || String(m.topicId || '').startsWith(`${want}-`));
-      } else if (topicMode && topicObj && (topicObj.topicId || topicObj.topicCode)) {
-        const scoped = pool.filter((m) => {
-          if (topicObj.topicId && (m.topicId === topicObj.topicId || m.subTopicId === topicObj.topicId || String(m.topicId || '').startsWith(`${topicObj.topicId}-`))) {
-            return true;
+      } else if (topicMode && topicObj) {
+        const targetId = String(topicObj.topicId || '').trim();
+        const targetCode = String(topicObj.topicCode || '').trim();
+        const titleToks = Array.from(new Set(topicTokensOf(topicObj.title || '')));
+        pool = pool.filter((m) => {
+          const mid = String(m.topicId || '').trim();
+          const msub = String(m.subTopicId || '').trim();
+          const mcode = String(m.topicCode || '').trim();
+          const idMatch = targetId && (mid === targetId || msub === targetId || mid.startsWith(`${targetId}-`));
+          const codeMatch = targetCode && (mcode === targetCode || mcode.startsWith(`${targetCode}.`));
+          if (idMatch || codeMatch) return true;
+          const mRootCode = mcode.split('.').slice(0, 2).join('.');
+          const hasDifferentTag = (targetId && mid && mid.includes('-t')) || (targetCode && mRootCode && mRootCode !== targetCode);
+          const qHay = `${m.question || ''} ${m.questionEn || ''} ${(m.options || []).join(' ')} ${(m.optionsEn || []).join(' ')}`.replace(/<[^>]*>/g, ' ').toLowerCase();
+          let hits = 0;
+          let score = 0;
+          for (const w of titleToks) {
+            if (qHay.includes(w)) { hits++; score += w.length >= 6 ? 6 : 4; }
           }
-          if (topicObj.topicCode && String(m.topicCode || '').startsWith(topicObj.topicCode)) {
-            return true;
-          }
-          return false;
+          if (hasDifferentTag) return hits >= 2 || score >= 6;
+          return score >= 4;
         });
-        if (scoped.length > 0) pool = scoped;
       }
 
       if (wantTier) {

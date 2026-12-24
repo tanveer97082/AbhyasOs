@@ -684,6 +684,23 @@ export function extractChapterTopics(
       ? chapter.titleEnglish || chapter.titleHindi
       : chapter.titleHindi;
 
+  const ncertTopics = Array.isArray(chapter.ncertTopics) ? chapter.ncertTopics : [];
+  const resolveHeadingTaxonomy = (heading: string): { topicId?: string; topicCode?: string } => {
+    const codeMatch = String(heading || '').match(/\b(\d+\.\d+)\b/);
+    const code = codeMatch ? codeMatch[1] : '';
+    if (code) {
+      const hit = ncertTopics.find((nt) => String(nt.code || '').trim() === code);
+      return hit ? { topicId: hit.id, topicCode: hit.code || code } : { topicCode: code };
+    }
+    const lowerHeading = String(heading || '').toLowerCase();
+    const byTitle = ncertTopics.find((nt) => {
+      const en = String(nt.titleEn || '').trim().toLowerCase();
+      const hi = String(nt.titleHi || '').trim().toLowerCase();
+      return (en.length >= 5 && lowerHeading.includes(en)) || (hi.length >= 4 && lowerHeading.includes(hi));
+    });
+    return byTitle ? { topicId: byTitle.id, topicCode: byTitle.code } : {};
+  };
+
   const topics: ChapterTopicSection[] = [];
   if (typeof document !== 'undefined') {
     const host = document.createElement('div');
@@ -714,11 +731,13 @@ export function extractChapterTopics(
           (headingEl?.textContent || '').replace(/\s+/g, ' ').trim() ||
           `${ui('Topic', 'टॉपिक')} ${idx + 1}`;
         const plain = (sec.textContent || '').replace(/\s+/g, ' ').trim();
+        const tax = resolveHeadingTaxonomy(title);
         topics.push({
           index: topics.length,
           title,
           html: sec.outerHTML,
           plainText: plain,
+          ...tax,
         });
       });
 
@@ -756,11 +775,14 @@ export function extractChapterTopics(
         const tmp = document.createElement('div');
         tmp.innerHTML = html;
         const plain = (tmp.textContent || '').replace(/\s+/g, ' ').trim();
+        const resolvedTitle = curTitle || `${ui('Topic', 'टॉपिक')} ${topics.length + 1}`;
+        const tax = resolveHeadingTaxonomy(resolvedTitle);
         topics.push({
           index: topics.length,
-          title: curTitle || `${ui('Topic', 'टॉपिक')} ${topics.length + 1}`,
+          title: resolvedTitle,
           html,
           plainText: plain,
+          ...tax,
         });
         curParts = [];
       };

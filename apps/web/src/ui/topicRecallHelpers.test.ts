@@ -69,13 +69,59 @@ test('buildTopicRecallQuestions prioritizes topic-matching MCQs, deduplicates, a
     true,
   );
 
-  assert.equal(items.length, 3);
+  // Strictly returns only the 2 genuinely matching MCQs (q2, q3) — never pads with unrelated q1/q4
+  assert.equal(items.length, 2);
   assert.equal(items[0].mcq.id, 'q2');
   assert.ok(!items.some((item) => item.mcq.id === 'q2-dup'));
+  assert.ok(!items.some((item) => item.mcq.id === 'q1'));
   assert.ok(items.every((item) => item.timeLimitSec > 0 && item.levelLabel.length > 0));
 });
 
-test('buildTopicRecallQuestions synthesizes fallback recall MCQs from chapter definitions when pool has < 2 MCQs', () => {
+test('buildTopicRecallQuestions excludes unrelated MCQs tagged to different topics and handles stopwords', () => {
+  const mcqs: McqItem[] = [
+    {
+      ...makeMcq('dipole-q', 'What is the SI unit and dimensional formula of electric dipole moment?'),
+      topicId: 'physics-1-t11',
+      topicCode: '1.11',
+    },
+    {
+      ...makeMcq('cond-q', 'What is the conductivity of conductors and insulators?'),
+      topicId: 'physics-1-t3',
+      topicCode: '1.3',
+    },
+  ];
+
+  const condItems = buildTopicRecallQuestions(
+    { id: 'physics' },
+    { id: 1, mcqs, expected2027: undefined, definitions: [], importantFacts: [] },
+    {
+      index: 2,
+      title: '1.3 Conductors and Insulators',
+      plainText: 'Conductors allow electric charges to move freely while insulators resist flow.',
+      topicId: 'physics-1-t3',
+      topicCode: '1.3',
+    },
+    true,
+  );
+  assert.equal(condItems.length, 1);
+  assert.equal(condItems[0].mcq.id, 'cond-q');
+
+  const noMatchItems = buildTopicRecallQuestions(
+    { id: 'physics' },
+    { id: 1, mcqs, expected2027: undefined, definitions: [], importantFacts: [] },
+    {
+      index: 0,
+      title: '1.1 Introduction',
+      plainText: 'Brief historical note about electrostatics.',
+      topicId: 'physics-1-t1',
+      topicCode: '1.1',
+    },
+    true,
+  );
+  assert.equal(noMatchItems.length, 0);
+});
+
+test('buildTopicRecallQuestions synthesizes fallback recall MCQs only from topic-matching definitions', () => {
   const items = buildTopicRecallQuestions(
     { id: 'biology' },
     {
@@ -87,12 +133,13 @@ test('buildTopicRecallQuestions synthesizes fallback recall MCQs from chapter de
       ],
       importantFacts: [],
     },
-    { index: 1, title: 'Pollination', plainText: 'Transfer of pollen grains' },
+    { index: 1, title: 'Pollination', plainText: 'Transfer of pollen grains from anther to stigma' },
     false,
   );
 
-  assert.equal(items.length, 2);
+  assert.equal(items.length, 1);
   assert.match(items[0].mcq.id, /^recall-syn-biology-4-1-/);
+  assert.match(items[0].mcq.options[0], /Pollination/);
   assert.equal(items[0].mcq.options.length, 4);
   assert.equal(items[0].mcq.correctIndex, 0);
 });

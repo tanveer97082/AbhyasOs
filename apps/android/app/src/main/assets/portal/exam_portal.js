@@ -14021,7 +14021,7 @@ ${found}` : found;
         const rest = scored.filter((s) => s.score === 0).slice(0, Math.max(0, minFallback - matched.length));
         return matched.concat(rest).map((m) => m.item);
       }
-      return minFallback > 0 ? items.slice(0, minFallback) : items;
+      return minFallback > 0 ? items.slice(0, minFallback) : [];
     }
     function prioritizeItemsByTopicScopePortal(items, getText, getChId, subjectId, topicSet, subTopicSet) {
       const buckets = buildSelectedTopicBucketsPortal(subjectId, topicSet, subTopicSet);

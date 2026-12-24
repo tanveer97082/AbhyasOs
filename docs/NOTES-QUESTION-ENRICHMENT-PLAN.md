@@ -20,7 +20,12 @@ Audit date: **2026-12-24** · Audited source: `$TMPDIR/notes-publish` (full 1,18
 | `class12cbse` Eng / Hin / Urdu | **44** | **2.7k – 3.6k chars** | — | 0 | **44** | **44** |
 
 - **Dec 24 enrichment status:** `$TMPDIR/notes-publish` me saare **910 class JSONs** (`class6–12` + `class12cbse`) `$TMPDIR/notes-raw` se updated hain (`changed: 910, same: 0`).
-- **Drift warning:** Repo ke current branch (`php-sync`) par `bundles/index.json` abhi **`v2026.12.21-3`** hai (2026-12-24 wali regenerated `v2026.12.24-1` manifest is branch me nahi hai), aur live R2 upload pending hai.
+- **Repo status (updated Dec 24 pass):** `bundles/index.json` is repo me **`v2026.12.25-3`** (`1,183` files, `188.35 MB`) par synced hai. Tooling (`scripts/audit-content-quality.mjs` + topic-integrity checks, `scripts/normalize-content-schema.mjs`, `scripts/retag-question-topics.mjs`, live SHA-256 `scripts/verify-content-index.mjs --live`, strict `scripts/test-topic-recall-dedup.mjs`) ready aur verified hai. Web/Android/PHP/Portal notes readers ab strict topic-matched questions dikhate hain (zero random/round-robin/score-0 padding). Repo ke `apps/php/data/notes_data/physics/ch01.json` & `ch02.json` me **125/125** Qs accurate NCERT topics par re-tag aur **80** MCQs par `questionType` add ho chuka hai (`invalidTag=0`, `chaptersWithTopicDump=0`, `lowConfSkipped=0`). Remaining live R2 batch ke liye external `$TMPDIR/notes-publish` tree + admin `FIREBASE_ID_TOKEN` required hai:
+  1. `node scripts/retag-question-topics.mjs --dir "$TMPDIR/notes-publish" --dry-run --report /tmp/retag-r2.json` (then apply without `--dry-run`)
+  2. `node scripts/normalize-content-schema.mjs --dir "$TMPDIR/notes-publish"`
+  3. `node scripts/audit-content-quality.mjs --dir "$TMPDIR/notes-publish" --out /tmp/audit-r2-after.json`
+  4. `BUNDLE_SOURCE_DIR="$TMPDIR/notes-publish" node scripts/build-bundle-index.mjs` -> `PUBLISH_SOURCE_DIR="$TMPDIR/notes-publish" node scripts/publish-r2.mjs` -> `node scripts/verify-content-index.mjs --live`
+
 
 ### B. Question Quality & Gaps
 

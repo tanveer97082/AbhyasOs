@@ -17,6 +17,7 @@ const steps = [
   ['test:portal', ['scripts/test-portal-boot.mjs']],
   ['security:check', ['scripts/security-check.mjs']],
   ['test-math-sanitizer', ['scripts/test-math-sanitizer.mjs']],
+  ['test-topic-recall-dedup', ['scripts/test-topic-recall-dedup.mjs']],
   ['test-whatsapp-worker', ['scripts/test-whatsapp-worker.mjs']],
   ['test-content-prefetch', ['scripts/test-content-prefetch.mjs']],
   ['test-feature-entitlements', ['scripts/test-feature-entitlements.mjs']],

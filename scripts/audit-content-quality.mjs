@@ -113,7 +113,8 @@ function newStats() {
     mcqMissing: { explanation: 0, explanationSemantic: 0, explanationAliasOnly: 0, questionEn: 0, optionsEn: 0, explanationEn: 0 },
     sqMissing: { questionEn: 0, answerPoints: 0, answerPointsSemantic: 0, answerPointsEn: 0, answerPointsEnSemantic: 0 },
     lqMissing: { questionEn: 0, answerPoints: 0, answerPointsSemantic: 0, answerPointsEn: 0, answerPointsEnSemantic: 0 },
-    difficulty: new Map(), source: new Map(), mcqMissingYear: 0,
+    difficulty: new Map(), source: new Map(), questionType: new Map(), mcqMissingYear: 0,
+    topicIntegrity: { missingTag: 0, invalidTag: 0, chaptersWithTopicDump: 0 },
   };
 }
 function countMcq(s, q) {
@@ -132,6 +133,7 @@ function countMcq(s, q) {
   if (!isPresent(q.explanationEn)) s.mcqMissing.explanationEn++;
   bump(s.difficulty, q.difficulty);
   bump(s.source, q.source);
+  bump(s.questionType, q.questionType);
   if (!isPresent(q.year)) s.mcqMissingYear++;
 }
 function countSqLq(s, q, kind) {
@@ -167,7 +169,8 @@ function serialize(s) {
     templateSq: s.templateSq, templateSqEn: s.templateSqEn, templateSqUr: s.templateSqUr, templateSqPct: pct1(s.templateSq, s.sq),
     templateLq: s.templateLq, templateLqNarrow: s.templateLqNarrow, templateLqPct: pct1(s.templateLq, s.lq),
     mcqMissing: { ...s.mcqMissing }, sqMissing: { ...s.sqMissing }, lqMissing: { ...s.lqMissing },
-    difficulty: sortedObject(s.difficulty), source: sortedObject(s.source), mcqMissingYear: s.mcqMissingYear,
+    difficulty: sortedObject(s.difficulty), source: sortedObject(s.source), questionType: sortedObject(s.questionType), mcqMissingYear: s.mcqMissingYear,
+    topicIntegrity: { ...s.topicIntegrity },
   };
 }
 
@@ -266,6 +269,34 @@ for (const rel of jsonFiles) {
           if (!hasExpected2027(parsed)) s.missingExpected2027++;
           if (missId) s.missingId++;
           if (missMcqsKey) s.missingMcqsKey++;
+        }
+        const ncertTopics = Array.isArray(parsed.ncertTopics) ? parsed.ncertTopics : [];
+        if (ncertTopics.length >= 2 && mcqs.length > 0) {
+          const validTopicIds = new Set(ncertTopics.map((t) => String(t.id || '').trim()).filter(Boolean));
+          const firstTopicId = String(ncertTopics[0].id || '').trim();
+          const firstTopicCode = String(ncertTopics[0].code || '').trim();
+          let missingTag = 0;
+          let invalidTag = 0;
+          let firstTopicCount = 0;
+          for (const q of mcqs) {
+            if (!q || typeof q !== 'object') continue;
+            const tid = String(q.topicId || '').trim();
+            const tc = String(q.topicCode || '').trim();
+            if (!tid && !tc) {
+              missingTag++;
+            } else if (tid && validTopicIds.size > 0 && !validTopicIds.has(tid)) {
+              invalidTag++;
+            }
+            if ((firstTopicId && tid === firstTopicId) || (firstTopicCode && (tc === firstTopicCode || tc.startsWith(`${firstTopicCode}.`)))) {
+              firstTopicCount++;
+            }
+          }
+          const isDump = ncertTopics.length >= 4 && mcqs.length >= 6 && firstTopicCount / mcqs.length >= 0.5;
+          for (const s of targets) {
+            s.topicIntegrity.missingTag += missingTag;
+            s.topicIntegrity.invalidTag += invalidTag;
+            if (isDump) s.topicIntegrity.chaptersWithTopicDump += 1;
+          }
         }
       }
     }
@@ -386,6 +417,8 @@ console.log(`neet_jee_bank stem-prefix(120): distinct=${neetStem.distinctStems12
 for (const [file, s] of Object.entries(neetPerFile)) {
   console.log(`  ${file} mcq=${s.mcqs} clusters>1=${s.duplicateClusters} inClusters=${s.questionsInDuplicateClusters} (${pct1(s.questionsInDuplicateClusters, s.mcqs)}%)`);
 }
+console.log(`\nTopic-tag integrity (chapters with >=2 ncertTopics): missingTag=${report.totals.topicIntegrity.missingTag} invalidTag=${report.totals.topicIntegrity.invalidTag} chaptersWithTopicDump=${report.totals.topicIntegrity.chaptersWithTopicDump}`);
+console.log(`questionType distribution: ${JSON.stringify(report.totals.questionType)}`);
 console.log(`\nSchema sanity: invalidJson=${invalidJsonFiles.length} missingId=${missingIdFiles.length} missingMcqsKey=${missingMcqsKeyFiles.length} badQuestionArrays=${badQuestionArrays.length}`);
 for (const f of invalidJsonFiles.slice(0, 20)) console.log(`  invalid ${f}`);
 for (const f of [...missingIdFiles, ...missingMcqsKeyFiles, ...badQuestionArrays].slice(0, 20)) console.log(`  schema ${f}`);

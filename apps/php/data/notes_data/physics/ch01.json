@@ -206,9 +206,9 @@
       "chapterId": 1,
       "chapterTitle": "अध्याय 1",
       "chapterTitleEn": "Chapter 1",
-      "topicId": "physics-1-t2",
+      "topicId": "physics-1-t6",
       "subTopicId": "physics-1-t2-s1",
-      "topicCode": "1.2.1",
+      "topicCode": "1.6",
       "layer": 2,
       "level": "L2",
       "difficulty": "ncert",
@@ -230,16 +230,17 @@
       ],
       "correctIndex": 0,
       "explanation": "कूलॉम नियम F = q₁q₂/(4πε₀r²) से ε₀ का मात्रक C²/(N·m²) या F/m तथा मान 8.85 × 10⁻¹² होता है।",
-      "explanationEn": "From Coulomb's law F = q₁q₂/(4πε₀r²), ε₀ has SI unit C²/(N·m²) or F/m and value 8.85 × 10⁻¹²."
+      "explanationEn": "From Coulomb's law F = q₁q₂/(4πε₀r²), ε₀ has SI unit C²/(N·m²) or F/m and value 8.85 × 10⁻¹².",
+      "questionType": "mcq"
     },
     {
       "id": "phy1-m2",
       "chapterId": 1,
       "chapterTitle": "अध्याय 1",
       "chapterTitleEn": "Chapter 1",
-      "topicId": "physics-1-t3",
-      "subTopicId": "physics-1-t3-s3",
-      "topicCode": "1.3.3",
+      "topicId": "physics-1-t11",
+      "subTopicId": "physics-1-t11-s1",
+      "topicCode": "1.11",
       "layer": 2,
       "level": "L2",
       "difficulty": "ncert",
@@ -261,16 +262,17 @@
       ],
       "correctIndex": 1,
       "explanation": "p = q × 2l, अतः SI मात्रक C·m (अन्य मात्रक डेबाई) तथा विमा [AT][L] = [LTA] है।",
-      "explanationEn": "Since p = q × 2l, its SI unit is C·m (also Debye) and dimension is [AT][L] = [LTA]."
+      "explanationEn": "Since p = q × 2l, its SI unit is C·m (also Debye) and dimension is [AT][L] = [LTA].",
+      "questionType": "mcq"
     },
     {
       "id": "phy1-m3",
       "chapterId": 1,
       "chapterTitle": "अध्याय 1",
       "chapterTitleEn": "Chapter 1",
-      "topicId": "physics-1-t3",
-      "subTopicId": "physics-1-t3-s3",
-      "topicCode": "1.3.3",
+      "topicId": "physics-1-t12",
+      "subTopicId": "physics-1-t12-s1",
+      "topicCode": "1.12",
       "layer": 2,
       "level": "L2",
       "difficulty": "ncert",
@@ -292,16 +294,17 @@
       ],
       "correctIndex": 0,
       "explanation": "बल आघूर्ण τ = pE sinθ, सदिश रूप में <span class=\"math-vec\">τ</span> = <span class=\"math-vec\">p</span> × <span class=\"math-vec\">E</span> (θ = 90° पर अधिकतम pE)।",
-      "explanationEn": "Torque τ = pE sinθ, in vector form <span class=\"math-vec\">τ</span> = <span class=\"math-vec\">p</span> × <span class=\"math-vec\">E</span> (maximum pE at θ = 90°)."
+      "explanationEn": "Torque τ = pE sinθ, in vector form <span class=\"math-vec\">τ</span> = <span class=\"math-vec\">p</span> × <span class=\"math-vec\">E</span> (maximum pE at θ = 90°).",
+      "questionType": "mcq"
     },
     {
       "id": "phy1-m4",
       "chapterId": 1,
       "chapterTitle": "अध्याय 1",
       "chapterTitleEn": "Chapter 1",
-      "topicId": "physics-1-t4",
-      "subTopicId": "physics-1-t4-s1",
-      "topicCode": "1.4.1",
+      "topicId": "physics-1-t10",
+      "subTopicId": "physics-1-t10-s1",
+      "topicCode": "1.10",
       "layer": 2,
       "level": "L2",
       "difficulty": "ncert",
@@ -323,16 +326,17 @@
       ],
       "correctIndex": 2,
       "explanation": "कुल परिबद्ध आवेश Σq = +q - q = 0, अतः गाउस नियम से Φ_E = Σq / ε₀ = 0।",
-      "explanationEn": "Net enclosed charge Σq = +q - q = 0, so by Gauss's law Φ_E = Σq/ε₀ = 0."
+      "explanationEn": "Net enclosed charge Σq = +q - q = 0, so by Gauss's law Φ_E = Σq/ε₀ = 0.",
+      "questionType": "mcq"
     },
     {
       "id": "phy1-m5",
       "chapterId": 1,
       "chapterTitle": "अध्याय 1",
       "chapterTitleEn": "Chapter 1",
-      "topicId": "physics-1-t4",
+      "topicId": "physics-1-t14",
       "subTopicId": "physics-1-t4-s2",
-      "topicCode": "1.4.2",
+      "topicCode": "1.14",
       "layer": 2,
       "level": "L2",
       "difficulty": "ncert",
@@ -354,16 +358,17 @@
       ],
       "correctIndex": 2,
       "explanation": "खोखले चालक के भीतर कोई आवेश नहीं रहता (q = 0), अतः गाउस प्रमेय से E = 0।",
-      "explanationEn": "No charge resides inside a hollow conductor (q = 0), hence by Gauss's theorem E = 0."
+      "explanationEn": "No charge resides inside a hollow conductor (q = 0), hence by Gauss's theorem E = 0.",
+      "questionType": "mcq"
     },
     {
       "id": "phy1-m6",
       "chapterId": 1,
       "chapterTitle": "अध्याय 1",
       "chapterTitleEn": "Chapter 1",
-      "topicId": "physics-1-t1",
-      "subTopicId": "physics-1-t1-s1",
-      "topicCode": "1.1.1",
+      "topicId": "physics-1-t5",
+      "subTopicId": "physics-1-t5-s1",
+      "topicCode": "1.5",
       "layer": 2,
       "level": "L2",
       "difficulty": "ncert",
@@ -385,16 +390,17 @@
       ],
       "correctIndex": 0,
       "explanation": "n = Q / e = 1 / (1.6 × 10⁻¹⁹) = 6.25 × 10¹⁸ इलेक्ट्रॉन।",
-      "explanationEn": "n = Q/e = 1/(1.6 × 10⁻¹⁹) = 6.25 × 10¹⁸ electrons."
+      "explanationEn": "n = Q/e = 1/(1.6 × 10⁻¹⁹) = 6.25 × 10¹⁸ electrons.",
+      "questionType": "mcq"
     },
     {
       "id": "phy1-m7",
       "chapterId": 1,
       "chapterTitle": "अध्याय 1",
       "chapterTitleEn": "Chapter 1",
-      "topicId": "physics-1-t3",
-      "subTopicId": "physics-1-t3-s1",
-      "topicCode": "1.3.1",
+      "topicId": "physics-1-t8",
+      "subTopicId": "physics-1-t8-s1",
+      "topicCode": "1.8",
       "layer": 2,
       "level": "L2",
       "difficulty": "ncert",
@@ -416,16 +422,17 @@
       ],
       "correctIndex": 0,
       "explanation": "E = F / q₀ ⇒ मात्रक N/C (या V/m) तथा विमा [MLT⁻²]/[AT] = [MLT⁻³A⁻¹]।",
-      "explanationEn": "E = F/q₀ gives unit N/C (or V/m) and dimensions [MLT⁻²]/[AT] = [MLT⁻³A⁻¹]."
+      "explanationEn": "E = F/q₀ gives unit N/C (or V/m) and dimensions [MLT⁻²]/[AT] = [MLT⁻³A⁻¹].",
+      "questionType": "mcq"
     },
     {
       "id": "phy1-m8",
       "chapterId": 1,
       "chapterTitle": "अध्याय 1",
       "chapterTitleEn": "Chapter 1",
-      "topicId": "physics-1-t3",
-      "subTopicId": "physics-1-t3-s2",
-      "topicCode": "1.3.2",
+      "topicId": "physics-1-t11",
+      "subTopicId": "physics-1-t11-s1",
+      "topicCode": "1.11",
       "layer": 2,
       "level": "L2",
       "difficulty": "ncert",
@@ -447,16 +454,17 @@
       ],
       "correctIndex": 1,
       "explanation": "Eₐₓᵢₐₗ = 2p/(4πε₀r³) तथा E_equatorial = p/(4πε₀r³), अतः अनुपात 2 : 1 होता है।",
-      "explanationEn": "Eₐₓᵢₐₗ = 2p/(4πε₀r³) and E_equatorial = p/(4πε₀r³), so the ratio is 2 : 1."
+      "explanationEn": "Eₐₓᵢₐₗ = 2p/(4πε₀r³) and E_equatorial = p/(4πε₀r³), so the ratio is 2 : 1.",
+      "questionType": "mcq"
     },
     {
       "id": "phy1-m9",
       "chapterId": 1,
       "chapterTitle": "अध्याय 1",
       "chapterTitleEn": "Chapter 1",
-      "topicId": "physics-1-t2",
+      "topicId": "physics-1-t6",
       "subTopicId": "physics-1-t2-s1",
-      "topicCode": "1.2.1",
+      "topicCode": "1.6",
       "layer": 2,
       "level": "L2",
       "difficulty": "ncert",
@@ -478,16 +486,17 @@
       ],
       "correctIndex": 1,
       "explanation": "F_medium = Fₐᵢᵣ / K, चूँकि परावैद्युत के लिए K > 1, इसलिए बल K गुना कम हो जाता है।",
-      "explanationEn": "F_medium = Fₐᵢᵣ/K; since K > 1 for dielectrics, the force decreases by a factor of K."
+      "explanationEn": "F_medium = Fₐᵢᵣ/K; since K > 1 for dielectrics, the force decreases by a factor of K.",
+      "questionType": "mcq"
     },
     {
       "id": "phy1-m10",
       "chapterId": 1,
       "chapterTitle": "अध्याय 1",
       "chapterTitleEn": "Chapter 1",
-      "topicId": "physics-1-t4",
+      "topicId": "physics-1-t14",
       "subTopicId": "physics-1-t4-s2",
-      "topicCode": "1.4.2",
+      "topicCode": "1.14",
       "layer": 2,
       "level": "L2",
       "difficulty": "ncert",
@@ -509,16 +518,17 @@
       ],
       "correctIndex": 2,
       "explanation": "समतल चादर के कारण E = σ / (2ε₀), जिसमें दूरी r का कोई पद नहीं है।",
-      "explanationEn": "For an infinite plane sheet, E = σ/(2ε₀), which does not depend on distance r."
+      "explanationEn": "For an infinite plane sheet, E = σ/(2ε₀), which does not depend on distance r.",
+      "questionType": "mcq"
     },
     {
       "id": "phy1-u1",
       "chapterId": 1,
       "chapterTitle": "अध्याय 1",
       "chapterTitleEn": "Chapter 1",
-      "topicId": "physics-1-t1",
-      "subTopicId": "physics-1-t1-s1",
-      "topicCode": "1.1.1",
+      "topicId": "physics-1-t5",
+      "subTopicId": "physics-1-t5-s1",
+      "topicCode": "1.5",
       "layer": 2,
       "level": "L2",
       "difficulty": "ncert",
@@ -540,16 +550,17 @@
       ],
       "correctIndex": 0,
       "explanation": "1 C = 3×10⁹ e.s.u., अतः e = 1.6×10⁻¹⁹ × 3×10⁹ = 4.8×10⁻¹⁰ e.s.u.।",
-      "explanationEn": "1 C = 3×10⁹ e.s.u., so e = 1.6×10⁻¹⁹ × 3×10⁹ = 4.8×10⁻¹⁰ e.s.u."
+      "explanationEn": "1 C = 3×10⁹ e.s.u., so e = 1.6×10⁻¹⁹ × 3×10⁹ = 4.8×10⁻¹⁰ e.s.u.",
+      "questionType": "mcq"
     },
     {
       "id": "phy1-u2",
       "chapterId": 1,
       "chapterTitle": "अध्याय 1",
       "chapterTitleEn": "Chapter 1",
-      "topicId": "physics-1-t1",
-      "subTopicId": "physics-1-t1-s1",
-      "topicCode": "1.1.1",
+      "topicId": "physics-1-t13",
+      "subTopicId": "physics-1-t13-s1",
+      "topicCode": "1.13",
       "layer": 2,
       "level": "L2",
       "difficulty": "ncert",
@@ -571,7 +582,8 @@
       ],
       "correctIndex": 0,
       "explanation": "पृष्ठ आवेश घनत्व σ = q / A होता है, अतः इसका SI मात्रक C/m² है।",
-      "explanationEn": "Surface charge density σ = q/A, so its SI unit is C/m²."
+      "explanationEn": "Surface charge density σ = q/A, so its SI unit is C/m².",
+      "questionType": "mcq"
     },
     {
       "id": "phy1-u3",
@@ -580,7 +592,7 @@
       "chapterTitleEn": "Chapter 1",
       "topicId": "physics-1-t3",
       "subTopicId": "physics-1-t3-s1",
-      "topicCode": "1.3.1",
+      "topicCode": "1.3",
       "layer": 2,
       "level": "L2",
       "difficulty": "ncert",
@@ -602,16 +614,17 @@
       ],
       "correctIndex": 3,
       "explanation": "धातुओं के भीतर वैद्युत क्षेत्र शून्य होता है (E = E₀/K = 0), अतः धातुओं का परावैद्युतांक K = ∞ होता है।",
-      "explanationEn": "Electric field inside a metal is zero (E = E₀/K = 0), hence dielectric constant K = ∞."
+      "explanationEn": "Electric field inside a metal is zero (E = E₀/K = 0), hence dielectric constant K = ∞.",
+      "questionType": "mcq"
     },
     {
       "id": "phy_hw1_ch01_mcq_01",
       "chapterId": 1,
       "chapterTitle": "विद्युत आवेश तथा क्षेत्र",
       "chapterTitleEn": "Electric Charges and Fields",
-      "topicId": "t1",
+      "topicId": "physics-1-t6",
       "subTopicId": "st1",
-      "topicCode": "1.1",
+      "topicCode": "1.6",
       "layer": "board",
       "level": "medium",
       "difficulty": "board",
@@ -633,16 +646,17 @@
       ],
       "correctIndex": 0,
       "explanation": "कूलाम के नियम F = \\frac{1}{4\\pi\\epsilon_0}\\frac{q_1 q_2}{r^2} से \\epsilon_0 = \\frac{q_1 q_2}{4\\pi F r^2}, अतः इसका मात्रक \\text{C}^2/\\text{N}\\cdot\\text{m}^2 होता है।",
-      "explanationEn": "From Coulomb's law F = \\frac{1}{4\\pi\\epsilon_0}\\frac{q_1 q_2}{r^2}, \\epsilon_0 = \\frac{q_1 q_2}{4\\pi F r^2}, giving the unit \\text{C}^2/\\text{N}\\cdot\\text{m}^2."
+      "explanationEn": "From Coulomb's law F = \\frac{1}{4\\pi\\epsilon_0}\\frac{q_1 q_2}{r^2}, \\epsilon_0 = \\frac{q_1 q_2}{4\\pi F r^2}, giving the unit \\text{C}^2/\\text{N}\\cdot\\text{m}^2.",
+      "questionType": "mcq"
     },
     {
       "id": "phy_hw1_ch01_mcq_02",
       "chapterId": 1,
       "chapterTitle": "विद्युत आवेश तथा क्षेत्र",
       "chapterTitleEn": "Electric Charges and Fields",
-      "topicId": "t1",
-      "subTopicId": "st1",
-      "topicCode": "1.1",
+      "topicId": "physics-1-t5",
+      "subTopicId": "physics-1-t5-s1",
+      "topicCode": "1.5",
       "layer": "board",
       "level": "medium",
       "difficulty": "board",
@@ -664,16 +678,17 @@
       ],
       "correctIndex": 0,
       "explanation": "नोट्स के अनुसार 1\\text{ Coulomb} = 3 \\times 10^9\\text{ e.s.u.} (स्टेट कूलम्ब) होता है।",
-      "explanationEn": "As per the notes, 1\\text{ Coulomb} = 3 \\times 10^9\\text{ e.s.u.} (stat coulomb)."
+      "explanationEn": "As per the notes, 1\\text{ Coulomb} = 3 \\times 10^9\\text{ e.s.u.} (stat coulomb).",
+      "questionType": "mcq"
     },
     {
       "id": "phy_hw1_ch01_mcq_03",
       "chapterId": 1,
       "chapterTitle": "विद्युत आवेश तथा क्षेत्र",
       "chapterTitleEn": "Electric Charges and Fields",
-      "topicId": "t1",
+      "topicId": "physics-1-t3",
       "subTopicId": "st1",
-      "topicCode": "1.1",
+      "topicCode": "1.3",
       "layer": "board",
       "level": "medium",
       "difficulty": "board",
@@ -695,16 +710,17 @@
       ],
       "correctIndex": 2,
       "explanation": "वायु के लिए K = 1, परावैद्युत पदार्थ के लिए K > 1 तथा चालक के लिए K = \\infty होता है।",
-      "explanationEn": "For air K = 1, for dielectrics K > 1, and for conductors K = \\infty."
+      "explanationEn": "For air K = 1, for dielectrics K > 1, and for conductors K = \\infty.",
+      "questionType": "mcq"
     },
     {
       "id": "phy_hw1_ch01_mcq_04",
       "chapterId": 1,
       "chapterTitle": "विद्युत आवेश तथा क्षेत्र",
       "chapterTitleEn": "Electric Charges and Fields",
-      "topicId": "t1",
-      "subTopicId": "st1",
-      "topicCode": "1.1",
+      "topicId": "physics-1-t8",
+      "subTopicId": "physics-1-t8-s1",
+      "topicCode": "1.8",
       "layer": "board",
       "level": "medium",
       "difficulty": "board",
@@ -726,16 +742,17 @@
       ],
       "correctIndex": 1,
       "explanation": "E = F/q_0 से विमा = \\frac{[MLT^{-2}]}{[AT]} = [MLT^{-3}A^{-1}] होती है।",
-      "explanationEn": "From E = F/q_0, dimension = \\frac{[MLT^{-2}]}{[AT]} = [MLT^{-3}A^{-1}]."
+      "explanationEn": "From E = F/q_0, dimension = \\frac{[MLT^{-2}]}{[AT]} = [MLT^{-3}A^{-1}].",
+      "questionType": "mcq"
     },
     {
       "id": "phy_hw1_ch01_mcq_05",
       "chapterId": 1,
       "chapterTitle": "विद्युत आवेश तथा क्षेत्र",
       "chapterTitleEn": "Electric Charges and Fields",
-      "topicId": "t1",
-      "subTopicId": "st1",
-      "topicCode": "1.1",
+      "topicId": "physics-1-t11",
+      "subTopicId": "physics-1-t11-s1",
+      "topicCode": "1.11",
       "layer": "board",
       "level": "medium",
       "difficulty": "board",
@@ -757,16 +774,17 @@
       ],
       "correctIndex": 1,
       "explanation": "वैद्युत द्विध्रुव आघूर्ण एक सदिश राशि है जिसकी दिशा -q आवेश से +q आवेश की ओर होती है।",
-      "explanationEn": "Electric dipole moment is a vector quantity directed from -q charge to +q charge."
+      "explanationEn": "Electric dipole moment is a vector quantity directed from -q charge to +q charge.",
+      "questionType": "mcq"
     },
     {
       "id": "phy_hw1_ch01_mcq_06",
       "chapterId": 1,
       "chapterTitle": "विद्युत आवेश तथा क्षेत्र",
       "chapterTitleEn": "Electric Charges and Fields",
-      "topicId": "t1",
-      "subTopicId": "st1",
-      "topicCode": "1.1",
+      "topicId": "physics-1-t12",
+      "subTopicId": "physics-1-t12-s1",
+      "topicCode": "1.12",
       "layer": "board",
       "level": "medium",
       "difficulty": "board",
@@ -788,16 +806,17 @@
       ],
       "correctIndex": 2,
       "explanation": "\\tau = pE\\sin\\theta; \\theta = 90^\\circ पर \\sin 90^\\circ = 1, अतः \\tau_{max} = pE।",
-      "explanationEn": "\\tau = pE\\sin\\theta; at \\theta = 90^\\circ, \\sin 90^\\circ = 1, so \\tau_{max} = pE."
+      "explanationEn": "\\tau = pE\\sin\\theta; at \\theta = 90^\\circ, \\sin 90^\\circ = 1, so \\tau_{max} = pE.",
+      "questionType": "mcq"
     },
     {
       "id": "phy_hw1_ch01_mcq_07",
       "chapterId": 1,
       "chapterTitle": "विद्युत आवेश तथा क्षेत्र",
       "chapterTitleEn": "Electric Charges and Fields",
-      "topicId": "t1",
-      "subTopicId": "st1",
-      "topicCode": "1.1",
+      "topicId": "physics-1-t11",
+      "subTopicId": "physics-1-t11-s1",
+      "topicCode": "1.11",
       "layer": "board",
       "level": "medium",
       "difficulty": "board",
@@ -819,16 +838,17 @@
       ],
       "correctIndex": 1,
       "explanation": "अक्षीय स्थिति में E = \\frac{1}{4\\pi\\epsilon_0}\\frac{2p}{r^3} होता है।",
-      "explanationEn": "On the axial position, E = \\frac{1}{4\\pi\\epsilon_0}\\frac{2p}{r^3}."
+      "explanationEn": "On the axial position, E = \\frac{1}{4\\pi\\epsilon_0}\\frac{2p}{r^3}.",
+      "questionType": "mcq"
     },
     {
       "id": "phy_hw1_ch01_mcq_08",
       "chapterId": 1,
       "chapterTitle": "विद्युत आवेश तथा क्षेत्र",
       "chapterTitleEn": "Electric Charges and Fields",
-      "topicId": "t1",
-      "subTopicId": "st1",
-      "topicCode": "1.1",
+      "topicId": "physics-1-t10",
+      "subTopicId": "physics-1-t10-s1",
+      "topicCode": "1.10",
       "layer": "board",
       "level": "medium",
       "difficulty": "board",
@@ -850,16 +870,17 @@
       ],
       "correctIndex": 0,
       "explanation": "वैद्युत फ्लक्स का मात्रक \\text{N}\\cdot\\text{m}^2/\\text{C} या वोल्ट-मीटर (\\text{V}\\cdot\\text{m}) होता है।",
-      "explanationEn": "The unit of electric flux is \\text{N}\\cdot\\text{m}^2/\\text{C} or Volt-meter (\\text{V}\\cdot\\text{m})."
+      "explanationEn": "The unit of electric flux is \\text{N}\\cdot\\text{m}^2/\\text{C} or Volt-meter (\\text{V}\\cdot\\text{m}).",
+      "questionType": "mcq"
     },
     {
       "id": "phy_hw1_ch01_mcq_09",
       "chapterId": 1,
       "chapterTitle": "विद्युत आवेश तथा क्षेत्र",
       "chapterTitleEn": "Electric Charges and Fields",
-      "topicId": "t1",
+      "topicId": "physics-1-t14",
       "subTopicId": "st1",
-      "topicCode": "1.1",
+      "topicCode": "1.14",
       "layer": "board",
       "level": "medium",
       "difficulty": "board",
@@ -881,16 +902,17 @@
       ],
       "correctIndex": 1,
       "explanation": "गाउस के नियम से अनंत समतल चादर के कारण वैद्युत क्षेत्र E = \\frac{\\sigma}{2\\epsilon_0} होता है।",
-      "explanationEn": "By Gauss's law, electric field due to an infinite plane sheet is E = \\frac{\\sigma}{2\\epsilon_0}."
+      "explanationEn": "By Gauss's law, electric field due to an infinite plane sheet is E = \\frac{\\sigma}{2\\epsilon_0}.",
+      "questionType": "mcq"
     },
     {
       "id": "phy_hw1_ch01_mcq_10",
       "chapterId": 1,
       "chapterTitle": "विद्युत आवेश तथा क्षेत्र",
       "chapterTitleEn": "Electric Charges and Fields",
-      "topicId": "t1",
+      "topicId": "physics-1-t14",
       "subTopicId": "st1",
-      "topicCode": "1.1",
+      "topicCode": "1.14",
       "layer": "board",
       "level": "medium",
       "difficulty": "board",
@@ -912,16 +934,17 @@
       ],
       "correctIndex": 3,
       "explanation": "गोलीय कोश के अंदर कोई आवेश नहीं होता (q = 0), अतः गाउस नियम EA = q/\\epsilon_0 से E = 0 होता है।",
-      "explanationEn": "Since there is no charge enclosed inside the spherical shell (q = 0), by Gauss's law EA = q/\\epsilon_0 ⟹ E = 0."
+      "explanationEn": "Since there is no charge enclosed inside the spherical shell (q = 0), by Gauss's law EA = q/\\epsilon_0 ⟹ E = 0.",
+      "questionType": "mcq"
     },
     {
       "id": "physics-ch1-pb6",
       "chapterId": 1,
       "chapterTitle": "विद्युत आवेश तथा क्षेत्र",
       "chapterTitleEn": "Electric Charges and Fields",
-      "topicId": "physics-1-t3",
-      "subTopicId": "physics-1-t3-s3",
-      "topicCode": "1.3.3",
+      "topicId": "physics-1-t12",
+      "subTopicId": "physics-1-t12-s1",
+      "topicCode": "1.12",
       "layer": 2,
       "level": "L2",
       "difficulty": "ncert",
@@ -943,16 +966,17 @@
       ],
       "correctIndex": 2,
       "explanation": "बल-आघूर्ण τ = pE sinθ होता है। θ = 90° पर sin90° = 1 होने से τ अधिकतम (= pE) होता है।",
-      "explanationEn": "Torque τ = pE sinθ. At θ = 90°, sin90° = 1, giving maximum torque τₘₐₓ = pE."
+      "explanationEn": "Torque τ = pE sinθ. At θ = 90°, sin90° = 1, giving maximum torque τₘₐₓ = pE.",
+      "questionType": "mcq"
     },
     {
       "id": "physics-ch1-pb7",
       "chapterId": 1,
       "chapterTitle": "विद्युत आवेश तथा क्षेत्र",
       "chapterTitleEn": "Electric Charges and Fields",
-      "topicId": "physics-1-t1",
-      "subTopicId": "physics-1-t1-s1",
-      "topicCode": "1.1.1",
+      "topicId": "physics-1-t2",
+      "subTopicId": "physics-1-t2-s1",
+      "topicCode": "1.2",
       "layer": 1,
       "level": "L1",
       "difficulty": "easy",
@@ -974,16 +998,17 @@
       ],
       "correctIndex": 0,
       "explanation": "विद्युत आवेश (Electric Charge) का मानक SI मात्रक कूलॉम्ब (C) होता है।",
-      "explanationEn": "The standard SI unit of Electric Charge is Coulomb (C)."
+      "explanationEn": "The standard SI unit of Electric Charge is Coulomb (C).",
+      "questionType": "mcq"
     },
     {
       "id": "physics-ch1-pb8",
       "chapterId": 1,
       "chapterTitle": "विद्युत आवेश तथा क्षेत्र",
       "chapterTitleEn": "Electric Charges and Fields",
-      "topicId": "physics-1-t1",
-      "subTopicId": "physics-1-t1-s1",
-      "topicCode": "1.1.1",
+      "topicId": "physics-1-t2",
+      "subTopicId": "physics-1-t2-s1",
+      "topicCode": "1.2",
       "layer": 3,
       "level": "L3",
       "difficulty": "vvi",
@@ -1005,16 +1030,17 @@
       ],
       "correctIndex": 2,
       "explanation": "SI मात्रक Coulomb (C) से विद्युत आवेश (Electric Charge) का विमीय सूत्र [AT] प्राप्त होता है।",
-      "explanationEn": "From its SI unit Coulomb (C), the dimensional formula of Electric Charge is [AT]."
+      "explanationEn": "From its SI unit Coulomb (C), the dimensional formula of Electric Charge is [AT].",
+      "questionType": "mcq"
     },
     {
       "id": "physics-ch1-pb9",
       "chapterId": 1,
       "chapterTitle": "विद्युत आवेश तथा क्षेत्र",
       "chapterTitleEn": "Electric Charges and Fields",
-      "topicId": "physics-1-t2",
+      "topicId": "physics-1-t6",
       "subTopicId": "physics-1-t2-s1",
-      "topicCode": "1.2.1",
+      "topicCode": "1.6",
       "layer": 1,
       "level": "L1",
       "difficulty": "easy",
@@ -1036,16 +1062,17 @@
       ],
       "correctIndex": 0,
       "explanation": "निर्वात की विद्युतशीलता (ε<sub>0</sub>) का मानक SI मात्रक C<sup>2</sup> N<sup>−1</sup> m<sup>−2</sup> होता है।",
-      "explanationEn": "The standard SI unit of Permittivity of free space (ε<sub>0</sub>) is C<sup>2</sup> N<sup>−1</sup> m<sup>−2</sup>."
+      "explanationEn": "The standard SI unit of Permittivity of free space (ε<sub>0</sub>) is C<sup>2</sup> N<sup>−1</sup> m<sup>−2</sup>.",
+      "questionType": "mcq"
     },
     {
       "id": "physics-ch1-pb10",
       "chapterId": 1,
       "chapterTitle": "विद्युत आवेश तथा क्षेत्र",
       "chapterTitleEn": "Electric Charges and Fields",
-      "topicId": "physics-1-t2",
+      "topicId": "physics-1-t6",
       "subTopicId": "physics-1-t2-s1",
-      "topicCode": "1.2.1",
+      "topicCode": "1.6",
       "layer": 3,
       "level": "L3",
       "difficulty": "vvi",
@@ -1067,16 +1094,17 @@
       ],
       "correctIndex": 1,
       "explanation": "SI मात्रक C<sup>2</sup> N<sup>−1</sup> m<sup>−2</sup> से निर्वात की विद्युतशीलता (ε<sub>0</sub>) का विमीय सूत्र [M<sup>−1</sup>L<sup>−3</sup>T<sup>4</sup>A<sup>2</sup>] प्राप्त होता है।",
-      "explanationEn": "From its SI unit C<sup>2</sup> N<sup>−1</sup> m<sup>−2</sup>, the dimensional formula of Permittivity of free space (ε<sub>0</sub>) is [M<sup>−1</sup>L<sup>−3</sup>T<sup>4</sup>A<sup>2</sup>]."
+      "explanationEn": "From its SI unit C<sup>2</sup> N<sup>−1</sup> m<sup>−2</sup>, the dimensional formula of Permittivity of free space (ε<sub>0</sub>) is [M<sup>−1</sup>L<sup>−3</sup>T<sup>4</sup>A<sup>2</sup>].",
+      "questionType": "mcq"
     },
     {
       "id": "physics-ch1-pb11",
       "chapterId": 1,
       "chapterTitle": "विद्युत आवेश तथा क्षेत्र",
       "chapterTitleEn": "Electric Charges and Fields",
-      "topicId": "physics-1-t3",
-      "subTopicId": "physics-1-t3-s1",
-      "topicCode": "1.3.1",
+      "topicId": "physics-1-t8",
+      "subTopicId": "physics-1-t8-s1",
+      "topicCode": "1.8",
       "layer": 1,
       "level": "L1",
       "difficulty": "easy",
@@ -1098,16 +1126,17 @@
       ],
       "correctIndex": 0,
       "explanation": "विद्युत क्षेत्र की तीव्रता (<span class=\"math-vec\">E</span>) का मानक SI मात्रक N C<sup>−1</sup> या V m<sup>−1</sup> होता है।",
-      "explanationEn": "The standard SI unit of Electric field intensity (<span class=\"math-vec\">E</span>) is N C<sup>−1</sup> or V m<sup>−1</sup>."
+      "explanationEn": "The standard SI unit of Electric field intensity (<span class=\"math-vec\">E</span>) is N C<sup>−1</sup> or V m<sup>−1</sup>.",
+      "questionType": "mcq"
     },
     {
       "id": "physics-ch1-pb12",
       "chapterId": 1,
       "chapterTitle": "विद्युत आवेश तथा क्षेत्र",
       "chapterTitleEn": "Electric Charges and Fields",
-      "topicId": "physics-1-t3",
-      "subTopicId": "physics-1-t3-s1",
-      "topicCode": "1.3.1",
+      "topicId": "physics-1-t8",
+      "subTopicId": "physics-1-t8-s1",
+      "topicCode": "1.8",
       "layer": 3,
       "level": "L3",
       "difficulty": "vvi",
@@ -1129,16 +1158,17 @@
       ],
       "correctIndex": 3,
       "explanation": "SI मात्रक N C<sup>−1</sup> or V m<sup>−1</sup> से विद्युत क्षेत्र की तीव्रता (<span class=\"math-vec\">E</span>) का विमीय सूत्र [MLT<sup>−3</sup>A<sup>−1</sup>] प्राप्त होता है।",
-      "explanationEn": "From its SI unit N C<sup>−1</sup> or V m<sup>−1</sup>, the dimensional formula of Electric field intensity (<span class=\"math-vec\">E</span>) is [MLT<sup>−3</sup>A<sup>−1</sup>]."
+      "explanationEn": "From its SI unit N C<sup>−1</sup> or V m<sup>−1</sup>, the dimensional formula of Electric field intensity (<span class=\"math-vec\">E</span>) is [MLT<sup>−3</sup>A<sup>−1</sup>].",
+      "questionType": "mcq"
     },
     {
       "id": "physics-ch1-pb13",
       "chapterId": 1,
       "chapterTitle": "विद्युत आवेश तथा क्षेत्र",
       "chapterTitleEn": "Electric Charges and Fields",
-      "topicId": "physics-1-t3",
-      "subTopicId": "physics-1-t3-s2",
-      "topicCode": "1.3.2",
+      "topicId": "physics-1-t11",
+      "subTopicId": "physics-1-t11-s1",
+      "topicCode": "1.11",
       "layer": 1,
       "level": "L1",
       "difficulty": "easy",
@@ -1160,16 +1190,17 @@
       ],
       "correctIndex": 2,
       "explanation": "विद्युत द्विध्रुव आघूर्ण (<span class=\"math-vec\">p</span>) का मानक SI मात्रक C·m (कूलॉम्ब-मीटर) होता है।",
-      "explanationEn": "The standard SI unit of Electric dipole moment (<span class=\"math-vec\">p</span>) is C·m (coulomb-metre)."
+      "explanationEn": "The standard SI unit of Electric dipole moment (<span class=\"math-vec\">p</span>) is C·m (coulomb-metre).",
+      "questionType": "mcq"
     },
     {
       "id": "physics-ch1-pb14",
       "chapterId": 1,
       "chapterTitle": "विद्युत आवेश तथा क्षेत्र",
       "chapterTitleEn": "Electric Charges and Fields",
-      "topicId": "physics-1-t3",
-      "subTopicId": "physics-1-t3-s2",
-      "topicCode": "1.3.2",
+      "topicId": "physics-1-t11",
+      "subTopicId": "physics-1-t11-s1",
+      "topicCode": "1.11",
       "layer": 3,
       "level": "L3",
       "difficulty": "vvi",
@@ -1191,16 +1222,17 @@
       ],
       "correctIndex": 3,
       "explanation": "SI मात्रक C·m (coulomb-metre) से विद्युत द्विध्रुव आघूर्ण (<span class=\"math-vec\">p</span>) का विमीय सूत्र [LTA] प्राप्त होता है।",
-      "explanationEn": "From its SI unit C·m (coulomb-metre), the dimensional formula of Electric dipole moment (<span class=\"math-vec\">p</span>) is [LTA]."
+      "explanationEn": "From its SI unit C·m (coulomb-metre), the dimensional formula of Electric dipole moment (<span class=\"math-vec\">p</span>) is [LTA].",
+      "questionType": "mcq"
     },
     {
       "id": "physics-ch1-pb15",
       "chapterId": 1,
       "chapterTitle": "विद्युत आवेश तथा क्षेत्र",
       "chapterTitleEn": "Electric Charges and Fields",
-      "topicId": "physics-1-t4",
-      "subTopicId": "physics-1-t4-s1",
-      "topicCode": "1.4.1",
+      "topicId": "physics-1-t10",
+      "subTopicId": "physics-1-t10-s1",
+      "topicCode": "1.10",
       "layer": 1,
       "level": "L1",
       "difficulty": "easy",
@@ -1222,16 +1254,17 @@
       ],
       "correctIndex": 1,
       "explanation": "विद्युत फ्लक्स (Φ<sub>E</sub>) का मानक SI मात्रक N m<sup>2</sup> C<sup>−1</sup> (या V·m) होता है।",
-      "explanationEn": "The standard SI unit of Electric flux (Φ<sub>E</sub>) is N m<sup>2</sup> C<sup>−1</sup> (or V·m)."
+      "explanationEn": "The standard SI unit of Electric flux (Φ<sub>E</sub>) is N m<sup>2</sup> C<sup>−1</sup> (or V·m).",
+      "questionType": "mcq"
     },
     {
       "id": "physics-ch1-pb16",
       "chapterId": 1,
       "chapterTitle": "विद्युत आवेश तथा क्षेत्र",
       "chapterTitleEn": "Electric Charges and Fields",
-      "topicId": "physics-1-t4",
-      "subTopicId": "physics-1-t4-s1",
-      "topicCode": "1.4.1",
+      "topicId": "physics-1-t10",
+      "subTopicId": "physics-1-t10-s1",
+      "topicCode": "1.10",
       "layer": 3,
       "level": "L3",
       "difficulty": "vvi",
@@ -1253,16 +1286,17 @@
       ],
       "correctIndex": 2,
       "explanation": "SI मात्रक N m<sup>2</sup> C<sup>−1</sup> (or V·m) से विद्युत फ्लक्स (Φ<sub>E</sub>) का विमीय सूत्र [ML<sup>3</sup>T<sup>−3</sup>A<sup>−1</sup>] प्राप्त होता है।",
-      "explanationEn": "From its SI unit N m<sup>2</sup> C<sup>−1</sup> (or V·m), the dimensional formula of Electric flux (Φ<sub>E</sub>) is [ML<sup>3</sup>T<sup>−3</sup>A<sup>−1</sup>]."
+      "explanationEn": "From its SI unit N m<sup>2</sup> C<sup>−1</sup> (or V·m), the dimensional formula of Electric flux (Φ<sub>E</sub>) is [ML<sup>3</sup>T<sup>−3</sup>A<sup>−1</sup>].",
+      "questionType": "mcq"
     },
     {
       "id": "physics-ch1-pb17",
       "chapterId": 1,
       "chapterTitle": "विद्युत आवेश तथा क्षेत्र",
       "chapterTitleEn": "Electric Charges and Fields",
-      "topicId": "physics-1-t4",
-      "subTopicId": "physics-1-t4-s1",
-      "topicCode": "1.4.1",
+      "topicId": "physics-1-t13",
+      "subTopicId": "physics-1-t13-s1",
+      "topicCode": "1.13",
       "layer": 3,
       "level": "L3",
       "difficulty": "vvi",
@@ -1284,16 +1318,17 @@
       ],
       "correctIndex": 0,
       "explanation": "SI मात्रक C m<sup>−2</sup> से पृष्ठ आवेश घनत्व (σ) का विमीय सूत्र [L<sup>−2</sup>TA] प्राप्त होता है।",
-      "explanationEn": "From its SI unit C m<sup>−2</sup>, the dimensional formula of Surface charge density (σ) is [L<sup>−2</sup>TA]."
+      "explanationEn": "From its SI unit C m<sup>−2</sup>, the dimensional formula of Surface charge density (σ) is [L<sup>−2</sup>TA].",
+      "questionType": "mcq"
     },
     {
       "id": "physics-ch1-pb54",
       "chapterId": 1,
       "chapterTitle": "विद्युत आवेश तथा क्षेत्र",
       "chapterTitleEn": "Electric Charges and Fields",
-      "topicId": "physics-1-t1",
-      "subTopicId": "physics-1-t1-s1",
-      "topicCode": "1.1.1",
+      "topicId": "physics-1-t2",
+      "subTopicId": "physics-1-t2-s1",
+      "topicCode": "1.2",
       "layer": 1,
       "level": "L1",
       "difficulty": "easy",
@@ -1315,16 +1350,17 @@
       ],
       "correctIndex": 1,
       "explanation": "इलेक्ट्रॉन काँच से रेशम पर चले जाते हैं, इसलिए काँच धनावेशित होता है।",
-      "explanationEn": "Electrons transfer from glass to silk, leaving the glass rod positively charged."
+      "explanationEn": "Electrons transfer from glass to silk, leaving the glass rod positively charged.",
+      "questionType": "mcq"
     },
     {
       "id": "physics-ch1-pb55",
       "chapterId": 1,
       "chapterTitle": "विद्युत आवेश तथा क्षेत्र",
       "chapterTitleEn": "Electric Charges and Fields",
-      "topicId": "physics-1-t1",
-      "subTopicId": "physics-1-t1-s1",
-      "topicCode": "1.1.1",
+      "topicId": "physics-1-t4",
+      "subTopicId": "physics-1-t4-s1",
+      "topicCode": "1.4",
       "layer": 2,
       "level": "L2",
       "difficulty": "ncert",
@@ -1346,16 +1382,17 @@
       ],
       "correctIndex": 3,
       "explanation": "प्रेरण में भौतिक स्पर्श नहीं होता, अतः प्रेरक पिंड का आवेश संरक्षित रहता है।",
-      "explanationEn": "There is no physical contact in induction, so the inducing body retains its full charge."
+      "explanationEn": "There is no physical contact in induction, so the inducing body retains its full charge.",
+      "questionType": "mcq"
     },
     {
       "id": "physics-ch1-pb56",
       "chapterId": 1,
       "chapterTitle": "विद्युत आवेश तथा क्षेत्र",
       "chapterTitleEn": "Electric Charges and Fields",
-      "topicId": "physics-1-t1",
-      "subTopicId": "physics-1-t1-s2",
-      "topicCode": "1.1.2",
+      "topicId": "physics-1-t5",
+      "subTopicId": "physics-1-t5-s1",
+      "topicCode": "1.5",
       "layer": 1,
       "level": "L1",
       "difficulty": "easy",
@@ -1377,7 +1414,8 @@
       ],
       "correctIndex": 3,
       "explanation": "q = ±ne जहाँ e = 1.6 × 10<sup>−19</sup> C मूल आवेश है।",
-      "explanationEn": "q = ±ne where e = 1.6 × 10<sup>−19</sup> C is the elementary charge."
+      "explanationEn": "q = ±ne where e = 1.6 × 10<sup>−19</sup> C is the elementary charge.",
+      "questionType": "mcq"
     }
   ],
   "shortQuestions": [
@@ -1395,7 +1433,10 @@
         "Conservation of charge: Charge can neither be created nor destroyed in an isolated system; total charge remains constant.",
         "Quantization of charge: Total charge on any body is always an integral multiple of elementary charge e = 1.6×10⁻¹⁹ C (Q = ±ne)."
       ],
-      "variants": []
+      "variants": [],
+      "topicId": "physics-1-t5",
+      "topicCode": "1.5",
+      "subTopicId": "physics-1-t5-s1"
     },
     {
       "id": "phy1-s2",
@@ -1415,7 +1456,10 @@
         "3. Tangent at any point gives the direction of electric field at that point.",
         "4. Closely spaced lines represent strong field while widely spaced lines show weak field."
       ],
-      "variants": []
+      "variants": [],
+      "topicId": "physics-1-t9",
+      "topicCode": "1.9",
+      "subTopicId": "physics-1-t9-s1"
     },
     {
       "id": "phy1-s3",
@@ -1429,7 +1473,10 @@
       "answerPointsEn": [
         "Total number of electric field lines passing normally through a surface in an electric field is electric flux (Φ_E = \\vec{E}·\\vec{A} = EA cosθ). SI unit: N·m²/C (or V·m), dimensions: [ML³T⁻³A⁻¹]."
       ],
-      "variants": []
+      "variants": [],
+      "topicId": "physics-1-t10",
+      "topicCode": "1.10",
+      "subTopicId": "physics-1-t10-s1"
     },
     {
       "id": "phy1-s4",
@@ -1443,7 +1490,9 @@
       "answerPointsEn": [
         "Ratio of absolute permittivity of a medium (ε) to permittivity of free space (ε₀) is dielectric constant (K = εᵣ = ε/ε₀). It is a unitless, dimensionless quantity."
       ],
-      "variants": []
+      "variants": [],
+      "topicId": "physics-1-t6",
+      "topicCode": "1.6"
     },
     {
       "id": "phy1-s5",
@@ -1457,7 +1506,10 @@
       "answerPointsEn": [
         "According to Gauss's theorem, total electric flux through any closed Gaussian surface in vacuum equals 1/ε₀ times the net charge enclosed within it: Φ_E = ∮ \\vec{E}·\\vec{dA} = Σq / ε₀."
       ],
-      "variants": []
+      "variants": [],
+      "topicId": "physics-1-t14",
+      "topicCode": "1.14",
+      "subTopicId": "physics-1-t14-s1"
     },
     {
       "id": "phy1-su1",
@@ -1472,7 +1524,10 @@
       "answerPointsEn": [
         "Surface charge density (σ): Charge per unit area (σ = q/A, unit C/m²).",
         "Volume charge density (ρ): Charge per unit volume (ρ = q/V, unit C/m³)."
-      ]
+      ],
+      "topicId": "physics-1-t13",
+      "topicCode": "1.13",
+      "subTopicId": "physics-1-t13-s1"
     },
     {
       "id": "phy_hw1_ch01_sq_01",
@@ -1488,7 +1543,10 @@
         "Quantization of charge: The total charge on any charged body is an integral multiple of the elementary charge (e = 1.6 \\times 10^{-19}\\text{ C}), i.e., Q = \\pm ne where n = 1, 2, 3, \\dots.",
         "Law of conservation of charge: The net charge of an isolated system always remains constant; charge can neither be created nor destroyed."
       ],
-      "variants": []
+      "variants": [],
+      "topicId": "physics-1-t5",
+      "topicCode": "1.5",
+      "subTopicId": "physics-1-t5-s1"
     },
     {
       "id": "phy_hw1_ch01_sq_02",
@@ -1504,7 +1562,10 @@
         "The electrostatic force of attraction or repulsion between two point charges is directly proportional to the product of their magnitudes and inversely proportional to the square of the distance between them: F = \\frac{1}{4\\pi\\epsilon_0}\\frac{q_1 q_2}{r^2}.",
         "Vector form: \\vec{F}_{12} = \\frac{1}{4\\pi\\epsilon_0}\\frac{q_1 q_2}{r_{12}^2}\\hat{r}_{12} and \\vec{F}_{21} = -\\vec{F}_{12}."
       ],
-      "variants": []
+      "variants": [],
+      "topicId": "physics-1-t6",
+      "topicCode": "1.6",
+      "subTopicId": "physics-1-t6-s1"
     },
     {
       "id": "phy_hw1_ch01_sq_03",
@@ -1520,7 +1581,10 @@
         "Consider an electric dipole AB of length 2l placed at an angle \\theta in a uniform electric field E.",
         "Torque \\tau = \\text{Force} \\times \\text{perpendicular distance} = qE \\times 2l\\sin\\theta = (q \\cdot 2l)E\\sin\\theta = pE\\sin\\theta. In vector form, \\vec{\\tau} = \\vec{p} \\times \\vec{E}."
       ],
-      "variants": []
+      "variants": [],
+      "topicId": "physics-1-t12",
+      "topicCode": "1.12",
+      "subTopicId": "physics-1-t12-s1"
     },
     {
       "id": "phy_hw1_ch01_sq_04",
@@ -1536,7 +1600,10 @@
         "Gauss's law: The total electric flux passing through any closed surface is equal to \\frac{1}{\\epsilon_0} times the net charge enclosed within the surface.",
         "Formula: \\phi_E = \\oint \\vec{E}\\cdot d\\vec{A} = \\frac{\\Sigma q}{\\epsilon_0}."
       ],
-      "variants": []
+      "variants": [],
+      "topicId": "physics-1-t10",
+      "topicCode": "1.10",
+      "subTopicId": "physics-1-t10-s1"
     },
     {
       "id": "phy_ext_ch01_sq_01",
@@ -1552,7 +1619,10 @@
         "They originate from positive charge and terminate at negative charge.",
         "Two electric field lines never intersect each other."
       ],
-      "variants": []
+      "variants": [],
+      "topicId": "physics-1-t9",
+      "topicCode": "1.9",
+      "subTopicId": "physics-1-t9-s1"
     },
     {
       "id": "phy_ext_ch01_sq_02",
@@ -1568,7 +1638,10 @@
         "Total electric field lines passing normally through a surface is electric flux (φ = E·A).",
         "SI unit: N·m²/C or V·m."
       ],
-      "variants": []
+      "variants": [],
+      "topicId": "physics-1-t10",
+      "topicCode": "1.10",
+      "subTopicId": "physics-1-t10-s1"
     },
     {
       "id": "phy_ext_ch01_sq_03",
@@ -1584,7 +1657,10 @@
         "Total charge on any body is always an integral multiple of elementary charge e (= 1.6×10⁻¹⁹ C).",
         "That is q = ±ne, where n is an integer."
       ],
-      "variants": []
+      "variants": [],
+      "topicId": "physics-1-t5",
+      "topicCode": "1.5",
+      "subTopicId": "physics-1-t5-s1"
     },
     {
       "id": "phy_ext_ch01_sq_04",
@@ -1600,7 +1676,10 @@
         "τ = pE sinθ; in vector form τ⃗ = p⃗ × E⃗.",
         "Torque is maximum (τ_max = pE) at θ = 90°."
       ],
-      "variants": []
+      "variants": [],
+      "topicId": "physics-1-t12",
+      "topicCode": "1.12",
+      "subTopicId": "physics-1-t12-s1"
     }
   ],
   "longQuestions": [
@@ -1618,7 +1697,10 @@
         "1. Axial position: At distance r from center O of dipole (-q, +q of length 2l), E₁ = q/[4πε₀(r-l)²] and E₂ = q/[4πε₀(r+l)²] oppose each other. Net E = E₁ - E₂ = (1/4πε₀)·[2pr/(r²-l²)²]. For r >> l, Eₐₓᵢₐₗ = (1/4πε₀)·(2p/r³).",
         "2. Equatorial position: At perpendicular bisector distance r, vertical components (E sinθ) cancel and horizontal components add: E = 2E₁ cosθ = (1/4πε₀)·[p/(r²+l²)^(3/2)]. For r >> l, E_equatorial = (1/4πε₀)·(p/r³)."
       ],
-      "variants": []
+      "variants": [],
+      "topicId": "physics-1-t11",
+      "topicCode": "1.11",
+      "subTopicId": "physics-1-t11-s1"
     },
     {
       "id": "phy1-l2",
@@ -1634,7 +1716,10 @@
         "Theorem: Total electric flux through a closed surface Φ_E = ∮ \\vec{E}·\\vec{dA} = q/ε₀.",
         "Derivation: Consider a coaxial cylindrical Gaussian surface of radius r and length l around the wire (linear charge density λ). Flux through flat ends is zero (θ=90°) and curved surface gives Φ_E = E(2πrl). By Gauss's law, E(2πrl) = λl/ε₀ ⇒ E = λ/(2πε₀r)."
       ],
-      "variants": []
+      "variants": [],
+      "topicId": "physics-1-t14",
+      "topicCode": "1.14",
+      "subTopicId": "physics-1-t14-s1"
     },
     {
       "id": "phy1-l3",
@@ -1652,7 +1737,10 @@
         "2. Proof: For spherical Gaussian surface of radius r around +q, Φ = ∮(q/4πε₀r²)dS = (q/4πε₀r²)(4πr²) = q/ε₀.",
         "3. Infinite line charge: Take coaxial cylinder of radius r, length l around linear density λ. Flat caps give zero flux (θ=90°); curved surface gives E(2πrl) = λl/ε₀ ⇒ E = λ/(2πε₀r)."
       ],
-      "variants": []
+      "variants": [],
+      "topicId": "physics-1-t14",
+      "topicCode": "1.14",
+      "subTopicId": "physics-1-t14-s1"
     },
     {
       "id": "phy_hw1_ch01_lq_01",
@@ -1674,7 +1762,10 @@
         "Vertical components E_1\\sin\\theta and E_2\\sin\\theta cancel out while horizontal components add up: E = 2E_1\\cos\\theta = 2\\left(\\frac{1}{4\\pi\\epsilon_0}\\frac{q}{r^2+l^2}\\right)\\frac{l}{\\sqrt{r^2+l^2}} = \\frac{1}{4\\pi\\epsilon_0}\\frac{p}{(r^2+l^2)^{3/2}}.",
         "For l ≪ r, the equatorial electric field is E = \\frac{1}{4\\pi\\epsilon_0}\\frac{p}{r^3}."
       ],
-      "variants": []
+      "variants": [],
+      "topicId": "physics-1-t11",
+      "topicCode": "1.11",
+      "subTopicId": "physics-1-t11-s1"
     },
     {
       "id": "phy_hw1_ch01_lq_02",
@@ -1696,7 +1787,10 @@
         "Flux through the two flat ends is zero (\\theta = 90^\\circ), while through the curved surface (\\theta = 0^\\circ) it is \\phi_E = E(2\\pi r l).",
         "By Gauss's law, \\frac{q}{\\epsilon_0} = E(2\\pi r l) ⟹ E = \\frac{q}{2\\pi\\epsilon_0 r l} = \\frac{\\lambda}{2\\pi\\epsilon_0 r} = \\frac{1}{4\\pi\\epsilon_0}\\frac{2\\lambda}{r}."
       ],
-      "variants": []
+      "variants": [],
+      "topicId": "physics-1-t14",
+      "topicCode": "1.14",
+      "subTopicId": "physics-1-t14-s1"
     },
     {
       "id": "phy_ext_ch01_lq_01",
@@ -1714,7 +1808,10 @@
         "Enclosed charge q = λl, so flux φ = E(2πrl) = λl/ε₀.",
         "Hence E = λ / (2πε₀r), directed radially outward."
       ],
-      "variants": []
+      "variants": [],
+      "topicId": "physics-1-t14",
+      "topicCode": "1.14",
+      "subTopicId": "physics-1-t14-s1"
     },
     {
       "id": "phy_ext_ch01_lq_02",
@@ -1732,7 +1829,10 @@
         "At equatorial point (r >> a): E_eq = kp / r³ opposite to dipole moment.",
         "Thus E_axial = 2 E_eq."
       ],
-      "variants": []
+      "variants": [],
+      "topicId": "physics-1-t11",
+      "topicCode": "1.11",
+      "subTopicId": "physics-1-t11-s1"
     }
   ],
   "fullNotesHtml": "<section class=\"hw-notes-block\" data-hw=\"hw1\"><h3>✍️ हस्तलिखित नोट्स + NCERT इन्फोग्राफिक्स</h3><h4>स्थिरवैद्युतिकी और आवेश का परिचय</h4><ul><li>स्थिर आवेश के अध्ययन को स्थिरवैद्युतिकी (Electrostatics) और गतिमान आवेश के अध्ययन को धारा विद्युत (Current Electricity) कहते हैं।</li><li>स्थिर आवेश केवल वैद्युत क्षेत्र उत्पन्न करता है, एकसमान वेग से गतिशील आवेश वैद्युत और चुम्बकीय दोनों क्षेत्र उत्पन्न करता है, तथा त्वरित आवेश वैद्युत क्षेत्र, चुम्बकीय क्षेत्र और विद्युत चुम्बकीय विकिरण उत्पन्न करता है।</li><li>आवेशन की तीन विधियाँ हैं: घर्षण द्वारा (इलेक्ट्रॉन स्थानांतरण, m_- > m_+), चालन द्वारा (संपर्क से), और प्रेरण द्वारा (बिना संपर्क के आवेश का पुनर्वितरण)।</li><li>आवेश एक अदिश राशि है। SI मात्रक कूलम्ब (C), CGS मात्रक स्टेट कूलम्ब (1\\text{ C} = 3 \\times 10^9\\text{ e.s.u.}), अन्य मात्रक 1\\text{ e.m.u.} = 10\\text{ C}, सबसे छोटा मात्रक फ्रैंकलिन (1\\text{ F} = 3.33 \\times 10^{-10}\\text{ C}), सबसे बड़ा मात्रक फैराडे (1\\text{ Faraday} = 96500\\text{ C}) है।</li><li>मूल कण: इलेक्ट्रॉन (m_e = 9.1 \\times 10^{-31}\\text{ kg}, q_e = -1.6 \\times 10^{-19}\\text{ C}), प्रोटॉन (m_p = 1.67 \\times 10^{-27}\\text{ kg}, q_p = +1.6 \\times 10^{-19}\\text{ C}), न्यूट्रॉन (m_n = 1.67 \\times 10^{-27}\\text{ kg}, q_n = 0), ड्यूट्रॉन (m_d = 2m_p = 3.34 \\times 10^{-27}\\text{ kg}, q_d = +1.6 \\times 10^{-19}\\text{ C}), \\alpha-कण (m_\\alpha = 4m_p, q_\\alpha = +3.2 \\times 10^{-19}\\text{ C}).</li></ul><h4>आवेश के गुण और कूलाम का नियम</h4><ul><li>समान आवेश प्रतिकर्षित और विपरीत आवेश आकर्षित करते हैं। कुल आवेश सभी आवेशों का बीजगणितीय योग होता है।</li><li>विलगित निकाय का नेट आवेश सदैव संरक्षित रहता है। आवेश का क्वाण्टीकरण: Q = \\pm ne, जहाँ n = 1, 2, 3, \\dots और e = 1.6 \\times 10^{-19}\\text{ C}।</li><li>कूलाम का नियम: निर्वात में F = \\frac{1}{4\\pi\\epsilon_0} \\frac{q_1 q_2}{r^2}, जहाँ \\frac{1}{4\\pi\\epsilon_0} = 9 \\times 10^9\\text{ N}\\cdot\\text{m}^2/\\text{C}^2 और \\epsilon_0 = 8.85 \\times 10^{-12}\\text{ C}^2/\\text{N}\\cdot\\text{m}^2, विमा [M^{-1}L^{-3}T^4A^2]।</li><li>सदिश रूप: \\vec{F}_{12} = \\frac{1}{4\\pi\\epsilon_0} \\frac{q_1 q_2}{r_{12}^2} \\hat{r}_{12} तथा \\vec{F}_{21} = -\\vec{F}_{12}।</li><li>परावैद्युत माध्यम (K) में बल: F_m = \\frac{1}{4\\pi\\epsilon_0 K} \\frac{q_1 q_2}{r^2}, जहाँ K = \\frac{\\epsilon}{\\epsilon_0} (वायु के लिए K = 1, परावैद्युत के लिए K > 1, चालक के लिए K = \\infty)।</li></ul><h4>वैद्युत क्षेत्र और वैद्युत द्विध्रुव</h4><ul><li>वैद्युत क्षेत्र की तीव्रता: \\vec{E} = \\frac{\\vec{F}}{q_0} (सदिश राशि, मात्रक \\text{N/C}, विमा [MLT^{-3}A^{-1}])। बिंदु आवेश के कारण: E = \\frac{1}{4\\pi\\epsilon_0 K} \\frac{q}{r^2}।</li><li>वैद्युत द्विध्रुव आघूर्ण: p = q \\times 2l, दिशा -q से +q की ओर, मात्रक \\text{C}\\cdot\\text{m} या डेबाई (1\\text{ D} = \\frac{1}{3} \\times 10^{-29}\\text{ C}\\cdot\\text{m}), विमा [LTA]। उदाहरण: \\text{HCl}, \\text{H}_2\\text{O}, \\text{HBr}।</li><li>एकसमान वैद्युत क्षेत्र में द्विध्रुव पर बल आघूर्ण: \\vec{\\tau} = \\vec{p} \\times \\vec{E} या \\tau = pE\\sin\\theta (\\theta = 0^\\circ पर \\tau_{min} = 0, \\theta = 90^\\circ पर \\tau_{max} = pE)।</li><li>द्विध्रुव के कारण वैद्युत क्षेत्र: अक्षीय स्थिति में E = \\frac{1}{4\\pi\\epsilon_0} \\frac{2p}{r^3}, निरक्षीय स्थिति में E = \\frac{1}{4\\pi\\epsilon_0} \\frac{p}{r^3}, तथा किसी सामान्य बिंदु पर E = \\frac{1}{4\\pi\\epsilon_0} \\frac{p}{r^3}\\sqrt{3\\cos^2\\theta + 1}।</li></ul><h4>आवेश घनत्व, वैद्युत फ्लक्स और गाउस का नियम</h4><ul><li>रेखीय आवेश घनत्व \\lambda = \\frac{q}{l} (\\text{C/m}), पृष्ठ आवेश घनत्व \\sigma = \\frac{q}{A} (\\text{C/m}^2), आयतन आवेश घनत्व \\rho = \\frac{q}{V} (\\text{C/m}^3)।</li><li>वैद्युत फ्लक्स: d\\phi_E = \\vec{E}\\cdot d\\vec{A} = E dA \\cos\\theta, मात्रक \\text{N}\\cdot\\text{m}^2/\\text{C} या वोल्ट-मीटर (\\text{V}\\cdot\\text{m})।</li><li>गाउस का नियम: किसी बंद पृष्ठ से गुजरने वाला कुल वैद्युत फ्लक्स \\phi_E = \\frac{\\Sigma q}{\\epsilon_0} होता है।</li><li>अनंत लम्बाई के आवेशित तार के कारण क्षेत्र: E = \\frac{\\lambda}{2\\pi\\epsilon_0 r} = \\frac{1}{4\\pi\\epsilon_0} \\frac{2\\lambda}{r} (E \\propto \\frac{1}{r})।</li><li>अनंत समतल आवेशित चादर के कारण क्षेत्र: E = \\frac{\\sigma}{2\\epsilon_0}। दो समांतर विपरीत आवेशित चादरों के बीच E = \\frac{\\sigma}{\\epsilon_0} और बाहर E = 0।</li><li>गोलीय कोश (त्रिज्या R) के कारण क्षेत्र: बाहर (r > R) E = \\frac{1}{4\\pi\\epsilon_0}\\frac{q}{r^2} = \\frac{\\sigma R^2}{\\epsilon_0 r^2}, पृष्ठ पर (r = R) E = \\frac{\\sigma}{\\epsilon_0}, अंदर (r < R) E = 0।</li></ul><div class=\"diagram-card\"><h4>📐 एकसमान वैद्युत क्षेत्र में वैद्युत द्विध्रुव पर बल आघूर्ण</h4><svg viewBox='0 0 600 320' xmlns='[http://www.w3.org/2000/svg](http://www.w3.org/2000/svg)'><rect width='600' height='320' fill='#ffffff'/><defs><marker id='arrowBlue' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M 0 0 L 10 5 L 0 10 z' fill='#2563eb'/></marker><marker id='arrowRed' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto-start-reverse'><path d='M 0 0 L 10 5 L 0 10 z' fill='#dc2626'/></marker></defs><g stroke='#2563eb' stroke-width='1.5' marker-end='url(#arrowBlue)'><line x1='50' y1='60' x2='540' y2='60'/><line x1='50' y1='120' x2='540' y2='120'/><line x1='50' y1='180' x2='540' y2='180'/><line x1='50' y1='240' x2='540' y2='240'/></g><text x='550' y='65' font-family='sans-serif' font-size='16' font-weight='bold' fill='#2563eb'>E</text><line x1='220' y1='220' x2='370' y2='95' stroke='#111827' stroke-width='4'/><line x1='220' y1='220' x2='370' y2='220' stroke='#6b7280' stroke-width='1.5' stroke-dasharray='5,5'/><line x1='370' y1='95' x2='370' y2='220' stroke='#6b7280' stroke-width='1.5' stroke-dasharray='5,5'/><circle cx='220' cy='220' r='10' fill='#ef4444'/><text x='214' y='225' font-family='sans-serif' font-size='14' fill='#ffffff' font-weight='bold'>-</text><text x='205' y='250' font-family='sans-serif' font-size='14' fill='#111827'>B (-q)</text><circle cx='370' cy='95' r='10' fill='#10b981'/><text x='365' y='100' font-family='sans-serif' font-size='14' fill='#ffffff' font-weight='bold'>+</text><text x='360' y='80' font-family='sans-serif' font-size='14' fill='#111827'>A (+q)</text><text x='375' y='235' font-family='sans-serif' font-size='14' fill='#111827'>C</text><line x1='380' y1='95' x2='460' y2='95' stroke='#dc2626' stroke-width='2.5' marker-end='url(#arrowRed)'/><text x='465' y='100' font-family='sans-serif' font-size='14' fill='#dc2626' font-weight='bold'>F = +qE</text><line x1='210' y1='220' x2='130' y2='220' stroke='#dc2626' stroke-width='2.5' marker-end='url(#arrowRed)'/><text x='65' y='215' font-family='sans-serif' font-size='14' fill='#dc2626' font-weight='bold'>F = -qE</text><text x='275' y='150' font-family='sans-serif' font-size='14' fill='#111827'>2l</text><text x='378' y='165' font-family='sans-serif' font-size='14' fill='#374151'>2l sinθ</text><path d='M 255 220 A 35 35 0 0 0 247 198' fill='none' stroke='#111827' stroke-width='1.5'/><text x='260' y='212' font-family='sans-serif' font-size='14' fill='#111827'>θ</text><text x='190' y='295' font-family='sans-serif' font-size='15' font-weight='bold' fill='#111827'>τ = pE sinθ | τ = p × E</text></svg><p>एकसमान वैद्युत क्षेत्र E में θ कोण पर स्थित द्विध्रुव AB (लम्बाई 2l) पर बल युग्म τ = pE sinθ कार्य करता है।</p></div></section><section class=\"ncert-subtopic\" data-topic-code=\"1.1\" data-section=\"theory\"><h2>1.1 भूमिका (स्थिरवैद्युतिकी परिचय) (Introduction)</h2>\n<p class=\"ncert-overview-lead\"><strong>अध्याय परिचय:</strong> स्थिरवैद्युतिकी (Electrostatics): भौतिकी की वह शाखा जिसमें स्थिर आवेश एवं उसके विद्युत प्रभावों का अध्ययन किया जाता है। जबकि गतिमान आवेश का अध्ययन धारा विद्युत (Current Electricity) कहलाता है। कूलॉम का नियम: किन्हीं दो स्थिर बिंदु आवेशों (q₁ व q₂) के मध्य लगने वाला आकर्षण या प्रतिकर्षण बल दोनों आवेशों के गुणनफल के अनुक्रमानुपाती तथा उनके बीच की दूरी (r) के वर्ग के व्युत्क्रमानुपाती होता है: F = (1 / 4πε₀) · (q₁q₂ / r</p>\n<p class=\"ncert-concept-lead\">Electrostatics deals with static charges, fields, and potentials.</p>\n<ul>\n            <li><strong>NCERT मुख्य अवधारणा:</strong> भूमिका (स्थिरवैद्युतिकी परिचय) अध्याय 1 का प्रमुख बोर्ड टॉपिक है। मुख्य सूत्र/तथ्य: Electrostatics deals with static charges, fields, and potentials.</li>\n            <li><strong>बोर्ड परीक्षा फोकस:</strong> इस NCERT उप-टॉपिक की परिभाषा, SI मात्रक, शर्तें एवं व्यंजक 1-अंक, 2-अंक तथा 5-अंक के प्रश्नों के लिए अत्यंत उपयोगी हैं।</li>\n          </ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.2\" data-section=\"theory\"><h2>1.2 वैद्युत आवेश (Electric Charge)</h2>\n<p class=\"ncert-concept-lead\">Two kinds of charge (+ and -); like charges repel, unlike attract.</p>\n<ul><li>विशिष्ट आवेश (Specific Charge) = q / m (आवेश एवं द्रव्यमान का अनुपात)।</li><li>VVI बोर्ड प्रश्न (2 अंक): आवेश का क्वाण्टीकरण (Quantization of Charge) क्या है?: किसी आवेशित वस्तु पर कुल आवेश सदैव मूल आवेश (e = 1.6 × 10⁻¹⁹ C) का पूर्ण गुणज होता है, अर्थात् Q = ±ne (जहाँ n = 1, 2, 3...)। यह इलेक्ट्रॉन के पूर्ण संख्या में स्थानांतरण के कारण होता है।</li><li>एकसमान वैद्युत क्षेत्र में बल रेखाएँ परस्पर समानांतर एवं समदूरस्थ होती हैं।</li></ul>\n<div class=\"diagram-card\" data-section=\"diagrams\"><div class=\"svg-box\"><svg viewBox='0 0 360 110' width='100%' xmlns='http://www.w3.org/2000/svg'><rect width='360' height='110' fill='#ffffff'/><line x1='30' y1='55' x2='90' y2='55' stroke='#1e293b' stroke-width='2'/><polygon points='30,55 38,51 38,59' fill='#1e293b'/><text x='32' y='44' font-size='11' font-weight='bold' fill='#0f172a'>F₁₂</text><circle cx='105' cy='55' r='14' fill='#e2e8f0' stroke='#0f172a' stroke-width='1.5'/><text x='98' y='59' font-size='11' font-weight='bold' fill='#0f172a'>+q₁</text><line x1='119' y1='55' x2='241' y2='55' stroke='#0f172a' stroke-width='1.5' stroke-dasharray='4,3'/><text x='176' y='47' font-size='11' font-weight='bold' fill='#0f172a'>r</text><circle cx='255' cy='55' r='14' fill='#e2e8f0' stroke='#0f172a' stroke-width='1.5'/><text x='248' y='59' font-size='11' font-weight='bold' fill='#0f172a'>+q₂</text><line x1='269' y1='55' x2='330' y2='55' stroke='#1e293b' stroke-width='2'/><polygon points='330,55 322,51 322,59' fill='#1e293b'/><text x='305' y='44' font-size='11' font-weight='bold' fill='#0f172a'>F₂₁</text><text x='115' y='95' font-size='11' fill='#334155'>F = (1 / 4πε₀) · (q₁q₂ / r²)  |  F₂₁ = -F₁₂</text></svg></div>\n<div class=\"table-wrap\" data-section=\"tables\">\n<div class=\"table-title\">वैद्युत आवेश (Electric Charge) एवं द्रव्यमान (Mass) में तुलना</div>\n<table><thead><tr><th>क्र.</th><th>वैद्युत आवेश (Electric Charge)</th><th>द्रव्यमान (Mass)</th></tr></thead><tbody>\n<tr><td>1</td><td>आवेश धनात्मक (+ve), ऋणात्मक (-ve) या शून्य हो सकता है।</td><td>द्रव्यमान सदैव धनात्मक (+ve) होता है।</td></tr>\n<tr><td>2</td><td>आवेश का मान वस्तु के वेग पर निर्भर नहीं करता (निश्चर)।</td><td>द्रव्यमान वेग बढ़ने पर बढ़ता है: m = m₀ / √(1 - v²/c²)</td></tr>\n<tr><td>3</td><td>आवेश सदैव संरक्षित रहता है।</td><td>द्रव्यमान ऊर्जा में परिवर्तित हो सकता है (E = mc²)।</td></tr>\n</tbody></table></div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 1.2)</div>\n    <div class=\"ncert-intext-q\">आवेश संरक्षण का सिद्धांत तथा आवेश के क्वाण्टीकरण से आप क्या समझते हैं?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">आवेश संरक्षण: किसी विलगित निकाय में आवेश न तो उत्पन्न किया जा सकता है और न ही नष्ट, कुल आवेश सदैव नियत रहता है। आवेश का क्वाण्टीकरण: किसी वस्तु पर कुल आवेश सदैव मूल आवेश (e = 1.6 × 10⁻¹⁹ C) का पूर्ण गुणज होता है (Q = ±ne)।</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.3\" data-section=\"theory\"><h2>1.3 चालक तथा विद्युतरोधी (Conductors and Insulators)</h2>\n<p class=\"ncert-concept-lead\">Conductors allow free movement of electrons; insulators/dielectrics bind charges locally.</p>\n<ul><li>चालक (जैसे ताँबा/लोहा) के लिए परावैद्युतांक K = ∞ होता है, अतः दो आवेशों के बीच धातु की पट्टी रखने पर बल शून्य हो जाता है।</li><li>अक्षीय तथा निरक्षीय स्थितियों में समान दूरी पर वैद्युत क्षेत्र की तीव्रताओं का अनुपात Eₐₓᵢₐₗ : E_equatorial = 2 : 1 होता है।</li><li>आवेशित खोखले गोले (चालक गोले) के भीतर वैद्युत क्षेत्र की तीव्रता सदैव शून्य (E = 0) होती है — इसी सिद्धांत पर स्थिरवैद्युत परिरक्षण (Electrostatic Shielding) काम करता है।</li></ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.4\" data-section=\"theory\"><h2>1.4 प्रेरण द्वारा आवेशन (Charging by Induction)</h2>\n<p class=\"ncert-concept-lead\">Redistribution of charges on a neutral conductor without direct physical contact.</p>\n<ul>\n            <li><strong>NCERT मुख्य अवधारणा:</strong> प्रेरण द्वारा आवेशन अध्याय 1 का प्रमुख बोर्ड टॉपिक है। मुख्य सूत्र/तथ्य: Redistribution of charges on a neutral conductor without direct physical contact.</li>\n            \n          </ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 1.4)</div>\n    <div class=\"ncert-intext-q\">किसी बंद पृष्ठ के भीतर यदि +q तथा -q के दो बराबर व विपरीत आवेश (एक वैद्युत द्विध्रुव) रखे हों, तो पृष्ठ से गुजरने वाला कुल वैद्युत फ्लक्स होगा:</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">शून्य (0) — कुल परिबद्ध आवेश Σq = +q - q = 0, अतः गाउस नियम से Φ_E = Σq / ε₀ = 0।</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.5\" data-section=\"theory\"><h2>1.5 वैद्युत आवेश के मूल गुण (Basic Properties of Electric Charge)</h2>\n<div class=\"math-eq-callout\">q = ±ne (e = 1.6 × 10⁻¹⁹ C); Additivity, Conservation & Quantisation of charge.</div>\n<ul><li>स्थिरवैद्युतिकी (Electrostatics): भौतिकी की वह शाखा जिसमें स्थिर आवेश एवं उसके विद्युत प्रभावों का अध्ययन किया जाता है। जबकि गतिमान आवेश का अध्ययन धारा विद्युत (Current Electricity) कहलाता है।</li><li>आवेश (Charge): किसी पदार्थ का वह गुण जिसके कारण वह अपने चारों ओर वैद्युत क्षेत्र उत्पन्न करता है। यह एक अदिश राशि (Scalar) है।</li><li>आवेशन की 3 विधियाँ: (1) घर्षण द्वारा (Charging by Friction — इलेक्ट्रॉन त्यागने वाला धनावेशित और ग्रहण करने वाला ऋणावेशित होता है), (2) चालन द्वारा (Charging by Conduction — प्रत्यक्ष संपर्क से आवेश स्थानांतरण), (3) प्रेरण द्वारा (Charging by Induction — बिना स्पर्श किए आवेश पुनर्वितरण)।</li><li>मूल कणों के मान: इलेक्ट्रॉन (e): आवेश = -1.6 × 10⁻¹⁹ C, द्रव्यमान = 9.1 × 10⁻³¹ kg; प्रोटॉन (p): आवेश = +1.6 × 10⁻¹⁹ C, द्रव्यमान = 1.67 × 10⁻²⁷ kg; न्यूट्रॉन (n): आवेश = 0, द्रव्यमान = 1.67 × 10⁻²⁷ kg; α-कण (₂He⁴ नाभिक): आवेश = +3.2 × 10⁻¹⁹ C, द्रव्यमान = 4 mₚ।</li><li>आवेश के 4 प्रमुख गुण: (1) समजातीय आवेशों में प्रतिकर्षण व विजातीय आवेशों में आकर्षण होता है। (2) आवेशों की योज्यता: कुल आवेश सभी आवेशों के बीजगणितीय योग के बराबर होता है। (3) आवेश संरक्षण का नियम: किसी विलगित निकाय (Isolated system) का कुल आवेश सदैव नियत रहता है। (4) आवेश का क्वाण्टीकरण (Quantization): Q = ±ne (जहाँ n = 1, 2, 3... एवं e = 1.6 × 10⁻¹⁹ C)।</li></ul>\n<div class=\"ncert-box\"><strong>NCERT प्रमुख तथ्य:</strong><ul><li>SI मात्रक: कूलॉम (Coulomb, C) | CGS मात्रक: स्टेट कूलॉम (e.s.u.) या फ्रैंकलिन (1 C = 3 × 10⁹ e.s.u. | 1 e.m.u. / ab-coulomb = 10 C | 1 फैराडे = 96500 C)।</li></ul></div>\n</div>\n\n<div class=\"vvi-alert\" data-section=\"vvi\"><strong>VVI बोर्ड प्रश्न (2 अंक): आवेश का क्वाण्टीकरण (Quantization of Charge) क्या है?</strong><div>किसी आवेशित वस्तु पर कुल आवेश सदैव मूल आवेश (e = 1.6 × 10⁻¹⁹ C) का पूर्ण गुणज होता है, अर्थात् Q = ±ne (जहाँ n = 1, 2, 3...)। यह इलेक्ट्रॉन के पूर्ण संख्या में स्थानांतरण के कारण होता है।</div></div>\n</section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.6\" data-section=\"theory\"><h2>1.6 कूलॉम का नियम (Coulomb's Law)</h2>\n<div class=\"math-eq-callout\">F = (1 / 4πε₀) · (|q₁q₂| / r²), 1/(4πε₀) = 9 × 10⁹ N·m²/C²</div>\n<ul><li>VVI 5-अंक दीर्घ उत्तरीय प्रश्न: गाउस का प्रमेय लिखें एवं इससे कूलॉम के नियम की व्युत्पत्ति करें।: केंद्र पर +q आवेश मानकर r त्रिज्या का गोलीय गॉसीय पृष्ठ खींचने पर: Φ_E = ∮ E·dA cos0° = E(4πr²)। गाउस प्रमेय से Φ_E = q/ε₀ रखने पर E = (1/4πε₀)·(q/r²) प्राप्त होता है। परीक्षण आवेश q₀ रखने पर F = q₀E = (1/4πε₀)·(qq₀/r²) सिद्ध होता है।</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 1.6)</div>\n    <div class=\"ncert-intext-q\">किसी आवेशित वस्तु पर 1 कूलॉम आवेश उत्पन्न करने के लिए उसमें से कितने इलेक्ट्रॉन निकालने होंगे?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">6.25 × 10¹⁸ — n = Q / e = 1 / (1.6 × 10⁻¹⁹) = 6.25 × 10¹⁸ इलेक्ट्रॉन।</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.7\" data-section=\"theory\"><h2>1.7 बहुल आवेशों के बीच बल (अध्यारोपण सिद्धांत) (Forces between Multiple Charges)</h2>\n<div class=\"math-eq-callout\"><span class=\"math-vec\">F</span>₁ = <span class=\"math-vec\">F</span>₁₂ + <span class=\"math-vec\">F</span>₁₃ + ... + <span class=\"math-vec\">F</span>₁ₙ</div>\n</section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.8\" data-section=\"theory\"><h2>1.8 वैद्युत क्षेत्र (Electric Field)</h2>\n<div class=\"math-eq-callout\"><span class=\"math-vec\">E</span> = lim(q₀→0) <span class=\"math-vec\">F</span> / q₀ = (1 / 4πε₀) · (q / r²) r̂</div>\n<ul><li>VVI बोर्ड प्रश्न (2 अंक): दो वैद्युत बल रेखाएँ एक-दूसरे को कभी क्यों नहीं काटतीं?: यदि दो वैद्युत बल रेखाएँ एक-दूसरे को किसी बिंदु पर काटें, तो उस कटान बिंदु पर दोनों वक्रों पर दो स्पर्श रेखाएँ खींची जा सकेंगी, जो उस बिंदु पर वैद्युत क्षेत्र की दो दिशाएँ प्रदर्शित करेंगी—जो कि असंभव है।</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 1.8)</div>\n    <div class=\"ncert-intext-q\">वैद्युत बल रेखाओं के किन्हीं चार प्रमुख गुणों को लिखें।</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">1. ये धनावेश से प्रारंभ होकर ऋणावेश पर समाप्त होती हैं। 2. ये कभी बंद लूप नहीं बनातीं और न ही एक-दूसरे को काटती हैं।</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.9\" data-section=\"theory\"><h2>1.9 वैद्युत क्षेत्र रेखाएँ (Electric Field Lines)</h2>\n<div class=\"math-eq-callout\">Start on +ve charge, end on -ve charge, never intersect, tangent gives direction of <span class=\"math-vec\">E</span>.</div>\n<ul><li>वैद्युत क्षेत्र (Electric Field): किसी आवेश के चारों ओर का वह क्षेत्र जहाँ किसी अन्य परीक्षण आवेश (+q₀) को लाने पर वह आकर्षण या प्रतिकर्षण बल का अनुभव करता है।</li><li>वैद्युत क्षेत्र की तीव्रता (E): वैद्युत क्षेत्र में स्थित एकांक धनावेश (परीक्षण आवेश +q₀) पर लगने वाले बल (F) तथा परीक्षण आवेश के अनुपात को वैद्युत क्षेत्र की तीव्रता कहते हैं: <span class=\"math-vec\">E</span> = <span class=\"math-vec\">F</span> / q₀। यह एक सदिश राशि है। मात्रक: N/C या V/m | विमा: [MLT⁻³A⁻¹]।</li><li>बिंदु आवेश के कारण वैद्युत क्षेत्र: E = (1 / 4πε₀K) · (q / r²) (वायु/निर्वात में K = 1)।</li><li>वैद्युत बल रेखाएँ (Electric Field Lines): वैद्युत क्षेत्र में खींचा गया वह काल्पनिक निष्कोण वक्र जिस पर एकांक धनावेश चलता है। ये धनावेश से निकलकर ऋणावेश पर समाप्त होती हैं और कभी भी एक-दूसरे को नहीं काटतीं (क्योंकि कटान बिंदु पर वैद्युत क्षेत्र की दो दिशाएँ संभव नहीं हैं)।</li></ul>\n<div class=\"diagram-caption\">चित्र 1.1: दो बिंदु आवेशों के मध्य कूलॉम बल एवं सदिश निरूपण (F₂₁ = -F₁₂)</div>\n\n<div class=\"vvi-alert\" data-section=\"vvi\"><strong>VVI बोर्ड प्रश्न (2 अंक): दो वैद्युत बल रेखाएँ एक-दूसरे को कभी क्यों नहीं काटतीं?</strong><div>यदि दो वैद्युत बल रेखाएँ एक-दूसरे को किसी बिंदु पर काटें, तो उस कटान बिंदु पर दोनों वक्रों पर दो स्पर्श रेखाएँ खींची जा सकेंगी, जो उस बिंदु पर वैद्युत क्षेत्र की दो दिशाएँ प्रदर्शित करेंगी—जो कि असंभव है।</div></div>\n\n<div class=\"diagram-card\" data-section=\"diagrams\"><div class=\"svg-box\"><svg viewBox='0 0 360 125' width='100%' xmlns='http://www.w3.org/2000/svg'><rect width='360' height='125' fill='#ffffff'/><circle cx='80' cy='80' r='13' fill='#fee2e2' stroke='#0f172a' stroke-width='1.5'/><text x='73' y='84' font-size='11' font-weight='bold'>-q</text><line x1='93' y1='80' x2='187' y2='80' stroke='#0f172a' stroke-width='2'/><circle cx='140' cy='80' r='3' fill='#0f172a'/><text x='136' y='96' font-size='10'>O</text><circle cx='200' cy='80' r='13' fill='#dbeafe' stroke='#0f172a' stroke-width='1.5'/><text x='192' y='84' font-size='11' font-weight='bold'>+q</text><line x1='213' y1='80' x2='315' y2='80' stroke='#0f172a' stroke-width='1.2' stroke-dasharray='3,3'/><circle cx='320' cy='80' r='4' fill='#0f172a'/><text x='275' y='72' font-size='10' font-weight='bold'>S (अक्षीय: 2p/r³)</text><line x1='140' y1='80' x2='140' y2='22' stroke='#0f172a' stroke-width='1.2' stroke-dasharray='3,3'/><circle cx='140' cy='18' r='4' fill='#0f172a'/><text x='148' y='24' font-size='10' font-weight='bold'>P (निरक्षीय: p/r³)</text><text x='115' y='115' font-size='10' fill='#334155'>← l → ← l → (कुल लंबाई = 2l)</text></svg></div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.10\" data-section=\"theory\"><h2>1.10 वैद्युत फ्लक्स (Electric Flux)</h2>\n<div class=\"math-eq-callout\">Φₑ = <span class=\"math-vec\">E</span> · Δ<span class=\"math-vec\">S</span> = E ΔS cosθ (Unit: N·m²/C or V·m)</div>\n\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 1.10)</div>\n    <div class=\"ncert-intext-q\">वैद्युत फ्लक्स (Electric Flux) को परिभाषित करें तथा इसका SI मात्रक व विमा लिखें।</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">वैद्युत क्षेत्र में स्थित किसी पृष्ठ से अभिलंबवत् गुजरने वाली कुल वैद्युत बल रेखाओं की संख्या को वैद्युत फ्लक्स (Φ_E = <span class=\"math-vec\">E</span>·<span class=\"math-vec\">A</span> = EA cosθ) कहते हैं। इसका SI मात्रक N·m²/C (या Volt·meter) तथा विमा [ML³T⁻³A⁻¹] है।</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.11\" data-section=\"theory\"><h2>1.11 वैद्युत द्विध्रुव (Electric Dipole)</h2>\n<div class=\"math-eq-callout\"><span class=\"math-vec\">p</span> = q(2<span class=\"math-vec\">a</span>); E_axial = (1/4πε₀)(2p/r³); E_eq = (1/4πε₀)(p/r³)</div>\n<ul><li>वैद्युत द्विध्रुव (Electric Dipole): जब दो समान परिमाण परंतु विपरीत प्रकृति के बिंदु आवेश (-q तथा +q) एक-दूसरे से अत्यंत अल्प दूरी (2l) पर स्थित हों, तो इस निकाय को वैद्युत द्विध्रुव कहते हैं (उदा. HCl, H₂O, HBr)।</li><li>वैद्युत द्विध्रुव आघूर्ण (<span class=\"math-vec\">p</span>): किसी एक आवेश के परिमाण (q) तथा दोनों आवेशों के बीच की अल्प दूरी (2l) के गुणनफल को द्विध्रुव आघूर्ण कहते हैं: p = q · 2l। यह सदिश राशि है जिसकी दिशा सदैव ऋण आवेश (-q) से धन आवेश (+q) की ओर होती है। मात्रक: C·m या डेबाई (1 Debye = 3.33 × 10⁻³⁰ C·m) | विमा: [LTA]।</li><li>द्विध्रुव के कारण वैद्युत क्षेत्र की तीव्रता (5-अंक VVI व्यंजक): (1) अक्षीय स्थिति (Axial / End-on Position, θ = 0°): Eₐₓᵢₐₗ = (1 / 4πε₀) · (2p / r³) (दिशा <span class=\"math-vec\">p</span> के अनुदिश)। (2) निरक्षीय स्थिति (Equatorial / Broadside-on Position, θ = 90°): E_equatorial = (1 / 4πε₀) · (p / r³) (दिशा <span class=\"math-vec\">p</span> के विपरीत)। अतः Eₐₓᵢₐₗ = 2 · E_equatorial। (3) किसी व्यापक बिंदु (r, θ) पर: E = (1 / 4πε₀) · (p / r³) √(3cos²θ + 1)।</li></ul></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.12\" data-section=\"theory\"><h2>1.12 एकसमान बाह्य क्षेत्र में द्विध्रुव (Dipole in a Uniform External Field)</h2>\n<div class=\"math-eq-callout\"><span class=\"math-vec\">τ</span> = <span class=\"math-vec\">p</span> × <span class=\"math-vec\">E</span> = pE sinθ (Net force <span class=\"math-vec\">F</span>_net = 0)</div>\n<ul><li>एकसमान वैद्युत क्षेत्र में द्विध्रुव पर बल आघूर्ण (Torque): τ = pE sinθ या <span class=\"math-vec\">τ</span> = <span class=\"math-vec\">p</span> × <span class=\"math-vec\">E</span>। जब θ = 0° (स्थायी संतुलन) तो τₘᵢₙ = 0; जब θ = 90° तो τₘₐₓ = pE।</li></ul>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 1.12)</div>\n    <div class=\"ncert-intext-q\">पृष्ठ आवेश घनत्व (Surface Charge Density, σ) का SI मात्रक क्या होता है?</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">कूलॉम / मीटर² (C·m⁻²) — पृष्ठ आवेश घनत्व σ = q / A होता है, अतः इसका SI मात्रक C/m² है।</div>\n    </details>\n  </div></section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.13\" data-section=\"theory\"><h2>1.13 सतत आवेश वितरण (Continuous Charge Distribution)</h2>\n<div class=\"math-eq-callout\">Linear λ = Δq/Δl, Surface σ = Δq/ΔS, Volume ρ = Δq/ΔV</div>\n</section>\n<section class=\"ncert-subtopic\" data-topic-code=\"1.14\" data-section=\"theory\"><h2>1.14 गाउस का नियम एवं गाउस नियम के अनुप्रयोग (Gauss's Law &amp; Applications of Gauss's Law)</h2>\n<div class=\"math-eq-callout\">∮ <span class=\"math-vec\">E</span> · d<span class=\"math-vec\">S</span> = q_in / ε₀; Wire: E = λ/(2πε₀r); Sheet: E = σ/(2ε₀); Shell: E_in = 0</div>\n<ul><li>कूलॉम का नियम: किन्हीं दो स्थिर बिंदु आवेशों (q₁ व q₂) के मध्य लगने वाला आकर्षण या प्रतिकर्षण बल दोनों आवेशों के गुणनफल के अनुक्रमानुपाती तथा उनके बीच की दूरी (r) के वर्ग के व्युत्क्रमानुपाती होता है: F = (1 / 4πε₀) · (q₁q₂ / r²)।</li><li>नियतांक मान: 1 / (4πε₀) = 9 × 10⁹ N·m²/C²। निर्वात की वैद्युतशीलता (ε₀) = 8.85 × 10⁻¹² C²/(N·m²), विमा = [M⁻¹L⁻³T⁴A²]।</li><li>सदिश रूप (Vector Form): F₁₂ = (1 / 4πε₀) · (q₁q₂ / r₁₂²) · r̂₁₂ तथा F₂₁ = -F₁₂ (यह न्यूटन के तृतीय नियम का पालन करता है)।</li><li>परावैद्युत पदार्थ एवं परावैद्युतांक (Dielectric Constant / εᵣ या K): कुचालक पदार्थ (जैसे काँच, कागज, मोम) को परावैद्युत कहते हैं। किसी माध्यम की वैद्युतशीलता (ε) तथा निर्वात की वैद्युतशीलता (ε₀) के अनुपात को परावैद्युतांक (K = ε / ε₀) कहते हैं। माध्यम में बल Fₘ = F<sub>air</sub> / K हो जाता है। वायु के लिए K ≈ 1, परावैद्युत के लिए K &gt; 1 तथा चालक (धातु) के लिए K = ∞।</li></ul>\n\n</div>\n<div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">⚡ BSEB टॉपर NCERT अपवाद एवं स्कोरिंग मंत्र</span><p>गॉस नियम में E के लिए चालक प्लेट (σ/ε₀) और अचालक चादर (σ/2ε₀) के बीच 2 के गुणक की गलती छात्र अक्सर करते हैं। साथ ही यदि द्विध्रुव बंद पृष्ठ के भीतर है तो qᵢₙ = +q - q = 0, अतः कुल फ्लक्स सदैव शून्य होगा!</p></div>\n<ul><li>सतत आवेश वितरण के 3 प्रकार: (1) रेखीय आवेश घनत्व (λ = q / l, मात्रक C/m), (2) पृष्ठ आवेश घनत्व (σ = q / A, मात्रक C/m²), (3) आयतन आवेश घनत्व (ρ = q / V, मात्रक C/m³)।</li><li>वैद्युत फ्लक्स (Φ_E): वैद्युत क्षेत्र में स्थित किसी पृष्ठ से अभिलंबवत् गुजरने वाली कुल वैद्युत बल रेखाओं की संख्या: Φ_E = <span class=\"math-vec\">E</span> · <span class=\"math-vec\">A</span> = EA cosθ। यह एक अदिश राशि है। मात्रक: N·m²/C या Volt·meter | विमा: [ML³T⁻³A⁻¹]।</li><li>गाउस का प्रमेय (Gauss's Theorem - 5-अंक VVI): निर्वात में किसी बंद काल्पनिक पृष्ठ (गॉसीय पृष्ठ) से गुजरने वाला कुल वैद्युत फ्लक्स (Φ_E) उस पृष्ठ के भीतर परिबद्ध कुल आवेश (Σq) का 1/ε₀ गुना होता है: Φ_E = ∮ <span class=\"math-vec\">E</span> · <span class=\"math-vec\">dA</span> = Σq / ε₀।</li><li>गाउस प्रमेय के 3 प्रमुख अनुप्रयोग: (1) अनंत लंबाई के एकसमान आवेशित सीधे तार के कारण तीव्रता: E = λ / (2πε₀r) = (1 / 4πε₀) · (2λ / r) (अर्थात् E ∝ 1/r)। (2) अनंत विस्तार की एकसमान आवेशित समतल अचालक चादर के कारण तीव्रता: E = σ / (2ε₀) (यह दूरी r पर निर्भर नहीं करता!)। यदि दो विपरीत आवेशित समानांतर प्लेटें हों (+σ व -σ), तो उनके बीच E = σ / ε₀ तथा बाहर E = 0। (3) आवेशित गोलीय खोल (त्रिज्या R) के कारण तीव्रता: बाह्य बिंदु (r > R) पर E = (1 / 4πε₀) · (q / r²); पृष्ठ पर (r = R) E = σ / ε₀; तथा आंतरिक बिंदु (r < R) पर q = 0 होने से E = 0।</li></ul>\n<div class=\"diagram-caption\">चित्र 1.2: वैद्युत द्विध्रुव आघूर्ण (p = q·2l) तथा अक्षीय बनाम निरक्षीय स्थिति</div>\n\n<div class=\"table-wrap\" data-section=\"tables\">\n<div class=\"table-title\">गाउस प्रमेय के अनुप्रयोगों के सूत्र एवं दूरी (r) पर निर्भरता (VVI Objective)</div>\n<table><thead><tr><th>आवेशित निकाय</th><th>वैद्युत क्षेत्र की तीव्रता (E)</th><th>दूरी (r) पर निर्भरता</th></tr></thead><tbody>\n<tr><td>बिंदु आवेश (Point Charge)</td><td>E = (1 / 4πε₀) · (q / r²)</td><td>E ∝ 1 / r²</td></tr>\n<tr><td>वैद्युत द्विध्रुव (अक्षीय / निरक्षीय)</td><td>E<sub>axial</sub> = 2p/(4πε₀r³), E<sub>eq</sub> = p/(4πε₀r³)</td><td>E ∝ 1 / r³</td></tr>\n<tr><td>अनंत लंबाई का आवेशित तार</td><td>E = λ / (2πε₀r)</td><td>E ∝ 1 / r</td></tr>\n<tr><td>अनंत समतल आवेशित चादर</td><td>E = σ / (2ε₀)</td><td>r से स्वतंत्र (E ∝ r⁰)</td></tr>\n<tr><td>आवेशित गोलीय खोल के भीतर (r &lt; R)</td><td>E = 0</td><td>सर्वत्र शून्य</td></tr>\n</tbody></table></div>\n<div class=\"diagram-card\" data-section=\"diagrams\"><div class=\"svg-box\"><svg viewBox='0 0 360 120' width='100%' xmlns='http://www.w3.org/2000/svg'><rect width='360' height='120' fill='#ffffff'/><circle cx='95' cy='60' r='40' fill='none' stroke='#0f172a' stroke-width='1.5' stroke-dasharray='4,3'/><circle cx='95' cy='60' r='5' fill='#0f172a'/><text x='85' y='48' font-size='10' font-weight='bold'>+q</text><line x1='95' y1='60' x2='150' y2='60' stroke='#0f172a' stroke-width='1.5'/><polygon points='150,60 142,56 142,64' fill='#0f172a'/><text x='115' y='54' font-size='9'>r</text><text x='42' y='113' font-size='10' font-weight='bold'>गॉसीय पृष्ठ: Φ<tspan baseline-shift=\"sub\" font-size=\"72%\">E</tspan> = q / ε₀</text><circle cx='265' cy='60' r='38' fill='#f8fafc' stroke='#0f172a' stroke-width='2'/><text x='242' y='64' font-size='10' font-weight='bold'>अंदर: E = 0</text><text x='220' y='113' font-size='10' font-weight='bold'>गोलीय खोल (r &lt; R ⇒ E = 0)</text></svg></div>\n<div class=\"diagram-caption\">चित्र 1.3: गाउस का प्रमेय (Φ<sub>E</sub> = q / ε₀) एवं आवेशित गोलीय खोल (आंतरिक बिंदु पर E = 0)</div></div>\n<div class=\"vvi-alert\" data-section=\"vvi\"><strong>VVI 5-अंक दीर्घ उत्तरीय प्रश्न: गाउस का प्रमेय लिखें एवं इससे कूलॉम के नियम की व्युत्पत्ति करें।</strong><div>केंद्र पर +q आवेश मानकर r त्रिज्या का गोलीय गॉसीय पृष्ठ खींचने पर: Φ<sub>E</sub> = ∮ E·dA cos0° = E(4πr²)। गाउस प्रमेय से Φ<sub>E</sub> = q/ε₀ रखने पर E = (1/4πε₀)·(q/r²) प्राप्त होता है। परीक्षण आवेश q₀ रखने पर F = q₀E = (1/4πε₀)·(qq₀/r²) सिद्ध होता है।</div></div>\n<div class=\"vvi-alert\" data-section=\"vvi\"><b>👨‍🏫 टीचर का गोल्डन ट्रिक (Ch-01):</b> याद रखें <b>\"Q = ±ne, F = kq₁q₂/r², E<sub>axial</sub> = 2·E<sub>eq</sub>\"</b>! 1 C = 6.25×10¹⁸ e⁻, ε₀ = 8.85×10⁻¹² C²N⁻¹m⁻² और खोखले चालक के भीतर E सदैव शून्य (0) होता है — ये 4 लाइनें बोर्ड में सीधे 5+ ऑब्जेक्टिव दिलाती हैं।</div>\n<div data-ncert-enriched=\"true\"><div class=\"box-ncert print-avoid-break\" data-section=\"theory\"><span class=\"box-title\">⭐ NCERT मानक नियतांक, सूत्र एवं व्युत्पत्ति</span><p><b>प्रमुख मान व सूत्र:</b> ε₀ = 8.854 × 10⁻¹² C²N⁻¹m⁻² | k = 1/(4πε₀) = 9 × 10⁹ N m²C⁻² | e = 1.6 × 10⁻¹⁹ C | द्विध्रुव बल आघूर्ण τ = pE sinθ, स्थितिज ऊर्जा U = -pE cosθ</p><p><b>बोर्ड व्युत्पत्ति:</b> 1) अक्षीय क्षेत्र व्युत्पत्ति: E = E₊ - E₋ = kq/(r-a)² - kq/(r+a)² = 2kpr/(r²-a²)² ≈ 2kp/r³ (r ≫ a)। 2) गॉस नियम से अनंत रेखीय आवेश: ∮E·dS = E(2πrl) = λl/ε₀ ⇒ E = λ/(2πε₀r)।</p></div><div data-section=\"tables\" class=\"overflow-x-auto my-2\"><h3 class=\"sub-heading print-heading\">📊 स्थिरवैद्युत क्षेत्र तुलना तालिका (NCERT)</h3><table class=\"bio-table\"><thead><tr><th>आवेश वितरण</th><th>विद्युत क्षेत्र E</th><th>दूरी निर्भरता</th></tr></thead><tbody><tr><td>बिंदु आवेश q</td><td>kq / r²</td><td>1/r²</td></tr><tr><td>वैद्युत द्विध्रुव (अक्षीय / निरक्षीय)</td><td>2kp/r³ एवं kp/r³</td><td>1/r³ (अनुपात 2:1)</td></tr><tr><td>अनंत रेखीय आवेश (λ)</td><td>λ / (2πε₀r)</td><td>1/r</td></tr><tr><td>अनंत समतल चादर (σ)</td><td>σ / (2ε₀)</td><td>r से स्वतंत्र</td></tr><tr><td>खोखला चालक गोला (अंदर / बाहर)</td><td>0 (r<R) / kq/r² (r≥R)</td><td>अंदर शून्य</td></tr></tbody></table></div><div class=\"box-vvi print-avoid-break\" data-section=\"vvi\"><span class=\"box-title\">🔥 BSEB बोर्ड परीक्षा लेखन टिप एवं अपवाद</span><p>5-अंक उत्तर टिप: गॉस प्रमेय लिखते समय बंद गाउसीय पृष्ठ का चित्र, सममिति तर्क (θ=0° तथा 90°), और अंत में सदिश रूप व SI मात्रक (N/C या V/m) अवश्य लिखें।</p></div></div><div class=\"notes-section\" data-section=\"theory\"><h4>शिक्षक शैली गहन NCERT विश्लेषण एवं 5M बोर्ड व्युत्पत्ति मार्गदर्शिका</h4><p><b>वैद्युत आवेश व गॉस प्रमेय की वास्तविक समझ:</b> स्थिरवैद्युतिकी के दो स्तंभ हैं — <b>कूलॉम का नियम</b> (बिंदु आवेशों के बीच बल) और <b>गॉस का प्रमेय</b> (सममित आवेश वितरण का वैद्युत क्षेत्र)। जहाँ कूलॉम के नियम से सतत आवेश वितरण में समाकलन कठिन होता है, वहाँ गॉस का नियम ∮ <span class=\"math-vec\">E</span>· d <span class=\"math-vec\">S</span> = qᵢₙ/ε₀ मात्र तीन पंक्तियों में सटीक क्षेत्र दे देता है। याद रखें कि किसी बंद पृष्ठ से गुजरने वाला कुल फ्लक्स पृष्ठ के आकार, आकृति या भीतर आवेश की स्थिति पर निर्भर नहीं करता — केवल कुल परिबद्ध आवेश qᵢₙ पर निर्भर करता है।</p><div class=\"box-ncert print-avoid-break\"><span class=\"box-title\">📐 अनिवार्य सूत्र एवं 5M बोर्ड व्युत्पत्ति चरण (Step-by-Step)</span><ul><li><b>कूलॉम बल सदिश रूप:</b> <span class=\"math-vec\">F</span>₁₂ = 1/4πε₀(q₁ q₂)/r²r̂₂₁, जहाँ 1/4πε₀ = 9× 10⁹ N·m²C⁻² तथा ε₀ = 8.854× 10⁻¹² C²N⁻¹m⁻²।</li><li><b>गॉस नियम से अनंत रेखीय आवेश:</b> बेलनाकार गॉसीय पृष्ठ (त्रिज्या r, लंबाई l) लेने पर वक्र पृष्ठ से Φ = E(2π r l) = λ l/ε₀ ⇒ E = λ/(2πε₀ r)।</li><li><b>आवेशित गोलीय कोश:</b> बाहर (r>R) E = kQ/r², सतह पर E = σ/ε₀, भीतर (r&lt;R) qᵢₙ=0 ⇒ E = 0 (स्थिरवैद्युत परिरक्षण)।</li><li><b>द्विध्रुव पर बल आघूर्ण:</b> <span class=\"math-vec\">τ</span> = <span class=\"math-vec\">p</span> × <span class=\"math-vec\">E</span>, अधिकतम τₘₐₓ=pE (θ=90°); स्थायी संतुलन θ=0°, अस्थायी θ=180°।</li></ul></div></div><div class=\"notes-section\" data-section=\"tables\"><h3>NCERT भौतिक राशियाँ, SI मात्रक एवं विमा सारणी (अध्याय 1)</h3><table class=\"bio-table\"><thead><tr><th>भौतिक राशि</th><th>सूत्र</th><th>SI मात्रक</th><th>विमीय सूत्र</th></tr></thead><tbody><tr><td>वैद्युत आवेश (q)</td><td>q = It = ± ne</td><td>कूलॉम (C)</td><td>[AT]</td></tr><tr><td>निर्वात की विद्युतशीलता (ε₀)</td><td>q₁q₂ / (4π F r²)</td><td>C²N⁻¹m⁻² या F/m</td><td>[M⁻¹L⁻³T⁴A²]</td></tr><tr><td>वैद्युत क्षेत्र तीव्रता (E)</td><td>E = F/q₀</td><td>N/C या V/m</td><td>[MLT⁻³A⁻¹]</td></tr><tr><td>वैद्युत द्विध्रुव आघूर्ण (p)</td><td>p = q · 2l</td><td>C·m (या Debye)</td><td>[LTA]</td></tr><tr><td>वैद्युत फ्लक्स (Φ<sub>E</sub>)</td><td>Φ<sub>E</sub> = <span class=\"math-vec\">E</span>· <span class=\"math-vec\">A</span></td><td>N·m²C⁻¹ या V·m</td><td>[ML³T⁻³A⁻¹]</td></tr></tbody></table></div><div class=\"diagram-figure print-avoid-break\" data-section=\"diagrams\"><svg class=\"bio-svg\" viewBox=\"0 0 640 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Spherical Shell E vs r\"><defs><marker id=\"pArrB\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 Z\" fill=\"#1d4ed8\"/></marker><marker id=\"pArrR\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 Z\" fill=\"#dc2626\"/></marker><marker id=\"pArrG\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 Z\" fill=\"#059669\"/></marker><marker id=\"pArrK\" markerWidth=\"7\" markerHeight=\"7\" refX=\"6\" refY=\"3.5\" orient=\"auto\"><path d=\"M0,0 L7,3.5 L0,7 Z\" fill=\"#0f172a\"/></marker></defs><rect width=\"640\" height=\"220\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n      <text x=\"320\" y=\"22\" text-anchor=\"middle\" font-size=\"13\" font-weight=\"700\" fill=\"#0f172a\">Charged Spherical Shell: E vs r &amp; Gauss Law Symmetry</text>\n      <circle cx=\"135\" cy=\"118\" r=\"46\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"2.2\"/>\n      <circle cx=\"135\" cy=\"118\" r=\"66\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"1.5\" stroke-dasharray=\"5,4\"/>\n      <text x=\"135\" y=\"122\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a8a\">Eᵢₙ = 0</text>\n      <line x1=\"135\" y1=\"118\" x2=\"181\" y2=\"118\" stroke=\"#0f172a\" stroke-width=\"1.4\" marker-end=\"url(#pArrK)\"/>\n      <text x=\"158\" y=\"112\" font-size=\"10\" fill=\"#0f172a\">R</text>\n      <text x=\"135\" y=\"198\" text-anchor=\"middle\" font-size=\"10\" fill=\"#dc2626\">Gaussian Surface (r &gt; R)</text>\n      <line x1=\"275\" y1=\"185\" x2=\"595\" y2=\"185\" stroke=\"#0f172a\" stroke-width=\"1.6\" marker-end=\"url(#pArrK)\"/>\n      <line x1=\"275\" y1=\"185\" x2=\"275\" y2=\"42\" stroke=\"#0f172a\" stroke-width=\"1.6\" marker-end=\"url(#pArrK)\"/>\n      <text x=\"602\" y=\"189\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">r</text>\n      <text x=\"262\" y=\"45\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">E</text>\n      <line x1=\"275\" y1=\"185\" x2=\"385\" y2=\"185\" stroke=\"#1d4ed8\" stroke-width=\"3.2\"/>\n      <line x1=\"385\" y1=\"185\" x2=\"385\" y2=\"70\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4,3\"/>\n      <circle cx=\"385\" cy=\"70\" r=\"4\" fill=\"#dc2626\"/>\n      <path d=\"M385,70 Q435,145 580,176\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.6\"/>\n      <text x=\"385\" y=\"201\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#0f172a\">r = R</text>\n      <text x=\"330\" y=\"176\" text-anchor=\"middle\" font-size=\"10\" fill=\"#1d4ed8\">E = 0 (r &lt; R)</text>\n      <text x=\"485\" y=\"102\" font-size=\"11\" font-weight=\"700\" fill=\"#1d4ed8\">E = kQ / r² ∝ 1/r²</text>\n      <text x=\"415\" y=\"64\" font-size=\"10\" font-weight=\"700\" fill=\"#dc2626\">Eₘₐₓ = σ / ε₀ = kQ/R²</text>\n    </svg><div class=\"diagram-caption\">चित्र 1.4: आवेशित गोलीय कोश (Spherical Shell) के लिए वैद्युत क्षेत्र E बनाम दूरी r ग्राफ</div>\n<div class=\"ncert-intext-box\" data-pdf-block>\n    <div class=\"ncert-intext-head\">✏️ NCERT पाठगत प्रश्न (In-Text 1.14)</div>\n    <div class=\"ncert-intext-q\">स्थिरवैद्युतिकी में गाउस का प्रमेय (Gauss's Theorem) लिखें।</div>\n    <details class=\"ncert-sol-toggle\">\n      <summary>✓ संक्षिप्त उत्तर देखें</summary>\n      <div class=\"ncert-intext-ans\">गाउस के प्रमेय के अनुसार, निर्वात में किसी बंद काल्पनिक पृष्ठ (गॉसीय पृष्ठ) से गुजरने वाला कुल वैद्युत फ्लक्स (Φ_E) उस पृष्ठ के भीतर उपस्थित कुल आवेश (Σq) का 1/ε₀ गुना होता है, अर्थात् Φ_E = ∮ <span class=\"math-vec\">E</span>·<span class=\"math-vec\">dA</span> = Σq / ε₀।</div>\n    </details>\n  </div><div class=\"vvi-box\" data-section=\"vvi\"><h3>परीक्षा-उपयोगी मुख्य तथ्य (Board VVI One-Liners)</h3></div></section>\n<section class=\"ncert-subtopic ncert-examples-sec\" data-topic-code=\"1.EX\" data-section=\"theory\">\n    <h2>📘 NCERT हल किए गए उदाहरण (Solved Examples — अध्याय 1)</h2>\n    <p class=\"ncert-sec-intro\">बोर्ड परीक्षा में पूरे अंक पाने हेतु चरण-दर-चरण हल, सूत्र एवं व्यंजक:</p>\n    \n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 1.1</span>\n          <span class=\"ncert-ex-tag\">विस्तृत उदाहरण / व्यंजक</span>\n        </div>\n        <div class=\"ncert-example-q\">वैद्युत द्विध्रुव के कारण अक्षीय स्थिति (Axial Position) तथा निरक्षीय स्थिति (Equatorial Position) में किसी बिंदु पर वैद्युत क्षेत्र की तीव्रता का व्यंजक प्राप्त करें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>1. अक्षीय स्थिति: -q तथा +q आवेशों (दूरी 2l) के मध्य बिंदु O से अक्ष पर r दूरी पर बिंदु S लेने पर E₁ = q/[4πε₀(r-l)²] तथा E₂ = q/[4πε₀(r+l)²] विपरीत दिशा में हैं। परिणामी E = E₁ - E₂ = (1/4πε₀) · [2pr / (r² - l²)²]। यदि r >> l, तो Eₐₓᵢₐₗ = (1/4πε₀) · (2p / r³)।</li><li>2. निरक्षीय स्थिति: लंबअर्द्धक पर r दूरी पर बिंदु P लेने पर E₁ व E₂ के ऊर्ध्वाधर घटक (E sinθ) निरस्त हो जाते हैं तथा क्षैतिज घटक जुड़कर E = 2E₁ cosθ = (1/4πε₀) · [p / (r² + l²)^(3/2)] देते हैं। यदि r >> l, तो E_equatorial = (1/4πε₀) · (p / r³)।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 1.2</span>\n          <span class=\"ncert-ex-tag\">विस्तृत उदाहरण / व्यंजक</span>\n        </div>\n        <div class=\"ncert-example-q\">गाउस के प्रमेय को लिखें तथा इसकी सहायता से अनंत लंबाई के एकसमान आवेशित सीधे तार के कारण किसी बिंदु पर वैद्युत क्षेत्र की तीव्रता का व्यंजक प्राप्त करें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>प्रमेय: किसी बंद पृष्ठ से गुजरने वाला कुल वैद्युत फ्लक्स Φ_E = ∮ <span class=\"math-vec\">E</span>·<span class=\"math-vec\">dA</span> = q / ε₀।</li><li>व्युत्पत्ति: रेखीय आवेश घनत्व λ वाले अनंत तार से r दूरी पर l लंबाई का बेलनाकार गॉसीय पृष्ठ खींचने पर दोनों समतल सिरों से फ्लक्स शून्य (θ = 90°) तथा वक्र पृष्ठ से Φ_E = E(2πrl) प्राप्त होता है। गाउस नियम से E(2πrl) = λl / ε₀ ⇒ E = λ / (2πε₀r) = (1/4πε₀) · (2λ / r)।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 1.3</span>\n          <span class=\"ncert-ex-tag\">हल किया गया NCERT उदाहरण</span>\n        </div>\n        <div class=\"ncert-example-q\">आवेश संरक्षण का सिद्धांत तथा आवेश के क्वाण्टीकरण से आप क्या समझते हैं?</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>आवेश संरक्षण: किसी विलगित निकाय में आवेश न तो उत्पन्न किया जा सकता है और न ही नष्ट, कुल आवेश सदैव नियत रहता है।</li><li>आवेश का क्वाण्टीकरण: किसी वस्तु पर कुल आवेश सदैव मूल आवेश (e = 1.6 × 10⁻¹⁹ C) का पूर्ण गुणज होता है (Q = ±ne)।</li></ol>\n        </div>\n      </div>\n      <div class=\"ncert-example-card\" data-pdf-block>\n        <div class=\"ncert-example-head\">\n          <span class=\"ncert-ex-num\">उदाहरण 1.4</span>\n          <span class=\"ncert-ex-tag\">हल किया गया NCERT उदाहरण</span>\n        </div>\n        <div class=\"ncert-example-q\">वैद्युत बल रेखाओं के किन्हीं चार प्रमुख गुणों को लिखें।</div>\n        <div class=\"ncert-example-sol\">\n          <div class=\"ncert-sol-label\">चरण-दर-चरण हल:</div>\n          <ol><li>1. ये धनावेश से प्रारंभ होकर ऋणावेश पर समाप्त होती हैं।</li><li>2. ये कभी बंद लूप नहीं बनातीं और न ही एक-दूसरे को काटती हैं।</li><li>3. किसी बिंदु पर खींची गई स्पर्श रेखा उस बिंदु पर वैद्युत क्षेत्र की दिशा बताती है।</li><li>4. सघन बल रेखाएँ प्रबल वैद्युत क्षेत्र तथा विरल रेखाएँ दुर्बल क्षेत्र दर्शाती हैं।</li></ol>\n        </div>\n      </div>\n  </section>\n<section class=\"ncert-subtopic ncert-exercise-sec\" data-topic-code=\"1.EXER\" data-section=\"theory\">\n    <h2>🏁 NCERT अंतिम अभ्यास प्रश्नोत्तर (Final Chapter-End Exercise — अध्याय 1)</h2>\n    <p class=\"ncert-sec-intro\">संपूर्ण बोर्ड-स्तरीय उत्तर देखने के लिए किसी भी NCERT अभ्यास प्रश्न पर टैप करें:</p>\n    \n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.1</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">आवेश संरक्षण का सिद्धांत तथा आवेश के क्वाण्टीकरण से आप क्या समझते हैं?</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>आवेश संरक्षण: किसी विलगित निकाय में आवेश न तो उत्पन्न किया जा सकता है और न ही नष्ट, कुल आवेश सदैव नियत रहता है।</li><li>आवेश का क्वाण्टीकरण: किसी वस्तु पर कुल आवेश सदैव मूल आवेश (e = 1.6 × 10⁻¹⁹ C) का पूर्ण गुणज होता है (Q = ±ne)।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.2</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">वैद्युत बल रेखाओं के किन्हीं चार प्रमुख गुणों को लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>1. ये धनावेश से प्रारंभ होकर ऋणावेश पर समाप्त होती हैं।</li><li>2. ये कभी बंद लूप नहीं बनातीं और न ही एक-दूसरे को काटती हैं।</li><li>3. किसी बिंदु पर खींची गई स्पर्श रेखा उस बिंदु पर वैद्युत क्षेत्र की दिशा बताती है।</li><li>4. सघन बल रेखाएँ प्रबल वैद्युत क्षेत्र तथा विरल रेखाएँ दुर्बल क्षेत्र दर्शाती हैं।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.3</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">वैद्युत फ्लक्स (Electric Flux) को परिभाषित करें तथा इसका SI मात्रक व विमा लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>वैद्युत क्षेत्र में स्थित किसी पृष्ठ से अभिलंबवत् गुजरने वाली कुल वैद्युत बल रेखाओं की संख्या को वैद्युत फ्लक्स (Φ_E = <span class=\"math-vec\">E</span>·<span class=\"math-vec\">A</span> = EA cosθ) कहते हैं। इसका SI मात्रक N·m²/C (या Volt·meter) तथा विमा [ML³T⁻³A⁻¹] है।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.4</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">परावैद्युतांक (Dielectric Constant / सापेक्षिक वैद्युतशीलता) की परिभाषा दें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>किसी माध्यम की निरपेक्ष वैद्युतशीलता (ε) तथा निर्वात की वैद्युतशीलता (ε₀) के अनुपात को उस माध्यम का परावैद्युतांक या सापेक्षिक वैद्युतशीलता (K या εᵣ = ε / ε₀) कहते हैं। यह एक मात्रकहीन व विमाहीन राशि है।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.5</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">स्थिरवैद्युतिकी में गाउस का प्रमेय (Gauss's Theorem) लिखें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>गाउस के प्रमेय के अनुसार, निर्वात में किसी बंद काल्पनिक पृष्ठ (गॉसीय पृष्ठ) से गुजरने वाला कुल वैद्युत फ्लक्स (Φ_E) उस पृष्ठ के भीतर उपस्थित कुल आवेश (Σq) का 1/ε₀ गुना होता है, अर्थात् Φ_E = ∮ <span class=\"math-vec\">E</span>·<span class=\"math-vec\">dA</span> = Σq / ε₀।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.6</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · लघु (2 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">आवेश के आयतन घनत्व (Volume Charge Density) तथा पृष्ठ घनत्व को परिभाषित करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>पृष्ठ आवेश घनत्व (σ): एकांक क्षेत्रफल पर वितरित आवेश (σ = q/A, मात्रक C/m²)।</li><li>आयतन आवेश घनत्व (ρ): एकांक आयतन में वितरित आवेश (ρ = q/V, मात्रक C/m³)।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.7</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">वैद्युत द्विध्रुव के कारण अक्षीय स्थिति (Axial Position) तथा निरक्षीय स्थिति (Equatorial Position) में किसी बिंदु पर वैद्युत क्षेत्र की तीव्रता का व्यंजक प्राप्त करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>1. अक्षीय स्थिति: -q तथा +q आवेशों (दूरी 2l) के मध्य बिंदु O से अक्ष पर r दूरी पर बिंदु S लेने पर E₁ = q/[4πε₀(r-l)²] तथा E₂ = q/[4πε₀(r+l)²] विपरीत दिशा में हैं। परिणामी E = E₁ - E₂ = (1/4πε₀) · [2pr / (r² - l²)²]। यदि r >> l, तो Eₐₓᵢₐₗ = (1/4πε₀) · (2p / r³)।</li><li>2. निरक्षीय स्थिति: लंबअर्द्धक पर r दूरी पर बिंदु P लेने पर E₁ व E₂ के ऊर्ध्वाधर घटक (E sinθ) निरस्त हो जाते हैं तथा क्षैतिज घटक जुड़कर E = 2E₁ cosθ = (1/4πε₀) · [p / (r² + l²)^(3/2)] देते हैं। यदि r >> l, तो E_equatorial = (1/4πε₀) · (p / r³)।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.8</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">गाउस के प्रमेय को लिखें तथा इसकी सहायता से अनंत लंबाई के एकसमान आवेशित सीधे तार के कारण किसी बिंदु पर वैद्युत क्षेत्र की तीव्रता का व्यंजक प्राप्त करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>प्रमेय: किसी बंद पृष्ठ से गुजरने वाला कुल वैद्युत फ्लक्स Φ_E = ∮ <span class=\"math-vec\">E</span>·<span class=\"math-vec\">dA</span> = q / ε₀।</li><li>व्युत्पत्ति: रेखीय आवेश घनत्व λ वाले अनंत तार से r दूरी पर l लंबाई का बेलनाकार गॉसीय पृष्ठ खींचने पर दोनों समतल सिरों से फ्लक्स शून्य (θ = 90°) तथा वक्र पृष्ठ से Φ_E = E(2πrl) प्राप्त होता है। गाउस नियम से E(2πrl) = λl / ε₀ ⇒ E = λ / (2πε₀r) = (1/4πε₀) · (2λ / r)।</li></ul>\n        </details>\n      </div>\n      <div class=\"ncert-exercise-card\" data-pdf-block>\n        <div class=\"ncert-ex-q-row\">\n          <span class=\"ncert-ex-code\">Q 1.9</span>\n          <span class=\"ncert-ex-marks\">NCERT अभ्यास · दीर्घ (5 अंक)</span>\n        </div>\n        <div class=\"ncert-ex-q-text\">गॉस का प्रमेय लिखें एवं सिद्ध करें। इसकी सहायता से एकसमान आवेशित अनंत लंबाई के सीधे तार के कारण किसी बिंदु पर वैद्युत क्षेत्र की तीव्रता का व्यंजक प्राप्त करें।</div>\n        <details class=\"ncert-sol-toggle\">\n          <summary>✓ संपूर्ण हल देखें</summary>\n          <ul class=\"ncert-sol-list\"><li>1. कथन: किसी बंद पृष्ठ से गुजरने वाला कुल वैद्युत फ्लक्स भीतर परिबद्ध कुल आवेश का 1/ε₀ गुना होता है (Φ = q/ε₀)।</li><li>2. उपपत्ति: बिंदु आवेश +q के चारों ओर r त्रिज्या का गोला लेने पर dΦ = E dS cos0° = (q/4πε₀r²) dS ⇒ Φ = (q/4πε₀r²)(4πr²) = q/ε₀।</li><li>3. अनंत रेखीय आवेश: रैखिक आवेश घनत्व λ के चारों ओर r त्रिज्या व l लंबाई का गॉसीय बेलन लें। दोनों समतल सिरों पर θ=90° से फ्लक्स 0, वक्र पृष्ठ पर Φ = E(2πrl) = λl/ε₀ ⇒ E = λ/(2πε₀r)।</li></ul>\n        </details>\n      </div>\n  </section></div>",
@@ -1846,9 +1946,9 @@
         "chapterId": 1,
         "chapterTitle": "अध्याय 1",
         "chapterTitleEn": "Chapter 1",
-        "topicId": "physics-1-t2",
-        "subTopicId": "physics-1-t2-s1",
-        "topicCode": "1.2.1",
+        "topicId": "physics-1-t6",
+        "subTopicId": "physics-1-t6-s1",
+        "topicCode": "1.6",
         "layer": 2,
         "level": "L2",
         "difficulty": "ncert",
@@ -1870,16 +1970,17 @@
         ],
         "correctIndex": 1,
         "explanation": "F ∝ 1/r², अतः r आधा होने पर F' = F / (1/2)² = 4F (4 गुना)।",
-        "explanationEn": "Since F ∝ 1/r², halving r makes F' = 4F (4 times)."
+        "explanationEn": "Since F ∝ 1/r², halving r makes F' = 4F (4 times).",
+        "questionType": "mcq"
       },
       {
         "id": "phy1-27m2",
         "chapterId": 1,
         "chapterTitle": "अध्याय 1",
         "chapterTitleEn": "Chapter 1",
-        "topicId": "physics-1-t3",
-        "subTopicId": "physics-1-t3-s3",
-        "topicCode": "1.3.3",
+        "topicId": "physics-1-t12",
+        "subTopicId": "physics-1-t12-s1",
+        "topicCode": "1.12",
         "layer": 2,
         "level": "L2",
         "difficulty": "ncert",
@@ -1901,7 +2002,8 @@
         ],
         "correctIndex": 1,
         "explanation": "W = pE(cos 0° - cos 180°) = pE(1 - (-1)) = 2pE।",
-        "explanationEn": "W = pE(cos 0° - cos 180°) = pE(1 - (-1)) = 2pE."
+        "explanationEn": "W = pE(cos 0° - cos 180°) = pE(1 - (-1)) = 2pE.",
+        "questionType": "mcq"
       }
     ],
     "shortQuestions": [
@@ -1916,7 +2018,10 @@
         ],
         "answerPointsEn": [
           "If two field lines intersected at a point, two tangents could be drawn there indicating two different directions of electric field simultaneously, which is impossible."
-        ]
+        ],
+        "topicId": "physics-1-t9",
+        "topicCode": "1.9",
+        "subTopicId": "physics-1-t9-s1"
       }
     ],
     "longQuestions": [
@@ -1935,7 +2040,10 @@
           "1. Outside (r > R): Over Gaussian sphere of radius r, E(4πr²) = q/ε₀ ⇒ E = q/(4πε₀r²).",
           "2. On surface (r = R): E = q/(4πε₀R²) = σ/ε₀.",
           "3. Inside (r < R): Since enclosed charge q = 0, E = 0."
-        ]
+        ],
+        "topicId": "physics-1-t14",
+        "topicCode": "1.14",
+        "subTopicId": "physics-1-t14-s1"
       }
     ]
   },

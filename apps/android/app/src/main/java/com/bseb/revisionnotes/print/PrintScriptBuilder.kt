@@ -574,47 +574,66 @@ internal object PrintScriptBuilder {
                   return (h >>> 0).toString(36) + ':' + s.length;
                 }
 
+                var RECALL_STOPWORDS = {
+                  'the':1,'and':1,'for':1,'with':1,'from':1,'into':1,'that':1,'this':1,'their':1,'about':1,
+                  'between':1,'based':1,'basic':1,'part':1,'unit':1,'units':1,'chapter':1,'ncert':1,'bseb':1,'class':1,
+                  'what':1,'which':1,'when':1,'where':1,'how':1,'why':1,'who':1,'does':1,'are':1,'was':1,'were':1,
+                  'following':1,'value':1,'find':1,'given':1,'two':1,'three':1,'one':1,'main':1,'formula':1,
+                  'dimensional':1,'dimension':1,'define':1,'state':1,'write':1,'explain':1,'type':1,'types':1,
+                  'properties':1,'property':1,'law':1,'introduction':1,'overview':1,'example':1,'examples':1,
+                  'solved':1,'exercise':1,'final':1,'summary':1,'topic':1,'section':1,'question':1,'answer':1,
+                  'ratio':1,'equal':1,'due':1,'body':1,'point':1,'space':1,'free':1,'form':1,'placed':1,
+                  'एवं':1,'और':1,'के':1,'का':1,'की':1,'में':1,'पर':1,'से':1,'को':1,'द्वारा':1,'एक':1,'तथा':1,
+                  'है':1,'हैं':1,'था':1,'थे':1,'होता':1,'होती':1,'होते':1,'किया':1,'जाता':1,'क्या':1,'कौन':1,
+                  'क्यों':1,'निम्न':1,'निम्नलिखित':1,'लिए':1,'साथ':1,'सभी':1,'नहीं':1,'मात्रक':1,'विमा':1,'विमीय':1,
+                  'सूत्र':1,'मान':1,'अध्याय':1,'टॉपिक':1,'भूमिका':1,'परिचय':1,'उदाहरण':1,'अभ्यास':1,'प्रश्न':1,
+                  'गुण':1,'नियम':1,'परिभाषा':1,'सही':1,'बीच':1,'क्रमशः':1,'रूप':1,'अंतिम':1,
+                  'اور':1,'کے':1,'کی':1,'کا':1,'میں':1,'پر':1,'سے':1,'کو':1,'ہے':1,'ہیں':1,'ایک':1,'کیا':1,'نہیں':1
+                };
+
+                function stripTags(s) {
+                  return String(s || '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
+                }
+
                 function pickQuestionsForTopic(topicObj, tIdx) {
                   if (topicObj && topicObj.isPyq) return [];
                   var rawPool = Array.isArray(meta.mcqs) ? meta.mcqs : [];
                   var pool = rawPool.filter(function(m) { return m && Array.isArray(m.opts) && m.opts.length > 0; });
                   if (!pool.length) return [];
-                  var words = (topicObj.title || '').toLowerCase().replace(/[^a-z0-9\u0900-\u097f\u0600-\u06ff]+/g, ' ').split(/\s+/).filter(function(w) { return w.length > 3; });
+                  var rawTitle = stripTags(topicObj && topicObj.title || '').toLowerCase();
+                  var words = rawTitle.replace(/[^a-z0-9\u0900-\u097f\u0600-\u06ff]+/g, ' ').split(/\s+/).filter(function(w) {
+                    return w.length >= 3 && !RECALL_STOPWORDS[w];
+                  });
+                  var titleCodeM = rawTitle.match(/\b(\d+\.\d+)\b/);
+                  var targetCode = titleCodeM ? titleCodeM[1] : '';
                   var scored = pool.map(function(m, i) {
-                    var hay = ((m.q || '') + ' ' + (m.expl || '')).toLowerCase();
+                    var qTxt = stripTags(m.q || '').toLowerCase();
+                    var explTxt = stripTags(m.expl || '').toLowerCase();
                     var s = 0;
-                    words.forEach(function(w) { if (hay.indexOf(w) !== -1) s += 3; });
+                    if (targetCode && m.topicCode && (String(m.topicCode) === targetCode || String(m.topicCode).indexOf(targetCode + '.') === 0)) {
+                      s += 100;
+                    }
+                    words.forEach(function(w) {
+                      if (qTxt.indexOf(w) !== -1) s += (w.length >= 6 ? 6 : 4);
+                      else if (explTxt.indexOf(w) !== -1) s += (w.length >= 6 ? 3 : 2);
+                    });
                     var qk = questionKey(m);
                     var seen = !!state.usedQ[qk];
                     return { m: m, s: s, i: i, qk: qk, seen: seen };
+                  }).filter(function(entry) {
+                    return entry.s >= 3;
                   }).sort(function(a, b) {
                     if (a.seen !== b.seen) return a.seen ? 1 : -1;
-                    return b.s - a.s;
+                    if (b.s !== a.s) return b.s - a.s;
+                    return a.i - b.i;
                   });
+                  // Strictly pick ONLY topic-matching MCQs (never pad with random unrelated questions)
                   var picked = [];
                   var pickedKeys = {};
-                  // 1. Prefer unseen keyword-matched questions
                   for (var a = 0; a < scored.length && picked.length < 3; a++) {
-                    if (!scored[a].seen && scored[a].s > 0 && !pickedKeys[scored[a].qk]) {
+                    if (!pickedKeys[scored[a].qk]) {
                       picked.push(scored[a]);
                       pickedKeys[scored[a].qk] = true;
-                    }
-                  }
-                  // 2. Fill remaining slots with unseen questions from rotated offset
-                  var sliceStart = (tIdx * 2) % pool.length;
-                  for (var k = 0; picked.length < Math.min(3, pool.length) && k < pool.length; k++) {
-                    var cand = pool[(sliceStart + k) % pool.length];
-                    var cKey = questionKey(cand);
-                    if (!state.usedQ[cKey] && !pickedKeys[cKey]) {
-                      picked.push({ m: cand, qk: cKey });
-                      pickedKeys[cKey] = true;
-                    }
-                  }
-                  // 3. Only reuse previously seen questions if unseen pool is exhausted
-                  for (var r = 0; picked.length < Math.min(3, pool.length) && r < scored.length; r++) {
-                    if (!pickedKeys[scored[r].qk]) {
-                      picked.push(scored[r]);
-                      pickedKeys[scored[r].qk] = true;
                     }
                   }
                   return picked.slice(0, 3).map(function(entry) {

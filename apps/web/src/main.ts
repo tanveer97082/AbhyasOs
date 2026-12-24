@@ -63,7 +63,165 @@ import {
   fetchLatestGithubRelease,
   triggerBrowserApkDownload,
 } from './services/appDownloadService';
-import type { DashboardChartsOptions } from '@shared/charts/dashboardCharts';
+import {
+  syncThemeWithNativeAndroid,
+  applyDocumentTheme,
+  applyCbtExamThemeInPlace as applyCbtExamThemeInPlaceCore,
+} from './ui/themeManager';
+import {
+  type TopBarSheetId,
+  type OverlayAccessDeps,
+  hideViewAsMenu,
+  closeAllOverlays as closeAllOverlaysCore,
+  openExclusiveOverlay as openExclusiveOverlayCore,
+  closeActiveOverlay as closeActiveOverlayCore,
+  syncOverlayScrollLockAndFocus as syncOverlayScrollLockAndFocusCore,
+  bindBackdropClose,
+  renderModalHeadHtml as renderModalHeadHtmlCore,
+  renderBottomSheetShellHtml as renderBottomSheetShellHtmlCore,
+  renderEmptyStateHtml,
+  openModal as openModalCore,
+  getRealPrivilegedRole as getRealPrivilegedRoleCore,
+  readViewAsPerspectiveId,
+  applyViewAsPerspective as applyViewAsPerspectiveCore,
+  rehydrateViewAsRoleFromStorage as rehydrateViewAsRoleFromStorageCore,
+  renderViewAsPillHtml as renderViewAsPillHtmlCore,
+  startOwnUninstallLockListener as startOwnUninstallLockListenerCore,
+  startAdminUninstallQueueListener as startAdminUninstallQueueListenerCore,
+  renderUninstallReleasePopupHtml as renderUninstallReleasePopupHtmlCore,
+  bootstrapPublicAppConfigOnce as bootstrapPublicAppConfigOnceCore,
+  startAuthSettingsListener as startAuthSettingsListenerCore,
+  startCustomRolesListener as startCustomRolesListenerCore,
+  getActiveStudentProfileScope as getActiveStudentProfileScopeCore,
+  isFeatureActive as isFeatureActiveCore,
+  getAllowedThemesResolution as getAllowedThemesResolutionCore,
+  enforceAllowedThemeIfNeeded as enforceAllowedThemeIfNeededCore,
+  isNoticeAutofetchActive as isNoticeAutofetchActiveCore,
+  renderFeatureRestrictedCardHtml as renderFeatureRestrictedCardHtmlCore,
+  startFeatureControlsListener as startFeatureControlsListenerCore,
+  startUpdateRouterListener as startUpdateRouterListenerCore,
+  stopAuthenticatedCloudListeners,
+  renderOemStoreUpdateButtonHtml as renderOemStoreUpdateButtonHtmlCore,
+  openStudentProfileModal as openStudentProfileModalCore,
+} from './ui/overlayAndAccessController';
+import {
+  type BottomSheetControllerDeps,
+  openBottomSheet as openBottomSheetCore,
+  openNotesHierarchySheet as openNotesHierarchySheetCore,
+  openQrHierarchySheet as openQrHierarchySheetCore,
+  openTestsHierarchySheet as openTestsHierarchySheetCore,
+  applyBottomSheetSingleChoice as applyBottomSheetSingleChoiceCore,
+} from './ui/bottomSheetController';
+import { createInitialAppState } from './state/initialState';
+import {
+  ATTEMPT_HISTORY_KEY,
+  ANALYTICS_KEY,
+  PREFS_KEY,
+  EYE_SHIELD_KEY,
+  BOOKMARKS_KEY,
+  COMPLETED_CHAPTERS_KEY,
+  ACTIVE_DATES_KEY,
+  SEEN_NOTICES_KEY,
+  DL_EBOOKS_KEY,
+  SEEN_HISTORY_KEY,
+  SAVED_QUESTIONS_KEY,
+  CUSTOM_FLASHCARDS_KEY,
+  PRINT_PREFS_KEY,
+  DAILY_TARGET_PLAN_KEY,
+  loadAttempts,
+  recordAttempts,
+  getWeakestChapterGroups,
+  loadExamDates,
+  loadSystemLiveEventsArchive,
+  recordSystemLiveEventArchive,
+  loadSeenHistory,
+  saveSeenHistory,
+  getTodayIsoLocal,
+  loadActiveStudyDates,
+  persistActiveStudyDates,
+  loadSeenNoticeIds,
+  saveSeenNoticeIds,
+  loadDownloadedEbooks,
+  saveDownloadedEbooks,
+  loadSavedQuestions,
+  saveSavedQuestions,
+  questionBookmarkKey,
+  loadBookmarks,
+  persistBookmarksToStorage,
+  chapterCompletionKey,
+  loadCompletedChapters,
+  persistCompletedChaptersToStorage,
+  containsUrduScript,
+  loadCustomSnapFlashcards,
+  saveCustomSnapFlashcards,
+  sanitizeEnabledSubjects,
+  loadSettings,
+  saveSettings,
+  isEyeShieldOn,
+  applyEyeShield,
+  loadDailyTargetPlan,
+  saveDailyTargetPlan,
+  loadSavedPrintState,
+  savePrintState,
+  defaultAnalytics,
+  loadAnalytics,
+  persistAnalyticsToStorage,
+} from './services/localStorageService';
+import {
+  type FirebaseCloudControllerDeps,
+  computeDualProgressSummary as computeDualProgressSummaryCore,
+  buildCurrentVaultPushPayload as buildCurrentVaultPushPayloadCore,
+  queueFirebaseVaultSync as queueFirebaseVaultSyncCore,
+  absorbRemoteVaultSnapshotIntoAppState as absorbRemoteVaultSnapshotIntoAppStateCore,
+  mountStudentVaultForProfile as mountStudentVaultForProfileCore,
+  buildFirebaseUiCtx as buildFirebaseUiCtxCore,
+  handleGoogleMasterSignIn as handleGoogleMasterSignInCore,
+  clearUserLocalDataOnSignOut as clearUserLocalDataOnSignOutCore,
+  handleGoogleMasterSignOut as handleGoogleMasterSignOutCore,
+  cancelBackgroundContentPrefetch,
+  scheduleBackgroundContentPrefetch as scheduleBackgroundContentPrefetchCore,
+  schedulePostAuthDeferredWarmup as schedulePostAuthDeferredWarmupCore,
+  startMasterFirebaseAuthListener as startMasterFirebaseAuthListenerCore,
+  openTopperLoungeModal as openTopperLoungeModalCore,
+  refreshTopperLeaderboard as refreshTopperLeaderboardCore,
+  openMentorHubModal as openMentorHubModalCore,
+  refreshMentorDistrictRoster as refreshMentorDistrictRosterCore,
+  closeVaultInspectorCleanly as closeVaultInspectorCleanlyCore,
+  loadAdminCrashReports as loadAdminCrashReportsCore,
+  loadAdminAuditLogs as loadAdminAuditLogsCore,
+  loadAdminDeletionRequests as loadAdminDeletionRequestsCore,
+  loadAdminTeamRooms as loadAdminTeamRoomsCore,
+  openAdminDashboardModal as openAdminDashboardModalCore,
+  loadAdminUsersPageAt as loadAdminUsersPageAtCore,
+} from './services/firebaseCloudController';
+import {
+  type PracticeLaunchersDeps,
+  retryWrongQuestionsFromHistory as retryWrongQuestionsFromHistoryCore,
+  practiceWeakChaptersFromAnalytics as practiceWeakChaptersFromAnalyticsCore,
+  launchCommunityTestEvent as launchCommunityTestEventCore,
+  formatLiveWindowRemaining as formatLiveWindowRemainingCore,
+  launchLayeredTargetPractice as launchLayeredTargetPracticeCore,
+} from './ui/practiceLaunchers';
+import {
+  type ReaderAndChartHelpersDeps,
+  mountDashboardD3Charts as mountDashboardD3ChartsCore,
+  clearWebChapterSearchMarks,
+  applyWebChapterSearch as applyWebChapterSearchCore,
+  triggerDirectNotesPdfDownload as triggerDirectNotesPdfDownloadCore,
+  triggerShareNotesPdf as triggerShareNotesPdfCore,
+  triggerPrintExport as triggerPrintExportCore,
+} from './ui/readerAndChartHelpers';
+import {
+  type CommunityControllerDeps,
+  computeWebStudyXp as computeWebStudyXpCore,
+  syncMyStudyXpWeb as syncMyStudyXpWebCore,
+  dismissLiveTestPopup as dismissLiveTestPopupCore,
+  maybeTriggerLiveTestPopup as maybeTriggerLiveTestPopupCore,
+  requestLeaderboardRefresh as requestLeaderboardRefreshCore,
+  isAnyModalOrInteractiveOverlayOpen as isAnyModalOrInteractiveOverlayOpenCore,
+  requestCommunityStateRefresh as requestCommunityStateRefreshCore,
+  openLeaderboardModal as openLeaderboardModalCore,
+} from './services/communityController';
 import {
   resolveActiveExamYear,
   getExamTimetableForSession,
@@ -80,17 +238,9 @@ import {
   type NoticeCategoryFilter,
 } from '@shared/data/noticeSyncManager';
 import {
-  normalizeProfileBoard,
-  normalizeProfileGoalCategory,
-  normalizeProfileStream,
-  inferStreamFromSubjects,
   isOfficialNoticeAutofetchEligible,
 } from '@shared/utils/profileBuilderShared';
-import {
-  resolveAllowedThemes,
-  resolveFeatureAccess,
-  type FeatureGrantMap,
-} from '@shared/utils/featureEntitlementsShared';
+import type { FeatureGrantMap } from '@shared/utils/featureEntitlementsShared';
 import {
   renderInfoPagesModalHtml,
   type InfoPageId,
@@ -101,10 +251,7 @@ import {
   type LeaderboardDisplayConfig,
 } from './services/leaderboardConfigService';
 import {
-  APP_FEATURES_CATALOG,
-  FEATURE_CONTROL_SCOPES,
   readCachedFeatureControls,
-  getFeatureRestrictionReason,
   type AppFeatureId,
   type FeatureControlsConfig,
 } from './services/featureControlService';
@@ -112,17 +259,8 @@ import type { AdminQuestionType, CompactSubjectSummary, SyncedAdminQuestion } fr
 import {
   getOrCreateLocalDeviceUuid,
   getLocalStudentDistrict,
-  getStudentIdentity,
-  saveStudentIdentity,
-  submitLeaderboardScore,
-  buildLocalLeaderboardSnapshot,
-  fetchLeaderboardRemote,
   loadCachedCommunityState,
-  fetchLiveCommunityStateRemote,
-  isFirebaseCommunityConfigured,
   onCommunitySyncEvent,
-  computeStudyXpBreakdown,
-  encodeStudyXpTag,
   type LeaderboardScope,
   type LeaderboardSnapshot,
   type LiveCommunityState,
@@ -130,56 +268,29 @@ import {
 } from '@shared/data/communitySync';
 import type { DocumentData, QueryDocumentSnapshot } from 'firebase/firestore';
 import {
-  subscribeMasterAuth,
-  signInWithGoogleMaster,
-  resolveGoogleRedirectResult,
-  signOutMaster,
-  ensureMasterUserProfile,
-  formatFirestoreErrorForUser,
-  updateMasterTopperMilestone,
   createExamRoom,
   fetchExamRoom,
   updateExamRoom,
   submitExamRoomResult,
-  fetchQuestionReports,
-  fetchExamRooms,
-  fetchOwnDataDeletionRequest,
   type DataDeletionRequestDoc,
   type MasterUserProfile,
   type UserRole,
 } from './services/masterFirebase';
 import {
-  connectStudentVault,
   disconnectStudentVault,
-  scheduleVaultProgressPush,
   getActiveStudentVaultSnapshot,
-  resetStudentVaultSnapshot,
   type StudentVaultSnapshot,
-  type VaultBookmarkEntry,
-  type VaultFocusLogEntry,
-  type VaultTestHistoryEntry,
 } from './services/studentVaultService';
 import {
   fetchEdgeContentJson,
-  isEdgeContentCached,
   getContentCdnConfigSync,
   subscribeContentCdnConfig,
   type ContentCdnConfig,
 } from '@content-client/cloudflareContentService';
-import {
-  buildContentPrefetchPlan,
-  formatBytesCompact,
-  type PrefetchModelPaperEntry,
-  type PrefetchSubjectEntry,
-} from '@shared/utils/contentPrefetchShared';
-import {
-  computeRoadToTopperProgress,
-  fetchAllIndiaTopperLeaderboard,
-  getMyLocalTopperNotes,
-  fetchMentorDistrictStudents,
-  type TopperShowcaseEntry,
-  type TopperStrategyNote,
-  type MentorDistrictStudent,
+import type {
+  TopperShowcaseEntry,
+  TopperStrategyNote,
+  MentorDistrictStudent,
 } from './services/topperService';
 import type { InspectedStudentVaultData } from './services/adminInspectorService';
 import {
@@ -192,7 +303,6 @@ import {
   renderViewAsRoleBannerHtml,
   type FirebaseUiContext,
 } from './ui/firebaseCloudPanels';
-import { classifySyllabusScope } from '@shared/data/syllabusScope';
 import type { JeeOfficialFeed, AttemptRecord, DualProgressSummary, TeamTransport, QuestionReport, QuestionReportStatus, TeamRoom, WeakChapterGroup, ExamDateKey, ExamPackBindCallbacks } from '@shared/utils/examPackUiShared';
 
 let firebaseCloudModalsCache: typeof import('./ui/firebaseCloudModals') | null = null;
@@ -254,92 +364,7 @@ function requestExamPackDocBind(callbacks: ExamPackBindCallbacks): void {
   bindExamPackDocEvents();
 }
 
-// ---- Tiny sync storage mirrors (logic-identical copies of the storage
-// helpers in packages/shared/utils/examPackUiShared.ts: ATTEMPT_HISTORY_KEY /
-// EXAM_DATES_KEY section, getWeakestChapterGroups and mergeAttempts).
-// These run on synchronous boot paths (vault push payload, dashboard
-// counters, dual-progress summary), so they cannot live in the lazily
-// imported exam-pack UI chunk.
-const ATTEMPT_HISTORY_KEY = 'abhyasos_attempt_history_v1';
-
-function loadAttempts(): AttemptRecord[] {
-  try {
-    const parsed = JSON.parse(localStorage.getItem(ATTEMPT_HISTORY_KEY) || '[]') as unknown;
-    return Array.isArray(parsed) ? (parsed as AttemptRecord[]) : [];
-  } catch {
-    return [];
-  }
-}
-
-function recordAttempts(items: AttemptRecord[]): void {
-  if (!items || items.length === 0) return;
-  try {
-    const all = [...loadAttempts(), ...items].slice(-800);
-    localStorage.setItem(ATTEMPT_HISTORY_KEY, JSON.stringify(all));
-  } catch {
-    /* storage unavailable */
-  }
-}
-
-function getWeakestChapterGroups(attempts: AttemptRecord[], scope: 'all' | 'NEET' | 'JEE' | 'board'): WeakChapterGroup[] {
-  const filtered = (scope === 'all' ? attempts : attempts.filter((a) => a.scope === scope)).filter((a) => a.attempted);
-  const map = new Map<string, WeakChapterGroup & { chapterTitle: string }>();
-  for (const a of filtered) {
-    const key = `${a.subjectId || a.subject}|${a.chapterId ?? a.chapterTitle}`;
-    const g = map.get(key) || {
-      subject: a.subject,
-      subjectId: a.subjectId,
-      chapterId: a.chapterId,
-      label: a.chapterTitle,
-      chapterTitle: a.chapterTitle,
-      total: 0,
-      correct: 0,
-      acc: 0,
-    };
-    g.total += 1;
-    if (a.correct) g.correct += 1;
-    map.set(key, g);
-  }
-  return [...map.values()]
-    .map((g) => ({ ...g, acc: g.total > 0 ? Math.round((g.correct / g.total) * 100) : 0 }))
-    .sort((x, y) => x.acc - y.acc || y.total - x.total);
-}
-
-function mergeAttempts(remote: AttemptRecord[]): number {
-  if (!Array.isArray(remote) || remote.length === 0) return 0;
-  const existing = loadAttempts();
-  const byId = new Map(existing.map((a) => [a.id, a]));
-  let added = 0;
-  for (const item of remote) {
-    if (!item || typeof item !== 'object' || !item.id || byId.has(item.id)) continue;
-    byId.set(item.id, item);
-    added += 1;
-  }
-  if (added > 0) {
-    const merged = [...byId.values()].sort((a, b) => (a.ts || 0) - (b.ts || 0)).slice(-800);
-    try {
-      localStorage.setItem(ATTEMPT_HISTORY_KEY, JSON.stringify(merged));
-    } catch {
-      /* storage unavailable */
-    }
-  }
-  return added;
-}
-
-const EXAM_DATES_KEY = 'abhyasos_exam_dates_v1';
-
-function loadExamDates(): Record<ExamDateKey, string> {
-  try {
-    const parsed = JSON.parse(localStorage.getItem(EXAM_DATES_KEY) || '{}') as Record<string, unknown>;
-    return {
-      board: typeof parsed.board === 'string' ? parsed.board : '',
-      neet: typeof parsed.neet === 'string' ? parsed.neet : '',
-      jee: typeof parsed.jee === 'string' ? parsed.jee : '',
-    };
-  } catch {
-    return { board: '', neet: '', jee: '' };
-  }
-}
+// Storage helpers live in ./services/localStorageService.ts
 import {
   renderAbhyasOsLogoHtml,
   loadSelectedTrackId,
@@ -359,10 +384,8 @@ import {
   saveInProgressNotes,
   loadInProgressRevision,
 } from './ui/settingsPage';
-import {
-  type TopicTaxonomyMap,
-  prioritizeItemsByTopicScope,
-  expandHierarchyDraftSelection,
+import type {
+  TopicTaxonomyMap,
 } from '@shared/data/topicTaxonomyTools';
 import {
   captureHorizontalScrolls,
@@ -437,8 +460,6 @@ import {
   normalizeSubjectsIndex,
 } from '@shared/utils/bsebBlueprint';
 import {
-  hexToRgba,
-  pickContrastInkForHex,
   THEME_PRESETS,
   normalizeThemeMode,
   resolveEffectiveThemeId,
@@ -451,92 +472,7 @@ import {
   renderSubjectIndicatorBadgeHtml,
 } from './ui/studentAvatars';
 
-const LIVE_SYSTEM_EVENTS_LOG_KEY = 'abhyas_live_system_events_v1';
-
-function loadSystemLiveEventsArchive(): LiveSystemEventArchiveItem[] {
-  try {
-    const raw = localStorage.getItem(LIVE_SYSTEM_EVENTS_LOG_KEY);
-    if (!raw) return [];
-    const parsed = JSON.parse(raw);
-    return Array.isArray(parsed) ? parsed.slice(0, 30) : [];
-  } catch {
-    return [];
-  }
-}
-
-function recordSystemLiveEventArchive(item: {
-  eventId: string;
-  title: string;
-  subjectId: string;
-  pattern?: string;
-  durationMinutes?: number;
-  chaptersCsv?: string;
-  startedAtIso?: string;
-  endsAtIso?: string;
-}): void {
-  const id = String(item.eventId || '').trim();
-  if (!id) return;
-  try {
-    const nowIso = new Date().toISOString();
-    const list = loadSystemLiveEventsArchive();
-    const existingIdx = list.findIndex((x) => x.eventId === id);
-    const nextEntry: LiveSystemEventArchiveItem = {
-      eventId: id,
-      title: String(item.title || 'Live Test').trim() || 'Live Test',
-      subjectId: String(item.subjectId || 'biology').trim() || 'biology',
-      pattern: String(item.pattern || '70m'),
-      durationMinutes: Number(item.durationMinutes || 60),
-      chaptersCsv: item.chaptersCsv || '',
-      startedAtIso: item.startedAtIso || (existingIdx >= 0 ? list[existingIdx].startedAtIso : nowIso),
-      endsAtIso: item.endsAtIso || (existingIdx >= 0 ? list[existingIdx].endsAtIso : ''),
-      lastSeenAtIso: nowIso,
-    };
-    if (existingIdx >= 0) {
-      list.splice(existingIdx, 1);
-    }
-    list.unshift(nextEntry);
-    localStorage.setItem(LIVE_SYSTEM_EVENTS_LOG_KEY, JSON.stringify(list.slice(0, 30)));
-  } catch {
-    // ignore storage quota issues
-  }
-}
-
-const ANALYTICS_KEY = 'bseb_notes_studio_analytics_v2';
-const PREFS_KEY = 'bseb_notes_studio_settings_v1';
-const EYE_SHIELD_KEY = 'abhyas_eye_shield';
-const BOOKMARKS_KEY = 'bseb_notes_studio_bookmarks_v1';
-const COMPLETED_CHAPTERS_KEY = 'bseb_notes_studio_completed_chapters_v1';
-const ACTIVE_DATES_KEY = 'bseb_active_study_dates_v1';
-const SEEN_NOTICES_KEY = 'bseb_seen_notices_v1';
-const DL_EBOOKS_KEY = 'bseb_downloaded_ebooks_v1';
-const SEEN_HISTORY_KEY = 'bseb_seen_history_v1';
-
-// ==================== SMART ANTI-REPETITION HISTORY ENGINE ====================
-type SeenHistoryMap = Record<string, number>;
-
-function loadSeenHistory(): SeenHistoryMap {
-  try {
-    const raw = localStorage.getItem(SEEN_HISTORY_KEY);
-    if (!raw) return {};
-    const parsed = JSON.parse(raw) as unknown;
-    return parsed && typeof parsed === 'object' ? (parsed as SeenHistoryMap) : {};
-  } catch {
-    return {};
-  }
-}
-
-function saveSeenHistory(map: SeenHistoryMap): void {
-  try {
-    const entries = Object.entries(map);
-    const trimmed =
-      entries.length > 1800
-        ? Object.fromEntries(entries.sort((a, b) => b[1] - a[1]).slice(0, 1500))
-        : map;
-    localStorage.setItem(SEEN_HISTORY_KEY, JSON.stringify(trimmed));
-  } catch {
-    // ignore storage errors
-  }
-}
+// Anti-repetition, live system archive, and storage helpers live in localStorageService.ts
 
 function recordSeenItem(scopeKey: string, itemId: string): void {
   if (!itemId) return;
@@ -587,209 +523,22 @@ function resetSeenHistoryForScope(scopePrefix: string): void {
   saveSeenHistory(state.seenHistory);
 }
 
-// isOnboardingDone() / markOnboardingDone() moved to src/ui/settingsPage.ts
-
-function getTodayIsoLocal(): string {
-  const d = new Date();
-  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
-}
-
-function loadActiveStudyDates(): string[] {
-  try {
-    const raw = localStorage.getItem(ACTIVE_DATES_KEY);
-    const arr = raw ? (JSON.parse(raw) as unknown) : [];
-    const list = Array.isArray(arr) ? arr.filter((x): x is string => typeof x === 'string') : [];
-    const today = getTodayIsoLocal();
-    if (!list.includes(today)) list.push(today);
-    return list.slice(-45);
-  } catch {
-    return [getTodayIsoLocal()];
-  }
-}
-
 function recordTodayStudyActivity(): void {
   const today = getTodayIsoLocal();
   if (!state.activeStudyDates.includes(today)) {
     state.activeStudyDates.push(today);
     state.activeStudyDates = state.activeStudyDates.slice(-45);
   }
-  try {
-    localStorage.setItem(ACTIVE_DATES_KEY, JSON.stringify(state.activeStudyDates));
-  } catch {
-    // ignore storage errors
-  }
-}
-
-function loadSeenNoticeIds(): string[] {
-  try {
-    const raw = localStorage.getItem(SEEN_NOTICES_KEY);
-    const parsed = raw ? (JSON.parse(raw) as unknown) : [];
-    return Array.isArray(parsed) ? parsed.filter((x): x is string => typeof x === 'string') : [];
-  } catch {
-    return [];
-  }
-}
-
-function saveSeenNoticeIds(ids: string[]): void {
-  try {
-    localStorage.setItem(SEEN_NOTICES_KEY, JSON.stringify(ids.slice(-120)));
-  } catch {
-    // ignore
-  }
-}
-
-function loadDownloadedEbooks(): Record<string, boolean> {
-  try {
-    const raw = localStorage.getItem(DL_EBOOKS_KEY);
-    const parsed = raw ? (JSON.parse(raw) as unknown) : {};
-    return parsed && typeof parsed === 'object' ? (parsed as Record<string, boolean>) : {};
-  } catch {
-    return {};
-  }
-}
-
-function saveDownloadedEbooks(map: Record<string, boolean>): void {
-  try {
-    localStorage.setItem(DL_EBOOKS_KEY, JSON.stringify(map));
-  } catch {
-    // ignore
-  }
-}
-
-
-
-const SAVED_QUESTIONS_KEY = 'bseb_saved_questions_v1';
-
-function loadSavedQuestions(): SavedQuestionBookmark[] {
-  try {
-    const bridge = (
-      window as unknown as { AndroidBridge?: { getSavedQuestionsJson?: () => string } }
-    ).AndroidBridge;
-    const nativeRaw = bridge?.getSavedQuestionsJson?.();
-    if (nativeRaw && nativeRaw.trim().startsWith('[')) {
-      const parsed = JSON.parse(nativeRaw);
-      if (Array.isArray(parsed)) {
-        try {
-          localStorage.setItem(SAVED_QUESTIONS_KEY, JSON.stringify(parsed.slice(0, 200)));
-        } catch {
-          // ignore localStorage mirror errors
-        }
-        return parsed as SavedQuestionBookmark[];
-      }
-    }
-    const raw = localStorage.getItem(SAVED_QUESTIONS_KEY);
-    if (!raw) return [];
-    const parsed = JSON.parse(raw);
-    return Array.isArray(parsed) ? (parsed as SavedQuestionBookmark[]) : [];
-  } catch {
-    return [];
-  }
-}
-
-function saveSavedQuestions(list: SavedQuestionBookmark[]): void {
-  const payload = JSON.stringify(list.slice(0, 200));
-  try {
-    localStorage.setItem(SAVED_QUESTIONS_KEY, payload);
-  } catch {
-    // ignore storage errors
-  }
-  try {
-    const bridge = (
-      window as unknown as { AndroidBridge?: { saveSavedQuestionsJson?: (_json: string) => void } }
-    ).AndroidBridge;
-    bridge?.saveSavedQuestionsJson?.(payload);
-  } catch {
-    // ignore bridge errors on web preview
-  }
-}
-
-function questionBookmarkKey(subjectId: string, kind: 'mcq' | 'short' | 'long', questionText: string): string {
-  return `${subjectId}_${kind}_${hashStr((questionText || '').trim().slice(0, 90))}`;
-}
-
-function loadBookmarks(): ChapterBookmark[] {
-  try {
-    const raw = localStorage.getItem(BOOKMARKS_KEY);
-    return raw ? (JSON.parse(raw) as ChapterBookmark[]) : [];
-  } catch {
-    return [];
-  }
+  persistActiveStudyDates(state.activeStudyDates);
 }
 
 function saveBookmarks(list: ChapterBookmark[]): void {
-  try {
-    localStorage.setItem(BOOKMARKS_KEY, JSON.stringify(list));
-  } catch {
-    // ignore storage errors
-  }
+  persistBookmarksToStorage(list);
   queueFirebaseVaultSync();
 }
 
-function chapterCompletionKey(subjectId: string, chapterId: number): string {
-  return `${subjectId}:${chapterId}`;
-}
-
-function loadCompletedChapters(): Record<string, number> {
-  const result: Record<string, number> = {};
-  const absorb = (raw: string | null | undefined) => {
-    if (!raw) return;
-    try {
-      const parsed = JSON.parse(raw) as unknown;
-      if (Array.isArray(parsed)) {
-        parsed.forEach((k) => {
-          if (typeof k === 'string' && k.includes(':')) result[k] = Date.now();
-        });
-      } else if (parsed && typeof parsed === 'object') {
-        Object.entries(parsed as Record<string, unknown>).forEach(([k, v]) => {
-          if (k.includes(':') && v) {
-            result[k] = typeof v === 'number' ? v : Date.now();
-          }
-        });
-      }
-    } catch {
-      // ignore malformed JSON
-    }
-  };
-  try {
-    absorb(localStorage.getItem(COMPLETED_CHAPTERS_KEY));
-  } catch {
-    // ignore storage errors
-  }
-  try {
-    const bridge = (
-      window as unknown as { AndroidBridge?: { getCompletedChaptersJson?: () => string } }
-    ).AndroidBridge;
-    if (bridge?.getCompletedChaptersJson) {
-      absorb(bridge.getCompletedChaptersJson());
-      if (Object.keys(result).length > 0) {
-        try {
-          localStorage.setItem(COMPLETED_CHAPTERS_KEY, JSON.stringify(result));
-        } catch {
-          // ignore storage errors
-        }
-      }
-    }
-  } catch {
-    // ignore bridge errors on web
-  }
-  return result;
-}
-
 function saveCompletedChapters(map: Record<string, number>): void {
-  const serialized = JSON.stringify(map);
-  try {
-    localStorage.setItem(COMPLETED_CHAPTERS_KEY, serialized);
-  } catch {
-    // ignore storage errors
-  }
-  try {
-    const bridge = (
-      window as unknown as { AndroidBridge?: { saveCompletedChaptersJson?: (_json: string) => void } }
-    ).AndroidBridge;
-    bridge?.saveCompletedChaptersJson?.(serialized);
-  } catch {
-    // ignore bridge errors on web
-  }
+  persistCompletedChaptersToStorage(map);
   queueFirebaseVaultSync();
 }
 
@@ -924,215 +673,7 @@ function getOverallChapterCompletionProgress(enabledIds?: string[]): { completed
 
 
 
-const CUSTOM_FLASHCARDS_KEY = 'bseb_custom_flashcards_v1';
-const PRINT_PREFS_KEY = 'bseb_notes_studio_print_v1';
-
-function containsUrduScript(text: string): boolean {
-  return /[\u0600-\u06FF]/.test(String(text || ''));
-}
-
-function loadCustomSnapFlashcards(): CustomSnapFlashcard[] {
-  try {
-    const bridge = (window as unknown as { AndroidBridge?: { getCustomFlashcardsJson?: () => string } }).AndroidBridge;
-    const raw =
-      (bridge && typeof bridge.getCustomFlashcardsJson === 'function' ? bridge.getCustomFlashcardsJson() : '') ||
-      localStorage.getItem(CUSTOM_FLASHCARDS_KEY) ||
-      '[]';
-    const parsed = JSON.parse(raw);
-    if (!Array.isArray(parsed)) return [];
-    return parsed
-      .filter((x) => x && typeof x.front === 'string' && typeof x.back === 'string')
-      .map((x) => ({
-        id: String(x.id || `snap_${Date.now()}`),
-        subjectId: String(x.subjectId || 'biology'),
-        chapterId: Number(x.chapterId || 1),
-        front: String(x.front).trim(),
-        back: String(x.back).trim(),
-        isUrdu: Boolean(x.isUrdu || containsUrduScript(`${x.front} ${x.back}`)),
-        createdAt: Number(x.createdAt || Date.now()),
-      }));
-  } catch {
-    return [];
-  }
-}
-
-function saveCustomSnapFlashcards(cards: CustomSnapFlashcard[]): void {
-  try {
-    const json = JSON.stringify(cards);
-    localStorage.setItem(CUSTOM_FLASHCARDS_KEY, json);
-    const bridge = (window as unknown as { AndroidBridge?: { saveCustomFlashcardsJson?: (_j: string) => void } }).AndroidBridge;
-    if (bridge && typeof bridge.saveCustomFlashcardsJson === 'function') {
-      bridge.saveCustomFlashcardsJson(json);
-    }
-  } catch {
-    // ignore storage errors
-  }
-}
-
-function sanitizeEnabledSubjects(raw: unknown, fallbackLang: ActiveLanguageSubject = 'hindi', classLevel: string = '12', board11: string = 'CBSE'): string[] {
-  const sfx = classSubjectSuffix(classLevel, board11);
-  const defaults = ['physics', 'chemistry', 'mathematics', 'biology', 'english', fallbackLang].map((id) => `${id}${sfx}`);
-  if (!Array.isArray(raw)) {
-    return defaults;
-  }
-  const clean = Array.from(
-    new Set(
-      raw
-        .map((x) => String(x || ''))
-        .filter((id) => (ALL_SUBJECT_IDS as readonly string[]).includes(id))
-        // Class filter: ids of another class must not linger after a class change
-        // (they made the subject list look stuck on the previous class).
-        .filter((id) => subjectClassLevelOf(id) === normalizeClassLevel(classLevel)),
-    ),
-  );
-  return clean.length > 0 ? clean : defaults;
-}
-
-function loadSettings(): StoredSettings {
-  const defaults: StoredSettings = {
-    themeMode: 'abhyas-dark',
-    accentColor: '',
-    uiScale: 1,
-    classLevel: '12',
-    board11: 'CBSE',
-    board12: 'BSEB',
-    goalCategory: 'board',
-    board: 'BSEB',
-    stream: 'pcmb',
-    targetTrackId: 'bseb_science',
-    enabledSubjects: [...DEFAULT_ENABLED_SUBJECTS],
-    defaultSubjectId: 'physics',
-    defaultPrintPreset: 'exam',
-    studyMedium: 'hi',
-    activeLanguageSubject: 'hindi',
-    subjectiveEvaluator: 'rubric',
-    ttsSpeechRate: 1.0,
-    useHandwrittenFont: false,
-    pyqFilterMode: 'all',
-    studentName: '',
-    studentAvatar: 'scholar',
-    dailyTargetGoal: 25,
-    targetBoardScore: 90,
-  };
-  try {
-    const raw = localStorage.getItem(PREFS_KEY);
-    if (!raw) return defaults;
-    const parsed = JSON.parse(raw) as Partial<StoredSettings>;
-    const lang: ActiveLanguageSubject = isUrduSubjectId(parsed.activeLanguageSubject || '') ? 'urdu' : 'hindi';
-    const mode = normalizeThemeMode(parsed.themeMode);
-    const scaleNum = Number(parsed.uiScale);
-    const uiScale = [0.9, 1, 1.12, 1.25].includes(scaleNum) ? scaleNum : 1;
-    const accent = typeof parsed.accentColor === 'string' && /^#[0-9a-fA-F]{6}$/.test(parsed.accentColor) ? parsed.accentColor : '';
-    const evalMode: 'rubric' = 'rubric';
-    const rawRate = Number(parsed.ttsSpeechRate);
-    const ttsRate = [0.85, 1.0, 1.25, 1.5].includes(rawRate) ? rawRate : 1.0;
-    const savedName = typeof parsed.studentName === 'string' ? parsed.studentName.trim().slice(0, 48) : defaults.studentName;
-    const savedAvatar = typeof parsed.studentAvatar === 'string' && parsed.studentAvatar.trim() ? parsed.studentAvatar.trim().slice(0, 24) : 'scholar';
-    const rawGoal = Number(parsed.dailyTargetGoal);
-    const dailyTargetGoal = Number.isFinite(rawGoal) && rawGoal >= 10 && rawGoal <= 100 ? Math.round(rawGoal) : 25;
-    const rawTargetScore = Number(parsed.targetBoardScore);
-    const targetBoardScore = [75, 85, 90, 95].includes(rawTargetScore) ? rawTargetScore : 90;
-    return {
-      ...defaults,
-      ...parsed,
-      themeMode: mode,
-      accentColor: accent,
-      uiScale,
-      classLevel: normalizeClassLevel(parsed.classLevel),
-      board11: parsed.board11 === 'BSEB' || (Array.isArray(parsed.enabledSubjects) && parsed.enabledSubjects.some((x) => String(x).endsWith('bseb11'))) ? 'BSEB' : 'CBSE',
-      board12: parsed.board12 === 'CBSE' || (Array.isArray(parsed.enabledSubjects) && parsed.enabledSubjects.some((x) => String(x).endsWith('cb12'))) ? 'CBSE' : 'BSEB',
-      goalCategory: normalizeProfileGoalCategory(parsed.goalCategory),
-      board: normalizeProfileBoard(parsed.board || (parsed.board11 === 'BSEB' ? 'BSEB' : 'BSEB')),
-      stream: normalizeProfileStream(parsed.stream),
-      targetTrackId: typeof parsed.targetTrackId === 'string' && parsed.targetTrackId.trim() ? parsed.targetTrackId.trim() : defaults.targetTrackId,
-      activeLanguageSubject: lang,
-      subjectiveEvaluator: evalMode,
-      ttsSpeechRate: ttsRate,
-      studentName: savedName,
-      studentAvatar: savedAvatar,
-      dailyTargetGoal,
-      targetBoardScore,
-      enabledSubjects: Array.from(
-        new Set(
-          sanitizeEnabledSubjects(parsed.enabledSubjects, lang, normalizeClassLevel(parsed.classLevel), parsed.board11 === 'BSEB' || (Array.isArray(parsed.enabledSubjects) && parsed.enabledSubjects.some((x) => String(x).endsWith('bseb11'))) ? 'BSEB' : 'CBSE').map((id) => `${baseSubjectIdOf(id)}${classSubjectSuffix(normalizeClassLevel(parsed.classLevel), parsed.board11 === 'BSEB' || (Array.isArray(parsed.enabledSubjects) && parsed.enabledSubjects.some((x) => String(x).endsWith('bseb11'))) ? 'BSEB' : 'CBSE')}`),
-        ),
-      ),
-    };
-  } catch {
-    return defaults;
-  }
-}
-
-function saveSettings(s: StoredSettings): void {
-  try {
-    localStorage.setItem(PREFS_KEY, JSON.stringify(s));
-  } catch {
-    // ignore storage errors
-  }
-}
-
-// Eye Shield is a warm comfort layer over whatever theme is active — it never
-// switches Dark/Light (unlike the "Eye-Shield" palette inside Settings).
-function isEyeShieldOn(): boolean {
-  try {
-    return localStorage.getItem(EYE_SHIELD_KEY) === '1';
-  } catch {
-    return false;
-  }
-}
-
-function applyEyeShield(on: boolean): void {
-  document.documentElement.classList.toggle('eye-shield-active', on);
-  try {
-    localStorage.setItem(EYE_SHIELD_KEY, on ? '1' : '0');
-  } catch {
-    // ignore storage errors
-  }
-}
-
-const DAILY_TARGET_PLAN_KEY = 'bseb_daily_target_plan_v1';
-
-function loadDailyTargetPlan(fallbackGoal = 25): DailyTargetPlan {
-  const safeQ = ([15, 25, 40, 60].includes(fallbackGoal) ? fallbackGoal : 25) as 15 | 25 | 40 | 60;
-  const defaults: DailyTargetPlan = {
-    focusSubjectId: 'auto',
-    chaptersGoal: 1,
-    cardsGoal: 10,
-    questionsGoal: safeQ,
-    practiceLayer: 3,
-    pacePreset: safeQ >= 40 ? 'topper' : safeQ <= 15 ? 'sprint' : 'standard',
-  };
-  try {
-    const raw = localStorage.getItem(DAILY_TARGET_PLAN_KEY);
-    if (!raw) return defaults;
-    const p = JSON.parse(raw) as Partial<DailyTargetPlan>;
-    const ch = ([1, 2, 3].includes(Number(p.chaptersGoal)) ? Number(p.chaptersGoal) : 1) as 1 | 2 | 3;
-    const cd = ([10, 20, 30].includes(Number(p.cardsGoal)) ? Number(p.cardsGoal) : 10) as 10 | 20 | 30;
-    const qs = ([10, 15, 25, 40, 60].includes(Number(p.questionsGoal)) ? Number(p.questionsGoal) : safeQ) as 10 | 15 | 25 | 40 | 60;
-    const ly = ([0, 1, 2, 3, 4].includes(Number(p.practiceLayer)) ? Number(p.practiceLayer) : 3) as 0 | 1 | 2 | 3 | 4;
-    const pc = p.pacePreset === 'sprint' || p.pacePreset === 'topper' ? p.pacePreset : 'standard';
-    return {
-      focusSubjectId: 'auto',
-      chaptersGoal: ch,
-      cardsGoal: cd,
-      questionsGoal: qs,
-      practiceLayer: ly,
-      pacePreset: pc,
-    };
-  } catch {
-    return defaults;
-  }
-}
-
-function saveDailyTargetPlan(plan: DailyTargetPlan): void {
-  try {
-    localStorage.setItem(DAILY_TARGET_PLAN_KEY, JSON.stringify({ ...plan, focusSubjectId: 'auto' }));
-  } catch {
-    // ignore storage errors
-  }
-}
-
-// loadInProgressNotes() / saveInProgressNotes() / loadInProgressRevision() moved to src/ui/settingsPage.ts
+// Custom flashcards, settings, eye shield, and daily target plan helpers live in localStorageService.ts
 
 
 
@@ -1188,772 +729,14 @@ function getAutoShuffledTargetSubject(subs: SubjectSummary[]): SubjectSummary | 
   return pool[shuffleIdx] || pool[0];
 }
 
-function loadSavedPrintState(settings: StoredSettings): PrintState {
-  const defaults: PrintState = {
-    fontSizePx: 11.5,
-    lineHeight: 1.4,
-    marginMm: 8,
-    columnCount: 2,
-    orientation: 'portrait',
-    inkMode: 'full',
-    hideAnswers: false,
-    includeTheory: true,
-    includeDiagrams: true,
-    includeTables: true,
-    includeSolvedExamples: true,
-    includeVvi: true,
-    includeObjectivePyqs: true,
-    includeShortPyqs: true,
-    includeLongPyqs: true,
-    includeExpected2027: true,
-    includePageHeader: true,
-    useHandwrittenFont: settings.useHandwrittenFont,
-    pyqFilterMode: settings.pyqFilterMode,
-    realPhysicalScale: false,
-  };
-  try {
-    const raw = localStorage.getItem(PRINT_PREFS_KEY);
-    if (!raw) return defaults;
-    return { ...defaults, ...JSON.parse(raw) };
-  } catch {
-    return defaults;
-  }
-}
-
-function savePrintState(p: PrintState): void {
-  try {
-    localStorage.setItem(PRINT_PREFS_KEY, JSON.stringify(p));
-  } catch {
-    // ignore storage errors
-  }
-}
-
-function syncThemeWithNativeAndroid(themeId: string, statusBarHex: string, isLightTheme: boolean): void {
-  try {
-    const bridge = (window as unknown as { AndroidBridge?: NativeAndroidBridge; NativeBridge?: NativeAndroidBridge }).AndroidBridge
-      || (window as unknown as { NativeBridge?: NativeAndroidBridge }).NativeBridge;
-    if (!bridge) return;
-    if (typeof bridge.syncAppTheme === 'function') {
-      bridge.syncAppTheme(themeId, statusBarHex, isLightTheme);
-    } else if (themeId && typeof bridge.setThemeMode === 'function') {
-      bridge.setThemeMode(themeId);
-    }
-  } catch {
-    // ignore outside Android WebView
-  }
-}
-
-function applyDocumentTheme(mode: ThemeMode, accentHex = '', uiScale = 1, notifyNative = true): void {
-  const normMode = normalizeThemeMode(mode);
-  const resolved = resolveEffectiveThemeId(normMode);
-  const preset = getThemePresetMeta(resolved);
-  const root = document.documentElement;
-  const body = document.body;
-  const isDarkTheme = !preset.isLight;
-  root.setAttribute('data-theme', resolved);
-  root.style.colorScheme = isDarkTheme ? 'dark' : 'light';
-  const metaTheme = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
-  if (metaTheme) metaTheme.content = preset.statusBarHex;
-  if (body) {
-    body.setAttribute('data-theme', resolved);
-    body.classList.remove(
-      'theme-abhyas-dark',
-      'theme-abhyas-light',
-      'theme-editorial',
-      'theme-light',
-      'theme-sepia',
-      'theme-midnight',
-      'theme-amoled',
-      'theme-cyber',
-      'theme-eye-shield',
-      'dark',
-      'light',
-    );
-    body.classList.add(`theme-${resolved}`, isDarkTheme ? 'dark' : 'light');
-  }
-  if (accentHex && /^#[0-9a-fA-F]{6}$/.test(accentHex)) {
-    root.style.setProperty('--brand', accentHex);
-    root.style.setProperty('--brand-dark', accentHex);
-    root.style.setProperty('--accent-primary', accentHex);
-    root.style.setProperty('--brand-soft', hexToRgba(accentHex, isDarkTheme ? 0.22 : 0.12));
-    root.style.setProperty('--badge-bg', hexToRgba(accentHex, isDarkTheme ? 0.22 : 0.12));
-    root.style.setProperty('--brand-ink', pickContrastInkForHex(accentHex));
-  } else {
-    root.style.removeProperty('--brand');
-    root.style.removeProperty('--brand-dark');
-    root.style.removeProperty('--accent-primary');
-    root.style.removeProperty('--brand-soft');
-    root.style.removeProperty('--badge-bg');
-    root.style.removeProperty('--brand-ink');
-  }
-  const safeScale = [0.9, 1, 1.12, 1.25].includes(uiScale) ? uiScale : 1;
-  root.style.setProperty('--ui-scale', String(safeScale));
-  root.style.fontSize = `${Math.round(16 * safeScale * 100) / 100}px`;
-  if (notifyNative) {
-    syncThemeWithNativeAndroid(normMode, preset.statusBarHex, preset.isLight);
-  }
-}
-
-const ENCRYPTED_VAULT_PREFIX = 'bseb_encrypted_local_vault_v1_';
-
-// loadCbtExamTheme() / saveCbtExamTheme() moved to src/ui/cbtPage.ts
-
 function applyCbtExamThemeInPlace(mode: 'light' | 'dark', notifyNative = true): void {
-  if (typeof document === 'undefined') return;
-  document.body.setAttribute('data-exam-theme', mode);
-  document.querySelectorAll<HTMLElement>('.cbt-exam-shell, .cbt-palette-backdrop, .cbt-submit-modal-backdrop').forEach((el) => {
-    el.setAttribute('data-exam-theme', mode);
-  });
-  const btn = document.getElementById('btnToggleCbtExamTheme');
-  if (btn) {
-    const isDark = mode === 'dark';
-    btn.classList.toggle('is-dark', isDark);
-    btn.classList.toggle('is-light', !isDark);
-    btn.setAttribute('aria-pressed', isDark ? 'true' : 'false');
-    btn.setAttribute(
-      'title',
-      isDark ? ui('Switch to White Exam Paper', 'व्हाइट पेपर मोड पर बदलें') : ui('Switch to Dark AMOLED Exam Mode', 'डार्क AMOLED मोड पर बदलें'),
-    );
-    btn.setAttribute(
-      'aria-label',
-      isDark ? ui('Switch to White Exam Paper Theme', 'श्वेत परीक्षा पेपर थीम पर बदलें') : ui('Switch to Dark AMOLED Exam Theme', 'डार्क AMOLED परीक्षा थीम पर बदलें'),
-    );
-    const ico = btn.querySelector('.cbt-theme-ico');
-    const lbl = btn.querySelector('.cbt-theme-lbl');
-    if (ico) ico.textContent = isDark ? '☀️' : '🌙';
-    if (lbl) lbl.textContent = isDark ? ui('White', 'श्वेत') : ui('Dark', 'डार्क');
-  }
-  if (notifyNative) {
-    const isDark = mode === 'dark';
-    syncThemeWithNativeAndroid('', isDark ? '#000000' : '#FFFFFF', !isDark);
-  }
+  applyCbtExamThemeInPlaceCore(mode, ui, notifyNative);
 }
 
 const initialSettings = loadSettings();
 applyDocumentTheme(initialSettings.themeMode, initialSettings.accentColor, initialSettings.uiScale);
 
-const state = {
-  tab: 'dashboard' as ActiveTab,
-  printModalOpen: false,
-  inlinePrintBarOpen: false,
-  settingsModalOpen: false,
-  profileModalOpen: false,
-  courseChangerShowAll: false,
-  infoPagesModalOpen: false,
-  infoPageActive: 'privacy' as InfoPageId,
-  guestPreview: false,
-  forceStudentProfileView: false,
-  profileToastText: '',
-  profileDraft: {
-    studentName: initialSettings.studentName || '',
-    studentDistrict: getLocalStudentDistrict(),
-    studentAvatar: initialSettings.studentAvatar || 'scholar',
-    targetBoardScore: initialSettings.targetBoardScore || 90,
-    studyMedium: initialSettings.studyMedium as StudyMedium,
-    activeLanguageSubject: (initialSettings.activeLanguageSubject || 'hindi') as ActiveLanguageSubject,
-    goalCategory: normalizeProfileGoalCategory(initialSettings.goalCategory),
-    board: normalizeProfileBoard(initialSettings.board || (initialSettings.board11 === 'BSEB' ? 'BSEB' : 'BSEB')),
-    classLevel: normalizeClassLevel(initialSettings.classLevel),
-    board11: (initialSettings.board11 || 'CBSE') as 'CBSE' | 'BSEB',
-    stream: normalizeProfileStream(initialSettings.stream || inferStreamFromSubjects(initialSettings.enabledSubjects)),
-    targetTrackId: initialSettings.targetTrackId || loadSelectedTrackId(),
-    enabledSubjects: [...initialSettings.enabledSubjects],
-    dailyTargetGoal: initialSettings.dailyTargetGoal || 25,
-  },
-  settingsDropdownOpen: null as null | 'theme' | 'medium' | 'subjects' | 'evaluator' | 'target' | 'track',
-  settingsToastText: '',
-  crashBannerDraft: null as CapturedCrashDraft | null,
-  crashModalOpen: false,
-  crashModalDraft: null as CapturedCrashDraft | null,
-  crashUserNote: '',
-  crashSubmitting: false,
-  crashSubmitFeedback: '',
-  bookmarksDrawerOpen: false,
-  pinnedTopics: (() => {
-    try {
-      const raw = localStorage.getItem('bseb_saarthi_pinned_topics_v1');
-      const parsed = raw ? JSON.parse(raw) : [];
-      return Array.isArray(parsed) ? parsed : [];
-    } catch {
-      return [];
-    }
-  })() as Array<{
-    key: string;
-    subjectId: string;
-    subjectName: string;
-    chapterId: number;
-    chapterTitle: string;
-    topicIdx: number;
-    topicTitle: string;
-    savedAt: number;
-  }>,
-  examDayChecklist: (() => {
-    try {
-      const raw = localStorage.getItem('bseb_saarthi_exam_day_checklist_v1');
-      const parsed = raw ? JSON.parse(raw) : {};
-      return parsed && typeof parsed === 'object' ? (parsed as Record<string, boolean>) : {};
-    } catch {
-      return {};
-    }
-  })() as Record<string, boolean>,
-  shareApkModalOpen: false,
-  shareApkStatusText: '',
-  chapterPickerOpen: false,
-  chapterPickerSearch: '',
-  chapterSearchOpen: false,
-  chapterSearchQuery: '',
-  chapterSearchMatchLabel: '',
-  notesToolsDrawerOpen: false,
-  notesTopicMode: true,
-  notesActiveTopicIdx: 0,
-  notesPassedTopicKeys: new Set<string>(),
-  notesInteractiveQuizAnswers: {} as Record<string, number>,
-  topicRecallGate: null as null | {
-    subjectId: string;
-    chapterId: number;
-    topicIdx: number;
-    totalTopics: number;
-    topicTitle: string;
-    isFinalTopic: boolean;
-    questions: Array<{
-      mcq: McqItem;
-      level: 'easy' | 'moderate' | 'hard';
-      levelLabel: string;
-      timeLimitSec: number;
-    }>;
-    currentIndex: number;
-    remainingSec: number;
-    selectedOpt: number | null;
-    timedOut: boolean;
-    correctCount: number;
-    missedCount: number;
-    finished: boolean;
-  },
-  topicRecallTimerHandle: null as number | null,
-  streakModalOpen: false,
-  xpBreakdownModalOpen: false,
-  targetModalOpen: false,
-  targetWizardOpen: false,
-  targetPlan: loadDailyTargetPlan(initialSettings.dailyTargetGoal || 25),
-  inProgressNotes: loadInProgressNotes(),
-  inProgressRevision: loadInProgressRevision(),
-  dashAnalyticsTab: 'mastery' as 'mastery' | 'topics' | 'trend' | 'focus',
-  dashExpandedMasterySub: '' as string,
-  liveTestSyllabusModalOpen: false,
-  activeTrackId: loadSelectedTrackId(),
-  trackPickerExpanded: false,
-  silentOtaSyncedOnce: false,
-  onboardingOpen: !isOnboardingDone(),
-  onboardingStep: 1 as 1 | 2 | 3,
-  onboardingStepDir: 'next' as 'next' | 'prev',
-  onboardingDraft: {
-    studentName: initialSettings.studentName || '',
-    studentDistrict: getLocalStudentDistrict(),
-    studentAvatar: initialSettings.studentAvatar || 'scholar',
-    studyMedium: initialSettings.studyMedium as StudyMedium,
-    activeLanguageSubject: (initialSettings.activeLanguageSubject || 'hindi') as ActiveLanguageSubject,
-    targetTrackId: initialSettings.targetTrackId || loadSelectedTrackId(),
-    enabledSubjects: [...initialSettings.enabledSubjects],
-    themeMode: initialSettings.themeMode as ThemeMode,
-    dailyTargetGoal: initialSettings.dailyTargetGoal || 10,
-    cardsGoal: 5,
-    chaptersGoal: 1,
-    goalCategory: normalizeProfileGoalCategory(initialSettings.goalCategory),
-    board: normalizeProfileBoard(initialSettings.board || 'BSEB'),
-    classLevel: (initialSettings.classLevel || '12') as string,
-    stream: normalizeProfileStream(initialSettings.stream || inferStreamFromSubjects(initialSettings.enabledSubjects)),
-    targetBoardScore: initialSettings.targetBoardScore || 90,
-  },
-  leaderboardModalOpen: false,
-  leaderboardScope: 'all' as LeaderboardScope,
-  leaderboardDistrict: 'all' as string,
-  leaderboardEventId: '' as string,
-  leaderboardLoading: false,
-  leaderboardData: buildLocalLeaderboardSnapshot('all', 'all', '', initialSettings.studentName || 'Student') as LeaderboardSnapshot,
-  communityState: loadCachedCommunityState() as LiveCommunityState,
-  activeLiveEventId: '' as string,
-  livePopupDismissedEventId: (() => {
-    try {
-      return window.sessionStorage.getItem('bseb_dismissed_live_popup_id') || '';
-    } catch {
-      return '';
-    }
-  })() as string,
-  livePopupOpen: false,
-  fb: {
-    authReady: false,
-    authBusy: false,
-    authError: '',
-    authProfileFetchFailed: false,
-    signedInUid: '',
-    profile: null as MasterUserProfile | null,
-    emailVerified: false,
-    viewAsRole: null as UserRole | null,
-    lastOauthAccessToken: null as string | null,
-    vaultSnapshot: getActiveStudentVaultSnapshot() as StudentVaultSnapshot,
-    vaultSyncToast: '',
-    contentCdnConfig: getContentCdnConfigSync() as ContentCdnConfig,
-    contentCdnStatus: '',
-    contentCdnBusy: false,
-    contentCdnHealth: '',
-    leaderboardConfig: loadLocalLeaderboardConfig() as LeaderboardDisplayConfig,
-    leaderboardAdminStatus: '',
-    topperModalOpen: false,
-    topperTab: 'leaderboard' as 'leaderboard' | 'hard_mock' | 'notes',
-    topperLoading: false,
-    topperLeaderboard: [] as TopperShowcaseEntry[],
-    selectedTopperAuthor: null as TopperShowcaseEntry | null,
-    topperNotesLoading: false,
-    topperNotes: getMyLocalTopperNotes() as TopperStrategyNote[],
-    noteSubjectDraft: 'biology',
-    noteTitleDraft: '',
-    noteBodyDraft: '',
-    noteTagsDraft: '',
-    notePublishing: false,
-    noteStatusToast: '',
-    mentorModalOpen: false,
-    mentorLoading: false,
-    mentorStudentsLoaded: false,
-    mentorStudentsAttempted: false,
-    mentorDistrictFilter: 'all',
-    mentorStudents: [] as MentorDistrictStudent[],
-    mentorError: '',
-    adminModalOpen: false,
-    adminTab: 'users' as 'users' | 'questions' | 'features' | 'leaderboard' | 'megatest' | 'alerts' | 'aigen' | 'uninstall' | 'cloudotp' | 'studio' | 'roles' | 'crashes' | 'teamrooms' | 'contentcdn' | 'audit' | 'deletions',
-    adminAuditLogs: [] as Array<{ id: string; actorUid: string; actorEmail: string; action: string; target: string; before: string; after: string; timestamp: string }>,
-    adminAuditLoading: false,
-    adminDeletionRequests: [] as DataDeletionRequestDoc[],
-    adminDeletionLoading: false,
-    adminDeletionBusyUid: '',
-    adminDeletionStatus: '',
-    guardianConsentChecked: false,
-    guardianPromptSaving: false,
-    guardianPromptError: '',
-    ownDeletionRequest: null as DataDeletionRequestDoc | null,
-    deletionRequestBusy: false,
-    deletionRequestStatus: '',
-    userFeatureGrants: {} as FeatureGrantMap,
-    userFeatureGrantsUid: '',
-    adminInspectGrants: {} as FeatureGrantMap,
-    adminInspectGrantsDraft: {} as Partial<Record<AppFeatureId, 'default' | 'on' | 'off'>>,
-    adminInspectGrantsBusy: false,
-    adminInspectGrantsStatus: '',
-    adminLoading: false,
-    adminQSyncing: false,
-    adminQSyncStatus: '',
-    adminQSubjects: [] as CompactSubjectSummary[],
-    adminQItems: [] as SyncedAdminQuestion[],
-    adminQClassFilter: 'all',
-    adminQSubjectFilter: 'all',
-    adminQChapterFilter: 'all',
-    adminQSourceFilter: 'all',
-    adminQTypeFilter: 'all' as 'all' | 'mcq' | 'short' | 'long' | 'edited',
-    adminQSearch: '',
-    adminQPage: 0,
-    adminQEditItem: null as {
-      subjectId: string;
-      bankKey?: string;
-      id: string;
-      chapterId: number;
-      question: string;
-      options: string[];
-      correctIndex: number;
-      explanation: string;
-      qtype?: AdminQuestionType;
-      isEdited?: boolean;
-      isCustom: boolean;
-    } | null,
-    adminQCountsByClass: {} as Record<string, number>,
-    adminFeatureControls: readCachedFeatureControls() as FeatureControlsConfig,
-    adminFeatureScopeId: 'class_6',
-    adminFeatureSaving: false,
-    adminFeatureStatus: '',
-    adminUsersLoaded: false,
-    adminUsersAttempted: false,
-    adminError: '',
-    adminEmailFilter: '',
-    adminDistrictFilter: 'all',
-    adminRoleFilter: 'all' as UserRole | 'all',
-    adminUsers: [] as MasterUserProfile[],
-    uninstallRequests: [] as Array<Record<string, unknown>>,
-    authSettings: null as import('./services/authConfigService').AuthSettings | null,
-    deviceOemInfo: null as {
-      manufacturer?: string;
-      brand?: string;
-      model?: string;
-      oemKey?: string;
-      storeName?: string;
-      storePackage?: string;
-      storeInstalled?: boolean;
-      deepLink?: string;
-    } | null,
-    updateRouterConfig: null as import('./services/updateRouterService').UpdateRouterConfig | null,
-    customRoles: [] as Array<Record<string, unknown>>,
-    adminPageIndex: 0,
-    adminCursorStack: [null] as Array<QueryDocumentSnapshot<DocumentData> | null>,
-    adminNextCursor: null as QueryDocumentSnapshot<DocumentData> | null,
-    adminHasMore: false,
-    adminRoleSavingUid: '',
-    adminToast: '',
-    adminCrashReports: [] as CrashReportRecord[],
-    adminCrashStatusFilter: 'all' as 'all' | 'open' | 'resolved',
-    adminQuestionReports: [] as QuestionReport[],
-    adminQuestionReportStatusFilter: 'all' as 'all' | QuestionReportStatus,
-    adminQuestionReportBusyId: '',
-    adminTeamRooms: [] as TeamRoom[],
-    adminCrashLoading: false,
-    adminCrashError: '',
-    adminCrashExpandedId: '',
-    adminCrashActionBusyId: '',
-    inspectorOpen: false,
-    inspectorLoading: false,
-    inspectorData: null as InspectedStudentVaultData | null,
-  },
-  seenHistory: loadSeenHistory(),
-  bookmarks: loadBookmarks(),
-  completedChapters: loadCompletedChapters(),
-  settings: initialSettings,
-  updateChecking: false,
-  updateStatusText: '',
-  otaChecking: false,
-  otaProgress: 0,
-  otaStatusText: '',
-  backupStatusText: '',
-  inAppPdfViewer: null as null | {
-    ebookId: string;
-    title: string;
-    url: string;
-    mode: 'native' | 'web_blob' | 'web_iframe';
-    pageCount: number;
-    currentPage: number;
-    zoom: number;
-    nightMode: boolean;
-    fitWidth: boolean;
-    chromeVisible: boolean;
-    loading: boolean;
-    pageDataUrl: string;
-    blobUrl: string;
-    error: string;
-  },
-  latestRelease: null as WebReleaseInfo | null,
-  unifiedUpdateModalOpen: false,
-  updateReadyBannerTag: '',
-  updateReadyBannerUrl: '',
-  appVersion: {
-    versionName: '',
-    versionCode: 0,
-    otaBundleVersion: '',
-    otaGeneratedAt: '',
-    otaFileCount: 0,
-    otaLastSyncedMs: 0,
-    readyApkTag: '',
-    isAndroidApp: false,
-  } as AppVersionInfo,
-  pdfStatusToast: '',
-  navDrawerOpen: false,
-  navDrawerBookmarksOpen: false,
-  ttsPlaying: false,
-  ttsActiveSource: '' as string,
-  notesAudioBarOpen: false,
-  customFlashcards: loadCustomSnapFlashcards(),
-  snapFlashcardModalOpen: false,
-  snapFlashcardSubjectId: initialSettings.defaultSubjectId || 'biology',
-  snapFlashcardChapterId: 1,
-  snapFlashcardFront: '',
-  snapFlashcardBack: '',
-  snapFlashcardStatus: '',
-  formulaSheetModalOpen: false,
-  formulaSheetSubjectId: ['physics', 'chemistry', 'biology', 'mathematics'].includes(initialSettings.defaultSubjectId)
-    ? initialSettings.defaultSubjectId
-    : 'physics',
-  formulaSheetUnitId: 'all',
-  formulaSheetHideRhs: false,
-  formulaSheetRevealed: {} as Record<string, boolean>,
-  chapterFlashcardsOpen: false,
-  chapterFlashcardsIdx: 0,
-  chapterFlashcardsFlipped: false,
-  chapterFlashcardsFilter: 'all' as 'all' | 'revise' | 'known',
-  chapterFlashcardsShuffleSeed: 0,
-  chapterFlashcardsSessionRatings: {} as Record<string, 'known' | 'revise'>,
-  chapterQuizModalOpen: false,
-  chapterQuiz: null as ChapterQuizSession | null,
-  chapterQuizScores: (() => {
-    try {
-      const raw = localStorage.getItem('bseb_ncert_chapter_quiz_scores_v1');
-      if (!raw) return {} as Record<string, ChapterQuizScoreRecord>;
-      const parsed = JSON.parse(raw) as Record<string, ChapterQuizScoreRecord>;
-      return parsed && typeof parsed === 'object' ? parsed : {};
-    } catch {
-      return {} as Record<string, ChapterQuizScoreRecord>;
-    }
-  })(),
-  focusStore: (() => {
-    try {
-      const raw = localStorage.getItem('bseb_chapter_focus_sessions_v1');
-      if (!raw) return { byChapter: {}, history: [] } as FocusTrackerStore;
-      const parsed = JSON.parse(raw) as Partial<FocusTrackerStore>;
-      return {
-        byChapter: parsed?.byChapter && typeof parsed.byChapter === 'object' ? parsed.byChapter : {},
-        history: Array.isArray(parsed?.history) ? parsed.history.slice(0, 50) : [],
-      } as FocusTrackerStore;
-    } catch {
-      return { byChapter: {}, history: [] } as FocusTrackerStore;
-    }
-  })(),
-  focusTimer: {
-    notesOpen: false,
-    logOpen: false,
-    subjectId: initialSettings.defaultSubjectId || 'biology',
-    chapterId: 1,
-    chapterTitle: '',
-    durationMin: 25,
-    remainingSec: 25 * 60,
-    elapsedSec: 0,
-    running: false,
-    handle: null as number | null,
-  },
-  uninstallProtectionActive: null as boolean | null,
-  uninstallDialogOpen: false,
-  uninstallStatus: '',
-  uninstallReleasePopup: null as { title: string; message: string; adminMessage?: string } | null,
-  demoStudentMode: false,
-  demoStudentProfile: null as { name: string; classLevel: string; trackId: string } | null,
-  demoBuilderOpen: false,
-  countdownExamYear: resolveActiveExamYear(),
-  countdownSubjectId: initialSettings.defaultSubjectId || 'biology',
-  activeStudyDates: loadActiveStudyDates(),
-  streakFreezeInfo: syncStreakFreezeShield(loadActiveStudyDates()) as StreakFreezeSyncResult,
-  notices: noticeSyncManager.loadCachedNotices() as BsebOfficialNotice[],
-  noticesDrawerOpen: false,
-  noticesCategoryFilter: 'all' as NoticeCategoryFilter,
-  noticesPageFilter: 'all' as 'all' | 'board' | 'jee' | 'neet',
-  featureControls: readCachedFeatureControls() as FeatureControlsConfig,
-  noticesSeenIds: loadSeenNoticeIds(),
-  noticesLoading: false,
-  noticesLastSynced: '',
-  noticesSyncSource: '' as string,
-  notesTopMode: 'notes' as 'notes' | 'ebooks',
-  ebooksCatalog: null as OfficialEbooksCatalog | null,
-  ebookSelectedSubjectId: null as string | null,
-  downloadedEbookIds: loadDownloadedEbooks(),
-  downloadingEbookIds: new Set<string>(),
-  omrDrawerOpen: false,
-  omrFilter: 'all' as 'all' | 'marked' | 'unmarked' | 'extra',
-  qrDiagramIdx: 0,
-  qrDiagramMode: 'explore' as DiagramLabMode,
-  qrDiagramRevealed: {} as Record<string, Record<number, boolean>>,
-  qrDiagramActivePin: {} as Record<string, number>,
-  qrDiagramMatchSelectedPin: {} as Record<string, number | null>,
-  qrDiagramMatchSelectedLabel: {} as Record<string, number | null>,
-  qrDiagramMatchMatched: {} as Record<string, Record<number, boolean>>,
-  qrDiagramMatchWrong: {} as Record<string, { pin: number; labelNum: number } | null>,
-  qrDiagramMatchMistakes: {} as Record<string, number>,
-  qrDiagramMatchLastMatched: {} as Record<string, { pin: number; title: string; fn: string; examTip: string } | null>,
-  qrDiagramQuizState: {} as Record<
-    string,
-    {
-      order: number[];
-      idx: number;
-      results: Record<number, 'correct' | 'wrong'>;
-      chosenOpt: number | null;
-      score: number;
-    }
-  >,
-  qrDiagramWholeSubject: false,
-  qrDiagramLabelAssign: {} as Record<string, Record<number, number>>,
-  qrDiagramLabelSelectedPin: {} as Record<string, number | null>,
-  qrDiagramLabelChecked: {} as Record<string, boolean>,
-  qrDueIdx: 0,
-  qrDueFlipped: false,
-  autoGradeFeedback: {} as Record<string, string>,
-  autoGradeDetails: {} as Record<
-    string,
-    SubjectiveRubricResult & { engine: string; subTopicLabel?: string; weakTagged?: boolean }
-  >,
-  webOcrPreviews: {} as Record<string, string>,
-  subjectsIndex: [] as SubjectSummary[],
-  subjectCache: new Map<string, SubjectFull>(),
-  modelPapers: [] as ModelPaper[],
-  modelPaperBanks: new Map<string, ModelPaper[]>(),
-  practiceExtraBank: {} as Record<string, PracticeExtraSubjectBank>,
-  practiceSetsCatalogCache: null as PracticeCatalogItem[] | null,
-  activeSubjectId: initialSettings.defaultSubjectId,
-  activeScope: 'single' as ExportScope,
-  activeUnitId: 'unit-1',
-  activeChapterId: 1,
-  activeSelectedChapterIds: new Set<number>(),
-  activeSelectedTopicIds: new Set<string>(),
-  activeSelectedSubTopicIds: new Set<string>(),
-  topicTaxonomy: {} as TopicTaxonomyMap,
-  notesViewMode: 'subjects' as NotesViewMode,
-  notesExpandedUnits: new Set<string>(),
-  notesFullScreen: false,
-  notesPrintFriendly: false,
-  customDiagramImages: new Map<string, string>(),
-  sheetPicker: null as BottomSheetState | null,
-  pdfBuilderScope: 'book' as 'book' | 'units' | 'custom',
-  pdfBuilderUnitIds: new Set<string>(),
-
-  print: loadSavedPrintState(initialSettings),
-
-  // Dedicated Quick Revision Studio (6 modes) & Compact Dashboard UI state
-  dashTab: 'board' as 'board' | 'custom',
-  dashTrendSubject: 'all',
-  qrModalOpen: false,
-  builderExpanded: false,
-  boardSubId: initialSettings.defaultSubjectId,
-  boardModelYear: '2027',
-  quickRev: loadQuickRevState(),
-  qrMode: 'flashcards' as QrMode,
-  qrSubjectId: initialSettings.defaultSubjectId,
-  qrChapterId: 1,
-  qrSelectedChapters: new Set<number>(),
-  qrSelectedTopicIds: new Set<string>(),
-  qrSelectedSubTopicIds: new Set<string>(),
-  qrSelectedTopic: '',
-  qrCardIdx: 0,
-  qrCardFlipped: false,
-  qrBioDefsOnly: false,
-  qrFcSearch: '',
-  qrFcFilter: 'all' as 'all' | 'unseen' | 'revise' | 'known',
-  qrFcShuffleSeed: 0,
-  qrDrillRevealed: {} as Record<string, boolean>,
-  qrSprint: null as RapidSprintSession | null,
-  qrSprintHandle: null as number | null,
-  qrTfIdx: 0,
-  qrTfAnswers: {} as Record<string, boolean>,
-  qrFbIdx: 0,
-  qrFbAnswers: {} as Record<string, string>,
-  qrAutoPlayIdx: 0,
-  qrAutoPlayRunning: false,
-  qrAutoPlayVoice: false,
-  qrAutoPlaySpeedMs: 4000,
-  qrAutoPlayHandle: null as number | null,
-  qrMatch: null as MatchRoundState | null,
-  chapterPodcast: {
-    playing: false,
-    paused: false,
-    subjectId: '',
-    chapterId: 0,
-    index: 0,
-    rate: 1.0 as 1.0 | 1.25 | 1.5,
-    items: [] as Array<{ label: string; text: string; lang: string }>,
-  },
-
-  // 4-Layer Multi-Layered Target Mode + Smart Test Builder
-  targetLayerMode: 'progressive' as 'progressive' | 'blend',
-  targetActiveLayer: 1 as 1 | 2 | 3 | 4,
-  targetDailyGoal: [10, 20, 35, 50, 70].includes(initialSettings.dailyTargetGoal) ? initialSettings.dailyTargetGoal : 20,
-  targetBlend: { l1: 25, l2: 30, l3: 30, l4: 15 },
-  testHubScopeOpen: false,
-  testBuilderPreset: '' as '' | 'weak' | 'unseen' | 'board_vvi' | 'blitz',
-  testBuilderFormat: 'mcq' as 'mcq' | 'mcq_ar' | 'full_subj',
-  testBuilderGrading: 'instant' as 'instant' | 'exam',
-  testBuilderTimer: 'auto' as 'auto' | 'custom_15' | 'custom_30' | 'custom_60' | 'untimed',
-
-  // Upgraded Mobile-First Custom Model Test Builder
-  builderSubjectId: 'biology',
-  builderSelectedChapters: new Set<number>(),
-  builderChapterSearch: '',
-  builderDifficulty: 'board' as DifficultyMode,
-  builderPracticeMode: 'timed' as PracticeMode,
-  builderMcqCount: 35,
-  builderShortCount: 10,
-  builderLongCount: 3,
-  builderDurationMin: 90,
-
-  // Subject-First Progressive Test Hub (mirroring Notes hierarchy)
-  testHubSubjectId: null as string | null,
-  testHubPanel: 'practice' as 'practice' | 'series',
-  testHubSubTab: 'setup2027' as 'setup2027' | 'models' | 'sentup' | 'ncert' | 'vvi' | 'saved',
-  testHubExpandedUnits: new Set<string>(),
-  testHubSelectedChapters: new Set<number>(),
-  testHubSelectedTopicIds: new Set<string>(),
-  testHubSelectedSubTopicIds: new Set<string>(),
-  testHubPracticeMode: 'instant' as PracticeMode,
-  activeCategory: 'all' as PracticeCategory,
-  filterSubject: 'all',
-  filterYear: 'all',
-  launchPracticeMode: 'timed' as PracticeMode,
-  pyqSubjectId: 'biology',
-  pyqChapterMode: 'full' as 'full' | 'specific',
-  pyqSelectedChapters: new Set<number>(),
-  pyqTimerMin: 60,
-
-  // Live CBT + Bilingual Display Mode + Offline Question Bookmarks
-  activeTest: null as ActiveTestSession | null,
-  activeSection: 'A' as 'A' | 'B' | 'C',
-  cbtLangMode: 'both' as 'auto' | 'hi' | 'en' | 'both',
-  cbtChoiceNotice: '',
-  cbtPaletteOpen: false,
-  cbtPaletteSec: 'A' as 'A' | 'B' | 'C',
-  cbtExamTheme: loadCbtExamTheme() as 'light' | 'dark',
-  cbtOmrMode: (() => {
-    try {
-      return localStorage.getItem('bseb_saarthi_omr_mode_v1') === '1';
-    } catch {
-      return false;
-    }
-  })(),
-  cbtSubmitConfirmOpen: false,
-  cbtReviewFilter: 'all' as 'all' | 'wrong' | 'correct' | 'subjective' | 'unattempted',
-  cbtVoiceActiveKey: '',
-  cbtVoiceInterim: '',
-  cbtVoiceStatus: '',
-  cbtVoiceLang: 'auto' as 'auto' | 'hi-IN' | 'en-IN' | 'ur-PK',
-  timerHandle: null as number | null,
-  savedQuestions: loadSavedQuestions(),
-
-  // Pre-Exam Integrity Check & Proctored Exam Lock Shield
-  pendingExamSession: null as ActiveTestSession | null,
-  pendingSprintLaunch: null as { subjectId: string; chapterIds: number[]; title: string } | null,
-  examLockPinning: true,
-  examLockImmersive: true,
-  examLockDnd: true,
-  examEnvStatus: {
-    isOnline: typeof navigator !== 'undefined' ? navigator.onLine : false,
-    networkType: typeof navigator !== 'undefined' && navigator.onLine ? 'Online' : 'Offline',
-    dndGranted: false,
-    dndActive: false,
-    screenPinned: false,
-    fullscreenActive: false,
-    isLocked: false,
-    isNativeAndroid: false,
-  } as ExamEnvironmentStatus,
-  examOfflineHelpVisible: false,
-  examInstructionsAck: true,
-
-  // Test History & Performance Analytics Hub
-  testHistoryHubOpen: false,
-  testHistoryTab: 'history' as 'history' | 'analytics',
-  testHistorySubjectFilter: 'all',
-  testHistorySort: 'latest' as 'latest' | 'highest' | 'review',
-  reviewingHistoryId: null as string | null,
-  historyReviewFilter: 'all' as 'all' | 'wrong' | 'correct' | 'subjective' | 'unattempted',
-
-  analytics: loadAnalytics(),
-};
-
-function defaultAnalytics(): AnalyticsState {
-  return {
-    history: [],
-    streakDays: 1,
-    lastPracticeDate: new Date().toISOString().slice(0, 10),
-    chapterStats: {},
-    subjectStats: {},
-    resumableTest: null,
-  };
-}
-
-function loadAnalytics(): AnalyticsState {
-  try {
-    const raw = localStorage.getItem(ANALYTICS_KEY);
-    if (!raw) return defaultAnalytics();
-    return { ...defaultAnalytics(), ...JSON.parse(raw) };
-  } catch {
-    return defaultAnalytics();
-  }
-}
+const state = createInitialAppState(initialSettings);
 
 function syncNativeCompletedTestsCount(): void {
   try {
@@ -1964,28 +747,7 @@ function syncNativeCompletedTestsCount(): void {
 }
 
 function persistAnalytics(): void {
-  // Cap full Q-by-Q review snapshots to the 25 most recent attempts to stay fast & quota-safe
-  state.analytics.history.forEach((entry, idx) => {
-    if (idx >= 25 && entry.reviewSnapshot) {
-      delete entry.reviewSnapshot;
-    }
-  });
-  try {
-    localStorage.setItem(ANALYTICS_KEY, JSON.stringify(state.analytics));
-  } catch {
-    // Quota fallback: progressively drop older reviewSnapshots so summary metrics always persist
-    for (let i = state.analytics.history.length - 1; i >= 0; i--) {
-      if (state.analytics.history[i].reviewSnapshot) {
-        delete state.analytics.history[i].reviewSnapshot;
-        try {
-          localStorage.setItem(ANALYTICS_KEY, JSON.stringify(state.analytics));
-          break;
-        } catch {
-          // keep trimming older snapshots
-        }
-      }
-    }
-  }
+  persistAnalyticsToStorage(state.analytics);
   syncNativeCompletedTestsCount();
   queueFirebaseVaultSync();
 }
@@ -2065,7 +827,6 @@ let topicTaxonomyLoaded = false;
 let topicTaxonomyInFlight: Promise<TopicTaxonomyMap> | null = null;
 let appVersionManifestLoaded = false;
 let appVersionInfoInFlight: Promise<void> | null = null;
-let postAuthWarmupScheduled = false;
 
 async function ensureTopicTaxonomyLoaded(): Promise<TopicTaxonomyMap> {
   if (topicTaxonomyLoaded) return state.topicTaxonomy;
@@ -3754,751 +2515,63 @@ function renderCrashReporterUiHtml(): string {
   return getSettingsModalsModule()?.renderCrashReporterUiHtml(settingsModalsDeps()) ?? renderCrashReporterLoadingHtml();
 }
 
-/** Top-bar sheets governed by the single-active-modal manager. */
-export type TopBarSheetId = 'daily-goal' | 'streak' | 'xp' | 'leaderboard' | 'account' | 'profile' | 'admin';
+export type { TopBarSheetId };
 
-/** Close every top-bar sheet / cloud modal so modals can never stack. */
-let lastFocusedBeforeOverlay: HTMLElement | null = null;
-let wasOverlayOpen = false;
-
-function hideViewAsMenu(): boolean {
-  const menu = document.getElementById('viewAsPillMenu');
-  const pillBtn = document.getElementById('btnViewAsPill');
-  if (!menu || menu.hidden) return false;
-  menu.hidden = true;
-  pillBtn?.setAttribute('aria-expanded', 'false');
-  return true;
-}
-
-/** Close every active modal, drawer, bottom sheet, and expanded overlay. */
-function closeAllOverlays(): void {
-  state.streakModalOpen = false;
-  state.xpBreakdownModalOpen = false;
-  state.targetModalOpen = false;
-  state.targetWizardOpen = false;
-  state.onboardingOpen = false;
-  state.leaderboardModalOpen = false;
-  state.profileModalOpen = false;
-  state.settingsModalOpen = false;
-  state.navDrawerOpen = false;
-  state.noticesDrawerOpen = false;
-  state.printModalOpen = false;
-  state.shareApkModalOpen = false;
-  state.unifiedUpdateModalOpen = false;
-  state.chapterPickerOpen = false;
-  state.sheetPicker = null;
-  state.notesToolsDrawerOpen = false;
-  state.livePopupOpen = false;
-  state.liveTestSyllabusModalOpen = false;
-  state.crashModalOpen = false;
-  state.bookmarksDrawerOpen = false;
-  state.snapFlashcardModalOpen = false;
-  state.formulaSheetModalOpen = false;
-  state.chapterFlashcardsOpen = false;
-  state.chapterQuizModalOpen = false;
-  state.testHistoryHubOpen = false;
-  state.inAppPdfViewer = null;
-  state.pendingExamSession = null;
-  state.pendingSprintLaunch = null;
-  state.topicRecallGate = null;
-  state.fb.adminModalOpen = false;
-  state.fb.topperModalOpen = false;
-  state.fb.mentorModalOpen = false;
-  state.fb.inspectorOpen = false;
-  hideViewAsMenu();
-  // Clear lazy-chunk load errors so reopening a modal retries its import.
-  settingsModalsModuleError = false;
-  studentProfileModalsModuleError = false;
-}
-
-function closeAllTopBarSheets(): void {
-  closeAllOverlays();
-}
-
-/** Enforce single-active-overlay behavior by closing other overlays before opening a new one. */
-function openExclusiveOverlay(applyOpen: () => void, shouldRender = true): void {
-  closeAllOverlays();
-  applyOpen();
-  if (shouldRender) renderApp();
-}
-
-/** Close the currently active dismissible overlay (used by Escape key). Returns true if closed. */
-function closeActiveOverlay(): boolean {
-  if (hideViewAsMenu()) return true;
-  if (
-    state.navDrawerOpen ||
-    state.noticesDrawerOpen ||
-    state.bookmarksDrawerOpen ||
-    state.chapterPickerOpen ||
-    state.sheetPicker ||
-    state.settingsModalOpen ||
-    state.profileModalOpen ||
-    state.printModalOpen ||
-    state.shareApkModalOpen ||
-    state.unifiedUpdateModalOpen ||
-    state.crashModalOpen ||
-    state.inAppPdfViewer ||
-    state.snapFlashcardModalOpen ||
-    state.formulaSheetModalOpen ||
-    state.chapterFlashcardsOpen ||
-    state.chapterQuizModalOpen ||
-    state.testHistoryHubOpen ||
-    state.streakModalOpen ||
-    state.xpBreakdownModalOpen ||
-    state.targetModalOpen ||
-    state.targetWizardOpen ||
-    state.leaderboardModalOpen ||
-    state.livePopupOpen ||
-    state.liveTestSyllabusModalOpen ||
-    state.pendingExamSession ||
-    state.pendingSprintLaunch ||
-    state.topicRecallGate ||
-    state.fb.adminModalOpen ||
-    state.fb.topperModalOpen ||
-    state.fb.mentorModalOpen ||
-    state.fb.inspectorOpen
-  ) {
-    closeAllOverlays();
-    renderApp();
-    return true;
-  }
-  return false;
-}
-
-/** Sync body/viewport scroll-lock and restore focus when the last overlay closes. */
-function syncOverlayScrollLockAndFocus(): void {
-  const overlayOpen = Boolean(
-    state.settingsModalOpen ||
-      state.profileModalOpen ||
-      state.navDrawerOpen ||
-      state.noticesDrawerOpen ||
-      state.printModalOpen ||
-      state.shareApkModalOpen ||
-      state.unifiedUpdateModalOpen ||
-      state.chapterPickerOpen ||
-      state.sheetPicker ||
-      state.notesToolsDrawerOpen ||
-      state.streakModalOpen ||
-      state.xpBreakdownModalOpen ||
-      state.targetModalOpen ||
-      state.targetWizardOpen ||
-      state.onboardingOpen ||
-      state.leaderboardModalOpen ||
-      state.livePopupOpen ||
-      state.liveTestSyllabusModalOpen ||
-      state.testHistoryHubOpen ||
-      state.pendingExamSession ||
-      state.pendingSprintLaunch ||
-      state.inAppPdfViewer ||
-      state.crashModalOpen ||
-      state.bookmarksDrawerOpen ||
-      state.snapFlashcardModalOpen ||
-      state.formulaSheetModalOpen ||
-      state.chapterFlashcardsOpen ||
-      state.chapterQuizModalOpen ||
-      state.topicRecallGate ||
-      state.fb.topperModalOpen ||
-      state.fb.mentorModalOpen ||
-      state.fb.adminModalOpen ||
-      state.fb.inspectorOpen,
-  );
-  document.documentElement.classList.toggle('overlay-scroll-lock', overlayOpen);
-  document.body.classList.toggle('overlay-scroll-lock', overlayOpen);
-
-  if (overlayOpen && !wasOverlayOpen) {
-    const active = document.activeElement;
-    lastFocusedBeforeOverlay = active instanceof HTMLElement && active !== document.body ? active : null;
-  } else if (!overlayOpen && wasOverlayOpen) {
-    const target = lastFocusedBeforeOverlay;
-    lastFocusedBeforeOverlay = null;
-    if (target && target.isConnected) {
-      window.requestAnimationFrame(() => {
-        try {
-          target.focus({ preventScroll: true });
-        } catch {
-          // ignore unfocusable element
-        }
-      });
-    }
-  }
-  wasOverlayOpen = overlayOpen;
-}
-
-/** Shared backdrop click-to-close helper. */
-function bindBackdropClose(backdropId: string, onClose: () => void, allowClose = true): void {
-  const el = document.getElementById(backdropId);
-  if (!el) return;
-  el.addEventListener('click', (e) => {
-    if (allowClose && e.target === el) onClose();
-  });
-}
-
-/** Shared modal header markup helper. */
-function renderModalHeadHtml(titleHtml: string, closeBtnId: string, subtitleHtml = '', extraClass = ''): string {
-  return `
-    <div class="modal-head${extraClass ? ` ${extraClass}` : ''}">
-      <div style="min-width:0;flex:1;">
-        <div class="modal-title">${titleHtml}</div>
-        ${subtitleHtml ? `<div style="font-size:11.5px;color:var(--muted);margin-top:2px;">${subtitleHtml}</div>` : ''}
-      </div>
-      <button type="button" class="modal-close" id="${esc(closeBtnId)}" aria-label="${ui('Close', 'बंद करें')}">✕</button>
-    </div>
-  `;
-}
-
-/** Shared bottom sheet shell markup helper (bs-backdrop > bs-sheet > bs-handle + bs-header). */
-function renderBottomSheetShellHtml(title: string, bodyHtml: string): string {
-  return `
-    <div class="bs-backdrop" id="bsBackdrop">
-      <div class="bs-sheet" role="dialog" aria-modal="true" aria-label="${esc(title)}">
-        <div class="bs-handle" aria-hidden="true"></div>
-        <div class="bs-header">
-          <div class="bs-title">${esc(title)}</div>
-          <button type="button" class="modal-close" id="btnCloseBs" aria-label="${ui('Close', 'बंद करें')}">✕</button>
-        </div>
-        ${bodyHtml}
-      </div>
-    </div>
-  `;
-}
-
-/** Shared empty/error state markup helper. */
-function renderEmptyStateHtml(message: string, isError = false, extraClass = 'saved-bm-empty'): string {
-  return `<div class="${esc(extraClass)}"${isError ? ' role="alert" style="color:var(--danger,#ef4444);"' : ''}>${esc(message)}</div>`;
-}
-
-/** Open exactly one top-bar sheet; all others close first. */
-function openModal(id: TopBarSheetId): void {
-  closeAllTopBarSheets();
-  switch (id) {
-    case 'daily-goal':
-      state.targetModalOpen = true;
-      break;
-    case 'streak':
-      state.streakModalOpen = true;
-      break;
-    case 'xp':
-      state.xpBreakdownModalOpen = true;
-      break;
-    case 'leaderboard':
-      state.leaderboardModalOpen = true;
-      break;
-    case 'account':
-      state.settingsModalOpen = true;
-      break;
-    case 'profile':
-      state.profileModalOpen = true;
-      break;
-    case 'admin':
-      state.fb.adminModalOpen = true;
-      break;
-  }
-  renderApp();
-}
-
-
-// --- View As perspectives (simulated only; never written to Firestore) ---
-interface ViewAsPerspective {
-  id: string;
-  labelEn: string;
-  labelHi: string;
-  role: UserRole | null;
-  track?: string;
-}
-
-const VIEW_AS_PERSPECTIVES: ViewAsPerspective[] = [
-  { id: 'owner', labelEn: '👑 Owner', labelHi: 'ओनर', role: null },
-  { id: 'admin', labelEn: '🛡️ Admin', labelHi: 'एडमिन', role: 'admin' },
-  { id: 'tester', labelEn: '🧪 QA Tester', labelHi: 'टेस्टर', role: 'tester' },
-  { id: 'tutor', labelEn: '👨‍🏫 Tutor', labelHi: 'ट्यूटर', role: 'tutor' },
-  { id: 'mentor', labelEn: '🧭 Mentor', labelHi: 'मेंटर', role: 'mentor' },
-  { id: 'free-student', labelEn: '🎓 Free Student', labelHi: 'मुफ़्त छात्र', role: 'student' },
-  { id: 'verified-student', labelEn: '⭐ Verified Student', labelHi: 'सत्यापित छात्र', role: 'topper' },
-  { id: 'entrance', labelEn: '🏫 Entrance 6–10 (JNV/Simultala/AMU/JMI)', labelHi: 'प्रवेश 6–10', role: 'student', track: 'entrance-jnv-simultala-amu-jmi' },
-  { id: 'neet-jee', labelEn: '🔬 NEET/JEE/IISER Aspirant', labelHi: 'NEET/JEE अभ्यर्थी', role: 'student', track: 'neet-jee-iiser' },
-];
-
-function getRealPrivilegedRole(): UserRole | null {
-  const r = state.fb.profile?.role;
-  return r === 'admin' || r === 'tester' ? r : null;
-}
-
-function readViewAsPerspectiveId(): string {
-  try {
-    const raw = localStorage.getItem('abhyasos.viewAsPerspective.v1');
-    if (!raw) return '';
-    const parsed = JSON.parse(raw) as { id?: string };
-    return typeof parsed?.id === 'string' ? parsed.id : '';
-  } catch {
-    return '';
-  }
-}
-
-function applyViewAsPerspective(id: string): void {
-  if (!getRealPrivilegedRole()) return;
-  const perspective = VIEW_AS_PERSPECTIVES.find((p) => p.id === id);
-  if (!perspective) return;
-  state.fb.viewAsRole = perspective.role;
-  try {
-    localStorage.setItem(
-      'abhyasos.viewAsPerspective.v1',
-      JSON.stringify({ id: perspective.id, role: perspective.role, track: perspective.track ?? null, at: Date.now() })
-    );
-    if (perspective.track) localStorage.setItem('abhyasos.viewAsTrack.v1', perspective.track);
-    else localStorage.removeItem('abhyasos.viewAsTrack.v1');
-    // Mirror to the portal runtime's plain role key so View As survives SPA <-> portal switches.
-    localStorage.setItem('abhyasos_view_as_role_v1', perspective.id);
-  } catch {
-    // storage unavailable — perspective still applies for this session
-  }
-  if (perspective.role && perspective.role !== 'admin') {
-    state.fb.adminModalOpen = false;
-  }
-  if (perspective.role !== 'student' && perspective.role !== 'topper') {
-    state.tab = 'dashboard';
-  }
-  renderApp();
-}
-
-/** Restore the persisted View As perspective into state (admin/tester only). */
-function rehydrateViewAsRoleFromStorage(): void {
-  if (state.fb.viewAsRole) return;
-  const real = state.fb.profile?.role;
-  if (real !== 'admin' && real !== 'tester') return;
-  try {
-    const savedId = readViewAsPerspectiveId();
-    if (savedId) {
-      const saved = VIEW_AS_PERSPECTIVES.find((p) => p.id === savedId);
-      if (saved) {
-        state.fb.viewAsRole = saved.role;
-        return;
-      }
-      if (savedId.startsWith('custom:')) {
-        state.fb.viewAsRole = savedId as unknown as UserRole;
-        return;
-      }
-    }
-    // Fallback: portal runtime's plain role key (same WebView localStorage).
-    const portalRole = (localStorage.getItem('abhyasos_view_as_role_v1') || '').trim();
-    if (!portalRole) return;
-    if (portalRole.startsWith('custom:')) {
-      state.fb.viewAsRole = portalRole as unknown as UserRole;
-      return;
-    }
-    const byId = VIEW_AS_PERSPECTIVES.find((p) => p.id === portalRole);
-    if (byId) {
-      state.fb.viewAsRole = byId.role;
-    } else if (['mentor', 'topper', 'student', 'tester', 'tutor'].includes(portalRole)) {
-      state.fb.viewAsRole = portalRole as UserRole;
-    }
-  } catch {
-    // storage unavailable — no perspective to restore
-  }
-}
-
-function renderViewAsPillHtml(placement: 'inline' | 'floating' = 'floating'): string {
-  const realRole = getRealPrivilegedRole();
-  if (!realRole) return '';
-  const activeId = readViewAsPerspectiveId();
-  const active = VIEW_AS_PERSPECTIVES.find((p) => p.id === activeId);
-  const customActive = (state.fb.customRoles || []).find(
-    (r) => `custom:${String(r.roleId || '')}` === state.fb.viewAsRole
-  ) as Record<string, unknown> | undefined;
-  const activeLabel = active
-    ? active.labelEn
-    : customActive
-      ? `${String(customActive.icon || '🎭')} ${String(customActive.name || customActive.roleId || 'Custom Role')}`
-      : realRole === 'admin'
-        ? isOwnerFrontProfile()
-          ? '👑 Owner'
-          : '🛡️ Admin'
-        : '🧪 QA Tester';
-  return `
-    <div class="viewas-pill-wrap ${placement === 'inline' ? 'is-inline' : 'is-floating'} no-print" id="viewAsPillWrap">
-      <button type="button" class="viewas-pill" id="btnViewAsPill" aria-expanded="false" aria-haspopup="true" title="${ui('Switch simulated View As role (test only — real profile untouched)', 'सिम्युलेटेड रोल बदलें (टेस्ट मात्र)')}"><span class="viewas-pill-label">👁️ ${ui('View As:', 'देखें:')} ${esc(activeLabel)}</span> <span aria-hidden="true">▾</span></button>
-      <div class="viewas-pill-menu" id="viewAsPillMenu" hidden role="menu">
-        ${VIEW_AS_PERSPECTIVES.map(
-          (p) => `<button type="button" role="menuitem" class="viewas-pill-item ${p.id === activeId ? 'active' : ''}" data-set-view-as-perspective="${esc(p.id)}">${esc(p.labelEn)}</button>`
-        ).join('')}
-        ${(state.fb.customRoles || []).map((r) => `<button type="button" role="menuitem" class="viewas-pill-item ${state.fb.viewAsRole === 'custom:' + String(r.roleId || '') ? 'active' : ''}" data-set-view-as-role="custom:${esc(String(r.roleId || ''))}">${esc(String(r.icon || '🎭'))} ${esc(String(r.name || r.roleId || ''))}</button>`).join('')}
-      </div>
-    </div>
-  `;
-}
-
-
-let uninstallLockListenerStarted = false;
-let adminUninstallQueueStarted = false;
-let lastHandledUninstallMarker = '';
-let unsubOwnUninstallLock: (() => void) | null = null;
-let unsubAdminUninstallQueue: (() => void) | null = null;
-
-async function startOwnUninstallLockListener(): Promise<void> {
-  if (uninstallLockListenerStarted) return;
-  const uid = state.fb.profile?.uid || '';
-  if (!uid) return;
-  uninstallLockListenerStarted = true;
-  const svc = await import('./services/uninstallCloudService');
-  if (!uninstallLockListenerStarted || state.fb.profile?.uid !== uid) return;
-  try { unsubOwnUninstallLock?.(); } catch { /* ignore */ }
-  unsubOwnUninstallLock = svc.listenOwnUninstallLock(uid, (lock) => {
-    if (!lock) return;
-    const status = String(lock.status || '');
-    const adminMessage = String(lock.adminMessage || '');
-    const marker = `${status}|${adminMessage}`;
-    if (marker === lastHandledUninstallMarker) return;
-    if (status === 'approved' || status === 'admin_released') {
-      lastHandledUninstallMarker = marker;
-      const bridge = getNativeBridge();
-      try {
-        bridge?.releaseUninstallProtectionNatively?.();
-      } catch {
-        // popup below still informs the student
-      }
-      state.uninstallProtectionActive = false;
-      state.uninstallStatus =
-        '✓ Admin ne uninstall protection hata diya — app freely uninstall ho sakta hai.';
-      state.uninstallReleasePopup = {
-        title: '🎓 Target Completed / Approved by Admin',
-        message:
-          'Uninstall Protection has been removed. You can now manage or uninstall the app freely.',
-        adminMessage,
-      };
-      renderApp();
-    } else if (status === 'disapproved') {
-      lastHandledUninstallMarker = marker;
-      state.uninstallReleasePopup = {
-        title: '🛡️ Uninstall Request Declined',
-        message:
-          adminMessage || 'Uninstall Request Declined — Stay focused until your exam target!',
-        adminMessage,
-      };
-      renderApp();
-    }
-  });
-}
-
-async function startAdminUninstallQueueListener(): Promise<void> {
-  if (adminUninstallQueueStarted) return;
-  if (state.fb.profile?.role !== 'admin') return;
-  adminUninstallQueueStarted = true;
-  const svc = await import('./services/uninstallCloudService');
-  unsubAdminUninstallQueue = svc.listenUninstallRequestsQueue((rows) => {
-    state.fb.uninstallRequests = rows as unknown as Array<Record<string, unknown>>;
-    if (state.fb.adminModalOpen) renderApp();
-  });
-}
-
-function renderUninstallReleasePopupHtml(): string {
-  const popup = state.uninstallReleasePopup;
-  if (!popup) return '';
-  return `
-    <div class="focus-gate-overlay no-print" id="uninstallReleasePopup" role="alertdialog" aria-label="${esc(popup.title)}">
-      <div class="focus-gate-card">
-        <h3>${esc(popup.title)}</h3>
-        <p>${esc(popup.message)}</p>
-        ${popup.adminMessage ? `<p class="fb-cell-sub">💬 ${esc(popup.adminMessage)}</p>` : ''}
-        <div class="focus-gate-actions">
-          <button type="button" class="btn btn-primary btn-sm" id="btnCloseUninstallPopup">✓ ${ui('Got it', 'समझ गया')}</button>
-        </div>
-      </div>
-    </div>
-  `;
-}
-
-let authSettingsListenerStarted = false;
-let unsubAuthSettings: (() => void) | null = null;
-let publicConfigBootstrapped = false;
-
-async function bootstrapPublicAppConfigOnce(): Promise<void> {
-  if (publicConfigBootstrapped) return;
-  publicConfigBootstrapped = true;
-  try {
-    const bridge = getNativeBridge();
-    const raw = bridge?.getDeviceOemInfo?.();
-    if (raw) {
-      state.fb.deviceOemInfo = JSON.parse(raw) as typeof state.fb.deviceOemInfo;
-    }
-  } catch {
-    // browser preview — OEM stays unknown, router stays hidden
-  }
-  try {
-    const [authSvc, routerSvc] = await Promise.all([
-      import('./services/authConfigService'),
-      import('./services/updateRouterService'),
-    ]);
-    const [settings, cfg] = await Promise.all([
-      authSvc.loadAuthSettings(),
-      routerSvc.loadUpdateRouterConfig(),
-    ]);
-    const prevWhatsOn = state.fb.authSettings?.whatsappOtpEnabled === true;
-    const prevRouterJson = JSON.stringify(state.fb.updateRouterConfig || {});
-    state.fb.authSettings = settings;
-    state.fb.updateRouterConfig = cfg;
-    if (
-      prevWhatsOn !== (settings.whatsappOtpEnabled === true) ||
-      prevRouterJson !== JSON.stringify(cfg)
-    ) {
-      renderApp();
-    }
-  } catch {
-    // offline cache / defaults already apply
-  }
-}
-
-async function startAuthSettingsListener(): Promise<void> {
-  if (authSettingsListenerStarted || !state.fb.profile?.uid) return;
-  authSettingsListenerStarted = true;
-  const svc = await import('./services/authConfigService');
-  if (!authSettingsListenerStarted || !state.fb.profile?.uid) return;
-  try { unsubAuthSettings?.(); } catch { /* ignore */ }
-  unsubAuthSettings = svc.listenAuthSettings((settings) => {
-    const prevWhatsOn = state.fb.authSettings?.whatsappOtpEnabled === true;
-    state.fb.authSettings = settings;
-    const nowOn = settings.whatsappOtpEnabled === true;
-    if (prevWhatsOn !== nowOn) renderApp();
-  });
-}
-
-let customRolesListenerStarted = false;
-let lastCustomRolesSignature = '';
-let unsubCustomRoles: (() => void) | null = null;
-
-async function startCustomRolesListener(): Promise<void> {
-  if (customRolesListenerStarted || !state.fb.profile?.uid) return;
-  customRolesListenerStarted = true;
-  const svc = await import('./services/roleBuilderService');
-  if (!customRolesListenerStarted || !state.fb.profile?.uid) return;
-  try { unsubCustomRoles?.(); } catch { /* ignore */ }
-  unsubCustomRoles = svc.listenCustomRoles((roles) => {
-    const signature = roles.map((r) => `${r.roleId}:${r.name}`).join('|');
-    state.fb.customRoles = roles as unknown as Array<Record<string, unknown>>;
-    if (signature !== lastCustomRolesSignature) {
-      lastCustomRolesSignature = signature;
-      renderApp();
-    }
-  });
-}
-
-let updateRouterListenerStarted = false;
-let unsubUpdateRouter: (() => void) | null = null;
-let featureControlsListenerStarted = false;
-let unsubFeatureControls: (() => void) | null = null;
-
-function getActiveStudentProfileScope() {
-  const board = state.settings.board || (state.settings.classLevel === '11' ? state.settings.board11 : 'BSEB');
+function overlayAccessDeps(): OverlayAccessDeps {
   return {
-    classLevel: state.settings.classLevel || '12',
-    board,
-    goalCategory: state.settings.goalCategory || 'board',
-    targetTrackId: state.activeTrackId || state.settings.targetTrackId || 'bseb_science',
+    state,
+    ui,
+    renderApp,
+    getNativeBridge,
+    isOwnerFrontProfile,
+    saveSettings,
+    applyDocumentTheme,
+    onResetModalChunkErrors: () => {
+      settingsModalsModuleError = false;
+      studentProfileModalsModuleError = false;
+    },
   };
 }
 
-function isFeatureActive(featureId: AppFeatureId): boolean {
-  return resolveFeatureAccess(featureId, {
-    grants: state.fb.userFeatureGrants,
-    profileScope: getActiveStudentProfileScope(),
-    controls: state.featureControls,
-    role: state.fb.profile?.role,
-    viewAsRole: state.fb.viewAsRole,
-  });
-}
-
-function getAllowedThemesResolution() {
-  return resolveAllowedThemes({
-    grants: state.fb.userFeatureGrants,
-    profileScope: getActiveStudentProfileScope(),
-    controls: state.featureControls,
-    role: state.fb.profile?.role,
-    viewAsRole: state.fb.viewAsRole,
-  });
-}
-
-function enforceAllowedThemeIfNeeded(): void {
-  const res = getAllowedThemesResolution();
-  if (!res.pickerAllowed || res.allowedThemes.length === 0) return;
-  const current = normalizeThemeMode(state.settings.themeMode);
-  if (!res.allowedThemes.includes(current)) {
-    const fallback = normalizeThemeMode(res.defaultTheme);
-    state.settings.themeMode = fallback;
-    saveSettings(state.settings);
-    applyDocumentTheme(fallback, state.settings.accentColor, state.settings.uiScale, true);
-  }
-}
-
-function isNoticeAutofetchActive(): boolean {
-  return isOfficialNoticeAutofetchEligible(getActiveStudentProfileScope()) && isFeatureActive('official_notices');
-}
-
-function renderFeatureRestrictedCardHtml(featureId: AppFeatureId): string {
-  const meta = APP_FEATURES_CATALOG.find((f) => f.id === featureId);
-  const { restrictedByScope } = getFeatureRestrictionReason(featureId, getActiveStudentProfileScope(), state.featureControls);
-  const scopeLabel = FEATURE_CONTROL_SCOPES.find((s) => s.id === restrictedByScope)?.labelEn || restrictedByScope || 'this level';
-  const msg =
-    state.settings.studyMedium === 'en'
-      ? state.featureControls.restrictionMessageEn
-      : state.featureControls.restrictionMessageHi;
-  return `
-    <div class="portal-wrap">
-      <div class="settings-card" style="text-align:center;padding:24px 18px;border:1.5px solid #EF4444;">
-        <div style="font-size:32px;margin-bottom:8px;">🔒</div>
-        <h3 style="margin:0 0 6px;">${esc(meta ? (state.settings.studyMedium === 'en' ? meta.labelEn : meta.labelHi) : 'Feature Restricted')}</h3>
-        <p style="font-size:13px;color:var(--muted);margin:0 0 8px;">${esc(msg)}</p>
-        <span class="fb-tag-pill">Scope: ${esc(scopeLabel)}</span>
-      </div>
-    </div>
-  `;
-}
-
-async function startFeatureControlsListener(): Promise<void> {
-  if (featureControlsListenerStarted || !state.fb.profile?.uid) return;
-  featureControlsListenerStarted = true;
-  try {
-    const bridge = getNativeBridge() as { getFeatureControlsJson?: () => string } | undefined;
-    const raw = bridge?.getFeatureControlsJson?.();
-    if (raw && raw.trim().startsWith('{')) {
-      const parsed = JSON.parse(raw) as FeatureControlsConfig;
-      state.featureControls = parsed;
-      state.fb.adminFeatureControls = parsed;
-    }
-  } catch {
-    // ignore native read errors
-  }
-  const svc = await import('./services/featureControlService');
-  if (!featureControlsListenerStarted || !state.fb.profile?.uid) return;
-  try { unsubFeatureControls?.(); } catch { /* ignore */ }
-  unsubFeatureControls = svc.listenFeatureControls((cfg) => {
-    const prevSig = JSON.stringify({
-      scopes: state.featureControls.scopes || {},
-      allowedThemes: state.featureControls.allowedThemes || [],
-    });
-    state.featureControls = cfg;
-    state.fb.adminFeatureControls = cfg;
-    enforceAllowedThemeIfNeeded();
-    const nextSig = JSON.stringify({
-      scopes: cfg.scopes || {},
-      allowedThemes: cfg.allowedThemes || [],
-    });
-    if (prevSig !== nextSig) {
-      if (!isNoticeAutofetchActive()) {
-        noticeSyncManager.stopBackgroundPolling();
-        state.notices = [];
-      }
-      renderApp();
-    }
-  });
-}
-
-async function startUpdateRouterListener(): Promise<void> {
-  if (updateRouterListenerStarted || !state.fb.profile?.uid) return;
-  updateRouterListenerStarted = true;
-  try {
-    const bridge = getNativeBridge();
-    const raw = bridge?.getDeviceOemInfo?.();
-    if (raw) {
-      state.fb.deviceOemInfo = JSON.parse(raw) as typeof state.fb.deviceOemInfo;
-    }
-  } catch {
-    // browser preview — OEM stays unknown, router stays hidden
-  }
-  const svc = await import('./services/updateRouterService');
-  if (!updateRouterListenerStarted || !state.fb.profile?.uid) return;
-  try { unsubUpdateRouter?.(); } catch { /* ignore */ }
-  unsubUpdateRouter = svc.listenUpdateRouterConfig((cfg) => {
-    const prev = state.fb.updateRouterConfig;
-    state.fb.updateRouterConfig = cfg;
-    if (JSON.stringify(prev || {}) !== JSON.stringify(cfg)) renderApp();
-  });
-}
-
-function stopAuthenticatedCloudListeners(): void {
-  uninstallLockListenerStarted = false;
-  adminUninstallQueueStarted = false;
-  authSettingsListenerStarted = false;
-  customRolesListenerStarted = false;
-  updateRouterListenerStarted = false;
-  featureControlsListenerStarted = false;
-  lastHandledUninstallMarker = '';
-  lastCustomRolesSignature = '';
-  try { unsubOwnUninstallLock?.(); } catch { /* ignore */ }
-  try { unsubAdminUninstallQueue?.(); } catch { /* ignore */ }
-  try { unsubAuthSettings?.(); } catch { /* ignore */ }
-  try { unsubCustomRoles?.(); } catch { /* ignore */ }
-  try { unsubUpdateRouter?.(); } catch { /* ignore */ }
-  try { unsubFeatureControls?.(); } catch { /* ignore */ }
-  unsubOwnUninstallLock = null;
-  unsubAdminUninstallQueue = null;
-  unsubAuthSettings = null;
-  unsubCustomRoles = null;
-  unsubUpdateRouter = null;
-  unsubFeatureControls = null;
-}
-
-function resolveVisibleOemStoreLocal(): {
-  key: string;
-  label: string;
-  url: string;
-  packageName: string;
-} | null {
-  const cfg = state.fb.updateRouterConfig;
-  if (!cfg?.globalOemRouterEnabled) return null;
-  const key = String(state.fb.deviceOemInfo?.oemKey || 'indus');
-  const store = cfg.stores[key] || cfg.stores.indus;
-  if (!store?.published) return null;
-  const labels: Record<string, string> = {
-    vivo: 'Vivo V-Appstore',
-    xiaomi: 'Xiaomi GetApps',
-    samsung: 'Samsung Galaxy Store',
-    oppo_realme_oneplus: 'Oppo / Realme App Market',
-    indus: 'Indus Appstore',
-  };
-  return { key, label: labels[key] || 'App Store', url: store.url, packageName: store.packageName };
-}
-
-function renderOemStoreUpdateButtonHtml(): string {
-  const visible = resolveVisibleOemStoreLocal();
-  if (!visible) return '';
-  return `<button type="button" class="btn btn-primary btn-sm" style="width:100%;margin-top:8px;" data-oem-store-update data-oem-pkg="${esc(visible.packageName)}" data-oem-url="${esc(visible.url)}">🏪 ${ui(`Update via ${visible.label}`, `${visible.label} से अपडेट करें`)}</button>`;
-}
-
-function openStudentProfileModal(): void {
-  const bridge = getNativeBridge();
-  if (bridge && typeof bridge.openStudentProfile === 'function') {
-    try {
-      bridge.openStudentProfile();
-      return;
-    } catch {
-      // fall through to web profile modal
-    }
-  }
-  closeAllOverlays();
-  const resolvedClass = normalizeClassLevel(state.settings.classLevel);
-  const resolvedBoard = normalizeProfileBoard(
-    state.settings.board || (state.settings.board11 === 'BSEB' ? 'BSEB' : 'CBSE'),
-  );
-  state.profileDraft = {
-    studentName: state.settings.studentName || '',
-    studentDistrict: getLocalStudentDistrict(),
-    studentAvatar: state.settings.studentAvatar || 'scholar',
-    targetBoardScore: state.settings.targetBoardScore || 90,
-    studyMedium: state.settings.studyMedium,
-    activeLanguageSubject: state.settings.activeLanguageSubject || 'hindi',
-    goalCategory: normalizeProfileGoalCategory(state.settings.goalCategory),
-    board: resolvedBoard,
-    classLevel: resolvedClass,
-    board11: resolvedBoard === 'BSEB' ? 'BSEB' : 'CBSE',
-    stream: normalizeProfileStream(state.settings.stream || inferStreamFromSubjects(state.settings.enabledSubjects)),
-    targetTrackId: state.activeTrackId || state.settings.targetTrackId || 'bseb_science',
-    enabledSubjects: [...state.settings.enabledSubjects],
-    dailyTargetGoal: state.settings.dailyTargetGoal || 25,
-  };
-  state.profileToastText = '';
-  state.navDrawerOpen = false;
-  closeAllTopBarSheets();
-  state.profileModalOpen = true;
-  renderApp();
-}
+const closeAllOverlays = (): void => closeAllOverlaysCore(overlayAccessDeps());
+const closeAllTopBarSheets = (): void => closeAllOverlays();
+const openExclusiveOverlay = (applyOpen: () => void, shouldRender = true): void =>
+  openExclusiveOverlayCore(overlayAccessDeps(), applyOpen, shouldRender);
+const closeActiveOverlay = (): boolean => closeActiveOverlayCore(overlayAccessDeps());
+const syncOverlayScrollLockAndFocus = (): void => syncOverlayScrollLockAndFocusCore(state);
+const renderModalHeadHtml = (
+  titleHtml: string,
+  closeBtnId: string,
+  subtitleHtml = '',
+  extraClass = '',
+): string => renderModalHeadHtmlCore(ui, titleHtml, closeBtnId, subtitleHtml, extraClass);
+const renderBottomSheetShellHtml = (title: string, bodyHtml: string): string =>
+  renderBottomSheetShellHtmlCore(ui, title, bodyHtml);
+const openModal = (id: TopBarSheetId): void => openModalCore(overlayAccessDeps(), id);
+const getRealPrivilegedRole = (): UserRole | null => getRealPrivilegedRoleCore(state);
+const applyViewAsPerspective = (id: string): void => applyViewAsPerspectiveCore(overlayAccessDeps(), id);
+const rehydrateViewAsRoleFromStorage = (): void => rehydrateViewAsRoleFromStorageCore(state);
+const renderViewAsPillHtml = (placement: 'inline' | 'floating' = 'floating'): string =>
+  renderViewAsPillHtmlCore({ state, ui, isOwnerFrontProfile }, placement);
+const startOwnUninstallLockListener = (): Promise<void> =>
+  startOwnUninstallLockListenerCore(overlayAccessDeps());
+const startAdminUninstallQueueListener = (): Promise<void> =>
+  startAdminUninstallQueueListenerCore(overlayAccessDeps());
+const renderUninstallReleasePopupHtml = (): string => renderUninstallReleasePopupHtmlCore(state, ui);
+const bootstrapPublicAppConfigOnce = (): Promise<void> => bootstrapPublicAppConfigOnceCore(overlayAccessDeps());
+const startAuthSettingsListener = (): Promise<void> => startAuthSettingsListenerCore(overlayAccessDeps());
+const startCustomRolesListener = (): Promise<void> => startCustomRolesListenerCore(overlayAccessDeps());
+const getActiveStudentProfileScope = () => getActiveStudentProfileScopeCore(state);
+const isFeatureActive = (featureId: AppFeatureId): boolean => isFeatureActiveCore(state, featureId);
+const getAllowedThemesResolution = () => getAllowedThemesResolutionCore(state);
+const enforceAllowedThemeIfNeeded = (): void => enforceAllowedThemeIfNeededCore(overlayAccessDeps());
+const isNoticeAutofetchActive = (): boolean => isNoticeAutofetchActiveCore(state);
+const renderFeatureRestrictedCardHtml = (featureId: AppFeatureId): string =>
+  renderFeatureRestrictedCardHtmlCore(state, featureId);
+const startFeatureControlsListener = (): Promise<void> => startFeatureControlsListenerCore(overlayAccessDeps());
+const startUpdateRouterListener = (): Promise<void> => startUpdateRouterListenerCore(overlayAccessDeps());
+const renderOemStoreUpdateButtonHtml = (): string => renderOemStoreUpdateButtonHtmlCore(state, ui);
+const openStudentProfileModal = (): void => openStudentProfileModalCore(overlayAccessDeps());
 
 // Student profile modal & saved-bookmarks drawer render lazily (bundle split
 // Part 2, docs/BUNDLE-SPLIT-PLAN.md): the views live in
@@ -4628,393 +2701,31 @@ function renderPrintStudioModalHtml(): string {
 }
 
 // ==================== THEME-AWARE CUSTOM BOTTOM-SHEET PICKER ====================
-function openBottomSheet(target: string): void {
-  closeAllOverlays();
-  const subs = getVisibleSubjects();
-  const subjectOptions = (): BottomSheetOption[] =>
-    subs.map((s) => ({
-      value: s.id,
-      label: formatSubjectOptionLabel(s),
-      sublabel: `${uiCount(s.units.length, 'Unit', 'Units', 'इकाई')} · ${uiCount(s.chapterSummaries.length, 'Chapter', 'Chapters', 'अध्याय')}`,
-    }));
-
-  if (target === 'dashBoardSubject') {
-    state.sheetPicker = {
-      mode: 'single',
-      target,
-      title: ui('Select Subject', 'विषय चुनें'),
-      searchable: false,
-      searchQuery: '',
-      selectedValue: state.boardSubId,
-      options: subjectOptions(),
-    };
-  } else if (target === 'dashBoardYear') {
-    state.sheetPicker = {
-      mode: 'single',
-      target,
-      title: ui('Official BSEB Year', 'आधिकारिक BSEB वर्ष'),
-      searchable: false,
-      searchQuery: '',
-      selectedValue: state.boardModelYear,
-      options: [2027, 2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018].map((y) => ({
-        value: String(y),
-        label: ui(`BSEB ${y} Model Set`, `BSEB ${y} मॉडल सेट`),
-      })),
-    };
-  } else if (target === 'dashBuilderSubject') {
-    state.sheetPicker = {
-      mode: 'single',
-      target,
-      title: ui('Custom Test Subject', 'कस्टम टेस्ट विषय'),
-      searchable: false,
-      searchQuery: '',
-      selectedValue: state.builderSubjectId,
-      options: subjectOptions(),
-    };
-  } else if (target === 'qrSubject') {
-    state.sheetPicker = {
-      mode: 'single',
-      target,
-      title: ui('Revision Subject', 'रिवीज़न विषय'),
-      searchable: false,
-      searchQuery: '',
-      selectedValue: state.qrSubjectId,
-      options: subjectOptions(),
-    };
-  } else if (target === 'qrChapter') {
-    const sub = subs.find((s) => s.id === state.qrSubjectId) || subs[0];
-    const isUr = isUrduSubjectId(state.qrSubjectId);
-    const useEn = useEnglishFor(state.qrSubjectId);
-    state.sheetPicker = {
-      mode: 'single',
-      target,
-      title: ui('Select Revision Chapter', 'रिवीज़न अध्याय चुनें'),
-      searchable: true,
-      searchQuery: '',
-      selectedValue: String(state.qrChapterId),
-      options: (sub?.chapterSummaries || []).map((c) => ({
-        value: String(c.id),
-        label: isUr
-          ? `سبق ${c.id}. ${c.titleHindi}`
-          : `Ch ${c.id}. ${useEn ? c.titleEnglish || c.titleHindi : c.titleHindi}`,
-        sublabel: c.unitLabel || c.bsebMarksRange || '',
-      })),
-    };
-  } else if (target === 'filterModelSub') {
-    state.sheetPicker = {
-      mode: 'single',
-      target,
-      title: ui('Filter by Subject', 'विषय फ़िल्टर'),
-      searchable: false,
-      searchQuery: '',
-      selectedValue: state.filterSubject,
-      options: [
-        { value: 'all', label: ui('All Active Subjects', 'सभी सक्रिय विषय') },
-        ...subjectOptions(),
-      ],
-    };
-  } else if (target === 'filterModelYear') {
-    state.sheetPicker = {
-      mode: 'single',
-      target,
-      title: ui('Filter by Year', 'वर्ष फ़िल्टर'),
-      searchable: false,
-      searchQuery: '',
-      selectedValue: state.filterYear,
-      options: [
-        { value: 'all', label: ui('All Years (2018–2027)', 'सभी वर्ष (2018–2027)') },
-        ...[2027, 2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018].map((y) => ({
-          value: String(y),
-          label: `${y} ${ui('Exam Set', 'परीक्षा सेट')}`,
-        })),
-      ],
-    };
-  } else if (target === 'filterLaunchMode') {
-    state.sheetPicker = {
-      mode: 'single',
-      target,
-      title: ui('Practice Launch Mode', 'अभ्यास मोड चुनें'),
-      searchable: false,
-      searchQuery: '',
-      selectedValue: state.launchPracticeMode,
-      options: [
-        {
-          value: 'timed',
-          label: `⏱ ${ui('Timed Exam Mode', 'टाइम्ड परीक्षा मोड')}`,
-          sublabel: ui('Real BSEB countdown timer & final grading', 'वास्तविक बोर्ड टाइमर और अंतिम स्कोर'),
-        },
-        {
-          value: 'instant',
-          label: `⚡ ${ui('Instant Answer Practice', 'तुरंत उत्तर अभ्यास')}`,
-          sublabel: ui('See correct answer & explanation right after each tap', 'हर उत्तर के तुरंत बाद सही कुंजी देखें'),
-        },
-      ],
-    };
-  } else if (target === 'pyqSubject') {
-    state.sheetPicker = {
-      mode: 'single',
-      target,
-      title: ui('PYQ Test Subject', 'PYQ टेस्ट विषय'),
-      searchable: false,
-      searchQuery: '',
-      selectedValue: state.pyqSubjectId,
-      options: subjectOptions(),
-    };
-  } else if (target === 'pyqMode') {
-    state.sheetPicker = {
-      mode: 'single',
-      target,
-      title: ui('PYQ Syllabus Scope', 'PYQ पाठ्यक्रम दायरा'),
-      searchable: false,
-      searchQuery: '',
-      selectedValue: state.pyqChapterMode,
-      options: [
-        { value: 'full', label: ui('Full Syllabus 2011–2026 PYQ Test', 'पूर्ण पाठ्यक्रम 2011–2026 PYQ टेस्ट') },
-        { value: 'specific', label: ui('Chapter-Wise Selected PYQ Test', 'अध्याय-वार चयनित PYQ टेस्ट') },
-      ],
-    };
-  } else if (target === 'pyqTimer') {
-    state.sheetPicker = {
-      mode: 'single',
-      target,
-      title: ui('CBT Timer Duration', 'CBT टाइमर अवधि'),
-      searchable: false,
-      searchQuery: '',
-      selectedValue: String(state.pyqTimerMin),
-      options: [
-        { value: '30', label: ui('30 Minutes (Quick PYQ Sprint)', '30 मिनट (त्वरित PYQ स्प्रिंट)') },
-        { value: '60', label: ui('60 Minutes (Chapter Mastery)', '60 मिनट (अध्याय मास्टरी)') },
-        { value: '120', label: ui('120 Minutes (Half-Syllabus Mock)', '120 मिनट (अर्ध-पाठ्यक्रम मॉक)') },
-        { value: '195', label: ui('195 Minutes (Full 3h 15m Exam)', '195 मिनट (पूर्ण 3 घंटे 15 मिनट परीक्षा)') },
-      ],
-    };
-  }
-  renderApp();
-}
-
-function openNotesHierarchySheet(opts?: { lockedSubject?: boolean; returnToPdfBuilder?: boolean }): void {
-  const subs = getVisibleSubjects();
-  const subSummary = subs.find((s) => s.id === state.activeSubjectId) || subs[0];
-  if (!subSummary) return;
-
-  const isLocked = opts?.lockedSubject !== false;
-  const returnToPdf = Boolean(opts?.returnToPdfBuilder);
-  const isUrdu = isUrduSubjectId(subSummary.id);
-  const useEn = useEnglishFor(subSummary.id);
-  const subTitle = isUrdu
-    ? subSummary.nameHindi
-    : useEn
-      ? subSummary.nameEnglish
-      : subSummary.nameHindi;
-
-  const validChIds = new Set(subSummary.chapterSummaries.map((c) => c.id));
-  const matchesSubjectId = (id: string) =>
-    id.startsWith(`${subSummary.id}-`) || id.startsWith(`${subSummary.id}:`);
-  const scopedTopics = Array.from(state.activeSelectedTopicIds).filter(matchesSubjectId);
-  const scopedSubTopics = Array.from(state.activeSelectedSubTopicIds).filter(matchesSubjectId);
-
-  let initialIds: number[] = [];
-  if (state.activeScope === 'custom' && state.activeSelectedChapterIds.size > 0) {
-    initialIds = Array.from(state.activeSelectedChapterIds).filter((id) => validChIds.has(id));
-  } else if (state.activeScope === 'book' && state.notesViewMode === 'reader') {
-    initialIds = subSummary.chapterSummaries.map((c) => c.id);
-  } else if (state.activeScope === 'unit') {
-    const unit = subSummary.units.find((u) => u.id === state.activeUnitId);
-    initialIds = unit ? [...unit.chapterIds] : [];
-  } else if (state.notesViewMode === 'reader' && validChIds.has(state.activeChapterId)) {
-    initialIds = [state.activeChapterId];
-  }
-
-  const expandedDraft = expandHierarchyDraftSelection(
-    state.topicTaxonomy,
-    subSummary.id,
-    initialIds,
-    scopedTopics,
-    scopedSubTopics,
-  );
-
-  const initialExpandedUnits = new Set<string>();
-  for (const u of subSummary.units) {
-    if (u.chapterIds.some((cid) => expandedDraft.selectedChapterIds.includes(cid))) {
-      initialExpandedUnits.add(u.id);
-    }
-  }
-  if (initialExpandedUnits.size === 0 && subSummary.units[0]) {
-    initialExpandedUnits.add(subSummary.units[0].id);
-  }
-
-  state.sheetPicker = {
-    mode: 'hierarchy',
-    target: 'notesHierarchy',
-    title: isLocked
-      ? returnToPdf
-        ? `${subTitle} — ${ui('Select Chapters / Topics for PDF', 'PDF हेतु अध्याय / टॉपिक चुनें')}`
-        : `${subTitle} — ${ui('Custom Study', 'कस्टम अध्ययन')}`
-      : ui('Select Subject, Units, Chapters, Topics & Sub-Topics', 'विषय, इकाई, अध्याय, टॉपिक व उप-टॉपिक चुनें'),
-    searchable: true,
-    searchQuery: '',
-    selectedValue: '',
-    options: [],
-    subjectId: subSummary.id,
-    lockedSubject: isLocked,
-    returnToPdfBuilder: returnToPdf,
-    selectedChapterIds: expandedDraft.selectedChapterIds,
-    selectedTopicIds: expandedDraft.selectedTopicIds,
-    selectedSubTopicIds: expandedDraft.selectedSubTopicIds,
-    expandedUnitIds: Array.from(initialExpandedUnits),
-    expandedChapterIds: expandedDraft.selectedChapterIds.slice(0, 1),
-    expandedTopicIds: [],
+function bottomSheetControllerDeps(): BottomSheetControllerDeps {
+  return {
+    state,
+    ui,
+    uiCount,
+    renderApp,
+    rerenderPreservingScroll,
+    closeAllOverlays,
+    getVisibleSubjects,
+    formatSubjectOptionLabel,
+    useEnglishFor,
+    warmTopicTaxonomyIfNeeded,
+    ensureSubjectLoaded,
+    stopQrAutoPlay,
+    warmRevisionAssets,
   };
-  renderApp();
-  warmTopicTaxonomyIfNeeded();
-  if (!state.subjectCache.has(subSummary.id)) {
-    void ensureSubjectLoaded(subSummary.id).then(() => {
-      if (state.sheetPicker && state.sheetPicker.subjectId === subSummary.id) {
-        rerenderPreservingScroll('.bs-list');
-      }
-    }).catch(() => undefined);
-  }
 }
 
-function openQrHierarchySheet(): void {
-  const subs = getVisibleSubjects();
-  const subSummary = subs.find((s) => s.id === state.qrSubjectId) || subs[0];
-  if (!subSummary) return;
-  const initialIds =
-    state.qrSelectedChapters.size > 0
-      ? Array.from(state.qrSelectedChapters)
-      : [state.qrChapterId || subSummary.chapterSummaries[0]?.id || 1];
-  const expandedDraft = expandHierarchyDraftSelection(
-    state.topicTaxonomy,
-    subSummary.id,
-    initialIds,
-    state.qrSelectedTopicIds,
-    state.qrSelectedSubTopicIds,
-  );
-  const expUnits = new Set<string>();
-  subSummary.units.forEach((u) => {
-    if (u.chapterIds.some((cid) => expandedDraft.selectedChapterIds.includes(cid))) expUnits.add(u.id);
-  });
-  if (expUnits.size === 0 && subSummary.units[0]) expUnits.add(subSummary.units[0].id);
-
-  state.sheetPicker = {
-    mode: 'hierarchy',
-    target: 'qrHierarchy',
-    title: ui('Select Revision Units, Chapters, Topics & Sub-Topics', 'रिवीज़न इकाई, अध्याय, टॉपिक व उप-टॉपिक चुनें'),
-    searchable: true,
-    searchQuery: '',
-    selectedValue: '',
-    options: [],
-    subjectId: subSummary.id,
-    selectedChapterIds: expandedDraft.selectedChapterIds,
-    selectedTopicIds: expandedDraft.selectedTopicIds,
-    selectedSubTopicIds: expandedDraft.selectedSubTopicIds,
-    expandedUnitIds: Array.from(expUnits),
-    expandedChapterIds: expandedDraft.selectedChapterIds.slice(0, 1),
-    expandedTopicIds: [],
-  };
-  renderApp();
-  warmTopicTaxonomyIfNeeded();
-}
-
-function openTestsHierarchySheet(): void {
-  const subs = getVisibleSubjects();
-  const subSummary = subs.find((s) => s.id === (state.testHubSubjectId || state.activeSubjectId)) || subs[0];
-  if (!subSummary) return;
-  const initialIds =
-    state.testHubSelectedChapters.size > 0
-      ? Array.from(state.testHubSelectedChapters)
-      : [];
-  const expandedDraft = expandHierarchyDraftSelection(
-    state.topicTaxonomy,
-    subSummary.id,
-    initialIds,
-    state.testHubSelectedTopicIds,
-    state.testHubSelectedSubTopicIds,
-  );
-  const expUnits = new Set<string>(state.testHubExpandedUnits);
-  subSummary.units.forEach((u) => {
-    if (u.chapterIds.some((cid) => expandedDraft.selectedChapterIds.includes(cid))) expUnits.add(u.id);
-  });
-  if (expUnits.size === 0 && subSummary.units[0]) expUnits.add(subSummary.units[0].id);
-
-  state.sheetPicker = {
-    mode: 'hierarchy',
-    target: 'testsHierarchy',
-    title: ui('Select Test Units, Chapters, Topics & Sub-Topics', 'टेस्ट इकाई, अध्याय, टॉपिक व उप-टॉपिक चुनें'),
-    searchable: true,
-    searchQuery: '',
-    selectedValue: '',
-    options: [],
-    subjectId: subSummary.id,
-    selectedChapterIds: expandedDraft.selectedChapterIds,
-    selectedTopicIds: expandedDraft.selectedTopicIds,
-    selectedSubTopicIds: expandedDraft.selectedSubTopicIds,
-    expandedUnitIds: Array.from(expUnits),
-    expandedChapterIds: expandedDraft.selectedChapterIds.slice(0, 1),
-    expandedTopicIds: [],
-  };
-  renderApp();
-  warmTopicTaxonomyIfNeeded();
-}
-
-async function applyBottomSheetSingleChoice(target: string, val: string): Promise<void> {
-  state.sheetPicker = null;
-  if (target === 'dashBoardSubject') {
-    state.boardSubId = val;
-  } else if (target === 'dashBoardYear') {
-    state.boardModelYear = val;
-  } else if (target === 'dashBuilderSubject') {
-    state.builderSubjectId = val;
-    state.builderSelectedChapters.clear();
-    state.builderChapterSearch = '';
-  } else if (target === 'qrSubject') {
-    stopQrAutoPlay();
-    state.qrSprintHandle = stopQrSprintTimer(state.qrSprintHandle);
-    state.qrSubjectId = val;
-    warmRevisionAssets(val);
-    const loaded = await ensureSubjectLoaded(val);
-    state.qrChapterId = loaded.chapters[0]?.id || 1;
-    state.qrSelectedChapters = new Set([state.qrChapterId]);
-    state.qrSelectedTopicIds.clear();
-    state.qrSelectedSubTopicIds.clear();
-    state.qrSelectedTopic = '';
-    state.qrCardIdx = 0;
-    state.qrCardFlipped = false;
-    state.qrTfIdx = 0;
-    state.qrFbIdx = 0;
-    state.qrAutoPlayIdx = 0;
-    state.qrSprint = null;
-    state.qrMatch = null;
-  } else if (target === 'qrChapter') {
-    stopQrAutoPlay();
-    state.qrChapterId = Number(val || 1);
-    state.qrSelectedChapters = new Set([state.qrChapterId]);
-    state.qrSelectedTopicIds.clear();
-    state.qrSelectedSubTopicIds.clear();
-    state.qrSelectedTopic = '';
-    state.qrCardIdx = 0;
-    state.qrCardFlipped = false;
-    state.qrTfIdx = 0;
-    state.qrFbIdx = 0;
-    state.qrAutoPlayIdx = 0;
-    state.qrMatch = null;
-  } else if (target === 'filterModelSub') {
-    state.filterSubject = val;
-  } else if (target === 'filterModelYear') {
-    state.filterYear = val;
-  } else if (target === 'filterLaunchMode') {
-    state.launchPracticeMode = (val as PracticeMode) || 'timed';
-  } else if (target === 'pyqSubject') {
-    state.pyqSubjectId = val;
-    state.pyqSelectedChapters.clear();
-  } else if (target === 'pyqMode') {
-    state.pyqChapterMode = val === 'specific' ? 'specific' : 'full';
-  } else if (target === 'pyqTimer') {
-    state.pyqTimerMin = Number(val || 60);
-  }
-  renderApp();
-}
+const openBottomSheet = (target: string): void => openBottomSheetCore(bottomSheetControllerDeps(), target);
+const openNotesHierarchySheet = (opts?: { lockedSubject?: boolean; returnToPdfBuilder?: boolean }): void =>
+  openNotesHierarchySheetCore(bottomSheetControllerDeps(), opts);
+const openQrHierarchySheet = (): void => openQrHierarchySheetCore(bottomSheetControllerDeps());
+const openTestsHierarchySheet = (): void => openTestsHierarchySheetCore(bottomSheetControllerDeps());
+const applyBottomSheetSingleChoice = (target: string, val: string): Promise<void> =>
+  applyBottomSheetSingleChoiceCore(bottomSheetControllerDeps(), target, val);
 
 // Bottom-sheet picker renders lazily (bundle split Part 2,
 // docs/BUNDLE-SPLIT-PLAN.md): the view lives in ./ui/bottomSheetPicker.ts.
@@ -5661,90 +3372,29 @@ function formatHistoryTimestamp(entry: TestHistoryEntry): string {
   return formatHistoryTimestampPure(entry, state.settings.studyMedium);
 }
 
-function retryWrongQuestionsFromHistory(entryId: string): void {
-  const entry = (state.analytics.history || []).find((h) => h.id === entryId);
-  if (!entry || !entry.reviewSnapshot) {
-    triggerCompletionPop(ui('Full question snapshot unavailable for this older attempt.', 'इस पुराने प्रयास का प्रश्न स्नैपशॉट उपलब्ध नहीं है।'));
-    return;
-  }
-  const snap = entry.reviewSnapshot;
-  const wrongMcqs = (snap.mcqs || []).filter((m, idx) => {
-    const picked = snap.mcqAnswers?.[idx];
-    return picked === undefined || picked !== m.correctIndex;
-  });
-  const weakShorts = (snap.shortQuestions || []).filter((_, idx) => {
-    const sc = snap.shortScores?.[idx];
-    return sc === undefined || sc < 1.2;
-  });
-  const weakLongs = (snap.longQuestions || []).filter((_, idx) => {
-    const sc = snap.longScores?.[idx];
-    return sc === undefined || sc < 3;
-  });
-
-  if (wrongMcqs.length === 0 && weakShorts.length === 0 && weakLongs.length === 0) {
-    triggerCompletionPop(ui('🎉 Perfect score! Zero wrong or skipped questions to retry.', '🎉 शत-प्रतिशत सही! पुनः अभ्यास के लिए कोई गलत प्रश्न नहीं।'));
-    return;
-  }
-
-  const durMin = Math.max(10, Math.round(wrongMcqs.length * 1.2) + weakShorts.length * 4 + weakLongs.length * 8);
-  const retrySession: ActiveTestSession = {
-    id: `retry-wrong-${Date.now()}`,
-    subjectId: entry.subjectId,
-    subjectHindi: entry.subjectHindi,
-    title: `🔁 ${ui('Wrong Questions Retry', 'गलत प्रश्न पुनः अभ्यास')} · ${entry.subjectHindi}`,
-    modeLabel: 'Wrong-Questions Recovery',
-    durationMinutes: durMin,
-    remainingSec: durMin * 60,
-    practiceMode: 'timed',
-    mcqChoiceCap: wrongMcqs.length,
-    shortChoiceCap: weakShorts.length,
-    longChoiceCap: weakLongs.length,
-    mcqs: wrongMcqs,
-    shortQuestions: weakShorts,
-    longQuestions: weakLongs,
-    mcqAnswers: {},
-    shortDrafts: {},
-    shortScores: {},
-    shortRevealed: {},
-    longDrafts: {},
-    longScores: {},
-    longRevealed: {},
-    submitted: false,
-    resultSummary: null,
+function practiceLaunchersDeps(): PracticeLaunchersDeps {
+  return {
+    state,
+    ui,
+    triggerCompletionPop,
+    requestLaunchExamSession,
+    isSubjectEnabled,
+    startCustomTest,
+    ensureSubjectLoaded,
+    ensurePracticeExtraBankLoaded,
+    ensureTopicTaxonomyLoaded,
+    buildQuestionPoolSession,
+    getSeenTimestamp,
+    sortByAntiRepetition,
+    recordSeenBatch,
+    recordTodayStudyActivity,
   };
-  state.testHistoryHubOpen = false;
-  state.reviewingHistoryId = null;
-  requestLaunchExamSession(retrySession);
 }
 
-async function practiceWeakChaptersFromAnalytics(): Promise<void> {
-  const weakMap = Object.values(state.analytics.chapterStats || {})
-    .filter((st) => st.total > 0 && isSubjectEnabled(st.subjectId))
-    .map((st) => ({ ...st, pct: Math.round((st.correct / Math.max(1, st.total)) * 100) }))
-    .filter((st) => st.pct < 75)
-    .sort((a, b) => a.pct - b.pct);
-
-  if (weakMap.length === 0) {
-    triggerCompletionPop(ui('No weak chapters found yet — take a test to diagnose weak chapters!', 'अभी कोई कमज़ोर अध्याय नहीं मिला — पहले एक टेस्ट दें।'));
-    return;
-  }
-  const primarySubjectId = weakMap[0].subjectId;
-  const chIds = Array.from(new Set(weakMap.filter((w) => w.subjectId === primarySubjectId).slice(0, 5).map((w) => w.chapterId)));
-  state.testHistoryHubOpen = false;
-  state.reviewingHistoryId = null;
-  await startCustomTest(
-    primarySubjectId,
-    chIds,
-    25,
-    4,
-    1,
-    35,
-    false,
-    `⚡ ${ui('Weak Chapters Recovery Drill', 'कमज़ोर अध्याय रिकवरी टेस्ट')}`,
-    'board',
-    'timed',
-  );
-}
+const retryWrongQuestionsFromHistory = (entryId: string): void =>
+  retryWrongQuestionsFromHistoryCore(practiceLaunchersDeps(), entryId);
+const practiceWeakChaptersFromAnalytics = (): Promise<void> =>
+  practiceWeakChaptersFromAnalyticsCore(practiceLaunchersDeps());
 
 // Test History & Analytics Modal lazy loader (./ui/historyAnalyticsModal.ts)
 export type HistoryAnalyticsModalShellFns = {
@@ -5919,1398 +3569,97 @@ const openChapterQuiz = (subjectId: string, chapterId: number, asModal: boolean)
   chapterQuizMod.openChapterQuiz(chapterQuizDeps(), subjectId, chapterId, asModal);
 const renderChapterQuizModalHtml = () => chapterQuizMod.renderChapterQuizModalHtml(chapterQuizDeps());
 
-let lastSyncedXpSignature = '';
-let lastSyncedXpAt = 0;
-
-function computeWebStudyXp(): StudyXpBreakdown {
-  const hist = state.analytics.history || [];
-  const avgScorePct = hist.length
-    ? Math.round(hist.reduce((acc, h) => acc + Number(h.accuracyPct ?? h.percentage ?? 0), 0) / hist.length)
-    : 0;
-  const quickRevQs = Object.values(state.quickRev.topicStats || {}).reduce((acc, t) => acc + (t.total || 0), 0);
-  const testQs = hist.reduce((acc, h) => acc + (h.questionsAttempted || 0), 0);
-  const cardsCount = Object.keys(state.quickRev.cardMastery || {}).length;
-  const focusMins = Object.values(state.focusStore.byChapter || {}).reduce(
-    (acc, f) => acc + Math.max(0, Number(f.totalMinutes || 0)),
-    0,
-  );
-  const completedChs = Object.keys(state.completedChapters || {}).length;
-  const streak = Math.max(1, state.analytics.streakDays || 1);
-  return computeStudyXpBreakdown({
-    testsCount: hist.length,
-    avgScorePct,
-    practiceQuestions: quickRevQs + testQs + cardsCount,
-    focusMinutes: focusMins,
-    completedChapters: completedChs,
-    streakDays: streak,
-  });
+function communityControllerDeps(): CommunityControllerDeps {
+  return {
+    state,
+    renderApp,
+    getNativeBridge,
+    closeAllTopBarSheets,
+  };
 }
 
-async function syncMyStudyXpWeb(force = false): Promise<void> {
-  const xp = computeWebStudyXp();
-  const sig = `${xp.totalXp}|${xp.practiceQuestions}|${xp.focusMinutes}|${xp.completedChapters}|${xp.streakDays}`;
-  if (!force && sig === lastSyncedXpSignature && Date.now() - lastSyncedXpAt < 25_000) return;
-  lastSyncedXpSignature = sig;
-  lastSyncedXpAt = Date.now();
-  const idInfo = getStudentIdentity(state.settings.studentName || 'Student');
-  const hist = state.analytics.history || [];
-  const avgAcc = hist.length
-    ? Math.round(hist.reduce((acc, h) => acc + Number(h.accuracyPct ?? h.percentage ?? 0), 0) / hist.length)
-    : Math.min(100, Math.round((xp.totalXp / Math.max(1, xp.maxXp)) * 100));
-  submitLeaderboardScore({
-    studentName: idInfo.studentName,
-    district: idInfo.district,
-    subjectId: state.activeSubjectId || 'biology',
-    modeTag: encodeStudyXpTag(xp),
-    score: xp.totalXp,
-    maxMarks: xp.maxXp,
-    accuracyPct: Math.max(0, Math.min(100, avgAcc)),
-    durationSec: Math.max(0, xp.focusMinutes * 60),
-  });
-}
-
-function dismissLiveTestPopup(eventId: string): void {
-  state.livePopupOpen = false;
-  if (eventId) {
-    state.livePopupDismissedEventId = eventId;
-    try {
-      window.sessionStorage.setItem('bseb_dismissed_live_popup_id', eventId);
-    } catch {
-      // ignore
-    }
-  }
-}
-
-function maybeTriggerLiveTestPopup(comm: LiveCommunityState, forceOpen = false): void {
-  const ev = comm.activeLiveEvent;
-  if (!ev || !ev.is_active) {
-    state.livePopupOpen = false;
-    return;
-  }
-  recordSystemLiveEventArchive({
-    eventId: ev.id,
-    title: ev.title,
-    subjectId: ev.subject_id,
-    pattern: ev.pattern,
-    durationMinutes: ev.duration_minutes,
-    chaptersCsv: ev.chapters_csv,
-    endsAtIso: ev.ends_at,
-  });
-  const canAutoPopup =
-    !state.activeTest &&
-    !state.pendingExamSession &&
-    !state.pendingSprintLaunch &&
-    !state.onboardingOpen;
-  if (forceOpen || (canAutoPopup && ev.id && ev.id !== state.livePopupDismissedEventId)) {
-    state.livePopupOpen = true;
-  }
-}
-
-function requestLeaderboardRefresh(): void {
-  const bridge = getNativeBridge();
-  state.leaderboardLoading = true;
-  if (bridge && typeof bridge.fetchLeaderboard === 'function') {
-    bridge.fetchLeaderboard(
-      'lb_modal',
-      state.leaderboardScope,
-      state.leaderboardDistrict === 'all' ? '' : state.leaderboardDistrict,
-      state.leaderboardEventId,
-    );
-    return;
-  }
-  state.leaderboardData = buildLocalLeaderboardSnapshot(
-    state.leaderboardScope,
-    state.leaderboardDistrict,
-    state.leaderboardEventId,
-    state.settings.studentName || 'Student',
-  );
-  if (isFirebaseCommunityConfigured()) {
-    void fetchLeaderboardRemote(
-      state.leaderboardScope,
-      state.leaderboardDistrict,
-      state.leaderboardEventId,
-      state.settings.studentName || 'Student',
-    ).then((snap) => {
-      state.leaderboardData = snap;
-      state.leaderboardLoading = false;
-      if (state.leaderboardModalOpen) renderApp();
-    }).catch(() => {
-      state.leaderboardLoading = false;
-      if (state.leaderboardModalOpen) renderApp();
-    });
-  } else {
-    state.leaderboardLoading = false;
-  }
-}
-
-let lastRenderedCommunitySig = '';
-
-function isAnyModalOrInteractiveOverlayOpen(): boolean {
-  const activeEl = document.activeElement;
-  if (activeEl && (activeEl.tagName === 'INPUT' || activeEl.tagName === 'TEXTAREA' || activeEl.tagName === 'SELECT')) {
-    return true;
-  }
-  return Boolean(
-    state.settingsModalOpen ||
-      state.profileModalOpen ||
-      state.navDrawerOpen ||
-      state.noticesDrawerOpen ||
-      state.printModalOpen ||
-      state.shareApkModalOpen ||
-      state.unifiedUpdateModalOpen ||
-      state.chapterPickerOpen ||
-      state.sheetPicker ||
-      state.notesToolsDrawerOpen ||
-      state.streakModalOpen ||
-      state.xpBreakdownModalOpen ||
-      state.targetModalOpen ||
-      state.targetWizardOpen ||
-      state.onboardingOpen ||
-      state.leaderboardModalOpen ||
-      state.livePopupOpen ||
-      state.liveTestSyllabusModalOpen ||
-      state.testHistoryHubOpen ||
-      state.pendingExamSession ||
-      state.pendingSprintLaunch ||
-      state.inAppPdfViewer ||
-      state.crashModalOpen ||
-      state.bookmarksDrawerOpen ||
-      state.fb.topperModalOpen ||
-      state.fb.mentorModalOpen ||
-      state.fb.adminModalOpen ||
-      state.fb.inspectorOpen,
-  );
-}
-
-function requestCommunityStateRefresh(forcePopup = false): void {
-  const bridge = getNativeBridge();
-  if (bridge && typeof bridge.fetchLiveCommunityState === 'function') {
-    bridge.fetchLiveCommunityState(forcePopup ? 'section_live' : 'dash_sync');
-    return;
-  }
-  if (isFirebaseCommunityConfigured()) {
-    void fetchLiveCommunityStateRemote().then((nextState) => {
-      const nextSig = JSON.stringify(nextState);
-      state.communityState = nextState;
-      maybeTriggerLiveTestPopup(nextState, forcePopup);
-      const changed = nextSig !== lastRenderedCommunitySig;
-      lastRenderedCommunitySig = nextSig;
-      if (isAnyModalOrInteractiveOverlayOpen() && !forcePopup) return;
-      if ((changed && state.tab === 'dashboard') || (forcePopup && state.livePopupOpen)) {
-        renderApp();
-      }
-    }).catch(() => undefined);
-  } else {
-    const local = loadCachedCommunityState();
-    state.communityState = local;
-    maybeTriggerLiveTestPopup(local, forcePopup);
-  }
-}
+const computeWebStudyXp = (): StudyXpBreakdown => computeWebStudyXpCore(state);
+const syncMyStudyXpWeb = (force = false): Promise<void> => syncMyStudyXpWebCore(state, force);
+const dismissLiveTestPopup = (eventId: string): void => dismissLiveTestPopupCore(state, eventId);
+const maybeTriggerLiveTestPopup = (comm: LiveCommunityState, forceOpen = false): void =>
+  maybeTriggerLiveTestPopupCore(state, comm, forceOpen);
+const requestLeaderboardRefresh = (): void => requestLeaderboardRefreshCore(communityControllerDeps());
+const isAnyModalOrInteractiveOverlayOpen = (): boolean => isAnyModalOrInteractiveOverlayOpenCore(state);
+const requestCommunityStateRefresh = (forcePopup = false): void =>
+  requestCommunityStateRefreshCore(communityControllerDeps(), forcePopup);
 
 // ==================== PURE FIREBASE DISTRIBUTED AUTH, BYOB VAULT & RBAC CONTROLLER ====================
-let applyingRemoteVaultSnapshot = false;
-let activeVaultInspectorCleanup: (() => Promise<void>) | null = null;
-let unsubMasterAuthHandle: (() => void) | null = null;
-
-function computeDualProgressSummary(): DualProgressSummary {
-  const groups: Array<{ subject: string; neet: boolean; jee: boolean; ids: string[] }> = [
-    { subject: 'Physics', neet: true, jee: true, ids: ['physicscb11', 'physics'] },
-    { subject: 'Chemistry', neet: true, jee: true, ids: ['chemistrycb11', 'chemistry'] },
-    { subject: 'Biology', neet: true, jee: false, ids: ['biologycb11', 'biology'] },
-    { subject: 'Mathematics', neet: false, jee: true, ids: ['mathematicscb11', 'mathematics'] },
-  ];
-  const agg: Record<'board' | 'neet' | 'jee', { done: number; total: number }> = {
-    board: { done: 0, total: 0 },
-    neet: { done: 0, total: 0 },
-    jee: { done: 0, total: 0 },
-  };
-  let overallDone = 0;
-  let overallTotal = 0;
-  for (const g of groups) {
-    for (const sid of g.ids) {
-      const summary = state.subjectsIndex.find((x) => x.id === sid);
-      if (!summary) continue;
-      for (const ch of summary.chapterSummaries) {
-        const isDone = isChapterCompleted(sid, ch.id);
-        overallTotal += 1;
-        if (isDone) overallDone += 1;
-        agg.board.total += 1;
-        if (isDone) agg.board.done += 1;
-        const titleEn = ch.titleEnglish || ch.titleHindi || '';
-        if (g.neet && classifySyllabusScope('NEET', g.subject, titleEn) === 'current') {
-          agg.neet.total += 1;
-          if (isDone) agg.neet.done += 1;
-        }
-        if (g.jee && classifySyllabusScope('JEE', g.subject, titleEn) === 'current') {
-          agg.jee.total += 1;
-          if (isDone) agg.jee.done += 1;
-        }
-      }
-    }
-  }
-  const pctOf = (k: 'board' | 'neet' | 'jee'): number =>
-    agg[k].total > 0 ? Math.round((agg[k].done / agg[k].total) * 100) : 0;
+function firebaseCloudControllerDeps(): FirebaseCloudControllerDeps {
   return {
-    boardPct: pctOf('board'),
-    neetPct: pctOf('neet'),
-    jeePct: pctOf('jee'),
-    overallPct: overallTotal > 0 ? Math.round((overallDone / overallTotal) * 100) : 0,
-    weakest: getWeakestChapterGroups(loadAttempts(), 'all')
-      .filter((g) => g.total >= 3)
-      .slice(0, 3)
-      .map((g) => ({ subject: g.subject, chapter: g.label, acc: g.acc })),
-    updatedAt: new Date().toISOString(),
+    state,
+    ui,
+    renderApp,
+    getNativeBridge,
+    isChapterCompleted,
+    isAnyModalOrInteractiveOverlayOpen,
+    saveSettings,
+    applyDocumentTheme,
+    stopFocusTimerInterval,
+    loadAppVersionInfo,
+    getFrontPageRole,
+    loadOfficialNotices,
+    runSilentPostSetupOtaSync,
+    createNativeNoticeFetcher,
+    isNoticeAutofetchActive,
+    getActiveStudentProfileScope,
+    requestCommunityStateRefresh,
+    getVisibleSubjects,
+    ensureFirebaseCloudModals,
+    closeAllTopBarSheets,
+    rehydrateViewAsRoleFromStorage,
+    readViewAsPerspectiveId,
+    startOwnUninstallLockListener,
+    startAuthSettingsListener,
+    startCustomRolesListener,
+    startUpdateRouterListener,
+    startFeatureControlsListener,
+    startAdminUninstallQueueListener,
   };
 }
 
-function buildCurrentVaultPushPayload(): {
-  uid: string;
-  storageMode: 'personal_firebase' | 'local_fallback' | 'cloud_sync';
-  streakDays: number;
-  avgScorePct: number;
-  dailyGoalQ: number;
-  completedChapters: Record<string, number>;
-  testHistory: VaultTestHistoryEntry[];
-  focusLogs: VaultFocusLogEntry[];
-  bookmarks: VaultBookmarkEntry[];
-  attemptHistory: AttemptRecord[];
-  dualProgress: DualProgressSummary;
-} | null {
-  if (typeof state === 'undefined' || !state?.fb?.profile) return null;
-  const profile = state.fb.profile;
-  const hist = state.analytics.history || [];
-  const avgScorePct = hist.length
-    ? Math.round(hist.reduce((acc, h) => acc + Number(h.accuracyPct ?? h.percentage ?? 0), 0) / hist.length)
-    : 0;
-  const testHistory: VaultTestHistoryEntry[] = hist.slice(0, 50).map((h) => ({
-    id: String(h.id || `t_${Date.now()}`),
-    title: String(h.title || 'BSEB Mock Test'),
-    subjectId: String(h.subjectId || 'biology'),
-    mode: String(h.modeLabel || h.practiceMode || 'practice'),
-    score: Number(h.totalEarned ?? h.mcqEarned ?? 0),
-    maxMarks: Math.max(1, Number(h.totalMax ?? h.mcqMax ?? 70)),
-    percentage: Math.max(0, Math.min(100, Math.round(Number(h.percentage || 0)))),
-    accuracyPct: Math.max(0, Math.min(100, Math.round(Number(h.accuracyPct ?? h.percentage ?? 0)))),
-    correctCount: Math.max(0, Number(h.correctCount || 0)),
-    wrongCount: Math.max(0, Number(h.wrongCount || 0)),
-    skippedCount: Math.max(0, Number(h.unattemptedCount || 0)),
-    durationSec: Math.max(0, Number(h.durationSec || 0)),
-    timestampIso: String(h.timestampIso || new Date().toISOString()),
-  }));
-
-  const focusLogs: VaultFocusLogEntry[] = Object.entries(state.focusStore.byChapter || {}).map(([k, v]) => {
-    const [subId, chStr] = k.split(':');
-    return {
-      id: k.replace(/[^a-zA-Z0-9_-]/g, '_'),
-      subjectId: subId || 'biology',
-      chapterId: Number(chStr || 1) || 1,
-      totalMinutes: Math.max(0, Number(v.totalMinutes || 0)),
-      sessions: Math.max(0, Number(v.sessionsCount || 0)),
-      updatedAt: new Date(v.lastFocusedAt || Date.now()).toISOString(),
-    };
-  });
-
-  const bookmarks: VaultBookmarkEntry[] = (state.bookmarks || []).slice(0, 100).map((b) => ({
-    id: `${b.subjectId}_${b.chapterId}`,
-    subjectId: b.subjectId,
-    chapterId: b.chapterId,
-    title: b.chapterTitle,
-    savedAt: new Date(b.savedAt || Date.now()).toISOString(),
-  }));
-
-  return {
-    uid: profile.uid,
-    storageMode: profile.storageMode,
-    streakDays: Math.max(1, Number(state.analytics.streakDays || 1)),
-    avgScorePct,
-    dailyGoalQ: Math.max(5, Number(state.settings.dailyTargetGoal || 25)),
-    completedChapters: { ...(state.completedChapters || {}) },
-    testHistory,
-    focusLogs,
-    bookmarks,
-    attemptHistory: loadAttempts().slice(-300),
-    dualProgress: computeDualProgressSummary(),
-  };
-}
-
-function queueFirebaseVaultSync(): void {
-  if (applyingRemoteVaultSnapshot) return;
-  const payload = buildCurrentVaultPushPayload();
-  if (!payload || !state.fb.profile) return;
-  const ob = state.onboardingDraft;
-  scheduleVaultProgressPush({
-    ...payload,
-    testsCompleted: payload.testHistory.length,
-    medium: state.settings.studyMedium || 'en',
-    board: String(ob?.board || state.fb.profile.board || 'BSEB'),
-    class: String(ob?.classLevel || state.fb.profile.class || '12'),
-    examTrack: String(ob?.goalCategory || state.fb.profile.examTrack || 'board'),
-  });
-
-  // Sync ONLY lightweight milestone summary to Master Firebase when stats actually change
-  const rtt = computeRoadToTopperProgress({
-    avgScorePct: payload.avgScorePct,
-    streakDays: payload.streakDays,
-    testsCompleted: payload.testHistory.length,
-  });
-  void updateMasterTopperMilestone(
-    state.fb.profile,
-    {
-      avgScore: payload.avgScorePct,
-      streakDays: payload.streakDays,
-      badgeUnlocked: rtt.qualified || state.fb.profile.role === 'topper',
-    },
-    {
-      completedChapters: Object.keys(payload.completedChapters).length,
-      testsCount: payload.testHistory.length,
-      dualProgress: payload.dualProgress,
-    },
-  )
-    .then((changed) => {
-      if (changed && state.fb.profile) {
-        state.fb.profile = {
-          ...state.fb.profile,
-          topperStats: {
-            avgScore: payload.avgScorePct,
-            streakDays: payload.streakDays,
-            badgeUnlocked: rtt.qualified || state.fb.profile.role === 'topper',
-          },
-        };
-      }
-    })
-    .catch(() => {
-      // non-fatal milestone sync
-    });
-}
-
-function absorbRemoteVaultSnapshotIntoAppState(snap: StudentVaultSnapshot): void {
-  state.fb.vaultSnapshot = snap;
-  if (snap.storageMode !== 'personal_firebase' && snap.storageMode !== 'cloud_sync') return;
-
-  applyingRemoteVaultSnapshot = true;
-  try {
-    let changed = false;
-
-    // 1. Hydrate completed chapters from personal Firestore (remote is primary source of truth)
-    if (Object.keys(snap.completedChapters || {}).length > 0) {
-      const mergedChapters: Record<string, number> = { ...state.completedChapters };
-      for (const [rawKey, ts] of Object.entries(snap.completedChapters)) {
-        const normalizedKey = rawKey.includes(':') ? rawKey : rawKey.replace('__', ':');
-        if (!mergedChapters[normalizedKey] || ts > mergedChapters[normalizedKey]) {
-          mergedChapters[normalizedKey] = ts;
-          changed = true;
-        }
-      }
-      if (changed) {
-        state.completedChapters = mergedChapters;
-        try {
-          localStorage.setItem(COMPLETED_CHAPTERS_KEY, JSON.stringify(mergedChapters));
-        } catch {
-          // ignore
-        }
-      }
-    }
-
-    // 1b. Merge attempt history from personal Firestore (cross-device)
-    if (Array.isArray(snap.attemptHistory) && snap.attemptHistory.length > 0) {
-      const added = mergeAttempts(snap.attemptHistory);
-      if (added > 0) changed = true;
-    }
-
-    // 2. Hydrate test history from personal Firestore
-    if (snap.testHistory.length > 0) {
-      const existingIds = new Set((state.analytics.history || []).map((h) => h.id));
-      let addedTests = false;
-      for (const h of snap.testHistory) {
-        if (!existingIds.has(h.id)) {
-          state.analytics.history.push({
-            id: h.id,
-            title: h.title,
-            subjectId: h.subjectId,
-            subjectHindi: h.subjectId.toUpperCase(),
-            modeLabel: h.mode,
-            mcqEarned: h.score,
-            mcqMax: h.maxMarks,
-            subjEarned: 0,
-            subjMax: 0,
-            totalEarned: h.score,
-            totalMax: h.maxMarks,
-            percentage: h.percentage,
-            accuracyPct: h.accuracyPct,
-            questionsAttempted: h.correctCount + h.wrongCount,
-            correctCount: h.correctCount,
-            wrongCount: h.wrongCount,
-            unattemptedCount: h.skippedCount,
-            durationSec: h.durationSec,
-            date: h.timestampIso.slice(0, 10),
-            timestampIso: h.timestampIso,
-          });
-          existingIds.add(h.id);
-          addedTests = true;
-        }
-      }
-      if (addedTests) {
-        state.analytics.history.sort((a, b) =>
-          String(b.timestampIso || '').localeCompare(String(a.timestampIso || '')),
-        );
-        changed = true;
-      }
-    }
-
-    // 3. Hydrate streak days (keep max verified streak)
-    if (snap.streakDays > (state.analytics.streakDays || 1)) {
-      state.analytics.streakDays = snap.streakDays;
-      changed = true;
-    }
-
-    // 4. Hydrate focus logs
-    if (snap.focusLogs.length > 0) {
-      for (const fl of snap.focusLogs) {
-        const key = `${fl.subjectId}:${fl.chapterId}`;
-        const prev = state.focusStore.byChapter[key];
-        if (!prev || fl.totalMinutes > prev.totalMinutes) {
-          state.focusStore.byChapter[key] = {
-            totalMinutes: fl.totalMinutes,
-            sessionsCount: Math.max(prev?.sessionsCount || 0, fl.sessions),
-            lastFocusedAt: Date.parse(fl.updatedAt) || Date.now(),
-          };
-          changed = true;
-        }
-      }
-    }
-
-    // 5. Hydrate bookmarks
-    if (snap.bookmarks.length > 0) {
-      for (const bm of snap.bookmarks) {
-        const exists = state.bookmarks.some(
-          (b) => b.subjectId === bm.subjectId && b.chapterId === bm.chapterId,
-        );
-        if (!exists) {
-          state.bookmarks.push({
-            subjectId: bm.subjectId,
-            subjectHindi: bm.subjectId.toUpperCase(),
-            chapterId: bm.chapterId,
-            chapterTitle: bm.title || `Chapter ${bm.chapterId}`,
-            savedAt: Date.parse(bm.savedAt) || Date.now(),
-          });
-          changed = true;
-        }
-      }
-    }
-
-    if (changed) {
-      try {
-        localStorage.setItem(ANALYTICS_KEY, JSON.stringify(state.analytics));
-        localStorage.setItem('bseb_chapter_focus_sessions_v1', JSON.stringify(state.focusStore));
-        localStorage.setItem(BOOKMARKS_KEY, JSON.stringify(state.bookmarks));
-      } catch {
-        // ignore local mirror error
-      }
-      // Silent background sync: never close modals/drawers or disrupt active typing/scrolling
-      if (!isAnyModalOrInteractiveOverlayOpen() && !state.activeTest) {
-        renderApp();
-      }
-    }
-  } finally {
-    applyingRemoteVaultSnapshot = false;
-  }
-}
-
-async function mountStudentVaultForProfile(
-  profile: MasterUserProfile,
-  _options?: { interactive?: boolean; allowRedirect?: boolean },
-): Promise<StudentVaultSnapshot> {
-  const snap = await connectStudentVault(
-    {
-      uid: profile.uid,
-      email: profile.email,
-      storageMode: profile.storageMode,
-      remoteProfile: profile,
-    },
-    {
-      onSnapshotUpdate: (s: StudentVaultSnapshot) => {
-        absorbRemoteVaultSnapshotIntoAppState(s);
-      },
-      onSyncError: (msg: string) => {
-        state.fb.vaultSyncToast = ui(`Sync note: ${msg}`, `सिंक सूचना: ${msg}`);
-      },
-    },
-  );
-  queueFirebaseVaultSync();
-  return snap;
-}
-
-function buildFirebaseUiCtx(): FirebaseUiContext {
-  const hist = state.analytics.history || [];
-  const avgScorePct = hist.length
-    ? Math.round(hist.reduce((acc, h) => acc + Number(h.accuracyPct ?? h.percentage ?? 0), 0) / hist.length)
-    : 0;
-  const roadToTopper = computeRoadToTopperProgress({
-    avgScorePct,
-    streakDays: Math.max(1, Number(state.analytics.streakDays || 1)),
-    testsCompleted: hist.length,
-  });
-
-  return {
-    isEn: state.settings.studyMedium === 'en',
-    authReady: state.fb.authReady,
-    authBusy: state.fb.authBusy,
-    authError: state.fb.authError,
-    profile: state.fb.profile,
-    viewAsRole: state.fb.viewAsRole,
-    viewAsPerspectiveId: readViewAsPerspectiveId(),
-    vaultSnapshot: state.fb.vaultSnapshot,
-    vaultSyncToast: state.fb.vaultSyncToast,
-    contentCdnConfig: state.fb.contentCdnConfig,
-    contentCdnStatus: state.fb.contentCdnStatus,
-    contentCdnBusy: state.fb.contentCdnBusy,
-    contentCdnHealth: state.fb.contentCdnHealth,
-    leaderboardConfig: state.fb.leaderboardConfig,
-    leaderboardAdminStatus: state.fb.leaderboardAdminStatus,
-    topperModalOpen: state.fb.topperModalOpen,
-    topperTab: state.fb.topperTab,
-    topperLoading: state.fb.topperLoading,
-    topperLeaderboard: state.fb.topperLeaderboard,
-    selectedTopperAuthor: state.fb.selectedTopperAuthor,
-    topperNotesLoading: state.fb.topperNotesLoading,
-    topperNotes: state.fb.topperNotes,
-    noteSubjectDraft: state.fb.noteSubjectDraft,
-    noteTitleDraft: state.fb.noteTitleDraft,
-    noteBodyDraft: state.fb.noteBodyDraft,
-    noteTagsDraft: state.fb.noteTagsDraft,
-    notePublishing: state.fb.notePublishing,
-    noteStatusToast: state.fb.noteStatusToast,
-    roadToTopper,
-    mentorModalOpen: state.fb.mentorModalOpen,
-    mentorLoading: state.fb.mentorLoading,
-    mentorDistrictFilter: state.fb.mentorDistrictFilter,
-    mentorStudents: state.fb.mentorStudents,
-    mentorError: state.fb.mentorError,
-    adminModalOpen: state.fb.adminModalOpen,
-    adminTab: state.fb.adminTab,
-    adminAuditLogs: state.fb.adminAuditLogs,
-    adminAuditLoading: state.fb.adminAuditLoading,
-    adminDeletionRequests: state.fb.adminDeletionRequests,
-    adminDeletionLoading: state.fb.adminDeletionLoading,
-    adminDeletionBusyUid: state.fb.adminDeletionBusyUid,
-    adminDeletionStatus: state.fb.adminDeletionStatus,
-    adminInspectGrants: state.fb.adminInspectGrants,
-    adminInspectGrantsDraft: state.fb.adminInspectGrantsDraft,
-    adminInspectGrantsBusy: state.fb.adminInspectGrantsBusy,
-    adminInspectGrantsStatus: state.fb.adminInspectGrantsStatus,
-    adminLoading: state.fb.adminLoading,
-    adminQSyncing: state.fb.adminQSyncing,
-    adminQSyncStatus: state.fb.adminQSyncStatus,
-    adminQSubjects: state.fb.adminQSubjects,
-    adminQItems: state.fb.adminQItems,
-    adminQClassFilter: state.fb.adminQClassFilter,
-    adminQSubjectFilter: state.fb.adminQSubjectFilter,
-    adminQChapterFilter: state.fb.adminQChapterFilter,
-    adminQSourceFilter: state.fb.adminQSourceFilter,
-    adminQTypeFilter: state.fb.adminQTypeFilter,
-    adminQSearch: state.fb.adminQSearch,
-    adminQPage: state.fb.adminQPage,
-    adminQEditItem: state.fb.adminQEditItem,
-    adminQCountsByClass: state.fb.adminQCountsByClass,
-    adminFeatureControls: state.fb.adminFeatureControls,
-    adminFeatureScopeId: state.fb.adminFeatureScopeId,
-    adminFeatureSaving: state.fb.adminFeatureSaving,
-    adminFeatureStatus: state.fb.adminFeatureStatus,
-    adminError: state.fb.adminError,
-    adminEmailFilter: state.fb.adminEmailFilter,
-    adminDistrictFilter: state.fb.adminDistrictFilter,
-    adminRoleFilter: state.fb.adminRoleFilter,
-    adminUsers: state.fb.adminUsers,
-    adminPageIndex: state.fb.adminPageIndex,
-    adminHasMore: state.fb.adminHasMore,
-    adminRoleSavingUid: state.fb.adminRoleSavingUid,
-    adminToast: state.fb.adminToast,
-    adminCrashReports: state.fb.adminCrashReports,
-    adminCrashStatusFilter: state.fb.adminCrashStatusFilter,
-    adminQuestionReports: state.fb.adminQuestionReports || [],
-    adminQuestionReportStatusFilter: state.fb.adminQuestionReportStatusFilter,
-    adminQuestionReportBusyId: state.fb.adminQuestionReportBusyId,
-    adminTeamRooms: state.fb.adminTeamRooms || [],
-    uninstallRequests: state.fb.uninstallRequests,
-    customRoles: state.fb.customRoles,
-    googleAuthEnabled: state.fb.authSettings ? state.fb.authSettings.googleAuthEnabled !== false : true,
-    adminCrashLoading: state.fb.adminCrashLoading,
-    adminCrashError: state.fb.adminCrashError,
-    adminCrashExpandedId: state.fb.adminCrashExpandedId,
-    adminCrashActionBusyId: state.fb.adminCrashActionBusyId,
-    inspectorOpen: state.fb.inspectorOpen,
-    inspectorLoading: state.fb.inspectorLoading,
-    inspectorData: state.fb.inspectorData,
-  };
-}
-
-async function handleGoogleMasterSignIn(): Promise<void> {
-  if (state.fb.authBusy) return;
-  state.fb.authBusy = true;
-  state.fb.authError = '';
-  renderApp();
-
-  try {
-    const res = await signInWithGoogleMaster({
-      district: getLocalStudentDistrict(),
-      state: 'Bihar',
-    });
-
-    state.fb.profile = res.profile;
-    state.fb.emailVerified = Boolean(res.user.emailVerified);
-    state.fb.lastOauthAccessToken = res.oauthAccessToken;
-    state.fb.authReady = true;
-    if (res.profile.name && (!state.settings.studentName || state.settings.studentName === 'Student')) {
-      state.settings.studentName = res.profile.name;
-      saveSettings(state.settings);
-    }
-    saveStudentIdentity(res.profile.name, res.profile.district);
-    state.fb.authBusy = false;
-    renderApp();
-    schedulePostAuthDeferredWarmup();
-
-    if (res.isFirstTimeSetup && !isOnboardingDone()) {
-      state.onboardingDraft.studentName = res.profile.name || '';
-      state.onboardingStep = 1;
-      state.onboardingOpen = true;
-      renderApp();
-    } else {
-      await mountStudentVaultForProfile(res.profile, {
-        interactive: true,
-        allowRedirect: false,
-      });
-      state.fb.vaultSyncToast = ui(
-        'Signed in · Central Progress Sync active',
-        'साइन-इन सफल · सेंट्रल प्रोग्रेस सिंक सक्रिय',
-      );
-      renderApp();
-    }
-    requestCommunityStateRefresh(false);
-  } catch (err) {
-    state.fb.authBusy = false;
-    const msg = err instanceof Error ? err.message : String(err);
-    if (msg.includes('auth/redirect-initiated')) {
-      renderApp();
-      return;
-    }
-    if (!msg.includes('popup-closed-by-user')) {
-      state.fb.authError = ui(`Google Sign-In failed: ${msg}`, `Google साइन-इन विफल: ${msg}`);
-    }
-    renderApp();
-  }
-}
-
-// Every localStorage key that holds data scoped to the signed-in student.
-// Keys owned by other modules are mirrored here as literals so sign-out cleanup
-// stays in one auditable place (SEC-20).
-const USER_SCOPED_LOCAL_STORAGE_KEYS: readonly string[] = [
-  COMPLETED_CHAPTERS_KEY,
-  ANALYTICS_KEY,
-  BOOKMARKS_KEY,
-  SAVED_QUESTIONS_KEY,
-  QUICK_REV_KEY,
-  DAILY_TARGET_PLAN_KEY,
-  SEEN_HISTORY_KEY,
-  ACTIVE_DATES_KEY,
-  SEEN_NOTICES_KEY,
-  DL_EBOOKS_KEY,
-  PREFS_KEY,
-  IN_PROGRESS_NOTES_KEY,
-  IN_PROGRESS_REV_KEY,
-  PRINT_PREFS_KEY,
-  CBT_EXAM_THEME_KEY,
-  CUSTOM_FLASHCARDS_KEY,
-  'bseb_chapter_focus_sessions_v1', // FocusTrackerStore
-  'bseb_ncert_chapter_quiz_scores_v1', // Chapter quiz scores
-  'bseb_saarthi_pinned_topics_v1', // Pinned topics
-  'bseb_saarthi_exam_day_checklist_v1', // Exam-day checklist
-  'bseb_saarthi_omr_mode_v1', // CBT OMR mode
-  'bseb_saarthi_streak_freeze_v1', // Streak freeze shield
-  'bseb_local_topper_public_notes_v1', // Local topper strategy notes
-  'bseb_saarthi_pending_crash_queue_v1', // Encrypted pending crash reports
-  'bseb_student_district_v1', // Student district identity
-  'abhyasos_target_track_v1', // Selected study track
-  'bseb_daily_target_goal_v1', // Portal daily-goal mirror
-  'bseb_student_avatar_v1', // Portal avatar choice
-  'bseb_onboarding_profile_v1', // Portal onboarding board/class profile
-  'bseb_completed_chapters_v1', // Legacy portal completed-chapters key
-  'bseb_notes_studio_analytics_v1', // Legacy portal analytics key
-  BOOKMARKS_KEY, // Notes studio bookmarks
-  'bseb_custom_snap_flashcards_v1', // Portal snap-to-flashcard deck
-  'abhyasos_tutor_custom_qs_v1', // Tutor custom question bank
-  'abhyasos.emailVerified.v1', // Per-account email OTP verification flag
-  'abhyasos.verifiedPhone.v1', // Per-account phone OTP verification
-  'abhyasos.cachedMasterProfile.v1', // Cached Master Firebase profile
-  'abhyasos_attempt_history_v1', // Per-user attempt history
-  'bseb_cached_leaderboard_v1', // Cached leaderboard snapshot
-  'bseb_cached_community_state_v1', // Cached community state
-  'abhyasos.questionBank.imported.v1', // Imported custom question bank
-  'abhyasos.questionOverrides.v1', // Admin/user question overrides cache
-];
-
-/**
- * Clears every user-scoped localStorage key and in-memory slice on sign-out so
- * a shared device cannot leak the previous student's study data to the next
- * user. Keep this as the single source of truth for sign-out cleanup (SEC-20).
- */
-function clearUserLocalDataOnSignOut(): void {
-  // Stop per-user timers before dropping their state.
-  stopFocusTimerInterval();
-  if (state.topicRecallTimerHandle !== null) {
-    window.clearInterval(state.topicRecallTimerHandle);
-    state.topicRecallTimerHandle = null;
-  }
-  state.topicRecallGate = null;
-
-  // 1) Remove user-scoped localStorage keys, including every encrypted vault snapshot.
-  try {
-    USER_SCOPED_LOCAL_STORAGE_KEYS.forEach((key) => localStorage.removeItem(key));
-    // Simulated-role/demo state must not carry over to the next signed-in user.
-    localStorage.removeItem('abhyasos.viewAsPerspective.v1');
-    localStorage.removeItem('abhyasos.viewAsTrack.v1');
-    localStorage.removeItem('abhyasos_view_as_role_v1');
-    localStorage.removeItem('abhyasos.demoStudentMode.v1');
-    localStorage.removeItem('abhyasos.demoStudentProfile.v1');
-    for (let i = localStorage.length - 1; i >= 0; i--) {
-      const key = localStorage.key(i);
-      if (key && (key.startsWith(ENCRYPTED_VAULT_PREFIX) || key.startsWith('abhyasos.featureGrants.v1.'))) {
-        localStorage.removeItem(key);
-      }
-    }
-    state.fb.userFeatureGrants = {};
-    state.fb.userFeatureGrantsUid = '';
-  } catch {
-    // ignore storage errors
-  }
-
-  // 2) Clear native (Android WebView) mirrors so they cannot rehydrate the data.
-  try {
-    const bridge = getNativeBridge() as
-      | (NativeAndroidBridge & { saveSavedQuestionsJson?: (_json: string) => void })
-      | undefined;
-    bridge?.saveCustomFlashcardsJson?.('[]');
-    bridge?.saveSavedQuestionsJson?.('[]');
-    // Legacy BYOB bridge clearByobVaultConfig removed; vault reset handled by disconnectStudentVault().
-    bridge?.setStudentIdentity?.('Student', 'Patna');
-  } catch {
-    // ignore bridge errors on web preview
-  }
-
-  // 3) Reset identity and preferences to defaults (PREFS_KEY was just removed).
-  state.settings = loadSettings();
-  applyDocumentTheme(state.settings.themeMode, state.settings.accentColor, state.settings.uiScale);
-  state.profileDraft = {
-    studentName: state.settings.studentName,
-    studentDistrict: 'Patna',
-    studentAvatar: state.settings.studentAvatar,
-    targetBoardScore: state.settings.targetBoardScore,
-    studyMedium: state.settings.studyMedium,
-    activeLanguageSubject: (state.settings.activeLanguageSubject || 'hindi') as ActiveLanguageSubject,
-    goalCategory: 'board',
-    board: 'BSEB',
-    classLevel: state.settings.classLevel || '12',
-    board11: (state.settings.board11 || 'CBSE') as 'CBSE' | 'BSEB',
-    stream: 'pcmb',
-    targetTrackId: loadSelectedTrackId(),
-    enabledSubjects: [...state.settings.enabledSubjects],
-    dailyTargetGoal: state.settings.dailyTargetGoal,
-  };
-  state.onboardingDraft = {
-    studentName: state.settings.studentName,
-    studentDistrict: 'Patna',
-    studentAvatar: state.settings.studentAvatar,
-    studyMedium: state.settings.studyMedium,
-    activeLanguageSubject: (state.settings.activeLanguageSubject || 'hindi') as ActiveLanguageSubject,
-    targetTrackId: loadSelectedTrackId(),
-    enabledSubjects: [...state.settings.enabledSubjects],
-    themeMode: state.settings.themeMode,
-    dailyTargetGoal: state.settings.dailyTargetGoal,
-    cardsGoal: 5,
-    chaptersGoal: 1,
-    goalCategory: 'board',
-    board: 'BSEB',
-    classLevel: state.settings.classLevel || '12',
-    stream: 'pcmb',
-    targetBoardScore: state.settings.targetBoardScore,
-  };
-
-  // 4) Reset user-scoped in-memory slices.
-  state.completedChapters = {};
-  state.bookmarks = [];
-  state.savedQuestions = [];
-  state.analytics = defaultAnalytics();
-  state.seenHistory = {};
-  state.pinnedTopics = [];
-  state.examDayChecklist = {};
-  state.inProgressNotes = [];
-  state.inProgressRevision = null;
-  state.chapterQuizScores = {};
-  state.chapterQuiz = null;
-  state.focusStore = { byChapter: {}, history: [] };
-  state.activeStudyDates = [];
-  state.streakFreezeInfo = syncStreakFreezeShield([]);
-  // syncStreakFreezeShield re-seeds a default shield row; drop it so nothing user-scoped remains.
-  try {
-    localStorage.removeItem('bseb_saarthi_streak_freeze_v1');
-  } catch {
-    // ignore storage errors
-  }
-  state.noticesSeenIds = [];
-  state.downloadedEbookIds = {};
-  state.customFlashcards = [];
-  state.quickRev = loadQuickRevState();
-  state.print = loadSavedPrintState(state.settings);
-  state.cbtExamTheme = loadCbtExamTheme();
-  state.cbtOmrMode = false;
-  state.targetPlan = loadDailyTargetPlan(state.settings.dailyTargetGoal);
-  state.activeTrackId = loadSelectedTrackId();
-  state.activeTest = null;
-  state.pendingExamSession = null;
-  state.pendingSprintLaunch = null;
-  state.qrSprint = null;
-  state.inAppPdfViewer = null;
-
-  // 5) Reset auth/session state.
-  state.fb.profile = null;
-  state.fb.emailVerified = false;
-  state.fb.lastOauthAccessToken = null;
-  state.fb.viewAsRole = null;
-  state.demoStudentMode = false;
-  state.demoStudentProfile = null;
-  state.fb.authError = '';
-  state.fb.adminModalOpen = false;
-  state.fb.mentorModalOpen = false;
-  state.fb.inspectorOpen = false;
-  state.fb.inspectorData = null;
-  state.fb.topperModalOpen = false;
-  state.fb.topperNotes = [];
-  state.fb.topperLeaderboard = [];
-  state.fb.selectedTopperAuthor = null;
-  state.fb.mentorStudents = [];
-  state.fb.mentorStudentsLoaded = false;
-  state.fb.mentorStudentsAttempted = false;
-  state.fb.adminUsers = [];
-  state.fb.adminUsersLoaded = false;
-  state.fb.adminUsersAttempted = false;
-  state.fb.adminCrashReports = [];
-  state.fb.noteTitleDraft = '';
-  state.fb.noteBodyDraft = '';
-  state.fb.noteTagsDraft = '';
-  state.fb.vaultSnapshot = resetStudentVaultSnapshot();
-}
-
-async function handleGoogleMasterSignOut(): Promise<void> {
-  if (activeVaultInspectorCleanup) {
-    await activeVaultInspectorCleanup();
-    activeVaultInspectorCleanup = null;
-  }
-  if (state.fb.inspectorOpen || activeVaultInspectorCleanup) {
-    const { closeActiveStudentVaultInspector } = await import('./services/adminInspectorService');
-    await closeActiveStudentVaultInspector();
-  }
-  try {
-    await disconnectStudentVault();
-    await signOutMaster();
-  } catch {
-    // Network sign-out can fail; local cleanup must still happen on this device.
-  } finally {
-    clearUserLocalDataOnSignOut();
-  }
-  cancelBackgroundContentPrefetch();
-  state.fb.vaultSyncToast = ui(
-    'Signed out — local study data cleared.',
-    'साइन आउट हुआ — स्थानीय अध्ययन डेटा साफ़ किया गया।',
-  );
-  renderApp();
-}
-
-const CONTENT_PREFETCH_MARKER_PREFIX = 'abhyasos.contentPrefetch.v1.';
-let activePrefetchAbort: AbortController | null = null;
-let activePrefetchUid: string | null = null;
-
-function cancelBackgroundContentPrefetch(): void {
-  if (activePrefetchAbort) {
-    try {
-      activePrefetchAbort.abort();
-    } catch {
-      /* ignore */
-    }
-    activePrefetchAbort = null;
-  }
-  activePrefetchUid = null;
-}
-
-function scheduleBackgroundContentPrefetch(uid: string): void {
-  const cleanUid = String(uid || '').trim();
-  if (!cleanUid) return;
-  if (typeof navigator !== 'undefined' && navigator.onLine === false) return;
-  const markerKey = `${CONTENT_PREFETCH_MARKER_PREFIX}${cleanUid}`;
-  try {
-    const raw = localStorage.getItem(markerKey);
-    if (raw) {
-      const parsed = JSON.parse(raw) as { v?: number; completed?: boolean };
-      if (parsed && parsed.v === 1 && parsed.completed) return;
-    }
-  } catch {
-    /* ignore */
-  }
-  if (activePrefetchUid === cleanUid && activePrefetchAbort) return;
-
-  cancelBackgroundContentPrefetch();
-  const ctrl = new AbortController();
-  activePrefetchAbort = ctrl;
-  activePrefetchUid = cleanUid;
-
-  const run = async () => {
-    try {
-      if (ctrl.signal.aborted || state.fb.profile?.uid !== cleanUid) return;
-      const subjectsIndex = await fetchEdgeContentJson<PrefetchSubjectEntry[]>('subjects_index.json', {
-        signal: ctrl.signal,
-      }).catch(() => []);
-      if (ctrl.signal.aborted || state.fb.profile?.uid !== cleanUid) return;
-      if (!Array.isArray(subjectsIndex) || subjectsIndex.length === 0) return;
-
-      const [modelPapersIndex, otaManifest] = await Promise.all([
-        fetchEdgeContentJson<PrefetchModelPaperEntry[]>('model_papers/index.json', {
-          signal: ctrl.signal,
-        }).catch(() => []),
-        fetchEdgeContentJson<{ bundles?: Array<{ files?: Array<{ path?: string; bytes?: number }> }> }>('bundles/index.json', {
-          signal: ctrl.signal,
-        }).catch(() => null),
-      ]);
-      if (ctrl.signal.aborted || state.fb.profile?.uid !== cleanUid) return;
-
-      const enabledSubjects = getVisibleSubjects().map((s) => s.id);
-      const plan = buildContentPrefetchPlan({
-        subjectsIndex,
-        enabledSubjectIds: enabledSubjects.length ? enabledSubjects : null,
-        otaManifest,
-        modelPapersIndex,
-      });
-      if (!plan.totalFiles) return;
-
-      let completed = 0;
-      let failed = 0;
-      let cursor = 0;
-      const concurrency = 3;
-
-      const worker = async () => {
-        while (!ctrl.signal.aborted && state.fb.profile?.uid === cleanUid) {
-          const idx = cursor++;
-          if (idx >= plan.files.length) return;
-          const file = plan.files[idx];
-          try {
-            const already = await isEdgeContentCached(file);
-            if (!already) {
-              await fetchEdgeContentJson(file, { signal: ctrl.signal });
-            }
-            completed += 1;
-          } catch (err) {
-            if (ctrl.signal.aborted || (err instanceof Error && err.name === 'AbortError')) return;
-            failed += 1;
-          }
-        }
-      };
-
-      await Promise.all(Array.from({ length: Math.min(concurrency, plan.files.length) }, () => worker()));
-      if (ctrl.signal.aborted || state.fb.profile?.uid !== cleanUid) return;
-
-      if (failed === 0 && completed === plan.totalFiles) {
-        try {
-          localStorage.setItem(
-            markerKey,
-            JSON.stringify({
-              v: 1,
-              completed: true,
-              completedAt: new Date().toISOString(),
-              totalFiles: plan.totalFiles,
-              estimatedBytes: plan.estimatedBytes,
-            }),
-          );
-        } catch {
-          /* ignore quota */
-        }
-        const sizeNote = plan.estimatedBytes > 0 ? ` (${formatBytesCompact(plan.estimatedBytes)})` : '';
-        state.fb.vaultSyncToast = ui(
-          `Offline cache ready: ${plan.totalFiles} study files${sizeNote}`,
-          `ऑफ़लाइन कैश तैयार: ${plan.totalFiles} अध्ययन फ़ाइलें${sizeNote}`,
-        );
-      }
-    } catch {
-      // Never throw into auth flow; retry next launch
-    } finally {
-      if (activePrefetchAbort === ctrl) {
-        activePrefetchAbort = null;
-        activePrefetchUid = null;
-      }
-    }
-  };
-
-  const w = window as unknown as {
-    requestIdleCallback?: (_cb: () => void, _opts?: { timeout?: number }) => number;
-  };
-  if (typeof w.requestIdleCallback === 'function') {
-    w.requestIdleCallback(() => void run(), { timeout: 2500 });
-  } else {
-    window.setTimeout(() => void run(), 1500);
-  }
-}
-
-let userFeatureGrantsAttemptedUid = '';
-
-async function loadUserFeatureGrantsForUid(uid: string): Promise<void> {
-  const cleanUid = String(uid || '').trim();
-  if (!cleanUid) return;
-  if (userFeatureGrantsAttemptedUid === cleanUid && state.fb.userFeatureGrantsUid === cleanUid) return;
-  try {
-    const svc = await import('./services/userEntitlementsService');
-    const cached = svc.getCachedFeatureGrants(cleanUid);
-    if (Object.keys(cached).length > 0 && state.fb.profile?.uid === cleanUid) {
-      state.fb.userFeatureGrants = cached;
-      state.fb.userFeatureGrantsUid = cleanUid;
-    }
-    const fresh = await svc.loadFeatureGrants(cleanUid);
-    if (state.fb.profile?.uid !== cleanUid) return;
-    state.fb.userFeatureGrants = fresh;
-    state.fb.userFeatureGrantsUid = cleanUid;
-    userFeatureGrantsAttemptedUid = cleanUid;
-    renderApp();
-  } catch {
-    // non-blocking; retry on next launch/render
-  }
-}
-
-function schedulePostAuthDeferredWarmup(): void {
-  if (postAuthWarmupScheduled || !state.fb.profile) return;
-  postAuthWarmupScheduled = true;
-  const bridgeForPoll = getNativeBridge();
-  noticeSyncManager.startBackgroundPolling(
-    15 * 60 * 1000,
-    (res) => {
-      if (!state.fb.profile || !isNoticeAutofetchActive()) return;
-      state.notices = filterNoticesForStudentProfile(res.notices, getActiveStudentProfileScope());
-      state.noticesLastSynced = res.syncedAtIso;
-      state.noticesSyncSource = res.source;
-      if (!isAnyModalOrInteractiveOverlayOpen() && (state.tab === 'dashboard' || state.noticesDrawerOpen)) {
-        renderApp();
-      }
-    },
-    createNativeNoticeFetcher(bridgeForPoll),
-    () => Boolean(state.fb.profile) && isNoticeAutofetchActive(),
-  );
-  // Defer non-critical metadata fetches so authenticated dashboard paints first, and NEVER preload
-  // heavy study banks/chapters/taxonomy on Owner/Admin/Tutor/Mentor dashboards until needed.
-  window.setTimeout(() => {
-    if (!state.fb.profile) return;
-    void loadAppVersionInfo();
-    const role = getFrontPageRole();
-    if ((role === 'student' || role === 'topper') && isNoticeAutofetchActive()) {
-      void loadOfficialNotices(false);
-    }
-    if (isOnboardingDone()) {
-      void runSilentPostSetupOtaSync();
-    }
-    if (state.fb.profile?.uid) {
-      void loadUserFeatureGrantsForUid(state.fb.profile.uid);
-      scheduleBackgroundContentPrefetch(state.fb.profile.uid);
-    }
-  }, 400);
-}
-
-let authSessionEpoch = 0;
-
-function startMasterFirebaseAuthListener(): void {
-  if (unsubMasterAuthHandle) return;
-  void resolveGoogleRedirectResult({
-    district: getLocalStudentDistrict(),
-    state: 'Bihar',
-  })
-    .then((res) => {
-      if (!res || state.fb.profile) return;
-      state.fb.authReady = true;
-      state.fb.authProfileFetchFailed = false;
-      state.fb.authError = '';
-      state.fb.signedInUid = res.user.uid;
-      state.fb.profile = res.profile;
-      state.fb.emailVerified = Boolean(res.user.emailVerified);
-      state.fb.lastOauthAccessToken = res.oauthAccessToken;
-      rehydrateViewAsRoleFromStorage();
-      renderApp();
-    })
-    .catch((err) => {
-      const msg = err instanceof Error ? err.message : String(err);
-      console.warn('[AbhyasOS Auth] Redirect result error:', msg);
-      state.fb.authError = ui(`Google Sign-In redirect failed: ${msg}`, `Google साइन-इन रीडायरेक्ट विफल: ${msg}`);
-      renderApp();
-    });
-
-  unsubMasterAuthHandle = subscribeMasterAuth((user) => {
-    const epoch = ++authSessionEpoch;
-    if (!user) {
-      cancelBackgroundContentPrefetch();
-      stopAuthenticatedCloudListeners();
-      noticeSyncManager.stopBackgroundPolling();
-      postAuthWarmupScheduled = false;
-      state.fb.authReady = true;
-      state.fb.authProfileFetchFailed = false;
-      state.fb.signedInUid = '';
-      state.fb.profile = null;
-      state.fb.emailVerified = false;
-      state.fb.ownDeletionRequest = null;
-      void disconnectStudentVault();
-      renderApp();
-      return;
-    }
-    state.fb.signedInUid = user.uid;
-    if (state.fb.authBusy) return;
-    void ensureMasterUserProfile(user, {
-      district: getLocalStudentDistrict(),
-      state: 'Bihar',
-    })
-      .then(async ({ profile, createdNew }) => {
-        if (epoch !== authSessionEpoch || state.fb.authBusy) return;
-        state.fb.authReady = true;
-        state.fb.authProfileFetchFailed = false;
-        state.fb.authError = '';
-        state.fb.profile = profile;
-        state.fb.emailVerified = Boolean(user.emailVerified);
-        rehydrateViewAsRoleFromStorage();
-        if (createdNew && !isOnboardingDone()) {
-          state.onboardingDraft.studentName = profile.name || '';
-          state.onboardingStep = 1;
-          state.onboardingOpen = true;
-        } else if (!createdNew) {
-          state.onboardingOpen = false;
-        }
-        void startOwnUninstallLockListener();
-        void startAuthSettingsListener();
-        void startCustomRolesListener();
-        void startUpdateRouterListener();
-        void startFeatureControlsListener();
-        void fetchOwnDataDeletionRequest(profile.uid).then((req) => {
-          if (epoch === authSessionEpoch && state.fb.profile?.uid === profile.uid) {
-            state.fb.ownDeletionRequest = req;
-            renderApp();
-          }
-        }).catch(() => undefined);
-        await mountStudentVaultForProfile(profile, { interactive: false });
-        if (epoch !== authSessionEpoch || state.fb.profile?.uid !== profile.uid) return;
-        requestCommunityStateRefresh(false);
-        renderApp();
-        schedulePostAuthDeferredWarmup();
-      })
-      .catch((err) => {
-        if (epoch !== authSessionEpoch) return;
-        state.fb.authReady = true;
-        state.fb.authProfileFetchFailed = true;
-        const errCode = (err as { code?: string })?.code || '';
-        state.fb.authError =
-          errCode === 'auth/operation-not-allowed'
-            ? ui(
-                'Email sign-in Firebase Console me disabled hai — Google Sign-In ya Email OTP use karo.',
-                'Email sign-in Firebase Console में बंद है — Google Sign-In या Email OTP उपयोग करें।'
-              )
-            : err instanceof Error
-              ? err.message
-              : String(err);
-        renderApp();
-      });
-  });
-}
-
-async function openTopperLoungeModal(initialTab: 'leaderboard' | 'hard_mock' | 'notes' = 'leaderboard'): Promise<void> {
-  state.fb.topperModalOpen = true;
-  state.fb.topperTab = initialTab;
-  state.fb.topperNotes = getMyLocalTopperNotes();
-  state.fb.selectedTopperAuthor = null;
-  await ensureFirebaseCloudModals();
-  renderApp();
-  if (state.fb.profile || state.fb.leaderboardConfig.allowGuestView !== false) {
-    await refreshTopperLeaderboard();
-  }
-}
-
-async function refreshTopperLeaderboard(): Promise<void> {
-  state.fb.topperLoading = true;
-  renderApp();
-  try {
-    state.fb.topperLeaderboard = await fetchAllIndiaTopperLeaderboard(state.fb.leaderboardConfig.maxEntries);
-  } finally {
-    state.fb.topperLoading = false;
-    renderApp();
-  }
-}
-
-async function openMentorHubModal(): Promise<void> {
-  if (!state.fb.profile || (state.fb.profile.role !== 'mentor' && state.fb.profile.role !== 'admin')) return;
-  state.fb.mentorModalOpen = true;
-  state.fb.mentorDistrictFilter =
-    state.fb.profile.role === 'admin' ? state.fb.mentorDistrictFilter || 'all' : state.fb.profile.district;
-  await ensureFirebaseCloudModals();
-  renderApp();
-  await refreshMentorDistrictRoster();
-}
-
-async function refreshMentorDistrictRoster(): Promise<void> {
-  if (!state.fb.profile) return;
-  state.fb.mentorLoading = true;
-  state.fb.mentorError = '';
-  renderApp();
-  try {
-    state.fb.mentorStudents = await fetchMentorDistrictStudents({
-      callerProfile: state.fb.profile,
-      districtFilter: state.fb.mentorDistrictFilter,
-    });
-    state.fb.mentorStudentsLoaded = true;
-  } catch (err) {
-    state.fb.mentorError = err instanceof Error ? err.message : String(err);
-  } finally {
-    state.fb.mentorStudentsAttempted = true;
-    state.fb.mentorLoading = false;
-    renderApp();
-  }
-}
-
-async function closeVaultInspectorCleanly(): Promise<void> {
-  state.fb.inspectorOpen = false;
-  state.fb.inspectorLoading = false;
-  state.fb.inspectorData = null;
-  if (activeVaultInspectorCleanup) {
-    const fn = activeVaultInspectorCleanup;
-    activeVaultInspectorCleanup = null;
-    await fn();
-  }
-  if (state.fb.inspectorOpen || activeVaultInspectorCleanup) {
-    const { closeActiveStudentVaultInspector } = await import('./services/adminInspectorService');
-    await closeActiveStudentVaultInspector();
-  }
-}
-
-async function loadAdminCrashReports(): Promise<void> {
-  if (!state.fb.profile || state.fb.profile.role !== 'admin') return;
-  state.fb.adminCrashLoading = true;
-  state.fb.adminCrashError = '';
-  renderApp();
-  const { fetchCrashReportsAsAdmin } = await import('./services/adminInspectorService');
-  try {
-    state.fb.adminCrashReports = await fetchCrashReportsAsAdmin(state.fb.profile, 50);
-    try {
-      state.fb.adminQuestionReports = await fetchQuestionReports(50);
-    } catch {
-      state.fb.adminQuestionReports = [];
-    }
-  } catch (err) {
-    state.fb.adminCrashError = formatFirestoreErrorForUser(err, 'Failed to load crash reports.');
-  } finally {
-    state.fb.adminCrashLoading = false;
-    renderApp();
-  }
-}
-
-async function loadAdminAuditLogs(): Promise<void> {
-  if (!state.fb.profile || state.fb.profile.role !== 'admin') return;
-  state.fb.adminAuditLoading = true;
-  renderApp();
-  try {
-    const { fetchAdminAuditLogs } = await import('./services/adminInspectorService');
-    state.fb.adminAuditLogs = await fetchAdminAuditLogs({ callerProfile: state.fb.profile, maxEntries: 50 });
-  } catch (err) {
-    state.fb.adminError = formatFirestoreErrorForUser(err, 'Failed to load audit log.', state.settings.studyMedium === 'en' ? 'en' : 'hi');
-  } finally {
-    state.fb.adminAuditLoading = false;
-    renderApp();
-  }
-}
-
-async function loadAdminDeletionRequests(): Promise<void> {
-  if (!state.fb.profile || state.fb.profile.role !== 'admin') return;
-  state.fb.adminDeletionLoading = true;
-  state.fb.adminDeletionStatus = '';
-  renderApp();
-  try {
-    const { fetchDataDeletionRequests } = await import('./services/adminInspectorService');
-    state.fb.adminDeletionRequests = await fetchDataDeletionRequests({ callerProfile: state.fb.profile, maxEntries: 50 });
-  } catch (err) {
-    state.fb.adminDeletionStatus = formatFirestoreErrorForUser(
-      err,
-      'Failed to load deletion requests.',
-      state.settings.studyMedium === 'en' ? 'en' : 'hi',
-    );
-  } finally {
-    state.fb.adminDeletionLoading = false;
-    renderApp();
-  }
-}
-
-async function loadAdminTeamRooms(): Promise<void> {
-  if (!state.fb.profile || state.fb.profile.role !== 'admin') return;
-  try {
-    state.fb.adminTeamRooms = await fetchExamRooms(30);
-  } catch {
-    state.fb.adminTeamRooms = [];
-  }
-  renderApp();
-}
-
-async function openAdminDashboardModal(): Promise<void> {
-  if (!state.fb.profile || state.fb.profile.role !== 'admin') return;
-  closeAllTopBarSheets();
-  state.fb.adminModalOpen = true;
-  state.fb.adminPageIndex = 0;
-  state.fb.adminCursorStack = [null];
-  state.fb.adminToast = '';
-  await closeVaultInspectorCleanly();
-  await ensureFirebaseCloudModals();
-  renderApp();
-  void startAdminUninstallQueueListener();
-  await Promise.all([loadAdminUsersPageAt(0), loadAdminCrashReports()]);
-}
-
-async function loadAdminUsersPageAt(pageIdx: number): Promise<void> {
-  if (!state.fb.profile || state.fb.profile.role !== 'admin') return;
-  state.fb.adminLoading = true;
-  state.fb.adminError = '';
-  renderApp();
-  try {
-    const cursor = state.fb.adminCursorStack[pageIdx] ?? null;
-    const { fetchAdminUsersPage } = await import('./services/adminInspectorService');
-    const fetchPromise = fetchAdminUsersPage({
-      callerProfile: state.fb.profile,
-      filter: {
-        emailQuery: state.fb.adminEmailFilter,
-        district: state.fb.adminDistrictFilter,
-        role: state.fb.adminRoleFilter,
-      },
-      cursor,
-    });
-    const res = await Promise.race([
-      fetchPromise,
-      new Promise<never>((_, reject) => {
-        window.setTimeout(() => reject(new Error('ADMIN_USERS_TIMEOUT')), 8000);
-      }),
-    ]);
-    state.fb.adminUsers = res.users;
-    state.fb.adminUsersLoaded = true;
-    state.fb.adminPageIndex = pageIdx;
-    state.fb.adminNextCursor = res.lastCursor;
-    state.fb.adminHasMore = res.hasMore;
-    if (res.lastCursor) {
-      state.fb.adminCursorStack[pageIdx + 1] = res.lastCursor;
-    }
-  } catch (err) {
-    state.fb.adminError =
-      err instanceof Error && err.message === 'ADMIN_USERS_TIMEOUT'
-        ? ui(
-            'Loading users took longer than 8 seconds. Check your connection and tap Retry.',
-            'उपयोगकर्ता लोड होने में 8 सेकंड से अधिक समय लगा। नेटवर्क जांचें और पुनः प्रयास करें।',
-          )
-        : formatFirestoreErrorForUser(err, 'Failed to load admin users.');
-  } finally {
-    state.fb.adminUsersAttempted = true;
-    state.fb.adminLoading = false;
-    renderApp();
-  }
-}
+const computeDualProgressSummary = (): DualProgressSummary =>
+  computeDualProgressSummaryCore(firebaseCloudControllerDeps());
+const buildCurrentVaultPushPayload = () =>
+  buildCurrentVaultPushPayloadCore(firebaseCloudControllerDeps());
+const queueFirebaseVaultSync = (): void => queueFirebaseVaultSyncCore(firebaseCloudControllerDeps());
+const absorbRemoteVaultSnapshotIntoAppState = (snap: StudentVaultSnapshot): void =>
+  absorbRemoteVaultSnapshotIntoAppStateCore(firebaseCloudControllerDeps(), snap);
+const buildFirebaseUiCtx = (): FirebaseUiContext =>
+  buildFirebaseUiCtxCore(firebaseCloudControllerDeps());
+const handleGoogleMasterSignIn = (): Promise<void> =>
+  handleGoogleMasterSignInCore(firebaseCloudControllerDeps());
+const handleGoogleMasterSignOut = (): Promise<void> =>
+  handleGoogleMasterSignOutCore(firebaseCloudControllerDeps());
+const scheduleBackgroundContentPrefetch = (uid: string): void =>
+  scheduleBackgroundContentPrefetchCore(firebaseCloudControllerDeps(), uid);
+const startMasterFirebaseAuthListener = (): void =>
+  startMasterFirebaseAuthListenerCore(firebaseCloudControllerDeps(), stopAuthenticatedCloudListeners);
+const openTopperLoungeModal = (
+  initialTab: 'leaderboard' | 'hard_mock' | 'notes' = 'leaderboard',
+): Promise<void> => openTopperLoungeModalCore(firebaseCloudControllerDeps(), initialTab);
+const refreshTopperLeaderboard = (): Promise<void> =>
+  refreshTopperLeaderboardCore(firebaseCloudControllerDeps());
+const openMentorHubModal = (): Promise<void> => openMentorHubModalCore(firebaseCloudControllerDeps());
+const refreshMentorDistrictRoster = (): Promise<void> =>
+  refreshMentorDistrictRosterCore(firebaseCloudControllerDeps());
+const closeVaultInspectorCleanly = (): Promise<void> =>
+  closeVaultInspectorCleanlyCore(firebaseCloudControllerDeps());
+const loadAdminCrashReports = (): Promise<void> =>
+  loadAdminCrashReportsCore(firebaseCloudControllerDeps());
+const loadAdminAuditLogs = (): Promise<void> =>
+  loadAdminAuditLogsCore(firebaseCloudControllerDeps());
+const loadAdminDeletionRequests = (): Promise<void> =>
+  loadAdminDeletionRequestsCore(firebaseCloudControllerDeps());
+const loadAdminTeamRooms = (): Promise<void> => loadAdminTeamRoomsCore(firebaseCloudControllerDeps());
+const openAdminDashboardModal = (): Promise<void> =>
+  openAdminDashboardModalCore(firebaseCloudControllerDeps());
+const loadAdminUsersPageAt = (pageIdx: number): Promise<void> =>
+  loadAdminUsersPageAtCore(firebaseCloudControllerDeps(), pageIdx);
 
 function bindFirebaseCloudEvents(): void {
   firebaseCloudEventsMod.bindFirebaseCloudEvents({
@@ -7365,17 +3714,9 @@ function bindFirebaseCloudEvents(): void {
   });
 }
 
-function openLeaderboardModal(scope?: LeaderboardScope, eventId = ''): void {
-  if (scope) state.leaderboardScope = scope;
-  state.leaderboardEventId = eventId;
-  closeAllTopBarSheets();
-  state.leaderboardModalOpen = true;
-  void syncMyStudyXpWeb();
-  requestLeaderboardRefresh();
-  renderApp();
-}
-
-async function launchCommunityTestEvent(opts: {
+const openLeaderboardModal = (scope?: LeaderboardScope, eventId = ''): void =>
+  openLeaderboardModalCore(communityControllerDeps(), scope, eventId);
+const launchCommunityTestEvent = (opts: {
   eventId?: string;
   title: string;
   subjectId: string;
@@ -7384,71 +3725,8 @@ async function launchCommunityTestEvent(opts: {
   questionCount?: number;
   durationMinutes: number;
   isLiveMega: boolean;
-}): Promise<void> {
-  try {
-    state.livePopupOpen = false;
-    const chIds = (opts.chaptersCsv || '')
-      .split(',')
-      .map((s) => Number(s.trim()))
-      .filter((n) => Number.isFinite(n) && n > 0);
-    const sub = await ensureSubjectLoaded(opts.subjectId);
-    const targetChapters = chIds.length > 0 ? chIds : sub.chapters.map((c) => c.id);
-    const is100 = isHundredMarkSubject(opts.subjectId);
-    const pat = (opts.pattern || '').toLowerCase();
-    const customMatch = pat.match(/^custom_(\d+)$/);
-    const mcqCap = customMatch
-      ? Math.max(10, Math.min(100, Number(customMatch[1])))
-      : pat === 'chapter_sprint'
-        ? Math.min(25, opts.questionCount || 25)
-        : pat === '100m' || (pat !== '70m' && is100)
-          ? 100
-          : pat === '70m'
-            ? 70
-            : Math.min(100, opts.questionCount || 35);
-    const session = await buildQuestionPoolSession(
-      opts.subjectId,
-      targetChapters,
-      mcqCap,
-      0,
-      0,
-      opts.durationMinutes || 60,
-      pat === '70m' || pat === '100m',
-      'board',
-      'timed',
-      opts.title,
-      opts.isLiveMega ? hashStr(opts.eventId || opts.title) : undefined,
-    );
-    session.eventId = opts.isLiveMega ? opts.eventId || opts.title : '';
-    session.modeTag = opts.isLiveMega ? 'mega' : 'practice';
-    session.directFromDashboard = true;
-    session.returnToTab = state.tab === 'tests' ? 'tests' : 'dashboard';
-    state.activeLiveEventId = opts.isLiveMega ? opts.eventId || opts.title : '';
-    if (opts.isLiveMega) {
-      recordSystemLiveEventArchive({
-        eventId: opts.eventId || opts.title,
-        title: opts.title,
-        subjectId: opts.subjectId,
-        pattern: opts.pattern,
-        durationMinutes: opts.durationMinutes || 60,
-        chaptersCsv: opts.chaptersCsv,
-      });
-    }
-    requestLaunchExamSession(session);
-  } catch {
-    triggerCompletionPop(ui('Could not load this live test. Try again.', 'यह लाइव टेस्ट लोड नहीं हो सका।'));
-  }
-}
-
-function formatLiveWindowRemaining(endsAtIso: string): string {
-  const endMs = Date.parse(endsAtIso);
-  if (!Number.isFinite(endMs)) return '';
-  const diffSec = Math.max(0, Math.floor((endMs - Date.now()) / 1000));
-  if (diffSec <= 0) return ui('Closing soon', 'शीघ्र समाप्त');
-  const h = Math.floor(diffSec / 3600);
-  const m = Math.floor((diffSec % 3600) / 60);
-  const s = diffSec % 60;
-  return h > 0 ? `${h}h ${m}m` : `${m}m ${s}s`;
-}
+}): Promise<void> => launchCommunityTestEventCore(practiceLaunchersDeps(), opts);
+const formatLiveWindowRemaining = (endsAtIso: string): string => formatLiveWindowRemainingCore(ui, endsAtIso);
 
 // Lazy loader for Community, Leaderboard, Streak, XP & Target Setup modals (./ui/communityAndStatsModals.ts)
 export type CommunityAndStatsModalsShellFns = {
@@ -7651,250 +3929,12 @@ function renderOnboardingWizardModalHtml(): string {
   return onboardingWizardModalMod.renderOnboardingWizardModalHtml(state);
 }
 
-async function launchLayeredTargetPractice(
+const launchLayeredTargetPractice = (
   subjectId: string,
   chapterIds: number[],
   topicIds: string[] = [],
   subTopicIds: string[] = [],
-): Promise<void> {
-  const [sub, extraBank] = await Promise.all([
-    ensureSubjectLoaded(subjectId),
-    ensurePracticeExtraBankLoaded(subjectId),
-    ensureTopicTaxonomyLoaded(),
-  ]);
-  const chMap: Record<number, string> = {};
-  sub.chapters.forEach((c) => {
-    chMap[c.id] = c.titleHindi;
-  });
-  const poolChapters =
-    chapterIds.length > 0 ? sub.chapters.filter((ch) => chapterIds.includes(ch.id)) : sub.chapters;
-
-  const allMcqs: McqItem[] = [];
-  const seen = new Set<string>();
-  const addMcq = (m: McqItem, cid?: number, srcTag?: string, diffTag?: string) => {
-    const key = (m.question || '').trim().toLowerCase().slice(0, 80);
-    if (!key || seen.has(key)) return;
-    seen.add(key);
-    const resolvedCid = cid || m.chapterId || 1;
-    allMcqs.push({
-      ...m,
-      chapterId: resolvedCid,
-      chapterTitle: chMap[resolvedCid] || `Ch ${resolvedCid}`,
-      _source: srcTag || m.source || 'board',
-      _difficulty: diffTag || m.difficulty || 'board',
-      layer: classifyMcqLayer(m),
-    });
-  };
-
-  (extraBank.mcqs || []).forEach((m) => {
-    if (chapterIds.length === 0 || (m.chapterId && chapterIds.includes(m.chapterId))) {
-      addMcq(m, m.chapterId, m.source, m.difficulty);
-    }
-  });
-  poolChapters.forEach((ch) => {
-    (ch.mcqs || []).forEach((m) => addMcq(m, ch.id, 'pyq', m.difficulty || 'board'));
-    (ch.expected2027?.mcqs || []).forEach((m) => addMcq(m, ch.id, 'expected2027', 'vvi'));
-  });
-
-  let scopedPool = allMcqs;
-  if (topicIds.length > 0 || subTopicIds.length > 0) {
-    const { matched } = prioritizeItemsByTopicScope(
-      allMcqs,
-      (m) => `${m.question || ''} ${m.questionEn || ''} ${(m.options || []).join(' ')} ${m.explanation || ''}`,
-      (m) => m.chapterId,
-      state.topicTaxonomy,
-      subjectId,
-      topicIds,
-      subTopicIds,
-    );
-    if (matched.length > 0) scopedPool = matched;
-  }
-
-  const goal = Math.max(10, Math.min(70, state.targetDailyGoal || 20));
-  const mcqScopeKey = `mcq_${subjectId}`;
-  const preset = state.testBuilderPreset || '';
-
-  // Apply 1-Tap Smart Preset prioritization / filtering
-  let workingPool = scopedPool;
-  let presetLabel = '';
-  if (preset === 'weak') {
-    const weakChIds = new Set<number>();
-    Object.values(state.quickRev.topicStats || {}).forEach((st) => {
-      if (st.subjectId === subjectId && ((st.errors || 0) > 0 || (st.total > 0 && st.correct / st.total < 0.7))) {
-        weakChIds.add(st.chapterId);
-      }
-    });
-    Object.values(state.analytics.chapterStats || {}).forEach((cs) => {
-      if (cs.subjectId === subjectId && cs.total > 0 && cs.correct / cs.total < 0.75) {
-        weakChIds.add(cs.chapterId);
-      }
-    });
-    if (weakChIds.size > 0) {
-      const weakMatched = scopedPool.filter((m) => m.chapterId && weakChIds.has(m.chapterId));
-      if (weakMatched.length >= Math.min(8, goal)) workingPool = weakMatched;
-    }
-    presetLabel = ui('Weak Topics Fix', 'कमज़ोर टॉपिक सुधार');
-  } else if (preset === 'unseen') {
-    const unseenOnly = scopedPool.filter((m) => getSeenTimestamp(mcqScopeKey, m.id || (m.question || '').slice(0, 64)) === 0);
-    if (unseenOnly.length > 0) workingPool = unseenOnly;
-    presetLabel = ui('Unseen Only', 'केवल नए प्रश्न');
-  } else if (preset === 'board_vvi') {
-    const vviOnly = scopedPool.filter((m) => classifyMcqLayer(m) === 3 || m._source === 'pyq' || m._source === 'expected2027' || Boolean(m.year));
-    if (vviOnly.length >= Math.min(10, goal)) workingPool = vviOnly;
-    presetLabel = ui('2011–2026 Board VVI', '2011–2026 बोर्ड VVI');
-  } else if (preset === 'blitz') {
-    const numFactRe = /\d|unit|si|formula|law|value|ratio|नियम|मात्रक|मान|सूत्र|अभिक्रिया/i;
-    const blitzOnly = scopedPool.filter((m) => numFactRe.test(`${m.question || ''} ${m.questionEn || ''}`));
-    if (blitzOnly.length >= Math.min(10, goal)) workingPool = blitzOnly;
-    presetLabel = ui('15-Min Blitz', '15-मिनट ब्लिट्ज़');
-  }
-
-  // Format filter boost for Assertion-Reason
-  if (state.testBuilderFormat === 'mcq_ar') {
-    const arRe = /assertion|reason|statement|कथन|कारण|अभिकथन|सत्य|असत्य|correct|incorrect/i;
-    const arFirst = workingPool.filter((m) => arRe.test(`${m.question || ''} ${m.questionEn || ''}`));
-    const arRest = workingPool.filter((m) => !arRe.test(`${m.question || ''} ${m.questionEn || ''}`));
-    workingPool = [...arFirst, ...arRest];
-  }
-
-  const byLayer: Record<1 | 2 | 3 | 4, McqItem[]> = { 1: [], 2: [], 3: [], 4: [] };
-  workingPool.forEach((m) => {
-    const l = classifyMcqLayer(m);
-    byLayer[l].push(m);
-  });
-
-  const pickLayer = (layerNum: 1 | 2 | 3 | 4, count: number): McqItem[] => {
-    if (count <= 0) return [];
-    const { ordered } = sortByAntiRepetition(
-      byLayer[layerNum],
-      mcqScopeKey,
-      (m) => m.id || (m.question || '').slice(0, 64),
-      Date.now() + layerNum * 97,
-    );
-    return ordered.slice(0, count);
-  };
-
-  let picked: McqItem[] = [];
-  let titleSuffix = '';
-  if (presetLabel) {
-    const { ordered } = sortByAntiRepetition(
-      workingPool,
-      mcqScopeKey,
-      (m) => m.id || (m.question || '').slice(0, 64),
-      Date.now() + 131,
-    );
-    picked = ordered.slice(0, goal);
-    if (picked.length < goal) {
-      const pickedIds = new Set(picked.map((m) => m.id || m.question));
-      const { ordered: fill } = sortByAntiRepetition(
-        scopedPool.filter((m) => !pickedIds.has(m.id || m.question)),
-        mcqScopeKey,
-        (m) => m.id || (m.question || '').slice(0, 64),
-        Date.now() + 277,
-      );
-      picked = [...picked, ...fill.slice(0, goal - picked.length)];
-    }
-    titleSuffix = presetLabel;
-  } else if (state.targetLayerMode === 'progressive') {
-    const activeL = state.targetActiveLayer;
-    const layerNames: Record<1 | 2 | 3 | 4, string> = {
-      1: ui('L1 Easy Foundation', 'L1 आसान नींव'),
-      2: ui('L2 NCERT Concept', 'L2 NCERT अवधारणा'),
-      3: ui('L3 Board VVI / PYQ', 'L3 बोर्ड VVI / PYQ'),
-      4: ui('L4 Hard / HOTS', 'L4 कठिन / HOTS'),
-    };
-    titleSuffix = layerNames[activeL];
-    picked = pickLayer(activeL, goal);
-    if (picked.length < goal) {
-      const pickedIds = new Set(picked.map((m) => m.id || m.question));
-      const { ordered: fallback } = sortByAntiRepetition(
-        scopedPool.filter((m) => !pickedIds.has(m.id || m.question)),
-        mcqScopeKey,
-        (m) => m.id || (m.question || '').slice(0, 64),
-        Date.now() + 313,
-      );
-      picked = [...picked, ...fallback.slice(0, goal - picked.length)];
-    }
-  } else {
-    const b = state.targetBlend;
-    const sum = Math.max(1, b.l1 + b.l2 + b.l3 + b.l4);
-    const c1 = Math.round((goal * b.l1) / sum);
-    const c2 = Math.round((goal * b.l2) / sum);
-    const c3 = Math.round((goal * b.l3) / sum);
-    const c4 = Math.max(0, goal - c1 - c2 - c3);
-    titleSuffix = ui(`Smart Blend (${b.l1}/${b.l2}/${b.l3}/${b.l4})`, `स्मार्ट ब्लेंड (${b.l1}/${b.l2}/${b.l3}/${b.l4})`);
-    picked = [...pickLayer(1, c1), ...pickLayer(2, c2), ...pickLayer(3, c3), ...pickLayer(4, c4)];
-    if (picked.length < goal) {
-      const pickedIds = new Set(picked.map((m) => m.id || m.question));
-      const { ordered: rest } = sortByAntiRepetition(
-        scopedPool.filter((m) => !pickedIds.has(m.id || m.question)),
-        mcqScopeKey,
-        (m) => m.id || (m.question || '').slice(0, 64),
-        Date.now() + 419,
-      );
-      picked = [...picked, ...rest.slice(0, goal - picked.length)];
-    }
-  }
-
-  // Optional 2M & 5M Subjective questions when Full Subjective + Objective format is chosen
-  let shortPicked: SubjectiveItem[] = [];
-  let longPicked: SubjectiveItem[] = [];
-  if (state.testBuilderFormat === 'full_subj') {
-    const allShorts: SubjectiveItem[] = [];
-    const allLongs: SubjectiveItem[] = [];
-    poolChapters.forEach((ch) => {
-      (ch.shortQuestions || []).forEach((q) => allShorts.push({ ...q, chapterId: ch.id, chapterTitle: ch.titleHindi }));
-      (ch.expected2027?.shortQuestions || []).forEach((q) => allShorts.push({ ...q, chapterId: ch.id, chapterTitle: ch.titleHindi }));
-      (ch.longQuestions || []).forEach((q) => allLongs.push({ ...q, chapterId: ch.id, chapterTitle: ch.titleHindi }));
-      (ch.expected2027?.longQuestions || []).forEach((q) => allLongs.push({ ...q, chapterId: ch.id, chapterTitle: ch.titleHindi }));
-    });
-    shortPicked = seededShuffle(allShorts, Date.now() + 55).slice(0, Math.min(8, allShorts.length));
-    longPicked = seededShuffle(allLongs, Date.now() + 89).slice(0, Math.min(3, allLongs.length));
-  }
-
-  recordSeenBatch(
-    mcqScopeKey,
-    picked.map((m) => m.id || (m.question || '').slice(0, 64)),
-  );
-
-  // Resolve timer duration
-  let durationMin = Math.max(10, Math.round(picked.length * 1.1) + shortPicked.length * 3 + longPicked.length * 7);
-  if (state.testBuilderTimer === 'custom_15' || preset === 'blitz') durationMin = 15;
-  else if (state.testBuilderTimer === 'custom_30') durationMin = 30;
-  else if (state.testBuilderTimer === 'custom_60') durationMin = 60;
-  else if (state.testBuilderTimer === 'untimed') durationMin = 0;
-
-  const pMode: PracticeMode = state.testBuilderGrading === 'exam' ? 'timed' : 'instant';
-
-  const session: ActiveTestSession = {
-    id: `target-${Date.now()}`,
-    subjectId,
-    subjectHindi: sub.nameHindi,
-    title: `🎯 ${titleSuffix} · ${sub.nameHindi} (${picked.length} Q${shortPicked.length ? ` + ${shortPicked.length}S/${longPicked.length}L` : ''})`,
-    durationMinutes: durationMin,
-    remainingSec: durationMin * 60,
-    practiceMode: pMode,
-    mcqChoiceCap: picked.length,
-    shortChoiceCap: shortPicked.length,
-    longChoiceCap: longPicked.length,
-    mcqs: picked,
-    shortQuestions: shortPicked,
-    longQuestions: longPicked,
-    mcqAnswers: {},
-    shortDrafts: {},
-    shortScores: {},
-    shortRevealed: {},
-    longDrafts: {},
-    longScores: {},
-    longRevealed: {},
-    submitted: false,
-    resultSummary: null,
-  };
-
-  session.modeLabel = pMode === 'timed' ? 'Smart Timed Exam' : 'Smart Practice';
-  recordTodayStudyActivity();
-  requestLaunchExamSession(session);
-}
+): Promise<void> => launchLayeredTargetPracticeCore(practiceLaunchersDeps(), subjectId, chapterIds, topicIds, subTopicIds);
 
 function rerenderPreservingScroll(selector: string): void {
   const prevScrollTop = document.querySelector<HTMLElement>(selector)?.scrollTop ?? 0;
@@ -8259,258 +4299,30 @@ function renderAppInner(): void {
   }
 }
 
-let dashChartsResizeBound = false;
-
-function mountDashboardD3Charts(): void {
-  const chHost = document.getElementById('d3ChapterChartHost');
-  const trendHost = document.getElementById('d3TrendChartHost');
-  if (!chHost && !trendHost) return;
-
-  const subs = getVisibleSubjects();
-  const curThemeAttr = document.documentElement.getAttribute('data-theme') || '';
-  const isDark = ['amoled', 'midnight', 'cyber', 'high-contrast', 'navy', 'forest'].includes(curThemeAttr);
-  const isEnglishUi = state.settings.studyMedium === 'en';
-  const chProg = getOverallChapterCompletionProgress();
-
-  const subjectData = subs.map((s) => {
-    const completed = getSubjectCompletedChaptersCount(s.id);
-    const total = s.chapterSummaries.length;
-    const pct = total > 0 ? Math.round((completed / total) * 100) : 0;
-    const label = formatSubjectDisplayName(s);
-    return {
-      subjectId: s.id,
-      label,
-      completed,
-      total,
-      pct,
-      isRtl: false,
-    };
-  });
-
-  const enabledHistory = state.analytics.history
-    .filter((h) => isSubjectEnabled(h.subjectId))
-    .map((h) => {
-      const sObj = subs.find((x) => x.id === h.subjectId);
-      const subjectLabel = sObj ? formatSubjectDisplayName(sObj) : h.subjectHindi || h.subjectId;
-      return {
-        id: h.id,
-        title: h.title,
-        subjectId: h.subjectId,
-        subjectLabel,
-        percentage: Math.max(0, Math.min(100, Math.round(h.percentage || 0))),
-        mcqEarned: h.mcqEarned || 0,
-        mcqMax: h.mcqMax || 0,
-        subjEarned: h.subjEarned || 0,
-        subjMax: h.subjMax || 0,
-        date: h.date || '',
-      };
-    });
-
-  const activeFilter =
-    state.dashTrendSubject === 'all' ||
-    enabledHistory.some((h) => h.subjectId === state.dashTrendSubject)
-      ? state.dashTrendSubject
-      : 'all';
-
-  const chartOpts: DashboardChartsOptions = {
-    isDark,
-    isEnglishUi,
-    overallCompleted: chProg.completed,
-    overallTotal: chProg.total,
-    overallPct: chProg.pct,
-    subjects: subjectData,
-    history: enabledHistory,
-    selectedTrendSubject: activeFilter,
-    onSelectSubject: (subjectId: string) => {
-      state.activeSubjectId = subjectId;
-      state.activeScope = 'single';
-      state.notesViewMode = 'units';
-      state.notesFullScreen = false;
-      state.tab = 'notes';
-      void ensureSubjectLoaded(subjectId).then(() => {
-        renderApp();
-      }).catch(() => undefined);
-    },
-    onStartFirstTest: () => {
-      state.tab = 'tests';
-      state.testHubSubjectId = null;
-      renderApp();
-    },
+function readerAndChartHelpersDeps(): ReaderAndChartHelpersDeps {
+  return {
+    state,
+    ui,
+    renderApp,
+    getVisibleSubjects,
+    getOverallChapterCompletionProgress,
+    getSubjectCompletedChaptersCount,
+    formatSubjectDisplayName,
+    isSubjectEnabled,
+    ensureSubjectLoaded,
+    getNativeBridge,
+    triggerNativeOrBrowserPrint,
   };
-
-  // Charts (d3) load lazily on first dashboard mount and paint after the
-  // shell frame so dashboard switching feels immediate.
-  if (chHost || trendHost) {
-    void import('@shared/charts/dashboardCharts').then((m) => {
-      window.requestAnimationFrame(() => {
-        if (chHost?.isConnected) m.renderD3ChapterCompletionChart(chHost, chartOpts);
-        if (trendHost?.isConnected) m.renderD3PerformanceTrendChart(trendHost, chartOpts);
-      });
-    }).catch(() => undefined);
-  }
-
-  if (!dashChartsResizeBound) {
-    dashChartsResizeBound = true;
-    let timer: number | null = null;
-    window.addEventListener('resize', () => {
-      if (state.tab !== 'dashboard') return;
-      if (timer) window.clearTimeout(timer);
-      timer = window.setTimeout(() => {
-        if (state.tab === 'dashboard') mountDashboardD3Charts();
-      }, 160);
-    });
-  }
 }
 
-let webSearchMarks: HTMLElement[] = [];
-let webSearchIndex = -1;
-
-function clearWebChapterSearchMarks(): void {
-  document.querySelectorAll('mark.notes-search-mark').forEach((m) => {
-    const parent = m.parentNode;
-    if (!parent) return;
-    parent.replaceChild(document.createTextNode(m.textContent || ''), m);
-    parent.normalize();
-  });
-  webSearchMarks = [];
-  webSearchIndex = -1;
-}
-
-function applyWebChapterSearch(rawQuery: string, stepDir: number): void {
-  const q = rawQuery.trim();
-  const countEl = document.getElementById('chapterSearchCount');
-  if (!q) {
-    clearWebChapterSearchMarks();
-    state.chapterSearchMatchLabel = '';
-    if (countEl) countEl.textContent = '';
-    return;
-  }
-
-  if (stepDir === 0 || webSearchMarks.length === 0) {
-    clearWebChapterSearchMarks();
-    const lowerQ = q.toLowerCase();
-    document.querySelectorAll('.a4-sheet').forEach((sheet) => {
-      const walker = document.createTreeWalker(sheet, NodeFilter.SHOW_TEXT);
-      const nodes: Text[] = [];
-      let cur: Node | null;
-      while ((cur = walker.nextNode())) {
-        const parent = cur.parentElement;
-        if (!cur.nodeValue || !parent) continue;
-        if (parent.closest('script, style, svg, .no-print')) continue;
-        if (cur.nodeValue.toLowerCase().includes(lowerQ)) nodes.push(cur as Text);
-      }
-      nodes.forEach((txtNode) => {
-        const val = txtNode.nodeValue || '';
-        const low = val.toLowerCase();
-        const frag = document.createDocumentFragment();
-        let cursor = 0;
-        let pos = low.indexOf(lowerQ, cursor);
-        while (pos !== -1) {
-          if (pos > cursor) frag.appendChild(document.createTextNode(val.slice(cursor, pos)));
-          const mark = document.createElement('mark');
-          mark.className = 'notes-search-mark';
-          mark.textContent = val.slice(pos, pos + q.length);
-          frag.appendChild(mark);
-          webSearchMarks.push(mark);
-          cursor = pos + q.length;
-          pos = low.indexOf(lowerQ, cursor);
-        }
-        if (cursor < val.length) frag.appendChild(document.createTextNode(val.slice(cursor)));
-        txtNode.parentNode?.replaceChild(frag, txtNode);
-      });
-    });
-    webSearchIndex = webSearchMarks.length > 0 ? 0 : -1;
-  } else {
-    webSearchIndex = (webSearchIndex + stepDir + webSearchMarks.length) % webSearchMarks.length;
-  }
-
-  webSearchMarks.forEach((m, idx) => {
-    if (idx === webSearchIndex) {
-      m.classList.add('current');
-      m.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    } else {
-      m.classList.remove('current');
-    }
-  });
-  const label = webSearchMarks.length > 0 ? `${webSearchIndex + 1}/${webSearchMarks.length}` : '0/0';
-  state.chapterSearchMatchLabel = label;
-  if (countEl) countEl.textContent = label;
-}
-
-function triggerDirectNotesPdfDownload(): void {
-  const bridge = getNativeBridge() as (NativeAndroidBridge & { downloadA4PdfFromWeb?: () => void }) | undefined;
-  if (bridge && typeof bridge.downloadA4PdfFromWeb === 'function') {
-    bridge.downloadA4PdfFromWeb();
-    return;
-  }
-  if (bridge && typeof bridge.saveSilentPdf === 'function') {
-    bridge.saveSilentPdf();
-    return;
-  }
-  state.pdfStatusToast = ui(
-    'Preparing Pure-White A4 PDF… Select “Save as PDF” in your browser dialog (on Android APK this saves silently to Downloads/AbhyasOS/).',
-    'शुद्ध सफेद A4 PDF तैयार हो रहा है… ब्राउज़र में “Save as PDF” चुनें (Android APK में यह सीधे Downloads/AbhyasOS/ में सेव होता है)।',
-  );
-  triggerPrintExport();
-}
-
-async function triggerShareNotesPdf(): Promise<void> {
-  const bridge = getNativeBridge() as (NativeAndroidBridge & { shareA4PdfFromWeb?: () => void }) | undefined;
-  if (bridge && typeof bridge.shareA4PdfFromWeb === 'function') {
-    bridge.shareA4PdfFromWeb();
-    return;
-  }
-  if (bridge && typeof bridge.sharePdfFile === 'function') {
-    bridge.sharePdfFile();
-    return;
-  }
-  const sub = state.subjectCache.get(state.activeSubjectId);
-  const ch = sub?.chapters.find((c) => c.id === state.activeChapterId) || sub?.chapters[0];
-  const title = ch ? `${sub?.nameEnglish || 'AbhyasOS'} Ch ${ch.id} — ${ch.titleEnglish || ch.titleHindi}` : 'AbhyasOS A4 Notes';
-  if (navigator.share) {
-    try {
-      await navigator.share({
-        title: `${title} — AbhyasOS`,
-        text: `Study ${title} on AbhyasOS (Science & Entrance Notes, PYQs & Expected Questions).`,
-        url: window.location.href,
-      });
-      state.pdfStatusToast = ui('✓ Share sheet opened!', '✓ शेयर शीट खुल गई!');
-      renderApp();
-      return;
-    } catch {
-      // user cancelled
-    }
-  }
-  state.pdfStatusToast = ui(
-    'Opening Pure-White A4 PDF sheet so you can save and share the PDF.',
-    'नोट्स PDF सेव व शेयर करने के लिए शुद्ध सफेद A4 PDF खुल रहा है।',
-  );
-  triggerPrintExport();
-}
-
-function triggerPrintExport(): void {
-  const doPrint = () => {
-    state.print.realPhysicalScale = false;
-    state.notesFullScreen = false;
-    renderApp();
-    window.requestAnimationFrame(() => {
-      window.requestAnimationFrame(() => {
-        triggerNativeOrBrowserPrint(`AbhyasOS_${state.activeSubjectId}_Notes`);
-      });
-    });
-  };
-
-  if (state.tab !== 'notes' || state.notesViewMode !== 'reader') {
-    state.tab = 'notes';
-    state.notesViewMode = 'reader';
-    ensureSubjectLoaded(state.activeSubjectId).then(() => {
-      renderApp();
-      doPrint();
-    }).catch(() => undefined);
-  } else {
-    doPrint();
-  }
-}
+const mountDashboardD3Charts = (): void => mountDashboardD3ChartsCore(readerAndChartHelpersDeps());
+const applyWebChapterSearch = (rawQuery: string, stepDir: number): void =>
+  applyWebChapterSearchCore(state, rawQuery, stepDir);
+const triggerDirectNotesPdfDownload = (): void =>
+  triggerDirectNotesPdfDownloadCore(readerAndChartHelpersDeps());
+const triggerShareNotesPdf = (): Promise<void> =>
+  triggerShareNotesPdfCore(readerAndChartHelpersDeps());
+const triggerPrintExport = (): void => triggerPrintExportCore(readerAndChartHelpersDeps());
 
 const activateBackgroundApkReady = (): void => {
   const rel = state.latestRelease;

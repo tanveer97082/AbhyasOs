@@ -238,7 +238,7 @@ export function filterItemsByTopicScope<T>(
     const rest = scored.filter((s) => s.score === 0).slice(0, Math.max(0, minFallback - matched.length));
     return [...matched, ...rest].map((m) => m.item);
   }
-  return minFallback > 0 ? items.slice(0, minFallback) : items;
+  return minFallback > 0 ? items.slice(0, minFallback) : [];
 }
 
 export function prioritizeItemsByTopicScope<T>(

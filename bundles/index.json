@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "version": "2026.12.25-2",
-  "generatedAt": "2026-12-24T19:02:46.510Z",
+  "version": "2026.12.25-3",
+  "generatedAt": "2026-12-24T19:34:47.689Z",
   "source": "../../usr/tmp/notes-publish",
   "totalFiles": 1183,
-  "totalBytes": 186807627,
+  "totalBytes": 188351954,
   "uncoveredFiles": [],
   "bundles": [
     {
@@ -2331,7 +2331,7 @@
         "notes_data/class10/"
       ],
       "fileCount": 118,
-      "totalBytes": 8359557,
+      "totalBytes": 9283807,
       "files": [
         {
           "path": "notes_data/class10/biology/ch01.json",
@@ -2755,28 +2755,28 @@
         },
         {
           "path": "notes_data/class10/socialscience/ch01.json",
-          "sha256": "423b87d7f647b3aa333845ea04d686d1e495e61aec6485dbe634cf6e1bd78968",
-          "bytes": 65020
+          "sha256": "c23e2a990b368f4694bc957240dd499b31352dda8e6cbe5a982b53010de88cc4",
+          "bytes": 132494
         },
         {
           "path": "notes_data/class10/socialscience/ch02.json",
-          "sha256": "19447ba73837a6584be8fc8db0b54d57a99e08e7cc8550cd253f8c7af71e37a0",
-          "bytes": 63870
+          "sha256": "a9dc0dc574d1c34ca8da316587e06e203668595138067eb31d2327425b887011",
+          "bytes": 124546
         },
         {
           "path": "notes_data/class10/socialscience/ch03.json",
-          "sha256": "ec5743065001729d7496ab83b8a85780ed405132409be1fc3513a7f527d0b7f5",
-          "bytes": 63968
+          "sha256": "9c4278ed2cae9dcecb2666e09cfff997bbc23b2392891f3648c8a2e55d3fe5cf",
+          "bytes": 125030
         },
         {
           "path": "notes_data/class10/socialscience/ch04.json",
-          "sha256": "1c4c3f2cd3be4759eb5af35c392130c6a5b2a8852fe21dbf94febc6336560f99",
-          "bytes": 63388
+          "sha256": "a136d26ad064b789ade9cda5b8357cb114dbb5ce0a5399602c2c5497d3a1ccfc",
+          "bytes": 118822
         },
         {
           "path": "notes_data/class10/socialscience/ch05.json",
-          "sha256": "b3c94dab24d267228e5cf47e3227eca223abb5803bfd7af03535f32a6817af43",
-          "bytes": 60815
+          "sha256": "10626eb5713f02334477c8f664ceb8a43466eb456fc15c09f7d440d61fa63e3b",
+          "bytes": 115195
         },
         {
           "path": "notes_data/class10/socialscience/ch06.json",
@@ -2870,58 +2870,58 @@
         },
         {
           "path": "notes_data/class10/urdu/ch02.json",
-          "sha256": "41e9ff248b35ddca7c400b9f13e2cd29eca12c945245416e4a22c8c4c59c9b39",
-          "bytes": 40462
+          "sha256": "7afde44424b2c4e72787fc0b83847360eb7e725355b617fbe25cb913d449d1c8",
+          "bytes": 107348
         },
         {
           "path": "notes_data/class10/urdu/ch03.json",
-          "sha256": "2c992c57fb69eaf52b4252b627163f6bedb18475824f7107c65b40f26d44e69c",
-          "bytes": 45121
+          "sha256": "c27452ead9e1c2c637f816428a0965e017a5cfa2f70702123807da4473df6366",
+          "bytes": 106800
         },
         {
           "path": "notes_data/class10/urdu/ch04.json",
-          "sha256": "6aaa163100bbb9447152f5fcc7e5840974914bbff8ce16b1690f3f533d200059",
-          "bytes": 45973
+          "sha256": "b5920b35c0cf8557d0b380bc10d5e90cbc64f4780ee9302e216e93c139169adc",
+          "bytes": 105109
         },
         {
           "path": "notes_data/class10/urdu/ch05.json",
-          "sha256": "fc828c1c9cba5ce1ab75154e684d195f09843eb83652b9817b58425f79088936",
-          "bytes": 46723
+          "sha256": "4a52b9bb58b3fe5bbc527b887cf314867c9232894b19806d9c448f33e1bbd28f",
+          "bytes": 101802
         },
         {
           "path": "notes_data/class10/urdu/ch06.json",
-          "sha256": "5cc339501d1f8120f0c931973254c1c1dc3308934a238af6196ca21fdbcfa858",
-          "bytes": 46316
+          "sha256": "70e46ba308c2d0816fd0566e13c6e9fd2b3fb4a12d11e455f4673a1c857614ba",
+          "bytes": 100660
         },
         {
           "path": "notes_data/class10/urdu/ch07.json",
-          "sha256": "a72950fbd916e45a2ae7520d850cd3a2542850834e4846761d1b198170c8503a",
-          "bytes": 50131
+          "sha256": "6c87a4f57252296e4a6e00f0329747b159cb2496e9394b023de7071ee1b92758",
+          "bytes": 106283
         },
         {
           "path": "notes_data/class10/urdu/ch08.json",
-          "sha256": "4363d1c3c707212d576d9737d09606db3bd8acbcc16bee6772aa4525074b6857",
-          "bytes": 43599
+          "sha256": "aca53a797fa1a549e044c846611f83d8732e9ce24eb1f3cd6202d01e6f2adfa8",
+          "bytes": 98940
         },
         {
           "path": "notes_data/class10/urdu/ch09.json",
-          "sha256": "34f8fc13960f60c2335293e3785270aaa6269310006739ffdb0fa2fc24b93306",
-          "bytes": 43254
+          "sha256": "8fb6702f1a41de8312d9d180d425408d66f88d0ce8aa9f0c8a2d4456d8077e25",
+          "bytes": 97359
         },
         {
           "path": "notes_data/class10/urdu/ch10.json",
-          "sha256": "dbfe618054f85fb87862e6e91eb9920efb48f86eed1a0939bf97ecc34946f1e1",
-          "bytes": 45603
+          "sha256": "5fce7bde06820fd61b7ceba0f429b734cfe755e3a4f14022a541b4eddb1e7025",
+          "bytes": 101151
         },
         {
           "path": "notes_data/class10/urdu/ch11.json",
-          "sha256": "f0b9cadc37eb2b70b823cbd3aee9741151f0478f5fca6a42e335b1c26b719f04",
-          "bytes": 46877
+          "sha256": "5693b34219ab06ecb54eb3d76b4e55c24c276f3003e0ec08f28644aa6111bef6",
+          "bytes": 98467
         },
         {
           "path": "notes_data/class10/urdu/ch12.json",
-          "sha256": "79498147127dba3d3cea8b2c23dd02e794c536d60d9e25def76babd4893a6c82",
-          "bytes": 44441
+          "sha256": "0c8a4a7f48d2e3a2adbf44a8e02892e738fcb0d4d456070e2a1274153c6de7a2",
+          "bytes": 99805
         }
       ]
     },
@@ -5451,7 +5451,7 @@
         "notes_data/practice_bank/"
       ],
       "fileCount": 79,
-      "totalBytes": 17845237,
+      "totalBytes": 18465314,
       "files": [
         {
           "path": "notes_data/practice_bank/biology.json",
@@ -5460,28 +5460,28 @@
         },
         {
           "path": "notes_data/practice_bank/biology10.json",
-          "sha256": "e94e60f1519bc6243727f2c1d9667828e2973ec562782b67c51f321557e9489a",
-          "bytes": 65956
+          "sha256": "21fab6c361bdee10d8c8e6f2d869bdd219779efa4b150748c8e3cded0d3ed327",
+          "bytes": 135972
         },
         {
           "path": "notes_data/practice_bank/biology6.json",
-          "sha256": "83ca888cd7e3a318ab7409272ef9a2947e2651184bb8bc084a554333f02c12fb",
-          "bytes": 53802
+          "sha256": "d2901ec9562f2092df438281d84e491e454bc8895b1df324e683611fe450c7f8",
+          "bytes": 125063
         },
         {
           "path": "notes_data/practice_bank/biology7.json",
-          "sha256": "e9947ccd86632cd702045ee2e4dc86478cdd701caa89608c81aae2e4a5a47a8b",
-          "bytes": 62260
+          "sha256": "4caa77c58bc4cfa366ce19ae868612b08b868ead099d1fc889d0cedf82d35cdd",
+          "bytes": 128614
         },
         {
           "path": "notes_data/practice_bank/biology8.json",
-          "sha256": "8cc59a674abc4bd9be9e6dea000d28de027a0695a69e6adedb91a749aecda2be",
-          "bytes": 50058
+          "sha256": "d445ca480457c678fb41da50e4f7728099646c34eebff819b8df4bc3685cd29f",
+          "bytes": 133476
         },
         {
           "path": "notes_data/practice_bank/biology9.json",
-          "sha256": "5cb844524a980ab0879965e950bdf8f6f1ea6e1df415f8900fcca6b7ab1c3ab9",
-          "bytes": 62043
+          "sha256": "af28e4015b2c4218d6e70f9ef06ba1f59abb3d6bd591c6666def78f1be83ece5",
+          "bytes": 128893
         },
         {
           "path": "notes_data/practice_bank/biologybseb11.json",
@@ -5505,28 +5505,28 @@
         },
         {
           "path": "notes_data/practice_bank/chemistry10.json",
-          "sha256": "0e7af32af9f6ff8308f9243d968b335cc04ba1486177e74796b6525db0cfcdde",
-          "bytes": 57129
+          "sha256": "21f833befb35c2f4a78e23c0b90135d737c518cf0b56813fd3a948ddb7bf5062",
+          "bytes": 100261
         },
         {
           "path": "notes_data/practice_bank/chemistry6.json",
-          "sha256": "1ca9a73cd9313f007967848a11198b5b3a78b5d29838f3b6bb2ffd95dfc077a9",
-          "bytes": 60492
+          "sha256": "b0fb9cbd6acbe62e1584cf164afa9cedd8546a52870848805e62a6a0c0242041",
+          "bytes": 113316
         },
         {
           "path": "notes_data/practice_bank/chemistry7.json",
-          "sha256": "ce09b51fc4a635279fafae433de9e383eaa6fb29b9ea6c4027fa3196601075a0",
-          "bytes": 54992
+          "sha256": "229e0fb9c0653c19df5ea978523253bed62e12f84e541b9af008f2e4fa07172e",
+          "bytes": 107397
         },
         {
           "path": "notes_data/practice_bank/chemistry8.json",
-          "sha256": "af4ab2b2dd0fe6edd73aab7cde4a0f71ef472e3d3d048d9b45725826ff713755",
-          "bytes": 53399
+          "sha256": "35a483c81815f899a86cc0d137de36bdb07db48b7b93b9a820d337350f2f2721",
+          "bytes": 109255
         },
         {
           "path": "notes_data/practice_bank/chemistry9.json",
-          "sha256": "2b97c9c62f1f09d1e17d805258a2725af284255976e5bb04fb3d90dd6fffdc5b",
-          "bytes": 42999
+          "sha256": "ec26fff3c7c30e092af07d99a8e7aed1d6b6d77bf49c94bb3349e2be86b4cd05",
+          "bytes": 100960
         },
         {
           "path": "notes_data/practice_bank/chemistrybseb11.json",

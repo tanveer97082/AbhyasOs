@@ -16,7 +16,7 @@ serve karta hai. Alag-alag setup nahi chahiye — roles permission levels hain:
 Never store Meta tokens in Firestore or client code. Configure them via Wrangler secrets:
 
 ```bash
-cd cloudflare-worker
+cd services/content-api
 npx wrangler secret put META_WHATSAPP_TOKEN
 npx wrangler secret put META_WHATSAPP_PHONE_ID
 ```
@@ -30,7 +30,7 @@ literal rehte hain.
 ## Deploy steps (one-time, ~5 minute)
 
 ```bash
-cd cloudflare-worker
+cd services/content-api
 
 # 1) Cloudflare login (browser khulega)
 npx wrangler login
@@ -55,31 +55,17 @@ curl https://abhyasos.dpdns.org/api/content/health
 > bajay Worker ko jayengi. Website (`/`, `/notes_data/…`) Pages par hi rahegi —
 > koi conflict nahi.
 
-## Existing content R2 me daalna (bulk upload, one-time)
+## Content R2 me publish karna
 
-Repo ke `cloudflare_r2_content/` folder me pehle se staging files hain
-(keys `notes_data/…` form me hain, jo Worker EXPECT karta hai):
+Repo root se canonical publish script chalayein (per-file SHA-256 + `bundles/index.json` upload):
 
 ```bash
-cd ..   # repo root
-
-find cloudflare_r2_content -type f | while read -r f; do
-  key="${f#cloudflare_r2_content/}"
-  case "$key" in
-    *.pdf)  ct="application/pdf" ;;
-    *.png)  ct="image/png" ;;
-    *.jpg|*.jpeg) ct="image/jpeg" ;;
-    *.webp) ct="image/webp" ;;
-    *.txt)  ct="text/plain; charset=utf-8" ;;
-    *)      ct="application/json; charset=utf-8" ;;
-  esac
-  npx wrangler r2 object put abhyasos-content --file "$f" --key "$key" --content-type "$ct"
-done
+cd ../..   # repo root
+PUBLISH_SOURCE_DIR="$TMPDIR/notes-publish" node scripts/publish-r2.mjs --full
+node scripts/verify-content-index.mjs --live
 ```
 
-Files zyada hon toh yeh dheere chalega; tab `rclone` ko R2 S3-endpoint se
-jodkar sync karna faster rahega. Roz ke naye content ke liye yeh zaruri nahi —
-Admin Console ka **Publish to Cloudflare R2** button wahi kaam karta hai.
+Sirf ek subject ya file update karni ho to `--only <subject>` ya `--file <path>` use karein. Poora contract [../../README.md](../../README.md#61-architecture-contract--class-bundles) me hai.
 
 ## Admin publish ka auth flow
 

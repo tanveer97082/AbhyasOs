@@ -132,22 +132,24 @@
       cardEl.classList.remove('is-flipped');
       document.getElementById('fcCardMeta').textContent = `${c.type.toUpperCase()} · ${idx + 1}/${deck.length}`;
       document.getElementById('fcBackMeta').textContent = c.mastered ? 'Mastered' : 'Answer';
-      document.getElementById('fcFrontText').textContent = c.frontEn || c.front;
-      document.getElementById('fcBackText').textContent = c.back || c.backEn;
+      const lang = ctx().getLang ? ctx().getLang() : 'en';
+      document.getElementById('fcFrontText').textContent = lang === 'hi' ? (c.front || c.frontEn) : (c.frontEn || c.front);
+      document.getElementById('fcBackText').textContent = lang === 'hi' ? (c.back || c.backEn) : (c.backEn || c.back);
       document.getElementById('fcMasterBtn').textContent = c.mastered ? 'Unmark Mastered' : 'Mark as Mastered';
     }
 
     function renderPocket() {
       clear(pocket);
+      const lang = ctx().getLang ? ctx().getLang() : 'en';
       const formulas = allCards.filter((c) => c.type === 'formula' || c.type === 'definition').slice(0, 18);
       if (formulas.length === 0) return;
-      pocket.appendChild(el('h2', { text: 'Quick Formula & Definition Pocket' }));
+      pocket.appendChild(el('h2', { text: lang === 'hi' ? 'त्वरित फ़ॉर्मूला व परिभाषा पॉकेट' : 'Quick Formula & Definition Pocket' }));
       const grid = el('div', { class: 'subject-grid' });
       for (const f of formulas) {
         grid.appendChild(el('div', { class: 'card stack' },
           el('span', { class: 'badge', text: f.mastered ? `${f.type} · Mastered` : f.type }),
-          el('strong', { text: f.frontEn || f.front }),
-          el('p', { class: 'muted', text: f.back || f.backEn })
+          el('strong', { text: lang === 'hi' ? (f.front || f.frontEn) : (f.frontEn || f.front) }),
+          el('p', { class: 'muted', text: lang === 'hi' ? (f.back || f.backEn) : (f.backEn || f.back) })
         ));
       }
       pocket.appendChild(grid);
@@ -221,6 +223,7 @@
       }
     });
 
+    window.addEventListener('abhyas:lang', () => { renderCard(); renderPocket(); });
     loadDeck();
   }
 
@@ -441,6 +444,7 @@
         const res = await api(`/api/feeds/official?type=${encodeURIComponent(tab)}`);
         const d = res.data;
 
+        const lang = ctx().getLang ? ctx().getLang() : 'en';
         if (tab === 'notices' && Array.isArray(d)) {
           for (const n of d) {
             const href = safeUrl(n.pdfUrl || n.url);
@@ -449,9 +453,9 @@
                 el('span', { class: 'badge', text: n.category || 'Notice' }),
                 el('span', { class: 'muted', text: `${n.issuedDate || ''} · ${n.circularNo || ''}` })
               ),
-              el('h3', { text: n.titleEn || n.titleHi || '' }),
-              el('p', { class: 'muted', text: n.summaryEn || n.summaryHi || '' }),
-              href ? el('a', { class: 'btn btn-sm', href, target: '_blank', rel: 'noopener noreferrer', text: 'Open Official Circular' }) : null
+              el('h3', { text: lang === 'hi' ? (n.titleHi || n.titleEn || '') : (n.titleEn || n.titleHi || '') }),
+              el('p', { class: 'muted', text: lang === 'hi' ? (n.summaryHi || n.summaryEn || '') : (n.summaryEn || n.summaryHi || '') }),
+              href ? el('a', { class: 'btn btn-sm', href, target: '_blank', rel: 'noopener noreferrer', text: lang === 'hi' ? 'आधिकारिक परिपत्र खोलें' : 'Open Official Circular' }) : null
             ));
           }
         } else if ((tab === 'jee' || tab === 'neet') && d) {
@@ -473,7 +477,7 @@
               const hiUrl = safeUrl(ch.urlHi);
               const enUrl = safeUrl(ch.urlEn);
               list.appendChild(el('div', { class: 'row-item' },
-                el('span', { text: `Ch ${ch.ch}: ${ch.titleEn || ch.titleHi || ''}` }),
+                el('span', { text: `Ch ${ch.ch}: ${lang === 'hi' ? (ch.titleHi || ch.titleEn || '') : (ch.titleEn || ch.titleHi || '')}` }),
                 el('div', { class: 'actions' },
                   hiUrl ? el('a', { class: 'btn btn-sm btn-ghost', href: hiUrl, target: '_blank', rel: 'noopener noreferrer', text: 'Hindi PDF' }) : null,
                   enUrl ? el('a', { class: 'btn btn-sm', href: enUrl, target: '_blank', rel: 'noopener noreferrer', text: 'English PDF' }) : null
@@ -481,7 +485,7 @@
               ));
             }
             box.appendChild(el('div', { class: 'card stack' },
-              el('h3', { text: `${info.bookTitleEn || info.bookTitleHi || subjId}` }),
+              el('h3', { text: lang === 'hi' ? (info.bookTitleHi || info.bookTitleEn || subjId) : (info.bookTitleEn || info.bookTitleHi || subjId) }),
               list
             ));
           }
@@ -495,6 +499,7 @@
     document.querySelectorAll('[data-feed-tab]').forEach((btn) => {
       btn.addEventListener('click', () => loadTab(btn.dataset.feedTab));
     });
+    window.addEventListener('abhyas:lang', () => loadTab(activeTab));
     loadTab(activeTab);
   }
 

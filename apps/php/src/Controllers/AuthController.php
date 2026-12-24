@@ -9,6 +9,7 @@ use App\Middleware\AuthMiddleware;
 use App\Middleware\RateLimitMiddleware;
 use App\Middleware\RoleMiddleware;
 use App\Support\Http;
+use App\Support\SessionService;
 use App\Support\TokenService;
 
 /**
@@ -85,8 +86,9 @@ final class AuthController
             'role' => 'student',
             'email' => $email,
         ]);
+        $csrf = SessionService::setUser($user);
 
-        Http::json(['ok' => true, 'token' => $token, 'user' => $user], 201);
+        Http::json(['ok' => true, 'token' => $token, 'csrfToken' => $csrf, 'user' => $user], 201);
     }
 
     public function login(): never
@@ -122,13 +124,22 @@ final class AuthController
             'role' => (string) $row['role'],
             'email' => (string) $row['email'],
         ]);
+        $csrf = SessionService::setUser($row);
 
         Http::json([
             'ok' => true,
             'token' => $token,
+            'csrfToken' => $csrf,
             'user' => $row,
             'permissions' => RoleMiddleware::permissionsFor((string) $row['role']),
+            'capabilities' => RoleMiddleware::capabilitiesFor((string) $row['role']),
         ]);
+    }
+
+    public function logout(): never
+    {
+        SessionService::clear();
+        Http::json(['ok' => true]);
     }
 
     public function me(): never
@@ -137,7 +148,9 @@ final class AuthController
         Http::json([
             'ok' => true,
             'user' => $user,
+            'csrfToken' => SessionService::csrfToken(),
             'permissions' => RoleMiddleware::permissionsFor((string) $user['role']),
+            'capabilities' => RoleMiddleware::capabilitiesFor((string) $user['role']),
         ]);
     }
 
@@ -216,12 +229,16 @@ final class AuthController
             'role' => 'super_admin',
             'email' => $email,
         ]);
+        $user = ['id' => $userId, 'name' => $name, 'email' => $email, 'role' => 'super_admin'];
+        $csrf = SessionService::setUser($user);
 
         Http::json([
             'ok' => true,
             'token' => $token,
-            'user' => ['id' => $userId, 'name' => $name, 'email' => $email, 'role' => 'super_admin'],
+            'csrfToken' => $csrf,
+            'user' => $user,
             'permissions' => RoleMiddleware::permissionsFor('super_admin'),
+            'capabilities' => RoleMiddleware::capabilitiesFor('super_admin'),
         ], 201);
     }
 

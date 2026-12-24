@@ -5,10 +5,12 @@ namespace App\Middleware;
 
 use App\Config\Database;
 use App\Support\Http;
+use App\Support\SessionService;
 use App\Support\TokenService;
 
 /**
- * Verifies Authorization: Bearer JWT tokens and loads the live user record from PDO.
+ * Verifies Authorization: Bearer JWT tokens OR persistent HttpOnly PHP session cookies,
+ * enforcing CSRF verification on cookie-authenticated mutations.
  */
 final class AuthMiddleware
 {
@@ -17,19 +19,31 @@ final class AuthMiddleware
      */
     public static function optionalUser(): ?array
     {
+        $userId = 0;
+        $viaCookie = false;
+
         $authHeader = Http::header('Authorization');
-        if ($authHeader === '' || !preg_match('/^Bearer\s+(.+)$/i', $authHeader, $matches)) {
-            return null;
+        if ($authHeader !== '' && preg_match('/^Bearer\s+(.+)$/i', $authHeader, $matches)) {
+            $claims = TokenService::verify(trim($matches[1]));
+            if ($claims !== null && isset($claims['sub'])) {
+                $userId = (int) $claims['sub'];
+            }
         }
 
-        $claims = TokenService::verify(trim($matches[1]));
-        if ($claims === null || !isset($claims['sub'])) {
-            return null;
+        if ($userId <= 0) {
+            $sessionUid = SessionService::userId();
+            if ($sessionUid > 0) {
+                $userId = $sessionUid;
+                $viaCookie = true;
+            }
         }
 
-        $userId = (int) $claims['sub'];
         if ($userId <= 0) {
             return null;
+        }
+
+        if ($viaCookie && !SessionService::verifyCsrfForMutation()) {
+            Http::error('Invalid CSRF token or cross-origin request blocked.', 403);
         }
 
         $stmt = Database::pdo()->prepare(
@@ -43,6 +57,9 @@ final class AuthMiddleware
             return null;
         }
         if (!empty($user['is_banned'])) {
+            if ($viaCookie) {
+                SessionService::clear();
+            }
             return null;
         }
         $user['role'] = RoleMiddleware::normalizeRole((string) ($user['role'] ?? 'student'));

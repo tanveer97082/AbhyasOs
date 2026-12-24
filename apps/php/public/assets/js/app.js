@@ -1,13 +1,107 @@
 (() => {
   'use strict';
 
-  // Bearer JWT held strictly in JS memory (never written to localStorage/sessionStorage).
+  // Persistent login uses HttpOnly PHP session cookies + CSRF header (no tokens stored in web storage).
   let authToken = null;
+  let csrfToken = null;
   let currentUser = null;
-  let medium = 'hi';
+  let medium = 'en';
+  try { medium = localStorage.getItem('abhyas_lang') === 'hi' ? 'hi' : 'en'; } catch { /* ignore */ }
 
-  const THEMES = ['dark', 'light', 'sepia'];
+  const THEMES = ['light', 'dark', 'sepia'];
   let themeIdx = 0;
+  try {
+    const savedTheme = localStorage.getItem('abhyas_theme');
+    if (savedTheme && THEMES.includes(savedTheme)) {
+      themeIdx = THEMES.indexOf(savedTheme);
+      document.documentElement.setAttribute('data-theme', savedTheme);
+    }
+  } catch { /* ignore */ }
+
+  const I18N = {
+    en: {
+      nav: { dashboard: 'Dashboard', notes: 'Notes', flashcards: 'Flashcards', revision: 'Revision', cbt: 'CBT', analytics: 'Analytics', feeds: 'Feeds', team: 'Team', admin: 'Admin' },
+      signIn: 'Sign In', signOut: 'Sign Out', guest: 'Guest session',
+      langBtn: 'EN → हिं',
+      footer: 'AbhyasOS · Class 6–12 BSEB/CBSE & NEET/JEE Study Portal',
+      readNotes: 'Read Notes', practice: 'Practice',
+      heroEyebrow: 'AbhyasOS · Bilingual Study Portal',
+      heroTitle: 'Focused Study, Topic-Scoped Practice & Timed CBT Mocks',
+      heroLead: 'Browse bilingual Class 6–12 BSEB & CBSE notes, practice only the MCQs tied to your current topic and exam tier, and run shared team mock tests with server-side scoring.',
+      heroNotes: 'Open Notes Reader', heroCbt: 'Start CBT Exam', heroTeam: 'Join Team Hub',
+      browseSubjects: 'Browse Subjects', quickRevision: 'Quick Revision', recentCbt: 'Recent CBT Attempts',
+      notesTitle: 'Notes Reader & Scoped Practice', cbtTitle: 'CBT Exam Studio',
+      fcTitle: 'Formula Pocket & Flashcards', revTitle: 'Mistake Book & Revision Hub',
+      anaTitle: 'Test History & Analytics', feedsTitle: 'Official Notices, Feeds & Ebooks',
+      teamTitle: 'Team Study Hub',
+    },
+    hi: {
+      nav: { dashboard: 'डैशबोर्ड', notes: 'नोट्स', flashcards: 'फ़्लैशकार्ड', revision: 'रिवीज़न', cbt: 'CBT टेस्ट', analytics: 'एनालिटिक्स', feeds: 'सूचनाएँ', team: 'टीम हब', admin: 'एडमिन' },
+      signIn: 'लॉग इन', signOut: 'लॉग आउट', guest: 'अतिथि सत्र',
+      langBtn: 'हिं → EN',
+      footer: 'AbhyasOS · कक्षा 6–12 BSEB/CBSE और NEET/JEE अध्ययन पोर्टल',
+      readNotes: 'नोट्स पढ़ें', practice: 'अभ्यास',
+      heroEyebrow: 'AbhyasOS · द्विभाषी अध्ययन पोर्टल',
+      heroTitle: 'केंद्रित अध्ययन, टॉपिक-आधारित अभ्यास और CBT मॉक टेस्ट',
+      heroLead: 'कक्षा 6–12 BSEB व CBSE के हिंदी/अंग्रेज़ी नोट्स पढ़ें, केवल चुने हुए टॉपिक और परीक्षा स्तर के प्रश्न हल करें, और सर्वर-आधारित स्कोरिंग के साथ टीम टेस्ट दें।',
+      heroNotes: 'नोट्स रीडर खोलें', heroCbt: 'CBT टेस्ट शुरू करें', heroTeam: 'टीम हब से जुड़ें',
+      browseSubjects: 'विषय देखें', quickRevision: 'त्वरित रिवीज़न', recentCbt: 'हाल के CBT प्रयास',
+      notesTitle: 'नोट्स रीडर और टॉपिक अभ्यास', cbtTitle: 'CBT परीक्षा स्टूडियो',
+      fcTitle: 'फ़ॉर्मूला पॉकेट और फ़्लैशकार्ड', revTitle: 'मिस्टेक बुक और रिवीज़न हब',
+      anaTitle: 'टेस्ट इतिहास और एनालिटिक्स', feedsTitle: 'आधिकारिक सूचनाएँ और ईबुक',
+      teamTitle: 'टीम स्टडी हब',
+    },
+  };
+
+  function tr(key) {
+    return (I18N[medium] && I18N[medium][key]) || I18N.en[key] || key;
+  }
+
+  function toast(message, type = 'info') {
+    const region = document.getElementById('appToastRegion');
+    if (!region || !message) return;
+    const card = el('div', { class: `toast${type === 'ok' ? ' is-ok' : type === 'error' ? ' is-error' : ''}`, role: 'status', text: message });
+    region.appendChild(card);
+    requestAnimationFrame(() => card.classList.add('is-open'));
+    setTimeout(() => {
+      card.classList.remove('is-open');
+      setTimeout(() => card.remove(), 220);
+    }, type === 'error' ? 6000 : 3800);
+  }
+
+  function applyGlobalLang() {
+    document.documentElement.lang = medium;
+    const lbl = document.getElementById('globalLangLabel');
+    if (lbl) lbl.textContent = tr('langBtn');
+    const fc = document.getElementById('footerCopy');
+    if (fc) fc.textContent = tr('footer');
+    const navDict = I18N[medium]?.nav || I18N.en.nav;
+    document.querySelectorAll('[data-nav-key]').forEach((a) => {
+      const span = a.querySelector('.nav-text');
+      if (span && navDict[a.dataset.navKey]) span.textContent = navDict[a.dataset.navKey];
+    });
+    const page = document.body.dataset.page;
+    const h1 = document.querySelector('main h1');
+    if (page === 'dashboard') {
+      const ey = document.querySelector('.hero .eyebrow');
+      const ld = document.querySelector('.hero .lead');
+      if (ey) ey.textContent = tr('heroEyebrow');
+      if (h1) h1.textContent = tr('heroTitle');
+      if (ld) ld.textContent = tr('heroLead');
+      const ctas = document.querySelectorAll('.hero .actions a');
+      if (ctas[0]) ctas[0].textContent = tr('heroNotes');
+      if (ctas[1]) ctas[1].textContent = tr('heroCbt');
+      if (ctas[2]) ctas[2].textContent = tr('heroTeam');
+      const heads = document.querySelectorAll('.section-head h2');
+      if (heads[0]) heads[0].textContent = tr('browseSubjects');
+      if (heads[1]) heads[1].textContent = tr('quickRevision');
+      if (heads[2]) heads[2].textContent = tr('recentCbt');
+    } else if (h1) {
+      const titleMap = { notes: 'notesTitle', cbt: 'cbtTitle', flashcards: 'fcTitle', revision: 'revTitle', analytics: 'anaTitle', feeds: 'feedsTitle', team: 'teamTitle' };
+      if (titleMap[page]) h1.textContent = tr(titleMap[page]);
+    }
+    updateSessionUi();
+  }
 
   function el(tag, attrs = {}, ...children) {
     const node = document.createElement(tag);
@@ -37,14 +131,22 @@
   }
 
   async function api(path, options = {}) {
-    const headers = Object.assign({ 'Content-Type': 'application/json' }, options.headers || {});
+    const method = (options.method || 'GET').toUpperCase();
+    const headers = Object.assign({ 'Content-Type': 'application/json', 'X-Requested-With': 'XMLHttpRequest' }, options.headers || {});
     if (authToken) headers.Authorization = `Bearer ${authToken}`;
+    if (csrfToken && !['GET', 'HEAD', 'OPTIONS'].includes(method)) {
+      headers['X-CSRF-Token'] = csrfToken;
+    }
     const res = await fetch(path, {
-      method: options.method || 'GET',
+      method,
+      credentials: 'same-origin',
       headers,
       body: options.body ? JSON.stringify(options.body) : undefined,
     });
     const data = await res.json().catch(() => ({ ok: false, error: 'Invalid server response.' }));
+    if (data && typeof data.csrfToken === 'string' && data.csrfToken) {
+      csrfToken = data.csrfToken;
+    }
     if (!res.ok) {
       const err = new Error(data.error || `Request failed (${res.status})`);
       err.status = res.status;
@@ -57,11 +159,11 @@
     const indicator = document.getElementById('sessionIndicator');
     const authBtn = document.getElementById('authBtn');
     if (currentUser) {
-      if (indicator) indicator.textContent = `Signed in as ${currentUser.name} (${currentUser.role})`;
-      if (authBtn) authBtn.textContent = 'Sign Out';
+      if (indicator) indicator.textContent = `${currentUser.name} (${currentUser.role})`;
+      if (authBtn) authBtn.textContent = tr('signOut');
     } else {
-      if (indicator) indicator.textContent = 'Guest session';
-      if (authBtn) authBtn.textContent = 'Sign In';
+      if (indicator) indicator.textContent = tr('guest');
+      if (authBtn) authBtn.textContent = tr('signIn');
     }
   }
 
@@ -76,16 +178,38 @@
   }
 
   function initChrome() {
-    document.getElementById('themeToggle')?.addEventListener('click', () => {
-      themeIdx = (themeIdx + 1) % THEMES.length;
-      document.documentElement.setAttribute('data-theme', THEMES[themeIdx]);
+    document.getElementById('mobileNavToggle')?.addEventListener('click', (e) => {
+      const nav = document.getElementById('primaryNav');
+      if (!nav) return;
+      const open = nav.classList.toggle('is-open');
+      e.currentTarget.setAttribute('aria-expanded', open ? 'true' : 'false');
     });
 
-    document.getElementById('authBtn')?.addEventListener('click', () => {
+    document.getElementById('globalLangToggle')?.addEventListener('click', () => {
+      medium = medium === 'hi' ? 'en' : 'hi';
+      try { localStorage.setItem('abhyas_lang', medium); } catch { /* ignore */ }
+      applyGlobalLang();
+      window.dispatchEvent(new CustomEvent('abhyas:lang', { detail: { lang: medium } }));
+      if (document.body.dataset.page === 'dashboard') initDashboard();
+      toast(medium === 'hi' ? 'भाषा: हिंदी' : 'Language: English', 'info');
+    });
+
+    document.getElementById('themeToggle')?.addEventListener('click', () => {
+      themeIdx = (themeIdx + 1) % THEMES.length;
+      const next = THEMES[themeIdx];
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('abhyas_theme', next); } catch { /* ignore */ }
+      toast(`Theme: ${next.charAt(0).toUpperCase() + next.slice(1)}`, 'info');
+    });
+
+    document.getElementById('authBtn')?.addEventListener('click', async () => {
       if (currentUser) {
+        try { await api('/api/auth/logout', { method: 'POST' }); } catch { /* ignore */ }
         authToken = null;
+        csrfToken = null;
         currentUser = null;
         updateSessionUi();
+        toast(medium === 'hi' ? 'सफलतापूर्वक लॉग आउट हुए।' : 'Signed out.', 'info');
         window.dispatchEvent(new CustomEvent('abhyas:auth', { detail: { user: null } }));
         if (document.body.dataset.page === 'dashboard') initDashboard();
       } else {
@@ -143,8 +267,10 @@
     el,
     clear,
     setStatus,
+    toast,
     openAuthModal,
-    hasToken: () => Boolean(authToken),
+    getLang: () => medium,
+    hasToken: () => Boolean(authToken || currentUser),
     getUser: () => currentUser,
   };
 
@@ -171,12 +297,12 @@
               el('a', {
                 class: 'btn btn-sm btn-primary',
                 href: `/notes?class=${encodeURIComponent(classSel.value)}&subject=${encodeURIComponent(s.i)}`,
-                text: 'Read Notes',
+                text: tr('readNotes'),
               }),
               el('a', {
                 class: 'btn btn-sm',
                 href: `/cbt?class=${encodeURIComponent(classSel.value)}&subject=${encodeURIComponent(s.i)}`,
-                text: 'Practice',
+                text: tr('practice'),
               })
             )
           );
@@ -193,8 +319,10 @@
     }
     await loadSubjects();
 
-    if (!authToken) {
-      if (historyBox) historyBox.textContent = 'Sign in to view synced mastery, bookmarks, and CBT history.';
+    if (!authToken && !currentUser) {
+      if (historyBox) historyBox.textContent = medium === 'hi'
+        ? 'सिंक की गई प्रोग्रेस, बुकमार्क और CBT इतिहास देखने के लिए साइन इन करें।'
+        : 'Sign in to view synced mastery, bookmarks, and CBT history.';
       return;
     }
 
@@ -365,12 +493,19 @@
 
     document.getElementById('langToggleBtn')?.addEventListener('click', () => {
       medium = medium === 'hi' ? 'en' : 'hi';
+      try { localStorage.setItem('abhyas_lang', medium); } catch { /* ignore */ }
+      applyGlobalLang();
+      if (lastChapterData) renderChapter(lastChapterData);
+      refreshChaptersAndTopics();
+      window.dispatchEvent(new CustomEvent('abhyas:lang', { detail: { lang: medium } }));
+    });
+    window.addEventListener('abhyas:lang', () => {
       if (lastChapterData) renderChapter(lastChapterData);
       refreshChaptersAndTopics();
     });
 
     document.getElementById('bookmarkChapterBtn')?.addEventListener('click', async () => {
-      if (!authToken) { openAuthModal(); return; }
+      if (!authToken && !currentUser) { openAuthModal(); return; }
       if (!lastChapterData) return;
       const ch = lastChapterData.chapter || {};
       try {
@@ -460,7 +595,7 @@
     async function submitTest() {
       if (!session) return;
       if (timerId) { clearInterval(timerId); timerId = null; }
-      if (!authToken) {
+      if (!authToken && !currentUser) {
         setStatus('cbtStatus', 'Please sign in to submit and score your attempt on the server.', 'error');
         openAuthModal();
         return;
@@ -593,7 +728,7 @@
 
     document.getElementById('teamCreateForm')?.addEventListener('submit', async (e) => {
       e.preventDefault();
-      if (!authToken) { openAuthModal(); return; }
+      if (!authToken && !currentUser) { openAuthModal(); return; }
       const fd = new FormData(e.target);
       try {
         const data = await api('/api/team/create', {
@@ -614,7 +749,7 @@
 
     document.getElementById('teamJoinForm')?.addEventListener('submit', async (e) => {
       e.preventDefault();
-      if (!authToken) { openAuthModal(); return; }
+      if (!authToken && !currentUser) { openAuthModal(); return; }
       const code = codeInput.value.trim().toUpperCase();
       try {
         await api('/api/team/join', { method: 'POST', body: { code } });
@@ -729,12 +864,25 @@
     if (authToken) await loadOverview();
   }
 
-  // Boot
-  initChrome();
-  updateSessionUi();
-  const page = document.body.dataset.page;
-  if (page === 'dashboard') initDashboard();
-  else if (page === 'notes') initNotes();
-  else if (page === 'cbt') initCbt();
-  else if (page === 'team') initTeam();
+  // Boot: restore persistent HttpOnly PHP session cookie automatically across page refreshes
+  async function bootApp() {
+    initChrome();
+    applyGlobalLang();
+    try {
+      const me = await api('/api/auth/me');
+      if (me && me.user) {
+        currentUser = me.user;
+        updateSessionUi();
+        window.dispatchEvent(new CustomEvent('abhyas:auth', { detail: { user: currentUser } }));
+      }
+    } catch {
+      // Guest session is expected when not logged in
+    }
+    const page = document.body.dataset.page;
+    if (page === 'dashboard') initDashboard();
+    else if (page === 'notes') initNotes();
+    else if (page === 'cbt') initCbt();
+    else if (page === 'team') initTeam();
+  }
+  bootApp();
 })();

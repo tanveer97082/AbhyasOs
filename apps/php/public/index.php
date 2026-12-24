@@ -63,6 +63,7 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
         // Auth
         $method === 'POST' && $path === '/api/auth/register' => (new AuthController())->register(),
         $method === 'POST' && $path === '/api/auth/login' => (new AuthController())->login(),
+        $method === 'POST' && $path === '/api/auth/logout' => (new AuthController())->logout(),
         $method === 'GET' && $path === '/api/auth/me' => (new AuthController())->me(),
         $method === 'GET' && $path === '/api/auth/admin-status' => (new AuthController())->adminSetupStatus(),
         $method === 'POST' && $path === '/api/auth/claim-admin' => (new AuthController())->claimAdmin(),

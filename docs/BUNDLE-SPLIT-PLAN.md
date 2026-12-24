@@ -496,6 +496,20 @@ raw/gzip. `scripts/verify-local.mjs` now asserts all Part 1 + Part 2 lazy
 chunks stay split. The default student dashboard (`renderDashboardTabHtml`)
 is unchanged and still eager.
 
+### Part 3 (2026-12-24) — following docs/MAIN-TS-MODULE-SPLIT-PLAN.md
+
+1. **Test-history analytics modal** ✅ DONE (`531f242`) — `retryWrongQuestionsFromHistory`,
+   `practiceWeakChaptersFromAnalytics`, `renderHistoryAttemptReviewHtml`,
+   `renderScoreTrendSvg`, `renderTestHistoryAnalyticsModalHtml` moved verbatim to
+   `src/ui/testHistoryModals.ts` (632/639 body lines identical; the 7 changed lines are
+   deps wiring). `getScoreTierMeta`, `formatHistoryTimestamp`, `computeEntryCapStats` stayed
+   in main.ts (also used by `printExportsDeps()`) and arrive via deps
+   (15 typeof-derived shell fns + `state: Pick<AppState, 7 fields>`). Wrapper imports the
+   chunk only while `state.testHistoryHubOpen`; retry/weak-chapter actions import on click.
+   Measured: `testHistoryModals` chunk 25,648 B / 8,026 B gzip; entry 1,064,907 →
+   1,038,059 B raw (297,572 → 290,872 B gzip, −6,700 B gzip); `main.ts` 27,246 → 26,729.
+   `npm run verify` 11/11 PASSED.
+
 ## Non-goals
 
 - No big-bang rewrite/split of main.ts in one change (audit backlog #1:

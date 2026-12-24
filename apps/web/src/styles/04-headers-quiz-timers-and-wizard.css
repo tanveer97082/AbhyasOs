@@ -1876,6 +1876,174 @@ html[data-theme="high-contrast"] .topbar-leaderboard-btn {
   border-top: 1px solid var(--border-subtle, var(--border));
 }
 
+/* ==================== 1-Step Setup Wizard (Name + Class) ==================== */
+.onboarding-modal--simple {
+  width: min(440px, 100%);
+  padding: 22px 20px 18px;
+}
+
+.ob-simple-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.ob-simple-title {
+  font-size: 19px;
+  font-weight: 900;
+  line-height: 1.25;
+  color: var(--text-primary, var(--ink));
+  margin-bottom: 5px;
+}
+
+.ob-simple-sub {
+  font-size: 12.6px;
+  line-height: 1.55;
+  color: var(--text-secondary, var(--muted));
+  margin-bottom: 16px;
+}
+
+.ob-field-label {
+  display: block;
+  font-size: 11.4px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: var(--text-secondary, var(--muted));
+  margin: 0 0 6px;
+}
+
+.ob-name-input {
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 12px;
+  margin-bottom: 16px;
+  border-radius: 12px;
+  border: 1.5px solid var(--border-subtle, var(--border));
+  background: var(--bg-elevated, var(--bg-card));
+  color: var(--text-primary, var(--ink));
+  font: inherit;
+  font-size: 14.5px;
+  font-weight: 700;
+  box-sizing: border-box;
+}
+
+.ob-name-input:focus {
+  outline: none;
+  border-color: var(--brand);
+  box-shadow: 0 0 0 3px var(--brand-soft);
+}
+
+.ob-class-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 7px;
+  margin-bottom: 12px;
+}
+
+.ob-class-chip {
+  min-height: 42px;
+  padding: 8px 4px;
+  border-radius: 11px;
+  border: 1.5px solid var(--border-subtle, var(--border));
+  background: var(--bg-elevated, var(--bg-card));
+  color: var(--text-primary, var(--ink));
+  font: inherit;
+  font-size: 12.5px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: border-color 150ms ease, background-color 150ms ease, color 150ms ease;
+}
+
+.ob-class-chip:hover {
+  border-color: var(--brand);
+}
+
+.ob-class-chip.active {
+  border-color: var(--brand);
+  background: var(--brand-soft);
+  color: var(--brand-dark, var(--text-primary, var(--ink)));
+}
+
+.ob-class-chip:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+
+.ob-simple-note {
+  font-size: 11.6px;
+  line-height: 1.5;
+  color: var(--text-secondary, var(--muted));
+  margin-bottom: 16px;
+}
+
+.onboarding-start-btn {
+  width: 100%;
+  min-height: 48px;
+  font-size: 14.5px;
+  font-weight: 900;
+  border-radius: 12px;
+}
+
+/* ==================== Class Switch (Nav Drawer profile section) ==================== */
+.class-switch-wrap {
+  flex-shrink: 0;
+  padding: 10px 14px 2px;
+  border-bottom: 1px solid var(--border-subtle, var(--border));
+  background: var(--bg-card, var(--bg));
+}
+
+.class-switch-label {
+  padding: 0 2px 6px;
+}
+
+.class-switch-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+  padding-bottom: 12px;
+}
+
+.class-switch-chip {
+  min-height: 36px;
+  padding: 7px 4px;
+  border-radius: 999px;
+  border: 1.5px solid var(--border-subtle, var(--border));
+  background: var(--bg-elevated, var(--bg-card));
+  color: var(--text-primary, var(--ink));
+  font: inherit;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color 150ms ease, background-color 150ms ease, color 150ms ease;
+}
+
+.class-switch-chip:hover {
+  border-color: var(--brand);
+}
+
+.class-switch-chip.active {
+  border-color: var(--brand);
+  background: var(--brand);
+  color: var(--brand-ink, #ffffff);
+}
+
+.class-switch-chip:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+
+@media (max-width: 380px) {
+  .ob-class-chip {
+    font-size: 11.5px;
+  }
+  .class-switch-chip {
+    font-size: 11px;
+  }
+}
+
 /* ==================== DASHBOARD 4-METHOD INTERACTIVE ANALYTICS ==================== */
 .dash-analytics-card {
   background: var(--bg-card);

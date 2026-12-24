@@ -55,11 +55,20 @@ function getRecallLevelDisplay(subjectId: string, level: 'easy' | 'moderate' | '
   return useEn ? 'Hard · Assertion-Reason' : 'कठिन · अभिकथन-कारण';
 }
 
-function classifyQuestionRecallLevel(
-  mcq: McqItem,
-  subjectId: string,
-  slotIdx: number,
-): 'easy' | 'moderate' | 'hard' {
+type RecallTier = 'foundation' | 'board' | 'neet' | 'jee' | 'olympiad';
+
+// Explicit item tier wins over every heuristic. foundation->easy, board->moderate,
+// neet/jee/olympiad->hard. Returns undefined when the item carries no tier.
+function tierToRecallLevel(tier: RecallTier | undefined): 'easy' | 'moderate' | 'hard' | undefined {
+  if (!tier) return undefined;
+  if (tier === 'foundation') return 'easy';
+  if (tier === 'board') return 'moderate';
+  return 'hard';
+}
+
+// Text-based level signal used both by the tier-aware classifier and by the
+// exact-topic picker (to distribute one question per tier when m.tier is absent).
+function mcqLevelByText(mcq: McqItem): 'easy' | 'moderate' | 'hard' | undefined {
   const txt = `${mcq.question || ''} ${mcq.questionEn || ''} ${(mcq.options || []).join(' ')}`.toLowerCase();
   if (
     /assertion|reason|अभिकथन|कारण|calculate|numerical|find the value|यदि .* तो|मान ज्ञात|10\^|10⁻|10⁹|μc|m\/s|mol\/l|ph =/.test(
@@ -73,6 +82,21 @@ function classifyQuestionRecallLevel(
   ) {
     return 'easy';
   }
+  return undefined;
+}
+
+function classifyQuestionRecallLevel(
+  mcq: McqItem,
+  subjectId: string,
+  slotIdx: number,
+): 'easy' | 'moderate' | 'hard' {
+  // 1. Explicit tier on the question (tagged banks / R2 content).
+  const tierLevel = tierToRecallLevel(mcq.tier);
+  if (tierLevel) return tierLevel;
+  // 2. Keyword hint from question text.
+  const textLevel = mcqLevelByText(mcq);
+  if (textLevel) return textLevel;
+  // 3. Last resort: rotational slot guess (untagged legacy questions only).
   if (subjectId === 'physics' || subjectId === 'mathematics' || subjectId === 'chemistry') {
     return slotIdx === 0 ? 'easy' : slotIdx === 1 ? 'moderate' : 'hard';
   }
@@ -91,34 +115,78 @@ function buildTopicRecallQuestions(
   timeLimitSec: number;
 }> {
   const pool: McqItem[] = [...(ch.mcqs || []), ...(ch.expected2027?.mcqs || [])];
-  const topicWords = `${topic.title} ${topic.plainText.slice(0, 500)}`
-    .toLowerCase()
-    .replace(/[^\p{L}\p{N}\s]/gu, ' ')
-    .split(/\s+/)
-    .filter((w) => w.length >= 3);
-  const wordSet = new Set(topicWords);
+  const qKey = (m: McqItem) => (m.question || m.questionEn || '').slice(0, 60);
 
-  const scored = pool.map((m, i) => {
-    const qStr = `${m.question || ''} ${m.questionEn || ''} ${(m.options || []).join(' ')} ${m.explanation || ''}`.toLowerCase();
-    let score = 0;
-    wordSet.forEach((w) => {
-      if (qStr.includes(w)) score += w.length >= 5 ? 3 : 1;
-    });
-    // Slight rotational offset per topic so consecutive topics pull distinct questions
-    const rotBonus = ((i + topic.index * 3) % Math.max(1, pool.length)) === 0 ? 1 : 0;
-    return { m, score: score + rotBonus, idx: i };
-  });
+  // 1. Exact topic filter first. Tagged questions must never leak across topics:
+  //    only questions whose topicId (and subTopicId, when the topic pins one)
+  //    match the open topic are eligible.
+  const exactMatches: McqItem[] = topic.id
+    ? pool.filter((m) => m.topicId === topic.id && (!topic.subTopicId || m.subTopicId === topic.subTopicId))
+    : [];
 
-  scored.sort((a, b) => b.score - a.score || a.idx - b.idx);
-
-  const chosen: McqItem[] = [];
+  let chosen: McqItem[] = [];
   const seenQ = new Set<string>();
-  for (const item of scored) {
-    const key = (item.m.question || item.m.questionEn || '').slice(0, 60);
-    if (seenQ.has(key)) continue;
-    seenQ.add(key);
-    chosen.push(item.m);
-    if (chosen.length >= 3) break;
+
+  if (exactMatches.length > 0) {
+    // Pick one question per tier (foundation -> board -> neet/jee), prioritizing
+    // the explicit m.tier and falling back to text-based level classification.
+    const tierOrder: RecallTier[] = ['foundation', 'board', 'neet', 'jee', 'olympiad'];
+    for (const tier of tierOrder) {
+      if (chosen.length >= 3) break;
+      const target = tierToRecallLevel(tier)!;
+      let pick: McqItem | undefined;
+      for (const m of exactMatches) {
+        if (seenQ.has(qKey(m))) continue;
+        if (m.tier === tier) { pick = m; break; }
+      }
+      if (!pick) {
+        for (const m of exactMatches) {
+          if (seenQ.has(qKey(m))) continue;
+          if (mcqLevelByText(m) === target) { pick = m; break; }
+        }
+      }
+      if (pick) {
+        seenQ.add(qKey(pick));
+        chosen.push(pick);
+      }
+    }
+    // Fill remaining slots (up to 3) with any untaken exact-match question so a
+    // topic never returns fewer questions than it has, even if some tiers are absent.
+    for (const m of exactMatches) {
+      if (chosen.length >= 3) break;
+      if (seenQ.has(qKey(m))) continue;
+      seenQ.add(qKey(m));
+      chosen.push(m);
+    }
+  } else {
+    // Fallback (topicId missing — untagged legacy chapters): keyword overlap +
+    // slight rotational offset so consecutive topics pull distinct questions.
+    const topicWords = `${topic.title} ${topic.plainText.slice(0, 500)}`
+      .toLowerCase()
+      .replace(/[^\p{L}\p{N}\s]/gu, ' ')
+      .split(/\s+/)
+      .filter((w) => w.length >= 3);
+    const wordSet = new Set(topicWords);
+
+    const scored = pool.map((m, i) => {
+      const qStr = `${m.question || ''} ${m.questionEn || ''} ${(m.options || []).join(' ')} ${m.explanation || ''}`.toLowerCase();
+      let score = 0;
+      wordSet.forEach((w) => {
+        if (qStr.includes(w)) score += w.length >= 5 ? 3 : 1;
+      });
+      const rotBonus = ((i + topic.index * 3) % Math.max(1, pool.length)) === 0 ? 1 : 0;
+      return { m, score: score + rotBonus, idx: i };
+    });
+
+    scored.sort((a, b) => b.score - a.score || a.idx - b.idx);
+
+    for (const item of scored) {
+      const key = qKey(item.m);
+      if (seenQ.has(key)) continue;
+      seenQ.add(key);
+      chosen.push(item.m);
+      if (chosen.length >= 3) break;
+    }
   }
 
   // Fallback synthesis from definitions / facts if chapter has fewer than 2 MCQs

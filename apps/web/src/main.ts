@@ -215,7 +215,6 @@ import {
 } from './services/featureControlService';
 import type { AdminQuestionType, CompactSubjectSummary, SyncedAdminQuestion } from './services/adminQuestionSyncService';
 import {
-  BIHAR_DISTRICTS,
   getOrCreateLocalDeviceUuid,
   getLocalStudentDistrict,
   getStudentIdentity,
@@ -1027,7 +1026,6 @@ const state = {
   silentOtaSyncedOnce: false,
   onboardingOpen: !isOnboardingDone(),
   onboardingStep: 1 as 1 | 2 | 3,
-  onboardingStepDir: 'next' as 'next' | 'prev',
   onboardingDraft: {
     studentName: initialSettings.studentName || '',
     studentDistrict: getLocalStudentDistrict(),
@@ -20303,8 +20301,6 @@ function bindEvents(): void {
   // 1-Step Setup Wizard (Student Name + Class chips; everything else uses smart defaults from Settings)
   document.getElementById('btnRelaunchOnboardingWizard')?.addEventListener('click', () => {
     state.settingsModalOpen = false;
-    state.onboardingStep = 1;
-    state.onboardingStepDir = 'next';
     state.onboardingDraft = {
       studentName: state.settings.studentName || '',
       studentDistrict: getLocalStudentDistrict(),

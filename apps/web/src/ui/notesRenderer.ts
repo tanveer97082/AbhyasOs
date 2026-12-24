@@ -627,6 +627,10 @@ export function buildStructuredNotesHtml(deps: NotesRendererDeps, chapter: Chapt
 
 export interface ChapterTopicSection {
   index: number;
+  /** Stable taxonomy topic id (e.g. biology-1-t1). Populated at call sites from topic_taxonomy.json so the recall gate can filter exact topic questions. */
+  id?: string;
+  /** Stable taxonomy sub-topic id when the section maps to a single NCERT sub-topic. */
+  subTopicId?: string;
   title: string;
   html: string;
   plainText: string;
@@ -686,6 +690,8 @@ export function extractChapterTopics(
         const plain = (sec.textContent || '').replace(/\s+/g, ' ').trim();
         topics.push({
           index: topics.length,
+          id: (sec as HTMLElement).dataset.topicId || undefined,
+          subTopicId: (sec as HTMLElement).dataset.subTopicId || undefined,
           title,
           html: sec.outerHTML,
           plainText: plain,

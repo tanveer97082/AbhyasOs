@@ -57,6 +57,8 @@ export interface McqItem {
   source?: string;
   difficulty?: string;
   layer?: 1 | 2 | 3 | 4;
+  /** Question difficulty tier for topic-wise recall & test building. Absent => inferred by recall classifier. */
+  tier?: 'foundation' | 'board' | 'neet' | 'jee' | 'olympiad';
   topicId?: string;
   topicCode?: string;
   subTopicId?: string;

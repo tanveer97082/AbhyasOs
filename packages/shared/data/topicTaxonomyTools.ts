@@ -13,6 +13,16 @@ export interface NcertTopic {
   subTopics?: NcertSubTopic[];
 }
 
+/**
+ * Topic taxonomy keyed by subject id, then chapter id (string), then topics.
+ *
+ * Shape is class-aware and exam-aware: subject ids may be plain legacy keys
+ * (biology, physics, … — Class 12 NCERT, kept as backward-compatible fallback),
+ * class-12 CBSE keys (biologycb12, physicscb12, …) or competitive keys
+ * (neet_jee_biology, …). Class 6-11 and full competitive depth ship via R2
+ * (Phase 3); until then `getChapterNcertTopics` falls back to keyPointGroups
+ * for subjects/chapters without taxonomy entries.
+ */
 export type TopicTaxonomyMap = Record<string, Record<string, NcertTopic[]>>;
 
 export interface ChapterLikeForTopics {

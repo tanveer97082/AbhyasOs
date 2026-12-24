@@ -6,30 +6,48 @@
 import { esc } from '@shared/utils/mathSanitizer';
 import { isUrduSubjectId } from '@shared/utils/subjectScopeShared';
 import { renderSubjectIndicatorBadgeHtml } from './studentAvatars';
+import {
+  buildChapterPyqFlowHtml,
+  buildExpected2027Html,
+  buildNotesReaderBarHtml,
+  buildStructuredNotesHtml,
+  extractChapterTopics,
+  renderEbooksSubpageHtml,
+} from './notesContentBuilders';
 import type { AppState, NotesTabShellFns } from '../main';
 
 export type NotesTabState = Pick<
   AppState,
   | 'activeChapterId'
+  | 'activeScope'
+  | 'activeSelectedSubTopicIds'
+  | 'activeSelectedTopicIds'
   | 'activeSubjectId'
   | 'activeUnitId'
   | 'bookmarks'
   | 'chapterQuizScores'
   | 'chapterSearchOpen'
+  | 'customDiagramImages'
+  | 'downloadedEbookIds'
+  | 'downloadingEbookIds'
   | 'ebookSelectedSubjectId'
   | 'ebooksCatalog'
   | 'notesActiveTopicIdx'
   | 'notesExpandedUnits'
   | 'notesFullScreen'
+  | 'notesInteractiveQuizAnswers'
   | 'notesPassedTopicKeys'
   | 'notesPrintFriendly'
   | 'notesTopMode'
   | 'notesTopicMode'
   | 'notesViewMode'
+  | 'pdfStatusToast'
   | 'pinnedTopics'
   | 'print'
   | 'settings'
   | 'subjectCache'
+  | 'subjectsIndex'
+  | 'topicTaxonomy'
 >;
 
 export interface NotesTabDeps extends NotesTabShellFns {
@@ -37,7 +55,7 @@ export interface NotesTabDeps extends NotesTabShellFns {
 }
 
 export function renderNotesTabHtml(deps: NotesTabDeps): string {
-  const { state, ui, uiCount, getVisibleSubjects, renderFeatureRestrictedCardHtml, renderEbooksSubpageHtml, formatSubjectDisplayName, useEnglishFor, getSubjectCompletedChaptersCount, formatUnitHeading, isChapterCompleted, getChapterFocusStat, getSelectedChapters, extractChapterTopics, buildStructuredNotesHtml, buildChapterPyqFlowHtml, buildExpected2027Html, buildNotesReaderBarHtml, recordInProgressNote, isFeatureActive, isSubjectEnabled } = deps;
+  const { state, ui, uiCount, getVisibleSubjects, renderFeatureRestrictedCardHtml, formatSubjectDisplayName, useEnglishFor, getSubjectCompletedChaptersCount, formatUnitHeading, isChapterCompleted, getChapterFocusStat, getSelectedChapters, recordInProgressNote, isFeatureActive, isSubjectEnabled } = deps;
   if (!isFeatureActive('notes_reader') && state.notesTopMode !== 'ebooks') {
     if (!isFeatureActive('ebooks_pdf')) return renderFeatureRestrictedCardHtml('notes_reader');
     state.notesTopMode = 'ebooks';
@@ -47,7 +65,7 @@ export function renderNotesTabHtml(deps: NotesTabDeps): string {
   // E-BOOKS CLEAN FULL-SCREEN SUB-PAGE (When a subject is picked in E-Books mode)
   if (state.notesTopMode === 'ebooks' && state.ebookSelectedSubjectId) {
     if (!isFeatureActive('ebooks_pdf')) return renderFeatureRestrictedCardHtml('ebooks_pdf');
-    return renderEbooksSubpageHtml(state.ebookSelectedSubjectId);
+    return renderEbooksSubpageHtml(deps, state.ebookSelectedSubjectId);
   }
 
   // LEVEL 1: NOTES & E-BOOKS MODE TOGGLE + SUBJECT CARDS
@@ -280,7 +298,7 @@ export function renderNotesTabHtml(deps: NotesTabDeps): string {
   const canProgressiveTopics =
     Boolean(currentChapter) && !state.notesPrintFriendly && !state.chapterSearchOpen;
   const singleTopics = canProgressiveTopics && currentChapter
-    ? extractChapterTopics(currentChapter, isUrdu, useEn).map((t, idx) => ({
+    ? extractChapterTopics(deps, currentChapter, isUrdu, useEn).map((t, idx) => ({
         ...t,
         index: idx,
         chapterId: currentChapter.id,
@@ -457,9 +475,9 @@ export function renderNotesTabHtml(deps: NotesTabDeps): string {
       topicToggleBanner +
       chaptersToRender
         .map((ch) => {
-          const notesHtml = buildStructuredNotesHtml(ch, isUrdu, useEn);
-          const pyqHtml = buildChapterPyqFlowHtml(ch, isUrdu, useEn);
-          const exp2027Html = buildExpected2027Html(ch, isUrdu, useEn);
+          const notesHtml = buildStructuredNotesHtml(deps, ch, isUrdu, useEn);
+          const pyqHtml = buildChapterPyqFlowHtml(deps, ch, isUrdu, useEn);
+          const exp2027Html = buildExpected2027Html(deps, ch, isUrdu, useEn);
           const unitLbl = useEn && ch.unitLabelEn ? ch.unitLabelEn : ch.unitLabel || '';
           const headingText = isUrdu
             ? `سبق ${ch.id}: ${esc(ch.titleHindi)}`
@@ -506,6 +524,7 @@ export function renderNotesTabHtml(deps: NotesTabDeps): string {
   }
 
   const controlStripHtml = buildNotesReaderBarHtml(
+    deps,
     sub,
     topicModeActive ? { currentIdx: safeTopicIdx, total: singleTopics.length } : null,
   );

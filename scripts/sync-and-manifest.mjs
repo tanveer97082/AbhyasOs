@@ -193,7 +193,11 @@ function verifyPortalParity() {
 
   const portalJs = fs.readFileSync(portalJsPath, 'utf8');
   const portalCss = fs.readFileSync(portalCssPath, 'utf8');
-  const srcMain = fs.readFileSync(path.join(ROOT, 'apps', 'web', 'src', 'main.ts'), 'utf8');
+  const webSrcRoot = path.join(ROOT, 'apps', 'web', 'src');
+  const srcMain = walkFiles(webSrcRoot)
+    .filter((rel) => rel.endsWith('.ts') && !rel.endsWith('.test.ts'))
+    .map((rel) => fs.readFileSync(path.join(webSrcRoot, rel), 'utf8'))
+    .join('\n');
   const palette = fs.readFileSync(path.join(ROOT, 'apps', 'web', 'public', 'theme-palette.css'), 'utf8');
   const styleFiles = palette + '\n' + fs.readdirSync(path.join(ROOT, 'apps', 'web', 'src', 'styles'))
     .filter((f) => f.endsWith('.css'))

@@ -34,6 +34,10 @@ final class PageController
         };
 
         $viewsDir = dirname(__DIR__, 2) . '/views';
+        if ($activePage === 'admin') {
+            require $viewsDir . '/admin.php';
+            exit;
+        }
         $contentView = $viewsDir . '/' . $activePage . '.php';
 
         require $viewsDir . '/layout.php';

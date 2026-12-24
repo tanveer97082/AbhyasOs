@@ -5,7 +5,10 @@ CREATE TABLE IF NOT EXISTS users (
   name            TEXT NOT NULL,
   email           TEXT NOT NULL UNIQUE,
   password_hash   TEXT NOT NULL,
-  role            TEXT NOT NULL DEFAULT 'student' CHECK (role IN ('student', 'admin')),
+  role            TEXT NOT NULL DEFAULT 'student',
+  is_banned       INTEGER NOT NULL DEFAULT 0,
+  ban_reason      TEXT NULL,
+  banned_at       TEXT NULL,
   student_class   TEXT NOT NULL DEFAULT 'class12',
   board           TEXT NOT NULL DEFAULT 'bseb',
   medium          TEXT NOT NULL DEFAULT 'hi' CHECK (medium IN ('hi', 'en')),
@@ -13,6 +16,7 @@ CREATE TABLE IF NOT EXISTS users (
   updated_at      TEXT NOT NULL DEFAULT (datetime('now'))
 );
 CREATE INDEX IF NOT EXISTS idx_users_role ON users(role);
+CREATE INDEX IF NOT EXISTS idx_users_banned ON users(is_banned);
 
 CREATE TABLE IF NOT EXISTS user_progress (
   id              INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -147,4 +151,55 @@ CREATE TABLE IF NOT EXISTS pinned_topics (
   created_at      TEXT NOT NULL DEFAULT (datetime('now')),
   UNIQUE (user_id, topic_id),
   FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+);
+
+CREATE TABLE IF NOT EXISTS admin_audit_logs (
+  id              INTEGER PRIMARY KEY AUTOINCREMENT,
+  actor_user_id   INTEGER NOT NULL,
+  actor_role      TEXT NOT NULL,
+  action          TEXT NOT NULL,
+  target_type     TEXT NOT NULL,
+  target_id       TEXT NOT NULL,
+  details_json    TEXT NULL,
+  ip_hash         TEXT NOT NULL,
+  created_at      TEXT NOT NULL DEFAULT (datetime('now')),
+  FOREIGN KEY (actor_user_id) REFERENCES users(id) ON DELETE CASCADE
+);
+CREATE INDEX IF NOT EXISTS idx_audit_actor ON admin_audit_logs(actor_user_id, created_at);
+CREATE INDEX IF NOT EXISTS idx_audit_action ON admin_audit_logs(action, created_at);
+
+CREATE TABLE IF NOT EXISTS content_reports (
+  id              INTEGER PRIMARY KEY AUTOINCREMENT,
+  reporter_id     INTEGER NULL,
+  target_type     TEXT NOT NULL DEFAULT 'mcq' CHECK (target_type IN ('mcq', 'chapter', 'team', 'other')),
+  subject_id      TEXT NOT NULL DEFAULT '',
+  chapter_id      INTEGER NOT NULL DEFAULT 0,
+  item_ref        TEXT NOT NULL DEFAULT '',
+  reason          TEXT NOT NULL DEFAULT 'mistake',
+  message         TEXT NOT NULL,
+  status          TEXT NOT NULL DEFAULT 'pending' CHECK (status IN ('pending', 'approved', 'rejected', 'resolved')),
+  reviewed_by     INTEGER NULL,
+  resolution_note TEXT NULL,
+  created_at      TEXT NOT NULL DEFAULT (datetime('now')),
+  resolved_at     TEXT NULL,
+  FOREIGN KEY (reporter_id) REFERENCES users(id) ON DELETE SET NULL,
+  FOREIGN KEY (reviewed_by) REFERENCES users(id) ON DELETE SET NULL
+);
+CREATE INDEX IF NOT EXISTS idx_reports_status ON content_reports(status, created_at);
+CREATE INDEX IF NOT EXISTS idx_reports_subject ON content_reports(subject_id, chapter_id);
+
+CREATE TABLE IF NOT EXISTS role_permissions (
+  role_key          TEXT PRIMARY KEY,
+  display_name      TEXT NOT NULL,
+  description       TEXT NOT NULL DEFAULT '',
+  capabilities_json TEXT NOT NULL,
+  is_system         INTEGER NOT NULL DEFAULT 0,
+  updated_at        TEXT NOT NULL DEFAULT (datetime('now'))
+);
+
+CREATE TABLE IF NOT EXISTS site_settings (
+  setting_key       TEXT PRIMARY KEY,
+  setting_value     TEXT NOT NULL,
+  updated_by        INTEGER NULL,
+  updated_at        TEXT NOT NULL DEFAULT (datetime('now'))
 );

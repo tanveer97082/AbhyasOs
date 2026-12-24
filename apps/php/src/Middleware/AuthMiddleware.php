@@ -33,12 +33,21 @@ final class AuthMiddleware
         }
 
         $stmt = Database::pdo()->prepare(
-            'SELECT id, name, email, role, student_class, board, medium, created_at FROM users WHERE id = :id LIMIT 1'
+            'SELECT id, name, email, role, is_banned, ban_reason, student_class, board, medium, created_at
+             FROM users WHERE id = :id LIMIT 1'
         );
         $stmt->execute([':id' => $userId]);
         $user = $stmt->fetch();
 
-        return is_array($user) ? $user : null;
+        if (!is_array($user)) {
+            return null;
+        }
+        if (!empty($user['is_banned'])) {
+            return null;
+        }
+        $user['role'] = RoleMiddleware::normalizeRole((string) ($user['role'] ?? 'student'));
+
+        return $user;
     }
 
     /**
@@ -48,7 +57,7 @@ final class AuthMiddleware
     {
         $user = self::optionalUser();
         if ($user === null) {
-            Http::error('Authentication required. Please sign in.', 401);
+            Http::error('Authentication required or account suspended.', 401);
         }
         return $user;
     }
@@ -58,10 +67,6 @@ final class AuthMiddleware
      */
     public static function requireAdmin(): array
     {
-        $user = self::requireUser();
-        if (($user['role'] ?? '') !== 'admin') {
-            Http::error('Admin access required.', 403);
-        }
-        return $user;
+        return RoleMiddleware::requireStaff();
     }
 }

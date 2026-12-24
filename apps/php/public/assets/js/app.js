@@ -88,7 +88,6 @@
         updateSessionUi();
         window.dispatchEvent(new CustomEvent('abhyas:auth', { detail: { user: null } }));
         if (document.body.dataset.page === 'dashboard') initDashboard();
-        if (document.body.dataset.page === 'admin') initAdmin();
       } else {
         openAuthModal();
       }
@@ -133,7 +132,6 @@
         window.dispatchEvent(new CustomEvent('abhyas:auth', { detail: { user: currentUser } }));
         const page = document.body.dataset.page;
         if (page === 'dashboard') initDashboard();
-        if (page === 'admin') initAdmin();
       } catch (err) {
         setStatus('authStatus', err.message, 'error');
       }
@@ -739,5 +737,4 @@
   else if (page === 'notes') initNotes();
   else if (page === 'cbt') initCbt();
   else if (page === 'team') initTeam();
-  else if (page === 'admin') initAdmin();
 })();

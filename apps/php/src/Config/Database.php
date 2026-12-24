@@ -88,18 +88,75 @@ final class Database
         }
 
         $exists = $pdo->query(
-            "SELECT COUNT(*) FROM sqlite_master WHERE type = 'table' AND name IN ('users', 'flashcard_mastery', 'pinned_topics')"
+            "SELECT COUNT(*) FROM sqlite_master WHERE type = 'table' AND name IN ('users', 'flashcard_mastery', 'pinned_topics', 'admin_audit_logs', 'content_reports', 'role_permissions', 'site_settings')"
         )->fetchColumn();
 
-        if ((int) $exists >= 3) {
-            return;
+        if ((int) $exists < 7) {
+            $schemaFile = Env::resolvePath('database/schema.sqlite.sql');
+            if (is_file($schemaFile)) {
+                $sql = file_get_contents($schemaFile);
+                if ($sql !== false) {
+                    $pdo->exec($sql);
+                }
+            }
         }
 
-        $schemaFile = Env::resolvePath('database/schema.sqlite.sql');
-        if (is_file($schemaFile)) {
-            $sql = file_get_contents($schemaFile);
-            if ($sql !== false) {
-                $pdo->exec($sql);
+        // Seamless upgrade for pre-existing SQLite DBs missing ban columns on `users`
+        $cols = $pdo->query('PRAGMA table_info(users)')->fetchAll();
+        $colNames = array_column($cols, 'name');
+        if (!in_array('is_banned', $colNames, true)) {
+            $pdo->exec('ALTER TABLE users ADD COLUMN is_banned INTEGER NOT NULL DEFAULT 0');
+        }
+        if (!in_array('ban_reason', $colNames, true)) {
+            $pdo->exec('ALTER TABLE users ADD COLUMN ban_reason TEXT NULL');
+        }
+        if (!in_array('banned_at', $colNames, true)) {
+            $pdo->exec('ALTER TABLE users ADD COLUMN banned_at TEXT NULL');
+        }
+
+        self::seedDefaults($pdo, $driver);
+    }
+
+    /**
+     * Idempotently seeds the 8 default WordPress-style roles and default site flags.
+     */
+    private static function seedDefaults(PDO $pdo, string $driver): void
+    {
+        $roleCount = (int) $pdo->query('SELECT COUNT(*) FROM role_permissions')->fetchColumn();
+        if ($roleCount === 0) {
+            $defaults = \App\Middleware\RoleMiddleware::defaultRoles();
+            $sql = $driver === 'mysql'
+                ? 'INSERT IGNORE INTO role_permissions (role_key, display_name, description, capabilities_json, is_system) VALUES (:k, :n, :d, :c, 1)'
+                : 'INSERT OR IGNORE INTO role_permissions (role_key, display_name, description, capabilities_json, is_system) VALUES (:k, :n, :d, :c, 1)';
+            $stmt = $pdo->prepare($sql);
+            foreach ($defaults as $key => $meta) {
+                $stmt->execute([
+                    ':k' => $key,
+                    ':n' => $meta['display_name'],
+                    ':d' => $meta['description'],
+                    ':c' => json_encode($meta['capabilities'], JSON_UNESCAPED_SLASHES),
+                ]);
+            }
+        }
+
+        $settingCount = (int) $pdo->query('SELECT COUNT(*) FROM site_settings')->fetchColumn();
+        if ($settingCount === 0) {
+            $settings = [
+                'site_title' => 'AbhyasOS',
+                'maintenance_mode' => '0',
+                'countdown_banner_enabled' => '1',
+                'countdown_banner_text' => 'BSEB 2027 Annual Exam begins Feb 2, 2027',
+                'guest_access_enabled' => '1',
+                'default_cbt_tier' => 'board',
+                'default_cbt_count' => '15',
+                'invite_base_url' => 'https://abhyasos.pages.dev',
+            ];
+            $sql = $driver === 'mysql'
+                ? 'INSERT IGNORE INTO site_settings (setting_key, setting_value) VALUES (:k, :v)'
+                : 'INSERT OR IGNORE INTO site_settings (setting_key, setting_value) VALUES (:k, :v)';
+            $stmt = $pdo->prepare($sql);
+            foreach ($settings as $k => $v) {
+                $stmt->execute([':k' => $k, ':v' => $v]);
             }
         }
     }

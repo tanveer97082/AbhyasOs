@@ -12,12 +12,14 @@ use App\Config\Env;
 use App\Controllers\AdminController;
 use App\Controllers\AnalyticsController;
 use App\Controllers\AuthController;
+use App\Controllers\CmsController;
 use App\Controllers\FeedsController;
 use App\Controllers\NotesController;
 use App\Controllers\PageController;
 use App\Controllers\ProgressController;
 use App\Controllers\QuizController;
 use App\Controllers\RevisionController;
+use App\Controllers\RolesAndSettingsController;
 use App\Controllers\TeamController;
 use App\Middleware\CorsMiddleware;
 use App\Middleware\RateLimitMiddleware;
@@ -90,8 +92,41 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
         $method === 'GET' && $path === '/api/papers/list' => (new FeedsController())->listPapers(),
         $method === 'GET' && $path === '/api/papers/get' => (new FeedsController())->getPaper(),
 
-        // Admin
+        // Moderation Reports (user submission)
+        $method === 'POST' && $path === '/api/reports/submit' => (new AdminController())->submitReport(),
+
+        // Admin Core, Helpdesk & Reports (capability-enforced)
         $method === 'GET' && $path === '/api/admin/overview' => (new AdminController())->overview(),
+        $method === 'GET' && $path === '/api/admin/users' => (new AdminController())->users(),
+        $method === 'POST' && $path === '/api/admin/users/role' => (new AdminController())->updateUserRole(),
+        $method === 'POST' && $path === '/api/admin/users/ban' => (new AdminController())->toggleUserBan(),
+        $method === 'POST' && $path === '/api/admin/users/reset-progress' => (new AdminController())->resetUserProgress(),
+        $method === 'POST' && $path === '/api/admin/users/reset-password' => (new AdminController())->resetUserPassword(),
+        $method === 'GET' && $path === '/api/admin/content/chapters' => (new AdminController())->listChapters(),
+        $method === 'POST' && $path === '/api/admin/content/chapter' => (new AdminController())->updateChapter(),
+        $method === 'POST' && $path === '/api/admin/feeds/update' => (new AdminController())->updateFeed(),
+        $method === 'GET' && $path === '/api/admin/reports' => (new AdminController())->reports(),
+        $method === 'POST' && $path === '/api/admin/reports/resolve' => (new AdminController())->resolveReport(),
+        $method === 'GET' && $path === '/api/admin/audit-logs' => (new AdminController())->auditLogs(),
+
+        // wp-admin CMS, Bulk MCQ Tagger, Taxonomy & Media/Ebooks
+        $method === 'GET' && $path === '/api/admin/content/chapter-full' => (new CmsController())->getChapterFull(),
+        $method === 'POST' && $path === '/api/admin/content/chapter-notes' => (new CmsController())->saveChapterNotes(),
+        $method === 'POST' && $path === '/api/admin/content/mcqs/bulk-tag' => (new CmsController())->bulkTagMcqs(),
+        $method === 'GET' && $path === '/api/admin/content/taxonomy' => (new CmsController())->getTaxonomy(),
+        $method === 'POST' && $path === '/api/admin/content/taxonomy' => (new CmsController())->saveTaxonomy(),
+        $method === 'GET' && $path === '/api/admin/media/list' => (new CmsController())->listMedia(),
+        $method === 'POST' && $path === '/api/admin/media/upload' => (new CmsController())->uploadMedia(),
+        $method === 'POST' && $path === '/api/admin/media/ebook' => (new CmsController())->saveEbook(),
+
+        // Custom Role Builder, Feature Flags/Settings & Tools/Backup
+        $method === 'GET' && $path === '/api/admin/roles' => (new RolesAndSettingsController())->listRoles(),
+        $method === 'POST' && $path === '/api/admin/roles/save' => (new RolesAndSettingsController())->saveRole(),
+        $method === 'POST' && $path === '/api/admin/roles/delete' => (new RolesAndSettingsController())->deleteRole(),
+        $method === 'GET' && $path === '/api/admin/settings' => (new RolesAndSettingsController())->getSettings(),
+        $method === 'POST' && $path === '/api/admin/settings' => (new RolesAndSettingsController())->saveSettings(),
+        $method === 'GET' && $path === '/api/admin/tools/health' => (new RolesAndSettingsController())->healthCheck(),
+        $method === 'GET' && $path === '/api/admin/tools/export' => (new RolesAndSettingsController())->exportBackup(),
 
         default => Http::error('API endpoint not found.', 404),
     };

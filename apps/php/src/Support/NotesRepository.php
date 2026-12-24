@@ -302,6 +302,83 @@ final class NotesRepository
     }
 
     /**
+     * Resolves the relative JSON file path for a chapter from `subjects_index.json`.
+     */
+    public function chapterRelativePath(string $class, string $subject, int $chapterId): ?string
+    {
+        if ($chapterId < 1 || $chapterId > 200) {
+            return null;
+        }
+        $subjectId = $this->resolveSubjectId($class, $subject);
+        $entry = $this->findSubjectEntry($subjectId);
+        if ($entry === null || !isset($entry['c']) || !is_array($entry['c'])) {
+            return null;
+        }
+        foreach ($entry['c'] as $ch) {
+            if (is_array($ch) && (int) ($ch['i'] ?? 0) === $chapterId && isset($ch['f']) && is_string($ch['f'])) {
+                $rel = ltrim(str_replace('\\', '/', $ch['f']), '/');
+                if ($rel !== '' && !str_contains($rel, '..') && !str_contains($rel, "\0") && str_ends_with($rel, '.json')) {
+                    return $rel;
+                }
+            }
+        }
+        return null;
+    }
+
+    /**
+     * Atomically writes JSON strictly confined inside `NOTES_DATA_DIR`.
+     * Prevents path traversal and partial writes via temp file + rename.
+     *
+     * @param array<mixed> $payload
+     */
+    public function writeSafeJson(string $relativePath, array $payload): bool
+    {
+        $cleanRel = ltrim(str_replace('\\', '/', $relativePath), '/');
+        if (
+            $cleanRel === '' ||
+            str_contains($cleanRel, '..') ||
+            str_contains($cleanRel, "\0") ||
+            !str_ends_with(strtolower($cleanRel), '.json')
+        ) {
+            return false;
+        }
+
+        $baseReal = realpath($this->baseDir);
+        if ($baseReal === false) {
+            return false;
+        }
+
+        $targetPath = $baseReal . DIRECTORY_SEPARATOR . str_replace('/', DIRECTORY_SEPARATOR, $cleanRel);
+        $parentDir = dirname($targetPath);
+        if (!is_dir($parentDir) && !mkdir($parentDir, 0750, true) && !is_dir($parentDir)) {
+            return false;
+        }
+
+        $parentReal = realpath($parentDir);
+        if ($parentReal === false || ($parentReal !== $baseReal && !str_starts_with($parentReal, $baseReal . DIRECTORY_SEPARATOR))) {
+            return false;
+        }
+
+        $finalPath = $parentReal . DIRECTORY_SEPARATOR . basename($targetPath);
+        $encoded = json_encode($payload, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+        if ($encoded === false) {
+            return false;
+        }
+
+        $tmpPath = $finalPath . '.tmp.' . bin2hex(random_bytes(4));
+        if (file_put_contents($tmpPath, $encoded, LOCK_EX) === false) {
+            @unlink($tmpPath);
+            return false;
+        }
+
+        if (!rename($tmpPath, $finalPath)) {
+            @unlink($tmpPath);
+            return false;
+        }
+        return true;
+    }
+
+    /**
      * Lists safe JSON pack filenames (without `.json`) inside an allowlisted subdirectory.
      *
      * @return array<int, string>

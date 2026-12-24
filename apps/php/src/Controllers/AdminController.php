@@ -5,52 +5,465 @@ namespace App\Controllers;
 
 use App\Config\Database;
 use App\Middleware\AuthMiddleware;
+use App\Middleware\RateLimitMiddleware;
+use App\Middleware\RoleMiddleware;
+use App\Support\AuditLogger;
 use App\Support\Http;
 use App\Support\NotesRepository;
 
 /**
- * Admin-only overview and analytics endpoints protected by AuthMiddleware::requireAdmin().
+ * Core Admin Controller (WordPress-style dashboard metrics, user & helpdesk ops, feeds, reports, audit logs).
+ * CMS & Custom Role Builder endpoints live in CmsController and RolesAndSettingsController.
  */
 final class AdminController
 {
+    private const ALLOWED_FEED_FILES = [
+        'notices' => 'bseb_2027_notices.json',
+        'jee' => 'jee_official_feed.json',
+        'neet' => 'neet_official_feed.json',
+        'ebooks' => 'official_ebooks.json',
+    ];
+
+    public function __construct(
+        private readonly NotesRepository $notes = new NotesRepository()
+    ) {
+    }
+
     public function overview(): never
     {
-        AuthMiddleware::requireAdmin();
+        $actor = RoleMiddleware::requireStaff();
         $pdo = Database::pdo();
 
         $totalUsers = (int) $pdo->query('SELECT COUNT(*) FROM users')->fetchColumn();
+        $activeTeachers = (int) $pdo->query("SELECT COUNT(*) FROM users WHERE role = 'teacher' AND is_banned = 0")->fetchColumn();
+        $bannedUsers = (int) $pdo->query('SELECT COUNT(*) FROM users WHERE is_banned = 1')->fetchColumn();
         $totalAttempts = (int) $pdo->query("SELECT COUNT(*) FROM quiz_attempts WHERE status = 'submitted'")->fetchColumn();
+        $todaySql = Database::driver() === 'mysql'
+            ? "SELECT COUNT(*) FROM quiz_attempts WHERE status = 'submitted' AND DATE(submitted_at) = CURDATE()"
+            : "SELECT COUNT(*) FROM quiz_attempts WHERE status = 'submitted' AND date(submitted_at) = date('now')";
+        $todayAttempts = (int) ($pdo->query($todaySql)->fetchColumn() ?: 0);
+
         $totalTeams = (int) $pdo->query('SELECT COUNT(*) FROM teams')->fetchColumn();
+        $pendingReportsCount = (int) $pdo->query("SELECT COUNT(*) FROM content_reports WHERE status = 'pending'")->fetchColumn();
         $avgAccuracy = (float) ($pdo->query(
             "SELECT COALESCE(AVG(accuracy_pct), 0) FROM quiz_attempts WHERE status = 'submitted'"
         )->fetchColumn() ?: 0);
 
-        $users = $pdo->query(
-            'SELECT id, name, email, role, student_class, board, medium, created_at
-             FROM users ORDER BY created_at DESC LIMIT 50'
-        )->fetchAll();
+        $roleRows = $pdo->query('SELECT role, COUNT(*) AS cnt FROM users GROUP BY role')->fetchAll();
+        $usersByRole = [];
+        foreach ($roleRows as $rr) {
+            $rKey = RoleMiddleware::normalizeRole((string) $rr['role']);
+            $usersByRole[$rKey] = ($usersByRole[$rKey] ?? 0) + (int) $rr['cnt'];
+        }
+
+        $subjects = $this->notes->subjectsIndex();
+        $chapterCount = 0;
+        foreach ($subjects as $s) {
+            if (is_array($s['c'] ?? null)) {
+                $chapterCount += count($s['c']);
+            }
+        }
 
         $teams = $pdo->query(
             'SELECT t.code, t.name, t.class_id, t.subject_id, t.tier, t.created_at,
                     (SELECT COUNT(*) FROM team_members tm WHERE tm.team_id = t.id) AS member_count
-             FROM teams t ORDER BY t.created_at DESC LIMIT 50'
+             FROM teams t ORDER BY t.created_at DESC LIMIT 20'
         )->fetchAll();
 
-        $notes = new NotesRepository();
-        $subjectsCount = count($notes->subjectsIndex());
+        $recentActivity = $pdo->query(
+            'SELECT action, target_type, target_id, actor_role, created_at
+             FROM admin_audit_logs ORDER BY created_at DESC LIMIT 8'
+        )->fetchAll();
+
+        $pendingReports = $pdo->query(
+            "SELECT id, target_type, subject_id, item_ref, message, created_at
+             FROM content_reports WHERE status = 'pending' ORDER BY created_at DESC LIMIT 6"
+        )->fetchAll();
 
         Http::json([
             'ok' => true,
+            'role' => $actor['role'],
+            'capabilities' => RoleMiddleware::capabilitiesFor((string) $actor['role']),
+            'permissions' => RoleMiddleware::permissionsFor((string) $actor['role']),
             'metrics' => [
                 'users' => $totalUsers,
+                'activeTeachers' => $activeTeachers,
+                'bannedUsers' => $bannedUsers,
+                'usersByRole' => $usersByRole,
                 'submittedQuizzes' => $totalAttempts,
+                'todayQuizzes' => $todayAttempts,
                 'teams' => $totalTeams,
+                'pendingReports' => $pendingReportsCount,
                 'avgAccuracyPct' => round($avgAccuracy, 1),
-                'indexedSubjects' => $subjectsCount,
+                'indexedSubjects' => count($subjects),
+                'indexedChapters' => $chapterCount,
                 'dbDriver' => Database::driver(),
             ],
-            'users' => $users,
             'teams' => $teams,
+            'recentActivity' => $recentActivity,
+            'pendingReports' => $pendingReports,
         ]);
+    }
+
+    public function users(): never
+    {
+        RoleMiddleware::requireCapability('manage_users');
+        $q = trim((string) ($_GET['q'] ?? ''));
+        $role = strtolower(trim((string) ($_GET['role'] ?? '')));
+        $banned = trim((string) ($_GET['banned'] ?? ''));
+
+        $where = [];
+        $params = [];
+        if ($q !== '') {
+            $where[] = '(name LIKE :q OR email LIKE :q)';
+            $params[':q'] = '%' . $q . '%';
+        }
+        if ($role !== '' && preg_match('/^[a-z0-9_]{2,48}$/', $role) === 1) {
+            $where[] = 'role = :role';
+            $params[':role'] = $role;
+        }
+        if ($banned === '0' || $banned === '1') {
+            $where[] = 'is_banned = :banned';
+            $params[':banned'] = (int) $banned;
+        }
+
+        $sql = 'SELECT id, name, email, role, is_banned, ban_reason, student_class, board, medium, created_at FROM users';
+        if ($where !== []) {
+            $sql .= ' WHERE ' . implode(' AND ', $where);
+        }
+        $sql .= ' ORDER BY created_at DESC LIMIT 100';
+
+        $stmt = Database::pdo()->prepare($sql);
+        $stmt->execute($params);
+        $users = $stmt->fetchAll();
+
+        foreach ($users as &$u) {
+            $u['role'] = RoleMiddleware::normalizeRole((string) ($u['role'] ?? 'student'));
+            $u['is_banned'] = (int) ($u['is_banned'] ?? 0) === 1;
+        }
+        unset($u);
+
+        Http::json(['ok' => true, 'count' => count($users), 'users' => $users]);
+    }
+
+    public function updateUserRole(): never
+    {
+        $actor = RoleMiddleware::requireSuperAdmin();
+        $body = Http::jsonBody();
+
+        $userId = (int) ($body['userId'] ?? 0);
+        $newRole = RoleMiddleware::normalizeRole((string) ($body['role'] ?? ''));
+        $allRoles = RoleMiddleware::loadRoles();
+
+        if ($userId <= 0 || !isset($allRoles[$newRole])) {
+            Http::error('Valid userId and defined role are required.', 422);
+        }
+
+        $pdo = Database::pdo();
+        $stmt = $pdo->prepare('SELECT id, email, role FROM users WHERE id = :id LIMIT 1');
+        $stmt->execute([':id' => $userId]);
+        $target = $stmt->fetch();
+        if (!is_array($target)) {
+            Http::error('User not found.', 404);
+        }
+
+        $oldRole = RoleMiddleware::normalizeRole((string) $target['role']);
+        if ($userId === (int) $actor['id'] && $newRole !== 'super_admin') {
+            Http::error('You cannot demote your own Super Admin account.', 409);
+        }
+        if ($oldRole === 'super_admin' && $newRole !== 'super_admin') {
+            $cnt = (int) $pdo->query("SELECT COUNT(*) FROM users WHERE role = 'super_admin'")->fetchColumn();
+            if ($cnt <= 1) {
+                Http::error('Cannot demote the last remaining Super Admin.', 409);
+            }
+        }
+
+        $upd = $pdo->prepare('UPDATE users SET role = :role WHERE id = :id');
+        $upd->execute([':role' => $newRole, ':id' => $userId]);
+        AuditLogger::record($actor, 'user.role_change', 'user', (string) $userId, ['email' => $target['email'], 'from' => $oldRole, 'to' => $newRole]);
+
+        Http::json(['ok' => true, 'userId' => $userId, 'role' => $newRole]);
+    }
+
+    public function toggleUserBan(): never
+    {
+        $actor = RoleMiddleware::requireSuperAdmin();
+        $body = Http::jsonBody();
+        $userId = (int) ($body['userId'] ?? 0);
+        $banned = !empty($body['banned']);
+        $reason = substr(trim((string) ($body['reason'] ?? '')), 0, 255);
+
+        if ($userId <= 0 || $userId === (int) $actor['id']) {
+            Http::error('Valid target userId required (cannot suspend yourself).', 422);
+        }
+
+        $pdo = Database::pdo();
+        if ($banned) {
+            $sql = Database::driver() === 'mysql'
+                ? 'UPDATE users SET is_banned = 1, ban_reason = :reason, banned_at = NOW() WHERE id = :id'
+                : "UPDATE users SET is_banned = 1, ban_reason = :reason, banned_at = datetime('now') WHERE id = :id";
+            $stmt = $pdo->prepare($sql);
+            $stmt->execute([':reason' => $reason !== '' ? $reason : 'Suspended by administrator.', ':id' => $userId]);
+        } else {
+            $stmt = $pdo->prepare('UPDATE users SET is_banned = 0, ban_reason = NULL, banned_at = NULL WHERE id = :id');
+            $stmt->execute([':id' => $userId]);
+        }
+
+        AuditLogger::record($actor, $banned ? 'user.ban' : 'user.unban', 'user', (string) $userId, ['reason' => $reason]);
+        Http::json(['ok' => true, 'userId' => $userId, 'banned' => $banned]);
+    }
+
+    /**
+     * POST /api/admin/users/reset-progress (Helpdesk `support` + `super_admin` + `admin`)
+     */
+    public function resetUserProgress(): never
+    {
+        $actor = RoleMiddleware::requireCapability('manage_users');
+        $body = Http::jsonBody();
+        $userId = (int) ($body['userId'] ?? 0);
+        if ($userId <= 0) {
+            Http::error('Valid userId required.', 422);
+        }
+        $pdo = Database::pdo();
+        $pdo->prepare('DELETE FROM user_progress WHERE user_id = :uid')->execute([':uid' => $userId]);
+        $pdo->prepare('DELETE FROM flashcard_mastery WHERE user_id = :uid')->execute([':uid' => $userId]);
+        AuditLogger::record($actor, 'user.reset_progress', 'user', (string) $userId, []);
+        Http::json(['ok' => true, 'userId' => $userId]);
+    }
+
+    /**
+     * POST /api/admin/users/reset-password (Helpdesk `manage_users` — never logs plaintext password)
+     */
+    public function resetUserPassword(): never
+    {
+        $actor = RoleMiddleware::requireCapability('manage_users');
+        $body = Http::jsonBody();
+        $userId = (int) ($body['userId'] ?? 0);
+        $newPassword = (string) ($body['newPassword'] ?? '');
+        if ($userId <= 0 || strlen($newPassword) < 8 || strlen($newPassword) > 128) {
+            Http::error('Provide userId and a new password (8-128 chars).', 422);
+        }
+        $hash = password_hash($newPassword, PASSWORD_DEFAULT);
+        Database::pdo()->prepare('UPDATE users SET password_hash = :hash WHERE id = :id')->execute([':hash' => $hash, ':id' => $userId]);
+        AuditLogger::record($actor, 'user.reset_password', 'user', (string) $userId, []);
+        Http::json(['ok' => true, 'userId' => $userId]);
+    }
+
+    public function listChapters(): never
+    {
+        RoleMiddleware::requireAnyCapability(['edit_chapters', 'publish_chapters', 'manage_mcqs']);
+        $class = trim((string) ($_GET['class'] ?? ''));
+        $subject = trim((string) ($_GET['subject'] ?? ''));
+
+        $rows = [];
+        if ($subject !== '') {
+            $resolved = $this->notes->resolveSubjectId($class !== '' ? $class : 'class12', $subject);
+            $entry = $this->notes->findSubjectEntry($resolved);
+            if ($entry !== null && is_array($entry['c'] ?? null)) {
+                foreach ($entry['c'] as $ch) {
+                    if (!is_array($ch)) {
+                        continue;
+                    }
+                    $rel = (string) ($ch['f'] ?? '');
+                    $loaded = $this->notes->readSafeJson($rel);
+                    $rows[] = [
+                        'subjectId' => $resolved,
+                        'chapterId' => (int) ($ch['i'] ?? 0),
+                        'titleEn' => (string) ($ch['e'] ?? ''),
+                        'titleHi' => (string) ($ch['h'] ?? ''),
+                        'file' => $rel,
+                        'presentOnDisk' => $loaded !== null,
+                        'mcqCount' => is_array($loaded['mcqs'] ?? null) ? count($loaded['mcqs']) : 0,
+                        'publishStatus' => (string) ($loaded['publishStatus'] ?? 'published'),
+                    ];
+                }
+            }
+        } else {
+            foreach (array_slice($this->notes->subjectsIndex(), 0, 30) as $s) {
+                $rows[] = [
+                    'subjectId' => (string) ($s['i'] ?? ''),
+                    'titleEn' => (string) ($s['e'] ?? ''),
+                    'chaptersCount' => is_array($s['c'] ?? null) ? count($s['c']) : 0,
+                ];
+            }
+        }
+        Http::json(['ok' => true, 'count' => count($rows), 'items' => $rows]);
+    }
+
+    public function updateChapter(): never
+    {
+        $actor = RoleMiddleware::requireAnyCapability(['edit_chapters', 'manage_mcqs']);
+        $body = Http::jsonBody();
+        $relPath = $this->notes->chapterRelativePath(
+            trim((string) ($body['class'] ?? 'class12')),
+            trim((string) ($body['subject'] ?? 'physics')),
+            (int) ($body['chapterId'] ?? 0)
+        );
+        if ($relPath === null) {
+            Http::error('Unknown chapter mapping.', 404);
+        }
+
+        if (!empty($body['mcqId']) && is_string($body['mcqId'])) {
+            $chapter = $this->notes->readSafeJson($relPath);
+            if ($chapter === null || !is_array($chapter['mcqs'] ?? null)) {
+                Http::error('Chapter JSON not present on disk.', 404);
+            }
+            $mcqId = trim($body['mcqId']);
+            $topicId = substr(trim((string) ($body['topicId'] ?? '')), 0, 120);
+            $tier = strtolower(trim((string) ($body['tier'] ?? '')));
+            $layerMap = ['foundation' => 1, 'board' => 2, 'neet' => 3, 'jee' => 4];
+            $levelMap = ['foundation' => 'L1', 'board' => 'L2', 'neet' => 'L3', 'jee' => 'L4'];
+
+            $found = false;
+            foreach ($chapter['mcqs'] as &$mcq) {
+                if (is_array($mcq) && ($mcq['id'] ?? '') === $mcqId) {
+                    if ($topicId !== '') {
+                        $mcq['topicId'] = $topicId;
+                    }
+                    if (isset($layerMap[$tier])) {
+                        $mcq['layer'] = $layerMap[$tier];
+                        $mcq['level'] = $levelMap[$tier];
+                        $mcq['tier'] = $tier;
+                    }
+                    $found = true;
+                    break;
+                }
+            }
+            unset($mcq);
+            if (!$found) {
+                Http::error('MCQ not found in chapter.', 404);
+            }
+            $this->notes->writeSafeJson($relPath, $chapter);
+            AuditLogger::record($actor, 'content.mcq_tag', 'mcq', $mcqId, ['topicId' => $topicId, 'tier' => $tier]);
+            Http::json(['ok' => true, 'file' => $relPath, 'mcqId' => $mcqId]);
+        }
+
+        if (is_array($body['chapter'] ?? null)) {
+            $payload = $body['chapter'];
+            $payload['id'] = (int) ($body['chapterId'] ?? 1);
+            $this->notes->writeSafeJson($relPath, $payload);
+            AuditLogger::record($actor, 'content.chapter_write', 'chapter', $relPath, []);
+            Http::json(['ok' => true, 'file' => $relPath]);
+        }
+        Http::error('Provide mcqId or chapter JSON.', 422);
+    }
+
+    public function updateFeed(): never
+    {
+        $actor = RoleMiddleware::requireAnyCapability(['edit_chapters', 'publish_chapters', 'manage_options']);
+        $body = Http::jsonBody();
+        $type = strtolower(trim((string) ($body['type'] ?? 'notices')));
+        if (!isset(self::ALLOWED_FEED_FILES[$type])) {
+            Http::error('Invalid feed type.', 422);
+        }
+        $file = self::ALLOWED_FEED_FILES[$type];
+
+        if ($type === 'notices' && is_array($body['item'] ?? null)) {
+            $existing = $this->notes->readSafeJson($file) ?? [];
+            $item = $body['item'];
+            $title = trim((string) ($item['titleEn'] ?? $item['titleHi'] ?? ''));
+            if ($title === '') {
+                Http::error('Notice title is required.', 422);
+            }
+            $urlRaw = trim((string) ($item['url'] ?? ''));
+            $safeUrl = in_array(strtolower((string) parse_url($urlRaw, PHP_URL_SCHEME)), ['http', 'https'], true) ? substr($urlRaw, 0, 500) : '';
+            $notice = [
+                'id' => 'notice-' . time(),
+                'issuedDate' => date('Y-m-d'),
+                'category' => substr(trim((string) ($item['category'] ?? 'Official Update')), 0, 80),
+                'circularNo' => substr(trim((string) ($item['circularNo'] ?? '')), 0, 40),
+                'titleEn' => substr($title, 0, 300),
+                'titleHi' => substr(trim((string) ($item['titleHi'] ?? $title)), 0, 300),
+                'summaryEn' => substr(trim((string) ($item['summaryEn'] ?? '')), 0, 800),
+                'url' => $safeUrl,
+                'pdfUrl' => $safeUrl,
+            ];
+            array_unshift($existing, $notice);
+            $this->notes->writeSafeJson($file, $existing);
+            AuditLogger::record($actor, 'feed.notice_add', 'feed', $file, ['id' => $notice['id']]);
+            Http::json(['ok' => true, 'notice' => $notice], 201);
+        }
+
+        if (is_array($body['data'] ?? null)) {
+            $this->notes->writeSafeJson($file, $body['data']);
+            AuditLogger::record($actor, 'feed.replace', 'feed', $file, []);
+            Http::json(['ok' => true, 'file' => $file]);
+        }
+        Http::error('Provide notice item or feed data.', 422);
+    }
+
+    public function submitReport(): never
+    {
+        RateLimitMiddleware::check('report_submit', 20);
+        $user = AuthMiddleware::requireUser();
+        $body = Http::jsonBody();
+        $targetType = in_array($body['targetType'] ?? '', ['mcq', 'chapter', 'team', 'other'], true) ? (string) $body['targetType'] : 'mcq';
+        $message = substr(trim((string) ($body['message'] ?? '')), 0, 1000);
+        if (mb_strlen($message) < 5) {
+            Http::error('Please describe the issue (at least 5 characters).', 422);
+        }
+        $pdo = Database::pdo();
+        $pdo->prepare(
+            'INSERT INTO content_reports (reporter_id, target_type, subject_id, chapter_id, item_ref, reason, message)
+             VALUES (:rid, :tt, :sid, :chid, :iref, :reason, :msg)'
+        )->execute([
+            ':rid' => (int) $user['id'],
+            ':tt' => $targetType,
+            ':sid' => substr(trim((string) ($body['subjectId'] ?? '')), 0, 64),
+            ':chid' => max(0, (int) ($body['chapterId'] ?? 0)),
+            ':iref' => substr(trim((string) ($body['itemRef'] ?? '')), 0, 160),
+            ':reason' => substr(trim((string) ($body['reason'] ?? 'mistake')), 0, 80),
+            ':msg' => $message,
+        ]);
+        Http::json(['ok' => true, 'reportId' => (int) $pdo->lastInsertId()], 201);
+    }
+
+    public function reports(): never
+    {
+        RoleMiddleware::requireCapability('moderate_reports');
+        $status = strtolower(trim((string) ($_GET['status'] ?? '')));
+        $sql = 'SELECT r.id, r.target_type, r.subject_id, r.chapter_id, r.item_ref, r.reason, r.message, r.status, r.resolution_note, r.created_at,
+                       u.name AS reporter_name
+                FROM content_reports r LEFT JOIN users u ON u.id = r.reporter_id';
+        $params = [];
+        if (in_array($status, ['pending', 'approved', 'rejected', 'resolved'], true)) {
+            $sql .= ' WHERE r.status = :st';
+            $params[':st'] = $status;
+        }
+        $sql .= ' ORDER BY r.created_at DESC LIMIT 100';
+        $stmt = Database::pdo()->prepare($sql);
+        $stmt->execute($params);
+        $rows = $stmt->fetchAll();
+        Http::json(['ok' => true, 'count' => count($rows), 'reports' => $rows]);
+    }
+
+    public function resolveReport(): never
+    {
+        $actor = RoleMiddleware::requireCapability('moderate_reports');
+        $body = Http::jsonBody();
+        $id = (int) ($body['reportId'] ?? 0);
+        $st = strtolower(trim((string) ($body['status'] ?? 'resolved')));
+        $note = substr(trim((string) ($body['note'] ?? '')), 0, 500);
+        if ($id <= 0 || !in_array($st, ['approved', 'rejected', 'resolved'], true)) {
+            Http::error('Valid reportId and status required.', 422);
+        }
+        $sql = Database::driver() === 'mysql'
+            ? 'UPDATE content_reports SET status = :st, reviewed_by = :uid, resolution_note = :note, resolved_at = NOW() WHERE id = :id'
+            : "UPDATE content_reports SET status = :st, reviewed_by = :uid, resolution_note = :note, resolved_at = datetime('now') WHERE id = :id";
+        Database::pdo()->prepare($sql)->execute([':st' => $st, ':uid' => (int) $actor['id'], ':note' => $note, ':id' => $id]);
+        AuditLogger::record($actor, 'report.resolve', 'report', (string) $id, ['status' => $st]);
+        Http::json(['ok' => true, 'reportId' => $id, 'status' => $st]);
+    }
+
+    public function auditLogs(): never
+    {
+        RoleMiddleware::requireAnyCapability(['manage_options', 'manage_users']);
+        $logs = Database::pdo()->query(
+            'SELECT l.id, l.actor_user_id, l.actor_role, l.action, l.target_type, l.target_id, l.details_json, l.created_at,
+                    u.name AS actor_name
+             FROM admin_audit_logs l LEFT JOIN users u ON u.id = l.actor_user_id
+             ORDER BY l.created_at DESC LIMIT 100'
+        )->fetchAll();
+        Http::json(['ok' => true, 'count' => count($logs), 'logs' => $logs]);
     }
 }

@@ -238,5 +238,13 @@ th { color: var(--muted); font-size: 0.78rem; text-transform: uppercase; letter-
 .progress-fill.is-warn { background: var(--warn); }
 
 @media (max-width: 560px) {
-  .kpi-grid-4, .quick-rev-grid, .tabs-4 { grid-template-columns: 1fr; }
+  .kpi-grid-4, .quick-rev-grid, .tabs-4, .tabs-5 { grid-template-columns: 1fr; }
+}
+
+/* RBAC Admin Console */
+[hidden] { display: none !important; }
+.tabs-5 { grid-template-columns: repeat(5, 1fr); }
+tr.is-banned td { color: var(--danger); opacity: 0.9; }
+@media (max-width: 860px) {
+  .tabs-5 { grid-template-columns: repeat(2, 1fr); }
 }

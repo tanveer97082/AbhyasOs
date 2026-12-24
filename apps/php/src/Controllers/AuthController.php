@@ -7,6 +7,7 @@ use App\Config\Database;
 use App\Config\Env;
 use App\Middleware\AuthMiddleware;
 use App\Middleware\RateLimitMiddleware;
+use App\Middleware\RoleMiddleware;
 use App\Support\Http;
 use App\Support\TokenService;
 
@@ -101,7 +102,7 @@ final class AuthController
         }
 
         $stmt = Database::pdo()->prepare(
-            'SELECT id, name, email, password_hash, role, student_class, board, medium FROM users WHERE email = :email LIMIT 1'
+            'SELECT id, name, email, password_hash, role, is_banned, ban_reason, student_class, board, medium FROM users WHERE email = :email LIMIT 1'
         );
         $stmt->execute([':email' => $email]);
         $row = $stmt->fetch();
@@ -109,21 +110,35 @@ final class AuthController
         if (!is_array($row) || !password_verify($password, (string) $row['password_hash'])) {
             Http::error('Invalid email or password.', 401);
         }
+        if (!empty($row['is_banned'])) {
+            $reason = trim((string) ($row['ban_reason'] ?? 'Account suspended by administrator.'));
+            Http::error($reason !== '' ? $reason : 'Account suspended.', 403);
+        }
 
         unset($row['password_hash']);
+        $row['role'] = RoleMiddleware::normalizeRole((string) ($row['role'] ?? 'student'));
         $token = TokenService::issue([
             'sub' => (int) $row['id'],
             'role' => (string) $row['role'],
             'email' => (string) $row['email'],
         ]);
 
-        Http::json(['ok' => true, 'token' => $token, 'user' => $row]);
+        Http::json([
+            'ok' => true,
+            'token' => $token,
+            'user' => $row,
+            'permissions' => RoleMiddleware::permissionsFor((string) $row['role']),
+        ]);
     }
 
     public function me(): never
     {
         $user = AuthMiddleware::requireUser();
-        Http::json(['ok' => true, 'user' => $user]);
+        Http::json([
+            'ok' => true,
+            'user' => $user,
+            'permissions' => RoleMiddleware::permissionsFor((string) $user['role']),
+        ]);
     }
 
     /**
@@ -154,10 +169,12 @@ final class AuthController
         $pdo = Database::pdo();
         $pdo->beginTransaction();
         try {
-            $adminCount = (int) $pdo->query("SELECT COUNT(*) FROM users WHERE role = 'admin'")->fetchColumn();
+            $adminCount = (int) $pdo->query(
+                "SELECT COUNT(*) FROM users WHERE role IN ('super_admin', 'admin')"
+            )->fetchColumn();
             if ($adminCount > 0) {
                 $pdo->rollBack();
-                Http::error('Admin account has already been claimed.', 409);
+                Http::error('Super Admin account has already been claimed.', 409);
             }
 
             $hash = password_hash($password, PASSWORD_DEFAULT);
@@ -166,8 +183,8 @@ final class AuthController
             $existingId = $existing->fetchColumn();
 
             if ($existingId !== false) {
-                $upd = $pdo->prepare('UPDATE users SET role = :role, password_hash = :hash WHERE id = :id');
-                $upd->execute([':role' => 'admin', ':hash' => $hash, ':id' => (int) $existingId]);
+                $upd = $pdo->prepare('UPDATE users SET role = :role, password_hash = :hash, is_banned = 0 WHERE id = :id');
+                $upd->execute([':role' => 'super_admin', ':hash' => $hash, ':id' => (int) $existingId]);
                 $userId = (int) $existingId;
             } else {
                 $ins = $pdo->prepare(
@@ -178,7 +195,7 @@ final class AuthController
                     ':name' => mb_substr($name, 0, 120),
                     ':email' => $email,
                     ':hash' => $hash,
-                    ':role' => 'admin',
+                    ':role' => 'super_admin',
                     ':class' => 'class12',
                     ':board' => 'bseb',
                     ':medium' => 'en',
@@ -196,20 +213,23 @@ final class AuthController
 
         $token = TokenService::issue([
             'sub' => $userId,
-            'role' => 'admin',
+            'role' => 'super_admin',
             'email' => $email,
         ]);
 
         Http::json([
             'ok' => true,
             'token' => $token,
-            'user' => ['id' => $userId, 'name' => $name, 'email' => $email, 'role' => 'admin'],
+            'user' => ['id' => $userId, 'name' => $name, 'email' => $email, 'role' => 'super_admin'],
+            'permissions' => RoleMiddleware::permissionsFor('super_admin'),
         ], 201);
     }
 
     public function adminSetupStatus(): never
     {
-        $adminCount = (int) Database::pdo()->query("SELECT COUNT(*) FROM users WHERE role = 'admin'")->fetchColumn();
+        $adminCount = (int) Database::pdo()->query(
+            "SELECT COUNT(*) FROM users WHERE role IN ('super_admin', 'admin')"
+        )->fetchColumn();
         Http::json([
             'ok' => true,
             'needsSetup' => $adminCount === 0,

@@ -9,8 +9,21 @@ use App\Support\Http;
 
 function portalSvg(string $name, string $class = 'ui-svg'): string
 {
+    if ($name === 'brand') {
+        return '<svg class="' . Http::esc($class) . '" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">'
+            . '<defs><linearGradient id="abh-php-g1" x1="10" y1="6" x2="54" y2="56" gradientUnits="userSpaceOnUse">'
+            . '<stop stop-color="var(--brand, #10B981)"/><stop offset="1" stop-color="var(--accent-spark, #06B6D4)"/>'
+            . '</linearGradient></defs>'
+            . '<rect x="1" y="1" width="62" height="62" rx="16" fill="var(--bg, #09090B)" stroke="var(--border-strong, #334155)" stroke-width="2"/>'
+            . '<path d="M9 45C17 41.5 25 41.5 32 45.5C39 41.5 47 41.5 55 45V53.5C47 50 39 50 32 54C25 50 17 50 9 53.5V45Z" fill="url(#abh-php-g1)"/>'
+            . '<path d="M31 45.8H33V53.2H31V45.8Z" fill="var(--accent-spark, #06B6D4)"/>'
+            . '<path fill-rule="evenodd" d="M32 12L45 44H38.2L35.8 36H28.2L25.8 44H19L32 12ZM32 24L34.2 30.5H29.8L32 24Z" fill="url(#abh-php-g1)"/>'
+            . '<path d="M26.8 35H37.2L38.6 39H25.4L26.8 35Z" fill="var(--accent-spark, #06B6D4)"/>'
+            . '<path d="M32 4L33.4 8.6L38 10L33.4 11.4L32 16L30.6 11.4L26 10L30.6 8.6L32 4Z" fill="var(--accent-spark, #06B6D4)"/>'
+            . '</svg>';
+    }
+
     $paths = [
-        'brand' => '<path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/>',
         'dashboard' => '<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>',
         'notes' => '<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>',
         'flashcards' => '<rect x="2" y="6" width="16" height="12" rx="2"/><path d="M6 2h14a2 2 0 0 1 2 2v12"/>',
@@ -22,8 +35,11 @@ function portalSvg(string $name, string $class = 'ui-svg'): string
         'admin' => '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>',
         'menu' => '<line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>',
         'sun' => '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>',
+        'moon' => '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>',
         'x' => '<line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>',
         'globe' => '<circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>',
+        'copy' => '<rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>',
+        'share' => '<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>',
     ];
     $d = $paths[$name] ?? $paths['dashboard'];
     return '<svg class="' . Http::esc($class) . '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' . $d . '</svg>';
@@ -40,29 +56,38 @@ $navItems = [
     ['id' => 'team', 'href' => '/team', 'label' => 'Team'],
     ['id' => 'admin', 'href' => '/admin', 'label' => 'Admin'],
 ];
+
+$bottomTabs = [
+    ['id' => 'dashboard', 'href' => '/dashboard', 'label' => 'Home'],
+    ['id' => 'notes', 'href' => '/notes', 'label' => 'Notes'],
+    ['id' => 'revision', 'href' => '/revision', 'label' => 'Revise'],
+    ['id' => 'cbt', 'href' => '/cbt', 'label' => 'CBT'],
+    ['id' => 'team', 'href' => '/team', 'label' => 'Team'],
+];
 ?>
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title><?= Http::esc($pageTitle) ?></title>
   <meta name="description" content="AbhyasOS — Class 6–12 BSEB/CBSE + NEET/JEE bilingual notes, topic-scoped MCQs, CBT mocks, flashcards, and team rooms." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
   <link rel="stylesheet" href="/assets/css/app.css" />
 </head>
 <body data-page="<?= Http::esc($activePage) ?>">
   <header class="topbar">
     <div class="container topbar-inner">
       <div class="topbar-brand-row">
-        <button type="button" id="mobileNavToggle" class="icon-btn mobile-only" aria-label="Toggle menu" aria-expanded="false">
+        <button type="button" id="mobileNavToggle" class="icon-btn mobile-only" aria-label="Open menu" aria-expanded="false" aria-controls="navDrawerPanel">
           <?= portalSvg('menu') ?>
         </button>
         <a class="brand" href="/dashboard">
-          <span class="brand-mark"><?= portalSvg('brand', 'ui-svg ui-svg-sm') ?></span>
-          <span class="brand-wordmark">AbhyasOS</span>
+          <span class="brand-emblem"><?= portalSvg('brand', 'abhyas-logo-svg') ?></span>
+          <span class="brand-wordmark">Abhyas<span class="brand-wordmark-os">OS</span></span>
         </a>
       </div>
       <nav id="primaryNav" class="nav" aria-label="Primary">
@@ -87,17 +112,48 @@ $navItems = [
           <option value="class12cbse">Class 12 CBSE</option>
           <option value="neet_jee">NEET / JEE</option>
         </select>
-        <button type="button" id="globalLangToggle" class="btn btn-ghost btn-sm" title="Switch language">
+        <button type="button" id="globalLangToggle" class="btn btn-ghost btn-sm" title="Switch language (Hindi / English)">
           <?= portalSvg('globe', 'ui-svg ui-svg-sm') ?>
           <span id="globalLangLabel">HI / EN</span>
         </button>
-        <button type="button" id="themeToggle" class="icon-btn" title="Switch theme (Light / Dark / Sepia)" aria-label="Switch theme">
-          <?= portalSvg('sun', 'ui-svg ui-svg-sm') ?>
+        <button type="button" id="themeToggle" class="icon-btn" title="Switch Light / Dark theme" aria-label="Switch Light or Dark theme">
+          <span id="themeToggleIcon"><?= portalSvg('moon', 'ui-svg ui-svg-sm') ?></span>
         </button>
         <button type="button" id="authBtn" class="btn btn-primary btn-sm">Sign In</button>
       </div>
     </div>
   </header>
+
+  <!-- Clean Slide-Over Navigation Drawer (zero Print Studio / Diagram Lab clutter) -->
+  <div id="navDrawerBackdrop" class="nav-drawer-backdrop" hidden aria-hidden="true">
+    <aside id="navDrawerPanel" class="nav-drawer-panel" role="dialog" aria-modal="true" aria-label="Navigation Menu">
+      <div class="nav-drawer-head">
+        <div class="nav-drawer-brand">
+          <span class="brand-emblem"><?= portalSvg('brand', 'abhyas-logo-svg') ?></span>
+          <div>
+            <div class="nav-drawer-title" id="drawerStudentName">AbhyasOS</div>
+            <div class="nav-drawer-sub" id="drawerStudentMeta">Class 6–12 · BSEB/CBSE &amp; NEET/JEE</div>
+          </div>
+        </div>
+        <button type="button" id="btnCloseNavDrawer" class="icon-btn" aria-label="Close menu">
+          <?= portalSvg('x', 'ui-svg ui-svg-sm') ?>
+        </button>
+      </div>
+      <div class="nav-drawer-body">
+        <div class="nav-drawer-label" id="drawerSectionStudy">Study Workspace</div>
+        <div class="drawer-nav-list">
+          <?php foreach ($navItems as $item): ?>
+            <a href="<?= Http::esc($item['href']) ?>"
+               data-nav-key="<?= Http::esc($item['id']) ?>"
+               class="nav-drawer-item<?= $activePage === $item['id'] ? ' is-active' : '' ?>">
+              <?= portalSvg($item['id'], 'ui-svg ui-svg-sm nav-icon') ?>
+              <span class="nav-text"><?= Http::esc($item['label']) ?></span>
+            </a>
+          <?php endforeach; ?>
+        </div>
+      </div>
+    </aside>
+  </div>
 
   <div id="appToastRegion" class="toast-region" aria-live="polite" aria-atomic="true"></div>
 
@@ -111,6 +167,18 @@ $navItems = [
       <span id="sessionIndicator" class="muted">Guest session</span>
     </div>
   </footer>
+
+  <!-- Mobile Bottom Navigation -->
+  <nav class="bottom-nav mobile-only" aria-label="Mobile Navigation">
+    <?php foreach ($bottomTabs as $bt): ?>
+      <a href="<?= Http::esc($bt['href']) ?>"
+         data-bottom-key="<?= Http::esc($bt['id']) ?>"
+         class="bottom-tab<?= $activePage === $bt['id'] ? ' is-active' : '' ?>">
+        <?= portalSvg($bt['id'], 'ui-svg ui-svg-sm') ?>
+        <span class="bottom-tab-lbl"><?= Http::esc($bt['label']) ?></span>
+      </a>
+    <?php endforeach; ?>
+  </nav>
 
   <!-- Auth Modal (Persistent HttpOnly PHP session cookie + CSRF token) -->
   <div id="authModal" class="modal" hidden>
@@ -198,6 +266,8 @@ $navItems = [
     </div>
   </div>
 
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
   <script src="/assets/js/app.js" defer></script>
   <script src="/assets/js/features.js" defer></script>
 </body>

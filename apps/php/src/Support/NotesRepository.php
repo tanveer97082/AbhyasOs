@@ -7,7 +7,7 @@ use App\Config\Env;
 
 /**
  * Realpath-confined repository for AbhyasOS JSON datasets (`subjects_index.json`,
- * `topic_taxonomy.json`, class-wise chapter JSONs, and practice_bank MCQs).
+ * `topic_taxonomy.json`, class-wise chapter JSONs, `practice_bank/`, and `neet_jee_bank/`).
  */
 final class NotesRepository
 {
@@ -46,7 +46,7 @@ final class NotesRepository
     public function resolveSubjectId(string $class, string $subject): string
     {
         $cleanSubj = strtolower(preg_replace('/[^a-z0-9\-]/i', '', $subject) ?? '');
-        $cleanClass = strtolower(preg_replace('/[^a-z0-9]/i', '', $class) ?? 'class12');
+        $cleanClass = strtolower(preg_replace('/[^a-z0-9_]/i', '', $class) ?? 'class12');
 
         $index = $this->subjectsIndex();
         $ids = [];
@@ -56,22 +56,38 @@ final class NotesRepository
             }
         }
 
-        // Direct match if caller already passed e.g. `physics10` or `physicscb11`
-        if (isset($ids[$cleanSubj])) {
+        // Map folder/track aliases before lookup
+        $aliasSubj = match ($cleanSubj) {
+            'bseb-hindi' => 'hindibseb11',
+            'bseb-english' => 'englishbseb11',
+            'cb-urdu' => 'urducb11',
+            'maths' => 'mathematics',
+            'sst', 'social' => 'socialscience',
+            'bio' => 'biology',
+            'phy' => 'physics',
+            'chem' => 'chemistry',
+            default => $cleanSubj,
+        };
+
+        // Direct match if caller already passed e.g. `physics10` or `physicscb12`
+        if (isset($ids[$cleanSubj]) && ($cleanClass === '' || $cleanClass === 'class12' || $cleanClass === '12' || $cleanClass === 'neet_jee' || !preg_match('/^(physics|chemistry|biology|mathematics|hindi|english|urdu)$/', $cleanSubj))) {
             return $ids[$cleanSubj];
+        }
+        if (isset($ids[$aliasSubj]) && str_contains($aliasSubj, '11')) {
+            return $ids[$aliasSubj];
         }
 
         $candidates = match ($cleanClass) {
-            '12', 'class12', 'bseb12' => [$cleanSubj, "{$cleanSubj}12"],
-            '12cbse', 'class12cbse', 'cbse12' => ["{$cleanSubj}cb12", $cleanSubj],
-            '11', 'class11', 'bseb11' => ["{$cleanSubj}bseb11", "{$cleanSubj}11", "{$cleanSubj}cb11"],
-            '11cbse', 'class11cbse', 'cbse11' => ["{$cleanSubj}cb11", "{$cleanSubj}11"],
-            '10', 'class10' => ["{$cleanSubj}10"],
-            '9', 'class9' => ["{$cleanSubj}9"],
-            '8', 'class8' => ["{$cleanSubj}8"],
-            '7', 'class7' => ["{$cleanSubj}7"],
-            '6', 'class6' => ["{$cleanSubj}6"],
-            default => [$cleanSubj],
+            '12', 'class12', 'bseb12', 'neet_jee', 'neetjee' => [$aliasSubj, "{$aliasSubj}12"],
+            '12cbse', 'class12cbse', 'cbse12' => ["{$aliasSubj}cb12", $aliasSubj],
+            '11', 'class11', 'bseb11' => ["{$aliasSubj}bseb11", "{$aliasSubj}11", "{$aliasSubj}cb11"],
+            '11cbse', 'class11cbse', 'cbse11' => ["{$aliasSubj}cb11", "{$aliasSubj}11"],
+            '10', 'class10' => ["{$aliasSubj}10"],
+            '9', 'class9' => ["{$aliasSubj}9"],
+            '8', 'class8' => ["{$aliasSubj}8"],
+            '7', 'class7' => ["{$aliasSubj}7"],
+            '6', 'class6' => ["{$aliasSubj}6"],
+            default => [$aliasSubj],
         };
 
         foreach ($candidates as $cand) {
@@ -80,7 +96,11 @@ final class NotesRepository
             }
         }
 
-        return $cleanSubj;
+        if (isset($ids[$cleanSubj])) {
+            return $ids[$cleanSubj];
+        }
+
+        return $aliasSubj;
     }
 
     /**
@@ -130,7 +150,8 @@ final class NotesRepository
     }
 
     /**
-     * Loads topic taxonomy filtered by class/subject, merging chapter `ncertTopics` if needed.
+     * Loads topic taxonomy filtered by class/subject, synthesizing from chapter `ncertTopics`
+     * when a class-specific subject (Class 6-11 / Humanities) is not listed in top-level `topic_taxonomy.json`.
      *
      * @return array<string, mixed>
      */
@@ -146,13 +167,52 @@ final class NotesRepository
 
         $resolvedId = $this->resolveSubjectId($class !== '' ? $class : 'class12', $subject);
         $baseKey = strtolower(preg_replace('/(cb12|cb11|bseb11|10|11|12|6|7|8|9)$/i', '', $resolvedId) ?? $subject);
+        $cleanClass = strtolower(preg_replace('/[^a-z0-9_]/i', '', $class) ?? '');
 
-        $chapters = $all[$resolvedId] ?? $all[$baseKey] ?? null;
+        $chapters = $all[$resolvedId] ?? null;
+        if (!is_array($chapters) && in_array($cleanClass, ['', '12', 'class12', 'bseb12', '12cbse', 'class12cbse', 'cbse12', 'neet_jee'], true)) {
+            $chapters = $all[$baseKey] ?? null;
+        }
+
+        // Synthesize chapter -> ncertTopics map from subject index + chapter JSONs when missing in topic_taxonomy.json
+        $entry = $this->findSubjectEntry($resolvedId);
+        if (!is_array($chapters) && $entry !== null && is_array($entry['c'] ?? null)) {
+            $synthesized = [];
+            foreach ($entry['c'] as $chMeta) {
+                if (!is_array($chMeta) || !isset($chMeta['i'], $chMeta['f'])) {
+                    continue;
+                }
+                $cid = (string) (int) $chMeta['i'];
+                $chData = $this->readJson((string) $chMeta['f']);
+                if (is_array($chData) && is_array($chData['ncertTopics'] ?? null) && $chData['ncertTopics'] !== []) {
+                    $synthesized[$cid] = $chData['ncertTopics'];
+                } else {
+                    $synthesized[$cid] = [];
+                }
+            }
+            $chapters = $synthesized;
+        }
+
+        $chapterMeta = [];
+        if ($entry !== null && is_array($entry['c'] ?? null)) {
+            foreach ($entry['c'] as $chMeta) {
+                if (!is_array($chMeta) || !isset($chMeta['i'])) {
+                    continue;
+                }
+                $chapterMeta[] = [
+                    'id' => (int) $chMeta['i'],
+                    'titleHi' => (string) ($chMeta['h'] ?? ''),
+                    'titleEn' => (string) ($chMeta['e'] ?? ''),
+                    'marks' => (string) ($chMeta['m'] ?? ''),
+                ];
+            }
+        }
 
         return [
             'class' => $class !== '' ? $class : 'class12',
             'subject' => $subject,
             'subjectId' => $resolvedId,
+            'chaptersMeta' => $chapterMeta,
             'chapters' => is_array($chapters) ? $chapters : new \stdClass(),
         ];
     }
@@ -182,7 +242,12 @@ final class NotesRepository
                 $mSub = (string) ($mcq['subTopicId'] ?? '');
                 $matchedTopic = false;
                 foreach ($cleanTopics as $want) {
-                    if ($mTopic === $want || $mSub === $want || ($mTopic !== '' && str_starts_with($mTopic, $want . '-'))) {
+                    if (
+                        $mTopic === $want ||
+                        $mSub === $want ||
+                        ($mTopic !== '' && str_starts_with($mTopic, $want . '-')) ||
+                        ($mSub !== '' && str_starts_with($mSub, $want . '-'))
+                    ) {
                         $matchedTopic = true;
                         break;
                     }
@@ -203,8 +268,8 @@ final class NotesRepository
     }
 
     /**
-     * Collects MCQs for CBT quiz generation from `practice_bank/{subjectId}.json`
-     * with fallback to individual chapter JSON files.
+     * Collects MCQs for CBT quiz generation from `practice_bank/{subjectId}.json`,
+     * chapter JSONs (`mcqs` + `expected2027.mcqs`), and `neet_jee_bank/` when applicable.
      *
      * @param array<int, int> $chapterIds
      * @param array<int, string> $topicIds
@@ -218,21 +283,73 @@ final class NotesRepository
         string $tier = ''
     ): array {
         $subjectId = $this->resolveSubjectId($class, $subject);
+        $seenKeys = [];
         $pool = [];
+
+        $pushMcq = static function (mixed $mcq, int $fallbackCid = 0) use (&$pool, &$seenKeys): void {
+            if (!is_array($mcq)) {
+                return;
+            }
+            $qText = strtolower(trim((string) ($mcq['questionEn'] ?? $mcq['question'] ?? '')));
+            $dedupeKey = (string) ($mcq['id'] ?? '') !== ''
+                ? 'id:' . (string) $mcq['id']
+                : 'q:' . substr($qText, 0, 90);
+            if ($dedupeKey === 'q:' || isset($seenKeys[$dedupeKey])) {
+                return;
+            }
+            $seenKeys[$dedupeKey] = true;
+            if ($fallbackCid > 0 && empty($mcq['chapterId'])) {
+                $mcq['chapterId'] = $fallbackCid;
+            }
+            $pool[] = $mcq;
+        };
 
         $bankData = $this->readJson("practice_bank/{$subjectId}.json");
         if (is_array($bankData) && isset($bankData['mcqs']) && is_array($bankData['mcqs'])) {
-            $pool = $bankData['mcqs'];
-        } else {
-            $targets = $chapterIds !== [] ? $chapterIds : $this->chapterIdsFor($subjectId);
-            foreach ($targets as $cid) {
-                $ch = $this->loadChapter($class, $subject, $cid);
-                if (is_array($ch) && isset($ch['mcqs']) && is_array($ch['mcqs'])) {
-                    foreach ($ch['mcqs'] as $mcq) {
-                        if (is_array($mcq)) {
-                            $mcq['chapterId'] = (int) ($mcq['chapterId'] ?? $cid);
-                            $pool[] = $mcq;
-                        }
+            foreach ($bankData['mcqs'] as $mcq) {
+                $pushMcq($mcq);
+            }
+        }
+
+        // Also merge individual chapter MCQs & expected2027 MCQs so newly synced chapters work even without practice_bank
+        $targets = $chapterIds !== [] ? $chapterIds : $this->chapterIdsFor($subjectId);
+        foreach ($targets as $cid) {
+            $ch = $this->loadChapter($class, $subject, $cid);
+            if (!is_array($ch)) {
+                continue;
+            }
+            if (isset($ch['mcqs']) && is_array($ch['mcqs'])) {
+                foreach ($ch['mcqs'] as $mcq) {
+                    $pushMcq($mcq, $cid);
+                }
+            }
+            if (isset($ch['expected2027']['mcqs']) && is_array($ch['expected2027']['mcqs'])) {
+                foreach ($ch['expected2027']['mcqs'] as $mcq) {
+                    $pushMcq($mcq, $cid);
+                }
+            }
+        }
+
+        // Include neet_jee_bank packs when tier is neet/jee or class is neet_jee
+        $cleanTier = strtolower(trim($tier));
+        $cleanClass = strtolower(trim($class));
+        if (in_array($cleanTier, ['neet', 'jee'], true) || str_contains($cleanClass, 'neet') || str_contains($cleanClass, 'jee')) {
+            $baseSubj = strtolower(preg_replace('/(cb12|cb11|bseb11|10|11|12|6|7|8|9)$/i', '', $subjectId) ?? $subject);
+            foreach ($this->listJsonPackIds('neet_jee_bank') as $packId) {
+                $lowerPack = strtolower($packId);
+                if (!str_contains($lowerPack, $baseSubj)) {
+                    continue;
+                }
+                if ($cleanTier === 'neet' && str_contains($lowerPack, 'jee') && !str_contains($lowerPack, 'neet')) {
+                    continue;
+                }
+                if ($cleanTier === 'jee' && str_contains($lowerPack, 'neet') && !str_contains($lowerPack, 'jee')) {
+                    continue;
+                }
+                $packData = $this->readJson("neet_jee_bank/{$packId}.json");
+                if (is_array($packData) && is_array($packData['mcqs'] ?? null)) {
+                    foreach ($packData['mcqs'] as $mcq) {
+                        $pushMcq($mcq);
                     }
                 }
             }
@@ -281,7 +398,7 @@ final class NotesRepository
 
         return match ($tier) {
             'foundation' => $layer === 1 || $level === 'L1' || in_array($diff, ['easy', 'foundation'], true),
-            'board' => $layer === 2 || $level === 'L2' || in_array($diff, ['ncert', 'vvi', 'medium'], true)
+            'board' => $layer === 2 || $level === 'L2' || in_array($diff, ['ncert', 'vvi', 'medium', 'normal'], true)
                 || in_array($source, ['ncert', 'board', 'vvi'], true),
             'neet' => $layer === 3 || $level === 'L3' || in_array($diff, ['neet', 'vvi'], true)
                 || in_array($source, ['neet', 'pyq', 'vvi'], true),

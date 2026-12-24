@@ -99,6 +99,7 @@ final class NotesController
         $id = strtolower($subjectId);
         return match ($classFilter) {
             '12', 'class12', 'bseb12' => preg_match('/^(biology|physics|chemistry|mathematics|hindi|english|urdu|history12|economics12|politicalscience12)$/', $id) === 1,
+            'neet_jee', 'neetjee' => preg_match('/^(biology|physics|chemistry|mathematics)$/', $id) === 1,
             '12cbse', 'class12cbse', 'cbse12' => str_ends_with($id, 'cb12'),
             '11', 'class11', 'bseb11' => str_ends_with($id, 'bseb11') || preg_match('/^(history11|economics11|politicalscience11)$/', $id) === 1,
             '11cbse', 'class11cbse', 'cbse11' => str_ends_with($id, 'cb11'),

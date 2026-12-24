@@ -133,8 +133,17 @@
       document.getElementById('fcCardMeta').textContent = `${c.type.toUpperCase()} · ${idx + 1}/${deck.length}`;
       document.getElementById('fcBackMeta').textContent = c.mastered ? 'Mastered' : 'Answer';
       const lang = ctx().getLang ? ctx().getLang() : 'en';
-      document.getElementById('fcFrontText').textContent = lang === 'hi' ? (c.front || c.frontEn) : (c.frontEn || c.front);
-      document.getElementById('fcBackText').textContent = lang === 'hi' ? (c.back || c.backEn) : (c.backEn || c.back);
+      const frontTxt = lang === 'hi' ? (c.front || c.frontEn) : (c.frontEn || c.front);
+      const backTxt = lang === 'hi' ? (c.back || c.backEn) : (c.backEn || c.back);
+      const frontEl = document.getElementById('fcFrontText');
+      const backEl = document.getElementById('fcBackText');
+      if (ctx().renderSafeInline) {
+        ctx().renderSafeInline(frontEl, frontTxt);
+        ctx().renderSafeInline(backEl, backTxt);
+      } else {
+        frontEl.textContent = frontTxt;
+        backEl.textContent = backTxt;
+      }
       document.getElementById('fcMasterBtn').textContent = c.mastered ? 'Unmark Mastered' : 'Mark as Mastered';
     }
 
@@ -146,10 +155,21 @@
       pocket.appendChild(el('h2', { text: lang === 'hi' ? 'त्वरित फ़ॉर्मूला व परिभाषा पॉकेट' : 'Quick Formula & Definition Pocket' }));
       const grid = el('div', { class: 'subject-grid' });
       for (const f of formulas) {
+        const fTitle = el('strong');
+        const fBody = el('p', { class: 'muted' });
+        const ft = lang === 'hi' ? (f.front || f.frontEn) : (f.frontEn || f.front);
+        const fb = lang === 'hi' ? (f.back || f.backEn) : (f.backEn || f.back);
+        if (ctx().renderSafeInline) {
+          ctx().renderSafeInline(fTitle, ft);
+          ctx().renderSafeInline(fBody, fb);
+        } else {
+          fTitle.textContent = ft;
+          fBody.textContent = fb;
+        }
         grid.appendChild(el('div', { class: 'card stack' },
           el('span', { class: 'badge', text: f.mastered ? `${f.type} · Mastered` : f.type }),
-          el('strong', { text: lang === 'hi' ? (f.front || f.frontEn) : (f.frontEn || f.front) }),
-          el('p', { class: 'muted', text: lang === 'hi' ? (f.back || f.backEn) : (f.backEn || f.back) })
+          fTitle,
+          fBody
         ));
       }
       pocket.appendChild(grid);

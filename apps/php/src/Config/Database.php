@@ -149,7 +149,7 @@ final class Database
                 'guest_access_enabled' => '1',
                 'default_cbt_tier' => 'board',
                 'default_cbt_count' => '15',
-                'invite_base_url' => 'https://abhyasos.pages.dev',
+                'invite_base_url' => Env::get('APP_URL', ''),
             ];
             $sql = $driver === 'mysql'
                 ? 'INSERT IGNORE INTO site_settings (setting_key, setting_value) VALUES (:k, :v)'

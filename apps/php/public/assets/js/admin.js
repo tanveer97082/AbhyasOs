@@ -1445,7 +1445,7 @@
       ff.elements.default_cbt_count.value = s.default_cbt_count || '15';
       const sf = document.getElementById('wpSettingsForm');
       sf.elements.site_title.value = s.site_title || 'AbhyasOS';
-      sf.elements.invite_base_url.value = s.invite_base_url || 'https://abhyasos.pages.dev';
+      sf.elements.invite_base_url.value = s.invite_base_url || window.location.origin;
     } catch (err) { toast(err.message, 'error'); }
   }
 

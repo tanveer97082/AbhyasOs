@@ -4,10 +4,11 @@ declare(strict_types=1);
 <section class="section">
   <div class="section-head">
     <div>
-      <p class="eyebrow">Topic-Locked Reader</p>
+      <p class="eyebrow">Topic-Locked Bilingual Reader</p>
       <h1>Notes Reader &amp; Scoped Practice</h1>
     </div>
     <div class="toolbar">
+      <button type="button" id="notesModeToggleBtn" class="btn btn-sm" aria-pressed="true">Topic-by-Topic</button>
       <button type="button" id="langToggleBtn" class="btn btn-ghost btn-sm">Medium: Hindi / English</button>
       <button type="button" id="bookmarkChapterBtn" class="btn btn-sm">Bookmark Chapter</button>
     </div>
@@ -68,6 +69,6 @@ declare(strict_types=1);
   <p id="notesStatus" class="status" role="status"></p>
 
   <article id="notesReader" class="stack">
-    <div class="card empty-state">Select class, subject, chapter, topic, and tier to load structured notes and matching MCQs.</div>
+    <div class="card empty-state">Select class, subject, and chapter to read bilingual notes with topic-by-topic navigation and inline tier recall.</div>
   </article>
 </section>

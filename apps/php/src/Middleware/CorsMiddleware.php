@@ -38,19 +38,20 @@ final class CorsMiddleware
      */
     private static function allowedOrigins(): array
     {
-        $configured = Env::get('CORS_ALLOWED_ORIGINS', 'https://abhyasos.pages.dev');
+        $configured = Env::get('CORS_ALLOWED_ORIGINS', '');
+        $appUrl = Env::get('APP_URL', '');
         $list = [];
-        foreach (explode(',', $configured) as $entry) {
+        foreach (array_merge(explode(',', $configured), [$appUrl]) as $entry) {
             $trimmed = rtrim(trim($entry), '/');
             if ($trimmed !== '' && $trimmed !== '*') {
                 $list[] = $trimmed;
             }
         }
 
-        // Allow same-origin requests dynamically
+        // Allow same-origin requests dynamically (including reverse-proxy HTTPS via Nginx)
         $host = trim((string) ($_SERVER['HTTP_HOST'] ?? ''));
         if ($host !== '' && preg_match('/^[a-zA-Z0-9.\-:]+$/', $host) === 1) {
-            $scheme = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off') ? 'https' : 'http';
+            $scheme = \App\Support\SessionService::isHttps() ? 'https' : 'http';
             $list[] = "{$scheme}://{$host}";
         }
 

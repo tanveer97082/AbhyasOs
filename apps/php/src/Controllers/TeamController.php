@@ -8,10 +8,12 @@ use App\Config\Env;
 use App\Middleware\AuthMiddleware;
 use App\Middleware\RateLimitMiddleware;
 use App\Support\Http;
+use App\Support\SessionService;
 
 /**
  * Team invite rooms & group test leaderboards.
- * Always returns shareable links in the format `https://abhyasos.pages.dev/?team=CODE`.
+ * Dynamically resolves the live site origin from `APP_URL`, `INVITE_BASE_URL`,
+ * or the validated current HTTP host (`https://yourdomain.com/?team=CODE`).
  */
 final class TeamController
 {
@@ -25,9 +27,10 @@ final class TeamController
         $body = Http::jsonBody();
 
         $name = trim((string) ($body['name'] ?? ''));
-        $classId = strtolower(trim((string) ($body['class'] ?? 'class12')));
-        $subjectId = strtolower(trim((string) ($body['subject'] ?? 'physics')));
+        $classId = strtolower(trim((string) ($body['class'] ?? $body['classId'] ?? 'class12')));
+        $subjectId = strtolower(trim((string) ($body['subject'] ?? $body['subjectId'] ?? 'physics')));
         $tier = strtolower(trim((string) ($body['tier'] ?? 'board')));
+        $maxMembers = max(2, min(100, (int) ($body['maxMembers'] ?? 50)));
 
         if (mb_strlen($name) < 2 || mb_strlen($name) > 120) {
             Http::error('Team name must be 2-120 characters.', 422);
@@ -42,8 +45,8 @@ final class TeamController
         $pdo->beginTransaction();
         try {
             $ins = $pdo->prepare(
-                'INSERT INTO teams (code, name, class_id, subject_id, tier, owner_user_id)
-                 VALUES (:code, :name, :cid, :sid, :tier, :owner)'
+                'INSERT INTO teams (code, name, class_id, subject_id, tier, owner_user_id, max_members)
+                 VALUES (:code, :name, :cid, :sid, :tier, :owner, :maxm)'
             );
             $ins->execute([
                 ':code' => $code,
@@ -52,6 +55,7 @@ final class TeamController
                 ':sid' => substr($subjectId, 0, 64),
                 ':tier' => $tier,
                 ':owner' => $userId,
+                ':maxm' => $maxMembers,
             ]);
             $teamId = (int) $pdo->lastInsertId();
 
@@ -71,15 +75,20 @@ final class TeamController
             throw $e;
         }
 
+        $origin = $this->resolveOrigin();
         Http::json([
             'ok' => true,
+            'appOrigin' => $origin,
             'team' => [
                 'code' => $code,
                 'name' => $name,
                 'classId' => $classId,
                 'subjectId' => $subjectId,
                 'tier' => $tier,
-                'inviteUrl' => $this->inviteUrl($code),
+                'ownerName' => (string) ($user['name'] ?? 'Host'),
+                'memberCount' => 1,
+                'maxMembers' => $maxMembers,
+                'inviteUrl' => $this->inviteUrl($code, $origin),
             ],
         ], 201);
     }
@@ -120,18 +129,23 @@ final class TeamController
             }
             $ins = $pdo->prepare('INSERT INTO team_members (team_id, user_id, role) VALUES (:tid, :uid, :role)');
             $ins->execute([':tid' => $teamId, ':uid' => $userId, ':role' => 'member']);
+            $memberCount++;
         }
 
+        $origin = $this->resolveOrigin();
         Http::json([
             'ok' => true,
             'alreadyMember' => $alreadyJoined,
+            'appOrigin' => $origin,
             'team' => [
                 'code' => (string) $team['code'],
                 'name' => (string) $team['name'],
                 'classId' => (string) $team['class_id'],
                 'subjectId' => (string) $team['subject_id'],
                 'tier' => (string) $team['tier'],
-                'inviteUrl' => $this->inviteUrl((string) $team['code']),
+                'memberCount' => $memberCount,
+                'maxMembers' => (int) $team['max_members'],
+                'inviteUrl' => $this->inviteUrl((string) $team['code'], $origin),
             ],
         ]);
     }
@@ -169,8 +183,10 @@ final class TeamController
         $memStmt->execute([':tid' => (int) $team['id']]);
         $members = $memStmt->fetchAll();
 
+        $origin = $this->resolveOrigin();
         Http::json([
             'ok' => true,
+            'appOrigin' => $origin,
             'team' => [
                 'code' => (string) $team['code'],
                 'name' => (string) $team['name'],
@@ -180,16 +196,34 @@ final class TeamController
                 'ownerName' => (string) $team['owner_name'],
                 'memberCount' => count($members),
                 'maxMembers' => (int) $team['max_members'],
-                'inviteUrl' => $this->inviteUrl((string) $team['code']),
+                'inviteUrl' => $this->inviteUrl((string) $team['code'], $origin),
                 'createdAt' => (string) $team['created_at'],
             ],
             'leaderboard' => $members,
         ]);
     }
 
-    private function inviteUrl(string $code): string
+    private function resolveOrigin(): string
     {
-        $base = rtrim(Env::get('INVITE_BASE_URL', 'https://abhyasos.pages.dev'), '/');
+        foreach (['APP_URL', 'INVITE_BASE_URL'] as $envKey) {
+            $raw = rtrim(trim(Env::get($envKey, '')), '/');
+            if ($raw !== '' && preg_match('#^https?://[a-zA-Z0-9.\-:]+$#', $raw) === 1) {
+                return $raw;
+            }
+        }
+
+        $host = trim((string) ($_SERVER['HTTP_HOST'] ?? ''));
+        if ($host !== '' && preg_match('/^[a-zA-Z0-9.\-:]+$/', $host) === 1) {
+            $scheme = SessionService::isHttps() ? 'https' : 'http';
+            return "{$scheme}://{$host}";
+        }
+
+        return 'http://localhost';
+    }
+
+    private function inviteUrl(string $code, ?string $origin = null): string
+    {
+        $base = rtrim($origin ?? $this->resolveOrigin(), '/');
         return $base . '/?team=' . rawurlencode($code);
     }
 

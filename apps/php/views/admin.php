@@ -720,7 +720,7 @@ $classOptions = [
             </div>
           </div>
           <label class="wp-field"><span>Site Title</span><input type="text" name="site_title" placeholder="AbhyasOS" /></label>
-          <label class="wp-field"><span>Team Invite Base URL</span><input type="url" name="invite_base_url" placeholder="https://abhyasos.pages.dev" /></label>
+          <label class="wp-field"><span>Team Invite Base URL</span><input type="url" name="invite_base_url" placeholder="https://yourdomain.com" /></label>
           <div class="wp-row-end">
             <button type="submit" class="wp-btn wp-btn-primary">
               <?= adminSvgIcon('save', 'wp-svg wp-svg-sm') ?><span>Save Settings</span>

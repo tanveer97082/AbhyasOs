@@ -29,8 +29,8 @@ final class QuizController
         $user = AuthMiddleware::optionalUser();
         $body = Http::jsonBody();
 
-        $class = trim((string) ($body['class'] ?? 'class12'));
-        $subject = trim((string) ($body['subject'] ?? 'physics'));
+        $class = trim((string) ($body['class'] ?? $body['classId'] ?? 'class12'));
+        $subject = trim((string) ($body['subject'] ?? $body['subjectId'] ?? 'physics'));
         $tier = strtolower(trim((string) ($body['tier'] ?? 'board')));
         $count = max(1, min(60, (int) ($body['count'] ?? 15)));
         $teamCode = strtoupper(trim((string) ($body['teamCode'] ?? '')));
@@ -40,8 +40,9 @@ final class QuizController
         }
 
         $chapterIds = [];
-        if (is_array($body['chapterIds'] ?? null)) {
-            foreach ($body['chapterIds'] as $cid) {
+        $rawCh = $body['chapterIds'] ?? (isset($body['chapterId']) ? [$body['chapterId']] : null);
+        if (is_array($rawCh)) {
+            foreach ($rawCh as $cid) {
                 $n = (int) $cid;
                 if ($n >= 1 && $n <= 200) {
                     $chapterIds[] = $n;
@@ -50,8 +51,9 @@ final class QuizController
         }
 
         $topicIds = [];
-        if (is_array($body['topicIds'] ?? null)) {
-            foreach ($body['topicIds'] as $tid) {
+        $rawTop = $body['topicIds'] ?? (isset($body['topicId']) && $body['topicId'] !== '' ? [$body['topicId']] : null);
+        if (is_array($rawTop)) {
+            foreach ($rawTop as $tid) {
                 if (is_string($tid) && trim($tid) !== '') {
                     $topicIds[] = trim($tid);
                 }
@@ -83,6 +85,8 @@ final class QuizController
                 'correctIndex' => $correctIdx,
                 'topicId' => (string) ($mcq['topicId'] ?? "{$subjectId}-ch" . (int) ($mcq['chapterId'] ?? 0)),
                 'chapterId' => (int) ($mcq['chapterId'] ?? 0),
+                'question' => (string) ($mcq['question'] ?? ''),
+                'questionEn' => (string) ($mcq['questionEn'] ?? ''),
                 'explanation' => (string) ($mcq['explanation'] ?? ''),
                 'explanationEn' => (string) ($mcq['explanationEn'] ?? ''),
             ];
@@ -95,6 +99,7 @@ final class QuizController
                 'topicCode' => (string) ($mcq['topicCode'] ?? ''),
                 'level' => (string) ($mcq['level'] ?? ''),
                 'difficulty' => (string) ($mcq['difficulty'] ?? ''),
+                'source' => (string) ($mcq['source'] ?? ''),
                 'year' => (string) ($mcq['year'] ?? ''),
                 'question' => (string) ($mcq['question'] ?? ''),
                 'questionEn' => (string) ($mcq['questionEn'] ?? ''),
@@ -235,6 +240,8 @@ final class QuizController
                 'correctIndex' => $correctIdx,
                 'outcome' => $outcome,
                 'topicId' => $topicId,
+                'question' => (string) ($meta['question'] ?? ''),
+                'questionEn' => (string) ($meta['questionEn'] ?? ''),
                 'explanation' => (string) ($meta['explanation'] ?? ''),
                 'explanationEn' => (string) ($meta['explanationEn'] ?? ''),
             ];

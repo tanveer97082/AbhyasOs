@@ -49,6 +49,16 @@ final class ProgressController
         $historyStmt->execute([':uid' => $userId, ':status' => 'submitted']);
         $history = $historyStmt->fetchAll();
 
+        $pinStmt = $pdo->prepare(
+            'SELECT topic_id, class_id, subject_id, chapter_id, title, created_at
+             FROM pinned_topics
+             WHERE user_id = :uid
+             ORDER BY created_at DESC
+             LIMIT 100'
+        );
+        $pinStmt->execute([':uid' => $userId]);
+        $pinnedTopics = $pinStmt->fetchAll();
+
         $avgAccuracy = 0.0;
         if ($history !== []) {
             $sum = 0.0;
@@ -63,11 +73,13 @@ final class ProgressController
             'summary' => [
                 'topicsTracked' => count($mastery),
                 'bookmarksCount' => count($bookmarks),
+                'pinnedCount' => count($pinnedTopics),
                 'testsCompleted' => count($history),
                 'avgAccuracyPct' => $avgAccuracy,
             ],
             'mastery' => $mastery,
             'bookmarks' => $bookmarks,
+            'pinnedTopics' => $pinnedTopics,
             'history' => $history,
         ]);
     }
@@ -113,8 +125,8 @@ final class ProgressController
                     if (!is_array($t)) {
                         continue;
                     }
-                    $topicId = substr(trim((string) ($t['topicId'] ?? '')), 0, 120);
-                    $subjectId = substr(trim((string) ($t['subjectId'] ?? 'physics')), 0, 64);
+                    $topicId = substr(trim((string) ($t['topicId'] ?? $t['topic_id'] ?? '')), 0, 120);
+                    $subjectId = substr(trim((string) ($t['subjectId'] ?? $t['subject_id'] ?? 'physics')), 0, 64);
                     if ($topicId === '') {
                         continue;
                     }
@@ -122,12 +134,12 @@ final class ProgressController
                         ':uid' => $userId,
                         ':tid' => $topicId,
                         ':sid' => $subjectId,
-                        ':cid' => substr(trim((string) ($t['classId'] ?? 'class12')), 0, 24),
-                        ':chid' => max(0, (int) ($t['chapterId'] ?? 0)),
-                        ':score' => max(0, min(100, (int) ($t['masteryScore'] ?? 0))),
-                        ':att' => max(0, (int) ($t['attemptsCount'] ?? 0)),
-                        ':cor' => max(0, (int) ($t['correctCount'] ?? 0)),
-                        ':bm' => !empty($t['isBookmarked']) ? 1 : 0,
+                        ':cid' => substr(trim((string) ($t['classId'] ?? $t['class_id'] ?? $t['class'] ?? 'class12')), 0, 24),
+                        ':chid' => max(0, (int) ($t['chapterId'] ?? $t['chapter_id'] ?? 0)),
+                        ':score' => max(0, min(100, (int) ($t['masteryScore'] ?? $t['mastery_score'] ?? 0))),
+                        ':att' => max(0, (int) ($t['attemptsCount'] ?? $t['attempts_count'] ?? 0)),
+                        ':cor' => max(0, (int) ($t['correctCount'] ?? $t['correct_count'] ?? 0)),
+                        ':bm' => !empty($t['isBookmarked'] ?? $t['is_bookmarked']) ? 1 : 0,
                     ]);
                     $syncedTopics++;
                 }
@@ -147,17 +159,17 @@ final class ProgressController
                     if (!is_array($bm)) {
                         continue;
                     }
-                    $key = substr(trim((string) ($bm['itemKey'] ?? '')), 0, 160);
-                    $title = substr(trim((string) ($bm['title'] ?? '')), 0, 255);
+                    $key = substr(trim((string) ($bm['itemKey'] ?? $bm['item_key'] ?? '')), 0, 160);
+                    $title = substr(trim((string) ($bm['title'] ?? $bm['chapterTitle'] ?? '')), 0, 255);
                     if ($key === '' || $title === '') {
                         continue;
                     }
                     $bmStmt->execute([
                         ':uid' => $userId,
                         ':key' => $key,
-                        ':cid' => substr(trim((string) ($bm['classId'] ?? 'class12')), 0, 24),
-                        ':sid' => substr(trim((string) ($bm['subjectId'] ?? 'physics')), 0, 64),
-                        ':chid' => max(0, (int) ($bm['chapterId'] ?? 0)),
+                        ':cid' => substr(trim((string) ($bm['classId'] ?? $bm['class_id'] ?? $bm['class'] ?? 'class12')), 0, 24),
+                        ':sid' => substr(trim((string) ($bm['subjectId'] ?? $bm['subject_id'] ?? 'physics')), 0, 64),
+                        ':chid' => max(0, (int) ($bm['chapterId'] ?? $bm['chapter_id'] ?? 0)),
                         ':title' => $title,
                     ]);
                     $syncedBookmarks++;

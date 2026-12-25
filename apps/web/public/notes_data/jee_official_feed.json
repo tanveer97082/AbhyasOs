@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T10:20:34.630Z",
+  "generatedAt": "2026-12-25T10:30:03.526Z",
   "history": {
     "jeeMain": "AIEEE 2002-2012, renamed JEE (Main) in 2013 (first JEE Main exam 2013)",
     "jeeAdvanced": "IIT-JEE first conducted 1961, renamed JEE (Advanced) in 2013 (official online archive 2007-present)",
@@ -186,6 +186,12 @@
       "title": "Release of Admit Cards for the Candidates of JEE(Main)-2025 Session-2 (April 2025) scheduled to appear on 07, 08 and 09 April 2025-Reg.",
       "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025040359.pdf",
       "source": "JEE Main Public Notices 2025"
+    },
+    {
+      "year": 2026,
+      "title": "Facility to withdraw candidature with partial refund of application fee &#8211; JEE (Main) 2027-(Session 1) &#8211; reg.",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/12/20261224838335182.pdf",
+      "source": "JEE Main (NTA)"
     },
     {
       "year": 2026,
@@ -679,7 +685,7 @@
       "name": "JEE Main notifications/papers (NTA categories)",
       "url": "https://jeemain.nta.nic.in/",
       "status": "ok",
-      "count": 56
+      "count": 57
     }
   ]
 }

@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "version": "2026.12.25-6",
-  "generatedAt": "2026-12-26T04:15:47.915Z",
+  "version": "2026.12.25-7",
+  "generatedAt": "2026-12-26T06:21:19.939Z",
   "source": "../../usr/tmp/notes-publish",
   "totalFiles": 1183,
-  "totalBytes": 192075107,
+  "totalBytes": 193352265,
   "uncoveredFiles": [],
   "bundles": [
     {
@@ -2331,7 +2331,7 @@
         "notes_data/class10/"
       ],
       "fileCount": 118,
-      "totalBytes": 9350757,
+      "totalBytes": 10627915,
       "files": [
         {
           "path": "notes_data/class10/biology/ch01.json",
@@ -2780,88 +2780,88 @@
         },
         {
           "path": "notes_data/class10/socialscience/ch06.json",
-          "sha256": "31f685152d62204e2747670e1e989c82c9cc5df4c1c870c1aaf9208b014508d3",
-          "bytes": 58656
+          "sha256": "2ee77e829750134249c1a9cd11d3163e88fdb930907ca4140387187e70fe5ec7",
+          "bytes": 138474
         },
         {
           "path": "notes_data/class10/socialscience/ch07.json",
-          "sha256": "c078017f2e5a7cceb176d3d7fd421231f79dcfbb4946eed4dd330ea72b48c4d5",
-          "bytes": 59434
+          "sha256": "99dc6c85eeedbad43618bd2403fc2ceba1c95d086b752a203953e3f4e6ac23a5",
+          "bytes": 132903
         },
         {
           "path": "notes_data/class10/socialscience/ch08.json",
-          "sha256": "875ad6e68ac9760695d7cc2aaaa38ba3d66f84a5f1529e282c21a2ef9b998c4f",
-          "bytes": 57330
+          "sha256": "084968319a950dfc75f6bdd80ad9afbf01797ce9015073c051ef8ee17e384e97",
+          "bytes": 135950
         },
         {
           "path": "notes_data/class10/socialscience/ch09.json",
-          "sha256": "511bc8ed958df01582741bb3a62d81e86254242d1342fa2c5fdc249024b08ef0",
-          "bytes": 54833
+          "sha256": "ffd0af53959c91f3f6b0b96954f15d283f5c4fef3c2ac37723fc5e104324c60c",
+          "bytes": 135880
         },
         {
           "path": "notes_data/class10/socialscience/ch10.json",
-          "sha256": "023f02b491bc8f97ccbee7cd6659c4356cca56c9ed7009e99b1aa5d69965b63f",
-          "bytes": 60689
+          "sha256": "2e8ef5343835971ed70d22019bffb7c0cbf6823d7438f78e37e62795eb69d94c",
+          "bytes": 139881
         },
         {
           "path": "notes_data/class10/socialscience/ch11.json",
-          "sha256": "2b04baa0513886bdeec82ee36a0c6b2b5654a7a6a126bb16461d3048872dca32",
-          "bytes": 62734
+          "sha256": "9c085766775c4c8821d1319e6bc473a2fad12c9e47b07f70698af9b018b3ed0f",
+          "bytes": 138692
         },
         {
           "path": "notes_data/class10/socialscience/ch12.json",
-          "sha256": "e62b40b262f775462b711d3ca409ba3a825b02901233f888f99a654f8b9568b7",
-          "bytes": 57615
+          "sha256": "26080138caa71eea87476f3757e37e1e8199f0ce7efd363e1557036f2c5b0626",
+          "bytes": 140325
         },
         {
           "path": "notes_data/class10/socialscience/ch13.json",
-          "sha256": "984eae7df22d2fabddcac552125b22a04061e1fb35b5abab97d8a06e26a9693f",
-          "bytes": 61960
+          "sha256": "9ae1332a9ef08ca4b0c6b02c9961815016f1f6c16068ce2308987e6b085148e2",
+          "bytes": 134345
         },
         {
           "path": "notes_data/class10/socialscience/ch14.json",
-          "sha256": "540c870fdbfbb78ab6e46b5a9bd813f158db58fc71f167fcbf56a4371b9a77cb",
-          "bytes": 66703
+          "sha256": "f122b1266e317aaedc67d36f9b40beb644f7baa48ada3a15899456f74404357e",
+          "bytes": 138992
         },
         {
           "path": "notes_data/class10/socialscience/ch15.json",
-          "sha256": "00bc30f270920eec090cf17e9e644f5a24b872ce4f3152ba5127f1d64628697b",
-          "bytes": 57376
+          "sha256": "8275b8612f72c28a8a16dcb3ad11406cf7566bbea604a5361ca068e726d5a55d",
+          "bytes": 136810
         },
         {
           "path": "notes_data/class10/socialscience/ch16.json",
-          "sha256": "5207d844c8440fd82d671f82931dc391b0b5a31cee09695941f27168dd8a2d0f",
-          "bytes": 64723
+          "sha256": "ece6407f4785cd39fb5c4c36f720c6038c96b0a9f61eab177b3a3542b97aa09b",
+          "bytes": 138719
         },
         {
           "path": "notes_data/class10/socialscience/ch17.json",
-          "sha256": "e6f826e95db3623ab2008fbf406ebf84237d1bf1092449511a314cd11838946c",
-          "bytes": 64087
+          "sha256": "432f2bd908f7476cd3088ffd3fd6d0fa4f9179333b8f6ff9e92d511123fa69ee",
+          "bytes": 139128
         },
         {
           "path": "notes_data/class10/socialscience/ch18.json",
-          "sha256": "42ee54534975257723421f4d8eaccc7eb7c0aa3b46f5df24266fbe813fe4f3f1",
-          "bytes": 59763
+          "sha256": "9be57fd5079c570398a21e03597e5c39839bc30f0c55bc940689f6f65c8e69fb",
+          "bytes": 131827
         },
         {
           "path": "notes_data/class10/socialscience/ch19.json",
-          "sha256": "72fdc32ad0765c6e6f3a84ce5dce8f930ec96aff1b979f3ed595b1c430a9fb33",
-          "bytes": 67437
+          "sha256": "a2458338e4ec596a6b8b7bd2794de89fa21cc23149f9e2665427090cfee96098",
+          "bytes": 140108
         },
         {
           "path": "notes_data/class10/socialscience/ch20.json",
-          "sha256": "989d36eb46136baac91a4b6be4bb8a5c97501c1416a722d149361ac47e2cf857",
-          "bytes": 68219
+          "sha256": "bfcbf1ac4423e121f6f99d38b13b0b5e9f82b35fd794f6c3ab51488870ac6f7e",
+          "bytes": 134434
         },
         {
           "path": "notes_data/class10/socialscience/ch21.json",
-          "sha256": "9eae47dd8f9c5e12d23314f9340827c77fb3f3b9c963404b1e91c5aa079b9696",
-          "bytes": 67801
+          "sha256": "451a74005eaab88073ca94a54f70b217a90067c5ecc12fa337cfafd6e06ef409",
+          "bytes": 139730
         },
         {
           "path": "notes_data/class10/socialscience/ch22.json",
-          "sha256": "78bd08c4867ddcd3d5cc2ad462b7ca1eaba101e579f080024f46b16f65ef973e",
-          "bytes": 64398
+          "sha256": "0851976f1ace712f7768019ddd3f4adf40a73b3b8d36f9f327612746e0ef3591",
+          "bytes": 134718
         },
         {
           "path": "notes_data/class10/urdu/ch01.json",

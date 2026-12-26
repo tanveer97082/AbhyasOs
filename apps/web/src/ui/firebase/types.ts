@@ -2,12 +2,14 @@ import type { AppState, TopBarSheetId } from '../../main';
 import type { NativeAndroidBridge } from '../../services/nativeBridge';
 import type { StorageMode } from '../../services/masterFirebase';
 import type { StudentVaultSnapshot, VaultPushPayload } from '../../services/studentVaultService';
-import type { McqItem, SubjectFull } from '@shared/types/appTypes';
+import type { McqItem, SubjectFull, SubjectSummary } from '@shared/types/appTypes';
 import type { AttemptRecord, ExamDateKey, ExamPackBindCallbacks, JeeOfficialFeed, TeamTransport } from '@shared/utils/examPackUiShared';
+import type { OfficialEbooksCatalog } from '@shared/data/examCalendarData';
 import type { NoticesPageDeps } from '../noticesPage';
 
 export interface FirebaseCloudEventsDeps {
   state: AppState;
+  getVisibleSubjects: () => SubjectSummary[];
   ui: (_en: string, _hi: string) => string;
   renderApp: () => void;
   handleGoogleMasterSignIn: () => Promise<void>;
@@ -37,6 +39,7 @@ export interface FirebaseCloudEventsDeps {
   getNeetOfficialFeedCache: () => JeeOfficialFeed | null;
   setNeetOfficialFeedCache: (_feed: JeeOfficialFeed | null) => void;
   fetchOfficialFeedJson: (_kind: 'JEE' | 'NEET') => Promise<JeeOfficialFeed>;
+  loadOfficialEbooksCatalog: () => Promise<OfficialEbooksCatalog | null>;
   loadAttempts: () => AttemptRecord[];
   loadExamDates: () => Record<ExamDateKey, string>;
   getNoticesPageModule: () => typeof import('../noticesPage') | null;

@@ -195,12 +195,14 @@ private fun MainActivity.setupCommonWebView(
     ws.cacheMode = WebSettings.LOAD_NO_CACHE
     ws.mixedContentMode = WebSettings.MIXED_CONTENT_NEVER_ALLOW
 
-    if (WebViewFeature.isFeatureSupported(WebViewFeature.ALGORITHMIC_DARKENING)) {
-        WebSettingsCompat.setAlgorithmicDarkeningAllowed(ws, false)
-    }
-    if (WebViewFeature.isFeatureSupported(WebViewFeature.FORCE_DARK)) {
-        @Suppress("DEPRECATION")
-        WebSettingsCompat.setForceDark(ws, WebSettingsCompat.FORCE_DARK_OFF)
+    runCatching {
+        if (WebViewFeature.isFeatureSupported(WebViewFeature.ALGORITHMIC_DARKENING)) {
+            WebSettingsCompat.setAlgorithmicDarkeningAllowed(ws, false)
+        }
+        if (WebViewFeature.isFeatureSupported(WebViewFeature.FORCE_DARK)) {
+            @Suppress("DEPRECATION")
+            WebSettingsCompat.setForceDark(ws, WebSettingsCompat.FORCE_DARK_OFF)
+        }
     }
 }
 

@@ -635,6 +635,103 @@ body {
   }
 }
 
+/* ==================== Exam-Pack cards & Team Test controls: theme tokens (dark-mode safe) ====================
+   Overrides hardcoded inline/#fff colors on the Team Test hub and Analysis cards so they follow
+   --bg-card / --ink / --border / --brand in every theme. !important is required because these cards
+   carry inline styles and the shared EP_STYLE block is injected into the DOM after this sheet loads.
+   Light mode is preserved: --bg-card/#fff, --ink/#0f172a, --border/#e2e8f0 in abhyas-light. */
+
+/* --- Team Test hub --- */
+[data-team-wrap] {
+  background: var(--bg-card) !important;
+  color: var(--ink) !important;
+  border: 2px solid var(--border) !important;
+  border-radius: 16px !important;
+  padding: 14px !important;
+  margin: 14px 0 !important;
+}
+[data-team-wrap] .ep-title { color: var(--ink) !important; }
+[data-team-wrap] .ep-pattern { color: var(--muted) !important; }
+[data-team-wrap] .ep-badge { background: var(--brand) !important; color: var(--brand-ink) !important; border-color: transparent !important; }
+[data-team-wrap] label { color: var(--ink) !important; }
+[data-team-wrap] .ep-select,
+[data-team-wrap] input[type="text"].ep-select {
+  background: var(--bg-card) !important;
+  color: var(--ink) !important;
+  border: 1.5px solid var(--border) !important;
+  border-radius: 10px !important;
+}
+[data-team-wrap] .ep-select option { background: var(--bg-card); color: var(--ink); }
+[data-team-wrap] .ep-openbtn {
+  background: var(--brand) !important;
+  color: var(--brand-ink) !important;
+  border: 1.5px solid var(--brand) !important;
+}
+[data-team-wrap] .ep-openbtn[data-team-join],
+[data-team-wrap] .ep-openbtn[data-team-result-add],
+[data-team-wrap] .ep-openbtn[data-team-copy-code],
+[data-team-wrap] .ep-openbtn[data-team-copy-result],
+[data-team-wrap] .ep-openbtn[data-team-host-end] {
+  background: var(--bg-elevated) !important;
+  color: var(--ink) !important;
+  border: 1.5px solid var(--border) !important;
+}
+[data-team-wrap] [data-team-status],
+[data-team-wrap] [data-team-offline-results] { color: var(--ink) !important; }
+[data-team-wrap] [data-team-result] {
+  background: var(--bg-card) !important;
+  color: var(--ink) !important;
+  border: 1.5px solid var(--border) !important;
+  border-radius: 12px !important;
+}
+[data-team-wrap] textarea[data-team-resultcode],
+[data-team-wrap] textarea[data-team-codebox] {
+  background: var(--bg-elevated) !important;
+  color: var(--ink) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 8px !important;
+}
+
+/* --- Analysis card --- */
+section.ep-card[data-analysis-card] {
+  background: var(--bg-card) !important;
+  color: var(--ink) !important;
+  border: 2px solid var(--border) !important;
+  border-radius: 16px !important;
+}
+section.ep-card[data-analysis-card] .ep-title { color: var(--ink) !important; }
+section.ep-card[data-analysis-card] .ep-pattern { color: var(--muted) !important; }
+section.ep-card[data-analysis-card] .ep-badge { background: var(--brand) !important; color: var(--brand-ink) !important; border-color: transparent !important; }
+section.ep-card[data-analysis-card] .ep-h4 { color: var(--ink) !important; }
+section.ep-card[data-analysis-card] .ep-openbtn {
+  background: var(--brand) !important;
+  color: var(--brand-ink) !important;
+  border-color: var(--brand) !important;
+}
+section.ep-card[data-analysis-card] .ep-openbtn[style*="background:#fff"] {
+  background: var(--bg-elevated) !important;
+  color: var(--ink) !important;
+  border-color: var(--border) !important;
+}
+section.ep-card[data-analysis-card] [style*="background:#f8fafc"],
+section.ep-card[data-analysis-card] [style*="background:#fff"] {
+  background: var(--bg-card) !important;
+}
+section.ep-card[data-analysis-card] [style*="color:#334155"],
+section.ep-card[data-analysis-card] [style*="color:#475569"],
+section.ep-card[data-analysis-card] [style*="color:#0f172a"],
+section.ep-card[data-analysis-card] [style*="color:#94a3b8"],
+section.ep-card[data-analysis-card] [style*="color:#64748b"] {
+  color: var(--ink) !important;
+}
+/* Keep heatmap "insufficient data" chips dark-text on their light chip; trend text above uses --ink. */
+section.ep-card[data-analysis-card] [style*="background:#f1f5f9"] { color: #64748b !important; }
+section.ep-card[data-analysis-card] [style*="border:1px solid #e2e8f0"],
+section.ep-card[data-analysis-card] [style*="border:1.5px solid #e2e8f0"],
+section.ep-card[data-analysis-card] [style*="border-color:#e2e8f0"] {
+  border-color: var(--border) !important;
+}
+
 @font-face {
   font-family: 'Noto Nastaliq Urdu';
   src: url('../fonts/NotoNastaliqUrdu.woff2') format('woff2');

@@ -138,6 +138,12 @@ final class AuthController
 
     public function logout(): never
     {
+        // Revoke the presented Bearer token (if any) so it stops working
+        // immediately, then destroy the PHP session cookie server-side.
+        $authHeader = Http::header('Authorization');
+        if (preg_match('/^Bearer\s+(.+)$/i', $authHeader, $matches) === 1) {
+            TokenService::revoke(trim($matches[1]));
+        }
         SessionService::clear();
         Http::json(['ok' => true]);
     }
@@ -240,6 +246,126 @@ final class AuthController
             'permissions' => RoleMiddleware::permissionsFor('super_admin'),
             'capabilities' => RoleMiddleware::capabilitiesFor('super_admin'),
         ], 201);
+    }
+
+    /**
+     * Firebase / Google ID token login.
+     * Frontend signs in with Firebase Auth (Google), sends the ID token here.
+     * Server verifies it via Firebase Auth REST API, then creates/updates a local SQLite user
+     * and issues the app's own JWT (same shape as /api/auth/login).
+     */
+    public function firebaseLogin(): never
+    {
+        RateLimitMiddleware::check('auth_firebase_login', Env::int('RATE_LIMIT_AUTH_MAX', 15));
+        $body = Http::jsonBody();
+        $idToken = trim((string) ($body['idToken'] ?? ''));
+
+        if ($idToken === '') {
+            Http::error('Firebase ID token is required.', 422);
+        }
+
+        $apiKey = Env::get('FIREBASE_API_KEY', '');
+        if ($apiKey === '') {
+            Http::error('Firebase API key not configured on server.', 500);
+        }
+
+        // Verify Firebase ID token via Google Identity Toolkit REST API
+        $verifyUrl = 'https://identitytoolkit.googleapis.com/v1/accounts:lookup?key=' . $apiKey;
+        $ch = curl_init();
+        curl_setopt($ch, CURLOPT_URL, $verifyUrl);
+        curl_setopt($ch, CURLOPT_POST, true);
+        curl_setopt($ch, CURLOPT_POSTFIELDS, json_encode(['idToken' => $idToken]));
+        curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
+        curl_setopt($ch, CURLOPT_HTTPHEADER, ['Content-Type: application/json']);
+        curl_setopt($ch, CURLOPT_TIMEOUT, 15);
+        $response = curl_exec($ch);
+        $httpCode = (int) curl_getinfo($ch, CURLINFO_HTTP_CODE);
+
+        if ($httpCode !== 200 || $response === false) {
+            Http::error('Unable to verify Firebase ID token.', 401);
+        }
+
+        $data = json_decode($response, true);
+        if (!is_array($data) || empty($data['users'])) {
+            Http::error('Invalid Firebase ID token.', 401);
+        }
+
+        $firebaseUser = $data['users'][0];
+        $email = strtolower(trim((string) ($firebaseUser['email'] ?? '')));
+        $rawName = trim((string) ($firebaseUser['displayName'] ?? ''));
+        $name = mb_substr($rawName !== '' ? $rawName : ($email !== '' ? $email : 'Firebase User'), 0, 120);
+        if ($email === '' || filter_var($email, FILTER_VALIDATE_EMAIL) === false || empty($firebaseUser['emailVerified'])) {
+            Http::error('Firebase account has no verified email.', 401);
+        }
+
+        $pdo = Database::pdo();
+        $stmt = $pdo->prepare(
+            'SELECT id, name, email, role, is_banned, ban_reason, student_class, board, medium FROM users WHERE email = :email LIMIT 1'
+        );
+        $stmt->execute([':email' => $email]);
+        $row = $stmt->fetch();
+
+        if (!is_array($row)) {
+            // First-time Firebase user → create local student account
+            $studentClass = 'class12';
+            $board = 'bseb';
+            $medium = 'hi';
+            $hash = password_hash(bin2hex(random_bytes(16)), PASSWORD_DEFAULT);
+            $ins = $pdo->prepare(
+                'INSERT INTO users (name, email, password_hash, role, student_class, board, medium)
+                 VALUES (:name, :email, :hash, :role, :class, :board, :medium)'
+            );
+            $ins->execute([
+                ':name' => $name,
+                ':email' => $email,
+                ':hash' => $hash,
+                ':role' => 'student',
+                ':class' => $studentClass,
+                ':board' => $board,
+                ':medium' => $medium,
+            ]);
+            $userId = (int) $pdo->lastInsertId();
+            $role = 'student';
+        } else {
+            if (!empty($row['is_banned'])) {
+                $reason = trim((string) ($row['ban_reason'] ?? 'Account suspended by administrator.'));
+                Http::error($reason !== '' ? $reason : 'Account suspended.', 403);
+            }
+            $userId = (int) $row['id'];
+            $role = RoleMiddleware::normalizeRole((string) ($row['role'] ?? 'student'));
+            $name = $row['name'] ?: $name;
+            $studentClass = (string) ($row['student_class'] ?? 'class12');
+            $board = (string) ($row['board'] ?? 'bseb');
+            $medium = (string) ($row['medium'] ?? 'hi');
+        }
+
+        $user = [
+            'id' => $userId,
+            'name' => $name,
+            'email' => $email,
+            'role' => $role,
+            'student_class' => $studentClass,
+            'board' => $board,
+            'medium' => $medium,
+        ];
+        $token = TokenService::issue([
+            'sub' => $userId,
+            'role' => $role,
+            'email' => $email,
+        ]);
+        $csrf = SessionService::setUser($user);
+        if ($csrf === '') {
+            $csrf = SessionService::csrfToken();
+        }
+
+        Http::json([
+            'ok' => true,
+            'token' => $token,
+            'csrfToken' => $csrf,
+            'user' => $user,
+            'permissions' => RoleMiddleware::permissionsFor($role),
+            'capabilities' => RoleMiddleware::capabilitiesFor($role),
+        ], 200);
     }
 
     public function adminSetupStatus(): never

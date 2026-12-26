@@ -178,21 +178,39 @@ function initTeam() {
 }
 
 // ---------------- Cookie / Privacy Consent Banner ----------------
-function initCookieBanner() {
+function syncCookieBannerVisibility() {
   const banner = document.getElementById('cookieBanner');
-  const acceptBtn = document.getElementById('cookieAcceptBtn');
-  if (!banner || !acceptBtn) return;
+  if (!banner) return;
   try {
     if (localStorage.getItem('abhyas_cookie_consent') === 'true') {
       banner.hidden = true;
       return;
     }
-  } catch { /* localStorage unavailable; show banner once per session */ }
-  banner.hidden = false;
+  } catch { /* localStorage unavailable */ }
+  const hasBlockingDialog = Boolean(
+    document.querySelector('.modal:not([hidden]), .nav-drawer-backdrop:not([hidden])')
+  );
+  banner.hidden = hasBlockingDialog;
+}
+
+function initCookieBanner() {
+  const banner = document.getElementById('cookieBanner');
+  const acceptBtn = document.getElementById('cookieAcceptBtn');
+  if (!banner || !acceptBtn) return;
+
+  if (typeof MutationObserver === 'function' && banner.dataset.observed !== '1') {
+    banner.dataset.observed = '1';
+    const observer = new MutationObserver(syncCookieBannerVisibility);
+    document.querySelectorAll('.modal, #navDrawerBackdrop').forEach((node) => {
+      observer.observe(node, { attributes: true, attributeFilter: ['hidden'] });
+    });
+  }
+
   acceptBtn.addEventListener('click', () => {
     try { localStorage.setItem('abhyas_cookie_consent', 'true'); } catch { /* ignore */ }
     banner.hidden = true;
   });
+  syncCookieBannerVisibility();
 }
 
 // ---------------- Settings / Profile Page ----------------

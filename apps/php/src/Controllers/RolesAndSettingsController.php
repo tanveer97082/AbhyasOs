@@ -21,9 +21,15 @@ final class RolesAndSettingsController
         'maintenance_mode',
         'countdown_banner_enabled',
         'countdown_banner_text',
+        'countdown_banner_text_hi',
+        'countdown_target_date',
         'guest_access_enabled',
         'default_cbt_tier',
         'default_cbt_count',
+        'default_theme',
+        'site_logo',
+        'site_favicon',
+        'default_language',
         'invite_base_url',
     ];
 
@@ -241,5 +247,184 @@ final class RolesAndSettingsController
         header('Content-Disposition: attachment; filename="abhyasos-backup-' . gmdate('Ymd-His') . '.json"');
         echo $json;
         exit;
+    }
+
+    /**
+     * POST /api/admin/tools/import (Super Admin only — strict restore for settings, roles, teams, reports)
+     */
+    public function importBackup(): never
+    {
+        $actor = RoleMiddleware::requireSuperAdmin();
+        $body = Http::jsonBody();
+        $tables = $body['tables'] ?? null;
+        if (!is_array($tables)) {
+            Http::error('Invalid backup JSON: missing "tables" object.', 422);
+        }
+
+        $allowedTopTables = ['users', 'role_permissions', 'site_settings', 'teams', 'content_reports', 'admin_audit_logs'];
+        $hasAnyValid = false;
+        foreach (array_keys($tables) as $tbl) {
+            if (!is_string($tbl) || !in_array($tbl, $allowedTopTables, true)) {
+                Http::error('Backup contains unsupported table key: ' . (string) $tbl, 422);
+            }
+            if (!is_array($tables[$tbl])) {
+                Http::error("Backup table '{$tbl}' must be an array.", 422);
+            }
+            $hasAnyValid = true;
+        }
+        if (!$hasAnyValid) {
+            Http::error('Backup contains no importable tables.', 422);
+        }
+
+        $pdo = Database::pdo();
+        $isMysql = Database::driver() === 'mysql';
+        $counts = ['site_settings' => 0, 'role_permissions' => 0, 'teams' => 0, 'content_reports' => 0];
+
+        $pdo->beginTransaction();
+        try {
+            if (isset($tables['site_settings']) && is_array($tables['site_settings'])) {
+                $sql = $isMysql
+                    ? 'INSERT INTO site_settings (setting_key, setting_value, updated_by)
+                       VALUES (:k, :v, :uid)
+                       ON DUPLICATE KEY UPDATE setting_value = VALUES(setting_value), updated_by = VALUES(updated_by)'
+                    : 'INSERT INTO site_settings (setting_key, setting_value, updated_by, updated_at)
+                       VALUES (:k, :v, :uid, datetime(\'now\'))
+                       ON CONFLICT(setting_key) DO UPDATE SET setting_value = excluded.setting_value, updated_by = excluded.updated_by, updated_at = datetime(\'now\')';
+                $stmt = $pdo->prepare($sql);
+                foreach ($tables['site_settings'] as $row) {
+                    if (!is_array($row)) {
+                        continue;
+                    }
+                    $k = (string) ($row['setting_key'] ?? '');
+                    if (!in_array($k, self::ALLOWED_SETTINGS, true)) {
+                        continue;
+                    }
+                    $v = substr(trim((string) ($row['setting_value'] ?? '')), 0, 500);
+                    $stmt->execute([':k' => $k, ':v' => $v, ':uid' => (int) $actor['id']]);
+                    $counts['site_settings']++;
+                }
+            }
+
+            if (isset($tables['role_permissions']) && is_array($tables['role_permissions'])) {
+                $sql = $isMysql
+                    ? 'INSERT INTO role_permissions (role_key, display_name, description, capabilities_json, is_system)
+                       VALUES (:k, :n, :d, :c, :sys)
+                       ON DUPLICATE KEY UPDATE display_name = VALUES(display_name), description = VALUES(description), capabilities_json = VALUES(capabilities_json)'
+                    : 'INSERT INTO role_permissions (role_key, display_name, description, capabilities_json, is_system, updated_at)
+                       VALUES (:k, :n, :d, :c, :sys, datetime(\'now\'))
+                       ON CONFLICT(role_key) DO UPDATE SET display_name = excluded.display_name, description = excluded.description, capabilities_json = excluded.capabilities_json, updated_at = datetime(\'now\')';
+                $stmt = $pdo->prepare($sql);
+                foreach ($tables['role_permissions'] as $row) {
+                    if (!is_array($row)) {
+                        continue;
+                    }
+                    $rk = RoleMiddleware::normalizeRole((string) ($row['role_key'] ?? ''));
+                    if (strlen($rk) < 2 || $rk === 'super_admin') {
+                        continue;
+                    }
+                    $rawCaps = is_string($row['capabilities_json'] ?? null)
+                        ? json_decode((string) $row['capabilities_json'], true)
+                        : ($row['capabilities'] ?? []);
+                    $validCaps = is_array($rawCaps)
+                        ? array_values(array_intersect(RoleMiddleware::ALL_CAPABILITIES, $rawCaps))
+                        : [];
+                    $stmt->execute([
+                        ':k' => $rk,
+                        ':n' => substr(trim((string) ($row['display_name'] ?? $rk)), 0, 80) ?: $rk,
+                        ':d' => substr(trim((string) ($row['description'] ?? '')), 0, 255),
+                        ':c' => json_encode($validCaps, JSON_UNESCAPED_SLASHES),
+                        ':sys' => !empty($row['is_system']) ? 1 : 0,
+                    ]);
+                    $counts['role_permissions']++;
+                }
+            }
+
+            if (isset($tables['teams']) && is_array($tables['teams'])) {
+                $chk = $pdo->prepare('SELECT id FROM teams WHERE code = :code LIMIT 1');
+                $ins = $pdo->prepare(
+                    'INSERT INTO teams (code, name, class_id, subject_id, tier, owner_user_id, max_members)
+                     VALUES (:code, :name, :cid, :sid, :tier, :owner, :maxm)'
+                );
+                $upd = $pdo->prepare(
+                    'UPDATE teams SET name = :name, class_id = :cid, subject_id = :sid, tier = :tier, max_members = :maxm WHERE code = :code'
+                );
+                foreach ($tables['teams'] as $row) {
+                    if (!is_array($row)) {
+                        continue;
+                    }
+                    $code = strtoupper(preg_replace('/[^A-Z0-9]/', '', strtoupper((string) ($row['code'] ?? ''))) ?? '');
+                    $name = substr(trim((string) ($row['name'] ?? '')), 0, 120);
+                    if (strlen($code) < 4 || strlen($code) > 12 || $name === '') {
+                        continue;
+                    }
+                    $cid = substr(strtolower(trim((string) ($row['class_id'] ?? 'class12'))), 0, 24);
+                    $sid = substr(strtolower(trim((string) ($row['subject_id'] ?? 'physics'))), 0, 64);
+                    $tier = in_array(strtolower((string) ($row['tier'] ?? 'board')), ['foundation', 'board', 'neet', 'jee'], true)
+                        ? strtolower((string) $row['tier'])
+                        : 'board';
+                    $maxm = max(2, min(500, (int) ($row['max_members'] ?? 50)));
+                    $chk->execute([':code' => $code]);
+                    if ($chk->fetchColumn() !== false) {
+                        $upd->execute([':name' => $name, ':cid' => $cid, ':sid' => $sid, ':tier' => $tier, ':maxm' => $maxm, ':code' => $code]);
+                    } else {
+                        $ins->execute([':code' => $code, ':name' => $name, ':cid' => $cid, ':sid' => $sid, ':tier' => $tier, ':owner' => (int) $actor['id'], ':maxm' => $maxm]);
+                    }
+                    $counts['teams']++;
+                }
+            }
+
+            if (isset($tables['content_reports']) && is_array($tables['content_reports'])) {
+                $chk = $pdo->prepare('SELECT id FROM content_reports WHERE id = :id LIMIT 1');
+                $upd = $pdo->prepare('UPDATE content_reports SET status = :st, resolution_note = :note WHERE id = :id');
+                $ins = $pdo->prepare(
+                    'INSERT INTO content_reports (target_type, subject_id, chapter_id, item_ref, reason, message, status, resolution_note)
+                     VALUES (:tt, :sid, :chid, :iref, :reason, :msg, :st, :note)'
+                );
+                foreach ($tables['content_reports'] as $row) {
+                    if (!is_array($row)) {
+                        continue;
+                    }
+                    $msg = substr(trim((string) ($row['message'] ?? '')), 0, 1000);
+                    if ($msg === '') {
+                        continue;
+                    }
+                    $st = in_array($row['status'] ?? '', ['pending', 'approved', 'rejected', 'resolved'], true)
+                        ? (string) $row['status']
+                        : 'pending';
+                    $note = substr(trim((string) ($row['resolution_note'] ?? '')), 0, 500);
+                    $rid = (int) ($row['id'] ?? 0);
+                    if ($rid > 0) {
+                        $chk->execute([':id' => $rid]);
+                        if ($chk->fetchColumn() !== false) {
+                            $upd->execute([':st' => $st, ':note' => $note, ':id' => $rid]);
+                            $counts['content_reports']++;
+                            continue;
+                        }
+                    }
+                    $tt = in_array($row['target_type'] ?? '', ['mcq', 'chapter', 'team', 'other'], true) ? (string) $row['target_type'] : 'mcq';
+                    $ins->execute([
+                        ':tt' => $tt,
+                        ':sid' => substr(trim((string) ($row['subject_id'] ?? '')), 0, 64),
+                        ':chid' => max(0, (int) ($row['chapter_id'] ?? 0)),
+                        ':iref' => substr(trim((string) ($row['item_ref'] ?? '')), 0, 160),
+                        ':reason' => substr(trim((string) ($row['reason'] ?? 'mistake')), 0, 80),
+                        ':msg' => $msg,
+                        ':st' => $st,
+                        ':note' => $note,
+                    ]);
+                    $counts['content_reports']++;
+                }
+            }
+
+            $pdo->commit();
+        } catch (\Throwable $e) {
+            if ($pdo->inTransaction()) {
+                $pdo->rollBack();
+            }
+            Http::error('Backup import failed: ' . $e->getMessage(), 500);
+        }
+
+        AuditLogger::record($actor, 'tools.import_backup', 'database', Database::driver(), $counts);
+        Http::json(['ok' => true, 'imported' => $counts]);
     }
 }

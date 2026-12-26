@@ -25,25 +25,38 @@ function applyAuthUi(overview = null) {
   const gate = document.getElementById('wpAuthGate');
   const authLabel = document.getElementById('wpAuthBtnLabel');
   const roleBadge = document.getElementById('wpRoleBadge');
+  const newMenu = document.getElementById('wpNewMenu');
+  const dict = ADMIN_I18N[uiLang] || ADMIN_I18N.en;
 
   if (!currentUser || !overview) {
     allowedTabs = [];
     currentCaps = [];
     gate.hidden = false;
-    authLabel.textContent = 'Sign In';
+    authLabel.textContent = dict.signIn;
     roleBadge.hidden = true;
+    if (newMenu) newMenu.hidden = true;
     document.querySelectorAll('[data-wp-panel]').forEach((p) => { p.hidden = true; });
     document.querySelectorAll('[data-wp-nav]').forEach((b) => { b.hidden = true; });
+    document.querySelectorAll('.wp-menu-group').forEach((g) => { g.hidden = true; });
     return;
   }
 
   allowedTabs = overview.permissions || ['dashboard'];
   currentCaps = overview.capabilities || [];
   gate.hidden = true;
-  authLabel.textContent = 'Log Out';
+  authLabel.textContent = dict.logOut;
   roleBadge.hidden = false;
   roleBadge.textContent = overview.role;
+  if (newMenu) {
+    const hasQuick = ['chapters', 'mcqs', 'feeds', 'teams'].some((t) => allowedTabs.includes(t));
+    newMenu.hidden = !hasQuick;
+  }
   document.querySelectorAll('[data-wp-nav]').forEach((b) => { b.hidden = !allowedTabs.includes(b.dataset.wpNav); });
+  document.querySelectorAll('.wp-menu-group[data-i18n-group]').forEach((g) => {
+    const groupKey = g.dataset.i18nGroup;
+    const anyVisible = Array.from(document.querySelectorAll(`[data-wp-group="${groupKey}"]`)).some((b) => !b.hidden);
+    g.hidden = !anyVisible;
+  });
   switchTab(allowedTabs.includes(activeTab) ? activeTab : allowedTabs[0]);
 }
 
@@ -59,6 +72,7 @@ async function boot() {
       return;
     }
   } catch (err) {
+    applyAuthUi(null);
     toast(err.message, 'error');
     return;
   }
@@ -135,19 +149,44 @@ function renderDashboard(ov) {
   }
   if (!(ov.pendingReports || []).length) pr.appendChild(renderEmpty('All caught up', 'No pending question or mistake reports right now.'));
 
+  loadedTeams = ov.teams || [];
   const teamsBox = document.getElementById('wpTeamsTable');
   if (teamsBox) {
     clear(teamsBox);
-    if (!(ov.teams || []).length) {
-      teamsBox.appendChild(renderEmpty('No active teams yet', 'Create a team test to share an invite code with students.'));
+    if (!loadedTeams.length) {
+      teamsBox.appendChild(renderEmpty('No active teams yet', 'Create a team or batch above to share an invite code with students.'));
     } else {
       const tbody = el('tbody');
-      for (const t of ov.teams) {
+      for (const t of loadedTeams) {
+        const acts = el('div', { class: 'wp-toolbar' },
+          el('button', {
+            type: 'button',
+            class: 'wp-btn wp-btn-sm',
+            onclick: () => openTeamModal(t),
+          }, svgIcon('edit', 'wp-svg wp-svg-xs'), 'Edit'),
+          el('button', {
+            type: 'button',
+            class: 'wp-btn wp-btn-sm wp-btn-danger',
+            onclick: () => askConfirm(
+              `Delete team "${t.name}"?`,
+              'This permanently deletes the team room and removes its members.',
+              'Delete Team',
+              async () => {
+                try {
+                  await api('/api/admin/teams/delete', { method: 'POST', body: { id: t.id } });
+                  toast(`Deleted team ${t.name}.`, 'ok');
+                  loadDashboard();
+                } catch (err) { toast(err.message, 'error'); }
+              }
+            ),
+          }, svgIcon('trash', 'wp-svg wp-svg-xs'), 'Delete')
+        );
         tbody.appendChild(el('tr', {},
           el('td', {}, el('code', { class: 'wp-code', text: t.code })),
           el('td', { text: t.name }),
-          el('td', { text: `${t.class_id} · ${t.subject_id}` }),
-          el('td', { class: 'wp-num-col', text: String(t.member_count ?? 0) })
+          el('td', { text: `${t.class_id} · ${t.subject_id} · ${t.tier || 'board'}` }),
+          el('td', { class: 'wp-num-col', text: `${t.member_count ?? 0}/${t.max_members ?? 50}` }),
+          el('td', {}, acts)
         ));
       }
       teamsBox.appendChild(el('div', { class: 'wp-table-wrap' },
@@ -156,13 +195,59 @@ function renderDashboard(ov) {
             el('th', { text: 'Code' }),
             el('th', { text: 'Team Name' }),
             el('th', { text: 'Track' }),
-            el('th', { class: 'wp-num-col', text: 'Members' })
+            el('th', { class: 'wp-num-col', text: 'Members' }),
+            el('th', { text: 'Actions' })
           )),
           tbody
         )
       ));
     }
   }
+}
+
+function openTeamModal(team = null) {
+  const form = document.getElementById('wpTeamModalForm');
+  const title = document.getElementById('wpTeamModalTitle');
+  if (!form || !title) return;
+  form.reset();
+  if (team && team.id) {
+    title.textContent = `Edit Team: ${team.code}`;
+    form.elements.id.value = String(team.id);
+    form.elements.name.value = team.name || '';
+    form.elements.classId.value = team.class_id || 'class12';
+    form.elements.subjectId.value = team.subject_id || 'physics';
+    form.elements.tier.value = team.tier || 'board';
+    form.elements.maxMembers.value = String(team.max_members ?? 50);
+  } else {
+    title.textContent = 'New Team / Batch';
+    form.elements.id.value = '0';
+    form.elements.maxMembers.value = '50';
+  }
+  openModal('wpTeamModal');
+}
+
+function bindTeamsEvents() {
+  document.getElementById('wpOpenCreateTeamBtn')?.addEventListener('click', () => openTeamModal(null));
+  document.getElementById('wpTeamModalForm')?.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const fd = new FormData(e.target);
+    try {
+      await api('/api/admin/teams/save', {
+        method: 'POST',
+        body: {
+          id: Number(fd.get('id') || 0),
+          name: String(fd.get('name') || ''),
+          classId: String(fd.get('classId') || 'class12'),
+          subjectId: String(fd.get('subjectId') || 'physics'),
+          tier: String(fd.get('tier') || 'board'),
+          maxMembers: Number(fd.get('maxMembers') || 50),
+        },
+      });
+      closeModal('wpTeamModal');
+      toast('Team saved.', 'ok');
+      loadDashboard();
+    } catch (err) { toast(err.message, 'error'); }
+  });
 }
 
 async function loadDashboard() {

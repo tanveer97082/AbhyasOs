@@ -4,7 +4,7 @@ declare(strict_types=1);
 <section class="section">
   <div class="section-head">
     <div>
-      <p class="eyebrow">Verified Updates &amp; Textbooks</p>
+      <p class="eyebrow" id="feedsEyebrow">Verified Updates &amp; Textbooks</p>
       <h1>Official Notices, JEE/NEET Feeds &amp; Ebooks</h1>
     </div>
   </div>

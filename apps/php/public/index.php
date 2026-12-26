@@ -39,8 +39,10 @@ use App\Controllers\QuizController;
 use App\Controllers\RevisionController;
 use App\Controllers\RolesAndSettingsController;
 use App\Controllers\TeamController;
+use App\Middleware\AuthMiddleware;
 use App\Middleware\CorsMiddleware;
 use App\Middleware\RateLimitMiddleware;
+use App\Middleware\RoleMiddleware;
 use App\Support\Http;
 
 Env::load(dirname(__DIR__) . '/.env');
@@ -99,6 +101,7 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
         $method === 'POST' && $path === '/api/auth/logout' => (new AuthController())->logout(),
         $method === 'GET' && $path === '/api/auth/me' => (new AuthController())->me(),
         $method === 'GET' && $path === '/api/auth/admin-status' => (new AuthController())->adminSetupStatus(),
+        $method === 'POST' && $path === '/api/auth/firebase-login' => (new AuthController())->firebaseLogin(),
         $method === 'POST' && $path === '/api/auth/claim-admin' => (new AuthController())->claimAdmin(),
         $method === 'GET' && $path === '/api/profile' => (new ProfileController())->getProfile(),
         $method === 'GET' && $path === '/api/profile/options' => (new ProfileController())->options(),
@@ -148,6 +151,7 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
         // Admin Core, Helpdesk & Reports (capability-enforced)
         $method === 'GET' && $path === '/api/admin/overview' => (new AdminController())->overview(),
         $method === 'GET' && $path === '/api/admin/users' => (new AdminController())->users(),
+        $method === 'POST' && $path === '/api/admin/users' => (new AdminController())->createUser(),
         $method === 'POST' && $path === '/api/admin/users/role' => (new AdminController())->updateUserRole(),
         $method === 'POST' && $path === '/api/admin/users/ban' => (new AdminController())->toggleUserBan(),
         $method === 'POST' && $path === '/api/admin/users/reset-progress' => (new AdminController())->resetUserProgress(),
@@ -155,6 +159,10 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
         $method === 'GET' && $path === '/api/admin/content/chapters' => (new AdminController())->listChapters(),
         $method === 'POST' && $path === '/api/admin/content/chapter' => (new AdminController())->updateChapter(),
         $method === 'POST' && $path === '/api/admin/feeds/update' => (new AdminController())->updateFeed(),
+        $method === 'POST' && $path === '/api/admin/feeds/item/update' => (new AdminController())->updateFeedItem(),
+        $method === 'POST' && $path === '/api/admin/feeds/item/delete' => (new AdminController())->deleteFeedItem(),
+        $method === 'POST' && $path === '/api/admin/teams/save' => (new AdminController())->saveTeam(),
+        $method === 'POST' && $path === '/api/admin/teams/delete' => (new AdminController())->deleteTeam(),
         $method === 'GET' && $path === '/api/admin/reports' => (new AdminController())->reports(),
         $method === 'POST' && $path === '/api/admin/reports/resolve' => (new AdminController())->resolveReport(),
         $method === 'GET' && $path === '/api/admin/audit-logs' => (new AdminController())->auditLogs(),
@@ -177,6 +185,7 @@ if ($path === '/api' || str_starts_with($path, '/api/')) {
         $method === 'POST' && $path === '/api/admin/settings' => (new RolesAndSettingsController())->saveSettings(),
         $method === 'GET' && $path === '/api/admin/tools/health' => (new RolesAndSettingsController())->healthCheck(),
         $method === 'GET' && $path === '/api/admin/tools/export' => (new RolesAndSettingsController())->exportBackup(),
+        $method === 'POST' && $path === '/api/admin/tools/import' => (new RolesAndSettingsController())->importBackup(),
 
         default => Http::error('API endpoint not found.', 404),
     };
@@ -211,6 +220,24 @@ match ($path) {
         }
         $pages->render('dashboard');
     })(),
-    '/admin' => $pages->render('admin'),
+    '/admin' => (static function () use ($pages): void {
+        // Server-side auth & RBAC guard: redirect guests and reject non-staff with HTTP 403
+        $user = AuthMiddleware::optionalUser();
+        if ($user === null) {
+            Http::securityHeaders(true);
+            header('Location: /dashboard');
+            exit;
+        }
+        if (RoleMiddleware::capabilitiesFor((string) ($user['role'] ?? 'student')) === []) {
+            http_response_code(403);
+            Http::securityHeaders(true);
+            header('Content-Type: text/html; charset=utf-8');
+            echo '<!doctype html><html lang="en"><head><meta charset="utf-8"><title>403 Forbidden — AbhyasOS</title></head>'
+                . '<body><h1>403 Forbidden</h1><p>Admin dashboard access requires a staff role.</p>'
+                . '<p><a href="/dashboard">Return to Dashboard</a></p></body></html>';
+            exit;
+        }
+        $pages->render('admin');
+    })(),
     default => $pages->render('dashboard'),
 };

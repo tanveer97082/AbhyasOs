@@ -1,11 +1,19 @@
 import type { ExamPackBindCallbacks } from '@shared/utils/examPackUiShared';
 import { addQuestionReport, deleteExamRoom } from '../../services/masterFirebase';
 import { getTrackMetaById, saveSelectedTrackId } from '../abhyasBrand';
+import { computeTeamTestSubjectScope } from '../dashboardTab';
 import type { FirebaseCloudEventsDeps } from './types';
+
+// First /feeds open in this session kicks exactly one board-notices sync
+// (deep links and guest visits never trigger it via login/profile paths).
+// loadOfficialNotices re-renders when the notices tab is active, so it must
+// not be kicked on every list re-bind or the page would loop re-rendering.
+let noticesPageInitialSyncKicked = false;
 
 export function bindExamPackAndNoticesEvents(deps: FirebaseCloudEventsDeps): void {
   const {
     state,
+    getVisibleSubjects,
     ui,
     renderApp,
     triggerCompletionPop,
@@ -20,6 +28,7 @@ export function bindExamPackAndNoticesEvents(deps: FirebaseCloudEventsDeps): voi
     getNeetOfficialFeedCache,
     setNeetOfficialFeedCache,
     fetchOfficialFeedJson,
+    loadOfficialEbooksCatalog,
     loadAttempts,
     loadExamDates,
     getNoticesPageModule,
@@ -87,6 +96,8 @@ export function bindExamPackAndNoticesEvents(deps: FirebaseCloudEventsDeps): voi
       renderApp();
     },
     teamTransport: mainTeamTransport,
+    getTeamTestSubjectScope: (exam, classLevel) =>
+      computeTeamTestSubjectScope(exam, classLevel || state.settings.classLevel || '12', getVisibleSubjects(), state.settings.studyMedium === 'en'),
     onSubmitReport: (report) => {
       void addQuestionReport(report);
     },
@@ -138,8 +149,16 @@ export function bindExamPackAndNoticesEvents(deps: FirebaseCloudEventsDeps): voi
     if (listEl.dataset.noticesLoaded) return;
     listEl.dataset.noticesLoaded = '1';
     void (async () => {
+      if (!noticesPageInitialSyncKicked) {
+        noticesPageInitialSyncKicked = true;
+        void loadOfficialNotices(false);
+      }
       try {
-        const [jeeRes, neetRes] = await Promise.allSettled([fetchOfficialFeedJson('JEE'), fetchOfficialFeedJson('NEET')]);
+        const [jeeRes, neetRes] = await Promise.allSettled([
+          fetchOfficialFeedJson('JEE'),
+          fetchOfficialFeedJson('NEET'),
+          loadOfficialEbooksCatalog(),
+        ]);
         if (jeeRes.status === 'fulfilled') setJeeOfficialFeedCache(jeeRes.value);
         if (neetRes.status === 'fulfilled') setNeetOfficialFeedCache(neetRes.value);
       } catch {
@@ -169,7 +188,7 @@ export function bindExamPackAndNoticesEvents(deps: FirebaseCloudEventsDeps): voi
   document.querySelectorAll<HTMLButtonElement>('[data-notices-page-filter]').forEach((btn) => {
     btn.addEventListener('click', () => {
       const f = btn.dataset.noticesPageFilter;
-      if (f === 'all' || f === 'board' || f === 'jee' || f === 'neet') {
+      if (f === 'all' || f === 'board' || f === 'jee' || f === 'neet' || f === 'ebooks') {
         state.noticesPageFilter = f;
         renderApp();
       }

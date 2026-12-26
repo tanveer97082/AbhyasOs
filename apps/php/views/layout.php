@@ -82,6 +82,8 @@ function portalSvg(string $name, string $class = 'ui-svg'): string
         'syllabus' => '<rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>',
         'print' => '<polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/>',
         'more' => '<circle cx="12" cy="12" r="1"/><circle cx="12" cy="5" r="1"/><circle cx="12" cy="19" r="1"/>',
+        'eye' => '<path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/>',
+        'eye-off' => '<path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/><line x1="1" y1="1" x2="23" y2="23"/>',
     ];
     $d = $paths[$name] ?? $paths['dashboard'];
     return '<svg class="' . Http::esc($class) . '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' . $d . '</svg>';
@@ -125,8 +127,16 @@ $bottomTabs = [
     ['id' => 'revision', 'href' => '/revision', 'label' => 'Revise'],
 ];
 ?>
+<?php
+$defaultTheme = in_array(($siteSettings['default_theme'] ?? 'light'), ['light', 'dark', 'cyber', 'eye-shield', 'editorial', 'sepia', 'midnight'], true)
+    ? $siteSettings['default_theme']
+    : 'light';
+$defaultLang = (($siteSettings['default_language'] ?? 'en') === 'hi') ? 'hi' : 'en';
+$faviconHref = trim((string) ($siteSettings['site_favicon'] ?? '/favicon.svg')) ?: '/favicon.svg';
+$siteLogoUrl = trim((string) ($siteSettings['site_logo'] ?? ''));
+?>
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="<?= Http::esc($defaultLang) ?>" data-theme="<?= Http::esc($defaultTheme) ?>">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
@@ -138,12 +148,17 @@ $bottomTabs = [
   <link rel="stylesheet" href="<?= Http::esc(assetUrl('/assets/css/tokens.css')) ?>" />
   <link rel="stylesheet" href="<?= Http::esc(assetUrl('/assets/css/app.css')) ?>" />
   <link rel="manifest" href="/manifest.webmanifest" />
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="<?= Http::esc($faviconHref) ?>" />
   <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png" />
   <meta name="theme-color" content="#10B981" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
+
+  <!-- Firebase SDK (for Google Sign-In on PHP portal) -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js" defer></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js" defer></script>
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="AbhyasOS" />
+  <meta name="csrf-token" content="" />
 </head>
 <body data-page="<?= Http::esc($activePage) ?>" data-guest-access="<?= ($guestAccessEnabled ?? true) ? '1' : '0' ?>">
   <header class="topbar">
@@ -153,7 +168,13 @@ $bottomTabs = [
           <?= portalSvg('menu') ?>
         </button>
         <a class="brand" href="/dashboard">
-          <span class="brand-emblem"><?= portalSvg('brand', 'abhyas-logo-svg') ?></span>
+          <span class="brand-emblem">
+            <?php if ($siteLogoUrl !== ''): ?>
+              <img src="<?= Http::esc($siteLogoUrl) ?>" alt="" class="abhyas-logo-svg" style="object-fit:contain;border-radius:6px;" />
+            <?php else: ?>
+              <?= portalSvg('brand', 'abhyas-logo-svg') ?>
+            <?php endif; ?>
+          </span>
           <span class="brand-wordmark">Abhyas<span class="brand-wordmark-os">OS</span></span>
         </a>
       </div>
@@ -206,7 +227,7 @@ $bottomTabs = [
         </button>
       </div>
       <div class="nav-drawer-body">
-        <div class="nav-drawer-label" id="drawerSectionStudy">Study Workspace</div>
+        <div class="nav-drawer-label" id="drawerSectionStudy" data-i18n="drawerStudy">Study Workspace</div>
         <div class="drawer-study-grid">
           <?php foreach ($drawerStudyItems as $item): ?>
             <a href="<?= Http::esc($item['href']) ?>"
@@ -217,7 +238,7 @@ $bottomTabs = [
             </a>
           <?php endforeach; ?>
         </div>
-        <div class="nav-drawer-label" id="drawerSectionPortal" style="margin-top:16px;">Portal &amp; Tools</div>
+        <div class="nav-drawer-label" id="drawerSectionPortal" data-i18n="drawerPortal" style="margin-top:16px;">Portal &amp; Tools</div>
         <div class="drawer-nav-list">
           <?php foreach ($drawerPortalItems as $item): ?>
             <a href="<?= Http::esc($item['href']) ?>"
@@ -230,7 +251,7 @@ $bottomTabs = [
         </div>
       </div>
       <div class="nav-drawer-foot" style="padding:12px 14px; border-top:1px solid var(--border); display:flex; align-items:center; justify-content:space-between; gap:10px;">
-        <span class="muted" style="font-size:12px; font-weight:600;">Theme</span>
+        <span class="muted" data-i18n="drawerTheme" style="font-size:12px; font-weight:600;">Theme</span>
         <select id="themeSelect" class="select-sm" aria-label="Color Theme">
           <option value="light">Studio Light</option>
           <option value="dark">Obsidian Dark</option>
@@ -250,15 +271,15 @@ $bottomTabs = [
   <div id="globalSearchModal" class="modal" hidden role="dialog" aria-modal="true" aria-label="Global Search">
     <div class="modal-card search-modal-card stack">
       <div class="modal-head" style="margin-bottom:10px;">
-        <h2 id="searchModalTitle" style="margin:0;">Global Search</h2>
+        <h2 id="searchModalTitle" data-i18n="searchTitle" style="margin:0;">Global Search</h2>
         <button type="button" id="searchModalClose" class="icon-btn" aria-label="Close"><?= portalSvg('x', 'ui-svg ui-svg-sm') ?></button>
       </div>
       <label class="field" style="margin:0 0 10px;">
-        <span style="font-size:12px;">Search chapters, topics, formulas, notices</span>
-        <input type="text" id="globalSearchInput" placeholder="e.g. Electrostatics, Photosynthesis, BSEB notice" autocomplete="off" />
+        <span data-i18n="searchLabel" style="font-size:12px;">Search chapters, topics, formulas, notices</span>
+        <input type="text" id="globalSearchInput" data-i18n-placeholder="searchPh" placeholder="e.g. Electrostatics, Photosynthesis, BSEB notice" autocomplete="off" />
       </label>
       <div id="globalSearchResults" style="flex:1; overflow-y:auto; gap:8px;"></div>
-      <p id="globalSearchEmpty" class="muted empty-state" hidden style="padding:16px; text-align:center;">No results found.</p>
+      <p id="globalSearchEmpty" class="muted empty-state" data-i18n="searchEmpty" hidden style="padding:16px; text-align:center;">No results found.</p>
     </div>
   </div>
 
@@ -266,18 +287,20 @@ $bottomTabs = [
   <div id="cookieBanner" class="cookie-banner" hidden role="dialog" aria-label="Cookie consent">
     <div class="cookie-banner-card card stack">
       <p class="cookie-text">
-        AbhyasOS uses essential cookies to keep your session, test progress, and preferences (language, theme) working.
-        No personal data is shared with third parties. <a href="/privacy" id="cookiePrivacyLink" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+        <span id="cookieTextBody" data-i18n="cookieText">AbhyasOS uses essential cookies to keep your session, test progress, and preferences (language, theme) working. No personal data is shared with third parties.</span>
+        <a href="/privacy" id="cookiePrivacyLink" data-i18n="cookiePrivacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
       </p>
       <div class="actions" style="justify-content:flex-end; gap:8px; margin-top:8px;">
-        <button type="button" id="cookieAcceptBtn" class="btn btn-primary btn-sm">I Agree</button>
+        <button type="button" id="cookieAcceptBtn" class="btn btn-primary btn-sm" data-i18n="cookieAgree">I Agree</button>
       </div>
     </div>
   </div>
 
-  <?php if (!empty($siteSettings['countdown_banner_enabled']) && $siteSettings['countdown_banner_text'] !== ''): ?>
-    <div class="countdown-banner" role="status" aria-live="polite">
-      <?= Http::esc($siteSettings['countdown_banner_text']) ?>
+  <?php if (!empty($siteSettings['countdown_banner_enabled']) && ($siteSettings['countdown_banner_text'] !== '' || !empty($siteSettings['countdown_banner_text_hi']))): ?>
+    <div id="siteCountdownBanner" class="countdown-banner" role="status" aria-live="polite"
+         data-text-en="<?= Http::esc($siteSettings['countdown_banner_text'] ?? '') ?>"
+         data-text-hi="<?= Http::esc($siteSettings['countdown_banner_text_hi'] ?? '') ?>">
+      <?= Http::esc(($defaultLang === 'hi' && !empty($siteSettings['countdown_banner_text_hi'])) ? $siteSettings['countdown_banner_text_hi'] : ($siteSettings['countdown_banner_text'] ?? '')) ?>
     </div>
   <?php endif; ?>
 
@@ -289,10 +312,10 @@ $bottomTabs = [
       </div>
     <?php else: ?>
       <div id="guestGateBanner" class="card stack" hidden>
-        <h2>Sign in required</h2>
-        <p class="muted">Guest access is currently disabled by the administrator. Please sign in to continue.</p>
+        <h2 data-i18n="guestGateTitle">Sign in required</h2>
+        <p class="muted" data-i18n="guestGateDesc">Guest access is currently disabled by the administrator. Please sign in to continue.</p>
         <div class="actions no-print">
-          <button type="button" id="guestGateSignInBtn" class="btn btn-primary btn-sm">Sign In</button>
+          <button type="button" id="guestGateSignInBtn" class="btn btn-primary btn-sm" data-i18n="signIn">Sign In</button>
         </div>
       </div>
       <?php require $contentView; ?>
@@ -323,34 +346,76 @@ $bottomTabs = [
   </nav>
 
   <!-- Auth Modal (Persistent HttpOnly PHP session cookie + CSRF token) -->
-  <div id="authModal" class="modal" hidden>
+  <?php
+  $firebaseApiKey = \App\Config\Env::get('FIREBASE_API_KEY', '');
+  if ($firebaseApiKey === '') {
+      $appletConfigPath = dirname(__DIR__, 3) . '/firebase-applet-config.json';
+      if (is_file($appletConfigPath)) {
+          $parsed = json_decode((string) file_get_contents($appletConfigPath), true);
+          if (is_array($parsed) && is_string($parsed['apiKey'] ?? null)) {
+              $firebaseApiKey = $parsed['apiKey'];
+          }
+      }
+  }
+  $firebaseConfig = [
+      'apiKey' => $firebaseApiKey,
+      'authDomain' => 'gen-lang-client-03527469-7aaf8.firebaseapp.com',
+      'projectId' => 'gen-lang-client-03527469-7aaf8',
+      'storageBucket' => 'gen-lang-client-03527469-7aaf8.firebasestorage.app',
+      'messagingSenderId' => '376865469746',
+      'appId' => '1:376865469746:web:f3ca66731a85da9b7c132b',
+      'measurementId' => 'G-E3SP0XCFZZ',
+  ];
+  ?>
+  <div id="authModal" class="modal" hidden data-firebase-config="<?= Http::esc(json_encode($firebaseConfig, JSON_UNESCAPED_SLASHES)) ?>">
     <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="authModalTitle">
       <div class="modal-head">
-        <h2 id="authModalTitle">Sign in to AbhyasOS</h2>
+        <h2 id="authModalTitle" data-i18n="authTitleLogin">Sign in to AbhyasOS</h2>
         <button type="button" id="authModalClose" class="icon-btn" aria-label="Close">
           <?= portalSvg('x', 'ui-svg ui-svg-sm') ?>
         </button>
       </div>
       <div class="tabs" role="tablist" aria-label="Account mode">
-        <button type="button" class="tab is-active" data-auth-tab="login" role="tab" aria-selected="true" tabindex="0">Sign In</button>
-        <button type="button" class="tab" data-auth-tab="register" role="tab" aria-selected="false" tabindex="-1">Create Account</button>
+        <button type="button" class="tab is-active" data-auth-tab="login" data-i18n="signIn" role="tab" aria-selected="true" tabindex="0">Sign In</button>
+        <button type="button" class="tab" data-auth-tab="register" data-i18n="authCreateAccount" role="tab" aria-selected="false" tabindex="-1">Create Account</button>
       </div>
       <form id="authForm" class="stack">
+        <div class="field social-signin">
+          <button type="button" id="authGoogleBtn" class="btn btn-social btn-block" style="width:100%; margin-bottom:10px;">
+            <span style="display:inline-flex; align-items:center; gap:8px; width:100%; justify-content:center;">
+              <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" style="display:block;">
+                <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
+                <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+                <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.36-1.36-.36-2.09 0-.72.14-1.43.36-2.09H2.18v2.84c1.21 1.43 3.01 2.34 5.06 2.34 1.58 0 3.07-.54 4.16-1.49l1.9 1.85c-1.72 1.37-3.86 2.14-6.2 2.14z"/>
+                <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.57 4.16 1.49l1.9-1.85C16.5 3.36 14.29 2 12 2 7.7 2 3.99 4.47 2.18 7.09H5.84c1.03-1.13 2.49-1.82 4.16-1.82z"/>
+              </svg>
+              <span data-i18n="authGoogleBtn">Continue with Google</span>
+            </span>
+          </button>
+          <p class="muted" data-i18n="authOrEmail" style="text-align:center; font-size:12px; margin:4px 0 0;">or sign in with email below</p>
+        </div>
+        <hr style="border:none; border-top:1px solid var(--border); margin:10px 0;">
         <label class="field" id="authNameWrap" hidden>
-          <span>Full Name</span>
-          <input type="text" name="name" maxlength="120" placeholder="Student name" />
+          <span data-i18n="authFullName">Full Name</span>
+          <input type="text" name="name" maxlength="120" data-i18n-placeholder="authFullNamePh" placeholder="Student name" />
         </label>
         <label class="field">
-          <span>Email</span>
-          <input type="email" name="email" required maxlength="190" placeholder="student@example.com" autocomplete="username" />
+          <span data-i18n="authEmail">Email</span>
+          <input type="email" name="email" required maxlength="190" data-i18n-placeholder="authEmailPh" placeholder="student@example.com" autocomplete="username" />
         </label>
-        <label class="field">
-          <span>Password</span>
-          <input type="password" name="password" required minlength="8" maxlength="128" placeholder="Minimum 8 characters" autocomplete="current-password" />
-        </label>
+        <div class="field">
+          <label for="authPasswordInput" data-i18n="authPassword">Password</label>
+          <div style="position:relative; display:flex; align-items:center;">
+            <input type="password" id="authPasswordInput" name="password" required minlength="8" maxlength="128" data-i18n-placeholder="authPasswordPh" placeholder="Minimum 8 characters" autocomplete="current-password" aria-describedby="authPasswordHint authStatus" style="padding-right:42px;" />
+            <button type="button" id="authPasswordToggle" class="icon-btn" aria-label="Show password" aria-pressed="false" aria-controls="authPasswordInput" style="position:absolute; right:4px; top:50%; transform:translateY(-50%); width:32px; height:32px; min-height:32px; border:none; background:transparent;">
+              <?= portalSvg('eye', 'ui-svg ui-svg-sm') ?>
+            </button>
+          </div>
+          <span id="authPasswordHint" data-i18n="authPasswordPh" style="position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0;">Minimum 8 characters</span>
+        </div>
         <div id="authExtraWrap" class="grid-2" hidden>
           <label class="field">
-            <span>Class</span>
+            <span data-i18n="authClass">Class</span>
             <select name="class">
               <?php foreach (Catalog::all() as $cls): ?>
                 <option value="<?= Http::esc($cls['id']) ?>">
@@ -360,16 +425,16 @@ $bottomTabs = [
             </select>
           </label>
           <label class="field">
-            <span>Medium</span>
+            <span data-i18n="authMedium">Medium</span>
             <select name="medium">
-              <option value="hi">Hindi</option>
-              <option value="en">English</option>
+              <option value="hi" data-i18n="optHindi">Hindi</option>
+              <option value="en" data-i18n="optEnglish">English</option>
             </select>
           </label>
         </div>
-        <button type="submit" id="authSubmitBtn" class="btn btn-primary">Sign In</button>
-        <p style="margin:4px 0 0;"><a href="/settings#resetRequestForm" id="authForgotLink" class="muted" style="font-size:12.5px;">Forgot password?</a></p>
-        <p id="authStatus" class="status" role="status"></p>
+        <button type="submit" id="authSubmitBtn" class="btn btn-primary" data-i18n="signIn">Sign In</button>
+        <p style="margin:2px 0 0;"><a href="/settings#resetRequestForm" id="authForgotLink" class="muted" data-i18n="authForgot" style="font-size:12.5px;">Forgot password?</a></p>
+        <p id="authStatus" class="status" role="status" aria-live="polite" data-auto-hide="1" hidden style="margin-top:2px;"></p>
       </form>
     </div>
   </div>
@@ -378,17 +443,20 @@ $bottomTabs = [
   <div id="setupWizardModal" class="modal" hidden>
     <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="setupWizardTitle">
       <div class="modal-head">
-        <h2 id="setupWizardTitle">Quick Setup</h2>
+        <h2 id="setupWizardTitle" data-i18n="setupTitle">Quick Setup</h2>
+        <button type="button" id="setupWizardCloseBtn" class="icon-btn" aria-label="Close">
+          <?= portalSvg('x', 'ui-svg ui-svg-sm') ?>
+        </button>
       </div>
-      <p id="setupWizardDesc" class="muted">Tell us your name and class to personalize notes, flashcards, and tests. Switch anytime from the top bar.</p>
+      <p id="setupWizardDesc" class="muted" data-i18n="setupDesc">Tell us your name and class to personalize notes, flashcards, and tests. Switch anytime from the top bar.</p>
       <form id="setupWizardForm" class="stack">
         <label class="field">
-          <span>Your Name</span>
-          <input type="text" name="studentName" required maxlength="60" placeholder="Enter your name" />
+          <span data-i18n="setupNameLabel">Your Name</span>
+          <input type="text" name="studentName" maxlength="60" data-i18n-placeholder="setupNamePh" placeholder="Enter your name" />
         </label>
         <label class="field">
-          <span>Class / Exam Track</span>
-          <select name="studentClass" required>
+          <span data-i18n="setupClassLabel">Class / Exam Track</span>
+          <select name="studentClass">
             <?php foreach (Catalog::all() as $cls): ?>
               <option value="<?= Http::esc($cls['id']) ?>"<?= $cls['id'] === 'class12' ? ' selected' : '' ?>>
                 <?= Http::esc($cls['label']) ?>
@@ -396,7 +464,10 @@ $bottomTabs = [
             <?php endforeach; ?>
           </select>
         </label>
-        <button type="submit" class="btn btn-primary">Start Studying</button>
+        <div class="actions" style="justify-content:space-between; gap:8px;">
+          <button type="button" id="setupWizardSkipBtn" class="btn btn-ghost" data-i18n="setupSkip">Skip</button>
+          <button type="submit" id="setupWizardSubmitBtn" class="btn btn-primary" data-i18n="setupSubmit">Start Studying</button>
+        </div>
       </form>
     </div>
   </div>

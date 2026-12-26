@@ -27,7 +27,7 @@ use App\Support\Http;
   </div>
 
   <div id="notesFilterBar" class="card filter-bar no-print">
-    <label class="field">
+    <label class="field field-compact">
       <span>Class</span>
       <select id="notesClass">
         <?php foreach (Catalog::all() as $cls): ?>
@@ -37,25 +37,25 @@ use App\Support\Http;
         <?php endforeach; ?>
       </select>
     </label>
-    <label class="field">
+    <label class="field field-wide">
       <span>Subject</span>
       <select id="notesSubject">
         <option value="">Select subject…</option>
       </select>
     </label>
-    <label class="field">
+    <label class="field field-wide">
       <span>Chapter</span>
       <select id="notesChapter">
         <option value="1">Chapter 1</option>
       </select>
     </label>
-    <label class="field">
+    <label class="field field-wide">
       <span>Topic Filter</span>
       <select id="notesTopic">
         <option value="">All Topics</option>
       </select>
     </label>
-    <label class="field">
+    <label class="field field-compact">
       <span>Exam Tier</span>
       <select id="notesTier">
         <option value="">All Tiers</option>

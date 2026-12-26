@@ -51,14 +51,24 @@ document.querySelectorAll('[data-quick-jump]').forEach((b) => {
 document.querySelectorAll('[data-wp-nav]').forEach((b) => {
   b.addEventListener('click', () => switchTab(b.dataset.wpNav));
 });
-document.getElementById('wpAuthBtn')?.addEventListener('click', async () => {
+document.getElementById('wpAuthBtn')?.addEventListener('click', async (e) => {
+  const btn = e.currentTarget;
   if (currentUser || authToken) {
+    btn.disabled = true;
     try { await api('/api/auth/logout', { method: 'POST' }); } catch { /* ignore */ }
     authToken = null; csrfToken = null; currentUser = null;
+    try { localStorage.removeItem('abhyas_token'); } catch { /* ignore */ }
     applyAuthUi(null);
     toast('Signed out.', 'info');
-    // Full redirect so the auth gate re-renders and no admin shell stays visible
-    setTimeout(() => { location.href = '/dashboard'; }, 400);
+    location.replace('/dashboard');
+  } else {
+    const gate = document.getElementById('wpAuthGate');
+    if (gate) gate.hidden = false;
+    const loginWrap = document.getElementById('wpLoginWrap');
+    const targetInput = (loginWrap && !loginWrap.hidden)
+      ? document.querySelector('#wpLoginForm input[name="email"]')
+      : document.querySelector('#wpSetupForm input[name="name"]');
+    targetInput?.focus();
   }
 });
 document.getElementById('wpLangToggle')?.addEventListener('click', () => {
@@ -114,6 +124,7 @@ document.getElementById('wpQuickNoticeForm')?.addEventListener('submit', async (
 bindCmsEvents();
 bindMcqEvents();
 bindMediaAndUsersEvents();
+bindTeamsEvents();
 bindReportsSettingsToolsEvents();
 
 applyAdminLang();

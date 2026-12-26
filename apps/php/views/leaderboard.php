@@ -7,7 +7,7 @@ use App\Support\Http;
   <div class="section-head">
     <div>
       <h1>Topper Leaderboard</h1>
-      <p class="muted">Public aggregate rankings from scored CBT attempts. No personal data is displayed.</p>
+      <p class="muted" id="leaderboardSubtitle">Public aggregate rankings from scored CBT attempts. No personal data is displayed.</p>
     </div>
   </div>
 
@@ -19,12 +19,12 @@ use App\Support\Http;
         <thead>
           <tr>
             <th style="width:48px;">#</th>
-            <th>Handle</th>
-            <th style="width:120px;">Class</th>
-            <th style="width:140px;" class="num">Best Score</th>
-            <th style="width:120px;" class="num">Tests</th>
-            <th style="width:140px;" class="num">Avg Accuracy</th>
-            <th style="width:160px;">Last Test</th>
+            <th data-lb-i18n="colHandle">Handle</th>
+            <th style="width:140px;" data-lb-i18n="colClass">Class</th>
+            <th style="width:140px;" class="num" data-lb-i18n="colBestScore">Best Score</th>
+            <th style="width:120px;" class="num" data-lb-i18n="colTests">Tests</th>
+            <th style="width:140px;" class="num" data-lb-i18n="colAvgAcc">Avg Accuracy</th>
+            <th style="width:160px;" data-lb-i18n="colLastTest">Last Test</th>
           </tr>
         </thead>
         <tbody id="leaderboardBody"></tbody>

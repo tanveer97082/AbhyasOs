@@ -7,8 +7,8 @@ use App\Support\Http;
 <section class="section">
   <div class="section-head">
     <div>
-      <p class="eyebrow">Formula Pocket &amp; Active Recall</p>
-      <h1>Flashcards &amp; Formula Pocket</h1>
+      <p class="eyebrow">Concept &amp; Formula Pocket · Active Recall</p>
+      <h1>Flashcards &amp; Concept Pocket</h1>
     </div>
     <span id="fcMasteryBadge" class="badge">0 / 0 Mastered</span>
   </div>
@@ -41,7 +41,7 @@ use App\Support\Http;
       <span>Card Type</span>
       <select id="fcTypeFilter">
         <option value="all">All Cards</option>
-        <option value="formula">Formulas</option>
+        <option value="formula">Formulas &amp; Key Concepts</option>
         <option value="definition">Definitions</option>
         <option value="fact">Key Facts</option>
         <option value="point">Concepts</option>

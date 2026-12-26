@@ -52,7 +52,6 @@
     '/settings',
     '/team',
     '/print',
-    '/admin',
     '/privacy',
   ]);
 

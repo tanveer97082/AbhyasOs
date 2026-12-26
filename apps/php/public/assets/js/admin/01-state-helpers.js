@@ -55,6 +55,35 @@ const SECTION_TITLES_HI = {
   settings: 'सेटिंग्स',
 };
 
+const ADMIN_I18N = {
+  en: {
+    groups: { Overview: 'Overview', Content: 'Content', Community: 'Community', System: 'System' },
+    newBtn: 'New',
+    quick_chapters: 'Edit Chapter Notes',
+    quick_mcqs: 'Tag MCQ Bank',
+    quick_feeds: 'Publish Notice',
+    quick_teams: 'New Team Test',
+    ready: 'Ready',
+    signIn: 'Sign In',
+    logOut: 'Log Out',
+    visitPortal: 'Visit Portal',
+    breadcrumbPrefix: 'Admin /',
+  },
+  hi: {
+    groups: { Overview: 'अवलोकन', Content: 'सामग्री', Community: 'समुदाय', System: 'सिस्टम' },
+    newBtn: 'नया',
+    quick_chapters: 'अध्याय नोट्स संपादित करें',
+    quick_mcqs: 'MCQ बैंक टैग करें',
+    quick_feeds: 'सूचना प्रकाशित करें',
+    quick_teams: 'नया टीम टेस्ट',
+    ready: 'तैयार',
+    signIn: 'साइन इन',
+    logOut: 'लॉग आउट',
+    visitPortal: 'पोर्टल देखें',
+    breadcrumbPrefix: 'एडमिन /',
+  },
+};
+
 // In-memory state (login persists via HttpOnly PHP session cookie; zero tokens in web storage)
 let authToken = null;
 let csrfToken = null;
@@ -74,7 +103,11 @@ let mcqChaptersList = [];
 let cmsActiveLang = 'hi';
 let cmsPreviewMode = 'katex';
 let cmsChapterObj = null;
+let cmsTaxSubjectKey = 'physics';
 let previewTimer = null;
+let ebooksCache = { subjects: {}, subjectIndex: [] };
+let loadedNotices = [];
+let loadedTeams = [];
 
 // MCQ editor state
 let mcqChapterObj = null;
@@ -276,7 +309,7 @@ function setMobileDrawer(open) {
   }
 }
 
-// ---- API Wrapper (Persistent PHP Session Cookie + CSRF) ----
+// ---- API Wrapper (Persistent PHP Session Cookie + CSRF + 15s Timeout) ----
 async function api(path, opts = {}) {
   const method = (opts.method || 'GET').toUpperCase();
   const headers = Object.assign({ 'X-Requested-With': 'XMLHttpRequest' }, opts.headers || {});
@@ -285,25 +318,66 @@ async function api(path, opts = {}) {
   if (csrfToken && !['GET', 'HEAD', 'OPTIONS'].includes(method)) {
     headers['X-CSRF-Token'] = csrfToken;
   }
-  const res = await fetch(path, {
-    method,
-    credentials: 'same-origin',
-    headers,
-    body: opts.body ? (opts.body instanceof FormData ? opts.body : JSON.stringify(opts.body)) : undefined,
-  });
+  const controller = new AbortController();
+  const timeoutMs = Number(opts.timeoutMs) > 0 ? Number(opts.timeoutMs) : 15000;
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
+  let res;
+  try {
+    res = await fetch(path, {
+      method,
+      credentials: 'same-origin',
+      headers,
+      signal: controller.signal,
+      body: opts.body ? (opts.body instanceof FormData ? opts.body : JSON.stringify(opts.body)) : undefined,
+    });
+  } catch (err) {
+    if (err && err.name === 'AbortError') {
+      throw new Error('Request timed out after 15 seconds. Please try again.');
+    }
+    throw err;
+  } finally {
+    clearTimeout(timer);
+  }
   const data = await res.json().catch(() => ({ ok: false, error: 'Invalid JSON response.' }));
   if (data && typeof data.csrfToken === 'string' && data.csrfToken) {
     csrfToken = data.csrfToken;
   }
-  if (!res.ok) throw new Error(data.error || `HTTP ${res.status}`);
+  if (!res.ok || (data && data.ok === false)) {
+    throw new Error((data && data.error) || `HTTP ${res.status}`);
+  }
   return data;
 }
 
 function applyAdminLang() {
+  const dict = ADMIN_I18N[uiLang] || ADMIN_I18N.en;
   const titles = uiLang === 'hi' ? SECTION_TITLES_HI : SECTION_TITLES;
   document.getElementById('wpLangToggle').textContent = uiLang === 'hi' ? 'हिं → EN' : 'EN → हिं';
   document.getElementById('wpSectionTitle').textContent = titles[activeTab] || activeTab;
   document.getElementById('wpBreadcrumbLeaf').textContent = titles[activeTab] || activeTab;
+
+  const prefixEl = document.getElementById('wpBreadcrumbPrefix');
+  if (prefixEl) prefixEl.textContent = dict.breadcrumbPrefix;
+
+  const newBtnLabel = document.getElementById('wpNewBtnLabel');
+  if (newBtnLabel) newBtnLabel.textContent = dict.newBtn;
+
+  const healthLabel = document.getElementById('wpHealthLabel');
+  if (healthLabel) healthLabel.textContent = dict.ready;
+
+  const visitLabel = document.getElementById('wpVisitPortalLabel');
+  if (visitLabel) visitLabel.textContent = dict.visitPortal;
+
+  const authLabel = document.getElementById('wpAuthBtnLabel');
+  if (authLabel) authLabel.textContent = currentUser ? dict.logOut : dict.signIn;
+
+  document.querySelectorAll('[data-i18n]').forEach((node) => {
+    const key = node.dataset.i18n;
+    if (key && dict[key]) node.textContent = dict[key];
+  });
+  document.querySelectorAll('.wp-menu-group[data-i18n-group]').forEach((grp) => {
+    const key = grp.dataset.i18nGroup;
+    if (key && dict.groups[key]) grp.textContent = dict.groups[key];
+  });
   document.querySelectorAll('[data-wp-nav]').forEach((b) => {
     const lbl = b.querySelector('.wp-menu-label');
     if (lbl && titles[b.dataset.wpNav]) lbl.textContent = titles[b.dataset.wpNav];

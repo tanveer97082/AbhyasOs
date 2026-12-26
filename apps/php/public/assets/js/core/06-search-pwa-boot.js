@@ -351,23 +351,13 @@ async function registerServiceWorker() {
 async function bootApp() {
   initChrome();
   initNetworkStatusBanner();
-  initCookieBanner();
   initGlobalSearch();
   applyGlobalLang();
   initOnboardingAndSwitcher();
+  initCookieBanner();
   ensureUrduFontLoaded();
   registerServiceWorker();
-  try {
-    const me = await api('/api/auth/me');
-    if (me && me.user) {
-      currentUser = me.user;
-      updateSessionUi();
-      window.dispatchEvent(new CustomEvent('abhyas:auth', { detail: { user: currentUser } }));
-    }
-  } catch {
-    // Guest session is expected when not logged in
-  }
-  enforceGuestGate();
+
   const page = document.body.dataset.page;
   if (page === 'dashboard') initDashboard();
   else if (page === 'notes' && typeof initNotes === 'function') initNotes();
@@ -375,10 +365,26 @@ async function bootApp() {
   else if (page === 'team') initTeam();
   else if (page === 'settings') initSettings();
   else if (page === 'print' && typeof window.AbhyasPrint?.initPrintStudio === 'function') window.AbhyasPrint.initPrintStudio();
+
+  try {
+    const me = await api('/api/auth/me');
+    if (me && me.user) {
+      currentUser = me.user;
+      if (currentUser.student_class && typeof applyClassSelection === 'function') {
+        applyClassSelection(currentUser.student_class);
+      }
+      updateSessionUi();
+      window.dispatchEvent(new CustomEvent('abhyas:auth', { detail: { user: currentUser } }));
+      if (page === 'dashboard') initDashboard();
+    }
+  } catch {
+    // Guest session is expected when not logged in
+  }
+  enforceGuestGate();
 }
 
-if (document.readyState === 'loading') {
-  document.addEventListener('DOMContentLoaded', bootApp);
+if (document.readyState !== 'complete') {
+  document.addEventListener('DOMContentLoaded', bootApp, { once: true });
 } else {
   bootApp();
 }

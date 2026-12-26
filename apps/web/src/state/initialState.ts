@@ -85,14 +85,18 @@ import {
   type TopperShowcaseEntry,
   type TopperStrategyNote,
 } from '../services/topperService';
+import { resolveInitialRoute } from '../router';
 import { loadSelectedTrackId } from '../ui/abhyasBrand';
 import { loadCbtExamTheme } from '../ui/cbtPage';
 import { loadQuickRevState } from '../ui/revisionPage';
 import { isOnboardingDone, loadInProgressNotes, loadInProgressRevision } from '../ui/settingsPage';
 
 export function createInitialAppState(initialSettings: StoredSettings) {
+  // Deep link: the loaded pathname picks the opening tab ('/' dashboard,
+  // '/notes', '/library' -> notes ebooks, '/cbt', '/revision', '/feeds').
+  const initialRoute = resolveInitialRoute();
   return {
-    tab: 'dashboard' as ActiveTab,
+    tab: initialRoute.tab,
     printModalOpen: false,
     inlinePrintBarOpen: false,
     settingsModalOpen: false,
@@ -512,13 +516,13 @@ export function createInitialAppState(initialSettings: StoredSettings) {
     notices: noticeSyncManager.loadCachedNotices() as BsebOfficialNotice[],
     noticesDrawerOpen: false,
     noticesCategoryFilter: 'all' as NoticeCategoryFilter,
-    noticesPageFilter: 'all' as 'all' | 'board' | 'jee' | 'neet',
+    noticesPageFilter: 'all' as 'all' | 'board' | 'jee' | 'neet' | 'ebooks',
     featureControls: readCachedFeatureControls() as FeatureControlsConfig,
     noticesSeenIds: loadSeenNoticeIds(),
     noticesLoading: false,
     noticesLastSynced: '',
     noticesSyncSource: '' as string,
-    notesTopMode: 'notes' as 'notes' | 'ebooks',
+    notesTopMode: initialRoute.notesTopMode,
     ebooksCatalog: null as OfficialEbooksCatalog | null,
     ebookSelectedSubjectId: null as string | null,
     downloadedEbookIds: loadDownloadedEbooks(),

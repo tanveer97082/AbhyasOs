@@ -27,7 +27,7 @@ export interface NoticeSyncResult {
 const MIN_OFFICIAL_DATE = '2026-09-01';
 const CACHED_NOTICES_STORAGE_KEY = 'bseb_2027_official_notices_cache_v2';
 const REMOTE_OFFICIAL_FEED_URL =
-  'https://raw.githubusercontent.com/tanveer97082/AbhyasOs/main/public/notes_data/bseb_2027_notices.json';
+  'https://raw.githubusercontent.com/tanveer97082/AbhyasOs/main/apps/web/public/notes_data/bseb_2027_notices.json';
 
 const OFFICIAL_NOTICE_HOSTS = [
   // BSEB
@@ -58,6 +58,10 @@ const OFFICIAL_NOTICE_HOSTS = [
   'emrs.tribal.gov.in',
   'education.gov.in',
   'scholarships.gov.in',
+  // NTA S3Waas CDN behind jeemain.nta.nic.in / neet.nta.nic.in portals (all JEE/NEET feed PDFs)
+  'cdnbbsr.s3waas.gov.in',
+  // Bihar BEPC e-LOTS textbook host (official_ebooks.json, e.g. urdubseb11 chapters)
+  'bepclots.bihar.gov.in',
 ];
 
 const ACTIVE_SESSION_YEAR = resolveActiveExamYear();

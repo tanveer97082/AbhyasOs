@@ -6,6 +6,10 @@ import android.view.View
 import android.webkit.WebView
 import android.widget.FrameLayout
 import androidx.test.core.app.ApplicationProvider
+import com.bseb.revisionnotes.main.ensureDashboardWebView
+import com.bseb.revisionnotes.main.ensureNotesWebView
+import com.bseb.revisionnotes.main.ensureRevisionWebView
+import com.bseb.revisionnotes.main.ensureTestsWebView
 import com.bseb.revisionnotes.print.PrintMathSanitizer
 import com.bseb.revisionnotes.theme.NativeThemePaletteResolver
 import com.google.android.material.bottomnavigation.BottomNavigationView
@@ -214,19 +218,21 @@ class XmlAndGlitchRegressionTest {
         val controller = Robolectric.buildActivity(MainActivity::class.java).setup()
         val activity = controller.get()
 
-        listOf(
-            R.id.dashboardWebView,
-            R.id.notesWebView,
-            R.id.revisionWebView,
-            R.id.testsWebView
-        ).forEach { id ->
-            val wv = activity.findViewById<WebView>(id)
-            assertFalse("WebView $id must disable allowFileAccess", wv.settings.allowFileAccess)
-            assertFalse("WebView $id must disable allowContentAccess", wv.settings.allowContentAccess)
+        val webViews = listOf(
+            "dashboardWebView" to activity.ensureDashboardWebView(),
+            "notesWebView" to activity.ensureNotesWebView(),
+            "revisionWebView" to activity.ensureRevisionWebView(),
+            "testsWebView" to activity.ensureTestsWebView()
+        )
+        webViews.forEach { (name, wv) ->
+            assertTrue("WebView $name must be initialized cleanly", wv != null)
+            wv!!
+            assertFalse("WebView $name must disable allowFileAccess", wv.settings.allowFileAccess)
+            assertFalse("WebView $name must disable allowContentAccess", wv.settings.allowContentAccess)
             @Suppress("DEPRECATION")
-            assertFalse("WebView $id must disable allowFileAccessFromFileURLs", wv.settings.allowFileAccessFromFileURLs)
+            assertFalse("WebView $name must disable allowFileAccessFromFileURLs", wv.settings.allowFileAccessFromFileURLs)
             @Suppress("DEPRECATION")
-            assertFalse("WebView $id must disable allowUniversalAccessFromFileURLs", wv.settings.allowUniversalAccessFromFileURLs)
+            assertFalse("WebView $name must disable allowUniversalAccessFromFileURLs", wv.settings.allowUniversalAccessFromFileURLs)
         }
 
         val portalUrl = activity.examPortalAssetUrl("dashboard")

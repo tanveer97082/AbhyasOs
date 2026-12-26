@@ -260,6 +260,9 @@ final class RevisionController
     private function extractCards(array $chapter, string $class, string $subjectId, int $chapterId): array
     {
         $cards = [];
+        $isFormulaSubject = preg_match('/^(physics|chemistry|mathematics)/i', $subjectId) === 1;
+        $chTitleHi = trim((string) ($chapter['titleHindi'] ?? $chapter['titleEnglish'] ?? "अध्याय {$chapterId}"));
+        $chTitleEn = trim((string) ($chapter['titleEnglish'] ?? $chapter['titleHindi'] ?? "Chapter {$chapterId}"));
 
         // 1. Definitions
         if (is_array($chapter['definitions'] ?? null)) {
@@ -268,16 +271,17 @@ final class RevisionController
                     continue;
                 }
                 $term = trim((string) ($def['term'] ?? ''));
-                $backHi = trim((string) ($def['definition'] ?? ''));
+                $termEn = trim((string) ($def['englishTerm'] ?? $term));
+                $backHi = trim((string) ($def['definition'] ?? $def['def'] ?? ''));
                 $backEn = trim((string) ($def['definitionEn'] ?? $backHi));
-                if ($term === '' || ($backHi === '' && $backEn === '')) {
+                if (($term === '' && $termEn === '') || ($backHi === '' && $backEn === '')) {
                     continue;
                 }
                 $cards[] = [
                     'key' => "{$class}:{$subjectId}:{$chapterId}:def:{$idx}",
                     'type' => 'definition',
-                    'front' => $term,
-                    'frontEn' => $term,
+                    'front' => $term !== '' ? $term : $termEn,
+                    'frontEn' => $termEn !== '' ? $termEn : $term,
                     'back' => $backHi !== '' ? $backHi : $backEn,
                     'backEn' => $backEn !== '' ? $backEn : $backHi,
                 ];
@@ -287,23 +291,31 @@ final class RevisionController
         // 2. Explicit formulas array (when present in chapter JSONs)
         if (is_array($chapter['formulas'] ?? null)) {
             foreach ($chapter['formulas'] as $idx => $fm) {
+                $cardType = $isFormulaSubject ? 'formula' : 'fact';
                 if (is_string($fm) && trim($fm) !== '') {
+                    $fmTrim = trim($fm);
+                    $front = $this->extractFactFrontTitle($fmTrim, $chTitleHi, $idx, $isFormulaSubject);
+                    $frontEn = $this->extractFactFrontTitle($fmTrim, $chTitleEn, $idx, $isFormulaSubject);
                     $cards[] = [
                         'key' => "{$class}:{$subjectId}:{$chapterId}:form:{$idx}",
-                        'type' => 'formula',
-                        'front' => 'Formula #' . ($idx + 1),
-                        'frontEn' => 'Formula #' . ($idx + 1),
-                        'back' => trim($fm),
-                        'backEn' => trim($fm),
+                        'type' => $cardType,
+                        'front' => $front,
+                        'frontEn' => $frontEn,
+                        'back' => $fmTrim,
+                        'backEn' => $fmTrim,
                     ];
                 } elseif (is_array($fm)) {
+                    $expr = trim((string) ($fm['expr'] ?? $fm['formula'] ?? ''));
+                    if ($expr === '') {
+                        continue;
+                    }
                     $cards[] = [
                         'key' => "{$class}:{$subjectId}:{$chapterId}:form:{$idx}",
-                        'type' => 'formula',
-                        'front' => trim((string) ($fm['name'] ?? $fm['label'] ?? 'Formula')),
-                        'frontEn' => trim((string) ($fm['nameEn'] ?? $fm['name'] ?? 'Formula')),
-                        'back' => trim((string) ($fm['expr'] ?? $fm['formula'] ?? '')),
-                        'backEn' => trim((string) ($fm['expr'] ?? $fm['formula'] ?? '')),
+                        'type' => $cardType,
+                        'front' => trim((string) ($fm['name'] ?? $fm['label'] ?? $this->extractFactFrontTitle($expr, $chTitleHi, $idx, $isFormulaSubject))),
+                        'frontEn' => trim((string) ($fm['nameEn'] ?? $fm['name'] ?? $this->extractFactFrontTitle($expr, $chTitleEn, $idx, $isFormulaSubject))),
+                        'back' => $expr,
+                        'backEn' => $expr,
                     ];
                 }
             }
@@ -316,14 +328,18 @@ final class RevisionController
             if (!is_string($fact) || trim($fact) === '') {
                 continue;
             }
-            $isFormula = preg_match('/[=≈∝∑∫√]|\\\\frac|\\\\times|\\^/', $fact) === 1;
+            $factTrim = trim($fact);
+            $factEn = isset($factsEn[$idx]) && is_string($factsEn[$idx]) && trim($factsEn[$idx]) !== ''
+                ? trim($factsEn[$idx])
+                : $factTrim;
+            $isFormula = $isFormulaSubject && $this->isMathFormulaLine($factTrim);
             $cards[] = [
                 'key' => "{$class}:{$subjectId}:{$chapterId}:fact:{$idx}",
                 'type' => $isFormula ? 'formula' : 'fact',
-                'front' => $isFormula ? 'Key Formula / Relation #' . ($idx + 1) : 'Important Fact #' . ($idx + 1),
-                'frontEn' => $isFormula ? 'Key Formula / Relation #' . ($idx + 1) : 'Important Fact #' . ($idx + 1),
-                'back' => trim($fact),
-                'backEn' => isset($factsEn[$idx]) && is_string($factsEn[$idx]) ? trim($factsEn[$idx]) : trim($fact),
+                'front' => $this->extractFactFrontTitle($factTrim, $chTitleHi, $idx, $isFormula),
+                'frontEn' => $this->extractFactFrontTitle($factEn, $chTitleEn, $idx, $isFormula),
+                'back' => $factTrim,
+                'backEn' => $factEn,
             ];
         }
 
@@ -357,5 +373,52 @@ final class RevisionController
         }
 
         return $cards;
+    }
+
+    private function isMathFormulaLine(string $fact): bool
+    {
+        if (preg_match('/[≈∝∑∫√]|\\\\frac|\\\\times|\\\\sqrt|\\\\cdot|\\\\Delta|\\\\theta|\\\\pi|\\\\lambda|\\\\omega|\\\\epsilon|\\^|\\$(?:[^$]+)\\$/u', $fact) === 1) {
+            return true;
+        }
+        if (str_contains($fact, '=') && preg_match('/[×÷±]|\\\\[A-Za-z]+|\b(?:sin|cos|tan|log|ln|lim)\b/u', $fact) === 1) {
+            return true;
+        }
+        return preg_match('/(?:^|[\s,(])(?:[A-Za-z0-9α-ωΑ-ΩΔ]\S{0,18})\s*=\s*[-+]?(?:\d|\\\\|[A-Za-z0-9α-ωΑ-Ωπ]\s*(?:[\+\-\*\/\^×÷]|$|\s|,|;|\)|।))/u', $fact) === 1;
+    }
+
+    private function extractFactFrontTitle(string $fact, string $fallbackTitle, int $idx, bool $isFormula): string
+    {
+        $plain = trim((string) preg_replace('/\s+/u', ' ', strip_tags($fact)));
+        if ($plain !== '') {
+            if (preg_match('/^([^:।?!]{4,72}?)\s*(?::|—|–)\s+.+$/u', $plain, $m) === 1 && !preg_match('/https?$/i', $m[1])) {
+                return $this->truncateTitle($m[1], 68);
+            }
+            if ($isFormula && preg_match('/^([^=।?!]{4,68}?)\s*=\s*.+$/u', $plain, $m) === 1) {
+                $lhs = trim($m[1]);
+                $isProseCondition = preg_match('/^(?:(?:if|for|when|let|given|where)\b|यदि\s|अगर\s|जब\s|माना\s|जहाँ\s)/iu', $lhs) === 1
+                    || preg_match('/^\d/', $lhs) === 1
+                    || str_contains($lhs, ',');
+                if (!$isProseCondition && mb_strlen($lhs, 'UTF-8') >= 4 && preg_match('/[\p{L}]/u', $lhs) === 1) {
+                    return $this->truncateTitle($lhs, 68);
+                }
+            }
+        }
+        $cleanFallback = preg_replace('/^\d+\.(?!\d)\s*/u', '', trim($fallbackTitle)) ?? trim($fallbackTitle);
+        $cleanBase = $this->truncateTitle($cleanFallback !== '' ? $cleanFallback : ($isFormula ? 'Formula' : 'Key Fact'), 48);
+        return $cleanBase . ' #' . ($idx + 1);
+    }
+
+    private function truncateTitle(string $text, int $maxLen): string
+    {
+        $trimmed = trim($text);
+        if (mb_strlen($trimmed, 'UTF-8') <= $maxLen) {
+            return $trimmed;
+        }
+        $slice = mb_substr($trimmed, 0, $maxLen - 1, 'UTF-8');
+        $lastSpace = mb_strrpos($slice, ' ', 0, 'UTF-8');
+        if ($lastSpace !== false && $lastSpace >= (int) floor($maxLen * 0.5)) {
+            $slice = mb_substr($slice, 0, $lastSpace, 'UTF-8');
+        }
+        return rtrim($slice, " \t\n\r\0\x0B,.;:-—–") . '…';
     }
 }

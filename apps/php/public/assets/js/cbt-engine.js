@@ -11,6 +11,7 @@
     let subjectsAbort = null;
     let saveStateTimer = null;
     let quotaToastShown = false;
+    let lastResultData = null;
 
     const ACTIVE_CBT_KEY = 'abhyas_cbt_active';
     const CBT_TTL_MS = 86400 * 1000;
@@ -26,6 +27,113 @@
     const toggleSetupBtn = document.getElementById('cbtToggleSetupBtn');
     const workspace = document.getElementById('cbtWorkspace');
     const resultBox = document.getElementById('cbtResult');
+
+    const CBT_CLASS_LABELS = {
+      class6: { en: 'Class 6', hi: 'कक्षा 6' },
+      class7: { en: 'Class 7', hi: 'कक्षा 7' },
+      class8: { en: 'Class 8', hi: 'कक्षा 8' },
+      class9: { en: 'Class 9', hi: 'कक्षा 9' },
+      class10: { en: 'Class 10', hi: 'कक्षा 10' },
+      class11: { en: 'Class 11 BSEB', hi: 'कक्षा 11 BSEB' },
+      class11cbse: { en: 'Class 11 CBSE', hi: 'कक्षा 11 CBSE' },
+      class12: { en: 'Class 12 BSEB', hi: 'कक्षा 12 BSEB' },
+      class12cbse: { en: 'Class 12 CBSE', hi: 'कक्षा 12 CBSE' },
+      neet_jee: { en: 'NEET / JEE', hi: 'NEET / JEE' },
+    };
+
+    function applyCbtStaticI18n() {
+      const isHi = medium === 'hi';
+      const setText = (id, en, hi) => {
+        const node = document.getElementById(id);
+        if (node) node.textContent = isHi ? hi : en;
+      };
+      setText('cbtEyebrow', 'Server-Scored Simulator', 'सर्वर-स्कोर सिमुलेटर');
+
+      const setupLabels = {
+        lblClass: isHi ? 'कक्षा' : 'Class',
+        lblSubject: isHi ? 'विषय' : 'Subject',
+        lblChapter: isHi ? 'अध्याय' : 'Chapter',
+        lblChapterIds: isHi ? 'अध्याय ID (कॉमा से)' : 'Chapter IDs (comma)',
+        lblTopicIds: isHi ? 'टॉपिक ID (वैकल्पिक)' : 'Topic IDs (optional)',
+        lblTier: isHi ? 'परीक्षा स्तर' : 'Tier',
+        lblCount: isHi ? 'प्रश्न संख्या' : 'Count',
+        lblTeamCode: isHi ? 'टीम कोड (वैकल्पिक)' : 'Team Code (optional)',
+      };
+      document.querySelectorAll('[data-cbt-i18n]').forEach((node) => {
+        const key = node.getAttribute('data-cbt-i18n');
+        if (key && setupLabels[key]) node.textContent = setupLabels[key];
+      });
+
+      const clsSel = document.getElementById('cbtClass');
+      if (clsSel) {
+        Array.from(clsSel.options).forEach((opt) => {
+          const meta = CBT_CLASS_LABELS[opt.value];
+          if (meta) opt.textContent = isHi ? meta.hi : meta.en;
+        });
+      }
+      const tierSel = document.getElementById('cbtTier');
+      if (tierSel) {
+        const tierMap = {
+          board: isHi ? 'बोर्ड (+1 / 0)' : 'Board (+1 / 0)',
+          foundation: isHi ? 'फ़ाउंडेशन (+1 / 0)' : 'Foundation (+1 / 0)',
+          neet: 'NEET (+4 / -1)',
+          jee: 'JEE (+4 / -1)',
+        };
+        Array.from(tierSel.options).forEach((opt) => {
+          if (tierMap[opt.value]) opt.textContent = tierMap[opt.value];
+        });
+      }
+      setText('cbtGenerateBtn', 'Generate Test', 'टेस्ट शुरू करें');
+
+      setText('cbtPrevBtn', 'Previous', 'पिछला');
+      setText('cbtClearBtn', 'Clear', 'साफ़ करें');
+      const revBtn = document.getElementById('cbtReviewBtn');
+      if (revBtn) {
+        revBtn.textContent = isHi ? '★ समीक्षा' : '★ Review';
+        revBtn.setAttribute('title', isHi ? 'समीक्षा के लिए चिह्नित करें' : 'Mark for Review');
+      }
+      const pauseBtn = document.getElementById('cbtPauseBtn');
+      if (pauseBtn) {
+        pauseBtn.setAttribute('title', isHi ? 'रोकें / जारी रखें' : 'Pause / Resume');
+      }
+      renderPauseBtn();
+      setText('cbtNextBtn', 'Next', 'अगला');
+      setText('cbtSubmitBtn', 'Submit Test', 'टेस्ट सबमिट करें');
+
+      setText('cbtPaletteTitle', 'Question Palette', 'प्रश्न पैलेट');
+      if (palAside) palAside.setAttribute('aria-label', isHi ? 'प्रश्न पैलेट' : 'Question Palette');
+      if (palCloseBtn) palCloseBtn.setAttribute('aria-label', isHi ? 'प्रश्न ग्रिड बंद करें' : 'Close Question Grid');
+
+      setText('cbtPauseTitle', 'Test Paused', 'टेस्ट रोका गया');
+      setText('cbtPauseMsg', 'Your timer is stopped. Resume when you are ready to continue.', 'आपका टाइमर रुका हुआ है। जारी रखने के लिए तैयार होने पर रिज़्यूम करें।');
+      setText('cbtResumeBtn', 'Resume Test', 'टेस्ट जारी रखें');
+      setText('cbtSubmitPausedBtn', 'Submit & Score', 'सबमिट करें व स्कोर देखें');
+
+      setText('cbtSubjClose', 'Close', 'बंद करें');
+      setText('cbtSubjPrint', 'Print', 'प्रिंट करें');
+
+      setText('cbtPapersTitle', 'Official Model Papers & Exam Packs', 'आधिकारिक मॉडल पेपर और परीक्षा पैक');
+      setText('cbtPapersSubtitle', 'Browse BSEB 2027 blueprint sets and launch matching timed CBT mocks.', 'BSEB 2027 ब्लूप्रिंट सेट देखें और समयबद्ध CBT मॉक टेस्ट शुरू करें।');
+      const searchInput = document.getElementById('papersSearchInput');
+      if (searchInput) {
+        searchInput.placeholder = isHi ? 'विषय खोजें...' : 'Filter subject...';
+        searchInput.setAttribute('aria-label', isHi ? 'मॉडल पेपर फ़िल्टर करें' : 'Filter model papers');
+      }
+      setText('cbtViewAnalyticsLink', 'View Analytics', 'एनालिटिक्स देखें');
+
+      setText('cbtPyqTitle', 'PYQ & Exam Track Packs', 'PYQ और परीक्षा ट्रैक पैक');
+      setText('cbtPyqSubtitle', 'Launch curated previous-year question banks for competitive, JNVST, and Class 6–10 entrance tracks.', 'प्रतियोगी, JNVST और कक्षा 6–10 प्रवेश परीक्षाओं के लिए पिछले वर्षों के प्रश्न बैंक शुरू करें।');
+      const pyqTabLabels = {
+        competitive: isHi ? 'प्रतियोगी PYQ' : 'Competitive PYQs',
+        jnvst: isHi ? 'JNVST PYQ' : 'JNVST PYQs',
+        under10: isHi ? 'कक्षा 6–10 PYQ' : 'Class 6–10 PYQs',
+        'exam-track': isHi ? 'परीक्षा ट्रैक' : 'Exam Tracks',
+      };
+      document.querySelectorAll('[data-pyq-pack]').forEach((tab) => {
+        const key = tab.dataset.pyqPack;
+        if (key && pyqTabLabels[key]) tab.textContent = pyqTabLabels[key];
+      });
+    }
 
     function setSetupCollapsed(collapsed) {
       if (setupForm) setupForm.hidden = collapsed;
@@ -197,6 +305,7 @@
       }
     });
     window.addEventListener('abhyas:lang', async () => {
+      applyCbtStaticI18n();
       refreshCbtSubjects();
       if (toggleSetupBtn && !toggleSetupBtn.hidden && setupForm) {
         setSetupCollapsed(setupForm.hidden);
@@ -223,8 +332,12 @@
             }
           } catch { /* keep loaded language on failure */ }
         }
+        renderPaperBanner(session);
         renderQuestionOnly();
         renderPalette();
+      }
+      if (lastResultData && resultBox && !resultBox.hidden) {
+        renderResultCard(lastResultData);
       }
     });
 
@@ -307,8 +420,14 @@
       renderPalette();
       const status = document.getElementById('cbtStatus');
       if (status) {
-        const fallbackNote = sess.source === 'practice_bank_fallback' ? ' (Practice Bank fallback)' : '';
-        setStatus('cbtStatus', (sess.persisted ? 'Live test active (server-scored).' : 'Guest preview active. Sign in to persist score.') + fallbackNote, 'ok');
+        const isHi = medium === 'hi';
+        const fallbackNote = sess.source === 'practice_bank_fallback'
+          ? (isHi ? ' (प्रैक्टिस बैंक फ़ॉलबैक)' : ' (Practice Bank fallback)')
+          : '';
+        const msg = sess.persisted
+          ? (isHi ? 'लाइव टेस्ट सक्रिय (सर्वर द्वारा स्कोर किया जाएगा)।' : 'Live test active (server-scored).')
+          : (isHi ? 'अतिथि पूर्वावलोकन सक्रिय। स्कोर सहेजने के लिए साइन इन करें।' : 'Guest preview active. Sign in to persist score.');
+        setStatus('cbtStatus', msg + fallbackNote, 'ok');
       }
     });
 
@@ -644,9 +763,12 @@
       const btn = pal.querySelector(`.pal-btn[data-idx="${i}"]`);
       if (!btn) return;
       const st = paletteButtonState(i);
+      const isHi = medium === 'hi';
       btn.className = st.cls;
       btn.textContent = st.isRev ? `★${i + 1}` : String(i + 1);
-      btn.title = st.isRev ? `Question ${i + 1} — Marked for Review` : `Question ${i + 1}`;
+      btn.title = st.isRev
+        ? (isHi ? `प्रश्न ${i + 1} — समीक्षा के लिए चिह्नित` : `Question ${i + 1} — Marked for Review`)
+        : (isHi ? `प्रश्न ${i + 1}` : `Question ${i + 1}`);
     }
 
     function updatePaletteSummary() {
@@ -669,10 +791,11 @@
       });
 
       const totalCount = session.questions.length;
-      if (stickyProgress) stickyProgress.textContent = `Q ${currentIdx + 1} / ${totalCount}`;
-      if (stickyAnswered) stickyAnswered.textContent = `${answeredCount} ${medium === 'hi' ? 'उत्तरित' : 'answered'}`;
+      const isHi = medium === 'hi';
+      if (stickyProgress) stickyProgress.textContent = isHi ? `प्रश्न ${currentIdx + 1} / ${totalCount}` : `Q ${currentIdx + 1} / ${totalCount}`;
+      if (stickyAnswered) stickyAnswered.textContent = `${answeredCount} ${isHi ? 'उत्तरित' : 'answered'}`;
       if (mobilePalToggle) {
-        mobilePalToggle.textContent = `${medium === 'hi' ? 'प्रश्न ग्रिड' : 'Question Grid'} (${answeredCount}/${totalCount})`;
+        mobilePalToggle.textContent = `${isHi ? 'प्रश्न ग्रिड' : 'Question Grid'} (${answeredCount}/${totalCount})`;
       }
 
       if (countsBox) {
@@ -710,6 +833,7 @@
       if (!pal || !session) return;
       clear(pal);
 
+      const isHi = medium === 'hi';
       session.questions.forEach((_q, i) => {
         const st = paletteButtonState(i);
         pal.appendChild(el('button', {
@@ -717,7 +841,9 @@
           class: st.cls,
           'data-idx': String(i),
           text: st.isRev ? `★${i + 1}` : String(i + 1),
-          title: st.isRev ? `Question ${i + 1} — Marked for Review` : `Question ${i + 1}`,
+          title: st.isRev
+            ? (isHi ? `प्रश्न ${i + 1} — समीक्षा के लिए चिह्नित` : `Question ${i + 1} — Marked for Review`)
+            : (isHi ? `प्रश्न ${i + 1}` : `Question ${i + 1}`),
           onclick: () => {
             navigateToQuestion(i);
             closeMobilePalette();
@@ -731,7 +857,10 @@
     function renderQuestionOnly() {
       visited.add(currentIdx);
       const q = session.questions[currentIdx];
-      document.getElementById('cbtQMeta').textContent = `Question ${currentIdx + 1} of ${session.questions.length}${q.topicCode ? ` · Topic ${q.topicCode}` : ''}`;
+      const isHi = medium === 'hi';
+      document.getElementById('cbtQMeta').textContent = isHi
+        ? `प्रश्न ${currentIdx + 1} / ${session.questions.length}${q.topicCode ? ` · टॉपिक ${q.topicCode}` : ''}`
+        : `Question ${currentIdx + 1} of ${session.questions.length}${q.topicCode ? ` · Topic ${q.topicCode}` : ''}`;
       const qTextNode = document.getElementById('cbtQuestionText');
       renderSafeInline(qTextNode, medium === 'hi' ? (q.question || q.questionEn) : (q.questionEn || q.question));
       const optsWrap = document.getElementById('cbtOptions');
@@ -767,11 +896,141 @@
       }
     }
 
+    function renderResultCard(res) {
+      if (!resultBox || !res) return;
+      clear(resultBox);
+      const isHi = medium === 'hi';
+      resultBox.appendChild(el('div', { class: 'actions', style: 'justify-content:space-between;' },
+        el('h2', {
+          style: 'margin:0;',
+          text: isHi
+            ? `स्कोर: ${res.score} / ${res.maxScore} (${res.accuracyPct}% सटीकता)`
+            : `Score: ${res.score} / ${res.maxScore} (${res.accuracyPct}% accuracy)`,
+        }),
+        el('button', {
+          type: 'button',
+          id: 'cbtPrintResultBtn',
+          class: 'btn btn-sm no-print',
+          text: isHi ? 'स्कोरकार्ड प्रिंट करें' : 'Print Scorecard',
+          onclick: () => window.print(),
+        })
+      ));
+      resultBox.appendChild(el('p', {
+        class: 'muted',
+        text: isHi
+          ? `सही: ${res.correct} · गलत: ${res.wrong} · छूटे: ${res.skipped} · समय: ${fmtTime(res.durationSec)}`
+          : `Correct: ${res.correct} · Wrong: ${res.wrong} · Skipped: ${res.skipped} · Time: ${fmtTime(res.durationSec)}`,
+      }));
+
+      // ---- Review filter tabs + list ----
+      const filterBar = el('div', { class: 'stack', style: 'margin:10px 0 8px;' });
+      const filterWrap = el('div', { class: 'stack', role: 'tablist', 'aria-label': isHi ? 'समीक्षा फ़िल्टर' : 'Review filter', style: 'display:flex; flex-direction:row; gap:6px; flex-wrap:wrap; align-items:center;' });
+      let filter = 'all';
+      const filterBtns = [];
+      const tabs = [
+        { key: 'all', label: isHi ? 'सभी' : 'All' },
+        { key: 'correct', label: isHi ? 'सही' : 'Correct' },
+        { key: 'wrong', label: isHi ? 'गलत' : 'Wrong' },
+        { key: 'skipped', label: isHi ? 'छूटे' : 'Skipped' },
+      ];
+      const setFilter = (f) => {
+        filter = f;
+        filterBtns.forEach((b) => {
+          const act = b.dataset.f === f;
+          b.classList.toggle('is-active', act);
+          b.setAttribute('aria-selected', act ? 'true' : 'false');
+          b.setAttribute('tabindex', act ? '0' : '-1');
+        });
+        renderReview();
+      };
+      for (const t of tabs) {
+        const isAct = filter === t.key;
+        const b = el('button', {
+          type: 'button',
+          class: 'btn btn-sm btn-ghost' + (isAct ? ' is-active' : ''),
+          role: 'tab',
+          'aria-selected': isAct ? 'true' : 'false',
+          tabindex: isAct ? '0' : '-1',
+          text: t.label,
+          'data-f': t.key,
+          onclick: () => setFilter(t.key),
+        });
+        filterBtns.push(b);
+        filterWrap.appendChild(b);
+      }
+      filterBar.appendChild(filterWrap);
+      resultBox.appendChild(filterBar);
+
+      const reviewList = el('div', { class: 'stack', style: 'margin-top:8px;' });
+      resultBox.appendChild(reviewList);
+
+      const reviewData = res.reviewData || [];
+      const outcomeLabels = isHi
+        ? { correct: 'सही', wrong: 'गलत', skipped: 'छूटा' }
+        : { correct: 'CORRECT', wrong: 'WRONG', skipped: 'SKIPPED' };
+
+      function renderReview() {
+        clear(reviewList);
+        const pred = reviewData.filter((r) => filter === 'all' || r.outcome === filter);
+        if (pred.length === 0) {
+          reviewList.appendChild(el('p', { class: 'muted', text: isHi ? 'इस फ़िल्टर में कोई प्रश्न नहीं।' : 'No questions for this filter.' }));
+          return;
+        }
+        for (const r of pred) {
+          const chip = el('span', {
+            class: 'badge' + (r.outcome === 'correct' ? ' is-ok' : r.outcome === 'wrong' ? ' is-error' : ''),
+            text: outcomeLabels[r.outcome] || String(r.outcome || '').toUpperCase(),
+          });
+          const title = el('strong');
+          const qLabel = isHi ? (r.question || r.questionEn || r.id) : (r.questionEn || r.question || r.id);
+          const correctLetter = String.fromCharCode(65 + r.correctIndex);
+          renderSafeInline(title, isHi ? `${qLabel} · सही उत्तर: ${correctLetter}` : `${qLabel} · Correct: ${correctLetter}`);
+          const sel = r.selectedIndex !== null ? String.fromCharCode(65 + r.selectedIndex) : '—';
+          const meta = el('p', { class: 'muted', text: isHi ? `आपका उत्तर: ${sel}` : `Your answer: ${sel}` });
+          const exp = el('p', { class: 'muted' });
+          renderSafeInline(exp, (isHi ? (r.explanation || r.explanationEn) : (r.explanationEn || r.explanation)) || '');
+          reviewList.appendChild(el('div', { class: 'card mcq-card' }, chip, title, meta, exp));
+        }
+      }
+
+      // ---- Chapter-wise diagnostic bars ----
+      const chapMap = {};
+      for (const r of reviewData) {
+        const cid = r.chapterId || 0;
+        if (!chapMap[cid]) chapMap[cid] = { total: 0, correct: 0, wrong: 0, skipped: 0 };
+        chapMap[cid].total++;
+        if (r.outcome === 'correct') chapMap[cid].correct++;
+        else if (r.outcome === 'wrong') chapMap[cid].wrong++;
+        else if (r.outcome === 'skipped') chapMap[cid].skipped++;
+      }
+      const chapEntries = Object.entries(chapMap).sort((a, b) => a[0] - b[0]);
+      if (chapEntries.length > 0) {
+        const chapBox = el('div', { class: 'stack', style: 'margin-top:14px;' });
+        chapBox.appendChild(el('h3', { text: isHi ? 'अध्यायवार निदान' : 'Chapter-wise Diagnostic' }));
+        const bars = el('div', { class: 'stack', style: 'display:flex; flex-direction:column; gap:6px;' });
+        for (const [cid, d] of chapEntries) {
+          const pct = d.total > 0 ? Math.round((d.correct / d.total) * 100) : 0;
+          const row = el('div', { class: 'stack', style: 'display:flex; align-items:center; gap:8px;' });
+          row.appendChild(el('span', { style: 'min-width:90px; font-size:0.85rem;', text: isHi ? `अध्याय ${cid}` : `Chapter ${cid}` }));
+          const barWrap = el('div', { style: 'flex:1; height:10px; background:var(--elev); border-radius:5px; overflow:hidden;' });
+          const bar = el('div', { style: `height:100%; width:${pct}%; background:${pct >= 70 ? '#22c55e' : pct >= 40 ? '#eab308' : '#ef4444'};` });
+          barWrap.appendChild(bar);
+          row.appendChild(barWrap);
+          row.appendChild(el('span', { style: 'min-width:44px; font-size:0.85rem; font-variant-numeric:tabular-nums;', text: `${d.correct}/${d.total} (${pct}%)` }));
+          bars.appendChild(row);
+        }
+        chapBox.appendChild(bars);
+        resultBox.appendChild(chapBox);
+      }
+
+      renderReview();
+    }
+
     async function submitTest() {
       if (!session) return;
       if (timerId) { clearInterval(timerId); timerId = null; }
       if (!authToken && !currentUser) {
-        setStatus('cbtStatus', 'Please sign in to submit and score your attempt on the server.', 'error');
+        setStatus('cbtStatus', medium === 'hi' ? 'सर्वर पर टेस्ट सबमिट और स्कोर करने के लिए कृपया साइन इन करें।' : 'Please sign in to submit and score your attempt on the server.', 'error');
         openAuthModal();
         return;
       }
@@ -791,123 +1050,14 @@
 
         workspace.hidden = true;
         resultBox.hidden = false;
-        clear(resultBox);
-
-        const isHi = medium === 'hi';
-        resultBox.appendChild(el('div', { class: 'actions', style: 'justify-content:space-between;' },
-          el('h2', { style: 'margin:0;', text: `Score: ${res.score} / ${res.maxScore} (${res.accuracyPct}% accuracy)` }),
-          el('button', {
-            type: 'button',
-            id: 'cbtPrintResultBtn',
-            class: 'btn btn-sm no-print',
-            text: isHi ? 'स्कोरकार्ड प्रिंट करें' : 'Print Scorecard',
-            onclick: () => window.print(),
-          })
-        ));
-        resultBox.appendChild(el('p', {
-          class: 'muted',
-          text: `Correct: ${res.correct} · Wrong: ${res.wrong} · Skipped: ${res.skipped} · Time: ${fmtTime(res.durationSec)}`,
-        }));
-
-        // ---- Review filter tabs + list ----
-        const filterBar = el('div', { class: 'stack', style: 'margin:10px 0 8px;' });
-        const filterWrap = el('div', { class: 'stack', role: 'tablist', 'aria-label': 'Review filter', style: 'display:flex; flex-direction:row; gap:6px; flex-wrap:wrap; align-items:center;' });
-        let filter = 'all';
-        const filterBtns = [];
-        const tabs = [
-          { key: 'all', label: isHi ? 'सभी' : 'All' },
-          { key: 'correct', label: isHi ? 'सही' : 'Correct' },
-          { key: 'wrong', label: isHi ? 'गलत' : 'Wrong' },
-          { key: 'skipped', label: isHi ? 'छूटे' : 'Skipped' },
-        ];
-        const setFilter = (f) => {
-          filter = f;
-          filterBtns.forEach((b) => {
-            const act = b.dataset.f === f;
-            b.classList.toggle('is-active', act);
-            b.setAttribute('aria-selected', act ? 'true' : 'false');
-            b.setAttribute('tabindex', act ? '0' : '-1');
-          });
-          renderReview();
-        };
-        for (const t of tabs) {
-          const isAct = filter === t.key;
-          const b = el('button', {
-            type: 'button',
-            class: 'btn btn-sm btn-ghost' + (isAct ? ' is-active' : ''),
-            role: 'tab',
-            'aria-selected': isAct ? 'true' : 'false',
-            tabindex: isAct ? '0' : '-1',
-            text: t.label,
-            'data-f': t.key,
-            onclick: () => setFilter(t.key),
-          });
-          filterBtns.push(b);
-          filterWrap.appendChild(b);
-        }
-        filterBar.appendChild(filterWrap);
-        resultBox.appendChild(filterBar);
-
-        const reviewList = el('div', { class: 'stack', style: 'margin-top:8px;' });
-        resultBox.appendChild(reviewList);
 
         const reviewData = (res.review || []).map((r) => {
           const q = session.questions.find((qq) => qq.id === r.id) || {};
           return { ...r, chapterId: q.chapterId, topicId: q.topicId };
         });
-
-        function renderReview() {
-          clear(reviewList);
-          const pred = reviewData.filter((r) => filter === 'all' || r.outcome === filter);
-          if (pred.length === 0) {
-            reviewList.appendChild(el('p', { class: 'muted', text: isHi ? 'इस फ़िल्टर में कोई प्रश्न नहीं।' : 'No questions for this filter.' }));
-            return;
-          }
-          for (const r of pred) {
-            const chip = el('span', { class: 'badge' + (r.outcome === 'correct' ? ' is-ok' : r.outcome === 'wrong' ? ' is-error' : ''), text: r.outcome.toUpperCase() });
-            const title = el('strong');
-            const qLabel = isHi ? (r.question || r.questionEn || r.id) : (r.questionEn || r.question || r.id);
-            renderSafeInline(title, `${qLabel} · Correct: ${String.fromCharCode(65 + r.correctIndex)}`);
-            const sel = r.selectedIndex !== null ? String.fromCharCode(65 + r.selectedIndex) : '—';
-            const meta = el('p', { class: 'muted', text: `Your answer: ${sel}` });
-            const exp = el('p', { class: 'muted' });
-            renderSafeInline(exp, (medium === 'hi' ? (r.explanation || r.explanationEn) : (r.explanationEn || r.explanation)) || '');
-            reviewList.appendChild(el('div', { class: 'card mcq-card' }, chip, title, meta, exp));
-          }
-        }
-
-        // ---- Chapter-wise diagnostic bars ----
-        const chapMap = {};
-        for (const r of reviewData) {
-          const cid = r.chapterId || 0;
-          if (!chapMap[cid]) chapMap[cid] = { total: 0, correct: 0, wrong: 0, skipped: 0 };
-          chapMap[cid].total++;
-          if (r.outcome === 'correct') chapMap[cid].correct++;
-          else if (r.outcome === 'wrong') chapMap[cid].wrong++;
-          else if (r.outcome === 'skipped') chapMap[cid].skipped++;
-        }
-        const chapEntries = Object.entries(chapMap).sort((a, b) => a[0] - b[0]);
-        if (chapEntries.length > 0) {
-          const chapBox = el('div', { class: 'stack', style: 'margin-top:14px;' });
-          chapBox.appendChild(el('h3', { text: isHi ? 'अध्यायवार निदान' : 'Chapter-wise Diagnostic' }));
-          const bars = el('div', { class: 'stack', style: 'display:flex; flex-direction:column; gap:6px;' });
-          for (const [cid, d] of chapEntries) {
-            const pct = d.total > 0 ? Math.round((d.correct / d.total) * 100) : 0;
-            const row = el('div', { class: 'stack', style: 'display:flex; align-items:center; gap:8px;' });
-            row.appendChild(el('span', { style: 'min-width:90px; font-size:0.85rem;', text: `Chapter ${cid}` }));
-            const barWrap = el('div', { style: 'flex:1; height:10px; background:var(--elev); border-radius:5px; overflow:hidden;' });
-            const bar = el('div', { style: `height:100%; width:${pct}%; background:${pct >= 70 ? '#22c55e' : pct >= 40 ? '#eab308' : '#ef4444'};` });
-            barWrap.appendChild(bar);
-            row.appendChild(barWrap);
-            row.appendChild(el('span', { style: 'min-width:44px; font-size:0.85rem; font-variant-numeric:tabular-nums;', text: `${d.correct}/${d.total} (${pct}%)` }));
-            bars.appendChild(row);
-          }
-          chapBox.appendChild(bars);
-          resultBox.appendChild(chapBox);
-        }
-
-        renderReview();
-        setStatus('cbtStatus', 'Test scored and saved to your analytics.', 'ok');
+        lastResultData = { ...res, reviewData };
+        renderResultCard(lastResultData);
+        setStatus('cbtStatus', medium === 'hi' ? 'टेस्ट का स्कोर हो गया और एनालिटिक्स में सहेजा गया।' : 'Test scored and saved to your analytics.', 'ok');
       } catch (err) {
         setStatus('cbtStatus', err.message, 'error');
       }
@@ -918,8 +1068,10 @@
       const fd = new FormData(e.target);
       const chapterIds = String(fd.get('chapterIds') || '').split(',').map((s) => Number(s.trim())).filter((n) => n > 0);
       const topicIds = String(fd.get('topicIds') || '').split(',').map((s) => s.trim()).filter(Boolean);
-      setStatus('cbtStatus', 'Generating test...');
+      const isHi = medium === 'hi';
+      setStatus('cbtStatus', isHi ? 'टेस्ट तैयार हो रहा है...' : 'Generating test...');
       resultBox.hidden = true;
+      lastResultData = null;
       try {
         session = await api('/api/quiz/generate', {
           method: 'POST',
@@ -954,7 +1106,10 @@
         saveCbtState();
         renderQuestion();
         renderPalette();
-        setStatus('cbtStatus', session.persisted ? 'Live test active (server-scored).' : 'Guest preview active. Sign in to persist score.', 'ok');
+        const activeNowHi = medium === 'hi';
+        setStatus('cbtStatus', session.persisted
+          ? (activeNowHi ? 'लाइव टेस्ट सक्रिय (सर्वर द्वारा स्कोर किया जाएगा)।' : 'Live test active (server-scored).')
+          : (activeNowHi ? 'अतिथि पूर्वावलोकन सक्रिय। स्कोर सहेजने के लिए साइन इन करें।' : 'Guest preview active. Sign in to persist score.'), 'ok');
       } catch (err) {
         setStatus('cbtStatus', err.message, 'error');
       }
@@ -1049,12 +1204,25 @@
       clear(subjContent);
       subjTitle.textContent = meta.title || p.title || (isHi ? 'वर्णनात्मक प्रश्नपत्र' : 'Subjective Paper');
       const metaCard = el('div', { class: 'card stack', style: 'margin-bottom:12px;' });
-      metaCard.appendChild(el('p', { class: 'muted', text: (meta.patternLabel || '') + ' · ' + (meta.totalMarks || p.totalMarks || 0) + ' Marks · ' + (meta.durationMinutes || p.durationMinutes || 0) + ' min' }));
+      metaCard.appendChild(el('p', {
+        class: 'muted',
+        text: `${meta.patternLabel || ''} · ${meta.totalMarks || p.totalMarks || 0} ${isHi ? 'अंक' : 'Marks'} · ${meta.durationMinutes || p.durationMinutes || 0} ${isHi ? 'मिनट' : 'min'}`,
+      }));
       if (meta.shortChoiceCap || p.shortCount) {
-        metaCard.appendChild(el('p', { class: 'muted', text: `Short (2M): Attempt ${meta.shortChoiceCap || p.shortChoiceCap || 0} of ${meta.shortCount || p.shortCount || 0}` }));
+        const sCap = meta.shortChoiceCap || p.shortChoiceCap || 0;
+        const sTot = meta.shortCount || p.shortCount || 0;
+        metaCard.appendChild(el('p', {
+          class: 'muted',
+          text: isHi ? `लघु (2 अंक): ${sTot} में से ${sCap} हल करें` : `Short (2M): Attempt ${sCap} of ${sTot}`,
+        }));
       }
       if (meta.longChoiceCap || p.longCount) {
-        metaCard.appendChild(el('p', { class: 'muted', text: `Long (5M): Attempt ${meta.longChoiceCap || p.longChoiceCap || 0} of ${meta.longCount || p.longCount || 0}` }));
+        const lCap = meta.longChoiceCap || p.longChoiceCap || 0;
+        const lTot = meta.longCount || p.longCount || 0;
+        metaCard.appendChild(el('p', {
+          class: 'muted',
+          text: isHi ? `दीर्घ (5 अंक): ${lTot} में से ${lCap} हल करें` : `Long (5M): Attempt ${lCap} of ${lTot}`,
+        }));
       }
       subjContent.appendChild(metaCard);
       const renderBlock = (title, items, markLabel) => {
@@ -1063,12 +1231,12 @@
         for (const q of items) {
           const card = el('div', { class: 'card mcq-card stack' });
           const head = el('strong');
-          renderSafeInline(head, `${q.id || 'Q'} · ${q.marks || markLabel || ''}M`);
+          renderSafeInline(head, `${q.id || 'Q'} · ${q.marks || markLabel || ''}${isHi ? ' अंक' : 'M'}`);
           const qText = el('p');
           renderSafeInline(qText, (isHi ? (q.question || q.questionEn) : (q.questionEn || q.question)) || '');
           const ans = el('p', { class: 'muted' });
           const pts = isHi ? (q.answerPoints || q.answerPointsEn || []) : (q.answerPointsEn || q.answerPoints || []);
-          renderSafeInline(ans, 'Answer points: ' + (Array.isArray(pts) ? pts.join(' ') : String(pts || '')));
+          renderSafeInline(ans, (isHi ? 'उत्तर बिंदु: ' : 'Answer points: ') + (Array.isArray(pts) ? pts.join(' ') : String(pts || '')));
           card.appendChild(head);
           card.appendChild(qText);
           card.appendChild(ans);
@@ -1084,6 +1252,7 @@
       });
     }
     window.AbhyasApp.openSubjectiveView = openSubjectiveView;
+    applyCbtStaticI18n();
     pruneExpiredCbtStorage();
     initCbtPapers();
     initPyqPacks();
@@ -1098,8 +1267,15 @@
     if (!grid) return;
 
     let cached = [];
+    let totalPapersCount = null;
     let searchTimer = null;
     let paperDetailAbort = null;
+
+    function updatePapersStatus() {
+      if (totalPapersCount === null) return;
+      const isHi = (ctx().getLang ? ctx().getLang() : 'en') === 'hi';
+      setStatus('papersStatus', isHi ? `${totalPapersCount} आधिकारिक मॉडल पेपर सूचीबद्ध हैं।` : `${totalPapersCount} official model papers indexed.`, 'ok');
+    }
 
     function render(filter = '') {
       clear(grid);
@@ -1110,11 +1286,11 @@
       for (const p of rows) {
         grid.appendChild(el('div', { class: 'card subject-card' },
           el('div', { class: 'actions', style: 'justify-content:space-between;' },
-            el('span', { class: 'badge', text: `${p.year || 2027} · ${p.totalMarks || 70}M` }),
+            el('span', { class: 'badge', text: `${p.year || 2027} · ${p.totalMarks || 70}${isHi ? ' अंक' : 'M'}` }),
             el('span', { class: 'badge badge-spark', text: p.hasFullQuestions ? (isHi ? 'पूर्ण पैक' : 'Full Pack') : (isHi ? 'ब्लूप्रिंट' : 'Blueprint') })
           ),
           el('h3', { text: isHi ? (p.subjectHindi || p.subjectEnglish || p.title) : (p.subjectEnglish || p.subjectId || p.title) }),
-          el('p', { class: 'muted', text: `${p.mcqCount || p.mcqChoiceCap || 0} MCQs · ${p.durationMinutes || 180} min${p.patternLabel ? ` · ${p.patternLabel}` : ''}` }),
+          el('p', { class: 'muted', text: `${p.mcqCount || p.mcqChoiceCap || 0} MCQs · ${p.durationMinutes || 180} ${isHi ? 'मिनट' : 'min'}${p.patternLabel ? ` · ${p.patternLabel}` : ''}` }),
           el('div', { class: 'actions no-print' },
             el('button', {
               type: 'button',
@@ -1171,12 +1347,16 @@
       clearTimeout(searchTimer);
       searchTimer = setTimeout(() => render(val), 180);
     });
-    window.addEventListener('abhyas:lang', () => render(search?.value || ''));
+    window.addEventListener('abhyas:lang', () => {
+      render(search?.value || '');
+      updatePapersStatus();
+    });
     api('/api/papers/list')
       .then((res) => {
         cached = res.papers || [];
+        totalPapersCount = res.count || cached.length;
         render('');
-        setStatus('papersStatus', `${res.count || cached.length} official model papers indexed.`, 'ok');
+        updatePapersStatus();
       })
       .catch((err) => setStatus('papersStatus', err.message, 'error'));
   }

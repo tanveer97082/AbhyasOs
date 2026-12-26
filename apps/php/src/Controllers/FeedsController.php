@@ -280,8 +280,12 @@ final class FeedsController
         if ($filePath === null) {
             Http::error('Exam calendar not found.', 404);
         }
+        $classFilter = strtolower(trim((string) ($_GET['class'] ?? '')));
+        if ($classFilter !== '' && !Catalog::isValid($classFilter)) {
+            $classFilter = '';
+        }
         $todayKey = (new \DateTime('today'))->format('Y-m-d');
-        Http::cachedFileJson($filePath, function (): array {
+        Http::cachedFileJson($filePath, function () use ($classFilter): array {
             $data = $this->notes->readSafeJson('exam_calendar.json');
             if ($data === null) {
                 Http::error('Exam calendar not found.', 404);
@@ -291,6 +295,13 @@ final class FeedsController
                 foreach ($data['exams'] as &$exam) {
                     if (!is_array($exam) || empty($exam['date'])) {
                         continue;
+                    }
+                    $classes = is_array($exam['classes'] ?? null)
+                        ? array_values(array_filter(array_map('strval', $exam['classes'])))
+                        : [];
+                    $exam['classes'] = $classes;
+                    if ($classFilter !== '') {
+                        $exam['matchesClass'] = in_array($classFilter, $classes, true);
                     }
                     try {
                         $d = new \DateTime((string) $exam['date']);
@@ -302,7 +313,7 @@ final class FeedsController
                 unset($exam);
             }
             return ['ok' => true, 'calendar' => $data];
-        }, 3600, "calendar:{$todayKey}");
+        }, 3600, "calendar:{$todayKey}:{$classFilter}");
     }
 
     /**

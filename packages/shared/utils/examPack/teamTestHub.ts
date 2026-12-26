@@ -158,13 +158,28 @@ function teamSubjectOptions(exam: string, classLevel: string): Array<{ value: st
   return TEAM_BOARD_SUBJECTS.map((name) => ({ value: teamBoardSubjectId(name, classLevel), label: name }));
 }
 
-export function renderTeamTestHubHtml(opts: { isEn: boolean; presetExam?: string }): string {
-  const { isEn, presetExam } = opts;
+/** Render the Subject/Pattern dropdown options. Uses the visible subject scope when
+ *  provided (already filtered to ≥1 option by the caller), otherwise falls back to the
+ *  built-in exam/class list so the dropdown never shows 0 options. */
+function renderTeamTestSubjectOptionsHtml(
+  scope: Array<{ value: string; label: string }> | undefined,
+  exam: string,
+  classLevel: string,
+  isEn: boolean,
+): string {
+  const opts = scope && scope.length ? scope : teamSubjectOptions(exam, classLevel);
+  return opts.map((o) => `<option value="${esc(o.value)}">${esc(o.label)}</option>`).join('');
+}
+
+export function renderTeamTestHubHtml(opts: { isEn: boolean; presetExam?: string; classLevel?: string; subjectScope?: Array<{ value: string; label: string }> }): string {
+  const { isEn, presetExam = 'board', classLevel: optClassLevel, subjectScope } = opts;
+  const classLevel = String(optClassLevel || '12').replace(/[^0-9]/g, '') || '12';
   const examOpt = (v: string, en: string, hi: string): string =>
     `<option value="${v}" ${presetExam === v ? 'selected' : ''}>${esc(isEn ? en : hi)}</option>`;
   const classOpts = [6, 7, 8, 9, 10, 11, 12]
-    .map((c) => `<option value="${c}" ${c === 12 ? 'selected' : ''}>${isEn ? `Class ${c}` : `कक्षा ${c}`}</option>`)
+    .map((c) => `<option value="${c}" ${c === Number(classLevel) ? 'selected' : ''}>${isEn ? `Class ${c}` : `कक्षा ${c}`}</option>`)
     .join('');
+  const subjectOpts = renderTeamTestSubjectOptionsHtml(subjectScope, presetExam, classLevel, isEn);
   return `<div data-team-wrap data-lang="${isEn ? 'en' : 'hi'}" style="border:2px solid #7c3aed;background:#faf5ff;border-radius:16px;padding:14px;margin:14px 0;color:#0f172a">
     <span class="ep-badge" style="background:#7c3aed;color:#fff">👥 TEAM TEST</span>
     <h3 class="ep-title">${isEn ? 'Team Test — give the exam together with your friend' : 'Team Test — दोस्त के साथ एक साथ exam दें'}</h3>
@@ -182,7 +197,7 @@ export function renderTeamTestHubHtml(opts: { isEn: boolean; presetExam?: string
       <label style="font-size:12px;font-weight:800">${isEn ? 'Class' : 'कक्षा'}<br>
         <select class="ep-select" data-team-class>${classOpts}</select></label>
       <label style="font-size:12px;font-weight:800">${isEn ? 'Subject / Pattern' : 'Subject / Pattern'}<br>
-        <select class="ep-select" data-team-subject></select></label>
+        <select class="ep-select" data-team-subject>${subjectOpts}</select></label>
       <label style="font-size:12px;font-weight:800">${isEn ? 'Level' : 'Level'}<br>
         <select class="ep-select" data-team-level>
           <option value="all">${isEn ? 'All levels' : 'सभी levels'}</option>
@@ -352,7 +367,8 @@ export function initTeamTestHub(doc: ParentNode, callbacks: ExamPackBindCallback
     const myClassDigits = (): string => String(transport?.userClass?.() || '').replace(/[^0-9]/g, '');
 
     const populateSubjects = (): void => {
-      const opts = teamSubjectOptions(examSel.value, classSel.value);
+      const scoped = callbacks.getTeamTestSubjectScope?.(examSel.value, classSel.value);
+      const opts = scoped && scoped.length ? scoped : teamSubjectOptions(examSel.value, classSel.value);
       const prev = subjectSel.value;
       subjectSel.innerHTML = opts.map((o) => `<option value="${esc(o.value)}" ${o.value === prev ? 'selected' : ''}>${esc(o.label)}</option>`).join('');
       if (!opts.some((o) => o.value === subjectSel.value)) subjectSel.value = opts[0]?.value || '';

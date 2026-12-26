@@ -23,19 +23,19 @@ $subjectCount = count($subjects);
   </div>
   <div class="kpi-grid">
     <div class="card kpi">
-      <span class="muted">Indexed Subjects</span>
+      <span class="muted" data-i18n="kpiIndexedSubjects">Indexed Subjects (All Classes)</span>
       <strong><?= Http::esc($subjectCount) ?></strong>
     </div>
     <div class="card kpi">
-      <span class="muted">Topics Tracked</span>
+      <span class="muted" data-i18n="kpiTopics">Topics Tracked</span>
       <strong id="kpiTopics">0</strong>
     </div>
     <div class="card kpi">
-      <span class="muted">Tests Completed</span>
+      <span class="muted" data-i18n="kpiTests">Tests Completed</span>
       <strong id="kpiTests">0</strong>
     </div>
     <div class="card kpi">
-      <span class="muted">Average Accuracy</span>
+      <span class="muted" data-i18n="kpiAccuracy">Average Accuracy</span>
       <strong id="kpiAccuracy">0%</strong>
     </div>
   </div>
@@ -52,7 +52,9 @@ $subjectCount = count($subjects);
       <?php endforeach; ?>
     </select>
   </div>
-  <div id="dashSubjectsGrid" class="subject-grid"></div>
+  <div id="dashSubjectsGrid" class="subject-grid">
+    <div class="card empty-state" data-i18n="loadingSubjects">Loading subjects…</div>
+  </div>
 </section>
 
 <section class="section">
@@ -60,30 +62,30 @@ $subjectCount = count($subjects);
     <h2>Quick Revision</h2>
     <div class="actions">
       <span id="dashWelcomeName" class="muted"></span>
-      <a class="btn btn-ghost btn-sm" href="/syllabus">Syllabus &amp; Calendar</a>
-      <a class="btn btn-ghost btn-sm" href="/leaderboard">Leaderboard</a>
+      <a class="btn btn-ghost btn-sm" href="/syllabus" data-i18n="syllabusCalendar">Syllabus &amp; Calendar</a>
+      <a class="btn btn-ghost btn-sm" href="/leaderboard" data-i18n="leaderboardLink">Leaderboard</a>
     </div>
   </div>
   <div class="quick-rev-grid">
     <a class="card quick-rev-card" href="/flashcards">
-      <span class="badge">Active Recall</span>
-      <h3>Formula Pocket &amp; Flashcards</h3>
-      <p class="muted">Flip formulas, definitions, and facts with mastered tracking.</p>
+      <span class="badge" data-i18n="badgeActiveRecall">Active Recall</span>
+      <h3 data-i18n="quickFcTitle">Formula Pocket &amp; Flashcards</h3>
+      <p class="muted" data-i18n="quickFcDesc">Flip formulas, definitions, and facts with mastered tracking.</p>
     </a>
     <a class="card quick-rev-card" href="/revision">
-      <span class="badge">Recovery</span>
-      <h3>Mistake Book &amp; Pinned Topics</h3>
-      <p class="muted">Revisit missed questions, bookmarks, and high-priority topics.</p>
+      <span class="badge" data-i18n="badgeRecovery">Recovery</span>
+      <h3 data-i18n="quickRevTitle">Mistake Book &amp; Pinned Topics</h3>
+      <p class="muted" data-i18n="quickRevDesc">Revisit missed questions, bookmarks, and high-priority topics.</p>
     </a>
     <a class="card quick-rev-card" href="/analytics">
-      <span class="badge">Insights</span>
-      <h3>Test History &amp; Analytics</h3>
-      <p class="muted">Check chapter-wise accuracy bars and weak areas.</p>
+      <span class="badge" data-i18n="badgeInsights">Insights</span>
+      <h3 data-i18n="quickAnaTitle">Test History &amp; Analytics</h3>
+      <p class="muted" data-i18n="quickAnaDesc">Check chapter-wise accuracy bars and weak areas.</p>
     </a>
     <a class="card quick-rev-card" href="/feeds">
-      <span class="badge">Official</span>
-      <h3>Notices, JEE/NEET &amp; Ebooks</h3>
-      <p class="muted">BSEB 2027 updates, NTA notices, and NCERT PDF links.</p>
+      <span class="badge" data-i18n="badgeOfficial">Official</span>
+      <h3 data-i18n="quickFeedsTitle">Notices, JEE/NEET &amp; Ebooks</h3>
+      <p class="muted" data-i18n="quickFeedsDesc">BSEB 2027 updates, NTA notices, and NCERT PDF links.</p>
     </a>
   </div>
 </section>
@@ -91,21 +93,21 @@ $subjectCount = count($subjects);
 <section class="section">
   <div class="section-head">
     <h2>Recent CBT Attempts</h2>
-    <a class="btn btn-ghost btn-sm" href="/cbt">New Test</a>
+    <a class="btn btn-ghost btn-sm" href="/cbt" data-i18n="newTest">New Test</a>
   </div>
-  <div id="dashHistory" class="card empty-state">Sign in to view synced mastery, bookmarks, and CBT history.</div>
+  <div id="dashHistory" class="card empty-state" data-i18n="dashHistoryGuest">Sign in to view synced mastery, bookmarks, and CBT history.</div>
 </section>
 
 <section class="section">
   <div class="section-head">
-    <h2>Exam Countdown</h2>
+    <h2 data-i18n="examCountdown">Exam Countdown</h2>
     <div class="actions no-print">
-      <a class="btn btn-ghost btn-sm" href="/syllabus">Full Calendar</a>
-      <a class="btn btn-ghost btn-sm" href="/leaderboard">Topper Leaderboard</a>
+      <a class="btn btn-ghost btn-sm" href="/syllabus" data-i18n="fullCalendar">Full Calendar</a>
+      <a class="btn btn-ghost btn-sm" href="/leaderboard" data-i18n="topperLeaderboard">Topper Leaderboard</a>
     </div>
   </div>
   <div class="card stack exam-countdown-widget">
-    <div id="dashCountdown" class="muted" style="font-size:13px;">Loading upcoming exams…</div>
+    <div id="dashCountdown" class="muted" data-i18n="loadingExams" style="font-size:13px;">Loading upcoming exams…</div>
     <div style="font-size:2rem; font-variant-numeric:tabular-nums; font-weight:800; color:var(--brand); margin:6px 0 4px;" id="dashCountdownDays">--</div>
     <div class="muted" id="dashCountdownTarget" style="font-size:12.5px;"></div>
   </div>
@@ -114,8 +116,8 @@ $subjectCount = count($subjects);
 <section class="section">
   <div class="section-head">
     <div>
-      <h2>AbhyasOS for Android</h2>
-      <p class="muted">Install the Android APK for offline notes, flashcards, and CBT practice on your phone.</p>
+      <h2 data-i18n="apkSectionTitle">AbhyasOS for Android</h2>
+      <p class="muted" data-i18n="apkSectionDesc">Install the Android APK for offline notes, flashcards, and CBT practice on your phone.</p>
     </div>
   </div>
   <div class="card apk-download-card apk-banner stack">
@@ -124,30 +126,30 @@ $subjectCount = count($subjects);
         <span class="brand-emblem"><?= portalSvg('brand', 'abhyas-logo-svg') ?></span>
         <div class="apk-banner-copy">
           <div class="apk-banner-title-row" style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
-            <h3 class="apk-banner-title" style="margin:0; font-size:15px;">Get the AbhyasOS Android App</h3>
+            <h3 class="apk-banner-title" data-i18n="apkCardTitle" style="margin:0; font-size:15px;">Get the AbhyasOS Android App</h3>
             <span class="badge apk-version-pill" id="apkReleaseBadge">Android 7.0+</span>
           </div>
-          <p class="apk-banner-desc muted" style="margin:4px 0 0; font-size:13px;">
+          <p class="apk-banner-desc muted" data-i18n="apkCardDesc" style="margin:4px 0 0; font-size:13px;">
             Offline notes, timed CBT exams, AI/OCR tutor and print studio — one signed universal APK for Android phones.
           </p>
         </div>
       </div>
     </div>
     <div class="apk-banner-actions">
-      <a class="btn btn-primary apk-dl-btn" id="apkDownloadBtn" href="https://github.com/abhyasos/abhyasos/releases/latest" target="_blank" rel="noopener noreferrer">
+      <a class="btn btn-primary apk-dl-btn" id="apkDownloadBtn" data-i18n="apkDownload" href="https://github.com/abhyasos/abhyasos/releases/latest" target="_blank" rel="noopener noreferrer">
         Download APK
       </a>
       <div class="apk-banner-sublinks">
         <details class="apk-install-help">
-          <summary>How to install</summary>
+          <summary data-i18n="apkHowToInstall">How to install</summary>
           <ol class="apk-install-steps">
-            <li><strong>01</strong> <span>Tap Download APK above</span></li>
-            <li><strong>02</strong> <span>Allow “Install via browser” &amp; open</span></li>
+            <li><strong>01</strong> <span data-i18n="apkStep1">Tap Download APK above</span></li>
+            <li><strong>02</strong> <span data-i18n="apkStep2">Allow “Install via browser” &amp; open</span></li>
           </ol>
         </details>
-        <a href="https://github.com/abhyasos/abhyasos/releases" target="_blank" rel="noopener noreferrer" class="apk-releases-link">All releases ↗</a>
+        <a href="https://github.com/abhyasos/abhyasos/releases" target="_blank" rel="noopener noreferrer" class="apk-releases-link" data-i18n="apkAllReleases">All releases ↗</a>
       </div>
     </div>
-    <p class="muted" style="font-size:12px; margin:0;">No account required. The APK opens AbhyasOS offline and syncs progress when you sign in.</p>
+    <p class="muted" data-i18n="apkFooterNote" style="font-size:12px; margin:0;">No account required. The APK opens AbhyasOS offline and syncs progress when you sign in.</p>
   </div>
 </section>

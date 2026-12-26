@@ -3,7 +3,7 @@
 > **Living Plan Rule (MANDATORY):**  
 > Jab bhi is file ka koi plan item, improvement, ya feature **implement aur verify** ho jaye, usey yahan **checked-off mark karke mat chhodo — seedha is file se DELETE kar do**. Is file ke planning sections (Parts 1–5) me **sirf pending / remaining kaam** rahega. Part 6 permanent reference hai (tabhi update karein jab architecture/contract badle).
 
-**Synced Base:** Branch `php-sync` fast-forwarded to `origin/main` (`29e2c89`, tag `v2026.12.25.023234-303`) · **Last pruned:** 2026-12-25
+**Synced Base:** Branch `php-sync` fast-forwarded to `origin/main` (`29e2c89`, tag `v2026.12.25.023234-303`) · **Last pruned:** 2026-12-26
 
 ---
 
@@ -25,8 +25,7 @@
 
 ## Part 2 — Android App (`apps/android/`) Improvement Plan (Level-by-Level)
 
-*Scope:* `apps/android/` (56 main Kotlin/Java files, ~37.7k lines, 3 unit test files).  
-*Note:* Android SDK/Gradle is not installed in Termux — every Kotlin/Gradle change must be confirmed by `.github/workflows/build-apk.yml`.
+*Scope:* `apps/android/` · *Note:* Android SDK/Gradle is not installed in Termux — every Kotlin/Gradle change must be confirmed by `.github/workflows/build-apk.yml`. Levels 1–4 code is implemented on `php-sync` (`fbd89fa`, `bfacfcf`), pending CI green after fixing 6 existing Robolectric `MainActivity` test failures (`UnsupportedOperationException` in CI run `51901330988`).
 
 ### Level 1 — Security & Origin Hardening (P0)
 1. **Migrate WebViews to `WebViewAssetLoader` & disable `allowFileAccess` (`MainActivityWebView.kt:239`):**
@@ -74,10 +73,8 @@
      - `GitHubUpdater` APK version comparison & signature verification.
      - `OfflineAiTutorEngine` empty-model & malformed-output safety.
 
-### Level 5 — Dependency & Namespace Modernization (P3)
-1. **Incremental dependency bumps (CI-gated, one group per PR):**
-   - `firebase-bom:33.1.2`, `androidx.activity-ktx:1.9.3`, `kotlinx-coroutines-android:1.8.1`, `androidx.credentials:1.3.0`, `com.google.mediapipe:tasks-genai:0.10.22`.
-2. **Cosmetic namespace mismatch (hold unless major release):**
+### Level 5 — Namespace Note (P3)
+1. **Cosmetic namespace mismatch (hold unless major release):**
    - Kotlin namespace `com.bseb.revisionnotes` vs `applicationId = "com.abhyasos.prep"`. Do NOT rename `applicationId` casually on existing installs (Play Store / update signing break).
 
 ---
@@ -99,9 +96,12 @@
 ### 5.1 Notes & Question Enrichment Remaining Work
 *Guardrail: R2 (`/api/content/*`) is canonical; `apps/web/public/notes_data/` and `apps/android/.../assets/notes_data/` stay core-only (1.3 MB).*
 
-- **Phase 2 (Class 10 & 12 boards):** Deepen notes from ~3 KB → **12k–20k chars/lang** + replace **84% templated MCQs** (11,647/13,870) and **83% templated SQs** (2,487/2,997) with real board-style questions, diagrams, and `expected2027`.
+- **Phase 2 remaining (Class 10 & 12 boards — `130` chapters):** Deepen notes to **12k–20k chars/lang** + replace **`1,998` template MCQs** and **`390` template SQs** (`130` `missDiag`/`missExp27`) across:
+  - `class10` languages (`50` pending chapters in `hindi` 20, `english` 20/22, `sanskrit` 10/12; `720` tmpl MCQs, `150` tmpl SQs, `50` tmpl LQs)
+  - `class12` BSEB Arts (`36` chapters: `economics` 10, `history` 12, `politicalscience` 14; `576` tmpl MCQs, `108` tmpl SQs, `36` tmpl LQs)
+  - `class12cbse` Languages (`44` chapters: `hindicb12` 16, `englishcb12` 15, `urducb12` 13; `702` tmpl MCQs, `132` tmpl SQs, `44` tmpl LQs)
 - **Phase 4 (Class 11, 9, 6–8):** Wave A (Class 11 Science/Math 56 ch, 10k–16k), Wave B (Class 11 Arts/Lang 162 ch), Wave C (Class 9 118 ch, 8k–12k), Wave D (Class 6–8 325 ch, 5k–8k).
-- **Phase 5 (`neet_jee_bank`):** 39,584 Qs (`stemClusterId` + `qualityTier` + Web/Portal/PHP soft-demotion **done** 2026-12-26) → add **Physics (1,200+)** & **Math (1,200+)** solved numericals + **Biology (800+)** NCERT exception traps + optional `solutionSteps`.
+- **Phase 5 (`neet_jee_bank`):** Add **Physics (`1,200+`)** & **Math (`1,200+`)** solved numericals (`questionType: "numerical"`, optional `solutionSteps`) + **Biology (`800+`)** NCERT exception traps.
 - **Safety rules:** Additive backward-compatible keys only; **zero fabricated PYQ years**; XSS-safe sanitized HTML/SVG; keep clean `$TMPDIR/notes-raw` backup; publish in isolated waves.
 
 ### 5.2 Phase 10 Missing Items (Pending Only)
@@ -175,7 +175,7 @@
 | `services/content-api/` | Cloudflare Worker (R2 API + WhatsApp OTP) |
 | `services/firebase/` | `firestore.rules`, `firebase.json`, emulator tests |
 | `scripts/` | Build, sync, audit, publish, verify, security scripts |
-| `bundles/index.json` | Canonical R2 class-bundle catalog (`v2026.12.25-5`) |
+| `bundles/index.json` | Canonical R2 class-bundle catalog (`v2026.12.25-7`) |
 | `update_router.json` | OEM app-update router config |
 
 **Generated (do NOT hand-edit):** `apps/web/dist/`, `apps/web/public/notes_data/` (core-only mirror), `apps/android/app/src/main/assets/notes_data/` (core-only mirror), `apps/android/app/src/main/assets/portal/exam_portal.{js,css}`, `apps/php/public/assets/{js,css}/dist/`.

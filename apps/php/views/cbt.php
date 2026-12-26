@@ -9,7 +9,7 @@ use App\Support\Http;
 <section class="section cbt-page-section">
   <div class="section-head">
     <div>
-      <p class="eyebrow">Server-Scored Simulator</p>
+      <p class="eyebrow" id="cbtEyebrow">Server-Scored Simulator</p>
       <h1>CBT Exam Studio</h1>
     </div>
     <div class="toolbar no-print">
@@ -18,8 +18,8 @@ use App\Support\Http;
   </div>
 
   <form id="cbtSetupForm" class="card filter-bar">
-    <label class="field">
-      <span>Class</span>
+    <label class="field field-compact">
+      <span data-cbt-i18n="lblClass">Class</span>
       <select name="class" id="cbtClass">
         <?php foreach (Catalog::all() as $cls): ?>
           <option value="<?= Http::esc($cls['id']) ?>"<?= $cls['id'] === 'class12' ? ' selected' : '' ?>>
@@ -28,29 +28,29 @@ use App\Support\Http;
         <?php endforeach; ?>
       </select>
     </label>
-    <label class="field">
-      <span>Subject</span>
+    <label class="field field-wide">
+      <span data-cbt-i18n="lblSubject">Subject</span>
       <select name="subject" id="cbtSubject">
         <option value="">Select subject…</option>
       </select>
     </label>
-    <label class="field">
-      <span>Chapter</span>
+    <label class="field field-wide">
+      <span data-cbt-i18n="lblChapter">Chapter</span>
       <select id="cbtChapter" name="chapterSelect">
         <option value="">All / Custom</option>
       </select>
     </label>
     <label class="field">
-      <span>Chapter IDs (comma)</span>
+      <span data-cbt-i18n="lblChapterIds">Chapter IDs (comma)</span>
       <input type="text" name="chapterIds" value="1" placeholder="1,2,3" />
     </label>
     <label class="field">
-      <span>Topic IDs (optional)</span>
+      <span data-cbt-i18n="lblTopicIds">Topic IDs (optional)</span>
       <input type="text" name="topicIds" placeholder="physics-1-t2" />
     </label>
     <label class="field">
-      <span>Tier</span>
-      <select name="tier">
+      <span data-cbt-i18n="lblTier">Tier</span>
+      <select name="tier" id="cbtTier">
         <option value="board">Board (+1 / 0)</option>
         <option value="foundation">Foundation (+1 / 0)</option>
         <option value="neet">NEET (+4 / -1)</option>
@@ -58,14 +58,14 @@ use App\Support\Http;
       </select>
     </label>
     <label class="field">
-      <span>Count</span>
+      <span data-cbt-i18n="lblCount">Count</span>
       <input type="number" name="count" min="1" max="60" value="10" />
     </label>
     <label class="field">
-      <span>Team Code (optional)</span>
+      <span data-cbt-i18n="lblTeamCode">Team Code (optional)</span>
       <input type="text" name="teamCode" maxlength="12" value="<?= Http::esc($teamCode) ?>" placeholder="ABC123" />
     </label>
-    <button type="submit" class="btn btn-primary">Generate Test</button>
+    <button type="submit" id="cbtGenerateBtn" class="btn btn-primary">Generate Test</button>
   </form>
 
   <p id="cbtStatus" class="status" role="status"></p>
@@ -105,7 +105,7 @@ use App\Support\Http;
     <div id="cbtPalBackdrop" class="cbt-pal-backdrop no-print" hidden aria-hidden="true"></div>
     <aside id="cbtPaletteAside" class="card stack cbt-palette-aside no-print" aria-label="Question Palette">
       <div class="cbt-palette-head">
-        <h3>Question Palette</h3>
+        <h3 id="cbtPaletteTitle">Question Palette</h3>
         <button type="button" id="cbtPalCloseBtn" class="icon-btn cbt-pal-close" aria-label="Close Question Grid">
           <?= portalSvg('x', 'ui-svg ui-svg-sm') ?>
         </button>
@@ -163,12 +163,12 @@ use App\Support\Http;
   <div id="cbtPapersSection" class="card stack section no-print">
     <div class="section-head">
       <div>
-        <h2>Official Model Papers &amp; Exam Packs</h2>
-        <p class="muted">Browse BSEB 2027 blueprint sets and launch matching timed CBT mocks.</p>
+        <h2 id="cbtPapersTitle">Official Model Papers &amp; Exam Packs</h2>
+        <p class="muted" id="cbtPapersSubtitle">Browse BSEB 2027 blueprint sets and launch matching timed CBT mocks.</p>
       </div>
       <div class="toolbar">
         <input type="text" id="papersSearchInput" class="select-sm" placeholder="Filter subject..." aria-label="Filter model papers" />
-        <a class="btn btn-ghost btn-sm" href="/analytics">View Analytics</a>
+        <a class="btn btn-ghost btn-sm" id="cbtViewAnalyticsLink" href="/analytics">View Analytics</a>
       </div>
     </div>
     <p id="papersStatus" class="status" role="status"></p>
@@ -178,8 +178,8 @@ use App\Support\Http;
   <div id="cbtPyqSection" class="card stack section no-print">
     <div class="section-head">
       <div>
-        <h2>PYQ &amp; Exam Track Packs</h2>
-        <p class="muted">Launch curated previous-year question banks for competitive, JNVST, and Class 6–10 entrance tracks.</p>
+        <h2 id="cbtPyqTitle">PYQ &amp; Exam Track Packs</h2>
+        <p class="muted" id="cbtPyqSubtitle">Launch curated previous-year question banks for competitive, JNVST, and Class 6–10 entrance tracks.</p>
       </div>
     </div>
     <div class="tabs tabs-4" role="tablist" aria-label="PYQ Packs">

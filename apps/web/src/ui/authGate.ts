@@ -5,6 +5,7 @@ import { normalizeProfileStream, resolveSubjectsForStream } from '@shared/utils/
 import { normalizeClassLevel } from '@shared/utils/subjectScopeShared';
 import { getThemePresetMeta, normalizeThemeMode, resolveEffectiveThemeId } from '@shared/utils/themeRegistry';
 import { renderAbhyasOsLogoHtml } from './abhyasBrand';
+import { pushTabHistoryState, replaceTabHistoryState } from '../router';
 
 export interface AuthGateDeps {
   state: AppState;
@@ -33,6 +34,36 @@ let guestPickerTargetTab: ActiveTab = 'notes';
 // One browser-history entry per guest tab / gate window, so Back navigates
 // inside the app instead of leaving the site.
 let suppressNextPopstate = false;
+// Tab the user was on when the Sign In card was opened from inside the app
+// (guest preview). Closing the card (X / backdrop / Escape / Back) restores
+// this view instead of stranding the user on the public landing page.
+let gateReturnTab: ActiveTab | null = null;
+
+export function rememberGateReturnTab(tab: ActiveTab): void {
+  gateReturnTab = tab;
+}
+
+export function clearGateReturnTab(): void {
+  gateReturnTab = null;
+}
+
+export function hasGateReturnTab(): boolean {
+  return gateReturnTab !== null;
+}
+
+// Restores guest preview at the tab captured when the card was opened.
+// Returns true when a return context was consumed. A signed-in profile
+// always wins: the captured tab is discarded, never restored over it.
+export function restoreGuestAfterGateClose(
+  state: Pick<AppState, 'guestPreview' | 'tab' | 'fb'>,
+): boolean {
+  const tab = gateReturnTab;
+  gateReturnTab = null;
+  if (tab === null || state.fb.profile) return false;
+  state.guestPreview = true;
+  state.tab = tab;
+  return true;
+}
 
 export function isGateAuthCardOpen(): boolean {
   return gateAuthCardOpen;
@@ -61,11 +92,9 @@ export function consumeSuppressNextPopstate(): boolean {
 }
 
 export function pushGuestTabHistory(tab: ActiveTab): void {
-  try {
-    window.history.pushState({ abhyasGuestTab: tab }, '');
-  } catch {
-    // history unavailable
-  }
+  // Real pathname + legacy guest marker: router entries carry both
+  // abhyasTab (canonical) and abhyasGuestTab (guest-exit detection in main).
+  pushTabHistoryState(tab, tab === 'notes' ? 'notes' : null, { guest: true });
 }
 
 // Entering the preview keeps the Home tab one step under the requested tab,
@@ -75,12 +104,12 @@ export function enterGuestHistory(tab: ActiveTab): void {
     const cur = window.history.state as { abhyasGateWindow?: string; abhyasGuestTab?: string } | null;
     if (cur?.abhyasGateWindow) {
       // The open gate window becomes the Home entry.
-      window.history.replaceState({ abhyasGuestTab: 'dashboard' }, '');
-      if (tab !== 'dashboard') window.history.pushState({ abhyasGuestTab: tab }, '');
+      replaceTabHistoryState('dashboard', null, { guest: true });
+      if (tab !== 'dashboard') pushTabHistoryState(tab, tab === 'notes' ? 'notes' : null, { guest: true });
       return;
     }
-    window.history.pushState({ abhyasGuestTab: 'dashboard' }, '');
-    if (tab !== 'dashboard') window.history.pushState({ abhyasGuestTab: tab }, '');
+    pushTabHistoryState('dashboard', null, { guest: true });
+    if (tab !== 'dashboard') pushTabHistoryState(tab, tab === 'notes' ? 'notes' : null, { guest: true });
   } catch {
     // history unavailable
   }
@@ -277,6 +306,7 @@ export function renderAuthGateHtml(
             </label>
 
             <div class="auth-gate-card-foot">
+              ${gateReturnTab !== null ? `<button type="button" class="auth-gate-guest-btn" id="btnGateBackToDashboard">← ${ui('Back to Dashboard', 'डैशबोर्ड पर वापस')}</button>` : ''}
               <button type="button" class="auth-gate-guest-btn" id="btnGateGuestBrowse">${ui('Continue as guest', 'गेस्ट के रूप में जारी रखें')} →</button>
               <p class="auth-gate-legal-note">
                 ${ui(
@@ -512,13 +542,18 @@ export function bindAuthGateEvents(deps: AuthGateDeps): void {
   const pushOrReplaceGateWindow = (name: 'auth' | 'guest-picker') => {
     try {
       const st = window.history.state as { abhyasGateWindow?: string } | null;
-      if (st?.abhyasGateWindow) window.history.replaceState({ abhyasGateWindow: name }, '');
-      else window.history.pushState({ abhyasGateWindow: name }, '');
+      // Keep the current pathname (it already describes the tab underneath)
+      // and merge markers so a replace does not drop abhyasReturnTab.
+      const nextState = { ...(st ?? {}), abhyasGateWindow: name, abhyasTab: deps.state.tab };
+      if (st?.abhyasGateWindow) window.history.replaceState(nextState, '');
+      else window.history.pushState(nextState, '');
     } catch {
       // history unavailable
     }
   };
   const openAuthCard = () => {
+    // Opened fresh from the landing page: no previous in-app view to return to.
+    gateReturnTab = null;
     if (!gateAuthCardOpen) pushOrReplaceGateWindow('auth');
     gateAuthCardOpen = true;
     guestPickerOpen = false;
@@ -528,6 +563,8 @@ export function bindAuthGateEvents(deps: AuthGateDeps): void {
   const closeAuthCard = (fromPop = false) => {
     gateAuthCardOpen = false;
     document.querySelector('.auth-gate')?.classList.remove('auth-card-open');
+    // Opened from inside the (guest) app: go back to that view, not the landing page.
+    if (restoreGuestAfterGateClose(state)) renderApp();
     if (!fromPop && (window.history.state as { abhyasGateWindow?: string } | null)?.abhyasGateWindow === 'auth') {
       suppressNextPopstate = true;
       window.history.back();
@@ -541,6 +578,7 @@ export function bindAuthGateEvents(deps: AuthGateDeps): void {
   });
   document.getElementById('btnGateAuthClose')?.addEventListener('click', () => closeAuthCard());
   document.getElementById('btnGateAuthBackdrop')?.addEventListener('click', () => closeAuthCard());
+  document.getElementById('btnGateBackToDashboard')?.addEventListener('click', () => closeAuthCard());
   document.querySelector('.auth-gate')?.addEventListener('keydown', (ev) => {
     if ((ev as KeyboardEvent).key !== 'Escape') return;
     if (gateAuthCardOpen) closeAuthCard();

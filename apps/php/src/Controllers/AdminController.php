@@ -8,6 +8,7 @@ use App\Middleware\AuthMiddleware;
 use App\Middleware\RateLimitMiddleware;
 use App\Middleware\RoleMiddleware;
 use App\Support\AuditLogger;
+use App\Support\Catalog;
 use App\Support\Http;
 use App\Support\NotesRepository;
 
@@ -65,9 +66,9 @@ final class AdminController
         }
 
         $teams = $pdo->query(
-            'SELECT t.code, t.name, t.class_id, t.subject_id, t.tier, t.created_at,
+            'SELECT t.id, t.code, t.name, t.class_id, t.subject_id, t.tier, t.max_members, t.created_at,
                     (SELECT COUNT(*) FROM team_members tm WHERE tm.team_id = t.id) AS member_count
-             FROM teams t ORDER BY t.created_at DESC LIMIT 20'
+             FROM teams t ORDER BY t.created_at DESC LIMIT 50'
         )->fetchAll();
 
         $recentActivity = $pdo->query(
@@ -249,6 +250,86 @@ final class AdminController
         Http::json(['ok' => true, 'userId' => $userId]);
     }
 
+    /**
+     * POST /api/admin/users
+     * Creates a new user account (staff roles require super_admin).
+     */
+    public function createUser(): never
+    {
+        $actor = RoleMiddleware::requireCapability('manage_users');
+        $body = Http::jsonBody();
+
+        $name = trim((string) ($body['name'] ?? ''));
+        $email = strtolower(trim((string) ($body['email'] ?? '')));
+        $password = (string) ($body['password'] ?? '');
+        $role = RoleMiddleware::normalizeRole((string) ($body['role'] ?? 'student'));
+        $studentClass = strtolower(trim((string) ($body['studentClass'] ?? $body['class'] ?? 'class12')));
+        $board = strtolower(trim((string) ($body['board'] ?? 'bseb')));
+        $medium = strtolower(trim((string) ($body['medium'] ?? 'hi'))) === 'en' ? 'en' : 'hi';
+
+        if (mb_strlen($name) < 2 || mb_strlen($name) > 120) {
+            Http::error('Name must be 2-120 characters.', 422);
+        }
+        if (filter_var($email, FILTER_VALIDATE_EMAIL) === false || strlen($email) > 190) {
+            Http::error('Valid email address required.', 422);
+        }
+        if (strlen($password) < 8 || strlen($password) > 128) {
+            Http::error('Password must be 8-128 characters.', 422);
+        }
+
+        $allRoles = RoleMiddleware::loadRoles();
+        if (!isset($allRoles[$role])) {
+            Http::error('Unknown role selected.', 422);
+        }
+        if ($role !== 'student' && $actor['role'] !== 'super_admin') {
+            Http::error('Only Super Admin can create staff accounts.', 403);
+        }
+        if (!Catalog::isValid($studentClass)) {
+            $studentClass = 'class12';
+        }
+        if (!in_array($board, ['bseb', 'cbse', 'neet', 'jee'], true)) {
+            $board = 'bseb';
+        }
+
+        $pdo = Database::pdo();
+        $exists = $pdo->prepare('SELECT id FROM users WHERE email = :email LIMIT 1');
+        $exists->execute([':email' => $email]);
+        if ($exists->fetchColumn() !== false) {
+            Http::error('An account with this email already exists.', 409);
+        }
+
+        $hash = password_hash($password, PASSWORD_DEFAULT);
+        $stmt = $pdo->prepare(
+            'INSERT INTO users (name, email, password_hash, role, student_class, board, medium)
+             VALUES (:name, :email, :hash, :role, :class, :board, :medium)'
+        );
+        $stmt->execute([
+            ':name' => $name,
+            ':email' => $email,
+            ':hash' => $hash,
+            ':role' => $role,
+            ':class' => $studentClass,
+            ':board' => $board,
+            ':medium' => $medium,
+        ]);
+        $userId = (int) $pdo->lastInsertId();
+
+        AuditLogger::record($actor, 'user.create', 'user', (string) $userId, ['email' => $email, 'role' => $role]);
+        Http::json([
+            'ok' => true,
+            'user' => [
+                'id' => $userId,
+                'name' => $name,
+                'email' => $email,
+                'role' => $role,
+                'is_banned' => false,
+                'student_class' => $studentClass,
+                'board' => $board,
+                'medium' => $medium,
+            ],
+        ], 201);
+    }
+
     public function listChapters(): never
     {
         RoleMiddleware::requireAnyCapability(['edit_chapters', 'publish_chapters', 'manage_mcqs']);
@@ -390,6 +471,204 @@ final class AdminController
             Http::json(['ok' => true, 'file' => $file]);
         }
         Http::error('Provide notice item or feed data.', 422);
+    }
+
+    /**
+     * POST /api/admin/feeds/item/update
+     */
+    public function updateFeedItem(): never
+    {
+        $actor = RoleMiddleware::requireAnyCapability(['edit_chapters', 'publish_chapters', 'manage_options']);
+        $body = Http::jsonBody();
+        $type = strtolower(trim((string) ($body['type'] ?? 'notices')));
+        if ($type !== 'notices') {
+            Http::error('Only notices items can be updated individually.', 422);
+        }
+        $file = self::ALLOWED_FEED_FILES[$type];
+        $item = is_array($body['item'] ?? null) ? $body['item'] : $body;
+        $id = trim((string) ($item['id'] ?? ''));
+        $title = trim((string) ($item['titleEn'] ?? $item['titleHi'] ?? ''));
+        if ($id === '' || $title === '') {
+            Http::error('Notice id and title are required.', 422);
+        }
+
+        $existing = $this->notes->readSafeJson($file) ?? [];
+        $urlRaw = trim((string) ($item['url'] ?? ''));
+        $safeUrl = in_array(strtolower((string) parse_url($urlRaw, PHP_URL_SCHEME)), ['http', 'https'], true) ? substr($urlRaw, 0, 500) : '';
+
+        $found = false;
+        foreach ($existing as &$row) {
+            if (!is_array($row) || (string) ($row['id'] ?? '') !== $id) {
+                continue;
+            }
+            $row['category'] = substr(trim((string) ($item['category'] ?? ($row['category'] ?? 'Official Update'))), 0, 80);
+            $row['circularNo'] = substr(trim((string) ($item['circularNo'] ?? '')), 0, 40);
+            $row['titleEn'] = substr($title, 0, 300);
+            $rawHi = trim((string) ($item['titleHi'] ?? ''));
+            $row['titleHi'] = substr($rawHi !== '' ? $rawHi : $title, 0, 300);
+            $row['summaryEn'] = substr(trim((string) ($item['summaryEn'] ?? '')), 0, 800);
+            if (!empty($item['issuedDate']) && preg_match('/^\d{4}-\d{2}-\d{2}$/', (string) $item['issuedDate']) === 1) {
+                $row['issuedDate'] = (string) $item['issuedDate'];
+            }
+            $row['url'] = $safeUrl;
+            $row['pdfUrl'] = $safeUrl;
+            $found = true;
+            break;
+        }
+        unset($row);
+
+        if (!$found) {
+            Http::error('Notice item not found.', 404);
+        }
+        if (!$this->notes->writeSafeJson($file, $existing)) {
+            Http::error('Failed to update notice.', 500);
+        }
+        AuditLogger::record($actor, 'feed.notice_update', 'feed', $id, []);
+        Http::json(['ok' => true, 'id' => $id]);
+    }
+
+    /**
+     * POST /api/admin/feeds/item/delete
+     */
+    public function deleteFeedItem(): never
+    {
+        $actor = RoleMiddleware::requireAnyCapability(['edit_chapters', 'publish_chapters', 'manage_options']);
+        $body = Http::jsonBody();
+        $type = strtolower(trim((string) ($body['type'] ?? 'notices')));
+        if ($type !== 'notices') {
+            Http::error('Only notices items can be deleted individually.', 422);
+        }
+        $id = trim((string) ($body['id'] ?? ''));
+        if ($id === '') {
+            Http::error('Notice id is required.', 422);
+        }
+        $file = self::ALLOWED_FEED_FILES[$type];
+        $existing = $this->notes->readSafeJson($file) ?? [];
+        $filtered = array_values(array_filter(
+            $existing,
+            static fn (mixed $row): bool => !is_array($row) || (string) ($row['id'] ?? '') !== $id
+        ));
+        if (count($filtered) === count($existing)) {
+            Http::error('Notice item not found.', 404);
+        }
+        if (!$this->notes->writeSafeJson($file, $filtered)) {
+            Http::error('Failed to delete notice.', 500);
+        }
+        AuditLogger::record($actor, 'feed.notice_delete', 'feed', $id, []);
+        Http::json(['ok' => true, 'id' => $id]);
+    }
+
+    /**
+     * POST /api/admin/teams/save
+     */
+    public function saveTeam(): never
+    {
+        $actor = RoleMiddleware::requireCapability('manage_teams');
+        $body = Http::jsonBody();
+
+        $id = max(0, (int) ($body['id'] ?? 0));
+        $name = trim((string) ($body['name'] ?? ''));
+        $classId = strtolower(substr(trim((string) ($body['classId'] ?? 'class12')), 0, 24));
+        $subjectId = strtolower(substr(trim((string) ($body['subjectId'] ?? 'physics')), 0, 64));
+        $tier = strtolower(trim((string) ($body['tier'] ?? 'board')));
+        $maxMembers = max(2, min(500, (int) ($body['maxMembers'] ?? 50)));
+
+        if (mb_strlen($name) < 2 || mb_strlen($name) > 120) {
+            Http::error('Team name must be 2-120 characters.', 422);
+        }
+        if (!in_array($tier, ['foundation', 'board', 'neet', 'jee'], true)) {
+            $tier = 'board';
+        }
+
+        $pdo = Database::pdo();
+        if ($id > 0) {
+            $upd = $pdo->prepare('UPDATE teams SET name = :name, class_id = :cid, subject_id = :sid, tier = :tier, max_members = :maxm WHERE id = :id');
+            $upd->execute([
+                ':name' => $name,
+                ':cid' => $classId,
+                ':sid' => $subjectId,
+                ':tier' => $tier,
+                ':maxm' => $maxMembers,
+                ':id' => $id,
+            ]);
+            if ($upd->rowCount() === 0) {
+                $chk = $pdo->prepare('SELECT id FROM teams WHERE id = :id LIMIT 1');
+                $chk->execute([':id' => $id]);
+                if ($chk->fetchColumn() === false) {
+                    Http::error('Team not found.', 404);
+                }
+            }
+            AuditLogger::record($actor, 'team.update', 'team', (string) $id, ['name' => $name]);
+            Http::json(['ok' => true, 'id' => $id]);
+        }
+
+        $alphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+        $code = '';
+        for ($attempt = 0; $attempt < 12; $attempt++) {
+            $cand = '';
+            for ($i = 0; $i < 6; $i++) {
+                $cand .= $alphabet[random_int(0, strlen($alphabet) - 1)];
+            }
+            $chk = $pdo->prepare('SELECT 1 FROM teams WHERE code = :code LIMIT 1');
+            $chk->execute([':code' => $cand]);
+            if ($chk->fetchColumn() === false) {
+                $code = $cand;
+                break;
+            }
+        }
+        if ($code === '') {
+            $code = strtoupper(bin2hex(random_bytes(4)));
+        }
+
+        $pdo->beginTransaction();
+        try {
+            $ins = $pdo->prepare(
+                'INSERT INTO teams (code, name, class_id, subject_id, tier, owner_user_id, max_members)
+                 VALUES (:code, :name, :cid, :sid, :tier, :owner, :maxm)'
+            );
+            $ins->execute([
+                ':code' => $code,
+                ':name' => $name,
+                ':cid' => $classId,
+                ':sid' => $subjectId,
+                ':tier' => $tier,
+                ':owner' => (int) $actor['id'],
+                ':maxm' => $maxMembers,
+            ]);
+            $newId = (int) $pdo->lastInsertId();
+            $pdo->prepare('INSERT INTO team_members (team_id, user_id, role) VALUES (:tid, :uid, :role)')
+                ->execute([':tid' => $newId, ':uid' => (int) $actor['id'], ':role' => 'owner']);
+            $pdo->commit();
+        } catch (\Throwable $e) {
+            if ($pdo->inTransaction()) {
+                $pdo->rollBack();
+            }
+            throw $e;
+        }
+
+        AuditLogger::record($actor, 'team.create', 'team', (string) $newId, ['code' => $code, 'name' => $name]);
+        Http::json(['ok' => true, 'id' => $newId, 'code' => $code], 201);
+    }
+
+    /**
+     * POST /api/admin/teams/delete
+     */
+    public function deleteTeam(): never
+    {
+        $actor = RoleMiddleware::requireCapability('manage_teams');
+        $body = Http::jsonBody();
+        $id = max(0, (int) ($body['id'] ?? $body['teamId'] ?? 0));
+        if ($id <= 0) {
+            Http::error('Valid team id required.', 422);
+        }
+        $pdo = Database::pdo();
+        $del = $pdo->prepare('DELETE FROM teams WHERE id = :id');
+        $del->execute([':id' => $id]);
+        if ($del->rowCount() === 0) {
+            Http::error('Team not found.', 404);
+        }
+        AuditLogger::record($actor, 'team.delete', 'team', (string) $id, []);
+        Http::json(['ok' => true, 'id' => $id]);
     }
 
     public function submitReport(): never

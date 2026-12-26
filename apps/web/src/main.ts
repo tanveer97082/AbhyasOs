@@ -30,6 +30,7 @@ import * as cbtGradingMod from './ui/cbtGrading';
 import * as shellModalsMod from './ui/shellModals';
 import * as onboardingWizardModalMod from './ui/onboardingWizardModal';
 import * as authGateMod from './ui/authGate';
+import * as routerMod from './router';
 import * as firebaseCloudEventsMod from './ui/firebaseCloudEvents';
 import { bindShellAndNavEvents } from './ui/events/bindShellAndNavEvents';
 import { bindProfileAndSettingsEvents } from './ui/events/bindProfileAndSettingsEvents';
@@ -2911,9 +2912,11 @@ const mainTeamTransport: TeamTransport = {
 
 async function fetchOfficialFeedJson(kind: 'JEE' | 'NEET'): Promise<JeeOfficialFeed> {
   const file = kind === 'NEET' ? 'neet_official_feed.json' : 'jee_official_feed.json';
-  const remoteUrl = `https://raw.githubusercontent.com/tanveer97082/AbhyasOs/main/public/notes_data/${file}`;
+  const remoteUrl = `https://raw.githubusercontent.com/tanveer97082/AbhyasOs/main/apps/web/public/notes_data/${file}`;
   try {
-    const remoteRes = await fetch(remoteUrl);
+    const ctrl = new AbortController();
+    const timeoutId = window.setTimeout(() => ctrl.abort(), 5000);
+    const remoteRes = await fetch(remoteUrl, { signal: ctrl.signal }).finally(() => window.clearTimeout(timeoutId));
     if (remoteRes.ok) return (await remoteRes.json()) as JeeOfficialFeed;
   } catch {
     // fall through to bundled feed
@@ -2992,6 +2995,9 @@ function noticesPageDeps(): NoticesPageDeps {
     noticesCount: state.notices.length,
     featureActive: isFeatureActive('official_notices'),
     renderRestricted: () => renderFeatureRestrictedCardHtml('official_notices'),
+    ebooksCatalog: state.ebooksCatalog,
+    ebooksCatalogLoaded,
+    visibleSubjectIds: getVisibleSubjects().map((s) => s.id),
   };
 }
 
@@ -3338,6 +3344,7 @@ const loadAdminUsersPageAt = (pageIdx: number): Promise<void> =>
 function bindFirebaseCloudEvents(): void {
   firebaseCloudEventsMod.bindFirebaseCloudEvents({
     state,
+    getVisibleSubjects,
     ui,
     renderApp,
     handleGoogleMasterSignIn,
@@ -3367,6 +3374,7 @@ function bindFirebaseCloudEvents(): void {
     getNeetOfficialFeedCache: () => neetOfficialFeedCache,
     setNeetOfficialFeedCache: (feed) => { neetOfficialFeedCache = feed; },
     fetchOfficialFeedJson,
+    loadOfficialEbooksCatalog,
     loadAttempts,
     loadExamDates,
     getNoticesPageModule,
@@ -3655,6 +3663,9 @@ function renderApp(): void {
 function renderAppInner(): void {
   const root = document.getElementById('app');
   if (!root) return;
+  // Route key at render entry: lets the router sync tell a tab change made
+  // by the click handler (push) from one forced during render (replace).
+  const routeKeyAtEntry = routerMod.routeKey(state.tab, state.notesTopMode);
 
   // Preserve viewport & open modal scroll positions so re-renders never jump back to top
   const prevMainScrollTop = document.getElementById('mainViewport')?.scrollTop ?? 0;
@@ -3685,6 +3696,10 @@ function renderAppInner(): void {
       // ignore web preview
     }
   }
+
+  // A signed-in profile supersedes any guest "return to previous tab" context
+  // captured when the Sign In card was opened from the guest preview.
+  if (state.fb.profile) authGateMod.clearGateReturnTab();
 
   // No blocking "Checking session…" splash: the gate renders instantly and the
   // Firebase session resolves in the background (signed-in users land on the
@@ -3955,10 +3970,15 @@ function renderAppInner(): void {
   restoreHorizontalScrolls(prevHorizontalRails, root);
 
   document.getElementById('btnGuestTopSignIn')?.addEventListener('click', () => {
+    // Remember the guest view so closing the Sign In card (X / backdrop /
+    // Escape / Back) returns here instead of stranding the user on the gate.
+    authGateMod.rememberGateReturnTab(state.tab);
     state.guestPreview = false;
     authGateMod.setGateAuthCardOpen(true);
     try {
-      window.history.replaceState({ abhyasGateWindow: 'auth' }, '');
+      // Own history entry (not replaceState) so Back / close lands on the
+      // guest tab entry underneath, matching the restored view.
+      window.history.pushState({ abhyasGateWindow: 'auth', abhyasReturnTab: state.tab, abhyasTab: state.tab }, '');
     } catch {
       // history unavailable
     }
@@ -3970,6 +3990,13 @@ function renderAppInner(): void {
     cb.indeterminate = true;
   });
   bindEvents();
+  // Single choke point for URL sync: every shell render funnels here, so any
+  // tab change (nav, quick actions, programmatic jumps) pushes exactly one
+  // history entry, while gate renders above return before reaching this.
+  routerMod.syncTabToUrl(state.tab, state.notesTopMode, {
+    guest: Boolean(state.guestPreview && !state.fb.profile),
+    entryKey: routeKeyAtEntry,
+  });
   syncOverlayScrollLockAndFocus();
   if (!isLiveExamActive && state.tab === 'dashboard') {
     mountDashboardD3Charts();
@@ -4581,27 +4608,78 @@ async function init(): Promise<void> {
     } catch {
       // history unavailable
     }
-    // Browser/Android Back: close gate windows, walk guest tabs, or leave only
-    // when there is nothing left to go back to.
+    // Canonicalize the boot URL (aliases /tests -> /cbt, unknown -> /) with
+    // replaceState and stamp the boot entry with the router marker. Runs
+    // before the popstate listener; the first shell render's sync dedupes.
+    routerMod.syncTabToUrl(state.tab, state.notesTopMode, { guest: false, entryKey: routerMod.routeKey(state.tab, state.notesTopMode) });
+    // Browser/Android Back: close gate windows, walk guest tabs, restore the
+    // signed-in tab from the history entry, or leave only when there is
+    // nothing left to go back to.
     window.addEventListener('popstate', (ev) => {
       if (authGateMod.consumeSuppressNextPopstate()) {
         return;
       }
       if (authGateMod.isGateAuthCardOpen() || authGateMod.isGuestPickerOpen()) {
+        const wasAuthCardOpen = authGateMod.isGateAuthCardOpen();
         authGateMod.setGateAuthCardOpen(false);
         authGateMod.setGuestPickerOpen(false);
+        // Back from a Sign In card opened inside the guest app returns to
+        // the guest view that opened it, not the public landing page.
+        if (wasAuthCardOpen) authGateMod.restoreGuestAfterGateClose(state);
+        // The entry under the gate window already carries this tab's URL.
+        routerMod.markRouteSynced(state.tab, state.notesTopMode);
         renderApp();
         return;
       }
-      if (!state.guestPreview || state.fb.profile) return;
-      const hist = ev.state as { abhyasGuestTab?: ActiveTab; abhyasGateWindow?: string } | null;
-      if (hist?.abhyasGuestTab) {
-        state.tab = hist.abhyasGuestTab;
-        renderApp();
-      } else if (!hist?.abhyasGateWindow) {
-        state.guestPreview = false;
-        renderApp();
+      // A live CBT must never lose its tab (or exam UI) to a Back press.
+      if (state.activeTest && !state.activeTest.submitted) return;
+      const hist = ev.state as {
+        abhyasTab?: ActiveTab;
+        abhyasGuestTab?: ActiveTab;
+        abhyasGateWindow?: string;
+        abhyasNotesTopMode?: 'notes' | 'ebooks';
+      } | null;
+      const applyHistMode = (tab: ActiveTab): void => {
+        if (tab !== 'notes') return;
+        if (hist?.abhyasNotesTopMode) state.notesTopMode = hist.abhyasNotesTopMode;
+        else if (routerMod.isPathRoutingEnabled()) {
+          const mode = routerMod.resolvePathname(window.location.pathname).mode;
+          if (mode) state.notesTopMode = mode;
+        }
+      };
+      if (state.guestPreview && !state.fb.profile) {
+        if (hist?.abhyasGuestTab && routerMod.isValidActiveTab(hist.abhyasGuestTab)) {
+          state.tab = hist.abhyasGuestTab;
+          applyHistMode(state.tab);
+          routerMod.markRouteSynced(state.tab, state.notesTopMode);
+          renderApp();
+        } else if (!hist?.abhyasGateWindow) {
+          // Landed on the pre-guest entry: back to the public landing page.
+          // Sync the tab to that entry's URL so a later sign-in opens it.
+          state.guestPreview = false;
+          if (routerMod.isValidActiveTab(hist?.abhyasTab)) {
+            state.tab = hist.abhyasTab;
+            applyHistMode(state.tab);
+          } else if (routerMod.isPathRoutingEnabled()) {
+            const resolved = routerMod.resolvePathname(window.location.pathname);
+            state.tab = resolved.tab;
+            if (resolved.mode) state.notesTopMode = resolved.mode;
+          }
+          routerMod.markRouteSynced(state.tab, state.notesTopMode);
+          renderApp();
+        }
+        return;
       }
+      // Signed-in (or signed-out gate): the entry marker wins, then the URL.
+      let targetTab: ActiveTab | null = null;
+      if (routerMod.isValidActiveTab(hist?.abhyasTab)) targetTab = hist.abhyasTab;
+      else if (routerMod.isValidActiveTab(hist?.abhyasGuestTab)) targetTab = hist.abhyasGuestTab;
+      else if (routerMod.isPathRoutingEnabled()) targetTab = routerMod.resolvePathname(window.location.pathname).tab;
+      if (!targetTab) return;
+      state.tab = targetTab;
+      applyHistMode(targetTab);
+      routerMod.markRouteSynced(state.tab, state.notesTopMode);
+      renderApp();
     });
     // Restore the Eye Shield comfort layer (independent of the Dark/Light theme).
     document.documentElement.classList.toggle('eye-shield-active', isEyeShieldOn());

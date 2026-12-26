@@ -20,6 +20,7 @@ import { renderSubjectIndicatorBadgeHtml } from './studentAvatars';
 import { fetchLatestGithubRelease, GITHUB_RELEASES_WEB_URL } from '../services/appDownloadService';
 import { isMasterAdminEmail } from '../services/masterFirebase';
 import { isUrduSubjectId } from '@shared/utils/subjectScopeShared';
+import { baseSubjectIdOf } from '@shared/utils/bsebBlueprint';
 import { esc } from '@shared/utils/mathSanitizer';
 
 export interface DashboardTabDeps {
@@ -345,6 +346,77 @@ export function renderGetAndroidAppCardHtml(
   });
 }
 
+const TEAM_TEST_SUBJECT_LABELS_EN: Record<string, string> = {
+  physics: 'Physics',
+  chemistry: 'Chemistry',
+  mathematics: 'Mathematics',
+  biology: 'Biology',
+  english: 'English',
+  hindi: 'Hindi',
+};
+const TEAM_TEST_SUBJECT_LABELS_HI: Record<string, string> = {
+  physics: 'भौतिक विज्ञान',
+  chemistry: 'रसायन विज्ञान',
+  mathematics: 'गणित',
+  biology: 'जीव विज्ञान',
+  english: 'अंग्रेजी',
+  hindi: 'हिन्दी',
+};
+
+function teamTestSubjectLabel(base: string, isEn: boolean): string {
+  return isEn ? (TEAM_TEST_SUBJECT_LABELS_EN[base] || base) : (TEAM_TEST_SUBJECT_LABELS_HI[base] || base);
+}
+
+/** Build Team Test Subject/Pattern dropdown options from the visible subject scope for the
+ *  selected Exam + Class (state.activeTrackId → exam, state.settings.classLevel → class),
+ *  with a sensible built-in fallback so the dropdown never shows 0 options. */
+export function computeTeamTestSubjectScope(
+  exam: string,
+  classLevel: string,
+  visibleSubjects: SubjectSummary[],
+  isEn: boolean,
+): Array<{ value: string; label: string }> {
+  const cls = String(classLevel || '').replace(/[^0-9]/g, '') || '12';
+  const boardSubjectId = (base: string): string =>
+    cls === '12' ? base : cls === '11' ? `${base}cb11` : `${base}${cls || '12'}`;
+  const visibleBases = new Set(visibleSubjects.map((s) => baseSubjectIdOf(s.id)));
+  const allLabel = isEn ? 'All Subjects (Full Pattern)' : 'सभी विषय (पूर्ण पैटर्न)';
+
+  const fromBases = (entries: Array<{ base: string; value: string }>): Array<{ value: string; label: string }> =>
+    entries
+      .filter((e) => visibleBases.has(e.base))
+      .map((e) => ({ value: e.value, label: teamTestSubjectLabel(e.base, isEn) }));
+
+  if (exam === 'NEET') {
+    const opts = [{ value: 'ALL', label: allLabel }, ...fromBases([
+      { base: 'physics', value: 'Physics' },
+      { base: 'chemistry', value: 'Chemistry' },
+      { base: 'biology', value: 'Biology' },
+    ])];
+    return opts.length > 1 ? opts : [{ value: 'ALL', label: allLabel }];
+  }
+  if (exam === 'JEE') {
+    const opts = [{ value: 'ALL', label: allLabel }, ...fromBases([
+      { base: 'physics', value: 'Physics' },
+      { base: 'chemistry', value: 'Chemistry' },
+      { base: 'mathematics', value: 'Mathematics' },
+    ])];
+    return opts.length > 1 ? opts : [{ value: 'ALL', label: allLabel }];
+  }
+  // Board / competitive — one option per visible subject for this class.
+  const seen = new Set<string>();
+  const opts: Array<{ value: string; label: string }> = [];
+  for (const s of visibleSubjects) {
+    const base = baseSubjectIdOf(s.id);
+    if (base !== 'physics' && base !== 'chemistry' && base !== 'mathematics' && base !== 'biology' && base !== 'english' && base !== 'hindi') continue;
+    const value = boardSubjectId(base);
+    if (seen.has(value)) continue;
+    seen.add(value);
+    opts.push({ value, label: teamTestSubjectLabel(base, isEn) });
+  }
+  return opts.length ? opts : [{ value: boardSubjectId('physics'), label: teamTestSubjectLabel('physics', isEn) }];
+}
+
 export function renderDashboardTabHtml(deps: DashboardTabDeps): string {
   const { state, ui } = deps;
   const frontRole = getFrontPageRole(state);
@@ -426,8 +498,10 @@ export function renderDashboardTabHtml(deps: DashboardTabDeps): string {
 
   if (deps.isFeatureActive('practice_tests')) {
     const teamPreset = state.activeTrackId.startsWith('neet') ? 'NEET' : state.activeTrackId.startsWith('jee') ? 'JEE' : state.activeTrackId === 'board_neet_jee' ? 'board' : 'competitive';
+    const classLevel = state.settings.classLevel || '12';
+    const subjectScope = computeTeamTestSubjectScope(teamPreset, classLevel, deps.getVisibleSubjects(), state.settings.studyMedium === 'en');
     const examPackUi = deps.getExamPackUiModule();
-    if (examPackUi) html += examPackUi.renderTeamTestHubHtml({ isEn: state.settings.studyMedium === 'en', presetExam: teamPreset });
+    if (examPackUi) html += examPackUi.renderTeamTestHubHtml({ isEn: state.settings.studyMedium === 'en', presetExam: teamPreset, classLevel, subjectScope });
     else html += deps.renderExamPackUiLoadingHtml();
   }
 

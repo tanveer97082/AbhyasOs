@@ -87,6 +87,12 @@ final class PageController
             'guest_access_enabled' => '1',
             'countdown_banner_enabled' => '0',
             'countdown_banner_text' => '',
+            'countdown_banner_text_hi' => '',
+            'countdown_target_date' => '',
+            'default_theme' => 'light',
+            'default_language' => 'en',
+            'site_logo' => '',
+            'site_favicon' => '/favicon.svg',
             'invite_base_url' => '',
         ];
         try {

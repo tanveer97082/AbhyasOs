@@ -140,6 +140,9 @@ try {
     await seedDismissedOnboarding(page);
     const consoleErrors = [];
     page.on('pageerror', (err) => consoleErrors.push(`pageerror: ${err.message}`));
+    page.on('response', (res) => {
+      if (res.status() === 404) consoleErrors.push(`404 URL: ${res.url()}`);
+    });
     page.on('console', (msg) => {
       if (msg.type() === 'error') {
         const txt = msg.text();
@@ -625,9 +628,9 @@ try {
   }
 
   // -------------------------------------------------------------------------
-  // 8. /admin JS execution: boot(), auth/setup gate, language toggle, 0 errors
+  // 8. /admin auth guard + authenticated JS execution, EN/HI toggle, 0 errors
   // -------------------------------------------------------------------------
-  console.log('\n[8/8] Admin Panel JS Execution (/admin)');
+  console.log('\n[8/8] Admin Panel Auth Guard & JS Execution (/admin)');
   {
     const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 } });
     const page = await ctx.newPage();
@@ -635,21 +638,52 @@ try {
     const adminPageErrors = [];
     const adminConsoleErrors = [];
     page.on('pageerror', (err) => adminPageErrors.push(err.message));
-    page.on('console', (msg) => {
-      if (msg.type() === 'error') adminConsoleErrors.push(msg.text());
+    page.on('response', (res) => {
+      if (res.status() === 404) consoleErrors.push(`404 URL: ${res.url()}`);
     });
+    page.on('console', (msg) => {
+      if (msg.type() === 'error') {
+        const txt = msg.text();
+        if (!txt.includes('status of 401 (Unauthorized)')) adminConsoleErrors.push(txt);
+      }
+    });
+
+    // 1. Logged-out /admin must redirect to /dashboard (Phase 1.1 auth guard)
+    await page.goto(`${baseUrl}/admin`, { waitUntil: 'networkidle' });
+    check(
+      'Logged-out /admin redirects to /dashboard',
+      new URL(page.url()).pathname === '/dashboard',
+      page.url()
+    );
+
+    // 2. Claim super_admin on temporary DB and open /admin
+    const claimOk = await page.evaluate(async () => {
+      const res = await fetch('/api/auth/claim-admin', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          name: 'Verify Admin',
+          email: 'verify-admin@example.com',
+          password: 'VerifyPassword123!',
+        }),
+      });
+      const j = await res.json();
+      return !!j.ok;
+    });
+    check('Super admin claimed for /admin verification', claimOk);
 
     await page.goto(`${baseUrl}/admin`, { waitUntil: 'networkidle' });
     await page.waitForFunction(() => {
-      const gate = document.getElementById('wpAuthGate');
-      return gate && !gate.hidden;
+      const title = document.getElementById('wpSectionTitle');
+      const dash = document.getElementById('wpGlanceGrid');
+      return title && dash && dash.querySelectorAll('.wp-kpi').length >= 8;
     }, null, { timeout: 8000 });
 
     const beforeLang = await page.evaluate(() => ({
       langBtn: document.getElementById('wpLangToggle')?.textContent?.trim(),
       title: document.getElementById('wpSectionTitle')?.textContent?.trim(),
-      gateVisible: !document.getElementById('wpAuthGate')?.hidden,
-      setupOrLoginVisible: !document.getElementById('wpSetupWrap')?.hidden || !document.getElementById('wpLoginWrap')?.hidden,
+      kpiCount: document.querySelectorAll('#wpGlanceGrid .wp-kpi').length,
+      authLabel: document.getElementById('wpAuthBtnLabel')?.textContent?.trim(),
     }));
 
     await page.click('#wpLangToggle');
@@ -658,11 +692,12 @@ try {
     const afterLang = await page.evaluate(() => ({
       langBtn: document.getElementById('wpLangToggle')?.textContent?.trim(),
       title: document.getElementById('wpSectionTitle')?.textContent?.trim(),
+      authLabel: document.getElementById('wpAuthBtnLabel')?.textContent?.trim(),
     }));
 
     check(
-      '/admin boots cleanly, unhides auth/setup gate, and toggles EN/HI UI',
-      beforeLang.gateVisible && beforeLang.setupOrLoginVisible && beforeLang.title === 'Dashboard' && afterLang.title === 'डैशबोर्ड',
+      '/admin boots cleanly for super_admin, renders 8 KPIs, and toggles EN/HI UI',
+      beforeLang.kpiCount === 8 && beforeLang.title === 'Dashboard' && afterLang.title === 'डैशबोर्ड',
       JSON.stringify({ beforeLang, afterLang })
     );
     check('/admin zero uncaught page errors', adminPageErrors.length === 0, adminPageErrors.join('; '));

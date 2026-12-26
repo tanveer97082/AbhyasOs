@@ -62,6 +62,37 @@ function applyGlobalLang() {
     if (span && bottomDict[a.dataset.bottomKey]) span.textContent = bottomDict[a.dataset.bottomKey];
   });
 
+  const siteBanner = document.getElementById('siteCountdownBanner');
+  if (siteBanner) {
+    const bannerTxt = medium === 'hi'
+      ? (siteBanner.dataset.textHi || siteBanner.dataset.textEn || '')
+      : (siteBanner.dataset.textEn || siteBanner.dataset.textHi || '');
+    if (bannerTxt) siteBanner.textContent = bannerTxt;
+  }
+
+  document.querySelectorAll('[data-i18n]').forEach((node) => {
+    const key = node.dataset.i18n;
+    if (key) node.textContent = tr(key);
+  });
+  document.querySelectorAll('[data-i18n-placeholder]').forEach((node) => {
+    const key = node.dataset.i18nPlaceholder;
+    if (key) node.setAttribute('placeholder', tr(key));
+  });
+
+  const authModal = document.getElementById('authModal');
+  const authMode = authModal?.dataset.authMode === 'register' ? 'register' : 'login';
+  const authTitle = document.getElementById('authModalTitle');
+  const authSubmit = document.getElementById('authSubmitBtn');
+  if (authTitle) authTitle.textContent = tr(authMode === 'register' ? 'authTitleRegister' : 'authTitleLogin');
+  if (authSubmit) authSubmit.textContent = tr(authMode === 'register' ? 'authCreateAccount' : 'signIn');
+
+  const pwInput = document.getElementById('authPasswordInput');
+  const pwToggle = document.getElementById('authPasswordToggle');
+  if (pwInput && pwToggle) {
+    const shown = pwInput.type === 'text';
+    pwToggle.setAttribute('aria-label', tr(shown ? 'hidePassword' : 'showPassword'));
+  }
+
   const page = document.body.dataset.page;
   const h1 = document.querySelector('main h1');
   if (page === 'dashboard') {
@@ -89,8 +120,8 @@ function applyGlobalLang() {
   }
   const notesLangBtn = document.getElementById('langToggleBtn');
   if (notesLangBtn) {
-    notesLangBtn.textContent = medium === 'hi' ? 'Medium: Hindi' : 'Medium: English';
-    notesLangBtn.setAttribute('aria-label', medium === 'hi' ? 'Switch medium (currently Hindi)' : 'Switch medium (currently English)');
+    notesLangBtn.textContent = medium === 'hi' ? 'माध्यम: हिंदी' : 'Medium: English';
+    notesLangBtn.setAttribute('aria-label', medium === 'hi' ? 'माध्यम बदलें (वर्तमान: हिंदी)' : 'Switch medium (currently English)');
   }
   const offlineText = document.getElementById('offlineStatusText');
   if (offlineText) {
@@ -133,26 +164,35 @@ function updateSessionUi() {
   const drawerName = document.getElementById('drawerStudentName');
   const drawerMeta = document.getElementById('drawerStudentMeta');
   const drawerAvatar = document.getElementById('drawerAvatar');
-  let localProfile = null;
-  try { localProfile = JSON.parse(localStorage.getItem('abhyas_php_profile') || 'null'); } catch { /* ignore */ }
+  const activeTrack = document.getElementById('dashClassFilter')?.value
+    || document.getElementById('quickClassSwitcher')?.value
+    || (typeof readProfile === 'function' ? readProfile()?.studentClass : '')
+    || '';
+
   if (currentUser) {
+    const userTrack = currentUser.student_class || activeTrack || 'class12';
+    const trackLabel = (typeof getClassLabel === 'function' ? getClassLabel(userTrack) : userTrack);
     if (indicator) indicator.textContent = `${currentUser.name} (${currentUser.role})`;
     if (authBtn) authBtn.textContent = tr('signOut');
     if (drawerName) drawerName.textContent = currentUser.name;
-    if (drawerMeta) drawerMeta.textContent = `${currentUser.student_class || 'class12'} · ${currentUser.role}`;
+    if (drawerMeta) drawerMeta.textContent = `${trackLabel} · ${currentUser.role}`;
     if (drawerAvatar) {
       clear(drawerAvatar);
       drawerAvatar.appendChild(el('span', { class: 'avatar-badge', style: 'background:var(--brand-soft);color:var(--brand);', text: String(currentUser.name || 'A').trim().charAt(0).toUpperCase() || 'A' }));
     }
   } else {
+    const trackLabel = activeTrack && typeof getClassLabel === 'function' ? getClassLabel(activeTrack) : '';
     if (indicator) indicator.textContent = tr('guest');
     if (authBtn) authBtn.textContent = tr('signIn');
-    if (drawerName) drawerName.textContent = (localProfile && localProfile.name) ? localProfile.name : 'AbhyasOS';
-    if (drawerMeta) drawerMeta.textContent = (localProfile && localProfile.studentClass) ? `${localProfile.studentClass} · ${tr('guest')}` : tr('guest');
-    if (drawerAvatar && localProfile && localProfile.name) {
+    if (drawerName) drawerName.textContent = 'AbhyasOS';
+    if (drawerMeta) drawerMeta.textContent = trackLabel ? `${trackLabel} · ${tr('guest')}` : tr('guest');
+    if (drawerAvatar) {
       clear(drawerAvatar);
-      drawerAvatar.appendChild(el('span', { class: 'avatar-badge', style: 'background:var(--brand-soft);color:var(--brand);', text: String(localProfile.name).trim().charAt(0).toUpperCase() }));
+      drawerAvatar.appendChild(el('span', { class: 'avatar-badge', style: 'background:var(--brand-soft);color:var(--brand);', text: medium === 'hi' ? 'अ' : 'G' }));
     }
+  }
+  if (typeof updateDashWelcome === 'function') {
+    updateDashWelcome(currentUser?.student_class || activeTrack);
   }
   enforceGuestGate();
 }
@@ -214,9 +254,64 @@ function deactivateFocusTrap(dialogEl, opts = {}) {
   }
 }
 
+function renderEyeIcon(host, visible) {
+  if (!host) return;
+  clear(host);
+  const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  svg.setAttribute('class', 'ui-svg ui-svg-sm');
+  svg.setAttribute('viewBox', '0 0 24 24');
+  svg.setAttribute('fill', 'none');
+  svg.setAttribute('stroke', 'currentColor');
+  svg.setAttribute('stroke-width', '1.8');
+  svg.setAttribute('stroke-linecap', 'round');
+  svg.setAttribute('stroke-linejoin', 'round');
+  svg.setAttribute('aria-hidden', 'true');
+  const p = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+  if (visible) {
+    p.setAttribute('d', 'M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24');
+    const l = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+    l.setAttribute('x1', '1'); l.setAttribute('y1', '1'); l.setAttribute('x2', '23'); l.setAttribute('y2', '23');
+    svg.appendChild(p); svg.appendChild(l);
+  } else {
+    p.setAttribute('d', 'M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z');
+    const c = document.createElementNS('http://www.w3.org/2000/svg', 'circle');
+    c.setAttribute('cx', '12'); c.setAttribute('cy', '12'); c.setAttribute('r', '3');
+    svg.appendChild(p); svg.appendChild(c);
+  }
+  host.appendChild(svg);
+}
+
+function resetAuthPasswordVisibility() {
+  const pwInput = document.getElementById('authPasswordInput');
+  const pwToggle = document.getElementById('authPasswordToggle');
+  if (!pwInput || !pwToggle) return;
+  pwInput.type = 'password';
+  pwToggle.setAttribute('aria-pressed', 'false');
+  pwToggle.setAttribute('aria-label', tr('showPassword'));
+  renderEyeIcon(pwToggle, false);
+}
+
+function getFirebaseAuth() {
+  if (typeof window.firebase === 'undefined' || !window.firebase?.auth) return null;
+  const modal = document.getElementById('authModal');
+  if (!window.firebase.apps?.length) {
+    const raw = modal?.dataset.firebaseConfig;
+    if (!raw) return null;
+    try {
+      const cfg = JSON.parse(raw);
+      window.firebase.initializeApp(cfg);
+    } catch {
+      return null;
+    }
+  }
+  return window.firebase.auth();
+}
+
 function openAuthModal() {
   const modal = document.getElementById('authModal');
   if (!modal || !modal.hidden) return;
+  resetAuthPasswordVisibility();
+  setStatus('authStatus', '');
   modal.hidden = false;
   const initial = modal.querySelector('input[name="email"]') || document.getElementById('authModalClose');
   activateFocusTrap(modal, { initialFocus: initial, onClose: closeAuthModal });
@@ -225,6 +320,7 @@ function openAuthModal() {
 function closeAuthModal() {
   const modal = document.getElementById('authModal');
   if (!modal || modal.hidden) return;
+  resetAuthPasswordVisibility();
   modal.hidden = true;
   deactivateFocusTrap(modal);
 }
@@ -366,9 +462,24 @@ function initChrome() {
   });
 
   let authMode = 'login';
+  const authModalEl = document.getElementById('authModal');
+  if (authModalEl) authModalEl.dataset.authMode = authMode;
+
+  document.getElementById('authPasswordToggle')?.addEventListener('click', () => {
+    const pwInput = document.getElementById('authPasswordInput');
+    const pwToggle = document.getElementById('authPasswordToggle');
+    if (!pwInput || !pwToggle) return;
+    const nextVisible = pwInput.type === 'password';
+    pwInput.type = nextVisible ? 'text' : 'password';
+    pwToggle.setAttribute('aria-pressed', nextVisible ? 'true' : 'false');
+    pwToggle.setAttribute('aria-label', tr(nextVisible ? 'hidePassword' : 'showPassword'));
+    renderEyeIcon(pwToggle, nextVisible);
+  });
+
   document.querySelectorAll('[data-auth-tab]').forEach((btn) => {
     btn.addEventListener('click', () => {
       authMode = btn.dataset.authTab === 'register' ? 'register' : 'login';
+      if (authModalEl) authModalEl.dataset.authMode = authMode;
       document.querySelectorAll('[data-auth-tab]').forEach((b) => {
         const active = b === btn;
         b.classList.toggle('is-active', active);
@@ -377,10 +488,50 @@ function initChrome() {
       });
       document.getElementById('authNameWrap').hidden = authMode !== 'register';
       document.getElementById('authExtraWrap').hidden = authMode !== 'register';
-      document.getElementById('authSubmitBtn').textContent = authMode === 'register' ? 'Create Account' : 'Sign In';
-      document.getElementById('authModalTitle').textContent = authMode === 'register' ? 'Create Student Account' : 'Sign in to AbhyasOS';
+      document.getElementById('authSubmitBtn').textContent = tr(authMode === 'register' ? 'authCreateAccount' : 'signIn');
+      document.getElementById('authModalTitle').textContent = tr(authMode === 'register' ? 'authTitleRegister' : 'authTitleLogin');
+      resetAuthPasswordVisibility();
       setStatus('authStatus', '');
     });
+  });
+
+  document.getElementById('authGoogleBtn')?.addEventListener('click', async () => {
+    const fbAuth = getFirebaseAuth();
+    if (!fbAuth) {
+      setStatus('authStatus', tr('googleUnavailable'), 'error');
+      return;
+    }
+    const googleBtn = document.getElementById('authGoogleBtn');
+    if (googleBtn) googleBtn.disabled = true;
+    try {
+      setStatus('authStatus', tr('googleSigningIn'));
+      const provider = new window.firebase.auth.GoogleAuthProvider();
+      provider.addScope('email');
+      provider.addScope('profile');
+      const result = await fbAuth.signInWithPopup(provider);
+      const idToken = await result.user.getIdToken();
+      setStatus('authStatus', tr('googleVerifying'));
+      const res = await api('/api/auth/firebase-login', {
+        method: 'POST',
+        body: { idToken },
+      });
+      authToken = res.token || null;
+      currentUser = res.user || null;
+      if (currentUser?.student_class && typeof applyClassSelection === 'function') {
+        applyClassSelection(currentUser.student_class);
+      }
+      updateSessionUi();
+      closeAuthModal();
+      toast(tr('googleSuccess'), 'ok');
+      window.dispatchEvent(new CustomEvent('abhyas:auth', { detail: { user: currentUser } }));
+      if (document.body.dataset.page === 'dashboard' && typeof initDashboard === 'function') {
+        initDashboard();
+      }
+    } catch (err) {
+      setStatus('authStatus', err?.message || tr('googleError'), 'error');
+    } finally {
+      if (googleBtn) googleBtn.disabled = false;
+    }
   });
 
   document.getElementById('authForm')?.addEventListener('submit', async (e) => {
@@ -400,8 +551,11 @@ function initChrome() {
         method: 'POST',
         body: payload,
       });
-      authToken = res.token;
-      currentUser = res.user;
+      authToken = res.token || null;
+      currentUser = res.user || null;
+      if (currentUser?.student_class && typeof applyClassSelection === 'function') {
+        applyClassSelection(currentUser.student_class);
+      }
       updateSessionUi();
       closeAuthModal();
       window.dispatchEvent(new CustomEvent('abhyas:auth', { detail: { user: currentUser } }));

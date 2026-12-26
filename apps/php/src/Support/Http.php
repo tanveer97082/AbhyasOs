@@ -62,8 +62,37 @@ final class Http
         header('Referrer-Policy: strict-origin-when-cross-origin');
         header('Permissions-Policy: camera=(), microphone=(), geolocation=()');
         if ($isHtml) {
-            header("Content-Security-Policy: default-src 'self'; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net; script-src 'self' https://cdn.jsdelivr.net; connect-src 'self'; base-uri 'self'; form-action 'self'");
+            header("Content-Security-Policy: default-src 'self'; img-src 'self' data: https:; font-src 'self' https://fonts.gstatic.com https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdn.jsdelivr.net; script-src 'self' https://cdn.jsdelivr.net https://www.gstatic.com https://apis.google.com; connect-src 'self' https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.googleapis.com; frame-src 'self' https://*.firebaseapp.com https://accounts.google.com; base-uri 'self'; form-action 'self'");
         }
+    }
+
+    public static function assetUrl(string $path): string
+    {
+        $clean = '/' . ltrim($path, '/');
+        $publicDir = dirname(__DIR__, 2) . '/public';
+        $srcFull = $publicDir . $clean;
+        $srcMtime = is_file($srcFull) ? @filemtime($srcFull) : false;
+
+        if (str_starts_with($clean, '/assets/js/') && !str_starts_with($clean, '/assets/js/dist/')) {
+            $distRel = '/assets/js/dist/' . substr($clean, strlen('/assets/js/'));
+            $distFull = $publicDir . $distRel;
+            $distMtime = is_file($distFull) ? @filemtime($distFull) : false;
+            if ($distMtime !== false && ($srcMtime === false || $distMtime >= $srcMtime)) {
+                return $distRel . '?v=' . $distMtime;
+            }
+        } elseif (str_starts_with($clean, '/assets/css/') && !str_starts_with($clean, '/assets/css/dist/')) {
+            $distRel = '/assets/css/dist/' . substr($clean, strlen('/assets/css/'));
+            $distFull = $publicDir . $distRel;
+            $distMtime = is_file($distFull) ? @filemtime($distFull) : false;
+            if ($distMtime !== false && ($srcMtime === false || $distMtime >= $srcMtime)) {
+                return $distRel . '?v=' . $distMtime;
+            }
+        }
+
+        if ($srcMtime !== false) {
+            return $clean . '?v=' . $srcMtime;
+        }
+        return $clean;
     }
 
     /**

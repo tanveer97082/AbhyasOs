@@ -8,6 +8,7 @@
       "date": "2027-02-02",
       "subject": "All Subjects",
       "type": "Board",
+      "classes": ["class12", "class11"],
       "daysFromNow": null
     },
     {
@@ -17,6 +18,7 @@
       "date": "2027-02-10",
       "subject": "All Subjects",
       "type": "Board",
+      "classes": ["class10", "class9"],
       "daysFromNow": null
     },
     {
@@ -26,6 +28,7 @@
       "date": "2027-05-03",
       "subject": "Physics, Chemistry, Biology",
       "type": "Competitive",
+      "classes": ["neet_jee"],
       "daysFromNow": null
     },
     {
@@ -35,6 +38,7 @@
       "date": "2027-01-20",
       "subject": "Physics, Chemistry, Mathematics",
       "type": "Competitive",
+      "classes": ["neet_jee"],
       "daysFromNow": null
     },
     {
@@ -44,6 +48,7 @@
       "date": "2027-02-15",
       "subject": "All Subjects",
       "type": "Board",
+      "classes": ["class12cbse", "class11cbse"],
       "daysFromNow": null
     },
     {
@@ -53,6 +58,7 @@
       "date": "2027-04-15",
       "subject": "Mental Ability, Arithmetic, Language",
       "type": "School",
+      "classes": ["class6", "class7", "class8"],
       "daysFromNow": null
     }
   ]

@@ -258,7 +258,7 @@ final class NotesRepository
      * @param array<int, string> $topicIds
      * @return array<int, array<string, mixed>>
      */
-    public function filterMcqs(array $mcqs, array $topicIds = [], string $tier = ''): array
+    public function filterMcqs(array $mcqs, array $topicIds = [], string $tier = '', string $subjectId = '', string $class = ''): array
     {
         $cleanTopics = array_values(array_filter(array_map('trim', $topicIds), static fn (string $t): bool => $t !== ''));
         $cleanTier = strtolower(trim($tier));
@@ -290,7 +290,7 @@ final class NotesRepository
                 }
             }
 
-            if ($tierValid && !$this->matchesTier($mcq, $cleanTier)) {
+            if ($tierValid && !$this->matchesTier($mcq, $cleanTier, $subjectId, $class)) {
                 continue;
             }
 
@@ -396,7 +396,7 @@ final class NotesRepository
             ));
         }
 
-        return $this->filterMcqs($pool, $topicIds, $tier);
+        return $this->filterMcqs($pool, $topicIds, $tier, $subjectId, $class);
     }
 
     /**
@@ -418,25 +418,80 @@ final class NotesRepository
     }
 
     /**
+     * Determines whether NEET / JEE tiers apply to a given subject and class.
+     *
+     * @param array<string, mixed> $mcq
+     * @return array{neet: bool, jee: bool}
+     */
+    private function allowedExamTiers(string $subjectId = '', string $class = '', array $mcq = []): array
+    {
+        $s = strtolower(trim($subjectId));
+        if ($s === '') {
+            $hint = strtolower(trim((string) ($mcq['topicId'] ?? $mcq['id'] ?? '')));
+            if ($hint !== '' && preg_match('/^([a-z0-9]+)-/', $hint, $m) === 1) {
+                $s = $m[1];
+            }
+        }
+        $c = strtolower(trim($class));
+        $isLowerClass = preg_match('/^(class)?(6|7|8|9|10)$/', $c) === 1
+            || preg_match('/(6|7|8|9|10)$/', $s) === 1;
+        $isNonStem = preg_match('/^(urdu|urd|hindi|hin|english|eng|sanskrit|sans|socialscience|sst|history|hist|politicalscience|pol|economics|eco|cb-urdu|bseb-hindi|bseb-english)/', $s) === 1;
+
+        if ($s === '') {
+            return ['neet' => !$isLowerClass, 'jee' => !$isLowerClass];
+        }
+
+        return [
+            'neet' => !$isLowerClass && !$isNonStem && preg_match('/^(phy|physics|chem|chemistry|bio|biology)/', $s) === 1,
+            'jee' => !$isLowerClass && !$isNonStem && preg_match('/^(phy|physics|chem|chemistry|math|mathematics)/', $s) === 1,
+        ];
+    }
+
+    /**
      * Maps AbhyasOS MCQ metadata (`layer`, `level`, `difficulty`, `source`) to the 4 tiers.
      *
      * @param array<string, mixed> $mcq
      */
-    private function matchesTier(array $mcq, string $tier): bool
+    private function matchesTier(array $mcq, string $tier, string $subjectId = '', string $class = ''): bool
     {
         $layer = (int) ($mcq['layer'] ?? 0);
         $level = strtoupper((string) ($mcq['level'] ?? ''));
         $diff = strtolower((string) ($mcq['difficulty'] ?? ''));
         $source = strtolower((string) ($mcq['source'] ?? ''));
+        $tiers = $this->allowedExamTiers($subjectId, $class, $mcq);
+        $allowNeet = $tiers['neet'];
+        $allowJee = $tiers['jee'];
+
+        $isL1 = $layer === 1 || $level === 'L1';
+        $isL2 = $layer === 2 || $level === 'L2';
 
         return match ($tier) {
-            'foundation' => $layer === 1 || $level === 'L1' || in_array($diff, ['easy', 'foundation'], true),
-            'board' => $layer === 2 || $level === 'L2' || in_array($diff, ['ncert', 'vvi', 'medium', 'normal'], true)
-                || in_array($source, ['ncert', 'board', 'vvi'], true),
-            'neet' => $layer === 3 || $level === 'L3' || in_array($diff, ['neet', 'vvi'], true)
-                || in_array($source, ['neet', 'pyq', 'vvi'], true),
-            'jee' => $layer === 4 || $level === 'L4' || in_array($diff, ['hard', 'jee'], true)
-                || in_array($source, ['jee', 'advanced'], true),
+            'foundation' => $isL1 || in_array($diff, ['easy', 'foundation'], true),
+            'board' => $isL2
+                || in_array($diff, ['ncert', 'vvi', 'medium', 'normal', 'board'], true)
+                || in_array($source, ['ncert', 'board', 'vvi'], true)
+                || (!$allowNeet && !$allowJee && !$isL1 && !in_array($diff, ['easy', 'foundation'], true)),
+            'neet' => $allowNeet
+                && !$isL1
+                && (!$isL2 || $diff === 'neet' || $source === 'neet')
+                && (
+                    $layer === 3
+                    || $level === 'L3'
+                    || ($layer === 4 && !$allowJee && $source !== 'jee')
+                    || in_array($diff, ['neet', 'vvi'], true)
+                    || in_array($source, ['neet', 'pyq', 'vvi'], true)
+                    || ($diff === 'hard' && !$allowJee)
+                ),
+            'jee' => $allowJee
+                && !$isL1
+                && !$isL2
+                && (
+                    $layer === 4
+                    || $level === 'L4'
+                    || ($layer === 3 && !$allowNeet && $source !== 'neet')
+                    || in_array($diff, ['hard', 'jee'], true)
+                    || in_array($source, ['jee', 'advanced'], true)
+                ),
             default => true,
         };
     }

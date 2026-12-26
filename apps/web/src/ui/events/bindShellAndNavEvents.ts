@@ -769,11 +769,10 @@ export function bindShellAndNavEvents(deps: ShellAndNavEventsDeps): void {
       if (target !== 'notes') {
         state.notesFullScreen = false;
       }
-      const tabChanged = state.tab !== target;
       state.tab = target;
       state.sheetPicker = null;
-      // Guest preview: every tab hop gets a history entry so Back stays in-app.
-      if (tabChanged && state.guestPreview && !state.fb.profile) authGateMod.pushGuestTabHistory(target);
+      // History entry for this tab hop is pushed centrally by the router
+      // sync in renderApp (with the guest marker while in guest preview).
       try {
         if (target === 'notes') {
           warmTopicTaxonomyIfNeeded();

@@ -3,36 +3,212 @@ function activeCmsTextarea() {
   return document.getElementById(cmsActiveLang === 'en' ? 'cmsHtmlEn' : 'cmsHtml');
 }
 
-function buildPreviewSrcdoc(html) {
-  const safeBody = String(html || '').trim() || '<p style="color:#64748b">Start writing HTML notes on the left to preview them here.</p>';
-  return `<!DOCTYPE html><html><head><meta charset="utf-8"><style>
-    body{margin:0;padding:18px 20px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:14.5px;line-height:1.65;color:#0f172a;background:#fff}
-    h1,h2,h3{line-height:1.3;margin:1.1em 0 .45em;color:#0f172a}
-    h2{font-size:19px;border-bottom:1px solid #e2e8f0;padding-bottom:6px}
-    h3{font-size:16px}
-    p{margin:.55em 0}
-    ul,ol{padding-left:22px;margin:.5em 0}
-    table{width:100%;border-collapse:collapse;margin:.8em 0;font-size:13.5px}
-    th,td{border:1px solid #cbd5e1;padding:7px 10px;text-align:left}
-    th{background:#f1f5f9;font-weight:600}
-    code,.formula-box{font-family:ui-monospace,Consolas,monospace;background:#f1f5f9;padding:2px 6px;border-radius:4px;font-size:13px}
-    .formula-box{display:block;padding:10px 14px;margin:.7em 0;border:1px solid #cbd5e1;border-radius:6px;background:#f8fafc}
-    .callout-box{padding:10px 14px;margin:.7em 0;border:1px solid #bfdbfe;background:#eff6ff;border-radius:6px}
-    img{max-width:100%;height:auto;border-radius:6px;margin:.5em 0}
-    a{color:#2271b1}
-  </style></head><body>${safeBody}</body></html>`;
+const CMS_SVG_TAGS = new Set([
+  'svg', 'g', 'defs', 'marker', 'path', 'circle', 'rect', 'line', 'polygon', 'polyline', 'text', 'tspan',
+]);
+const CMS_SVG_ATTR_CASE = {
+  viewbox: 'viewBox',
+  markerwidth: 'markerWidth',
+  markerheight: 'markerHeight',
+  refx: 'refX',
+  refy: 'refY',
+};
+const LATEX_CMD_RE = /\\(?:text|times|cdot|frac|dfrac|vec|hat|bar|sqrt|sum|int|alpha|beta|gamma|delta|varepsilon|epsilon|theta|lambda|mu|nu|pi|rho|sigma|tau|phi|omega|Delta|Sigma|Omega|pm|mp|approx|neq|leq|geq|propto|infty|rightarrow|leftarrow|Rightarrow|leftrightarrow|circ|degree)\b/g;
+const MATH_WORD_KEEP = new Set(['sin', 'cos', 'tan', 'cot', 'sec', 'csc', 'log', 'ln', 'lim', 'max', 'min', 'exp', 'mod']);
+
+function readBalancedBraces(str, openIdx) {
+  if (str[openIdx] !== '{') return openIdx;
+  let depth = 0;
+  for (let i = openIdx; i < str.length; i++) {
+    if (str[i] === '\\') { i++; continue; }
+    if (str[i] === '{') depth++;
+    else if (str[i] === '}') {
+      depth--;
+      if (depth === 0) return i + 1;
+    }
+  }
+  return str.length;
 }
 
-// Allowlist HTML sanitizer for safe KaTeX DOM rendering (strips scripts, handlers, iframes, unsafe URLs)
+function isMathIdentOrWord(str, start, end) {
+  const word = str.slice(start, end);
+  if (/^\d+(?:\.\d+)?$/.test(word)) return true;
+  if (/^[A-Za-z](?:_[A-Za-z0-9{}]+|\^[A-Za-z0-9{}]+)?$/.test(word)) return true;
+  return MATH_WORD_KEEP.has(word.toLowerCase());
+}
+
+function wrapBareLatexInString(seg) {
+  if (!seg || !seg.includes('\\')) return seg;
+  LATEX_CMD_RE.lastIndex = 0;
+  const matches = [];
+  let m;
+  while ((m = LATEX_CMD_RE.exec(seg)) !== null) {
+    matches.push({ idx: m.index, end: m.index + m[0].length });
+  }
+  if (!matches.length) return seg;
+
+  const spans = [];
+  for (const hit of matches) {
+    // Expand left across math symbols, subscripts, superscripts, numbers, and single-letter vars
+    let l = hit.idx;
+    while (l > 0) {
+      const ch = seg[l - 1];
+      if (/[\u0900-\u097F;।?!]/.test(ch)) break;
+      if (ch === '}') {
+        let depth = 0;
+        let k = l - 1;
+        while (k >= 0) {
+          if (seg[k] === '}') depth++;
+          else if (seg[k] === '{') { depth--; if (depth === 0) break; }
+          k--;
+        }
+        if (k < 0) break;
+        l = k;
+        while (l > 0 && /[A-Za-z\\^_]/.test(seg[l - 1])) l--;
+        continue;
+      }
+      if (/[0-9=+\-*/^_()[\].,:<>≈∝±·\s]/.test(ch)) {
+        if (ch === '.' && (l - 2 < 0 || !/[0-9]/.test(seg[l - 2]))) break;
+        if (ch === ' ') {
+          // Peek word before whitespace to avoid pulling prose words into math
+          let p = l - 1;
+          while (p > 0 && seg[p - 1] === ' ') p--;
+          if (p > 0 && /[A-Za-z]/.test(seg[p - 1])) {
+            let ws = p;
+            while (ws > 0 && /[A-Za-z0-9_^]/.test(seg[ws - 1])) ws--;
+            if (ws > 0 && seg[ws - 1] === '\\') {
+              l = ws - 1;
+              continue;
+            }
+            if (!isMathIdentOrWord(seg, ws, p)) break;
+            l = ws;
+            continue;
+          }
+        }
+        l--;
+        continue;
+      }
+      if (/[A-Za-z]/.test(ch)) {
+        let ws = l - 1;
+        while (ws > 0 && /[A-Za-z0-9_^]/.test(seg[ws - 1])) ws--;
+        if (ws > 0 && seg[ws - 1] === '\\') { l = ws - 1; continue; }
+        if (!isMathIdentOrWord(seg, ws, l)) break;
+        l = ws;
+        continue;
+      }
+      break;
+    }
+    while (l < hit.idx && /\s/.test(seg[l])) l++;
+
+    // Expand right across balanced {…}, commands, operators, numbers, and single-letter vars
+    let r = hit.end;
+    while (r < seg.length) {
+      const ch = seg[r];
+      if (ch === '{') { r = readBalancedBraces(seg, r); continue; }
+      if (ch === '\\' && r + 1 < seg.length && /[A-Za-z]/.test(seg[r + 1])) {
+        r++;
+        while (r < seg.length && /[A-Za-z]/.test(seg[r])) r++;
+        continue;
+      }
+      if (/[\u0900-\u097F;।?!]/.test(ch)) break;
+      if (/[0-9=+\-*/^_()[\].,:<>≈∝±·]/.test(ch)) {
+        if ((ch === '.' || ch === ',') && (r + 1 >= seg.length || /\s/.test(seg[r + 1]))) break;
+        r++;
+        continue;
+      }
+      if (ch === ' ') {
+        let p = r + 1;
+        while (p < seg.length && seg[p] === ' ') p++;
+        if (p >= seg.length) break;
+        if (seg[p] === '\\' || /[0-9=+\-*/^_()[\]<>≈∝±·]/.test(seg[p])) { r = p; continue; }
+        if (/[A-Za-z]/.test(seg[p])) {
+          let we = p;
+          while (we < seg.length && /[A-Za-z0-9_^]/.test(seg[we])) we++;
+          if (isMathIdentOrWord(seg, p, we)) { r = we; continue; }
+        }
+        break;
+      }
+      if (/[A-Za-z]/.test(ch)) {
+        let we = r;
+        while (we < seg.length && /[A-Za-z0-9_^]/.test(seg[we])) we++;
+        if (isMathIdentOrWord(seg, r, we) || (r > 0 && /[\^_\\]/.test(seg[r - 1]))) {
+          r = we;
+          continue;
+        }
+        break;
+      }
+      break;
+    }
+    while (r > l && /\s/.test(seg[r - 1])) r--;
+    if (r > l) spans.push([l, r]);
+  }
+
+  if (!spans.length) return seg;
+  spans.sort((a, b) => a[0] - b[0]);
+  const merged = [spans[0]];
+  for (let i = 1; i < spans.length; i++) {
+    const prev = merged[merged.length - 1];
+    const cur = spans[i];
+    const gap = seg.slice(prev[1], cur[0]);
+    if (cur[0] <= prev[1] || /^[\s=+\-*/^_()[\].,:<>≈∝±·]*$/.test(gap)) {
+      prev[1] = Math.max(prev[1], cur[1]);
+    } else {
+      merged.push(cur);
+    }
+  }
+
+  let out = '';
+  let pos = 0;
+  for (const [s, e] of merged) {
+    out += seg.slice(pos, s) + `\\(${seg.slice(s, e)}\\)`;
+    pos = e;
+  }
+  return out + seg.slice(pos);
+}
+
+function wrapBareLatexInDom(root) {
+  const DELIM_SPLIT = /(\$\$[\s\S]*?\$\$|\\\[[\s\S]*?\\\]|\\\([\s\S]*?\\\)|\$(?:\\.|[^$\n])+\$)/g;
+  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+  const nodes = [];
+  let n;
+  while ((n = walker.nextNode()) !== null) {
+    const p = n.parentElement;
+    if (!p) continue;
+    if (p.closest('code, pre, script, style, textarea, svg, .katex')) continue;
+    if (!n.nodeValue || !n.nodeValue.includes('\\')) continue;
+    nodes.push(n);
+  }
+  for (const node of nodes) {
+    const parts = node.nodeValue.split(DELIM_SPLIT);
+    let changed = false;
+    for (let i = 0; i < parts.length; i += 2) {
+      const wrapped = wrapBareLatexInString(parts[i]);
+      if (wrapped !== parts[i]) {
+        parts[i] = wrapped;
+        changed = true;
+      }
+    }
+    if (changed) node.nodeValue = parts.join('');
+  }
+}
+
+// Allowlist HTML sanitizer for safe KaTeX + SVG DOM rendering (strips scripts, handlers, iframes, unsafe URLs)
 function sanitizeHtmlToFragment(rawHtml) {
   const parser = new DOMParser();
   const doc = parser.parseFromString(String(rawHtml || ''), 'text/html');
   const ALLOWED_TAGS = new Set([
     'H1', 'H2', 'H3', 'H4', 'P', 'BR', 'HR', 'STRONG', 'B', 'EM', 'I', 'U', 'SUB', 'SUP',
     'UL', 'OL', 'LI', 'TABLE', 'THEAD', 'TBODY', 'TR', 'TH', 'TD', 'DIV', 'SPAN', 'CODE',
-    'PRE', 'BLOCKQUOTE', 'FIGURE', 'FIGCAPTION', 'IMG', 'A',
+    'PRE', 'BLOCKQUOTE', 'FIGURE', 'FIGCAPTION', 'IMG', 'A', 'SECTION', 'DETAILS', 'SUMMARY',
+    'SVG', 'G', 'DEFS', 'MARKER', 'PATH', 'CIRCLE', 'RECT', 'LINE', 'POLYGON', 'POLYLINE', 'TEXT', 'TSPAN',
   ]);
-  const ALLOWED_ATTRS = new Set(['class', 'href', 'src', 'alt', 'title', 'loading', 'colspan', 'rowspan', 'target', 'rel']);
+  const ALLOWED_ATTRS = new Set([
+    'class', 'id', 'href', 'src', 'alt', 'title', 'loading', 'colspan', 'rowspan', 'target', 'rel', 'open',
+    'viewbox', 'width', 'height', 'd', 'cx', 'cy', 'r', 'rx', 'ry', 'x', 'y', 'x1', 'y1', 'x2', 'y2',
+    'points', 'fill', 'stroke', 'stroke-width', 'stroke-dasharray', 'stroke-linecap', 'stroke-linejoin',
+    'opacity', 'transform', 'text-anchor', 'font-size', 'marker-end', 'marker-start',
+    'markerwidth', 'markerheight', 'refx', 'refy', 'orient', 'xmlns',
+  ]);
 
   function cleanNode(srcNode) {
     if (srcNode.nodeType === Node.TEXT_NODE) return document.createTextNode(srcNode.textContent || '');
@@ -40,14 +216,23 @@ function sanitizeHtmlToFragment(rawHtml) {
     const tag = srcNode.tagName.toUpperCase();
     if (tag === 'SCRIPT' || tag === 'STYLE' || tag === 'IFRAME' || tag === 'OBJECT' || tag === 'EMBED') return null;
 
-    const target = ALLOWED_TAGS.has(tag) ? document.createElement(tag.toLowerCase()) : document.createDocumentFragment();
+    const lower = tag.toLowerCase();
+    let target;
+    if (!ALLOWED_TAGS.has(tag)) {
+      target = document.createDocumentFragment();
+    } else if (CMS_SVG_TAGS.has(lower)) {
+      target = document.createElementNS('http://www.w3.org/2000/svg', lower);
+    } else {
+      target = document.createElement(lower);
+    }
+
     if (target.nodeType === Node.ELEMENT_NODE) {
       for (const attr of Array.from(srcNode.attributes)) {
         const name = attr.name.toLowerCase();
         if (!ALLOWED_ATTRS.has(name) || name.startsWith('on')) continue;
         const val = attr.value.trim();
         if ((name === 'href' || name === 'src') && !/^(https?:\/\/|\/uploads\/)/i.test(val)) continue;
-        target.setAttribute(name, val);
+        target.setAttribute(CMS_SVG_ATTR_CASE[name] || name, val);
       }
       if (tag === 'A') {
         target.setAttribute('rel', 'noopener noreferrer');
@@ -69,19 +254,13 @@ function sanitizeHtmlToFragment(rawHtml) {
   return frag;
 }
 
-function renderKatexPreview(html) {
-  const box = document.getElementById('cmsKatexPreview');
-  if (!box) return;
-  clear(box);
-  const trimmed = String(html || '').trim();
-  if (!trimmed) {
-    box.appendChild(el('p', { class: 'wp-muted', text: 'Start writing HTML or LaTeX ($...$, $$...$$) on the left to preview rendered math here.' }));
-    return;
-  }
-  box.appendChild(sanitizeHtmlToFragment(trimmed));
+function renderSanitizedMathRoot(rawHtml) {
+  const root = document.createElement('div');
+  root.appendChild(sanitizeHtmlToFragment(rawHtml));
+  wrapBareLatexInDom(root);
   if (typeof window.renderMathInElement === 'function') {
     try {
-      window.renderMathInElement(box, {
+      window.renderMathInElement(root, {
         delimiters: [
           { left: '$$', right: '$$', display: true },
           { left: '$', right: '$', display: false },
@@ -93,6 +272,46 @@ function renderKatexPreview(html) {
       });
     } catch { /* ignore malformed draft LaTeX */ }
   }
+  return root;
+}
+
+function buildPreviewSrcdoc(html) {
+  const trimmed = String(html || '').trim();
+  const safeBody = trimmed
+    ? renderSanitizedMathRoot(trimmed).innerHTML
+    : '<p style="color:#64748b">Start writing HTML notes on the left to preview them here.</p>';
+  return `<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="/assets/vendor/katex/katex.min.css" /><style>
+    body{margin:0;padding:18px 20px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:14.5px;line-height:1.65;color:#0f172a;background:#fff}
+    h1,h2,h3{line-height:1.3;margin:1.1em 0 .45em;color:#0f172a}
+    h2{font-size:19px;border-bottom:1px solid #e2e8f0;padding-bottom:6px}
+    h3{font-size:16px}
+    p{margin:.55em 0}
+    section{margin:.75em 0}
+    details{border:1px solid #e2e8f0;border-radius:6px;padding:8px 12px;margin:.6em 0;background:#f8fafc}
+    summary{cursor:pointer;font-weight:600}
+    ul,ol{padding-left:22px;margin:.5em 0}
+    table{width:100%;border-collapse:collapse;margin:.8em 0;font-size:13.5px}
+    th,td{border:1px solid #cbd5e1;padding:7px 10px;text-align:left}
+    th{background:#f1f5f9;font-weight:600}
+    code,.formula-box{font-family:ui-monospace,Consolas,monospace;background:#f1f5f9;padding:2px 6px;border-radius:4px;font-size:13px}
+    .formula-box{display:block;padding:10px 14px;margin:.7em 0;border:1px solid #cbd5e1;border-radius:6px;background:#f8fafc}
+    .callout-box{padding:10px 14px;margin:.7em 0;border:1px solid #bfdbfe;background:#eff6ff;border-radius:6px}
+    img,svg{max-width:100%;height:auto;border-radius:6px;margin:.5em 0}
+    a{color:#2271b1}
+  </style></head><body>${safeBody}</body></html>`;
+}
+
+function renderKatexPreview(html) {
+  const box = document.getElementById('cmsKatexPreview');
+  if (!box) return;
+  clear(box);
+  const trimmed = String(html || '').trim();
+  if (!trimmed) {
+    box.appendChild(el('p', { class: 'wp-muted', text: 'Start writing HTML or LaTeX ($...$, $$...$$) on the left to preview rendered math here.' }));
+    return;
+  }
+  const rendered = renderSanitizedMathRoot(trimmed);
+  while (rendered.firstChild) box.appendChild(rendered.firstChild);
 }
 
 function updateCmsPreview(immediate = false) {
@@ -105,7 +324,11 @@ function updateCmsPreview(immediate = false) {
     if (!ta) return;
     if (cmsPreviewMode === 'sandbox') {
       if (katexBox) katexBox.hidden = true;
-      if (frame) { frame.hidden = false; frame.setAttribute('srcdoc', buildPreviewSrcdoc(ta.value)); }
+      if (frame) {
+        frame.hidden = false;
+        frame.setAttribute('sandbox', 'allow-same-origin');
+        frame.setAttribute('srcdoc', buildPreviewSrcdoc(ta.value));
+      }
     } else {
       if (frame) frame.hidden = true;
       if (katexBox) katexBox.hidden = false;
@@ -115,6 +338,49 @@ function updateCmsPreview(immediate = false) {
   if (immediate) { clearTimeout(previewTimer); run(); return; }
   clearTimeout(previewTimer);
   previewTimer = setTimeout(run, 180);
+}
+
+function syncCodeGutter() {
+  const ta = activeCmsTextarea();
+  const gutter = document.getElementById('cmsLineGutter');
+  if (!ta || !gutter) return;
+  const lineCount = Math.max(1, ta.value.split('\n').length);
+  if (Number(gutter.dataset.lines || 0) !== lineCount) {
+    const nums = [];
+    for (let i = 1; i <= lineCount; i++) nums.push(i);
+    gutter.textContent = nums.join('\n');
+    gutter.dataset.lines = String(lineCount);
+  }
+  gutter.scrollTop = ta.scrollTop;
+}
+
+function formatHtmlString(raw) {
+  const src = String(raw || '').trim();
+  if (!src) return '';
+  const VOID_TAGS = new Set(['br', 'hr', 'img', 'input', 'meta', 'link']);
+  const tokens = src.replace(/>\s+</g, '><').split(/(<[^>]+>)/g).filter((t) => t !== '');
+  let indent = 0;
+  const out = [];
+  for (let i = 0; i < tokens.length; i++) {
+    const tok = tokens[i];
+    if (!tok.startsWith('<')) {
+      const txt = tok.trim();
+      if (txt) out.push('  '.repeat(indent) + txt);
+      continue;
+    }
+    const isClose = /^<\//.test(tok);
+    const isSelf = /\/>$/.test(tok) || /^<!/.test(tok) || /^<\?/.test(tok);
+    const tagMatch = tok.match(/^<\/?([a-zA-Z0-9-]+)/);
+    const tag = tagMatch ? tagMatch[1].toLowerCase() : '';
+    if (isClose) {
+      indent = Math.max(0, indent - 1);
+      out.push('  '.repeat(indent) + tok);
+    } else {
+      out.push('  '.repeat(indent) + tok);
+      if (!isSelf && !VOID_TAGS.has(tag)) indent++;
+    }
+  }
+  return out.join('\n');
 }
 
 function insertIntoEditor(before, after = '', placeholder = '') {
@@ -127,6 +393,7 @@ function insertIntoEditor(before, after = '', placeholder = '') {
   ta.value = ta.value.slice(0, start) + inserted + ta.value.slice(end);
   ta.focus();
   ta.setSelectionRange(start + before.length, start + before.length + selected.length);
+  syncCodeGutter();
   updateCmsPreview(true);
 }
 
@@ -151,7 +418,7 @@ async function openImageInsertModal() {
   lib.appendChild(el('p', { class: 'wp-muted', text: 'Loading uploaded media...' }));
   openModal('wpImageModal');
   try {
-    const data = await api('/api/admin/media/list');
+    const data = await api('/api/admin/media/list?filesOnly=1');
     clear(lib);
     const imgs = (data.files || []).filter((f) => /\.(png|jpe?g|webp)$/i.test(f.name));
     if (!imgs.length) {
@@ -179,6 +446,155 @@ async function openImageInsertModal() {
   }
 }
 
+function readTaxJsonSafe() {
+  try {
+    const parsed = JSON.parse(document.getElementById('cmsTaxJson').value || '{}');
+    return parsed && typeof parsed === 'object' && !Array.isArray(parsed) ? parsed : {};
+  } catch {
+    return null;
+  }
+}
+
+function writeTaxJson(taxObj) {
+  document.getElementById('cmsTaxJson').value = JSON.stringify(taxObj || {}, null, 2);
+}
+
+function renderTaxonomyVisual() {
+  const box = document.getElementById('cmsTaxVisual');
+  const badge = document.getElementById('cmsTaxChapterBadge');
+  if (!box) return;
+  const chId = String(document.getElementById('cmsChapterSelect')?.value || document.getElementById('cmsChapterId')?.value || '1');
+  if (badge) badge.textContent = `Chapter ${chId}`;
+
+  const taxObj = readTaxJsonSafe();
+  clear(box);
+  if (!taxObj) {
+    box.appendChild(renderEmpty('Invalid JSON', 'Fix syntax in Raw Taxonomy JSON below or click Validate & Format.'));
+    return;
+  }
+  const topics = Array.isArray(taxObj[chId]) ? taxObj[chId] : [];
+  if (!topics.length) {
+    box.appendChild(renderEmpty(`No topics for Chapter ${chId}`, 'Click "+ Add Topic" above to create a topic card.'));
+    return;
+  }
+
+  topics.forEach((topic, tIdx) => {
+    const codeVal = topic.code ?? topic.topicCode ?? '';
+    const enVal = topic.titleEn ?? topic.titleEnglish ?? '';
+    const hiVal = topic.titleHi ?? topic.titleHindi ?? '';
+    const subList = Array.isArray(topic.subTopics) ? topic.subTopics : [];
+
+    const summaryTitle = el('span', { text: `${codeVal ? codeVal + ' · ' : ''}${enVal || hiVal || topic.id || 'Topic'}` });
+    const removeBtn = el('button', {
+      type: 'button',
+      class: 'wp-btn wp-btn-sm wp-btn-danger',
+      onclick: (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        topics.splice(tIdx, 1);
+        taxObj[chId] = topics;
+        writeTaxJson(taxObj);
+        renderTaxonomyVisual();
+      },
+    }, svgIcon('trash', 'wp-svg wp-svg-xs'), 'Remove');
+
+    const idIn = el('input', { type: 'text', class: 'wp-code', value: topic.id || '', placeholder: `${cmsTaxSubjectKey}-${chId}-t${tIdx + 1}` });
+    idIn.value = topic.id || '';
+    idIn.addEventListener('input', () => { topic.id = idIn.value.trim(); writeTaxJson(taxObj); });
+
+    const codeIn = el('input', { type: 'text', placeholder: `${chId}.${tIdx + 1}` });
+    codeIn.value = codeVal;
+    codeIn.addEventListener('input', () => {
+      topic.code = codeIn.value.trim();
+      if ('topicCode' in topic) topic.topicCode = topic.code;
+      summaryTitle.textContent = `${topic.code ? topic.code + ' · ' : ''}${enIn.value || hiIn.value || topic.id || 'Topic'}`;
+      writeTaxJson(taxObj);
+    });
+
+    const enIn = el('input', { type: 'text', placeholder: 'Title (English)' });
+    enIn.value = enVal;
+    enIn.addEventListener('input', () => {
+      topic.titleEn = enIn.value;
+      if ('titleEnglish' in topic) topic.titleEnglish = enIn.value;
+      summaryTitle.textContent = `${codeIn.value ? codeIn.value + ' · ' : ''}${enIn.value || hiIn.value || topic.id || 'Topic'}`;
+      writeTaxJson(taxObj);
+    });
+
+    const hiIn = el('input', { type: 'text', placeholder: 'शीर्षक (हिंदी)' });
+    hiIn.value = hiVal;
+    hiIn.addEventListener('input', () => {
+      topic.titleHi = hiIn.value;
+      if ('titleHindi' in topic) topic.titleHindi = hiIn.value;
+      summaryTitle.textContent = `${codeIn.value ? codeIn.value + ' · ' : ''}${enIn.value || hiIn.value || topic.id || 'Topic'}`;
+      writeTaxJson(taxObj);
+    });
+
+    const subWrap = el('div', { class: 'wp-stack' });
+    subList.forEach((st, sIdx) => {
+      const stCode = el('input', { type: 'text', placeholder: '1.1.1' });
+      stCode.value = st.code ?? st.topicCode ?? '';
+      stCode.addEventListener('input', () => { st.code = stCode.value.trim(); writeTaxJson(taxObj); });
+
+      const stEn = el('input', { type: 'text', placeholder: 'Subtopic (English)' });
+      stEn.value = st.titleEn ?? st.titleEnglish ?? '';
+      stEn.addEventListener('input', () => { st.titleEn = stEn.value; writeTaxJson(taxObj); });
+
+      const stHi = el('input', { type: 'text', placeholder: 'उप-विषय (हिंदी)' });
+      stHi.value = st.titleHi ?? st.titleHindi ?? '';
+      stHi.addEventListener('input', () => { st.titleHi = stHi.value; writeTaxJson(taxObj); });
+
+      const stDel = el('button', {
+        type: 'button',
+        class: 'wp-btn wp-btn-sm wp-btn-danger',
+        title: 'Remove subtopic',
+        onclick: () => {
+          subList.splice(sIdx, 1);
+          topic.subTopics = subList;
+          writeTaxJson(taxObj);
+          renderTaxonomyVisual();
+        },
+      }, svgIcon('trash', 'wp-svg wp-svg-xs'));
+
+      subWrap.appendChild(el('div', { class: 'wp-tax-sub-row' }, stCode, stEn, stHi, stDel));
+    });
+
+    const addSubBtn = el('button', {
+      type: 'button',
+      class: 'wp-btn wp-btn-sm',
+      text: '+ Subtopic',
+      onclick: () => {
+        if (!Array.isArray(topic.subTopics)) topic.subTopics = [];
+        const nextNum = topic.subTopics.length + 1;
+        topic.subTopics.push({
+          id: `${topic.id || `${cmsTaxSubjectKey}-${chId}-t${tIdx + 1}`}-s${nextNum}`,
+          code: `${codeIn.value || `${chId}.${tIdx + 1}`}.${nextNum}`,
+          titleEn: '',
+          titleHi: '',
+        });
+        writeTaxJson(taxObj);
+        renderTaxonomyVisual();
+      },
+    });
+
+    const card = el('details', { class: 'wp-tax-card', open: true },
+      el('summary', {}, summaryTitle, removeBtn),
+      el('div', { class: 'wp-tax-card-body' },
+        el('div', { class: 'wp-grid-2' },
+          el('label', { class: 'wp-field' }, el('span', { text: 'Topic ID' }), idIn),
+          el('label', { class: 'wp-field' }, el('span', { text: 'Topic Code' }), codeIn)
+        ),
+        el('div', { class: 'wp-grid-2' },
+          el('label', { class: 'wp-field' }, el('span', { text: 'Title (English)' }), enIn),
+          el('label', { class: 'wp-field' }, el('span', { text: 'Title (Hindi)' }), hiIn)
+        ),
+        subWrap,
+        el('div', { class: 'wp-row-start' }, addSubBtn)
+      )
+    );
+    box.appendChild(card);
+  });
+}
+
 async function loadChapterCms() {
   const cls = document.getElementById('cmsClass').value;
   const subj = document.getElementById('cmsSubject').value;
@@ -197,16 +613,38 @@ async function loadChapterCms() {
     document.getElementById('cmsHtmlEn').value = cmsChapterObj.fullNotesHtmlEn || '';
     document.getElementById('cmsStatus').value = cmsChapterObj.publishStatus === 'draft' ? 'draft' : 'published';
     if (meta) meta.textContent = `${data.file} · ${(cmsChapterObj.mcqs || []).length} MCQs`;
+    syncCodeGutter();
     updateCmsPreview(true);
 
-    const taxKey = baseSubjectKey(subj);
-    const tax = await api(`/api/admin/content/taxonomy?subject=${encodeURIComponent(taxKey)}`);
-    document.getElementById('cmsTaxJson').value = JSON.stringify(tax.topics || {}, null, 2);
+    const tax = await api(`/api/admin/content/taxonomy?class=${encodeURIComponent(cls)}&subject=${encodeURIComponent(subj)}`);
+    cmsTaxSubjectKey = tax.subject || baseSubjectKey(subj);
+    writeTaxJson(tax.topics || {});
+    renderTaxonomyVisual();
     toast(`Loaded ${data.file}`, 'ok');
   } catch (err) {
     if (meta) meta.textContent = '';
     toast(err.message, 'error');
   }
+}
+
+function bindCmsTextareaHelpers(ta) {
+  if (!ta) return;
+  ta.addEventListener('input', () => { syncCodeGutter(); updateCmsPreview(false); });
+  ta.addEventListener('scroll', () => {
+    const gutter = document.getElementById('cmsLineGutter');
+    if (gutter) gutter.scrollTop = ta.scrollTop;
+  });
+  ta.addEventListener('keydown', (e) => {
+    if (e.key === 'Tab') {
+      e.preventDefault();
+      const s = ta.selectionStart ?? 0;
+      const end = ta.selectionEnd ?? 0;
+      ta.value = ta.value.slice(0, s) + '  ' + ta.value.slice(end);
+      ta.setSelectionRange(s + 2, s + 2);
+      syncCodeGutter();
+      updateCmsPreview(false);
+    }
+  });
 }
 
 function bindCmsEvents() {
@@ -222,8 +660,17 @@ function bindCmsEvents() {
   });
   document.getElementById('cmsLoadBtn')?.addEventListener('click', loadChapterCms);
   document.getElementById('cmsPreviewBtn')?.addEventListener('click', () => updateCmsPreview(true));
-  document.getElementById('cmsHtml')?.addEventListener('input', () => updateCmsPreview(false));
-  document.getElementById('cmsHtmlEn')?.addEventListener('input', () => updateCmsPreview(false));
+  bindCmsTextareaHelpers(document.getElementById('cmsHtml'));
+  bindCmsTextareaHelpers(document.getElementById('cmsHtmlEn'));
+
+  document.getElementById('cmsFormatHtmlBtn')?.addEventListener('click', () => {
+    const ta = activeCmsTextarea();
+    if (!ta) return;
+    ta.value = formatHtmlString(ta.value);
+    syncCodeGutter();
+    updateCmsPreview(true);
+    toast('HTML formatted.', 'ok');
+  });
 
   document.querySelectorAll('[data-cms-lang]').forEach((btn) => {
     btn.addEventListener('click', () => {
@@ -235,6 +682,7 @@ function bindCmsEvents() {
       });
       document.getElementById('cmsHtml').hidden = cmsActiveLang !== 'hi';
       document.getElementById('cmsHtmlEn').hidden = cmsActiveLang !== 'en';
+      syncCodeGutter();
       updateCmsPreview(true);
     });
   });
@@ -288,17 +736,38 @@ function bindCmsEvents() {
     } catch (err) { toast(err.message, 'error'); }
   });
 
+  document.getElementById('cmsAddTopicBtn')?.addEventListener('click', () => {
+    const chId = String(document.getElementById('cmsChapterSelect')?.value || document.getElementById('cmsChapterId')?.value || '1');
+    const taxObj = readTaxJsonSafe() || {};
+    if (!Array.isArray(taxObj[chId])) taxObj[chId] = [];
+    const nextIdx = taxObj[chId].length + 1;
+    taxObj[chId].push({
+      id: `${cmsTaxSubjectKey}-${chId}-t${nextIdx}`,
+      code: `${chId}.${nextIdx}`,
+      titleEn: 'New Topic',
+      titleHi: 'नया विषय',
+      subTopics: [],
+    });
+    writeTaxJson(taxObj);
+    const det = document.getElementById('cmsTaxonomyDetails');
+    if (det) det.open = true;
+    renderTaxonomyVisual();
+  });
+  document.getElementById('cmsTaxJson')?.addEventListener('input', () => {
+    renderTaxonomyVisual();
+  });
   document.getElementById('cmsFormatTaxBtn')?.addEventListener('click', () => {
     try {
       const parsed = JSON.parse(document.getElementById('cmsTaxJson').value || '{}');
-      document.getElementById('cmsTaxJson').value = JSON.stringify(parsed, null, 2);
+      writeTaxJson(parsed);
+      renderTaxonomyVisual();
       toast('Taxonomy JSON is valid and formatted.', 'ok');
     } catch (err) { toast(`Invalid JSON: ${err.message}`, 'error'); }
   });
   document.getElementById('cmsSaveTaxBtn')?.addEventListener('click', async () => {
     try {
       const topics = JSON.parse(document.getElementById('cmsTaxJson').value || '{}');
-      await api('/api/admin/content/taxonomy', { method: 'POST', body: { subject: baseSubjectKey(document.getElementById('cmsSubject').value), topics } });
+      await api('/api/admin/content/taxonomy', { method: 'POST', body: { subject: cmsTaxSubjectKey || baseSubjectKey(document.getElementById('cmsSubject').value), topics } });
       toast('Taxonomy saved.', 'ok');
     } catch (err) { toast(err.message, 'error'); }
   });

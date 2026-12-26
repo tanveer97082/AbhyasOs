@@ -178,17 +178,26 @@ final class CmsController
     }
 
     /**
-     * GET /api/admin/content/taxonomy?subject=physics
+     * GET /api/admin/content/taxonomy?class=class12&subject=physics
      */
     public function getTaxonomy(): never
     {
         RoleMiddleware::requireAnyCapability(['edit_chapters', 'manage_mcqs']);
-        $subject = strtolower(trim((string) ($_GET['subject'] ?? 'physics')));
-        $all = $this->notes->topicTaxonomy();
+        $class = trim((string) ($_GET['class'] ?? ''));
+        $subject = trim((string) ($_GET['subject'] ?? 'physics'));
+        $payload = $this->notes->taxonomyFor($class, $subject);
+        $topics = $payload['chapters'] ?? null;
+        if (!is_array($topics) && !$topics instanceof \stdClass) {
+            $all = $this->notes->topicTaxonomy();
+            $fallbackKey = strtolower($subject);
+            $topics = $all[$fallbackKey] ?? new \stdClass();
+        }
         Http::json([
             'ok' => true,
-            'subject' => $subject,
-            'topics' => $all[$subject] ?? new \stdClass(),
+            'class' => $payload['class'] ?? ($class !== '' ? $class : 'class12'),
+            'subject' => $payload['subjectId'] ?? strtolower($subject),
+            'chaptersMeta' => $payload['chaptersMeta'] ?? [],
+            'topics' => $topics,
         ]);
     }
 
@@ -237,7 +246,40 @@ final class CmsController
                 ];
             }
         }
-        $ebooks = $this->notes->readSafeJson('official_ebooks.json') ?? ['subjects' => []];
+        $filesOnly = ($_GET['filesOnly'] ?? '') === '1' || ($_GET['includeEbooks'] ?? '') === '0';
+        if ($filesOnly) {
+            Http::json(['ok' => true, 'files' => $files]);
+        }
+
+        $rawEbooks = $this->notes->readSafeJson('official_ebooks.json');
+        $rawSubjects = is_array($rawEbooks['subjects'] ?? null) ? $rawEbooks['subjects'] : [];
+        $ebookSubjectFilter = strtolower(preg_replace('/[^a-z0-9]/', '', (string) ($_GET['ebookSubject'] ?? '')) ?? '');
+        $ebookSubjectsIndex = [];
+        $filteredSubjects = [];
+        foreach ($rawSubjects as $sid => $entry) {
+            if (!is_string($sid) || !is_array($entry)) {
+                continue;
+            }
+            $chapters = is_array($entry['chapters'] ?? null) ? $entry['chapters'] : [];
+            $ebookSubjectsIndex[] = [
+                'subjectId' => $sid,
+                'bookTitleEn' => (string) ($entry['bookTitleEn'] ?? ucfirst($sid)),
+                'bookTitleHi' => (string) ($entry['bookTitleHi'] ?? ''),
+                'chapterCount' => count($chapters),
+            ];
+            if ($ebookSubjectFilter === '' || $ebookSubjectFilter === strtolower($sid)) {
+                $filteredSubjects[$sid] = [
+                    'bookTitleEn' => (string) ($entry['bookTitleEn'] ?? ucfirst($sid)),
+                    'bookTitleHi' => (string) ($entry['bookTitleHi'] ?? ''),
+                    'chapters' => $chapters,
+                ];
+            }
+        }
+        $ebooks = [
+            'version' => (string) ($rawEbooks['version'] ?? '2027.1'),
+            'subjects' => $filteredSubjects,
+            'subjectIndex' => $ebookSubjectsIndex,
+        ];
         Http::json(['ok' => true, 'files' => $files, 'ebooks' => $ebooks]);
     }
 
@@ -308,7 +350,8 @@ final class CmsController
         $subjectId = strtolower(preg_replace('/[^a-z0-9]/', '', (string) ($body['subjectId'] ?? '')) ?? '');
         $chNum = max(1, (int) ($body['ch'] ?? 1));
         $titleEn = substr(trim((string) ($body['titleEn'] ?? '')), 0, 200);
-        $titleHi = substr(trim((string) ($body['titleHi'] ?? $titleEn)), 0, 200);
+        $rawTitleHi = trim((string) ($body['titleHi'] ?? ''));
+        $titleHi = substr($rawTitleHi !== '' ? $rawTitleHi : $titleEn, 0, 200);
         $urlEn = $this->safeUrl((string) ($body['urlEn'] ?? ''));
         $urlHi = $this->safeUrl((string) ($body['urlHi'] ?? ''));
 
@@ -346,6 +389,7 @@ final class CmsController
         if (!$replaced) {
             $chapters[] = $entry;
         }
+        usort($chapters, static fn (mixed $a, mixed $b): int => ((int) ($a['ch'] ?? 0)) <=> ((int) ($b['ch'] ?? 0)));
         unset($chapters);
 
         if (!$this->notes->writeSafeJson('official_ebooks.json', $ebooks)) {

@@ -41,9 +41,100 @@ final class TokenService
     }
 
     /**
+     * Verifies signature/claims and rejects tokens revoked via revoke() (logout).
+     *
      * @return array<string, mixed>|null
      */
     public static function verify(string $token): ?array
+    {
+        $payload = self::verifyClaims($token);
+        if ($payload === null || self::isRevoked($token)) {
+            return null;
+        }
+        return $payload;
+    }
+
+    /**
+     * Revokes a token (by SHA-256 hash) until its own expiry, so the Bearer
+     * credential presented at logout stops working immediately instead of
+     * surviving until exp. Only signature-valid, unexpired tokens are stored.
+     * Storage is a small JSON map under database/cache/ (gitignored runtime
+     * state); a missing/unreadable store is treated as "nothing revoked".
+     */
+    public static function revoke(string $token): void
+    {
+        $payload = self::verifyClaims($token);
+        if ($payload === null) {
+            return;
+        }
+        $exp = (int) ($payload['exp'] ?? 0);
+        if ($exp <= time()) {
+            return;
+        }
+
+        $file = self::revokedTokensFile();
+        $dir = dirname($file);
+        if (!is_dir($dir) && !mkdir($dir, 0750, true) && !is_dir($dir)) {
+            return;
+        }
+        $fh = @fopen($file, 'c+');
+        if ($fh === false) {
+            return;
+        }
+        try {
+            flock($fh, LOCK_EX);
+            rewind($fh);
+            $raw = stream_get_contents($fh);
+            $list = is_string($raw) && $raw !== '' ? json_decode($raw, true) : [];
+            if (!is_array($list)) {
+                $list = [];
+            }
+            $now = time();
+            foreach ($list as $hash => $entryExp) {
+                if (!is_int($entryExp) || $entryExp <= $now) {
+                    unset($list[$hash]);
+                }
+            }
+            $list[hash('sha256', trim($token))] = $exp;
+            rewind($fh);
+            ftruncate($fh, 0);
+            fwrite($fh, (string) json_encode($list));
+            fflush($fh);
+            flock($fh, LOCK_UN);
+        } finally {
+            fclose($fh);
+        }
+    }
+
+    private static function isRevoked(string $token): bool
+    {
+        $file = self::revokedTokensFile();
+        if (!is_file($file)) {
+            return false;
+        }
+        $raw = @file_get_contents($file);
+        if ($raw === false || $raw === '') {
+            return false;
+        }
+        $list = json_decode($raw, true);
+        if (!is_array($list)) {
+            return false;
+        }
+        $exp = $list[hash('sha256', trim($token))] ?? null;
+        return is_int($exp) && $exp > time();
+    }
+
+    private static function revokedTokensFile(): string
+    {
+        return Env::resolvePath('database/cache/revoked-tokens.json');
+    }
+
+    /**
+     * Signature/claims validation only (no revocation check).
+     *
+     * @return array<string, mixed>|null
+     */
+    private static function verifyClaims(string $token): ?array
     {
         $parts = explode('.', trim($token));
         if (count($parts) !== 3) {

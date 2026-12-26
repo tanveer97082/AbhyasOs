@@ -149,6 +149,9 @@ export interface ExamPackBindCallbacks {
   onDataChanged?: () => void;
   onSubmitReport?: (_report: QuestionReport) => void;
   teamTransport?: TeamTransport;
+  /** Web-only resolver for the Team Test Subject/Pattern dropdown scope, keyed by selected
+   *  Exam + Class. Returns visible subject options, or null to fall back to the built-in list. */
+  getTeamTestSubjectScope?: (_exam: string, _classLevel: string) => Array<{ value: string; label: string }> | null;
 }
 
 export interface AttemptRecord {

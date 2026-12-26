@@ -290,7 +290,7 @@ async function loadMcqs() {
   try {
     const [data, tax] = await Promise.all([
       api(`/api/admin/content/chapter-full?class=${encodeURIComponent(cls)}&subject=${encodeURIComponent(subj)}&chapterId=${chId}`),
-      api(`/api/admin/content/taxonomy?subject=${encodeURIComponent(baseSubjectKey(subj))}`).catch(() => ({ topics: {} })),
+      api(`/api/admin/content/taxonomy?class=${encodeURIComponent(cls)}&subject=${encodeURIComponent(subj)}`).catch(() => ({ topics: {} })),
     ]);
     mcqChapterObj = data.chapter || {};
     loadedMcqs = Array.isArray(mcqChapterObj.mcqs) ? mcqChapterObj.mcqs : [];
@@ -304,7 +304,8 @@ async function loadMcqs() {
     toast(`Loaded ${loadedMcqs.length} MCQs.`, 'ok');
   } catch (err) {
     clear(box);
-    box.appendChild(renderEmpty('Could not load MCQs', err.message));
+    clear(document.getElementById('mcqPagination'));
+    box.appendChild(renderErrorEmpty('MCQ लोड नहीं हुए', err.message, loadMcqs));
     toast(err.message, 'error');
   }
 }

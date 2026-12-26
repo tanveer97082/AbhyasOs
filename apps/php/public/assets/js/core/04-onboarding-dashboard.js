@@ -45,6 +45,7 @@ async function hydrateApkCards() {
 
 // ---------------- Onboarding & Global Class Switcher ----------------
 const PROFILE_KEY = 'abhyas_php_profile';
+const SETUP_SKIPPED_KEY = 'abhyas_setup_skipped';
 const CLASS_LABELS = {
   class6: 'Class 6',
   class7: 'Class 7',
@@ -57,12 +58,32 @@ const CLASS_LABELS = {
   class12cbse: 'Class 12 CBSE',
   neet_jee: 'NEET / JEE',
 };
+const CLASS_LABELS_HI = {
+  class6: 'कक्षा 6',
+  class7: 'कक्षा 7',
+  class8: 'कक्षा 8',
+  class9: 'कक्षा 9',
+  class10: 'कक्षा 10',
+  class11: 'कक्षा 11 BSEB',
+  class11cbse: 'कक्षा 11 CBSE',
+  class12: 'कक्षा 12 BSEB',
+  class12cbse: 'कक्षा 12 CBSE',
+  neet_jee: 'NEET / JEE',
+};
+
+function getClassLabel(track) {
+  const dict = medium === 'hi' ? CLASS_LABELS_HI : CLASS_LABELS;
+  return dict[track] || CLASS_LABELS[track] || track || '';
+}
 
 function readProfile() {
   try {
     const parsed = JSON.parse(localStorage.getItem(PROFILE_KEY) || 'null');
-    if (parsed && typeof parsed.name === 'string' && typeof parsed.studentClass === 'string') {
-      return parsed;
+    if (parsed && typeof parsed.studentClass === 'string') {
+      return {
+        name: typeof parsed.name === 'string' ? parsed.name : '',
+        studentClass: parsed.studentClass,
+      };
     }
   } catch (_e) { /* ignore */ }
   return null;
@@ -77,18 +98,47 @@ function saveProfile(profile) {
   } catch (_e) { /* ignore */ }
 }
 
-function applyClassSelection(track) {
-  const apiClass = track || 'class12';
-  const switcher = document.getElementById('quickClassSwitcher');
-  if (switcher) switcher.value = CLASS_LABELS[track] ? track : 'class12';
+function updateDashWelcome(trackOverride) {
+  const welcome = document.getElementById('dashWelcomeName');
+  if (!welcome) return;
+  const profile = readProfile();
+  const track = trackOverride
+    || (currentUser && currentUser.student_class)
+    || document.getElementById('dashClassFilter')?.value
+    || document.getElementById('quickClassSwitcher')?.value
+    || profile?.studentClass
+    || '';
+  const classText = track ? getClassLabel(track) : '';
+  const isSignedIn = Boolean(currentUser && currentUser.name);
+  const displayName = isSignedIn ? currentUser.name : tr('guestLabel');
+  welcome.textContent = classText
+    ? `${tr('welcomePrefix')}, ${displayName} · ${classText}`
+    : `${tr('welcomePrefix')}, ${displayName}`;
+}
 
-  for (const id of ['dashClassFilter', 'notesClass', 'cbtClass', 'fcClass', 'syllabusClassFilter', 'printClass']) {
-    const sel = document.getElementById(id);
-    if (!sel) continue;
-    if (Array.from(sel.options).some((o) => o.value === apiClass)) {
-      sel.value = apiClass;
-      sel.dispatchEvent(new Event('change'));
+let isSyncingClass = false;
+function applyClassSelection(track, sourceId = '') {
+  if (isSyncingClass) return;
+  isSyncingClass = true;
+  try {
+    const apiClass = CLASS_LABELS[track] ? track : 'class12';
+    const switcher = document.getElementById('quickClassSwitcher');
+    if (switcher && sourceId !== 'quickClassSwitcher' && Array.from(switcher.options).some((o) => o.value === apiClass)) {
+      switcher.value = apiClass;
     }
+
+    for (const id of ['dashClassFilter', 'notesClass', 'cbtClass', 'fcClass', 'syllabusClassFilter', 'printClass']) {
+      if (id === sourceId) continue;
+      const sel = document.getElementById(id);
+      if (!sel) continue;
+      if (Array.from(sel.options).some((o) => o.value === apiClass)) {
+        sel.value = apiClass;
+        sel.dispatchEvent(new CustomEvent('change', { detail: { fromSync: true } }));
+      }
+    }
+    updateDashWelcome(apiClass);
+  } finally {
+    isSyncingClass = false;
   }
 }
 
@@ -96,65 +146,86 @@ function initOnboardingAndSwitcher() {
   const switcher = document.getElementById('quickClassSwitcher');
   const wizardModal = document.getElementById('setupWizardModal');
   const wizardForm = document.getElementById('setupWizardForm');
-  const welcome = document.getElementById('dashWelcomeName');
+  const skipBtn = document.getElementById('setupWizardSkipBtn');
+  const closeBtn = document.getElementById('setupWizardCloseBtn');
   if (switcher && switcher.dataset.bound === '1') return;
   if (switcher) switcher.dataset.bound = '1';
 
-  const closeSetupWizard = () => {
+  const markSetupSkipped = () => {
+    try { localStorage.setItem(SETUP_SKIPPED_KEY, '1'); } catch (_e) { /* ignore */ }
+  };
+
+  const closeSetupWizard = (skipped = false) => {
+    if (skipped) {
+      markSetupSkipped();
+      if (!readProfile()) {
+        const cls = wizardForm?.querySelector('select[name="studentClass"]')?.value || switcher?.value || 'class12';
+        saveProfile({ name: '', studentClass: cls });
+      }
+    }
     if (!wizardModal || wizardModal.hidden) return;
     wizardModal.hidden = true;
     deactivateFocusTrap(wizardModal);
   };
 
   const profile = readProfile();
+  let setupSkipped = false;
+  try { setupSkipped = localStorage.getItem(SETUP_SKIPPED_KEY) === '1'; } catch (_e) { /* ignore */ }
   const isSignedIn = Boolean(currentUser || authToken);
-  if (welcome) {
-    if (isSignedIn && currentUser) {
-      welcome.textContent = `Welcome, ${currentUser.name} · ${currentUser.student_class || CLASS_LABELS[profile?.studentClass] || ''}`;
-    } else if (profile) {
-      // Guest with a saved local profile: show neutral greeting, not a hardcoded personal name
-      welcome.textContent = `Welcome, Guest · ${CLASS_LABELS[profile.studentClass] || ''}`;
-    } else {
-      welcome.textContent = 'Welcome, Guest';
-    }
-  }
+  updateDashWelcome(currentUser?.student_class || profile?.studentClass);
+
   if (profile && !isSignedIn) {
     applyClassSelection(profile.studentClass);
-  } else if (!profile && wizardModal) {
+  } else if (!profile && !setupSkipped && !isSignedIn && wizardModal) {
     wizardModal.hidden = false;
     activateFocusTrap(wizardModal, {
-      initialFocus: wizardModal.querySelector('input[name="studentName"]'),
-      onClose: closeSetupWizard,
+      initialFocus: wizardModal.querySelector('input[name="studentName"]') || skipBtn,
+      onClose: () => closeSetupWizard(true),
     });
   }
+
+  skipBtn?.addEventListener('click', () => closeSetupWizard(true));
+  closeBtn?.addEventListener('click', () => closeSetupWizard(true));
+  wizardModal?.addEventListener('click', (e) => {
+    if (e.target === wizardModal) closeSetupWizard(true);
+  });
 
   wizardForm?.addEventListener('submit', (e) => {
     e.preventDefault();
     const fd = new FormData(wizardForm);
     const name = String(fd.get('studentName') || '').trim();
     const studentClass = String(fd.get('studentClass') || 'class12');
-    if (!name) return;
     saveProfile({ name, studentClass });
-    closeSetupWizard();
-    if (welcome) welcome.textContent = `Welcome, ${name} · ${CLASS_LABELS[studentClass] || ''}`;
+    markSetupSkipped();
+    closeSetupWizard(false);
     applyClassSelection(studentClass);
+    if (typeof updateSessionUi === 'function') updateSessionUi();
   });
 
   switcher?.addEventListener('change', () => {
     const next = switcher.value;
-    const cur = readProfile() || { name: 'Student', studentClass: next };
+    const cur = readProfile() || { name: '', studentClass: next };
     saveProfile({ name: cur.name, studentClass: next });
-    if (welcome) welcome.textContent = `Welcome, ${cur.name} · ${CLASS_LABELS[next] || ''}`;
-    applyClassSelection(next);
+    applyClassSelection(next, 'quickClassSwitcher');
+    if (typeof updateSessionUi === 'function') updateSessionUi();
+  });
+
+  window.addEventListener('abhyas:auth', () => {
+    if (currentUser && wizardModal && !wizardModal.hidden) {
+      closeSetupWizard(false);
+    }
+    updateDashWelcome();
   });
 }
 
 // ---------------- Dashboard ----------------
+let dashSubjectsAbort = null;
+let dashCalendarAbort = null;
+
 async function initDashboard() {
   const classSel = document.getElementById('dashClassFilter');
   const grid = document.getElementById('dashSubjectsGrid');
   const historyBox = document.getElementById('dashHistory');
-  let dashSubjectsAbort = null;
 
   async function loadSubjects() {
     if (!grid || !classSel) return;
@@ -162,17 +233,24 @@ async function initDashboard() {
     dashSubjectsAbort = new AbortController();
     const { signal } = dashSubjectsAbort;
     clear(grid);
+    grid.appendChild(el('div', { class: 'card empty-state', text: tr('loadingSubjects') }));
     try {
       const data = await api(`/api/subjects?class=${encodeURIComponent(classSel.value)}&compact=1`, { signal });
       if (signal.aborted) return;
-      for (const s of data.subjects || []) {
+      clear(grid);
+      const list = data.subjects || [];
+      if (list.length === 0) {
+        grid.appendChild(el('div', { class: 'card empty-state', text: tr('noSubjects') }));
+        return;
+      }
+      for (const s of list) {
         const chaptersCount = typeof s.chapterCount === 'number' ? s.chapterCount : (Array.isArray(s.c) ? s.c.length : 0);
         const card = el(
           'div',
           { class: 'card subject-card' },
           el('span', { class: 'badge', text: s.s || s.i }),
           el('h3', { text: medium === 'hi' ? (s.h || s.e) : (s.e || s.h) }),
-          el('p', { class: 'muted', text: `${chaptersCount} chapters · ${medium === 'hi' ? (s.e || '') : (s.h || '')}` }),
+          el('p', { class: 'muted', text: `${chaptersCount} ${tr('chaptersLabel')} · ${medium === 'hi' ? (s.e || '') : (s.h || '')}` }),
           el('div', { class: 'actions no-print' },
             el('a', {
               class: 'btn btn-sm btn-primary',
@@ -190,7 +268,23 @@ async function initDashboard() {
       }
     } catch (err) {
       if (err && err.name === 'AbortError') return;
+      clear(grid);
       grid.appendChild(el('div', { class: 'card empty-state', text: err.message }));
+    }
+  }
+
+  function formatExamDate(rawDate, isHi) {
+    if (!rawDate) return '';
+    try {
+      const parsed = new Date(`${rawDate}T00:00:00`);
+      if (Number.isNaN(parsed.getTime())) return rawDate;
+      return new Intl.DateTimeFormat(isHi ? 'hi-IN' : 'en-GB', {
+        day: 'numeric',
+        month: 'short',
+        year: 'numeric',
+      }).format(parsed);
+    } catch {
+      return rawDate;
     }
   }
 
@@ -199,45 +293,67 @@ async function initDashboard() {
     const targetNode = document.getElementById('dashCountdownTarget');
     const statusNode = document.getElementById('dashCountdown');
     if (!daysNode) return;
+    if (dashCalendarAbort) dashCalendarAbort.abort();
+    dashCalendarAbort = new AbortController();
+    const { signal } = dashCalendarAbort;
     const isHi = medium === 'hi';
+    const activeClass = classSel?.value || document.getElementById('quickClassSwitcher')?.value || 'class12';
     try {
-      const data = await api('/api/feeds/exam-calendar');
+      const data = await api(`/api/feeds/exam-calendar?class=${encodeURIComponent(activeClass)}`, { signal });
+      if (signal.aborted) return;
       const exams = (data.calendar || {}).exams || [];
       const now = new Date();
-      let nearest = null;
-      let nearestDays = Infinity;
+      const upcoming = [];
       for (const e of exams) {
         const days = typeof e.daysFromNow === 'number'
           ? e.daysFromNow
           : Math.ceil((new Date(e.date) - now) / (86400 * 1000));
-        if (days >= 0 && days < nearestDays) { nearestDays = days; nearest = e; }
+        if (days >= 0) upcoming.push({ exam: e, days });
       }
-      if (nearest) {
-        daysNode.textContent = String(nearestDays);
-        if (targetNode) targetNode.textContent = `${isHi ? (nearest.titleHi || nearest.title) : nearest.title} · ${nearest.date}`;
-        if (statusNode) { statusNode.textContent = isHi ? 'आगामी परीक्षा' : 'Next exam'; statusNode.className = 'muted'; }
+      const classMatched = upcoming.filter(({ exam }) => exam.matchesClass === true || (Array.isArray(exam.classes) && exam.classes.includes(activeClass)));
+      const pool = classMatched.length > 0 ? classMatched : upcoming;
+      pool.sort((a, b) => a.days - b.days);
+      const chosen = pool[0] || null;
+      if (chosen) {
+        const nearest = chosen.exam;
+        const nearestDays = chosen.days;
+        const unit = isHi ? 'दिन' : (nearestDays === 1 ? 'day' : 'days');
+        daysNode.textContent = `${nearestDays} ${unit}`;
+        const formattedDate = formatExamDate(nearest.date, isHi);
+        if (targetNode) targetNode.textContent = `${isHi ? (nearest.titleHi || nearest.title) : nearest.title} · ${formattedDate}`;
+        if (statusNode) { statusNode.textContent = tr('nextExam'); statusNode.className = 'muted'; }
       } else {
         daysNode.textContent = '—';
-        if (targetNode) targetNode.textContent = isHi ? 'कोई आगामी परीक्षा नहीं।' : 'No upcoming exams.';
+        if (targetNode) targetNode.textContent = tr('noUpcomingExams');
         if (statusNode) statusNode.textContent = '';
       }
     } catch (err) {
+      if (err && err.name === 'AbortError') return;
       if (statusNode) { statusNode.textContent = err.message; statusNode.className = 'status is-error'; }
     }
   }
 
   if (classSel && !classSel.dataset.bound) {
     classSel.dataset.bound = '1';
-    classSel.addEventListener('change', loadSubjects);
+    classSel.addEventListener('change', (e) => {
+      const next = classSel.value;
+      if (!e?.detail?.fromSync) {
+        const cur = readProfile() || { name: '', studentClass: next };
+        saveProfile({ name: cur.name, studentClass: next });
+        applyClassSelection(next, 'dashClassFilter');
+        if (typeof updateSessionUi === 'function') updateSessionUi();
+      }
+      loadSubjects();
+      loadExamCountdown();
+    });
   }
-  await loadSubjects();
+  updateDashWelcome(currentUser?.student_class || classSel?.value);
+  loadSubjects();
   loadExamCountdown();
   hydrateApkCards();
 
   if (!authToken && !currentUser) {
-    if (historyBox) historyBox.textContent = medium === 'hi'
-      ? 'सिंक की गई प्रोग्रेस, बुकमार्क और CBT इतिहास देखने के लिए साइन इन करें।'
-      : 'Sign in to view synced mastery, bookmarks, and CBT history.';
+    if (historyBox) historyBox.textContent = tr('dashHistoryGuest');
     return;
   }
 
@@ -251,7 +367,7 @@ async function initDashboard() {
       clear(historyBox);
       const rows = prog.history || [];
       if (rows.length === 0) {
-        historyBox.textContent = medium === 'hi' ? 'अभी कोई पूर्ण CBT प्रयास नहीं है।' : 'No completed CBT attempts yet.';
+        historyBox.textContent = tr('dashHistoryEmpty');
       } else {
         const tbody = el('tbody');
         for (const h of rows) {
@@ -266,11 +382,11 @@ async function initDashboard() {
         historyBox.appendChild(el('div', { class: 'table-wrap' },
           el('table', {},
             el('thead', {}, el('tr', {},
-              el('th', { text: 'Subject' }),
-              el('th', { text: 'Tier' }),
-              el('th', { text: 'Score' }),
-              el('th', { text: 'Accuracy' }),
-              el('th', { text: 'Date' })
+              el('th', { text: tr('tblSubject') }),
+              el('th', { text: tr('tblTier') }),
+              el('th', { text: tr('tblScore') }),
+              el('th', { text: tr('tblAccuracy') }),
+              el('th', { text: tr('tblDate') })
             )),
             tbody
           )
@@ -278,6 +394,6 @@ async function initDashboard() {
       }
     }
   } catch (_err) {
-    if (historyBox) historyBox.textContent = 'Unable to load progress right now.';
+    if (historyBox) historyBox.textContent = tr('dashHistoryError');
   }
 }
